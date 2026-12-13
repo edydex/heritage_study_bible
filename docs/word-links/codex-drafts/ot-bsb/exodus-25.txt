@@ -1,0 +1,651 @@
+# Old Testament BSB review: Exodus 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = BSB opens the quotation without repeating the speech formula.
+
+@ 25:2
+HE: דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְיִקְחוּ־לִ֖י תְּרוּמָ֑ה מֵאֵ֤ת כָּל־אִישׁ֙ אֲשֶׁ֣ר יִדְּבֶ֣נּוּ לִבּ֔וֹ תִּקְח֖וּ אֶת־תְּרוּמָתִֽי׃
+TOK: 0:דַּבֵּר֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְיִקְחוּ־ 5:לִ֖י 6:תְּרוּמָ֑ה 7:מֵאֵ֤ת 8:כָּל־ 9:אִישׁ֙ 10:אֲשֶׁ֣ר 11:יִדְּבֶ֣נּוּ 12:לִבּ֔וֹ 13:תִּקְח֖וּ 14:אֶת־ 15:תְּרוּמָתִֽי׃
+EN: “Tell the Israelites to#0 bring Me an offering#0. You are to#1 receive My offering#1 from every man whose heart compels him.
+g 0 = Tell
+g 4 = to#0 bring
+g 5 = Me
+g 6 = an offering
+g 9 = man
+g 10 = whose
+g 11 = compels him
+g 12 = heart
+g 13 = You are to receive
+g 15 = My offering
+g 2 3 = the Israelites
+g 7 = from // The prefixed preposition marks the source of the contribution.
+g 8 = every
+s 1 = BSB leaves the direction implicit in transitive “tell.”
+s 14 = The object marker has no English counterpart.
+
+@ 25:3
+HE: וְזֹאת֙ הַתְּרוּמָ֔ה אֲשֶׁ֥ר תִּקְח֖וּ מֵאִתָּ֑ם זָהָ֥ב וָכֶ֖סֶף וּנְחֹֽשֶׁת׃
+TOK: 0:וְזֹאת֙ 1:הַתְּרוּמָ֔ה 2:אֲשֶׁ֥ר 3:תִּקְח֖וּ 4:מֵאִתָּ֑ם 5:זָהָ֥ב 6:וָכֶ֖סֶף 7:וּנְחֹֽשֶׁת׃
+EN: This is the offering you are to accept from them:  gold, silver, and bronze;
+g 0 = This
+g 3 = you are to accept
+g 4 = from them
+g 5 = gold
+g 6 = silver
+g 7 = and bronze
+g 1 = the offering
+s 2 = BSB uses a reduced relative clause without a separate marker.
+t is = BSB supplies the copula after “This.”
+
+@ 25:4
+HE: וּתְכֵ֧לֶת וְאַרְגָּמָ֛ן וְתוֹלַ֥עַת שָׁנִ֖י וְשֵׁ֥שׁ וְעִזִּֽים׃
+TOK: 0:וּתְכֵ֧לֶת 1:וְאַרְגָּמָ֛ן 2:וְתוֹלַ֥עַת 3:שָׁנִ֖י 4:וְשֵׁ֥שׁ 5:וְעִזִּֽים׃
+EN: blue, purple, and#0 scarlet yarn;   fine linen and#1 goat hair;
+g 0 = blue
+g 1 = purple
+g 4 = fine linen
+g 5 = and#1 goat hair
+g 2 3 = and#0 scarlet yarn
+
+@ 25:5
+HE: וְעֹרֹ֨ת אֵילִ֧ם מְאָדָּמִ֛ים וְעֹרֹ֥ת תְּחָשִׁ֖ים וַעֲצֵ֥י שִׁטִּֽים׃
+TOK: 0:וְעֹרֹ֨ת 1:אֵילִ֧ם 2:מְאָדָּמִ֛ים 3:וְעֹרֹ֥ת 4:תְּחָשִׁ֖ים 5:וַעֲצֵ֥י 6:שִׁטִּֽים׃
+EN: ram skins dyed red and fine leather;   acacia wood;
+g 0 = skins
+g 1 = ram
+g 2 = dyed red
+g 3 4 = and fine leather
+g 5 = wood
+g 6 = acacia
+
+@ 25:6
+HE: שֶׁ֖מֶן לַמָּאֹ֑ר בְּשָׂמִים֙ לְשֶׁ֣מֶן הַמִּשְׁחָ֔ה וְלִקְטֹ֖רֶת הַסַּמִּֽים׃
+TOK: 0:שֶׁ֖מֶן 1:לַמָּאֹ֑ר 2:בְּשָׂמִים֙ 3:לְשֶׁ֣מֶן 4:הַמִּשְׁחָ֔ה 5:וְלִקְטֹ֖רֶת 6:הַסַּמִּֽים׃
+EN: olive oil#0 for#0 the#0 light;   spices for#1 the#1 anointing oil#1 and for#2 the#2 fragrant incense;
+g 0 = olive oil
+g 1 = for#0 the light
+g 2 = spices
+g 3 = for#1 + oil#1
+g 4 = the#1 anointing
+g 5 = and for + incense
+g 6 = the#2 fragrant
+
+@ 25:7
+HE: אַבְנֵי־שֹׁ֕הַם וְאַבְנֵ֖י מִלֻּאִ֑ים לָאֵפֹ֖ד וְלַחֹֽשֶׁן׃
+TOK: 0:אַבְנֵי־ 1:שֹׁ֕הַם 2:וְאַבְנֵ֖י 3:מִלֻּאִ֑ים 4:לָאֵפֹ֖ד 5:וְלַחֹֽשֶׁן׃
+EN: and#0 onyx stones and#1 gemstones to be mounted on the ephod and#2 breastpiece.
+g 2 = and#1 gemstones
+g 3 = to be mounted
+g 4 = on the ephod
+g 5 = and#2 breastpiece
+g 0 1 = onyx stones
+t and#0 = BSB supplies the conjunction to finish the list.
+
+@ 25:8
+HE: וְעָ֥שׂוּ לִ֖י מִקְדָּ֑שׁ וְשָׁכַנְתִּ֖י בְּתוֹכָֽם׃
+TOK: 0:וְעָ֥שׂוּ 1:לִ֖י 2:מִקְדָּ֑שׁ 3:וְשָׁכַנְתִּ֖י 4:בְּתוֹכָֽם׃
+EN: And they are to make a sanctuary for Me, so that I may dwell among them.
+g 0 = And they are to make
+g 1 = for Me
+g 2 = a sanctuary
+g 3 = so that I may dwell
+g 4 = among them
+
+@ 25:9
+HE: כְּכֹ֗ל אֲשֶׁ֤ר אֲנִי֙ מַרְאֶ֣ה אוֹתְךָ֔ אֵ֚ת תַּבְנִ֣ית הַמִּשְׁכָּ֔ן וְאֵ֖ת תַּבְנִ֣ית כָּל־כֵּלָ֑יו וְכֵ֖ן תַּעֲשֽׂוּ׃
+TOK: 0:כְּכֹ֗ל 1:אֲשֶׁ֤ר 2:אֲנִי֙ 3:מַרְאֶ֣ה 4:אוֹתְךָ֔ 5:אֵ֚ת 6:תַּבְנִ֣ית 7:הַמִּשְׁכָּ֔ן 8:וְאֵ֖ת 9:תַּבְנִ֣ית 10:כָּל־ 11:כֵּלָ֑יו 12:וְכֵ֖ן 13:תַּעֲשֽׂוּ׃
+EN: You must make the#0 tabernacle and design all its furnishings according to the#1 pattern I show you.
+g 0 = according to
+g 2 = I
+g 3 = show
+g 4 = you
+g 6 = the#1 pattern
+g 7 = the#0 tabernacle
+g 8 = and
+g 9 = design
+g 10 = all
+g 11 = its furnishings
+g 13 = You must make
+s 1 = BSB omits the relative marker after “pattern.”
+s 5 = The object marker has no English counterpart.
+s 12 = The final “and so” is implicit in the opening phrase “according to the pattern.”
+
+@ 25:10
+HE: וְעָשׂ֥וּ אֲר֖וֹן עֲצֵ֣י שִׁטִּ֑ים אַמָּתַ֨יִם וָחֵ֜צִי אָרְכּ֗וֹ וְאַמָּ֤ה וָחֵ֙צִי֙ רָחְבּ֔וֹ וְאַמָּ֥ה וָחֵ֖צִי קֹמָתֽוֹ׃
+TOK: 0:וְעָשׂ֥וּ 1:אֲר֖וֹן 2:עֲצֵ֣י 3:שִׁטִּ֑ים 4:אַמָּתַ֨יִם 5:וָחֵ֜צִי 6:אָרְכּ֗וֹ 7:וְאַמָּ֤ה 8:וָחֵ֙צִי֙ 9:רָחְבּ֔וֹ 10:וְאַמָּ֥ה 11:וָחֵ֖צִי 12:קֹמָתֽוֹ׃
+EN: And they are to construct an ark of acacia wood, two and#0 a#0 half#0 cubits long, a#1 cubit#0 and#1 a#2 half#1 wide, and#2 a#3 cubit#1 and#3 a#4 half#2 high.
+g 0 = And they are to construct
+g 1 = an ark
+g 6 = long
+g 7 = a#1 cubit
+g 8 = and#1 a half
+g 9 = wide
+g 10 = and#2 a cubit
+g 11 = and#3 a half
+g 12 = high
+g 2 = of + wood
+g 3 = acacia
+g 4 = two + cubits
+g 5 = and#0 a half
+
+@ 25:11
+HE: וְצִפִּיתָ֤ אֹתוֹ֙ זָהָ֣ב טָה֔וֹר מִבַּ֥יִת וּמִח֖וּץ תְּצַפֶּ֑נּוּ וְעָשִׂ֧יתָ עָלָ֛יו זֵ֥ר זָהָ֖ב סָבִֽיב׃
+TOK: 0:וְצִפִּיתָ֤ 1:אֹתוֹ֙ 2:זָהָ֣ב 3:טָה֔וֹר 4:מִבַּ֥יִת 5:וּמִח֖וּץ 6:תְּצַפֶּ֑נּוּ 7:וְעָשִׂ֧יתָ 8:עָלָ֛יו 9:זֵ֥ר 10:זָהָ֖ב 11:סָבִֽיב׃
+EN: Overlay it#0 with pure gold#0 both inside and#0 out, and#1 make a gold#1 molding around it#1.
+g 2 = gold#0
+g 4 = both inside
+g 5 = and#0 out
+g 7 = and#1 make
+g 0 = Overlay + with
+g 1 = it#0
+g 3 = pure
+g 8 = it#1
+g 9 = a + molding
+g 10 = gold#1
+g 11 = around
+s 6 = BSB states the instruction “overlay it” once at the start.
+
+@ 25:12
+HE: וְיָצַ֣קְתָּ לּ֗וֹ אַרְבַּע֙ טַבְּעֹ֣ת זָהָ֔ב וְנָ֣תַתָּ֔ה עַ֖ל אַרְבַּ֣ע פַּעֲמֹתָ֑יו וּשְׁתֵּ֣י טַבָּעֹ֗ת עַל־צַלְעוֹ֙ הָֽאֶחָ֔ת וּשְׁתֵּי֙ טַבָּעֹ֔ת עַל־צַלְע֖וֹ הַשֵּׁנִֽית׃
+TOK: 0:וְיָצַ֣קְתָּ 1:לּ֗וֹ 2:אַרְבַּע֙ 3:טַבְּעֹ֣ת 4:זָהָ֔ב 5:וְנָ֣תַתָּ֔ה 6:עַ֖ל 7:אַרְבַּ֣ע 8:פַּעֲמֹתָ֑יו 9:וּשְׁתֵּ֣י 10:טַבָּעֹ֗ת 11:עַל־ 12:צַלְעוֹ֙ 13:הָֽאֶחָ֔ת 14:וּשְׁתֵּי֙ 15:טַבָּעֹ֔ת 16:עַל־ 17:צַלְע֖וֹ 18:הַשֵּׁנִֽית׃
+EN: Cast four#0 gold rings#0 for it and#0 fasten them to its four#1 feet, two#0 rings#1 on#0 one side and#1 two#1 on#1 the other.
+g 0 = Cast
+g 1 = for it
+g 2 = four#0
+g 3 = rings#0
+g 4 = gold
+g 6 = to
+g 7 = four#1
+g 8 = its + feet
+g 9 = two#0
+g 10 = rings#1
+g 11 = on#0
+g 12 = side
+g 13 = one
+g 14 = and#1 two
+g 16 = on#1
+g 18 = the other
+g 5 = and#0 fasten
+s 15 = The second “rings” is implicit in “two.”
+s 17 = The second “side” is implicit in “the other.”
+t them = BSB supplies the object of “fasten.”
+
+@ 25:13
+HE: וְעָשִׂ֥יתָ בַדֵּ֖י עֲצֵ֣י שִׁטִּ֑ים וְצִפִּיתָ֥ אֹתָ֖ם זָהָֽב׃
+TOK: 0:וְעָשִׂ֥יתָ 1:בַדֵּ֖י 2:עֲצֵ֣י 3:שִׁטִּ֑ים 4:וְצִפִּיתָ֥ 5:אֹתָ֖ם 6:זָהָֽב׃
+EN: And make poles of acacia wood and overlay them with gold.
+g 0 = And make
+g 1 = poles
+g 5 = them
+g 2 = of + wood
+g 3 = acacia
+g 4 = and overlay + with
+g 6 = gold
+
+@ 25:14
+HE: וְהֵֽבֵאתָ֤ אֶת־הַבַּדִּים֙ בַּטַּבָּעֹ֔ת עַ֖ל צַלְעֹ֣ת הָאָרֹ֑ן לָשֵׂ֥את אֶת־הָאָרֹ֖ן בָּהֶֽם׃
+TOK: 0:וְהֵֽבֵאתָ֤ 1:אֶת־ 2:הַבַּדִּים֙ 3:בַּטַּבָּעֹ֔ת 4:עַ֖ל 5:צַלְעֹ֣ת 6:הָאָרֹ֑ן 7:לָשֵׂ֥את 8:אֶת־ 9:הָאָרֹ֖ן 10:בָּהֶֽם׃
+EN: Insert the#0 poles into the#1 rings on the#2 sides of the#3 ark, in order to carry it.
+g 0 = Insert
+g 2 = the#0 poles
+g 3 = into the rings
+g 4 = on
+g 5 = the#2 sides
+g 6 = of the ark
+g 7 = in order to carry
+g 9 = it
+s 1 8 = The object markers have no English counterparts.
+s 10 = BSB leaves the means of carrying implicit.
+
+@ 25:15
+HE: בְּטַבְּעֹת֙ הָאָרֹ֔ן יִהְי֖וּ הַבַּדִּ֑ים לֹ֥א יָסֻ֖רוּ מִמֶּֽנּוּ׃
+TOK: 0:בְּטַבְּעֹת֙ 1:הָאָרֹ֔ן 2:יִהְי֖וּ 3:הַבַּדִּ֑ים 4:לֹ֥א 5:יָסֻ֖רוּ 6:מִמֶּֽנּוּ׃
+EN: The poles are to remain in the#0 rings of the#1 ark; they must not be removed.
+g 0 = in the rings
+g 1 = of the ark
+g 2 = are to remain
+g 3 = The poles
+g 4 = not
+g 5 = they must + be removed
+s 6 = BSB leaves the location from which the poles are removed implicit.
+
+@ 25:16
+HE: וְנָתַתָּ֖ אֶל־הָאָרֹ֑ן אֵ֚ת הָעֵדֻ֔ת אֲשֶׁ֥ר אֶתֵּ֖ן אֵלֶֽיךָ׃
+TOK: 0:וְנָתַתָּ֖ 1:אֶל־ 2:הָאָרֹ֑ן 3:אֵ֚ת 4:הָעֵדֻ֔ת 5:אֲשֶׁ֥ר 6:אֶתֵּ֖ן 7:אֵלֶֽיךָ׃
+EN: And place inside the#0 ark the#1 Testimony, which I will give you.
+g 0 = And place
+g 1 = inside
+g 2 = the#0 ark
+g 4 = the#1 Testimony
+g 5 = which
+g 6 = I will give
+g 7 = you
+s 3 = The object marker has no English counterpart.
+
+@ 25:17
+HE: וְעָשִׂ֥יתָ כַפֹּ֖רֶת זָהָ֣ב טָה֑וֹר אַמָּתַ֤יִם וָחֵ֙צִי֙ אָרְכָּ֔הּ וְאַמָּ֥ה וָחֵ֖צִי רָחְבָּֽהּ׃
+TOK: 0:וְעָשִׂ֥יתָ 1:כַפֹּ֖רֶת 2:זָהָ֣ב 3:טָה֑וֹר 4:אַמָּתַ֤יִם 5:וָחֵ֙צִי֙ 6:אָרְכָּ֔הּ 7:וְאַמָּ֥ה 8:וָחֵ֖צִי 9:רָחְבָּֽהּ׃
+EN: And you are to construct a#0 mercy seat of pure gold, two and#0 a#1 half#0 cubits long and#1 a#2 cubit and#2 a#3 half#1 wide.
+g 0 = And you are to construct
+g 1 = a#0 mercy seat
+g 6 = long
+g 7 = and#1 a cubit
+g 8 = and#2 a half
+g 9 = wide
+g 2 = of + gold
+g 3 = pure
+g 4 = two + cubits
+g 5 = and#0 a half
+
+@ 25:18
+HE: וְעָשִׂ֛יתָ שְׁנַ֥יִם כְּרֻבִ֖ים זָהָ֑ב מִקְשָׁה֙ תַּעֲשֶׂ֣ה אֹתָ֔ם מִשְּׁנֵ֖י קְצ֥וֹת הַכַּפֹּֽרֶת׃
+TOK: 0:וְעָשִׂ֛יתָ 1:שְׁנַ֥יִם 2:כְּרֻבִ֖ים 3:זָהָ֑ב 4:מִקְשָׁה֙ 5:תַּעֲשֶׂ֣ה 6:אֹתָ֔ם 7:מִשְּׁנֵ֖י 8:קְצ֥וֹת 9:הַכַּפֹּֽרֶת׃
+EN: Make two cherubim of#0 hammered gold at the#0 ends of#1 the#1 mercy seat,
+g 0 = Make
+g 1 = two
+g 2 = cherubim
+g 9 = of#1 the mercy seat
+g 3 = of#0 + gold
+g 4 = hammered
+g 7 = at
+g 8 = the#0 ends
+s 5 = BSB expresses the repeated making instruction once.
+s 6 = BSB leaves the repeated object implicit.
+
+@ 25:19
+HE: וַ֠עֲשֵׂה כְּר֨וּב אֶחָ֤ד מִקָּצָה֙ מִזֶּ֔ה וּכְרוּב־אֶחָ֥ד מִקָּצָ֖ה מִזֶּ֑ה מִן־הַכַּפֹּ֛רֶת תַּעֲשׂ֥וּ אֶת־הַכְּרֻבִ֖ים עַל־שְׁנֵ֥י קְצוֹתָֽיו׃
+TOK: 0:וַ֠עֲשֵׂה 1:כְּר֨וּב 2:אֶחָ֤ד 3:מִקָּצָה֙ 4:מִזֶּ֔ה 5:וּכְרוּב־ 6:אֶחָ֥ד 7:מִקָּצָ֖ה 8:מִזֶּ֑ה 9:מִן־ 10:הַכַּפֹּ֛רֶת 11:תַּעֲשׂ֥וּ 12:אֶת־ 13:הַכְּרֻבִ֖ים 14:עַל־ 15:שְׁנֵ֥י 16:קְצוֹתָֽיו׃
+EN: one#0 cherub on#0 one#1 end and one#2 on#1 the other, all made from one#3 piece of gold.
+g 1 = cherub
+g 2 = one#0
+g 5 = and
+g 6 = one#2
+g 11 = made
+g 3 = on#0 + end
+g 4 = one#1
+g 7 = on#1
+g 8 = the other
+g 9 10 = from one piece // BSB restates the connection to the mercy seat as a common piece.
+s 0 = BSB carries the first making instruction over from the preceding verse.
+s 12 = The object marker has no English counterpart.
+s 13 = The cherubim are already identified earlier in the verse.
+s 14 15 16 = BSB describes both ends in the preceding clauses.
+t all = BSB supplies a quantifier for the pieces.
+t of gold = BSB makes the material explicit from the preceding verses.
+
+@ 25:20
+HE: וְהָי֣וּ הַכְּרֻבִים֩ פֹּרְשֵׂ֨י כְנָפַ֜יִם לְמַ֗עְלָה סֹכְכִ֤ים בְּכַנְפֵיהֶם֙ עַל־הַכַּפֹּ֔רֶת וּפְנֵיהֶ֖ם אִ֣ישׁ אֶל־אָחִ֑יו אֶל־הַכַּפֹּ֔רֶת יִהְי֖וּ פְּנֵ֥י הַכְּרֻבִֽים׃
+TOK: 0:וְהָי֣וּ 1:הַכְּרֻבִים֩ 2:פֹּרְשֵׂ֨י 3:כְנָפַ֜יִם 4:לְמַ֗עְלָה 5:סֹכְכִ֤ים 6:בְּכַנְפֵיהֶם֙ 7:עַל־ 8:הַכַּפֹּ֔רֶת 9:וּפְנֵיהֶ֖ם 10:אִ֣ישׁ 11:אֶל־ 12:אָחִ֑יו 13:אֶל־ 14:הַכַּפֹּ֔רֶת 15:יִהְי֖וּ 16:פְּנֵ֥י 17:הַכְּרֻבִֽים׃
+EN: And the#0 cherubim#0 are#0 to#0 have wings that spread upward, overshadowing the#1 mercy#0 seat#0. The cherubim#1 are#1 to#1 face each other, looking toward the#2 mercy#1 seat#1.
+g 0 = And + are#0 to have
+g 1 = the#0 cherubim
+g 2 = that spread
+g 3 = wings
+g 4 = upward
+g 5 = overshadowing
+g 8 = the#1 mercy seat
+g 10 = each
+g 12 = other
+g 14 = the#2 mercy seat
+g 9 = to#1 face
+g 13 = toward
+g 15 = are#1
+g 16 = looking
+g 17 = The cherubim
+s 6 = BSB leaves the means of overshadowing implicit after mentioning the wings.
+s 7 = The relation to the mercy seat is implicit in transitive “overshadowing.”
+s 11 = “Face each other” absorbs the first directional preposition.
+
+@ 25:21
+HE: וְנָתַתָּ֧ אֶת־הַכַּפֹּ֛רֶת עַל־הָאָרֹ֖ן מִלְמָ֑עְלָה וְאֶל־הָ֣אָרֹ֔ן תִּתֵּן֙ אֶת־הָ֣עֵדֻ֔ת אֲשֶׁ֥ר אֶתֵּ֖ן אֵלֶֽיךָ׃
+TOK: 0:וְנָתַתָּ֧ 1:אֶת־ 2:הַכַּפֹּ֛רֶת 3:עַל־ 4:הָאָרֹ֖ן 5:מִלְמָ֑עְלָה 6:וְאֶל־ 7:הָ֣אָרֹ֔ן 8:תִּתֵּן֙ 9:אֶת־ 10:הָ֣עֵדֻ֔ת 11:אֲשֶׁ֥ר 12:אֶתֵּ֖ן 13:אֵלֶֽיךָ׃
+EN: Set the#0 mercy seat atop the#1 ark#0, and put the#2 Testimony that I will give you into the#3 ark#1.
+g 0 = Set
+g 2 = the#0 mercy seat
+g 4 = the#1 ark
+g 7 = the#3 ark
+g 10 = the#2 Testimony
+g 11 = that
+g 12 = I will give
+g 13 = you
+g 3 5 = atop // The two position words together mark placement on top.
+g 6 = and + into
+g 8 = put
+s 1 9 = The object markers have no English counterparts.
+
+@ 25:22
+HE: וְנוֹעַדְתִּ֣י לְךָ֮ שָׁם֒ וְדִבַּרְתִּ֨י אִתְּךָ֜ מֵעַ֣ל הַכַּפֹּ֗רֶת מִבֵּין֙ שְׁנֵ֣י הַכְּרֻבִ֔ים אֲשֶׁ֖ר עַל־אֲרֹ֣ן הָעֵדֻ֑ת אֵ֣ת כָּל־אֲשֶׁ֧ר אֲצַוֶּ֛ה אוֹתְךָ֖ אֶל־בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְנוֹעַדְתִּ֣י 1:לְךָ֮ 2:שָׁם֒ 3:וְדִבַּרְתִּ֨י 4:אִתְּךָ֜ 5:מֵעַ֣ל 6:הַכַּפֹּ֗רֶת 7:מִבֵּין֙ 8:שְׁנֵ֣י 9:הַכְּרֻבִ֔ים 10:אֲשֶׁ֖ר 11:עַל־ 12:אֲרֹ֣ן 13:הָעֵדֻ֑ת 14:אֵ֣ת 15:כָּל־ 16:אֲשֶׁ֧ר 17:אֲצַוֶּ֛ה 18:אוֹתְךָ֖ 19:אֶל־ 20:בְּנֵ֥י 21:יִשְׂרָאֵֽל׃
+EN: And I#0 will#0 meet with#0 you#0 there above the#0 mercy seat, between the#1 two cherubim that#0 are over the#2 ark of the#3 Testimony; I#1 will#1 speak with#1 you#1 about all that#1 I#2 command you#2 regarding the#4 Israelites.
+g 0 = And I will meet
+g 1 = with#0 you
+g 2 = there
+g 4 = with#1 you
+g 5 = above
+g 6 = the#0 mercy seat
+g 7 = between
+g 8 = the#1 two
+g 9 = cherubim
+g 10 = that#0
+g 12 = the#2 ark
+g 13 = of the Testimony
+g 16 = that#1
+g 17 = I#2 command
+g 18 = you#2
+g 19 = regarding
+g 3 = I#1 will speak + about
+g 11 = over
+g 15 = all
+g 20 21 = the#4 Israelites
+s 14 = The object marker does not express the English complement marker “about.”
+t are = BSB supplies the copula in the relative clause.
+
+@ 25:23
+HE: וְעָשִׂ֥יתָ שֻׁלְחָ֖ן עֲצֵ֣י שִׁטִּ֑ים אַמָּתַ֤יִם אָרְכּוֹ֙ וְאַמָּ֣ה רָחְבּ֔וֹ וְאַמָּ֥ה וָחֵ֖צִי קֹמָתֽוֹ׃
+TOK: 0:וְעָשִׂ֥יתָ 1:שֻׁלְחָ֖ן 2:עֲצֵ֣י 3:שִׁטִּ֑ים 4:אַמָּתַ֤יִם 5:אָרְכּוֹ֙ 6:וְאַמָּ֣ה 7:רָחְבּ֔וֹ 8:וְאַמָּ֥ה 9:וָחֵ֖צִי 10:קֹמָתֽוֹ׃
+EN: You are also to make a#0 table of acacia wood two cubits long, a#1 cubit#0 wide, and#0 a#2 cubit#1 and#1 a#3 half high.
+g 0 = You are also to make
+g 1 = a#0 table
+g 4 = two cubits
+g 5 = long
+g 6 = a#1 cubit
+g 7 = wide
+g 8 = and#0 a cubit
+g 9 = and#1 a half
+g 10 = high
+g 2 = of + wood
+g 3 = acacia
+
+@ 25:24
+HE: וְצִפִּיתָ֥ אֹת֖וֹ זָהָ֣ב טָה֑וֹר וְעָשִׂ֥יתָ לּ֛וֹ זֵ֥ר זָהָ֖ב סָבִֽיב׃
+TOK: 0:וְצִפִּיתָ֥ 1:אֹת֖וֹ 2:זָהָ֣ב 3:טָה֑וֹר 4:וְעָשִׂ֥יתָ 5:לּ֛וֹ 6:זֵ֥ר 7:זָהָ֖ב 8:סָבִֽיב׃
+EN: Overlay it#0 with pure gold#0 and make a gold#1 molding around it#1.
+g 1 = it#0
+g 2 = gold#0
+g 4 = and make
+g 6 = molding
+g 7 = a gold
+g 0 = Overlay + with
+g 3 = pure
+g 5 = it#1 // BSB makes the beneficiary the object of “around.”
+g 8 = around
+
+@ 25:25
+HE: וְעָשִׂ֨יתָ לּ֥וֹ מִסְגֶּ֛רֶת טֹ֖פַח סָבִ֑יב וְעָשִׂ֧יתָ זֵר־זָהָ֛ב לְמִסְגַּרְתּ֖וֹ סָבִֽיב׃
+TOK: 0:וְעָשִׂ֨יתָ 1:לּ֥וֹ 2:מִסְגֶּ֛רֶת 3:טֹ֖פַח 4:סָבִ֑יב 5:וְעָשִׂ֧יתָ 6:זֵר־ 7:זָהָ֛ב 8:לְמִסְגַּרְתּ֖וֹ 9:סָבִֽיב׃
+EN: And make a#0 rim#0 around it a#1 handbreadth wide and put a#2 gold molding on the rim#1.
+g 0 = And make
+g 2 = a#0 rim
+g 3 = a#1 handbreadth wide
+g 5 = and put
+g 6 = molding
+g 7 = a#2 gold
+g 1 = it
+g 4 = around
+g 8 = on the rim
+s 9 = BSB leaves the second “around” implicit in the placement of the molding.
+
+@ 25:26
+HE: וְעָשִׂ֣יתָ לּ֔וֹ אַרְבַּ֖ע טַבְּעֹ֣ת זָהָ֑ב וְנָתַתָּ֙ אֶת־הַטַּבָּעֹ֔ת עַ֚ל אַרְבַּ֣ע הַפֵּאֹ֔ת אֲשֶׁ֖ר לְאַרְבַּ֥ע רַגְלָֽיו׃
+TOK: 0:וְעָשִׂ֣יתָ 1:לּ֔וֹ 2:אַרְבַּ֖ע 3:טַבְּעֹ֣ת 4:זָהָ֑ב 5:וְנָתַתָּ֙ 6:אֶת־ 7:הַטַּבָּעֹ֔ת 8:עַ֚ל 9:אַרְבַּ֣ע 10:הַפֵּאֹ֔ת 11:אֲשֶׁ֖ר 12:לְאַרְבַּ֥ע 13:רַגְלָֽיו׃
+EN: Make four#0 gold rings for the#0 table and fasten them to the#1 four#1 corners at its four#2 legs.
+g 0 = Make
+g 1 = for the table
+g 2 = four#0
+g 3 = rings
+g 4 = gold
+g 5 = and fasten
+g 7 = them
+g 8 = to
+g 12 = at + four#2
+g 13 = its + legs
+g 9 = four#1
+g 10 = the#1 + corners
+s 6 = The object marker has no English counterpart.
+s 11 = BSB expresses this position without a separate relative marker.
+
+@ 25:27
+HE: לְעֻמַּת֙ הַמִּסְגֶּ֔רֶת תִּהְיֶ֖יןָ הַטַּבָּעֹ֑ת לְבָתִּ֣ים לְבַדִּ֔ים לָשֵׂ֖את אֶת־הַשֻּׁלְחָֽן׃
+TOK: 0:לְעֻמַּת֙ 1:הַמִּסְגֶּ֔רֶת 2:תִּהְיֶ֖יןָ 3:הַטַּבָּעֹ֑ת 4:לְבָתִּ֣ים 5:לְבַדִּ֔ים 6:לָשֵׂ֖את 7:אֶת־ 8:הַשֻּׁלְחָֽן׃
+EN: The rings are to#0 be close to#1 the#0 rim, to#2 serve as holders for the#1 poles used to#3 carry the#2 table.
+g 2 = are to be
+g 3 = The rings
+g 4 = to#2 serve as holders
+g 5 = for the poles
+g 6 = used to carry
+g 8 = the#2 table
+g 0 = close to
+g 1 = the#0 rim
+s 7 = The object marker has no English counterpart.
+
+@ 25:28
+HE: וְעָשִׂ֤יתָ אֶת־הַבַּדִּים֙ עֲצֵ֣י שִׁטִּ֔ים וְצִפִּיתָ֥ אֹתָ֖ם זָהָ֑ב וְנִשָּׂא־בָ֖ם אֶת־הַשֻּׁלְחָֽן׃
+TOK: 0:וְעָשִׂ֤יתָ 1:אֶת־ 2:הַבַּדִּים֙ 3:עֲצֵ֣י 4:שִׁטִּ֔ים 5:וְצִפִּיתָ֥ 6:אֹתָ֖ם 7:זָהָ֑ב 8:וְנִשָּׂא־ 9:בָ֖ם 10:אֶת־ 11:הַשֻּׁלְחָֽן׃
+EN: Make the#0 poles of acacia wood and overlay them#0 with#0 gold, so that the#1 table may be carried with#1 them#1.
+g 0 = Make
+g 2 = the#0 poles
+g 6 = them#0
+g 8 = so that + may be carried
+g 9 = with#1 them
+g 11 = the#1 table
+g 3 = of + wood
+g 4 = acacia
+g 5 = and overlay + with#0
+g 7 = gold
+s 1 10 = The object markers have no English counterparts.
+
+@ 25:29
+HE: וְעָשִׂ֨יתָ קְּעָרֹתָ֜יו וְכַפֹּתָ֗יו וּקְשׂוֹתָיו֙ וּמְנַקִּיֹּתָ֔יו אֲשֶׁ֥ר יֻסַּ֖ךְ בָּהֵ֑ן זָהָ֥ב טָה֖וֹר תַּעֲשֶׂ֥ה אֹתָֽם׃
+TOK: 0:וְעָשִׂ֨יתָ 1:קְּעָרֹתָ֜יו 2:וְכַפֹּתָ֗יו 3:וּקְשׂוֹתָיו֙ 4:וּמְנַקִּיֹּתָ֔יו 5:אֲשֶׁ֥ר 6:יֻסַּ֖ךְ 7:בָּהֵ֑ן 8:זָהָ֥ב 9:טָה֖וֹר 10:תַּעֲשֶׂ֥ה 11:אֹתָֽם׃
+EN: You are also to make the#0 plates and#0 dishes, as#0 well as#1 the#1 pitchers and#1 bowls for pouring drink offerings. Make them out of pure gold.
+g 0 = You are also to make
+g 1 = the#0 plates
+g 2 = and#0 dishes
+g 3 = as#0 well as the pitchers
+g 4 = and#1 bowls
+g 6 = for pouring drink offerings
+g 10 = Make
+g 11 = them
+g 8 = out of + gold
+g 9 = pure
+s 5 = BSB renders the relative clause with a purpose phrase.
+s 7 = BSB leaves the instrumental reference to the vessels implicit.
+
+@ 25:30
+HE: וְנָתַתָּ֧ עַֽל־הַשֻּׁלְחָ֛ן לֶ֥חֶם פָּנִ֖ים לְפָנַ֥י תָּמִֽיד׃
+TOK: 0:וְנָתַתָּ֧ 1:עַֽל־ 2:הַשֻּׁלְחָ֛ן 3:לֶ֥חֶם 4:פָּנִ֖ים 5:לְפָנַ֥י 6:תָּמִֽיד׃
+EN: And place the#0 Bread of the#1 Presence on the#2 table before Me at all times.
+g 0 = And place
+g 1 = on
+g 2 = the#2 table
+g 3 = the#0 Bread
+g 4 = of the Presence
+g 5 = before Me
+g 6 = at all times
+
+@ 25:31
+HE: וְעָשִׂ֥יתָ מְנֹרַ֖ת זָהָ֣ב טָה֑וֹר מִקְשָׁ֞ה תֵּעָשֶׂ֤ה הַמְּנוֹרָה֙ יְרֵכָ֣הּ וְקָנָ֔הּ גְּבִיעֶ֛יהָ כַּפְתֹּרֶ֥יהָ וּפְרָחֶ֖יהָ מִמֶּ֥נָּה יִהְיֽוּ׃
+TOK: 0:וְעָשִׂ֥יתָ 1:מְנֹרַ֖ת 2:זָהָ֣ב 3:טָה֑וֹר 4:מִקְשָׁ֞ה 5:תֵּעָשֶׂ֤ה 6:הַמְּנוֹרָה֙ 7:יְרֵכָ֣הּ 8:וְקָנָ֔הּ 9:גְּבִיעֶ֛יהָ 10:כַּפְתֹּרֶ֥יהָ 11:וּפְרָחֶ֖יהָ 12:מִמֶּ֥נָּה 13:יִהְיֽוּ׃
+EN: Then you are to make a lampstand of#0 pure, hammered gold. It shall be made of#1 one piece, including its#0 base and#0 shaft, its#1 cups, and#1 its#2 buds and#2 petals.
+g 0 = Then you are to make
+g 1 = a lampstand
+g 4 = hammered
+g 5 = shall be made
+g 6 = It
+g 7 = its#0 base
+g 8 = and#0 shaft
+g 9 = its#1 cups
+g 11 = and#2 petals
+g 12 = of#1 one piece
+g 13 = including
+g 2 = of#0 + gold
+g 3 = pure
+g 10 = its#2 buds
+t and#1 = BSB supplies the conjunction before “its buds.”
+
+@ 25:32
+HE: וְשִׁשָּׁ֣ה קָנִ֔ים יֹצְאִ֖ים מִצִּדֶּ֑יהָ שְׁלֹשָׁ֣ה׀ קְנֵ֣י מְנֹרָ֗ה מִצִּדָּהּ֙ הָאֶחָ֔ד וּשְׁלֹשָׁה֙ קְנֵ֣י מְנֹרָ֔ה מִצִּדָּ֖הּ הַשֵּׁנִֽי׃
+TOK: 0:וְשִׁשָּׁ֣ה 1:קָנִ֔ים 2:יֹצְאִ֖ים 3:מִצִּדֶּ֑יהָ 4:שְׁלֹשָׁ֣ה׀ 5:קְנֵ֣י 6:מְנֹרָ֗ה 7:מִצִּדָּהּ֙ 8:הָאֶחָ֔ד 9:וּשְׁלֹשָׁה֙ 10:קְנֵ֣י 11:מְנֹרָ֔ה 12:מִצִּדָּ֖הּ 13:הַשֵּׁנִֽי׃
+EN: Six branches are to extend from the#0 sides of the#1 lampstand—three#0 on#0 one side and three#1 on#1 the#2 other.
+g 0 = Six
+g 1 = branches
+g 2 = are to extend
+g 3 = from the sides
+g 4 = three#0
+g 6 = of the lampstand
+g 9 = and three
+g 7 = on#0 + side
+g 8 = one
+g 12 = on#1
+g 13 = the#2 other
+s 5 10 = BSB states “branches” once before specifying the groups.
+s 11 = BSB states “lampstand” once after “sides.”
+
+@ 25:33
+HE: שְׁלֹשָׁ֣ה גְ֠בִעִים מְֽשֻׁקָּדִ֞ים בַּקָּנֶ֣ה הָאֶחָד֮ כַּפְתֹּ֣ר וָפֶרַח֒ וּשְׁלֹשָׁ֣ה גְבִעִ֗ים מְשֻׁקָּדִ֛ים בַּקָּנֶ֥ה הָאֶחָ֖ד כַּפְתֹּ֣ר וָפָ֑רַח כֵּ֚ן לְשֵׁ֣שֶׁת הַקָּנִ֔ים הַיֹּצְאִ֖ים מִן־הַמְּנֹרָֽה׃
+TOK: 0:שְׁלֹשָׁ֣ה 1:גְ֠בִעִים 2:מְֽשֻׁקָּדִ֞ים 3:בַּקָּנֶ֣ה 4:הָאֶחָד֮ 5:כַּפְתֹּ֣ר 6:וָפֶרַח֒ 7:וּשְׁלֹשָׁ֣ה 8:גְבִעִ֗ים 9:מְשֻׁקָּדִ֛ים 10:בַּקָּנֶ֥ה 11:הָאֶחָ֖ד 12:כַּפְתֹּ֣ר 13:וָפָ֑רַח 14:כֵּ֚ן 15:לְשֵׁ֣שֶׁת 16:הַקָּנִ֔ים 17:הַיֹּצְאִ֖ים 18:מִן־ 19:הַמְּנֹרָֽה׃
+EN: There are to be three#0 cups shaped like almond blossoms on#0 the#0 first branch#0, each with buds and#0 petals, three#1 on#1 the#1 next branch#1, and#1 the#2 same for all six branches that extend from the#3 lampstand.
+g 1 = cups
+g 2 = shaped like almond blossoms
+g 3 = on#0 + branch#0
+g 4 = the#0 first
+g 6 = and#0 petals
+g 7 = three#1
+g 10 = on#1 + branch#1
+g 11 = the#1 next
+g 16 = branches
+g 17 = that extend
+g 18 = from
+g 19 = the#3 lampstand
+g 0 = three#0
+g 5 = with buds
+g 14 = the#2 same
+g 15 = for + six
+s 8 9 12 13 = BSB elides the repeated descriptions of the second branch.
+t There are to be = BSB supplies the existential predicate.
+t each = BSB supplies the distributor in the first description.
+t and#1 = BSB adds a conjunction before “the same.”
+t all = BSB supplies an explicit quantifier for the six branches.
+
+@ 25:34
+HE: וּבַמְּנֹרָ֖ה אַרְבָּעָ֣ה גְבִעִ֑ים מְשֻׁקָּדִ֔ים כַּפְתֹּרֶ֖יהָ וּפְרָחֶֽיהָ׃
+TOK: 0:וּבַמְּנֹרָ֖ה 1:אַרְבָּעָ֣ה 2:גְבִעִ֑ים 3:מְשֻׁקָּדִ֔ים 4:כַּפְתֹּרֶ֖יהָ 5:וּפְרָחֶֽיהָ׃
+EN: And on the lampstand there shall be four cups shaped like almond blossoms with buds and petals.
+g 0 = And on the lampstand
+g 2 = cups
+g 3 = shaped like almond blossoms
+g 4 = with buds
+g 5 = and petals
+g 1 = four
+t there shall be = BSB supplies the existential predicate.
+
+@ 25:35
+HE: וְכַפְתֹּ֡ר תַּחַת֩ שְׁנֵ֨י הַקָּנִ֜ים מִמֶּ֗נָּה וְכַפְתֹּר֙ תַּ֣חַת שְׁנֵ֤י הַקָּנִים֙ מִמֶּ֔נָּה וְכַפְתֹּ֕ר תַּחַת־שְׁנֵ֥י הַקָּנִ֖ים מִמֶּ֑נָּה לְשֵׁ֙שֶׁת֙ הַקָּנִ֔ים הַיֹּצְאִ֖ים מִן־הַמְּנֹרָֽה׃
+TOK: 0:וְכַפְתֹּ֡ר 1:תַּחַת֩ 2:שְׁנֵ֨י 3:הַקָּנִ֜ים 4:מִמֶּ֗נָּה 5:וְכַפְתֹּר֙ 6:תַּ֣חַת 7:שְׁנֵ֤י 8:הַקָּנִים֙ 9:מִמֶּ֔נָּה 10:וְכַפְתֹּ֕ר 11:תַּחַת־ 12:שְׁנֵ֥י 13:הַקָּנִ֖ים 14:מִמֶּ֑נָּה 15:לְשֵׁ֙שֶׁת֙ 16:הַקָּנִ֔ים 17:הַיֹּצְאִ֖ים 18:מִן־ 19:הַמְּנֹרָֽה׃
+EN: For the#0 six branches#0 that extend from the#1 lampstand, a#0 bud#0 must be under#0 the#2 first pair#0 of branches#1, a#1 bud#1 under#1 the#3 second pair#1, and a#2 bud#2 under#2 the#4 third pair#2.
+g 0 = a#0 bud
+g 5 = a#1 bud
+g 6 = under#1
+g 10 = and a bud
+g 11 = under#2
+g 15 = For the six
+g 16 = branches#0
+g 17 = that extend
+g 18 = from
+g 19 = the#1 lampstand
+g 1 = under#0
+g 2 = the#2 + pair#0
+g 3 = of branches
+g 7 = the#3 + pair#1
+g 12 = the#4 + pair#2
+s 4 9 14 = BSB states the relation to the lampstand in the opening phrase.
+s 8 13 = BSB states “of branches” only at the first pair.
+t must be = BSB supplies a finite predicate in the nominal instruction.
+t first = BSB supplies the ordinal for the first pair.
+t second = BSB supplies the ordinal for the second pair.
+t third = BSB supplies the ordinal for the third pair.
+
+@ 25:36
+HE: כַּפְתֹּרֵיהֶ֥ם וּקְנֹתָ֖ם מִמֶּ֣נָּה יִהְי֑וּ כֻּלָּ֛הּ מִקְשָׁ֥ה אַחַ֖ת זָהָ֥ב טָהֽוֹר׃
+TOK: 0:כַּפְתֹּרֵיהֶ֥ם 1:וּקְנֹתָ֖ם 2:מִמֶּ֣נָּה 3:יִהְי֑וּ 4:כֻּלָּ֛הּ 5:מִקְשָׁ֥ה 6:אַחַ֖ת 7:זָהָ֥ב 8:טָהֽוֹר׃
+EN: The buds and branches are to be all of#0 one piece with the lampstand, hammered out of#1 pure gold.
+g 0 = The buds
+g 1 = and branches
+g 3 = are to be
+g 4 = all
+g 2 = with the lampstand // BSB makes the suffix's reference explicit.
+g 5 6 = of#0 one piece + hammered
+g 7 = out of + gold
+g 8 = pure
+
+@ 25:37
+HE: וְעָשִׂ֥יתָ אֶת־נֵרֹתֶ֖יהָ שִׁבְעָ֑ה וְהֶֽעֱלָה֙ אֶת־נֵ֣רֹתֶ֔יהָ וְהֵאִ֖יר עַל־עֵ֥בֶר פָּנֶֽיהָ׃
+TOK: 0:וְעָשִׂ֥יתָ 1:אֶת־ 2:נֵרֹתֶ֖יהָ 3:שִׁבְעָ֑ה 4:וְהֶֽעֱלָה֙ 5:אֶת־ 6:נֵ֣רֹתֶ֔יהָ 7:וְהֵאִ֖יר 8:עַל־ 9:עֵ֥בֶר 10:פָּנֶֽיהָ׃
+EN: Make seven lamps and set them up on the#0 lampstand so that they illuminate the#1 area in front of it.
+g 0 = Make
+g 2 = lamps
+g 3 = seven
+g 4 = and set + up
+g 6 = them
+g 7 = so that they illuminate
+g 8 10 = in front of it
+g 9 = the#1 area
+s 1 5 = The object markers have no English counterparts.
+t on the lampstand = BSB supplies the location of the lamps.
+
+@ 25:38
+HE: וּמַלְקָחֶ֥יהָ וּמַחְתֹּתֶ֖יהָ זָהָ֥ב טָהֽוֹר׃
+TOK: 0:וּמַלְקָחֶ֥יהָ 1:וּמַחְתֹּתֶ֖יהָ 2:זָהָ֥ב 3:טָהֽוֹר׃
+EN: The wick trimmers and their trays must be of pure gold.
+g 0 = The wick trimmers
+g 1 = and their trays
+g 2 = of + gold
+g 3 = pure
+t must be = BSB supplies a predicate in the specification.
+
+@ 25:39
+HE: כִּכָּ֛ר זָהָ֥ב טָה֖וֹר יַעֲשֶׂ֣ה אֹתָ֑הּ אֵ֥ת כָּל־הַכֵּלִ֖ים הָאֵֽלֶּה׃
+TOK: 0:כִּכָּ֛ר 1:זָהָ֥ב 2:טָה֖וֹר 3:יַעֲשֶׂ֣ה 4:אֹתָ֑הּ 5:אֵ֥ת 6:כָּל־ 7:הַכֵּלִ֖ים 8:הָאֵֽלֶּה׃
+EN: The lampstand and all these utensils shall be made from a talent of pure gold.
+g 3 = shall be made
+g 4 = The lampstand
+g 7 = utensils
+g 8 = these
+g 0 = from a talent
+g 1 = of + gold
+g 2 = pure
+g 5 = and // Prepositional H854 introduces the accompanying utensils.
+g 6 = all
+
+@ 25:40
+HE: וּרְאֵ֖ה וַעֲשֵׂ֑ה בְּתַ֨בְנִיתָ֔ם אֲשֶׁר־אַתָּ֥ה מָרְאֶ֖ה בָּהָֽר׃
+TOK: 0:וּרְאֵ֖ה 1:וַעֲשֵׂ֑ה 2:בְּתַ֨בְנִיתָ֔ם 3:אֲשֶׁר־ 4:אַתָּ֥ה 5:מָרְאֶ֖ה 6:בָּהָֽר׃
+EN: See to#0 it that you#0 make everything according to#1 the#0 pattern shown you#1 on the#1 mountain.
+g 0 = See to it that
+g 1 = you#0 make
+g 2 = according to the pattern
+g 4 = you#1
+g 5 = shown
+g 6 = on the mountain
+s 3 = BSB uses a reduced relative clause in “shown you.”
+t everything = BSB supplies the object of “make.”

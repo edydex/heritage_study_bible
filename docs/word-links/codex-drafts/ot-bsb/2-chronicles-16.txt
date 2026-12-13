@@ -1,0 +1,341 @@
+# Old Testament BSB review: 2 Chronicles 16
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 16:1
+HE: בִּשְׁנַ֨ת שְׁלֹשִׁ֤ים וָשֵׁשׁ֙ לְמַלְכ֣וּת אָסָ֔א עָלָ֞ה בַּעְשָׁ֤א מֶֽלֶךְ־יִשְׂרָאֵל֙ עַל־יְהוּדָ֔ה וַיִּ֖בֶן אֶת־הָרָמָ֑ה לְבִלְתִּ֗י תֵּ֚ת יוֹצֵ֣א וָבָ֔א לְאָסָ֖א מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:בִּשְׁנַ֨ת 1:שְׁלֹשִׁ֤ים 2:וָשֵׁשׁ֙ 3:לְמַלְכ֣וּת 4:אָסָ֔א 5:עָלָ֞ה 6:בַּעְשָׁ֤א 7:מֶֽלֶךְ־ 8:יִשְׂרָאֵל֙ 9:עַל־ 10:יְהוּדָ֔ה 11:וַיִּ֖בֶן 12:אֶת־ 13:הָרָמָ֑ה 14:לְבִלְתִּ֗י 15:תֵּ֚ת 16:יוֹצֵ֣א 17:וָבָ֔א 18:לְאָסָ֖א 19:מֶ֥לֶךְ 20:יְהוּדָֽה׃
+EN: In the#0 thirty-sixth year of#0 Asa’s reign, Baasha king#0 of#1 Israel went up against Judah#0 and fortified Ramah to prevent anyone from leaving or entering the#1 territory of#2 Asa king#1 of#3 Judah#1.
+g 0 = In + year
+g 4 = of#0 Asa’s
+g 5 = went up
+g 6 = Baasha
+g 7 = king#0
+g 8 = of#1 Israel
+g 9 = against
+g 10 = Judah#0
+g 11 = and fortified
+g 13 = Ramah
+g 14 15 = to prevent
+g 18 = of#2 Asa
+g 19 = king#1
+g 20 = of#3 Judah
+g 1 2 = the#0 thirty-sixth
+g 3 = reign
+g 16 = anyone from leaving
+g 17 = or entering
+s 12 = Direct-object marker before Ramah.
+t the#1 territory = BSB spells out the area that belongs to Asa.
+
+@ 16:2
+HE: וַיֹּצֵ֨א אָסָ֜א כֶּ֣סֶף וְזָהָ֗ב מֵאֹ֥צְר֛וֹת בֵּ֥ית יְהוָ֖ה וּבֵ֣ית הַמֶּ֑לֶךְ וַיִּשְׁלַ֗ח אֶל־בֶּן־הֲדַד֙ מֶ֣לֶךְ אֲרָ֔ם הַיּוֹשֵׁ֥ב בְּדַרְמֶ֖שֶׂק לֵאמֹֽר׃
+TOK: 0:וַיֹּצֵ֨א 1:אָסָ֜א 2:כֶּ֣סֶף 3:וְזָהָ֗ב 4:מֵאֹ֥צְר֛וֹת 5:בֵּ֥ית 6:יְהוָ֖ה 7:וּבֵ֣ית 8:הַמֶּ֑לֶךְ 9:וַיִּשְׁלַ֗ח 10:אֶל־ 11:בֶּן־ 12:הֲדַד֙ 13:מֶ֣לֶךְ 14:אֲרָ֔ם 15:הַיּוֹשֵׁ֥ב 16:בְּדַרְמֶ֖שֶׂק 17:לֵאמֹֽר׃
+EN: So Asa withdrew the#0 silver and#0 gold from the#1 treasuries of#0 the#2 house of#1 the#3 LORD and#1 the#4 royal palace, and#2 he sent it with this message to Ben-hadad king of#2 Aram, who was ruling in Damascus:
+g 0 = So + withdrew
+g 1 = Asa
+g 2 = the#0 silver
+g 3 = and#0 gold
+g 4 = from the treasuries
+g 5 = of#0 the house
+g 6 = of#1 the LORD
+g 10 = to
+g 11 12 = Ben-hadad
+g 13 = king
+g 14 = of#2 Aram
+g 15 = who was ruling
+g 16 = in Damascus
+g 17 = with this message
+g 7 = and#1 + the#4 + palace
+g 8 = royal
+g 9 = and#2 he sent
+t it = BSB repeats the metals as the object of sending.
+
+@ 16:3
+HE: בְּרִית֙ בֵּינִ֣י וּבֵינֶ֔ךָ וּבֵ֥ין אָבִ֖י וּבֵ֣ין אָבִ֑יךָ הִנֵּ֨ה שָׁלַ֤חְתִּֽי לְךָ֙ כֶּ֣סֶף וְזָהָ֔ב לֵ֞ךְ הָפֵ֣ר בְּרִֽיתְךָ֗ אֶת־בַּעְשָׁא֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל וְיַעֲלֶ֖ה מֵעָלָֽי׃
+TOK: 0:בְּרִית֙ 1:בֵּינִ֣י 2:וּבֵינֶ֔ךָ 3:וּבֵ֥ין 4:אָבִ֖י 5:וּבֵ֣ין 6:אָבִ֑יךָ 7:הִנֵּ֨ה 8:שָׁלַ֤חְתִּֽי 9:לְךָ֙ 10:כֶּ֣סֶף 11:וְזָהָ֔ב 12:לֵ֞ךְ 13:הָפֵ֣ר 14:בְּרִֽיתְךָ֗ 15:אֶת־ 16:בַּעְשָׁא֙ 17:מֶ֣לֶךְ 18:יִשְׂרָאֵ֔ל 19:וְיַעֲלֶ֖ה 20:מֵעָלָֽי׃
+EN: “Let there be a treaty#0 between#0 me#0 and#0 you#0, between#1 my father#0 and#1 your#0 father#1. See, I have sent you#1 silver and#2 gold. Now go and#3 break your#1 treaty#1 with Baasha king of Israel, so that he will withdraw from me#1.”
+g 0 = a treaty
+g 4 = my father
+g 5 = and#1
+g 6 = your#0 father
+g 7 = See
+g 8 = I have sent
+g 9 = you#1
+g 10 = silver
+g 11 = and#2 gold
+g 14 = your#1 treaty
+g 15 = with
+g 16 = Baasha
+g 17 = king
+g 18 = of Israel
+g 19 = so that he will withdraw
+g 20 = from me
+g 1 = between#0 me
+g 2 = and#0 you
+g 3 = between#1
+g 12 = go
+g 13 = break
+t Let there be = BSB supplies a wish verb to introduce the covenant proposal.
+t Now = English adds a transition before the imperatives.
+t and#3 = BSB coordinates the two successive imperatives with an added conjunction.
+
+@ 16:4
+HE: וַיִּשְׁמַ֨ע בֶּן הֲדַ֜ד אֶל־הַמֶּ֣לֶךְ אָסָ֗א וַ֠יִּשְׁלַח אֶת־שָׂרֵ֨י הַחֲיָלִ֤ים אֲשֶׁר־לוֹ֙ אֶל־עָרֵ֣י יִשְׂרָאֵ֔ל וַיַּכּוּ֙ אֶת־עִיּ֣וֹן וְאֶת־דָּ֔ן וְאֵ֖ת אָבֵ֣ל מָ֑יִם וְאֵ֥ת כָּֽל־מִסְכְּנ֖וֹת עָרֵ֥י נַפְתָּלִֽי׃
+TOK: 0:וַיִּשְׁמַ֨ע 1:בֶּן 2:הֲדַ֜ד 3:אֶל־ 4:הַמֶּ֣לֶךְ 5:אָסָ֗א 6:וַ֠יִּשְׁלַח 7:אֶת־ 8:שָׂרֵ֨י 9:הַחֲיָלִ֤ים 10:אֲשֶׁר־ 11:לוֹ֙ 12:אֶל־ 13:עָרֵ֣י 14:יִשְׂרָאֵ֔ל 15:וַיַּכּוּ֙ 16:אֶת־ 17:עִיּ֣וֹן 18:וְאֶת־ 19:דָּ֔ן 20:וְאֵ֖ת 21:אָבֵ֣ל 22:מָ֑יִם 23:וְאֵ֥ת 24:כָּֽל־ 25:מִסְכְּנ֖וֹת 26:עָרֵ֥י 27:נַפְתָּלִֽי׃
+EN: And Ben-hadad listened to King Asa and#0 sent the#0 commanders of#0 his armies against the#1 cities#0 of#1 Israel, conquering Ijon, Dan, Abel-maim, and#1 all the#2 store cities#1 of#2 Naphtali.
+g 0 = And + listened
+g 3 = to
+g 4 = King
+g 5 = Asa
+g 6 = and#0 sent
+g 8 = the#0 commanders
+g 12 = against
+g 13 = the#1 cities
+g 14 = of#1 Israel
+g 15 = conquering
+g 17 = Ijon
+g 19 = Dan
+g 21 22 = Abel-maim
+g 23 = and#1
+g 24 = all
+g 27 = of#2 Naphtali
+g 1 2 = Ben-hadad
+g 9 = of#0 + armies
+g 11 = his // The independent prepositional suffix states who has the armies.
+g 25 = store
+g 26 = the#2 + cities#1
+s 7 = Direct-object marker before the commanders.
+s 10 = The relative “that belonged to him” is compressed to “his.”
+s 16 = Direct-object marker before Ijon.
+s 18 = Direct-object marker before Dan.
+s 20 = Direct-object marker before Abel-maim.
+
+@ 16:5
+HE: וַיְהִי֙ כִּשְׁמֹ֣עַ בַּעְשָׁ֔א וַיֶּחְדַּ֕ל מִבְּנ֖וֹת אֶת־הָרָמָ֑ה וַיַּשְׁבֵּ֖ת אֶת־מְלַאכְתּֽוֹ׃
+TOK: 0:וַיְהִי֙ 1:כִּשְׁמֹ֣עַ 2:בַּעְשָׁ֔א 3:וַיֶּחְדַּ֕ל 4:מִבְּנ֖וֹת 5:אֶת־ 6:הָרָמָ֑ה 7:וַיַּשְׁבֵּ֖ת 8:אֶת־ 9:מְלַאכְתּֽוֹ׃
+EN: When Baasha learned of this, he stopped fortifying Ramah and abandoned his work.
+g 3 = he stopped
+g 4 = fortifying
+g 6 = Ramah
+g 7 = and abandoned
+g 9 = his work
+g 1 = When + learned of
+g 2 = Baasha
+s 0 = The narrative time-setting verb is absorbed into the “when” clause.
+s 5 = Direct-object marker before Ramah.
+s 8 = Direct-object marker before the work.
+t this = BSB states the implicit matter learned.
+
+@ 16:6
+HE: וְאָסָ֣א הַמֶּ֗לֶךְ לָקַח֙ אֶת־כָּל־יְהוּדָ֔ה וַיִּשְׂא֞וּ אֶת־אַבְנֵ֤י הָֽרָמָה֙ וְאֶת־עֵצֶ֔יהָ אֲשֶׁ֥ר בָּנָ֖ה בַּעְשָׁ֑א וַיִּ֣בֶן בָּהֶ֔ם אֶת־גֶּ֖בַע וְאֶת־הַמִּצְפָּֽה׃
+TOK: 0:וְאָסָ֣א 1:הַמֶּ֗לֶךְ 2:לָקַח֙ 3:אֶת־ 4:כָּל־ 5:יְהוּדָ֔ה 6:וַיִּשְׂא֞וּ 7:אֶת־ 8:אַבְנֵ֤י 9:הָֽרָמָה֙ 10:וְאֶת־ 11:עֵצֶ֔יהָ 12:אֲשֶׁ֥ר 13:בָּנָ֖ה 14:בַּעְשָׁ֑א 15:וַיִּ֣בֶן 16:בָּהֶ֔ם 17:אֶת־ 18:גֶּ֖בַע 19:וְאֶת־ 20:הַמִּצְפָּֽה׃
+EN: Then King Asa brought all the#0 men of#0 Judah, and#0 they carried away the#1 stones of#1 Ramah and#1 the#2 timbers Baasha had used for building. And with these materials he built up Geba and#2 Mizpah.
+g 0 = Then + Asa
+g 1 = King
+g 2 = brought
+g 4 = all
+g 6 = and#0 they carried away
+g 8 = the#1 stones
+g 9 = of#1 Ramah
+g 10 = and#1
+g 11 = the#2 timbers
+g 13 = had used for building
+g 14 = Baasha
+g 18 = Geba
+g 19 = and#2
+g 20 = Mizpah
+g 5 = the#0 men of Judah // The collective Judah is specifically its men in the mobilization.
+g 15 = And + he built up
+g 16 = with these materials // BSB names the stones and wood referred to by the pronominal suffix.
+s 3 = Direct-object marker before Judah.
+s 7 = Direct-object marker before the stones.
+s 12 = English uses a zero relative in “the timbers Baasha had used.”
+s 17 = Direct-object marker before Geba.
+
+@ 16:7
+HE: וּבָעֵ֣ת הַהִ֗יא בָּ֚א חֲנָ֣נִי הָרֹאֶ֔ה אֶל־אָסָ֖א מֶ֣לֶךְ יְהוּדָ֑ה וַיֹּ֣אמֶר אֵלָ֗יו בְּהִשָּׁ֨עֶנְךָ֜ עַל־מֶ֤לֶךְ אֲרָם֙ וְלֹ֤א נִשְׁעַ֙נְתָּ֙ עַל־יְהוָ֣ה אֱלֹהֶ֔יךָ עַל־כֵּ֗ן נִמְלַ֛ט חֵ֥יל מֶֽלֶךְ־אֲרָ֖ם מִיָּדֶֽךָ׃
+TOK: 0:וּבָעֵ֣ת 1:הַהִ֗יא 2:בָּ֚א 3:חֲנָ֣נִי 4:הָרֹאֶ֔ה 5:אֶל־ 6:אָסָ֖א 7:מֶ֣לֶךְ 8:יְהוּדָ֑ה 9:וַיֹּ֣אמֶר 10:אֵלָ֗יו 11:בְּהִשָּׁ֨עֶנְךָ֜ 12:עַל־ 13:מֶ֤לֶךְ 14:אֲרָם֙ 15:וְלֹ֤א 16:נִשְׁעַ֙נְתָּ֙ 17:עַל־ 18:יְהוָ֣ה 19:אֱלֹהֶ֔יךָ 20:עַל־ 21:כֵּ֗ן 22:נִמְלַ֛ט 23:חֵ֥יל 24:מֶֽלֶךְ־ 25:אֲרָ֖ם 26:מִיָּדֶֽךָ׃
+EN: At that time Hanani the#0 seer came to King Asa of#0 Judah and#0 told him, “Because you have relied on#0 the#1 king#0 of#1 Aram#0 and#1 not on#1 the#2 LORD your#0 God, the#3 army of#2 the#4 king#1 of#3 Aram#1 has escaped from your#1 hand.
+g 0 = At + time
+g 1 = that
+g 2 = came
+g 3 = Hanani
+g 4 = the#0 seer
+g 5 = to
+g 6 = Asa
+g 7 = King
+g 8 = of#0 Judah
+g 9 = and#0 told
+g 10 = him
+g 11 = Because you have relied
+g 12 = on#0
+g 13 = the#1 king
+g 14 = of#1 Aram
+g 15 = and#1 not
+g 17 = on#1
+g 18 = the#2 LORD
+g 19 = your#0 God
+g 22 = has escaped
+g 23 = the#3 army
+g 24 = of#2 the king
+g 25 = of#3 Aram
+g 26 = from your hand
+s 16 = English shares the first “relied” with the negative comparison.
+s 20 21 = The Hebrew inference “therefore” is implicit after the English causal clause.
+
+@ 16:8
+HE: הֲלֹ֧א הַכּוּשִׁ֣ים וְהַלּוּבִ֗ים הָי֨וּ לְחַ֧יִל׀ לָרֹ֛ב לְרֶ֥כֶב וּלְפָרָשִׁ֖ים לְהַרְבֵּ֣ה מְאֹ֑ד וּבְהִשָּֽׁעֶנְךָ֥ עַל־יְהוָ֖ה נְתָנָ֥ם בְּיָדֶֽךָ׃
+TOK: 0:הֲלֹ֧א 1:הַכּוּשִׁ֣ים 2:וְהַלּוּבִ֗ים 3:הָי֨וּ 4:לְחַ֧יִל׀ 5:לָרֹ֛ב 6:לְרֶ֥כֶב 7:וּלְפָרָשִׁ֖ים 8:לְהַרְבֵּ֣ה 9:מְאֹ֑ד 10:וּבְהִשָּֽׁעֶנְךָ֥ 11:עַל־ 12:יְהוָ֖ה 13:נְתָנָ֥ם 14:בְּיָדֶֽךָ׃
+EN: Were not the#0 Cushites and#0 Libyans a vast army with many chariots and#1 horsemen? Yet because you relied on the#1 LORD, He delivered them into your hand.
+g 0 = not
+g 1 = the#0 Cushites
+g 2 = and#0 Libyans
+g 3 = Were
+g 7 = and#1 horsemen
+g 10 = Yet because you relied
+g 11 = on
+g 12 = the#1 LORD
+g 13 = He delivered them
+g 14 = into your hand
+g 4 = a + army
+g 5 = vast
+g 6 = with + chariots
+g 8 9 = many
+
+@ 16:9
+HE: כִּ֣י יְהוָ֗ה עֵינָ֞יו מְשֹׁטְט֤וֹת בְּכָל־הָאָ֙רֶץ֙ לְ֠הִתְחַזֵּק עִם־לְבָבָ֥ם שָׁלֵ֛ם אֵלָ֖יו נִסְכַּ֣לְתָּ עַל־זֹ֑את כִּ֣י מֵעַ֔תָּה יֵ֥שׁ עִמְּךָ֖ מִלְחָמֽוֹת׃
+TOK: 0:כִּ֣י 1:יְהוָ֗ה 2:עֵינָ֞יו 3:מְשֹׁטְט֤וֹת 4:בְּכָל־ 5:הָאָ֙רֶץ֙ 6:לְ֠הִתְחַזֵּק 7:עִם־ 8:לְבָבָ֥ם 9:שָׁלֵ֛ם 10:אֵלָ֖יו 11:נִסְכַּ֣לְתָּ 12:עַל־ 13:זֹ֑את 14:כִּ֣י 15:מֵעַ֔תָּה 16:יֵ֥שׁ 17:עִמְּךָ֖ 18:מִלְחָמֽוֹת׃
+EN: For the#0 eyes of#0 the#1 LORD roam to#0 and fro over all the#2 earth, to#1 show Himself strong on#0 behalf of#1 those whose hearts are fully devoted to#2 Him. You have acted foolishly in this matter. From now on#1, therefore, you will be at war.”
+g 0 = For
+g 1 = of#0 the LORD
+g 2 = the#0 eyes
+g 3 = roam to and fro
+g 4 = over all
+g 5 = the#2 earth
+g 6 = to#1 show Himself strong
+g 7 = on#0 behalf of
+g 8 = whose hearts
+g 9 = fully devoted
+g 10 = to#2 Him
+g 11 = You have acted foolishly
+g 12 = in
+g 13 = this matter
+g 14 = therefore
+g 15 = From now on
+g 18 = war
+g 16 = will be at
+g 17 = you // The suffix on “with you” is recast as the subject.
+t those = BSB introduces the people whose hearts the Hebrew describes.
+t are = Supplied copula before “fully devoted.”
+
+@ 16:10
+HE: וַיִּכְעַ֨ס אָסָ֜א אֶל־הָרֹאֶ֗ה וַֽיִּתְּנֵ֙הוּ֙ בֵּ֣ית הַמַּהְפֶּ֔כֶת כִּֽי־בְזַ֥עַף עִמּ֖וֹ עַל־זֹ֑את וַיְרַצֵּ֥ץ אָסָ֛א מִן־הָעָ֖ם בָּעֵ֥ת הַהִֽיא׃
+TOK: 0:וַיִּכְעַ֨ס 1:אָסָ֜א 2:אֶל־ 3:הָרֹאֶ֗ה 4:וַֽיִּתְּנֵ֙הוּ֙ 5:בֵּ֣ית 6:הַמַּהְפֶּ֔כֶת 7:כִּֽי־ 8:בְזַ֥עַף 9:עִמּ֖וֹ 10:עַל־ 11:זֹ֑את 12:וַיְרַצֵּ֥ץ 13:אָסָ֛א 14:מִן־ 15:הָעָ֖ם 16:בָּעֵ֥ת 17:הַהִֽיא׃
+EN: Asa#0 was angry with the#0 seer and became so enraged over this matter that he put the#1 man in prison. And at the#2 same time Asa#1 oppressed some of the#3 people.
+g 0 = was angry
+g 1 = Asa#0
+g 2 = with
+g 3 = the#0 seer
+g 10 = over
+g 11 = this matter
+g 12 = And + oppressed
+g 13 = Asa#1
+g 14 = some of
+g 15 = the#3 people
+g 16 = at + time
+g 17 = the#2 same
+g 4 = he put the man in // The man is the common-noun referent of the verbal object suffix.
+g 5 6 = prison // The construct identifies the confinement facility.
+g 7 = so + that
+g 8 = became + enraged
+s 9 = Hebrew reiterates the object of the anger, already expressed as the seer.
+t and = BSB coordinates the descriptions of Asa’s anger.
+
+@ 16:11
+HE: וְהִנֵּה֙ דִּבְרֵ֣י אָסָ֔א הָרִאשׁוֹנִ֖ים וְהָאַחֲרוֹנִ֑ים הִנָּ֤ם כְּתוּבִים֙ עַל־סֵ֣פֶר הַמְּלָכִ֔ים לִיהוּדָ֖ה וְיִשְׂרָאֵֽל׃
+TOK: 0:וְהִנֵּה֙ 1:דִּבְרֵ֣י 2:אָסָ֔א 3:הָרִאשׁוֹנִ֖ים 4:וְהָאַחֲרוֹנִ֑ים 5:הִנָּ֤ם 6:כְּתוּבִים֙ 7:עַל־ 8:סֵ֣פֶר 9:הַמְּלָכִ֔ים 10:לִיהוּדָ֖ה 11:וְיִשְׂרָאֵֽל׃
+EN: Now the#0 rest of#0 the#1 acts of#1 Asa, from beginning to end, are indeed written in the#2 Book of#2 the#3 Kings of#3 Judah and Israel.
+g 0 = Now
+g 2 = of#1 Asa
+g 3 = from beginning
+g 4 = to end
+g 7 = in
+g 8 = the#2 Book
+g 9 = of#2 the Kings
+g 10 = of#3 Judah
+g 11 = and Israel
+g 1 = the#1 acts
+g 5 = indeed
+g 6 = are + written
+t the#0 rest of = BSB adds the usual completion formula to “the acts of Asa.”
+
+@ 16:12
+HE: וַיֶּחֱלֶ֣א אָסָ֡א בִּשְׁנַת֩ שְׁלוֹשִׁ֨ים וָתֵ֤שַׁע לְמַלְכוּתוֹ֙ בְּרַגְלָ֔יו עַד־לְמַ֖עְלָה חָלְי֑וֹ וְגַם־בְּחָלְיוֹ֙ לֹא־דָרַ֣שׁ אֶת־יְהוָ֔ה כִּ֖י בָּרֹפְאִֽים׃
+TOK: 0:וַיֶּחֱלֶ֣א 1:אָסָ֡א 2:בִּשְׁנַת֩ 3:שְׁלוֹשִׁ֨ים 4:וָתֵ֤שַׁע 5:לְמַלְכוּתוֹ֙ 6:בְּרַגְלָ֔יו 7:עַד־ 8:לְמַ֖עְלָה 9:חָלְי֑וֹ 10:וְגַם־ 11:בְּחָלְיוֹ֙ 12:לֹא־ 13:דָרַ֣שׁ 14:אֶת־ 15:יְהוָ֔ה 16:כִּ֖י 17:בָּרֹפְאִֽים׃
+EN: In the#0 thirty-ninth year of his#0 reign, Asa became#0 diseased in#0 his#1 feet, and his#2 malady became#1 increasingly severe. Yet even in#1 his#3 illness he did not seek the#1 LORD, but only the#2 physicians.
+g 0 = became#0 diseased
+g 1 = Asa
+g 2 = In + year
+g 5 = of his reign
+g 6 = in#0 his feet
+g 10 = Yet even
+g 11 = in#1 his illness
+g 15 = the#1 LORD
+g 16 = but
+g 17 = only the physicians
+g 3 4 = the#0 thirty-ninth
+g 7 8 = increasingly severe
+g 9 = his#2 malady
+g 12 = not
+g 13 = he did + seek
+s 14 = Direct-object marker before the LORD.
+t and = English adds a connector before the statement of severity.
+t became#1 = BSB supplies a verb for the Hebrew expression of the illness's severity.
+
+@ 16:13
+HE: וַיִּשְׁכַּ֥ב אָסָ֖א עִם־אֲבֹתָ֑יו וַיָּ֕מָת בִּשְׁנַ֛ת אַרְבָּעִ֥ים וְאַחַ֖ת לְמָלְכֽוֹ׃
+TOK: 0:וַיִּשְׁכַּ֥ב 1:אָסָ֖א 2:עִם־ 3:אֲבֹתָ֑יו 4:וַיָּ֕מָת 5:בִּשְׁנַ֛ת 6:אַרְבָּעִ֥ים 7:וְאַחַ֖ת 8:לְמָלְכֽוֹ׃
+EN: So in the forty-first year of his#0 reign, Asa died and rested with his#1 fathers.
+g 0 = and rested
+g 1 = Asa
+g 2 = with
+g 3 = his#1 fathers
+g 5 = in + year
+g 8 = of his reign
+g 4 = So + died
+g 6 7 = the forty-first
+
+@ 16:14
+HE: וַיִּקְבְּרֻ֣הוּ בְקִבְרֹתָ֗יו אֲשֶׁ֣ר כָּֽרָה־לוֹ֮ בְּעִ֣יר דָּוִיד֒ וַיַּשְׁכִּיבֻ֗הוּ בַּמִּשְׁכָּב֙ אֲשֶׁ֤ר מִלֵּא֙ בְּשָׂמִ֣ים וּזְנִ֔ים מְרֻקָּחִ֖ים בְּמִרְקַ֣חַת מַעֲשֶׂ֑ה וַיִּשְׂרְפוּ־ל֥וֹ שְׂרֵפָ֖ה גְּדוֹלָ֥ה עַד־לִמְאֹֽד׃
+TOK: 0:וַיִּקְבְּרֻ֣הוּ 1:בְקִבְרֹתָ֗יו 2:אֲשֶׁ֣ר 3:כָּֽרָה־ 4:לוֹ֮ 5:בְּעִ֣יר 6:דָּוִיד֒ 7:וַיַּשְׁכִּיבֻ֗הוּ 8:בַּמִּשְׁכָּב֙ 9:אֲשֶׁ֤ר 10:מִלֵּא֙ 11:בְּשָׂמִ֣ים 12:וּזְנִ֔ים 13:מְרֻקָּחִ֖ים 14:בְּמִרְקַ֣חַת 15:מַעֲשֶׂ֑ה 16:וַיִּשְׂרְפוּ־ 17:ל֥וֹ 18:שְׂרֵפָ֖ה 19:גְּדוֹלָ֥ה 20:עַד־ 21:לִמְאֹֽד׃
+EN: And he#0 was#0 buried in#0 the#0 tomb that#0 he#1 had cut out for himself in#1 the#1 City of#0 David. They laid him on a#0 bier that#1 was#1 full of#1 spices and various blended perfumes; then they made a#1 great fire in#2 his honor.
+g 0 = And he was buried
+g 1 = in#0 the tomb
+g 2 = that#0
+g 3 = he#1 had cut out
+g 4 = for himself
+g 5 = in#1 the City
+g 6 = of#0 David
+g 7 = They laid him
+g 8 = on a bier
+g 9 = that#1
+g 10 = was#1 full of
+g 11 = spices
+g 12 = and various
+g 13 = blended
+g 14 15 = perfumes // The ointment preparation names the compounded substance in the BSB.
+g 16 = then they made
+g 17 = in#2 his honor // The Hebrew dative of the burning identifies the person honored.
+g 18 = fire
+g 19 20 21 = a#1 great // The adjective's degree is reinforced by the source idiom “to very much.”

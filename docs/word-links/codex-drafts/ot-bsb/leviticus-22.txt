@@ -1,0 +1,631 @@
+# Old Testament BSB review: Leviticus 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 22:2
+HE: דַּבֵּ֨ר אֶֽל־אַהֲרֹ֜ן וְאֶל־בָּנָ֗יו וְיִנָּֽזְרוּ֙ מִקָּדְשֵׁ֣י בְנֵֽי־יִשְׂרָאֵ֔ל וְלֹ֥א יְחַלְּל֖וּ אֶת־שֵׁ֣ם קָדְשִׁ֑י אֲשֶׁ֨ר הֵ֧ם מַקְדִּשִׁ֛ים לִ֖י אֲנִ֥י יְהוָֽה׃
+TOK: 0:דַּבֵּ֨ר 1:אֶֽל־ 2:אַהֲרֹ֜ן 3:וְאֶל־ 4:בָּנָ֗יו 5:וְיִנָּֽזְרוּ֙ 6:מִקָּדְשֵׁ֣י 7:בְנֵֽי־ 8:יִשְׂרָאֵ֔ל 9:וְלֹ֥א 10:יְחַלְּל֖וּ 11:אֶת־ 12:שֵׁ֣ם 13:קָדְשִׁ֑י 14:אֲשֶׁ֨ר 15:הֵ֧ם 16:מַקְדִּשִׁ֛ים 17:לִ֖י 18:אֲנִ֥י 19:יְהוָֽה׃
+EN: “Tell Aaron and his sons to#0 treat with respect the#0 sacred offerings that#0 the#1 Israelites have consecrated to#1 Me, so that#1 they do not profane My holy name. I am the#2 LORD.
+g 0 = Tell
+g 2 = Aaron
+g 3 = and
+g 4 = his sons
+g 5 = to#0 treat with respect
+g 6 = the#0 sacred offerings
+g 12 = name
+g 13 = My holy
+g 18 = I
+g 19 = the#2 LORD
+g 7 8 = the#1 Israelites
+g 9 = so that + not
+g 10 = they do + profane
+g 14 = that#0
+g 16 = have consecrated
+g 17 = to#1 Me
+s 1 = BSB uses “tell” with a direct object.
+s 11 = The object marker has no English counterpart.
+s 15 = The separate pronoun is redundant with the named Israelites.
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:3
+HE: אֱמֹ֣ר אֲלֵהֶ֗ם לְדֹרֹ֨תֵיכֶ֜ם כָּל־אִ֣ישׁ׀ אֲשֶׁר־יִקְרַ֣ב מִכָּל־זַרְעֲכֶ֗ם אֶל־הַקֳּדָשִׁים֙ אֲשֶׁ֨ר יַקְדִּ֤ישׁוּ בְנֵֽי־יִשְׂרָאֵל֙ לַֽיהוָ֔ה וְטֻמְאָת֖וֹ עָלָ֑יו וְנִכְרְתָ֞ה הַנֶּ֧פֶשׁ הַהִ֛וא מִלְּפָנַ֖י אֲנִ֥י יְהוָֽה׃
+TOK: 0:אֱמֹ֣ר 1:אֲלֵהֶ֗ם 2:לְדֹרֹ֨תֵיכֶ֜ם 3:כָּל־ 4:אִ֣ישׁ׀ 5:אֲשֶׁר־ 6:יִקְרַ֣ב 7:מִכָּל־ 8:זַרְעֲכֶ֗ם 9:אֶל־ 10:הַקֳּדָשִׁים֙ 11:אֲשֶׁ֨ר 12:יַקְדִּ֤ישׁוּ 13:בְנֵֽי־ 14:יִשְׂרָאֵל֙ 15:לַֽיהוָ֔ה 16:וְטֻמְאָת֖וֹ 17:עָלָ֑יו 18:וְנִכְרְתָ֞ה 19:הַנֶּ֧פֶשׁ 20:הַהִ֛וא 21:מִלְּפָנַ֖י 22:אֲנִ֥י 23:יְהוָֽה׃
+EN: Tell them that#0 for the#0 generations to#0 come, if any of#0 their descendants in a state of#1 uncleanness approaches the#1 sacred offerings that#1 the#2 Israelites consecrate to#1 the#3 LORD#0, that#2 person must be cut off from My presence. I am the#4 LORD#1.
+g 0 = Tell
+g 2 = for the generations to come
+g 6 = approaches
+g 10 = the#1 sacred offerings
+g 11 = that#1
+g 12 = consecrate
+g 15 = to#1 the LORD
+g 18 = must be cut off
+g 19 = person
+g 20 = that#2
+g 21 = from My presence
+g 22 = I
+g 23 = the#4 LORD
+g 1 = them
+g 3 = any
+g 7 = of#0
+g 8 = their descendants
+g 13 14 = the#2 Israelites
+g 16 = a state of uncleanness
+g 17 = in
+s 4 5 = BSB conveys the indefinite person and relative construction as a condition.
+s 9 = BSB uses “approaches” with a direct object.
+t that#0 = BSB supplies a conjunction to introduce what they are to say.
+t if = BSB expresses the relative construction as a condition.
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:4
+HE: אִ֣ישׁ אִ֞ישׁ מִזֶּ֣רַע אַהֲרֹ֗ן וְה֤וּא צָר֙וּעַ֙ א֣וֹ זָ֔ב בַּקֳּדָשִׁים֙ לֹ֣א יֹאכַ֔ל עַ֖ד אֲשֶׁ֣ר יִטְהָ֑ר וְהַנֹּגֵ֙עַ֙ בְּכָל־טְמֵא־נֶ֔פֶשׁ א֣וֹ אִ֔ישׁ אֲשֶׁר־תֵּצֵ֥א מִמֶּ֖נּוּ שִׁכְבַת־זָֽרַע׃
+TOK: 0:אִ֣ישׁ 1:אִ֞ישׁ 2:מִזֶּ֣רַע 3:אַהֲרֹ֗ן 4:וְה֤וּא 5:צָר֙וּעַ֙ 6:א֣וֹ 7:זָ֔ב 8:בַּקֳּדָשִׁים֙ 9:לֹ֣א 10:יֹאכַ֔ל 11:עַ֖ד 12:אֲשֶׁ֣ר 13:יִטְהָ֑ר 14:וְהַנֹּגֵ֙עַ֙ 15:בְּכָל־ 16:טְמֵא־ 17:נֶ֔פֶשׁ 18:א֣וֹ 19:אִ֔ישׁ 20:אֲשֶׁר־ 21:תֵּצֵ֥א 22:מִמֶּ֖נּוּ 23:שִׁכְבַת־ 24:זָֽרַע׃
+EN: If a#0 descendant of#0 Aaron has#0 a#1 skin disease or#0 a#2 discharge, he#0 may not eat the sacred offerings until he#1 is clean. Whoever touches anything defiled by#0 a#3 corpse or#1 by#1 a#4 man who has#1 an emission of#1 semen,
+g 3 = of#0 Aaron
+g 6 = or#0
+g 7 = a#2 discharge
+g 8 = the sacred offerings
+g 11 = until
+g 13 = he#1 is clean
+g 15 = anything
+g 16 = defiled
+g 17 = by#0 a corpse
+g 18 = or#1
+g 19 = by#1 a man
+g 20 = who
+g 23 = an emission
+g 24 = of#1 semen
+g 0 = a#0
+g 2 = descendant
+g 4 = he#0
+g 5 = a#1 skin disease
+g 9 = not
+g 10 = may + eat
+g 14 = Whoever touches
+g 21 22 = has#1
+s 1 = BSB gives the indefinite repetition of “person” once.
+s 12 = The dependent marker has no separate English after “until.”
+t If = BSB puts the case into a conditional clause.
+t has#0 = BSB recasts the predicate describing the skin condition as possession.
+
+@ 22:5
+HE: אוֹ־אִישׁ֙ אֲשֶׁ֣ר יִגַּ֔ע בְּכָל־שֶׁ֖רֶץ אֲשֶׁ֣ר יִטְמָא־ל֑וֹ א֤וֹ בְאָדָם֙ אֲשֶׁ֣ר יִטְמָא־ל֔וֹ לְכֹ֖ל טֻמְאָתֽוֹ׃
+TOK: 0:אוֹ־ 1:אִישׁ֙ 2:אֲשֶׁ֣ר 3:יִגַּ֔ע 4:בְּכָל־ 5:שֶׁ֖רֶץ 6:אֲשֶׁ֣ר 7:יִטְמָא־ 8:ל֑וֹ 9:א֤וֹ 10:בְאָדָם֙ 11:אֲשֶׁ֣ר 12:יִטְמָא־ 13:ל֔וֹ 14:לְכֹ֖ל 15:טֻמְאָתֽוֹ׃
+EN: or#0 whoever touches a#0 crawling creature or#1 a#1 person that makes him unclean, whatever the uncleanness may be—
+g 0 = or#0
+g 3 = touches
+g 4 = a#0
+g 5 = crawling creature
+g 9 = or#1
+g 10 = a#1 person
+g 11 = that
+g 14 = whatever
+g 1 2 = whoever
+g 12 = makes + unclean
+g 13 = him
+g 15 = the uncleanness
+s 6 7 8 = BSB omits the first repeat of the relative clause about uncleanness.
+t may be = BSB supplies the verb for the final qualifying phrase.
+
+@ 22:6
+HE: נֶ֚פֶשׁ אֲשֶׁ֣ר תִּגַּע־בּ֔וֹ וְטָמְאָ֖ה עַד־הָעָ֑רֶב וְלֹ֤א יֹאכַל֙ מִן־הַקֳּדָשִׁ֔ים כִּ֛י אִם־רָחַ֥ץ בְּשָׂר֖וֹ בַּמָּֽיִם׃
+TOK: 0:נֶ֚פֶשׁ 1:אֲשֶׁ֣ר 2:תִּגַּע־ 3:בּ֔וֹ 4:וְטָמְאָ֖ה 5:עַד־ 6:הָעָ֑רֶב 7:וְלֹ֤א 8:יֹאכַל֙ 9:מִן־ 10:הַקֳּדָשִׁ֔ים 11:כִּ֛י 12:אִם־ 13:רָחַ֥ץ 14:בְּשָׂר֖וֹ 15:בַּמָּֽיִם׃
+EN: the#0 man who touches any of these will remain unclean until evening. He must not eat from the#1 sacred offerings unless he has bathed himself with water.
+g 0 = the#0 man
+g 1 = who
+g 2 = touches
+g 3 = any of these
+g 4 = will remain unclean
+g 5 = until
+g 6 = evening
+g 9 = from
+g 10 = the#1 sacred offerings
+g 13 = he has bathed
+g 14 = himself
+g 15 = with water
+g 7 = not
+g 8 = He must + eat
+g 11 12 = unless
+
+@ 22:7
+HE: וּבָ֥א הַשֶּׁ֖מֶשׁ וְטָהֵ֑ר וְאַחַר֙ יֹאכַ֣ל מִן־הַקֳּדָשִׁ֔ים כִּ֥י לַחְמ֖וֹ הֽוּא׃
+TOK: 0:וּבָ֥א 1:הַשֶּׁ֖מֶשׁ 2:וְטָהֵ֑ר 3:וְאַחַר֙ 4:יֹאכַ֣ל 5:מִן־ 6:הַקֳּדָשִׁ֔ים 7:כִּ֥י 8:לַחְמ֖וֹ 9:הֽוּא׃
+EN: When the#0 sun has set, he#0 will become clean, and then he#1 may eat from the#1 sacred offerings, for they are his food.
+g 0 = When + has set
+g 1 = the#0 sun
+g 2 = he#0 will become clean
+g 3 = and then
+g 4 = he#1 may eat
+g 5 = from
+g 6 = the#1 sacred offerings
+g 7 = for
+g 8 = his food
+g 9 = they
+t are = BSB supplies the copula in the clause identifying the food.
+
+@ 22:8
+HE: נְבֵלָ֧ה וּטְרֵפָ֛ה לֹ֥א יֹאכַ֖ל לְטָמְאָה־בָ֑הּ אֲנִ֖י יְהוָֽה׃
+TOK: 0:נְבֵלָ֧ה 1:וּטְרֵפָ֛ה 2:לֹ֥א 3:יֹאכַ֖ל 4:לְטָמְאָה־ 5:בָ֑הּ 6:אֲנִ֖י 7:יְהוָֽה׃
+EN: He must not eat anything found dead or torn by wild animals, which would make him unclean. I am the LORD.
+g 0 = anything found dead
+g 1 = or torn by wild animals
+g 4 = which would make him unclean
+g 6 = I
+g 7 = the LORD
+g 2 = not
+g 3 = He must + eat
+s 5 = The causal relation of becoming unclean by it is already expressed by the English relative clause.
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:9
+HE: וְשָׁמְר֣וּ אֶת־מִשְׁמַרְתִּ֗י וְלֹֽא־יִשְׂא֤וּ עָלָיו֙ חֵ֔טְא וּמֵ֥תוּ ב֖וֹ כִּ֣י יְחַלְּלֻ֑הוּ אֲנִ֥י יְהוָ֖ה מְקַדְּשָֽׁם׃
+TOK: 0:וְשָׁמְר֣וּ 1:אֶת־ 2:מִשְׁמַרְתִּ֗י 3:וְלֹֽא־ 4:יִשְׂא֤וּ 5:עָלָיו֙ 6:חֵ֔טְא 7:וּמֵ֥תוּ 8:ב֖וֹ 9:כִּ֣י 10:יְחַלְּלֻ֑הוּ 11:אֲנִ֥י 12:יְהוָ֖ה 13:מְקַדְּשָֽׁם׃
+EN: The priests must keep My charge, lest they#0 bear the#0 guilt and die because they#1 profane it. I am the#1 LORD who sanctifies them.
+g 0 = must keep
+g 2 = My charge
+g 3 = lest
+g 4 = they#0 bear
+g 6 = the#0 guilt
+g 7 = and die
+g 9 = because
+g 10 = they#1 profane it
+g 11 = I
+g 13 = who sanctifies them
+g 12 = the#1 LORD
+s 1 = The object marker has no English counterpart.
+s 5 = BSB does not give “upon it” separate wording after “bear.”
+s 8 = The cause specification is incorporated in the following clause.
+t The priests = BSB identifies the subject of the verb.
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:10
+HE: וְכָל־זָ֖ר לֹא־יֹ֣אכַל קֹ֑דֶשׁ תּוֹשַׁ֥ב כֹּהֵ֛ן וְשָׂכִ֖יר לֹא־יֹ֥אכַל קֹֽדֶשׁ׃
+TOK: 0:וְכָל־ 1:זָ֖ר 2:לֹא־ 3:יֹ֣אכַל 4:קֹ֑דֶשׁ 5:תּוֹשַׁ֥ב 6:כֹּהֵ֛ן 7:וְשָׂכִ֖יר 8:לֹא־ 9:יֹ֥אכַל 10:קֹֽדֶשׁ׃
+EN: No one outside a#0 priest’s family may#0 eat#0 the#0 sacred offering, nor may#1 the#1 guest of a#1 priest or his hired hand eat#1 it.
+g 0 = one
+g 1 = outside
+g 4 = the#0 sacred offering
+g 6 = of a priest
+g 7 = or his hired hand
+g 9 = eat#1
+g 10 = it
+g 2 = No + may#0
+g 3 = eat#0
+g 5 = the#1 guest
+g 8 = nor may
+t a#0 priest’s family = BSB explains those excluded by the term for an outsider.
+
+@ 22:11
+HE: וְכֹהֵ֗ן כִּֽי־יִקְנֶ֥ה נֶ֙פֶשׁ֙ קִנְיַ֣ן כַּסְפּ֔וֹ ה֖וּא יֹ֣אכַל בּ֑וֹ וִילִ֣יד בֵּית֔וֹ הֵ֖ם יֹאכְל֥וּ בְלַחְמֽוֹ׃
+TOK: 0:וְכֹהֵ֗ן 1:כִּֽי־ 2:יִקְנֶ֥ה 3:נֶ֙פֶשׁ֙ 4:קִנְיַ֣ן 5:כַּסְפּ֔וֹ 6:ה֖וּא 7:יֹ֣אכַל 8:בּ֑וֹ 9:וִילִ֣יד 10:בֵּית֔וֹ 11:הֵ֖ם 12:יֹאכְל֥וּ 13:בְלַחְמֽוֹ׃
+EN: But if#0 a#0 priest buys a#1 slave#0 with his#0 own money, or if#1 a#2 slave#1 is born in his#1 household, that slave#2 may eat his#2 food.
+g 2 = buys
+g 3 = a#1 slave
+g 6 = that slave
+g 7 = may eat
+g 10 = in his household
+g 0 = But + a#0 priest
+g 1 = if#0
+g 5 = with his own money
+g 9 = or + is born
+g 13 = his#2 food
+s 4 = The purchased property noun is implicit after “buys.”
+s 8 = BSB combines the object of eating with the food named at the end.
+s 11 12 = BSB merges the repeated statement that the household-born person can eat.
+t if#1 = BSB introduces the second condition in its recast sentence.
+t a#2 slave = BSB names the implicit person who is born in the household.
+
+@ 22:12
+HE: וּבַת־כֹּהֵ֔ן כִּ֥י תִהְיֶ֖ה לְאִ֣ישׁ זָ֑ר הִ֕וא בִּתְרוּמַ֥ת הַקֳּדָשִׁ֖ים לֹ֥א תֹאכֵֽל׃
+TOK: 0:וּבַת־ 1:כֹּהֵ֔ן 2:כִּ֥י 3:תִהְיֶ֖ה 4:לְאִ֣ישׁ 5:זָ֑ר 6:הִ֕וא 7:בִּתְרוּמַ֥ת 8:הַקֳּדָשִׁ֖ים 9:לֹ֥א 10:תֹאכֵֽל׃
+EN: If the#0 priest’s daughter is#0 married to#0 a#0 man other than a#1 priest, she is#1 not to#1 eat of the#1 sacred contributions.
+g 0 = daughter
+g 1 = the#0 priest’s
+g 2 = If
+g 3 = is#0 married
+g 4 = to#0 a man
+g 5 = other
+g 6 = she
+g 7 = of + contributions
+g 8 = the#1 sacred
+g 9 = not
+g 10 = is#1 + to#1 eat
+t than a priest = BSB explains the outsider term in the context of priestly marriage.
+
+@ 22:13
+HE: וּבַת־כֹּהֵן֩ כִּ֨י תִהְיֶ֜ה אַלְמָנָ֣ה וּגְרוּשָׁ֗ה וְזֶרַע֮ אֵ֣ין לָהּ֒ וְשָׁבָ֞ה אֶל־בֵּ֤ית אָבִ֙יהָ֙ כִּנְעוּרֶ֔יהָ מִלֶּ֥חֶם אָבִ֖יהָ תֹּאכֵ֑ל וְכָל־זָ֖ר לֹא־יֹ֥אכַל בּֽוֹ׃
+TOK: 0:וּבַת־ 1:כֹּהֵן֩ 2:כִּ֨י 3:תִהְיֶ֜ה 4:אַלְמָנָ֣ה 5:וּגְרוּשָׁ֗ה 6:וְזֶרַע֮ 7:אֵ֣ין 8:לָהּ֒ 9:וְשָׁבָ֞ה 10:אֶל־ 11:בֵּ֤ית 12:אָבִ֙יהָ֙ 13:כִּנְעוּרֶ֔יהָ 14:מִלֶּ֥חֶם 15:אָבִ֖יהָ 16:תֹּאכֵ֑ל 17:וְכָל־ 18:זָ֖ר 19:לֹא־ 20:יֹ֥אכַל 21:בּֽוֹ׃
+EN: But#0 if a priest’s daughter with no#0 children becomes widowed or divorced and returns to her#0 father’s#0 house, she may#0 share#0 her#1 father’s#1 food as in her#2 youth. But#1 no#1 outsider may#1 share#1 it.
+g 1 = a priest’s
+g 3 = becomes
+g 4 = widowed
+g 5 = or divorced
+g 6 = children
+g 7 = with no
+g 9 = and returns
+g 10 = to
+g 11 = house
+g 12 = her#0 father’s
+g 13 = as in her youth
+g 14 = food
+g 15 = her#1 father’s
+g 16 = she may share
+g 18 = outsider
+g 21 = it
+g 0 = But#0 + daughter
+g 2 = if
+g 17 = But#1
+g 19 = no#1 + may#1
+g 20 = share#1
+s 8 = “With no children” recasts the dative possession construction.
+
+@ 22:14
+HE: וְאִ֕ישׁ כִּֽי־יֹאכַ֥ל קֹ֖דֶשׁ בִּשְׁגָגָ֑ה וְיָסַ֤ף חֲמִֽשִׁיתוֹ֙ עָלָ֔יו וְנָתַ֥ן לַכֹּהֵ֖ן אֶת־הַקֹּֽדֶשׁ׃
+TOK: 0:וְאִ֕ישׁ 1:כִּֽי־ 2:יֹאכַ֥ל 3:קֹ֖דֶשׁ 4:בִּשְׁגָגָ֑ה 5:וְיָסַ֤ף 6:חֲמִֽשִׁיתוֹ֙ 7:עָלָ֔יו 8:וְנָתַ֥ן 9:לַכֹּהֵ֖ן 10:אֶת־ 11:הַקֹּֽדֶשׁ׃
+EN: If anyone eats a#0 sacred#0 offering#0 in error, he must add a#1 fifth to#0 its value and give the#0 sacred#1 offering#1 to#1 the#1 priest.
+g 0 = anyone
+g 1 = If
+g 2 = eats
+g 3 = a#0 sacred offering
+g 4 = in error
+g 5 = he must add
+g 6 = a#1 fifth
+g 9 = to#1 the priest
+g 11 = the#0 sacred offering
+g 7 = to#0
+g 8 = and give
+s 10 = The object marker has no English counterpart.
+t its value = BSB names what the fractional addition is applied to.
+
+@ 22:15
+HE: וְלֹ֣א יְחַלְּל֔וּ אֶת־קָדְשֵׁ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֥ת אֲשֶׁר־יָרִ֖ימוּ לַיהוָֽה׃
+TOK: 0:וְלֹ֣א 1:יְחַלְּל֔וּ 2:אֶת־ 3:קָדְשֵׁ֖י 4:בְּנֵ֣י 5:יִשְׂרָאֵ֑ל 6:אֵ֥ת 7:אֲשֶׁר־ 8:יָרִ֖ימוּ 9:לַיהוָֽה׃
+EN: The priests must not profane the#0 sacred offerings that the#1 Israelites present to the#2 LORD
+g 3 = the#0 sacred offerings
+g 8 = present
+g 9 = to the LORD
+g 0 = not
+g 1 = must + profane
+g 4 5 = the#1 Israelites
+g 7 = that
+s 2 6 = The object markers have no English counterpart.
+t The priests = BSB identifies the implicit plural subject.
+
+@ 22:16
+HE: וְהִשִּׂ֤יאוּ אוֹתָם֙ עֲוֺ֣ן אַשְׁמָ֔ה בְּאָכְלָ֖ם אֶת־קָדְשֵׁיהֶ֑ם כִּ֛י אֲנִ֥י יְהוָ֖ה מְקַדְּשָֽׁם׃
+TOK: 0:וְהִשִּׂ֤יאוּ 1:אוֹתָם֙ 2:עֲוֺ֣ן 3:אַשְׁמָ֔ה 4:בְּאָכְלָ֖ם 5:אֶת־ 6:קָדְשֵׁיהֶ֑ם 7:כִּ֛י 8:אֲנִ֥י 9:יְהוָ֖ה 10:מְקַדְּשָֽׁם׃
+EN: by allowing the#0 people to#0 eat the#1 sacred offerings and thus to#1 bear the#2 punishment for guilt. For I am the#3 LORD who sanctifies them.”
+g 2 = the#2 punishment
+g 3 = for guilt
+g 6 = the#1 sacred offerings
+g 7 = For
+g 8 = I
+g 10 = who sanctifies them
+g 0 = allowing + and thus to bear
+g 1 = the#0 people // BSB names the referent of the independent object pronoun.
+g 4 = by + to#0 eat
+g 9 = the#3 LORD
+s 5 = The object marker has no English counterpart.
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:17
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 22:18
+HE: דַּבֵּ֨ר אֶֽל־אַהֲרֹ֜ן וְאֶל־בָּנָ֗יו וְאֶל֙ כָּל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם אִ֣ישׁ אִישׁ֩ מִבֵּ֨ית יִשְׂרָאֵ֜ל וּמִן־הַגֵּ֣ר בְּיִשְׂרָאֵ֗ל אֲשֶׁ֨ר יַקְרִ֤יב קָרְבָּנוֹ֙ לְכָל־נִדְרֵיהֶם֙ וּלְכָל־נִדְבוֹתָ֔ם אֲשֶׁר־יַקְרִ֥יבוּ לַיהוָ֖ה לְעֹלָֽה׃
+TOK: 0:דַּבֵּ֨ר 1:אֶֽל־ 2:אַהֲרֹ֜ן 3:וְאֶל־ 4:בָּנָ֗יו 5:וְאֶל֙ 6:כָּל־ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֔ל 9:וְאָמַרְתָּ֖ 10:אֲלֵהֶ֑ם 11:אִ֣ישׁ 12:אִישׁ֩ 13:מִבֵּ֨ית 14:יִשְׂרָאֵ֜ל 15:וּמִן־ 16:הַגֵּ֣ר 17:בְּיִשְׂרָאֵ֗ל 18:אֲשֶׁ֨ר 19:יַקְרִ֤יב 20:קָרְבָּנוֹ֙ 21:לְכָל־ 22:נִדְרֵיהֶם֙ 23:וּלְכָל־ 24:נִדְבוֹתָ֔ם 25:אֲשֶׁר־ 26:יַקְרִ֥יבוּ 27:לַיהוָ֖ה 28:לְעֹלָֽה׃
+EN: “Speak to#0 Aaron and#0 his sons and#1 all the#0 Israelites and#2 tell them, ‘Any man of#0 the#1 house of#1 Israel or#0 any foreign resident who presents a#0 gift for a#1 burnt offering#0 to#1 the#2 LORD, whether to#2 fulfill a#2 vow or#1 as a#3 freewill offering#1,
+g 0 = Speak
+g 1 = to#0
+g 2 = Aaron
+g 3 = and#0
+g 4 = his sons
+g 5 = and#1
+g 6 = all
+g 9 = and#2 tell
+g 10 = them
+g 11 12 = Any man
+g 14 = of#1 Israel
+g 18 = who
+g 19 = presents
+g 20 = a#0 gift
+g 27 = to#1 the LORD
+g 28 = for a burnt offering
+g 7 8 = the#0 Israelites
+g 13 = of#0 the + house
+g 15 = or#0 any
+g 16 = foreign resident
+g 21 = whether + to#2
+g 22 = a#2 vow
+g 23 = or#1 as
+g 24 = a#3 freewill offering
+s 17 = The location in Israel is understood in the recast description.
+s 25 26 = BSB merges the repeated offering clause with the earlier “presents.”
+t fulfill = BSB makes the relation to the vow explicit.
+
+@ 22:19
+HE: לִֽרְצֹנְכֶ֑ם תָּמִ֣ים זָכָ֔ר בַּבָּקָ֕ר בַּכְּשָׂבִ֖ים וּבָֽעִזִּֽים׃
+TOK: 0:לִֽרְצֹנְכֶ֑ם 1:תָּמִ֣ים 2:זָכָ֔ר 3:בַּבָּקָ֕ר 4:בַּכְּשָׂבִ֖ים 5:וּבָֽעִזִּֽים׃
+EN: must offer an unblemished male from the cattle, sheep, or goats in order for it to be accepted on your behalf.
+g 0 = in order for it to be accepted on your behalf
+g 3 = from the cattle
+g 4 = sheep
+g 5 = or goats
+g 1 = unblemished
+g 2 = an + male
+t must offer = BSB supplies the verb of the condition begun in the preceding verse.
+
+@ 22:20
+HE: כֹּ֛ל אֲשֶׁר־בּ֥וֹ מ֖וּם לֹ֣א תַקְרִ֑יבוּ כִּי־לֹ֥א לְרָצ֖וֹן יִהְיֶ֥ה לָכֶֽם׃
+TOK: 0:כֹּ֛ל 1:אֲשֶׁר־ 2:בּ֥וֹ 3:מ֖וּם 4:לֹ֣א 5:תַקְרִ֑יבוּ 6:כִּי־ 7:לֹ֥א 8:לְרָצ֖וֹן 9:יִהְיֶ֥ה 10:לָכֶֽם׃
+EN: You must not#0 present anything with a defect, because it will not#1 be accepted on your behalf.
+g 0 = anything
+g 3 = a defect
+g 6 = because
+g 8 = accepted
+g 10 = on your behalf
+g 2 = with
+g 4 = not#0
+g 5 = You must + present
+g 7 = not#1
+g 9 = it will + be
+s 1 = BSB uses a prepositional phrase for the relative clause.
+
+@ 22:21
+HE: וְאִ֗ישׁ כִּֽי־יַקְרִ֤יב זֶֽבַח־שְׁלָמִים֙ לַיהוָ֔ה לְפַלֵּא־נֶ֙דֶר֙ א֣וֹ לִנְדָבָ֔ה בַּבָּקָ֖ר א֣וֹ בַצֹּ֑אן תָּמִ֤ים יִֽהְיֶה֙ לְרָצ֔וֹן כָּל־מ֖וּם לֹ֥א יִהְיֶה־בּֽוֹ׃
+TOK: 0:וְאִ֗ישׁ 1:כִּֽי־ 2:יַקְרִ֤יב 3:זֶֽבַח־ 4:שְׁלָמִים֙ 5:לַיהוָ֔ה 6:לְפַלֵּא־ 7:נֶ֙דֶר֙ 8:א֣וֹ 9:לִנְדָבָ֔ה 10:בַּבָּקָ֖ר 11:א֣וֹ 12:בַצֹּ֑אן 13:תָּמִ֤ים 14:יִֽהְיֶה֙ 15:לְרָצ֔וֹן 16:כָּל־ 17:מ֖וּם 18:לֹ֥א 19:יִהְיֶה־ 20:בּֽוֹ׃
+EN: When a#0 man presents a#1 peace offering#0 to#0 the#0 LORD from the#1 herd or#0 flock to#1 fulfill a#2 vow or#1 as a#3 freewill offering#1, it must be#0 without blemish or#2 defect to#2 be#1 acceptable.
+g 0 = a#0 man
+g 1 = When
+g 2 = presents
+g 3 4 = a#1 peace offering
+g 5 = to#0 the LORD
+g 6 = to#1 fulfill
+g 7 = a#2 vow
+g 8 = or#1
+g 9 = as a freewill offering
+g 10 = from the herd
+g 11 = or#0
+g 12 = flock
+g 14 = it must be
+g 15 = to#2 be acceptable
+g 13 = without blemish
+g 18 = or#2
+g 17 = defect
+s 16 = The English leaves the quantifier implicit after the negative.
+s 19 20 = BSB joins the second predicate to the first, sharing its verb.
+
+@ 22:22
+HE: עַוֶּרֶת֩ א֨וֹ שָׁב֜וּר אוֹ־חָר֣וּץ אֽוֹ־יַבֶּ֗לֶת א֤וֹ גָרָב֙ א֣וֹ יַלֶּ֔פֶת לֹא־תַקְרִ֥יבוּ אֵ֖לֶּה לַיהוָ֑ה וְאִשֶּׁ֗ה לֹא־תִתְּנ֥וּ מֵהֶ֛ם עַל־הַמִּזְבֵּ֖חַ לַיהוָֽה׃
+TOK: 0:עַוֶּרֶת֩ 1:א֨וֹ 2:שָׁב֜וּר 3:אוֹ־ 4:חָר֣וּץ 5:אֽוֹ־ 6:יַבֶּ֗לֶת 7:א֤וֹ 8:גָרָב֙ 9:א֣וֹ 10:יַלֶּ֔פֶת 11:לֹא־ 12:תַקְרִ֥יבוּ 13:אֵ֖לֶּה 14:לַיהוָ֑ה 15:וְאִשֶּׁ֗ה 16:לֹא־ 17:תִתְּנ֥וּ 18:מֵהֶ֛ם 19:עַל־ 20:הַמִּזְבֵּ֖חַ 21:לַיהוָֽה׃
+EN: You are not#0 to#0 present to#1 the#0 LORD#0 any#0 animal that is blind, injured, or#0 maimed, or#1 anything with a#0 running sore, a#1 festering rash, or#2 a#2 scab; you must not#1 put any#1 of these on the#1 altar as an offering made by fire to#2 the#2 LORD#1.
+g 0 = blind
+g 2 = injured
+g 4 = maimed
+g 8 = a#1 festering rash
+g 14 = to#1 the LORD
+g 18 = any#1 of these
+g 19 = on
+g 20 = the#1 altar
+g 21 = to#2 the LORD
+g 5 = or#1
+g 6 = a#0 running sore
+g 9 = or#2
+g 10 = a#2 scab
+g 11 = not#0
+g 12 = You are + to#0 present
+g 13 = any#0
+g 15 = as an offering made by fire
+g 16 = not#1
+g 17 = you must + put
+g 3 = or#0
+s 1 7 = BSB uses commas for these list connectors.
+t animal that is = BSB supplies the noun and copula before the descriptions.
+t anything with = BSB supplies a head for the second list of conditions.
+
+@ 22:23
+HE: וְשׁ֥וֹר וָשֶׂ֖ה שָׂר֣וּעַ וְקָל֑וּט נְדָבָה֙ תַּעֲשֶׂ֣ה אֹת֔וֹ וּלְנֵ֖דֶר לֹ֥א יֵרָצֶֽה׃
+TOK: 0:וְשׁ֥וֹר 1:וָשֶׂ֖ה 2:שָׂר֣וּעַ 3:וְקָל֑וּט 4:נְדָבָה֙ 5:תַּעֲשֶׂ֣ה 6:אֹת֔וֹ 7:וּלְנֵ֖דֶר 8:לֹ֥א 9:יֵרָצֶֽה׃
+EN: You may present as a#0 freewill offering an ox or#0 sheep that has a#1 deformed or#1 stunted limb, but it is not acceptable in fulfillment of a#2 vow.
+g 0 = an ox
+g 1 = or#0 sheep
+g 4 = as a freewill offering
+g 5 = You may present
+g 2 = a#1 deformed
+g 3 = or#1 stunted
+g 7 = but + in fulfillment of a vow
+g 8 = not
+g 9 = it is + acceptable
+s 6 = BSB names the animal directly and does not repeat the object pronoun.
+t that has = BSB supplies a clause to introduce the two conditions.
+t limb = BSB names what is deformed or stunted.
+
+@ 22:24
+HE: וּמָע֤וּךְ וְכָתוּת֙ וְנָת֣וּק וְכָר֔וּת לֹ֥א תַקְרִ֖יבוּ לַֽיהוָ֑ה וּֽבְאַרְצְכֶ֖ם לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:וּמָע֤וּךְ 1:וְכָתוּת֙ 2:וְנָת֣וּק 3:וְכָר֔וּת 4:לֹ֥א 5:תַקְרִ֖יבוּ 6:לַֽיהוָ֑ה 7:וּֽבְאַרְצְכֶ֖ם 8:לֹ֥א 9:תַעֲשֽׂוּ׃
+EN: You are#0 not#0 to#0 present to#1 the LORD an animal whose testicles are#1 bruised, crushed, torn, or cut; you are#2 not#1 to#2 sacrifice them in your land.
+g 0 = bruised
+g 1 = crushed
+g 2 = torn
+g 3 = or cut
+g 6 = to#1 the LORD
+g 7 = in your land
+g 4 = not#0
+g 5 = You are + to#0 present
+g 8 = not#1
+g 9 = you are + to#2 sacrifice
+t an animal whose testicles are = BSB identifies what the conditions concern.
+t them = BSB supplies an object for the prohibition in the second clause.
+
+@ 22:25
+HE: וּמִיַּ֣ד בֶּן־נֵכָ֗ר לֹ֥א תַקְרִ֛יבוּ אֶת־לֶ֥חֶם אֱלֹהֵיכֶ֖ם מִכָּל־אֵ֑לֶּה כִּ֣י מָשְׁחָתָ֤ם בָּהֶם֙ מ֣וּם בָּ֔ם לֹ֥א יֵרָצ֖וּ לָכֶֽם׃
+TOK: 0:וּמִיַּ֣ד 1:בֶּן־ 2:נֵכָ֗ר 3:לֹ֥א 4:תַקְרִ֛יבוּ 5:אֶת־ 6:לֶ֥חֶם 7:אֱלֹהֵיכֶ֖ם 8:מִכָּל־ 9:אֵ֑לֶּה 10:כִּ֣י 11:מָשְׁחָתָ֤ם 12:בָּהֶם֙ 13:מ֣וּם 14:בָּ֔ם 15:לֹ֥א 16:יֵרָצ֖וּ 17:לָכֶֽם׃
+EN: Neither you nor a foreigner shall present food to your#0 God from any such animal. They will not be accepted on your#1 behalf, because they are deformed and flawed.’”
+g 6 = food
+g 7 = to your God
+g 8 = from any
+g 9 = such animal
+g 10 = because
+g 17 = on your behalf
+g 0 = nor
+g 1 2 = a foreigner
+g 3 = Neither
+g 4 = you + shall present
+g 11 = deformed
+g 13 = flawed
+g 15 = not
+g 16 = They will + be accepted
+s 5 = The object marker has no English counterpart.
+s 12 14 = BSB recasts the prepositional expressions as one clause with the animals as subject.
+t they are = BSB supplies the subject and copula.
+t and = BSB coordinates the two conditions.
+
+@ 22:26
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 22:27
+HE: שׁ֣וֹר אוֹ־כֶ֤שֶׂב אוֹ־עֵז֙ כִּ֣י יִוָּלֵ֔ד וְהָיָ֛ה שִׁבְעַ֥ת יָמִ֖ים תַּ֣חַת אִמּ֑וֹ וּמִיּ֤וֹם הַשְּׁמִינִי֙ וָהָ֔לְאָה יֵרָצֶ֕ה לְקָרְבַּ֥ן אִשֶּׁ֖ה לַיהוָֽה׃
+TOK: 0:שׁ֣וֹר 1:אוֹ־ 2:כֶ֤שֶׂב 3:אוֹ־ 4:עֵז֙ 5:כִּ֣י 6:יִוָּלֵ֔ד 7:וְהָיָ֛ה 8:שִׁבְעַ֥ת 9:יָמִ֖ים 10:תַּ֣חַת 11:אִמּ֑וֹ 12:וּמִיּ֤וֹם 13:הַשְּׁמִינִי֙ 14:וָהָ֔לְאָה 15:יֵרָצֶ֕ה 16:לְקָרְבַּ֥ן 17:אִשֶּׁ֖ה 18:לַיהוָֽה׃
+EN: “When an#0 ox, a#0 sheep, or a#1 goat is born, it#0 must remain with its mother for seven days. From the#0 eighth day on, it#1 will be acceptable as an#1 offering made by fire to the#1 LORD.
+g 0 = an#0 ox
+g 2 = a#0 sheep
+g 4 = a#1 goat
+g 5 = When
+g 6 = is born
+g 7 = it#0 must remain
+g 8 = for seven
+g 9 = days
+g 10 = with
+g 11 = its mother
+g 12 = From + day
+g 13 = the#0 eighth
+g 14 = on
+g 18 = to the LORD
+g 3 = or
+g 15 = it#1 will be acceptable
+g 16 = as an offering
+g 17 = made by fire
+s 1 = BSB lists the first two animals with a comma.
+
+@ 22:28
+HE: וְשׁ֖וֹר אוֹ־שֶׂ֑ה אֹת֣וֹ וְאֶת־בְּנ֔וֹ לֹ֥א תִשְׁחֲט֖וּ בְּי֥וֹם אֶחָֽד׃
+TOK: 0:וְשׁ֖וֹר 1:אוֹ־ 2:שֶׂ֑ה 3:אֹת֣וֹ 4:וְאֶת־ 5:בְּנ֔וֹ 6:לֹ֥א 7:תִשְׁחֲט֖וּ 8:בְּי֥וֹם 9:אֶחָֽד׃
+EN: But you must not slaughter an ox or a sheep on the same day as its young.
+g 1 = or
+g 2 = a sheep
+g 8 = on + day
+g 9 = the same
+g 0 = But + an ox
+g 4 = as
+g 5 = its young
+g 6 = not
+g 7 = you must + slaughter
+s 3 = BSB names the parents rather than repeating the Hebrew object pronoun.
+
+@ 22:29
+HE: וְכִֽי־תִזְבְּח֥וּ זֶֽבַח־תּוֹדָ֖ה לַיהוָ֑ה לִֽרְצֹנְכֶ֖ם תִּזְבָּֽחוּ׃
+TOK: 0:וְכִֽי־ 1:תִזְבְּח֥וּ 2:זֶֽבַח־ 3:תּוֹדָ֖ה 4:לַיהוָ֑ה 5:לִֽרְצֹנְכֶ֖ם 6:תִּזְבָּֽחוּ׃
+EN: When you sacrifice a thank offering to the LORD, offer it#0 so that it#1 may be acceptable on your behalf.
+g 0 = When
+g 1 = you sacrifice
+g 4 = to the LORD
+g 5 = so that it may be acceptable on your behalf
+g 2 = a + offering
+g 3 = thank
+g 6 = offer
+t it#0 = BSB supplies the object of the repeated sacrifice verb.
+
+@ 22:30
+HE: בַּיּ֤וֹם הַהוּא֙ יֵאָכֵ֔ל לֹֽא־תוֹתִ֥ירוּ מִמֶּ֖נּוּ עַד־בֹּ֑קֶר אֲנִ֖י יְהוָֽה׃
+TOK: 0:בַּיּ֤וֹם 1:הַהוּא֙ 2:יֵאָכֵ֔ל 3:לֹֽא־ 4:תוֹתִ֥ירוּ 5:מִמֶּ֖נּוּ 6:עַד־ 7:בֹּ֑קֶר 8:אֲנִ֖י 9:יְהוָֽה׃
+EN: It must be eaten that same day. Do not leave any of it until morning. I am the LORD.
+g 0 = day
+g 1 = that same
+g 2 = It must be eaten
+g 3 = Do not
+g 4 = leave
+g 5 = any of it
+g 6 = until
+g 7 = morning
+g 8 = I
+g 9 = the LORD
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:31
+HE: וּשְׁמַרְתֶּם֙ מִצְוֺתַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם אֲנִ֖י יְהוָֽה׃
+TOK: 0:וּשְׁמַרְתֶּם֙ 1:מִצְוֺתַ֔י 2:וַעֲשִׂיתֶ֖ם 3:אֹתָ֑ם 4:אֲנִ֖י 5:יְהוָֽה׃
+EN: You are to keep My commandments and practice them. I am the LORD.
+g 0 = You are to keep
+g 1 = My commandments
+g 2 = and practice
+g 3 = them
+g 4 = I
+g 5 = the LORD
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:32
+HE: וְלֹ֤א תְחַלְּלוּ֙ אֶת־שֵׁ֣ם קָדְשִׁ֔י וְנִ֨קְדַּשְׁתִּ֔י בְּת֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל אֲנִ֥י יְהוָ֖ה מְקַדִּשְׁכֶֽם׃
+TOK: 0:וְלֹ֤א 1:תְחַלְּלוּ֙ 2:אֶת־ 3:שֵׁ֣ם 4:קָדְשִׁ֔י 5:וְנִ֨קְדַּשְׁתִּ֔י 6:בְּת֖וֹךְ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֑ל 9:אֲנִ֥י 10:יְהוָ֖ה 11:מְקַדִּשְׁכֶֽם׃
+EN: You must#0 not profane My holy#0 name. I#0 must#1 be acknowledged as holy#1 among the#0 Israelites. I#1 am the#1 LORD who sanctifies you,
+g 3 = name
+g 4 = My holy
+g 5 = I#0 must be acknowledged as holy
+g 6 = among
+g 9 = I#1
+g 11 = who sanctifies you
+g 0 = not
+g 1 = You must + profane
+g 7 8 = the#0 Israelites
+g 10 = the#1 LORD
+s 2 = The object marker has no English counterpart.
+t am = BSB supplies a copula in the divine identification.
+
+@ 22:33
+HE: הַמּוֹצִ֤יא אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהוָֽה׃
+TOK: 0:הַמּוֹצִ֤יא 1:אֶתְכֶם֙ 2:מֵאֶ֣רֶץ 3:מִצְרַ֔יִם 4:לִהְי֥וֹת 5:לָכֶ֖ם 6:לֵאלֹהִ֑ים 7:אֲנִ֖י 8:יְהוָֽה׃
+EN: who brought you out of#0 the#0 land of#1 Egypt to be your God. I am the#1 LORD.”
+g 3 = of#1 Egypt
+g 4 = to be
+g 5 = your
+g 6 = God
+g 7 = I
+g 8 = the#1 LORD
+g 0 = who brought + out
+g 1 = you
+g 2 = of#0 the land
+t am = BSB supplies a copula in the divine identification.

@@ -1,0 +1,641 @@
+# Old Testament BSB review: Leviticus 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: And the LORD said to Moses and Aaron,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = The speech formula is implicit after said.
+
+@ 15:2
+HE: דַּבְּרוּ֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וַאֲמַרְתֶּ֖ם אֲלֵהֶ֑ם אִ֣ישׁ אִ֗ישׁ כִּ֤י יִהְיֶה֙ זָ֣ב מִבְּשָׂר֔וֹ זוֹב֖וֹ טָמֵ֥א הֽוּא׃
+TOK: 0:דַּבְּרוּ֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וַאֲמַרְתֶּ֖ם 5:אֲלֵהֶ֑ם 6:אִ֣ישׁ 7:אִ֗ישׁ 8:כִּ֤י 9:יִהְיֶה֙ 10:זָ֣ב 11:מִבְּשָׂר֔וֹ 12:זוֹב֖וֹ 13:טָמֵ֥א 14:הֽוּא׃
+EN: “Say to the#0 Israelites, ‘When any man has a bodily discharge#0, the#1 discharge#1 is unclean.
+g 0 = Say
+g 1 = to
+g 2 3 = the#0 Israelites
+g 6 = any
+g 7 = man
+g 8 = When
+g 9 = has
+g 10 = discharge#0
+g 11 = a bodily
+g 12 = the#1 discharge
+g 13 = unclean
+g 14 = is // The English copula alone expresses the independent Hebrew pronoun.
+s 4 5 = BSB gives the speech instruction and its recipients once.
+
+@ 15:3
+HE: וְזֹ֛את תִּהְיֶ֥ה טֻמְאָת֖וֹ בְּזוֹב֑וֹ רָ֣ר בְּשָׂר֞וֹ אֶת־זוֹב֗וֹ אֽוֹ־הֶחְתִּ֤ים בְּשָׂרוֹ֙ מִזּוֹב֔וֹ טֻמְאָת֖וֹ הִֽוא׃
+TOK: 0:וְזֹ֛את 1:תִּהְיֶ֥ה 2:טֻמְאָת֖וֹ 3:בְּזוֹב֑וֹ 4:רָ֣ר 5:בְּשָׂר֞וֹ 6:אֶת־ 7:זוֹב֗וֹ 8:אֽוֹ־ 9:הֶחְתִּ֤ים 10:בְּשָׂרוֹ֙ 11:מִזּוֹב֔וֹ 12:טֻמְאָת֖וֹ 13:הִֽוא׃
+EN: This uncleanness#0 is from his#0 discharge#0, whether his#1 body allows the discharge#1 to flow or blocks it. So his#2 discharge#2 will bring about uncleanness#1.
+g 0 = This
+g 1 = is
+g 2 = uncleanness#0
+g 3 = from his discharge
+g 4 = allows + to flow
+g 5 = his#1 body
+g 7 = the discharge
+g 8 = or
+g 9 = blocks
+g 11 = it + his#2 discharge // BSB gives the blocked discharge both as a pronoun and as the subject of its concluding clause.
+g 12 = uncleanness#1
+s 6 = The object marker has no English counterpart.
+s 10 = BSB carries the body forward as the subject without repeating it.
+s 13 = BSB recasts the final nominal classification as a causal statement without an independent pronoun.
+t whether = English makes the two possible conditions explicit as alternatives.
+t So = English introduces the restated conclusion.
+t will bring about = English supplies a causal predicate in the nominal conclusion.
+
+@ 15:4
+HE: כָּל־הַמִּשְׁכָּ֗ב אֲשֶׁ֨ר יִשְׁכַּ֥ב עָלָ֛יו הַזָּ֖ב יִטְמָ֑א וְכָֽל־הַכְּלִ֛י אֲשֶׁר־יֵשֵׁ֥ב עָלָ֖יו יִטְמָֽא׃
+TOK: 0:כָּל־ 1:הַמִּשְׁכָּ֗ב 2:אֲשֶׁ֨ר 3:יִשְׁכַּ֥ב 4:עָלָ֛יו 5:הַזָּ֖ב 6:יִטְמָ֑א 7:וְכָֽל־ 8:הַכְּלִ֛י 9:אֲשֶׁר־ 10:יֵשֵׁ֥ב 11:עָלָ֖יו 12:יִטְמָֽא׃
+EN: Any bed on#0 which#0 the#0 man with the#1 discharge lies will#0 be#0 unclean#0, and any furniture on#1 which#1 he sits will#1 be#1 unclean#1.
+g 0 = Any
+g 1 = bed
+g 2 = which#0
+g 3 = lies
+g 4 = on#0
+g 5 = the#0 man with the discharge
+g 6 = will#0 be unclean
+g 7 = and any
+g 8 = furniture
+g 9 = which#1
+g 10 = he sits
+g 11 = on#1
+g 12 = will#1 be unclean
+
+@ 15:5
+HE: וְאִ֕ישׁ אֲשֶׁ֥ר יִגַּ֖ע בְּמִשְׁכָּב֑וֹ יְכַבֵּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְאִ֕ישׁ 1:אֲשֶׁ֥ר 2:יִגַּ֖ע 3:בְּמִשְׁכָּב֑וֹ 4:יְכַבֵּ֧ס 5:בְּגָדָ֛יו 6:וְרָחַ֥ץ 7:בַּמַּ֖יִם 8:וְטָמֵ֥א 9:עַד־ 10:הָעָֽרֶב׃
+EN: Anyone who touches his#0 bed must wash his#1 clothes and#0 bathe with water, and#1 he will be unclean until evening.
+g 0 = Anyone
+g 1 = who
+g 2 = touches
+g 3 = his#0 bed
+g 4 = must wash
+g 5 = his#1 clothes
+g 6 = and#0 bathe
+g 7 = with water
+g 8 = and#1 he will be unclean
+g 9 = until
+g 10 = evening
+
+@ 15:6
+HE: וְהַיֹּשֵׁב֙ עַֽל־הַכְּלִ֔י אֲשֶׁר־יֵשֵׁ֥ב עָלָ֖יו הַזָּ֑ב יְכַבֵּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְהַיֹּשֵׁב֙ 1:עַֽל־ 2:הַכְּלִ֔י 3:אֲשֶׁר־ 4:יֵשֵׁ֥ב 5:עָלָ֖יו 6:הַזָּ֑ב 7:יְכַבֵּ֧ס 8:בְּגָדָ֛יו 9:וְרָחַ֥ץ 10:בַּמַּ֖יִם 11:וְטָמֵ֥א 12:עַד־ 13:הָעָֽרֶב׃
+EN: Whoever sits on#0 furniture on#1 which the#0 man with#0 the#1 discharge was sitting must wash his clothes and#0 bathe with#1 water, and#1 he will be unclean until evening.
+g 0 = Whoever sits
+g 1 = on#0
+g 2 = furniture
+g 3 = which
+g 4 = was sitting
+g 5 = on#1
+g 6 = the#0 man with the discharge
+g 7 = must wash
+g 8 = his clothes
+g 9 = and#0 bathe
+g 10 = with#1 water
+g 11 = and#1 he will be unclean
+g 12 = until
+g 13 = evening
+
+@ 15:7
+HE: וְהַנֹּגֵ֖עַ בִּבְשַׂ֣ר הַזָּ֑ב יְכַבֵּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְהַנֹּגֵ֖עַ 1:בִּבְשַׂ֣ר 2:הַזָּ֑ב 3:יְכַבֵּ֧ס 4:בְּגָדָ֛יו 5:וְרָחַ֥ץ 6:בַּמַּ֖יִם 7:וְטָמֵ֥א 8:עַד־ 9:הָעָֽרֶב׃
+EN: Whoever touches the#0 body of the#1 man with#0 a discharge must wash his clothes and#0 bathe with#1 water, and#1 he will be unclean until evening.
+g 0 = Whoever touches
+g 1 = the#0 body
+g 2 = of the man with a discharge
+g 3 = must wash
+g 4 = his clothes
+g 5 = and#0 bathe
+g 6 = with#1 water
+g 7 = and#1 he will be unclean
+g 8 = until
+g 9 = evening
+
+@ 15:8
+HE: וְכִֽי־יָרֹ֛ק הַזָּ֖ב בַּטָּה֑וֹר וְכִבֶּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכִֽי־ 1:יָרֹ֛ק 2:הַזָּ֖ב 3:בַּטָּה֑וֹר 4:וְכִבֶּ֧ס 5:בְּגָדָ֛יו 6:וְרָחַ֥ץ 7:בַּמַּ֖יִם 8:וְטָמֵ֥א 9:עַד־ 10:הָעָֽרֶב׃
+EN: If the#0 man with#0 the#1 discharge spits on one who is clean, that person must wash his clothes and#0 bathe with#1 water, and#1 he will be unclean until evening.
+g 0 = If
+g 1 = spits
+g 2 = the#0 man with the discharge
+g 3 = on one + clean
+g 4 = must wash
+g 5 = his clothes
+g 6 = and#0 bathe
+g 7 = with#1 water
+g 8 = and#1 he will be unclean
+g 9 = until
+g 10 = evening
+t who is = English supplies a relative clause around the source adjective.
+t that person = English names the subject represented by the washing verb's finite ending.
+
+@ 15:9
+HE: וְכָל־הַמֶּרְכָּ֗ב אֲשֶׁ֨ר יִרְכַּ֥ב עָלָ֛יו הַזָּ֖ב יִטְמָֽא׃
+TOK: 0:וְכָל־ 1:הַמֶּרְכָּ֗ב 2:אֲשֶׁ֨ר 3:יִרְכַּ֥ב 4:עָלָ֛יו 5:הַזָּ֖ב 6:יִטְמָֽא׃
+EN: Any saddle on which the#0 man with the#1 discharge rides will be unclean.
+g 0 = Any
+g 1 = saddle
+g 2 = which
+g 3 = rides
+g 4 = on
+g 5 = the#0 man with the discharge
+g 6 = will be unclean
+
+@ 15:10
+HE: וְכָל־הַנֹּגֵ֗עַ בְּכֹל֙ אֲשֶׁ֣ר יִהְיֶ֣ה תַחְתָּ֔יו יִטְמָ֖א עַד־הָעָ֑רֶב וְהַנּוֹשֵׂ֣א אוֹתָ֔ם יְכַבֵּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכָל־ 1:הַנֹּגֵ֗עַ 2:בְּכֹל֙ 3:אֲשֶׁ֣ר 4:יִהְיֶ֣ה 5:תַחְתָּ֔יו 6:יִטְמָ֖א 7:עַד־ 8:הָעָ֑רֶב 9:וְהַנּוֹשֵׂ֣א 10:אוֹתָ֔ם 11:יְכַבֵּ֧ס 12:בְּגָדָ֛יו 13:וְרָחַ֥ץ 14:בַּמַּ֖יִם 15:וְטָמֵ֥א 16:עַד־ 17:הָעָֽרֶב׃
+EN: Whoever touches anything that was under him will#0 be#0 unclean#0 until#0 evening#0, and#0 whoever carries such things must wash his clothes and#1 bathe with water, and#2 he will#1 be#1 unclean#1 until#1 evening#1.
+g 0 = Whoever
+g 1 = touches
+g 2 = anything
+g 3 = that
+g 4 = was
+g 5 = under him
+g 6 = will#0 be unclean
+g 7 = until#0
+g 8 = evening#0
+g 9 = and#0 whoever carries
+g 10 = such things
+g 11 = must wash
+g 12 = his clothes
+g 13 = and#1 bathe
+g 14 = with water
+g 15 = and#2 he will be unclean
+g 16 = until#1
+g 17 = evening#1
+
+@ 15:11
+HE: וְכֹ֨ל אֲשֶׁ֤ר יִגַּע־בּוֹ֙ הַזָּ֔ב וְיָדָ֖יו לֹא־שָׁטַ֣ף בַּמָּ֑יִם וְכִבֶּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכֹ֨ל 1:אֲשֶׁ֤ר 2:יִגַּע־ 3:בּוֹ֙ 4:הַזָּ֔ב 5:וְיָדָ֖יו 6:לֹא־ 7:שָׁטַ֣ף 8:בַּמָּ֑יִם 9:וְכִבֶּ֧ס 10:בְּגָדָ֛יו 11:וְרָחַ֥ץ 12:בַּמַּ֖יִם 13:וְטָמֵ֥א 14:עַד־ 15:הָעָֽרֶב׃
+EN: If the#0 man with#0 the#1 discharge touches anyone without first rinsing his#0 hands with#1 water#0, the#2 one who was touched must wash his#1 clothes and#0 bathe with#2 water#1, and#1 he will be unclean until evening.
+g 0 = anyone
+g 1 = who // BSB places the relative marker with the resumed person.
+g 2 = touches + was touched
+g 3 = the#2 one // A common noun identifies the pronominal referent.
+g 4 = the#0 man with the discharge
+g 5 = his#0 hands
+g 6 = without
+g 7 = rinsing
+g 8 = with#1 water
+g 9 = must wash
+g 10 = his#1 clothes
+g 11 = and#0 bathe
+g 12 = with#2 water
+g 13 = and#1 he will be unclean
+g 14 = until
+g 15 = evening
+t If = English recasts the first relative construction as a condition.
+t first = English makes the timing of the prior rinse explicit.
+
+@ 15:12
+HE: וּכְלִי־חֶ֛רֶשׂ אֲשֶׁר־יִגַּע־בּ֥וֹ הַזָּ֖ב יִשָּׁבֵ֑ר וְכָל־כְּלִי־עֵ֔ץ יִשָּׁטֵ֖ף בַּמָּֽיִם׃
+TOK: 0:וּכְלִי־ 1:חֶ֛רֶשׂ 2:אֲשֶׁר־ 3:יִגַּע־ 4:בּ֥וֹ 5:הַזָּ֖ב 6:יִשָּׁבֵ֑ר 7:וְכָל־ 8:כְּלִי־ 9:עֵ֔ץ 10:יִשָּׁטֵ֖ף 11:בַּמָּֽיִם׃
+EN: Any clay pot that the#0 man with#0 the#1 discharge touches must#0 be#0 broken, and any wooden utensil must#1 be#1 rinsed with#1 water.
+g 0 = pot
+g 1 = clay
+g 2 = that
+g 3 = touches
+g 5 = the#0 man with the discharge
+g 6 = must#0 be broken
+g 7 = and any
+g 8 = utensil
+g 9 = wooden
+g 10 = must#1 be rinsed
+g 11 = with#1 water
+s 4 = The resumptive preposition and pronoun are implicit after transitive touches.
+t Any = English supplies a generic determiner in the pot instruction.
+
+@ 15:13
+HE: וְכִֽי־יִטְהַ֤ר הַזָּב֙ מִזּוֹב֔וֹ וְסָ֨פַר ל֜וֹ שִׁבְעַ֥ת יָמִ֛ים לְטָהֳרָת֖וֹ וְכִבֶּ֣ס בְּגָדָ֑יו וְרָחַ֧ץ בְּשָׂר֛וֹ בְּמַ֥יִם חַיִּ֖ים וְטָהֵֽר׃
+TOK: 0:וְכִֽי־ 1:יִטְהַ֤ר 2:הַזָּב֙ 3:מִזּוֹב֔וֹ 4:וְסָ֨פַר 5:ל֜וֹ 6:שִׁבְעַ֥ת 7:יָמִ֛ים 8:לְטָהֳרָת֖וֹ 9:וְכִבֶּ֣ס 10:בְּגָדָ֑יו 11:וְרָחַ֧ץ 12:בְּשָׂר֛וֹ 13:בְּמַ֥יִם 14:חַיִּ֖ים 15:וְטָהֵֽר׃
+EN: When the man has been cleansed from his#0 discharge, he#0 must count off seven days for his#1 cleansing, wash his#2 clothes, and#0 bathe himself in fresh water, and#1 he#1 shall be clean.
+g 0 = When
+g 1 = has been cleansed
+g 2 = the man
+g 3 = from his discharge
+g 4 = he#0 must count off
+g 6 = seven
+g 7 = days
+g 8 = for his cleansing
+g 9 = wash
+g 10 = his#2 clothes
+g 11 = and#0 bathe
+g 12 = himself
+g 13 = in + water
+g 14 = fresh
+g 15 = and#1 he shall be clean
+s 5 = English leaves the reflexive beneficiary of the counting implicit.
+
+@ 15:14
+HE: וּבַיּ֣וֹם הַשְּׁמִינִ֗י יִֽקַּֽח־לוֹ֙ שְׁתֵּ֣י תֹרִ֔ים א֥וֹ שְׁנֵ֖י בְּנֵ֣י יוֹנָ֑ה וּבָ֣א׀ לִפְנֵ֣י יְהוָ֗ה אֶל־פֶּ֙תַח֙ אֹ֣הֶל מוֹעֵ֔ד וּנְתָנָ֖ם אֶל־הַכֹּהֵֽן׃
+TOK: 0:וּבַיּ֣וֹם 1:הַשְּׁמִינִ֗י 2:יִֽקַּֽח־ 3:לוֹ֙ 4:שְׁתֵּ֣י 5:תֹרִ֔ים 6:א֥וֹ 7:שְׁנֵ֖י 8:בְּנֵ֣י 9:יוֹנָ֑ה 10:וּבָ֣א׀ 11:לִפְנֵ֣י 12:יְהוָ֗ה 13:אֶל־ 14:פֶּ֙תַח֙ 15:אֹ֣הֶל 16:מוֹעֵ֔ד 17:וּנְתָנָ֖ם 18:אֶל־ 19:הַכֹּהֵֽן׃
+EN: On the#0 eighth day he is to#0 take two#0 turtledoves or two#1 young pigeons, come before the#1 LORD at the#2 entrance to#1 the#3 Tent of Meeting, and give them to#2 the#4 priest.
+g 0 = On + day
+g 1 = the#0 eighth
+g 2 = he is to take
+g 4 = two#0
+g 5 = turtledoves
+g 6 = or
+g 7 = two#1
+g 8 = young
+g 9 = pigeons
+g 10 = come
+g 11 = before
+g 12 = the#1 LORD
+g 13 = at
+g 14 = the#2 entrance
+g 15 = to#1 the Tent
+g 16 = of Meeting
+g 17 = and give them
+g 18 = to#2
+g 19 = the#4 priest
+s 3 = English leaves the reflexive beneficiary of taking implicit.
+
+@ 15:15
+HE: וְעָשָׂ֤ה אֹתָם֙ הַכֹּהֵ֔ן אֶחָ֣ד חַטָּ֔את וְהָאֶחָ֖ד עֹלָ֑ה וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן לִפְנֵ֥י יְהוָ֖ה מִזּוֹבֽוֹ׃
+TOK: 0:וְעָשָׂ֤ה 1:אֹתָם֙ 2:הַכֹּהֵ֔ן 3:אֶחָ֣ד 4:חַטָּ֔את 5:וְהָאֶחָ֖ד 6:עֹלָ֑ה 7:וְכִפֶּ֨ר 8:עָלָ֧יו 9:הַכֹּהֵ֛ן 10:לִפְנֵ֥י 11:יְהוָ֖ה 12:מִזּוֹבֽוֹ׃
+EN: The priest#0 is to sacrifice them, one as#0 a#0 sin offering#0 and the#0 other as#1 a#1 burnt offering#1. In this way the#1 priest#1 will make atonement for the#2 man before the#3 LORD because of his discharge.
+g 0 = is to sacrifice
+g 1 = them
+g 2 = The priest
+g 3 = one
+g 4 = as#0 a sin offering
+g 5 = and the other
+g 6 = as#1 a burnt offering
+g 7 = In this way + will make atonement
+g 8 = for the man // English identifies the referent of the masculine prepositional suffix.
+g 9 = the#1 priest
+g 10 = before
+g 11 = the#3 LORD
+g 12 = because of his discharge
+
+@ 15:16
+HE: וְאִ֕ישׁ כִּֽי־תֵצֵ֥א מִמֶּ֖נּוּ שִׁכְבַת־זָ֑רַע וְרָחַ֥ץ בַּמַּ֛יִם אֶת־כָּל־בְּשָׂר֖וֹ וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְאִ֕ישׁ 1:כִּֽי־ 2:תֵצֵ֥א 3:מִמֶּ֖נּוּ 4:שִׁכְבַת־ 5:זָ֑רַע 6:וְרָחַ֥ץ 7:בַּמַּ֛יִם 8:אֶת־ 9:כָּל־ 10:בְּשָׂר֖וֹ 11:וְטָמֵ֥א 12:עַד־ 13:הָעָֽרֶב׃
+EN: When a man has an emission of semen, he#0 must bathe his whole body with water, and he#1 will be unclean until evening.
+g 0 = a man
+g 1 = When
+g 2 3 = has // BSB recasts the emission that comes out of him as a possessive predicate.
+g 4 = an emission
+g 5 = of semen
+g 6 = he#0 must bathe
+g 7 = with water
+g 9 = whole
+g 10 = his + body
+g 11 = and he will be unclean
+g 12 = until
+g 13 = evening
+s 8 = The object marker has no English counterpart.
+
+@ 15:17
+HE: וְכָל־בֶּ֣גֶד וְכָל־ע֔וֹר אֲשֶׁר־יִהְיֶ֥ה עָלָ֖יו שִׁכְבַת־זָ֑רַע וְכֻבַּ֥ס בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכָל־ 1:בֶּ֣גֶד 2:וְכָל־ 3:ע֔וֹר 4:אֲשֶׁר־ 5:יִהְיֶ֥ה 6:עָלָ֖יו 7:שִׁכְבַת־ 8:זָ֑רַע 9:וְכֻבַּ֥ס 10:בַּמַּ֖יִם 11:וְטָמֵ֥א 12:עַד־ 13:הָעָֽרֶב׃
+EN: Any clothing or leather on which there is an emission of semen must be washed with water, and it will remain unclean until evening.
+g 0 = Any
+g 1 = clothing
+g 2 = or // BSB lets the first any scope over both items.
+g 3 = leather
+g 4 = which
+g 5 = there is
+g 6 = on
+g 7 = an emission
+g 8 = of semen
+g 9 = must be washed
+g 10 = with water
+g 11 = and it will remain unclean
+g 12 = until
+g 13 = evening
+
+@ 15:18
+HE: וְאִשָּׁ֕ה אֲשֶׁ֨ר יִשְׁכַּ֥ב אִ֛ישׁ אֹתָ֖הּ שִׁכְבַת־זָ֑רַע וְרָחֲצ֣וּ בַמַּ֔יִם וְטָמְא֖וּ עַד־הָעָֽרֶב׃
+TOK: 0:וְאִשָּׁ֕ה 1:אֲשֶׁ֨ר 2:יִשְׁכַּ֥ב 3:אִ֛ישׁ 4:אֹתָ֖הּ 5:שִׁכְבַת־ 6:זָ֑רַע 7:וְרָחֲצ֣וּ 8:בַמַּ֔יִם 9:וְטָמְא֖וּ 10:עַד־ 11:הָעָֽרֶב׃
+EN: If a#0 man lies with#0 a#1 woman and#0 there is an emission of semen, both must bathe with#1 water, and#1 they will remain unclean until evening.
+g 0 = a#1 woman
+g 2 = lies with
+g 3 = a#0 man
+g 5 = an emission
+g 6 = of semen
+g 7 = both must bathe
+g 8 = with#1 water
+g 9 = and#1 they will remain unclean
+g 10 = until
+g 11 = evening
+s 1 = BSB uses a conditional clause in place of the relative construction.
+s 4 = English names the woman in the same clause without repeating the object pronoun.
+t If = English supplies the conjunction that introduces the condition.
+t and#0 there is = English supplies a coordinated existential clause for the emission.
+
+@ 15:19
+HE: וְאִשָּׁה֙ כִּֽי־תִהְיֶ֣ה זָבָ֔ה דָּ֛ם יִהְיֶ֥ה זֹבָ֖הּ בִּבְשָׂרָ֑הּ שִׁבְעַ֤ת יָמִים֙ תִּהְיֶ֣ה בְנִדָּתָ֔הּ וְכָל־הַנֹּגֵ֥עַ בָּ֖הּ יִטְמָ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְאִשָּׁה֙ 1:כִּֽי־ 2:תִהְיֶ֣ה 3:זָבָ֔ה 4:דָּ֛ם 5:יִהְיֶ֥ה 6:זֹבָ֖הּ 7:בִּבְשָׂרָ֑הּ 8:שִׁבְעַ֤ת 9:יָמִים֙ 10:תִּהְיֶ֣ה 11:בְנִדָּתָ֔הּ 12:וְכָל־ 13:הַנֹּגֵ֥עַ 14:בָּ֖הּ 15:יִטְמָ֥א 16:עַד־ 17:הָעָֽרֶב׃
+EN: When a#0 woman has a#1 discharge consisting of blood from her#0 body, she will#0 be#0 unclean#0 due to her#1 menstruation for seven days, and anyone who touches her#2 will#1 be#1 unclean#1 until evening.
+g 0 = a#0 woman
+g 1 = When
+g 2 = has
+g 3 = a#1 discharge
+g 4 = of blood
+g 5 = consisting
+g 7 = from her body
+g 8 = seven
+g 9 = for + days
+g 10 = she will be
+g 11 = unclean#0 due to her menstruation
+g 12 = and anyone
+g 13 = who touches
+g 14 = her#2
+g 15 = will#1 be unclean
+g 16 = until
+g 17 = evening
+s 6 = BSB mentions the discharge once before specifying its components.
+
+@ 15:20
+HE: וְכֹל֩ אֲשֶׁ֨ר תִּשְׁכַּ֥ב עָלָ֛יו בְּנִדָּתָ֖הּ יִטְמָ֑א וְכֹ֛ל אֲשֶׁר־תֵּשֵׁ֥ב עָלָ֖יו יִטְמָֽא׃
+TOK: 0:וְכֹל֩ 1:אֲשֶׁ֨ר 2:תִּשְׁכַּ֥ב 3:עָלָ֛יו 4:בְּנִדָּתָ֖הּ 5:יִטְמָ֑א 6:וְכֹ֛ל 7:אֲשֶׁר־ 8:תֵּשֵׁ֥ב 9:עָלָ֖יו 10:יִטְמָֽא׃
+EN: Anything on which she lies or sits during her menstruation will be unclean,
+g 0 = Anything
+g 1 = which
+g 2 = she lies
+g 3 = on
+g 4 = during her menstruation
+g 5 = will be unclean
+g 6 = or // BSB states the repeated general object once.
+g 8 = sits
+s 7 9 10 = BSB states the relative location and resulting uncleanness once for both actions.
+
+@ 15:21
+HE: וְכָל־הַנֹּגֵ֖עַ בְּמִשְׁכָּבָ֑הּ יְכַבֵּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכָל־ 1:הַנֹּגֵ֖עַ 2:בְּמִשְׁכָּבָ֑הּ 3:יְכַבֵּ֧ס 4:בְּגָדָ֛יו 5:וְרָחַ֥ץ 6:בַּמַּ֖יִם 7:וְטָמֵ֥א 8:עַד־ 9:הָעָֽרֶב׃
+EN: and#0 anyone who touches her bed must wash his clothes and#1 bathe with water, and#2 he will be unclean until evening.
+g 0 = and#0 anyone
+g 1 = who touches
+g 2 = her bed
+g 3 = must wash
+g 4 = his clothes
+g 5 = and#1 bathe
+g 6 = with water
+g 7 = and#2 he will be unclean
+g 8 = until
+g 9 = evening
+
+@ 15:22
+HE: וְכָל־הַנֹּגֵ֔עַ בְּכָל־כְּלִ֖י אֲשֶׁר־תֵּשֵׁ֣ב עָלָ֑יו יְכַבֵּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכָל־ 1:הַנֹּגֵ֔עַ 2:בְּכָל־ 3:כְּלִ֖י 4:אֲשֶׁר־ 5:תֵּשֵׁ֣ב 6:עָלָ֑יו 7:יְכַבֵּ֧ס 8:בְּגָדָ֛יו 9:וְרָחַ֥ץ 10:בַּמַּ֖יִם 11:וְטָמֵ֥א 12:עַד־ 13:הָעָֽרֶב׃
+EN: Whoever touches any furniture on which she was sitting must wash his clothes and#0 bathe with water, and#1 he will be unclean until evening.
+g 0 = Whoever
+g 1 = touches
+g 2 = any
+g 3 = furniture
+g 4 = which
+g 5 = she was sitting
+g 6 = on
+g 7 = must wash
+g 8 = his clothes
+g 9 = and#0 bathe
+g 10 = with water
+g 11 = and#1 he will be unclean
+g 12 = until
+g 13 = evening
+
+@ 15:23
+HE: וְאִ֨ם עַֽל־הַמִּשְׁכָּ֜ב ה֗וּא א֧וֹ עַֽל־הַכְּלִ֛י אֲשֶׁר־הִ֥וא יֹשֶֽׁבֶת־עָלָ֖יו בְּנָגְעוֹ־ב֑וֹ יִטְמָ֖א עַד־הָעָֽרֶב׃
+TOK: 0:וְאִ֨ם 1:עַֽל־ 2:הַמִּשְׁכָּ֜ב 3:ה֗וּא 4:א֧וֹ 5:עַֽל־ 6:הַכְּלִ֛י 7:אֲשֶׁר־ 8:הִ֥וא 9:יֹשֶֽׁבֶת־ 10:עָלָ֖יו 11:בְּנָגְעוֹ־ 12:ב֑וֹ 13:יִטְמָ֖א 14:עַד־ 15:הָעָֽרֶב׃
+EN: And whether it#0 is a bed or furniture on which she was sitting, whoever touches it#1 will be unclean until evening.
+g 0 = And whether
+g 2 = a bed
+g 3 = it#0
+g 4 = or
+g 6 = furniture
+g 7 = which
+g 8 = she
+g 9 = was sitting
+g 10 = on
+g 11 = whoever touches
+g 12 = it#1
+g 13 = will be unclean
+g 14 = until
+g 15 = evening
+s 1 = BSB names the object as a bed instead of locating it on the bed.
+s 5 = BSB names the object as furniture instead of repeating the first preposition.
+t is = Supplied copula with the rendered independent pronoun.
+
+@ 15:24
+HE: וְאִ֡ם שָׁכֹב֩ יִשְׁכַּ֨ב אִ֜ישׁ אֹתָ֗הּ וּתְהִ֤י נִדָּתָהּ֙ עָלָ֔יו וְטָמֵ֖א שִׁבְעַ֣ת יָמִ֑ים וְכָל־הַמִּשְׁכָּ֛ב אֲשֶׁר־יִשְׁכַּ֥ב עָלָ֖יו יִטְמָֽא׃
+TOK: 0:וְאִ֡ם 1:שָׁכֹב֩ 2:יִשְׁכַּ֨ב 3:אִ֜ישׁ 4:אֹתָ֗הּ 5:וּתְהִ֤י 6:נִדָּתָהּ֙ 7:עָלָ֔יו 8:וְטָמֵ֖א 9:שִׁבְעַ֣ת 10:יָמִ֑ים 11:וְכָל־ 12:הַמִּשְׁכָּ֛ב 13:אֲשֶׁר־ 14:יִשְׁכַּ֥ב 15:עָלָ֖יו 16:יִטְמָֽא׃
+EN: If a man lies#0 with her#0 and#0 her#1 menstrual flow touches him, he#0 will#0 be unclean#0 for seven days, and#1 any bed on which he#1 lies#1 will#1 become unclean#1.
+g 0 = If
+g 1 2 = lies#0 with
+g 3 = a man
+g 4 = her#0
+g 5 = and#0 + touches
+g 6 = her#1 menstrual flow
+g 7 = him
+g 8 = he#0 will be unclean
+g 9 = seven
+g 10 = for + days
+g 11 = and#1 any
+g 12 = bed
+g 13 = which
+g 14 = he#1 lies
+g 15 = on
+g 16 = will#1 become unclean
+
+@ 15:25
+HE: וְאִשָּׁ֡ה כִּֽי־יָזוּב֩ ז֨וֹב דָּמָ֜הּ יָמִ֣ים רַבִּ֗ים בְּלֹא֙ עֶת־נִדָּתָ֔הּ א֥וֹ כִֽי־תָז֖וּב עַל־נִדָּתָ֑הּ כָּל־יְמֵ֞י ז֣וֹב טֻמְאָתָ֗הּ כִּימֵ֧י נִדָּתָ֛הּ תִּהְיֶ֖ה טְמֵאָ֥ה הִֽוא׃
+TOK: 0:וְאִשָּׁ֡ה 1:כִּֽי־ 2:יָזוּב֩ 3:ז֨וֹב 4:דָּמָ֜הּ 5:יָמִ֣ים 6:רַבִּ֗ים 7:בְּלֹא֙ 8:עֶת־ 9:נִדָּתָ֔הּ 10:א֥וֹ 11:כִֽי־ 12:תָז֖וּב 13:עַל־ 14:נִדָּתָ֑הּ 15:כָּל־ 16:יְמֵ֞י 17:ז֣וֹב 18:טֻמְאָתָ֗הּ 19:כִּימֵ֧י 20:נִדָּתָ֛הּ 21:תִּהְיֶ֖ה 22:טְמֵאָ֥ה 23:הִֽוא׃
+EN: When a#0 woman has a#1 discharge#0 of#0 her#0 blood for many days#0 at a#2 time other than her#1 menstrual period#0, or if it continues beyond her#2 period#1, she#0 will be unclean#0 all the#0 days#1 of#1 her#3 unclean#1 discharge#1, just as she#1 is during the#1 days#2 of#2 her#4 menstruation.
+g 0 = a#0 woman
+g 1 = When
+g 2 3 = has a discharge
+g 4 = of#0 her blood
+g 5 = for + days#0
+g 6 = many
+g 7 = at + other than
+g 8 = a#2 time
+g 9 = her#1 menstrual period
+g 10 = or
+g 11 = if
+g 12 = it continues
+g 13 = beyond
+g 14 = her#2 period
+g 15 = all
+g 16 = the#0 days
+g 17 = discharge#1
+g 18 = of#1 her unclean
+g 19 = just as + during the days
+g 20 = of#2 her menstruation
+g 21 = will be
+g 22 = unclean#0
+g 23 = she#0 + she#1 // English repeats the explicit subject when clarifying the comparison.
+t is = Supplied copula in the comparison.
+
+@ 15:26
+HE: כָּל־הַמִּשְׁכָּ֞ב אֲשֶׁר־תִּשְׁכַּ֤ב עָלָיו֙ כָּל־יְמֵ֣י זוֹבָ֔הּ כְּמִשְׁכַּ֥ב נִדָּתָ֖הּ יִֽהְיֶה־לָּ֑הּ וְכָֽל־הַכְּלִי֙ אֲשֶׁ֣ר תֵּשֵׁ֣ב עָלָ֔יו טָמֵ֣א יִהְיֶ֔ה כְּטֻמְאַ֖ת נִדָּתָֽהּ׃
+TOK: 0:כָּל־ 1:הַמִּשְׁכָּ֞ב 2:אֲשֶׁר־ 3:תִּשְׁכַּ֤ב 4:עָלָיו֙ 5:כָּל־ 6:יְמֵ֣י 7:זוֹבָ֔הּ 8:כְּמִשְׁכַּ֥ב 9:נִדָּתָ֖הּ 10:יִֽהְיֶה־ 11:לָּ֑הּ 12:וְכָֽל־ 13:הַכְּלִי֙ 14:אֲשֶׁ֣ר 15:תֵּשֵׁ֣ב 16:עָלָ֔יו 17:טָמֵ֣א 18:יִהְיֶ֔ה 19:כְּטֻמְאַ֖ת 20:נִדָּתָֽהּ׃
+EN: Any bed#0 on#0 which#0 she#0 lies or any furniture on#1 which#1 she#1 sits during#0 the days of her#0 discharge will be unclean, like her#1 bed#1 during#1 her#2 menstrual period.
+g 0 = Any
+g 1 = bed#0
+g 2 = which#0
+g 3 = she#0 lies
+g 4 = on#0
+g 6 = during#0 the days
+g 7 = of her discharge
+g 8 = like her bed
+g 9 = during#1 her menstrual period
+g 12 = or any
+g 13 = furniture
+g 14 = which#1
+g 15 = she#1 sits
+g 16 = on#1
+g 17 = unclean
+g 18 = will be
+s 5 = BSB uses during the days for the duration without a separate all.
+s 10 11 = BSB gives the bed comparison without repeating the predicate or the beneficiary.
+s 19 20 = BSB gives the menstruation comparison once and carries it over to the furniture.
+
+@ 15:27
+HE: וְכָל־הַנּוֹגֵ֥עַ בָּ֖ם יִטְמָ֑א וְכִבֶּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכָל־ 1:הַנּוֹגֵ֥עַ 2:בָּ֖ם 3:יִטְמָ֑א 4:וְכִבֶּ֧ס 5:בְּגָדָ֛יו 6:וְרָחַ֥ץ 7:בַּמַּ֖יִם 8:וְטָמֵ֥א 9:עַד־ 10:הָעָֽרֶב׃
+EN: Anyone who touches these things will#0 be#0 unclean#0; he#0 must wash his clothes and#0 bathe with water, and#1 he#1 will#1 be#1 unclean#1 until evening.
+g 0 = Anyone
+g 1 = who touches
+g 2 = these things
+g 3 = will#0 be unclean
+g 4 = he#0 must wash
+g 5 = his clothes
+g 6 = and#0 bathe
+g 7 = with water
+g 8 = and#1 he will be unclean
+g 9 = until
+g 10 = evening
+
+@ 15:28
+HE: וְאִֽם־טָהֲרָ֖ה מִזּוֹבָ֑הּ וְסָ֥פְרָה לָּ֛הּ שִׁבְעַ֥ת יָמִ֖ים וְאַחַ֥ר תִּטְהָֽר׃
+TOK: 0:וְאִֽם־ 1:טָהֲרָ֖ה 2:מִזּוֹבָ֑הּ 3:וְסָ֥פְרָה 4:לָּ֛הּ 5:שִׁבְעַ֥ת 6:יָמִ֖ים 7:וְאַחַ֥ר 8:תִּטְהָֽר׃
+EN: When a woman is cleansed of her discharge, she#0 must count off seven days, and after that she#1 will be ceremonially clean.
+g 0 = When
+g 1 = is cleansed
+g 2 = of her discharge
+g 3 = she#0 must count off
+g 5 = seven
+g 6 = days
+g 7 = and after that
+g 8 = she#1 will be ceremonially clean
+s 4 = English leaves the reflexive beneficiary of counting implicit.
+t a woman = English names the person represented by the finite verb ending.
+
+@ 15:29
+HE: וּבַיּ֣וֹם הַשְּׁמִינִ֗י תִּֽקַּֽח־לָהּ֙ שְׁתֵּ֣י תֹרִ֔ים א֥וֹ שְׁנֵ֖י בְּנֵ֣י יוֹנָ֑ה וְהֵבִיאָ֤ה אוֹתָם֙ אֶל־הַכֹּהֵ֔ן אֶל־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וּבַיּ֣וֹם 1:הַשְּׁמִינִ֗י 2:תִּֽקַּֽח־ 3:לָהּ֙ 4:שְׁתֵּ֣י 5:תֹרִ֔ים 6:א֥וֹ 7:שְׁנֵ֖י 8:בְּנֵ֣י 9:יוֹנָ֑ה 10:וְהֵבִיאָ֤ה 11:אוֹתָם֙ 12:אֶל־ 13:הַכֹּהֵ֔ן 14:אֶל־ 15:פֶּ֖תַח 16:אֹ֥הֶל 17:מוֹעֵֽד׃
+EN: On the#0 eighth day she is to#0 take two#0 turtledoves or two#1 young pigeons and bring them to#1 the#1 priest at the#2 entrance to#2 the#3 Tent of Meeting.
+g 0 = On + day
+g 1 = the#0 eighth
+g 2 = she is to take
+g 4 = two#0
+g 5 = turtledoves
+g 6 = or
+g 7 = two#1
+g 8 = young
+g 9 = pigeons
+g 10 = and bring
+g 11 = them
+g 12 = to#1
+g 13 = the#1 priest
+g 14 = at
+g 15 = the#2 entrance
+g 16 = to#2 the Tent
+g 17 = of Meeting
+s 3 = English leaves the reflexive beneficiary of taking implicit.
+
+@ 15:30
+HE: וְעָשָׂ֤ה הַכֹּהֵן֙ אֶת־הָאֶחָ֣ד חַטָּ֔את וְאֶת־הָאֶחָ֖ד עֹלָ֑ה וְכִפֶּ֨ר עָלֶ֤יהָ הַכֹּהֵן֙ לִפְנֵ֣י יְהוָ֔ה מִזּ֖וֹב טֻמְאָתָֽהּ׃
+TOK: 0:וְעָשָׂ֤ה 1:הַכֹּהֵן֙ 2:אֶת־ 3:הָאֶחָ֣ד 4:חַטָּ֔את 5:וְאֶת־ 6:הָאֶחָ֖ד 7:עֹלָ֑ה 8:וְכִפֶּ֨ר 9:עָלֶ֤יהָ 10:הַכֹּהֵן֙ 11:לִפְנֵ֣י 12:יְהוָ֔ה 13:מִזּ֖וֹב 14:טֻמְאָתָֽהּ׃
+EN: The priest#0 is to sacrifice one as#0 a#0 sin offering#0 and the#0 other as#1 a#1 burnt offering#1. In this way the#1 priest#1 will make atonement for#0 her#0 before the#2 LORD for#1 her#1 unclean discharge.
+g 0 = is to sacrifice
+g 1 = The priest
+g 3 = one
+g 4 = as#0 a sin offering
+g 5 = and
+g 6 = the#0 other
+g 7 = as#1 a burnt offering
+g 8 = In this way + will make atonement
+g 9 = for#0 her
+g 10 = the#1 priest
+g 11 = before
+g 12 = the#2 LORD
+g 13 = for#1 + discharge
+g 14 = her#1 unclean
+s 2 = The object marker has no English counterpart.
+
+@ 15:31
+HE: וְהִזַּרְתֶּ֥ם אֶת־בְּנֵי־יִשְׂרָאֵ֖ל מִטֻּמְאָתָ֑ם וְלֹ֤א יָמֻ֙תוּ֙ בְּטֻמְאָתָ֔ם בְּטַמְּאָ֥ם אֶת־מִשְׁכָּנִ֖י אֲשֶׁ֥ר בְּתוֹכָֽם׃
+TOK: 0:וְהִזַּרְתֶּ֥ם 1:אֶת־ 2:בְּנֵי־ 3:יִשְׂרָאֵ֖ל 4:מִטֻּמְאָתָ֑ם 5:וְלֹ֤א 6:יָמֻ֙תוּ֙ 7:בְּטֻמְאָתָ֔ם 8:בְּטַמְּאָ֥ם 9:אֶת־ 10:מִשְׁכָּנִ֖י 11:אֲשֶׁ֥ר 12:בְּתוֹכָֽם׃
+EN: You must keep the children of Israel separate from their uncleanness, so that they do not die by defiling My tabernacle, which is among them.
+g 0 = You must keep + separate
+g 2 = the children
+g 3 = of Israel
+g 4 = from their uncleanness
+g 5 = so that + not
+g 6 = they do + die
+g 8 = by defiling
+g 10 = My tabernacle
+g 11 = which
+g 12 = among them
+s 1 9 = The object marker has no English counterpart.
+s 7 = BSB gives the uncleanness once before explaining how defilement occurs.
+t is = Supplied copula in the relative clause.
+
+@ 15:32
+HE: זֹ֥את תּוֹרַ֖ת הַזָּ֑ב וַאֲשֶׁ֨ר תֵּצֵ֥א מִמֶּ֛נּוּ שִׁכְבַת־זֶ֖רַע לְטָמְאָה־בָֽהּ׃
+TOK: 0:זֹ֥את 1:תּוֹרַ֖ת 2:הַזָּ֑ב 3:וַאֲשֶׁ֨ר 4:תֵּצֵ֥א 5:מִמֶּ֛נּוּ 6:שִׁכְבַת־ 7:זֶ֖רַע 8:לְטָמְאָה־ 9:בָֽהּ׃
+EN: This is#0 the#0 law of#0 him who#0 has#0 a discharge, of#1 the#1 man who#1 has#1 an emission of#2 semen whereby he is#1 unclean,
+g 0 = This
+g 1 = the#0 law
+g 2 = of#0 him who has a discharge
+g 3 = of#1 + who#1
+g 4 5 = has#1
+g 6 = an emission
+g 7 = of#2 semen
+g 8 = he is unclean
+g 9 = whereby
+t is#0 = Supplied copula in the opening nominal clause.
+t the#1 man = English supplies an antecedent for the Hebrew relative expression.
+
+@ 15:33
+HE: וְהַדָּוָה֙ בְּנִדָּתָ֔הּ וְהַזָּב֙ אֶת־זוֹב֔וֹ לַזָּכָ֖ר וְלַנְּקֵבָ֑ה וּלְאִ֕ישׁ אֲשֶׁ֥ר יִשְׁכַּ֖ב עִם־טְמֵאָֽה׃
+TOK: 0:וְהַדָּוָה֙ 1:בְּנִדָּתָ֔הּ 2:וְהַזָּב֙ 3:אֶת־ 4:זוֹב֔וֹ 5:לַזָּכָ֖ר 6:וְלַנְּקֵבָ֑ה 7:וּלְאִ֕ישׁ 8:אֲשֶׁ֥ר 9:יִשְׁכַּ֖ב 10:עִם־ 11:טְמֵאָֽה׃
+EN: of#0 a#0 woman#0 in her menstrual period, of#1 any male or female who#0 has a#1 discharge, and of#2 a#2 man who#1 lies with an unclean woman#1.’”
+g 0 = of#0 a woman
+g 1 = in her menstrual period
+g 2 = who#0 has
+g 4 = a#1 discharge
+g 5 = of#1 + male
+g 6 = or female
+g 7 = and of a man
+g 8 = who#1
+g 9 = lies
+g 10 = with
+g 11 = an unclean woman
+s 3 = The object marker has no English counterpart.
+t any = English makes the application to any individual explicit.

@@ -1,0 +1,677 @@
+# Old Testament BSB review: Daniel 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: בִּשְׁנַ֣ת חֲדָ֗ה לְבֵלְאשַׁצַּר֙ מֶ֣לֶךְ בָּבֶ֔ל דָּנִיֵּאל֙ חֵ֣לֶם חֲזָ֔ה וְחֶזְוֵ֥י רֵאשֵׁ֖הּ עַֽל־מִשְׁכְּבֵ֑הּ בֵּאדַ֙יִן֙ חֶלְמָ֣א כְתַ֔ב רֵ֥אשׁ מִלִּ֖ין אֲמַֽר׃
+TOK: 0:בִּשְׁנַ֣ת 1:חֲדָ֗ה 2:לְבֵלְאשַׁצַּר֙ 3:מֶ֣לֶךְ 4:בָּבֶ֔ל 5:דָּנִיֵּאל֙ 6:חֵ֣לֶם 7:חֲזָ֔ה 8:וְחֶזְוֵ֥י 9:רֵאשֵׁ֖הּ 10:עַֽל־ 11:מִשְׁכְּבֵ֑הּ 12:בֵּאדַ֙יִן֙ 13:חֶלְמָ֣א 14:כְתַ֔ב 15:רֵ֥אשׁ 16:מִלִּ֖ין 17:אֲמַֽר׃
+EN: In the#0 first year of#0 the#1 reign of#1 Belshazzar over Babylon, Daniel had a dream#0, and#0 visions passed through his#0 mind as he lay on his#1 bed. He wrote down the#2 dream#1, and#1 this is the#3 summary of#2 his#2 account.
+g 0 = In + year
+g 1 = the#0 first
+g 2 = of#1 Belshazzar
+g 3 = of#0 the reign
+g 4 = over Babylon
+g 5 = Daniel
+g 6 = a dream
+g 7 = had
+g 8 = and#0 visions
+g 13 = the#2 dream
+g 14 = He wrote down
+g 9 = his#0 mind
+t passed through = BSB states the occurrence of the visions with a separate English verb. Aramaic coordinates the dream and vision nouns under saw.
+g 10 = on
+g 11 = his#1 bed
+t as he lay = BSB makes the setting of the bed phrase explicit as an accompanying action.
+s 12 = BSB starts a new sentence about writing without the Aramaic time marker then.
+g 15 = the#3 summary
+g 16 = of#2 + account
+t and#1 this is = BSB introduces the account in a sentence using a demonstrative and copula. Aramaic states the summary directly.
+g 17 = his#2
+
+@ 7:2
+HE: עָנֵ֤ה דָנִיֵּאל֙ וְאָמַ֔ר חָזֵ֥ה הֲוֵ֛ית בְּחֶזְוִ֖י עִם־לֵֽילְיָ֑א וַאֲר֗וּ אַרְבַּע֙ רוּחֵ֣י שְׁמַיָּ֔א מְגִיחָ֖ן לְיַמָּ֥א רַבָּֽא׃
+TOK: 0:עָנֵ֤ה 1:דָנִיֵּאל֙ 2:וְאָמַ֔ר 3:חָזֵ֥ה 4:הֲוֵ֛ית 5:בְּחֶזְוִ֖י 6:עִם־ 7:לֵֽילְיָ֑א 8:וַאֲר֗וּ 9:אַרְבַּע֙ 10:רוּחֵ֣י 11:שְׁמַיָּ֔א 12:מְגִיחָ֖ן 13:לְיַמָּ֥א 14:רַבָּֽא׃
+EN: Daniel declared: “In my vision in the#0 night I looked, and suddenly the#1 four winds of heaven were churning up the#2 great sea.
+g 1 = Daniel
+g 3 = looked
+g 4 = I
+g 5 = In my vision
+g 6 = in
+g 7 = the#0 night
+g 8 = and suddenly
+g 9 = the#1 four
+g 10 = winds
+g 11 = of heaven
+g 12 = were churning up
+g 13 = sea
+g 14 = the#2 great
+s 0 = The Aramaic has two successive reporting verbs. English uses one declaration verb on the first of the speaking type.
+g 2 = declared
+
+@ 7:3
+HE: וְאַרְבַּ֤ע חֵיוָן֙ רַבְרְבָ֔ן סָלְקָ֖ן מִן־יַמָּ֑א שָׁנְיָ֖ן דָּ֥א מִן־דָּֽא׃
+TOK: 0:וְאַרְבַּ֤ע 1:חֵיוָן֙ 2:רַבְרְבָ֔ן 3:סָלְקָ֖ן 4:מִן־ 5:יַמָּ֑א 6:שָׁנְיָ֖ן 7:דָּ֥א 8:מִן־ 9:דָּֽא׃
+EN: Then four great beasts came up out of the#0 sea, each one different from the#1 others:
+g 0 = Then four
+g 1 = beasts
+g 2 = great
+g 3 = came up
+g 4 = out of
+g 5 = the#0 sea
+g 6 = different
+g 7 = each one
+g 8 = from
+g 9 = the#1 others
+
+@ 7:4
+HE: קַדְמָיְתָ֣א כְאַרְיֵ֔ה וְגַפִּ֥ין דִּֽי־נְשַׁ֖ר לַ֑הּ חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּי־מְּרִ֨יטוּ גַפַּ֜יהּ וּנְטִ֣ילַת מִן־אַרְעָ֗א וְעַל־רַגְלַ֙יִן֙ כֶּאֱנָ֣שׁ הֳקִימַ֔ת וּלְבַ֥ב אֱנָ֖שׁ יְהִ֥יב לַֽהּ׃
+TOK: 0:קַדְמָיְתָ֣א 1:כְאַרְיֵ֔ה 2:וְגַפִּ֥ין 3:דִּֽי־ 4:נְשַׁ֖ר 5:לַ֑הּ 6:חָזֵ֣ה 7:הֲוֵ֡ית 8:עַד֩ 9:דִּי־ 10:מְּרִ֨יטוּ 11:גַפַּ֜יהּ 12:וּנְטִ֣ילַת 13:מִן־ 14:אַרְעָ֗א 15:וְעַל־ 16:רַגְלַ֙יִן֙ 17:כֶּאֱנָ֣שׁ 18:הֳקִימַ֔ת 19:וּלְבַ֥ב 20:אֱנָ֖שׁ 21:יְהִ֥יב 22:לַֽהּ׃
+EN: The first beast was#0 like#0 a#0 lion, and#0 it#0 had the#0 wings#0 of#0 an eagle. I watched until its wings#1 were torn off and#1 it#1 was#1 lifted up from the#1 ground and#2 made to stand on two feet like#1 a#1 man#0, and#3 given the#2 mind of#1 a#2 man#1.
+g 0 = The first
+g 1 = like#0 a lion
+g 6 = watched
+g 7 = I
+g 8 = until
+g 10 = were torn off
+g 11 = its wings
+g 12 = and#1 it was lifted up
+g 13 = from
+g 14 = the#1 ground
+g 16 = two feet
+g 17 = like#1 a man
+g 20 = of#1 a man
+t beast = English identifies the first one from the preceding four beasts. The Aramaic uses the ordinal by itself.
+t was#0 = BSB supplies a copula for the first comparison.
+g 2 = and#0 + the#0 wings
+g 3 = of#0
+g 4 = an eagle
+g 5 = it#0 had
+s 9 = BSB expresses the time relation with the previous word until. The Aramaic also uses this linker.
+g 15 = and#2 + on
+g 18 = made to stand
+g 19 = and#3 + the#2 mind
+g 21 = given
+s 22 = The recipient of the giving is implicit as the beast, the ongoing subject of the description.
+
+@ 7:5
+HE: וַאֲר֣וּ חֵיוָה֩ אָחֳרִ֨י תִנְיָנָ֜ה דָּמְיָ֣ה לְדֹ֗ב וְלִשְׂטַר־חַד֙ הֳקִמַ֔ת וּתְלָ֥ת עִלְעִ֛ין בְּפֻמַּ֖הּ בֵּ֣ין שניה וְכֵן֙ אָמְרִ֣ין לַ֔הּ ק֥וּמִֽי אֲכֻ֖לִי בְּשַׂ֥ר שַׂגִּֽיא׃
+TOK: 0:וַאֲר֣וּ 1:חֵיוָה֩ 2:אָחֳרִ֨י 3:תִנְיָנָ֜ה 4:דָּמְיָ֣ה 5:לְדֹ֗ב 6:וְלִשְׂטַר־ 7:חַד֙ 8:הֳקִמַ֔ת 9:וּתְלָ֥ת 10:עִלְעִ֛ין 11:בְּפֻמַּ֖הּ 12:בֵּ֣ין 13:שניה 14:וְכֵן֙ 15:אָמְרִ֣ין 16:לַ֔הּ 17:ק֥וּמִֽי 18:אֲכֻ֖לִי 19:בְּשַׂ֥ר 20:שַׂגִּֽיא׃
+EN: Suddenly another beast appeared, which looked like a bear. It was#0 raised up#0 on#0 one of its#0 sides, and#0 it#0 had three ribs in its#1 mouth between its#2 teeth. So it#1 was#1 told, ‘Get up#1 and#1 gorge yourself on#1 flesh!’
+g 2 = another
+g 8 = It was raised up
+g 10 = ribs
+g 11 = in its mouth
+g 12 = between
+g 13 = its#2 teeth
+g 14 = So
+g 17 = Get up
+g 18 = gorge yourself
+g 19 = on#1 flesh
+g 0 = Suddenly + appeared
+g 1 = beast
+s 3 = The Aramaic specifies the second beast. BSB identifies it with another.
+t which = BSB introduces the comparison with an English relative marker.
+g 4 = looked
+g 5 = like a bear
+g 6 = on#0 + of its sides
+g 7 = one
+g 9 = and#0 + three
+t it#0 had = BSB supplies a possessive verb and subject where the Aramaic says three ribs were in its mouth.
+g 15 = was#1 told
+g 16 = it#1
+s 20 = The Aramaic names much flesh. BSB expresses the quantity through gorge yourself.
+t and#1 = BSB coordinates the two commands. Aramaic puts the imperatives in succession.
+
+@ 7:6
+HE: בָּאתַ֨ר דְּנָ֜ה חָזֵ֣ה הֲוֵ֗ית וַאֲר֤וּ אָֽחֳרִי֙ כִּנְמַ֔ר וְלַ֨הּ גַּפִּ֥ין אַרְבַּ֛ע דִּי־ע֖וֹף עַל־גביה וְאַרְבְּעָ֤ה רֵאשִׁין֙ לְחֵ֣יוְתָ֔א וְשָׁלְטָ֖ן יְהִ֥יב לַֽהּ׃
+TOK: 0:בָּאתַ֨ר 1:דְּנָ֜ה 2:חָזֵ֣ה 3:הֲוֵ֗ית 4:וַאֲר֤וּ 5:אָֽחֳרִי֙ 6:כִּנְמַ֔ר 7:וְלַ֨הּ 8:גַּפִּ֥ין 9:אַרְבַּ֛ע 10:דִּי־ 11:ע֖וֹף 12:עַל־ 13:גביה 14:וְאַרְבְּעָ֤ה 15:רֵאשִׁין֙ 16:לְחֵ֣יוְתָ֔א 17:וְשָׁלְטָ֖ן 18:יְהִ֥יב 19:לַֽהּ׃
+EN: Next, as I watched, another beast#0 appeared. It was#0 like#0 a#0 leopard, and#0 on its back it#0 had#0 four#0 wings like#1 those of a#1 bird. The beast#1 also had#1 four#1 heads, and#1 it#1 was#1 given authority to rule.
+g 0 = Next
+g 2 = watched
+g 3 = as I
+g 6 = like#0 a leopard
+g 8 = wings
+g 9 = four#0
+g 11 = a#1 bird
+g 13 = its back
+g 15 = heads
+s 1 = BSB expresses after this with the single word Next, anchored to the time relation.
+g 4 = appeared
+g 5 = another
+t beast#0 = BSB states the referent of another. The Aramaic has the adjective by itself.
+t It was = BSB supplies the English subject and copula for the comparison with a leopard.
+g 7 = and#0 + it#0 had
+g 10 = of
+t like#1 those = BSB gives an explicit likeness construction for the Aramaic relationship of the wings to those of a bird.
+g 12 = on
+g 14 = also + four#1
+g 16 = The beast + had#1
+g 17 = and#1 + authority to rule
+g 18 = was#1 given
+g 19 = it#1
+
+@ 7:7
+HE: בָּאתַ֣ר דְּנָה֩ חָזֵ֨ה הֲוֵ֜ית בְּחֶזְוֵ֣י לֵֽילְיָ֗א וַאֲר֣וּ חֵיוָ֣ה רביעיה דְּחִילָה֩ וְאֵֽימְתָנִ֨י וְתַקִּיפָ֜א יַתִּ֗ירָא וְשִׁנַּ֨יִן דִּֽי־פַרְזֶ֥ל לַהּ֙ רַבְרְבָ֔ן אָֽכְלָ֣ה וּמַדֱּקָ֔ה וּשְׁאָרָ֖א ברגליה רָפְסָ֑ה וְהִ֣יא מְשַׁנְּיָ֗ה מִן־כָּל־חֵֽיוָתָא֙ דִּ֣י קָֽדָמַ֔יהּ וְקַרְנַ֥יִן עֲשַׂ֖ר לַֽהּ׃
+TOK: 0:בָּאתַ֣ר 1:דְּנָה֩ 2:חָזֵ֨ה 3:הֲוֵ֜ית 4:בְּחֶזְוֵ֣י 5:לֵֽילְיָ֗א 6:וַאֲר֣וּ 7:חֵיוָ֣ה 8:רביעיה 9:דְּחִילָה֩ 10:וְאֵֽימְתָנִ֨י 11:וְתַקִּיפָ֜א 12:יַתִּ֗ירָא 13:וְשִׁנַּ֨יִן 14:דִּֽי־ 15:פַרְזֶ֥ל 16:לַהּ֙ 17:רַבְרְבָ֔ן 18:אָֽכְלָ֣ה 19:וּמַדֱּקָ֔ה 20:וּשְׁאָרָ֖א 21:ברגליה 22:רָפְסָ֑ה 23:וְהִ֣יא 24:מְשַׁנְּיָ֗ה 25:מִן־ 26:כָּל־ 27:חֵֽיוָתָא֙ 28:דִּ֣י 29:קָֽדָמַ֔יהּ 30:וְקַרְנַ֥יִן 31:עֲשַׂ֖ר 32:לַֽהּ׃
+EN: After this, as I watched in#0 my vision in#1 the#0 night, suddenly a fourth beast appeared, and#0 it#0 was#0 terrifying—dreadful and#1 extremely strong—with large iron teeth. It#0 devoured and#2 crushed; then it#1 trampled underfoot whatever was#1 left. It#1 was#2 different from all the#1 beasts before it#2, and#3 it#3 had ten horns.
+g 0 = After
+g 1 = this
+g 2 = watched
+g 3 = as I
+g 4 = in#0 my vision
+g 5 = in#1 the night
+g 8 = a fourth
+g 9 = terrifying
+g 10 = dreadful
+g 11 = and#1 + strong
+g 12 = extremely
+g 13 = teeth
+g 15 = iron
+g 16 = with
+g 17 = large
+g 18 = It#0 devoured
+g 19 = and#2 crushed
+g 21 = underfoot
+g 22 = then it trampled
+g 25 = from
+g 26 = all
+g 27 = the#1 beasts
+g 29 = before it
+g 30 = and#3 + horns
+g 6 = suddenly + appeared
+g 7 = beast
+s 14 = The Aramaic has a genitive linker before iron. BSB uses iron as the attributive material directly.
+t and#0 it was = BSB supplies a subject, copula and connective for the description after the introduced beast.
+g 20 = whatever + left
+t was#1 = BSB supplies the copula in the description of what remained.
+g 23 = It#1
+g 24 = was#2 different
+s 28 = English attaches the before phrase directly to beasts without a separate relative marker.
+g 31 = ten
+g 32 = it#3 had
+
+@ 7:8
+HE: מִשְׂתַּכַּ֨ל הֲוֵ֜ית בְּקַרְנַיָּ֗א וַ֠אֲלוּ קֶ֣רֶן אָחֳרִ֤י זְעֵירָה֙ סִלְקָ֣ת ביניהון וּתְלָ֗ת מִן־קַרְנַיָּא֙ קַדְמָ֣יָתָ֔א אתעקרו מִן־קדמיה וַאֲל֨וּ עַיְנִ֜ין כְּעַיְנֵ֤י אֲנָשָׁא֙ בְּקַרְנָא־דָ֔א וּפֻ֖ם מְמַלִּ֥ל רַבְרְבָֽן׃
+TOK: 0:מִשְׂתַּכַּ֨ל 1:הֲוֵ֜ית 2:בְּקַרְנַיָּ֗א 3:וַ֠אֲלוּ 4:קֶ֣רֶן 5:אָחֳרִ֤י 6:זְעֵירָה֙ 7:סִלְקָ֣ת 8:ביניהון 9:וּתְלָ֗ת 10:מִן־ 11:קַרְנַיָּא֙ 12:קַדְמָ֣יָתָ֔א 13:אתעקרו 14:מִן־ 15:קדמיה 16:וַאֲל֨וּ 17:עַיְנִ֜ין 18:כְּעַיְנֵ֤י 19:אֲנָשָׁא֙ 20:בְּקַרְנָא־ 21:דָ֔א 22:וּפֻ֖ם 23:מְמַלִּ֥ל 24:רַבְרְבָֽן׃
+EN: While I was contemplating the#0 horns#0, suddenly another horn#0, a#0 little one, came up among them, and#0 three of#0 the#1 first horns#1 were uprooted before it. This horn#1 had eyes like those of#1 a#1 man and#1 a#2 mouth that spoke words of#2 arrogance.
+g 0 = contemplating
+g 1 = While I was
+g 2 = the#0 horns
+g 4 = horn#0
+g 6 = a#0 little one
+g 7 = came up
+g 8 = among them
+g 9 = and#0 three
+g 10 = of#0
+g 11 = horns#1
+g 12 = the#1 first
+g 13 = were uprooted
+g 18 = like those
+g 19 = of#1 a man
+g 21 = This
+g 22 = and#1 a mouth
+g 23 = that spoke
+g 24 = words of arrogance
+g 3 = suddenly
+g 5 = another
+g 14 15 = before it
+s 16 = Aramaic draws attention again to the horn and its features. BSB goes directly to the description.
+g 17 = eyes
+g 20 = horn#1 + had
+
+@ 7:9
+HE: חָזֵ֣ה הֲוֵ֗ית עַ֣ד דִּ֤י כָרְסָוָן֙ רְמִ֔יו וְעַתִּ֥יק יוֹמִ֖ין יְתִ֑ב לְבוּשֵׁ֣הּ׀ כִּתְלַ֣ג חִוָּ֗ר וּשְׂעַ֤ר רֵאשֵׁהּ֙ כַּעֲמַ֣ר נְקֵ֔א כָּרְסְיֵהּ֙ שְׁבִיבִ֣ין דִּי־נ֔וּר גַּלְגִּלּ֖וֹהִי נ֥וּר דָּלִֽק׃
+TOK: 0:חָזֵ֣ה 1:הֲוֵ֗ית 2:עַ֣ד 3:דִּ֤י 4:כָרְסָוָן֙ 5:רְמִ֔יו 6:וְעַתִּ֥יק 7:יוֹמִ֖ין 8:יְתִ֑ב 9:לְבוּשֵׁ֣הּ׀ 10:כִּתְלַ֣ג 11:חִוָּ֗ר 12:וּשְׂעַ֤ר 13:רֵאשֵׁהּ֙ 14:כַּעֲמַ֣ר 15:נְקֵ֔א 16:כָּרְסְיֵהּ֙ 17:שְׁבִיבִ֣ין 18:דִּי־ 19:נ֔וּר 20:גַּלְגִּלּ֖וֹהִי 21:נ֥וּר 22:דָּלִֽק׃
+EN: As I continued to watch,  thrones were#0 set in place, and#0 the#0 Ancient of#0 Days took His#0 seat. His#1 clothing was#0 white as snow, and#1 the#1 hair of#1 His#2 head was#1 like pure wool. His#3 throne was#2 flaming with fire, and#2 its wheels were#1 all ablaze.
+g 0 = to watch
+g 1 = I continued
+g 2 = As
+g 4 = thrones
+g 5 = were#0 set in place
+g 6 = and#0 the Ancient
+g 7 = of#0 Days
+g 8 = took His seat
+g 9 = His#1 clothing
+g 10 = as snow
+g 11 = white
+g 12 = and#1 the hair
+g 13 = of#1 His head
+g 14 = like + wool
+g 15 = pure
+g 16 = His#3 throne
+g 17 = flaming
+g 19 = with fire
+s 3 = The Aramaic adds the clause linker after its timing expression. English has a separate clause after continued to watch.
+t was#0 = BSB supplies the copula in the clothing comparison.
+t was#1 = BSB supplies the copula in the hair comparison.
+t was#2 = BSB supplies the copula before the description of the throne as flaming.
+s 18 = BSB introduces the flame's material with “with” on the fire word. The Aramaic genitive linker is implicit in the same English relationship.
+g 20 = its wheels
+t and#2 = BSB connects the wheels with the throne explicitly. Aramaic puts the wheel noun next without a conjunction.
+g 21 22 = all ablaze
+t were#1 = BSB supplies the copula before the blazing description of the wheels.
+
+@ 7:10
+HE: נְהַ֣ר דִּי־נ֗וּר נָגֵ֤ד וְנָפֵק֙ מִן־קֳדָמ֔וֹהִי אֶ֤לֶף אלפים יְשַׁמְּשׁוּנֵּ֔הּ וְרִבּ֥וֹ רבון קָֽדָמ֣וֹהִי יְקוּמ֑וּן דִּינָ֥א יְתִ֖ב וְסִפְרִ֥ין פְּתִֽיחוּ׃
+TOK: 0:נְהַ֣ר 1:דִּי־ 2:נ֗וּר 3:נָגֵ֤ד 4:וְנָפֵק֙ 5:מִן־ 6:קֳדָמ֔וֹהִי 7:אֶ֤לֶף 8:אלפים 9:יְשַׁמְּשׁוּנֵּ֔הּ 10:וְרִבּ֥וֹ 11:רבון 12:קָֽדָמ֣וֹהִי 13:יְקוּמ֑וּן 14:דִּינָ֥א 15:יְתִ֖ב 16:וְסִפְרִ֥ין 17:פְּתִֽיחוּ׃
+EN: A river of fire was#0 flowing, coming out from His presence. Thousands upon#0 thousands attended Him#0, and#0 myriads#0 upon#1 myriads#1 stood before Him#1. The court was#1 convened, and#1 the books were opened.
+g 0 = A river
+g 1 = of
+g 2 = fire
+g 3 = was#0 flowing
+g 4 = coming out
+g 5 = from
+g 6 = His presence
+g 7 = Thousands
+g 8 = upon#0 thousands
+g 9 = attended Him
+g 10 = and#0 myriads
+g 11 = upon#1 myriads
+g 12 = before Him
+g 13 = stood
+g 14 = The court
+g 15 = was#1 convened
+g 16 = and#1 the books
+g 17 = were opened
+
+@ 7:11
+HE: חָזֵ֣ה הֲוֵ֔ית בֵּאדַ֗יִן מִן־קָל֙ מִלַּיָּ֣א רַבְרְבָתָ֔א דִּ֥י קַרְנָ֖א מְמַלֱּלָ֑ה חָזֵ֣ה הֲוֵ֡ית עַד֩ דִּ֨י קְטִילַ֤ת חֵֽיוְתָא֙ וְהוּבַ֣ד גִּשְׁמַ֔הּ וִיהִיבַ֖ת לִיקֵדַ֥ת אֶשָּֽׁא׃
+TOK: 0:חָזֵ֣ה 1:הֲוֵ֔ית 2:בֵּאדַ֗יִן 3:מִן־ 4:קָל֙ 5:מִלַּיָּ֣א 6:רַבְרְבָתָ֔א 7:דִּ֥י 8:קַרְנָ֖א 9:מְמַלֱּלָ֑ה 10:חָזֵ֣ה 11:הֲוֵ֡ית 12:עַד֩ 13:דִּ֨י 14:קְטִילַ֤ת 15:חֵֽיוְתָא֙ 16:וְהוּבַ֣ד 17:גִּשְׁמַ֔הּ 18:וִיהִיבַ֖ת 19:לִיקֵדַ֥ת 20:אֶשָּֽׁא׃
+EN: Then I#0 kept watching because of the#0 arrogant words the#1 horn was#0 speaking. As I#1 continued to watch, the#2 beast was#1 slain, and#0 its body was#2 destroyed and#1 thrown into the#3 blazing fire.
+g 0 = watching
+g 1 = I#0 kept
+g 2 = Then
+g 3 = because of
+g 5 = words
+g 6 = the#0 arrogant
+g 8 = the#1 horn
+g 9 = was#0 speaking
+g 12 = As
+g 14 = was#1 slain
+g 15 = the#2 beast
+g 16 = and#0 + was#2 destroyed
+g 17 = its body
+g 18 = and#1 thrown into
+g 19 = the#3 blazing
+g 20 = fire
+s 4 = The Aramaic states the sound of the words. BSB names the words directly as Daniel's reason for watching.
+s 7 = BSB uses a contact relative after the words.
+g 10 = to watch
+g 11 = I#1 continued
+s 13 = BSB changes “until” to a concurrent clause introduced by As. The separate clause linker is implicit.
+
+@ 7:12
+HE: וּשְׁאָר֙ חֵֽיוָתָ֔א הֶעְדִּ֖יו שָׁלְטָנְה֑וֹן וְאַרְכָ֧ה בְחַיִּ֛ין יְהִ֥יבַת לְה֖וֹן עַד־זְמַ֥ן וְעִדָּֽן׃
+TOK: 0:וּשְׁאָר֙ 1:חֵֽיוָתָ֔א 2:הֶעְדִּ֖יו 3:שָׁלְטָנְה֑וֹן 4:וְאַרְכָ֧ה 5:בְחַיִּ֛ין 6:יְהִ֥יבַת 7:לְה֖וֹן 8:עַד־ 9:זְמַ֥ן 10:וְעִדָּֽן׃
+EN: As for#0 the#0 rest of#0 the#1 beasts, their dominion was removed, but they were granted an extension of#1 life for#1 a#0 season and a#1 time.
+g 0 = As for the rest
+g 1 = of#0 the beasts
+g 2 = was removed
+g 3 = their dominion
+g 5 = of#1 life
+g 8 = for#1
+g 9 = a#0 season
+g 10 = and a time
+g 4 = but + an extension
+g 6 = were granted
+g 7 = they
+
+@ 7:13
+HE: חָזֵ֤ה הֲוֵית֙ בְּחֶזְוֵ֣י לֵֽילְיָ֔א וַאֲרוּ֙ עִם־עֲנָנֵ֣י שְׁמַיָּ֔א כְּבַ֥ר אֱנָ֖שׁ אָתֵ֣ה הֲוָ֑ה וְעַד־עַתִּ֤יק יֽוֹמַיָּא֙ מְטָ֔ה וּקְדָמ֖וֹהִי הַקְרְבֽוּהִי׃
+TOK: 0:חָזֵ֤ה 1:הֲוֵית֙ 2:בְּחֶזְוֵ֣י 3:לֵֽילְיָ֔א 4:וַאֲרוּ֙ 5:עִם־ 6:עֲנָנֵ֣י 7:שְׁמַיָּ֔א 8:כְּבַ֥ר 9:אֱנָ֖שׁ 10:אָתֵ֣ה 11:הֲוָ֑ה 12:וְעַד־ 13:עַתִּ֤יק 14:יֽוֹמַיָּא֙ 15:מְטָ֔ה 16:וּקְדָמ֖וֹהִי 17:הַקְרְבֽוּהִי׃
+EN: In my vision in the#0 night I#0 continued to watch,  and#0 I#1 saw One like the#1 Son of#0 Man coming with the#2 clouds of#1 heaven. He approached the#3 Ancient of#2 Days and#1 was led into His presence.
+g 0 = to watch
+g 1 = I#0 continued
+g 2 = In my vision
+g 3 = in the night
+g 4 = and#0 I saw
+g 5 = with
+g 6 = the#2 clouds
+g 7 = of#1 heaven
+g 9 = of#0 Man
+g 10 = coming
+g 13 = the#3 Ancient
+g 14 = of#2 Days
+g 15 = He approached
+g 8 = like the Son
+t One = BSB supplies a head for the comparison “like the Son of Man.” The footnote gives an indefinite interpretation.
+s 11 = BSB uses a participial contraction after the vision phrase and leaves the separate Aramaic finite auxiliary implicit.
+s 12 = BSB gives the approach as a transitive expression. Aramaic gives the figure's movement as far as the Ancient.
+g 16 = and#1 + into His presence
+g 17 = was led
+
+@ 7:14
+HE: וְלֵ֨ה יְהִ֤יב שָׁלְטָן֙ וִיקָ֣ר וּמַלְכ֔וּ וְכֹ֣ל עַֽמְמַיָּ֗א אֻמַיָּ֛א וְלִשָּׁנַיָּ֖א לֵ֣הּ יִפְלְח֑וּן שָׁלְטָנֵ֞הּ שָׁלְטָ֤ן עָלַם֙ דִּֽי־לָ֣א יֶעְדֵּ֔ה וּמַלְכוּתֵ֖הּ דִּי־לָ֥א תִתְחַבַּֽל׃
+TOK: 0:וְלֵ֨ה 1:יְהִ֤יב 2:שָׁלְטָן֙ 3:וִיקָ֣ר 4:וּמַלְכ֔וּ 5:וְכֹ֣ל 6:עַֽמְמַיָּ֗א 7:אֻמַיָּ֛א 8:וְלִשָּׁנַיָּ֖א 9:לֵ֣הּ 10:יִפְלְח֑וּן 11:שָׁלְטָנֵ֞הּ 12:שָׁלְטָ֤ן 13:עָלַם֙ 14:דִּֽי־ 15:לָ֣א 16:יֶעְדֵּ֔ה 17:וּמַלְכוּתֵ֖הּ 18:דִּי־ 19:לָ֥א 20:תִתְחַבַּֽל׃
+EN: And He was given dominion#0, glory, and#0 kingship, that#0 the people of every nation and#1 language should serve Him. His#0 dominion#1 is#0 an everlasting dominion#2 that#1 will#0 not pass away, and#2 His#1 kingdom is#1 one that#2 will#1 never be destroyed.
+g 2 = dominion#0
+g 3 = glory
+g 4 = and#0 kingship
+g 5 = of every
+g 7 = nation
+g 8 = and#1 language
+g 9 = Him
+g 10 = should serve
+g 11 = His#0 dominion
+g 12 = dominion#2
+g 13 = an everlasting
+g 14 = that#1
+g 18 = that#2
+g 0 = And He
+g 1 = was given
+g 6 = the people
+t that#0 = BSB explicitly makes service the result of the gift. Aramaic uses a coordinating list.
+t is#0 = BSB supplies a copula in the first declaration of everlasting rule.
+g 15 = not
+g 16 = will#0 + pass away
+g 17 = and#2 His kingdom
+t is#1 one = BSB supplies a copula and relative antecedent to describe the kingdom.
+g 19 = never
+g 20 = will#1 + be destroyed
+
+@ 7:15
+HE: אֶתְכְּרִיַּ֥ת רוּחִ֛י אֲנָ֥ה דָנִיֵּ֖אל בְּג֣וֹא נִדְנֶ֑ה וְחֶזְוֵ֥י רֵאשִׁ֖י יְבַהֲלֻנַּֽנִי׃
+TOK: 0:אֶתְכְּרִיַּ֥ת 1:רוּחִ֛י 2:אֲנָ֥ה 3:דָנִיֵּ֖אל 4:בְּג֣וֹא 5:נִדְנֶ֑ה 6:וְחֶזְוֵ֥י 7:רֵאשִׁ֖י 8:יְבַהֲלֻנַּֽנִי׃
+EN: I, Daniel, was grieved in#0 my#0 spirit, and the visions in#1 my#1 mind alarmed me.
+g 0 = was grieved
+g 1 = my#0 spirit
+g 2 = I
+g 3 = Daniel
+g 4 = in#0
+g 6 = and the visions
+g 7 = in#1 my mind
+g 8 = alarmed me
+s 5 = BSB locates grief within the spirit. The Aramaic separately refers to the containing body figuratively as a sheath.
+
+@ 7:16
+HE: קִרְבֵ֗ת עַל־חַד֙ מִן־קָ֣אֲמַיָּ֔א וְיַצִּיבָ֥א אֶבְעֵֽא־מִנֵּ֖הּ עַֽל־כָּל־דְּנָ֑ה וַאֲמַר־לִ֕י וּפְשַׁ֥ר מִלַּיָּ֖א יְהוֹדְעִנַּֽנִי׃
+TOK: 0:קִרְבֵ֗ת 1:עַל־ 2:חַד֙ 3:מִן־ 4:קָ֣אֲמַיָּ֔א 5:וְיַצִּיבָ֥א 6:אֶבְעֵֽא־ 7:מִנֵּ֖הּ 8:עַֽל־ 9:כָּל־ 10:דְּנָ֑ה 11:וַאֲמַר־ 12:לִ֕י 13:וּפְשַׁ֥ר 14:מִלַּיָּ֖א 15:יְהוֹדְעִנַּֽנִי׃
+EN: I#0 approached one of#0 those who were standing there, and I#1 asked him the#0 true meaning of#1 all this.  So he told me the#1 interpretation of#2 these things:
+g 0 = I#0 approached
+g 2 = one
+g 3 = of#0
+g 4 = those who were standing there
+g 5 = the#0 true meaning
+g 6 = and I asked
+g 7 = him
+g 8 = of#1
+g 9 = all
+g 10 = this
+g 13 = the#1 interpretation
+g 14 = of#2 these things
+s 1 = Aramaic marks the person approached with a preposition. English makes that person the object of approached.
+g 11 = So
+g 12 = me
+g 15 = he told
+
+@ 7:17
+HE: אִלֵּין֙ חֵיוָתָ֣א רַבְרְבָתָ֔א דִּ֥י אִנִּ֖ין אַרְבַּ֑ע אַרְבְּעָ֥ה מַלְכִ֖ין יְקוּמ֥וּן מִן־אַרְעָֽא׃
+TOK: 0:אִלֵּין֙ 1:חֵיוָתָ֣א 2:רַבְרְבָתָ֔א 3:דִּ֥י 4:אִנִּ֖ין 5:אַרְבַּ֑ע 6:אַרְבְּעָ֥ה 7:מַלְכִ֖ין 8:יְקוּמ֥וּן 9:מִן־ 10:אַרְעָֽא׃
+EN: ‘These four#0 great beasts are four#1 kings who will arise from the earth.
+g 0 = These
+g 1 = beasts
+g 2 = great
+g 5 = four#0
+g 6 = four#1
+g 7 = kings
+g 8 = will arise
+g 9 = from
+g 10 = the earth
+s 3 = The Aramaic has a linker before the clause identifying the number of beasts. BSB gives the number as a modifier of beasts.
+s 4 = BSB puts these before the beasts and leaves the separate resumptive they implicit.
+t are = BSB supplies the copula that identifies the beasts as kings.
+t who = BSB makes the last action a relative after kings. The Aramaic starts the verb directly.
+
+@ 7:18
+HE: וִֽיקַבְּלוּן֙ מַלְכוּתָ֔א קַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְיַחְסְנ֤וּן מַלְכוּתָא֙ עַֽד־עָ֣לְמָ֔א וְעַ֖ד עָלַ֥ם עָלְמַיָּֽא׃
+TOK: 0:וִֽיקַבְּלוּן֙ 1:מַלְכוּתָ֔א 2:קַדִּישֵׁ֖י 3:עֶלְיוֹנִ֑ין 4:וְיַחְסְנ֤וּן 5:מַלְכוּתָא֙ 6:עַֽד־ 7:עָ֣לְמָ֔א 8:וְעַ֖ד 9:עָלַ֥ם 10:עָלְמַיָּֽא׃
+EN: But the#0 saints of the#1 Most High will receive the#2 kingdom and#0 possess it forever#0—yes, forever#1 and#1 ever.’
+g 0 = But + will receive
+g 1 = the#2 kingdom
+g 2 = the#0 saints
+g 3 = of the Most High
+g 4 = and#0 possess
+g 5 = it
+g 6 7 = forever#0
+g 8 9 = yes, forever
+g 10 = and#1 ever
+
+@ 7:19
+HE: אֱדַ֗יִן צְבִית֙ לְיַצָּבָ֔א עַל־חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א דִּֽי־הֲוָ֥ת שָֽׁנְיָ֖ה מִן־כלהון דְּחִילָ֣ה יַתִּ֗ירָה שניה דִּֽי פַרְזֶל֙ וְטִפְרַ֣יהּ דִּֽי־נְחָ֔שׁ אָֽכְלָ֣ה מַדֲּקָ֔ה וּשְׁאָרָ֖א בְּרַגְלַ֥יהּ רָֽפְסָֽה׃
+TOK: 0:אֱדַ֗יִן 1:צְבִית֙ 2:לְיַצָּבָ֔א 3:עַל־ 4:חֵֽיוְתָא֙ 5:רְבִיעָ֣יְתָ֔א 6:דִּֽי־ 7:הֲוָ֥ת 8:שָֽׁנְיָ֖ה 9:מִן־ 10:כלהון 11:דְּחִילָ֣ה 12:יַתִּ֗ירָה 13:שניה 14:דִּֽי 15:פַרְזֶל֙ 16:וְטִפְרַ֣יהּ 17:דִּֽי־ 18:נְחָ֔שׁ 19:אָֽכְלָ֣ה 20:מַדֲּקָ֔ה 21:וּשְׁאָרָ֖א 22:בְּרַגְלַ֥יהּ 23:רָֽפְסָֽה׃
+EN: Then I wanted to know the#0 true meaning of the#1 fourth beast, which was#0 different from all the#2 others—extremely terrifying—devouring and#0 crushing with iron teeth and#1 bronze claws, then trampling underfoot whatever was#1 left.
+g 0 = Then
+g 1 = I wanted
+g 2 = to know the true meaning
+g 3 = of
+g 4 = beast
+g 5 = the#1 fourth
+g 6 = which
+g 7 = was#0
+g 8 = different
+g 9 = from
+g 10 = all the others
+g 11 = terrifying
+g 12 = extremely
+g 18 = bronze
+g 19 = devouring
+g 20 = and#0 crushing
+g 21 = whatever + left
+g 22 = underfoot
+g 23 = then trampling
+g 13 = teeth
+s 14 = The Aramaic introduces iron with a relation word, where BSB makes it an adjective modifying teeth.
+g 15 = iron
+t with = BSB uses a preposition to introduce the beast's implements. The Aramaic puts the possessed and material nouns next to the description.
+g 16 = and#1 + claws
+s 17 = The Aramaic introduces bronze with a relation word. BSB makes it an adjective modifying claws.
+t was#1 = BSB supplies a copula in the description of the remaining material.
+
+@ 7:20
+HE: וְעַל־קַרְנַיָּ֤א עֲשַׂר֙ דִּ֣י בְרֵאשַׁ֔הּ וְאָחֳרִי֙ דִּ֣י סִלְקַ֔ת ונפלו מִן־קדמיה תְּלָ֑ת וְקַרְנָ֨א דִכֵּ֜ן וְעַיְנִ֣ין לַ֗הּ וְפֻם֙ מְמַלִּ֣ל רַבְרְבָ֔ן וְחֶזְוַ֖הּ רַ֥ב מִן־חַבְרָתַֽהּ׃
+TOK: 0:וְעַל־ 1:קַרְנַיָּ֤א 2:עֲשַׂר֙ 3:דִּ֣י 4:בְרֵאשַׁ֔הּ 5:וְאָחֳרִי֙ 6:דִּ֣י 7:סִלְקַ֔ת 8:ונפלו 9:מִן־ 10:קדמיה 11:תְּלָ֑ת 12:וְקַרְנָ֨א 13:דִכֵּ֜ן 14:וְעַיְנִ֣ין 15:לַ֗הּ 16:וְפֻם֙ 17:מְמַלִּ֣ל 18:רַבְרְבָ֔ן 19:וְחֶזְוַ֖הּ 20:רַ֥ב 21:מִן־ 22:חַבְרָתַֽהּ׃
+EN: I also wanted to know about the#0 ten horns on its head and#0 the#1 other horn#0 that#0 came up, before which three of#0 them fell—the#2 horn#1 whose appearance was more imposing than the#3 others, with#0 eyes and#1 with#1 a mouth that#1 spoke words of#1 arrogance.
+g 1 = horns
+g 2 = the#0 ten
+g 4 = on its head
+g 7 = came up
+g 8 = fell
+g 17 = that#1 spoke
+g 18 = words of arrogance
+g 19 = whose appearance
+g 22 = the#3 others
+g 0 = about
+t I also wanted to know = BSB repeats the inquiry from the previous verse. The Aramaic has the continuation “and concerning.”
+s 3 = BSB describes where the horns are with a direct location phrase. Aramaic has a relative before it.
+g 5 = and#0 the other
+t horn#0 = BSB makes the noun explicit after other. The Aramaic uses the adjective by itself.
+g 6 = that#0
+g 9 10 = before which
+g 11 = three
+t of#0 them = BSB supplies the group the three came from. Aramaic gives the numeral only.
+g 12 = horn#1
+g 13 = the#2
+g 14 = eyes
+g 15 = with#0
+g 16 = and#1 + with#1 a mouth
+t was = BSB supplies the copula in the appearance statement.
+g 20 = more imposing
+g 21 = than
+
+@ 7:21
+HE: חָזֵ֣ה הֲוֵ֔ית וְקַרְנָ֣א דִכֵּ֔ן עָבְדָ֥ה קְרָ֖ב עִם־קַדִּישִׁ֑ין וְיָכְלָ֖ה לְהֽוֹן׃
+TOK: 0:חָזֵ֣ה 1:הֲוֵ֔ית 2:וְקַרְנָ֣א 3:דִכֵּ֔ן 4:עָבְדָ֥ה 5:קְרָ֖ב 6:עִם־ 7:קַדִּישִׁ֑ין 8:וְיָכְלָ֖ה 9:לְהֽוֹן׃
+EN: As I watched, this horn was waging war against#0 the saints and prevailing against#1 them,
+g 0 = watched
+g 1 = As I
+g 2 = horn
+g 3 = this
+g 4 = was waging
+g 5 = war
+g 6 = against#0
+g 7 = the saints
+g 8 = and prevailing
+g 9 = against#1 them
+
+@ 7:22
+HE: עַ֣ד דִּֽי־אֲתָ֗ה עַתִּיק֙ יֽוֹמַיָּ֔א וְדִינָ֣א יְהִ֔ב לְקַדִּישֵׁ֖י עֶלְיוֹנִ֑ין וְזִמְנָ֣א מְטָ֔ה וּמַלְכוּתָ֖א הֶחֱסִ֥נוּ קַדִּישִֽׁין׃
+TOK: 0:עַ֣ד 1:דִּֽי־ 2:אֲתָ֗ה 3:עַתִּיק֙ 4:יֽוֹמַיָּ֔א 5:וְדִינָ֣א 6:יְהִ֔ב 7:לְקַדִּישֵׁ֖י 8:עֶלְיוֹנִ֑ין 9:וְזִמְנָ֣א 10:מְטָ֔ה 11:וּמַלְכוּתָ֖א 12:הֶחֱסִ֥נוּ 13:קַדִּישִֽׁין׃
+EN: until the#0 Ancient of#0 Days arrived and#0 pronounced judgment in favor of#1 the#1 saints of#2 the#2 Most High, and#1 the#3 time came for them to possess the#4 kingdom.
+g 0 = until
+g 2 = arrived
+g 3 = the#0 Ancient
+g 4 = of#0 Days
+g 7 = in favor of the saints
+g 8 = of#2 the Most High
+g 9 = and#1 the time
+g 10 = came
+g 11 = the#4 kingdom
+g 12 = to possess
+g 13 = for them
+s 1 = BSB uses until for the time relation. Aramaic uses a separate linker before the arrival.
+g 5 = and#0 + judgment
+g 6 = pronounced
+
+@ 7:23
+HE: כֵּן֮ אֲמַר֒ חֵֽיוְתָא֙ רְבִיעָ֣יְתָ֔א מַלְכ֤וּ רביעיא תֶּהֱוֵ֣א בְאַרְעָ֔א דִּ֥י תִשְׁנֵ֖א מִן־כָּל־מַלְכְוָתָ֑א וְתֵאכֻל֙ כָּל־אַרְעָ֔א וּתְדוּשִׁנַּ֖הּ וְתַדְּקִנַּֽהּ׃
+TOK: 0:כֵּן֮ 1:אֲמַר֒ 2:חֵֽיוְתָא֙ 3:רְבִיעָ֣יְתָ֔א 4:מַלְכ֤וּ 5:רביעיא 6:תֶּהֱוֵ֣א 7:בְאַרְעָ֔א 8:דִּ֥י 9:תִשְׁנֵ֖א 10:מִן־ 11:כָּל־ 12:מַלְכְוָתָ֑א 13:וְתֵאכֻל֙ 14:כָּל־ 15:אַרְעָ֔א 16:וּתְדוּשִׁנַּ֖הּ 17:וְתַדְּקִנַּֽהּ׃
+EN: This is#0 what he said: ‘The fourth#0 beast is#1 a fourth#1 kingdom that will#0 appear on the#0 earth#0, different from all the#1 other kingdoms, and#0 it#0 will#1 devour the#2 whole earth#1, trample it#1 down, and#1 crush it#2.
+g 0 = This is what
+g 1 = he said
+g 2 = beast
+g 3 = The fourth
+g 4 = kingdom
+g 5 = a fourth
+g 7 = on the earth
+g 9 = different
+g 10 = from
+g 11 = all
+g 13 = and#0 it will devour
+g 14 = the#2 whole
+g 15 = earth#1
+g 16 = trample it down
+g 17 = and#1 crush it
+g 6 = will#0 appear
+g 8 = that
+g 12 = the#1 + kingdoms
+t other = BSB makes explicit that the fourth is excluded from the comparison. Aramaic refers to all the kingdoms.
+t is#1 = BSB supplies a copula to identify the fourth beast.
+
+@ 7:24
+HE: וְקַרְנַיָּ֣א עֲשַׂ֔ר מִנַּהּ֙ מַלְכוּתָ֔ה עַשְׂרָ֥ה מַלְכִ֖ין יְקֻמ֑וּן וְאָחֳרָ֞ן יְק֣וּם אַחֲרֵיה֗וֹן וְה֤וּא יִשְׁנֵא֙ מִן־קַדְמָיֵ֔א וּתְלָתָ֥ה מַלְכִ֖ין יְהַשְׁפִּֽל׃
+TOK: 0:וְקַרְנַיָּ֣א 1:עֲשַׂ֔ר 2:מִנַּהּ֙ 3:מַלְכוּתָ֔ה 4:עַשְׂרָ֥ה 5:מַלְכִ֖ין 6:יְקֻמ֑וּן 7:וְאָחֳרָ֞ן 8:יְק֣וּם 9:אַחֲרֵיה֗וֹן 10:וְה֤וּא 11:יִשְׁנֵא֙ 12:מִן־ 13:קַדְמָיֵ֔א 14:וּתְלָתָ֥ה 15:מַלְכִ֖ין 16:יְהַשְׁפִּֽל׃
+EN: And the#0 ten#0 horns are ten#1 kings#0 who will#0 rise#0 from#0 this kingdom. After them another king, different from#1 the#1 earlier ones, will#1 rise#1 and subdue three kings#1.
+g 0 = And + horns
+g 1 = the#0 ten
+g 2 = from#0
+g 3 = this kingdom
+g 4 = ten#1
+g 5 = kings#0
+g 7 = another
+g 8 = will#1 rise
+g 9 = After them
+g 11 = different
+g 12 = from#1
+g 13 = the#1 earlier
+g 15 = kings#1
+g 6 = will#0 rise
+t who = BSB introduces a relative after kings. Aramaic starts the verb directly.
+s 10 = BSB uses a modifying adjective for “he will be different,” with another king as its subject.
+g 14 = and + three
+g 16 = subdue
+t are = BSB supplies the copula before ten kings.
+t king = BSB adds the noun after another. Aramaic uses the adjective directly.
+t ones = BSB uses an anaphoric noun after earlier. Aramaic uses the earlier ones as a substantivized adjective.
+
+@ 7:25
+HE: וּמִלִּ֗ין לְצַ֤ד עליא יְמַלִּ֔ל וּלְקַדִּישֵׁ֥י עֶלְיוֹנִּ֖ין יְבַלֵּ֑א וְיִסְבַּ֗ר לְהַשְׁנָיָה֙ זִמְנִ֣ין וְדָ֔ת וְיִתְיַהֲב֣וּן בִּידֵ֔הּ עַד־עִדָּ֥ן וְעִדָּנִ֖ין וּפְלַ֥ג עִדָּֽן׃
+TOK: 0:וּמִלִּ֗ין 1:לְצַ֤ד 2:עליא 3:יְמַלִּ֔ל 4:וּלְקַדִּישֵׁ֥י 5:עֶלְיוֹנִּ֖ין 6:יְבַלֵּ֑א 7:וְיִסְבַּ֗ר 8:לְהַשְׁנָיָה֙ 9:זִמְנִ֣ין 10:וְדָ֔ת 11:וְיִתְיַהֲב֣וּן 12:בִּידֵ֔הּ 13:עַד־ 14:עִדָּ֥ן 15:וְעִדָּנִ֖ין 16:וּפְלַ֥ג 17:עִדָּֽן׃
+EN: He will#0 speak out against the#0 Most#0 High#0 and#0 oppress the#1 saints#0 of the#2 Most#1 High#1, intending to change the#3 appointed times#0 and#1 laws; and#2 the#4 saints#1 will#1 be given into his hand for a#0 time#0, and#3 times#1, and#4 half a#1 time#1.
+g 1 = against
+g 2 = the#0 Most High
+g 3 = He will speak out
+g 5 = of the Most High
+g 7 = intending
+g 8 = to change
+g 9 = the#3 appointed times
+g 10 = and#1 laws
+g 11 = and#2 + will#1 be given
+g 12 = into his hand
+g 13 = for
+g 14 = a#0 time
+g 15 = and#3 times
+g 16 = and#4 half
+g 17 = a#1 time
+s 0 = Aramaic gives an object noun for speaking. BSB presents the speech as the transitive idiom speak out against.
+g 4 = and#0 + the#1 saints
+g 6 = oppress
+t the#4 saints = BSB names the recipients that are expressed only by the plural form of the verb in Aramaic.
+
+@ 7:26
+HE: וְדִינָ֖א יִתִּ֑ב וְשָׁלְטָנֵ֣הּ יְהַעְדּ֔וֹן לְהַשְׁמָדָ֥ה וּלְהוֹבָדָ֖ה עַד־סוֹפָֽא׃
+TOK: 0:וְדִינָ֖א 1:יִתִּ֑ב 2:וְשָׁלְטָנֵ֣הּ 3:יְהַעְדּ֔וֹן 4:לְהַשְׁמָדָ֥ה 5:וּלְהוֹבָדָ֖ה 6:עַד־ 7:סוֹפָֽא׃
+EN: But the court will#0 convene, and#0 his dominion will#1 be taken away and#1 completely destroyed forever.
+g 0 = But the court
+g 1 = will#0 convene
+g 2 = and#0 his dominion
+g 3 = will#1 be taken away
+g 4 = destroyed
+g 5 = and#1 completely
+g 6 7 = forever
+
+@ 7:27
+HE: וּמַלְכוּתָ֨ה וְשָׁלְטָנָ֜א וּרְבוּתָ֗א דִּ֚י מַלְכְוָת֙ תְּח֣וֹת כָּל־שְׁמַיָּ֔א יְהִיבַ֕ת לְעַ֖ם קַדִּישֵׁ֣י עֶלְיוֹנִ֑ין מַלְכוּתֵהּ֙ מַלְכ֣וּת עָלַ֔ם וְכֹל֙ שָׁלְטָ֣נַיָּ֔א לֵ֥הּ יִפְלְח֖וּן וְיִֽשְׁתַּמְּעֽוּן׃
+TOK: 0:וּמַלְכוּתָ֨ה 1:וְשָׁלְטָנָ֜א 2:וּרְבוּתָ֗א 3:דִּ֚י 4:מַלְכְוָת֙ 5:תְּח֣וֹת 6:כָּל־ 7:שְׁמַיָּ֔א 8:יְהִיבַ֕ת 9:לְעַ֖ם 10:קַדִּישֵׁ֣י 11:עֶלְיוֹנִ֑ין 12:מַלְכוּתֵהּ֙ 13:מַלְכ֣וּת 14:עָלַ֔ם 15:וְכֹל֙ 16:שָׁלְטָ֣נַיָּ֔א 17:לֵ֥הּ 18:יִפְלְח֖וּן 19:וְיִֽשְׁתַּמְּעֽוּן׃
+EN: Then the#0 sovereignty, dominion, and#0 greatness of#0 the#1 kingdoms under all#0 of#1 heaven will#0 be#0 given to the#2 people, the#3 saints of#2 the#4 Most High. His kingdom#0 will#1 be#1 an everlasting kingdom#1, and#1 all#1 rulers will#2 serve and#2 obey Him.’
+g 0 = Then the sovereignty
+g 1 = dominion
+g 2 = and#0 greatness
+g 3 = of#0
+g 4 = the#1 kingdoms
+g 5 = under
+g 6 = all#0
+g 7 = of#1 heaven
+g 8 = will#0 be given
+g 9 = to the people
+g 10 = the#3 saints
+g 11 = of#2 the Most High
+g 12 = His kingdom
+g 15 = and#1 all
+g 16 = rulers
+g 17 = Him
+g 18 = will#2 serve
+g 19 = and#2 obey
+g 13 = an + kingdom#1
+g 14 = everlasting
+t will#1 be = BSB supplies a future copula in the promise about the kingdom.
+
+@ 7:28
+HE: עַד־כָּ֖ה סוֹפָ֣א דִֽי־מִלְּתָ֑א אֲנָ֨ה דָֽנִיֵּ֜אל שַׂגִּ֣יא׀ רַעְיוֹנַ֣י יְבַהֲלֻנַּ֗נִי וְזִיוַי֙ יִשְׁתַּנּ֣וֹן עֲלַ֔י וּמִלְּתָ֖א בְּלִבִּ֥י נִטְרֵֽת׃
+TOK: 0:עַד־ 1:כָּ֖ה 2:סוֹפָ֣א 3:דִֽי־ 4:מִלְּתָ֑א 5:אֲנָ֨ה 6:דָֽנִיֵּ֜אל 7:שַׂגִּ֣יא׀ 8:רַעְיוֹנַ֣י 9:יְבַהֲלֻנַּ֗נִי 10:וְזִיוַי֙ 11:יִשְׁתַּנּ֣וֹן 12:עֲלַ֔י 13:וּמִלְּתָ֖א 14:בְּלִבִּ֥י 15:נִטְרֵֽת׃
+EN: Thus ends the#0 matter#0. As for me#0, Daniel, my#0 thoughts troubled me#1 greatly, and my#1 face turned pale. But I kept the#1 matter#1 to myself.”
+g 2 = ends
+g 4 = the#0 matter
+g 5 = As for me
+g 6 = Daniel
+g 7 = greatly
+g 8 = my#0 thoughts
+g 9 = troubled me
+g 10 = and my face
+g 11 = turned pale
+g 14 = to myself
+g 0 1 = Thus
+s 3 = The Aramaic relates the end to the matter with a genitive marker. BSB makes the matter the direct subject of ends.
+s 12 = BSB leaves the extra Aramaic pronoun referring to Daniel implicit with the possessed face.
+g 13 = But + the#1 matter
+g 15 = I kept

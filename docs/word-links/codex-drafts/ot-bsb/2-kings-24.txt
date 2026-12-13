@@ -1,0 +1,434 @@
+# Old Testament BSB review: 2 Kings 24
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 24:1
+HE: בְּיָמָ֣יו עָלָ֔ה נְבֻכַדְנֶאצַּ֖ר מֶ֣לֶךְ בָּבֶ֑ל וַיְהִי־ל֨וֹ יְהוֹיָקִ֥ים עֶ֙בֶד֙ שָׁלֹ֣שׁ שָׁנִ֔ים וַיָּ֖שָׁב וַיִּמְרָד־בּֽוֹ׃
+TOK: 0:בְּיָמָ֣יו 1:עָלָ֔ה 2:נְבֻכַדְנֶאצַּ֖ר 3:מֶ֣לֶךְ 4:בָּבֶ֑ל 5:וַיְהִי־ 6:ל֨וֹ 7:יְהוֹיָקִ֥ים 8:עֶ֙בֶד֙ 9:שָׁלֹ֣שׁ 10:שָׁנִ֔ים 11:וַיָּ֖שָׁב 12:וַיִּמְרָד־ 13:בּֽוֹ׃
+EN: During Jehoiakim’s reign, Nebuchadnezzar#0 king of Babylon invaded. So Jehoiakim became his vassal for three years, until he turned and rebelled against Nebuchadnezzar#1.
+g 1 = invaded
+g 2 = Nebuchadnezzar#0
+g 3 = king
+g 4 = of Babylon
+g 5 = So + became
+g 6 = his
+g 7 = Jehoiakim
+g 8 = vassal
+g 9 = for three
+g 10 = years
+g 11 = until he turned
+g 12 = and rebelled
+g 0 = During + reign
+g 13 = against
+t Jehoiakim’s = English supplies the name behind the Hebrew suffix in his days.
+t Nebuchadnezzar#1 = English supplies the name behind the object suffix on against.
+
+@ 24:2
+HE: וַיְשַׁלַּ֣ח יְהוָ֣ה׀ בּ֡וֹ אֶת־גְּדוּדֵ֣י כַשְׂדִּים֩ וְאֶת־גְּדוּדֵ֨י אֲרָ֜ם וְאֵ֣ת׀ גְּדוּדֵ֣י מוֹאָ֗ב וְאֵת֙ גְּדוּדֵ֣י בְנֵֽי־עַמּ֔וֹן וַיְשַׁלְּחֵ֥ם בִּֽיהוּדָ֖ה לְהַֽאֲבִיד֑וֹ כִּדְבַ֣ר יְהוָ֔ה אֲשֶׁ֣ר דִּבֶּ֔ר בְּיַ֖ד עֲבָדָ֥יו הַנְּבִיאִֽים׃
+TOK: 0:וַיְשַׁלַּ֣ח 1:יְהוָ֣ה׀ 2:בּ֡וֹ 3:אֶת־ 4:גְּדוּדֵ֣י 5:כַשְׂדִּים֩ 6:וְאֶת־ 7:גְּדוּדֵ֨י 8:אֲרָ֜ם 9:וְאֵ֣ת׀ 10:גְּדוּדֵ֣י 11:מוֹאָ֗ב 12:וְאֵת֙ 13:גְּדוּדֵ֣י 14:בְנֵֽי־ 15:עַמּ֔וֹן 16:וַיְשַׁלְּחֵ֥ם 17:בִּֽיהוּדָ֖ה 18:לְהַֽאֲבִיד֑וֹ 19:כִּדְבַ֣ר 20:יְהוָ֔ה 21:אֲשֶׁ֣ר 22:דִּבֶּ֔ר 23:בְּיַ֖ד 24:עֲבָדָ֥יו 25:הַנְּבִיאִֽים׃
+EN: And the#0 LORD#0 sent Chaldean, Aramean, Moabite, and Ammonite raiders against Jehoiakim in order to#0 destroy Judah, according to#1 the#1 word that the#2 LORD#1 had spoken through His servants the#3 prophets.
+g 0 = And + sent
+g 1 = the#0 LORD
+g 4 = raiders
+g 5 = Chaldean
+g 8 = Aramean
+g 11 = Moabite
+g 17 = Judah
+g 19 = according to the word
+g 20 = the#2 LORD
+g 21 = that
+g 22 = had spoken
+g 23 = through
+g 24 = His servants
+g 25 = the#3 prophets
+g 2 = against
+g 12 = and
+g 14 15 = Ammonite
+g 18 = in order to destroy
+s 3 = Direct-object marker without separate English wording.
+s 6 9 = The BSB uses commas in the first part of the list of raiders.
+s 7 10 13 = The BSB states the repeated raider noun only once.
+s 16 = The BSB does not repeat sending after stating the raiders and the reason for sending them.
+t Jehoiakim = English supplies the name referred to by the suffix on against.
+
+@ 24:3
+HE: אַ֣ךְ׀ עַל־פִּ֣י יְהוָ֗ה הָֽיְתָה֙ בִּֽיהוּדָ֔ה לְהָסִ֖יר מֵעַ֣ל פָּנָ֑יו בְּחַטֹּ֣את מְנַשֶּׁ֔ה כְּכֹ֖ל אֲשֶׁ֥ר עָשָֽׂה׃
+TOK: 0:אַ֣ךְ׀ 1:עַל־ 2:פִּ֣י 3:יְהוָ֗ה 4:הָֽיְתָה֙ 5:בִּֽיהוּדָ֔ה 6:לְהָסִ֖יר 7:מֵעַ֣ל 8:פָּנָ֑יו 9:בְּחַטֹּ֣את 10:מְנַשֶּׁ֔ה 11:כְּכֹ֖ל 12:אֲשֶׁ֥ר 13:עָשָֽׂה׃
+EN: Surely this happened to#0 Judah at the#0 LORD’s command, to#1 remove them from His presence because of#0 the#1 sins of#1 Manasseh and all that he had done,
+g 0 = Surely
+g 1 = at
+g 2 = command
+g 3 = the#0 LORD’s
+g 4 = this happened
+g 5 = to#0 Judah
+g 7 = from
+g 8 = His presence
+g 9 = because of the sins
+g 10 = of#1 Manasseh
+g 12 = that
+g 13 = he had done
+g 6 = to#1 remove
+g 11 = all
+t them = English supplies the people of Judah as the object of removing.
+t and = English joins the sins with the relative clause describing Manasseh's deeds.
+
+@ 24:4
+HE: וְגַ֤ם דַּֽם־הַנָּקִי֙ אֲשֶׁ֣ר שָׁפָ֔ךְ וַיְמַלֵּ֥א אֶת־יְרוּשָׁלִַ֖ם דָּ֣ם נָקִ֑י וְלֹֽא־אָבָ֥ה יְהוָ֖ה לִסְלֹֽחַ׃
+TOK: 0:וְגַ֤ם 1:דַּֽם־ 2:הַנָּקִי֙ 3:אֲשֶׁ֣ר 4:שָׁפָ֔ךְ 5:וַיְמַלֵּ֥א 6:אֶת־ 7:יְרוּשָׁלִַ֖ם 8:דָּ֣ם 9:נָקִ֑י 10:וְלֹֽא־ 11:אָבָ֥ה 12:יְהוָ֖ה 13:לִסְלֹֽחַ׃
+EN: and#0 also for the#0 innocent#0 blood#0 he#0 had#0 shed. For he#1 had#1 filled Jerusalem with innocent#1 blood#1, and#1 the#1 LORD was unwilling to forgive.
+g 0 = and#0 also for
+g 1 = blood#0
+g 2 = the#0 innocent
+g 4 = he#0 had shed
+g 7 = Jerusalem
+g 8 = blood#1
+g 13 = to forgive
+g 5 = For he had filled + with
+g 9 = innocent#1
+g 10 11 = and#1 + was unwilling
+g 12 = the#1 LORD
+s 3 = The relative particle is implicit after the blood.
+s 6 = Direct-object marker without separate English wording.
+
+@ 24:5
+HE: וְיֶ֛תֶר דִּבְרֵ֥י יְהוֹיָקִ֖ים וְכָל־אֲשֶׁ֣ר עָשָׂ֑ה הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:יְהוֹיָקִ֖ים 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:הֲלֹא־ 7:הֵ֣ם 8:כְּתוּבִ֗ים 9:עַל־ 10:סֵ֛פֶר 11:דִּבְרֵ֥י 12:הַיָּמִ֖ים 13:לְמַלְכֵ֥י 14:יְהוּדָֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Jehoiakim, along with all his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Judah?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Jehoiakim
+g 3 = along with all
+g 6 = not
+g 7 = they
+g 8 = written
+g 9 = in
+g 10 = the#2 Book
+g 13 = of#3 the Kings
+g 14 = of#4 Judah
+g 4 5 = his accomplishments
+g 11 12 = of#2 the Chronicles
+t are = English supplies an auxiliary before written.
+
+@ 24:6
+HE: וַיִּשְׁכַּ֥ב יְהוֹיָקִ֖ים עִם־אֲבֹתָ֑יו וַיִּמְלֹ֛ךְ יְהוֹיָכִ֥ין בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֥ב 1:יְהוֹיָקִ֖ים 2:עִם־ 3:אֲבֹתָ֑יו 4:וַיִּמְלֹ֛ךְ 5:יְהוֹיָכִ֥ין 6:בְּנ֖וֹ 7:תַּחְתָּֽיו׃
+EN: And Jehoiakim rested with his#0 fathers, and his#1 son Jehoiachin reigned in his#2 place.
+g 0 = And + rested
+g 1 = Jehoiakim
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and + reigned
+g 5 = Jehoiachin
+g 6 = his#1 son
+g 7 = in his place
+
+@ 24:7
+HE: וְלֹֽא־הֹסִ֥יף עוֹד֙ מֶ֣לֶךְ מִצְרַ֔יִם לָצֵ֖את מֵֽאַרְצ֑וֹ כִּֽי־לָקַ֞ח מֶ֣לֶךְ בָּבֶ֗ל מִנַּ֤חַל מִצְרַ֙יִם֙ עַד־נְהַר־פְּרָ֔ת כֹּ֛ל אֲשֶׁ֥ר הָיְתָ֖ה לְמֶ֥לֶךְ מִצְרָֽיִם׃
+TOK: 0:וְלֹֽא־ 1:הֹסִ֥יף 2:עוֹד֙ 3:מֶ֣לֶךְ 4:מִצְרַ֔יִם 5:לָצֵ֖את 6:מֵֽאַרְצ֑וֹ 7:כִּֽי־ 8:לָקַ֞ח 9:מֶ֣לֶךְ 10:בָּבֶ֗ל 11:מִנַּ֤חַל 12:מִצְרַ֙יִם֙ 13:עַד־ 14:נְהַר־ 15:פְּרָ֔ת 16:כֹּ֛ל 17:אֲשֶׁ֥ר 18:הָיְתָ֖ה 19:לְמֶ֥לֶךְ 20:מִצְרָֽיִם׃
+EN: Now the#0 king#0 of#0 Egypt#0 did not march out of#1 his#0 land again, because the#1 king#1 of#2 Babylon had taken all his#1 territory, from the#2 Brook of#3 Egypt#1 to the#3 Euphrates River.
+g 3 = the#0 king
+g 4 = of#0 Egypt
+g 6 = of#1 his land
+g 7 = because
+g 8 = had taken
+g 9 = the#1 king
+g 10 = of#2 Babylon
+g 11 = from the Brook
+g 12 = of#3 Egypt
+g 13 = to
+g 14 = River
+g 15 = the#3 Euphrates
+g 16 = all
+g 0 = Now + not
+g 1 2 = again
+g 5 = did + march out
+g 18 = territory
+g 19 20 = his#1 // The repeated king of Egypt is expressed through a possessive.
+s 17 = The BSB makes the relative clause into a noun phrase without a separate relative word.
+
+@ 24:8
+HE: בֶּן־שְׁמֹנֶ֨ה עֶשְׂרֵ֤ה שָׁנָה֙ יְהוֹיָכִ֣ין בְּמָלְכ֔וֹ וּשְׁלֹשָׁ֣ה חֳדָשִׁ֔ים מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ נְחֻשְׁתָּ֥א בַת־אֶלְנָתָ֖ן מִירוּשָׁלִָֽם׃
+TOK: 0:בֶּן־ 1:שְׁמֹנֶ֨ה 2:עֶשְׂרֵ֤ה 3:שָׁנָה֙ 4:יְהוֹיָכִ֣ין 5:בְּמָלְכ֔וֹ 6:וּשְׁלֹשָׁ֣ה 7:חֳדָשִׁ֔ים 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָ֑ם 10:וְשֵׁ֣ם 11:אִמּ֔וֹ 12:נְחֻשְׁתָּ֥א 13:בַת־ 14:אֶלְנָתָ֖ן 15:מִירוּשָׁלִָֽם׃
+EN: Jehoiachin was#0 eighteen years old when he#0 became king, and he#1 reigned in Jerusalem#0 three months. His mother’s name was#1 Nehushta daughter of Elnathan; she was#2 from Jerusalem#1.
+g 1 2 = eighteen
+g 4 = Jehoiachin
+g 5 = when he became king
+g 7 = months
+g 9 = in Jerusalem
+g 10 = name
+g 11 = His mother’s
+g 12 = Nehushta
+g 13 = daughter
+g 14 = of Elnathan
+g 3 = years
+g 6 = and + three
+g 8 = he#1 reigned
+g 15 = from Jerusalem
+s 0 = The Hebrew age expression son of has no separate English wording.
+t old = English completes the age expression.
+t was#0 = English supplies a copula before the age.
+t was#1 = English supplies a copula before the mother's name.
+t was#2 = English supplies a copula in the place-of-origin clause.
+t she = English supplies a subject for the place-of-origin clause.
+
+@ 24:9
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה אָבִֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשָׂ֖ה 7:אָבִֽיו׃
+EN: And he did evil in the#0 sight of the#1 LORD, just as his father had done.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of the LORD
+g 6 = had done
+g 7 = his father
+g 4 5 = just as
+
+@ 24:10
+HE: בָּעֵ֣ת הַהִ֔יא עלה עַבְדֵ֛י נְבֻכַדְנֶאצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל יְרוּשָׁלִָ֑ם וַתָּבֹ֥א הָעִ֖יר בַּמָּצֽוֹר׃
+TOK: 0:בָּעֵ֣ת 1:הַהִ֔יא 2:עלה 3:עַבְדֵ֛י 4:נְבֻכַדְנֶאצַּ֥ר 5:מֶֽלֶךְ־ 6:בָּבֶ֖ל 7:יְרוּשָׁלִָ֑ם 8:וַתָּבֹ֥א 9:הָעִ֖יר 10:בַּמָּצֽוֹר׃
+EN: At that time the#0 servants of#0 Nebuchadnezzar king of#1 Babylon marched up to Jerusalem, and the#1 city came under siege.
+g 0 = At + time
+g 1 = that
+g 3 = the#0 servants
+g 4 = of#0 Nebuchadnezzar
+g 5 = king
+g 6 = of#1 Babylon
+g 8 = and + came
+g 9 = the#1 city
+g 10 = under siege
+g 2 = marched up to // Written עלה; read עָלוּ, matching the servants as a plural subject.
+g 7 = Jerusalem
+
+@ 24:11
+HE: וַיָּבֹ֛א נְבוּכַדְנֶאצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל עַל־הָעִ֑יר וַעֲבָדָ֖יו צָרִ֥ים עָלֶֽיהָ׃
+TOK: 0:וַיָּבֹ֛א 1:נְבוּכַדְנֶאצַּ֥ר 2:מֶֽלֶךְ־ 3:בָּבֶ֖ל 4:עַל־ 5:הָעִ֑יר 6:וַעֲבָדָ֖יו 7:צָרִ֥ים 8:עָלֶֽיהָ׃
+EN: And Nebuchadnezzar king of Babylon came to the city while his servants were besieging it.
+g 0 = And + came
+g 1 = Nebuchadnezzar
+g 2 = king
+g 3 = of Babylon
+g 4 = to
+g 5 = the city
+g 6 = while his servants
+g 7 = were besieging
+g 8 = it
+
+@ 24:12
+HE: וַיֵּצֵ֞א יְהוֹיָכִ֤ין מֶֽלֶךְ־יְהוּדָה֙ עַל־מֶ֣לֶךְ בָּבֶ֔ל ה֣וּא וְאִמּ֔וֹ וַעֲבָדָ֖יו וְשָׂרָ֣יו וְסָֽרִיסָ֑יו וַיִּקַּ֤ח אֹתוֹ֙ מֶ֣לֶךְ בָּבֶ֔ל בִּשְׁנַ֥ת שְׁמֹנֶ֖ה לְמָלְכֽוֹ׃
+TOK: 0:וַיֵּצֵ֞א 1:יְהוֹיָכִ֤ין 2:מֶֽלֶךְ־ 3:יְהוּדָה֙ 4:עַל־ 5:מֶ֣לֶךְ 6:בָּבֶ֔ל 7:ה֣וּא 8:וְאִמּ֔וֹ 9:וַעֲבָדָ֖יו 10:וְשָׂרָ֣יו 11:וְסָֽרִיסָ֑יו 12:וַיִּקַּ֤ח 13:אֹתוֹ֙ 14:מֶ֣לֶךְ 15:בָּבֶ֔ל 16:בִּשְׁנַ֥ת 17:שְׁמֹנֶ֖ה 18:לְמָלְכֽוֹ׃
+EN: Jehoiachin king#0 of#0 Judah, his#0 mother, his#1 servants, his#2 commanders, and his#3 officials all surrendered to the#0 king#1 of#1 Babylon#0.  So in the#1 eighth year of#2 his#4 reign, the#2 king#2 of#3 Babylon#1 took him captive.
+g 0 = surrendered
+g 1 = Jehoiachin
+g 2 = king#0
+g 3 = of#0 Judah
+g 4 = to
+g 5 = the#0 king
+g 6 = of#1 Babylon
+g 8 = his#0 mother
+g 9 = his#1 servants
+g 10 = his#2 commanders
+g 11 = and his officials
+g 14 = the#2 king
+g 15 = of#3 Babylon
+g 16 = in + year
+g 18 = of#2 his reign
+g 12 = So + took + captive
+g 13 = him
+g 17 = the#1 eighth
+s 7 = The repeated emphatic pronoun for Jehoiachin is implicit in the English list of those surrendering.
+t all = English summarizes the list of people who surrendered.
+
+@ 24:13
+HE: וַיּוֹצֵ֣א מִשָּׁ֗ם אֶת־כָּל־אוֹצְרוֹת֙ בֵּ֣ית יְהוָ֔ה וְאֽוֹצְר֖וֹת בֵּ֣ית הַמֶּ֑לֶךְ וַיְקַצֵּ֞ץ אֶת־כָּל־כְּלֵ֣י הַזָּהָ֗ב אֲשֶׁ֨ר עָשָׂ֜ה שְׁלֹמֹ֤ה מֶֽלֶךְ־יִשְׂרָאֵל֙ בְּהֵיכַ֣ל יְהוָ֔ה כַּֽאֲשֶׁ֖ר דִּבֶּ֥ר יְהוָֽה׃
+TOK: 0:וַיּוֹצֵ֣א 1:מִשָּׁ֗ם 2:אֶת־ 3:כָּל־ 4:אוֹצְרוֹת֙ 5:בֵּ֣ית 6:יְהוָ֔ה 7:וְאֽוֹצְר֖וֹת 8:בֵּ֣ית 9:הַמֶּ֑לֶךְ 10:וַיְקַצֵּ֞ץ 11:אֶת־ 12:כָּל־ 13:כְּלֵ֣י 14:הַזָּהָ֗ב 15:אֲשֶׁ֨ר 16:עָשָׂ֜ה 17:שְׁלֹמֹ֤ה 18:מֶֽלֶךְ־ 19:יִשְׂרָאֵל֙ 20:בְּהֵיכַ֣ל 21:יְהוָ֔ה 22:כַּֽאֲשֶׁ֖ר 23:דִּבֶּ֥ר 24:יְהוָֽה׃
+EN: As the#0 LORD#0 had#0 declared, Nebuchadnezzar also carried off all#0 the#1 treasures from the#2 house of#0 the#3 LORD#1 and#0 the#4 royal palace, and#1 he cut into pieces all#1 the#5 gold articles that Solomon king of#1 Israel had#1 made in the#6 temple of#2 the#7 LORD#2.
+g 0 = also carried off
+g 3 = all#0
+g 4 = the#1 treasures
+g 6 = of#0 the LORD
+g 7 = and#0
+g 8 = palace
+g 9 = the#4 royal
+g 10 = and#1 he cut into pieces
+g 12 = all#1
+g 13 = articles
+g 14 = the#5 gold
+g 15 = that
+g 16 = had#1 made
+g 17 = Solomon
+g 18 = king
+g 19 = of#1 Israel
+g 20 = in the temple
+g 21 = of#2 the LORD
+g 22 = As
+g 23 = had#0 declared
+g 24 = the#0 LORD
+g 1 = from
+g 5 = the#2 house
+s 2 11 = Direct-object markers without separate English wording.
+t Nebuchadnezzar = English supplies the king's name from the preceding context.
+
+@ 24:14
+HE: וְהִגְלָ֣ה אֶת־כָּל־יְ֠רוּשָׁלִַם וְֽאֶת־כָּל־הַשָּׂרִ֞ים וְאֵ֣ת׀ כָּל־גִּבּוֹרֵ֣י הַחַ֗יִל עשרה אֲלָפִים֙ גּוֹלֶ֔ה וְכָל־הֶחָרָ֖שׁ וְהַמַּסְגֵּ֑ר לֹ֣א נִשְׁאַ֔ר זוּלַ֖ת דַּלַּ֥ת עַם־הָאָֽרֶץ׃
+TOK: 0:וְהִגְלָ֣ה 1:אֶת־ 2:כָּל־ 3:יְ֠רוּשָׁלִַם 4:וְֽאֶת־ 5:כָּל־ 6:הַשָּׂרִ֞ים 7:וְאֵ֣ת׀ 8:כָּל־ 9:גִּבּוֹרֵ֣י 10:הַחַ֗יִל 11:עשרה 12:אֲלָפִים֙ 13:גּוֹלֶ֔ה 14:וְכָל־ 15:הֶחָרָ֖שׁ 16:וְהַמַּסְגֵּ֑ר 17:לֹ֣א 18:נִשְׁאַ֔ר 19:זוּלַ֖ת 20:דַּלַּ֥ת 21:עַם־ 22:הָאָֽרֶץ׃
+EN: He carried into exile all#0 Jerusalem—all#1 the#0 commanders and#0 mighty men of#0 valor, all#2 the#1 craftsmen and#1 metalsmiths—ten thousand captives in all#3. Only the#2 poorest people of#1 the#3 land remained.
+g 0 = He carried into exile
+g 2 = all#0
+g 3 = Jerusalem
+g 5 = all#1
+g 6 = the#0 commanders
+g 7 = and#0
+g 9 = mighty men
+g 10 = of#0 valor
+g 12 = thousand
+g 13 = captives
+g 14 = all#2
+g 15 = the#1 craftsmen
+g 16 = and#1 metalsmiths
+g 18 = remained
+g 19 = Only
+g 20 = the#2 poorest
+g 21 = people
+g 22 = of#1 the land
+g 11 = ten // Written עשרה; read עֲשֶׂרֶת, the construct numeral.
+s 1 = Direct-object marker without separate English wording.
+s 4 = The BSB starts an appositive list without separately rendering the conjunction and object marker.
+s 8 = English states all once for both commanders and mighty men.
+s 17 = The negation is built into the BSB's exceptive restatement with only.
+t in all = English states that the captive count is a total.
+
+@ 24:15
+HE: וַיֶּ֥גֶל אֶת־יְהוֹיָכִ֖ין בָּבֶ֑לָה וְאֶת־אֵ֣ם הַ֠מֶּלֶךְ וְאֶת־נְשֵׁ֨י הַמֶּ֜לֶךְ וְאֶת־סָרִיסָ֗יו וְאֵת֙ אולי הָאָ֔רֶץ הוֹלִ֛יךְ גּוֹלָ֥ה מִירוּשָׁלִַ֖ם בָּבֶֽלָה׃
+TOK: 0:וַיֶּ֥גֶל 1:אֶת־ 2:יְהוֹיָכִ֖ין 3:בָּבֶ֑לָה 4:וְאֶת־ 5:אֵ֣ם 6:הַ֠מֶּלֶךְ 7:וְאֶת־ 8:נְשֵׁ֨י 9:הַמֶּ֜לֶךְ 10:וְאֶת־ 11:סָרִיסָ֗יו 12:וְאֵת֙ 13:אולי 14:הָאָ֔רֶץ 15:הוֹלִ֛יךְ 16:גּוֹלָ֥ה 17:מִירוּשָׁלִַ֖ם 18:בָּבֶֽלָה׃
+EN: Nebuchadnezzar carried away Jehoiachin to#0 Babylon#0, as#0 well as#1 the#0 king’s mother, his#0 wives, his#1 officials, and the#1 leading men of the#2 land. He took them into exile from Jerusalem to#1 Babylon#1.
+g 2 = Jehoiachin
+g 3 = to#0 Babylon
+g 4 = as#0 well as
+g 5 = mother
+g 6 = the#0 king’s
+g 8 = wives
+g 9 = his#0
+g 11 = his#1 officials
+g 14 = of the land
+g 16 = into exile
+g 17 = from Jerusalem
+g 18 = to#1 Babylon
+g 0 = carried away
+g 12 = and
+g 13 = the#1 leading men // Written אולי; read אֵילֵי for the leading men.
+g 15 = He took
+s 1 7 10 = The object markers and list connectors have no separate English wording here.
+t Nebuchadnezzar = English names the continuing subject of carrying away.
+t them = English supplies the people just listed as the explicit object of taking.
+
+@ 24:16
+HE: וְאֵת֩ כָּל־אַנְשֵׁ֨י הַחַ֜יִל שִׁבְעַ֣ת אֲלָפִ֗ים וְהֶחָרָ֤שׁ וְהַמַּסְגֵּר֙ אֶ֔לֶף הַכֹּ֕ל גִּבּוֹרִ֖ים עֹשֵׂ֣י מִלְחָמָ֑ה וַיְבִיאֵ֧ם מֶֽלֶךְ־בָּבֶ֛ל גּוֹלָ֖ה בָּבֶֽלָה׃
+TOK: 0:וְאֵת֩ 1:כָּל־ 2:אַנְשֵׁ֨י 3:הַחַ֜יִל 4:שִׁבְעַ֣ת 5:אֲלָפִ֗ים 6:וְהֶחָרָ֤שׁ 7:וְהַמַּסְגֵּר֙ 8:אֶ֔לֶף 9:הַכֹּ֕ל 10:גִּבּוֹרִ֖ים 11:עֹשֵׂ֣י 12:מִלְחָמָ֑ה 13:וַיְבִיאֵ֧ם 14:מֶֽלֶךְ־ 15:בָּבֶ֛ל 16:גּוֹלָ֖ה 17:בָּבֶֽלָה׃
+EN: The king of#0 Babylon#0 also brought into exile to Babylon#1 all#0 seven thousand#0 men of#1 valor and#0 a thousand#1 craftsmen and#1 metalsmiths—all#1 strong and#2 fit for battle.
+g 1 = all#0
+g 2 = men
+g 3 = of#1 valor
+g 4 = seven
+g 5 = thousand#0
+g 7 = and#1 metalsmiths
+g 9 = all#1
+g 10 = strong
+g 12 = for battle
+g 13 = also brought
+g 14 = The king
+g 15 = of#0 Babylon
+g 16 = into exile
+g 17 = to Babylon
+g 6 = and#0 + craftsmen
+g 8 = a thousand
+g 11 = fit
+s 0 = The coordinated object construction is implicit in the English repositioned list.
+t and#2 = English joins the two descriptions of strength and fitness.
+
+@ 24:17
+HE: וַיַּמְלֵ֧ךְ מֶֽלֶךְ־בָּבֶ֛ל אֶת־מַתַּנְיָ֥ה דֹד֖וֹ תַּחְתָּ֑יו וַיַּסֵּ֥ב אֶת־שְׁמ֖וֹ צִדְקִיָּֽהוּ׃
+TOK: 0:וַיַּמְלֵ֧ךְ 1:מֶֽלֶךְ־ 2:בָּבֶ֛ל 3:אֶת־ 4:מַתַּנְיָ֥ה 5:דֹד֖וֹ 6:תַּחְתָּ֑יו 7:וַיַּסֵּ֥ב 8:אֶת־ 9:שְׁמ֖וֹ 10:צִדְקִיָּֽהוּ׃
+EN: Then the king#0 of Babylon made Mattaniah, Jehoiachin’s uncle, king#1 in his#0 place and changed his#1 name to Zedekiah.
+g 2 = of Babylon
+g 6 = in his place
+g 7 = and changed
+g 9 = his#1 name
+g 10 = to Zedekiah
+g 0 = Then + made + king#1
+g 1 = the king
+g 4 = Mattaniah
+g 5 = uncle
+s 3 8 = Direct-object markers without separate English wording.
+t Jehoiachin’s = English names the referent of the kinship suffix.
+
+@ 24:18
+HE: בֶּן־עֶשְׂרִ֨ים וְאַחַ֤ת שָׁנָה֙ צִדְקִיָּ֣הוּ בְמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ חמיטל בַּֽת־יִרְמְיָ֖הוּ מִלִּבְנָֽה׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וְאַחַ֤ת 3:שָׁנָה֙ 4:צִדְקִיָּ֣הוּ 5:בְמָלְכ֔וֹ 6:וְאַחַ֤ת 7:עֶשְׂרֵה֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:חמיטל 14:בַּֽת־ 15:יִרְמְיָ֖הוּ 16:מִלִּבְנָֽה׃
+EN: Zedekiah was#0 twenty-one years#0 old when he#0 became king, and he#1 reigned in Jerusalem eleven years#1. His mother’s name was#1 Hamutal daughter of Jeremiah; she was#2 from Libnah.
+g 4 = Zedekiah
+g 5 = when he became king
+g 8 = years#1
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 14 = daughter
+g 15 = of Jeremiah
+g 1 2 = twenty-one
+g 3 = years#0
+g 6 7 = and + eleven
+g 9 = he#1 reigned
+g 13 = Hamutal // Written חמיטל; read חֲמוּטַל, matching the printed name.
+g 16 = from Libnah
+s 0 = The Hebrew age expression son of has no separate English wording.
+t old = English completes the age expression.
+t was#0 = English supplies a copula before the age.
+t was#1 = English supplies a copula identifying the mother.
+t was#2 = English supplies a copula in the place-of-origin clause.
+t she = English supplies a subject for the place-of-origin clause.
+
+@ 24:19
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה יְהוֹיָקִֽים׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשָׂ֖ה 7:יְהוֹיָקִֽים׃
+EN: And Zedekiah did evil in the#0 sight of the#1 LORD, just as Jehoiakim had done.
+g 0 = And + did
+g 1 = evil
+g 2 = in the sight
+g 3 = of the LORD
+g 6 = had done
+g 7 = Jehoiakim
+g 4 5 = just as
+t Zedekiah = English supplies the king's name from the preceding context.
+
+@ 24:20
+HE: כִּ֣י׀ עַל־אַ֣ף יְהוָ֗ה הָיְתָ֤ה בִירוּשָׁלִַ֙ם֙ וּבִ֣יהוּדָ֔ה עַד־הִשְׁלִכ֥וֹ אֹתָ֖ם מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ בְּמֶ֥לֶךְ בָּבֶֽל׃
+TOK: 0:כִּ֣י׀ 1:עַל־ 2:אַ֣ף 3:יְהוָ֗ה 4:הָיְתָ֤ה 5:בִירוּשָׁלִַ֙ם֙ 6:וּבִ֣יהוּדָ֔ה 7:עַד־ 8:הִשְׁלִכ֥וֹ 9:אֹתָ֖ם 10:מֵעַ֣ל 11:פָּנָ֑יו 12:וַיִּמְרֹ֥ד 13:צִדְקִיָּ֖הוּ 14:בְּמֶ֥לֶךְ 15:בָּבֶֽל׃
+EN: For because of#0 the#0 anger of#1 the#1 LORD, all this happened in Jerusalem and Judah, until He finally banished them from His presence.  And Zedekiah also rebelled against the#2 king of#2 Babylon.
+g 0 = For
+g 3 = of#1 the LORD
+g 4 = happened
+g 5 = in Jerusalem
+g 6 = and Judah
+g 7 = until
+g 8 = He finally banished
+g 9 = them
+g 10 = from
+g 11 = His presence
+g 14 = against the king
+g 15 = of#2 Babylon
+g 1 = because of
+g 2 = the#0 anger
+g 12 = And + rebelled
+g 13 = Zedekiah
+t all this = English supplies a collective subject referring to the calamity.
+t also = English marks the rebellion as additional to the preceding events.

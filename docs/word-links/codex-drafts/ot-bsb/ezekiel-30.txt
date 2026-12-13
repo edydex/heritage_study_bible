@@ -1,0 +1,503 @@
+# Old Testament BSB review: Ezekiel 30
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 30:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Again the#0 word of the#1 LORD came to me, saying,
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+g 0 = Again + came
+g 1 = the#0 word
+
+@ 30:2
+HE: בֶּן־אָדָ֕ם הִנָּבֵא֙ וְאָ֣מַרְתָּ֔ כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה הֵילִ֖ילוּ הָ֥הּ לַיּֽוֹם׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:הִנָּבֵא֙ 3:וְאָ֣מַרְתָּ֔ 4:כֹּ֥ה 5:אָמַ֖ר 6:אֲדֹנָ֣י 7:יְהוִ֑ה 8:הֵילִ֖ילוּ 9:הָ֥הּ 10:לַיּֽוֹם׃
+EN: “Son of man, prophesy and declare that#0 this is what the Lord GOD says:  Wail, ‘Alas for that#1 day!’
+g 0 = Son
+g 1 = of man
+g 2 = prophesy
+g 3 = and declare
+g 5 = says
+g 6 = the Lord
+g 7 = GOD
+g 8 = Wail
+g 9 = Alas
+g 10 = for that day
+g 4 = this is what
+t that#0 = BSB supplies a conjunction to introduce the speech after declare.
+
+@ 30:3
+HE: כִּֽי־קָר֣וֹב י֔וֹם וְקָר֥וֹב י֖וֹם לַֽיהוָ֑ה י֣וֹם עָנָ֔ן עֵ֥ת גּוֹיִ֖ם יִֽהְיֶֽה׃
+TOK: 0:כִּֽי־ 1:קָר֣וֹב 2:י֔וֹם 3:וְקָר֥וֹב 4:י֖וֹם 5:לַֽיהוָ֑ה 6:י֣וֹם 7:עָנָ֔ן 8:עֵ֥ת 9:גּוֹיִ֖ם 10:יִֽהְיֶֽה׃
+EN: For the#0 day#0 is#0 near#0, the#1 Day of#0 the#2 LORD is#1 near#1. It will be a#0 day#1 of#1 clouds, a#1 time of#2 doom for the#3 nations.
+g 0 = For
+g 1 = near#0
+g 2 = the#0 day
+g 4 = the#1 Day
+g 5 = of#0 the LORD
+g 6 = a#0 day
+g 7 = of#1 clouds
+g 8 = a#1 time
+g 9 = for the nations
+g 10 = It will be
+t is#0 = BSB supplies a present copula for the first statement that the day is near.
+g 3 = near#1
+t is#1 = BSB supplies the copula in the repeated description of the LORD's day.
+t of#2 doom = BSB identifies the nature of the appointed time. Its footnote notes the Hebrew has no separate doom noun.
+
+@ 30:4
+HE: וּבָאָ֥ה חֶ֙רֶב֙ בְּמִצְרַ֔יִם וְהָיְתָ֤ה חַלְחָלָה֙ בְּכ֔וּשׁ בִּנְפֹ֥ל חָלָ֖ל בְּמִצְרָ֑יִם וְלָקְח֣וּ הֲמוֹנָ֔הּ וְנֶהֶרְס֖וּ יְסוֹדֹתֶֽיהָ׃
+TOK: 0:וּבָאָ֥ה 1:חֶ֙רֶב֙ 2:בְּמִצְרַ֔יִם 3:וְהָיְתָ֤ה 4:חַלְחָלָה֙ 5:בְּכ֔וּשׁ 6:בִּנְפֹ֥ל 7:חָלָ֖ל 8:בְּמִצְרָ֑יִם 9:וְלָקְח֣וּ 10:הֲמוֹנָ֔הּ 11:וְנֶהֶרְס֖וּ 12:יְסוֹדֹתֶֽיהָ׃
+EN: A sword will#0 come against Egypt#0, and#0 there will#1 be anguish in#0 Cush when the slain fall in#1 Egypt#1, its#0 wealth is taken away, and#1 its#1 foundations are torn down.
+g 0 = will#0 come
+g 1 = A sword
+g 2 = against Egypt
+g 5 = in#0 Cush
+g 8 = in#1 Egypt
+g 9 = is taken away
+g 10 = its#0 wealth
+g 11 = and#1 + are torn down
+g 12 = its#1 foundations
+g 3 = and#0 there will be
+g 4 = anguish
+g 6 = when + fall
+g 7 = the slain
+
+@ 30:5
+HE: כּ֣וּשׁ וּפ֤וּט וְלוּד֙ וְכָל־הָעֶ֣רֶב וְכ֔וּב וּבְנֵ֖י אֶ֣רֶץ הַבְּרִ֑ית אִתָּ֖ם בַּחֶ֥רֶב יִפֹּֽלוּ׃
+TOK: 0:כּ֣וּשׁ 1:וּפ֤וּט 2:וְלוּד֙ 3:וְכָל־ 4:הָעֶ֣רֶב 5:וְכ֔וּב 6:וּבְנֵ֖י 7:אֶ֣רֶץ 8:הַבְּרִ֑ית 9:אִתָּ֖ם 10:בַּחֶ֥רֶב 11:יִפֹּֽלוּ׃
+EN: Cush, Put, and#0 Lud, and#1 all the#0 various peoples, as#0 well as#1 Libya and#2 the#1 men of the#2 covenant land, will fall with Egypt by the#3 sword.
+g 0 = Cush
+g 1 = Put
+g 2 = and#0 Lud
+g 3 = and#1 all
+g 4 = the#0 various peoples
+g 6 = and#2 the men
+g 10 = by the sword
+g 11 = will fall
+g 5 = as well as
+t Libya = BSB prints the alternative geographical identification, corresponding to the Greek Libyans in the variant register. The written proper name is Cub.
+g 7 = of the + land
+g 8 = covenant
+g 9 = with
+t Egypt = BSB names the country referred to in the Hebrew by a plural prepositional pronoun.
+
+@ 30:6
+HE: כֹּ֚ה אָמַ֣ר יְהוָ֔ה וְנָֽפְלוּ֙ סֹמְכֵ֣י מִצְרַ֔יִם וְיָרַ֖ד גְּא֣וֹן עֻזָּ֑הּ מִמִּגְדֹּ֣ל סְוֵנֵ֗ה בַּחֶ֙רֶב֙ יִפְּלוּ־בָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:כֹּ֚ה 1:אָמַ֣ר 2:יְהוָ֔ה 3:וְנָֽפְלוּ֙ 4:סֹמְכֵ֣י 5:מִצְרַ֔יִם 6:וְיָרַ֖ד 7:גְּא֣וֹן 8:עֻזָּ֑הּ 9:מִמִּגְדֹּ֣ל 10:סְוֵנֵ֗ה 11:בַּחֶ֙רֶב֙ 12:יִפְּלוּ־ 13:בָ֔הּ 14:נְאֻ֖ם 15:אֲדֹנָ֥י 16:יְהוִֽה׃
+EN: For this is what the#0 LORD says:   The allies of Egypt will#0 fall#0, and her#0 proud strength will#1 collapse. From Migdol to Syene they will#2 fall#1 by the#1 sword within her#1, declares the#2 Lord GOD.
+g 1 = says
+g 2 = the#0 LORD
+g 3 = will#0 fall
+g 4 = The allies
+g 5 = of Egypt
+g 6 = and + will#1 collapse
+g 7 = proud
+g 8 = her#0 + strength
+g 9 = From Migdol
+g 11 = by the sword
+g 12 = they will fall
+g 13 = within her
+g 14 = declares
+g 15 = the#2 Lord
+g 16 = GOD
+g 0 = this is what
+t For = BSB supplies the discourse connector introducing the declaration. Hebrew starts directly with the speaking formula.
+g 10 = Syene
+t to = BSB makes the second endpoint of the range explicit. Hebrew gives the name directly after the starting point.
+
+@ 30:7
+HE: וְנָשַׁ֕מּוּ בְּת֖וֹךְ אֲרָצ֣וֹת נְשַׁמּ֑וֹת וְעָרָ֕יו בְּתוֹךְ־עָרִ֥ים נַחֲרָב֖וֹת תִּֽהְיֶֽינָה׃
+TOK: 0:וְנָשַׁ֕מּוּ 1:בְּת֖וֹךְ 2:אֲרָצ֣וֹת 3:נְשַׁמּ֑וֹת 4:וְעָרָ֕יו 5:בְּתוֹךְ־ 6:עָרִ֥ים 7:נַחֲרָב֖וֹת 8:תִּֽהְיֶֽינָה׃
+EN: They will#0 be desolate#0 among#0 desolate#1 lands, and their cities#0 will#1 lie among#1 ruined cities#1.
+g 0 = They will be desolate
+g 1 = among#0
+g 2 = lands
+g 3 = desolate#1
+g 4 = and their cities
+g 5 = among#1
+g 6 = cities#1
+g 7 = ruined
+g 8 = will#1 lie
+
+@ 30:8
+HE: וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהוָ֑ה בְּתִתִּי־אֵ֣שׁ בְּמִצְרַ֔יִם וְנִשְׁבְּר֖וּ כָּל־עֹזְרֶֽיהָ׃
+TOK: 0:וְיָדְע֖וּ 1:כִּֽי־ 2:אֲנִ֣י 3:יְהוָ֑ה 4:בְּתִתִּי־ 5:אֵ֣שׁ 6:בְּמִצְרַ֔יִם 7:וְנִשְׁבְּר֖וּ 8:כָּל־ 9:עֹזְרֶֽיהָ׃
+EN: Then they will know that I#0 am the LORD when I#1 set fire to Egypt and all her helpers are shattered.
+g 0 = Then they will know
+g 1 = that
+g 2 = I#0
+g 4 = when I set
+g 5 = fire
+g 6 = to Egypt
+g 7 = and + are shattered
+g 8 = all
+g 9 = her helpers
+g 3 = the LORD
+t am = BSB supplies the copula for the divine recognition formula.
+
+@ 30:9
+HE: בַּיּ֣וֹם הַה֗וּא יֵצְא֨וּ מַלְאָכִ֤ים מִלְּפָנַי֙ בַּצִּ֔ים לְהַחֲרִ֖יד אֶת־כּ֣וּשׁ בֶּ֑טַח וְהָיְתָ֨ה חַלְחָלָ֤ה בָהֶם֙ בְּי֣וֹם מִצְרַ֔יִם כִּ֥י הִנֵּ֖ה בָּאָֽה׃
+TOK: 0:בַּיּ֣וֹם 1:הַה֗וּא 2:יֵצְא֨וּ 3:מַלְאָכִ֤ים 4:מִלְּפָנַי֙ 5:בַּצִּ֔ים 6:לְהַחֲרִ֖יד 7:אֶת־ 8:כּ֣וּשׁ 9:בֶּ֑טַח 10:וְהָיְתָ֨ה 11:חַלְחָלָ֤ה 12:בָהֶם֙ 13:בְּי֣וֹם 14:מִצְרַ֔יִם 15:כִּ֥י 16:הִנֵּ֖ה 17:בָּאָֽה׃
+EN: On that day#0 messengers will#0 go out#0 from Me in ships to frighten Cush out#1 of#0 complacency. Anguish will#1 come upon them on the day#1 of#1 Egypt’s doom. For it is indeed coming.
+g 0 = On + day#0
+g 1 = that
+g 2 = will#0 go out
+g 3 = messengers
+g 4 = from Me
+g 5 = in ships
+g 6 = to frighten
+g 8 = Cush
+g 9 = out#1 of complacency
+g 10 = will#1 come
+g 11 = Anguish
+g 12 = upon them
+g 13 = on the day
+g 14 = of#1 Egypt’s
+g 15 = For
+s 7 = Hebrew marks Cush as the definite direct object of frighten. BSB places the name after the verb.
+t doom = BSB names the disaster occurring on Egypt's day. Its footnote gives the Hebrew phrase without this noun.
+g 16 = indeed
+g 17 = it is + coming
+
+@ 30:10
+HE: כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה וְהִשְׁבַּתִּי֙ אֶת־הֲמ֣וֹן מִצְרַ֔יִם בְּיַ֖ד נְבוּכַדְרֶאצַּ֥ר מֶלֶךְ־בָּבֶֽל׃
+TOK: 0:כֹּ֥ה 1:אָמַ֖ר 2:אֲדֹנָ֣י 3:יְהוִ֑ה 4:וְהִשְׁבַּתִּי֙ 5:אֶת־ 6:הֲמ֣וֹן 7:מִצְרַ֔יִם 8:בְּיַ֖ד 9:נְבוּכַדְרֶאצַּ֥ר 10:מֶלֶךְ־ 11:בָּבֶֽל׃
+EN: This is what the#0 Lord GOD says:   I will put an end to the#1 hordes of#0 Egypt by the#2 hand of#1 Nebuchadnezzar king of#2 Babylon.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 7 = of#0 Egypt
+g 8 = by the hand
+g 9 = of#1 Nebuchadnezzar
+g 10 = king
+g 11 = of#2 Babylon
+g 4 = I will put an end to
+s 5 = Hebrew marks the hordes as the definite direct object. BSB uses the put-an-end-to construction.
+g 6 = the#1 hordes
+
+@ 30:11
+HE: ה֠וּא וְעַמּ֤וֹ אִתּוֹ֙ עָרִיצֵ֣י גוֹיִ֔ם מֽוּבָאִ֖ים לְשַׁחֵ֣ת הָאָ֑רֶץ וְהֵרִ֤יקוּ חַרְבוֹתָם֙ עַל־מִצְרַ֔יִם וּמָלְא֥וּ אֶת־הָאָ֖רֶץ חָלָֽל׃
+TOK: 0:ה֠וּא 1:וְעַמּ֤וֹ 2:אִתּוֹ֙ 3:עָרִיצֵ֣י 4:גוֹיִ֔ם 5:מֽוּבָאִ֖ים 6:לְשַׁחֵ֣ת 7:הָאָ֑רֶץ 8:וְהֵרִ֤יקוּ 9:חַרְבוֹתָם֙ 10:עַל־ 11:מִצְרַ֔יִם 12:וּמָלְא֥וּ 13:אֶת־ 14:הָאָ֖רֶץ 15:חָלָֽל׃
+EN: He and#0 his people with#0 him, the#0 most ruthless of the#1 nations, will#0 be brought in to destroy the#2 land#0. They will#1 draw their swords against Egypt and#1 fill the#3 land#1 with#1 the#4 slain.
+g 0 = He
+g 1 = and#0 his people
+g 2 = with#0 him
+g 3 = the#0 most ruthless
+g 4 = of the nations
+g 5 = will#0 be brought in
+g 6 = to destroy
+g 7 = the#2 land
+g 8 = They will draw
+g 9 = their swords
+g 10 = against
+g 11 = Egypt
+g 12 = and#1 fill
+g 14 = the#3 land
+g 15 = with#1 the slain
+s 13 = Hebrew marks the land as the definite direct object. BSB positions it after fill.
+
+@ 30:12
+HE: וְנָתַתִּ֤י יְאֹרִים֙ חָֽרָבָ֔ה וּמָכַרְתִּ֥י אֶת־הָאָ֖רֶץ בְּיַד־רָעִ֑ים וַהֲשִׁמֹּתִ֞י אֶ֤רֶץ וּמְלֹאָהּ֙ בְּיַד־זָרִ֔ים אֲנִ֥י יְהוָ֖ה דִּבַּֽרְתִּי׃
+TOK: 0:וְנָתַתִּ֤י 1:יְאֹרִים֙ 2:חָֽרָבָ֔ה 3:וּמָכַרְתִּ֥י 4:אֶת־ 5:הָאָ֖רֶץ 6:בְּיַד־ 7:רָעִ֑ים 8:וַהֲשִׁמֹּתִ֞י 9:אֶ֤רֶץ 10:וּמְלֹאָהּ֙ 11:בְּיַד־ 12:זָרִ֔ים 13:אֲנִ֥י 14:יְהוָ֖ה 15:דִּבַּֽרְתִּי׃
+EN: I#0 will#0 make the#0 streams dry up and#0 sell the#1 land#0 to the#2 wicked. By the#3 hands of foreigners I#1 will#1 bring desolation upon the#4 land#1 and#1 everything in it. I#2, the#5 LORD, have spoken.
+g 0 = I#0 will make
+g 1 = the#0 streams
+g 2 = dry up
+g 3 = and#0 sell
+g 5 = the#1 land
+g 6 = to
+g 7 = the#2 wicked
+g 8 = I#1 will bring desolation
+g 9 = upon the land
+g 10 = and#1 everything in it
+g 11 = By the hands
+g 12 = of foreigners
+g 13 = I#2
+g 14 = the#5 LORD
+g 15 = have spoken
+s 4 = Hebrew marks the land as the definite direct object. BSB places it after sell.
+
+@ 30:13
+HE: כֹּֽה־אָמַ֞ר אֲדֹנָ֣י יְהוִ֗ה וְהַאֲבַדְתִּ֨י גִלּוּלִ֜ים וְהִשְׁבַּתִּ֤י אֱלִילִים֙ מִנֹּ֔ף וְנָשִׂ֥יא מֵאֶֽרֶץ־מִצְרַ֖יִם לֹ֣א יִֽהְיֶה־ע֑וֹד וְנָתַתִּ֥י יִרְאָ֖ה בְּאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:כֹּֽה־ 1:אָמַ֞ר 2:אֲדֹנָ֣י 3:יְהוִ֗ה 4:וְהַאֲבַדְתִּ֨י 5:גִלּוּלִ֜ים 6:וְהִשְׁבַּתִּ֤י 7:אֱלִילִים֙ 8:מִנֹּ֔ף 9:וְנָשִׂ֥יא 10:מֵאֶֽרֶץ־ 11:מִצְרַ֖יִם 12:לֹ֣א 13:יִֽהְיֶה־ 14:ע֑וֹד 15:וְנָתַתִּ֥י 16:יִרְאָ֖ה 17:בְּאֶ֥רֶץ 18:מִצְרָֽיִם׃
+EN: This is what the#0 Lord GOD says:   I#0 will#0 destroy the#1 idols and#0 put an end to the#2 images in#0 Memphis. There will#1 no longer be a prince in#1 Egypt, and#1 I#1 will#2 instill fear in#2 that land.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = I#0 will destroy
+g 5 = the#1 idols
+g 8 = in#0 Memphis
+g 9 = a prince
+g 10 11 = in#1 Egypt
+g 14 = longer
+g 15 = and#1 I will instill
+g 16 = fear
+g 6 = and#0 put an end to
+g 7 = the#2 images
+g 12 = no
+g 13 = There will + be
+g 17 = in#2 + land
+g 18 = that
+
+@ 30:14
+HE: וַהֲשִׁמֹּתִי֙ אֶת־פַּתְר֔וֹס וְנָתַ֥תִּי אֵ֖שׁ בְּצֹ֑עַן וְעָשִׂ֥יתִי שְׁפָטִ֖ים בְּנֹֽא׃
+TOK: 0:וַהֲשִׁמֹּתִי֙ 1:אֶת־ 2:פַּתְר֔וֹס 3:וְנָתַ֥תִּי 4:אֵ֖שׁ 5:בְּצֹ֑עַן 6:וְעָשִׂ֥יתִי 7:שְׁפָטִ֖ים 8:בְּנֹֽא׃
+EN: I will lay waste Pathros, set fire to Zoan, and execute judgment on Thebes.
+g 0 = I will lay waste
+g 2 = Pathros
+g 3 = set
+g 4 = fire
+g 5 = to Zoan
+g 6 = and execute
+g 7 = judgment
+g 8 = on Thebes
+s 1 = Hebrew marks Pathros as the definite direct object. BSB puts the place directly after the waste verb.
+
+@ 30:15
+HE: וְשָׁפַכְתִּ֣י חֲמָתִ֔י עַל־סִ֖ין מָע֣וֹז מִצְרָ֑יִם וְהִכְרַתִּ֖י אֶת־הֲמ֥וֹן נֹֽא׃
+TOK: 0:וְשָׁפַכְתִּ֣י 1:חֲמָתִ֔י 2:עַל־ 3:סִ֖ין 4:מָע֣וֹז 5:מִצְרָ֑יִם 6:וְהִכְרַתִּ֖י 7:אֶת־ 8:הֲמ֥וֹן 9:נֹֽא׃
+EN: I will pour out My wrath on Pelusium, the#0 stronghold of#0 Egypt, and cut off the#1 crowds of#1 Thebes.
+g 0 = I will pour out
+g 1 = My wrath
+g 2 = on
+g 3 = Pelusium
+g 4 = the#0 stronghold
+g 5 = of#0 Egypt
+g 6 = and cut off
+g 8 = the#1 crowds
+g 9 = of#1 Thebes
+s 7 = Hebrew marks the crowds as the definite direct object. BSB places the phrase after cut off.
+
+@ 30:16
+HE: וְנָתַ֤תִּי אֵשׁ֙ בְּמִצְרַ֔יִם ח֤וּל תחיל סִ֔ין וְנֹ֖א תִּהְיֶ֣ה לְהִבָּקֵ֑עַ וְנֹ֖ף צָרֵ֥י יוֹמָֽם׃
+TOK: 0:וְנָתַ֤תִּי 1:אֵשׁ֙ 2:בְּמִצְרַ֔יִם 3:ח֤וּל 4:תחיל 5:סִ֔ין 6:וְנֹ֖א 7:תִּהְיֶ֣ה 8:לְהִבָּקֵ֑עַ 9:וְנֹ֖ף 10:צָרֵ֥י 11:יוֹמָֽם׃
+EN: I will#0 set fire to Egypt, Pelusium will#1 writhe in anguish, Thebes will#2 be split open, and Memphis will#3 face daily distress.
+g 0 = I will set
+g 1 = fire
+g 2 = to Egypt
+g 3 4 = will#1 writhe in anguish
+g 5 = Pelusium
+g 6 = Thebes
+g 7 = will#2 be
+g 8 = split open
+g 9 = and Memphis
+g 10 = distress
+g 11 = daily
+t will#3 face = BSB adds an explicit predicate for Memphis' daily distress. The Hebrew gives the nominal description.
+
+@ 30:17
+HE: בַּח֥וּרֵי אָ֛וֶן וּפִי־בֶ֖סֶת בַּחֶ֣רֶב יִפֹּ֑לוּ וְהֵ֖נָּה בַּשְּׁבִ֥י תֵלַֽכְנָה׃
+TOK: 0:בַּח֥וּרֵי 1:אָ֛וֶן 2:וּפִי־ 3:בֶ֖סֶת 4:בַּחֶ֣רֶב 5:יִפֹּ֑לוּ 6:וְהֵ֖נָּה 7:בַּשְּׁבִ֥י 8:תֵלַֽכְנָה׃
+EN: The young men of On and#0 Pi-beseth will#0 fall by the sword, and#1 those cities will#1 go into captivity.
+g 0 = The young men
+g 1 = of On
+g 2 3 = and#0 Pi-beseth
+g 4 = by the sword
+g 5 = will#0 fall
+g 7 = into captivity
+g 8 = will#1 go
+g 6 = and#1 those
+t cities = BSB specifies the feminine plural referent as the named cities. The Hebrew has an independent pronoun.
+
+@ 30:18
+HE: וּבִֽתְחַפְנְחֵס֙ חָשַׂ֣ךְ הַיּ֔וֹם בְּשִׁבְרִי־שָׁם֙ אֶת־מֹט֣וֹת מִצְרַ֔יִם וְנִשְׁבַּת־בָּ֖הּ גְּא֣וֹן עֻזָּ֑הּ הִ֚יא עָנָ֣ן יְכַסֶּ֔נָּה וּבְנוֹתֶ֖יהָ בַּשְּׁבִ֥י תֵלַֽכְנָה׃
+TOK: 0:וּבִֽתְחַפְנְחֵס֙ 1:חָשַׂ֣ךְ 2:הַיּ֔וֹם 3:בְּשִׁבְרִי־ 4:שָׁם֙ 5:אֶת־ 6:מֹט֣וֹת 7:מִצְרַ֔יִם 8:וְנִשְׁבַּת־ 9:בָּ֖הּ 10:גְּא֣וֹן 11:עֻזָּ֑הּ 12:הִ֚יא 13:עָנָ֣ן 14:יְכַסֶּ֔נָּה 15:וּבְנוֹתֶ֖יהָ 16:בַּשְּׁבִ֥י 17:תֵלַֽכְנָה׃
+EN: The day will#0 be darkened in Tahpanhes when I break the yoke of Egypt and#0 her#0 proud strength comes to an end. A cloud will#1 cover her#1, and#1 her#2 daughters will#2 go into captivity.
+g 0 = in Tahpanhes
+g 1 = will#0 be darkened
+g 2 = The day
+g 3 = when I break
+g 6 = the yoke
+g 7 = of Egypt
+g 10 = proud
+g 11 = her#0 + strength
+g 13 = A cloud
+g 14 = will#1 cover her
+g 15 = and#1 her daughters
+g 16 = into captivity
+g 17 = will#2 go
+s 4 = The place of the breaking is already established at the opening with Tahpanhes. BSB leaves the separate “there” implicit.
+s 5 = Hebrew marks the yoke as the direct object. English puts the noun phrase after break.
+g 8 = and#0 + comes to an end
+s 9 = English leaves the second place pronoun implicit when it states that the strength of the city has ended.
+s 12 = The reference to the cloud's target is expressed once by the object suffix on the following verb.
+
+@ 30:19
+HE: וְעָשִׂ֥יתִי שְׁפָטִ֖ים בְּמִצְרָ֑יִם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְעָשִׂ֥יתִי 1:שְׁפָטִ֖ים 2:בְּמִצְרָ֑יִם 3:וְיָדְע֖וּ 4:כִּֽי־ 5:אֲנִ֥י 6:יְהוָֽה׃
+EN: So I#0 will#0 execute judgment on Egypt, and they will#1 know that I#1 am the LORD.”
+g 0 = So I will execute
+g 1 = judgment
+g 2 = on Egypt
+g 3 = and they will know
+g 4 = that
+g 5 = I#1
+g 6 = the LORD
+t am = BSB supplies a copula before the divine name in the recognition formula.
+
+@ 30:20
+HE: וַיְהִ֗י בְּאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה בָּֽרִאשׁ֖וֹן בְּשִׁבְעָ֣ה לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֗י 1:בְּאַחַ֤ת 2:עֶשְׂרֵה֙ 3:שָׁנָ֔ה 4:בָּֽרִאשׁ֖וֹן 5:בְּשִׁבְעָ֣ה 6:לַחֹ֑דֶשׁ 7:הָיָ֥ה 8:דְבַר־ 9:יְהוָ֖ה 10:אֵלַ֥י 11:לֵאמֹֽר׃
+EN: In the#0 eleventh year, on the#1 seventh day of#0 the#2 first month, the#3 word of#1 the#4 LORD came to me, saying,
+g 1 2 = In the eleventh
+g 3 = year
+g 7 = came
+g 8 = the#3 word
+g 9 = of#1 the LORD
+g 10 = to me
+g 11 = saying
+s 0 = Hebrew frames the date with a discourse verb. BSB opens with the date itself.
+g 4 = the#2 first
+g 5 = on the seventh day
+g 6 = of#0 + month
+
+@ 30:21
+HE: בֶּן־אָדָ֕ם אֶת־זְר֛וֹעַ פַּרְעֹ֥ה מֶֽלֶךְ־מִצְרַ֖יִם שָׁבָ֑רְתִּי וְהִנֵּ֣ה לֹֽא־חֻ֠בְּשָׁה לָתֵ֨ת רְפֻא֜וֹת לָשׂ֥וּם חִתּ֛וּל לְחָבְשָׁ֥הּ לְחָזְקָ֖הּ לִתְפֹּ֥שׂ בֶּחָֽרֶב׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:אֶת־ 3:זְר֛וֹעַ 4:פַּרְעֹ֥ה 5:מֶֽלֶךְ־ 6:מִצְרַ֖יִם 7:שָׁבָ֑רְתִּי 8:וְהִנֵּ֣ה 9:לֹֽא־ 10:חֻ֠בְּשָׁה 11:לָתֵ֨ת 12:רְפֻא֜וֹת 13:לָשׂ֥וּם 14:חִתּ֛וּל 15:לְחָבְשָׁ֥הּ 16:לְחָזְקָ֖הּ 17:לִתְפֹּ֥שׂ 18:בֶּחָֽרֶב׃
+EN: “Son of#0 man, I have broken the#0 arm of#1 Pharaoh king of#2 Egypt. See, it has not been bound up for#0 healing, or splinted for#1 strength to hold the#1 sword.
+g 0 = Son
+g 1 = of#0 man
+g 3 = the#0 arm
+g 4 = of#1 Pharaoh
+g 5 = king
+g 6 = of#2 Egypt
+g 7 = I have broken
+g 8 = See
+g 16 = for#1 strength
+g 17 = to hold
+g 18 = the#1 sword
+s 2 = Hebrew marks the arm as a definite direct object. English puts it after broken.
+g 9 = not
+g 10 = it has + been bound up
+g 11 = for#0
+g 12 = healing
+t or = English coordinates the two kinds of treatment under the first negation. Hebrew gives a separate action.
+g 13 14 = splinted
+s 15 = BSB expresses the result of the second binding with the splinting itself. The earlier binding verb is already aligned separately.
+
+@ 30:22
+HE: לָכֵ֞ן כֹּה־אָמַ֣ר׀ אֲדֹנָ֣י יְהֹוִ֗ה הִנְנִי֙ אֶל־פַּרְעֹ֣ה מֶֽלֶךְ־מִצְרַ֔יִם וְשָֽׁבַרְתִּי֙ אֶת־זְרֹ֣עֹתָ֔יו אֶת־הַחֲזָקָ֖ה וְאֶת־הַנִּשְׁבָּ֑רֶת וְהִפַּלְתִּ֥י אֶת־הַחֶ֖רֶב מִיָּדֽוֹ׃
+TOK: 0:לָכֵ֞ן 1:כֹּה־ 2:אָמַ֣ר׀ 3:אֲדֹנָ֣י 4:יְהֹוִ֗ה 5:הִנְנִי֙ 6:אֶל־ 7:פַּרְעֹ֣ה 8:מֶֽלֶךְ־ 9:מִצְרַ֔יִם 10:וְשָֽׁבַרְתִּי֙ 11:אֶת־ 12:זְרֹ֣עֹתָ֔יו 13:אֶת־ 14:הַחֲזָקָ֖ה 15:וְאֶת־ 16:הַנִּשְׁבָּ֑רֶת 17:וְהִפַּלְתִּ֥י 18:אֶת־ 19:הַחֶ֖רֶב 20:מִיָּדֽוֹ׃
+EN: Therefore this is what the#0 Lord GOD says: Behold, I#0 am against Pharaoh king of Egypt. I#1 will#0 break his#0 arms, both the#1 strong one#0 and#0 the#2 one#1 already broken, and#1 will#1 make the#3 sword fall from his#1 hand.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 7 = Pharaoh
+g 8 = king
+g 9 = of Egypt
+g 10 = I#1 will break
+g 12 = his#0 arms
+g 20 = from his hand
+g 5 = Behold + I#0
+t am = BSB supplies the copula in the challenge addressed to Pharaoh.
+g 6 = against
+s 11 = Hebrew marks arms as a definite direct object. BSB positions it after break.
+s 13 = Hebrew marks the strong arm individually. BSB gives it as an apposition to the previously stated noun.
+t both = BSB anticipates the two individually listed arms with a quantifier.
+g 14 = the#1 strong one
+g 15 = and#0
+g 16 = the#2 one + broken
+t already = BSB specifies the completed status of the break by an adverb. The source expresses it through the participle.
+g 17 = and#1 will make + fall
+s 18 = Hebrew marks the sword as the definite direct object. BSB places it after make.
+g 19 = the#3 sword
+
+@ 30:23
+HE: וַהֲפִצוֹתִ֥י אֶת־מִצְרַ֖יִם בַּגּוֹיִ֑ם וְזֵרִיתִ֖ם בָּאֲרָצֽוֹת׃
+TOK: 0:וַהֲפִצוֹתִ֥י 1:אֶת־ 2:מִצְרַ֖יִם 3:בַּגּוֹיִ֑ם 4:וְזֵרִיתִ֖ם 5:בָּאֲרָצֽוֹת׃
+EN: I will disperse the#0 Egyptians among the#1 nations and scatter them throughout the#2 lands.
+g 0 = I will disperse
+g 2 = the#0 Egyptians
+g 3 = among the nations
+g 4 = and scatter them
+g 5 = throughout the lands
+s 1 = Hebrew marks the Egyptians as the definite direct object. BSB names them after disperse.
+
+@ 30:24
+HE: וְחִזַּקְתִּ֗י אֶת־זְרֹעוֹת֙ מֶ֣לֶךְ בָּבֶ֔ל וְנָתַתִּ֥י אֶת־חַרְבִּ֖י בְּיָד֑וֹ וְשָׁבַרְתִּי֙ אֶת־זְרֹע֣וֹת פַּרְעֹ֔ה וְנָאַ֛ק נַאֲק֥וֹת חָלָ֖ל לְפָנָֽיו׃
+TOK: 0:וְחִזַּקְתִּ֗י 1:אֶת־ 2:זְרֹעוֹת֙ 3:מֶ֣לֶךְ 4:בָּבֶ֔ל 5:וְנָתַתִּ֥י 6:אֶת־ 7:חַרְבִּ֖י 8:בְּיָד֑וֹ 9:וְשָׁבַרְתִּי֙ 10:אֶת־ 11:זְרֹע֣וֹת 12:פַּרְעֹ֔ה 13:וְנָאַ֛ק 14:נַאֲק֥וֹת 15:חָלָ֖ל 16:לְפָנָֽיו׃
+EN: I#0 will#0 strengthen the#0 arms#0 of#0 Babylon’s king and place My sword in his hand, but I#1 will#1 break the#1 arms#1 of#1 Pharaoh, who will#2 groan before him like a mortally wounded man.
+g 0 = I#0 will strengthen
+g 2 = the#0 arms
+g 3 = king
+g 4 = of#0 Babylon’s
+g 5 = and place
+g 7 = My sword
+g 8 = in his hand
+g 9 = but I will break
+g 11 = the#1 arms
+g 12 = of#1 Pharaoh
+g 13 = will#2 groan
+g 16 = before him
+s 1 = Hebrew marks the arms of the Babylonian king as a definite direct object.
+s 6 = Hebrew marks the sword as the definite direct object of placing.
+s 10 = Hebrew marks Pharaoh's arms as the definite direct object of breaking.
+t who = BSB makes the last clause a relative about Pharaoh. Hebrew continues with a coordinated verb.
+s 14 = The written noun for groanings repeats the verbal idea. English gives one occurrence.
+t like = BSB supplies the explicit comparison marker before the wounded person.
+g 15 = a mortally wounded man
+
+@ 30:25
+HE: וְהַחֲזַקְתִּ֗י אֶת־זְרֹעוֹת֙ מֶ֣לֶךְ בָּבֶ֔ל וּזְרֹע֥וֹת פַּרְעֹ֖ה תִּפֹּ֑לְנָה וְֽיָדְע֞וּ כִּֽי־אֲנִ֣י יְהוָ֗ה בְּתִתִּ֤י חַרְבִּי֙ בְּיַ֣ד מֶֽלֶךְ־בָּבֶ֔ל וְנָטָ֥ה אוֹתָ֖הּ אֶל־אֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וְהַחֲזַקְתִּ֗י 1:אֶת־ 2:זְרֹעוֹת֙ 3:מֶ֣לֶךְ 4:בָּבֶ֔ל 5:וּזְרֹע֥וֹת 6:פַּרְעֹ֖ה 7:תִּפֹּ֑לְנָה 8:וְֽיָדְע֞וּ 9:כִּֽי־ 10:אֲנִ֣י 11:יְהוָ֗ה 12:בְּתִתִּ֤י 13:חַרְבִּי֙ 14:בְּיַ֣ד 15:מֶֽלֶךְ־ 16:בָּבֶ֔ל 17:וְנָטָ֥ה 18:אוֹתָ֖הּ 19:אֶל־ 20:אֶ֥רֶץ 21:מִצְרָֽיִם׃
+EN: I#0 will#0 strengthen the#0 arms#0 of#0 Babylon’s#0 king#0, but Pharaoh’s arms#1 will#1 fall limp.  Then they will#2 know that I#1 am the#1 LORD, when I#2 place My sword in the#2 hand of#1 Babylon’s#1 king#1, and he wields it against the#3 land of#2 Egypt.
+g 0 = I#0 will strengthen
+g 2 = the#0 arms
+g 3 = king#0
+g 4 = of#0 Babylon’s
+g 5 = but + arms#1
+g 6 = Pharaoh’s
+g 8 = Then they will know
+g 9 = that
+g 10 = I#1
+g 12 = when I place
+g 13 = My sword
+g 14 = in the hand
+g 15 = king#1
+g 16 = of#1 Babylon’s
+g 17 = and he wields
+g 20 = the#3 land
+g 21 = of#2 Egypt
+s 1 = Hebrew marks the arms as a definite direct object. BSB places them after strengthen.
+g 7 = will#1 fall
+t limp = BSB specifies the resulting condition of Pharaoh's falling arms. Hebrew gives the falling alone.
+g 11 = the#1 LORD
+t am = BSB supplies the copula in the recognition formula.
+g 18 = it
+g 19 = against
+
+@ 30:26
+HE: וַהֲפִצוֹתִ֤י אֶת־מִצְרַ֙יִם֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֥י אוֹתָ֖ם בָּאֲרָצ֑וֹת וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וַהֲפִצוֹתִ֤י 1:אֶת־ 2:מִצְרַ֙יִם֙ 3:בַּגּוֹיִ֔ם 4:וְזֵרִיתִ֥י 5:אוֹתָ֖ם 6:בָּאֲרָצ֑וֹת 7:וְיָדְע֖וּ 8:כִּֽי־ 9:אֲנִ֥י 10:יְהוָֽה׃
+EN: I#0 will#0 disperse the#0 Egyptians among the#1 nations and scatter them throughout the#2 lands. Then they will#1 know that I#1 am the#3 LORD.”
+g 0 = I#0 will disperse
+g 2 = the#0 Egyptians
+g 3 = among the nations
+g 4 = and scatter
+g 5 = them
+g 6 = throughout the lands
+g 7 = Then they will know
+g 8 = that
+g 9 = I#1
+g 10 = the#3 LORD
+s 1 = Hebrew marks the Egyptians as a definite direct object. BSB places them after disperse.
+t am = BSB supplies the copula before the divine name in the recognition formula.

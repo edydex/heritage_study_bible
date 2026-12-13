@@ -1,0 +1,287 @@
+# Old Testament BSB review: 1 Samuel 27
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 27:1
+HE: וַיֹּ֤אמֶר דָּוִד֙ אֶל־לִבּ֔וֹ עַתָּ֛ה אֶסָּפֶ֥ה יוֹם־אֶחָ֖ד בְּיַד־שָׁא֑וּל אֵֽין־לִ֨י ט֜וֹב כִּ֣י הִמָּלֵ֥ט אִמָּלֵ֣ט׀ אֶל־אֶ֣רֶץ פְּלִשְׁתִּ֗ים וְנוֹאַ֨שׁ מִמֶּ֤נִּי שָׁאוּל֙ לְבַקְשֵׁ֤נִי עוֹד֙ בְּכָל־גְּב֣וּל יִשְׂרָאֵ֔ל וְנִמְלַטְתִּ֖י מִיָּדֽוֹ׃
+TOK: 0:וַיֹּ֤אמֶר 1:דָּוִד֙ 2:אֶל־ 3:לִבּ֔וֹ 4:עַתָּ֛ה 5:אֶסָּפֶ֥ה 6:יוֹם־ 7:אֶחָ֖ד 8:בְּיַד־ 9:שָׁא֑וּל 10:אֵֽין־ 11:לִ֨י 12:ט֜וֹב 13:כִּ֣י 14:הִמָּלֵ֥ט 15:אִמָּלֵ֣ט׀ 16:אֶל־ 17:אֶ֣רֶץ 18:פְּלִשְׁתִּ֗ים 19:וְנוֹאַ֨שׁ 20:מִמֶּ֤נִּי 21:שָׁאוּל֙ 22:לְבַקְשֵׁ֤נִי 23:עוֹד֙ 24:בְּכָל־ 25:גְּב֣וּל 26:יִשְׂרָאֵ֔ל 27:וְנִמְלַטְתִּ֖י 28:מִיָּדֽוֹ׃
+EN: David, however, said to#0 himself, “One of#0 these days now I#0 will#0 be swept away by the#0 hand#0 of#1 Saul#0. There is nothing better for#0 me#0 than to#1 escape to#2 the#1 land of#2 the#2 Philistines. Then Saul#1 will#1 stop searching for#1 me#1 all over Israel, and I#1 will#2 slip out of#3 his hand#1.”
+g 0 = however + said
+g 1 = David
+g 2 = to#0
+g 3 = himself
+g 4 = now
+g 5 = I#0 will be swept away
+g 8 = by the hand
+g 9 = of#1 Saul
+g 10 = There is nothing
+g 11 = for#0 me
+g 12 = better
+g 13 = than
+g 14 15 = to#1 escape
+g 16 = to#2
+g 17 = the#1 land
+g 18 = of#2 the Philistines
+g 19 = Then + will#1 stop
+g 21 = Saul#1
+g 26 = Israel
+g 27 = and I will slip
+g 28 = out of his hand
+g 6 7 = One of these days
+g 22 = searching for me
+g 24 = all over
+s 20 = The pronoun after stop is implicit before the more specific searching clause.
+s 23 = BSB expresses the end of the repeated search with stop.
+s 25 = BSB uses the total extent without a separate territory noun.
+
+@ 27:2
+HE: וַיָּ֣קָם דָּוִ֔ד וַיַּעֲבֹ֣ר ה֔וּא וְשֵׁשׁ־מֵא֥וֹת אִ֖ישׁ אֲשֶׁ֣ר עִמּ֑וֹ אֶל־אָכִ֥ישׁ בֶּן־מָע֖וֹךְ מֶ֥לֶךְ גַּֽת׃
+TOK: 0:וַיָּ֣קָם 1:דָּוִ֔ד 2:וַיַּעֲבֹ֣ר 3:ה֔וּא 4:וְשֵׁשׁ־ 5:מֵא֥וֹת 6:אִ֖ישׁ 7:אֲשֶׁ֣ר 8:עִמּ֑וֹ 9:אֶל־ 10:אָכִ֥ישׁ 11:בֶּן־ 12:מָע֖וֹךְ 13:מֶ֥לֶךְ 14:גַּֽת׃
+EN: So David set out with his six hundred men and went to Achish son of#0 Maoch, the king of#1 Gath.
+g 0 = So + set out
+g 1 = David
+g 2 = and went
+g 6 = men
+g 9 = to
+g 10 = Achish
+g 11 = son
+g 12 = of#0 Maoch
+g 13 = the king
+g 14 = of#1 Gath
+g 4 5 = six hundred
+g 8 = with + his // BSB expresses the company of the men as a possessed group.
+s 3 = BSB states David once for both motion verbs.
+s 7 = BSB recasts the relative clause as an accompaniment phrase.
+
+@ 27:3
+HE: וַיֵּשֶׁב֩ דָּוִ֨ד עִם־אָכִ֥ישׁ בְּגַ֛ת ה֥וּא וַאֲנָשָׁ֖יו אִ֣ישׁ וּבֵית֑וֹ דָּוִד֙ וּשְׁתֵּ֣י נָשָׁ֔יו אֲחִינֹ֙עַם֙ הַיִּזְרְעֵאלִ֔ית וַאֲבִיגַ֥יִל אֵֽשֶׁת־נָבָ֖ל הַֽכַּרְמְלִֽית׃
+TOK: 0:וַיֵּשֶׁב֩ 1:דָּוִ֨ד 2:עִם־ 3:אָכִ֥ישׁ 4:בְּגַ֛ת 5:ה֥וּא 6:וַאֲנָשָׁ֖יו 7:אִ֣ישׁ 8:וּבֵית֑וֹ 9:דָּוִד֙ 10:וּשְׁתֵּ֣י 11:נָשָׁ֔יו 12:אֲחִינֹ֙עַם֙ 13:הַיִּזְרְעֵאלִ֔ית 14:וַאֲבִיגַ֥יִל 15:אֵֽשֶׁת־ 16:נָבָ֖ל 17:הַֽכַּרְמְלִֽית׃
+EN: David#0 and#0 his#0 men settled in Gath with#0 Achish. Each man had#0 his#1 family with#1 him, and#1 David#1 had#1 his#2 two wives: Ahinoam of#0 Jezreel and#2 Abigail of#1 Carmel, the widow of#2 Nabal.
+g 0 = settled
+g 1 = David#0
+g 2 = with#0
+g 3 = Achish
+g 4 = in Gath
+g 6 = and#0 his men
+g 7 = Each man
+g 12 = Ahinoam
+g 13 = of#0 Jezreel
+g 14 = and#2 Abigail
+g 15 = the widow
+g 16 = of#2 Nabal
+g 17 = of#1 Carmel
+g 8 = his#1 family
+g 9 = David#1
+g 10 = and#1 + two
+g 11 = his#2 + wives
+s 5 = BSB uses David once as the explicit subject.
+t had#0 = BSB supplies the first possessive verb in the verbless household description.
+t with#1 him = BSB supplies the relationship between each man and his household.
+t had#1 = BSB supplies the second possessive verb.
+
+@ 27:4
+HE: וַיֻּגַּ֣ד לְשָׁא֔וּל כִּֽי־בָרַ֥ח דָּוִ֖ד גַּ֑ת וְלֹֽא־יוסף ע֖וֹד לְבַקְשֽׁוֹ׃
+TOK: 0:וַיֻּגַּ֣ד 1:לְשָׁא֔וּל 2:כִּֽי־ 3:בָרַ֥ח 4:דָּוִ֖ד 5:גַּ֑ת 6:וְלֹֽא־ 7:יוסף 8:ע֖וֹד 9:לְבַקְשֽׁוֹ׃
+EN: And when Saul learned that David had fled to Gath, he no longer searched for him.
+g 2 = that
+g 3 = had fled
+g 4 = David
+g 5 = to Gath
+g 0 = And when + learned
+g 1 = Saul
+g 6 = no
+g 7 8 = longer // Written יוסף; read יָסַף; together with the following adverb the repeated action is expressed as longer.
+g 9 = he + searched for him
+
+@ 27:5
+HE: וַיֹּ֨אמֶר דָּוִ֜ד אֶל־אָכִ֗ישׁ אִם־נָא֩ מָצָ֨אתִי חֵ֤ן בְּעֵינֶ֙יךָ֙ יִתְּנוּ־לִ֣י מָק֗וֹם בְּאַחַ֛ת עָרֵ֥י הַשָּׂדֶ֖ה וְאֵ֣שְׁבָה שָּׁ֑ם וְלָ֨מָּה יֵשֵׁ֧ב עַבְדְּךָ֛ בְּעִ֥יר הַמַּמְלָכָ֖ה עִמָּֽךְ׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜ד 2:אֶל־ 3:אָכִ֗ישׁ 4:אִם־ 5:נָא֩ 6:מָצָ֨אתִי 7:חֵ֤ן 8:בְּעֵינֶ֙יךָ֙ 9:יִתְּנוּ־ 10:לִ֣י 11:מָק֗וֹם 12:בְּאַחַ֛ת 13:עָרֵ֥י 14:הַשָּׂדֶ֖ה 15:וְאֵ֣שְׁבָה 16:שָּׁ֑ם 17:וְלָ֨מָּה 18:יֵשֵׁ֧ב 19:עַבְדְּךָ֛ 20:בְּעִ֥יר 21:הַמַּמְלָכָ֖ה 22:עִמָּֽךְ׃
+EN: Then David said to Achish, “If I#0 have found favor in#0 your#0 eyes, let me be assigned a place in#1 one of the#0 outlying towns, so I#1 can live#0 there. For why should your#1 servant live#1 in#2 the#1 royal city with you?”
+g 0 = Then + said
+g 1 = David
+g 2 = to
+g 3 = Achish
+g 4 = If
+g 6 = I#0 have found
+g 7 = favor
+g 8 = in#0 your eyes
+g 11 = a place
+g 12 = in#1 one
+g 15 = so I can live
+g 16 = there
+g 17 = For why
+g 22 = with you
+g 9 = let + be assigned
+g 10 = me
+g 13 = of the + towns
+g 14 = outlying
+g 18 = should + live#1
+g 19 = your#1 servant
+g 20 = in#2 the + city
+g 21 = royal
+s 5 = The request is introduced by If without a separate courtesy particle.
+
+@ 27:6
+HE: וַיִּתֶּן־ל֥וֹ אָכִ֛ישׁ בַּיּ֥וֹם הַה֖וּא אֶת־צִֽקְלָ֑ג לָכֵ֞ן הָיְתָ֤ה צִֽקְלַג֙ לְמַלְכֵ֣י יְהוּדָ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיִּתֶּן־ 1:ל֥וֹ 2:אָכִ֛ישׁ 3:בַּיּ֥וֹם 4:הַה֖וּא 5:אֶת־ 6:צִֽקְלָ֑ג 7:לָכֵ֞ן 8:הָיְתָ֤ה 9:צִֽקְלַג֙ 10:לְמַלְכֵ֣י 11:יְהוּדָ֔ה 12:עַ֖ד 13:הַיּ֥וֹם 14:הַזֶּֽה׃
+EN: That day#0 Achish gave him Ziklag, and to#0 this day#1 it still belongs to#1 the kings of Judah.
+g 0 = gave
+g 1 = him
+g 2 = Achish
+g 3 = day#0
+g 4 = That
+g 6 = Ziklag
+g 7 = and
+g 9 = it
+g 11 = of Judah
+g 12 = to#0
+g 13 = day#1
+g 14 = this
+g 8 = belongs
+g 10 = to#1 the kings
+s 5 = Direct-object marker.
+t still = BSB emphasizes the duration already expressed by the time phrase.
+
+@ 27:7
+HE: וַֽיְהִי֙ מִסְפַּ֣ר הַיָּמִ֔ים אֲשֶׁר־יָשַׁ֥ב דָּוִ֖ד בִּשְׂדֵ֣ה פְלִשְׁתִּ֑ים יָמִ֖ים וְאַרְבָּעָ֥ה חֳדָשִֽׁים׃
+TOK: 0:וַֽיְהִי֙ 1:מִסְפַּ֣ר 2:הַיָּמִ֔ים 3:אֲשֶׁר־ 4:יָשַׁ֥ב 5:דָּוִ֖ד 6:בִּשְׂדֵ֣ה 7:פְלִשְׁתִּ֑ים 8:יָמִ֖ים 9:וְאַרְבָּעָ֥ה 10:חֳדָשִֽׁים׃
+EN: And the time that David lived in Philistine territory amounted to a year and four months.
+g 0 = And + amounted to
+g 3 = that
+g 4 = lived
+g 5 = David
+g 6 = in + territory
+g 7 = Philistine
+g 8 = a year
+g 9 = and four
+g 10 = months
+g 1 2 = the time
+
+@ 27:8
+HE: וַיַּ֤עַל דָּוִד֙ וַֽאֲנָשָׁ֔יו וַֽיִּפְשְׁט֛וּ אֶל־הַגְּשׁוּרִ֥י והגרזי וְהָעֲמָלֵקִ֑י כִּ֣י הֵ֜נָּה יֹשְׁב֤וֹת הָאָ֙רֶץ֙ אֲשֶׁ֣ר מֵֽעוֹלָ֔ם בּוֹאֲךָ֥ שׁ֖וּרָה וְעַד־אֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיַּ֤עַל 1:דָּוִד֙ 2:וַֽאֲנָשָׁ֔יו 3:וַֽיִּפְשְׁט֛וּ 4:אֶל־ 5:הַגְּשׁוּרִ֥י 6:והגרזי 7:וְהָעֲמָלֵקִ֑י 8:כִּ֣י 9:הֵ֜נָּה 10:יֹשְׁב֤וֹת 11:הָאָ֙רֶץ֙ 12:אֲשֶׁ֣ר 13:מֵֽעוֹלָ֔ם 14:בּוֹאֲךָ֥ 15:שׁ֖וּרָה 16:וְעַד־ 17:אֶ֥רֶץ 18:מִצְרָֽיִם׃
+EN: Now David and#0 his men went up and#1 raided the#0 Geshurites, the#1 Girzites, and#2 the#2 Amalekites. (From ancient times these people had inhabited the#3 land extending to Shur and#3 Egypt.)
+g 2 = and#0 his men
+g 3 = and#1 raided
+g 5 = the#0 Geshurites
+g 7 = and#2 the Amalekites
+g 9 = these people
+g 10 = had inhabited
+g 11 = the#3 land
+g 16 = and#3
+g 18 = Egypt
+g 0 = Now + went up
+g 1 = David
+g 6 = the#1 Girzites // Written והגרזי; read וְהַגִּזְרִי; the printed English spelling tracks the written consonant order.
+g 13 = From ancient times
+g 14 = extending to
+g 15 = Shur
+s 4 = BSB takes a direct object after raided.
+s 8 = BSB gives the explanation as a parenthetical without a separate conjunction.
+s 12 = BSB gives the extent as a participial modifier.
+s 17 = The second land noun is implicit before Egypt.
+
+@ 27:9
+HE: וְהִכָּ֤ה דָוִד֙ אֶת־הָאָ֔רֶץ וְלֹ֥א יְחַיֶּ֖ה אִ֣ישׁ וְאִשָּׁ֑ה וְלָקַח֩ צֹ֨אן וּבָקָ֜ר וַחֲמֹרִ֤ים וּגְמַלִּים֙ וּבְגָדִ֔ים וַיָּ֖שָׁב וַיָּבֹ֥א אֶל־אָכִֽישׁ׃
+TOK: 0:וְהִכָּ֤ה 1:דָוִד֙ 2:אֶת־ 3:הָאָ֔רֶץ 4:וְלֹ֥א 5:יְחַיֶּ֖ה 6:אִ֣ישׁ 7:וְאִשָּׁ֑ה 8:וְלָקַח֩ 9:צֹ֨אן 10:וּבָקָ֜ר 11:וַחֲמֹרִ֤ים 12:וּגְמַלִּים֙ 13:וּבְגָדִ֔ים 14:וַיָּ֖שָׁב 15:וַיָּבֹ֥א 16:אֶל־ 17:אָכִֽישׁ׃
+EN: Whenever David attacked a#0 territory, he#0 did not leave a#1 man or woman alive, but he#1 took the#0 flocks and#0 herds, the#1 donkeys, camels, and#1 clothing.  Then he#2 would return to Achish,
+g 3 = a#0 territory
+g 6 = a#1 man
+g 8 = but he took
+g 9 = the#0 flocks
+g 10 = and#0 herds
+g 11 = the#1 donkeys
+g 12 = camels
+g 13 = and#1 clothing
+g 14 = Then he would return
+g 16 = to
+g 17 = Achish
+g 0 = Whenever + attacked
+g 1 = David
+g 4 = not
+g 5 = he#0 did + leave + alive
+g 7 = or woman
+s 2 = Direct-object marker.
+s 15 = BSB names the return once without repeating the movement verb.
+
+@ 27:10
+HE: וַיֹּ֣אמֶר אָכִ֔ישׁ אַל־פְּשַׁטְתֶּ֖ם הַיּ֑וֹם וַיֹּ֣אמֶר דָּוִ֗ד עַל־נֶ֤גֶב יְהוּדָה֙ וְעַל־נֶ֣גֶב הַיַּרְחְמְאֵלִ֔י וְאֶל־נֶ֖גֶב הַקֵּינִֽי׃
+TOK: 0:וַיֹּ֣אמֶר 1:אָכִ֔ישׁ 2:אַל־ 3:פְּשַׁטְתֶּ֖ם 4:הַיּ֑וֹם 5:וַיֹּ֣אמֶר 6:דָּוִ֗ד 7:עַל־ 8:נֶ֤גֶב 9:יְהוּדָה֙ 10:וְעַל־ 11:נֶ֣גֶב 12:הַיַּרְחְמְאֵלִ֔י 13:וְאֶל־ 14:נֶ֖גֶב 15:הַקֵּינִֽי׃
+EN: who would#0 ask him, “What have you raided today?”  And David would#1 reply, “The#0 Negev#0 of#0 Judah,” or#0 “The#1 Negev#1 of#1 Jerahmeel,” or#1 “The#2 Negev#2 of#2 the Kenites.”
+g 1 = who
+g 5 = And + would#1 reply
+g 6 = David
+g 8 = The#0 Negev
+g 9 = of#0 Judah
+g 10 = or#0
+g 11 = The#1 Negev
+g 12 = of#1 Jerahmeel
+g 13 = or#1
+g 14 = The#2 Negev
+g 15 = of#2 the Kenites
+g 0 = would#0 ask
+g 3 = have you raided
+g 4 = today
+s 2 = BSB follows the interrogative variant at 1sam-27-10.
+s 7 = BSB uses the first location as the direct answer without a separate preposition.
+t What = BSB follows the interrogative attested by 4QSamᵃ and Swete at 1sam-27-10.
+t him = BSB supplies the addressee from the context.
+
+@ 27:11
+HE: וְאִ֨ישׁ וְאִשָּׁ֜ה לֹֽא־יְחַיֶּ֣ה דָוִ֗ד לְהָבִ֥יא גַת֙ לֵאמֹ֔ר פֶּן־יַגִּ֥דוּ עָלֵ֖ינוּ לֵאמֹ֑ר כֹּֽה־עָשָׂ֤ה דָוִד֙ וְכֹ֣ה מִשְׁפָּט֔וֹ כָּל־הַ֨יָּמִ֔ים אֲשֶׁ֥ר יָשַׁ֖ב בִּשְׂדֵ֥ה פְלִשְׁתִּֽים׃
+TOK: 0:וְאִ֨ישׁ 1:וְאִשָּׁ֜ה 2:לֹֽא־ 3:יְחַיֶּ֣ה 4:דָוִ֗ד 5:לְהָבִ֥יא 6:גַת֙ 7:לֵאמֹ֔ר 8:פֶּן־ 9:יַגִּ֥דוּ 10:עָלֵ֖ינוּ 11:לֵאמֹ֑ר 12:כֹּֽה־ 13:עָשָׂ֤ה 14:דָוִד֙ 15:וְכֹ֣ה 16:מִשְׁפָּט֔וֹ 17:כָּל־ 18:הַ֨יָּמִ֔ים 19:אֲשֶׁ֥ר 20:יָשַׁ֖ב 21:בִּשְׂדֵ֥ה 22:פְלִשְׁתִּֽים׃
+EN: David#0 did#0 not leave a man or woman alive to#0 be brought to#1 Gath, for he#0 said, “Otherwise they will report us, saying, ‘This is what David#1 did#1.’” And this was David’s custom the whole time he#1 lived in Philistine territory.
+g 0 = a man
+g 1 = or woman
+g 4 = David#0
+g 7 = for he said
+g 8 = Otherwise
+g 9 = they will report
+g 10 = us
+g 11 = saying
+g 13 = did#1
+g 14 = David#1
+g 15 = And this
+g 17 = the whole
+g 18 = time
+g 20 = he#1 lived
+g 21 = in + territory
+g 22 = Philistine
+g 2 = not
+g 3 = did#0 + leave + alive
+g 5 = to#0 be brought + to#1
+g 6 = Gath
+g 12 = This + what
+g 16 = custom
+s 19 = BSB expresses the duration directly without a relative marker.
+t is = BSB supplies the copula opening the reported statement.
+t was = BSB supplies the copula before custom.
+t David’s = BSB names the referent of the suffix on custom.
+
+@ 27:12
+HE: וַיַּאֲמֵ֥ן אָכִ֖ישׁ בְּדָוִ֣ד לֵאמֹ֑ר הַבְאֵ֤שׁ הִבְאִישׁ֙ בְּעַמּ֣וֹ בְיִשְׂרָאֵ֔ל וְהָ֥יָה לִ֖י לְעֶ֥בֶד עוֹלָֽם׃
+TOK: 0:וַיַּאֲמֵ֥ן 1:אָכִ֖ישׁ 2:בְּדָוִ֣ד 3:לֵאמֹ֑ר 4:הַבְאֵ֤שׁ 5:הִבְאִישׁ֙ 6:בְּעַמּ֣וֹ 7:בְיִשְׂרָאֵ֔ל 8:וְהָ֥יָה 9:לִ֖י 10:לְעֶ֥בֶד 11:עוֹלָֽם׃
+EN: So Achish trusted David, thinking, “Since he#0 has made himself an utter stench to his people Israel, he#1 will be my servant forever.”
+g 0 = So + trusted
+g 1 = Achish
+g 2 = David
+g 3 = thinking
+g 6 = to his people
+g 7 = Israel
+g 8 = he#1 will be
+g 9 = my
+g 10 = servant
+g 11 = forever
+g 4 5 = he#0 has made himself an utter stench
+t Since = BSB supplies the connective introducing the grounds of Achish's inference.

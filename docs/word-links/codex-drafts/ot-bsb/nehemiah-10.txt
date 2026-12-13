@@ -1,0 +1,548 @@
+# Old Testament BSB review: Nehemiah 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: וְעַ֖ל הַחֲתוּמִ֑ים נְחֶמְיָ֧ה הַתִּרְשָׁ֛תָא בֶּן־חֲכַלְיָ֖ה וְצִדְקִיָּֽה׃
+TOK: 0:וְעַ֖ל 1:הַחֲתוּמִ֑ים 2:נְחֶמְיָ֧ה 3:הַתִּרְשָׁ֛תָא 4:בֶּן־ 5:חֲכַלְיָ֖ה 6:וְצִדְקִיָּֽה׃
+EN: Now these were the#0 ones who sealed the#1 document:  Nehemiah the#2 governor, son of Hacaliah,   and also Zedekiah,
+g 0 = Now
+g 2 = Nehemiah
+g 3 = the#2 governor
+g 4 = son
+g 5 = of Hacaliah
+g 6 = and also Zedekiah
+g 1 = who sealed
+t these were the ones = English supplies a clause to introduce the list of signers.
+t the#1 document = English supplies the object of sealing from the preceding verse.
+
+@ 10:2
+HE: שְׂרָיָ֥ה עֲזַרְיָ֖ה יִרְמְיָֽה׃
+TOK: 0:שְׂרָיָ֥ה 1:עֲזַרְיָ֖ה 2:יִרְמְיָֽה׃
+EN: Seraiah, Azariah, Jeremiah,
+g 0 = Seraiah
+g 1 = Azariah
+g 2 = Jeremiah
+
+@ 10:3
+HE: פַּשְׁח֥וּר אֲמַרְיָ֖ה מַלְכִּיָּֽה׃
+TOK: 0:פַּשְׁח֥וּר 1:אֲמַרְיָ֖ה 2:מַלְכִּיָּֽה׃
+EN: Pashhur, Amariah, Malchijah,
+g 0 = Pashhur
+g 1 = Amariah
+g 2 = Malchijah
+
+@ 10:4
+HE: חַטּ֥וּשׁ שְׁבַנְיָ֖ה מַלּֽוּךְ׃
+TOK: 0:חַטּ֥וּשׁ 1:שְׁבַנְיָ֖ה 2:מַלּֽוּךְ׃
+EN: Hattush, Shebaniah, Malluch,
+g 0 = Hattush
+g 1 = Shebaniah
+g 2 = Malluch
+
+@ 10:5
+HE: חָרִ֥ם מְרֵמ֖וֹת עֹֽבַדְיָֽה׃
+TOK: 0:חָרִ֥ם 1:מְרֵמ֖וֹת 2:עֹֽבַדְיָֽה׃
+EN: Harim, Meremoth, Obadiah,
+g 0 = Harim
+g 1 = Meremoth
+g 2 = Obadiah
+
+@ 10:6
+HE: דָּנִיֵּ֥אל גִּנְּת֖וֹן בָּרֽוּךְ׃
+TOK: 0:דָּנִיֵּ֥אל 1:גִּנְּת֖וֹן 2:בָּרֽוּךְ׃
+EN: Daniel, Ginnethon, Baruch,
+g 0 = Daniel
+g 1 = Ginnethon
+g 2 = Baruch
+
+@ 10:7
+HE: מְשֻׁלָּ֥ם אֲבִיָּ֖ה מִיָּמִֽן׃
+TOK: 0:מְשֻׁלָּ֥ם 1:אֲבִיָּ֖ה 2:מִיָּמִֽן׃
+EN: Meshullam, Abijah, Mijamin,
+g 0 = Meshullam
+g 1 = Abijah
+g 2 = Mijamin
+
+@ 10:8
+HE: מַֽעַזְיָ֥ה בִלְגַּ֖י שְׁמַֽעְיָ֑ה אֵ֖לֶּה הַכֹּהֲנִֽים׃
+TOK: 0:מַֽעַזְיָ֥ה 1:בִלְגַּ֖י 2:שְׁמַֽעְיָ֑ה 3:אֵ֖לֶּה 4:הַכֹּהֲנִֽים׃
+EN: Maaziah, Bilgai, and Shemaiah.   These were the priests.
+g 0 = Maaziah
+g 1 = Bilgai
+g 3 = These
+g 4 = the priests
+g 2 = Shemaiah
+t and = English supplies the last list conjunction.
+t were = English supplies the copula before the office.
+
+@ 10:9
+HE: וְֽהַלְוִיִּ֑ם וְיֵשׁ֙וּעַ֙ בֶּן־אֲזַנְיָ֔ה בִּנּ֕וּי מִבְּנֵ֥י חֵנָדָ֖ד קַדְמִיאֵֽל׃
+TOK: 0:וְֽהַלְוִיִּ֑ם 1:וְיֵשׁ֙וּעַ֙ 2:בֶּן־ 3:אֲזַנְיָ֔ה 4:בִּנּ֕וּי 5:מִבְּנֵ֥י 6:חֵנָדָ֖ד 7:קַדְמִיאֵֽל׃
+EN: The Levites:  Jeshua son of#0 Azaniah,   Binnui of#1 the sons of#2 Henadad, Kadmiel,
+g 0 = The Levites
+g 1 = Jeshua
+g 2 = son
+g 3 = of#0 Azaniah
+g 4 = Binnui
+g 5 = of#1 the sons
+g 6 = of#2 Henadad
+g 7 = Kadmiel
+
+@ 10:10
+HE: וַאֲחֵיהֶ֑ם שְׁבַנְיָ֧ה הֽוֹדִיָּ֛ה קְלִיטָ֖א פְּלָאיָ֥ה חָנָֽן׃
+TOK: 0:וַאֲחֵיהֶ֑ם 1:שְׁבַנְיָ֧ה 2:הֽוֹדִיָּ֛ה 3:קְלִיטָ֖א 4:פְּלָאיָ֥ה 5:חָנָֽן׃
+EN: and their associates: Shebaniah, Hodiah, Kelita, Pelaiah, Hanan,
+g 0 = and their associates
+g 1 = Shebaniah
+g 2 = Hodiah
+g 3 = Kelita
+g 4 = Pelaiah
+g 5 = Hanan
+
+@ 10:11
+HE: מִיכָ֥א רְח֖וֹב חֲשַׁבְיָֽה׃
+TOK: 0:מִיכָ֥א 1:רְח֖וֹב 2:חֲשַׁבְיָֽה׃
+EN: Mica, Rehob, Hashabiah,
+g 0 = Mica
+g 1 = Rehob
+g 2 = Hashabiah
+
+@ 10:12
+HE: זַכּ֥וּר שֵׁרֵֽבְיָ֖ה שְׁבַנְיָֽה׃
+TOK: 0:זַכּ֥וּר 1:שֵׁרֵֽבְיָ֖ה 2:שְׁבַנְיָֽה׃
+EN: Zaccur, Sherebiah, Shebaniah,
+g 0 = Zaccur
+g 1 = Sherebiah
+g 2 = Shebaniah
+
+@ 10:13
+HE: הוֹדִיָּ֥ה בָנִ֖י בְּנִֽינוּ׃
+TOK: 0:הוֹדִיָּ֥ה 1:בָנִ֖י 2:בְּנִֽינוּ׃
+EN: Hodiah, Bani, and Beninu.
+g 0 = Hodiah
+g 1 = Bani
+g 2 = Beninu
+t and = English supplies the last list conjunction.
+
+@ 10:14
+HE: רָאשֵׁ֖י הָעָ֑ם פַּרְעֹשׁ֙ פַּחַ֣ת מוֹאָ֔ב עֵילָ֥ם זַתּ֖וּא בָּנִֽי׃
+TOK: 0:רָאשֵׁ֖י 1:הָעָ֑ם 2:פַּרְעֹשׁ֙ 3:פַּחַ֣ת 4:מוֹאָ֔ב 5:עֵילָ֥ם 6:זַתּ֖וּא 7:בָּנִֽי׃
+EN: And the#0 leaders of the#1 people:  Parosh, Pahath-moab, Elam, Zattu, Bani,
+g 0 = the#0 leaders
+g 1 = of the people
+g 2 = Parosh
+g 3 4 = Pahath-moab
+g 5 = Elam
+g 6 = Zattu
+g 7 = Bani
+t And = English supplies the connector introducing the leadership list.
+
+@ 10:15
+HE: בֻּנִּ֥י עַזְגָּ֖ד בֵּבָֽי׃
+TOK: 0:בֻּנִּ֥י 1:עַזְגָּ֖ד 2:בֵּבָֽי׃
+EN: Bunni, Azgad, Bebai,
+g 0 = Bunni
+g 1 = Azgad
+g 2 = Bebai
+
+@ 10:16
+HE: אֲדֹנִיָּ֥ה בִגְוַ֖י עָדִֽין׃
+TOK: 0:אֲדֹנִיָּ֥ה 1:בִגְוַ֖י 2:עָדִֽין׃
+EN: Adonijah, Bigvai, Adin,
+g 0 = Adonijah
+g 1 = Bigvai
+g 2 = Adin
+
+@ 10:17
+HE: אָטֵ֥ר חִזְקִיָּ֖ה עַזּֽוּר׃
+TOK: 0:אָטֵ֥ר 1:חִזְקִיָּ֖ה 2:עַזּֽוּר׃
+EN: Ater, Hezekiah, Azzur,
+g 0 = Ater
+g 1 = Hezekiah
+g 2 = Azzur
+
+@ 10:18
+HE: הוֹדִיָּ֥ה חָשֻׁ֖ם בֵּצָֽי׃
+TOK: 0:הוֹדִיָּ֥ה 1:חָשֻׁ֖ם 2:בֵּצָֽי׃
+EN: Hodiah, Hashum, Bezai,
+g 0 = Hodiah
+g 1 = Hashum
+g 2 = Bezai
+
+@ 10:19
+HE: חָרִ֥יף עֲנָת֖וֹת נובי׃
+TOK: 0:חָרִ֥יף 1:עֲנָת֖וֹת 2:נובי׃
+EN: Hariph, Anathoth, Nebai,
+g 0 = Hariph
+g 1 = Anathoth
+g 2 = Nebai
+
+@ 10:20
+HE: מַגְפִּיעָ֥שׁ מְשֻׁלָּ֖ם חֵזִֽיר׃
+TOK: 0:מַגְפִּיעָ֥שׁ 1:מְשֻׁלָּ֖ם 2:חֵזִֽיר׃
+EN: Magpiash, Meshullam, Hezir,
+g 0 = Magpiash
+g 1 = Meshullam
+g 2 = Hezir
+
+@ 10:21
+HE: מְשֵׁיזַבְאֵ֥ל צָד֖וֹק יַדּֽוּעַ׃
+TOK: 0:מְשֵׁיזַבְאֵ֥ל 1:צָד֖וֹק 2:יַדּֽוּעַ׃
+EN: Meshezabel, Zadok, Jaddua,
+g 0 = Meshezabel
+g 1 = Zadok
+g 2 = Jaddua
+
+@ 10:22
+HE: פְּלַטְיָ֥ה חָנָ֖ן עֲנָיָֽה׃
+TOK: 0:פְּלַטְיָ֥ה 1:חָנָ֖ן 2:עֲנָיָֽה׃
+EN: Pelatiah, Hanan, Anaiah,
+g 0 = Pelatiah
+g 1 = Hanan
+g 2 = Anaiah
+
+@ 10:23
+HE: הוֹשֵׁ֥עַ חֲנַנְיָ֖ה חַשּֽׁוּב׃
+TOK: 0:הוֹשֵׁ֥עַ 1:חֲנַנְיָ֖ה 2:חַשּֽׁוּב׃
+EN: Hoshea, Hananiah, Hasshub,
+g 0 = Hoshea
+g 1 = Hananiah
+g 2 = Hasshub
+
+@ 10:24
+HE: הַלּוֹחֵ֥שׁ פִּלְחָ֖א שׁוֹבֵֽק׃
+TOK: 0:הַלּוֹחֵ֥שׁ 1:פִּלְחָ֖א 2:שׁוֹבֵֽק׃
+EN: Hallohesh, Pilha, Shobek,
+g 0 = Hallohesh
+g 1 = Pilha
+g 2 = Shobek
+
+@ 10:25
+HE: רְח֥וּם חֲשַׁבְנָ֖ה מַעֲשֵׂיָֽה׃
+TOK: 0:רְח֥וּם 1:חֲשַׁבְנָ֖ה 2:מַעֲשֵׂיָֽה׃
+EN: Rehum, Hashabnah, Maaseiah,
+g 0 = Rehum
+g 1 = Hashabnah
+g 2 = Maaseiah
+
+@ 10:26
+HE: וַאֲחִיָּ֥ה חָנָ֖ן עָנָֽן׃
+TOK: 0:וַאֲחִיָּ֥ה 1:חָנָ֖ן 2:עָנָֽן׃
+EN: Ahijah, Hanan, Anan,
+g 0 = Ahijah
+g 1 = Hanan
+g 2 = Anan
+
+@ 10:27
+HE: מַלּ֥וּךְ חָרִ֖ם בַּעֲנָֽה׃
+TOK: 0:מַלּ֥וּךְ 1:חָרִ֖ם 2:בַּעֲנָֽה׃
+EN: Malluch, Harim, and Baanah.
+g 0 = Malluch
+g 1 = Harim
+g 2 = Baanah
+t and = English supplies the last list conjunction.
+
+@ 10:28
+HE: וּשְׁאָ֣ר הָעָ֡ם הַכֹּהֲנִ֣ים הַ֠לְוִיִּם הַשּׁוֹעֲרִ֨ים הַמְשֹׁרְרִ֜ים הַנְּתִינִ֗ים וְֽכָל־הַנִּבְדָּ֞ל מֵעַמֵּ֤י הָאֲרָצוֹת֙ אֶל־תּוֹרַ֣ת הָאֱלֹהִ֔ים נְשֵׁיהֶ֖ם בְּנֵיהֶ֣ם וּבְנֹתֵיהֶ֑ם כֹּ֖ל יוֹדֵ֥עַ מֵבִֽין׃
+TOK: 0:וּשְׁאָ֣ר 1:הָעָ֡ם 2:הַכֹּהֲנִ֣ים 3:הַ֠לְוִיִּם 4:הַשּׁוֹעֲרִ֨ים 5:הַמְשֹׁרְרִ֜ים 6:הַנְּתִינִ֗ים 7:וְֽכָל־ 8:הַנִּבְדָּ֞ל 9:מֵעַמֵּ֤י 10:הָאֲרָצוֹת֙ 11:אֶל־ 12:תּוֹרַ֣ת 13:הָאֱלֹהִ֔ים 14:נְשֵׁיהֶ֖ם 15:בְּנֵיהֶ֣ם 16:וּבְנֹתֵיהֶ֑ם 17:כֹּ֖ל 18:יוֹדֵ֥עַ 19:מֵבִֽין׃
+EN: “The rest of#0 the#0 people#0—the#1 priests, Levites, gatekeepers, singers, temple servants, and#0 all#0 who#0 had separated themselves from the#2 people#1 of#1 the#3 land to#0 obey the#4 Law of#2 God—along with their#0 wives and#1 all#1 their#1 sons and#2 daughters who#1 are able to#1 understand,
+g 0 = The rest
+g 1 = of#0 the people
+g 2 = the#1 priests
+g 3 = Levites
+g 4 = gatekeepers
+g 5 = singers
+g 6 = temple servants
+g 7 = and#0 all
+g 8 = who#0 had separated themselves
+g 9 = from the people
+g 10 = of#1 the land
+g 11 = to#0
+g 13 = of#2 God
+g 14 = along with their wives
+g 15 = their#1 sons
+g 16 = and#2 daughters
+g 18 19 = who#1 are able to understand
+g 12 = the#4 Law
+g 17 = all#1
+t obey = English supplies the purpose verb of the relocation to the law.
+t and#1 = English supplies the connector introducing the understanding group.
+
+@ 10:29
+HE: מַחֲזִיקִ֣ים עַל־אֲחֵיהֶם֮ אַדִּירֵיהֶם֒ וּבָאִ֞ים בְּאָלָ֣ה וּבִשְׁבוּעָ֗ה לָלֶ֙כֶת֙ בְּתוֹרַ֣ת הָאֱלֹהִ֔ים אֲשֶׁ֣ר נִתְּנָ֔ה בְּיַ֖ד מֹשֶׁ֣ה עֶֽבֶד־הָֽאֱלֹהִ֑ים וְלִשְׁמ֣וֹר וְלַעֲשׂ֗וֹת אֶת־כָּל־מִצְוֺת֙ יְהוָ֣ה אֲדֹנֵ֔ינוּ וּמִשְׁפָּטָ֖יו וְחֻקָּֽיו׃
+TOK: 0:מַחֲזִיקִ֣ים 1:עַל־ 2:אֲחֵיהֶם֮ 3:אַדִּירֵיהֶם֒ 4:וּבָאִ֞ים 5:בְּאָלָ֣ה 6:וּבִשְׁבוּעָ֗ה 7:לָלֶ֙כֶת֙ 8:בְּתוֹרַ֣ת 9:הָאֱלֹהִ֔ים 10:אֲשֶׁ֣ר 11:נִתְּנָ֔ה 12:בְּיַ֖ד 13:מֹשֶׁ֣ה 14:עֶֽבֶד־ 15:הָֽאֱלֹהִ֑ים 16:וְלִשְׁמ֣וֹר 17:וְלַעֲשׂ֗וֹת 18:אֶת־ 19:כָּל־ 20:מִצְוֺת֙ 21:יְהוָ֣ה 22:אֲדֹנֵ֔ינוּ 23:וּמִשְׁפָּטָ֖יו 24:וְחֻקָּֽיו׃
+EN: hereby join with#0 their noble brothers and#0 commit themselves with#1 a sworn oath to#0 follow the#0 Law of#0 God given through His servant Moses and#1 to#1 carefully obey all the#1 commandments, ordinances, and#2 statutes of#1 the#2 LORD our Lord.
+g 0 = hereby join
+g 1 = with#0
+g 2 = brothers
+g 3 = their noble
+g 7 = to#0 follow
+g 8 = the#0 Law
+g 9 = of#0 God
+g 11 = given
+g 12 = through
+g 13 = Moses
+g 14 = servant
+g 15 = His
+g 19 = all
+g 20 = the#1 commandments
+g 21 = of#1 the LORD
+g 22 = our Lord
+g 23 = ordinances
+g 24 = and#2 statutes
+g 4 = and#0 commit themselves
+g 5 6 = with#1 a sworn oath
+g 16 17 = and#1 to carefully obey
+s 10 = English uses a participial expression instead of a relative clause.
+s 18 = The direct-object marker has no separate English word.
+
+@ 10:30
+HE: וַאֲשֶׁ֛ר לֹא־נִתֵּ֥ן בְּנֹתֵ֖ינוּ לְעַמֵּ֣י הָאָ֑רֶץ וְאֶת־בְּנֹ֣תֵיהֶ֔ם לֹ֥א נִקַּ֖ח לְבָנֵֽינוּ׃
+TOK: 0:וַאֲשֶׁ֛ר 1:לֹא־ 2:נִתֵּ֥ן 3:בְּנֹתֵ֖ינוּ 4:לְעַמֵּ֣י 5:הָאָ֑רֶץ 6:וְאֶת־ 7:בְּנֹ֣תֵיהֶ֔ם 8:לֹ֥א 9:נִקַּ֖ח 10:לְבָנֵֽינוּ׃
+EN: We will#0 not#0 give our#0 daughters#0 in marriage to the#0 people of the#1 land, and we will#1 not#1 take their daughters#1 for our#1 sons.
+g 1 = We will not
+g 2 = give
+g 4 = to the people
+g 5 = of the land
+g 7 = their daughters
+g 8 = and we will not
+g 9 = take
+g 10 = for our sons
+g 3 = our#0 daughters
+s 0 = English begins the enumerated promises directly without the Hebrew connector.
+s 6 = The object and list marker has no separate English word.
+t in marriage = English specifies the kind of giving meant in context.
+
+@ 10:31
+HE: וְעַמֵּ֣י הָאָ֡רֶץ הַֽמְבִיאִים֩ אֶת־הַמַּקָּח֨וֹת וְכָל־שֶׁ֜בֶר בְּי֤וֹם הַשַּׁבָּת֙ לִמְכּ֔וֹר לֹא־נִקַּ֥ח מֵהֶ֛ם בַּשַּׁבָּ֖ת וּבְי֣וֹם קֹ֑דֶשׁ וְנִטֹּ֛שׁ אֶת־הַשָּׁנָ֥ה הַשְּׁבִיעִ֖ית וּמַשָּׁ֥א כָל־יָֽד׃
+TOK: 0:וְעַמֵּ֣י 1:הָאָ֡רֶץ 2:הַֽמְבִיאִים֩ 3:אֶת־ 4:הַמַּקָּח֨וֹת 5:וְכָל־ 6:שֶׁ֜בֶר 7:בְּי֤וֹם 8:הַשַּׁבָּת֙ 9:לִמְכּ֔וֹר 10:לֹא־ 11:נִקַּ֥ח 12:מֵהֶ֛ם 13:בַּשַּׁבָּ֖ת 14:וּבְי֣וֹם 15:קֹ֑דֶשׁ 16:וְנִטֹּ֛שׁ 17:אֶת־ 18:הַשָּׁנָ֥ה 19:הַשְּׁבִיעִ֖ית 20:וּמַשָּׁ֥א 21:כָל־ 22:יָֽד׃
+EN: When the#0 people of#0 the#1 land bring merchandise or#0 any kind of#1 grain to sell on#0 the#2 Sabbath#0 day#0, we#0 will#0 not buy from them on#1 a Sabbath#1 or#1 holy day#1. Every seventh year we#1 will#1 let the#3 fields lie fallow, and will#2 cancel every debt.
+g 1 = of#0 the land
+g 2 = bring
+g 4 = merchandise
+g 5 = or#0 any
+g 6 = kind of grain
+g 7 = on#0 + day#0
+g 8 = the#2 Sabbath
+g 9 = to sell
+g 10 = we#0 will not
+g 11 = buy
+g 12 = from them
+g 13 = on#1 a Sabbath
+g 16 = we#1 will let the fields lie fallow
+g 18 = year
+g 20 = and + debt
+g 0 = the#0 people
+g 14 = or#1 + day#1
+g 15 = holy
+g 19 = seventh
+g 21 = every
+s 3 17 = The direct-object markers have no separate English words.
+s 22 = English states the universal debt forgiveness without specifying the party with the debt.
+t When = English supplies a temporal connector for the condition.
+t Every = English supplies the recurrence term for the seventh year.
+t will#2 cancel = English restates the governing verb with the sense of cancelling the debt.
+
+@ 10:32
+HE: וְהֶעֱמַ֤דְנוּ עָלֵ֙ינוּ֙ מִצְוֺ֔ת לָתֵ֥ת עָלֵ֛ינוּ שְׁלִשִׁ֥ית הַשֶּׁ֖קֶל בַּשָּׁנָ֑ה לַעֲבֹדַ֖ת בֵּ֥ית אֱלֹהֵֽינוּ׃
+TOK: 0:וְהֶעֱמַ֤דְנוּ 1:עָלֵ֙ינוּ֙ 2:מִצְוֺ֔ת 3:לָתֵ֥ת 4:עָלֵ֛ינוּ 5:שְׁלִשִׁ֥ית 6:הַשֶּׁ֖קֶל 7:בַּשָּׁנָ֑ה 8:לַעֲבֹדַ֖ת 9:בֵּ֥ית 10:אֱלֹהֵֽינוּ׃
+EN: We also place ourselves under the#0 obligation to contribute a#0 third of#0 a#1 shekel yearly for the#1 service of#1 the#2 house of#2 our God:
+g 0 = We also place
+g 2 = the#0 obligation
+g 3 = to contribute
+g 5 = a#0 third
+g 6 = of#0 a shekel
+g 7 = yearly
+g 8 = for the service
+g 9 = of#1 the house
+g 10 = of#2 our God
+g 1 = ourselves under
+s 4 = English states the reciprocal obligation once without repeating the preposition.
+
+@ 10:33
+HE: לְלֶ֣חֶם הַֽמַּעֲרֶ֡כֶת וּמִנְחַ֣ת הַתָּמִ֣יד וּלְעוֹלַ֣ת הַ֠תָּמִיד הַשַּׁבָּת֨וֹת הֶחֳדָשִׁ֜ים לַמּוֹעֲדִ֗ים וְלַקֳּדָשִׁים֙ וְלַ֣חַטָּא֔וֹת לְכַפֵּ֖ר עַל־יִשְׂרָאֵ֑ל וְכֹ֖ל מְלֶ֥אכֶת בֵּית־אֱלֹהֵֽינוּ׃
+TOK: 0:לְלֶ֣חֶם 1:הַֽמַּעֲרֶ֡כֶת 2:וּמִנְחַ֣ת 3:הַתָּמִ֣יד 4:וּלְעוֹלַ֣ת 5:הַ֠תָּמִיד 6:הַשַּׁבָּת֨וֹת 7:הֶחֳדָשִׁ֜ים 8:לַמּוֹעֲדִ֗ים 9:וְלַקֳּדָשִׁים֙ 10:וְלַ֣חַטָּא֔וֹת 11:לְכַפֵּ֖ר 12:עַל־ 13:יִשְׂרָאֵ֑ל 14:וְכֹ֖ל 15:מְלֶ֥אכֶת 16:בֵּית־ 17:אֱלֹהֵֽינוּ׃
+EN: for#0 the#0 showbread, for#1 the#1 regular grain offerings#0 and#0 burnt offerings#1, for#2 the#2 Sabbath offerings#2, for#3 the#3 New Moons and#1 appointed feasts, for#4 the#4 holy offerings#3, for#5 the#5 sin offerings#4 to make atonement for#6 Israel, and#2 for#7 all the#6 duties of#0 the#7 house of#1 our God.
+g 2 = grain offerings
+g 3 = for#1 the regular
+g 4 = and#0 burnt offerings
+g 7 = for#3 the New Moons
+g 8 = and#1 appointed feasts
+g 9 = for#4 the holy offerings
+g 10 = for#5 the sin offerings
+g 11 = to make atonement
+g 12 = for#6
+g 13 = Israel
+g 14 = and#2 for all
+g 15 = the#6 duties
+g 16 = of#0 the house
+g 17 = of#1 our God
+g 0 1 = for#0 the showbread
+g 6 = for#2 the Sabbath
+s 5 = English describes the regularity of the grain and burnt offerings together.
+t offerings#2 = English repeats the nature of the provision specified for the Sabbath.
+
+@ 10:34
+HE: וְהַגּוֹרָל֨וֹת הִפַּ֜לְנוּ עַל־קֻרְבַּ֣ן הָעֵצִ֗ים הַכֹּהֲנִ֣ים הַלְוִיִּם֮ וְהָעָם֒ לְ֠הָבִיא לְבֵ֨ית אֱלֹהֵ֧ינוּ לְבֵית־אֲבֹתֵ֛ינוּ לְעִתִּ֥ים מְזֻמָּנִ֖ים שָׁנָ֣ה בְשָׁנָ֑ה לְבַעֵ֗ר עַל־מִזְבַּח֙ יְהוָ֣ה אֱלֹהֵ֔ינוּ כַּכָּת֖וּב בַּתּוֹרָֽה׃
+TOK: 0:וְהַגּוֹרָל֨וֹת 1:הִפַּ֜לְנוּ 2:עַל־ 3:קֻרְבַּ֣ן 4:הָעֵצִ֗ים 5:הַכֹּהֲנִ֣ים 6:הַלְוִיִּם֮ 7:וְהָעָם֒ 8:לְ֠הָבִיא 9:לְבֵ֨ית 10:אֱלֹהֵ֧ינוּ 11:לְבֵית־ 12:אֲבֹתֵ֛ינוּ 13:לְעִתִּ֥ים 14:מְזֻמָּנִ֖ים 15:שָׁנָ֣ה 16:בְשָׁנָ֑ה 17:לְבַעֵ֗ר 18:עַל־ 19:מִזְבַּח֙ 20:יְהוָ֣ה 21:אֱלֹהֵ֔ינוּ 22:כַּכָּת֖וּב 23:בַּתּוֹרָֽה׃
+EN: We have cast lots among the#0 priests, Levites, and people for the#1 donation of#0 wood by our#0 families at the#2 appointed times each year. They are to#0 bring it#0 to#1 the#3 house of#1 our#1 God#0 to#2 burn on the#4 altar of#2 the#5 LORD our#2 God#1, as it#1 is written in the#6 Law.
+g 0 = lots
+g 1 = We have cast
+g 2 = for
+g 3 = the#1 donation
+g 4 = of#0 wood
+g 5 = among the priests
+g 6 = Levites
+g 7 = and people
+g 9 = to#1 the house
+g 10 = of#1 our God
+g 13 = times
+g 14 = at the appointed
+g 15 16 = each year
+g 17 = to#2 burn
+g 18 = on
+g 19 = the#4 altar
+g 20 = of#2 the LORD
+g 21 = our#2 God
+g 22 = as it is written
+g 23 = in the Law
+g 8 = They are to bring
+g 11 12 = by our families
+t it#0 = English supplies the object of bringing from the preceding reference to wood.
+
+@ 10:35
+HE: וּלְהָבִ֞יא אֶת־בִּכּוּרֵ֣י אַדְמָתֵ֗נוּ וּבִכּוּרֵ֛י כָּל־פְּרִ֥י כָל־עֵ֖ץ שָׁנָ֣ה בְשָׁנָ֑ה לְבֵ֖ית יְהוָֽה׃
+TOK: 0:וּלְהָבִ֞יא 1:אֶת־ 2:בִּכּוּרֵ֣י 3:אַדְמָתֵ֗נוּ 4:וּבִכּוּרֵ֛י 5:כָּל־ 6:פְּרִ֥י 7:כָל־ 8:עֵ֖ץ 9:שָׁנָ֣ה 10:בְשָׁנָ֑ה 11:לְבֵ֖ית 12:יְהוָֽה׃
+EN: We will also bring the#0 firstfruits of#0 our land and of#1 every fruit tree to the#1 house of#2 the#2 LORD year#0 by year#1.
+g 0 = We will also bring
+g 2 = the#0 firstfruits
+g 3 = of#0 our land
+g 6 = fruit
+g 8 = tree
+g 9 = year#0
+g 10 = by year
+g 11 = to the house
+g 12 = of#2 the LORD
+g 4 = and + of#1
+g 5 = every
+s 1 = The direct-object marker has no separate English word.
+s 7 = English states the distributive scope in the combined fruit tree phrase only once.
+
+@ 10:36
+HE: וְאֶת־בְּכֹר֤וֹת בָּנֵ֙ינוּ֙ וּבְהֶמְתֵּ֔ינוּ כַּכָּת֖וּב בַּתּוֹרָ֑ה וְאֶת־בְּכוֹרֵ֨י בְקָרֵ֜ינוּ וְצֹאנֵ֗ינוּ לְהָבִיא֙ לְבֵ֣ית אֱלֹהֵ֔ינוּ לַכֹּ֣הֲנִ֔ים הַמְשָׁרְתִ֖ים בְּבֵ֥ית אֱלֹהֵֽינוּ׃
+TOK: 0:וְאֶת־ 1:בְּכֹר֤וֹת 2:בָּנֵ֙ינוּ֙ 3:וּבְהֶמְתֵּ֔ינוּ 4:כַּכָּת֖וּב 5:בַּתּוֹרָ֑ה 6:וְאֶת־ 7:בְּכוֹרֵ֨י 8:בְקָרֵ֜ינוּ 9:וְצֹאנֵ֗ינוּ 10:לְהָבִיא֙ 11:לְבֵ֣ית 12:אֱלֹהֵ֔ינוּ 13:לַכֹּ֣הֲנִ֔ים 14:הַמְשָׁרְתִ֖ים 15:בְּבֵ֥ית 16:אֱלֹהֵֽינוּ׃
+EN: And we will#0 bring#0 the#0 firstborn#0 of#0 our#0 sons and#0 our#1 livestock, as it is written in#0 the#1 Law, and#1 will#1 bring#1 the#2 firstborn#1 of#1 our#2 herds and#2 flocks to#0 the#3 house#0 of#2 our#3 God#0, to#1 the#4 priests who minister in#1 the#5 house#1 of#3 our#4 God#1.
+g 0 = And
+g 1 = the#0 firstborn
+g 2 = of#0 our sons
+g 3 = and#0 our livestock
+g 4 = as + written
+g 5 = in#0 the Law
+g 6 = and#1
+g 7 = the#2 firstborn
+g 8 = of#1 our herds
+g 9 = and#2 flocks
+g 10 = we will bring
+g 11 = to#0 the house
+g 12 = of#2 our God
+g 13 = to#1 the priests
+g 14 = who minister
+g 15 = in#1 the house
+g 16 = of#3 our God
+t it is = English supplies the subject and copula of the impersonal phrase.
+t will#1 bring = English repeats the verb when introducing the second object.
+
+@ 10:37
+HE: וְאֶת־רֵאשִׁ֣ית עֲרִיסֹתֵ֣ינוּ וּ֠תְרוּמֹתֵינוּ וּפְרִ֨י כָל־עֵ֜ץ תִּיר֣וֹשׁ וְיִצְהָ֗ר נָבִ֤יא לַכֹּהֲנִים֙ אֶל־לִשְׁכ֣וֹת בֵּית־אֱלֹהֵ֔ינוּ וּמַעְשַׂ֥ר אַדְמָתֵ֖נוּ לַלְוִיִּ֑ם וְהֵם֙ הַלְוִיִּ֔ם הַֽמְעַשְּׂרִ֔ים בְּכֹ֖ל עָרֵ֥י עֲבֹדָתֵֽנוּ׃
+TOK: 0:וְאֶת־ 1:רֵאשִׁ֣ית 2:עֲרִיסֹתֵ֣ינוּ 3:וּ֠תְרוּמֹתֵינוּ 4:וּפְרִ֨י 5:כָל־ 6:עֵ֜ץ 7:תִּיר֣וֹשׁ 8:וְיִצְהָ֗ר 9:נָבִ֤יא 10:לַכֹּהֲנִים֙ 11:אֶל־ 12:לִשְׁכ֣וֹת 13:בֵּית־ 14:אֱלֹהֵ֔ינוּ 15:וּמַעְשַׂ֥ר 16:אַדְמָתֵ֖נוּ 17:לַלְוִיִּ֑ם 18:וְהֵם֙ 19:הַלְוִיִּ֔ם 20:הַֽמְעַשְּׂרִ֔ים 21:בְּכֹ֖ל 22:עָרֵ֥י 23:עֲבֹדָתֵֽנוּ׃
+EN: Moreover, we#0 will bring to#0 the#0 priests at the#1 storerooms of#0 the#2 house of#1 our#0 God the#3 firstfruits of#2 our#1 dough, of#3 our#2 grain offerings, of#4 the#4 fruit of#5 all#0 our#3 trees, and#0 of#6 our#4 new wine and#1 oil. A tenth of#7 our#5 produce belongs to#1 the#5 Levites, so that they shall receive tithes in all#1 the#6 towns where we#1 labor.
+g 0 = Moreover
+g 1 = the#3 firstfruits
+g 2 = of#2 our dough
+g 3 = of#3 our grain offerings
+g 4 = of#4 the fruit
+g 5 = of#5 all our
+g 6 = trees
+g 7 = and#0 of our new wine
+g 8 = and#1 oil
+g 9 = we#0 will bring
+g 10 = to#0 the priests
+g 11 = at
+g 12 = the#1 storerooms
+g 13 = of#0 the house
+g 14 = of#1 our God
+g 15 = A tenth
+g 16 = of#7 our produce
+g 18 = so that they
+g 20 = shall receive tithes
+g 21 = in all
+g 22 = the#6 towns
+g 23 = where we labor
+g 17 = to#1 the Levites
+s 19 = English refers to the Levites with a pronoun without repeating their name.
+t belongs = English supplies the allocation verb.
+
+@ 10:38
+HE: וְהָיָ֨ה הַכֹּהֵ֧ן בֶּֽן־אַהֲרֹ֛ן עִם־הַלְוִיִּ֖ם בַּעְשֵׂ֣ר הַלְוִיִּ֑ם וְהַלְוִיִּ֞ם יַעֲל֨וּ אֶת־מַעֲשַׂ֤ר הַֽמַּעֲשֵׂר֙ לְבֵ֣ית אֱלֹהֵ֔ינוּ אֶל־הַלְּשָׁכ֖וֹת לְבֵ֥ית הָאוֹצָֽר׃
+TOK: 0:וְהָיָ֨ה 1:הַכֹּהֵ֧ן 2:בֶּֽן־ 3:אַהֲרֹ֛ן 4:עִם־ 5:הַלְוִיִּ֖ם 6:בַּעְשֵׂ֣ר 7:הַלְוִיִּ֑ם 8:וְהַלְוִיִּ֞ם 9:יַעֲל֨וּ 10:אֶת־ 11:מַעֲשַׂ֤ר 12:הַֽמַּעֲשֵׂר֙ 13:לְבֵ֣ית 14:אֱלֹהֵ֔ינוּ 15:אֶל־ 16:הַלְּשָׁכ֖וֹת 17:לְבֵ֥ית 18:הָאוֹצָֽר׃
+EN: A priest of#0 Aaron’s line is to#0 accompany the#0 Levites#0 when they collect the#1 tenth#0, and the#2 Levites#1 are to#1 bring a tenth#1 of#1 these tithes to#2 the#3 storerooms of#2 the#4 treasury in the#5 house of#3 our God.
+g 1 = A priest
+g 2 = line
+g 3 = of#0 Aaron’s
+g 5 = the#0 Levites
+g 8 = and the Levites
+g 9 = are to bring
+g 11 = a tenth
+g 12 = of#1 these tithes
+g 14 = of#3 our God
+g 15 = to#2
+g 16 = the#3 storerooms
+g 0 = is to
+g 4 = accompany
+g 6 = when + collect the tenth
+g 7 = they
+g 13 = in the house
+g 17 18 = of#2 the treasury
+s 10 = The direct-object marker has no separate English word.
+
+@ 10:39
+HE: כִּ֣י אֶל־הַ֠לְּשָׁכוֹת יָבִ֨יאוּ בְנֵי־יִשְׂרָאֵ֜ל וּבְנֵ֣י הַלֵּוִ֗י אֶת־תְּרוּמַ֣ת הַדָּגָן֮ הַתִּיר֣וֹשׁ וְהַיִּצְהָר֒ וְשָׁם֙ כְּלֵ֣י הַמִּקְדָּ֔שׁ וְהַכֹּהֲנִים֙ הַמְשָׁ֣רְתִ֔ים וְהַשּׁוֹעֲרִ֖ים וְהַמְשֹׁרְרִ֑ים וְלֹ֥א נַעֲזֹ֖ב אֶת־בֵּ֥ית אֱלֹהֵֽינוּ׃
+TOK: 0:כִּ֣י 1:אֶל־ 2:הַ֠לְּשָׁכוֹת 3:יָבִ֨יאוּ 4:בְנֵי־ 5:יִשְׂרָאֵ֜ל 6:וּבְנֵ֣י 7:הַלֵּוִ֗י 8:אֶת־ 9:תְּרוּמַ֣ת 10:הַדָּגָן֮ 11:הַתִּיר֣וֹשׁ 12:וְהַיִּצְהָר֒ 13:וְשָׁם֙ 14:כְּלֵ֣י 15:הַמִּקְדָּ֔שׁ 16:וְהַכֹּהֲנִים֙ 17:הַמְשָׁ֣רְתִ֔ים 18:וְהַשּׁוֹעֲרִ֖ים 19:וְהַמְשֹׁרְרִ֑ים 20:וְלֹ֥א 21:נַעֲזֹ֖ב 22:אֶת־ 23:בֵּ֥ית 24:אֱלֹהֵֽינוּ׃
+EN: For the#0 Israelites and#0 the#1 Levites are#0 to#0 bring the#2 contributions of#0 grain, new wine, and#1 oil to#1 the#3 storerooms where#0 the#4 articles of#1 the#5 sanctuary are#1 kept and#2 where#1 the#6 ministering priests, the#7 gatekeepers, and#3 the#8 singers stay.  Thus we will not neglect the#9 house of#2 our God.”
+g 0 = For
+g 1 = to#1
+g 2 = the#3 storerooms
+g 3 = are#0 to bring
+g 9 = the#2 contributions
+g 10 = of#0 grain
+g 11 = new wine
+g 12 = and#1 oil
+g 13 = where#0
+g 14 = the#4 articles
+g 15 = of#1 the sanctuary
+g 16 = priests
+g 18 = the#7 gatekeepers
+g 19 = and#3 the singers
+g 20 = Thus we will not
+g 21 = neglect
+g 23 = the#9 house
+g 24 = of#2 our God
+g 4 5 = the#0 Israelites
+g 6 7 = and#0 the Levites
+g 17 = the#6 ministering
+s 8 22 = The direct-object markers have no separate English words.
+t are#1 kept = English supplies the location predicate for the sanctuary articles.
+t and#2 where = English repeats the location connector before the groups.
+t stay = English supplies the location predicate for the groups.

@@ -1,0 +1,612 @@
+# Old Testament BSB review: Isaiah 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: ה֥וֹי הַחֹֽקְקִ֖ים חִקְקֵי־אָ֑וֶן וּֽמְכַתְּבִ֥ים עָמָ֖ל כִּתֵּֽבוּ׃
+TOK: 0:ה֥וֹי 1:הַחֹֽקְקִ֖ים 2:חִקְקֵי־ 3:אָ֑וֶן 4:וּֽמְכַתְּבִ֥ים 5:עָמָ֖ל 6:כִּתֵּֽבוּ׃
+EN: Woe to those who enact unjust statutes and issue oppressive decrees,
+g 0 = Woe
+g 1 = to those who enact
+g 2 = statutes
+g 3 = unjust
+g 4 = and issue
+g 5 = oppressive
+g 6 = decrees
+
+@ 10:2
+HE: לְהַטּ֤וֹת מִדִּין֙ דַּלִּ֔ים וְלִגְזֹ֕ל מִשְׁפַּ֖ט עֲנִיֵּ֣י עַמִּ֑י לִהְי֤וֹת אַלְמָנוֹת֙ שְׁלָלָ֔ם וְאֶת־יְתוֹמִ֖ים יָבֹֽזּוּ׃
+TOK: 0:לְהַטּ֤וֹת 1:מִדִּין֙ 2:דַּלִּ֔ים 3:וְלִגְזֹ֕ל 4:מִשְׁפַּ֖ט 5:עֲנִיֵּ֣י 6:עַמִּ֑י 7:לִהְי֤וֹת 8:אַלְמָנוֹת֙ 9:שְׁלָלָ֔ם 10:וְאֶת־ 11:יְתוֹמִ֖ים 12:יָבֹֽזּוּ׃
+EN: to#0 deprive the#0 poor of#0 fair treatment and#0 withhold justice from the#1 oppressed of#1 My people, to#1 make widows their#0 prey and#1 orphans their#1 plunder.
+g 0 = to#0 deprive
+g 1 = of#0 fair treatment
+g 2 = the#0 poor
+g 3 = and#0 withhold
+g 4 = justice
+g 5 = from the oppressed
+g 6 = of#1 My people
+g 7 = to#1 make
+g 8 = widows
+g 9 = their#0 prey
+g 10 = and#1
+g 11 = orphans
+g 12 = their#1 plunder
+
+@ 10:3
+HE: וּמַֽה־תַּעֲשׂוּ֙ לְי֣וֹם פְּקֻדָּ֔ה וּלְשׁוֹאָ֖ה מִמֶּרְחָ֣ק תָּב֑וֹא עַל־מִי֙ תָּנ֣וּסוּ לְעֶזְרָ֔ה וְאָ֥נָה תַעַזְב֖וּ כְּבוֹדְכֶֽם׃
+TOK: 0:וּמַֽה־ 1:תַּעֲשׂוּ֙ 2:לְי֣וֹם 3:פְּקֻדָּ֔ה 4:וּלְשׁוֹאָ֖ה 5:מִמֶּרְחָ֣ק 6:תָּב֑וֹא 7:עַל־ 8:מִי֙ 9:תָּנ֣וּסוּ 10:לְעֶזְרָ֔ה 11:וְאָ֥נָה 12:תַעַזְב֖וּ 13:כְּבוֹדְכֶֽם׃
+EN: What will#0 you#0 do on the day of reckoning when devastation comes from afar? To whom will#1 you#1 flee for help? Where will#2 you#2 leave your wealth?
+g 0 = What
+g 1 = will#0 you do
+g 2 = on the day
+g 3 = of reckoning
+g 4 = when devastation
+g 5 = from afar
+g 6 = comes
+g 7 = To
+g 8 = whom
+g 9 = will#1 you flee
+g 10 = for help
+g 11 = Where
+g 12 = will#2 you leave
+g 13 = your wealth
+
+@ 10:4
+HE: בִּלְתִּ֤י כָרַע֙ תַּ֣חַת אַסִּ֔יר וְתַ֥חַת הֲרוּגִ֖ים יִפֹּ֑לוּ בְּכָל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃
+TOK: 0:בִּלְתִּ֤י 1:כָרַע֙ 2:תַּ֣חַת 3:אַסִּ֔יר 4:וְתַ֥חַת 5:הֲרוּגִ֖ים 6:יִפֹּ֑לוּ 7:בְּכָל־ 8:זֹאת֙ 9:לֹא־ 10:שָׁ֣ב 11:אַפּ֔וֹ 12:וְע֖וֹד 13:יָד֥וֹ 14:נְטוּיָֽה׃
+EN: Nothing will remain but to crouch among#0 the#0 captives or fall among#1 the#1 slain.   Despite all this, His#0 anger is#0 not turned away; His#1 hand is#1 still upraised.
+g 0 = Nothing will remain
+g 1 = but to crouch
+g 2 = among#0
+g 3 = the#0 captives
+g 5 = the#1 slain
+g 7 = Despite all
+g 8 = this
+g 11 = His#0 anger
+g 13 = His#1 hand
+g 4 = or + among#1
+g 6 = fall
+g 9 = not
+g 10 = is#0 + turned away
+g 12 = still
+g 14 = is#1 + upraised
+
+@ 10:5
+HE: ה֥וֹי אַשּׁ֖וּר שֵׁ֣בֶט אַפִּ֑י וּמַטֶּה־ה֥וּא בְיָדָ֖ם זַעְמִֽי׃
+TOK: 0:ה֥וֹי 1:אַשּׁ֖וּר 2:שֵׁ֣בֶט 3:אַפִּ֑י 4:וּמַטֶּה־ 5:ה֥וּא 6:בְיָדָ֖ם 7:זַעְמִֽי׃
+EN: Woe to Assyria, the#0 rod of My#0 anger; the#1 staff in their hands is My#1 wrath.
+g 0 = Woe
+g 1 = to Assyria
+g 2 = the#0 rod
+g 3 = of My anger
+g 4 = the#1 staff
+g 6 = in their hands
+g 7 = My#1 wrath
+g 5 = is
+
+@ 10:6
+HE: בְּג֤וֹי חָנֵף֙ אֲשַׁלְּחֶ֔נּוּ וְעַל־עַ֥ם עֶבְרָתִ֖י אֲצַוֶּ֑נּוּ לִשְׁלֹ֤ל שָׁלָל֙ וְלָבֹ֣ז בַּ֔ז ולשימו מִרְמָ֖ס כְּחֹ֥מֶר חוּצֽוֹת׃
+TOK: 0:בְּג֤וֹי 1:חָנֵף֙ 2:אֲשַׁלְּחֶ֔נּוּ 3:וְעַל־ 4:עַ֥ם 5:עֶבְרָתִ֖י 6:אֲצַוֶּ֑נּוּ 7:לִשְׁלֹ֤ל 8:שָׁלָל֙ 9:וְלָבֹ֣ז 10:בַּ֔ז 11:ולשימו 12:מִרְמָ֖ס 13:כְּחֹ֥מֶר 14:חוּצֽוֹת׃
+EN: I#0 will#0 send him#0 against#0 a#0 godless nation; I#1 will#1 dispatch him#1 against#1 a#1 people destined for My rage, to#0 take spoils and#0 seize plunder, and#1 to#1 trample them down like clay in the streets.
+g 2 = I#0 will send him
+g 3 = against#1
+g 4 = a#1 people
+g 6 = I#1 will dispatch him
+g 7 = to#0 take
+g 8 = spoils
+g 9 = and#0 seize
+g 10 = plunder
+g 13 = like clay
+g 14 = in the streets
+g 0 = against#0 a + nation
+g 1 = godless
+g 5 = for My rage
+g 11 12 = and#1 to trample them down
+t destined = BSB makes the relation to the rage explicit
+
+@ 10:7
+HE: וְהוּא֙ לֹא־כֵ֣ן יְדַמֶּ֔ה וּלְבָב֖וֹ לֹא־כֵ֣ן יַחְשֹׁ֑ב כִּ֚י לְהַשְׁמִ֣יד בִּלְבָב֔וֹ וּלְהַכְרִ֥ית גּוֹיִ֖ם לֹ֥א מְעָֽט׃
+TOK: 0:וְהוּא֙ 1:לֹא־ 2:כֵ֣ן 3:יְדַמֶּ֔ה 4:וּלְבָב֖וֹ 5:לֹא־ 6:כֵ֣ן 7:יַחְשֹׁ֑ב 8:כִּ֚י 9:לְהַשְׁמִ֣יד 10:בִּלְבָב֔וֹ 11:וּלְהַכְרִ֥ית 12:גּוֹיִ֖ם 13:לֹ֥א 14:מְעָֽט׃
+EN: But this#0 is#0 not#0 his#0 intention; this#1 is#1 not#1 his#1 plan. For it is#2 in his#2 heart to destroy and cut off many nations.
+g 8 = For
+g 9 = to destroy
+g 10 = in his heart
+g 11 = and cut off
+g 12 = nations
+g 0 = But
+g 1 = not#0
+g 2 = this#0
+g 3 = his#0 intention
+g 4 = his#1
+g 5 = not#1
+g 6 = this#1
+g 7 = plan
+g 13 14 = many
+t is#0 = supplied copula
+t is#1 = supplied copula
+t it is = supplied subject and copula of the final clause
+
+@ 10:8
+HE: כִּ֖י יֹאמַ֑ר הֲלֹ֥א שָׂרַ֛י יַחְדָּ֖ו מְלָכִֽים׃
+TOK: 0:כִּ֖י 1:יֹאמַ֑ר 2:הֲלֹ֥א 3:שָׂרַ֛י 4:יַחְדָּ֖ו 5:מְלָכִֽים׃
+EN: “Are not all my commanders kings?” he says.
+g 1 = he says
+g 2 = Are not
+g 3 = my commanders
+g 4 = all
+g 5 = kings
+s 0 = explanatory connection implicit before the speech
+
+@ 10:9
+HE: הֲלֹ֥א כְּכַרְכְּמִ֖ישׁ כַּלְנ֑וֹ אִם־לֹ֤א כְאַרְפַּד֙ חֲמָ֔ת אִם־לֹ֥א כְדַמֶּ֖שֶׂק שֹׁמְרֽוֹן׃
+TOK: 0:הֲלֹ֥א 1:כְּכַרְכְּמִ֖ישׁ 2:כַּלְנ֑וֹ 3:אִם־ 4:לֹ֤א 5:כְאַרְפַּד֙ 6:חֲמָ֔ת 7:אִם־ 8:לֹ֥א 9:כְדַמֶּ֖שֶׂק 10:שֹׁמְרֽוֹן׃
+EN: “Is#0 not#0 Calno like#0 Carchemish? Is#1 not#1 Hamath like#1 Arpad? Is#2 not#2 Samaria like#2 Damascus?
+g 0 = Is#0 not
+g 1 = like#0 Carchemish
+g 2 = Calno
+g 5 = like#1 Arpad
+g 6 = Hamath
+g 9 = like#2 Damascus
+g 10 = Samaria
+g 3 4 = Is#1 not
+g 7 8 = Is#2 not
+
+@ 10:10
+HE: כַּאֲשֶׁר֙ מָצְאָ֣ה יָדִ֔י לְמַמְלְכֹ֖ת הָאֱלִ֑יל וּפְסִ֣ילֵיהֶ֔ם מִירֽוּשָׁלִַ֖ם וּמִשֹּׁמְרֽוֹן׃
+TOK: 0:כַּאֲשֶׁר֙ 1:מָצְאָ֣ה 2:יָדִ֔י 3:לְמַמְלְכֹ֖ת 4:הָאֱלִ֑יל 5:וּפְסִ֣ילֵיהֶ֔ם 6:מִירֽוּשָׁלִַ֖ם 7:וּמִשֹּׁמְרֽוֹן׃
+EN: As my hand seized the idolatrous kingdoms whose images surpassed those of Jerusalem and Samaria,
+g 0 = As
+g 1 = seized
+g 2 = my hand
+g 7 = and Samaria
+g 3 = the + kingdoms
+g 4 = idolatrous
+g 5 = whose images
+g 6 = those of Jerusalem
+t surpassed = English supplies the predicate of the Hebrew comparison
+
+@ 10:11
+HE: הֲלֹ֗א כַּאֲשֶׁ֥ר עָשִׂ֛יתִי לְשֹׁמְר֖וֹן וְלֶאֱלִילֶ֑יהָ כֵּ֛ן אֶעֱשֶׂ֥ה לִירוּשָׁלִַ֖ם וְלַעֲצַבֶּֽיהָ׃
+TOK: 0:הֲלֹ֗א 1:כַּאֲשֶׁ֥ר 2:עָשִׂ֛יתִי 3:לְשֹׁמְר֖וֹן 4:וְלֶאֱלִילֶ֑יהָ 5:כֵּ֛ן 6:אֶעֱשֶׂ֥ה 7:לִירוּשָׁלִַ֖ם 8:וְלַעֲצַבֶּֽיהָ׃
+EN: and#0 as I#0 have done to#0 Samaria and#1 its idols#0, will I#1 not also do to#1 Jerusalem and#2 her idols#1?”
+g 0 = will I not
+g 4 = and#1 its idols
+g 5 = also
+g 6 = do
+g 7 = to#1 Jerusalem
+g 8 = and#2 her idols
+g 1 = as
+g 2 = I#0 have done
+g 3 = to#0 Samaria
+t and#0 = English joins this comparison to the preceding one
+
+@ 10:12
+HE: וְהָיָ֗ה כִּֽי־יְבַצַּ֤ע אֲדֹנָי֙ אֶת־כָּל־מַֽעֲשֵׂ֔הוּ בְּהַ֥ר צִיּ֖וֹן וּבִירוּשָׁלִָ֑ם אֶפְקֹ֗ד עַל־פְּרִי־גֹ֙דֶל֙ לְבַ֣ב מֶֽלֶךְ־אַשּׁ֔וּר וְעַל־תִּפְאֶ֖רֶת ר֥וּם עֵינָֽיו׃
+TOK: 0:וְהָיָ֗ה 1:כִּֽי־ 2:יְבַצַּ֤ע 3:אֲדֹנָי֙ 4:אֶת־ 5:כָּל־ 6:מַֽעֲשֵׂ֔הוּ 7:בְּהַ֥ר 8:צִיּ֖וֹן 9:וּבִירוּשָׁלִָ֑ם 10:אֶפְקֹ֗ד 11:עַל־ 12:פְּרִי־ 13:גֹ֙דֶל֙ 14:לְבַ֣ב 15:מֶֽלֶךְ־ 16:אַשּׁ֔וּר 17:וְעַל־ 18:תִּפְאֶ֖רֶת 19:ר֥וּם 20:עֵינָֽיו׃
+EN: So when the#0 Lord has completed all His work against Mount Zion and#0 Jerusalem, He will#0 say, “I will#1 punish the#1 king of#0 Assyria for the#2 fruit of#1 his#0 arrogant heart and#1 the#3 proud look in his#1 eyes.
+g 2 = has completed
+g 3 = the#0 Lord
+g 5 = all
+g 6 = His work
+g 7 = against Mount
+g 8 = Zion
+g 9 = and#0 Jerusalem
+g 11 = for
+g 12 = the#2 fruit
+g 15 = the#1 king
+g 16 = of#0 Assyria
+g 0 = So
+g 1 = when
+g 10 = I will punish
+g 13 = arrogant
+g 14 = of#1 + heart
+g 17 = and#1
+g 18 = the#3 + look
+g 19 = proud
+g 20 = in his eyes
+s 4 = unrendered direct-object marker
+t He will say = English introduces the locally first-person verb of punishment
+t his#0 = English supplies the possessor of the heart from the named king
+
+@ 10:13
+HE: כִּ֣י אָמַ֗ר בְּכֹ֤חַ יָדִי֙ עָשִׂ֔יתִי וּבְחָכְמָתִ֖י כִּ֣י נְבֻנ֑וֹתִי וְאָסִ֣יר׀ גְּבוּלֹ֣ת עַמִּ֗ים ועתידתיהם שׁוֹשֵׂ֔תִי וְאוֹרִ֥יד כַּאבִּ֖יר יוֹשְׁבִֽים׃
+TOK: 0:כִּ֣י 1:אָמַ֗ר 2:בְּכֹ֤חַ 3:יָדִי֙ 4:עָשִׂ֔יתִי 5:וּבְחָכְמָתִ֖י 6:כִּ֣י 7:נְבֻנ֑וֹתִי 8:וְאָסִ֣יר׀ 9:גְּבוּלֹ֣ת 10:עַמִּ֗ים 11:ועתידתיהם 12:שׁוֹשֵׂ֔תִי 13:וְאוֹרִ֥יד 14:כַּאבִּ֖יר 15:יוֹשְׁבִֽים׃
+EN: For he says:  ‘By the#0 strength of#0 my#0 hand I#0 have#0 done this, and#0 by my#1 wisdom, for I#1 am clever. I#2 have#1 removed the#1 boundaries of#1 nations and#1 plundered their#0 treasures; like a mighty one I#3 subdued their#1 rulers.
+g 0 = For
+g 1 = he says
+g 2 = By the strength
+g 3 = of#0 my hand
+g 4 = I#0 have done
+g 5 = and#0 by my wisdom
+g 6 = for
+g 7 = I#1 am clever
+g 8 = I#2 have removed
+g 9 = the#1 boundaries
+g 10 = of#1 nations
+g 13 = I#3 subdued
+g 14 = like a mighty one
+g 11 = and#1 + their#0 treasures
+g 12 = plundered
+g 15 = rulers
+t their#1 = supplied possessive
+t this = implied object of doing
+
+@ 10:14
+HE: וַתִּמְצָ֨א כַקֵּ֤ן׀ יָדִי֙ לְחֵ֣יל הָֽעַמִּ֔ים וְכֶאֱסֹף֙ בֵּיצִ֣ים עֲזֻב֔וֹת כָּל־הָאָ֖רֶץ אֲנִ֣י אָסָ֑פְתִּי וְלֹ֤א הָיָה֙ נֹדֵ֣ד כָּנָ֔ף וּפֹצֶ֥ה פֶ֖ה וּמְצַפְצֵֽף׃
+TOK: 0:וַתִּמְצָ֨א 1:כַקֵּ֤ן׀ 2:יָדִי֙ 3:לְחֵ֣יל 4:הָֽעַמִּ֔ים 5:וְכֶאֱסֹף֙ 6:בֵּיצִ֣ים 7:עֲזֻב֔וֹת 8:כָּל־ 9:הָאָ֖רֶץ 10:אֲנִ֣י 11:אָסָ֑פְתִּי 12:וְלֹ֤א 13:הָיָה֙ 14:נֹדֵ֣ד 15:כָּנָ֔ף 16:וּפֹצֶ֥ה 17:פֶ֖ה 18:וּמְצַפְצֵֽף׃
+EN: My hand reached as into a nest to seize the#0 wealth of the#1 nations. Like one gathering abandoned eggs, I gathered all the#2 earth. No wing fluttered, no beak opened or chirped.’”
+g 0 = reached
+g 1 = as into a nest
+g 2 = My hand
+g 4 = of the nations
+g 5 = Like one gathering
+g 6 = eggs
+g 7 = abandoned
+g 8 = all
+g 9 = the#2 earth
+g 10 = I
+g 11 = gathered
+g 14 = fluttered
+g 15 = wing
+g 18 = or chirped
+g 3 = the#0 wealth
+g 12 = No + no
+g 16 = opened
+g 17 = beak
+s 13 = the negative existential is conveyed by No and the finite English verbs
+t to seize = BSB supplies the purpose of reaching
+
+@ 10:15
+HE: הֲיִתְפָּאֵר֙ הַגַּרְזֶ֔ן עַ֖ל הַחֹצֵ֣ב בּ֑וֹ אִם־יִתְגַּדֵּ֤ל הַמַּשּׂוֹר֙ עַל־מְנִיפ֔וֹ כְּהָנִ֥יף שֵׁ֙בֶט֙ וְאֶת־מְרִימָ֔יו כְּהָרִ֥ים מַטֶּ֖ה לֹא־עֵֽץ׃
+TOK: 0:הֲיִתְפָּאֵר֙ 1:הַגַּרְזֶ֔ן 2:עַ֖ל 3:הַחֹצֵ֣ב 4:בּ֑וֹ 5:אִם־ 6:יִתְגַּדֵּ֤ל 7:הַמַּשּׂוֹר֙ 8:עַל־ 9:מְנִיפ֔וֹ 10:כְּהָנִ֥יף 11:שֵׁ֙בֶט֙ 12:וְאֶת־ 13:מְרִימָ֔יו 14:כְּהָרִ֥ים 15:מַטֶּ֖ה 16:לֹא־ 17:עֵֽץ׃
+EN: Does#0 an axe raise itself above the#0 one#0 who#0 swings it#0? Does#1 a#0 saw boast over him#0 who#1 saws with it#1? It would be like a#1 rod waving the#1 one#1 who#2 lifts it#2, or a#2 staff lifting him#1 who#3 is not wood!
+g 2 = above
+g 3 = the#0 one who swings
+g 4 = it#0
+g 5 = Does#1
+g 6 = boast
+g 7 = a#0 saw
+g 13 = the#1 one who lifts it
+g 15 = a#2 staff
+g 17 = wood
+g 0 = Does#0 + raise itself
+g 1 = an axe
+g 8 = over
+g 9 = him#0 who saws with it
+g 10 = like + waving
+g 11 = a#1 rod
+g 14 = lifting
+g 16 = not
+s 12 = unrendered object marker
+t It would be = English expands the comparison
+t or = English coordinates the two illustrations
+t him#1 = English identifies what is lifted
+t who#3 is = English makes the contrast explicit
+
+@ 10:16
+HE: לָ֠כֵן יְשַׁלַּ֨ח הָאָד֜וֹן יְהוָ֧ה צְבָא֛וֹת בְּמִשְׁמַנָּ֖יו רָז֑וֹן וְתַ֧חַת כְּבֹד֛וֹ יֵקַ֥ד יְקֹ֖ד כִּיק֥וֹד אֵֽשׁ׃
+TOK: 0:לָ֠כֵן 1:יְשַׁלַּ֨ח 2:הָאָד֜וֹן 3:יְהוָ֧ה 4:צְבָא֛וֹת 5:בְּמִשְׁמַנָּ֖יו 6:רָז֑וֹן 7:וְתַ֧חַת 8:כְּבֹד֛וֹ 9:יֵקַ֥ד 10:יְקֹ֖ד 11:כִּיק֥וֹד 12:אֵֽשׁ׃
+EN: Therefore the Lord GOD of Hosts will#0 send a#0 wasting disease among Assyria’s stout warriors, and under his pomp will#1 be kindled a#1 fire like a#2 burning flame.
+g 0 = Therefore
+g 1 = will#0 send
+g 2 = the Lord
+g 3 = GOD
+g 4 = of Hosts
+g 6 = a#0 wasting disease
+g 7 = and under
+g 8 = his pomp
+g 9 = will#1 be kindled
+g 10 = a#1 fire
+g 11 = like a burning
+g 12 = flame
+g 5 = among + stout warriors
+t Assyria’s = BSB replaces the suffix on the stout ones with its referent
+
+@ 10:17
+HE: וְהָיָ֤ה אֽוֹר־יִשְׂרָאֵל֙ לְאֵ֔שׁ וּקְדוֹשׁ֖וֹ לְלֶהָבָ֑ה וּבָעֲרָ֗ה וְאָֽכְלָ֛ה שִׁית֥וֹ וּשְׁמִיר֖וֹ בְּי֥וֹם אֶחָֽד׃
+TOK: 0:וְהָיָ֤ה 1:אֽוֹר־ 2:יִשְׂרָאֵל֙ 3:לְאֵ֔שׁ 4:וּקְדוֹשׁ֖וֹ 5:לְלֶהָבָ֑ה 6:וּבָעֲרָ֗ה 7:וְאָֽכְלָ֛ה 8:שִׁית֥וֹ 9:וּשְׁמִיר֖וֹ 10:בְּי֥וֹם 11:אֶחָֽד׃
+EN: And the Light of Israel will#0 become a#0 fire, and#0 its Holy One a#1 flame. In a#2 single day it will#1 burn and#1 devour Assyria’s thorns and#2 thistles.
+g 0 = And + will#0 become
+g 1 = the Light
+g 2 = of Israel
+g 3 = a#0 fire
+g 4 = and#0 its Holy One
+g 5 = a#1 flame
+g 6 = it will burn
+g 7 = and#1 devour
+g 10 = In + day
+g 11 = a#2 single
+g 8 = thorns
+g 9 = and#2 thistles
+t Assyria’s = BSB names the possessor from the Hebrew suffix
+
+@ 10:18
+HE: וּכְב֤וֹד יַעְרוֹ֙ וְכַרְמִלּ֔וֹ מִנֶּ֥פֶשׁ וְעַד־בָּשָׂ֖ר יְכַלֶּ֑ה וְהָיָ֖ה כִּמְסֹ֥ס נֹסֵֽס׃
+TOK: 0:וּכְב֤וֹד 1:יַעְרוֹ֙ 2:וְכַרְמִלּ֔וֹ 3:מִנֶּ֥פֶשׁ 4:וְעַד־ 5:בָּשָׂ֖ר 6:יְכַלֶּ֑ה 7:וְהָיָ֖ה 8:כִּמְסֹ֥ס 9:נֹסֵֽס׃
+EN: The splendor of its forests and#0 orchards, both soul and#1 body, it will completely destroy, as a#0 sickness consumes a#1 man.
+g 0 = The splendor
+g 1 = of its forests
+g 2 = and#0 orchards
+g 4 = and#1
+g 5 = body
+g 6 = it will completely destroy
+g 3 = soul
+g 8 9 = as a sickness consumes a man
+s 7 = Hebrew introductory it will be is absorbed by English as
+t both = English identifies the limits of the range
+
+@ 10:19
+HE: וּשְׁאָ֥ר עֵ֛ץ יַעְר֖וֹ מִסְפָּ֣ר יִֽהְי֑וּ וְנַ֖עַר יִכְתְּבֵֽם׃
+TOK: 0:וּשְׁאָ֥ר 1:עֵ֛ץ 2:יַעְר֖וֹ 3:מִסְפָּ֣ר 4:יִֽהְי֑וּ 5:וְנַ֖עַר 6:יִכְתְּבֵֽם׃
+EN: The remaining trees of its forests will be so few that a child could count them.
+g 0 = The remaining
+g 1 = trees
+g 2 = of its forests
+g 3 = so few
+g 4 = will be
+g 5 = that a child
+g 6 = could count them
+
+@ 10:20
+HE: וְהָיָ֣ה׀ בַּיּ֣וֹם הַה֗וּא לֹֽא־יוֹסִ֨יף ע֜וֹד שְׁאָ֤ר יִשְׂרָאֵל֙ וּפְלֵיטַ֣ת בֵּֽית־יַעֲקֹ֔ב לְהִשָּׁעֵ֖ן עַל־מַכֵּ֑הוּ וְנִשְׁעַ֗ן עַל־יְהוָ֛ה קְד֥וֹשׁ יִשְׂרָאֵ֖ל בֶּאֱמֶֽת׃
+TOK: 0:וְהָיָ֣ה׀ 1:בַּיּ֣וֹם 2:הַה֗וּא 3:לֹֽא־ 4:יוֹסִ֨יף 5:ע֜וֹד 6:שְׁאָ֤ר 7:יִשְׂרָאֵל֙ 8:וּפְלֵיטַ֣ת 9:בֵּֽית־ 10:יַעֲקֹ֔ב 11:לְהִשָּׁעֵ֖ן 12:עַל־ 13:מַכֵּ֑הוּ 14:וְנִשְׁעַ֗ן 15:עַל־ 16:יְהוָ֛ה 17:קְד֥וֹשׁ 18:יִשְׂרָאֵ֖ל 19:בֶּאֱמֶֽת׃
+EN: On that day the#0 remnant of#0 Israel#0 and the#1 survivors of#1 the#2 house of#2 Jacob will#0 no longer depend on#0 him who struck them, but they will#1 truly rely on#1 the#3 LORD, the#4 Holy One of#3 Israel#1.
+g 1 = On + day
+g 2 = that
+g 6 = the#0 remnant
+g 7 = of#0 Israel
+g 8 = and the survivors
+g 9 = of#1 the house
+g 10 = of#2 Jacob
+g 15 = on#1
+g 16 = the#3 LORD
+g 3 = no
+g 4 5 = longer
+g 11 = will#0 + depend
+g 12 = on#0
+g 13 = him who struck them
+g 14 = but they will + rely
+g 17 = the#4 Holy One
+g 18 = of#3 Israel
+g 19 = truly
+s 0 = introductory it shall happen implicit in English
+
+@ 10:21
+HE: שְׁאָ֥ר יָשׁ֖וּב שְׁאָ֣ר יַעֲקֹ֑ב אֶל־אֵ֖ל גִּבּֽוֹר׃
+TOK: 0:שְׁאָ֥ר 1:יָשׁ֖וּב 2:שְׁאָ֣ר 3:יַעֲקֹ֑ב 4:אֶל־ 5:אֵ֖ל 6:גִּבּֽוֹר׃
+EN: A remnant#0 will return—a remnant#1 of Jacob— to the Mighty God.
+g 0 = A remnant
+g 1 = will return
+g 2 = a remnant
+g 3 = of Jacob
+g 4 = to
+g 5 = God
+g 6 = the Mighty
+
+@ 10:22
+HE: כִּ֣י אִם־יִהְיֶ֞ה עַמְּךָ֤ יִשְׂרָאֵל֙ כְּח֣וֹל הַיָּ֔ם שְׁאָ֖ר יָשׁ֣וּב בּ֑וֹ כִּלָּי֥וֹן חָר֖וּץ שׁוֹטֵ֥ף צְדָקָֽה׃
+TOK: 0:כִּ֣י 1:אִם־ 2:יִהְיֶ֞ה 3:עַמְּךָ֤ 4:יִשְׂרָאֵל֙ 5:כְּח֣וֹל 6:הַיָּ֔ם 7:שְׁאָ֖ר 8:יָשׁ֣וּב 9:בּ֑וֹ 10:כִּלָּי֥וֹן 11:חָר֖וּץ 12:שׁוֹטֵ֥ף 13:צְדָקָֽה׃
+EN: Though your people, O Israel, be like the#0 sand of the#1 sea, only a remnant will return. Destruction has been decreed, overflowing with righteousness.
+g 2 = be
+g 3 = your people
+g 5 = like the sand
+g 6 = of the sea
+g 8 = will return
+g 10 = Destruction
+g 11 = has been decreed
+g 12 = overflowing
+g 13 = with righteousness
+g 0 1 = Though
+g 4 = Israel
+g 7 = a remnant
+s 9 = source group of the remnant implicit in English
+t O = English vocative marker
+t only = BSB makes the restrictive sense explicit
+
+@ 10:23
+HE: כִּ֥י כָלָ֖ה וְנֶחֱרָצָ֑ה אֲדֹנָ֤י יְהוִה֙ צְבָא֔וֹת עֹשֶׂ֖ה בְּקֶ֥רֶב כָּל־הָאָֽרֶץ׃
+TOK: 0:כִּ֥י 1:כָלָ֖ה 2:וְנֶחֱרָצָ֑ה 3:אֲדֹנָ֤י 4:יְהוִה֙ 5:צְבָא֔וֹת 6:עֹשֶׂ֖ה 7:בְּקֶ֥רֶב 8:כָּל־ 9:הָאָֽרֶץ׃
+EN: For the#0 Lord GOD of Hosts will carry out the#1 destruction decreed upon the#2 whole land.
+g 0 = For
+g 1 = the#1 destruction
+g 2 = decreed
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = of Hosts
+g 6 = will carry out
+g 7 = upon
+g 8 = the#2 whole
+g 9 = land
+
+@ 10:24
+HE: לָכֵ֗ן כֹּֽה־אָמַ֞ר אֲדֹנָ֤י יְהוִה֙ צְבָא֔וֹת אַל־תִּירָ֥א עַמִּ֛י יֹשֵׁ֥ב צִיּ֖וֹן מֵֽאַשּׁ֑וּר בַּשֵּׁ֣בֶט יַכֶּ֔כָּה וּמַטֵּ֥הוּ יִשָּֽׂא־עָלֶ֖יךָ בְּדֶ֥רֶךְ מִצְרָֽיִם׃
+TOK: 0:לָכֵ֗ן 1:כֹּֽה־ 2:אָמַ֞ר 3:אֲדֹנָ֤י 4:יְהוִה֙ 5:צְבָא֔וֹת 6:אַל־ 7:תִּירָ֥א 8:עַמִּ֛י 9:יֹשֵׁ֥ב 10:צִיּ֖וֹן 11:מֵֽאַשּׁ֑וּר 12:בַּשֵּׁ֣בֶט 13:יַכֶּ֔כָּה 14:וּמַטֵּ֥הוּ 15:יִשָּֽׂא־ 16:עָלֶ֖יךָ 17:בְּדֶ֥רֶךְ 18:מִצְרָֽיִם׃
+EN: Therefore this is what the#0 Lord GOD of Hosts says:  “O My people who#0 dwell in Zion, do not fear Assyria, who#1 strikes you#0 with a rod and lifts his staff against you#1 as the#1 Egyptians did.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = of Hosts
+g 6 = do not
+g 7 = fear
+g 9 = who#0 dwell
+g 10 = in Zion
+g 11 = Assyria
+g 16 = against you
+g 17 = as + did
+g 18 = the#1 Egyptians
+g 8 = My people
+g 12 = with a rod
+g 13 = who#1 strikes you
+g 14 = and + his staff
+g 15 = lifts
+t O = English vocative marker
+
+@ 10:25
+HE: כִּי־ע֖וֹד מְעַ֣ט מִזְעָ֑ר וְכָ֣לָה זַ֔עַם וְאַפִּ֖י עַל־תַּבְלִיתָֽם׃
+TOK: 0:כִּי־ 1:ע֖וֹד 2:מְעַ֣ט 3:מִזְעָ֑ר 4:וְכָ֣לָה 5:זַ֔עַם 6:וְאַפִּ֖י 7:עַל־ 8:תַּבְלִיתָֽם׃
+EN: For in just a little while My#0 fury against you will#0 subside, and My#1 anger will#1 turn to their destruction.”
+g 0 = For
+g 1 = in just
+g 4 = will#0 subside
+g 6 = and My anger
+g 8 = their destruction
+g 2 3 = a little while
+g 5 = fury
+g 7 = to
+t My#0 = English supplies the possessor of fury
+t will#1 turn = English supplies the predicate of the second clause
+t against you = English supplies the object of fury
+
+@ 10:26
+HE: וְעוֹרֵ֨ר עָלָ֜יו יְהוָ֤ה צְבָאוֹת֙ שׁ֔וֹט כְּמַכַּ֥ת מִדְיָ֖ן בְּצ֣וּר עוֹרֵ֑ב וּמַטֵּ֙הוּ֙ עַל־הַיָּ֔ם וּנְשָׂא֖וֹ בְּדֶ֥רֶךְ מִצְרָֽיִם׃
+TOK: 0:וְעוֹרֵ֨ר 1:עָלָ֜יו 2:יְהוָ֤ה 3:צְבָאוֹת֙ 4:שׁ֔וֹט 5:כְּמַכַּ֥ת 6:מִדְיָ֖ן 7:בְּצ֣וּר 8:עוֹרֵ֑ב 9:וּמַטֵּ֙הוּ֙ 10:עַל־ 11:הַיָּ֔ם 12:וּנְשָׂא֖וֹ 13:בְּדֶ֥רֶךְ 14:מִצְרָֽיִם׃
+EN: And the#0 LORD of#0 Hosts will#0 brandish a whip against them, as#0 when He#0 struck Midian at the#1 rock of#1 Oreb. He#1 will#1 raise His staff over the#2 sea, as#1 He#2 did in Egypt.
+g 0 = And + will#0 brandish
+g 1 = against them
+g 2 = the#0 LORD
+g 3 = of#0 Hosts
+g 4 = a whip
+g 6 = Midian
+g 7 = at the rock
+g 8 = of#1 Oreb
+g 9 = His staff
+g 10 = over
+g 11 = the#2 sea
+g 12 = He#1 will raise
+g 5 = as#0 when He struck
+g 13 = as#1 + in
+g 14 = Egypt
+t He#2 did = English gives an explicit predicate to the comparison
+
+@ 10:27
+HE: וְהָיָ֣ה׀ בַּיּ֣וֹם הַה֗וּא יָס֤וּר סֻבֳּלוֹ֙ מֵעַ֣ל שִׁכְמֶ֔ךָ וְעֻלּ֖וֹ מֵעַ֣ל צַוָּארֶ֑ךָ וְחֻבַּ֥ל עֹ֖ל מִפְּנֵי־שָֽׁמֶן׃
+TOK: 0:וְהָיָ֣ה׀ 1:בַּיּ֣וֹם 2:הַה֗וּא 3:יָס֤וּר 4:סֻבֳּלוֹ֙ 5:מֵעַ֣ל 6:שִׁכְמֶ֔ךָ 7:וְעֻלּ֖וֹ 8:מֵעַ֣ל 9:צַוָּארֶ֑ךָ 10:וְחֻבַּ֥ל 11:עֹ֖ל 12:מִפְּנֵי־ 13:שָֽׁמֶן׃
+EN: On that day the#0 burden will#0 be#0 lifted from#0 your#0 shoulders, and the#1 yoke#0 from#1 your#1 neck#0. The yoke#1 will#1 be#1 broken because your#2 neck#1 will#2 be#2 too large.
+g 1 = On + day
+g 2 = that
+g 3 = will#0 be lifted
+g 4 = the#0 burden
+g 5 = from#0
+g 6 = your#0 shoulders
+g 7 = and the yoke
+g 8 = from#1
+g 9 = your#1 neck
+g 10 = will#1 be broken
+g 11 = The yoke
+g 12 = because
+g 13 = too large
+s 0 = introductory it shall happen implicit in English
+t your#2 neck will be = BSB supplies the subject and copula of the Hebrew fatness
+
+@ 10:28
+HE: בָּ֥א עַל־עַיַּ֖ת עָבַ֣ר בְּמִגְר֑וֹן לְמִכְמָ֖שׂ יַפְקִ֥יד כֵּלָֽיו׃
+TOK: 0:בָּ֥א 1:עַל־ 2:עַיַּ֖ת 3:עָבַ֣ר 4:בְּמִגְר֑וֹן 5:לְמִכְמָ֖שׂ 6:יַפְקִ֥יד 7:כֵּלָֽיו׃
+EN: Assyria has entered Aiath and passed through Migron, storing their supplies at Michmash.
+g 2 = Aiath
+g 5 = at Michmash
+g 6 = storing
+g 7 = their supplies
+g 0 1 = has entered
+g 3 = passed
+g 4 = through Migron
+t and = English coordinates the two movements
+t Assyria = BSB names the subject implicit in the invasion verbs
+
+@ 10:29
+HE: עָֽבְרוּ֙ מַעְבָּרָ֔ה גֶּ֖בַע מָל֣וֹן לָ֑נוּ חָֽרְדָה֙ הָֽרָמָ֔ה גִּבְעַ֥ת שָׁא֖וּל נָֽסָה׃
+TOK: 0:עָֽבְרוּ֙ 1:מַעְבָּרָ֔ה 2:גֶּ֖בַע 3:מָל֣וֹן 4:לָ֑נוּ 5:חָֽרְדָה֙ 6:הָֽרָמָ֔ה 7:גִּבְעַ֥ת 8:שָׁא֖וּל 9:נָֽסָה׃
+EN: They have crossed at#0 the#0 ford: “We will spend the#1 night at#1 Geba.” Ramah trembles; Gibeah of Saul flees.
+g 0 = They have crossed
+g 1 = at#0 the ford
+g 2 = at#1 Geba
+g 5 = trembles
+g 6 = Ramah
+g 7 = Gibeah
+g 8 = of Saul
+g 9 = flees
+g 3 = the#1 night
+g 4 = We will spend
+
+@ 10:30
+HE: צַהֲלִ֥י קוֹלֵ֖ךְ בַּת־גַּלִּ֑ים הַקְשִׁ֥יבִי לַ֖יְשָׁה עֲנִיָּ֥ה עֲנָתֽוֹת׃
+TOK: 0:צַהֲלִ֥י 1:קוֹלֵ֖ךְ 2:בַּת־ 3:גַּלִּ֑ים 4:הַקְשִׁ֥יבִי 5:לַ֖יְשָׁה 6:עֲנִיָּ֥ה 7:עֲנָתֽוֹת׃
+EN: Cry aloud, O#0 Daughter of Gallim! Listen, O#1 Laishah! O#2 wretched Anathoth!
+g 3 = of Gallim
+g 4 = Listen
+g 7 = Anathoth
+g 0 1 = Cry aloud
+g 2 = Daughter
+g 5 = Laishah
+g 6 = wretched
+t O#0 = English vocative marker
+t O#1 = English vocative marker
+t O#2 = English vocative marker
+
+@ 10:31
+HE: נָדְדָ֖ה מַדְמֵנָ֑ה יֹשְׁבֵ֥י הַגֵּבִ֖ים הֵעִֽיזוּ׃
+TOK: 0:נָדְדָ֖ה 1:מַדְמֵנָ֑ה 2:יֹשְׁבֵ֥י 3:הַגֵּבִ֖ים 4:הֵעִֽיזוּ׃
+EN: Madmenah flees; the people of Gebim take refuge.
+g 0 = flees
+g 1 = Madmenah
+g 2 = the people
+g 3 = of Gebim
+g 4 = take refuge
+
+@ 10:32
+HE: ע֥וֹד הַיּ֖וֹם בְּנֹ֣ב לַֽעֲמֹ֑ד יְנֹפֵ֤ף יָדוֹ֙ הַ֣ר בית־צִיּ֔וֹן גִּבְעַ֖ת יְרוּשָׁלִָֽם׃
+TOK: 0:ע֥וֹד 1:הַיּ֖וֹם 2:בְּנֹ֣ב 3:לַֽעֲמֹ֑ד 4:יְנֹפֵ֤ף 5:יָדוֹ֙ 6:הַ֣ר 7:בית־ 8:צִיּ֔וֹן 9:גִּבְעַ֖ת 10:יְרוּשָׁלִָֽם׃
+EN: Yet today they will halt at#0 Nob, shaking a fist at#1 the#0 mount of#0 Daughter Zion, at#2 the#1 hill of#1 Jerusalem.
+g 0 = Yet
+g 1 = today
+g 2 = at#0 Nob
+g 3 = they will halt
+g 4 = shaking
+g 5 = a fist
+g 6 = at#1 the mount
+g 7 = of#0 Daughter
+g 8 = Zion
+g 9 = at#2 the hill
+g 10 = of#1 Jerusalem
+
+@ 10:33
+HE: הִנֵּ֤ה הָאָדוֹן֙ יְהוָ֣ה צְבָא֔וֹת מְסָעֵ֥ף פֻּארָ֖ה בְּמַעֲרָצָ֑ה וְרָמֵ֤י הַקּוֹמָה֙ גְּדוּעִ֔ים וְהַגְּבֹהִ֖ים יִשְׁפָּֽלוּ׃
+TOK: 0:הִנֵּ֤ה 1:הָאָדוֹן֙ 2:יְהוָ֣ה 3:צְבָא֔וֹת 4:מְסָעֵ֥ף 5:פֻּארָ֖ה 6:בְּמַעֲרָצָ֑ה 7:וְרָמֵ֤י 8:הַקּוֹמָה֙ 9:גְּדוּעִ֔ים 10:וְהַגְּבֹהִ֖ים 11:יִשְׁפָּֽלוּ׃
+EN: Behold, the#0 Lord GOD of Hosts will#0 lop off the#1 branches with terrifying power. The tall trees will#1 be#0 cut down, the#2 lofty ones will#2 be#1 felled.
+g 0 = Behold
+g 1 = the#0 Lord
+g 2 = GOD
+g 3 = of Hosts
+g 4 = will#0 lop off
+g 5 = the#1 branches
+g 6 = with terrifying power
+g 7 = The tall
+g 9 = will#1 be cut down
+g 10 = the#2 lofty ones
+g 11 = will#2 be felled
+s 8 = stature expressed by the height adjective in English
+t trees = BSB names the tall things cut down
+
+@ 10:34
+HE: וְנִקַּ֛ף סִֽבְכֵ֥י הַיַּ֖עַר בַּבַּרְזֶ֑ל וְהַלְּבָנ֖וֹן בְּאַדִּ֥יר יִפּֽוֹל׃
+TOK: 0:וְנִקַּ֛ף 1:סִֽבְכֵ֥י 2:הַיַּ֖עַר 3:בַּבַּרְזֶ֑ל 4:וְהַלְּבָנ֖וֹן 5:בְּאַדִּ֥יר 6:יִפּֽוֹל׃
+EN: He will#0 clear the#0 forest thickets with an axe, and Lebanon will#1 fall before the#1 Mighty One.
+g 0 = He will clear
+g 1 = thickets
+g 2 = the#0 forest
+g 3 = with an axe
+g 4 = and Lebanon
+g 5 = before the Mighty One
+g 6 = will#1 fall

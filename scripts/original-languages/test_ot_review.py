@@ -34,9 +34,29 @@ def finished(text):
     return '\n'.join(lines)
 
 
-# Ezekiel 2 stays a publisher-table draft for a long time (the reviews start with
-# the short books); its 2:4 has "the Lord GOD" for אֲדֹנָי יְהוִה. Registered chapters,
-# Jonah 1-4 among them, are listed in bsb-ot-review-status.json.
+# Every Old Testament chapter is registered now, so the draft tests use a saved
+# publisher-table draft of Ezekiel 1-4 (test-data/), put in place of the
+# published ezekiel.json in a copy of the output folder. Ezekiel 2:4 has
+# "the Lord GOD" for אֲדֹנָי יְהוִה.
+DRAFT_FIXTURE = HERE / 'test-data' / 'bsb-ot-ezekiel-1-4-draft.json'
+PUBLISHED = builder.OUTPUT
+_scratch = None
+
+
+def setUpModule():
+    global _scratch
+    _scratch = tempfile.TemporaryDirectory()
+    output = Path(_scratch.name) / 'links'
+    shutil.copytree(PUBLISHED, output)
+    shutil.copyfile(DRAFT_FIXTURE, output / 'ezekiel.json')
+    builder.OUTPUT = output
+
+
+def tearDownModule():
+    builder.OUTPUT = PUBLISHED
+    _scratch.cleanup()
+
+
 DRAFT = ('Ezekiel', 2)
 DRAFT_FILE = 'ezekiel.json'
 
@@ -146,10 +166,12 @@ class RegisteredReviews(unittest.TestCase):
             shutil.copytree(builder.REVIEWS, reviews)  # the registered pilot chapters stay registered
             path = reviews / 'ezekiel-2.json'
             path.write_text(json.dumps(resource, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-            entries = read(builder.REGISTRY)['resources'] + [{'file': 'ezekiel-2.json', 'sha256': tool.sha(path), 'status': 'accepted'}]
+            others = [entry for entry in read(builder.REGISTRY)['resources'] if not entry['file'].startswith('ezekiel-')]
+            entries = others + [{'file': 'ezekiel-2.json', 'sha256': tool.sha(path), 'status': 'accepted'}]
             registry = folder / 'registry.json'
             registry.write_text(json.dumps({'resources': entries}))
-            pilot = read(builder.OUTPUT / 'index.json')['counts']['reviewedVerses']
+            pilot = (read(builder.OUTPUT / 'index.json')['counts']['reviewedVerses']
+                     - read(PUBLISHED / DRAFT_FILE)['counts']['reviewedVerses'])
             index = builder.apply_registered_reviews(output, registry=registry, reviews_dir=reviews)
             ezekiel, draft = read(output / DRAFT_FILE), read(builder.OUTPUT / DRAFT_FILE)
             # Only chapter 2 is reviewed; the rest of the book stays the draft.
@@ -163,13 +185,14 @@ class RegisteredReviews(unittest.TestCase):
             self.assertIn({'file': str(path), 'sha256': tool.sha(path)}, index['reviewedResources'])
             self.assertEqual([ranges(g) for g in ezekiel['verses']['2:3']['groups']], [ranges(g) for g in draft['verses']['2:3']['groups']])
             self.assertTrue(all(g['method'] == builder.REVIEW_METHOD for g in ezekiel['verses']['2:3']['groups']))
-            # Books with no registered chapter come out byte for byte the same.
-            registered = {entry['file'].rsplit('-', 1)[0] for entry in entries}
-            untouched = [path.name for path in sorted(output.glob('*.json'))
-                         if path.stem not in registered and path.name not in ('index.json', DRAFT_FILE)]
+            # Every other book comes out byte for byte the same as published.
+            untouched = [path.name for path in sorted(output.glob('*.json')) if path.name not in ('index.json', DRAFT_FILE)]
             self.assertIn('daniel.json', untouched)
+            # (their review entries name the copied reviews folder instead of the real one)
+            here = str(reviews).encode() + b'/'
             for name in untouched:
-                self.assertEqual((output / name).read_bytes(), (builder.OUTPUT / name).read_bytes())
+                rebuilt = (output / name).read_bytes().replace(here, b'scripts/original-languages/reviewed-bsb-ot/')
+                self.assertEqual(rebuilt, (PUBLISHED / name).read_bytes(), name)
             # Applying again changes nothing.
             before = {p.name: p.read_bytes() for p in output.glob('*.json')}
             builder.apply_registered_reviews(output, registry=registry, reviews_dir=reviews)

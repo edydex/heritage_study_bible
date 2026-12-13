@@ -1,0 +1,734 @@
+# Old Testament BSB review: Jeremiah 52
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 52:1
+HE: בֶּן־עֶשְׂרִ֨ים וְאַחַ֤ת שָׁנָה֙ צִדְקִיָּ֣הוּ בְמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירֽוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ חמיטל בַּֽת־יִרְמְיָ֖הוּ מִלִּבְנָֽה׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וְאַחַ֤ת 3:שָׁנָה֙ 4:צִדְקִיָּ֣הוּ 5:בְמָלְכ֔וֹ 6:וְאַחַ֤ת 7:עֶשְׂרֵה֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירֽוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:חמיטל 14:בַּֽת־ 15:יִרְמְיָ֖הוּ 16:מִלִּבְנָֽה׃
+EN: Zedekiah was#0 twenty-one years#0 old when he#0 became king, and he#1 reigned in Jerusalem eleven years#1. His mother’s name was#1 Hamutal daughter of Jeremiah; she was#2 from Libnah.
+g 0 = old
+g 3 = years#0
+g 4 = Zedekiah
+g 5 = when he became king
+g 6 7 = eleven
+g 8 = years#1
+g 9 = and he reigned
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 13 = Hamutal
+g 14 = daughter
+g 15 = of Jeremiah
+g 1 2 = twenty-one
+g 16 = from Libnah
+t was#0 = supplied copula before the age
+t was#1 = supplied copula identifying his mother
+t was#2 = supplied copula naming the place of origin
+t she = supplied subject in the place-of-origin clause
+
+@ 52:2
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה יְהוֹיָקִֽים׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשָׂ֖ה 7:יְהוֹיָקִֽים׃
+EN: And Zedekiah did evil in the#0 sight of the#1 LORD, just as Jehoiakim had done.
+g 0 = And + did
+g 1 = evil
+g 2 = in the sight
+g 3 = of the LORD
+g 4 = just as
+g 6 = had done
+g 7 = Jehoiakim
+s 5 = relative particle implicit after just as
+t Zedekiah = BSB names the king implied by the action
+
+@ 52:3
+HE: כִּ֣י׀ עַל־אַ֣ף יְהוָ֗ה הָֽיְתָה֙ בִּירוּשָׁלִַ֣ם וִֽיהוּדָ֔ה עַד־הִשְׁלִיכ֥וֹ אוֹתָ֖ם מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ בְּמֶ֥לֶךְ בָּבֶֽל׃
+TOK: 0:כִּ֣י׀ 1:עַל־ 2:אַ֣ף 3:יְהוָ֗ה 4:הָֽיְתָה֙ 5:בִּירוּשָׁלִַ֣ם 6:וִֽיהוּדָ֔ה 7:עַד־ 8:הִשְׁלִיכ֥וֹ 9:אוֹתָ֖ם 10:מֵעַ֣ל 11:פָּנָ֑יו 12:וַיִּמְרֹ֥ד 13:צִדְקִיָּ֖הוּ 14:בְּמֶ֥לֶךְ 15:בָּבֶֽל׃
+EN: For because of#0 the#0 anger of#1 the#1 LORD, all this happened in Jerusalem and Judah, until He finally banished them from His presence.  And Zedekiah also rebelled against the#2 king of#2 Babylon.
+g 0 = For
+g 1 = because
+g 2 = of#0 the anger
+g 3 = of#1 the LORD
+g 4 = happened
+g 5 = in Jerusalem
+g 6 = and Judah
+g 7 = until
+g 8 = He finally banished
+g 9 = them
+g 10 = from
+g 11 = His presence
+g 14 = against the king
+g 15 = of#2 Babylon
+g 12 = And + rebelled
+g 13 = Zedekiah
+t all this = BSB supplies a subject for what happened
+t also = English describes the rebellion as additional
+
+@ 52:4
+HE: וַיְהִי֩ בַשָּׁנָ֨ה הַתְּשִׁעִ֜ית לְמָלְכ֗וֹ בַּחֹ֣דֶשׁ הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר לַחֹדֶשׁ֒ בָּ֠א נְבוּכַדְרֶאצַּ֨ר מֶֽלֶךְ־בָּבֶ֜ל ה֤וּא וְכָל־חֵילוֹ֙ עַל־יְר֣וּשָׁלִַ֔ם וַֽיַּחֲנ֖וּ עָלֶ֑יהָ וַיִּבְנ֥וּ עָלֶ֛יהָ דָּיֵ֖ק סָבִֽיב׃
+TOK: 0:וַיְהִי֩ 1:בַשָּׁנָ֨ה 2:הַתְּשִׁעִ֜ית 3:לְמָלְכ֗וֹ 4:בַּחֹ֣דֶשׁ 5:הָעֲשִׂירִי֮ 6:בֶּעָשׂ֣וֹר 7:לַחֹדֶשׁ֒ 8:בָּ֠א 9:נְבוּכַדְרֶאצַּ֨ר 10:מֶֽלֶךְ־ 11:בָּבֶ֜ל 12:ה֤וּא 13:וְכָל־ 14:חֵילוֹ֙ 15:עַל־ 16:יְר֣וּשָׁלִַ֔ם 17:וַֽיַּחֲנ֖וּ 18:עָלֶ֑יהָ 19:וַיִּבְנ֥וּ 20:עָלֶ֛יהָ 21:דָּיֵ֖ק 22:סָבִֽיב׃
+EN: So in the#0 ninth year of#0 Zedekiah’s reign, on the#1 tenth#0 day of#1 the#2 tenth#1 month, Nebuchadnezzar king of#2 Babylon marched against Jerusalem with his entire army. They encamped outside the#3 city and built a siege wall all around it.
+g 0 = So
+g 1 = in + year
+g 2 = the#0 ninth
+g 4 = month
+g 8 = marched
+g 9 = Nebuchadnezzar
+g 10 = king
+g 11 = of#2 Babylon
+g 13 = with + entire
+g 14 = his + army
+g 15 = against
+g 16 = Jerusalem
+g 17 = They encamped
+g 18 = outside the city
+g 19 = and built
+g 20 = around it
+g 21 = a siege wall
+g 22 = all
+g 3 = of#0 + reign
+g 5 = the#2 tenth
+g 6 = on the tenth
+g 7 = of#1
+s 12 = the pronoun emphasizing Nebuchadnezzar is implicit after his name
+t Zedekiah’s = BSB names the king behind the regnal suffix
+t day = English supplies the unit of the first tenth
+
+@ 52:5
+HE: וַתָּבֹ֥א הָעִ֖יר בַּמָּצ֑וֹר עַ֚ד עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ צִדְקִיָּֽהוּ׃
+TOK: 0:וַתָּבֹ֥א 1:הָעִ֖יר 2:בַּמָּצ֑וֹר 3:עַ֚ד 4:עַשְׁתֵּ֣י 5:עֶשְׂרֵ֣ה 6:שָׁנָ֔ה 7:לַמֶּ֖לֶךְ 8:צִדְקִיָּֽהוּ׃
+EN: And the city was kept under siege until King Zedekiah’s eleventh year.
+g 0 = And + was kept
+g 1 = the city
+g 2 = under siege
+g 3 = until
+g 4 5 = eleventh
+g 6 = year
+g 7 = King
+g 8 = Zedekiah’s
+
+@ 52:6
+HE: בַּחֹ֤דֶשׁ הָֽרְבִיעִי֙ בְּתִשְׁעָ֣ה לַחֹ֔דֶשׁ וַיֶּחֱזַ֥ק הָרָעָ֖ב בָּעִ֑יר וְלֹא־הָיָ֥ה לֶ֖חֶם לְעַ֥ם הָאָֽרֶץ׃
+TOK: 0:בַּחֹ֤דֶשׁ 1:הָֽרְבִיעִי֙ 2:בְּתִשְׁעָ֣ה 3:לַחֹ֔דֶשׁ 4:וַיֶּחֱזַ֥ק 5:הָרָעָ֖ב 6:בָּעִ֑יר 7:וְלֹא־ 8:הָיָ֥ה 9:לֶ֖חֶם 10:לְעַ֥ם 11:הָאָֽרֶץ׃
+EN: By the#0 ninth day of#0 the#1 fourth month, the#2 famine in the#3 city was so severe that the#4 people of#1 the#5 land had no food.
+g 2 = By the ninth
+g 4 = was so severe
+g 5 = the#2 famine
+g 6 = in the city
+g 8 = had
+g 9 = food
+g 11 = of#1 the land
+g 0 = of#0 + month
+g 1 = the#1 fourth
+g 7 = that + no
+g 10 = the#4 people
+s 3 = repeated month remains implicit after the first
+t day = English supplies the unit of the ninth
+
+@ 52:7
+HE: וַתִּבָּקַ֣ע הָעִ֗יר וְכָל־אַנְשֵׁ֣י הַמִּלְחָמָ֡ה יִבְרְחוּ֩ וַיֵּצְא֨וּ מֵהָעִ֜יר לַ֗יְלָה דֶּ֜רֶךְ שַׁ֤עַר בֵּין־הַחֹמֹתַ֙יִם֙ אֲשֶׁר֙ עַל־גַּ֣ן הַמֶּ֔לֶךְ וְכַשְׂדִּ֥ים עַל־הָעִ֖יר סָבִ֑יב וַיֵּלְכ֖וּ דֶּ֥רֶךְ הָעֲרָבָֽה׃
+TOK: 0:וַתִּבָּקַ֣ע 1:הָעִ֗יר 2:וְכָל־ 3:אַנְשֵׁ֣י 4:הַמִּלְחָמָ֡ה 5:יִבְרְחוּ֩ 6:וַיֵּצְא֨וּ 7:מֵהָעִ֜יר 8:לַ֗יְלָה 9:דֶּ֜רֶךְ 10:שַׁ֤עַר 11:בֵּין־ 12:הַחֹמֹתַ֙יִם֙ 13:אֲשֶׁר֙ 14:עַל־ 15:גַּ֣ן 16:הַמֶּ֔לֶךְ 17:וְכַשְׂדִּ֥ים 18:עַל־ 19:הָעִ֖יר 20:סָבִ֑יב 21:וַיֵּלְכ֖וּ 22:דֶּ֥רֶךְ 23:הָעֲרָבָֽה׃
+EN: Then the#0 city#0 was breached; and though the#1 Chaldeans had surrounded the#2 city#1, all the#3 men of#0 war fled the#4 city#2 by#0 night by#1 way of#1 the#5 gate between the#6 two walls near the#7 king’s garden.  They headed toward the#8 Arabah,
+g 0 = Then + was breached
+g 1 = the#0 city
+g 2 = all
+g 3 = the#3 men
+g 4 = of#0 war
+g 8 = by#0 night
+g 9 = by#1 way
+g 10 = of#1 the gate
+g 11 = between
+g 12 = the#6 two walls
+g 14 = near
+g 15 = garden
+g 16 = the#7 king’s
+g 17 = and though the Chaldeans
+g 19 = the#2 city
+g 20 = had surrounded
+g 21 = They headed
+g 22 = toward
+g 23 = the#8 Arabah
+g 5 6 = fled
+g 7 = the#4 city
+s 13 = relative particle implicit in near the king's garden
+s 18 = spatial relation to the city implicit in surrounded
+
+@ 52:8
+HE: וַיִּרְדְּפ֤וּ חֵיל־כַּשְׂדִּים֙ אַחֲרֵ֣י הַמֶּ֔לֶךְ וַיַּשִּׂ֥יגוּ אֶת־צִדְקִיָּ֖הוּ בְּעַֽרְבֹ֣ת יְרֵח֑וֹ וְכָל־חֵיל֔וֹ נָפֹ֖צוּ מֵעָלָֽיו׃
+TOK: 0:וַיִּרְדְּפ֤וּ 1:חֵיל־ 2:כַּשְׂדִּים֙ 3:אַחֲרֵ֣י 4:הַמֶּ֔לֶךְ 5:וַיַּשִּׂ֥יגוּ 6:אֶת־ 7:צִדְקִיָּ֖הוּ 8:בְּעַֽרְבֹ֣ת 9:יְרֵח֑וֹ 10:וְכָל־ 11:חֵיל֔וֹ 12:נָפֹ֖צוּ 13:מֵעָלָֽיו׃
+EN: but the#0 army#0 of#0 the#1 Chaldeans pursued the#2 king and#0 overtook Zedekiah in the#3 plains of#1 Jericho, and#1 all his army#1 was separated from him.
+g 0 = but + pursued
+g 1 = the#0 army
+g 2 = of#0 the Chaldeans
+g 4 = the#2 king
+g 5 = and#0 overtook
+g 7 = Zedekiah
+g 8 = in the plains
+g 9 = of#1 Jericho
+g 10 = and#1 all
+g 11 = his army
+g 12 = was separated
+g 13 = from him
+s 3 = direction already expressed by pursuing the king
+s 6 = object marker without separate English wording
+
+@ 52:9
+HE: וַֽיִּתְפְּשׂוּ֙ אֶת־הַמֶּ֔לֶךְ וַיַּעֲל֨וּ אֹת֜וֹ אֶל־מֶ֧לֶךְ בָּבֶ֛ל רִבְלָ֖תָה בְּאֶ֣רֶץ חֲמָ֑ת וַיְדַבֵּ֥ר אִתּ֖וֹ מִשְׁפָּטִֽים׃
+TOK: 0:וַֽיִּתְפְּשׂוּ֙ 1:אֶת־ 2:הַמֶּ֔לֶךְ 3:וַיַּעֲל֨וּ 4:אֹת֜וֹ 5:אֶל־ 6:מֶ֧לֶךְ 7:בָּבֶ֛ל 8:רִבְלָ֖תָה 9:בְּאֶ֣רֶץ 10:חֲמָ֑ת 11:וַיְדַבֵּ֥ר 12:אִתּ֖וֹ 13:מִשְׁפָּטִֽים׃
+EN: The Chaldeans seized the#0 king#0 and brought him up to the#1 king#1 of#0 Babylon at Riblah in the#2 land of#1 Hamath, where he pronounced judgment on Zedekiah.
+g 0 = seized
+g 2 = the#0 king
+g 5 = to
+g 6 = the#1 king
+g 7 = of#0 Babylon
+g 8 = at Riblah
+g 9 = in the land
+g 10 = of#1 Hamath
+g 11 = where he pronounced
+g 13 = judgment
+g 3 = and brought + up
+g 4 = him
+g 12 = on
+s 1 = object marker without separate English wording
+t The Chaldeans = BSB supplies the subject of seizing
+t Zedekiah = BSB names the king behind the comitative suffix
+
+@ 52:10
+HE: וַיִּשְׁחַ֧ט מֶֽלֶךְ־בָּבֶ֛ל אֶת־בְּנֵ֥י צִדְקִיָּ֖הוּ לְעֵינָ֑יו וְגַ֛ם אֶת־כָּל־שָׂרֵ֥י יְהוּדָ֖ה שָׁחַ֥ט בְּרִבְלָֽתָה׃
+TOK: 0:וַיִּשְׁחַ֧ט 1:מֶֽלֶךְ־ 2:בָּבֶ֛ל 3:אֶת־ 4:בְּנֵ֥י 5:צִדְקִיָּ֖הוּ 6:לְעֵינָ֑יו 7:וְגַ֛ם 8:אֶת־ 9:כָּל־ 10:שָׂרֵ֥י 11:יְהוּדָ֖ה 12:שָׁחַ֥ט 13:בְּרִבְלָֽתָה׃
+EN: There at Riblah the#0 king of#0 Babylon slaughtered the#1 sons of#1 Zedekiah before his eyes, and he also killed all the#2 officials of#2 Judah.
+g 0 = slaughtered
+g 1 = the#0 king
+g 2 = of#0 Babylon
+g 4 = the#1 sons
+g 5 = of#1 Zedekiah
+g 6 = before his eyes
+g 7 = and he also
+g 9 = all
+g 10 = the#2 officials
+g 11 = of#2 Judah
+g 12 = killed
+g 13 = at Riblah
+s 3 8 = object markers without separate English wording
+t There = supplied setting marker before Riblah
+
+@ 52:11
+HE: וְאֶת־עֵינֵ֥י צִדְקִיָּ֖הוּ עִוֵּ֑ר וַיַּאַסְרֵ֣הוּ בַֽנְחֻשְׁתַּ֗יִם וַיְבִאֵ֤הוּ מֶֽלֶךְ־בָּבֶל֙ בָּבֶ֔לָה וַיִּתְּנֵ֥הוּ בבית־הַפְּקֻדֹּ֖ת עַד־י֥וֹם מוֹתֽוֹ׃
+TOK: 0:וְאֶת־ 1:עֵינֵ֥י 2:צִדְקִיָּ֖הוּ 3:עִוֵּ֑ר 4:וַיַּאַסְרֵ֣הוּ 5:בַֽנְחֻשְׁתַּ֗יִם 6:וַיְבִאֵ֤הוּ 7:מֶֽלֶךְ־ 8:בָּבֶל֙ 9:בָּבֶ֔לָה 10:וַיִּתְּנֵ֥הוּ 11:בבית־ 12:הַפְּקֻדֹּ֖ת 13:עַד־ 14:י֥וֹם 15:מוֹתֽוֹ׃
+EN: Then he#0 put out Zedekiah’s eyes, bound him#0 with bronze shackles, and took him#1 to Babylon, where he#1 kept him#2 in custody until his dying day.
+g 1 = eyes
+g 2 = Zedekiah’s
+g 3 = Then he put out
+g 5 = with bronze shackles
+g 13 = until
+g 14 = day
+g 15 = his dying
+g 4 = bound him
+g 6 = and took him
+g 9 = to Babylon
+g 10 = where he kept him
+g 11 12 = in custody
+s 0 = object marker implicit in the English first action
+s 7 8 = repeated king of Babylon is implicit after the previous verse
+
+@ 52:12
+HE: וּבַחֹ֤דֶשׁ הַֽחֲמִישִׁי֙ בֶּעָשׂ֣וֹר לַחֹ֔דֶשׁ הִ֗יא שְׁנַת֙ תְּשַֽׁע־עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֑ל בָּ֗א נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים עָמַ֛ד לִפְנֵ֥י מֶֽלֶךְ־בָּבֶ֖ל בִּירוּשָׁלִָֽם׃
+TOK: 0:וּבַחֹ֤דֶשׁ 1:הַֽחֲמִישִׁי֙ 2:בֶּעָשׂ֣וֹר 3:לַחֹ֔דֶשׁ 4:הִ֗יא 5:שְׁנַת֙ 6:תְּשַֽׁע־ 7:עֶשְׂרֵ֣ה 8:שָׁנָ֔ה 9:לַמֶּ֖לֶךְ 10:נְבוּכַדְרֶאצַּ֣ר 11:מֶֽלֶךְ־ 12:בָּבֶ֑ל 13:בָּ֗א 14:נְבֽוּזַרְאֲדָן֙ 15:רַב־ 16:טַבָּחִ֔ים 17:עָמַ֛ד 18:לִפְנֵ֥י 19:מֶֽלֶךְ־ 20:בָּבֶ֖ל 21:בִּירוּשָׁלִָֽם׃
+EN: On the#0 tenth day of#0 the#1 fifth month, in the#2 nineteenth year of#1 Nebuchadnezzar’s reign over Babylon#0, Nebuzaradan captain of#2 the#3 guard, a servant of#3 the#4 king of#4 Babylon#1, entered Jerusalem.
+g 0 = month
+g 2 = On the tenth
+g 5 = year
+g 10 = of#1 Nebuchadnezzar’s
+g 12 = over Babylon
+g 13 = entered
+g 14 = Nebuzaradan
+g 15 = captain
+g 16 = of#2 the guard
+g 17 = a servant
+g 20 = of#4 Babylon
+g 21 = Jerusalem
+g 1 = the#1 fifth
+g 3 = of#0
+g 6 7 = the#2 nineteenth
+g 9 = reign
+g 18 = of#3
+g 19 = the#4 king
+s 4 = day-to-year identification implicit in the combined dating formula
+s 8 = second occurrence of year left implicit after the first
+s 11 = repeated Babylonian title implicit in the reign phrase
+t in = English introduces the second dating expression
+t day = English supplies the unit of the tenth
+
+@ 52:13
+HE: וַיִּשְׂרֹ֥ף אֶת־בֵּית־יְהוָ֖ה וְאֶת־בֵּ֣ית הַמֶּ֑לֶךְ וְאֵ֨ת כָּל־בָּתֵּ֧י יְרוּשָׁלִַ֛ם וְאֶת־כָּל־בֵּ֥ית הַגָּד֖וֹל שָׂרַ֥ף בָּאֵֽשׁ׃
+TOK: 0:וַיִּשְׂרֹ֥ף 1:אֶת־ 2:בֵּית־ 3:יְהוָ֖ה 4:וְאֶת־ 5:בֵּ֣ית 6:הַמֶּ֑לֶךְ 7:וְאֵ֨ת 8:כָּל־ 9:בָּתֵּ֧י 10:יְרוּשָׁלִַ֛ם 11:וְאֶת־ 12:כָּל־ 13:בֵּ֥ית 14:הַגָּד֖וֹל 15:שָׂרַ֥ף 16:בָּאֵֽשׁ׃
+EN: He burned down the#0 house of#0 the#1 LORD, the#2 royal palace, and all the#3 houses of#1 Jerusalem—every significant building.
+g 0 = He burned down
+g 2 = the#0 house
+g 3 = of#0 the LORD
+g 5 = palace
+g 6 = the#2 royal
+g 7 = and
+g 8 = all
+g 9 = the#3 houses
+g 10 = of#1 Jerusalem
+g 12 = every
+g 13 = building
+g 14 = significant
+s 1 = direct-object marker without separate English wording
+s 4 11 = punctuation separates the entries in the BSB list
+s 15 = English states burned down once before the complete list
+s 16 = fire implicit in burned down
+
+@ 52:14
+HE: וְאֶת־כָּל־חֹמ֥וֹת יְרוּשָׁלִַ֖ם סָבִ֑יב נָֽתְצוּ֙ כָּל־חֵ֣יל כַּשְׂדִּ֔ים אֲשֶׁ֖ר אֶת־רַב־טַבָּחִֽים׃
+TOK: 0:וְאֶת־ 1:כָּל־ 2:חֹמ֥וֹת 3:יְרוּשָׁלִַ֖ם 4:סָבִ֑יב 5:נָֽתְצוּ֙ 6:כָּל־ 7:חֵ֣יל 8:כַּשְׂדִּ֔ים 9:אֲשֶׁ֖ר 10:אֶת־ 11:רַב־ 12:טַבָּחִֽים׃
+EN: And the#0 whole army of#0 the#1 Chaldeans under the#2 captain of#1 the#3 guard broke down all the#4 walls around Jerusalem.
+g 0 = And
+g 1 = all
+g 2 = the#4 walls
+g 3 = Jerusalem
+g 4 = around
+g 5 = broke down
+g 6 = the#0 whole
+g 7 = army
+g 8 = of#0 the Chaldeans
+g 10 = under
+g 11 = the#2 captain
+g 12 = of#1 the guard
+s 9 = relative particle implicit in the commander's phrase
+
+@ 52:15
+HE: וּמִדַּלּ֨וֹת הָעָ֜ם וְֽאֶת־יֶ֥תֶר הָעָ֣ם׀ הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־הַנֹּֽפְלִים֙ אֲשֶׁ֤ר נָֽפְלוּ֙ אֶל־מֶ֣לֶךְ בָּבֶ֔ל וְאֵ֖ת יֶ֣תֶר הָֽאָמ֑וֹן הֶגְלָ֕ה נְבוּזַרְאֲדָ֖ן רַב־טַבָּחִֽים׃
+TOK: 0:וּמִדַּלּ֨וֹת 1:הָעָ֜ם 2:וְֽאֶת־ 3:יֶ֥תֶר 4:הָעָ֣ם׀ 5:הַנִּשְׁאָרִ֣ים 6:בָּעִ֗יר 7:וְאֶת־ 8:הַנֹּֽפְלִים֙ 9:אֲשֶׁ֤ר 10:נָֽפְלוּ֙ 11:אֶל־ 12:מֶ֣לֶךְ 13:בָּבֶ֔ל 14:וְאֵ֖ת 15:יֶ֣תֶר 16:הָֽאָמ֑וֹן 17:הֶגְלָ֕ה 18:נְבוּזַרְאֲדָ֖ן 19:רַב־ 20:טַבָּחִֽים׃
+EN: Then Nebuzaradan captain of#0 the#0 guard carried into exile some of#1 the#1 poorest people and#0 those who#0 remained in the#2 city, along with the#3 deserters who#1 had defected to the#4 king of#2 Babylon and#1 the#5 rest of#3 the#6 craftsmen.
+g 1 = people
+g 2 = and#0
+g 6 = in the city
+g 7 = along with
+g 8 = the#3 deserters
+g 9 = who#1
+g 10 = had defected
+g 11 = to
+g 12 = the#4 king
+g 13 = of#2 Babylon
+g 14 = and#1
+g 15 = the#5 rest
+g 16 = of#3 the craftsmen
+g 19 = captain
+g 20 = of#0 the guard
+g 0 = some of the poorest
+g 3 4 5 = those who remained
+g 17 = carried into exile
+t Then = English opens the next event in the account
+g 18 = Nebuzaradan
+
+@ 52:16
+HE: וּמִדַּלּ֣וֹת הָאָ֔רֶץ הִשְׁאִ֕יר נְבוּזַרְאֲדָ֖ן רַב־טַבָּחִ֑ים לְכֹרְמִ֖ים וּלְיֹגְבִֽים׃
+TOK: 0:וּמִדַּלּ֣וֹת 1:הָאָ֔רֶץ 2:הִשְׁאִ֕יר 3:נְבוּזַרְאֲדָ֖ן 4:רַב־ 5:טַבָּחִ֑ים 6:לְכֹרְמִ֖ים 7:וּלְיֹגְבִֽים׃
+EN: But Nebuzaradan captain of#0 the#0 guard left behind some of#1 the#1 poorest of#2 the#2 land to tend the#3 vineyards and fields.
+g 0 = But + some of the poorest
+g 1 = of#2 the land
+g 2 = left behind
+g 3 = Nebuzaradan
+g 4 = captain
+g 5 = of#0 the guard
+g 6 = to tend the vineyards
+g 7 = and fields
+
+@ 52:17
+HE: וְאֶת־עַמּוּדֵ֨י הַנְּחֹ֜שֶׁת אֲשֶׁ֣ר לְבֵית־יְהוָ֗ה וְֽאֶת־הַמְּכֹנ֞וֹת וְאֶת־יָ֧ם הַנְּחֹ֛שֶׁת אֲשֶׁ֥ר בְּבֵית־יְהוָ֖ה שִׁבְּר֣וּ כַשְׂדִּ֑ים וַיִּשְׂא֥וּ אֶת־כָּל־נְחֻשְׁתָּ֖ם בָּבֶֽלָה׃
+TOK: 0:וְאֶת־ 1:עַמּוּדֵ֨י 2:הַנְּחֹ֜שֶׁת 3:אֲשֶׁ֣ר 4:לְבֵית־ 5:יְהוָ֗ה 6:וְֽאֶת־ 7:הַמְּכֹנ֞וֹת 8:וְאֶת־ 9:יָ֧ם 10:הַנְּחֹ֛שֶׁת 11:אֲשֶׁ֥ר 12:בְּבֵית־ 13:יְהוָ֖ה 14:שִׁבְּר֣וּ 15:כַשְׂדִּ֑ים 16:וַיִּשְׂא֥וּ 17:אֶת־ 18:כָּל־ 19:נְחֻשְׁתָּ֖ם 20:בָּבֶֽלָה׃
+EN: Moreover, the#0 Chaldeans broke up the#1 bronze#0 pillars and#0 stands and#1 the#2 bronze#1 Sea in the#3 house of the#4 LORD, and#2 they carried all the#5 bronze#2 to Babylon.
+g 0 = Moreover
+g 1 = pillars
+g 2 = the#1 bronze
+g 6 = and#0
+g 7 = stands
+g 9 = Sea
+g 14 = broke up
+g 15 = the#0 Chaldeans
+g 16 = and#2 they carried
+g 18 = all
+g 19 = the#5 bronze
+g 20 = to Babylon
+g 4 = in the house
+g 5 = of the LORD
+g 8 = and#1
+g 10 = the#2 bronze
+s 3 11 = relative particles implicit in the common location
+s 12 13 = English speaks of the house of the LORD only once for the items
+s 17 = object marker without separate English wording
+
+@ 52:18
+HE: וְאֶת־הַ֠סִּרוֹת וְאֶת־הַיָּעִ֨ים וְאֶת־הַֽמְזַמְּר֜וֹת וְאֶת־הַמִּזְרָקֹ֣ת וְאֶת־הַכַּפּ֔וֹת וְאֵ֨ת כָּל־כְּלֵ֧י הַנְּחֹ֛שֶׁת אֲשֶׁר־יְשָׁרְת֥וּ בָהֶ֖ם לָקָֽחוּ׃
+TOK: 0:וְאֶת־ 1:הַ֠סִּרוֹת 2:וְאֶת־ 3:הַיָּעִ֨ים 4:וְאֶת־ 5:הַֽמְזַמְּר֜וֹת 6:וְאֶת־ 7:הַמִּזְרָקֹ֣ת 8:וְאֶת־ 9:הַכַּפּ֔וֹת 10:וְאֵ֨ת 11:כָּל־ 12:כְּלֵ֧י 13:הַנְּחֹ֛שֶׁת 14:אֲשֶׁר־ 15:יְשָׁרְת֥וּ 16:בָהֶ֖ם 17:לָקָֽחוּ׃
+EN: They also took away the#0 pots, shovels, wick trimmers, sprinkling bowls, dishes, and all the#1 articles of bronze used in the#2 temple service.
+g 0 = They also
+g 1 = the#0 pots
+g 3 = shovels
+g 5 = wick trimmers
+g 7 = sprinkling bowls
+g 9 = dishes
+g 10 = and
+g 11 = all
+g 12 = the#1 articles
+g 13 = of bronze
+g 17 = took away
+g 15 = used in + service
+s 2 4 6 8 = object markers and repeated connectors implicit in the list
+s 14 = relative particle implicit before used
+s 16 = the resumed implements implicit after the inventory
+t the#2 temple = BSB supplies the setting of the ministry
+
+@ 52:19
+HE: וְאֶת־הַ֠סִּפִּים וְאֶת־הַמַּחְתּ֨וֹת וְאֶת־הַמִּזְרָק֜וֹת וְאֶת־הַסִּיר֣וֹת וְאֶת־הַמְּנֹר֗וֹת וְאֶת־הַכַּפּוֹת֙ וְאֶת־הַמְּנַקִי֔וֹת אֲשֶׁ֤ר זָהָב֙ זָהָ֔ב וַאֲשֶׁר־כֶּ֖סֶף כָּ֑סֶף לָקַ֖ח רַב־טַבָּחִֽים׃
+TOK: 0:וְאֶת־ 1:הַ֠סִּפִּים 2:וְאֶת־ 3:הַמַּחְתּ֨וֹת 4:וְאֶת־ 5:הַמִּזְרָק֜וֹת 6:וְאֶת־ 7:הַסִּיר֣וֹת 8:וְאֶת־ 9:הַמְּנֹר֗וֹת 10:וְאֶת־ 11:הַכַּפּוֹת֙ 12:וְאֶת־ 13:הַמְּנַקִי֔וֹת 14:אֲשֶׁ֤ר 15:זָהָב֙ 16:זָהָ֔ב 17:וַאֲשֶׁר־ 18:כֶּ֖סֶף 19:כָּ֑סֶף 20:לָקַ֖ח 21:רַב־ 22:טַבָּחִֽים׃
+EN: The captain of#0 the#0 guard also took away the#1 basins, censers, sprinkling bowls#0, pots, lampstands, pans, and drink offering bowls#1—anything made of#1 pure gold or fine silver.
+g 1 = the#1 basins
+g 3 = censers
+g 5 = sprinkling bowls
+g 7 = pots
+g 9 = lampstands
+g 11 = pans
+g 12 = and
+g 13 = drink offering bowls
+g 14 = anything made of
+g 15 16 = pure gold
+g 18 19 = or fine silver
+g 20 = also took away
+g 21 = The captain
+g 22 = of#0 the guard
+s 0 2 4 6 8 10 = repeated object markers and list connections implicit in English
+s 17 = connective implicit at the second material after distinguishing gold and silver
+
+@ 52:20
+HE: הָעַמּוּדִ֣ים׀ שְׁנַ֗יִם הַיָּ֤ם אֶחָד֙ וְהַבָּקָ֞ר שְׁנֵים־עָשָׂ֤ר נְחֹ֙שֶׁת֙ אֲשֶׁר־תַּ֣חַת הַמְּכֹנ֔וֹת אֲשֶׁ֥ר עָשָׂ֛ה הַמֶּ֥לֶךְ שְׁלֹמֹ֖ה לְבֵ֣ית יְהוָ֑ה לֹא־הָיָ֣ה מִשְׁקָ֔ל לִנְחֻשְׁתָּ֖ם כָּל־הַכֵּלִ֥ים הָאֵֽלֶּה׃
+TOK: 0:הָעַמּוּדִ֣ים׀ 1:שְׁנַ֗יִם 2:הַיָּ֤ם 3:אֶחָד֙ 4:וְהַבָּקָ֞ר 5:שְׁנֵים־ 6:עָשָׂ֤ר 7:נְחֹ֙שֶׁת֙ 8:אֲשֶׁר־ 9:תַּ֣חַת 10:הַמְּכֹנ֔וֹת 11:אֲשֶׁ֥ר 12:עָשָׂ֛ה 13:הַמֶּ֥לֶךְ 14:שְׁלֹמֹ֖ה 15:לְבֵ֣ית 16:יְהוָ֑ה 17:לֹא־ 18:הָיָ֣ה 19:מִשְׁקָ֔ל 20:לִנְחֻשְׁתָּ֖ם 21:כָּל־ 22:הַכֵּלִ֥ים 23:הָאֵֽלֶּה׃
+EN: As for#0 the#0 two pillars, the#1 Sea, the#2 twelve bronze#0 bulls under it, and the#3 movable stands that King Solomon had made for#1 the#4 house of#0 the#5 LORD, the#6 weight of#1 the#7 bronze#1 from all these articles was beyond measure.
+g 0 = the#0 + pillars
+g 4 = bulls
+g 5 6 = the#2 twelve
+g 7 = bronze#0
+g 12 = had made
+g 13 = King
+g 14 = Solomon
+g 15 = for#1 the house
+g 16 = of#0 the LORD
+g 20 = of#1 the bronze
+g 21 = from all
+g 22 = articles
+g 23 = these
+g 1 = two
+g 2 = the#1 Sea
+g 10 = the#3 movable stands
+g 11 = that
+g 17 = beyond
+g 18 = was
+g 19 = the#6 weight + measure
+s 3 = the single sea implicit in its definite singular name
+s 8 = relative particle implicit before the phrase about the bulls
+s 9 = jer-52-20: the Hebrew neighbor is reserved for the alternate witness
+t As for = English introduces the inventory as a topic
+t under it = jer-52-20: the BSB includes the Sea in describing where the bulls stand
+t and = English coordinates the movable stands with the other items
+
+@ 52:21
+HE: וְהָעַמּוּדִ֗ים שְׁמֹנֶ֨ה עֶשְׂרֵ֤ה אַמָּה֙ קומה הָעַמֻּ֣ד הָאֶחָ֔ד וְח֛וּט שְׁתֵּים־עֶשְׂרֵ֥ה אַמָּ֖ה יְסֻבֶּ֑נּוּ וְעָבְי֛וֹ אַרְבַּ֥ע אַצְבָּע֖וֹת נָבֽוּב׃
+TOK: 0:וְהָעַמּוּדִ֗ים 1:שְׁמֹנֶ֨ה 2:עֶשְׂרֵ֤ה 3:אַמָּה֙ 4:קומה 5:הָעַמֻּ֣ד 6:הָאֶחָ֔ד 7:וְח֛וּט 8:שְׁתֵּים־ 9:עֶשְׂרֵ֥ה 10:אַמָּ֖ה 11:יְסֻבֶּ֑נּוּ 12:וְעָבְי֛וֹ 13:אַרְבַּ֥ע 14:אַצְבָּע֖וֹת 15:נָבֽוּב׃
+EN: Each pillar was#0 eighteen cubits#0 tall and twelve cubits#1 in circumference; each was#1 hollow, four fingers thick.
+g 0 = pillar
+g 1 2 = eighteen
+g 3 = cubits#0
+g 4 = tall
+g 7 = and
+g 8 9 = twelve
+g 10 = cubits#1
+g 11 = in circumference
+g 12 = thick
+g 13 = four
+g 14 = fingers
+g 15 = hollow
+g 6 = Each + each
+s 5 = the pillar is already expressed at the start of the measurement
+t was#0 = supplied copula before height
+t was#1 = supplied copula before hollow
+
+@ 52:22
+HE: וְכֹתֶ֨רֶת עָלָ֜יו נְחֹ֗שֶׁת וְקוֹמַ֨ת הַכֹּתֶ֥רֶת הָאַחַת֮ חָמֵ֣שׁ אַמּוֹת֒ וּשְׂבָכָ֨ה וְרִמּוֹנִ֧ים עַֽל־הַכּוֹתֶ֛רֶת סָבִ֖יב הַכֹּ֣ל נְחֹ֑שֶׁת וְכָאֵ֛לֶּה לַֽעַמּ֥וּד הַשֵּׁנִ֖י וְרִמּוֹנִֽים׃
+TOK: 0:וְכֹתֶ֨רֶת 1:עָלָ֜יו 2:נְחֹ֗שֶׁת 3:וְקוֹמַ֨ת 4:הַכֹּתֶ֥רֶת 5:הָאַחַת֮ 6:חָמֵ֣שׁ 7:אַמּוֹת֒ 8:וּשְׂבָכָ֨ה 9:וְרִמּוֹנִ֧ים 10:עַֽל־ 11:הַכּוֹתֶ֛רֶת 12:סָבִ֖יב 13:הַכֹּ֣ל 14:נְחֹ֑שֶׁת 15:וְכָאֵ֛לֶּה 16:לַֽעַמּ֥וּד 17:הַשֵּׁנִ֖י 18:וְרִמּוֹנִֽים׃
+EN: The#0 bronze#0 capital atop one pillar#0 was#0 five cubits high, with#0 a network of bronze#1 pomegranates#0 all around. The#1 second pillar#1, with#1 its pomegranates#1, was#1 similar.
+g 0 = capital
+g 1 = atop
+g 2 = The#0 bronze
+g 3 = high
+g 5 = one
+g 6 = five
+g 7 = cubits
+g 8 = with#0 a network
+g 9 = pomegranates#0
+g 12 = all around
+g 14 = of bronze
+g 15 = similar
+g 16 = pillar#1
+g 17 = The#1 second
+g 18 = with#1 + pomegranates#1
+s 4 11 = the first capital already names the object described
+s 10 = location of the network implicit after atop
+s 13 = universal qualifier implicit in the bronze work description
+t pillar#0 was = English supplies the support noun and measure's copula
+t its = English identifies the pomegranates with the second pillar
+t was#1 = supplied copula in the second-pillar comparison
+
+@ 52:23
+HE: וַיִּֽהְיוּ֙ הָֽרִמֹּנִ֔ים תִּשְׁעִ֥ים וְשִׁשָּׁ֖ה ר֑וּחָה כָּל־הָרִמּוֹנִ֥ים מֵאָ֛ה עַל־הַשְּׂבָכָ֖ה סָבִֽיב׃
+TOK: 0:וַיִּֽהְיוּ֙ 1:הָֽרִמֹּנִ֔ים 2:תִּשְׁעִ֥ים 3:וְשִׁשָּׁ֖ה 4:ר֑וּחָה 5:כָּל־ 6:הָרִמּוֹנִ֥ים 7:מֵאָ֛ה 8:עַל־ 9:הַשְּׂבָכָ֖ה 10:סָבִֽיב׃
+EN: Each capital had ninety-six pomegranates#0 on the#0 sides, and a#0 total of a#1 hundred pomegranates#1 were above the#1 surrounding network.
+g 1 = pomegranates#0
+g 4 = on the sides
+g 5 = a#0 total of
+g 6 = pomegranates#1
+g 7 = a#1 hundred
+g 9 = network
+g 10 = the#1 surrounding
+g 0 = had
+g 2 3 = ninety-six
+g 8 = above
+t Each capital = English supplies the subject from the prior account
+t and = English coordinates the two count statements
+t were = supplied copula in the statement of position
+
+@ 52:24
+HE: וַיִּקַּ֣ח רַב־טַבָּחִ֗ים אֶת־שְׂרָיָה֙ כֹּהֵ֣ן הָרֹ֔אשׁ וְאֶת־צְפַנְיָ֖ה כֹּהֵ֣ן הַמִּשְׁנֶ֑ה וְאֶת־שְׁלֹ֖שֶׁת שֹׁמְרֵ֥י הַסַּֽף׃
+TOK: 0:וַיִּקַּ֣ח 1:רַב־ 2:טַבָּחִ֗ים 3:אֶת־ 4:שְׂרָיָה֙ 5:כֹּהֵ֣ן 6:הָרֹ֔אשׁ 7:וְאֶת־ 8:צְפַנְיָ֖ה 9:כֹּהֵ֣ן 10:הַמִּשְׁנֶ֑ה 11:וְאֶת־ 12:שְׁלֹ֖שֶׁת 13:שֹׁמְרֵ֥י 14:הַסַּֽף׃
+EN: The captain of#0 the#0 guard also took away Seraiah the#1 chief priest#0, Zephaniah the#2 priest#1 of#1 second rank, and the#3 three doorkeepers.
+g 0 = also took away
+g 1 = The captain
+g 2 = of#0 the guard
+g 4 = Seraiah
+g 5 = priest#0
+g 6 = the#1 chief
+g 8 = Zephaniah
+g 9 = the#2 priest
+g 10 = of#1 second rank
+g 11 = and
+g 12 = the#3 three
+g 13 14 = doorkeepers
+s 3 = direct-object marker without separate English wording
+s 7 = English separates the next name with punctuation
+
+@ 52:25
+HE: וּמִן־הָעִ֡יר לָקַח֩ סָרִ֨יס אֶחָ֜ד אֲֽשֶׁר־הָיָ֥ה פָקִ֣יד׀ עַל־אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וְשִׁבְעָ֨ה אֲנָשִׁ֜ים מֵרֹאֵ֤י פְנֵי־הַמֶּ֙לֶךְ֙ אֲשֶׁ֣ר נִמְצְא֣וּ בָעִ֔יר וְאֵ֗ת סֹפֵר֙ שַׂ֣ר הַצָּבָ֔א הַמַּצְבִּ֖א אֶת־עַ֣ם הָאָ֑רֶץ וְשִׁשִּׁ֥ים אִישׁ֙ מֵעַ֣ם הָאָ֔רֶץ הַֽנִּמְצְאִ֖ים בְּת֥וֹךְ הָעִֽיר׃
+TOK: 0:וּמִן־ 1:הָעִ֡יר 2:לָקַח֩ 3:סָרִ֨יס 4:אֶחָ֜ד 5:אֲֽשֶׁר־ 6:הָיָ֥ה 7:פָקִ֣יד׀ 8:עַל־ 9:אַנְשֵׁ֣י 10:הַמִּלְחָמָ֗ה 11:וְשִׁבְעָ֨ה 12:אֲנָשִׁ֜ים 13:מֵרֹאֵ֤י 14:פְנֵי־ 15:הַמֶּ֙לֶךְ֙ 16:אֲשֶׁ֣ר 17:נִמְצְא֣וּ 18:בָעִ֔יר 19:וְאֵ֗ת 20:סֹפֵר֙ 21:שַׂ֣ר 22:הַצָּבָ֔א 23:הַמַּצְבִּ֖א 24:אֶת־ 25:עַ֣ם 26:הָאָ֑רֶץ 27:וְשִׁשִּׁ֥ים 28:אִישׁ֙ 29:מֵעַ֣ם 30:הָאָ֔רֶץ 31:הַֽנִּמְצְאִ֖ים 32:בְּת֥וֹךְ 33:הָעִֽיר׃
+EN: Of those still in#0 the#0 city#0, he took#0 a court official who#0 had#0 been appointed over the#1 men#0 of#0 war, as#0 well as#1 seven trusted royal advisers. He also took#1 the#2 scribe of#1 the#3 captain of#2 the#4 army, who#1 had#1 enlisted the#5 people of#3 the#6 land, and sixty men#1 who#2 were found in#1 the#7 city#1.
+g 3 = court official
+g 4 = a
+g 5 = who#0
+g 6 = had#0 been
+g 7 = appointed
+g 8 = over
+g 9 = the#1 men
+g 10 = of#0 war
+g 11 = as#0 well as seven
+g 19 = also
+g 20 = the#2 scribe
+g 21 = of#1 the captain
+g 22 = of#2 the army
+g 23 = who#1 had enlisted
+g 25 = the#5 people
+g 26 = of#3 the land
+g 27 = and sixty
+g 28 = men#1
+g 31 = who#2 were found
+g 32 = in#1
+g 33 = the#7 city
+g 0 = Of
+g 1 = in#0 the city
+g 2 = he took + He + took#1
+g 13 14 = advisers
+g 15 = royal
+s 12 = the generic men is already expressed in advisers
+s 16 17 18 = the city origin remains implicit after the opening
+s 24 = object marker without separate English wording
+s 29 30 = identification with the land's people implicit after the local group is stated
+t those still = English supplies the antecedent for from the city
+t trusted = BSB makes the advisers' access to the king explicit
+
+@ 52:26
+HE: וַיִּקַּ֣ח אוֹתָ֔ם נְבוּזַרְאֲדָ֖ן רַב־טַבָּחִ֑ים וַיֹּ֧לֶךְ אוֹתָ֛ם אֶל־מֶ֥לֶךְ בָּבֶ֖ל רִבְלָֽתָה׃
+TOK: 0:וַיִּקַּ֣ח 1:אוֹתָ֔ם 2:נְבוּזַרְאֲדָ֖ן 3:רַב־ 4:טַבָּחִ֑ים 5:וַיֹּ֧לֶךְ 6:אוֹתָ֛ם 7:אֶל־ 8:מֶ֥לֶךְ 9:בָּבֶ֖ל 10:רִבְלָֽתָה׃
+EN: Nebuzaradan captain of#0 the#0 guard took them#0 and brought them#1 to the#1 king of#1 Babylon at Riblah.
+g 0 = took
+g 1 = them#0
+g 2 = Nebuzaradan
+g 3 = captain
+g 4 = of#0 the guard
+g 5 = and brought
+g 6 = them#1
+g 7 = to
+g 8 = the#1 king
+g 9 = of#1 Babylon
+g 10 = at Riblah
+
+@ 52:27
+HE: וַיַּכֶּ֣ה אוֹתָם֩ מֶ֨לֶךְ בָּבֶ֧ל וַיְמִתֵ֛ם בְּרִבְלָ֖ה בְּאֶ֣רֶץ חֲמָ֑ת וַיִּ֥גֶל יְהוּדָ֖ה מֵעַ֥ל אַדְמָתֽוֹ׃
+TOK: 0:וַיַּכֶּ֣ה 1:אוֹתָם֩ 2:מֶ֨לֶךְ 3:בָּבֶ֧ל 4:וַיְמִתֵ֛ם 5:בְּרִבְלָ֖ה 6:בְּאֶ֣רֶץ 7:חֲמָ֑ת 8:וַיִּ֥גֶל 9:יְהוּדָ֖ה 10:מֵעַ֥ל 11:אַדְמָתֽוֹ׃
+EN: There at Riblah in the#0 land#0 of#0 Hamath, the#1 king of#1 Babylon struck them#0 down and put them#1 to death. So Judah was taken into exile, away from its own land#1.
+g 2 = the#1 king
+g 3 = of#1 Babylon
+g 4 = and put them to death
+g 6 = in the land
+g 7 = of#0 Hamath
+g 8 = So + was taken into exile
+g 9 = Judah
+g 10 = away from
+g 11 = its own land
+g 0 = struck + down
+g 1 = them#0
+g 5 = at Riblah
+t There = English introduces the setting before its name
+
+@ 52:28
+HE: זֶ֣ה הָעָ֔ם אֲשֶׁ֥ר הֶגְלָ֖ה נְבֽוּכַדְרֶאצַּ֑ר בִּשְׁנַת־שֶׁ֕בַע יְהוּדִ֕ים שְׁלֹ֥שֶׁת אֲלָפִ֖ים וְעֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:זֶ֣ה 1:הָעָ֔ם 2:אֲשֶׁ֥ר 3:הֶגְלָ֖ה 4:נְבֽוּכַדְרֶאצַּ֑ר 5:בִּשְׁנַת־ 6:שֶׁ֕בַע 7:יְהוּדִ֕ים 8:שְׁלֹ֥שֶׁת 9:אֲלָפִ֖ים 10:וְעֶשְׂרִ֥ים 11:וּשְׁלֹשָֽׁה׃
+EN: These are the#0 people Nebuchadnezzar carried away:  in the#1 seventh year, 3,023 Jews;
+g 0 = These
+g 1 = the#0 people
+g 3 = carried away
+g 4 = Nebuchadnezzar
+g 5 = in + year
+g 6 = the#1 seventh
+g 7 = Jews
+g 8 9 10 11 = 3,023
+s 2 = relative particle implicit before the English predicate
+t are = supplied copula identifying the people
+
+@ 52:29
+HE: בִּשְׁנַ֛ת שְׁמוֹנֶ֥ה עֶשְׂרֵ֖ה לִנְבֽוּכַדְרֶאצַּ֑ר מִיר֣וּשָׁלִַ֔ם נֶ֕פֶשׁ שְׁמֹנֶ֥ה מֵא֖וֹת שְׁלֹשִׁ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בִּשְׁנַ֛ת 1:שְׁמוֹנֶ֥ה 2:עֶשְׂרֵ֖ה 3:לִנְבֽוּכַדְרֶאצַּ֑ר 4:מִיר֣וּשָׁלִַ֔ם 5:נֶ֕פֶשׁ 6:שְׁמֹנֶ֥ה 7:מֵא֖וֹת 8:שְׁלֹשִׁ֥ים 9:וּשְׁנָֽיִם׃
+EN: in Nebuchadnezzar’s eighteenth year, 832 people from Jerusalem;
+g 1 2 = eighteenth
+g 4 = from Jerusalem
+g 5 = people
+g 0 = in + year
+g 3 = Nebuchadnezzar’s
+g 6 7 8 9 = 832
+
+@ 52:30
+HE: בִּשְׁנַ֨ת שָׁלֹ֣שׁ וְעֶשְׂרִים֮ לִנְבֽוּכַדְרֶאצַּר֒ הֶגְלָ֗ה נְבֽוּזַרְאֲדָן֙ רַב־טַבָּחִ֔ים יְהוּדִ֕ים נֶ֕פֶשׁ שְׁבַ֥ע מֵא֖וֹת אַרְבָּעִ֣ים וַחֲמִשָּׁ֑ה כָּל־נֶ֕פֶשׁ אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:בִּשְׁנַ֨ת 1:שָׁלֹ֣שׁ 2:וְעֶשְׂרִים֮ 3:לִנְבֽוּכַדְרֶאצַּר֒ 4:הֶגְלָ֗ה 5:נְבֽוּזַרְאֲדָן֙ 6:רַב־ 7:טַבָּחִ֔ים 8:יְהוּדִ֕ים 9:נֶ֕פֶשׁ 10:שְׁבַ֥ע 11:מֵא֖וֹת 12:אַרְבָּעִ֣ים 13:וַחֲמִשָּׁ֑ה 14:כָּל־ 15:נֶ֕פֶשׁ 16:אַרְבַּ֥עַת 17:אֲלָפִ֖ים 18:וְשֵׁ֥שׁ 19:מֵאֽוֹת׃
+EN: in#0 Nebuchadnezzar’s twenty-third year, Nebuzaradan captain of the guard carried away#0 745 Jews.   So in#1 all, 4,600 people were taken away#1.
+g 0 = year
+g 3 = in#0 Nebuchadnezzar’s
+g 4 = carried away
+g 5 = Nebuzaradan
+g 6 = captain
+g 7 = of the guard
+g 8 = Jews
+g 1 2 = twenty-third
+g 10 11 12 13 = 745
+g 14 = in#1 all
+g 15 = people
+g 16 17 18 19 = 4,600
+s 9 = the unit of the first count is implicit in the label Jews
+t So = English introduces the final tally
+t were taken away = English supplies the predicate completing the total
+
+@ 52:31
+HE: וַיְהִי֩ בִשְׁלֹשִׁ֨ים וָשֶׁ֜בַע שָׁנָ֗ה לְגָלוּת֙ יְהוֹיָכִ֣ן מֶֽלֶךְ־יְהוּדָ֔ה בִּשְׁנֵ֤ים עָשָׂר֙ חֹ֔דֶשׁ בְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה לַחֹ֑דֶשׁ נָשָׂ֡א אֱוִ֣יל מְרֹדַךְ֩ מֶ֨לֶךְ בָּבֶ֜ל בִּשְׁנַ֣ת מַלְכֻת֗וֹ אֶת־רֹאשׁ֙ יְהוֹיָכִ֣ין מֶֽלֶךְ־יְהוּדָ֔ה וַיֹּצֵ֥א אוֹת֖וֹ מִבֵּ֥ית הכליא׃
+TOK: 0:וַיְהִי֩ 1:בִשְׁלֹשִׁ֨ים 2:וָשֶׁ֜בַע 3:שָׁנָ֗ה 4:לְגָלוּת֙ 5:יְהוֹיָכִ֣ן 6:מֶֽלֶךְ־ 7:יְהוּדָ֔ה 8:בִּשְׁנֵ֤ים 9:עָשָׂר֙ 10:חֹ֔דֶשׁ 11:בְּעֶשְׂרִ֥ים 12:וַחֲמִשָּׁ֖ה 13:לַחֹ֑דֶשׁ 14:נָשָׂ֡א 15:אֱוִ֣יל 16:מְרֹדַךְ֩ 17:מֶ֨לֶךְ 18:בָּבֶ֜ל 19:בִּשְׁנַ֣ת 20:מַלְכֻת֗וֹ 21:אֶת־ 22:רֹאשׁ֙ 23:יְהוֹיָכִ֣ין 24:מֶֽלֶךְ־ 25:יְהוּדָ֔ה 26:וַיֹּצֵ֥א 27:אוֹת֖וֹ 28:מִבֵּ֥ית 29:הכליא׃
+EN: On the#0 twenty-fifth day of#0 the#1 twelfth month of#1 the#2 thirty-seventh year#0 of#2 the#3 exile of#3 Jehoiachin#0 king#0 of#4 Judah#0, in the#4 first year#1 of#5 the#5 reign of#6 Evil-merodach king#1 of#7 Babylon, he pardoned Jehoiachin#1 king#2 of#8 Judah#1 and released him from prison.
+g 3 = year#0
+g 4 = of#2 the exile
+g 5 = of#3 Jehoiachin
+g 6 = king#0
+g 7 = of#4 Judah
+g 10 = month
+g 15 16 = of#6 Evil-merodach
+g 17 = king#1
+g 18 = of#7 Babylon
+g 20 = of#5 the reign
+g 23 = Jehoiachin#1
+g 24 = king#2
+g 25 = of#8 Judah
+g 1 2 = of#1 the thirty-seventh
+g 8 9 = the#1 twelfth
+g 11 12 = On the twenty-fifth
+g 13 = of#0
+g 14 22 = he pardoned
+g 19 = in + year#1
+g 26 = and released
+g 27 = him
+g 28 = from
+g 29 = prison
+s 0 = event-introducing formula left implicit in the date
+s 21 = object marker without separate English wording
+t day = English supplies the unit for the twenty-fifth
+t the#4 first = English makes the accession-year ordinal explicit
+
+@ 52:32
+HE: וַיְדַבֵּ֥ר אִתּ֖וֹ טֹב֑וֹת וַיִּתֵּן֙ אֶת־כִּסְא֔וֹ מִמַּ֗עַל לְכִסֵּ֧א מלכים אֲשֶׁ֥ר אִתּ֖וֹ בְּבָבֶֽל׃
+TOK: 0:וַיְדַבֵּ֥ר 1:אִתּ֖וֹ 2:טֹב֑וֹת 3:וַיִּתֵּן֙ 4:אֶת־ 5:כִּסְא֔וֹ 6:מִמַּ֗עַל 7:לְכִסֵּ֧א 8:מלכים 9:אֲשֶׁ֥ר 10:אִתּ֖וֹ 11:בְּבָבֶֽל׃
+EN: And he spoke kindly to Jehoiachin and set his throne above the#0 thrones of the#1 other kings who were with him in Babylon.
+g 0 = And he spoke
+g 2 = kindly
+g 3 = and set
+g 5 = his throne
+g 6 = above
+g 7 = the#0 thrones
+g 9 = who
+g 10 = with him
+g 11 = in Babylon
+g 1 = to
+g 8 = of the + kings
+s 4 = object marker without separate English wording
+t Jehoiachin = BSB names the recipient represented by the comitative suffix
+t other = English distinguishes the remaining kings from Jehoiachin
+t were = supplied copula in the location clause
+
+@ 52:33
+HE: וְשִׁנָּ֕ה אֵ֖ת בִּגְדֵ֣י כִלְא֑וֹ וְאָכַ֨ל לֶ֧חֶם לְפָנָ֛יו תָּמִ֖יד כָּל־יְמֵ֥י חַיָּֽו׃
+TOK: 0:וְשִׁנָּ֕ה 1:אֵ֖ת 2:בִּגְדֵ֣י 3:כִלְא֑וֹ 4:וְאָכַ֨ל 5:לֶ֧חֶם 6:לְפָנָ֛יו 7:תָּמִ֖יד 8:כָּל־ 9:יְמֵ֥י 10:חַיָּֽו׃
+EN: So Jehoiachin changed out of#0 his#0 prison clothes, and he dined regularly at the#0 king’s table for the#1 rest of#1 his#1 life.
+g 2 = clothes
+g 3 = out of his prison
+g 4 = and he dined
+g 7 = regularly
+g 10 = of#1 his life
+g 0 = So + changed
+g 6 = at
+g 8 9 = for the rest
+s 1 = object marker without separate English wording
+s 5 = bread implicit in the dining verb
+t Jehoiachin = BSB names the continuing subject
+t the#0 king’s table = BSB makes the context of dining in his presence specific
+
+@ 52:34
+HE: וַאֲרֻחָת֗וֹ אֲרֻחַת֩ תָּמִ֨יד נִתְּנָה־לּ֜וֹ מֵאֵ֧ת מֶֽלֶךְ־בָּבֶ֛ל דְּבַר־י֥וֹם בְּיוֹמ֖וֹ עַד־י֣וֹם מוֹת֑וֹ כֹּ֖ל יְמֵ֥י חַיָּֽיו׃
+TOK: 0:וַאֲרֻחָת֗וֹ 1:אֲרֻחַת֩ 2:תָּמִ֨יד 3:נִתְּנָה־ 4:לּ֜וֹ 5:מֵאֵ֧ת 6:מֶֽלֶךְ־ 7:בָּבֶ֛ל 8:דְּבַר־ 9:י֥וֹם 10:בְּיוֹמ֖וֹ 11:עַד־ 12:י֣וֹם 13:מוֹת֑וֹ 14:כֹּ֖ל 15:יְמֵ֥י 16:חַיָּֽיו׃
+EN: And the#0 king of#0 Babylon provided Jehoiachin a daily portion for the#1 rest of#1 his#0 life, until the#2 day of#2 his#1 death.
+g 6 = the#0 king
+g 7 = of#0 Babylon
+g 9 10 = a daily
+g 11 = until
+g 12 = the#2 day
+g 13 = of#2 his death
+g 16 = of#1 his life
+g 0 = And + portion
+g 3 = provided
+g 14 15 = for the rest
+s 1 = repeated provision implicit after the first word
+s 2 8 = regular allowance conveyed in the daily allocation phrase
+s 4 = BSB supplies the name behind the prepositional suffix
+s 5 = the source of the provision becomes the active subject
+t Jehoiachin = English identifies the recipient of the portion

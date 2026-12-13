@@ -1,0 +1,580 @@
+# Old Testament BSB review: Ezekiel 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 12:2
+HE: בֶּן־אָדָ֕ם בְּת֥וֹךְ בֵּית־הַמֶּ֖רִי אַתָּ֣ה יֹשֵׁ֑ב אֲשֶׁ֣ר עֵינַיִם֩ לָהֶ֨ם לִרְא֜וֹת וְלֹ֣א רָא֗וּ אָזְנַ֨יִם לָהֶ֤ם לִשְׁמֹ֙עַ֙ וְלֹ֣א שָׁמֵ֔עוּ כִּ֛י בֵּ֥ית מְרִ֖י הֵֽם׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:בְּת֥וֹךְ 3:בֵּית־ 4:הַמֶּ֖רִי 5:אַתָּ֣ה 6:יֹשֵׁ֑ב 7:אֲשֶׁ֣ר 8:עֵינַיִם֩ 9:לָהֶ֨ם 10:לִרְא֜וֹת 11:וְלֹ֣א 12:רָא֗וּ 13:אָזְנַ֨יִם 14:לָהֶ֤ם 15:לִשְׁמֹ֙עַ֙ 16:וְלֹ֣א 17:שָׁמֵ֔עוּ 18:כִּ֛י 19:בֵּ֥ית 20:מְרִ֖י 21:הֵֽם׃
+EN: “Son of man, you are#0 living in a#0 rebellious#0 house#0. They have eyes to#0 see#0 but#0 do#0 not#0 see#1, and ears to#1 hear#0 but#1 do#1 not#1 hear#1, for they are#1 a#1 rebellious#1 house#1.
+g 0 = Son
+g 1 = of man
+g 2 = in
+g 3 = house#0
+g 4 = a#0 rebellious
+g 5 = you
+g 6 = are#0 living
+g 10 = to#0 see
+g 15 = to#1 hear
+g 18 = for
+g 19 = house#1
+g 20 = a#1 rebellious
+g 21 = they
+g 8 = eyes
+g 9 = They have
+g 11 = but#0 + not#0
+g 12 = do#0 + see#1
+g 13 = ears
+g 16 = but#1 + not#1
+g 17 = do#1 + hear#1
+s 7 = relative implicit at the start of the next sentence
+s 14 = repeated possession carried by the earlier have
+t and = supplied coordination between the parallel faculties
+t are#1 = supplied copula
+
+@ 12:3
+HE: וְאַתָּ֣ה בֶן־אָדָ֗ם עֲשֵׂ֤ה לְךָ֙ כְּלֵ֣י גוֹלָ֔ה וּגְלֵ֥ה יוֹמָ֖ם לְעֵֽינֵיהֶ֑ם וְגָלִ֨יתָ מִמְּקוֹמְךָ֜ אֶל־מָק֤וֹם אַחֵר֙ לְעֵ֣ינֵיהֶ֔ם אוּלַ֣י יִרְא֔וּ כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֗ם 3:עֲשֵׂ֤ה 4:לְךָ֙ 5:כְּלֵ֣י 6:גוֹלָ֔ה 7:וּגְלֵ֥ה 8:יוֹמָ֖ם 9:לְעֵֽינֵיהֶ֑ם 10:וְגָלִ֨יתָ 11:מִמְּקוֹמְךָ֜ 12:אֶל־ 13:מָק֤וֹם 14:אַחֵר֙ 15:לְעֵ֣ינֵיהֶ֔ם 16:אוּלַ֣י 17:יִרְא֔וּ 18:כִּ֛י 19:בֵּ֥ית 20:מְרִ֖י 21:הֵֽמָּה׃
+EN: Therefore, son of man, pack your#0 bags for exile. In broad daylight, set out from your#1 place and go to another as they#0 watch. Perhaps they#1 will understand, though they#2 are a rebellious house.
+g 0 = Therefore
+g 1 = son
+g 2 = of man
+g 3 = pack
+g 6 = for exile
+g 8 = In broad daylight
+g 10 = and go
+g 12 = to
+g 15 = as they watch
+g 16 = Perhaps
+g 17 = they#1 will understand
+g 18 = though
+g 19 = house
+g 20 = a rebellious
+g 21 = they#2
+g 4 = your#0
+g 5 = bags
+g 7 = set out
+g 11 = from your place
+g 14 = another
+s 9 = first watching phrase stated once after the second departure
+s 13 = place implicit in the English another
+t are = supplied copula
+
+@ 12:4
+HE: וְהוֹצֵאתָ֨ כֵלֶ֜יךָ כִּכְלֵ֥י גוֹלָ֛ה יוֹמָ֖ם לְעֵֽינֵיהֶ֑ם וְאַתָּ֗ה תֵּצֵ֤א בָעֶ֙רֶב֙ לְעֵ֣ינֵיהֶ֔ם כְּמוֹצָאֵ֖י גּוֹלָֽה׃
+TOK: 0:וְהוֹצֵאתָ֨ 1:כֵלֶ֜יךָ 2:כִּכְלֵ֥י 3:גוֹלָ֛ה 4:יוֹמָ֖ם 5:לְעֵֽינֵיהֶ֑ם 6:וְאַתָּ֗ה 7:תֵּצֵ֤א 8:בָעֶ֙רֶב֙ 9:לְעֵ֣ינֵיהֶ֔ם 10:כְּמוֹצָאֵ֖י 11:גּוֹלָֽה׃
+EN: Bring out#0 your baggage for exile#0 by day, as#0 they#0 watch#0. Then in the evening, as#1 they#1 watch#1, go#0 out#1 like those who go#1 into exile#1.
+g 0 = Bring out
+g 1 = your baggage
+g 3 = for exile
+g 4 = by day
+g 5 = as#0 they watch
+g 9 = as#1 they watch
+g 10 = like those who go
+g 11 = into exile
+g 6 = Then
+g 7 = go#0 out
+g 8 = in the evening
+s 2 = luggage comparison compressed into your baggage for exile
+
+@ 12:5
+HE: לְעֵינֵיהֶ֖ם חֲתָר־לְךָ֣ בַקִּ֑יר וְהוֹצֵאתָ֖ בּֽוֹ׃
+TOK: 0:לְעֵינֵיהֶ֖ם 1:חֲתָר־ 2:לְךָ֣ 3:בַקִּ֑יר 4:וְהוֹצֵאתָ֖ 5:בּֽוֹ׃
+EN: As they watch, dig through#0 the wall and carry your belongings out through#1 it.
+g 0 = As they watch
+g 1 = dig
+g 3 = through#0 the wall
+g 4 = and carry + out
+g 5 = through#1 it
+s 2 = beneficiary of digging is implicit in the command
+t your belongings = supplied object of carrying
+
+@ 12:6
+HE: לְעֵ֨ינֵיהֶ֜ם עַל־כָּתֵ֤ף תִּשָּׂא֙ בָּעֲלָטָ֣ה תוֹצִ֔יא פָּנֶ֣יךָ תְכַסֶּ֔ה וְלֹ֥א תִרְאֶ֖ה אֶת־הָאָ֑רֶץ כִּֽי־מוֹפֵ֥ת נְתַתִּ֖יךָ לְבֵ֥ית יִשְׂרָאֵֽל׃
+TOK: 0:לְעֵ֨ינֵיהֶ֜ם 1:עַל־ 2:כָּתֵ֤ף 3:תִּשָּׂא֙ 4:בָּעֲלָטָ֣ה 5:תוֹצִ֔יא 6:פָּנֶ֣יךָ 7:תְכַסֶּ֔ה 8:וְלֹ֥א 9:תִרְאֶ֖ה 10:אֶת־ 11:הָאָ֑רֶץ 12:כִּֽי־ 13:מוֹפֵ֥ת 14:נְתַתִּ֖יךָ 15:לְבֵ֥ית 16:יִשְׂרָאֵֽל׃
+EN: And as they watch, lift your#0 bags to#0 your#1 shoulder and take them out at dusk; cover your#2 face so that you#0 cannot see the#0 land. For I have made you#1 a sign to#1 the#1 house of Israel.”
+g 3 = lift
+g 4 = at dusk
+g 5 = and take them out
+g 6 = your#2 face
+g 7 = cover
+g 11 = the#0 land
+g 12 = For
+g 13 = a sign
+g 14 = I have made you
+g 15 = to#1 the house
+g 16 = of Israel
+g 0 = as they watch
+g 1 = to#0
+g 2 = shoulder
+g 8 = cannot
+g 9 = you#0 + see
+s 10 = unrendered direct-object marker
+t And = supplied transition before watching
+t your#0 bags = supplied object of lifting
+t your#1 = supplied possessor of shoulder
+t so that = English supplies the result clause introduction
+
+@ 12:7
+HE: וָאַ֣עַשׂ כֵּן֮ כַּאֲשֶׁ֣ר צֻוֵּיתִי֒ כֵּ֠לַי הוֹצֵ֜אתִי כִּכְלֵ֤י גוֹלָה֙ יוֹמָ֔ם וּבָעֶ֛רֶב חָתַֽרְתִּי־לִ֥י בַקִּ֖יר בְּיָ֑ד בָּעֲלָטָ֥ה הוֹצֵ֛אתִי עַל־כָּתֵ֥ף נָשָׂ֖אתִי לְעֵינֵיהֶֽם׃
+TOK: 0:וָאַ֣עַשׂ 1:כֵּן֮ 2:כַּאֲשֶׁ֣ר 3:צֻוֵּיתִי֒ 4:כֵּ֠לַי 5:הוֹצֵ֜אתִי 6:כִּכְלֵ֤י 7:גוֹלָה֙ 8:יוֹמָ֔ם 9:וּבָעֶ֛רֶב 10:חָתַֽרְתִּי־ 11:לִ֥י 12:בַקִּ֖יר 13:בְּיָ֑ד 14:בָּעֲלָטָ֥ה 15:הוֹצֵ֛אתִי 16:עַל־ 17:כָּתֵ֥ף 18:נָשָׂ֖אתִי 19:לְעֵינֵיהֶֽם׃
+EN: So I#0 did as#0 I#1 was commanded. I#2 brought out#0 my#0 bags for exile by#0 day, and in the#0 evening I#3 dug through the#1 wall by#1 hand. I#4 took my#1 belongings out#1 at dusk, carrying them on my#2 shoulder as#1 they watched.
+g 2 = as#0
+g 3 = I#1 was commanded
+g 4 = my#0 bags
+g 5 = I#2 brought out
+g 7 = for exile
+g 8 = by#0 day
+g 9 = and in the evening
+g 10 = I#3 dug
+g 12 = through the wall
+g 13 = by#1 hand
+g 14 = at dusk
+g 15 = I#4 took + out#1
+g 16 = on
+g 19 = as#1 they watched
+g 0 = I did
+g 1 = So
+g 17 = shoulder
+g 18 = carrying
+s 6 = luggage comparison recast in the bags-for-exile phrase
+s 11 = beneficiary of digging implicit in the English action
+t my#1 belongings = supplied object of taking out
+t them = supplied object of carrying
+t my#2 = supplied possessor of shoulder
+
+@ 12:8
+HE: וַיְהִ֧י דְבַר־יְהוָ֛ה אֵלַ֖י בַּבֹּ֥קֶר לֵאמֹֽר׃
+TOK: 0:וַיְהִ֧י 1:דְבַר־ 2:יְהוָ֛ה 3:אֵלַ֖י 4:בַּבֹּ֥קֶר 5:לֵאמֹֽר׃
+EN: And in the#0 morning the#1 word of the#2 LORD came to me, saying,
+g 0 = And + came
+g 1 = the#1 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = in the morning
+g 5 = saying
+
+@ 12:9
+HE: בֶּן־אָדָ֕ם הֲלֹ֨א אָמְר֥וּ אֵלֶ֛יךָ בֵּ֥ית יִשְׂרָאֵ֖ל בֵּ֣ית הַמֶּ֑רִי מָ֖ה אַתָּ֥ה עֹשֶֽׂה׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:הֲלֹ֨א 3:אָמְר֥וּ 4:אֵלֶ֛יךָ 5:בֵּ֥ית 6:יִשְׂרָאֵ֖ל 7:בֵּ֣ית 8:הַמֶּ֑רִי 9:מָ֖ה 10:אַתָּ֥ה 11:עֹשֶֽׂה׃
+EN: “Son of#0 man, hasn’t the rebellious house of#1 Israel asked you#0, ‘What are you#1 doing?’
+g 0 = Son
+g 1 = of#0 man
+g 4 = you#0
+g 5 = house
+g 6 = of#1 Israel
+g 8 = the rebellious
+g 9 = What
+g 2 = hasn’t
+g 3 = asked
+g 10 = you#1
+g 11 = are + doing
+s 7 = second house noun implicit in the combined title
+
+@ 12:10
+HE: אֱמֹ֣ר אֲלֵיהֶ֔ם כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהֹוִ֑ה הַנָּשִׂ֞יא הַמַּשָּׂ֤א הַזֶּה֙ בִּיר֣וּשָׁלִַ֔ם וְכָל־בֵּ֥ית יִשְׂרָאֵ֖ל אֲשֶׁר־הֵ֥מָּה בְתוֹכָֽם׃
+TOK: 0:אֱמֹ֣ר 1:אֲלֵיהֶ֔ם 2:כֹּ֥ה 3:אָמַ֖ר 4:אֲדֹנָ֣י 5:יְהֹוִ֑ה 6:הַנָּשִׂ֞יא 7:הַמַּשָּׂ֤א 8:הַזֶּה֙ 9:בִּיר֣וּשָׁלִַ֔ם 10:וְכָל־ 11:בֵּ֥ית 12:יִשְׂרָאֵ֖ל 13:אֲשֶׁר־ 14:הֵ֥מָּה 15:בְתוֹכָֽם׃
+EN: Tell them that this is what the#0 Lord GOD says: ‘This burden concerns the#1 prince in Jerusalem and all the#2 house of Israel who are there.’
+g 0 = Tell
+g 1 = them
+g 3 = says
+g 4 = the#0 Lord
+g 5 = GOD
+g 6 = the#1 prince
+g 7 = burden
+g 8 = This
+g 9 = in Jerusalem
+g 10 = and all
+g 11 = the#2 house
+g 12 = of Israel
+g 13 = who
+g 14 = are
+g 15 = there
+g 2 = this is what
+t that = supplied speech introducer
+t concerns = supplied verb linking the burden and its subject
+
+@ 12:11
+HE: אֱמֹ֖ר אֲנִ֣י מֽוֹפֶתְכֶ֑ם כַּאֲשֶׁ֣ר עָשִׂ֗יתִי כֵּ֚ן יֵעָשֶׂ֣ה לָהֶ֔ם בַּגּוֹלָ֥ה בַשְּׁבִ֖י יֵלֵֽכוּ׃
+TOK: 0:אֱמֹ֖ר 1:אֲנִ֣י 2:מֽוֹפֶתְכֶ֑ם 3:כַּאֲשֶׁ֣ר 4:עָשִׂ֗יתִי 5:כֵּ֚ן 6:יֵעָשֶׂ֣ה 7:לָהֶ֔ם 8:בַּגּוֹלָ֥ה 9:בַשְּׁבִ֖י 10:יֵלֵֽכוּ׃
+EN: You are to#0 say, ‘I am a sign to#1 you.’ Just as#0 it#0 happened here, so will#0 it#1 be done to#2 them; they will#1 go into exile as#1 captives.
+g 0 = You are to say
+g 1 = I
+g 2 = a sign to you
+g 3 = Just as
+g 5 = so
+g 6 = will#0 it be done
+g 7 = to#2 them
+g 8 = into exile
+g 9 = as#1 captives
+g 10 = they will go
+g 4 = it#0 happened
+t am = supplied copula
+t here = supplied location for the recast act
+
+@ 12:12
+HE: וְהַנָּשִׂ֨יא אֲשֶׁר־בְּתוֹכָ֜ם אֶל־כָּתֵ֤ף יִשָּׂא֙ בָּעֲלָטָ֣ה וְיֵצֵ֔א בַּקִּ֥יר יַחְתְּר֖וּ לְה֣וֹצִיא ב֑וֹ פָּנָ֣יו יְכַסֶּ֔ה יַ֗עַן אֲשֶׁ֨ר לֹא־יִרְאֶ֥ה לַעַ֛יִן ה֖וּא אֶת־הָאָֽרֶץ׃
+TOK: 0:וְהַנָּשִׂ֨יא 1:אֲשֶׁר־ 2:בְּתוֹכָ֜ם 3:אֶל־ 4:כָּתֵ֤ף 5:יִשָּׂא֙ 6:בָּעֲלָטָ֣ה 7:וְיֵצֵ֔א 8:בַּקִּ֥יר 9:יַחְתְּר֖וּ 10:לְה֣וֹצִיא 11:ב֑וֹ 12:פָּנָ֣יו 13:יְכַסֶּ֔ה 14:יַ֗עַן 15:אֲשֶׁ֨ר 16:לֹא־ 17:יִרְאֶ֥ה 18:לַעַ֛יִן 19:ה֖וּא 20:אֶת־ 21:הָאָֽרֶץ׃
+EN: And at dusk the#0 prince among them will#0 lift his#0 bags to#0 his#1 shoulder and go out#0. They will#1 dig through the#1 wall to#1 bring him out#1. He will#2 cover his#2 face so he cannot see the#2 land.
+g 0 = And + the#0 prince
+g 2 = among them
+g 5 = will#0 lift
+g 6 = at dusk
+g 7 = and go out
+g 8 = through the wall
+g 9 = They will dig
+g 12 = his#2 face
+g 13 = He will cover
+g 19 = he
+g 21 = the#2 land
+g 3 = to#0
+g 4 = shoulder
+g 10 = to#1 bring + out#1
+g 14 = so
+g 16 = cannot
+g 17 = see
+s 1 = relative implicit in the prince description
+s 15 = subordinate connector conveyed with so
+s 18 = eye expression implicit in seeing
+s 20 = unrendered direct-object marker
+s 11 = passage through the wall made explicit earlier in English
+t his#0 bags = supplied object of lifting
+t his#1 = supplied possessor of shoulder
+t him = supplied object of bringing out
+
+@ 12:13
+HE: וּפָרַשְׂתִּ֤י אֶת־רִשְׁתִּי֙ עָלָ֔יו וְנִתְפַּ֖שׂ בִּמְצֽוּדָתִ֑י וְהֵבֵאתִ֨י אֹת֤וֹ בָבֶ֙לָה֙ אֶ֣רֶץ כַּשְׂדִּ֔ים וְאוֹתָ֥הּ לֹֽא־יִרְאֶ֖ה וְשָׁ֥ם יָמֽוּת׃
+TOK: 0:וּפָרַשְׂתִּ֤י 1:אֶת־ 2:רִשְׁתִּי֙ 3:עָלָ֔יו 4:וְנִתְפַּ֖שׂ 5:בִּמְצֽוּדָתִ֑י 6:וְהֵבֵאתִ֨י 7:אֹת֤וֹ 8:בָבֶ֙לָה֙ 9:אֶ֣רֶץ 10:כַּשְׂדִּ֔ים 11:וְאוֹתָ֥הּ 12:לֹֽא־ 13:יִרְאֶ֖ה 14:וְשָׁ֥ם 15:יָמֽוּת׃
+EN: But I#0 will#0 spread My#0 net over him#0, and#0 he#0 will#1 be caught in My#1 snare. I#1 will#2 bring him#1 to Babylon, the#0 land of the#1 Chaldeans; yet he#1 will#3 not see it, and#1 there he#2 will#4 die.
+g 0 = But I will spread
+g 2 = My#0 net
+g 3 = over him
+g 4 = and#0 he will be caught
+g 5 = in My snare
+g 6 = I#1 will bring
+g 7 = him#1
+g 8 = to Babylon
+g 9 = the#0 land
+g 10 = of the Chaldeans
+g 14 = and#1 there
+g 15 = he#2 will die
+g 11 = yet + it
+g 12 = not
+g 13 = he#1 will + see
+s 1 = unrendered direct-object marker
+
+@ 12:14
+HE: וְכֹל֩ אֲשֶׁ֨ר סְבִיבֹתָ֥יו עזרה וְכָל־אֲגַפָּ֖יו אֱזָרֶ֣ה לְכָל־ר֑וּחַ וְחֶ֖רֶב אָרִ֥יק אַחֲרֵיהֶֽם׃
+TOK: 0:וְכֹל֩ 1:אֲשֶׁ֨ר 2:סְבִיבֹתָ֥יו 3:עזרה 4:וְכָל־ 5:אֲגַפָּ֖יו 6:אֱזָרֶ֣ה 7:לְכָל־ 8:ר֑וּחַ 9:וְחֶ֖רֶב 10:אָרִ֥יק 11:אַחֲרֵיהֶֽם׃
+EN: And I#0 will#0 scatter to#0 every wind all#0 the attendants around him and#0 all#1 his troops, and#1 I#1 will#1 draw a sword to#1 chase after them.
+g 1 2 = around him
+g 3 = the attendants
+g 4 = and#0 all
+g 5 = his troops
+g 7 = to#0 every
+g 8 = wind
+g 0 = And + all#0
+g 6 = I#0 will scatter
+g 9 = and#1 + a sword
+g 10 = I#1 will draw
+g 11 = after them
+t to#1 chase = supplied purpose of drawing the sword
+
+@ 12:15
+HE: וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהוָ֑ה בַּהֲפִיצִ֤י אוֹתָם֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֥י אוֹתָ֖ם בָּאֲרָצֽוֹת׃
+TOK: 0:וְיָדְע֖וּ 1:כִּֽי־ 2:אֲנִ֣י 3:יְהוָ֑ה 4:בַּהֲפִיצִ֤י 5:אוֹתָם֙ 6:בַּגּוֹיִ֔ם 7:וְזֵרִיתִ֥י 8:אוֹתָ֖ם 9:בָּאֲרָצֽוֹת׃
+EN: And they will know that I#0 am the#0 LORD, when I#1 disperse them#0 among the#1 nations and scatter them#1 throughout the#2 countries.
+g 0 = And they will know
+g 1 = that
+g 2 = I#0
+g 4 = when I disperse
+g 5 = them#0
+g 6 = among the nations
+g 7 = and scatter
+g 8 = them#1
+g 9 = throughout the countries
+g 3 = the#0 LORD
+t am = supplied copula
+
+@ 12:16
+HE: וְהוֹתַרְתִּ֤י מֵהֶם֙ אַנְשֵׁ֣י מִסְפָּ֔ר מֵחֶ֖רֶב מֵרָעָ֣ב וּמִדָּ֑בֶר לְמַ֨עַן יְסַפְּר֜וּ אֶת־כָּל־תּוֹעֲבֽוֹתֵיהֶ֗ם בַּגּוֹיִם֙ אֲשֶׁר־בָּ֣אוּ שָׁ֔ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְהוֹתַרְתִּ֤י 1:מֵהֶם֙ 2:אַנְשֵׁ֣י 3:מִסְפָּ֔ר 4:מֵחֶ֖רֶב 5:מֵרָעָ֣ב 6:וּמִדָּ֑בֶר 7:לְמַ֨עַן 8:יְסַפְּר֜וּ 9:אֶת־ 10:כָּל־ 11:תּוֹעֲבֽוֹתֵיהֶ֗ם 12:בַּגּוֹיִם֙ 13:אֲשֶׁר־ 14:בָּ֣אוּ 15:שָׁ֔ם 16:וְיָדְע֖וּ 17:כִּֽי־ 18:אֲנִ֥י 19:יְהוָֽה׃
+EN: But I#0 will#0 spare a few of them from sword and#0 famine and#1 plague, so that#0 in the#0 nations to which they#0 go, they#1 can recount all their abominations. Then they#2 will#1 know that#1 I#1 am the#1 LORD.”
+g 0 = But I will spare
+g 1 = of them
+g 4 = from sword
+g 5 = and#0 famine
+g 6 = and#1 plague
+g 7 = so that
+g 8 = they#1 can recount
+g 10 = all
+g 11 = their abominations
+g 12 = in the nations
+g 13 = to which
+g 14 = they#0 go
+g 16 = Then they will know
+g 17 = that#1
+g 18 = I#1
+g 19 = the#1 LORD
+g 2 3 = a few
+s 15 = resumptive location implicit after to which
+s 9 = unrendered direct-object marker
+t am = supplied copula
+
+@ 12:17
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Moreover, the#0 word of the#1 LORD came to me, saying,
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+g 0 = Moreover + came
+g 1 = the#0 word
+
+@ 12:18
+HE: בֶּן־אָדָ֕ם לַחְמְךָ֖ בְּרַ֣עַשׁ תֹּאכֵ֑ל וּמֵימֶ֕יךָ בְּרָגְזָ֥ה וּבִדְאָגָ֖ה תִּשְׁתֶּֽה׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:לַחְמְךָ֖ 3:בְּרַ֣עַשׁ 4:תֹּאכֵ֑ל 5:וּמֵימֶ֕יךָ 6:בְּרָגְזָ֥ה 7:וּבִדְאָגָ֖ה 8:תִּשְׁתֶּֽה׃
+EN: “Son of man, eat your#0 bread with#0 trembling, and#0 drink your#1 water with#1 quivering and#1 anxiety.
+g 0 = Son
+g 1 = of man
+g 2 = your#0 bread
+g 3 = with#0 trembling
+g 4 = eat
+g 6 = with#1 quivering
+g 7 = and#1 anxiety
+g 5 = and#0 + your#1 water
+g 8 = drink
+
+@ 12:19
+HE: וְאָמַרְתָּ֣ אֶל־עַ֣ם הָאָ֡רֶץ כֹּֽה־אָמַר֩ אֲדֹנָ֨י יְהוִ֜ה לְיוֹשְׁבֵ֤י יְרוּשָׁלִַ֙ם֙ אֶל־אַדְמַ֣ת יִשְׂרָאֵ֔ל לַחְמָם֙ בִּדְאָגָ֣ה יֹאכֵ֔לוּ וּמֵֽימֵיהֶ֖ם בְּשִׁמָּמ֣וֹן יִשְׁתּ֑וּ לְמַ֜עַן תֵּשַׁ֤ם אַרְצָהּ֙ מִמְּלֹאָ֔הּ מֵחֲמַ֖ס כָּֽל־הַיֹּשְׁבִ֥ים בָּֽהּ׃
+TOK: 0:וְאָמַרְתָּ֣ 1:אֶל־ 2:עַ֣ם 3:הָאָ֡רֶץ 4:כֹּֽה־ 5:אָמַר֩ 6:אֲדֹנָ֨י 7:יְהוִ֜ה 8:לְיוֹשְׁבֵ֤י 9:יְרוּשָׁלִַ֙ם֙ 10:אֶל־ 11:אַדְמַ֣ת 12:יִשְׂרָאֵ֔ל 13:לַחְמָם֙ 14:בִּדְאָגָ֣ה 15:יֹאכֵ֔לוּ 16:וּמֵֽימֵיהֶ֖ם 17:בְּשִׁמָּמ֣וֹן 18:יִשְׁתּ֑וּ 19:לְמַ֜עַן 20:תֵּשַׁ֤ם 21:אַרְצָהּ֙ 22:מִמְּלֹאָ֔הּ 23:מֵחֲמַ֖ס 24:כָּֽל־ 25:הַיֹּשְׁבִ֥ים 26:בָּֽהּ׃
+EN: Then tell the#0 people of#0 the#1 land#0 that this is what the#2 Lord GOD says about those living in#0 Jerusalem and#0 in#1 the#3 land#1 of#1 Israel: ‘They will#0 eat their#0 bread with anxiety and#1 drink their#1 water in#2 dread, for their#2 land#2 will#1 be stripped of#2 everything in#3 it#0 because of#3 the#4 violence of#4 all who dwell in#4 it#1.
+g 0 = Then tell
+g 2 = the#0 people
+g 3 = of#0 the land
+g 5 = says
+g 6 = the#2 Lord
+g 7 = GOD
+g 8 = about those living
+g 9 = in#0 Jerusalem
+g 10 = and#0 in
+g 11 = the#3 land
+g 12 = of#1 Israel
+g 13 = their#0 bread
+g 14 = with anxiety
+g 15 = They will eat
+g 17 = in#2 dread
+g 19 = for
+g 20 = will#1 be stripped
+g 21 = their#2 land
+g 22 = of#2 everything in it
+g 23 = because of the violence
+g 24 = of#4 all
+g 25 = who dwell
+g 26 = in#4 it
+g 4 = this is what
+g 16 = and#1 + their#1 water
+g 18 = drink
+s 1 = English makes the recipient a direct object of telling
+t that = supplied speech introducer
+
+@ 12:20
+HE: וְהֶעָרִ֤ים הַנּֽוֹשָׁבוֹת֙ תֶּחֱרַ֔בְנָה וְהָאָ֖רֶץ שְׁמָמָ֣ה תִֽהְיֶ֑ה וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְהֶעָרִ֤ים 1:הַנּֽוֹשָׁבוֹת֙ 2:תֶּחֱרַ֔בְנָה 3:וְהָאָ֖רֶץ 4:שְׁמָמָ֣ה 5:תִֽהְיֶ֑ה 6:וִֽידַעְתֶּ֖ם 7:כִּֽי־ 8:אֲנִ֥י 9:יְהוָֽה׃
+EN: The inhabited cities will#0 be laid waste, and the#0 land will#1 become desolate. Then you will#2 know that I am the#1 LORD.’”
+g 2 = will#0 be laid waste
+g 3 = and the land
+g 4 = desolate
+g 5 = will#1 become
+g 6 = Then you will know
+g 7 = that
+g 8 = I
+g 9 = the#1 LORD
+g 0 = The + cities
+g 1 = inhabited
+t am = supplied copula
+
+@ 12:21
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Again the#0 word of the#1 LORD came to me, saying,
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+g 0 = Again + came
+g 1 = the#0 word
+
+@ 12:22
+HE: בֶּן־אָדָ֗ם מָֽה־הַמָּשָׁ֤ל הַזֶּה֙ לָכֶ֔ם עַל־אַדְמַ֥ת יִשְׂרָאֵ֖ל לֵאמֹ֑ר יַֽאַרְכוּ֙ הַיָּמִ֔ים וְאָבַ֖ד כָּל־חָזֽוֹן׃
+TOK: 0:בֶּן־ 1:אָדָ֗ם 2:מָֽה־ 3:הַמָּשָׁ֤ל 4:הַזֶּה֙ 5:לָכֶ֔ם 6:עַל־ 7:אַדְמַ֥ת 8:יִשְׂרָאֵ֖ל 9:לֵאמֹ֑ר 10:יַֽאַרְכוּ֙ 11:הַיָּמִ֔ים 12:וְאָבַ֖ד 13:כָּל־ 14:חָזֽוֹן׃
+EN: “Son of#0 man, what is this proverb that you have in the land of#1 Israel:  ‘The days go by, and every vision fails’?
+g 0 = Son
+g 1 = of#0 man
+g 2 = what
+g 3 = proverb
+g 4 = this
+g 7 = the land
+g 8 = of#1 Israel
+g 10 = go by
+g 11 = The days
+g 12 = and + fails
+g 13 = every
+g 14 = vision
+g 5 = you have
+g 6 = in
+s 9 = quoted speech introduced by the colon
+t is = supplied copula
+t that = supplied relative
+
+@ 12:23
+HE: לָכֵ֞ן אֱמֹ֣ר אֲלֵיהֶ֗ם כֹּֽה־אָמַר֮ אֲדֹנָ֣י יְהוִה֒ הִשְׁבַּ֙תִּי֙ אֶת־הַמָּשָׁ֣ל הַזֶּ֔ה וְלֹֽא־יִמְשְׁל֥וּ אֹת֛וֹ ע֖וֹד בְּיִשְׂרָאֵ֑ל כִּ֚י אִם־דַּבֵּ֣ר אֲלֵיהֶ֔ם קָֽרְבוּ֙ הַיָּמִ֔ים וּדְבַ֖ר כָּל־חָזֽוֹן׃
+TOK: 0:לָכֵ֞ן 1:אֱמֹ֣ר 2:אֲלֵיהֶ֗ם 3:כֹּֽה־ 4:אָמַר֮ 5:אֲדֹנָ֣י 6:יְהוִה֒ 7:הִשְׁבַּ֙תִּי֙ 8:אֶת־ 9:הַמָּשָׁ֣ל 10:הַזֶּ֔ה 11:וְלֹֽא־ 12:יִמְשְׁל֥וּ 13:אֹת֛וֹ 14:ע֖וֹד 15:בְּיִשְׂרָאֵ֑ל 16:כִּ֚י 17:אִם־ 18:דַּבֵּ֣ר 19:אֲלֵיהֶ֔ם 20:קָֽרְבוּ֙ 21:הַיָּמִ֔ים 22:וּדְבַ֖ר 23:כָּל־ 24:חָזֽוֹן׃
+EN: Therefore tell them#0 that this#0 is what the Lord GOD says: ‘I will#0 put an end to#0 this#1 proverb, and in Israel they will#1 no longer recite it.’  But say to#1 them#1: ‘The days are at hand when every vision will#2 be fulfilled.
+g 0 = Therefore
+g 1 = tell
+g 2 = them#0
+g 4 = says
+g 5 = the Lord
+g 6 = GOD
+g 9 = proverb
+g 13 = it
+g 15 = in Israel
+g 18 = say
+g 19 = to#1 them
+g 20 = are at hand
+g 21 = The days
+g 22 = when + will#2 be fulfilled
+g 23 = every
+g 24 = vision
+g 3 = this#0 is what
+g 7 = I will put an end to
+g 10 = this#1
+g 11 = and + no
+g 12 = they will + recite
+g 14 = longer
+g 16 17 = But
+s 8 = unrendered direct-object marker
+t that = supplied speech introducer
+
+@ 12:24
+HE: כִּ֠י לֹ֣א יִֽהְיֶ֥ה ע֛וֹד כָּל־חֲז֥וֹן שָׁ֖וְא וּמִקְסַ֣ם חָלָ֑ק בְּת֖וֹךְ בֵּ֥ית יִשְׂרָאֵֽל׃
+TOK: 0:כִּ֠י 1:לֹ֣א 2:יִֽהְיֶ֥ה 3:ע֛וֹד 4:כָּל־ 5:חֲז֥וֹן 6:שָׁ֖וְא 7:וּמִקְסַ֣ם 8:חָלָ֑ק 9:בְּת֖וֹךְ 10:בֵּ֥ית 11:יִשְׂרָאֵֽל׃
+EN: For there will be no more false visions or flattering divinations within the house of Israel,
+g 0 = For
+g 1 = no
+g 2 = there will be
+g 3 = more
+g 5 = visions
+g 6 = false
+g 9 = within
+g 10 = the house
+g 11 = of Israel
+g 7 = or + divinations
+g 8 = flattering
+s 4 = universal scope implicit under the negated existence phrase
+
+@ 12:25
+HE: כִּ֣י׀ אֲנִ֣י יְהוָ֗ה אֲדַבֵּר֙ אֵת֩ אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה לֹ֥א תִמָּשֵׁ֖ךְ ע֑וֹד כִּ֣י בִֽימֵיכֶ֞ם בֵּ֣ית הַמֶּ֗רִי אֲדַבֵּ֤ר דָּבָר֙ וַעֲשִׂיתִ֔יו נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:כִּ֣י׀ 1:אֲנִ֣י 2:יְהוָ֗ה 3:אֲדַבֵּר֙ 4:אֵת֩ 5:אֲשֶׁ֨ר 6:אֲדַבֵּ֤ר 7:דָּבָר֙ 8:וְיֵ֣עָשֶׂ֔ה 9:לֹ֥א 10:תִמָּשֵׁ֖ךְ 11:ע֑וֹד 12:כִּ֣י 13:בִֽימֵיכֶ֞ם 14:בֵּ֣ית 15:הַמֶּ֗רִי 16:אֲדַבֵּ֤ר 17:דָּבָר֙ 18:וַעֲשִׂיתִ֔יו 19:נְאֻ֖ם 20:אֲדֹנָ֥י 21:יְהוִֽה׃
+EN: because I#0, the#0 LORD, will#0 speak#0 whatever word I#1 speak#1, and#0 it#0 will#1 be fulfilled without delay. For in your days, O rebellious house, I#2 will#2 speak#2 a message and#1 bring it#1 to pass, declares the#1 Lord GOD.’”
+g 0 = because
+g 1 = I#0
+g 2 = the#0 LORD
+g 3 = will#0 speak
+g 5 = whatever
+g 6 = I#1 speak
+g 7 = word
+g 8 = and#0 it will be fulfilled
+g 9 = without
+g 12 = For
+g 13 = in your days
+g 14 = house
+g 16 = I#2 will speak
+g 17 = a message
+g 18 = and#1 bring it to pass
+g 19 = declares
+g 20 = the#1 Lord
+g 21 = GOD
+g 10 = delay
+g 15 = rebellious
+s 4 = unrendered direct-object marker
+s 11 = time extension implicit in without delay
+t O = English vocative marker
+
+@ 12:26
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Furthermore, the#0 word of the#1 LORD came to me, saying,
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+g 0 = Furthermore + came
+g 1 = the#0 word
+
+@ 12:27
+HE: בֶּן־אָדָ֗ם הִנֵּ֤ה בֵֽית־יִשְׂרָאֵל֙ אֹֽמְרִ֔ים הֶחָז֛וֹן אֲשֶׁר־ה֥וּא חֹזֶ֖ה לְיָמִ֣ים רַבִּ֑ים וּלְעִתִּ֥ים רְחוֹק֖וֹת ה֥וּא נִבָּֽא׃
+TOK: 0:בֶּן־ 1:אָדָ֗ם 2:הִנֵּ֤ה 3:בֵֽית־ 4:יִשְׂרָאֵל֙ 5:אֹֽמְרִ֔ים 6:הֶחָז֛וֹן 7:אֲשֶׁר־ 8:ה֥וּא 9:חֹזֶ֖ה 10:לְיָמִ֣ים 11:רַבִּ֑ים 12:וּלְעִתִּ֥ים 13:רְחוֹק֖וֹת 14:ה֥וּא 15:נִבָּֽא׃
+EN: “Son of#0 man, take note that#0 the#0 house of#1 Israel is#0 saying, ‘The vision that#1 he#0 sees is#1 for many years from now; he#1 prophesies about the#1 distant future.’
+g 0 = Son
+g 1 = of#0 man
+g 2 = take note
+g 4 = of#1 Israel
+g 5 = is#0 saying
+g 6 = The vision
+g 7 = that#1
+g 8 = he#0
+g 9 = sees
+g 11 = many
+g 14 = he#1
+g 15 = prophesies
+g 3 = the#0 house
+g 10 = for + years
+g 12 = about + future
+g 13 = the#1 distant
+t that#0 = supplied clause introducer after take note
+t from now = supplied future reference of years
+t is#1 = supplied copula
+
+@ 12:28
+HE: לָכֵ֞ן אֱמֹ֣ר אֲלֵיהֶ֗ם כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה לֹא־תִמָּשֵׁ֥ךְ ע֖וֹד כָּל־דְּבָרָ֑י אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:לָכֵ֞ן 1:אֱמֹ֣ר 2:אֲלֵיהֶ֗ם 3:כֹּ֤ה 4:אָמַר֙ 5:אֲדֹנָ֣י 6:יְהוִ֔ה 7:לֹא־ 8:תִמָּשֵׁ֥ךְ 9:ע֖וֹד 10:כָּל־ 11:דְּבָרָ֑י 12:אֲשֶׁ֨ר 13:אֲדַבֵּ֤ר 14:דָּבָר֙ 15:וְיֵ֣עָשֶׂ֔ה 16:נְאֻ֖ם 17:אֲדֹנָ֥י 18:יְהוִֽה׃
+EN: Therefore tell them that this is what the#0 Lord#0 GOD#0 says: ‘None of My words will#0 be#0 delayed any longer. The message I speak will#1 be#1 fulfilled, declares the#1 Lord#1 GOD#1.’”
+g 0 = Therefore
+g 1 = tell
+g 2 = them
+g 4 = says
+g 5 = the#0 Lord
+g 6 = GOD#0
+g 8 = will#0 be delayed
+g 9 = any longer
+g 11 = of My words
+g 13 = I speak
+g 14 = The message
+g 15 = will#1 be fulfilled
+g 16 = declares
+g 17 = the#1 Lord
+g 18 = GOD#1
+g 3 = this is what
+g 7 10 = None
+s 12 = relative implicit after message
+t that = supplied speech introducer

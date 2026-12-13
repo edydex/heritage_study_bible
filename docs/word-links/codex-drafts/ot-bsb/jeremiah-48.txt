@@ -1,0 +1,829 @@
+# Old Testament BSB review: Jeremiah 48
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 48:1
+HE: לְמוֹאָ֡ב כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל ה֤וֹי אֶל־נְבוֹ֙ כִּ֣י שֻׁדָּ֔דָה הֹבִ֥ישָׁה נִלְכְּדָ֖ה קִרְיָתָ֑יִם הֹבִ֥ישָׁה הַמִּשְׂגָּ֖ב וָחָֽתָּה׃
+TOK: 0:לְמוֹאָ֡ב 1:כֹּֽה־ 2:אָמַר֩ 3:יְהוָ֨ה 4:צְבָא֜וֹת 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֗ל 7:ה֤וֹי 8:אֶל־ 9:נְבוֹ֙ 10:כִּ֣י 11:שֻׁדָּ֔דָה 12:הֹבִ֥ישָׁה 13:נִלְכְּדָ֖ה 14:קִרְיָתָ֑יִם 15:הֹבִ֥ישָׁה 16:הַמִּשְׂגָּ֖ב 17:וָחָֽתָּה׃
+EN: Concerning Moab, this is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says:  “Woe to Nebo, for it will#0 be#0 devastated. Kiriathaim will#1 be#1 captured and#0 disgraced; the#2 fortress will#2 be#2 shattered and#1 dismantled.
+g 0 = Concerning Moab
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = of#0 Hosts
+g 5 = the#1 God
+g 6 = of#1 Israel
+g 7 = Woe
+g 8 = to
+g 9 = Nebo
+g 10 = for
+g 11 = it will be devastated
+g 13 = will#1 be captured
+g 14 = Kiriathaim
+g 16 = the#2 fortress
+g 12 = disgraced
+g 15 = dismantled
+g 17 = will#2 be shattered + and#1
+t and#0 = English coordinates the capture and disgrace
+
+@ 48:2
+HE: אֵ֣ין עוֹד֮ תְּהִלַּ֣ת מוֹאָב֒ בְּחֶשְׁבּ֗וֹן חָשְׁב֤וּ עָלֶ֙יהָ֙ רָעָ֔ה לְכ֖וּ וְנַכְרִיתֶ֣נָּה מִגּ֑וֹי גַּם־מַדְמֵ֣ן תִּדֹּ֔מִּי אַחֲרַ֖יִךְ תֵּ֥לֶךְ חָֽרֶב׃
+TOK: 0:אֵ֣ין 1:עוֹד֮ 2:תְּהִלַּ֣ת 3:מוֹאָב֒ 4:בְּחֶשְׁבּ֗וֹן 5:חָשְׁב֤וּ 6:עָלֶ֙יהָ֙ 7:רָעָ֔ה 8:לְכ֖וּ 9:וְנַכְרִיתֶ֣נָּה 10:מִגּ֑וֹי 11:גַּם־ 12:מַדְמֵ֣ן 13:תִּדֹּ֔מִּי 14:אַחֲרַ֖יִךְ 15:תֵּ֥לֶךְ 16:חָֽרֶב׃
+EN: There is no longer praise for Moab; in Heshbon they devise evil against her#0: ‘Come, let us cut her#1 off from nationhood.’   You too, O people of Madmen, will#0 be silenced; the sword will#1 pursue you.
+g 0 = There is no
+g 1 = longer
+g 2 = praise
+g 3 = for Moab
+g 4 = in Heshbon
+g 5 = they devise
+g 6 = against her
+g 7 = evil
+g 8 = Come
+g 9 = let us cut her off
+g 10 = from nationhood
+g 12 = O + Madmen
+g 16 = the sword
+g 11 = too
+g 13 = You + will#0 be silenced
+g 14 = you
+g 15 = will#1 pursue
+t people of = BSB names the inhabitants addressed in the town
+
+@ 48:3
+HE: ק֥וֹל צְעָקָ֖ה מֵחֹֽרוֹנָ֑יִם שֹׁ֖ד וָשֶׁ֥בֶר גָּדֽוֹל׃
+TOK: 0:ק֥וֹל 1:צְעָקָ֖ה 2:מֵחֹֽרוֹנָ֑יִם 3:שֹׁ֖ד 4:וָשֶׁ֥בֶר 5:גָּדֽוֹל׃
+EN: A voice cries out from Horonaim: ‘Devastation and great destruction!’
+g 0 = A voice
+g 1 = cries out
+g 2 = from Horonaim
+g 3 = Devastation
+g 4 = and + destruction
+g 5 = great
+
+@ 48:4
+HE: נִשְׁבְּרָ֖ה מוֹאָ֑ב הִשְׁמִ֥יעוּ זְּעָקָ֖ה צעוריה׃
+TOK: 0:נִשְׁבְּרָ֖ה 1:מוֹאָ֑ב 2:הִשְׁמִ֥יעוּ 3:זְּעָקָ֖ה 4:צעוריה׃
+EN: Moab will#0 be shattered; her little ones will#1 cry out.
+g 0 = will#0 be shattered
+g 1 = Moab
+g 2 3 = will#1 cry out
+g 4 = her little ones
+
+@ 48:5
+HE: כִּ֚י מַעֲלֵ֣ה הלחות בִּבְכִ֖י יַֽעֲלֶה־בֶּ֑כִי כִּ֚י בְּמוֹרַ֣ד חוֹרֹנַ֔יִם צָרֵ֥י צַֽעֲקַת־שֶׁ֖בֶר שָׁמֵֽעוּ׃
+TOK: 0:כִּ֚י 1:מַעֲלֵ֣ה 2:הלחות 3:בִּבְכִ֖י 4:יַֽעֲלֶה־ 5:בֶּ֑כִי 6:כִּ֚י 7:בְּמוֹרַ֣ד 8:חוֹרֹנַ֔יִם 9:צָרֵ֥י 10:צַֽעֲקַת־ 11:שֶׁ֖בֶר 12:שָׁמֵֽעוּ׃
+EN: For on#0 the#0 ascent to#0 Luhith they#0 weep bitterly as they#1 go, and on#1 the#1 descent to#1 Horonaim cries of distress resound over the#2 destruction:
+g 0 = For
+g 1 = on#0 the ascent
+g 2 = to#0 Luhith
+g 3 = bitterly
+g 4 = as they go
+g 5 = they#0 weep
+g 6 = and
+g 7 = on#1 the descent
+g 8 = to#1 Horonaim
+g 9 = of distress
+g 10 = cries
+g 11 = over the destruction
+g 12 = resound
+
+@ 48:6
+HE: נֻ֖סוּ מַלְּט֣וּ נַפְשְׁכֶ֑ם וְתִֽהְיֶ֔ינָה כַּעֲרוֹעֵ֖ר בַּמִּדְבָּֽר׃
+TOK: 0:נֻ֖סוּ 1:מַלְּט֣וּ 2:נַפְשְׁכֶ֑ם 3:וְתִֽהְיֶ֔ינָה 4:כַּעֲרוֹעֵ֖ר 5:בַּמִּדְבָּֽר׃
+EN: ‘Flee! Run for your lives! Become like a juniper in the desert.’
+g 0 = Flee
+g 1 = Run
+g 2 = for your lives
+g 3 = Become
+g 4 = like a juniper
+g 5 = in the desert
+
+@ 48:7
+HE: כִּ֠י יַ֣עַן בִּטְחֵ֤ךְ בְּמַעֲשַׂ֙יִךְ֙ וּבְא֣וֹצְרוֹתַ֔יִךְ גַּם־אַ֖תְּ תִּלָּכֵ֑דִי וְיָצָ֤א כמיש בַּגּוֹלָ֔ה כֹּהֲנָ֥יו וְשָׂרָ֖יו יחד׃
+TOK: 0:כִּ֠י 1:יַ֣עַן 2:בִּטְחֵ֤ךְ 3:בְּמַעֲשַׂ֙יִךְ֙ 4:וּבְא֣וֹצְרוֹתַ֔יִךְ 5:גַּם־ 6:אַ֖תְּ 7:תִּלָּכֵ֑דִי 8:וְיָצָ֤א 9:כמיש 10:בַּגּוֹלָ֔ה 11:כֹּהֲנָ֥יו 12:וְשָׂרָ֖יו 13:יחד׃
+EN: Because you#0 trust in your works and#0 treasures, you#1 too will#0 be captured, and#1 Chemosh will#1 go into exile with his priests and#2 officials.
+g 2 = you#0 trust
+g 3 = in your works
+g 4 = and#0 treasures
+g 5 = too
+g 6 = you#1
+g 7 = will#0 be captured
+g 8 = and#1 + will#1 go
+g 9 = Chemosh
+g 10 = into exile
+g 11 = his priests
+g 12 = and#2 officials
+g 13 = with
+g 0 1 = Because
+
+@ 48:8
+HE: וְיָבֹ֨א שֹׁדֵ֜ד אֶל־כָּל־עִ֗יר וְעִיר֙ לֹ֣א תִמָּלֵ֔ט וְאָבַ֥ד הָעֵ֖מֶק וְנִשְׁמַ֣ד הַמִּישֹׁ֑ר אֲשֶׁ֖ר אָמַ֥ר יְהוָֽה׃
+TOK: 0:וְיָבֹ֨א 1:שֹׁדֵ֜ד 2:אֶל־ 3:כָּל־ 4:עִ֗יר 5:וְעִיר֙ 6:לֹ֣א 7:תִמָּלֵ֔ט 8:וְאָבַ֥ד 9:הָעֵ֖מֶק 10:וְנִשְׁמַ֣ד 11:הַמִּישֹׁ֑ר 12:אֲשֶׁ֖ר 13:אָמַ֥ר 14:יְהוָֽה׃
+EN: The#0 destroyer will#0 move against every city, and#0 not one town will#1 escape. The#1 valley will#2 also be#0 ruined, and#1 the#0 high plain will#3 be#1 destroyed, as the#1 LORD has said.
+g 0 = will#0 move
+g 1 = The#0 destroyer
+g 2 = against
+g 3 = every
+g 4 = city
+g 5 = one town
+g 6 = and#0 not
+g 7 = will#1 escape
+g 8 = will#2 also be ruined
+g 9 = The#1 valley
+g 10 = and#1 + will#3 be destroyed
+g 11 = the#0 high plain
+g 12 = as
+g 13 = has said
+g 14 = the#1 LORD
+
+@ 48:9
+HE: תְּנוּ־צִ֣יץ לְמוֹאָ֔ב כִּ֥י נָצֹ֖א תֵּצֵ֑א וְעָרֶ֙יהָ֙ לְשַׁמָּ֣ה תִֽהְיֶ֔ינָה מֵאֵ֥ין יוֹשֵׁ֖ב בָּהֵֽן׃
+TOK: 0:תְּנוּ־ 1:צִ֣יץ 2:לְמוֹאָ֔ב 3:כִּ֥י 4:נָצֹ֖א 5:תֵּצֵ֑א 6:וְעָרֶ֙יהָ֙ 7:לְשַׁמָּ֣ה 8:תִֽהְיֶ֔ינָה 9:מֵאֵ֥ין 10:יוֹשֵׁ֖ב 11:בָּהֵֽן׃
+EN: Put salt on Moab, for she will#0 be laid waste; her cities will#1 become desolate, with no one to dwell in them.
+g 0 = Put
+g 1 = salt
+g 2 = on Moab
+g 3 = for
+g 6 = her cities
+g 7 = desolate
+g 8 = will#1 become
+g 9 = with no one
+g 10 = to dwell
+g 11 = in them
+g 4 5 = she will be laid waste
+
+@ 48:10
+HE: אָר֗וּר עֹשֶׂ֛ה מְלֶ֥אכֶת יְהוָ֖ה רְמִיָּ֑ה וְאָר֕וּר מֹנֵ֥עַ חַרְבּ֖וֹ מִדָּֽם׃
+TOK: 0:אָר֗וּר 1:עֹשֶׂ֛ה 2:מְלֶ֥אכֶת 3:יְהוָ֖ה 4:רְמִיָּ֑ה 5:וְאָר֕וּר 6:מֹנֵ֥עַ 7:חַרְבּ֖וֹ 8:מִדָּֽם׃
+EN: Cursed is#0 the#0 one who#0 is#1 remiss in doing the#1 work of the#2 LORD, and cursed is#2 he who#1 withholds his sword from bloodshed.
+g 2 = the#1 work
+g 3 = of the LORD
+g 5 = and cursed is
+g 6 = he who withholds
+g 7 = his sword
+g 8 = from bloodshed
+g 0 = Cursed is
+g 1 = the#0 one who + in doing
+g 4 = remiss
+t is#1 = supplied copula describing remissness
+
+@ 48:11
+HE: שַׁאֲנַ֨ן מוֹאָ֜ב מִנְּעוּרָ֗יו וְשֹׁקֵ֥ט הוּא֙ אֶל־שְׁמָרָ֔יו וְלֹֽא־הוּרַ֤ק מִכְּלִי֙ אֶל־כֶּ֔לִי וּבַגּוֹלָ֖ה לֹ֣א הָלָ֑ךְ עַל־כֵּ֗ן עָמַ֤ד טַעְמוֹ֙ בּ֔וֹ וְרֵיח֖וֹ לֹ֥א נָמָֽר׃
+TOK: 0:שַׁאֲנַ֨ן 1:מוֹאָ֜ב 2:מִנְּעוּרָ֗יו 3:וְשֹׁקֵ֥ט 4:הוּא֙ 5:אֶל־ 6:שְׁמָרָ֔יו 7:וְלֹֽא־ 8:הוּרַ֤ק 9:מִכְּלִי֙ 10:אֶל־ 11:כֶּ֔לִי 12:וּבַגּוֹלָ֖ה 13:לֹ֣א 14:הָלָ֑ךְ 15:עַל־ 16:כֵּ֗ן 17:עָמַ֤ד 18:טַעְמוֹ֙ 19:בּ֔וֹ 20:וְרֵיח֖וֹ 21:לֹ֥א 22:נָמָֽר׃
+EN: Moab has#0 been#0 at ease from#0 youth, settled like wine on its dregs; he has#1 not been#1 poured from#1 vessel#0 to vessel#1 or gone into exile. So his#0 flavor has#2 remained the same, and his#1 aroma is unchanged.
+g 0 = has#0 been at ease
+g 1 = Moab
+g 2 = from#0 youth
+g 3 = settled
+g 9 = from#1 vessel
+g 10 = to
+g 11 = vessel#1
+g 12 = into exile
+g 13 = or
+g 14 = gone
+g 17 = has#2 remained the same
+g 18 = his#0 flavor
+g 20 = and his aroma
+g 21 22 = is unchanged
+g 5 = on
+g 6 = its dregs
+g 7 = not
+g 8 = he has + been#1 poured
+g 15 16 = So
+s 4 = pronoun implicit as the first description still refers to Moab
+s 19 = unchanged flavor described without a second pronominal phrase
+t like wine = the BSB makes the analogy explicit
+
+@ 48:12
+HE: לָכֵ֞ן הִנֵּ֖ה־יָמִ֤ים בָּאִים֙ נְאֻם־יְהוָ֔ה וְשִׁלַּחְתִּי־ל֥וֹ צֹעִ֖ים וְצֵעֻ֑הוּ וְכֵלָ֣יו יָרִ֔יקוּ וְנִבְלֵיהֶ֖ם יְנַפֵּֽצוּ׃
+TOK: 0:לָכֵ֞ן 1:הִנֵּ֖ה־ 2:יָמִ֤ים 3:בָּאִים֙ 4:נְאֻם־ 5:יְהוָ֔ה 6:וְשִׁלַּחְתִּי־ 7:ל֥וֹ 8:צֹעִ֖ים 9:וְצֵעֻ֑הוּ 10:וְכֵלָ֣יו 11:יָרִ֔יקוּ 12:וְנִבְלֵיהֶ֖ם 13:יְנַפֵּֽצוּ׃
+EN: Therefore behold, the#0 days are coming, declares the#1 LORD, when I will#0 send to him#0 wanderers, who will#1 pour him#1 out. They will#2 empty his#0 vessels and shatter his#1 jars.
+g 0 = Therefore
+g 1 = behold
+g 2 = the#0 days
+g 3 = are coming
+g 4 = declares
+g 5 = the#1 LORD
+g 6 = when I will send
+g 7 = to him
+g 8 = wanderers
+g 9 = who will pour him out
+g 10 = his#0 vessels
+g 11 = They will empty
+g 12 = and + his#1 jars
+g 13 = shatter
+
+@ 48:13
+HE: וּבֹ֥שׁ מוֹאָ֖ב מִכְּמ֑וֹשׁ כַּאֲשֶׁר־בֹּ֙שׁוּ֙ בֵּ֣ית יִשְׂרָאֵ֔ל מִבֵּ֥ית אֵ֖ל מִבְטֶחָֽם׃
+TOK: 0:וּבֹ֥שׁ 1:מוֹאָ֖ב 2:מִכְּמ֑וֹשׁ 3:כַּאֲשֶׁר־ 4:בֹּ֙שׁוּ֙ 5:בֵּ֣ית 6:יִשְׂרָאֵ֔ל 7:מִבֵּ֥ית 8:אֵ֖ל 9:מִבְטֶחָֽם׃
+EN: Then Moab will be ashamed#0 of#0 Chemosh, just as the house of#1 Israel was ashamed#1 when they trusted in Bethel.
+g 0 = Then + will be ashamed
+g 1 = Moab
+g 2 = of#0 Chemosh
+g 3 = just as
+g 4 = was ashamed
+g 5 = the house
+g 6 = of#1 Israel
+g 9 = when they trusted in
+g 7 8 = Bethel
+
+@ 48:14
+HE: אֵ֚יךְ תֹּֽאמְר֔וּ גִּבּוֹרִ֖ים אֲנָ֑חְנוּ וְאַנְשֵׁי־חַ֖יִל לַמִּלְחָמָֽה׃
+TOK: 0:אֵ֚יךְ 1:תֹּֽאמְר֔וּ 2:גִּבּוֹרִ֖ים 3:אֲנָ֑חְנוּ 4:וְאַנְשֵׁי־ 5:חַ֖יִל 6:לַמִּלְחָמָֽה׃
+EN: How can you say, ‘We are warriors, mighty men ready for battle’?
+g 0 = How
+g 1 = can you say
+g 2 = warriors
+g 3 = We
+g 4 = men
+g 5 = mighty
+g 6 = for battle
+t are = supplied copula describing the warriors
+t ready = English makes the military purpose explicit
+
+@ 48:15
+HE: שֻׁדַּ֤ד מוֹאָב֙ וְעָרֶ֣יהָ עָלָ֔ה וּמִבְחַ֥ר בַּֽחוּרָ֖יו יָרְד֣וּ לַטָּ֑בַח נְאֻ֨ם־הַמֶּ֔לֶךְ יְהוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃
+TOK: 0:שֻׁדַּ֤ד 1:מוֹאָב֙ 2:וְעָרֶ֣יהָ 3:עָלָ֔ה 4:וּמִבְחַ֥ר 5:בַּֽחוּרָ֖יו 6:יָרְד֣וּ 7:לַטָּ֑בַח 8:נְאֻ֨ם־ 9:הַמֶּ֔לֶךְ 10:יְהוָ֥ה 11:צְבָא֖וֹת 12:שְׁמֽוֹ׃
+EN: Moab has been#0 destroyed and its#0 towns have#0 been#1 invaded; the#0 best of#0 its#1 young men have#1 gone down in the#1 slaughter, declares the#2 King, whose name is the#3 LORD of#1 Hosts.
+g 0 = has been destroyed
+g 1 = Moab
+g 2 = and its towns
+g 3 = have#0 been invaded
+g 4 = the#0 best
+g 5 = of#0 its young men
+g 6 = have#1 gone down
+g 7 = in the slaughter
+g 8 = declares
+g 9 = the#2 King
+g 10 = the#3 LORD
+g 11 = of#1 Hosts
+g 12 = whose name
+t is = supplied copula before the divine title
+
+@ 48:16
+HE: קָר֥וֹב אֵיד־מוֹאָ֖ב לָב֑וֹא וְרָ֣עָת֔וֹ מִהֲרָ֖ה מְאֹֽד׃
+TOK: 0:קָר֥וֹב 1:אֵיד־ 2:מוֹאָ֖ב 3:לָב֑וֹא 4:וְרָ֣עָת֔וֹ 5:מִהֲרָ֖ה 6:מְאֹֽד׃
+EN: Moab’s calamity is#0 at hand, and his affliction is#1 rushing swiftly.
+g 0 = at hand
+g 1 = calamity
+g 2 = Moab’s
+g 4 = and his affliction
+g 5 = is#1 rushing
+g 6 = swiftly
+s 3 = approaching motion implicit in the phrase at hand
+t is#0 = supplied copula in the description of proximity
+
+@ 48:17
+HE: נֻ֤דוּ לוֹ֙ כָּל־סְבִיבָ֔יו וְכֹ֖ל יֹדְעֵ֣י שְׁמ֑וֹ אִמְר֗וּ אֵיכָ֤ה נִשְׁבַּר֙ מַטֵּה־עֹ֔ז מַקֵּ֖ל תִּפְאָרָֽה׃
+TOK: 0:נֻ֤דוּ 1:לוֹ֙ 2:כָּל־ 3:סְבִיבָ֔יו 4:וְכֹ֖ל 5:יֹדְעֵ֣י 6:שְׁמ֑וֹ 7:אִמְר֗וּ 8:אֵיכָ֤ה 9:נִשְׁבַּר֙ 10:מַטֵּה־ 11:עֹ֔ז 12:מַקֵּ֖ל 13:תִּפְאָרָֽה׃
+EN: Mourn for him#0, all you who#0 surround him#1, everyone who#1 knows his name; tell how the#0 mighty scepter is shattered— the#1 glorious staff!
+g 0 = Mourn
+g 1 = for him
+g 2 = all you
+g 3 = who#0 surround him
+g 4 = everyone
+g 5 = who#1 knows
+g 6 = his name
+g 7 = tell
+g 8 = how
+g 9 = is shattered
+g 10 = scepter
+g 11 = the#0 mighty
+g 12 = staff
+g 13 = the#1 glorious
+
+@ 48:18
+HE: רְדִ֤י מִכָּבוֹד֙ ישבי בַצָּמָ֔א יֹשֶׁ֖בֶת בַּת־דִּיב֑וֹן כִּֽי־שֹׁדֵ֤ד מוֹאָב֙ עָ֣לָה בָ֔ךְ שִׁחֵ֖ת מִבְצָרָֽיִךְ׃
+TOK: 0:רְדִ֤י 1:מִכָּבוֹד֙ 2:ישבי 3:בַצָּמָ֔א 4:יֹשֶׁ֖בֶת 5:בַּת־ 6:דִּיב֑וֹן 7:כִּֽי־ 8:שֹׁדֵ֤ד 9:מוֹאָב֙ 10:עָ֣לָה 11:בָ֔ךְ 12:שִׁחֵ֖ת 13:מִבְצָרָֽיִךְ׃
+EN: Come down from your#0 glory; sit on parched ground, O daughter dwelling in Dibon, for the destroyer of Moab has#0 come against you; he has#1 destroyed your#1 fortresses.
+g 0 = Come down
+g 1 = from your glory
+g 2 = sit
+g 3 = on parched ground
+g 4 = dwelling
+g 5 = O daughter
+g 6 = in Dibon
+g 7 = for
+g 8 = the destroyer
+g 9 = of Moab
+g 10 = has#0 come
+g 11 = against you
+g 12 = he has destroyed
+g 13 = your#1 fortresses
+
+@ 48:19
+HE: אֶל־דֶּ֛רֶךְ עִמְדִ֥י וְצַפִּ֖י יוֹשֶׁ֣בֶת עֲרוֹעֵ֑ר שַׁאֲלִי־נָ֣ס וְנִמְלָ֔טָה אִמְרִ֖י מַה־נִּֽהְיָֽתָה׃
+TOK: 0:אֶל־ 1:דֶּ֛רֶךְ 2:עִמְדִ֥י 3:וְצַפִּ֖י 4:יוֹשֶׁ֣בֶת 5:עֲרוֹעֵ֑ר 6:שַׁאֲלִי־ 7:נָ֣ס 8:וְנִמְלָ֔טָה 9:אִמְרִ֖י 10:מַה־ 11:נִּֽהְיָֽתָה׃
+EN: Stand by the#0 road and watch, O dweller of Aroer! Ask the#1 man fleeing or the#2 woman escaping, ‘What has happened?’
+g 0 = by
+g 1 = the#0 road
+g 2 = Stand
+g 3 = and watch
+g 4 = O dweller
+g 5 = of Aroer
+g 6 = Ask
+g 7 = the#1 man fleeing
+g 8 = or the woman escaping
+g 10 = What
+g 11 = has happened
+s 9 = saying formula implicit in the question syntax
+
+@ 48:20
+HE: הֹבִ֥ישׁ מוֹאָ֛ב כִּֽי־חַ֖תָּה הילילי׀ וזעקי הַגִּ֣ידוּ בְאַרְנ֔וֹן כִּ֥י שֻׁדַּ֖ד מוֹאָֽב׃
+TOK: 0:הֹבִ֥ישׁ 1:מוֹאָ֛ב 2:כִּֽי־ 3:חַ֖תָּה 4:הילילי׀ 5:וזעקי 6:הַגִּ֣ידוּ 7:בְאַרְנ֔וֹן 8:כִּ֥י 9:שֻׁדַּ֖ד 10:מוֹאָֽב׃
+EN: Moab#0 is#0 put to shame, for it has been shattered. Wail and cry out! Declare by the Arnon that Moab#1 is#1 destroyed.
+g 0 = is#0 put to shame
+g 1 = Moab#0
+g 2 = for
+g 3 = it has been shattered
+g 4 = Wail
+g 5 = and cry out
+g 6 = Declare
+g 7 = by the Arnon
+g 8 = that
+g 9 = is#1 destroyed
+g 10 = Moab#1
+
+@ 48:21
+HE: וּמִשְׁפָּ֥ט בָּ֖א אֶל־אֶ֣רֶץ הַמִּישֹׁ֑ר אֶל־חֹל֥וֹן וְאֶל־יַ֖הְצָה וְעַל־מופעת׃
+TOK: 0:וּמִשְׁפָּ֥ט 1:בָּ֖א 2:אֶל־ 3:אֶ֣רֶץ 4:הַמִּישֹׁ֑ר 5:אֶל־ 6:חֹל֥וֹן 7:וְאֶל־ 8:יַ֖הְצָה 9:וְעַל־ 10:מופעת׃
+EN: Judgment has come upon#0 the high plain— upon#1 Holon, Jahzah, and Mephaath,
+g 0 = Judgment
+g 1 = has come
+g 2 = upon#0
+g 3 4 = the high plain
+g 5 = upon#1
+g 6 = Holon
+g 8 = Jahzah
+g 9 = and
+g 10 = Mephaath
+s 7 = repeated upon relation implicit after the first upon
+
+@ 48:22
+HE: וְעַל־דִּיב֣וֹן וְעַל־נְב֔וֹ וְעַל־בֵּ֖ית דִּבְלָתָֽיִם׃
+TOK: 0:וְעַל־ 1:דִּיב֣וֹן 2:וְעַל־ 3:נְב֔וֹ 4:וְעַל־ 5:בֵּ֖ית 6:דִּבְלָתָֽיִם׃
+EN: upon Dibon, Nebo, and Beth-diblathaim,
+g 0 = upon
+g 1 = Dibon
+g 3 = Nebo
+g 4 = and
+g 5 6 = Beth-diblathaim
+s 2 = repeated upon relation implicit in the continuing list
+
+@ 48:23
+HE: וְעַ֧ל קִרְיָתַ֛יִם וְעַל־בֵּ֥ית גָּמ֖וּל וְעַל־בֵּ֥ית מְעֽוֹן׃
+TOK: 0:וְעַ֧ל 1:קִרְיָתַ֛יִם 2:וְעַל־ 3:בֵּ֥ית 4:גָּמ֖וּל 5:וְעַל־ 6:בֵּ֥ית 7:מְעֽוֹן׃
+EN: upon Kiriathaim, Beth#0-gamul, and Beth#1-meon,
+g 0 = upon
+g 1 = Kiriathaim
+g 3 4 = Beth#0-gamul
+g 5 = and
+g 6 7 = Beth#1-meon
+s 2 = repeated upon relation implicit in the continuing list
+
+@ 48:24
+HE: וְעַל־קְרִיּ֖וֹת וְעַל־בָּצְרָ֑ה וְעַ֗ל כָּל־עָרֵי֙ אֶ֣רֶץ מוֹאָ֔ב הָרְחֹק֖וֹת וְהַקְּרֹבֽוֹת׃
+TOK: 0:וְעַל־ 1:קְרִיּ֖וֹת 2:וְעַל־ 3:בָּצְרָ֑ה 4:וְעַ֗ל 5:כָּל־ 6:עָרֵי֙ 7:אֶ֣רֶץ 8:מוֹאָ֔ב 9:הָרְחֹק֖וֹת 10:וְהַקְּרֹבֽוֹת׃
+EN: upon Kerioth, Bozrah, and#0 all the towns of Moab, those far and#1 near.
+g 0 = upon
+g 1 = Kerioth
+g 3 = Bozrah
+g 4 = and#0
+g 5 = all
+g 6 = the towns
+g 7 8 = of Moab
+g 9 = those far
+g 10 = and#1 near
+s 2 = repeated upon relation implicit in the continuing list
+
+@ 48:25
+HE: נִגְדְּעָה֙ קֶ֣רֶן מוֹאָ֔ב וּזְרֹע֖וֹ נִשְׁבָּ֑רָה נְאֻ֖ם יְהוָֽה׃
+TOK: 0:נִגְדְּעָה֙ 1:קֶ֣רֶן 2:מוֹאָ֔ב 3:וּזְרֹע֖וֹ 4:נִשְׁבָּ֑רָה 5:נְאֻ֖ם 6:יְהוָֽה׃
+EN: The horn of Moab has been cut off, and his arm is broken,” declares the LORD.
+g 0 = has been cut off
+g 1 = The horn
+g 2 = of Moab
+g 3 = and his arm
+g 4 = is broken
+g 5 = declares
+g 6 = the LORD
+
+@ 48:26
+HE: הַשְׁכִּירֻ֕הוּ כִּ֥י עַל־יְהוָ֖ה הִגְדִּ֑יל וְסָפַ֤ק מוֹאָב֙ בְּקִיא֔וֹ וְהָיָ֥ה לִשְׂחֹ֖ק גַּם־הֽוּא׃
+TOK: 0:הַשְׁכִּירֻ֕הוּ 1:כִּ֥י 2:עַל־ 3:יְהוָ֖ה 4:הִגְדִּ֑יל 5:וְסָפַ֤ק 6:מוֹאָב֙ 7:בְּקִיא֔וֹ 8:וְהָיָ֥ה 9:לִשְׂחֹ֖ק 10:גַּם־ 11:הֽוּא׃
+EN: “Make him drunk, because he#0 has magnified himself against the LORD; so Moab will#0 wallow in his own vomit, and he#1 will#1 also become a laughingstock.
+g 0 = Make him drunk
+g 1 = because
+g 2 = against
+g 3 = the LORD
+g 4 = he#0 has magnified himself
+g 5 = so + will#0 wallow
+g 6 = Moab
+g 7 = in his own vomit
+g 9 = a laughingstock
+g 8 = and + will#1 + become
+g 10 = also
+g 11 = he#1
+
+@ 48:27
+HE: וְאִ֣ם׀ ל֣וֹא הַשְּׂחֹ֗ק הָיָ֤ה לְךָ֙ יִשְׂרָאֵ֔ל אִם־בְּגַנָּבִ֖ים נמצאה כִּֽי־מִדֵּ֧י דְבָרֶ֛יךָ בּ֖וֹ תִּתְנוֹדָֽד׃
+TOK: 0:וְאִ֣ם׀ 1:ל֣וֹא 2:הַשְּׂחֹ֗ק 3:הָיָ֤ה 4:לְךָ֙ 5:יִשְׂרָאֵ֔ל 6:אִם־ 7:בְּגַנָּבִ֖ים 8:נמצאה 9:כִּֽי־ 10:מִדֵּ֧י 11:דְבָרֶ֛יךָ 12:בּ֖וֹ 13:תִּתְנוֹדָֽד׃
+EN: Was#0 not Israel your#0 object of#0 ridicule? Was#1 he ever found among thieves? For whenever you#0 speak of#1 him you#1 shake your#1 head.
+g 1 = not
+g 2 = object of ridicule
+g 3 = Was#0
+g 4 = your#0
+g 5 = Israel
+g 9 = For
+g 10 = whenever
+g 13 = you#1 shake your head
+g 7 = among thieves
+g 8 = Was#1 he + found
+g 11 = you#0 speak
+g 12 = of#1 him
+s 0 6 = question particles implicit in the English interrogative syntax
+t ever = English intensifies the question about being found
+
+@ 48:28
+HE: עִזְב֤וּ עָרִים֙ וְשִׁכְנ֣וּ בַסֶּ֔לַע יֹשְׁבֵ֖י מוֹאָ֑ב וִֽהְי֣וּ כְיוֹנָ֔ה תְּקַנֵּ֖ן בְּעֶבְרֵ֥י פִי־פָֽחַת׃
+TOK: 0:עִזְב֤וּ 1:עָרִים֙ 2:וְשִׁכְנ֣וּ 3:בַסֶּ֔לַע 4:יֹשְׁבֵ֖י 5:מוֹאָ֑ב 6:וִֽהְי֣וּ 7:כְיוֹנָ֔ה 8:תְּקַנֵּ֖ן 9:בְּעֶבְרֵ֥י 10:פִי־ 11:פָֽחַת׃
+EN: Abandon the#0 towns and settle among the#1 rocks, O dwellers of#0 Moab! Be like a#0 dove that nests at the#2 mouth of#1 a#1 cave.
+g 0 = Abandon
+g 1 = the#0 towns
+g 2 = and settle
+g 3 = among the rocks
+g 4 = O dwellers
+g 5 = of#0 Moab
+g 6 = Be
+g 7 = like a dove
+g 8 = that nests
+g 9 = at
+g 10 = the#2 mouth
+g 11 = of#1 a cave
+
+@ 48:29
+HE: שָׁמַ֥עְנוּ גְאוֹן־מוֹאָ֖ב גֵּאֶ֣ה מְאֹ֑ד גָּבְה֧וֹ וּגְאוֹנ֛וֹ וְגַאֲוָת֖וֹ וְרֻ֥ם לִבּֽוֹ׃
+TOK: 0:שָׁמַ֥עְנוּ 1:גְאוֹן־ 2:מוֹאָ֖ב 3:גֵּאֶ֣ה 4:מְאֹ֑ד 5:גָּבְה֧וֹ 6:וּגְאוֹנ֛וֹ 7:וְגַאֲוָת֖וֹ 8:וְרֻ֥ם 9:לִבּֽוֹ׃
+EN: We have heard of#0 Moab’s pomposity, his#0 exceeding pride and#0 conceit, his#1 proud arrogance and#1 haughtiness of#1 heart.
+g 1 = pomposity
+g 3 = pride
+g 4 = his#0 exceeding
+g 6 = his#1 proud
+g 7 = arrogance
+g 8 = and#1 haughtiness
+g 9 = of#1 heart
+g 0 = We have heard of
+g 2 = Moab’s
+g 5 = conceit
+t and#0 = English coordinates consecutive descriptions of pride
+
+@ 48:30
+HE: אֲנִ֤י יָדַ֙עְתִּי֙ נְאֻם־יְהוָ֔ה עֶבְרָת֖וֹ וְלֹא־כֵ֑ן בַּדָּ֖יו לֹא־כֵ֥ן עָשֽׂוּ׃
+TOK: 0:אֲנִ֤י 1:יָדַ֙עְתִּי֙ 2:נְאֻם־ 3:יְהוָ֔ה 4:עֶבְרָת֖וֹ 5:וְלֹא־ 6:כֵ֑ן 7:בַּדָּ֖יו 8:לֹא־ 9:כֵ֥ן 10:עָשֽׂוּ׃
+EN: I know his#0 insolence,” declares the LORD, “but it is#0 futile. His boasting is#1 as#0 empty as#1 his#1 deeds.
+g 0 = I
+g 1 = know
+g 2 = declares
+g 3 = the LORD
+g 4 = his#0 insolence
+g 7 = His boasting
+g 8 = is#1 as empty
+g 9 = as#1
+g 10 = his#1 deeds
+g 5 6 = but it is futile
+
+@ 48:31
+HE: עַל־כֵּן֙ עַל־מוֹאָ֣ב אֲיֵלִ֔יל וּלְמוֹאָ֥ב כֻּלֹּ֖ה אֶזְעָ֑ק אֶל־אַנְשֵׁ֥י קִֽיר־חֶ֖רֶשׂ יֶהְגֶּֽה׃
+TOK: 0:עַל־ 1:כֵּן֙ 2:עַל־ 3:מוֹאָ֣ב 4:אֲיֵלִ֔יל 5:וּלְמוֹאָ֥ב 6:כֻּלֹּ֖ה 7:אֶזְעָ֑ק 8:אֶל־ 9:אַנְשֵׁ֥י 10:קִֽיר־ 11:חֶ֖רֶשׂ 12:יֶהְגֶּֽה׃
+EN: Therefore I#0 will#0 wail for#0 Moab#0; I#1 will#1 cry out for#1 all of#0 Moab#1; I#2 will#2 moan for#2 the men of#1 Kir-heres.
+g 2 = for#0
+g 3 = Moab#0
+g 4 = I#0 will wail
+g 7 = I#1 will cry out
+g 8 = for#2
+g 9 = the men
+g 10 11 = of#1 Kir-heres
+g 12 = I#2 will moan
+g 0 1 = Therefore
+g 5 = for#1 + of#0 Moab
+g 6 = all
+
+@ 48:32
+HE: מִבְּכִ֨י יַעְזֵ֤ר אֶבְכֶּה־לָּךְ֙ הַגֶּ֣פֶן שִׂבְמָ֔ה נְטִֽישֹׁתַ֙יִךְ֙ עָ֣בְרוּ יָ֔ם עַ֛ד יָ֥ם יַעְזֵ֖ר נָגָ֑עוּ עַל־קֵיצֵ֥ךְ וְעַל־בְּצִירֵ֖ךְ שֹׁדֵ֥ד נָפָֽל׃
+TOK: 0:מִבְּכִ֨י 1:יַעְזֵ֤ר 2:אֶבְכֶּה־ 3:לָּךְ֙ 4:הַגֶּ֣פֶן 5:שִׂבְמָ֔ה 6:נְטִֽישֹׁתַ֙יִךְ֙ 7:עָ֣בְרוּ 8:יָ֔ם 9:עַ֛ד 10:יָ֥ם 11:יַעְזֵ֖ר 12:נָגָ֑עוּ 13:עַל־ 14:קֵיצֵ֥ךְ 15:וְעַל־ 16:בְּצִירֵ֖ךְ 17:שֹׁדֵ֥ד 18:נָפָֽל׃
+EN: I#0 will weep#0 for#0 you, O vine of Sibmah, more than I#1 weep#1 for#1 Jazer#0. Your tendrils have extended to#0 the sea; they reach even to#1 Jazer#1. The destroyer has descended on your summer fruit and grape harvest.
+g 0 = more than I weep
+g 1 = for#1 Jazer
+g 2 = I#0 will weep
+g 3 = for#0 you
+g 4 = O vine
+g 5 = of Sibmah
+g 6 = Your tendrils
+g 7 = have extended
+g 8 = to#0 the sea
+g 9 = even to
+g 11 = Jazer#1
+g 12 = they reach
+g 13 = on
+g 14 = your summer fruit
+g 15 = and
+g 16 = grape harvest
+g 17 = The destroyer
+g 18 = has descended
+s 10 = jer-48-32b: BSB follows the witnesses that omit sea in the Jazer phrase
+
+@ 48:33
+HE: וְנֶאֶסְפָ֨ה שִׂמְחָ֥ה וָגִ֛יל מִכַּרְמֶ֖ל וּמֵאֶ֣רֶץ מוֹאָ֑ב וְיַ֙יִן֙ מִיקָבִ֣ים הִשְׁבַּ֔תִּי לֹֽא־יִדְרֹ֣ךְ הֵידָ֔ד הֵידָ֖ד לֹ֥א הֵידָֽד׃
+TOK: 0:וְנֶאֶסְפָ֨ה 1:שִׂמְחָ֥ה 2:וָגִ֛יל 3:מִכַּרְמֶ֖ל 4:וּמֵאֶ֣רֶץ 5:מוֹאָ֑ב 6:וְיַ֙יִן֙ 7:מִיקָבִ֣ים 8:הִשְׁבַּ֔תִּי 9:לֹֽא־ 10:יִדְרֹ֣ךְ 11:הֵידָ֔ד 12:הֵידָ֖ד 13:לֹ֥א 14:הֵידָֽד׃
+EN: Joy and#0 gladness are#0 removed from#0 the#0 orchard and#1 from#1 the#1 fields of#0 Moab. I have stopped the#2 flow of#1 wine from#2 the#3 presses; no one treads them with shouts#0 of#2 joy#0; their shouts#1 are#1 not for joy#1.
+g 0 = are#0 removed
+g 1 = Joy
+g 2 = and#0 gladness
+g 3 = from#0 the orchard
+g 4 = and#1 from the fields
+g 5 = of#0 Moab
+g 7 = from#2 the presses
+g 8 = I have stopped
+g 9 = no one
+g 10 = treads them
+g 11 = with shouts of joy
+g 12 = their shouts
+g 14 = for joy
+g 6 = wine
+g 13 = not
+t the#2 flow of = English describes the process that is stopped
+t are#1 = supplied copula before the negated joy phrase
+
+@ 48:34
+HE: מִזַּעֲקַ֨ת חֶשְׁבּ֜וֹן עַד־אֶלְעָלֵ֗ה עַד־יַ֙הַץ֙ נָתְנ֣וּ קוֹלָ֔ם מִצֹּ֙עַר֙ עַד־חֹ֣רֹנַ֔יִם עֶגְלַ֖ת שְׁלִֽשִׁיָּ֑ה כִּ֚י גַּם־מֵ֣י נִמְרִ֔ים לִמְשַׁמּ֖וֹת יִהְיֽוּ׃
+TOK: 0:מִזַּעֲקַ֨ת 1:חֶשְׁבּ֜וֹן 2:עַד־ 3:אֶלְעָלֵ֗ה 4:עַד־ 5:יַ֙הַץ֙ 6:נָתְנ֣וּ 7:קוֹלָ֔ם 8:מִצֹּ֙עַר֙ 9:עַד־ 10:חֹ֣רֹנַ֔יִם 11:עֶגְלַ֖ת 12:שְׁלִֽשִׁיָּ֑ה 13:כִּ֚י 14:גַּם־ 15:מֵ֣י 16:נִמְרִ֔ים 17:לִמְשַׁמּ֖וֹת 18:יִהְיֽוּ׃
+EN: There is a cry from#0 Heshbon to#0 Elealeh; they raise their voices to#1 Jahaz, from#1 Zoar to#2 Horonaim and Eglath-shelishiyah; for even the waters of Nimrim have dried up.
+g 1 = from#0 Heshbon
+g 2 = to#0
+g 3 = Elealeh
+g 4 = to#1
+g 5 = Jahaz
+g 6 = they raise
+g 7 = their voices
+g 8 = from#1 Zoar
+g 9 = to#2
+g 10 = Horonaim
+g 13 = for
+g 14 = even
+g 15 = the waters
+g 16 = of Nimrim
+g 17 18 = have dried up
+g 0 = a cry
+g 11 12 = Eglath-shelishiyah
+t and = English coordinates the last geographical names
+t There is = supplied existential frame for the outcry
+
+@ 48:35
+HE: וְהִשְׁבַּתִּ֥י לְמוֹאָ֖ב נְאֻם־יְהוָ֑ה מַעֲלֶ֣ה בָמָ֔ה וּמַקְטִ֖יר לֵאלֹהָֽיו׃
+TOK: 0:וְהִשְׁבַּתִּ֥י 1:לְמוֹאָ֖ב 2:נְאֻם־ 3:יְהוָ֑ה 4:מַעֲלֶ֣ה 5:בָמָ֔ה 6:וּמַקְטִ֖יר 7:לֵאלֹהָֽיו׃
+EN: In Moab, declares the#0 LORD, I will bring an end to#0 those who make offerings on the#1 high places and burn incense to#1 their gods.
+g 0 = I will bring an end
+g 1 = In Moab
+g 2 = declares
+g 3 = the#0 LORD
+g 4 = to#0 those who make offerings
+g 5 = on the high places
+g 6 = and burn incense
+g 7 = to#1 their gods
+
+@ 48:36
+HE: עַל־כֵּ֞ן לִבִּ֤י לְמוֹאָב֙ כַּחֲלִלִ֣ים יֶהֱמֶ֔ה וְלִבִּי֙ אֶל־אַנְשֵׁ֣י קִֽיר־חֶ֔רֶשׂ כַּחֲלִילִ֖ים יֶהֱמֶ֑ה עַל־כֵּ֛ן יִתְרַ֥ת עָשָׂ֖ה אָבָֽדוּ׃
+TOK: 0:עַל־ 1:כֵּ֞ן 2:לִבִּ֤י 3:לְמוֹאָב֙ 4:כַּחֲלִלִ֣ים 5:יֶהֱמֶ֔ה 6:וְלִבִּי֙ 7:אֶל־ 8:אַנְשֵׁ֣י 9:קִֽיר־ 10:חֶ֔רֶשׂ 11:כַּחֲלִילִ֖ים 12:יֶהֱמֶ֑ה 13:עַל־ 14:כֵּ֛ן 15:יִתְרַ֥ת 16:עָשָׂ֖ה 17:אָבָֽדוּ׃
+EN: Therefore My heart laments#0 like#0 a#0 flute#0 for#0 Moab; it laments#1 like#1 a#1 flute#1 for#1 the#0 men of Kir-heres, because the#1 wealth they acquired has perished.
+g 2 = My heart
+g 3 = for#0 Moab
+g 4 = like#0 a flute
+g 5 = laments#0
+g 6 = it
+g 7 = for#1
+g 8 = the#0 men
+g 9 10 = of Kir-heres
+g 11 = like#1 a flute
+g 12 = laments#1
+g 15 = the#1 wealth
+g 16 = they acquired
+g 17 = has perished
+g 0 1 = Therefore
+g 13 14 = because
+
+@ 48:37
+HE: כִּ֤י כָל־רֹאשׁ֙ קָרְחָ֔ה וְכָל־זָקָ֖ן גְּרֻעָ֑ה עַ֤ל כָּל־יָדַ֙יִם֙ גְּדֻדֹ֔ת וְעַל־מָתְנַ֖יִם שָֽׂק׃
+TOK: 0:כִּ֤י 1:כָל־ 2:רֹאשׁ֙ 3:קָרְחָ֔ה 4:וְכָל־ 5:זָקָ֖ן 6:גְּרֻעָ֑ה 7:עַ֤ל 8:כָּל־ 9:יָדַ֙יִם֙ 10:גְּדֻדֹ֔ת 11:וְעַל־ 12:מָתְנַ֖יִם 13:שָֽׂק׃
+EN: For every#0 head is#0 shaved and#0 every#1 beard is#1 clipped; on every#2 hand is#2 a gash, and#1 around every#3 waist is#3 sackcloth.
+g 0 = For
+g 1 = every#0
+g 2 = head
+g 3 = shaved
+g 4 = and#0 every
+g 5 = beard
+g 6 = is#1 clipped
+g 7 = on
+g 9 = hand
+g 10 = a gash
+g 11 = and#1 around
+g 13 = sackcloth
+g 8 = every#2 + every#3
+g 12 = waist
+t is#0 = supplied copula in the shaving clause
+t is#2 = supplied copula before a gash
+t is#3 = supplied copula before sackcloth
+
+@ 48:38
+HE: עַ֣ל כָּל־גַּגּ֥וֹת מוֹאָ֛ב וּבִרְחֹבֹתֶ֖יהָ כֻּלֹּ֣ה מִסְפֵּ֑ד כִּֽי־שָׁבַ֣רְתִּי אֶת־מוֹאָ֗ב כִּכְלִ֛י אֵֽין־חֵ֥פֶץ בּ֖וֹ נְאֻם־יְהוָֽה׃
+TOK: 0:עַ֣ל 1:כָּל־ 2:גַּגּ֥וֹת 3:מוֹאָ֛ב 4:וּבִרְחֹבֹתֶ֖יהָ 5:כֻּלֹּ֣ה 6:מִסְפֵּ֑ד 7:כִּֽי־ 8:שָׁבַ֣רְתִּי 9:אֶת־ 10:מוֹאָ֗ב 11:כִּכְלִ֛י 12:אֵֽין־ 13:חֵ֥פֶץ 14:בּ֖וֹ 15:נְאֻם־ 16:יְהוָֽה׃
+EN: On all the#0 rooftops of Moab#0 and in the#1 public squares, everyone is mourning; for I have shattered Moab#1 like an unwanted jar,” declares the#2 LORD.
+g 0 = On
+g 1 = all
+g 2 = the#0 rooftops
+g 3 = of Moab
+g 4 = and in the public squares
+g 5 = everyone
+g 6 = mourning
+g 7 = for
+g 8 = I have shattered
+g 10 = Moab#1
+g 15 = declares
+g 16 = the#2 LORD
+g 11 = like an + jar
+g 12 13 = unwanted
+s 9 = object marker without separate English wording
+s 14 = reference to the jar implicit in unwanted
+t is = supplied copula before mourning
+
+@ 48:39
+HE: אֵ֥יךְ חַ֙תָּה֙ הֵילִ֔ילוּ אֵ֛יךְ הִפְנָה־עֹ֥רֶף מוֹאָ֖ב בּ֑וֹשׁ וְהָיָ֥ה מוֹאָ֛ב לִשְׂחֹ֥ק וְלִמְחִתָּ֖ה לְכָל־סְבִיבָֽיו׃
+TOK: 0:אֵ֥יךְ 1:חַ֙תָּה֙ 2:הֵילִ֔ילוּ 3:אֵ֛יךְ 4:הִפְנָה־ 5:עֹ֥רֶף 6:מוֹאָ֖ב 7:בּ֑וֹשׁ 8:וְהָיָ֥ה 9:מוֹאָ֛ב 10:לִשְׂחֹ֥ק 11:וְלִמְחִתָּ֖ה 12:לְכָל־ 13:סְבִיבָֽיו׃
+EN: “How#0 shattered it is! How#1 they wail! How#2 Moab#0 has#0 turned his back in shame! Moab#1 has#1 become an object of ridicule and horror to all those around him.”
+g 0 = How#0
+g 1 = shattered
+g 3 = How#2
+g 4 = has#0 turned
+g 5 = his back
+g 6 = Moab#0
+g 7 = in shame
+g 8 = has#1 become
+g 9 = Moab#1
+g 10 = an object of ridicule
+g 11 = and horror
+g 12 = to all those
+g 13 = around him
+g 2 = they wail
+t How#1 = English repeats the surrounding interrogative
+t it is = supplied resumed subject and copula
+
+@ 48:40
+HE: כִּי־כֹה֙ אָמַ֣ר יְהוָ֔ה הִנֵּ֥ה כַנֶּ֖שֶׁר יִדְאֶ֑ה וּפָרַ֥שׂ כְּנָפָ֖יו אֶל־מוֹאָֽב׃
+TOK: 0:כִּי־ 1:כֹה֙ 2:אָמַ֣ר 3:יְהוָ֔ה 4:הִנֵּ֥ה 5:כַנֶּ֖שֶׁר 6:יִדְאֶ֑ה 7:וּפָרַ֥שׂ 8:כְּנָפָ֖יו 9:אֶל־ 10:מוֹאָֽב׃
+EN: For this is what the LORD says:  “Behold, an eagle swoops down and spreads his wings against Moab.
+g 0 = For
+g 1 = this is what
+g 2 = says
+g 3 = the LORD
+g 4 = Behold
+g 5 = an eagle
+g 6 = swoops down
+g 7 = and spreads
+g 8 = his wings
+g 9 = against
+g 10 = Moab
+
+@ 48:41
+HE: נִלְכְּדָה֙ הַקְּרִיּ֔וֹת וְהַמְּצָד֖וֹת נִתְפָּ֑שָׂה וְֽ֠הָיָה לֵ֞ב גִּבּוֹרֵ֤י מוֹאָב֙ בַּיּ֣וֹם הַה֔וּא כְּלֵ֖ב אִשָּׁ֥ה מְצֵרָֽה׃
+TOK: 0:נִלְכְּדָה֙ 1:הַקְּרִיּ֔וֹת 2:וְהַמְּצָד֖וֹת 3:נִתְפָּ֑שָׂה 4:וְֽ֠הָיָה 5:לֵ֞ב 6:גִּבּוֹרֵ֤י 7:מוֹאָב֙ 8:בַּיּ֣וֹם 9:הַה֔וּא 10:כְּלֵ֖ב 11:אִשָּׁ֥ה 12:מְצֵרָֽה׃
+EN: Kirioth has been taken, and the#0 strongholds seized. In that day the#1 heart#0 of#0 Moab’s warriors will be like the#2 heart#1 of#1 a woman in labor.
+g 0 = has been taken
+g 1 = Kirioth
+g 2 = and the strongholds
+g 3 = seized
+g 4 = will be
+g 5 = the#1 heart
+g 6 = warriors
+g 7 = of#0 Moab’s
+g 8 = In + day
+g 9 = that
+g 10 = like the heart
+g 11 = of#1 a woman
+g 12 = in labor
+
+@ 48:42
+HE: וְנִשְׁמַ֥ד מוֹאָ֖ב מֵעָ֑ם כִּ֥י עַל־יְהוָ֖ה הִגְדִּֽיל׃
+TOK: 0:וְנִשְׁמַ֥ד 1:מוֹאָ֖ב 2:מֵעָ֑ם 3:כִּ֥י 4:עַל־ 5:יְהוָ֖ה 6:הִגְדִּֽיל׃
+EN: Moab will be destroyed as a nation because he vaunted himself against the LORD.
+g 0 = will be destroyed
+g 1 = Moab
+g 2 = as a nation
+g 3 = because
+g 4 = against
+g 5 = the LORD
+g 6 = he vaunted himself
+
+@ 48:43
+HE: פַּ֥חַד וָפַ֖חַת וָפָ֑ח עָלֶ֛יךָ יוֹשֵׁ֥ב מוֹאָ֖ב נְאֻם־יְהוָֽה׃
+TOK: 0:פַּ֥חַד 1:וָפַ֖חַת 2:וָפָ֑ח 3:עָלֶ֛יךָ 4:יוֹשֵׁ֥ב 5:מוֹאָ֖ב 6:נְאֻם־ 7:יְהוָֽה׃
+EN: Terror and#0 pit and#1 snare await you, O dweller of Moab,” declares the LORD.
+g 0 = Terror
+g 1 = and#0 pit
+g 2 = and#1 snare
+g 4 = O dweller
+g 5 = of Moab
+g 6 = declares
+g 7 = the LORD
+g 3 = you
+t await = English supplies a predicate for the dangers directed toward Moab
+
+@ 48:44
+HE: הניס מִפְּנֵ֤י הַפַּ֙חַד֙ יִפֹּ֣ל אֶל־הַפַּ֔חַת וְהָֽעֹלֶה֙ מִן־הַפַּ֔חַת יִלָּכֵ֖ד בַּפָּ֑ח כִּֽי־אָבִ֨יא אֵלֶ֧יהָ אֶל־מוֹאָ֛ב שְׁנַ֥ת פְּקֻדָּתָ֖ם נְאֻם־יְהוָֽה׃
+TOK: 0:הניס 1:מִפְּנֵ֤י 2:הַפַּ֙חַד֙ 3:יִפֹּ֣ל 4:אֶל־ 5:הַפַּ֔חַת 6:וְהָֽעֹלֶה֙ 7:מִן־ 8:הַפַּ֔חַת 9:יִלָּכֵ֖ד 10:בַּפָּ֑ח 11:כִּֽי־ 12:אָבִ֨יא 13:אֵלֶ֧יהָ 14:אֶל־ 15:מוֹאָ֛ב 16:שְׁנַ֥ת 17:פְּקֻדָּתָ֖ם 18:נְאֻם־ 19:יְהוָֽה׃
+EN: “Whoever flees the#0 panic will#0 fall into the#1 pit#0, and whoever climbs from the#2 pit#1 will#1 be caught in the#3 snare. For I will#2 bring upon Moab the#4 year of their punishment,” declares the#5 LORD.
+g 0 = Whoever flees
+g 2 = the#0 panic
+g 3 = will#0 fall
+g 4 = into
+g 5 = the#1 pit
+g 6 = and whoever climbs
+g 7 = from
+g 8 = the#2 pit
+g 9 = will#1 be caught
+g 10 = in the snare
+g 11 = For
+g 12 = I will bring
+g 13 14 = upon
+g 15 = Moab
+g 16 = the#4 year
+g 17 = of their punishment
+g 18 = declares
+g 19 = the#5 LORD
+s 1 = escape relation expressed by flees with a direct English object
+
+@ 48:45
+HE: בְּצֵ֥ל חֶשְׁבּ֛וֹן עָמְד֖וּ מִכֹּ֣חַ נָסִ֑ים כִּֽי־אֵ֞שׁ יָצָ֣א מֵחֶשְׁבּ֗וֹן וְלֶֽהָבָה֙ מִבֵּ֣ין סִיח֔וֹן וַתֹּ֙אכַל֙ פְּאַ֣ת מוֹאָ֔ב וְקָדְקֹ֖ד בְּנֵ֥י שָׁאֽוֹן׃
+TOK: 0:בְּצֵ֥ל 1:חֶשְׁבּ֛וֹן 2:עָמְד֖וּ 3:מִכֹּ֣חַ 4:נָסִ֑ים 5:כִּֽי־ 6:אֵ֞שׁ 7:יָצָ֣א 8:מֵחֶשְׁבּ֗וֹן 9:וְלֶֽהָבָה֙ 10:מִבֵּ֣ין 11:סִיח֔וֹן 12:וַתֹּ֙אכַל֙ 13:פְּאַ֣ת 14:מוֹאָ֔ב 15:וְקָדְקֹ֖ד 16:בְּנֵ֥י 17:שָׁאֽוֹן׃
+EN: “Those who flee will stand helpless in Heshbon’s shadow, because fire has gone forth from#0 Heshbon and#0 a flame from#1 within Sihon. It devours the#0 foreheads of#0 Moab and#1 the#1 skulls of#1 the#2 sons of#2 tumult.
+g 0 = in + shadow
+g 1 = Heshbon’s
+g 2 = will stand
+g 3 = helpless
+g 4 = Those who flee
+g 5 = because
+g 6 = fire
+g 7 = has gone forth
+g 8 = from#0 Heshbon
+g 9 = and#0 a flame
+g 10 = from#1 within
+g 11 = Sihon
+g 12 = It devours
+g 13 = the#0 foreheads
+g 14 = of#0 Moab
+g 15 = and#1 the skulls
+g 16 = of#1 the sons
+g 17 = of#2 tumult
+
+@ 48:46
+HE: אוֹי־לְךָ֣ מוֹאָ֔ב אָבַ֖ד עַם־כְּמ֑וֹשׁ כִּֽי־לֻקְּח֤וּ בָנֶ֙יךָ֙ בַּשֶּׁ֔בִי וּבְנֹתֶ֖יךָ בַּשִּׁבְיָֽה׃
+TOK: 0:אוֹי־ 1:לְךָ֣ 2:מוֹאָ֔ב 3:אָבַ֖ד 4:עַם־ 5:כְּמ֑וֹשׁ 6:כִּֽי־ 7:לֻקְּח֤וּ 8:בָנֶ֙יךָ֙ 9:בַּשֶּׁ֔בִי 10:וּבְנֹתֶ֖יךָ 11:בַּשִּׁבְיָֽה׃
+EN: Woe to you, O Moab! The people of Chemosh have#0 perished; for your#0 sons have#1 been taken into#0 exile and your#1 daughters have#2 gone into#1 captivity.
+g 0 = Woe
+g 1 = to you
+g 2 = O Moab
+g 3 = have#0 perished
+g 4 = The people
+g 5 = of Chemosh
+g 6 = for
+g 7 = have#1 been taken
+g 8 = your#0 sons
+g 9 = into#0 exile
+g 10 = and your daughters
+g 11 = into#1 captivity
+t have#2 gone = BSB supplies the result predicate in the second child clause
+
+@ 48:47
+HE: וְשַׁבְתִּ֧י שְׁבוּת־מוֹאָ֛ב בְּאַחֲרִ֥ית הַיָּמִ֖ים נְאֻם־יְהוָ֑ה עַד־הֵ֖נָּה מִשְׁפַּ֥ט מוֹאָֽב׃
+TOK: 0:וְשַׁבְתִּ֧י 1:שְׁבוּת־ 2:מוֹאָ֛ב 3:בְּאַחֲרִ֥ית 4:הַיָּמִ֖ים 5:נְאֻם־ 6:יְהוָ֑ה 7:עַד־ 8:הֵ֖נָּה 9:מִשְׁפַּ֥ט 10:מוֹאָֽב׃
+EN: Yet in the#0 latter days I will restore Moab#0 from captivity,” declares the#1 LORD.   Here ends the#2 judgment on Moab#1.
+g 1 = from captivity
+g 2 = Moab#0
+g 4 = days
+g 5 = declares
+g 6 = the#1 LORD
+g 7 = ends
+g 8 = Here
+g 9 = the#2 judgment
+g 10 = on Moab
+g 0 = Yet + I will restore
+g 3 = in the latter

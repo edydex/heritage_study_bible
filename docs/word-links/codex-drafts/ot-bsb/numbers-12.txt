@@ -1,0 +1,292 @@
+# Old Testament BSB review: Numbers 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וַתְּדַבֵּ֨ר מִרְיָ֤ם וְאַהֲרֹן֙ בְּמֹשֶׁ֔ה עַל־אֹד֛וֹת הָאִשָּׁ֥ה הַכֻּשִׁ֖ית אֲשֶׁ֣ר לָקָ֑ח כִּֽי־אִשָּׁ֥ה כֻשִׁ֖ית לָקָֽח׃
+TOK: 0:וַתְּדַבֵּ֨ר 1:מִרְיָ֤ם 2:וְאַהֲרֹן֙ 3:בְּמֹשֶׁ֔ה 4:עַל־ 5:אֹד֛וֹת 6:הָאִשָּׁ֥ה 7:הַכֻּשִׁ֖ית 8:אֲשֶׁ֣ר 9:לָקָ֑ח 10:כִּֽי־ 11:אִשָּׁ֥ה 12:כֻשִׁ֖ית 13:לָקָֽח׃
+EN: Then Miriam and Aaron criticized Moses because of the Cushite#0 woman he#0 had#0 married, for he#1 had#1 taken a Cushite#1 wife.
+g 0 = Then + criticized
+g 1 = Miriam
+g 2 = and Aaron
+g 3 = Moses
+g 4 5 = because of
+g 6 = woman
+g 7 = the Cushite
+s 8 = The relative introducing “he had married” is unexpressed.
+g 9 = he#0 had married
+g 10 = for
+g 11 = wife
+g 12 = a Cushite
+g 13 = he#1 had taken
+
+@ 12:2
+HE: וַיֹּאמְר֗וּ הֲרַ֤ק אַךְ־בְּמֹשֶׁה֙ דִּבֶּ֣ר יְהוָ֔ה הֲלֹ֖א גַּם־בָּ֣נוּ דִבֵּ֑ר וַיִּשְׁמַ֖ע יְהוָֽה׃
+TOK: 0:וַיֹּאמְר֗וּ 1:הֲרַ֤ק 2:אַךְ־ 3:בְּמֹשֶׁה֙ 4:דִּבֶּ֣ר 5:יְהוָ֔ה 6:הֲלֹ֖א 7:גַּם־ 8:בָּ֣נוּ 9:דִבֵּ֑ר 10:וַיִּשְׁמַ֖ע 11:יְהוָֽה׃
+EN: “Does#0 the#0 LORD#0 speak#0 only through#0 Moses?” they said. “Does#1 He not also speak#1 through#1 us?” And the#1 LORD#1 heard this.
+g 0 = they said
+g 1 2 = only // The two restrictive particles are condensed.
+g 3 = through#0 Moses
+g 4 = Does#0 + speak#0
+g 5 = the#0 LORD
+g 6 = Does#1 + not
+g 7 = also
+g 8 = through#1 us
+g 9 = He + speak#1
+g 10 = And + heard
+g 11 = the#1 LORD
+t this = The content is an implied object of “heard.”
+
+@ 12:3
+HE: וְהָאִ֥ישׁ מֹשֶׁ֖ה ענו מְאֹ֑ד מִכֹּל֙ הָֽאָדָ֔ם אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃
+TOK: 0:וְהָאִ֥ישׁ 1:מֹשֶׁ֖ה 2:ענו 3:מְאֹ֑ד 4:מִכֹּל֙ 5:הָֽאָדָ֔ם 6:אֲשֶׁ֖ר 7:עַל־ 8:פְּנֵ֥י 9:הָאֲדָמָֽה׃
+EN: Now Moses was a very humble man#0, more so than any man#1 on the#0 face of the#1 earth.
+g 0 = Now + a + man#0
+g 1 = Moses
+g 2 = humble // Written ענו; read עָנָיו, which BSB renders.
+g 3 = very
+g 4 = more so than any
+g 5 = man#1
+s 6 = The relative is implicit in “on the face of the earth.”
+g 7 = on
+g 8 = the#0 face
+g 9 = of the earth
+t was = English supplies the copula in the recast clause.
+
+@ 12:4
+HE: וַיֹּ֨אמֶר יְהוָ֜ה פִּתְאֹ֗ם אֶל־מֹשֶׁ֤ה וְאֶֽל־אַהֲרֹן֙ וְאֶל־מִרְיָ֔ם צְא֥וּ שְׁלָשְׁתְּכֶ֖ם אֶל־אֹ֣הֶל מוֹעֵ֑ד וַיֵּצְא֖וּ שְׁלָשְׁתָּֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:פִּתְאֹ֗ם 3:אֶל־ 4:מֹשֶׁ֤ה 5:וְאֶֽל־ 6:אַהֲרֹן֙ 7:וְאֶל־ 8:מִרְיָ֔ם 9:צְא֥וּ 10:שְׁלָשְׁתְּכֶ֖ם 11:אֶל־ 12:אֹ֣הֶל 13:מוֹעֵ֑ד 14:וַיֵּצְא֖וּ 15:שְׁלָשְׁתָּֽם׃
+EN: And suddenly the#0 LORD said to#0 Moses, Aaron, and Miriam, “You three#0, come out#0 to#1 the#1 Tent of Meeting.” So the#2 three#1 went out#1,
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = suddenly
+g 3 = to#0
+g 4 = Moses
+s 5 = The preposition and conjunction are condensed in the list of addressees.
+g 6 = Aaron
+g 7 = and
+g 8 = Miriam
+g 9 = come out
+g 10 = You three
+g 11 = to#1
+g 12 = the#1 Tent
+g 13 = of Meeting
+g 14 = So + went out
+g 15 = the#2 three
+
+@ 12:5
+HE: וַיֵּ֤רֶד יְהוָה֙ בְּעַמּ֣וּד עָנָ֔ן וַֽיַּעֲמֹ֖ד פֶּ֣תַח הָאֹ֑הֶל וַיִּקְרָא֙ אַהֲרֹ֣ן וּמִרְיָ֔ם וַיֵּצְא֖וּ שְׁנֵיהֶֽם׃
+TOK: 0:וַיֵּ֤רֶד 1:יְהוָה֙ 2:בְּעַמּ֣וּד 3:עָנָ֔ן 4:וַֽיַּעֲמֹ֖ד 5:פֶּ֣תַח 6:הָאֹ֑הֶל 7:וַיִּקְרָא֙ 8:אַהֲרֹ֣ן 9:וּמִרְיָ֔ם 10:וַיֵּצְא֖וּ 11:שְׁנֵיהֶֽם׃
+EN: and#0 the#0 LORD came down in a pillar of#0 cloud, stood at the#1 entrance to the#2 Tent, and#1 summoned Aaron and#2 Miriam. When both of#1 them had stepped forward,
+g 0 = and#0 + came down
+g 1 = the#0 LORD
+g 2 = in a pillar
+g 3 = of#0 cloud
+g 4 = stood at
+g 5 = the#1 entrance
+g 6 = to the Tent
+g 7 = and#1 summoned
+g 8 = Aaron
+g 9 = and#2 Miriam
+g 10 = When + had stepped forward
+g 11 = both of them
+
+@ 12:6
+HE: וַיֹּ֖אמֶר שִׁמְעוּ־נָ֣א דְבָרָ֑י אִם־יִֽהְיֶה֙ נְבִ֣יאֲכֶ֔ם יְהוָ֗ה בַּמַּרְאָה֙ אֵלָ֣יו אֶתְוַדָּ֔ע בַּחֲל֖וֹם אֲדַבֶּר־בּֽוֹ׃
+TOK: 0:וַיֹּ֖אמֶר 1:שִׁמְעוּ־ 2:נָ֣א 3:דְבָרָ֑י 4:אִם־ 5:יִֽהְיֶה֙ 6:נְבִ֣יאֲכֶ֔ם 7:יְהוָ֗ה 8:בַּמַּרְאָה֙ 9:אֵלָ֣יו 10:אֶתְוַדָּ֔ע 11:בַּחֲל֖וֹם 12:אֲדַבֶּר־ 13:בּֽוֹ׃
+EN: He said, “Hear now My words:  If there is a#0 prophet among you, I#0, the LORD, will#0 reveal Myself to#0 him#0 in#0 a#1 vision; I#1 will#1 speak to#1 him#1 in#1 a#2 dream.
+g 0 = He said
+g 1 = Hear
+g 2 = now
+g 3 = My words
+g 4 = If
+g 5 = there is
+g 6 = a#0 prophet among you
+g 7 = the LORD
+g 8 = in#0 a vision
+g 9 = to#0 him
+g 10 = I#0 + will#0 reveal Myself
+g 11 = in#1 a dream
+g 12 = I#1 will speak
+g 13 = to#1 him
+
+@ 12:7
+HE: לֹא־כֵ֖ן עַבְדִּ֣י מֹשֶׁ֑ה בְּכָל־בֵּיתִ֖י נֶאֱמָ֥ן הֽוּא׃
+TOK: 0:לֹא־ 1:כֵ֖ן 2:עַבְדִּ֣י 3:מֹשֶׁ֑ה 4:בְּכָל־ 5:בֵּיתִ֖י 6:נֶאֱמָ֥ן 7:הֽוּא׃
+EN: But this is#0 not so with My#0 servant Moses; he is#1 faithful in all My#1 house.
+g 0 = not
+g 1 = so
+g 2 = with My servant
+g 3 = Moses
+g 4 = in all
+g 5 = My#1 house
+g 6 = faithful
+g 7 = he
+t But this is = English adds the contrast and a subject with a copula.
+t is#1 = Copula supplied before the adjectival predicate.
+
+@ 12:8
+HE: פֶּ֣ה אֶל־פֶּ֞ה אֲדַבֶּר־בּ֗וֹ וּמַרְאֶה֙ וְלֹ֣א בְחִידֹ֔ת וּתְמֻנַ֥ת יְהוָ֖ה יַבִּ֑יט וּמַדּ֙וּעַ֙ לֹ֣א יְרֵאתֶ֔ם לְדַבֵּ֖ר בְּעַבְדִּ֥י בְמֹשֶֽׁה׃
+TOK: 0:פֶּ֣ה 1:אֶל־ 2:פֶּ֞ה 3:אֲדַבֶּר־ 4:בּ֗וֹ 5:וּמַרְאֶה֙ 6:וְלֹ֣א 7:בְחִידֹ֔ת 8:וּתְמֻנַ֥ת 9:יְהוָ֖ה 10:יַבִּ֑יט 11:וּמַדּ֙וּעַ֙ 12:לֹ֣א 13:יְרֵאתֶ֔ם 14:לְדַבֵּ֖ר 15:בְּעַבְדִּ֥י 16:בְמֹשֶֽׁה׃
+EN: I speak#0 with him face#0 to#0 face#1, clearly and not in riddles; he sees the#0 form of the#1 LORD.   Why then were you unafraid to#1 speak#1 against My servant Moses?”
+g 0 = face#0
+g 1 = to#0
+g 2 = face#1
+g 3 = I speak
+g 4 = with him
+g 5 = clearly
+g 6 = and not
+g 7 = in riddles
+g 8 = the#0 form
+g 9 = of the LORD
+g 10 = he sees
+g 11 = Why then
+g 12 13 = were you unafraid
+g 14 = to#1 speak
+g 15 = against My servant
+g 16 = Moses
+
+@ 12:9
+HE: וַיִּֽחַר אַ֧ף יְהוָ֛ה בָּ֖ם וַיֵּלַֽךְ׃
+TOK: 0:וַיִּֽחַר 1:אַ֧ף 2:יְהוָ֛ה 3:בָּ֖ם 4:וַיֵּלַֽךְ׃
+EN: So the#0 anger of the#1 LORD burned against them, and He departed.
+g 0 = So + burned
+g 1 = the#0 anger
+g 2 = of the LORD
+g 3 = against them
+g 4 = and He departed
+
+@ 12:10
+HE: וְהֶעָנָ֗ן סָ֚ר מֵעַ֣ל הָאֹ֔הֶל וְהִנֵּ֥ה מִרְיָ֖ם מְצֹרַ֣עַת כַּשָּׁ֑לֶג וַיִּ֧פֶן אַהֲרֹ֛ן אֶל־מִרְיָ֖ם וְהִנֵּ֥ה מְצֹרָֽעַת׃
+TOK: 0:וְהֶעָנָ֗ן 1:סָ֚ר 2:מֵעַ֣ל 3:הָאֹ֔הֶל 4:וְהִנֵּ֥ה 5:מִרְיָ֖ם 6:מְצֹרַ֣עַת 7:כַּשָּׁ֑לֶג 8:וַיִּ֧פֶן 9:אַהֲרֹ֛ן 10:אֶל־ 11:מִרְיָ֖ם 12:וְהִנֵּ֥ה 13:מְצֹרָֽעַת׃
+EN: As the#0 cloud lifted from above the#1 Tent, suddenly Miriam became leprous#0, white as snow. Aaron turned toward her, saw that she was leprous#1,
+g 0 = As the cloud
+g 1 = lifted
+g 2 = from above
+g 3 = the#1 Tent
+g 4 = suddenly
+g 5 = Miriam
+g 6 = leprous#0
+g 7 = as snow
+g 8 = turned
+g 9 = Aaron
+g 10 = toward
+g 11 = her
+g 12 = saw that
+g 13 = leprous#1
+t became = English supplies the onset in the verbless notice.
+t white = Color supplied by the snow comparison.
+t she was = Subject and copula supplied before the participle rendered as an adjective.
+
+@ 12:11
+HE: וַיֹּ֥אמֶר אַהֲרֹ֖ן אֶל־מֹשֶׁ֑ה בִּ֣י אֲדֹנִ֔י אַל־נָ֨א תָשֵׁ֤ת עָלֵ֙ינוּ֙ חַטָּ֔את אֲשֶׁ֥ר נוֹאַ֖לְנוּ וַאֲשֶׁ֥ר חָטָֽאנוּ׃
+TOK: 0:וַיֹּ֥אמֶר 1:אַהֲרֹ֖ן 2:אֶל־ 3:מֹשֶׁ֑ה 4:בִּ֣י 5:אֲדֹנִ֔י 6:אַל־ 7:נָ֨א 8:תָשֵׁ֤ת 9:עָלֵ֙ינוּ֙ 10:חַטָּ֔את 11:אֲשֶׁ֥ר 12:נוֹאַ֖לְנוּ 13:וַאֲשֶׁ֥ר 14:חָטָֽאנוּ׃
+EN: and said to Moses, “My lord, please do not hold against us this sin we have so foolishly committed.
+g 0 = and said
+s 1 = Aaron is already the subject in the preceding sentence and remains implicit.
+g 2 = to
+g 3 = Moses
+s 4 = The deferential appeal is implicit in “My lord, please.”
+g 5 = My lord
+g 6 = do not
+g 7 = please
+g 8 = hold
+g 9 = against us
+g 10 = this sin
+s 11 13 = The first relative is unexpressed; the second is condensed into the same clause.
+g 12 = so foolishly
+g 14 = we have + committed
+
+@ 12:12
+HE: אַל־נָ֥א תְהִ֖י כַּמֵּ֑ת אֲשֶׁ֤ר בְּצֵאתוֹ֙ מֵרֶ֣חֶם אִמּ֔וֹ וַיֵּאָכֵ֖ל חֲצִ֥י בְשָׂרֽוֹ׃
+TOK: 0:אַל־ 1:נָ֥א 2:תְהִ֖י 3:כַּמֵּ֑ת 4:אֲשֶׁ֤ר 5:בְּצֵאתוֹ֙ 6:מֵרֶ֣חֶם 7:אִמּ֔וֹ 8:וַיֵּאָכֵ֖ל 9:חֲצִ֥י 10:בְשָׂרֽוֹ׃
+EN: Please do not let her be like a stillborn infant whose flesh is half consumed when he comes out of his mother’s womb.”
+g 0 = do not let
+g 1 = Please
+g 2 = her be
+g 3 = like a stillborn infant
+g 4 = whose
+g 5 = when he comes out
+g 6 = of + womb
+g 7 = his mother’s
+g 8 = is + consumed
+g 9 = half
+g 10 = flesh
+
+@ 12:13
+HE: וַיִּצְעַ֣ק מֹשֶׁ֔ה אֶל־יְהוָ֖ה לֵאמֹ֑ר אֵ֕ל נָ֛א רְפָ֥א נָ֖א לָֽהּ׃
+TOK: 0:וַיִּצְעַ֣ק 1:מֹשֶׁ֔ה 2:אֶל־ 3:יְהוָ֖ה 4:לֵאמֹ֑ר 5:אֵ֕ל 6:נָ֛א 7:רְפָ֥א 8:נָ֖א 9:לָֽהּ׃
+EN: So Moses cried out to the LORD, “O God, please heal her!”
+g 0 = So + cried out
+g 1 = Moses
+g 2 = to
+g 3 = the LORD
+s 4 = The infinitive “saying” is implicit in the quotation after “cried out.”
+g 5 = O God
+g 6 = please
+g 7 = heal
+s 8 = Repeated plea particle rendered once by the first “please.”
+g 9 = her
+
+@ 12:14
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה וְאָבִ֙יהָ֙ יָרֹ֤ק יָרַק֙ בְּפָנֶ֔יהָ הֲלֹ֥א תִכָּלֵ֖ם שִׁבְעַ֣ת יָמִ֑ים תִּסָּגֵ֞ר שִׁבְעַ֤ת יָמִים֙ מִח֣וּץ לַֽמַּחֲנֶ֔ה וְאַחַ֖ר תֵּאָסֵֽף׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:וְאָבִ֙יהָ֙ 5:יָרֹ֤ק 6:יָרַק֙ 7:בְּפָנֶ֔יהָ 8:הֲלֹ֥א 9:תִכָּלֵ֖ם 10:שִׁבְעַ֣ת 11:יָמִ֑ים 12:תִּסָּגֵ֞ר 13:שִׁבְעַ֤ת 14:יָמִים֙ 15:מִח֣וּץ 16:לַֽמַּחֲנֶ֔ה 17:וְאַחַ֖ר 18:תֵּאָסֵֽף׃
+EN: But the#0 LORD answered Moses, “If her#0 father had but spit in#0 her#1 face, would she#0 not have been in#1 disgrace for#0 seven#0 days#0? Let her#2 be#0 confined outside the#1 camp for#1 seven#1 days#1; after that she#1 may be#1 brought back in#2.”
+g 0 = But + answered
+g 1 = the#0 LORD
+s 2 = The Hebrew “to” is implicit in the direct-object construction “answered Moses.”
+g 3 = Moses
+g 4 = If her father
+g 5 6 = had but spit
+g 7 = in#0 her face
+g 8 = would + not
+g 9 = she#0 + have been in disgrace
+g 10 = seven#0
+g 11 = for#0 + days#0
+g 12 = Let her be confined
+g 13 = seven#1
+g 14 = for#1 + days#1
+g 15 = outside
+g 16 = the#1 camp
+g 17 = after that
+g 18 = she#1 may be brought back in
+
+@ 12:15
+HE: וַתִּסָּגֵ֥ר מִרְיָ֛ם מִח֥וּץ לַֽמַּחֲנֶ֖ה שִׁבְעַ֣ת יָמִ֑ים וְהָעָם֙ לֹ֣א נָסַ֔ע עַד־הֵאָסֵ֖ף מִרְיָֽם׃
+TOK: 0:וַתִּסָּגֵ֥ר 1:מִרְיָ֛ם 2:מִח֥וּץ 3:לַֽמַּחֲנֶ֖ה 4:שִׁבְעַ֣ת 5:יָמִ֑ים 6:וְהָעָם֙ 7:לֹ֣א 8:נָסַ֔ע 9:עַד־ 10:הֵאָסֵ֖ף 11:מִרְיָֽם׃
+EN: So Miriam was#0 confined outside the#0 camp for seven days, and the#1 people did not move on until she was#1 brought in again.
+g 0 = So + was#0 confined
+g 1 = Miriam
+g 2 = outside
+g 3 = the#0 camp
+g 4 = seven
+g 5 = for + days
+g 6 = and the people
+g 7 = not
+g 8 = did + move on
+g 9 = until
+g 10 = was#1 brought in again
+g 11 = she
+
+@ 12:16
+HE: וְאַחַ֛ר נָסְע֥וּ הָעָ֖ם מֵחֲצֵר֑וֹת וַֽיַּחֲנ֖וּ בְּמִדְבַּ֥ר פָּארָֽן׃
+TOK: 0:וְאַחַ֛ר 1:נָסְע֥וּ 2:הָעָ֖ם 3:מֵחֲצֵר֑וֹת 4:וַֽיַּחֲנ֖וּ 5:בְּמִדְבַּ֥ר 6:פָּארָֽן׃
+EN: After that, the#0 people set out from Hazeroth and camped in the#1 Wilderness of Paran.
+g 0 = After that
+g 1 = set out
+g 2 = the#0 people
+g 3 = from Hazeroth
+g 4 = and camped
+g 5 = in the Wilderness
+g 6 = of Paran

@@ -1,0 +1,709 @@
+# Old Testament BSB review: Leviticus 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 4:2
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֣י יִשְׂרָאֵל֘ לֵאמֹר֒ נֶ֗פֶשׁ כִּֽי־תֶחֱטָ֤א בִשְׁגָגָה֙ מִכֹּל֙ מִצְוֺ֣ת יְהוָ֔ה אֲשֶׁ֖ר לֹ֣א תֵעָשֶׂ֑ינָה וְעָשָׂ֕ה מֵאַחַ֖ת מֵהֵֽנָּה׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵל֘ 4:לֵאמֹר֒ 5:נֶ֗פֶשׁ 6:כִּֽי־ 7:תֶחֱטָ֤א 8:בִשְׁגָגָה֙ 9:מִכֹּל֙ 10:מִצְוֺ֣ת 11:יְהוָ֔ה 12:אֲשֶׁ֖ר 13:לֹ֣א 14:תֵעָשֶׂ֑ינָה 15:וְעָשָׂ֕ה 16:מֵאַחַ֖ת 17:מֵהֵֽנָּה׃
+EN: “Tell the#0 Israelites to do as follows with one who sins unintentionally against any of the#1 LORD’s commandments and does what is forbidden by them:
+g 0 = Tell
+g 2 3 = the#0 Israelites
+g 5 = one
+g 6 = who
+g 7 = sins
+g 8 = unintentionally
+g 9 = against any of
+g 10 = commandments
+g 11 = the#1 LORD’s
+g 12 = what
+g 13 14 = is forbidden
+g 15 = and does
+g 17 = by them
+s 1 = The direction is implicit in the transitive verb “tell”.
+s 4 = The speech formula is implicit in the quoted instruction.
+s 16 = The particular act is made implicit in “what is forbidden”.
+t to do as follows with = Supplied introductory wording for the conditional situation.
+
+@ 4:3
+HE: אִ֣ם הַכֹּהֵ֧ן הַמָּשִׁ֛יחַ יֶחֱטָ֖א לְאַשְׁמַ֣ת הָעָ֑ם וְהִקְרִ֡יב עַ֣ל חַטָּאתוֹ֩ אֲשֶׁ֨ר חָטָ֜א פַּ֣ר בֶּן־בָּקָ֥ר תָּמִ֛ים לַיהוָ֖ה לְחַטָּֽאת׃
+TOK: 0:אִ֣ם 1:הַכֹּהֵ֧ן 2:הַמָּשִׁ֛יחַ 3:יֶחֱטָ֖א 4:לְאַשְׁמַ֣ת 5:הָעָ֑ם 6:וְהִקְרִ֡יב 7:עַ֣ל 8:חַטָּאתוֹ֩ 9:אֲשֶׁ֨ר 10:חָטָ֜א 11:פַּ֣ר 12:בֶּן־ 13:בָּקָ֥ר 14:תָּמִ֛ים 15:לַיהוָ֖ה 16:לְחַטָּֽאת׃
+EN: If the#0 anointed priest sins, bringing guilt on the#1 people, he#0 must bring to the#2 LORD a#0 young bull without blemish as a#1 sin#0 offering for the#3 sin#1 he#1 has committed.
+g 0 = If
+g 1 = priest
+g 2 = the#0 anointed
+g 3 = sins
+g 4 = bringing guilt
+g 5 = on the people
+g 6 = he#0 must bring
+g 7 = for
+g 8 = the#3 sin
+g 10 = he#1 has committed
+g 11 12 13 = a#0 young bull
+g 14 = without blemish
+g 15 = to the LORD
+g 16 = as a sin offering
+s 9 = The relative is implicit in “the sin he has committed”.
+
+@ 4:4
+HE: וְהֵבִ֣יא אֶת־הַפָּ֗ר אֶל־פֶּ֛תַח אֹ֥הֶל מוֹעֵ֖ד לִפְנֵ֣י יְהוָ֑ה וְסָמַ֤ךְ אֶת־יָדוֹ֙ עַל־רֹ֣אשׁ הַפָּ֔ר וְשָׁחַ֥ט אֶת־הַפָּ֖ר לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְהֵבִ֣יא 1:אֶת־ 2:הַפָּ֗ר 3:אֶל־ 4:פֶּ֛תַח 5:אֹ֥הֶל 6:מוֹעֵ֖ד 7:לִפְנֵ֣י 8:יְהוָ֑ה 9:וְסָמַ֤ךְ 10:אֶת־ 11:יָדוֹ֙ 12:עַל־ 13:רֹ֣אשׁ 14:הַפָּ֔ר 15:וְשָׁחַ֥ט 16:אֶת־ 17:הַפָּ֖ר 18:לִפְנֵ֥י 19:יְהוָֽה׃
+EN: He must bring the#0 bull to#0 the#1 entrance to#1 the#2 Tent of Meeting before#0 the#3 LORD#0, lay his hand on the#4 bull’s head, and slaughter it before#1 the#5 LORD#1.
+g 0 = He must bring
+g 2 = the#0 bull
+g 3 = to#0
+g 4 = the#1 entrance
+g 5 6 = to#1 the Tent of Meeting
+g 7 = before#0
+g 8 = the#3 LORD
+g 9 = lay
+g 11 = his hand
+g 12 = on
+g 13 = head
+g 14 = the#4 bull’s
+g 15 = and slaughter
+g 17 = it
+g 18 = before#1
+g 19 = the#5 LORD
+s 1 10 16 = The object markers have no English counterpart.
+
+@ 4:5
+HE: וְלָקַ֛ח הַכֹּהֵ֥ן הַמָּשִׁ֖יחַ מִדַּ֣ם הַפָּ֑ר וְהֵבִ֥יא אֹת֖וֹ אֶל־אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְלָקַ֛ח 1:הַכֹּהֵ֥ן 2:הַמָּשִׁ֖יחַ 3:מִדַּ֣ם 4:הַפָּ֑ר 5:וְהֵבִ֥יא 6:אֹת֖וֹ 7:אֶל־ 8:אֹ֥הֶל 9:מוֹעֵֽד׃
+EN: Then the#0 anointed priest shall take some of#0 the#1 bull’s blood and bring it into the#2 Tent of#1 Meeting.
+g 0 = Then + shall take
+g 1 = priest
+g 2 = the#0 anointed
+g 3 = some of + blood
+g 4 = the#1 bull’s
+g 5 = and bring
+g 6 = it
+g 7 = into
+g 8 9 = the#2 Tent of Meeting
+
+@ 4:6
+HE: וְטָבַ֧ל הַכֹּהֵ֛ן אֶת־אֶצְבָּע֖וֹ בַּדָּ֑ם וְהִזָּ֨ה מִן־הַדָּ֜ם שֶׁ֤בַע פְּעָמִים֙ לִפְנֵ֣י יְהוָ֔ה אֶת־פְּנֵ֖י פָּרֹ֥כֶת הַקֹּֽדֶשׁ׃
+TOK: 0:וְטָבַ֧ל 1:הַכֹּהֵ֛ן 2:אֶת־ 3:אֶצְבָּע֖וֹ 4:בַּדָּ֑ם 5:וְהִזָּ֨ה 6:מִן־ 7:הַדָּ֜ם 8:שֶׁ֤בַע 9:פְּעָמִים֙ 10:לִפְנֵ֣י 11:יְהוָ֔ה 12:אֶת־ 13:פְּנֵ֖י 14:פָּרֹ֥כֶת 15:הַקֹּֽדֶשׁ׃
+EN: The priest is to dip his finger in#0 the#0 blood and sprinkle some of#0 it seven times before the#1 LORD, in#1 front of#1 the#2 veil of#2 the#3 sanctuary.
+g 0 = is to dip
+g 1 = The priest
+g 3 = his finger
+g 4 = in#0 the blood
+g 5 = and sprinkle
+g 6 = some of
+g 7 = it
+g 8 = seven
+g 9 = times
+g 10 = before
+g 11 = the#1 LORD
+g 12 13 = in#1 front of
+g 14 = the#2 veil
+g 15 = of#2 the sanctuary
+s 2 = The object marker has no English counterpart.
+
+@ 4:7
+HE: וְנָתַן֩ הַכֹּהֵ֨ן מִן־הַדָּ֜ם עַל־קַ֠רְנוֹת מִזְבַּ֨ח קְטֹ֤רֶת הַסַּמִּים֙ לִפְנֵ֣י יְהוָ֔ה אֲשֶׁ֖ר בְּאֹ֣הֶל מוֹעֵ֑ד וְאֵ֣ת׀ כָּל־דַּ֣ם הַפָּ֗ר יִשְׁפֹּךְ֙ אֶל־יְסוֹד֙ מִזְבַּ֣ח הָעֹלָ֔ה אֲשֶׁר־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְנָתַן֩ 1:הַכֹּהֵ֨ן 2:מִן־ 3:הַדָּ֜ם 4:עַל־ 5:קַ֠רְנוֹת 6:מִזְבַּ֨ח 7:קְטֹ֤רֶת 8:הַסַּמִּים֙ 9:לִפְנֵ֣י 10:יְהוָ֔ה 11:אֲשֶׁ֖ר 12:בְּאֹ֣הֶל 13:מוֹעֵ֑ד 14:וְאֵ֣ת׀ 15:כָּל־ 16:דַּ֣ם 17:הַפָּ֗ר 18:יִשְׁפֹּךְ֙ 19:אֶל־ 20:יְסוֹד֙ 21:מִזְבַּ֣ח 22:הָעֹלָ֔ה 23:אֲשֶׁר־ 24:פֶּ֖תַח 25:אֹ֥הֶל 26:מוֹעֵֽד׃
+EN: The priest must then put some of#0 the#0 blood#0 on the#1 horns of#1 the#2 altar#0 of#2 fragrant incense that is#0 before the#3 LORD in the#4 Tent#0 of#3 Meeting#0. And he is#1 to#0 pour out the#5 rest of#4 the#6 bull’s blood#1 at#0 the#7 base of#5 the#8 altar#1 of#6 burnt offering at#1 the#9 entrance to#1 the#10 Tent#1 of#7 Meeting#1.
+g 0 = must then put
+g 1 = The priest
+g 2 = some of
+g 3 = the#0 blood
+g 4 = on
+g 5 = the#1 horns
+g 6 = of#1 the altar
+g 7 = of#2 + incense
+g 8 = fragrant
+g 9 = before
+g 10 = the#3 LORD
+g 11 = that
+g 12 13 = in the Tent of Meeting
+g 14 = And
+g 15 = the#5 rest
+g 16 = of#4 + blood#1
+g 17 = the#6 bull’s
+g 18 = he is to pour out
+g 19 = at#0
+g 20 = the#7 base
+g 21 = of#5 the altar
+g 22 = of#6 burnt offering
+g 24 = at#1 the entrance
+g 25 26 = to#1 the Tent of Meeting
+s 23 = The relative is implicit in the location at the entrance.
+t is#0 = Supplied copula before the location of the altar.
+
+@ 4:8
+HE: וְאֶת־כָּל־חֵ֛לֶב פַּ֥ר הַֽחַטָּ֖את יָרִ֣ים מִמֶּ֑נּוּ אֶת־הַחֵ֙לֶב֙ הַֽמְכַסֶּ֣ה עַל־הַקֶּ֔רֶב וְאֵת֙ כָּל־הַחֵ֔לֶב אֲשֶׁ֖ר עַל־הַקֶּֽרֶב׃
+TOK: 0:וְאֶת־ 1:כָּל־ 2:חֵ֛לֶב 3:פַּ֥ר 4:הַֽחַטָּ֖את 5:יָרִ֣ים 6:מִמֶּ֑נּוּ 7:אֶת־ 8:הַחֵ֙לֶב֙ 9:הַֽמְכַסֶּ֣ה 10:עַל־ 11:הַקֶּ֔רֶב 12:וְאֵת֙ 13:כָּל־ 14:הַחֵ֔לֶב 15:אֲשֶׁ֖ר 16:עַל־ 17:הַקֶּֽרֶב׃
+EN: Then he shall remove all#0 the#0 fat#0 from the#1 bull of the#2 sin offering—the#3 fat#1 that#0 covers the#4 entrails, all#1 the#5 fat#2 that#1 is on them,
+g 0 = Then
+g 1 = all#0
+g 2 = the#0 fat
+g 3 = the#1 bull
+g 4 = of the sin offering
+g 5 = he shall remove
+g 6 = from
+g 8 = the#3 fat
+g 9 = that#0 covers
+g 11 = the#4 entrails
+g 13 = all#1
+g 14 = the#5 fat
+g 15 = that#1
+g 16 = on
+g 17 = them
+s 7 12 = The object markers have no independent English counterpart.
+s 10 = The preposition is implicit in the transitive “covers”.
+t is = Supplied copula in the location of the fat.
+
+@ 4:9
+HE: וְאֵת֙ שְׁתֵּ֣י הַכְּלָיֹ֔ת וְאֶת־הַחֵ֙לֶב֙ אֲשֶׁ֣ר עֲלֵיהֶ֔ן אֲשֶׁ֖ר עַל־הַכְּסָלִ֑ים וְאֶת־הַיֹּתֶ֙רֶת֙ עַל־הַכָּבֵ֔ד עַל־הַכְּלָי֖וֹת יְסִירֶֽנָּה׃
+TOK: 0:וְאֵת֙ 1:שְׁתֵּ֣י 2:הַכְּלָיֹ֔ת 3:וְאֶת־ 4:הַחֵ֙לֶב֙ 5:אֲשֶׁ֣ר 6:עֲלֵיהֶ֔ן 7:אֲשֶׁ֖ר 8:עַל־ 9:הַכְּסָלִ֑ים 10:וְאֶת־ 11:הַיֹּתֶ֙רֶת֙ 12:עַל־ 13:הַכָּבֵ֔ד 14:עַל־ 15:הַכְּלָי֖וֹת 16:יְסִירֶֽנָּה׃
+EN: both kidneys#0 with#0 the#0 fat on them near the#1 loins, and the#2 lobe of the#3 liver, which he is to remove with#1 the#4 kidneys#1—
+g 1 = both
+g 2 = kidneys#0
+g 3 = with#0
+g 4 = the#0 fat
+g 6 = on them
+g 8 = near
+g 9 = the#1 loins
+g 10 = and
+g 11 = the#2 lobe
+g 12 = of
+g 13 = the#3 liver
+g 14 = with#1
+g 15 = the#4 kidneys
+g 16 = which he is to remove
+s 0 = The initial conjunction and object marker are implicit in the continuing list.
+s 5 7 = The relatives are implicit in the consecutive descriptions of the fat.
+
+@ 4:10
+HE: כַּאֲשֶׁ֣ר יוּרַ֔ם מִשּׁ֖וֹר זֶ֣בַח הַשְּׁלָמִ֑ים וְהִקְטִירָם֙ הַכֹּהֵ֔ן עַ֖ל מִזְבַּ֥ח הָעֹלָֽה׃
+TOK: 0:כַּאֲשֶׁ֣ר 1:יוּרַ֔ם 2:מִשּׁ֖וֹר 3:זֶ֣בַח 4:הַשְּׁלָמִ֑ים 5:וְהִקְטִירָם֙ 6:הַכֹּהֵ֔ן 7:עַ֖ל 8:מִזְבַּ֥ח 9:הָעֹלָֽה׃
+EN: just as the#0 fat is removed from the#1 ox of#0 the#2 peace offering#0. Then the#3 priest shall burn them on the#4 altar of#1 burnt offering#1.
+g 0 = just as
+g 1 = is removed
+g 2 = from the ox
+g 3 4 = of#0 the peace offering
+g 5 = Then + shall burn them
+g 6 = the#3 priest
+g 7 = on
+g 8 = the#4 altar
+g 9 = of#1 burnt offering
+t the#0 fat = Supplied subject of “is removed”, carried forward from the preceding description.
+
+@ 4:11
+HE: וְאֶת־ע֤וֹר הַפָּר֙ וְאֶת־כָּל־בְּשָׂר֔וֹ עַל־רֹאשׁ֖וֹ וְעַל־כְּרָעָ֑יו וְקִרְבּ֖וֹ וּפִרְשֽׁוֹ׃
+TOK: 0:וְאֶת־ 1:ע֤וֹר 2:הַפָּר֙ 3:וְאֶת־ 4:כָּל־ 5:בְּשָׂר֔וֹ 6:עַל־ 7:רֹאשׁ֖וֹ 8:וְעַל־ 9:כְּרָעָ֑יו 10:וְקִרְבּ֖וֹ 11:וּפִרְשֽׁוֹ׃
+EN: But the#0 hide of the#1 bull and#0 all its#0 flesh, with its#1 head and#1 legs and#2 its#2 entrails and#3 dung—
+g 0 = But
+g 1 = the#0 hide
+g 2 = of the bull
+g 3 = and#0
+g 4 = all
+g 5 = its#0 flesh
+g 6 = with
+g 7 = its#1 head
+g 8 = and#1
+g 9 = legs
+g 10 = and#2 its entrails
+g 11 = and#3 dung
+
+@ 4:12
+HE: וְהוֹצִ֣יא אֶת־כָּל־הַ֠פָּר אֶל־מִח֨וּץ לַֽמַּחֲנֶ֜ה אֶל־מָק֤וֹם טָהוֹר֙ אֶל־שֶׁ֣פֶךְ הַדֶּ֔שֶׁן וְשָׂרַ֥ף אֹת֛וֹ עַל־עֵצִ֖ים בָּאֵ֑שׁ עַל־שֶׁ֥פֶךְ הַדֶּ֖שֶׁן יִשָּׂרֵֽף׃
+TOK: 0:וְהוֹצִ֣יא 1:אֶת־ 2:כָּל־ 3:הַ֠פָּר 4:אֶל־ 5:מִח֨וּץ 6:לַֽמַּחֲנֶ֜ה 7:אֶל־ 8:מָק֤וֹם 9:טָהוֹר֙ 10:אֶל־ 11:שֶׁ֣פֶךְ 12:הַדֶּ֔שֶׁן 13:וְשָׂרַ֥ף 14:אֹת֛וֹ 15:עַל־ 16:עֵצִ֖ים 17:בָּאֵ֑שׁ 18:עַל־ 19:שֶׁ֥פֶךְ 20:הַדֶּ֖שֶׁן 21:יִשָּׂרֵֽף׃
+EN: all the#0 rest of the#1 bull—he#0 must#0 take outside the#2 camp to a#0 ceremonially clean place where the#3 ashes are poured out, and there he#1 must#1 burn it on#0 a#1 wood fire on#1 the#4 ash heap.
+g 0 = he#0 must take
+g 2 = all + the#0 rest
+g 3 = of the bull
+g 5 = outside
+g 6 = the#2 camp
+g 7 = to
+g 8 = place
+g 9 = a#0 ceremonially clean
+g 11 = are poured out
+g 12 = the#3 ashes
+g 13 = and + he#1 must burn
+g 14 = it
+g 15 = on#0
+g 16 = a#1 wood
+g 17 = fire
+g 18 = on#1
+g 19 = heap
+g 20 = the#4 ash
+s 1 = The object marker has no English counterpart.
+s 4 = “To outside” is rendered by the adverb “outside”.
+s 10 = The directional preposition is implicit in the description of the clean place.
+s 21 = The second reference to burning is expressed once.
+t where = Supplied relative introducing the description of the place.
+t there = Supplied location referring back to the clean place.
+
+@ 4:13
+HE: וְאִ֨ם כָּל־עֲדַ֤ת יִשְׂרָאֵל֙ יִשְׁגּ֔וּ וְנֶעְלַ֣ם דָּבָ֔ר מֵעֵינֵ֖י הַקָּהָ֑ל וְ֠עָשׂוּ אַחַ֨ת מִכָּל־מִצְוֺ֧ת יְהוָ֛ה אֲשֶׁ֥ר לֹא־תֵעָשֶׂ֖ינָה וְאָשֵֽׁמוּ׃
+TOK: 0:וְאִ֨ם 1:כָּל־ 2:עֲדַ֤ת 3:יִשְׂרָאֵל֙ 4:יִשְׁגּ֔וּ 5:וְנֶעְלַ֣ם 6:דָּבָ֔ר 7:מֵעֵינֵ֖י 8:הַקָּהָ֑ל 9:וְ֠עָשׂוּ 10:אַחַ֨ת 11:מִכָּל־ 12:מִצְוֺ֧ת 13:יְהוָ֛ה 14:אֲשֶׁ֥ר 15:לֹא־ 16:תֵעָשֶׂ֖ינָה 17:וְאָשֵֽׁמוּ׃
+EN: Now if the#0 whole congregation of#0 Israel strays unintentionally and#0 the#1 matter escapes the#2 notice of#1 the#3 assembly so that they violate any of#2 the#4 LORD’s commandments and#1 incur guilt by doing what is forbidden,
+g 0 = Now if
+g 1 = the#0 whole
+g 2 = congregation
+g 3 = of#0 Israel
+g 4 = strays unintentionally
+g 5 = and#0 + escapes
+g 6 = the#1 matter
+g 7 = the#2 notice
+g 8 = of#1 the assembly
+g 9 = so that they violate
+g 10 = any
+g 11 = of#2
+g 12 = commandments
+g 13 = the#4 LORD’s
+g 14 = what
+g 15 16 = is forbidden
+g 17 = and#1 incur guilt
+t by doing = BSB restates the violation in the explanation of incurred guilt.
+
+@ 4:14
+HE: וְנֽוֹדְעָה֙ הַֽחַטָּ֔את אֲשֶׁ֥ר חָטְא֖וּ עָלֶ֑יהָ וְהִקְרִ֨יבוּ הַקָּהָ֜ל פַּ֤ר בֶּן־בָּקָר֙ לְחַטָּ֔את וְהֵבִ֣יאוּ אֹת֔וֹ לִפְנֵ֖י אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְנֽוֹדְעָה֙ 1:הַֽחַטָּ֔את 2:אֲשֶׁ֥ר 3:חָטְא֖וּ 4:עָלֶ֑יהָ 5:וְהִקְרִ֨יבוּ 6:הַקָּהָ֜ל 7:פַּ֤ר 8:בֶּן־ 9:בָּקָר֙ 10:לְחַטָּ֔את 11:וְהֵבִ֣יאוּ 12:אֹת֔וֹ 13:לִפְנֵ֖י 14:אֹ֥הֶל 15:מוֹעֵֽד׃
+EN: when they#0 become aware of#0 the#0 sin#0 they#1 have committed, then the#1 assembly must bring a#0 young bull as a#1 sin#1 offering and present it before the#2 Tent of#1 Meeting.
+g 0 = when they become aware
+g 1 = of#0 the sin
+g 3 = they#1 have committed
+g 5 = then + must bring
+g 6 = the#1 assembly
+g 7 8 9 = a#0 young bull
+g 10 = as a sin offering
+g 11 = and present
+g 12 = it
+g 13 = before
+g 14 15 = the#2 Tent of Meeting
+s 2 = The relative is implicit in the clause “the sin they have committed”.
+s 4 = “Regarding it” is implicit in the clause identifying the sin.
+
+@ 4:15
+HE: וְ֠סָמְכוּ זִקְנֵ֨י הָעֵדָ֧ה אֶת־יְדֵיהֶ֛ם עַל־רֹ֥אשׁ הַפָּ֖ר לִפְנֵ֣י יְהוָ֑ה וְשָׁחַ֥ט אֶת־הַפָּ֖ר לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְ֠סָמְכוּ 1:זִקְנֵ֨י 2:הָעֵדָ֧ה 3:אֶת־ 4:יְדֵיהֶ֛ם 5:עַל־ 6:רֹ֥אשׁ 7:הַפָּ֖ר 8:לִפְנֵ֣י 9:יְהוָ֑ה 10:וְשָׁחַ֥ט 11:אֶת־ 12:הַפָּ֖ר 13:לִפְנֵ֥י 14:יְהוָֽה׃
+EN: The elders of the#0 congregation are to lay their hands on the#1 bull’s head before#0 the#2 LORD#0, and it shall be slaughtered before#1 the#3 LORD#1.
+g 0 = are to lay
+g 1 = The elders
+g 2 = of the congregation
+g 4 = their hands
+g 5 = on
+g 6 = head
+g 7 = the#1 bull’s
+g 8 = before#0
+g 9 = the#2 LORD
+g 10 = and + shall be slaughtered
+g 12 = it
+g 13 = before#1
+g 14 = the#3 LORD
+s 3 11 = The object markers have no English counterpart.
+
+@ 4:16
+HE: וְהֵבִ֛יא הַכֹּהֵ֥ן הַמָּשִׁ֖יחַ מִדַּ֣ם הַפָּ֑ר אֶל־אֹ֖הֶל מוֹעֵֽד׃
+TOK: 0:וְהֵבִ֛יא 1:הַכֹּהֵ֥ן 2:הַמָּשִׁ֖יחַ 3:מִדַּ֣ם 4:הַפָּ֑ר 5:אֶל־ 6:אֹ֖הֶל 7:מוֹעֵֽד׃
+EN: Then the#0 anointed priest is to bring some of#0 the#1 bull’s blood into the#2 Tent of#1 Meeting,
+g 0 = Then + is to bring
+g 1 = priest
+g 2 = the#0 anointed
+g 3 = some of + blood
+g 4 = the#1 bull’s
+g 5 = into
+g 6 7 = the#2 Tent of Meeting
+
+@ 4:17
+HE: וְטָבַ֧ל הַכֹּהֵ֛ן אֶצְבָּע֖וֹ מִן־הַדָּ֑ם וְהִזָּ֞ה שֶׁ֤בַע פְּעָמִים֙ לִפְנֵ֣י יְהוָ֔ה אֵ֖ת פְּנֵ֥י הַפָּרֹֽכֶת׃
+TOK: 0:וְטָבַ֧ל 1:הַכֹּהֵ֛ן 2:אֶצְבָּע֖וֹ 3:מִן־ 4:הַדָּ֑ם 5:וְהִזָּ֞ה 6:שֶׁ֤בַע 7:פְּעָמִים֙ 8:לִפְנֵ֣י 9:יְהוָ֔ה 10:אֵ֖ת 11:פְּנֵ֥י 12:הַפָּרֹֽכֶת׃
+EN: and#0 he is to dip his finger in#0 the#0 blood and#1 sprinkle it seven times before the#1 LORD in#1 front of the#2 veil.
+g 0 = and#0 + is to dip
+g 1 = he
+g 2 = his finger
+g 3 = in#0
+g 4 = the#0 blood
+g 5 = and#1 sprinkle
+g 6 = seven
+g 7 = times
+g 8 = before
+g 9 = the#1 LORD
+g 10 11 = in#1 front of
+g 12 = the#2 veil
+t it = Supplied object of “sprinkle”, referring to the blood.
+
+@ 4:18
+HE: וּמִן־הַדָּ֞ם יִתֵּ֣ן׀ עַל־קַרְנֹ֣ת הַמִּזְבֵּ֗חַ אֲשֶׁר֙ לִפְנֵ֣י יְהוָ֔ה אֲשֶׁ֖ר בְּאֹ֣הֶל מוֹעֵ֑ד וְאֵ֣ת כָּל־הַדָּ֗ם יִשְׁפֹּךְ֙ אֶל־יְסוֹד֙ מִזְבַּ֣ח הָעֹלָ֔ה אֲשֶׁר־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וּמִן־ 1:הַדָּ֞ם 2:יִתֵּ֣ן׀ 3:עַל־ 4:קַרְנֹ֣ת 5:הַמִּזְבֵּ֗חַ 6:אֲשֶׁר֙ 7:לִפְנֵ֣י 8:יְהוָ֔ה 9:אֲשֶׁ֖ר 10:בְּאֹ֣הֶל 11:מוֹעֵ֑ד 12:וְאֵ֣ת 13:כָּל־ 14:הַדָּ֗ם 15:יִשְׁפֹּךְ֙ 16:אֶל־ 17:יְסוֹד֙ 18:מִזְבַּ֣ח 19:הָעֹלָ֔ה 20:אֲשֶׁר־ 21:פֶּ֖תַח 22:אֹ֥הֶל 23:מוֹעֵֽד׃
+EN: He is#0 also to#0 put some of#0 the#0 blood#0 on the#1 horns of#1 the#2 altar#0 that is#1 before the#3 LORD in the#4 Tent#0 of#2 Meeting#0, and he must pour out the#5 rest of#3 the#6 blood#1 at#0 the#7 base of#4 the#8 altar#1 of#5 burnt offering at#1 the#9 entrance to#1 the#10 Tent#1 of#6 Meeting#1.
+g 0 = also + some of
+g 1 = the#0 blood
+g 2 = He is + to#0 put
+g 3 = on
+g 4 = the#1 horns
+g 5 = of#1 the altar
+g 6 = that
+g 7 = before
+g 8 = the#3 LORD
+g 10 11 = in the Tent of Meeting
+g 12 = and
+g 13 = the#5 rest
+g 14 = of#3 the blood
+g 15 = he must pour out
+g 16 = at#0
+g 17 = the#7 base
+g 18 = of#4 the altar
+g 19 = of#5 burnt offering
+g 21 = at#1 the entrance
+g 22 23 = to#1 the Tent of Meeting
+s 9 20 = The relatives are implicit in the descriptions of the two altar locations.
+t is#1 = Supplied copula before the location of the altar.
+
+@ 4:19
+HE: וְאֵ֥ת כָּל־חֶלְבּ֖וֹ יָרִ֣ים מִמֶּ֑נּוּ וְהִקְטִ֖יר הַמִּזְבֵּֽחָה׃
+TOK: 0:וְאֵ֥ת 1:כָּל־ 2:חֶלְבּ֖וֹ 3:יָרִ֣ים 4:מִמֶּ֑נּוּ 5:וְהִקְטִ֖יר 6:הַמִּזְבֵּֽחָה׃
+EN: And he is to remove all the#0 fat from it#0 and burn it#1 on the#1 altar.
+g 0 = And
+g 1 = all
+g 2 = the#0 fat
+g 3 = he is to remove
+g 4 = from it
+g 5 = and burn
+g 6 = on the altar
+t it#1 = Supplied object of “burn”.
+
+@ 4:20
+HE: וְעָשָׂ֣ה לַפָּ֔ר כַּאֲשֶׁ֤ר עָשָׂה֙ לְפַ֣ר הַֽחַטָּ֔את כֵּ֖ן יַעֲשֶׂה־לּ֑וֹ וְכִפֶּ֧ר עֲלֵהֶ֛ם הַכֹּהֵ֖ן וְנִסְלַ֥ח לָהֶֽם׃
+TOK: 0:וְעָשָׂ֣ה 1:לַפָּ֔ר 2:כַּאֲשֶׁ֤ר 3:עָשָׂה֙ 4:לְפַ֣ר 5:הַֽחַטָּ֔את 6:כֵּ֖ן 7:יַעֲשֶׂה־ 8:לּ֑וֹ 9:וְכִפֶּ֧ר 10:עֲלֵהֶ֛ם 11:הַכֹּהֵ֖ן 12:וְנִסְלַ֥ח 13:לָהֶֽם׃
+EN: He shall offer this#0 bull#0 just as he did the#0 bull#1 for the#1 sin offering; in this#1 way the#2 priest will#0 make atonement on their behalf, and they will#1 be forgiven.
+g 0 = He shall offer
+g 1 = this#0 bull
+g 2 = just as
+g 3 = he did
+g 4 = the#0 bull
+g 5 = for the sin offering
+g 6 = in this way
+g 9 = will#0 make atonement
+g 10 = on their behalf
+g 11 = the#2 priest
+g 12 = and they will be forgiven
+s 7 8 = The reiterated “shall do to it” is implicit in the comparison formula “just as he did”.
+s 13 = The beneficiary of the passive is expressed as its English subject “they”.
+
+@ 4:21
+HE: וְהוֹצִ֣יא אֶת־הַפָּ֗ר אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וְשָׂרַ֣ף אֹת֔וֹ כַּאֲשֶׁ֣ר שָׂרַ֔ף אֵ֖ת הַפָּ֣ר הָרִאשׁ֑וֹן חַטַּ֥את הַקָּהָ֖ל הֽוּא׃
+TOK: 0:וְהוֹצִ֣יא 1:אֶת־ 2:הַפָּ֗ר 3:אֶל־ 4:מִחוּץ֙ 5:לַֽמַּחֲנֶ֔ה 6:וְשָׂרַ֣ף 7:אֹת֔וֹ 8:כַּאֲשֶׁ֣ר 9:שָׂרַ֔ף 10:אֵ֖ת 11:הַפָּ֣ר 12:הָרִאשׁ֑וֹן 13:חַטַּ֥את 14:הַקָּהָ֖ל 15:הֽוּא׃
+EN: Then he#0 is#0 to take the#0 bull#0 outside the#1 camp and burn it, just as he#1 burned the#2 first bull#1. It is#1 the#3 sin offering for the#4 assembly.
+g 0 = Then he is to take
+g 2 = the#0 bull
+g 3 4 = outside
+g 5 = the#1 camp
+g 6 = and burn
+g 7 = it
+g 8 = just as
+g 9 = he#1 burned
+g 11 = bull#1
+g 12 = the#2 first
+g 13 = the#3 sin offering
+g 14 = for the assembly
+g 15 = It
+s 1 10 = The object markers have no English counterpart.
+t is#1 = Supplied copula identifying the kind of offering.
+
+@ 4:22
+HE: אֲשֶׁ֥ר נָשִׂ֖יא יֶֽחֱטָ֑א וְעָשָׂ֡ה אַחַ֣ת מִכָּל־מִצְוֺת֩ יְהוָ֨ה אֱלֹהָ֜יו אֲשֶׁ֧ר לֹא־תֵעָשֶׂ֛ינָה בִּשְׁגָגָ֖ה וְאָשֵֽׁם׃
+TOK: 0:אֲשֶׁ֥ר 1:נָשִׂ֖יא 2:יֶֽחֱטָ֑א 3:וְעָשָׂ֡ה 4:אַחַ֣ת 5:מִכָּל־ 6:מִצְוֺת֩ 7:יְהוָ֨ה 8:אֱלֹהָ֜יו 9:אֲשֶׁ֧ר 10:לֹא־ 11:תֵעָשֶׂ֛ינָה 12:בִּשְׁגָגָ֖ה 13:וְאָשֵֽׁם׃
+EN: When a leader sins unintentionally and does what is prohibited by any of#0 the#0 commandments of#1 the#1 LORD his God, he incurs guilt.
+g 0 = When
+g 1 = a leader
+g 2 = sins
+g 3 = and does
+g 4 = by any
+g 5 = of#0
+g 6 = the#0 commandments
+g 7 = of#1 the LORD
+g 8 = his God
+g 9 = what
+g 10 11 = is prohibited
+g 12 = unintentionally
+g 13 = he incurs guilt
+
+@ 4:23
+HE: אֽוֹ־הוֹדַ֤ע אֵלָיו֙ חַטָּאת֔וֹ אֲשֶׁ֥ר חָטָ֖א בָּ֑הּ וְהֵבִ֧יא אֶת־קָרְבָּנ֛וֹ שְׂעִ֥יר עִזִּ֖ים זָכָ֥ר תָּמִֽים׃
+TOK: 0:אֽוֹ־ 1:הוֹדַ֤ע 2:אֵלָיו֙ 3:חַטָּאת֔וֹ 4:אֲשֶׁ֥ר 5:חָטָ֖א 6:בָּ֑הּ 7:וְהֵבִ֧יא 8:אֶת־ 9:קָרְבָּנ֛וֹ 10:שְׂעִ֥יר 11:עִזִּ֖ים 12:זָכָ֥ר 13:תָּמִֽים׃
+EN: When he#0 becomes aware of the sin he#1 has committed, he#2 must bring an unblemished male goat as his offering.
+g 1 = When + becomes aware
+g 2 = he#0
+g 3 = of the sin
+g 5 = he#1 has committed
+g 7 = he#2 must bring
+g 9 = as his offering
+g 10 11 = goat
+g 12 = male
+g 13 = an unblemished
+s 0 = The Hebrew disjunction is implicit in the presentation of the condition.
+s 4 = The relative is implicit in “the sin he has committed”.
+s 6 = “In it” is implicit in identifying the act as the sin committed.
+s 8 = The object marker has no English counterpart.
+
+@ 4:24
+HE: וְסָמַ֤ךְ יָדוֹ֙ עַל־רֹ֣אשׁ הַשָּׂעִ֔יר וְשָׁחַ֣ט אֹת֗וֹ בִּמְק֛וֹם אֲשֶׁר־יִשְׁחַ֥ט אֶת־הָעֹלָ֖ה לִפְנֵ֣י יְהוָ֑ה חַטָּ֖את הֽוּא׃
+TOK: 0:וְסָמַ֤ךְ 1:יָדוֹ֙ 2:עַל־ 3:רֹ֣אשׁ 4:הַשָּׂעִ֔יר 5:וְשָׁחַ֣ט 6:אֹת֗וֹ 7:בִּמְק֛וֹם 8:אֲשֶׁר־ 9:יִשְׁחַ֥ט 10:אֶת־ 11:הָעֹלָ֖ה 12:לִפְנֵ֣י 13:יְהוָ֑ה 14:חַטָּ֖את 15:הֽוּא׃
+EN: He is#0 to lay his hand on the#0 head of the#1 goat and slaughter it at the#2 place where the#3 burnt offering#0 is#1 slaughtered before the#4 LORD. It is#2 a sin offering#1.
+g 0 = He is to lay
+g 1 = his hand
+g 2 = on
+g 3 = the#0 head
+g 4 = of the goat
+g 5 = and slaughter
+g 6 = it
+g 7 = at the place
+g 8 = where
+g 9 = is#1 slaughtered
+g 11 = the#3 burnt offering
+g 12 = before
+g 13 = the#4 LORD
+g 14 = a sin offering
+g 15 = It
+s 10 = The object marker has no English counterpart.
+t is#2 = Supplied copula identifying the kind of offering.
+
+@ 4:25
+HE: וְלָקַ֨ח הַכֹּהֵ֜ן מִדַּ֤ם הַֽחַטָּאת֙ בְּאֶצְבָּע֔וֹ וְנָתַ֕ן עַל־קַרְנֹ֖ת מִזְבַּ֣ח הָעֹלָ֑ה וְאֶת־דָּמ֣וֹ יִשְׁפֹּ֔ךְ אֶל־יְס֖וֹד מִזְבַּ֥ח הָעֹלָֽה׃
+TOK: 0:וְלָקַ֨ח 1:הַכֹּהֵ֜ן 2:מִדַּ֤ם 3:הַֽחַטָּאת֙ 4:בְּאֶצְבָּע֔וֹ 5:וְנָתַ֕ן 6:עַל־ 7:קַרְנֹ֖ת 8:מִזְבַּ֣ח 9:הָעֹלָ֑ה 10:וְאֶת־ 11:דָּמ֣וֹ 12:יִשְׁפֹּ֔ךְ 13:אֶל־ 14:יְס֖וֹד 15:מִזְבַּ֥ח 16:הָעֹלָֽה׃
+EN: Then the#0 priest is to take some of#0 the#1 blood#0 of#1 the#2 sin offering#0 with his finger, put it on the#3 horns of#2 the#4 altar#0 of#3 burnt offering#1, and pour out the#5 rest of#4 the#6 blood#1 at the#7 base of#5 the#8 altar#1.
+g 0 = Then + is to take
+g 1 = the#0 priest
+g 2 = some of the blood
+g 3 = of#1 the sin offering
+g 4 = with his finger
+g 5 = put
+g 6 = on
+g 7 = the#3 horns
+g 8 = of#2 the altar
+g 9 = of#3 burnt offering
+g 10 = and
+g 11 = of#4 the blood
+g 12 = pour out
+g 13 = at
+g 14 = the#7 base
+g 15 = of#5 the altar
+s 16 = The second specification “of burnt offering” is implicit in “the altar”.
+t it = Supplied object of “put”, referring to the blood.
+t the#5 rest = Supplied quantity following the description of the portion already used.
+
+@ 4:26
+HE: וְאֶת־כָּל־חֶלְבּוֹ֙ יַקְטִ֣יר הַמִּזְבֵּ֔חָה כְּחֵ֖לֶב זֶ֣בַח הַשְּׁלָמִ֑ים וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֖וֹ וְנִסְלַ֥ח לֽוֹ׃
+TOK: 0:וְאֶת־ 1:כָּל־ 2:חֶלְבּוֹ֙ 3:יַקְטִ֣יר 4:הַמִּזְבֵּ֔חָה 5:כְּחֵ֖לֶב 6:זֶ֣בַח 7:הַשְּׁלָמִ֑ים 8:וְכִפֶּ֨ר 9:עָלָ֧יו 10:הַכֹּהֵ֛ן 11:מֵחַטָּאת֖וֹ 12:וְנִסְלַ֥ח 13:לֽוֹ׃
+EN: He must burn all its fat#0 on the#0 altar, like the#1 fat#1 of the#2 peace offerings; thus the#3 priest will#0 make atonement for that man’s sin, and he will#1 be forgiven.
+g 1 = all
+g 2 = its fat
+g 3 = He must burn
+g 4 = on the altar
+g 5 = like the fat
+g 6 7 = of the peace offerings
+g 8 = thus + will#0 make atonement
+g 9 = for
+g 10 = the#3 priest
+g 11 = that man’s sin
+g 12 = and he will be forgiven
+s 0 = The initial connective and object marker are unexpressed.
+s 13 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.
+
+@ 4:27
+HE: וְאִם־נֶ֧פֶשׁ אַחַ֛ת תֶּחֱטָ֥א בִשְׁגָגָ֖ה מֵעַ֣ם הָאָ֑רֶץ בַּ֠עֲשֹׂתָהּ אַחַ֨ת מִמִּצְוֺ֧ת יְהוָ֛ה אֲשֶׁ֥ר לֹא־תֵעָשֶׂ֖ינָה וְאָשֵֽׁם׃
+TOK: 0:וְאִם־ 1:נֶ֧פֶשׁ 2:אַחַ֛ת 3:תֶּחֱטָ֥א 4:בִשְׁגָגָ֖ה 5:מֵעַ֣ם 6:הָאָ֑רֶץ 7:בַּ֠עֲשֹׂתָהּ 8:אַחַ֨ת 9:מִמִּצְוֺ֧ת 10:יְהוָ֛ה 11:אֲשֶׁ֥ר 12:לֹא־ 13:תֵעָשֶׂ֖ינָה 14:וְאָשֵֽׁם׃
+EN: And if one of#0 the#0 common people sins unintentionally and does what is prohibited by any of#1 the#1 LORD’s commandments, he incurs guilt.
+g 0 = And if
+g 1 2 = one
+g 3 = sins
+g 4 = unintentionally
+g 5 6 = of#0 the common people
+g 7 = and does
+g 8 = by any
+g 9 = of#1 + commandments
+g 10 = the#1 LORD’s
+g 11 = what
+g 12 13 = is prohibited
+g 14 = he incurs guilt
+
+@ 4:28
+HE: א֚וֹ הוֹדַ֣ע אֵלָ֔יו חַטָּאת֖וֹ אֲשֶׁ֣ר חָטָ֑א וְהֵבִ֨יא קָרְבָּנ֜וֹ שְׂעִירַ֤ת עִזִּים֙ תְּמִימָ֣ה נְקֵבָ֔ה עַל־חַטָּאת֖וֹ אֲשֶׁ֥ר חָטָֽא׃
+TOK: 0:א֚וֹ 1:הוֹדַ֣ע 2:אֵלָ֔יו 3:חַטָּאת֖וֹ 4:אֲשֶׁ֣ר 5:חָטָ֑א 6:וְהֵבִ֨יא 7:קָרְבָּנ֜וֹ 8:שְׂעִירַ֤ת 9:עִזִּים֙ 10:תְּמִימָ֣ה 11:נְקֵבָ֔ה 12:עַל־ 13:חַטָּאת֖וֹ 14:אֲשֶׁ֥ר 15:חָטָֽא׃
+EN: When he#0 becomes aware of the sin#0 he#1 has committed, he#2 must bring an unblemished female goat as his offering for that sin#1.
+g 1 = When + becomes aware
+g 2 = he#0
+g 3 = of the sin
+g 5 = he#1 has committed
+g 6 = he#2 must bring
+g 7 = as his offering
+g 8 9 = goat
+g 10 = an unblemished
+g 11 = female
+g 12 = for
+g 13 = that sin
+s 0 = The Hebrew disjunction is implicit in the presentation of the condition.
+s 4 = The relative is implicit in “the sin he has committed”.
+s 14 15 = The repeated clause about the sin committed is implicit in “that sin”.
+
+@ 4:29
+HE: וְסָמַךְ֙ אֶת־יָד֔וֹ עַ֖ל רֹ֣אשׁ הַֽחַטָּ֑את וְשָׁחַט֙ אֶת־הַ֣חַטָּ֔את בִּמְק֖וֹם הָעֹלָֽה׃
+TOK: 0:וְסָמַךְ֙ 1:אֶת־ 2:יָד֔וֹ 3:עַ֖ל 4:רֹ֣אשׁ 5:הַֽחַטָּ֑את 6:וְשָׁחַט֙ 7:אֶת־ 8:הַ֣חַטָּ֔את 9:בִּמְק֖וֹם 10:הָעֹלָֽה׃
+EN: He is to lay his hand on the#0 head of#0 the#1 sin offering#0 and slaughter it at the#2 place of#1 the#3 burnt offering#1.
+g 0 = He is to lay
+g 2 = his hand
+g 3 = on
+g 4 = the#0 head
+g 5 = of#0 the sin offering
+g 6 = and slaughter
+g 8 = it
+g 9 = at the place
+g 10 = of#1 the burnt offering
+s 1 7 = The object markers have no English counterpart.
+
+@ 4:30
+HE: וְלָקַ֨ח הַכֹּהֵ֤ן מִדָּמָהּ֙ בְּאֶצְבָּע֔וֹ וְנָתַ֕ן עַל־קַרְנֹ֖ת מִזְבַּ֣ח הָעֹלָ֑ה וְאֶת־כָּל־דָּמָ֣הּ יִשְׁפֹּ֔ךְ אֶל־יְס֖וֹד הַמִּזְבֵּֽחַ׃
+TOK: 0:וְלָקַ֨ח 1:הַכֹּהֵ֤ן 2:מִדָּמָהּ֙ 3:בְּאֶצְבָּע֔וֹ 4:וְנָתַ֕ן 5:עַל־ 6:קַרְנֹ֖ת 7:מִזְבַּ֣ח 8:הָעֹלָ֑ה 9:וְאֶת־ 10:כָּל־ 11:דָּמָ֣הּ 12:יִשְׁפֹּ֔ךְ 13:אֶל־ 14:יְס֖וֹד 15:הַמִּזְבֵּֽחַ׃
+EN: Then the#0 priest is to take some of#0 its blood#0 with his finger, put it on the#1 horns of#1 the#2 altar#0 of#2 burnt offering, and pour out the#3 rest of#3 the#4 blood#1 at the#5 base of#4 the#6 altar#1.
+g 0 = Then + is to take
+g 1 = the#0 priest
+g 2 = some of its blood
+g 3 = with his finger
+g 4 = put
+g 5 = on
+g 6 = the#1 horns
+g 7 = of#1 the altar
+g 8 = of#2 burnt offering
+g 9 = and
+g 10 = the#3 rest
+g 11 = of#3 the blood
+g 12 = pour out
+g 13 = at
+g 14 = the#5 base
+g 15 = of#4 the altar
+t it = Supplied object of “put”, referring to the blood.
+
+@ 4:31
+HE: וְאֶת־כָּל־חֶלְבָּ֣הּ יָסִ֗יר כַּאֲשֶׁ֨ר הוּסַ֣ר חֵלֶב֮ מֵעַ֣ל זֶ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֤יר הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה לְרֵ֥יחַ נִיחֹ֖חַ לַיהוָ֑ה וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן וְנִסְלַ֥ח לֽוֹ׃
+TOK: 0:וְאֶת־ 1:כָּל־ 2:חֶלְבָּ֣הּ 3:יָסִ֗יר 4:כַּאֲשֶׁ֨ר 5:הוּסַ֣ר 6:חֵלֶב֮ 7:מֵעַ֣ל 8:זֶ֣בַח 9:הַשְּׁלָמִים֒ 10:וְהִקְטִ֤יר 11:הַכֹּהֵן֙ 12:הַמִּזְבֵּ֔חָה 13:לְרֵ֥יחַ 14:נִיחֹ֖חַ 15:לַיהוָ֑ה 16:וְכִפֶּ֥ר 17:עָלָ֛יו 18:הַכֹּהֵ֖ן 19:וְנִסְלַ֥ח 20:לֽוֹ׃
+EN: Then he#0 is#0 to#0 remove all the#0 fat, just as#0 it#0 is#1 removed from the#1 peace offering, and#0 the#2 priest#0 is#2 to#1 burn it#1 on the#3 altar as#1 a pleasing aroma to#2 the#4 LORD. In this way the#5 priest#1 will#0 make atonement for him, and#1 he#1 will#1 be forgiven.
+g 0 = Then
+g 1 = all
+g 2 = the#0 fat
+g 3 = he#0 is to remove
+g 4 = just as
+g 5 = is#1 removed
+g 6 = it#0
+g 7 = from
+g 8 9 = the#1 peace offering
+g 10 = and#0 + is#2 to burn
+g 11 = the#2 priest
+g 12 = on the altar
+g 13 = as#1 a + aroma
+g 14 = pleasing
+g 15 = to#2 the LORD
+g 16 = In this way + will#0 make atonement
+g 17 = for him
+g 18 = the#5 priest
+g 19 = and#1 he will be forgiven
+s 20 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.
+t it#1 = Supplied object of “burn”, referring to the fat.
+
+@ 4:32
+HE: וְאִם־כֶּ֛בֶשׂ יָבִ֥יא קָרְבָּנ֖וֹ לְחַטָּ֑את נְקֵבָ֥ה תְמִימָ֖ה יְבִיאֶֽנָּה׃
+TOK: 0:וְאִם־ 1:כֶּ֛בֶשׂ 2:יָבִ֥יא 3:קָרְבָּנ֖וֹ 4:לְחַטָּ֑את 5:נְקֵבָ֥ה 6:תְמִימָ֖ה 7:יְבִיאֶֽנָּה׃
+EN: If, however, he#0 brings a#0 lamb as a#1 sin offering, he#1 must bring an unblemished female.
+g 0 = If, however
+g 1 = a#0 lamb
+g 2 = he#0 brings
+g 4 = as a sin offering
+g 5 = female
+g 6 = an unblemished
+g 7 = he#1 must bring
+s 3 = “His offering” is implicit in the statement that the lamb is a sin offering.
+
+@ 4:33
+HE: וְסָמַךְ֙ אֶת־יָד֔וֹ עַ֖ל רֹ֣אשׁ הַֽחַטָּ֑את וְשָׁחַ֤ט אֹתָהּ֙ לְחַטָּ֔את בִּמְק֕וֹם אֲשֶׁ֥ר יִשְׁחַ֖ט אֶת־הָעֹלָֽה׃
+TOK: 0:וְסָמַךְ֙ 1:אֶת־ 2:יָד֔וֹ 3:עַ֖ל 4:רֹ֣אשׁ 5:הַֽחַטָּ֑את 6:וְשָׁחַ֤ט 7:אֹתָהּ֙ 8:לְחַטָּ֔את 9:בִּמְק֕וֹם 10:אֲשֶׁ֥ר 11:יִשְׁחַ֖ט 12:אֶת־ 13:הָעֹלָֽה׃
+EN: And he is#0 to lay his hand on the#0 head of the#1 sin#0 offering#0 and slaughter it as a sin#1 offering#1 at the#2 place where the#3 burnt offering#2 is#1 slaughtered.
+g 0 = And he is to lay
+g 2 = his hand
+g 3 = on
+g 4 = the#0 head
+g 5 = of the sin offering
+g 6 = and slaughter
+g 7 = it
+g 8 = as a sin offering
+g 9 = at the place
+g 10 = where
+g 11 = is#1 slaughtered
+g 13 = the#3 burnt offering
+s 1 12 = The object markers have no English counterpart.
+
+@ 4:34
+HE: וְלָקַ֨ח הַכֹּהֵ֜ן מִדַּ֤ם הַֽחַטָּאת֙ בְּאֶצְבָּע֔וֹ וְנָתַ֕ן עַל־קַרְנֹ֖ת מִזְבַּ֣ח הָעֹלָ֑ה וְאֶת־כָּל־דָּמָ֣הּ יִשְׁפֹּ֔ךְ אֶל־יְס֖וֹד הַמִּזְבֵּֽחַ׃
+TOK: 0:וְלָקַ֨ח 1:הַכֹּהֵ֜ן 2:מִדַּ֤ם 3:הַֽחַטָּאת֙ 4:בְּאֶצְבָּע֔וֹ 5:וְנָתַ֕ן 6:עַל־ 7:קַרְנֹ֖ת 8:מִזְבַּ֣ח 9:הָעֹלָ֑ה 10:וְאֶת־ 11:כָּל־ 12:דָּמָ֣הּ 13:יִשְׁפֹּ֔ךְ 14:אֶל־ 15:יְס֖וֹד 16:הַמִּזְבֵּֽחַ׃
+EN: Then the#0 priest is to take some of#0 the#1 blood#0 of#1 the#2 sin offering#0 with his finger, put it on the#3 horns of#2 the#4 altar#0 of#3 burnt offering#1, and pour out the#5 rest of#4 its blood#1 at the#6 base of#5 the#7 altar#1.
+g 0 = Then + is to take
+g 1 = the#0 priest
+g 2 = some of the blood
+g 3 = of#1 the sin offering
+g 4 = with his finger
+g 5 = put
+g 6 = on
+g 7 = the#3 horns
+g 8 = of#2 the altar
+g 9 = of#3 burnt offering
+g 10 = and
+g 11 = the#5 rest
+g 12 = of#4 its blood
+g 13 = pour out
+g 14 = at
+g 15 = the#6 base
+g 16 = of#5 the altar
+t it = Supplied object of “put”, referring to the blood.
+
+@ 4:35
+HE: וְאֶת־כָּל־חֶלְבָּ֣ה יָסִ֗יר כַּאֲשֶׁ֨ר יוּסַ֥ר חֵֽלֶב־הַכֶּשֶׂב֮ מִזֶּ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֨יר הַכֹּהֵ֤ן אֹתָם֙ הַמִּזְבֵּ֔חָה עַ֖ל אִשֵּׁ֣י יְהוָ֑ה וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן עַל־חַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃
+TOK: 0:וְאֶת־ 1:כָּל־ 2:חֶלְבָּ֣ה 3:יָסִ֗יר 4:כַּאֲשֶׁ֨ר 5:יוּסַ֥ר 6:חֵֽלֶב־ 7:הַכֶּשֶׂב֮ 8:מִזֶּ֣בַח 9:הַשְּׁלָמִים֒ 10:וְהִקְטִ֨יר 11:הַכֹּהֵ֤ן 12:אֹתָם֙ 13:הַמִּזְבֵּ֔חָה 14:עַ֖ל 15:אִשֵּׁ֣י 16:יְהוָ֑ה 17:וְכִפֶּ֨ר 18:עָלָ֧יו 19:הַכֹּהֵ֛ן 20:עַל־ 21:חַטָּאת֥וֹ 22:אֲשֶׁר־ 23:חָטָ֖א 24:וְנִסְלַ֥ח 25:לֽוֹ׃
+EN: And he#0 shall#0 remove all the#0 fat#0, just as the#1 fat#1 of the#2 lamb is removed from the#3 peace offerings#0, and#0 he#1 shall#1 burn it on the#4 altar along with the#5 offerings#1 made by fire to the#6 LORD. In this way the#7 priest will#0 make atonement for#0 him for#1 the#8 sin he#2 has committed, and#1 he#3 will#1 be forgiven.
+g 0 = And
+g 1 = all
+g 2 = the#0 fat
+g 3 = he#0 shall remove
+g 4 = just as
+g 5 = is removed
+g 6 = the#1 fat
+g 7 = of the lamb
+g 8 9 = from the peace offerings
+g 10 = and#0 + shall#1 burn
+g 11 = he#1
+g 12 = it
+g 13 = on the altar
+g 14 = along with
+g 15 = the#5 offerings made by fire
+g 16 = to the LORD
+g 17 = In this way + will#0 make atonement
+g 18 = for#0 him
+g 19 = the#7 priest
+g 20 = for#1
+g 21 = the#8 sin
+g 23 = he#2 has committed
+g 24 = and#1 he will be forgiven
+s 22 = The relative is implicit in “the sin he has committed”.
+s 25 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.

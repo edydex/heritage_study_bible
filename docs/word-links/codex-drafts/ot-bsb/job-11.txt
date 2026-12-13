@@ -1,0 +1,270 @@
+# Old Testament BSB review: Job 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַ֭יַּעַן צֹפַ֥ר הַֽנַּעֲמָתִ֗י וַיֹּאמַֽר׃
+TOK: 0:וַ֭יַּעַן 1:צֹפַ֥ר 2:הַֽנַּעֲמָתִ֗י 3:וַיֹּאמַֽר׃
+EN: Then Zophar the Naamathite replied:
+g 0 = Then + replied
+g 1 = Zophar
+g 2 = the Naamathite
+s 3 = English gives the speech introduction through replied without repeating the speech verb.
+
+@ 11:2
+HE: הֲרֹ֣ב דְּ֭בָרִים לֹ֣א יֵעָנֶ֑ה וְאִם־אִ֖ישׁ שְׂפָתַ֣יִם יִצְדָּֽק׃
+TOK: 0:הֲרֹ֣ב 1:דְּ֭בָרִים 2:לֹ֣א 3:יֵעָנֶ֑ה 4:וְאִם־ 5:אִ֖ישׁ 6:שְׂפָתַ֣יִם 7:יִצְדָּֽק׃
+EN: “Should this stream of words go unanswered and such a speaker be vindicated?
+g 1 = of words
+g 7 = be vindicated
+g 0 = Should + stream
+g 2 3 = go unanswered
+g 4 = and
+g 5 6 = a speaker
+t this = English specifies the stream of words in the present dispute.
+t such = English characterizes the kind of speaker from the preceding question.
+
+@ 11:3
+HE: בַּ֭דֶּיךָ מְתִ֣ים יַחֲרִ֑ישׁו וַ֝תִּלְעַ֗ג וְאֵ֣ין מַכְלִֽם׃
+TOK: 0:בַּ֭דֶּיךָ 1:מְתִ֣ים 2:יַחֲרִ֑ישׁו 3:וַ֝תִּלְעַ֗ג 4:וְאֵ֣ין 5:מַכְלִֽם׃
+EN: Should your babbling put others to silence? Will you scoff without rebuke?
+g 0 = Should your babbling
+g 3 = Will you scoff
+g 4 = without
+g 5 = rebuke
+g 1 = others
+g 2 = put + to silence
+
+@ 11:4
+HE: וַ֭תֹּאמֶר זַ֣ךְ לִקְחִ֑י וּ֝בַ֗ר הָיִ֥יתִי בְעֵינֶֽיךָ׃
+TOK: 0:וַ֭תֹּאמֶר 1:זַ֣ךְ 2:לִקְחִ֑י 3:וּ֝בַ֗ר 4:הָיִ֥יתִי 5:בְעֵינֶֽיךָ׃
+EN: You have said, ‘My doctrine is sound, and I am pure in Your sight.’
+g 0 = You have said
+g 1 = sound
+g 2 = My doctrine
+g 5 = in Your sight
+g 3 = and + pure
+g 4 = I am
+t is = English supplies the copula in the assertion about the doctrine.
+
+@ 11:5
+HE: וְֽאוּלָ֗ם מִֽי־יִתֵּ֣ן אֱל֣וֹהַּ דַּבֵּ֑ר וְיִפְתַּ֖ח שְׂפָתָ֣יו עִמָּֽךְ׃
+TOK: 0:וְֽאוּלָ֗ם 1:מִֽי־ 2:יִתֵּ֣ן 3:אֱל֣וֹהַּ 4:דַּבֵּ֑ר 5:וְיִפְתַּ֖ח 6:שְׂפָתָ֣יו 7:עִמָּֽךְ׃
+EN: But if only God would speak and open His lips against you,
+g 0 = But
+g 3 = God
+g 4 = would speak
+g 5 = and open
+g 6 = His lips
+g 7 = against you
+g 1 2 = if only // The wish formula literally asks who will give.
+
+@ 11:6
+HE: וְיַגֶּד־לְךָ֨׀ תַּֽעֲלֻמ֣וֹת חָכְמָה֮ כִּֽי־כִפְלַ֢יִם לְֽת֫וּשִׁיָּ֥ה וְדַ֡ע כִּֽי־יַשֶּׁ֥ה לְךָ֥ אֱ֝ל֗וֹהַ מֵעֲוֺנֶֽךָ׃
+TOK: 0:וְיַגֶּד־ 1:לְךָ֨׀ 2:תַּֽעֲלֻמ֣וֹת 3:חָכְמָה֮ 4:כִּֽי־ 5:כִפְלַ֢יִם 6:לְֽת֫וּשִׁיָּ֥ה 7:וְדַ֡ע 8:כִּֽי־ 9:יַשֶּׁ֥ה 10:לְךָ֥ 11:אֱ֝ל֗וֹהַ 12:מֵעֲוֺנֶֽךָ׃
+EN: and disclose to you#0 the secrets of wisdom#0, for true wisdom#1 has two sides. Know then that God exacts from you#1 less than your iniquity deserves.
+g 0 = and disclose
+g 1 = to you
+g 2 = the secrets
+g 3 = of wisdom
+g 4 = for
+g 6 = true wisdom
+g 7 = Know
+g 9 = exacts
+g 10 = from you
+g 11 = God
+g 5 = two sides
+g 8 = that
+g 12 = less than your iniquity deserves // The BSB gives the result of remitting some of the iniquity in terms of a lesser penalty.
+t has = English supplies a finite verb in the statement about the two sides.
+t then = English marks the inference from the previous thought.
+
+@ 11:7
+HE: הַחֵ֣קֶר אֱל֣וֹהַ תִּמְצָ֑א אִ֤ם עַד־תַּכְלִ֖ית שַׁדַּ֣י תִּמְצָֽא׃
+TOK: 0:הַחֵ֣קֶר 1:אֱל֣וֹהַ 2:תִּמְצָ֑א 3:אִ֤ם 4:עַד־ 5:תַּכְלִ֖ית 6:שַׁדַּ֣י 7:תִּמְצָֽא׃
+EN: Can you fathom the#0 deep things of#0 God or discover the#1 limits of#1 the#2 Almighty?
+g 1 = of#0 God
+g 3 = or
+g 5 = the#1 limits
+g 6 = of#1 the Almighty
+g 7 = discover
+g 0 = Can + the#0 deep things
+g 2 = you fathom
+s 4 = English gives the limit as direct object of discovery without repeating the directional preposition.
+
+@ 11:8
+HE: גָּבְהֵ֣י שָׁ֭מַיִם מַה־תִּפְעָ֑ל עֲמֻקָּ֥ה מִ֝שְּׁא֗וֹל מַה־תֵּדָֽע׃
+TOK: 0:גָּבְהֵ֣י 1:שָׁ֭מַיִם 2:מַה־ 3:תִּפְעָ֑ל 4:עֲמֻקָּ֥ה 5:מִ֝שְּׁא֗וֹל 6:מַה־ 7:תֵּדָֽע׃
+EN: They#0 are#0 higher than#0 the heavens—what#0 can#0 you#0 do? They#1 are#1 deeper than#1 Sheol—what#1 can#1 you#1 know?
+g 1 = than#0 the heavens
+g 2 = what#0
+g 3 = can#0 you do
+g 5 = than#1 Sheol
+g 6 = what#1
+g 7 = can#1 you know
+g 0 = higher
+g 4 = deeper
+t They#0 are = English supplies the subject and copula in the first comparison.
+t They#1 are = English supplies the subject and copula in the second comparison.
+
+@ 11:9
+HE: אֲרֻכָּ֣ה מֵאֶ֣רֶץ מִדָּ֑הּ וּ֝רְחָבָ֗ה מִנִּי־יָֽם׃
+TOK: 0:אֲרֻכָּ֣ה 1:מֵאֶ֣רֶץ 2:מִדָּ֑הּ 3:וּ֝רְחָבָ֗ה 4:מִנִּי־ 5:יָֽם׃
+EN: Their measure is longer than#0 the#0 earth and wider than#1 the#1 sea.
+g 0 = longer
+g 2 = Their measure
+g 3 = and wider
+g 1 = than#0 the earth
+g 4 = than#1
+g 5 = the#1 sea
+t is = English supplies a finite copula for the comparisons.
+
+@ 11:10
+HE: אִם־יַחֲלֹ֥ף וְיַסְגִּ֑יר וְ֝יַקְהִ֗יל וּמִ֣י יְשִׁיבֶֽנּוּ׃
+TOK: 0:אִם־ 1:יַחֲלֹ֥ף 2:וְיַסְגִּ֑יר 3:וְ֝יַקְהִ֗יל 4:וּמִ֣י 5:יְשִׁיבֶֽנּוּ׃
+EN: If He comes along to imprison you, or convenes a court, who can stop Him?
+g 0 = If
+g 1 = He comes along
+g 3 = or convenes a court
+g 4 = who
+g 5 = can stop Him
+g 2 = to imprison
+t you = English gives the understood object of imprisonment.
+
+@ 11:11
+HE: כִּי־ה֭וּא יָדַ֣ע מְתֵי־שָׁ֑וְא וַיַּרְא־אָ֝֗וֶן וְלֹ֣א יִתְבּוֹנָֽן׃
+TOK: 0:כִּי־ 1:ה֭וּא 2:יָדַ֣ע 3:מְתֵי־ 4:שָׁ֑וְא 5:וַיַּרְא־ 6:אָ֝֗וֶן 7:וְלֹ֣א 8:יִתְבּוֹנָֽן׃
+EN: Surely He#0 knows the deceit of men. If He#1 sees iniquity, does He#2 not take note?
+g 0 = Surely
+g 1 = He#0
+g 2 = knows
+g 3 = of men
+g 4 = the deceit
+g 6 = iniquity
+g 5 = He#1 sees
+g 7 8 = does He not take note
+t If = English makes the conditional relationship explicit.
+
+@ 11:12
+HE: וְאִ֣ישׁ נָ֭בוּב יִלָּבֵ֑ב וְעַ֥יִר פֶּ֝֗רֶא אָדָ֥ם יִוָּלֵֽד׃
+TOK: 0:וְאִ֣ישׁ 1:נָ֭בוּב 2:יִלָּבֵ֑ב 3:וְעַ֥יִר 4:פֶּ֝֗רֶא 5:אָדָ֥ם 6:יִוָּלֵֽד׃
+EN: But a#0 witless man#0 can#0 no more become wise than the colt of a#1 wild donkey can#1 be born a#2 man#1!
+g 0 = But + man#0
+g 1 = a#0 witless
+g 2 = can#0 no more become wise
+g 3 = than the colt
+g 4 = of a wild donkey
+g 5 = a#2 man
+g 6 = can#1 be born
+
+@ 11:13
+HE: אִם־אַ֭תָּ֗ה הֲכִינ֣וֹתָ לִבֶּ֑ךָ וּפָרַשְׂתָּ֖ אֵלָ֣יו כַּפֶּֽךָ׃
+TOK: 0:אִם־ 1:אַ֭תָּ֗ה 2:הֲכִינ֣וֹתָ 3:לִבֶּ֑ךָ 4:וּפָרַשְׂתָּ֖ 5:אֵלָ֣יו 6:כַּפֶּֽךָ׃
+EN: As for you#0, if you#1 direct your#0 heart and lift up your#1 hands to Him,
+g 0 = if
+g 1 = As for you
+g 2 = you#1 direct
+g 3 = your#0 heart
+g 4 = and lift up
+g 5 = to Him
+g 6 = your#1 hands
+
+@ 11:14
+HE: אִם־אָ֣וֶן בְּ֭יָדְךָ הַרְחִיקֵ֑הוּ וְאַל־תַּשְׁכֵּ֖ן בְּאֹהָלֶ֣יךָ עַוְלָֽה׃
+TOK: 0:אִם־ 1:אָ֣וֶן 2:בְּ֭יָדְךָ 3:הַרְחִיקֵ֑הוּ 4:וְאַל־ 5:תַּשְׁכֵּ֖ן 6:בְּאֹהָלֶ֣יךָ 7:עַוְלָֽה׃
+EN: if you put away the iniquity in#0 your#0 hand, and allow no injustice to dwell in#1 your#1 tents,
+g 0 = if
+g 1 = the iniquity
+g 2 = in#0 your hand
+g 3 = you put away
+g 6 = in#1 your tents
+g 7 = injustice
+g 4 5 = and allow no + to dwell
+
+@ 11:15
+HE: כִּי־אָ֤ז׀ תִּשָּׂ֣א פָנֶ֣יךָ מִמּ֑וּם וְהָיִ֥יתָ מֻ֝צָ֗ק וְלֹ֣א תִירָֽא׃
+TOK: 0:כִּי־ 1:אָ֤ז׀ 2:תִּשָּׂ֣א 3:פָנֶ֣יךָ 4:מִמּ֑וּם 5:וְהָיִ֥יתָ 6:מֻ֝צָ֗ק 7:וְלֹ֣א 8:תִירָֽא׃
+EN: then indeed you#0 will#0 lift up your face without shame; you#1 will#1 stand firm and unafraid.
+g 0 = indeed
+g 1 = then
+g 2 = you#0 will lift up
+g 3 = your face
+g 5 = you#1 will
+g 6 = stand firm
+g 4 = without shame // The BSB expresses being free of blemish in this context as freedom from shame.
+g 7 8 = and unafraid
+
+@ 11:16
+HE: כִּי־אַ֭תָּה עָמָ֣ל תִּשְׁכָּ֑ח כְּמַ֖יִם עָבְר֣וּ תִזְכֹּֽר׃
+TOK: 0:כִּי־ 1:אַ֭תָּה 2:עָמָ֣ל 3:תִּשְׁכָּ֑ח 4:כְּמַ֖יִם 5:עָבְר֣וּ 6:תִזְכֹּֽר׃
+EN: For you will forget your misery, recalling it only as waters gone by.
+g 0 = For
+g 1 = you
+g 2 = misery
+g 3 = will forget
+g 5 = gone by
+g 6 = recalling
+g 4 = as waters
+t it = English resumes the misery through a direct object.
+t only = English limits the manner of remembering explicitly.
+t your = The sufferer's relation to the misery is inferred from context.
+
+@ 11:17
+HE: וּֽ֭מִצָּהֳרַיִם יָק֣וּם חָ֑לֶד תָּ֝עֻ֗פָה כַּבֹּ֥קֶר תִּהְיֶֽה׃
+TOK: 0:וּֽ֭מִצָּהֳרַיִם 1:יָק֣וּם 2:חָ֑לֶד 3:תָּ֝עֻ֗פָה 4:כַּבֹּ֥קֶר 5:תִּהְיֶֽה׃
+EN: Your life will#0 be#0 brighter than noonday; its darkness will#1 be#1 like the morning.
+g 0 = than noonday
+g 1 = will#0 be brighter
+g 4 = like the morning
+g 5 = will#1 be
+g 2 = life
+g 3 = darkness
+t Your = English identifies whose life is described.
+t its = English marks the darkness as belonging to that life.
+
+@ 11:18
+HE: וּֽ֭בָטַחְתָּ כִּי־יֵ֣שׁ תִּקְוָ֑ה וְ֝חָפַרְתָּ֗ לָבֶ֥טַח תִּשְׁכָּֽב׃
+TOK: 0:וּֽ֭בָטַחְתָּ 1:כִּי־ 2:יֵ֣שׁ 3:תִּקְוָ֑ה 4:וְ֝חָפַרְתָּ֗ 5:לָבֶ֥טַח 6:תִּשְׁכָּֽב׃
+EN: You will#0 be secure, because there is hope, and#0 you will#1 look around and#1 lie down in safety.
+g 0 = You will be secure
+g 1 = because
+g 2 = there is
+g 3 = hope
+g 4 = and#0 you will look around
+g 5 = in safety
+g 6 = lie down
+t and#1 = English coordinates the second action explicitly.
+
+@ 11:19
+HE: וְֽ֭רָבַצְתָּ וְאֵ֣ין מַחֲרִ֑יד וְחִלּ֖וּ פָנֶ֣יךָ רַבִּֽים׃
+TOK: 0:וְֽ֭רָבַצְתָּ 1:וְאֵ֣ין 2:מַחֲרִ֑יד 3:וְחִלּ֖וּ 4:פָנֶ֣יךָ 5:רַבִּֽים׃
+EN: You will#0 lie down without fear, and many will#1 court your favor.
+g 0 = You will lie down
+g 1 = without
+g 2 = fear
+g 3 = and + will#1 court
+g 4 = your favor
+g 5 = many
+
+@ 11:20
+HE: וְעֵינֵ֥י רְשָׁעִ֗ים תִּ֫כְלֶ֥ינָה וּ֭מָנוֹס אָבַ֣ד מִנְהֶ֑ם וְ֝תִקְוָתָ֗ם מַֽפַּח־נָֽפֶשׁ׃
+TOK: 0:וְעֵינֵ֥י 1:רְשָׁעִ֗ים 2:תִּ֫כְלֶ֥ינָה 3:וּ֭מָנוֹס 4:אָבַ֣ד 5:מִנְהֶ֑ם 6:וְ֝תִקְוָתָ֗ם 7:מַֽפַּח־ 8:נָֽפֶשׁ׃
+EN: But the#0 eyes of the#1 wicked will#0 fail, and escape will#1 elude them; they will#2 hope for their last breath.”
+g 0 = But the eyes
+g 1 = of the wicked
+g 2 = will#0 fail
+g 3 = and escape
+g 6 = they will hope
+g 4 5 = will#1 elude them
+g 7 8 = for their last breath

@@ -1,0 +1,378 @@
+# Old Testament BSB review: Isaiah 26
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 26:1
+HE: בַּיּ֣וֹם הַה֔וּא יוּשַׁ֥ר הַשִּׁיר־הַזֶּ֖ה בְּאֶ֣רֶץ יְהוּדָ֑ה עִ֣יר עָז־לָ֔נוּ יְשׁוּעָ֥ה יָשִׁ֖ית חוֹמ֥וֹת וָחֵֽל׃
+TOK: 0:בַּיּ֣וֹם 1:הַה֔וּא 2:יוּשַׁ֥ר 3:הַשִּׁיר־ 4:הַזֶּ֖ה 5:בְּאֶ֣רֶץ 6:יְהוּדָ֑ה 7:עִ֣יר 8:עָז־ 9:לָ֔נוּ 10:יְשׁוּעָ֥ה 11:יָשִׁ֖ית 12:חוֹמ֥וֹת 13:וָחֵֽל׃
+EN: In that day this song will be sung in the land of Judah:  We have a strong city; salvation is established as its walls and ramparts.
+g 0 = In + day
+g 1 = that
+g 2 = will be sung
+g 3 = song
+g 4 = this
+g 5 = in the land
+g 6 = of Judah
+g 9 = We have
+g 10 = salvation
+g 11 = is established
+g 13 = and ramparts
+g 7 = a + city
+g 8 = strong
+g 12 = as + walls
+t its = possessive supplied for the walls of the city
+
+@ 26:2
+HE: פִּתְח֖וּ שְׁעָרִ֑ים וְיָבֹ֥א גוֹי־צַדִּ֖יק שֹׁמֵ֥ר אֱמֻנִֽים׃
+TOK: 0:פִּתְח֖וּ 1:שְׁעָרִ֑ים 2:וְיָבֹ֥א 3:גוֹי־ 4:צַדִּ֖יק 5:שֹׁמֵ֥ר 6:אֱמֻנִֽים׃
+EN: Open the gates so a righteous nation may enter— one that remains faithful.
+g 0 = Open
+g 1 = the gates
+g 2 = so + may enter
+g 5 = one that remains
+g 6 = faithful
+g 3 = a + nation
+g 4 = righteous
+
+@ 26:3
+HE: יֵ֣צֶר סָמ֔וּךְ תִּצֹּ֖ר שָׁל֣וֹם׀ שָׁל֑וֹם כִּ֥י בְךָ֖ בָּטֽוּחַ׃
+TOK: 0:יֵ֣צֶר 1:סָמ֔וּךְ 2:תִּצֹּ֖ר 3:שָׁל֣וֹם׀ 4:שָׁל֑וֹם 5:כִּ֥י 6:בְךָ֖ 7:בָּטֽוּחַ׃
+EN: You#0 will keep in#0 perfect peace the steadfast of mind, because he trusts in#1 You#1.
+g 0 = of mind
+g 1 = the steadfast
+g 2 = You#0 will keep
+g 3 4 = in#0 perfect peace
+g 5 = because
+g 6 = in#1 You
+g 7 = he trusts
+
+@ 26:4
+HE: בִּטְח֥וּ בַֽיהוָ֖ה עֲדֵי־עַ֑ד כִּ֚י בְּיָ֣הּ יְהוָ֔ה צ֖וּר עוֹלָמִֽים׃
+TOK: 0:בִּטְח֥וּ 1:בַֽיהוָ֖ה 2:עֲדֵי־ 3:עַ֑ד 4:כִּ֚י 5:בְּיָ֣הּ 6:יְהוָ֔ה 7:צ֖וּר 8:עוֹלָמִֽים׃
+EN: Trust in the#0 LORD#0 forever, because GOD the#1 LORD#1 is the#2 Rock eternal.
+g 0 = Trust
+g 1 = in the LORD
+g 4 = because
+g 5 = GOD
+g 6 = the#1 LORD
+g 7 = the#2 Rock
+g 8 = eternal
+g 2 3 = forever
+t is = copula supplied with the Rock expression
+
+@ 26:5
+HE: כִּ֤י הֵשַׁח֙ יֹשְׁבֵ֣י מָר֔וֹם קִרְיָ֖ה נִשְׂגָּבָ֑ה יַשְׁפִּילֶ֤נָּה יַשְׁפִּילָהּ֙ עַד־אֶ֔רֶץ יַגִּיעֶ֖נָּה עַד־עָפָֽר׃
+TOK: 0:כִּ֤י 1:הֵשַׁח֙ 2:יֹשְׁבֵ֣י 3:מָר֔וֹם 4:קִרְיָ֖ה 5:נִשְׂגָּבָ֑ה 6:יַשְׁפִּילֶ֤נָּה 7:יַשְׁפִּילָהּ֙ 8:עַד־ 9:אֶ֔רֶץ 10:יַגִּיעֶ֖נָּה 11:עַד־ 12:עָפָֽר׃
+EN: For He#0 has humbled those who dwell on high; He#1 lays the#0 lofty city low. He#2 brings it#0 down to the#1 ground; He#3 casts it#1 into the#2 dust.
+g 0 = For
+g 1 = He#0 has humbled
+g 2 = those who dwell
+g 3 = on high
+g 5 = the#0 lofty
+g 7 = He#2 brings it down
+g 8 = to
+g 9 = the#1 ground
+g 12 = the#2 dust
+g 4 = city
+g 6 = He#1 lays + low
+g 10 = He#3 casts it
+g 11 = into
+
+@ 26:6
+HE: תִּרְמְסֶ֖נָּה רָ֑גֶל רַגְלֵ֥י עָנִ֖י פַּעֲמֵ֥י דַלִּֽים׃
+TOK: 0:תִּרְמְסֶ֖נָּה 1:רָ֑גֶל 2:רַגְלֵ֥י 3:עָנִ֖י 4:פַּעֲמֵ֥י 5:דַלִּֽים׃
+EN: Feet trample it down— the#0 feet of#0 the#1 oppressed, the#2 steps of#1 the#3 poor.
+g 0 = trample it down
+g 1 = Feet
+g 2 = the#0 feet
+g 3 = of#0 the oppressed
+g 4 = the#2 steps
+g 5 = of#1 the poor
+
+@ 26:7
+HE: אֹ֥רַח לַצַּדִּ֖יק מֵֽישָׁרִ֑ים יָשָׁ֕ר מַעְגַּ֥ל צַדִּ֖יק תְּפַלֵּֽס׃
+TOK: 0:אֹ֥רַח 1:לַצַּדִּ֖יק 2:מֵֽישָׁרִ֑ים 3:יָשָׁ֕ר 4:מַעְגַּ֥ל 5:צַדִּ֖יק 6:תְּפַלֵּֽס׃
+EN: The path#0 of the#0 righteous is level; You clear a straight path#1 for the#1 upright.
+g 0 = The path
+g 1 = of the righteous
+g 6 = You clear
+g 2 = level
+g 3 = straight
+g 4 = a + path#1
+g 5 = for the upright
+t is = copula supplied in the description of the righteous path
+
+@ 26:8
+HE: אַ֣ף אֹ֧רַח מִשְׁפָּטֶ֛יךָ יְהוָ֖ה קִוִּינ֑וּךָ לְשִׁמְךָ֥ וּֽלְזִכְרְךָ֖ תַּאֲוַת־נָֽפֶשׁ׃
+TOK: 0:אַ֣ף 1:אֹ֧רַח 2:מִשְׁפָּטֶ֛יךָ 3:יְהוָ֖ה 4:קִוִּינ֑וּךָ 5:לְשִׁמְךָ֥ 6:וּֽלְזִכְרְךָ֖ 7:תַּאֲוַת־ 8:נָֽפֶשׁ׃
+EN: Yes, we#0 wait for You, O LORD; we#1 walk in the#0 path of#0 Your#0 judgments. Your#1 name and renown are the#1 desire of#1 our souls.
+g 0 = Yes
+g 1 = in the path
+g 2 = of#0 Your judgments
+g 4 = we#0 wait for You
+g 5 = Your#1 name
+g 6 = and renown
+g 7 = the#1 desire
+g 8 = of#1 + souls
+g 3 = LORD
+t O = English vocative before the LORD
+t we#1 walk = action and subject supplied for the path clause
+t are = copula supplied in the desire clause
+t our = possessive supplied with souls
+
+@ 26:9
+HE: נַפְשִׁ֤י אִוִּיתִ֙יךָ֙ בַּלַּ֔יְלָה אַף־רוּחִ֥י בְקִרְבִּ֖י אֲשַֽׁחֲרֶ֑ךָּ כִּ֞י כַּאֲשֶׁ֤ר מִשְׁפָּטֶ֙יךָ֙ לָאָ֔רֶץ צֶ֥דֶק לָמְד֖וּ יֹשְׁבֵ֥י תֵבֵֽל׃
+TOK: 0:נַפְשִׁ֤י 1:אִוִּיתִ֙יךָ֙ 2:בַּלַּ֔יְלָה 3:אַף־ 4:רוּחִ֥י 5:בְקִרְבִּ֖י 6:אֲשַֽׁחֲרֶ֑ךָּ 7:כִּ֞י 8:כַּאֲשֶׁ֤ר 9:מִשְׁפָּטֶ֙יךָ֙ 10:לָאָ֔רֶץ 11:צֶ֥דֶק 12:לָמְד֖וּ 13:יֹשְׁבֵ֥י 14:תֵבֵֽל׃
+EN: My soul longs for You#0 in the#0 night; indeed, my spirit seeks You#1 at dawn. For when Your judgments come upon the#1 earth, the#2 people of the#3 world learn righteousness.
+g 0 = My soul
+g 2 = in the night
+g 3 = indeed
+g 4 = my spirit
+g 7 = For
+g 8 = when
+g 9 = Your judgments
+g 10 = upon the earth
+g 11 = righteousness
+g 12 = learn
+g 13 = the#2 people
+g 14 = of the world
+g 1 = longs for You
+g 6 = seeks You at dawn
+s 5 = within me is not rendered in the BSB body, and the note gives it as an alternative
+t come = action supplied in the when clause about the Lord's judgments
+
+@ 26:10
+HE: יֻחַ֤ן רָשָׁע֙ בַּל־לָמַ֣ד צֶ֔דֶק בְּאֶ֥רֶץ נְכֹח֖וֹת יְעַוֵּ֑ל וּבַל־יִרְאֶ֖ה גֵּא֥וּת יְהוָֽה׃
+TOK: 0:יֻחַ֤ן 1:רָשָׁע֙ 2:בַּל־ 3:לָמַ֣ד 4:צֶ֔דֶק 5:בְּאֶ֥רֶץ 6:נְכֹח֖וֹת 7:יְעַוֵּ֑ל 8:וּבַל־ 9:יִרְאֶ֖ה 10:גֵּא֥וּת 11:יְהוָֽה׃
+EN: Though grace is shown to#0 the#0 wicked man, he#0 does not learn righteousness#0. In the#1 land of#0 righteousness#1 he#1 acts unjustly and fails to#1 see the#2 majesty of#1 the#3 LORD.
+g 4 = righteousness#0
+g 5 = In the land
+g 6 = of#0 righteousness
+g 7 = he#1 acts unjustly
+g 8 = and fails
+g 9 = to#1 see
+g 10 = the#2 majesty
+g 11 = of#1 the LORD
+g 0 = grace is shown to
+g 1 = the#0 wicked man
+g 2 = not
+g 3 = he#0 does + learn
+t Though = concessive connective supplied in the first clause
+
+@ 26:11
+HE: יְהוָ֛ה רָ֥מָה יָדְךָ֖ בַּל־יֶחֱזָי֑וּן יֶחֱז֤וּ וְיֵבֹ֙שׁוּ֙ קִנְאַת־עָ֔ם אַף־אֵ֖שׁ צָרֶ֥יךָ תֹאכְלֵֽם׃
+TOK: 0:יְהוָ֛ה 1:רָ֥מָה 2:יָדְךָ֖ 3:בַּל־ 4:יֶחֱזָי֑וּן 5:יֶחֱז֤וּ 6:וְיֵבֹ֙שׁוּ֙ 7:קִנְאַת־ 8:עָ֔ם 9:אַף־ 10:אֵ֖שׁ 11:צָרֶ֥יךָ 12:תֹאכְלֵֽם׃
+EN: O LORD, Your#0 hand is upraised, but they do not see#0 it. They will#0 see#1 Your#1 zeal for#0 Your#2 people and be put to shame. The fire set for#1 Your#3 enemies will#1 consume them!
+g 1 = is upraised
+g 2 = Your#0 hand
+g 5 = They will see
+g 6 = and be put to shame
+g 10 = The fire
+g 11 = for#1 Your enemies
+g 12 = will#1 consume them
+g 0 = LORD
+g 3 = but + not
+g 4 = they do + see#0
+g 7 = zeal
+g 8 = for#0 + people
+s 9 = emphatic particle implicit before the assertion about fire
+t O = English vocative before the LORD
+t it = supplied object refers to the preceding hand
+t Your#1 = possessive supplied with zeal
+t Your#2 = possessive supplied with people
+t set = predicate supplied in the description of the fire
+
+@ 26:12
+HE: יְהוָ֕ה תִּשְׁפֹּ֥ת שָׁל֖וֹם לָ֑נוּ כִּ֛י גַּ֥ם כָּֽל־מַעֲשֵׂ֖ינוּ פָּעַ֥לְתָּ לָּֽנוּ׃
+TOK: 0:יְהוָ֕ה 1:תִּשְׁפֹּ֥ת 2:שָׁל֖וֹם 3:לָ֑נוּ 4:כִּ֛י 5:גַּ֥ם 6:כָּֽל־ 7:מַעֲשֵׂ֖ינוּ 8:פָּעַ֥לְתָּ 9:לָּֽנוּ׃
+EN: O LORD, You#0 will establish peace for#0 us#0. For all that we have#0 accomplished, You#1 have#1 done for#1 us#1.
+g 1 = You#0 will establish
+g 2 = peace
+g 3 = for#0 us
+g 4 = For
+g 6 = all
+g 7 = that we have accomplished
+g 8 = You#1 have done
+g 9 = for#1 us
+g 0 = LORD
+s 5 = emphatic or additive particle implicit in the clause about all the deeds
+t O = English vocative before the LORD
+
+@ 26:13
+HE: יְהוָ֣ה אֱלֹהֵ֔ינוּ בְּעָל֥וּנוּ אֲדֹנִ֖ים זֽוּלָתֶ֑ךָ לְבַד־בְּךָ֖ נַזְכִּ֥יר שְׁמֶֽךָ׃
+TOK: 0:יְהוָ֣ה 1:אֱלֹהֵ֔ינוּ 2:בְּעָל֥וּנוּ 3:אֲדֹנִ֖ים 4:זֽוּלָתֶ֑ךָ 5:לְבַד־ 6:בְּךָ֖ 7:נַזְכִּ֥יר 8:שְׁמֶֽךָ׃
+EN: O LORD our God, other lords besides You have had dominion, but Your name alone do we confess.
+g 1 = our God
+g 3 = lords
+g 4 = besides You
+g 5 = alone
+g 7 = do we confess
+g 0 = LORD
+g 2 = have had dominion
+g 8 = Your name
+s 6 = by or in You is implicit where the English puts the exclusivity on the name confessed
+t O = English vocative before the LORD
+t other = supplied qualifier draws out the following expression besides You
+t but = English adversative connective between the two finite clauses
+
+@ 26:14
+HE: מֵתִים֙ בַּל־יִחְי֔וּ רְפָאִ֖ים בַּל־יָקֻ֑מוּ לָכֵ֤ן פָּקַ֙דְתָּ֙ וַתַּשְׁמִידֵ֔ם וַתְּאַבֵּ֥ד כָּל־זֵ֖כֶר לָֽמוֹ׃
+TOK: 0:מֵתִים֙ 1:בַּל־ 2:יִחְי֔וּ 3:רְפָאִ֖ים 4:בַּל־ 5:יָקֻ֑מוּ 6:לָכֵ֤ן 7:פָּקַ֙דְתָּ֙ 8:וַתַּשְׁמִידֵ֔ם 9:וַתְּאַבֵּ֥ד 10:כָּל־ 11:זֵ֖כֶר 12:לָֽמוֹ׃
+EN: The dead will#0 not#0 live; the departed spirits will#1 not#1 rise. Therefore You#0 have#0 punished and destroyed them#0; You#1 have#1 wiped out all memory of them#1.
+g 0 = The dead
+g 1 = will#0 not
+g 2 = live
+g 3 = the departed spirits
+g 4 = will#1 not
+g 5 = rise
+g 6 = Therefore
+g 7 = You#0 have punished
+g 8 = and destroyed them
+g 9 = You#1 have wiped out
+g 10 = all
+g 11 = memory
+g 12 = of them
+
+@ 26:15
+HE: יָסַ֤פְתָּ לַגּוֹי֙ יְהוָ֔ה יָסַ֥פְתָּ לַגּ֖וֹי נִכְבָּ֑דְתָּ רִחַ֖קְתָּ כָּל־קַצְוֵי־אָֽרֶץ׃
+TOK: 0:יָסַ֤פְתָּ 1:לַגּוֹי֙ 2:יְהוָ֔ה 3:יָסַ֥פְתָּ 4:לַגּ֖וֹי 5:נִכְבָּ֑דְתָּ 6:רִחַ֖קְתָּ 7:כָּל־ 8:קַצְוֵי־ 9:אָֽרֶץ׃
+EN: You#0 have#0 enlarged#0 the#0 nation#0, O LORD; You#1 have#1 enlarged#1 the#1 nation#1. You#2 have#2 gained glory for Yourself; You#3 have#3 extended all the#2 borders of the#3 land.
+g 0 = You#0 have enlarged
+g 1 = the#0 nation
+g 3 = You#1 have enlarged
+g 4 = the#1 nation
+g 5 = You#2 have gained glory for Yourself
+g 6 = You#3 have extended
+g 7 = all
+g 8 = the#2 borders
+g 9 = of the land
+g 2 = LORD
+t O = English vocative before the LORD
+
+@ 26:16
+HE: יְהוָ֖ה בַּצַּ֣ר פְּקָד֑וּךָ צָק֣וּן לַ֔חַשׁ מוּסָרְךָ֖ לָֽמוֹ׃
+TOK: 0:יְהוָ֖ה 1:בַּצַּ֣ר 2:פְּקָד֑וּךָ 3:צָק֣וּן 4:לַ֔חַשׁ 5:מוּסָרְךָ֖ 6:לָֽמוֹ׃
+EN: O LORD, they#0 sought You#0 in their distress; when You#1 disciplined them, they#1 poured out a quiet prayer.
+g 2 = they#0 sought You
+g 3 = they#1 poured out
+g 4 = a quiet prayer
+g 0 = LORD
+g 1 = in + distress
+g 5 = You#1 disciplined
+g 6 = them
+t O = English vocative before the LORD
+t their = contextual possessive supplied with distress
+t when = timing supplied as the nominal discipline clause is made finite
+
+@ 26:17
+HE: כְּמ֤וֹ הָרָה֙ תַּקְרִ֣יב לָלֶ֔דֶת תָּחִ֥יל תִּזְעַ֖ק בַּחֲבָלֶ֑יהָ כֵּ֛ן הָיִ֥ינוּ מִפָּנֶ֖יךָ יְהוָֽה׃
+TOK: 0:כְּמ֤וֹ 1:הָרָה֙ 2:תַּקְרִ֣יב 3:לָלֶ֔דֶת 4:תָּחִ֥יל 5:תִּזְעַ֖ק 6:בַּחֲבָלֶ֑יהָ 7:כֵּ֛ן 8:הָיִ֥ינוּ 9:מִפָּנֶ֖יךָ 10:יְהוָֽה׃
+EN: As a woman with child about to give birth writhes and cries out in#0 pain, so were we in#1 Your presence, O LORD.
+g 0 = As
+g 1 = a woman with child
+g 2 = about
+g 3 = to give birth
+g 4 = writhes
+g 5 = and cries out
+g 6 = in#0 pain
+g 7 = so
+g 8 = were we
+g 9 = in#1 Your presence
+g 10 = LORD
+t O = English vocative before the LORD
+
+@ 26:18
+HE: הָרִ֣ינוּ חַ֔לְנוּ כְּמ֖וֹ יָלַ֣דְנוּ ר֑וּחַ יְשׁוּעֹת֙ בַּל־נַ֣עֲשֶׂה אֶ֔רֶץ וּבַֽל־יִפְּל֖וּ יֹשְׁבֵ֥י תֵבֵֽל׃
+TOK: 0:הָרִ֣ינוּ 1:חַ֔לְנוּ 2:כְּמ֖וֹ 3:יָלַ֣דְנוּ 4:ר֑וּחַ 5:יְשׁוּעֹת֙ 6:בַּל־ 7:נַ֣עֲשֶׂה 8:אֶ֔רֶץ 9:וּבַֽל־ 10:יִפְּל֖וּ 11:יֹשְׁבֵ֥י 12:תֵבֵֽל׃
+EN: We#0 were with child; we#0 writhed in pain; but we#1 gave birth to#0 wind. We#1 have given no salvation to#1 the#0 earth, nor brought any life into the#1 world.
+g 0 = We#0 were with child
+g 1 = we#0 writhed in pain
+g 3 = we#1 gave birth to
+g 4 = wind
+g 5 = salvation
+g 6 = no
+g 7 = We#1 have given
+g 8 = to#1 the earth
+g 9 = nor
+g 10 = brought
+g 11 = any life
+g 12 = into the world
+s 2 = Hebrew as if introduces the birth of wind, expressed with an adversative English clause
+t but = English connective introduces the contrast in the birth of wind
+
+@ 26:19
+HE: יִֽחְי֣וּ מֵתֶ֔יךָ נְבֵלָתִ֖י יְקוּמ֑וּן הָקִ֨יצוּ וְרַנְּנ֜וּ שֹׁכְנֵ֣י עָפָ֗ר כִּ֣י טַ֤ל אוֹרֹת֙ טַלֶּ֔ךָ וָאָ֖רֶץ רְפָאִ֥ים תַּפִּֽיל׃
+TOK: 0:יִֽחְי֣וּ 1:מֵתֶ֔יךָ 2:נְבֵלָתִ֖י 3:יְקוּמ֑וּן 4:הָקִ֨יצוּ 5:וְרַנְּנ֜וּ 6:שֹׁכְנֵ֣י 7:עָפָ֗ר 8:כִּ֣י 9:טַ֤ל 10:אוֹרֹת֙ 11:טַלֶּ֔ךָ 12:וָאָ֖רֶץ 13:רְפָאִ֥ים 14:תַּפִּֽיל׃
+EN: Your dead#0 will#0 live; their bodies will#1 rise. Awake and#0 sing, you who dwell in the#0 dust! For your dew#0 is like the#1 dew#1 of the#2 morning, and#1 the#3 earth will#2 bring forth her dead#1.
+g 0 = will#0 live
+g 1 = Your dead
+g 3 = will#1 rise
+g 4 = Awake
+g 5 = and#0 sing
+g 6 = you who dwell
+g 7 = in the dust
+g 8 = For
+g 10 = of the morning
+g 12 = and#1 the earth
+g 14 = will#2 bring forth
+g 2 = bodies
+g 9 = like the dew
+g 11 = your dew
+g 13 = dead#1
+t their = interpretation of the antecedent for the installed corpse noun's first-person suffix
+t her = possessive supplied for the dead in the second birth clause
+t is = copula supplied in the dew comparison
+
+@ 26:20
+HE: לֵ֤ךְ עַמִּי֙ בֹּ֣א בַחֲדָרֶ֔יךָ וּֽסְגֹ֥ר דלתיך בַּעֲדֶ֑ךָ חֲבִ֥י כִמְעַט־רֶ֖גַע עַד־יעבור־זָֽעַם׃
+TOK: 0:לֵ֤ךְ 1:עַמִּי֙ 2:בֹּ֣א 3:בַחֲדָרֶ֔יךָ 4:וּֽסְגֹ֥ר 5:דלתיך 6:בַּעֲדֶ֑ךָ 7:חֲבִ֥י 8:כִמְעַט־ 9:רֶ֖גַע 10:עַד־ 11:יעבור־ 12:זָֽעַם׃
+EN: Go, my people, enter your#0 rooms and shut your#1 doors behind you. Hide yourselves a little while until the wrath has passed.
+g 0 = Go
+g 1 = my people
+g 2 = enter
+g 3 = your#0 rooms
+g 4 = and shut
+g 5 = your#1 doors
+g 6 = behind you
+g 7 = Hide yourselves
+g 8 = a little
+g 9 = while
+g 10 = until
+g 11 = has passed
+g 12 = the wrath
+
+@ 26:21
+HE: כִּֽי־הִנֵּ֤ה יְהוָה֙ יֹצֵ֣א מִמְּקוֹמ֔וֹ לִפְקֹ֛ד עֲוֺ֥ן יֹֽשֵׁב־הָאָ֖רֶץ עָלָ֑יו וְגִלְּתָ֤ה הָאָ֙רֶץ֙ אֶת־דָּמֶ֔יהָ וְלֹֽא־תְכַסֶּ֥ה ע֖וֹד עַל־הֲרוּגֶֽיהָ׃
+TOK: 0:כִּֽי־ 1:הִנֵּ֤ה 2:יְהוָה֙ 3:יֹצֵ֣א 4:מִמְּקוֹמ֔וֹ 5:לִפְקֹ֛ד 6:עֲוֺ֥ן 7:יֹֽשֵׁב־ 8:הָאָ֖רֶץ 9:עָלָ֑יו 10:וְגִלְּתָ֤ה 11:הָאָ֙רֶץ֙ 12:אֶת־ 13:דָּמֶ֔יהָ 14:וְלֹֽא־ 15:תְכַסֶּ֥ה 16:ע֖וֹד 17:עַל־ 18:הֲרוּגֶֽיהָ׃
+EN: For behold, the#0 LORD is coming out of#0 His dwelling to punish the#1 inhabitants of#1 the#2 earth#0 for their iniquity. The earth#1 will#0 reveal her#0 bloodshed and will#1 no longer conceal her#1 slain.
+g 0 = For
+g 1 = behold
+g 2 = the#0 LORD
+g 3 = is coming
+g 4 = out of His dwelling
+g 7 = the#1 inhabitants
+g 8 = of#1 the earth
+g 10 = will#0 reveal
+g 11 = The earth
+g 13 = her#0 bloodshed
+g 16 = longer
+g 18 = her#1 slain
+g 5 = to punish + for
+g 6 = iniquity
+g 14 = and + no
+g 15 = will#1 + conceal
+s 9 = the Hebrew over him is implicit after the earth inhabitants become the direct object
+s 12 = direct-object marker before bloodshed
+s 17 = the Hebrew over is implicit when conceal takes a direct object
+t their = possessive supplied in the English reordering of the construct iniquity of the inhabitant

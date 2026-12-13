@@ -1,0 +1,696 @@
+# Old Testament BSB review: 1 Chronicles 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: בְּנֵ֖י יְהוּדָ֑ה פֶּ֧רֶץ חֶצְר֛וֹן וְכַרְמִ֖י וְח֥וּר וְשׁוֹבָֽל׃
+TOK: 0:בְּנֵ֖י 1:יְהוּדָ֑ה 2:פֶּ֧רֶץ 3:חֶצְר֛וֹן 4:וְכַרְמִ֖י 5:וְח֥וּר 6:וְשׁוֹבָֽל׃
+EN: The descendants of Judah:  Perez, Hezron, Carmi, Hur, and Shobal.
+g 0 = The descendants
+g 1 = of Judah
+g 2 = Perez
+g 3 = Hezron
+g 4 = Carmi
+g 5 = Hur
+g 6 = and Shobal
+
+@ 4:2
+HE: וּרְאָיָ֤ה בֶן־שׁוֹבָל֙ הוֹלִ֣יד אֶת־יַ֔חַת וְיַ֣חַת הֹלִ֔יד אֶת־אֲחוּמַ֖י וְאֶת־לָ֑הַד אֵ֖לֶּה מִשְׁפְּח֥וֹת הַצָּֽרְעָתִֽי׃
+TOK: 0:וּרְאָיָ֤ה 1:בֶן־ 2:שׁוֹבָל֙ 3:הוֹלִ֣יד 4:אֶת־ 5:יַ֔חַת 6:וְיַ֣חַת 7:הֹלִ֔יד 8:אֶת־ 9:אֲחוּמַ֖י 10:וְאֶת־ 11:לָ֑הַד 12:אֵ֖לֶּה 13:מִשְׁפְּח֥וֹת 14:הַצָּֽרְעָתִֽי׃
+EN: Reaiah son of#0 Shobal was#0 the#0 father#0 of#1 Jahath#0, and#0 Jahath#1 was#1 the#1 father#1 of#2 Ahumai and#1 Lahad. These were the#2 clans of#3 the#3 Zorathites.
+g 0 = Reaiah
+g 1 = son
+g 2 = of#0 Shobal
+g 3 = was#0 the father of
+g 5 = Jahath#0
+g 6 = and#0 Jahath
+g 7 = was#1 the father of
+g 9 = Ahumai
+g 10 = and#1
+g 11 = Lahad
+g 12 = These
+g 13 = the#2 clans
+g 14 = of#3 the Zorathites
+s 4 8 = Direct-object markers.
+t were = BSB supplies the copula.
+
+@ 4:3
+HE: וְאֵ֙לֶּה֙ אֲבִ֣י עֵיטָ֔ם יִזְרְעֶ֥אל וְיִשְׁמָ֖א וְיִדְבָּ֑שׁ וְשֵׁ֥ם אֲחוֹתָ֖ם הַצְלֶלְפּֽוֹנִי׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:אֲבִ֣י 2:עֵיטָ֔ם 3:יִזְרְעֶ֥אל 4:וְיִשְׁמָ֖א 5:וְיִדְבָּ֑שׁ 6:וְשֵׁ֥ם 7:אֲחוֹתָ֖ם 8:הַצְלֶלְפּֽוֹנִי׃
+EN: These were the sons of Etam: Jezreel, Ishma, and Idbash. And their sister was named Hazzelelponi.
+g 0 = These
+g 2 = of Etam
+g 3 = Jezreel
+g 4 = Ishma
+g 5 = and Idbash
+g 6 = And + named
+g 7 = their sister
+g 8 = Hazzelelponi
+s 1 = The installed father wording differs at 1chr-4-3.
+t were the sons = BSB follows Greek and Vulgate wording at 1chr-4-3.
+t was = BSB supplies the naming copula.
+
+@ 4:4
+HE: וּפְנוּאֵל֙ אֲבִ֣י גְדֹ֔ר וְעֵ֖זֶר אֲבִ֣י חוּשָׁ֑ה אֵ֤לֶּה בְנֵי־חוּר֙ בְּכ֣וֹר אֶפְרָ֔תָה אֲבִ֖י בֵּ֥ית לָֽחֶם׃
+TOK: 0:וּפְנוּאֵל֙ 1:אֲבִ֣י 2:גְדֹ֔ר 3:וְעֵ֖זֶר 4:אֲבִ֣י 5:חוּשָׁ֑ה 6:אֵ֤לֶּה 7:בְנֵי־ 8:חוּר֙ 9:בְּכ֣וֹר 10:אֶפְרָ֔תָה 11:אֲבִ֖י 12:בֵּ֥ית 13:לָֽחֶם׃
+EN: Penuel was#0 the#0 father#0 of#0 Gedor, and#0 Ezer was#1 the#1 father#1 of#1 Hushah.   These were the#2 descendants of#2 Hur, the#3 firstborn of#3 Ephrathah and#1 the#4 father#2 of#4 Bethlehem.
+g 0 = Penuel
+g 1 = the#0 father
+g 2 = of#0 Gedor
+g 3 = and#0 Ezer
+g 6 = These
+g 7 = the#2 descendants
+g 8 = of#2 Hur
+g 9 = the#3 firstborn
+g 10 = of#3 Ephrathah
+g 12 13 = of#4 Bethlehem
+g 4 = the#1 father
+g 5 = of#1 Hushah
+g 11 = the#4 father
+t and#1 = BSB supplies the connective in the apposition.
+t was#0 = BSB supplies the first copula.
+t was#1 = BSB supplies the second copula.
+t were = BSB supplies the third copula.
+
+@ 4:5
+HE: וּלְאַשְׁחוּר֙ אֲבִ֣י תְק֔וֹעַ הָי֖וּ שְׁתֵּ֣י נָשִׁ֑ים חֶלְאָ֖ה וְנַעֲרָֽה׃
+TOK: 0:וּלְאַשְׁחוּר֙ 1:אֲבִ֣י 2:תְק֔וֹעַ 3:הָי֖וּ 4:שְׁתֵּ֣י 5:נָשִׁ֑ים 6:חֶלְאָ֖ה 7:וְנַעֲרָֽה׃
+EN: Ashhur the father of Tekoa had two wives, Helah and Naarah.
+g 0 = Ashhur
+g 3 = had
+g 4 = two
+g 5 = wives
+g 6 = Helah
+g 7 = and Naarah
+g 1 = the father
+g 2 = of Tekoa
+
+@ 4:6
+HE: וַתֵּ֨לֶד ל֤וֹ נַעֲרָה֙ אֶת־אֲחֻזָּ֣ם וְאֶת־חֵ֔פֶר וְאֶת־תֵּימְנִ֖י וְאֶת־הָאֲחַשְׁתָּרִ֑י אֵ֖לֶּה בְּנֵ֥י נַעֲרָֽה׃
+TOK: 0:וַתֵּ֨לֶד 1:ל֤וֹ 2:נַעֲרָה֙ 3:אֶת־ 4:אֲחֻזָּ֣ם 5:וְאֶת־ 6:חֵ֔פֶר 7:וְאֶת־ 8:תֵּימְנִ֖י 9:וְאֶת־ 10:הָאֲחַשְׁתָּרִ֑י 11:אֵ֖לֶּה 12:בְּנֵ֥י 13:נַעֲרָֽה׃
+EN: Naarah#0 bore to him Ahuzzam, Hepher, Temeni, and Haahashtari. These were the descendants of Naarah#1.
+g 0 = bore
+g 1 = to him
+g 2 = Naarah#0
+g 4 = Ahuzzam
+g 6 = Hepher
+g 8 = Temeni
+g 9 = and
+g 10 = Haahashtari
+g 11 = These
+g 12 = the descendants
+g 13 = of Naarah
+s 3 5 7 = Direct-object markers; the first list conjunctions are implicit.
+t were = BSB supplies the copula.
+
+@ 4:7
+HE: וּבְנֵ֖י חֶלְאָ֑ה צֶ֥רֶת יצחר וְאֶתְנָֽן׃
+TOK: 0:וּבְנֵ֖י 1:חֶלְאָ֑ה 2:צֶ֥רֶת 3:יצחר 4:וְאֶתְנָֽן׃
+EN: The sons of Helah were Zereth, Zohar, Ethnan,
+g 0 = The sons
+g 1 = of Helah
+g 2 = Zereth
+g 3 = Zohar
+g 4 = Ethnan
+t were = BSB supplies the copula.
+
+@ 4:8
+HE: וְק֣וֹץ הוֹלִ֔יד אֶת־עָנ֖וּב וְאֶת־הַצֹּבֵבָ֑ה וּמִשְׁפְּח֥וֹת אֲחַרְחֵ֖ל בֶּן־הָרֽוּם׃
+TOK: 0:וְק֣וֹץ 1:הוֹלִ֔יד 2:אֶת־ 3:עָנ֖וּב 4:וְאֶת־ 5:הַצֹּבֵבָ֑ה 6:וּמִשְׁפְּח֥וֹת 7:אֲחַרְחֵ֖ל 8:בֶּן־ 9:הָרֽוּם׃
+EN: and#0 Koz, who was the#0 father of#0 Anub and#1 Zobebah and#2 of#1 the#1 clans of#2 Aharhel son of#3 Harum.
+g 0 = and#0 Koz
+g 3 = Anub
+g 4 = and#1
+g 5 = Zobebah
+g 6 = and#2 of the clans
+g 7 = of#2 Aharhel
+g 8 = son
+g 9 = of#3 Harum
+g 1 = was the father of
+s 2 = Direct-object marker.
+t who = BSB supplies the relative subject.
+
+@ 4:9
+HE: וַיְהִ֣י יַעְבֵּ֔ץ נִכְבָּ֖ד מֵאֶחָ֑יו וְאִמּ֗וֹ קָרְאָ֨ה שְׁמ֤וֹ יַעְבֵּץ֙ לֵאמֹ֔ר כִּ֥י יָלַ֖דְתִּי בְּעֹֽצֶב׃
+TOK: 0:וַיְהִ֣י 1:יַעְבֵּ֔ץ 2:נִכְבָּ֖ד 3:מֵאֶחָ֑יו 4:וְאִמּ֗וֹ 5:קָרְאָ֨ה 6:שְׁמ֤וֹ 7:יַעְבֵּץ֙ 8:לֵאמֹ֔ר 9:כִּ֥י 10:יָלַ֖דְתִּי 11:בְּעֹֽצֶב׃
+EN: Now Jabez#0 was more honorable than his brothers. His mother had named him#0 Jabez#1, saying, “Because I bore him#1 in pain.”
+g 0 = Now + was
+g 1 = Jabez#0
+g 2 = more honorable
+g 3 = than his brothers
+g 4 = His mother
+g 7 = Jabez#1
+g 8 = saying
+g 9 = Because
+g 10 = I bore
+g 11 = in pain
+g 5 = had named
+g 6 = him#0
+t him#1 = BSB supplies the object of bore.
+
+@ 4:10
+HE: וַיִּקְרָ֣א יַ֠עְבֵּץ לֵאלֹהֵ֨י יִשְׂרָאֵ֜ל לֵאמֹ֗ר אִם־בָּרֵ֨ךְ תְּבָרֲכֵ֜נִי וְהִרְבִּ֤יתָ אֶת־גְּבוּלִי֙ וְהָיְתָ֤ה יָדְךָ֙ עִמִּ֔י וְעָשִׂ֥יתָ מֵּרָעָ֖ה לְבִלְתִּ֣י עָצְבִּ֑י וַיָּבֵ֥א אֱלֹהִ֖ים אֵ֥ת אֲשֶׁר־שָׁאָֽל׃
+TOK: 0:וַיִּקְרָ֣א 1:יַ֠עְבֵּץ 2:לֵאלֹהֵ֨י 3:יִשְׂרָאֵ֜ל 4:לֵאמֹ֗ר 5:אִם־ 6:בָּרֵ֨ךְ 7:תְּבָרֲכֵ֜נִי 8:וְהִרְבִּ֤יתָ 9:אֶת־ 10:גְּבוּלִי֙ 11:וְהָיְתָ֤ה 12:יָדְךָ֙ 13:עִמִּ֔י 14:וְעָשִׂ֥יתָ 15:מֵּרָעָ֖ה 16:לְבִלְתִּ֣י 17:עָצְבִּ֑י 18:וַיָּבֵ֥א 19:אֱלֹהִ֖ים 20:אֵ֥ת 21:אֲשֶׁר־ 22:שָׁאָֽל׃
+EN: And#0 Jabez#0 called out to the#0 God#0 of#0 Israel, “If only You would bless me#0 and#0 enlarge my territory! May Your hand be#0 with me#1 and#1 keep me#2 from#0 harm, so that I will be#1 free from#1 pain.”   And#1 God#1 granted the#1 request of#1 Jabez#1.
+g 0 = And#0 + called out
+g 1 = Jabez#0
+g 2 = to the God
+g 3 = of#0 Israel
+g 5 = If only
+g 6 7 = You would bless me
+g 8 = and#0 enlarge
+g 10 = my territory
+g 13 = with me
+g 14 = and#1 keep me
+g 15 = from#0 harm
+g 16 = so that I will be free
+g 17 = from#1 pain
+g 18 = And#1 + granted
+g 19 = God#1
+g 22 = the#1 request
+g 11 = May + be#0
+g 12 = Your hand
+s 4 = The speech formula is implicit before the prayer.
+s 9 20 = Direct-object markers.
+s 21 = The relative particle is recast in the request noun.
+t of#1 Jabez = BSB names the petitioner from context.
+
+@ 4:11
+HE: וּכְל֥וּב אֲחִֽי־שׁוּחָ֖ה הוֹלִ֣יד אֶת־מְחִ֑יר ה֖וּא אֲבִ֥י אֶשְׁתּֽוֹן׃
+TOK: 0:וּכְל֥וּב 1:אֲחִֽי־ 2:שׁוּחָ֖ה 3:הוֹלִ֣יד 4:אֶת־ 5:מְחִ֑יר 6:ה֖וּא 7:אֲבִ֥י 8:אֶשְׁתּֽוֹן׃
+EN: Chelub the#0 brother of#0 Shuhah was#0 the#1 father#0 of#1 Mehir, who was#1 the#2 father#1 of#2 Eshton.
+g 0 = Chelub
+g 1 = the#0 brother
+g 2 = of#0 Shuhah
+g 3 = was#0 the father of
+g 5 = Mehir
+g 6 = who
+g 7 = the#2 father
+g 8 = of#2 Eshton
+s 4 = Direct-object marker.
+t was#1 = BSB supplies the copula.
+
+@ 4:12
+HE: וְאֶשְׁתּ֗וֹן הוֹלִ֞יד אֶת־בֵּ֤ית רָפָא֙ וְאֶת־פָּסֵ֔חַ וְאֶת־תְּחִנָּ֖ה אֲבִ֣י עִ֣יר נָחָ֑שׁ אֵ֖לֶּה אַנְשֵׁ֥י רֵכָֽה׃
+TOK: 0:וְאֶשְׁתּ֗וֹן 1:הוֹלִ֞יד 2:אֶת־ 3:בֵּ֤ית 4:רָפָא֙ 5:וְאֶת־ 6:פָּסֵ֔חַ 7:וְאֶת־ 8:תְּחִנָּ֖ה 9:אֲבִ֣י 10:עִ֣יר 11:נָחָ֑שׁ 12:אֵ֖לֶּה 13:אַנְשֵׁ֥י 14:רֵכָֽה׃
+EN: Eshton was the#0 father#0 of#0 Beth-rapha, of#1 Paseah, and of#2 Tehinnah the#1 father#1 of#3 Ir-nahash. These were the#2 men of#4 Recah.
+g 0 = Eshton
+g 1 = was the father of
+g 3 4 = Beth-rapha
+g 6 = of#1 Paseah
+g 7 = and
+g 8 = of#2 Tehinnah
+g 9 = the#1 father
+g 10 11 = of#3 Ir-nahash
+g 12 = These
+g 13 = the#2 men
+g 14 = of#4 Recah
+s 2 5 = Direct-object markers.
+t were = BSB supplies the copula.
+
+@ 4:13
+HE: וּבְנֵ֣י קְנַ֔ז עָתְנִיאֵ֖ל וּשְׂרָיָ֑ה וּבְנֵ֥י עָתְנִיאֵ֖ל חֲתַֽת׃
+TOK: 0:וּבְנֵ֣י 1:קְנַ֔ז 2:עָתְנִיאֵ֖ל 3:וּשְׂרָיָ֑ה 4:וּבְנֵ֥י 5:עָתְנִיאֵ֖ל 6:חֲתַֽת׃
+EN: The#0 sons#0 of#0 Kenaz:   Othniel#0 and#0 Seraiah.   The#1 sons#1 of#1 Othniel#1:   Hathath and#1 Meonothai.
+g 0 = The#0 sons
+g 1 = of#0 Kenaz
+g 2 = Othniel#0
+g 3 = and#0 Seraiah
+g 4 = The#1 sons
+g 5 = of#1 Othniel
+s 6 = The adjoining name is protected at 1chr-4-13.
+t Hathath and Meonothai = BSB follows the Greek and Vulgate addition at 1chr-4-13.
+
+@ 4:14
+HE: וּמְעוֹנֹתַ֖י הוֹלִ֣יד אֶת־עָפְרָ֑ה וּשְׂרָיָ֗ה הוֹלִ֤יד אֶת־יוֹאָב֙ אֲבִי֙ גֵּ֣יא חֲרָשִׁ֔ים כִּ֥י חֲרָשִׁ֖ים הָיֽוּ׃
+TOK: 0:וּמְעוֹנֹתַ֖י 1:הוֹלִ֣יד 2:אֶת־ 3:עָפְרָ֑ה 4:וּשְׂרָיָ֗ה 5:הוֹלִ֤יד 6:אֶת־ 7:יוֹאָב֙ 8:אֲבִי֙ 9:גֵּ֣יא 10:חֲרָשִׁ֔ים 11:כִּ֥י 12:חֲרָשִׁ֖ים 13:הָיֽוּ׃
+EN: Meonothai was#0 the#0 father#0 of#0 Ophrah, and Seraiah was#1 the#1 father#1 of#1 Joab, the#2 father#2 of#2 those living in Ge-harashim, which was#2 given this name because its people were craftsmen.
+g 0 = Meonothai
+g 1 = was#0 the father of
+g 3 = Ophrah
+g 4 = and Seraiah
+g 5 = was#1 the father of
+g 7 = Joab
+g 8 = the#2 father
+g 11 = because
+g 12 = craftsmen
+g 13 = were
+g 9 10 = in Ge-harashim
+s 2 6 = Direct-object markers.
+t of#2 those living = BSB describes the implied people of the town.
+t which was given this name = BSB explains the naming relation.
+t its people = BSB supplies the subject of were craftsmen.
+
+@ 4:15
+HE: וּבְנֵי֙ כָּלֵ֣ב בֶּן־יְפֻנֶּ֔ה עִ֥ירוּ אֵלָ֖ה וָנָ֑עַם וּבְנֵ֥י אֵלָ֖ה וּקְנַֽז׃
+TOK: 0:וּבְנֵי֙ 1:כָּלֵ֣ב 2:בֶּן־ 3:יְפֻנֶּ֔ה 4:עִ֥ירוּ 5:אֵלָ֖ה 6:וָנָ֑עַם 7:וּבְנֵ֥י 8:אֵלָ֖ה 9:וּקְנַֽז׃
+EN: The#0 sons of#0 Caleb son#0 of#1 Jephunneh:   Iru, Elah#0, and Naam.   The#1 son#1 of#2 Elah#1:   Kenaz.
+g 0 = The#0 sons
+g 1 = of#0 Caleb
+g 2 = son#0
+g 3 = of#1 Jephunneh
+g 4 = Iru
+g 5 = Elah#0
+g 6 = and Naam
+g 7 = The#1 son
+g 8 = of#2 Elah
+g 9 = Kenaz
+
+@ 4:16
+HE: וּבְנֵ֖י יְהַלֶּלְאֵ֑ל זִ֣יף וְזִיפָ֔ה תִּירְיָ֖א וַאֲשַׂרְאֵֽל׃
+TOK: 0:וּבְנֵ֖י 1:יְהַלֶּלְאֵ֑ל 2:זִ֣יף 3:וְזִיפָ֔ה 4:תִּירְיָ֖א 5:וַאֲשַׂרְאֵֽל׃
+EN: The sons of Jehallelel:   Ziph, Ziphah, Tiria, and Asarel.
+g 0 = The sons
+g 1 = of Jehallelel
+g 2 = Ziph
+g 3 = Ziphah
+g 4 = Tiria
+g 5 = and Asarel
+
+@ 4:17
+HE: וּבֶן־עֶזְרָ֔ה יֶ֥תֶר וּמֶ֖רֶד וְעֵ֣פֶר וְיָל֑וֹן וַתַּ֙הַר֙ אֶת־מִרְיָ֣ם וְאֶת־שַׁמַּ֔י וְאֶת־יִשְׁבָּ֖ח אֲבִ֥י אֶשְׁתְּמֹֽעַ׃
+TOK: 0:וּבֶן־ 1:עֶזְרָ֔ה 2:יֶ֥תֶר 3:וּמֶ֖רֶד 4:וְעֵ֣פֶר 5:וְיָל֑וֹן 6:וַתַּ֙הַר֙ 7:אֶת־ 8:מִרְיָ֣ם 9:וְאֶת־ 10:שַׁמַּ֔י 11:וְאֶת־ 12:יִשְׁבָּ֖ח 13:אֲבִ֥י 14:אֶשְׁתְּמֹֽעַ׃
+EN: The sons of Ezrah:   Jether, Mered, Epher, and Jalon.
+g 0 = The sons
+g 1 = of Ezrah
+g 2 = Jether
+g 3 = Mered
+g 4 = Epher
+g 5 = and Jalon
+s 6 7 8 9 10 11 12 13 14 = BSB prints the remainder of this birth list at the start of 4:18.
+
+@ 4:18
+HE: וְאִשְׁתּ֣וֹ הַיְהֻדִיָּ֗ה יָלְדָ֞ה אֶת־יֶ֨רֶד אֲבִ֤י גְדוֹר֙ וְאֶת־חֶ֙בֶר֙ אֲבִ֣י שׂוֹכ֔וֹ וְאֶת־יְקֽוּתִיאֵ֖ל אֲבִ֣י זָנ֑וֹחַ וְאֵ֗לֶּה בְּנֵי֙ בִּתְיָ֣ה בַת־פַּרְעֹ֔ה אֲשֶׁ֥ר לָקַ֖ח מָֽרֶד׃
+TOK: 0:וְאִשְׁתּ֣וֹ 1:הַיְהֻדִיָּ֗ה 2:יָלְדָ֞ה 3:אֶת־ 4:יֶ֨רֶד 5:אֲבִ֤י 6:גְדוֹר֙ 7:וְאֶת־ 8:חֶ֙בֶר֙ 9:אֲבִ֣י 10:שׂוֹכ֔וֹ 11:וְאֶת־ 12:יְקֽוּתִיאֵ֖ל 13:אֲבִ֣י 14:זָנ֑וֹחַ 15:וְאֵ֗לֶּה 16:בְּנֵי֙ 17:בִּתְיָ֣ה 18:בַת־ 19:פַּרְעֹ֔ה 20:אֲשֶׁ֥ר 21:לָקַ֖ח 22:מָֽרֶד׃
+EN: And Mered’s wife#0 Bithiah#0 gave#0 birth#0 to#0 Miriam, Shammai, and#0 Ishbah the#0 father#0 of#0 Eshtemoa. These were the#1 children of#1 Pharaoh’s daughter Bithiah#1.   Mered also took a Judean wife#1, who gave#1 birth#1 to#1 Jered the#2 father#1 of#2 Gedor, Heber the#3 father#2 of#3 Soco, and#1 Jekuthiel the#4 father#3 of#4 Zanoah.
+g 4 = Jered
+g 5 = the#2 father
+g 6 = of#2 Gedor
+g 8 = Heber
+g 9 = the#3 father
+g 10 = of#3 Soco
+g 11 = and#1
+g 12 = Jekuthiel
+g 13 = the#4 father
+g 14 = of#4 Zanoah
+g 15 = These
+g 16 = the#1 children
+g 17 = Bithiah#1
+g 18 = daughter
+g 19 = of#1 Pharaoh’s
+g 21 = took
+g 0 = wife#1
+g 1 = a Judean
+g 2 = gave#1 birth to
+g 22 = Mered
+s 3 7 = Direct-object markers.
+s 20 = The relative is implicit in the repositioned description of Mered's marriage.
+t And Mered’s wife Bithiah gave birth to Miriam, Shammai, and Ishbah the father of Eshtemoa = BSB prints the birth and names from Hebrew 4:17 here and names the mother from context.
+t who = BSB supplies the relative subject.
+t also = BSB supplies the additive.
+t were = BSB supplies the copula.
+
+@ 4:19
+HE: וּבְנֵי֙ אֵ֣שֶׁת הֽוֹדִיָּ֔ה אֲח֣וֹת נַ֔חַם אֲבִ֥י קְעִילָ֖ה הַגַּרְמִ֑י וְאֶשְׁתְּמֹ֖עַ הַמַּעֲכָתִֽי׃
+TOK: 0:וּבְנֵי֙ 1:אֵ֣שֶׁת 2:הֽוֹדִיָּ֔ה 3:אֲח֣וֹת 4:נַ֔חַם 5:אֲבִ֥י 6:קְעִילָ֖ה 7:הַגַּרְמִ֑י 8:וְאֶשְׁתְּמֹ֖עַ 9:הַמַּעֲכָתִֽי׃
+EN: The sons of#0 Hodiah’s wife, the#0 sister of#1 Naham, were the#1 fathers of#2 Keilah the#2 Garmite and of#3 Eshtemoa the#3 Maacathite.
+g 0 = The sons
+g 1 = wife
+g 2 = of#0 Hodiah’s
+g 3 = the#0 sister
+g 4 = of#1 Naham
+g 5 = the#1 fathers
+g 6 = of#2 Keilah
+g 7 = the#2 Garmite
+g 8 = and of Eshtemoa
+g 9 = the#3 Maacathite
+t were = BSB supplies the copula.
+
+@ 4:20
+HE: וּבְנֵ֣י שִׁימ֔וֹן אַמְנ֣וֹן וְרִנָּ֔ה בֶּן־חָנָ֖ן ותולון וּבְנֵ֣י יִשְׁעִ֔י זוֹחֵ֖ת וּבֶן־זוֹחֵֽת׃
+TOK: 0:וּבְנֵ֣י 1:שִׁימ֔וֹן 2:אַמְנ֣וֹן 3:וְרִנָּ֔ה 4:בֶּן־ 5:חָנָ֖ן 6:ותולון 7:וּבְנֵ֣י 8:יִשְׁעִ֔י 9:זוֹחֵ֖ת 10:וּבֶן־ 11:זוֹחֵֽת׃
+EN: The#0 sons of#0 Shimon:   Amnon, Rinnah, Ben#0-hanan, and#0 Tilon.   The#1 descendants of#1 Ishi:   Zoheth and#1 Ben#1-zoheth.
+g 0 = The#0 sons
+g 1 = of#0 Shimon
+g 2 = Amnon
+g 3 = Rinnah
+g 4 5 = Ben#0-hanan
+g 6 = and#0 Tilon
+g 7 = The#1 descendants
+g 8 = of#1 Ishi
+g 9 = Zoheth
+g 10 11 = and#1 Ben-zoheth
+
+@ 4:21
+HE: בְּנֵי֙ שֵׁלָ֣ה בֶן־יְהוּדָ֔ה עֵ֚ר אֲבִ֣י לֵכָ֔ה וְלַעְדָּ֖ה אֲבִ֣י מָרֵשָׁ֑ה וּמִשְׁפְּח֛וֹת בֵּית־עֲבֹדַ֥ת הַבֻּ֖ץ לְבֵ֥ית אַשְׁבֵּֽעַ׃
+TOK: 0:בְּנֵי֙ 1:שֵׁלָ֣ה 2:בֶן־ 3:יְהוּדָ֔ה 4:עֵ֚ר 5:אֲבִ֣י 6:לֵכָ֔ה 7:וְלַעְדָּ֖ה 8:אֲבִ֣י 9:מָרֵשָׁ֑ה 10:וּמִשְׁפְּח֛וֹת 11:בֵּית־ 12:עֲבֹדַ֥ת 13:הַבֻּ֖ץ 14:לְבֵ֥ית 15:אַשְׁבֵּֽעַ׃
+EN: The sons of#0 Shelah son of#1 Judah:
+g 0 = The sons
+g 1 = of#0 Shelah
+g 2 = son
+g 3 = of#1 Judah
+s 4 5 6 7 8 9 10 11 12 13 14 15 = BSB prints these genealogy entries at the start of 4:22.
+
+@ 4:22
+HE: וְיוֹקִ֞ים וְאַנְשֵׁ֣י כֹזֵבָ֗א וְיוֹאָ֧שׁ וְשָׂרָ֛ף אֲשֶׁר־בָּעֲל֥וּ לְמוֹאָ֖ב וְיָשֻׁ֣בִי לָ֑חֶם וְהַדְּבָרִ֖ים עַתִּיקִֽים׃
+TOK: 0:וְיוֹקִ֞ים 1:וְאַנְשֵׁ֣י 2:כֹזֵבָ֗א 3:וְיוֹאָ֧שׁ 4:וְשָׂרָ֛ף 5:אֲשֶׁר־ 6:בָּעֲל֥וּ 7:לְמוֹאָ֖ב 8:וְיָשֻׁ֣בִי 9:לָ֑חֶם 10:וְהַדְּבָרִ֖ים 11:עַתִּיקִֽים׃
+EN: Er the#0 father#0 of#0 Lecah, Laadah the#1 father#1 of#1 Mareshah and#0 the#2 clans of#2 the#3 linen workers at Beth-ashbea, Jokim, the#4 men of#3 Cozeba, and#1 Joash and#2 Saraph, who ruled in Moab and#3 Jashubi-lehem. (These names are from ancient records.)
+g 0 = Jokim
+g 1 = the#4 men
+g 2 = of#3 Cozeba
+g 3 = and#1 Joash
+g 4 = and#2 Saraph
+g 5 = who
+g 6 = ruled
+g 7 = in Moab
+g 8 9 = and#3 Jashubi-lehem
+g 10 = records
+g 11 = ancient
+t Er the father of Lecah, Laadah the father of Mareshah and the clans of the linen workers at Beth-ashbea = These entries are printed in Hebrew verse 4:21.
+t These names = BSB specifies the subject of the information.
+t are from = BSB supplies the predicate for the ancient records.
+
+@ 4:23
+HE: הֵ֚מָּה הַיּ֣וֹצְרִ֔ים וְיֹשְׁבֵ֥י נְטָעִ֖ים וּגְדֵרָ֑ה עִם־הַמֶּ֥לֶךְ בִּמְלַאכְתּ֖וֹ יָ֥שְׁבוּ שָֽׁם׃
+TOK: 0:הֵ֚מָּה 1:הַיּ֣וֹצְרִ֔ים 2:וְיֹשְׁבֵ֥י 3:נְטָעִ֖ים 4:וּגְדֵרָ֑ה 5:עִם־ 6:הַמֶּ֥לֶךְ 7:בִּמְלַאכְתּ֖וֹ 8:יָ֥שְׁבוּ 9:שָֽׁם׃
+EN: These were the#0 potters who lived#0 at Netaim and Gederah. They lived#1 there in the#1 service of the#2 king.
+g 0 = These
+g 1 = the#0 potters
+g 4 = and Gederah
+g 8 = They lived
+g 9 = there
+g 2 = lived#0 at
+g 3 = Netaim
+g 5 = of
+g 6 = the#2 king
+g 7 = in the service
+t who = BSB supplies the relative particle.
+t were = BSB supplies the copula.
+
+@ 4:24
+HE: בְּנֵ֖י שִׁמְע֑וֹן נְמוּאֵ֣ל וְיָמִ֔ין יָרִ֖יב זֶ֥רַח שָׁאֽוּל׃
+TOK: 0:בְּנֵ֖י 1:שִׁמְע֑וֹן 2:נְמוּאֵ֣ל 3:וְיָמִ֔ין 4:יָרִ֖יב 5:זֶ֥רַח 6:שָׁאֽוּל׃
+EN: The descendants of Simeon:  Nemuel, Jamin, Jarib, Zerah, and Shaul.
+g 0 = The descendants
+g 1 = of Simeon
+g 2 = Nemuel
+g 3 = Jamin
+g 4 = Jarib
+g 5 = Zerah
+g 6 = Shaul
+t and = BSB closes the list with a conjunction.
+
+@ 4:25
+HE: שַׁלֻּ֥ם בְּנ֛וֹ מִבְשָׂ֥ם בְּנ֖וֹ מִשְׁמָ֥ע בְּנֽוֹ׃
+TOK: 0:שַׁלֻּ֥ם 1:בְּנ֛וֹ 2:מִבְשָׂ֥ם 3:בְּנ֖וֹ 4:מִשְׁמָ֥ע 5:בְּנֽוֹ׃
+EN: The sons of Shaul:   Shallum, Mibsam, and Mishma.
+g 0 = Shallum
+g 2 = Mibsam
+g 1 = The sons
+g 4 = Mishma
+s 3 5 = BSB leaves the subsequent father-son connections implicit in its list.
+t of Shaul = BSB names the ancestor from the preceding verse.
+t and = BSB closes the list with a conjunction.
+
+@ 4:26
+HE: וּבְנֵ֖י מִשְׁמָ֑ע חַמּוּאֵ֥ל בְּנ֛וֹ זַכּ֥וּר בְּנ֖וֹ שִׁמְעִ֥י בְנֽוֹ׃
+TOK: 0:וּבְנֵ֖י 1:מִשְׁמָ֑ע 2:חַמּוּאֵ֥ל 3:בְּנ֛וֹ 4:זַכּ֥וּר 5:בְּנ֖וֹ 6:שִׁמְעִ֥י 7:בְנֽוֹ׃
+EN: The sons of Mishma:   Hammuel, Zaccur, and Shimei.
+g 0 = The sons
+g 1 = of Mishma
+g 2 = Hammuel
+g 4 = Zaccur
+g 6 = Shimei
+s 3 5 7 = BSB leaves the individual father-son connections implicit in its list.
+t and = BSB closes the list with a conjunction.
+
+@ 4:27
+HE: וּלְשִׁמְעִ֞י בָּנִ֨ים שִׁשָּׁ֤ה עָשָׂר֙ וּבָנ֣וֹת שֵׁ֔שׁ וּלְאֶחָ֕יו אֵ֖ין בָּנִ֣ים רַבִּ֑ים וְכֹל֙ מִשְׁפַּחְתָּ֔ם לֹ֥א הִרְבּ֖וּ עַד־בְּנֵ֥י יְהוּדָֽה׃
+TOK: 0:וּלְשִׁמְעִ֞י 1:בָּנִ֨ים 2:שִׁשָּׁ֤ה 3:עָשָׂר֙ 4:וּבָנ֣וֹת 5:שֵׁ֔שׁ 6:וּלְאֶחָ֕יו 7:אֵ֖ין 8:בָּנִ֣ים 9:רַבִּ֑ים 10:וְכֹל֙ 11:מִשְׁפַּחְתָּ֔ם 12:לֹ֥א 13:הִרְבּ֖וּ 14:עַד־ 15:בְּנֵ֥י 16:יְהוּדָֽה׃
+EN: Shimei had sixteen sons#0 and six daughters, but his brothers did#0 not#0 have many children, so their whole clan did#1 not#1 become as#0 numerous as#1 the sons#1 of Judah.
+g 1 = sons#0
+g 4 = and + daughters
+g 5 = six
+g 6 = but his brothers
+g 8 = children
+g 10 = so + whole
+g 11 = their + clan
+g 14 = as#1
+g 15 = the sons
+g 16 = of Judah
+g 0 = Shimei + had
+g 2 3 = sixteen
+g 7 = did#0 not have
+g 9 = many
+g 12 = not#1
+g 13 = did#1 + become as numerous
+
+@ 4:28
+HE: וַיֵּֽשְׁב֛וּ בִּבְאֵֽר־שֶׁ֥בַע וּמוֹלָדָ֖ה וַחֲצַ֥ר שׁוּעָֽל׃
+TOK: 0:וַיֵּֽשְׁב֛וּ 1:בִּבְאֵֽר־ 2:שֶׁ֥בַע 3:וּמוֹלָדָ֖ה 4:וַחֲצַ֥ר 5:שׁוּעָֽל׃
+EN: They lived in Beersheba, Moladah, Hazar-shual,
+g 0 = They lived
+g 1 2 = in Beersheba
+g 3 = Moladah
+g 4 5 = Hazar-shual
+
+@ 4:29
+HE: וּבְבִלְהָ֥ה וּבְעֶ֖צֶם וּבְתוֹלָֽד׃
+TOK: 0:וּבְבִלְהָ֥ה 1:וּבְעֶ֖צֶם 2:וּבְתוֹלָֽד׃
+EN: Bilhah, Ezem, Tolad,
+g 0 = Bilhah
+g 1 = Ezem
+g 2 = Tolad
+
+@ 4:30
+HE: וּבִבְתוּאֵ֥ל וּבְחָרְמָ֖ה וּבְצִֽיקְלָֽג׃
+TOK: 0:וּבִבְתוּאֵ֥ל 1:וּבְחָרְמָ֖ה 2:וּבְצִֽיקְלָֽג׃
+EN: Bethuel, Hormah, Ziklag,
+g 0 = Bethuel
+g 1 = Hormah
+g 2 = Ziklag
+
+@ 4:31
+HE: וּבְבֵ֤ית מַרְכָּבוֹת֙ וּבַחֲצַ֣ר סוּסִ֔ים וּבְבֵ֥ית בִּרְאִ֖י וּֽבְשַׁעֲרָ֑יִם אֵ֥לֶּה עָרֵיהֶ֖ם עַד־מְלֹ֥ךְ דָּוִֽיד׃
+TOK: 0:וּבְבֵ֤ית 1:מַרְכָּבוֹת֙ 2:וּבַחֲצַ֣ר 3:סוּסִ֔ים 4:וּבְבֵ֥ית 5:בִּרְאִ֖י 6:וּֽבְשַׁעֲרָ֑יִם 7:אֵ֥לֶּה 8:עָרֵיהֶ֖ם 9:עַד־ 10:מְלֹ֥ךְ 11:דָּוִֽיד׃
+EN: Beth#0-marcaboth, Hazar-susim, Beth#1-biri, and Shaaraim. These were their cities until the reign of David.
+g 0 1 = Beth#0-marcaboth
+g 2 3 = Hazar-susim
+g 4 5 = Beth#1-biri
+g 6 = and Shaaraim
+g 7 = These
+g 8 = their cities
+g 9 = until
+g 10 = the reign
+g 11 = of David
+t were = BSB supplies the copula.
+
+@ 4:32
+HE: וְחַצְרֵיהֶם֙ עֵיטָ֣ם וָעַ֔יִן רִמּ֥וֹן וְתֹ֖כֶן וְעָשָׁ֑ן עָרִ֖ים חָמֵֽשׁ׃
+TOK: 0:וְחַצְרֵיהֶם֙ 1:עֵיטָ֣ם 2:וָעַ֔יִן 3:רִמּ֥וֹן 4:וְתֹ֖כֶן 5:וְעָשָׁ֑ן 6:עָרִ֖ים 7:חָמֵֽשׁ׃
+EN: And their villages were Etam, Ain, Rimmon, Tochen, and Ashan—five towns—
+g 0 = And their villages
+g 1 = Etam
+g 2 = Ain
+g 3 = Rimmon
+g 4 = Tochen
+g 5 = and Ashan
+g 6 = towns
+g 7 = five
+t were = BSB supplies the copula.
+
+@ 4:33
+HE: וְכָל־חַצְרֵיהֶ֗ם אֲשֶׁ֧ר סְבִיב֛וֹת הֶעָרִ֥ים הָאֵ֖לֶּה עַד־בָּ֑עַל זֹ֚את מוֹשְׁבֹתָ֔ם וְהִתְיַחְשָׂ֖ם לָהֶֽם׃
+TOK: 0:וְכָל־ 1:חַצְרֵיהֶ֗ם 2:אֲשֶׁ֧ר 3:סְבִיב֛וֹת 4:הֶעָרִ֥ים 5:הָאֵ֖לֶּה 6:עַד־ 7:בָּ֑עַל 8:זֹ֚את 9:מוֹשְׁבֹתָ֔ם 10:וְהִתְיַחְשָׂ֖ם 11:לָהֶֽם׃
+EN: and#0 all their#0 surrounding villages as#0 far as#1 Baal. These were their#1 settlements, and#1 they kept a genealogical record:
+g 0 = and#0 all
+g 8 = These
+g 10 = and#1 they kept a genealogical record
+g 1 = their#0 + villages
+g 3 = surrounding
+g 6 = as far as
+g 7 = Baal
+g 9 = their#1 settlements
+s 2 = The relative is implicit in surrounding.
+s 4 5 = The named towns are implicit in the location description.
+s 11 = The beneficiary is implicit in keeping their genealogy.
+t were = BSB supplies the copula.
+
+@ 4:34
+HE: וּמְשׁוֹבָ֣ב וְיַמְלֵ֔ךְ וְיוֹשָׁ֖ה בֶּן־אֲמַצְיָֽה׃
+TOK: 0:וּמְשׁוֹבָ֣ב 1:וְיַמְלֵ֔ךְ 2:וְיוֹשָׁ֖ה 3:בֶּן־ 4:אֲמַצְיָֽה׃
+EN: Meshobab, Jamlech, Joshah son of Amaziah,
+g 0 = Meshobab
+g 1 = Jamlech
+g 2 = Joshah
+g 3 = son
+g 4 = of Amaziah
+
+@ 4:35
+HE: וְיוֹאֵ֑ל וְיֵהוּא֙ בֶּן־י֣וֹשִׁבְיָ֔ה בֶּן־שְׂרָיָ֖ה בֶּן־עֲשִׂיאֵֽל׃
+TOK: 0:וְיוֹאֵ֑ל 1:וְיֵהוּא֙ 2:בֶּן־ 3:י֣וֹשִׁבְיָ֔ה 4:בֶּן־ 5:שְׂרָיָ֖ה 6:בֶּן־ 7:עֲשִׂיאֵֽל׃
+EN: Joel, Jehu son#0 of#0 Joshibiah (son#1 of#1 Seraiah, son#2 of#2 Asiel),
+g 0 = Joel
+g 1 = Jehu
+g 2 = son#0
+g 3 = of#0 Joshibiah
+g 4 = son#1
+g 5 = of#1 Seraiah
+g 6 = son#2
+g 7 = of#2 Asiel
+
+@ 4:36
+HE: וְאֶלְיוֹעֵינַ֡י וְֽיַעֲקֹ֡בָה וִ֠ישׁוֹחָיָה וַעֲשָׂיָ֧ה וַעֲדִיאֵ֛ל וִישִׂימִאֵ֖ל וּבְנָיָֽה׃
+TOK: 0:וְאֶלְיוֹעֵינַ֡י 1:וְֽיַעֲקֹ֡בָה 2:וִ֠ישׁוֹחָיָה 3:וַעֲשָׂיָ֧ה 4:וַעֲדִיאֵ֛ל 5:וִישִׂימִאֵ֖ל 6:וּבְנָיָֽה׃
+EN: Elioenai, Jaakobah, Jeshohaiah, Asaiah, Adiel, Jesimiel, Benaiah,
+g 0 = Elioenai
+g 1 = Jaakobah
+g 2 = Jeshohaiah
+g 3 = Asaiah
+g 4 = Adiel
+g 5 = Jesimiel
+g 6 = Benaiah
+
+@ 4:37
+HE: וְזִיזָ֨א בֶן־שִׁפְעִ֧י בֶן־אַלּ֛וֹן בֶּן־יְדָיָ֥ה בֶן־שִׁמְרִ֖י בֶּן־שְׁמַֽעְיָֽה׃
+TOK: 0:וְזִיזָ֨א 1:בֶן־ 2:שִׁפְעִ֧י 3:בֶן־ 4:אַלּ֛וֹן 5:בֶּן־ 6:יְדָיָ֥ה 7:בֶן־ 8:שִׁמְרִ֖י 9:בֶּן־ 10:שְׁמַֽעְיָֽה׃
+EN: and Ziza son#0 of#0 Shiphi (son#1 of#1 Allon, son#2 of#2 Jedaiah, son#3 of#3 Shimri, son#4 of#4 Shemaiah).
+g 0 = and Ziza
+g 1 = son#0
+g 2 = of#0 Shiphi
+g 3 = son#1
+g 4 = of#1 Allon
+g 5 = son#2
+g 6 = of#2 Jedaiah
+g 7 = son#3
+g 8 = of#3 Shimri
+g 9 = son#4
+g 10 = of#4 Shemaiah
+
+@ 4:38
+HE: אֵ֚לֶּה הַבָּאִ֣ים בְּשֵׁמ֔וֹת נְשִׂיאִ֖ים בְּמִשְׁפְּחוֹתָ֑ם וּבֵית֙ אֲב֣וֹתֵיהֶ֔ם פָּרְצ֖וּ לָרֽוֹב׃
+TOK: 0:אֵ֚לֶּה 1:הַבָּאִ֣ים 2:בְּשֵׁמ֔וֹת 3:נְשִׂיאִ֖ים 4:בְּמִשְׁפְּחוֹתָ֑ם 5:וּבֵית֙ 6:אֲב֣וֹתֵיהֶ֔ם 7:פָּרְצ֖וּ 8:לָרֽוֹב׃
+EN: These men listed by name were the leaders of their clans. Their families increased greatly,
+g 1 = listed
+g 2 = by name
+g 3 = the leaders
+g 4 = of their clans
+g 7 = increased
+g 8 = greatly
+g 0 = These
+g 5 6 = Their families
+t men = BSB supplies the noun modified by listed.
+t were = BSB supplies the copula.
+
+@ 4:39
+HE: וַיֵּלְכוּ֙ לִמְב֣וֹא גְדֹ֔ר עַ֖ד לְמִזְרַ֣ח הַגָּ֑יְא לְבַקֵּ֥שׁ מִרְעֶ֖ה לְצֹאנָֽם׃
+TOK: 0:וַיֵּלְכוּ֙ 1:לִמְב֣וֹא 2:גְדֹ֔ר 3:עַ֖ד 4:לְמִזְרַ֣ח 5:הַגָּ֑יְא 6:לְבַקֵּ֥שׁ 7:מִרְעֶ֖ה 8:לְצֹאנָֽם׃
+EN: and they journeyed to#0 the#0 entrance of#0 Gedor, to#1 the#1 east side of#1 the#2 valley, in search of#2 pasture for their flocks.
+g 0 = and they journeyed
+g 1 = to#0 the entrance
+g 2 = of#0 Gedor
+g 5 = of#1 the valley
+g 6 = in search of
+g 7 = pasture
+g 8 = for their flocks
+g 3 = to#1
+g 4 = the#1 east side
+
+@ 4:40
+HE: וַֽיִּמְצְא֤וּ מִרְעֶה֙ שָׁמֵ֣ן וָט֔וֹב וְהָאָ֙רֶץ֙ רַחֲבַ֣ת יָדַ֔יִם וְשֹׁקֶ֖טֶת וּשְׁלֵוָ֑ה כִּ֣י מִן־חָ֔ם הַיֹּשְׁבִ֥ים שָׁ֖ם לְפָנִֽים׃
+TOK: 0:וַֽיִּמְצְא֤וּ 1:מִרְעֶה֙ 2:שָׁמֵ֣ן 3:וָט֔וֹב 4:וְהָאָ֙רֶץ֙ 5:רַחֲבַ֣ת 6:יָדַ֔יִם 7:וְשֹׁקֶ֖טֶת 8:וּשְׁלֵוָ֑ה 9:כִּ֣י 10:מִן־ 11:חָ֔ם 12:הַיֹּשְׁבִ֥ים 13:שָׁ֖ם 14:לְפָנִֽים׃
+EN: There they found rich, good pasture, and#0 the land was spacious, peaceful, and#1 quiet; for some Hamites had lived there formerly.
+g 1 = pasture
+g 2 = rich
+g 3 = good
+g 4 = and#0 the land
+g 7 = peaceful
+g 8 = and#1 quiet
+g 9 = for
+g 10 = some
+g 11 = Hamites
+g 12 = had lived
+g 13 = there
+g 14 = formerly
+g 0 = they found
+g 5 6 = spacious
+t There = BSB supplies the location from context.
+t was = BSB supplies the copula.
+
+@ 4:41
+HE: וַיָּבֹ֡אוּ אֵלֶּה֩ הַכְּתוּבִ֨ים בְּשֵׁמ֜וֹת בִּימֵ֣י׀ יְחִזְקִיָּ֣הוּ מֶֽלֶךְ־יְהוּדָ֗ה וַיַּכּ֨וּ אֶת־אָהֳלֵיהֶ֜ם וְאֶת־המעינים אֲשֶׁ֤ר נִמְצְאוּ־שָׁ֙מָּה֙ וַיַּחֲרִימֻם֙ עַד־הַיּ֣וֹם הַזֶּ֔ה וַיֵּשְׁב֖וּ תַּחְתֵּיהֶ֑ם כִּֽי־מִרְעֶ֥ה לְצֹאנָ֖ם שָֽׁם׃
+TOK: 0:וַיָּבֹ֡אוּ 1:אֵלֶּה֩ 2:הַכְּתוּבִ֨ים 3:בְּשֵׁמ֜וֹת 4:בִּימֵ֣י׀ 5:יְחִזְקִיָּ֣הוּ 6:מֶֽלֶךְ־ 7:יְהוּדָ֗ה 8:וַיַּכּ֨וּ 9:אֶת־ 10:אָהֳלֵיהֶ֜ם 11:וְאֶת־ 12:המעינים 13:אֲשֶׁ֤ר 14:נִמְצְאוּ־ 15:שָׁ֙מָּה֙ 16:וַיַּחֲרִימֻם֙ 17:עַד־ 18:הַיּ֣וֹם 19:הַזֶּ֔ה 20:וַיֵּשְׁב֖וּ 21:תַּחְתֵּיהֶ֑ם 22:כִּֽי־ 23:מִרְעֶ֥ה 24:לְצֹאנָ֖ם 25:שָֽׁם׃
+EN: These who were noted by name came in#0 the#0 days of#0 Hezekiah king of#1 Judah. They attacked the#1 Hamites and Meunites there#0 in#1 their#0 dwellings, devoting them to#0 destruction even to#1 this day. Then they settled in#2 their#1 place, because there#1 was pasture for their#2 flocks.
+g 0 = came
+g 1 = These
+g 2 = who were noted
+g 3 = by name
+g 4 = in#0 the days
+g 5 = of#0 Hezekiah
+g 6 = king of
+g 7 = Judah
+g 8 = They attacked
+g 10 = in#1 their dwellings
+g 16 = devoting them to destruction
+g 17 = even to
+g 18 = day
+g 19 = this
+g 20 = Then they settled
+g 21 = in#2 their place
+g 22 = because
+g 24 = for their flocks
+g 11 = and
+g 12 = Meunites
+g 15 = there#0
+g 23 = pasture
+g 25 = there#1
+s 9 = Direct-object marker.
+s 13 14 = The relative clause is implicit in the statement of the Meunites' location.
+t the#1 Hamites = BSB identifies the occupants from the preceding verse.
+t was = BSB supplies the copula.
+
+@ 4:42
+HE: וּמֵהֶ֣ם׀ מִן־בְּנֵ֣י שִׁמְע֗וֹן הָלְכוּ֙ לְהַ֣ר שֵׂעִ֔יר אֲנָשִׁ֖ים חֲמֵ֣שׁ מֵא֑וֹת וּפְלַטְיָ֡ה וּ֠נְעַרְיָה וּרְפָיָ֧ה וְעֻזִּיאֵ֛ל בְּנֵ֥י יִשְׁעִ֖י בְּרֹאשָֽׁם׃
+TOK: 0:וּמֵהֶ֣ם׀ 1:מִן־ 2:בְּנֵ֣י 3:שִׁמְע֗וֹן 4:הָלְכוּ֙ 5:לְהַ֣ר 6:שֵׂעִ֔יר 7:אֲנָשִׁ֖ים 8:חֲמֵ֣שׁ 9:מֵא֑וֹת 10:וּפְלַטְיָ֡ה 11:וּ֠נְעַרְיָה 12:וּרְפָיָ֧ה 13:וְעֻזִּיאֵ֛ל 14:בְּנֵ֥י 15:יִשְׁעִ֖י 16:בְּרֹאשָֽׁם׃
+EN: And five hundred of#0 these Simeonites led by Pelatiah, Neariah, Rephaiah, and Uzziel, the sons of#1 Ishi, went to Mount Seir
+g 4 = went
+g 5 = to Mount
+g 6 = Seir
+g 10 = Pelatiah
+g 11 = Neariah
+g 12 = Rephaiah
+g 13 = and Uzziel
+g 14 = the sons
+g 15 = of#1 Ishi
+g 16 = led by
+g 0 = And + of#0 these
+g 2 3 = Simeonites
+g 8 9 = five hundred
+s 1 = The second preposition is implicit in the apposition.
+s 7 = BSB leaves the counted unit implicit in the identification of the group.
+
+@ 4:43
+HE: וַיַּכּ֕וּ אֶת־שְׁאֵרִ֥ית הַפְּלֵטָ֖ה לַעֲמָלֵ֑ק וַיֵּ֣שְׁבוּ שָׁ֔ם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיַּכּ֕וּ 1:אֶת־ 2:שְׁאֵרִ֥ית 3:הַפְּלֵטָ֖ה 4:לַעֲמָלֵ֑ק 5:וַיֵּ֣שְׁבוּ 6:שָׁ֔ם 7:עַ֖ד 8:הַיּ֥וֹם 9:הַזֶּֽה׃
+EN: and struck down the#0 remnant of the#1 Amalekites who had escaped. And they have lived there to this day.
+g 0 = and struck down
+g 2 = the#0 remnant
+g 3 = who had escaped
+g 4 = of the Amalekites
+g 5 = And they have lived
+g 6 = there
+g 7 = to
+g 8 = day
+g 9 = this
+s 1 = Direct-object marker.

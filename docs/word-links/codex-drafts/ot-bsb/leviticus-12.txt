@@ -1,0 +1,172 @@
+# Old Testament BSB review: Leviticus 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = “Saying” is implicit in the speech introduction.
+
+@ 12:2
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ לֵאמֹ֔ר אִשָּׁה֙ כִּ֣י תַזְרִ֔יעַ וְיָלְדָ֖ה זָכָ֑ר וְטָֽמְאָה֙ שִׁבְעַ֣ת יָמִ֔ים כִּימֵ֛י נִדַּ֥ת דְּוֺתָ֖הּ תִּטְמָֽא׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:לֵאמֹ֔ר 5:אִשָּׁה֙ 6:כִּ֣י 7:תַזְרִ֔יעַ 8:וְיָלְדָ֖ה 9:זָכָ֑ר 10:וְטָֽמְאָה֙ 11:שִׁבְעַ֣ת 12:יָמִ֔ים 13:כִּימֵ֛י 14:נִדַּ֥ת 15:דְּוֺתָ֖הּ 16:תִּטְמָֽא׃
+EN: “Say to#0 the#0 Israelites, ‘A woman who becomes pregnant and gives birth to#1 a son will be unclean for seven days#0, as she is during the#1 days#1 of her menstruation.
+g 0 = Say
+g 1 = to#0
+g 2 3 = the#0 Israelites
+s 4 = “Saying” is implicit in the instruction to speak.
+g 5 = A woman
+g 6 = who
+g 7 = becomes pregnant
+g 8 = and gives birth to
+g 9 = a son
+g 10 = will be unclean
+g 11 = for seven
+g 12 = days#0
+g 13 = as + during the days
+g 14 15 = of her menstruation
+g 16 = she is // BSB leaves “unclean” implicit after rendering the first occurrence of the verb.
+
+@ 12:3
+HE: וּבַיּ֖וֹם הַשְּׁמִינִ֑י יִמּ֖וֹל בְּשַׂ֥ר עָרְלָתֽוֹ׃
+TOK: 0:וּבַיּ֖וֹם 1:הַשְּׁמִינִ֑י 2:יִמּ֖וֹל 3:בְּשַׂ֥ר 4:עָרְלָתֽוֹ׃
+EN: And on the#0 eighth day the#1 flesh of the#2 boy’s foreskin is to be circumcised.
+g 0 = And on + day
+g 1 = the#0 eighth
+g 2 = is to be circumcised
+g 3 = the#1 flesh
+g 4 = of the boy’s foreskin // BSB identifies the referent of the Hebrew possessive suffix.
+
+@ 12:4
+HE: וּשְׁלֹשִׁ֥ים יוֹם֙ וּשְׁלֹ֣שֶׁת יָמִ֔ים תֵּשֵׁ֖ב בִּדְמֵ֣י טָהֳרָ֑ה בְּכָל־קֹ֣דֶשׁ לֹֽא־תִגָּ֗ע וְאֶל־הַמִּקְדָּשׁ֙ לֹ֣א תָבֹ֔א עַד־מְלֹ֖את יְמֵ֥י טָהֳרָֽהּ׃
+TOK: 0:וּשְׁלֹשִׁ֥ים 1:יוֹם֙ 2:וּשְׁלֹ֣שֶׁת 3:יָמִ֔ים 4:תֵּשֵׁ֖ב 5:בִּדְמֵ֣י 6:טָהֳרָ֑ה 7:בְּכָל־ 8:קֹ֣דֶשׁ 9:לֹֽא־ 10:תִגָּ֗ע 11:וְאֶל־ 12:הַמִּקְדָּשׁ֙ 13:לֹ֣א 14:תָבֹ֔א 15:עַד־ 16:מְלֹ֖את 17:יְמֵ֥י 18:טָהֳרָֽהּ׃
+EN: The woman shall continue in purification#0 from her#0 bleeding for thirty-three days#0. She must not touch anything sacred or go into the#0 sanctuary until the#1 days#1 of her#1 purification#1 are complete.
+g 0 2 = for thirty-three
+g 1 = days#0
+s 3 = The repeated unit “days” is expressed once in English.
+g 4 = shall continue
+g 5 = in + from + bleeding
+g 6 = purification#0
+g 7 = anything
+g 8 = sacred
+g 9 = not
+g 10 = She must + touch
+g 11 = or + into
+g 12 = the#0 sanctuary
+s 13 = The second Hebrew negative is shared in the English “not … or.”
+g 14 = go
+g 15 = until
+g 16 = are complete
+g 17 = the#1 days
+g 18 = of her purification
+t The woman = BSB supplies a subject for the Hebrew feminine verb.
+t her#0 = The first Hebrew word for blood carries no possessive suffix.
+
+@ 12:5
+HE: וְאִם־נְקֵבָ֣ה תֵלֵ֔ד וְטָמְאָ֥ה שְׁבֻעַ֖יִם כְּנִדָּתָ֑הּ וְשִׁשִּׁ֥ים יוֹם֙ וְשֵׁ֣שֶׁת יָמִ֔ים תֵּשֵׁ֖ב עַל־דְּמֵ֥י טָהֳרָֽה׃
+TOK: 0:וְאִם־ 1:נְקֵבָ֣ה 2:תֵלֵ֔ד 3:וְטָמְאָ֥ה 4:שְׁבֻעַ֖יִם 5:כְּנִדָּתָ֑הּ 6:וְשִׁשִּׁ֥ים 7:יוֹם֙ 8:וְשֵׁ֣שֶׁת 9:יָמִ֔ים 10:תֵּשֵׁ֖ב 11:עַל־ 12:דְּמֵ֥י 13:טָהֳרָֽה׃
+EN: If, however, she#0 gives birth to a daughter, the woman will be unclean for#0 two weeks as she#1 is during her#0 menstruation. Then she#2 must continue in purification from her#1 bleeding for#1 sixty-six days.
+g 0 = If, however
+g 1 = a daughter
+g 2 = she#0 gives birth to
+g 3 = will be unclean
+g 4 = for#0 two weeks
+g 5 = as + during her menstruation
+g 6 8 = Then + for#1 sixty-six
+g 7 = days
+s 9 = BSB writes the Hebrew unit “days” once in the combined count.
+g 10 = she#2 must continue
+g 11 = in
+g 12 = from + bleeding
+g 13 = purification
+t the woman = BSB supplies a subject for the feminine verb.
+t she#1 is = BSB supplies a subject and copula in the comparison.
+t her#1 = The Hebrew word for blood carries no possessive suffix.
+
+@ 12:6
+HE: וּבִמְלֹ֣את׀ יְמֵ֣י טָהֳרָ֗הּ לְבֵן֮ א֣וֹ לְבַת֒ תָּבִ֞יא כֶּ֤בֶשׂ בֶּן־שְׁנָתוֹ֙ לְעֹלָ֔ה וּבֶן־יוֹנָ֥ה אוֹ־תֹ֖ר לְחַטָּ֑את אֶל־פֶּ֥תַח אֹֽהֶל־מוֹעֵ֖ד אֶל־הַכֹּהֵֽן׃
+TOK: 0:וּבִמְלֹ֣את׀ 1:יְמֵ֣י 2:טָהֳרָ֗הּ 3:לְבֵן֮ 4:א֣וֹ 5:לְבַת֒ 6:תָּבִ֞יא 7:כֶּ֤בֶשׂ 8:בֶּן־ 9:שְׁנָתוֹ֙ 10:לְעֹלָ֔ה 11:וּבֶן־ 12:יוֹנָ֥ה 13:אוֹ־ 14:תֹ֖ר 15:לְחַטָּ֑את 16:אֶל־ 17:פֶּ֥תַח 18:אֹֽהֶל־ 19:מוֹעֵ֖ד 20:אֶל־ 21:הַכֹּהֵֽן׃
+EN: When the#0 days of#0 her purification are complete, whether for#0 a#0 son or#0 for#1 a#1 daughter, she is to#0 bring to#1 the#1 priest at the#2 entrance to#2 the#3 Tent of#1 Meeting a#2 year-old lamb for#2 a#3 burnt offering#0 and a#4 young pigeon or#1 a#5 turtledove for#3 a#6 sin offering#1.
+g 0 = When + are complete
+g 1 = the#0 days
+g 2 = of#0 her purification
+g 3 = for#0 a son
+g 4 = or#0
+g 5 = for#1 a daughter
+g 6 = she is to bring
+g 7 = a#2 + lamb
+g 8 9 = year-old
+g 10 = for#2 a burnt offering
+g 11 = and a young
+g 12 = pigeon
+g 13 = or#1
+g 14 = a#5 turtledove
+g 15 = for#3 a sin offering
+g 16 = at
+g 17 = the#2 entrance
+g 18 = to#2 the Tent
+g 19 = of#1 Meeting
+g 20 = to#1
+g 21 = the#1 priest
+t whether = BSB supplies a connective for the two alternatives.
+
+@ 12:7
+HE: וְהִקְרִיב֞וֹ לִפְנֵ֤י יְהוָה֙ וְכִפֶּ֣ר עָלֶ֔יהָ וְטָהֲרָ֖ה מִמְּקֹ֣ר דָּמֶ֑יהָ זֹ֤את תּוֹרַת֙ הַיֹּלֶ֔דֶת לַזָּכָ֖ר א֥וֹ לַנְּקֵבָֽה׃
+TOK: 0:וְהִקְרִיב֞וֹ 1:לִפְנֵ֤י 2:יְהוָה֙ 3:וְכִפֶּ֣ר 4:עָלֶ֔יהָ 5:וְטָהֲרָ֖ה 6:מִמְּקֹ֣ר 7:דָּמֶ֑יהָ 8:זֹ֤את 9:תּוֹרַת֙ 10:הַיֹּלֶ֔דֶת 11:לַזָּכָ֖ר 12:א֥וֹ 13:לַנְּקֵבָֽה׃
+EN: And the#0 priest will present them before the#1 LORD and#0 make atonement for#0 her#0; and#1 she shall be ceremonially cleansed from her#1 flow of blood. This is the#2 law for#1 a#0 woman giving birth, whether to#0 a#1 male or to#1 a#2 female.
+g 0 = And + will present them
+g 1 = before
+g 2 = the#1 LORD
+g 3 = and#0 make atonement
+g 4 = for#0 her
+g 5 = and#1 she shall be ceremonially cleansed
+g 6 = from + flow
+g 7 = her#1 + of blood
+g 8 = This
+g 9 = the#2 law
+g 10 = for#1 a woman giving birth
+g 11 = to#0 a male
+g 12 = or
+g 13 = to#1 a female
+t the#0 priest = BSB supplies the name of the role from the subject of “will present.”
+t is = Supplied copula after the demonstrative.
+t whether = BSB supplies a connective for the two alternatives.
+
+@ 12:8
+HE: וְאִם־לֹ֨א תִמְצָ֣א יָדָהּ֮ דֵּ֣י שֶׂה֒ וְלָקְחָ֣ה שְׁתֵּֽי־תֹרִ֗ים א֤וֹ שְׁנֵי֙ בְּנֵ֣י יוֹנָ֔ה אֶחָ֥ד לְעֹלָ֖ה וְאֶחָ֣ד לְחַטָּ֑את וְכִפֶּ֥ר עָלֶ֛יהָ הַכֹּהֵ֖ן וְטָהֵֽרָה׃
+TOK: 0:וְאִם־ 1:לֹ֨א 2:תִמְצָ֣א 3:יָדָהּ֮ 4:דֵּ֣י 5:שֶׂה֒ 6:וְלָקְחָ֣ה 7:שְׁתֵּֽי־ 8:תֹרִ֗ים 9:א֤וֹ 10:שְׁנֵי֙ 11:בְּנֵ֣י 12:יוֹנָ֔ה 13:אֶחָ֥ד 14:לְעֹלָ֖ה 15:וְאֶחָ֣ד 16:לְחַטָּ֑את 17:וְכִפֶּ֥ר 18:עָלֶ֛יהָ 19:הַכֹּהֵ֖ן 20:וְטָהֵֽרָה׃
+EN: But if she#0 cannot afford a#0 lamb, she#1 shall bring two#0 turtledoves or two#1 young pigeons, one for#0 a#1 burnt offering#0 and#0 the#0 other for#1 a#2 sin offering#1. Then the#1 priest will#0 make atonement for#2 her, and#1 she#2 will#1 be clean.’”
+g 0 = But if
+g 1 2 3 4 = she#0 cannot afford // The Hebrew idiom says her hand does not find enough.
+g 5 = a#0 lamb
+g 6 = she#1 shall bring
+g 7 = two#0
+g 8 = turtledoves
+g 9 = or
+g 10 = two#1
+g 11 = young
+g 12 = pigeons
+g 13 = one
+g 14 = for#0 a burnt offering
+g 15 = and#0 the other
+g 16 = for#1 a sin offering
+g 17 = Then + will#0 make atonement
+g 18 = for#2 her
+g 19 = the#1 priest
+g 20 = and#1 she will be clean

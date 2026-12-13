@@ -1,0 +1,521 @@
+# Old Testament BSB review: Numbers 28
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 28:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 28:2
+HE: צַ֚ו אֶת־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם אֶת־קָרְבָּנִ֨י לַחְמִ֜י לְאִשַּׁ֗י רֵ֚יחַ נִֽיחֹחִ֔י תִּשְׁמְר֕וּ לְהַקְרִ֥יב לִ֖י בְּמוֹעֲדֽוֹ׃
+TOK: 0:צַ֚ו 1:אֶת־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְאָמַרְתָּ֖ 5:אֲלֵהֶ֑ם 6:אֶת־ 7:קָרְבָּנִ֨י 8:לַחְמִ֜י 9:לְאִשַּׁ֗י 10:רֵ֚יחַ 11:נִֽיחֹחִ֔י 12:תִּשְׁמְר֕וּ 13:לְהַקְרִ֥יב 14:לִ֖י 15:בְּמוֹעֲדֽוֹ׃
+EN: “Command the#0 Israelites and say to#0 them: See that you present to#1 Me#0 at its appointed time the#1 food for My offerings by fire, as a pleasing aroma to#2 Me#1.
+g 0 = Command
+g 4 = and say
+g 5 = to#0 them
+g 8 = the#1 food
+g 12 = See
+g 13 = that you present
+g 14 = to#1 Me
+g 15 = at its appointed time
+g 2 3 = the#0 Israelites
+g 9 = for My offerings by fire
+g 10 = as a + aroma
+g 11 = pleasing + to#2 Me
+s 1 6 = The object markers have no English counterpart.
+s 7 = BSB states the divine offering designation once after naming the food.
+
+@ 28:3
+HE: וְאָמַרְתָּ֣ לָהֶ֔ם זֶ֚ה הָֽאִשֶּׁ֔ה אֲשֶׁ֥ר תַּקְרִ֖יבוּ לַיהוָ֑ה כְּבָשִׂ֨ים בְּנֵֽי־שָׁנָ֧ה תְמִימִ֛ם שְׁנַ֥יִם לַיּ֖וֹם עֹלָ֥ה תָמִֽיד׃
+TOK: 0:וְאָמַרְתָּ֣ 1:לָהֶ֔ם 2:זֶ֚ה 3:הָֽאִשֶּׁ֔ה 4:אֲשֶׁ֥ר 5:תַּקְרִ֖יבוּ 6:לַיהוָ֑ה 7:כְּבָשִׂ֨ים 8:בְּנֵֽי־ 9:שָׁנָ֧ה 10:תְמִימִ֛ם 11:שְׁנַ֥יִם 12:לַיּ֖וֹם 13:עֹלָ֥ה 14:תָמִֽיד׃
+EN: And tell them that this is the#0 offering#0 made by fire you are to#0 present to#1 the#1 LORD as a regular burnt offering#1 each day: two unblemished year-old male lambs.
+g 2 = this
+g 5 = you are to present
+g 6 = to#1 the LORD
+g 7 = male lambs
+g 10 = unblemished
+g 11 = two
+g 12 = each day
+g 0 = And tell
+g 1 = them
+g 3 = the#0 offering made by fire
+g 8 9 = year-old
+g 13 = as a + burnt offering
+g 14 = regular
+s 4 = BSB leaves the relative marker implicit in “you are to present.”
+t that = BSB supplies the conjunction introducing the instruction.
+t is = BSB supplies the copula.
+
+@ 28:4
+HE: אֶת־הַכֶּ֥בֶשׂ אֶחָ֖ד תַּעֲשֶׂ֣ה בַבֹּ֑קֶר וְאֵת֙ הַכֶּ֣בֶשׂ הַשֵּׁנִ֔י תַּעֲשֶׂ֖ה בֵּ֥ין הָֽעַרְבָּֽיִם׃
+TOK: 0:אֶת־ 1:הַכֶּ֥בֶשׂ 2:אֶחָ֖ד 3:תַּעֲשֶׂ֣ה 4:בַבֹּ֑קֶר 5:וְאֵת֙ 6:הַכֶּ֣בֶשׂ 7:הַשֵּׁנִ֔י 8:תַּעֲשֶׂ֖ה 9:בֵּ֥ין 10:הָֽעַרְבָּֽיִם׃
+EN: Offer one lamb in the#0 morning and the#1 other at twilight,
+g 1 = lamb
+g 2 = one
+g 3 = Offer
+g 4 = in the morning
+g 9 = at
+g 10 = twilight
+g 5 = and
+g 7 = the#1 other
+s 0 = The object marker has no English counterpart.
+s 6 8 = BSB shares “Offer” and “lamb” with the second clause.
+
+@ 28:5
+HE: וַעֲשִׂירִ֧ית הָאֵיפָ֛ה סֹ֖לֶת לְמִנְחָ֑ה בְּלוּלָ֛ה בְּשֶׁ֥מֶן כָּתִ֖ית רְבִיעִ֥ת הַהִֽין׃
+TOK: 0:וַעֲשִׂירִ֧ית 1:הָאֵיפָ֛ה 2:סֹ֖לֶת 3:לְמִנְחָ֑ה 4:בְּלוּלָ֛ה 5:בְּשֶׁ֥מֶן 6:כָּתִ֖ית 7:רְבִיעִ֥ת 8:הַהִֽין׃
+EN: along with#0 a#0 tenth of#0 an ephah of#1 fine flour as a#1 grain offering, mixed with#1 a#2 quarter hin of#2 oil from pressed olives.
+g 0 = along with a tenth
+g 1 = of#0 an ephah
+g 2 = of#1 fine flour
+g 3 = as a grain offering
+g 4 = mixed
+g 8 = hin
+g 5 = with#1 + of#2 oil
+g 6 = from pressed
+g 7 = a#2 quarter
+t olives = BSB specifies what was pressed from the oil in view.
+
+@ 28:6
+HE: עֹלַ֖ת תָּמִ֑יד הָעֲשֻׂיָה֙ בְּהַ֣ר סִינַ֔י לְרֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַֽיהוָֽה׃
+TOK: 0:עֹלַ֖ת 1:תָּמִ֑יד 2:הָעֲשֻׂיָה֙ 3:בְּהַ֣ר 4:סִינַ֔י 5:לְרֵ֣יחַ 6:נִיחֹ֔חַ 7:אִשֶּׁ֖ה 8:לַֽיהוָֽה׃
+EN: This is a#0 regular burnt offering#0 established at Mount Sinai as a#1 pleasing aroma, an offering#1 made by fire to the LORD.
+g 2 = established
+g 3 = at Mount
+g 4 = Sinai
+g 8 = to the LORD
+g 0 = a#0 + burnt offering
+g 1 = regular
+g 5 = as a + aroma
+g 6 = pleasing
+g 7 = an offering made by fire
+t This is = BSB supplies the subject and copula for the offering.
+
+@ 28:7
+HE: וְנִסְכּוֹ֙ רְבִיעִ֣ת הַהִ֔ין לַכֶּ֖בֶשׂ הָאֶחָ֑ד בַּקֹּ֗דֶשׁ הַסֵּ֛ךְ נֶ֥סֶךְ שֵׁכָ֖ר לַיהוָֽה׃
+TOK: 0:וְנִסְכּוֹ֙ 1:רְבִיעִ֣ת 2:הַהִ֔ין 3:לַכֶּ֖בֶשׂ 4:הָאֶחָ֑ד 5:בַּקֹּ֗דֶשׁ 6:הַסֵּ֛ךְ 7:נֶ֥סֶךְ 8:שֵׁכָ֖ר 9:לַיהוָֽה׃
+EN: The drink#0 offering#0 accompanying each lamb shall be a quarter hin. Pour out the#0 offering#1 of fermented drink#1 to the#1 LORD in the#2 sanctuary area.
+g 0 = The drink offering
+g 1 = a quarter
+g 2 = hin
+g 5 = in the sanctuary area
+g 6 = Pour out
+g 7 = the#0 offering
+g 8 = of fermented drink
+g 9 = to the LORD
+g 3 = accompanying + lamb
+g 4 = each
+t shall be = BSB supplies a verb in the statement of the measure.
+
+@ 28:8
+HE: וְאֵת֙ הַכֶּ֣בֶשׂ הַשֵּׁנִ֔י תַּעֲשֶׂ֖ה בֵּ֣ין הָֽעַרְבָּ֑יִם כְּמִנְחַ֨ת הַבֹּ֤קֶר וּכְנִסְכּוֹ֙ תַּעֲשֶׂ֔ה אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וְאֵת֙ 1:הַכֶּ֣בֶשׂ 2:הַשֵּׁנִ֔י 3:תַּעֲשֶׂ֖ה 4:בֵּ֣ין 5:הָֽעַרְבָּ֑יִם 6:כְּמִנְחַ֨ת 7:הַבֹּ֤קֶר 8:וּכְנִסְכּוֹ֙ 9:תַּעֲשֶׂ֔ה 10:אִשֵּׁ֛ה 11:רֵ֥יחַ 12:נִיחֹ֖חַ 13:לַיהוָֽה׃
+EN: And offer the#0 second lamb at twilight, with the#1 same grain offering#0 and drink offering#1 as in the#2 morning. It is an offering#2 made by fire, a pleasing aroma to the#3 LORD.
+g 0 = And
+g 3 = offer
+g 4 = at
+g 5 = twilight
+g 6 = with the same grain offering
+g 7 = as in the morning
+g 8 = and drink offering
+g 13 = to the LORD
+g 1 = the#0 + lamb
+g 2 = second
+g 10 = an offering made by fire
+g 11 = a + aroma
+g 12 = pleasing
+s 9 = BSB gives the command “offer” once.
+t It is = BSB supplies the subject and copula for the offering.
+
+@ 28:9
+HE: וּבְיוֹם֙ הַשַּׁבָּ֔ת שְׁנֵֽי־כְבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה תְּמִימִ֑ם וּשְׁנֵ֣י עֶשְׂרֹנִ֗ים סֹ֧לֶת מִנְחָ֛ה בְּלוּלָ֥ה בַשֶּׁ֖מֶן וְנִסְכּֽוֹ׃
+TOK: 0:וּבְיוֹם֙ 1:הַשַּׁבָּ֔ת 2:שְׁנֵֽי־ 3:כְבָשִׂ֥ים 4:בְּנֵֽי־ 5:שָׁנָ֖ה 6:תְּמִימִ֑ם 7:וּשְׁנֵ֣י 8:עֶשְׂרֹנִ֗ים 9:סֹ֧לֶת 10:מִנְחָ֛ה 11:בְּלוּלָ֥ה 12:בַשֶּׁ֖מֶן 13:וְנִסְכּֽוֹ׃
+EN: On the Sabbath day, present two#0 unblemished year-old male lambs, accompanied by a#0 grain offering#0 of#0 two#1-tenths of#1 an ephah of#2 fine flour mixed with oil, as#0 well as#1 a#1 drink offering#1.
+g 0 = On + day
+g 1 = the Sabbath
+g 3 = male lambs
+g 6 = unblemished
+g 9 = of#2 fine flour
+g 11 = mixed
+g 12 = with oil
+g 13 = as#0 well as a drink offering
+g 2 = two#0
+g 4 5 = year-old
+g 7 = of#0 two
+g 8 = tenths of an ephah
+g 10 = a#0 grain offering
+t present = BSB supplies the verb to introduce the offering.
+t accompanied by = BSB supplies the relation between the offerings.
+
+@ 28:10
+HE: עֹלַ֥ת שַׁבַּ֖ת בְּשַׁבַּתּ֑וֹ עַל־עֹלַ֥ת הַתָּמִ֖יד וְנִסְכָּֽהּ׃
+TOK: 0:עֹלַ֥ת 1:שַׁבַּ֖ת 2:בְּשַׁבַּתּ֑וֹ 3:עַל־ 4:עֹלַ֥ת 5:הַתָּמִ֖יד 6:וְנִסְכָּֽהּ׃
+EN: This is the#0 burnt#0 offering#0 for every Sabbath, in addition to the#1 regular burnt#1 offering#1 and its drink offering#2.
+g 1 2 = for every Sabbath
+g 3 = in addition to
+g 4 = burnt#1 offering
+g 5 = the#1 regular
+g 6 = and its drink offering
+g 0 = the#0 burnt offering
+t This is = BSB supplies the subject and copula.
+
+@ 28:11
+HE: וּבְרָאשֵׁי֙ חָדְשֵׁיכֶ֔ם תַּקְרִ֥יבוּ עֹלָ֖ה לַיהוָ֑ה פָּרִ֨ים בְּנֵֽי־בָקָ֤ר שְׁנַ֙יִם֙ וְאַ֣יִל אֶחָ֔ד כְּבָשִׂ֧ים בְּנֵי־שָׁנָ֛ה שִׁבְעָ֖ה תְּמִימִֽם׃
+TOK: 0:וּבְרָאשֵׁי֙ 1:חָדְשֵׁיכֶ֔ם 2:תַּקְרִ֥יבוּ 3:עֹלָ֖ה 4:לַיהוָ֑ה 5:פָּרִ֨ים 6:בְּנֵֽי־ 7:בָקָ֤ר 8:שְׁנַ֙יִם֙ 9:וְאַ֣יִל 10:אֶחָ֔ד 11:כְּבָשִׂ֧ים 12:בְּנֵי־ 13:שָׁנָ֛ה 14:שִׁבְעָ֖ה 15:תְּמִימִֽם׃
+EN: At the#0 beginning of#0 every month, you are to#0 present to#1 the#1 LORD a#0 burnt offering of#1 two young bulls, one ram, and seven male lambs a#1 year old, all unblemished,
+g 0 = At the beginning
+g 1 = of#0 every month
+g 2 = you are to present
+g 3 = a#0 burnt offering
+g 4 = to#1 the LORD
+g 5 = bulls
+g 10 = one
+g 11 = male lambs
+g 15 = all unblemished
+g 6 7 = young
+g 8 = of#1 two
+g 9 = ram
+g 12 13 = a#1 year old
+g 14 = seven
+t and = BSB closes the list with an English conjunction.
+
+@ 28:12
+HE: וּשְׁלֹשָׁ֣ה עֶשְׂרֹנִ֗ים סֹ֤לֶת מִנְחָה֙ בְּלוּלָ֣ה בַשֶּׁ֔מֶן לַפָּ֖ר הָאֶחָ֑ד וּשְׁנֵ֣י עֶשְׂרֹנִ֗ים סֹ֤לֶת מִנְחָה֙ בְּלוּלָ֣ה בַשֶּׁ֔מֶן לָאַ֖יִל הָֽאֶחָֽד׃
+TOK: 0:וּשְׁלֹשָׁ֣ה 1:עֶשְׂרֹנִ֗ים 2:סֹ֤לֶת 3:מִנְחָה֙ 4:בְּלוּלָ֣ה 5:בַשֶּׁ֔מֶן 6:לַפָּ֖ר 7:הָאֶחָ֑ד 8:וּשְׁנֵ֣י 9:עֶשְׂרֹנִ֗ים 10:סֹ֤לֶת 11:מִנְחָה֙ 12:בְּלוּלָ֣ה 13:בַשֶּׁ֔מֶן 14:לָאַ֖יִל 15:הָֽאֶחָֽד׃
+EN: along with#0 three-tenths#0 of#0 an#0 ephah#0 of#1 fine#0 flour#0 mixed#0 with#1 oil#0 as#0 a#0 grain#0 offering#0 with#2 each bull, two-tenths#1 of#2 an#1 ephah#1 of#3 fine#1 flour#1 mixed#1 with#3 oil#1 as#1 a#1 grain#1 offering#1 with#4 the ram,
+g 2 = of#1 fine flour
+g 3 = as#0 a grain offering
+g 4 = mixed#0
+g 5 = with#1 oil
+g 10 = of#3 fine flour
+g 11 = as#1 a grain offering
+g 12 = mixed#1
+g 13 = with#3 oil
+g 14 = with#4 the ram
+g 0 = along with + three
+g 1 = tenths#0 of an ephah
+g 6 = with#2 + bull
+g 7 = each
+g 8 = two
+g 9 = tenths#1 of an ephah
+s 15 = BSB describes one ram with the definite article alone.
+
+@ 28:13
+HE: וְעִשָּׂרֹ֣ן עִשָּׂר֗וֹן סֹ֤לֶת מִנְחָה֙ בְּלוּלָ֣ה בַשֶּׁ֔מֶן לַכֶּ֖בֶשׂ הָאֶחָ֑ד עֹלָה֙ רֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַיהוָֽה׃
+TOK: 0:וְעִשָּׂרֹ֣ן 1:עִשָּׂר֗וֹן 2:סֹ֤לֶת 3:מִנְחָה֙ 4:בְּלוּלָ֣ה 5:בַשֶּׁ֔מֶן 6:לַכֶּ֖בֶשׂ 7:הָאֶחָ֑ד 8:עֹלָה֙ 9:רֵ֣יחַ 10:נִיחֹ֔חַ 11:אִשֶּׁ֖ה 12:לַיהוָֽה׃
+EN: and a#0 tenth of#0 an#0 ephah of#1 fine flour mixed with#0 oil as a#1 grain offering#0 with#1 each lamb. This is a#2 burnt offering#1, a#3 pleasing aroma, an#1 offering#2 made by fire to the LORD.
+g 2 = of#1 fine flour
+g 3 = as a grain offering
+g 4 = mixed
+g 5 = with#0 oil
+g 12 = to the LORD
+g 0 1 = and a tenth of an ephah
+g 6 = with#1 + lamb
+g 7 = each
+g 8 = a#2 burnt offering
+g 9 = a#3 + aroma
+g 10 = pleasing
+g 11 = an#1 offering made by fire
+t This is = BSB supplies the subject and copula.
+
+@ 28:14
+HE: וְנִסְכֵּיהֶ֗ם חֲצִ֣י הַהִין֩ יִהְיֶ֨ה לַפָּ֜ר וּשְׁלִישִׁ֧ת הַהִ֣ין לָאַ֗יִל וּרְבִיעִ֥ת הַהִ֛ין לַכֶּ֖בֶשׂ יָ֑יִן זֹ֣את עֹלַ֥ת חֹ֙דֶשׁ֙ בְּחָדְשׁ֔וֹ לְחָדְשֵׁ֖י הַשָּׁנָֽה׃
+TOK: 0:וְנִסְכֵּיהֶ֗ם 1:חֲצִ֣י 2:הַהִין֩ 3:יִהְיֶ֨ה 4:לַפָּ֜ר 5:וּשְׁלִישִׁ֧ת 6:הַהִ֣ין 7:לָאַ֗יִל 8:וּרְבִיעִ֥ת 9:הַהִ֛ין 10:לַכֶּ֖בֶשׂ 11:יָ֑יִן 12:זֹ֣את 13:עֹלַ֥ת 14:חֹ֙דֶשׁ֙ 15:בְּחָדְשׁ֔וֹ 16:לְחָדְשֵׁ֖י 17:הַשָּׁנָֽה׃
+EN: Their drink offerings shall be#0 half a#0 hin#0 of#0 wine with#0 each#0 bull, a#1 third of#1 a#2 hin#1 with#1 the#0 ram, and a#3 quarter hin#2 with#2 each#1 lamb. This is the#1 monthly burnt offering to be#1 made at each#2 new moon throughout the#2 year.
+g 0 = Their drink offerings
+g 1 = half
+g 2 = a#0 hin
+g 3 = shall be
+g 4 = with#0 each bull
+g 5 = a#1 third
+g 6 = of#1 a hin
+g 7 = with#1 the ram
+g 8 = and a quarter
+g 9 = hin#2
+g 10 = with#2 each lamb
+g 11 = of#0 wine
+g 12 = This
+g 13 = burnt offering
+g 14 = the#1 monthly
+g 15 = at each new moon
+g 16 17 = throughout the year
+t to be made = BSB supplies a phrase to connect the offering to the time.
+t is = BSB supplies the copula after “This.”
+
+@ 28:15
+HE: וּשְׂעִ֨יר עִזִּ֥ים אֶחָ֛ד לְחַטָּ֖את לַיהוָ֑ה עַל־עֹלַ֧ת הַתָּמִ֛יד יֵעָשֶׂ֖ה וְנִסְכּֽוֹ׃
+TOK: 0:וּשְׂעִ֨יר 1:עִזִּ֥ים 2:אֶחָ֛ד 3:לְחַטָּ֖את 4:לַיהוָ֑ה 5:עַל־ 6:עֹלַ֧ת 7:הַתָּמִ֛יד 8:יֵעָשֶׂ֖ה 9:וְנִסְכּֽוֹ׃
+EN: In addition to#0 the#0 regular burnt offering#0 with its drink offering#1, one male goat is to#1 be presented to#2 the#1 LORD as a sin offering#2.
+g 2 = one
+g 3 = as a sin offering
+g 4 = to#2 the LORD
+g 5 = In addition to
+g 6 = burnt offering
+g 7 = the#0 regular
+g 8 = is to be presented
+g 9 = with its drink offering
+g 0 = male
+g 1 = goat
+
+@ 28:16
+HE: וּבַחֹ֣דֶשׁ הָרִאשׁ֗וֹן בְּאַרְבָּעָ֥ה עָשָׂ֛ר י֖וֹם לַחֹ֑דֶשׁ פֶּ֖סַח לַיהוָֽה׃
+TOK: 0:וּבַחֹ֣דֶשׁ 1:הָרִאשׁ֗וֹן 2:בְּאַרְבָּעָ֥ה 3:עָשָׂ֛ר 4:י֖וֹם 5:לַחֹ֑דֶשׁ 6:פֶּ֖סַח 7:לַיהוָֽה׃
+EN: The fourteenth day of the#0 first month is the#1 LORD’s Passover.
+g 2 3 = The fourteenth
+g 4 = day
+g 6 = Passover
+g 7 = the#1 LORD’s
+g 0 = of the + month
+g 1 = first
+s 5 = BSB gives the month once in the calendar formula.
+t is = BSB supplies the copula in identifying the date.
+
+@ 28:17
+HE: וּבַחֲמִשָּׁ֨ה עָשָׂ֥ר י֛וֹם לַחֹ֥דֶשׁ הַזֶּ֖ה חָ֑ג שִׁבְעַ֣ת יָמִ֔ים מַצּ֖וֹת יֵאָכֵֽל׃
+TOK: 0:וּבַחֲמִשָּׁ֨ה 1:עָשָׂ֥ר 2:י֛וֹם 3:לַחֹ֥דֶשׁ 4:הַזֶּ֖ה 5:חָ֑ג 6:שִׁבְעַ֣ת 7:יָמִ֔ים 8:מַצּ֖וֹת 9:יֵאָכֵֽל׃
+EN: On the fifteenth day of this month, there shall be#0 a feast; for seven days unleavened bread is to be#1 eaten.
+g 0 1 = On the fifteenth
+g 2 = day
+g 6 = for seven
+g 7 = days
+g 8 = unleavened bread
+g 9 = is to be eaten
+g 3 = of + month
+g 4 = this
+g 5 = a feast
+t there shall be = BSB supplies a verb for the observance.
+
+@ 28:18
+HE: בַּיּ֥וֹם הָרִאשׁ֖וֹן מִקְרָא־קֹ֑דֶשׁ כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:בַּיּ֥וֹם 1:הָרִאשׁ֖וֹן 2:מִקְרָא־ 3:קֹ֑דֶשׁ 4:כָּל־ 5:מְלֶ֥אכֶת 6:עֲבֹדָ֖ה 7:לֹ֥א 8:תַעֲשֽׂוּ׃
+EN: On the first day there is to be a sacred assembly; you must not do any regular work.
+g 0 = On + day
+g 1 = the first
+g 4 = any
+g 2 = a + assembly
+g 3 = sacred
+g 5 = work
+g 6 = regular
+g 7 = not
+g 8 = you must + do
+t there is to be = BSB supplies a verb for the observance.
+
+@ 28:19
+HE: וְהִקְרַבְתֶּ֨ם אִשֶּׁ֤ה עֹלָה֙ לַֽיהוָ֔ה פָּרִ֧ים בְּנֵי־בָקָ֛ר שְׁנַ֖יִם וְאַ֣יִל אֶחָ֑ד וְשִׁבְעָ֤ה כְבָשִׂים֙ בְּנֵ֣י שָׁנָ֔ה תְּמִימִ֖ם יִהְי֥וּ לָכֶֽם׃
+TOK: 0:וְהִקְרַבְתֶּ֨ם 1:אִשֶּׁ֤ה 2:עֹלָה֙ 3:לַֽיהוָ֔ה 4:פָּרִ֧ים 5:בְּנֵי־ 6:בָקָ֛ר 7:שְׁנַ֖יִם 8:וְאַ֣יִל 9:אֶחָ֑ד 10:וְשִׁבְעָ֤ה 11:כְבָשִׂים֙ 12:בְּנֵ֣י 13:שָׁנָ֔ה 14:תְּמִימִ֖ם 15:יִהְי֥וּ 16:לָכֶֽם׃
+EN: Present to the LORD an offering#0 made by fire, a#0 burnt offering#1 of two young bulls, one ram, and seven male lambs a#1 year old, all unblemished.
+g 0 = Present
+g 2 = a#0 burnt offering
+g 3 = to the LORD
+g 4 = bulls
+g 7 = of two
+g 8 = ram
+g 9 = one
+g 11 = male lambs
+g 14 = unblemished
+g 1 = an offering made by fire
+g 5 6 = young
+g 12 13 = a#1 year old
+s 15 16 = BSB rephrases the verbal prescription as a trailing description.
+t all = BSB marks the listed offerings collectively.
+g 10 = and seven
+
+@ 28:20
+HE: וּמִ֨נְחָתָ֔ם סֹ֖לֶת בְּלוּלָ֣ה בַשָּׁ֑מֶן שְׁלֹשָׁ֨ה עֶשְׂרֹנִ֜ים לַפָּ֗ר וּשְׁנֵ֧י עֶשְׂרֹנִ֛ים לָאַ֖יִל תַּעֲשֽׂוּ׃
+TOK: 0:וּמִ֨נְחָתָ֔ם 1:סֹ֖לֶת 2:בְּלוּלָ֣ה 3:בַשָּׁ֑מֶן 4:שְׁלֹשָׁ֨ה 5:עֶשְׂרֹנִ֜ים 6:לַפָּ֗ר 7:וּשְׁנֵ֧י 8:עֶשְׂרֹנִ֛ים 9:לָאַ֖יִל 10:תַּעֲשֽׂוּ׃
+EN: The grain offering shall consist of#0 fine flour mixed with#0 oil; offer three-tenths#0 of#1 an#0 ephah#0 with#1 each bull, two-tenths#1 of#2 an#1 ephah#1 with#2 the ram,
+g 0 = The grain offering
+g 2 = mixed
+g 3 = with#0 oil
+g 6 = with#1 each bull
+g 9 = with#2 the ram
+g 10 = offer
+g 1 = of#0 fine flour
+g 4 = three
+g 5 = tenths#0 of an ephah
+g 7 = two
+g 8 = tenths#1 of an ephah
+t shall consist = BSB supplies a verb explaining the substance.
+
+@ 28:21
+HE: עִשָּׂר֤וֹן עִשָּׂרוֹן֙ תַּעֲשֶׂ֔ה לַכֶּ֖בֶשׂ הָאֶחָ֑ד לְשִׁבְעַ֖ת הַכְּבָשִֽׂים׃
+TOK: 0:עִשָּׂר֤וֹן 1:עִשָּׂרוֹן֙ 2:תַּעֲשֶׂ֔ה 3:לַכֶּ֖בֶשׂ 4:הָאֶחָ֑ד 5:לְשִׁבְעַ֖ת 6:הַכְּבָשִֽׂים׃
+EN: and a tenth of#0 an ephah with each of#1 the seven lambs.
+g 0 1 = a tenth of an ephah
+g 3 = with
+g 4 = each
+g 5 = of#1 the seven
+g 6 = lambs
+s 2 = BSB carries over the command to offer from the preceding verse.
+t and = BSB coordinates the final entry with the preceding amounts.
+
+@ 28:22
+HE: וּשְׂעִ֥יר חַטָּ֖את אֶחָ֑ד לְכַפֵּ֖ר עֲלֵיכֶֽם׃
+TOK: 0:וּשְׂעִ֥יר 1:חַטָּ֖את 2:אֶחָ֑ד 3:לְכַפֵּ֖ר 4:עֲלֵיכֶֽם׃
+EN: Include one male goat as a sin offering to make atonement for you.
+g 1 = as a sin offering
+g 3 = to make atonement
+g 4 = for you
+g 0 = Include + male goat
+g 2 = one
+
+@ 28:23
+HE: מִלְּבַד֙ עֹלַ֣ת הַבֹּ֔קֶר אֲשֶׁ֖ר לְעֹלַ֣ת הַתָּמִ֑יד תַּעֲשׂ֖וּ אֶת־אֵֽלֶּה׃
+TOK: 0:מִלְּבַד֙ 1:עֹלַ֣ת 2:הַבֹּ֔קֶר 3:אֲשֶׁ֖ר 4:לְעֹלַ֣ת 5:הַתָּמִ֑יד 6:תַּעֲשׂ֖וּ 7:אֶת־ 8:אֵֽלֶּה׃
+EN: You are to#0 present these in addition to#1 the regular morning burnt offering.
+g 0 = in addition to
+g 1 = burnt offering
+g 6 = You are to present
+g 8 = these
+g 2 = the + morning
+g 5 = regular
+s 3 4 = BSB combines the two offering phrases.
+s 7 = The object marker has no English counterpart.
+
+@ 28:24
+HE: כָּאֵ֜לֶּה תַּעֲשׂ֤וּ לַיּוֹם֙ שִׁבְעַ֣ת יָמִ֔ים לֶ֛חֶם אִשֵּׁ֥ה רֵֽיחַ־נִיחֹ֖חַ לַיהוָ֑ה עַל־עוֹלַ֧ת הַתָּמִ֛יד יֵעָשֶׂ֖ה וְנִסְכּֽוֹ׃
+TOK: 0:כָּאֵ֜לֶּה 1:תַּעֲשׂ֤וּ 2:לַיּוֹם֙ 3:שִׁבְעַ֣ת 4:יָמִ֔ים 5:לֶ֛חֶם 6:אִשֵּׁ֥ה 7:רֵֽיחַ־ 8:נִיחֹ֖חַ 9:לַיהוָ֑ה 10:עַל־ 11:עוֹלַ֧ת 12:הַתָּמִ֛יד 13:יֵעָשֶׂ֖ה 14:וְנִסְכּֽוֹ׃
+EN: Offer the#0 same food each day for seven days as an offering#0 made by fire, a pleasing aroma to#0 the#1 LORD. It is to#1 be offered with its drink offering#1 and the#2 regular burnt offering#2.
+g 0 = the#0 same
+g 1 = Offer
+g 2 = each day
+g 3 = for seven
+g 4 = days
+g 5 = food
+g 9 = to#0 the LORD
+g 10 = with
+g 11 = burnt offering
+g 13 = It is to be offered
+g 6 = as an offering made by fire
+g 7 = a + aroma
+g 8 = pleasing
+g 12 = the regular
+g 14 = its drink offering + and
+
+@ 28:25
+HE: וּבַיּוֹם֙ הַשְּׁבִיעִ֔י מִקְרָא־קֹ֖דֶשׁ יִהְיֶ֣ה לָכֶ֑ם כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:וּבַיּוֹם֙ 1:הַשְּׁבִיעִ֔י 2:מִקְרָא־ 3:קֹ֖דֶשׁ 4:יִהְיֶ֣ה 5:לָכֶ֑ם 6:כָּל־ 7:מְלֶ֥אכֶת 8:עֲבֹדָ֖ה 9:לֹ֥א 10:תַעֲשֽׂוּ׃
+EN: On the seventh day you#0 shall hold a sacred assembly; you#1 must not do any regular work.
+g 0 = On + day
+g 1 = the seventh
+g 6 = any
+g 2 = a + assembly
+g 3 = sacred
+g 4 = shall hold
+g 5 = you#0
+g 7 = work
+g 8 = regular
+g 9 = not
+g 10 = you#1 must + do
+
+@ 28:26
+HE: וּבְי֣וֹם הַבִּכּוּרִ֗ים בְּהַקְרִ֨יבְכֶ֜ם מִנְחָ֤ה חֲדָשָׁה֙ לַֽיהוָ֔ה בְּשָׁבֻעֹ֖תֵיכֶ֑ם מִֽקְרָא־קֹ֙דֶשׁ֙ יִהְיֶ֣ה לָכֶ֔ם כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:וּבְי֣וֹם 1:הַבִּכּוּרִ֗ים 2:בְּהַקְרִ֨יבְכֶ֜ם 3:מִנְחָ֤ה 4:חֲדָשָׁה֙ 5:לַֽיהוָ֔ה 6:בְּשָׁבֻעֹ֖תֵיכֶ֑ם 7:מִֽקְרָא־ 8:קֹ֙דֶשׁ֙ 9:יִהְיֶ֣ה 10:לָכֶ֔ם 11:כָּל־ 12:מְלֶ֥אכֶת 13:עֲבֹדָ֖ה 14:לֹ֥א 15:תַעֲשֽׂוּ׃
+EN: On the#0 day of#0 firstfruits, when you#0 present an offering of#1 new grain to#0 the#1 LORD during the#2 Feast of#2 Weeks, you#1 are to#1 hold a sacred assembly; you#2 must not do any regular work.
+g 0 = On the day
+g 1 = of#0 firstfruits
+g 2 = when you present
+g 5 = to#0 the LORD
+g 6 = during the Feast of Weeks
+g 11 = any
+g 3 = an offering of + grain
+g 4 = new
+g 7 = a + assembly
+g 8 = sacred
+g 9 = are to hold
+g 10 = you#1
+g 12 = work
+g 13 = regular
+g 14 = not
+g 15 = you#2 must + do
+
+@ 28:27
+HE: וְהִקְרַבְתֶּ֨ם עוֹלָ֜ה לְרֵ֤יחַ נִיחֹ֙חַ֙ לַֽיהוָ֔ה פָּרִ֧ים בְּנֵי־בָקָ֛ר שְׁנַ֖יִם אַ֣יִל אֶחָ֑ד שִׁבְעָ֥ה כְבָשִׂ֖ים בְּנֵ֥י שָׁנָֽה׃
+TOK: 0:וְהִקְרַבְתֶּ֨ם 1:עוֹלָ֜ה 2:לְרֵ֤יחַ 3:נִיחֹ֙חַ֙ 4:לַֽיהוָ֔ה 5:פָּרִ֧ים 6:בְּנֵי־ 7:בָקָ֛ר 8:שְׁנַ֖יִם 9:אַ֣יִל 10:אֶחָ֑ד 11:שִׁבְעָ֥ה 12:כְבָשִׂ֖ים 13:בְּנֵ֥י 14:שָׁנָֽה׃
+EN: Present a#0 burnt offering of two young bulls, one ram, and seven male lambs a#1 year old as a#2 pleasing aroma to the LORD,
+g 0 = Present
+g 1 = a#0 burnt offering
+g 4 = to the LORD
+g 5 = bulls
+g 8 = of two
+g 9 = ram
+g 10 = one
+g 12 = male lambs
+g 2 = as a + aroma
+g 3 = pleasing
+g 6 7 = young
+g 11 = seven
+g 13 14 = a#1 year old
+t and = BSB closes the list with an English conjunction.
+
+@ 28:28
+HE: וּמִנְחָתָ֔ם סֹ֖לֶת בְּלוּלָ֣ה בַשָּׁ֑מֶן שְׁלֹשָׁ֤ה עֶשְׂרֹנִים֙ לַפָּ֣ר הָֽאֶחָ֔ד שְׁנֵי֙ עֶשְׂרֹנִ֔ים לָאַ֖יִל הָאֶחָֽד׃
+TOK: 0:וּמִנְחָתָ֔ם 1:סֹ֖לֶת 2:בְּלוּלָ֣ה 3:בַשָּׁ֑מֶן 4:שְׁלֹשָׁ֤ה 5:עֶשְׂרֹנִים֙ 6:לַפָּ֣ר 7:הָֽאֶחָ֔ד 8:שְׁנֵי֙ 9:עֶשְׂרֹנִ֔ים 10:לָאַ֖יִל 11:הָאֶחָֽד׃
+EN: together with#0 their grain offerings of#0 fine flour mixed with#1 oil—three-tenths#0 of#1 an#0 ephah#0 with#2 each bull, two-tenths#1 of#2 an#1 ephah#1 with#3 the ram,
+g 0 = together with their grain offerings
+g 1 = of#0 fine flour
+g 2 = mixed
+g 3 = with#1 oil
+g 10 = with#3 the ram
+g 4 = three
+g 5 = tenths#0 of an ephah
+g 6 = with#2 + bull
+g 7 = each
+g 8 = two
+g 9 = tenths#1 of an ephah
+s 11 = BSB describes one ram with the definite article alone.
+
+@ 28:29
+HE: עִשָּׂרוֹן֙ עִשָּׂר֔וֹן לַכֶּ֖בֶשׂ הָאֶחָ֑ד לְשִׁבְעַ֖ת הַכְּבָשִֽׂים׃
+TOK: 0:עִשָּׂרוֹן֙ 1:עִשָּׂר֔וֹן 2:לַכֶּ֖בֶשׂ 3:הָאֶחָ֑ד 4:לְשִׁבְעַ֖ת 5:הַכְּבָשִֽׂים׃
+EN: and a tenth of#0 an ephah with each of#1 the seven lambs.
+g 0 1 = a tenth of an ephah
+g 2 = with
+g 3 = each
+g 4 = of#1 the seven
+g 5 = lambs
+t and = BSB coordinates the final entry with the preceding amounts.
+
+@ 28:30
+HE: שְׂעִ֥יר עִזִּ֖ים אֶחָ֑ד לְכַפֵּ֖ר עֲלֵיכֶֽם׃
+TOK: 0:שְׂעִ֥יר 1:עִזִּ֖ים 2:אֶחָ֑ד 3:לְכַפֵּ֖ר 4:עֲלֵיכֶֽם׃
+EN: Include one male goat to make atonement for you.
+g 3 = to make atonement
+g 4 = for you
+g 0 = male
+g 1 = goat
+g 2 = one
+t Include = BSB supplies the verb for the additional animal.
+
+@ 28:31
+HE: מִלְּבַ֞ד עֹלַ֧ת הַתָּמִ֛יד וּמִנְחָת֖וֹ תַּעֲשׂ֑וּ תְּמִימִ֥ם יִהְיוּ־לָכֶ֖ם וְנִסְכֵּיהֶֽם׃
+TOK: 0:מִלְּבַ֞ד 1:עֹלַ֧ת 2:הַתָּמִ֛יד 3:וּמִנְחָת֖וֹ 4:תַּעֲשׂ֑וּ 5:תְּמִימִ֥ם 6:יִהְיוּ־ 7:לָכֶ֖ם 8:וְנִסְכֵּיהֶֽם׃
+EN: Offer them with their drink offerings in addition to the regular burnt offering#0 and its grain offering#1. The animals must be unblemished.
+g 0 = in addition to
+g 1 = burnt offering
+g 2 = the regular
+g 3 = and its grain offering
+g 5 = unblemished
+g 8 = with their drink offerings
+g 4 = Offer
+g 6 = must be
+s 7 = BSB expresses the imperative without a separate rendering of the dative.
+t them = BSB supplies the object from the preceding instructions.
+t The animals = BSB names the implicit subject of the requirement.

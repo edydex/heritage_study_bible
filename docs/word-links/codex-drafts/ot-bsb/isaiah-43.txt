@@ -1,0 +1,503 @@
+# Old Testament BSB review: Isaiah 43
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 43:1
+HE: וְעַתָּ֞ה כֹּֽה־אָמַ֤ר יְהוָה֙ בֹּרַאֲךָ֣ יַעֲקֹ֔ב וְיֹצֶרְךָ֖ יִשְׂרָאֵ֑ל אַל־תִּירָא֙ כִּ֣י גְאַלְתִּ֔יךָ קָרָ֥אתִי בְשִׁמְךָ֖ לִי־אָֽתָּה׃
+TOK: 0:וְעַתָּ֞ה 1:כֹּֽה־ 2:אָמַ֤ר 3:יְהוָה֙ 4:בֹּרַאֲךָ֣ 5:יַעֲקֹ֔ב 6:וְיֹצֶרְךָ֖ 7:יִשְׂרָאֵ֑ל 8:אַל־ 9:תִּירָא֙ 10:כִּ֣י 11:גְאַלְתִּ֔יךָ 12:קָרָ֥אתִי 13:בְשִׁמְךָ֖ 14:לִי־ 15:אָֽתָּה׃
+EN: Now this is what the LORD says— He#0 who#0 created you#0, O#0 Jacob, and He#1 who#1 formed you#1, O#1 Israel:   “Do not fear, for I#0 have#0 redeemed you#2; I#1 have#1 called you#3 by your name; you#4 are Mine!
+g 1 = this is what
+g 2 = says
+g 3 = the LORD
+g 4 = He#0 who created you
+g 6 = and He who formed you
+g 8 = Do not
+g 9 = fear
+g 10 = for
+g 11 = I#0 have redeemed you
+g 14 = Mine
+g 15 = you#4
+g 0 = Now
+g 5 = Jacob
+g 7 = Israel
+g 12 = I#1 have called you
+g 13 = by your name
+t O#0 = English marks the address to Jacob
+t O#1 = English marks the address to Israel
+t are = English supplies the copula in the statement of possession
+
+@ 43:2
+HE: כִּֽי־תַעֲבֹ֤ר בַּמַּ֙יִם֙ אִתְּךָ־אָ֔נִי וּבַנְּהָר֖וֹת לֹ֣א יִשְׁטְפ֑וּךָ כִּֽי־תֵלֵ֤ךְ בְּמוֹ־אֵשׁ֙ לֹ֣א תִכָּוֶ֔ה וְלֶהָבָ֖ה לֹ֥א תִבְעַר־בָּֽךְ׃
+TOK: 0:כִּֽי־ 1:תַעֲבֹ֤ר 2:בַּמַּ֙יִם֙ 3:אִתְּךָ־ 4:אָ֔נִי 5:וּבַנְּהָר֖וֹת 6:לֹ֣א 7:יִשְׁטְפ֑וּךָ 8:כִּֽי־ 9:תֵלֵ֤ךְ 10:בְּמוֹ־ 11:אֵשׁ֙ 12:לֹ֣א 13:תִכָּוֶ֔ה 14:וְלֶהָבָ֖ה 15:לֹ֥א 16:תִבְעַר־ 17:בָּֽךְ׃
+EN: When#0 you#0 pass through#0 the#0 waters, I will#0 be#0 with you#1; and when you#2 go through#1 the#1 rivers, they will#1 not#0 overwhelm you#3. When#1 you#4 walk through#2 the#2 fire, you#5 will#2 not#1 be#1 scorched; the#3 flames will#3 not#2 set you#6 ablaze.
+g 2 = through#0 the waters
+g 4 = I
+g 8 = When#1
+g 9 = you#4 walk
+g 10 = through#2
+g 11 = the#2 fire
+g 14 = the#3 flames
+g 0 = When#0 + when
+g 1 = you#0 pass + you#2 go
+g 3 = with you
+g 5 = and + through#1 the rivers
+g 6 = not#0
+g 7 = they + will#1 + overwhelm you
+g 12 = not#1
+g 13 = you#5 + will#2 + be#1 scorched
+g 15 = not#2
+g 16 = will#3 + set + ablaze
+g 17 = you#6
+t will#0 be = English adds the future copula to the statement of presence
+
+@ 43:3
+HE: כִּ֗י אֲנִי֙ יְהוָ֣ה אֱלֹהֶ֔יךָ קְד֥וֹשׁ יִשְׂרָאֵ֖ל מוֹשִׁיעֶ֑ךָ נָתַ֤תִּי כָפְרְךָ֙ מִצְרַ֔יִם כּ֥וּשׁ וּסְבָ֖א תַּחְתֶּֽיךָ׃
+TOK: 0:כִּ֗י 1:אֲנִי֙ 2:יְהוָ֣ה 3:אֱלֹהֶ֔יךָ 4:קְד֥וֹשׁ 5:יִשְׂרָאֵ֖ל 6:מוֹשִׁיעֶ֑ךָ 7:נָתַ֤תִּי 8:כָפְרְךָ֙ 9:מִצְרַ֔יִם 10:כּ֥וּשׁ 11:וּסְבָ֖א 12:תַּחְתֶּֽיךָ׃
+EN: For I#0 am the#0 LORD your#0 God, the#1 Holy One of Israel, your#1 Savior; I#1 give Egypt for your#2 ransom, Cush and Seba in your#3 place.
+g 0 = For
+g 1 = I#0
+g 2 = the#0 LORD
+g 3 = your#0 God
+g 6 = your#1 Savior
+g 7 = I#1 give
+g 8 = for your ransom
+g 9 = Egypt
+g 10 = Cush
+g 11 = and Seba
+g 12 = in your place
+g 4 = the#1 Holy One
+g 5 = of Israel
+t am = English supplies the copula in the first divine title
+
+@ 43:4
+HE: מֵאֲשֶׁ֨ר יָקַ֧רְתָּ בְעֵינַ֛י נִכְבַּ֖דְתָּ וַאֲנִ֣י אֲהַבְתִּ֑יךָ וְאֶתֵּ֤ן אָדָם֙ תַּחְתֶּ֔יךָ וּלְאֻמִּ֖ים תַּ֥חַת נַפְשֶֽׁךָ׃
+TOK: 0:מֵאֲשֶׁ֨ר 1:יָקַ֧רְתָּ 2:בְעֵינַ֛י 3:נִכְבַּ֖דְתָּ 4:וַאֲנִ֣י 5:אֲהַבְתִּ֑יךָ 6:וְאֶתֵּ֤ן 7:אָדָם֙ 8:תַּחְתֶּ֔יךָ 9:וּלְאֻמִּ֖ים 10:תַּ֥חַת 11:נַפְשֶֽׁךָ׃
+EN: Because you#0 are precious and#0 honored in#0 My sight, and#1 because I#0 love you#1, I#1 will give men in#1 exchange for you#2 and#2 nations in#2 place of your life.
+g 1 = you#0 are precious
+g 2 = in#0 My sight
+g 3 = and#0 honored
+g 5 = love you
+g 6 = I#1 will give
+g 7 = men
+g 8 = in#1 exchange for you
+g 9 = and#2 nations
+g 10 = in#2 place of
+g 11 = your life
+g 0 = Because + because
+g 4 = and#1 + I#0
+
+@ 43:5
+HE: אַל־תִּירָ֖א כִּ֣י אִתְּךָ־אָ֑נִי מִמִּזְרָח֙ אָבִ֣יא זַרְעֶ֔ךָ וּמִֽמַּעֲרָ֖ב אֲקַבְּצֶֽךָּ׃
+TOK: 0:אַל־ 1:תִּירָ֖א 2:כִּ֣י 3:אִתְּךָ־ 4:אָ֑נִי 5:מִמִּזְרָח֙ 6:אָבִ֣יא 7:זַרְעֶ֔ךָ 8:וּמִֽמַּעֲרָ֖ב 9:אֲקַבְּצֶֽךָּ׃
+EN: Do not be afraid, for I#0 am with you#0; I#1 will bring your offspring from#0 the#0 east and gather you#1 from#1 the#1 west.
+g 0 = Do not
+g 1 = be afraid
+g 2 = for
+g 4 = I#0
+g 5 = from#0 the east
+g 6 = I#1 will bring
+g 7 = your offspring
+g 3 = with you
+g 8 = and + from#1 the west
+g 9 = gather you
+t am = English supplies the copula stating the LORD's presence
+
+@ 43:6
+HE: אֹמַ֤ר לַצָּפוֹן֙ תֵּ֔נִי וּלְתֵימָ֖ן אַל־תִּכְלָ֑אִי הָבִ֤יאִי בָנַי֙ מֵרָח֔וֹק וּבְנוֹתַ֖י מִקְצֵ֥ה הָאָֽרֶץ׃
+TOK: 0:אֹמַ֤ר 1:לַצָּפוֹן֙ 2:תֵּ֔נִי 3:וּלְתֵימָ֖ן 4:אַל־ 5:תִּכְלָ֑אִי 6:הָבִ֤יאִי 7:בָנַי֙ 8:מֵרָח֔וֹק 9:וּבְנוֹתַ֖י 10:מִקְצֵ֥ה 11:הָאָֽרֶץ׃
+EN: I will say to#0 the#0 north, ‘Give them#0 up!’ and#0 to#1 the#1 south, ‘Do not hold them#1 back!’ Bring My#0 sons from#0 afar, and#1 My#1 daughters from#1 the#2 ends of the#3 earth—
+g 0 = I will say
+g 1 = to#0 the north
+g 3 = and#0 to the south
+g 4 = Do not
+g 6 = Bring
+g 7 = My#0 sons
+g 8 = from#0 afar
+g 9 = and#1 My daughters
+g 10 = from#1 the ends
+g 11 = of the earth
+g 2 = Give + up
+g 5 = hold + back
+t them#0 = English supplies the people as the unspoken object of giving up
+t them#1 = English supplies the unspoken object of withholding
+
+@ 43:7
+HE: כֹּ֚ל הַנִּקְרָ֣א בִשְׁמִ֔י וְלִכְבוֹדִ֖י בְּרָאתִ֑יו יְצַרְתִּ֖יו אַף־עֲשִׂיתִֽיו׃
+TOK: 0:כֹּ֚ל 1:הַנִּקְרָ֣א 2:בִשְׁמִ֔י 3:וְלִכְבוֹדִ֖י 4:בְּרָאתִ֑יו 5:יְצַרְתִּ֖יו 6:אַף־ 7:עֲשִׂיתִֽיו׃
+EN: everyone called by My#0 name and#0 created for My#1 glory, whom I have indeed formed and#1 made.”
+g 0 = everyone
+g 1 = called
+g 2 = by My name
+g 7 = made
+g 3 = and#0 + for My glory
+g 4 = created
+g 5 = whom I have + formed
+g 6 = indeed
+t and#1 = English supplies the conjunction coordinating forming and making
+
+@ 43:8
+HE: הוֹצִ֥יא עַם־עִוֵּ֖ר וְעֵינַ֣יִם יֵ֑שׁ וְחֵרְשִׁ֖ים וְאָזְנַ֥יִם לָֽמוֹ׃
+TOK: 0:הוֹצִ֥יא 1:עַם־ 2:עִוֵּ֖ר 3:וְעֵינַ֣יִם 4:יֵ֑שׁ 5:וְחֵרְשִׁ֖ים 6:וְאָזְנַ֥יִם 7:לָֽמוֹ׃
+EN: Bring out a people who#0 have#0 eyes but#0 are#0 blind, and who#1 have#1 ears but#1 are#1 deaf.
+g 0 = Bring out
+g 1 = a people
+g 4 = who#0 have
+g 2 = blind
+g 3 = eyes + but#0
+g 5 = and + deaf
+g 6 = ears + but#1
+g 7 = who#1 have
+t are#0 = English supplies the copula before “blind”
+t are#1 = English supplies the copula before “deaf”
+
+@ 43:9
+HE: כָּֽל־הַגּוֹיִ֞ם נִקְבְּצ֣וּ יַחְדָּ֗ו וְיֵאָֽסְפוּ֙ לְאֻמִּ֔ים מִ֤י בָהֶם֙ יַגִּ֣יד זֹ֔את וְרִֽאשֹׁנ֖וֹת יַשְׁמִיעֻ֑נוּ יִתְּנ֤וּ עֵֽדֵיהֶם֙ וְיִצְדָּ֔קוּ וְיִשְׁמְע֖וּ וְיֹאמְר֥וּ אֱמֶֽת׃
+TOK: 0:כָּֽל־ 1:הַגּוֹיִ֞ם 2:נִקְבְּצ֣וּ 3:יַחְדָּ֗ו 4:וְיֵאָֽסְפוּ֙ 5:לְאֻמִּ֔ים 6:מִ֤י 7:בָהֶם֙ 8:יַגִּ֣יד 9:זֹ֔את 10:וְרִֽאשֹׁנ֖וֹת 11:יַשְׁמִיעֻ֑נוּ 12:יִתְּנ֤וּ 13:עֵֽדֵיהֶם֙ 14:וְיִצְדָּ֔קוּ 15:וְיִשְׁמְע֖וּ 16:וְיֹאמְר֥וּ 17:אֱמֶֽת׃
+EN: All the#0 nations gather together and#0 the#1 peoples assemble. Who among them#0 can declare this, and#1 proclaim to#0 us the#2 former things? Let them#1 present their witnesses to#1 vindicate them#2, so that others may hear and#2 say, “It is true.”
+g 0 = All
+g 1 = the#0 nations
+g 2 = gather
+g 3 = together
+g 4 = and#0 + assemble
+g 5 = the#1 peoples
+g 6 = Who
+g 7 = among them
+g 8 = can declare
+g 9 = this
+g 12 = Let them present
+g 13 = their witnesses
+g 14 = to#1 vindicate them
+g 16 = and#2 say
+g 17 = true
+g 10 = and#1 + the#2 former things
+g 11 = proclaim to us
+g 15 = so that + may hear
+t others = English names the people who hear as distinct from the witnesses
+t It is = English supplies the subject and copula in the declaration of truth
+
+@ 43:10
+HE: אַתֶּ֤ם עֵדַי֙ נְאֻם־יְהוָ֔ה וְעַבְדִּ֖י אֲשֶׁ֣ר בָּחָ֑רְתִּי לְמַ֣עַן תֵּ֠דְעוּ וְתַאֲמִ֨ינוּ לִ֤י וְתָבִ֙ינוּ֙ כִּֽי־אֲנִ֣י ה֔וּא לְפָנַי֙ לֹא־נ֣וֹצַר אֵ֔ל וְאַחֲרַ֖י לֹ֥א יִהְיֶֽה׃
+TOK: 0:אַתֶּ֤ם 1:עֵדַי֙ 2:נְאֻם־ 3:יְהוָ֔ה 4:וְעַבְדִּ֖י 5:אֲשֶׁ֣ר 6:בָּחָ֑רְתִּי 7:לְמַ֣עַן 8:תֵּ֠דְעוּ 9:וְתַאֲמִ֨ינוּ 10:לִ֤י 11:וְתָבִ֙ינוּ֙ 12:כִּֽי־ 13:אֲנִ֣י 14:ה֔וּא 15:לְפָנַי֙ 16:לֹא־ 17:נ֣וֹצַר 18:אֵ֔ל 19:וְאַחֲרַ֖י 20:לֹ֥א 21:יִהְיֶֽה׃
+EN: “You are My#0 witnesses,” declares the LORD, “and#0 My#1 servant whom I#0 have chosen, so that#0 you may consider and#1 believe Me#0 and#2 understand that#1 I#1 am He. Before Me#1 no god was formed, and#3 after Me#2 none will come.
+g 0 = You
+g 1 = My#0 witnesses
+g 2 = declares
+g 3 = the LORD
+g 4 = and#0 My servant
+g 5 = whom
+g 6 = I#0 have chosen
+g 7 = so that
+g 8 = you may consider
+g 9 = and#1 believe
+g 10 = Me#0
+g 11 = and#2 understand
+g 12 = that#1
+g 13 = I#1
+g 14 = He
+g 15 = Before Me
+g 16 = no
+g 17 = was formed
+g 18 = god
+g 19 = and#3 after Me
+g 20 = none
+g 21 = will come
+t are = English adds the copula identifying the witnesses
+t am = English adds the copula in “I am He”
+
+@ 43:11
+HE: אָנֹכִ֥י אָנֹכִ֖י יְהוָ֑ה וְאֵ֥ין מִבַּלְעָדַ֖י מוֹשִֽׁיעַ׃
+TOK: 0:אָנֹכִ֥י 1:אָנֹכִ֖י 2:יְהוָ֑ה 3:וְאֵ֥ין 4:מִבַּלְעָדַ֖י 5:מוֹשִֽׁיעַ׃
+EN: I#0, yes I#1, am the LORD, and there is no Savior but Me.
+g 0 = I#0
+g 1 = yes I
+g 2 = the LORD
+g 3 = and there is no
+g 4 = but Me
+g 5 = Savior
+t am = English supplies the copula in the LORD's declaration of identity
+
+@ 43:12
+HE: אָנֹכִ֞י הִגַּ֤דְתִּי וְהוֹשַׁ֙עְתִּי֙ וְהִשְׁמַ֔עְתִּי וְאֵ֥ין בָּכֶ֖ם זָ֑ר וְאַתֶּ֥ם עֵדַ֛י נְאֻם־יְהוָ֖ה וַֽאֲנִי־אֵֽל׃
+TOK: 0:אָנֹכִ֞י 1:הִגַּ֤דְתִּי 2:וְהוֹשַׁ֙עְתִּי֙ 3:וְהִשְׁמַ֔עְתִּי 4:וְאֵ֥ין 5:בָּכֶ֖ם 6:זָ֑ר 7:וְאַתֶּ֥ם 8:עֵדַ֛י 9:נְאֻם־ 10:יְהוָ֖ה 11:וַֽאֲנִי־ 12:אֵֽל׃
+EN: I#0 alone decreed and#0 saved and#1 proclaimed— I#1, and#2 not some foreign god among you#0. So you#1 are My witnesses,” declares the LORD, “that I#2 am God.
+g 2 = and#0 saved
+g 3 = and#1 proclaimed
+g 5 = among you
+g 6 = some foreign god
+g 7 = So you
+g 8 = My witnesses
+g 9 = declares
+g 10 = the LORD
+g 12 = God
+g 0 = I#0 + I#1
+g 1 = decreed
+g 4 = and#2 + not
+g 11 = I#2
+t alone = English makes explicit the exclusivity expressed in the denial of another god
+t that = English introduces the content of the testimony with a complement marker
+t are = English supplies the copula in the statement about the witnesses
+t am = English supplies the copula in the statement of God's identity
+
+@ 43:13
+HE: גַּם־מִיּוֹם֙ אֲנִ֣י ה֔וּא וְאֵ֥ין מִיָּדִ֖י מַצִּ֑יל אֶפְעַ֖ל וּמִ֥י יְשִׁיבֶֽנָּה׃
+TOK: 0:גַּם־ 1:מִיּוֹם֙ 2:אֲנִ֣י 3:ה֔וּא 4:וְאֵ֥ין 5:מִיָּדִ֖י 6:מַצִּ֑יל 7:אֶפְעַ֖ל 8:וּמִ֥י 9:יְשִׁיבֶֽנָּה׃
+EN: Even from eternity I#0 am He, and none can#0 deliver out of My hand. When I#1 act, who can#1 reverse it?”
+g 0 = Even
+g 1 = from eternity
+g 2 = I#0
+g 3 = He
+g 4 = and none
+g 5 = out of My hand
+g 6 = can#0 deliver
+g 8 = who
+g 9 = can#1 reverse it
+g 7 = I#1 act
+t When = English subordinates the first verb to the question of reversing its action
+t am = English supplies the identifying copula
+
+@ 43:14
+HE: כֹּֽה־אָמַ֧ר יְהוָ֛ה גֹּאַלְכֶ֖ם קְד֣וֹשׁ יִשְׂרָאֵ֑ל לְמַעַנְכֶ֞ם שִׁלַּ֣חְתִּי בָבֶ֗לָה וְהוֹרַדְתִּ֤י בָֽרִיחִים֙ כֻּלָּ֔ם וְכַשְׂדִּ֖ים בָּאֳנִיּ֥וֹת רִנָּתָֽם׃
+TOK: 0:כֹּֽה־ 1:אָמַ֧ר 2:יְהוָ֛ה 3:גֹּאַלְכֶ֖ם 4:קְד֣וֹשׁ 5:יִשְׂרָאֵ֑ל 6:לְמַעַנְכֶ֞ם 7:שִׁלַּ֣חְתִּי 8:בָבֶ֗לָה 9:וְהוֹרַדְתִּ֤י 10:בָֽרִיחִים֙ 11:כֻּלָּ֔ם 12:וְכַשְׂדִּ֖ים 13:בָּאֳנִיּ֥וֹת 14:רִנָּתָֽם׃
+EN: Thus says the#0 LORD your#0 Redeemer, the#1 Holy One of Israel:   “For your#1 sake, I will send to Babylon and bring them all as fugitives, even the#2 Chaldeans, in#0 the#3 ships in#1 which they rejoice.
+g 0 = Thus
+g 1 = says
+g 2 = the#0 LORD
+g 3 = your#0 Redeemer
+g 6 = For your sake
+g 7 = I will send
+g 8 = to Babylon
+g 10 = as fugitives
+g 11 = all
+g 12 = even the Chaldeans
+g 13 = in#0 the ships
+g 14 = in#1 which they rejoice
+g 4 = the#1 Holy One
+g 5 = of Israel
+g 9 = and bring
+t them = English supplies the unspoken object of bringing down
+
+@ 43:15
+HE: אֲנִ֥י יְהוָ֖ה קְדֽוֹשְׁכֶ֑ם בּוֹרֵ֥א יִשְׂרָאֵ֖ל מַלְכְּכֶֽם׃
+TOK: 0:אֲנִ֥י 1:יְהוָ֖ה 2:קְדֽוֹשְׁכֶ֑ם 3:בּוֹרֵ֥א 4:יִשְׂרָאֵ֖ל 5:מַלְכְּכֶֽם׃
+EN: I am the#0 LORD, your#0 Holy One, the#1 Creator of Israel, and your#1 King.”
+g 0 = I
+g 1 = the#0 LORD
+g 2 = your#0 Holy One
+g 3 = the#1 Creator
+g 4 = of Israel
+g 5 = your#1 King
+t and = English supplies coordination before the final title
+t am = English supplies a copula in the identifying clause
+
+@ 43:16
+HE: כֹּ֚ה אָמַ֣ר יְהוָ֔ה הַנּוֹתֵ֥ן בַּיָּ֖ם דָּ֑רֶךְ וּבְמַ֥יִם עַזִּ֖ים נְתִיבָֽה׃
+TOK: 0:כֹּ֚ה 1:אָמַ֣ר 2:יְהוָ֔ה 3:הַנּוֹתֵ֥ן 4:בַּיָּ֖ם 5:דָּ֑רֶךְ 6:וּבְמַ֥יִם 7:עַזִּ֖ים 8:נְתִיבָֽה׃
+EN: Thus says the#0 LORD, who makes a#0 way in the#1 sea and a#1 path through the#2 surging waters,
+g 0 = Thus
+g 1 = says
+g 2 = the#0 LORD
+g 3 = who makes
+g 4 = in the sea
+g 5 = a#0 way
+g 6 = and + through + waters
+g 7 = the#2 surging
+g 8 = a#1 path
+
+@ 43:17
+HE: הַמּוֹצִ֥יא רֶֽכֶב־וָס֖וּס חַ֣יִל וְעִזּ֑וּז יַחְדָּ֤ו יִשְׁכְּבוּ֙ בַּל־יָק֔וּמוּ דָּעֲכ֖וּ כַּפִּשְׁתָּ֥ה כָבֽוּ׃
+TOK: 0:הַמּוֹצִ֥יא 1:רֶֽכֶב־ 2:וָס֖וּס 3:חַ֣יִל 4:וְעִזּ֑וּז 5:יַחְדָּ֤ו 6:יִשְׁכְּבוּ֙ 7:בַּל־ 8:יָק֔וּמוּ 9:דָּעֲכ֖וּ 10:כַּפִּשְׁתָּ֥ה 11:כָבֽוּ׃
+EN: who brings out#0 the#0 chariots and#0 horses, the#1 armies and#1 warriors together, to#0 lie down, never to#1 rise again; to#2 be extinguished, snuffed out#1 like a wick:
+g 0 = who brings out
+g 1 = the#0 chariots
+g 2 = and#0 horses
+g 3 = the#1 armies
+g 4 = and#1 warriors
+g 5 = together
+g 6 = to#0 lie down
+g 7 = never
+g 9 = to#2 be extinguished
+g 10 = like a wick
+g 11 = snuffed out
+g 8 = to#1 rise
+t again = English supplies a temporal adverb about rising after falling
+
+@ 43:18
+HE: אַֽל־תִּזְכְּר֖וּ רִֽאשֹׁנ֑וֹת וְקַדְמֹנִיּ֖וֹת אַל־תִּתְבֹּנָֽנוּ׃
+TOK: 0:אַֽל־ 1:תִּזְכְּר֖וּ 2:רִֽאשֹׁנ֑וֹת 3:וְקַדְמֹנִיּ֖וֹת 4:אַל־ 5:תִּתְבֹּנָֽנוּ׃
+EN: “Do not call to#0 mind the#0 former things#0; pay no attention to#1 the#1 things#1 of old.
+g 0 = Do not
+g 1 = call to mind
+g 2 = the#0 former things
+g 3 = the#1 things of old
+g 4 = no
+g 5 = pay + attention + to#1
+
+@ 43:19
+HE: הִנְנִ֨י עֹשֶׂ֤ה חֲדָשָׁה֙ עַתָּ֣ה תִצְמָ֔ח הֲל֖וֹא תֵּֽדָע֑וּהָ אַ֣ף אָשִׂ֤ים בַּמִּדְבָּר֙ דֶּ֔רֶךְ בִּֽישִׁמ֖וֹן נְהָרֽוֹת׃
+TOK: 0:הִנְנִ֨י 1:עֹשֶׂ֤ה 2:חֲדָשָׁה֙ 3:עַתָּ֣ה 4:תִצְמָ֔ח 5:הֲל֖וֹא 6:תֵּֽדָע֑וּהָ 7:אַ֣ף 8:אָשִׂ֤ים 9:בַּמִּדְבָּר֙ 10:דֶּ֔רֶךְ 11:בִּֽישִׁמ֖וֹן 12:נְהָרֽוֹת׃
+EN: Behold, I#0 am about to do something new; even now it#0 is coming. Do you not see it#1? Indeed, I#1 will make a way in#0 the#0 wilderness and streams in#1 the#1 desert.
+g 2 = something new
+g 3 = even now
+g 4 = it#0 is coming
+g 7 = Indeed
+g 8 = I#1 will make
+g 9 = in#0 the wilderness
+g 10 = a way
+g 11 = in#1 the desert
+g 12 = streams
+g 0 = Behold + I#0
+g 1 = am about to do
+g 5 = not
+g 6 = Do you + see it
+t and = English coordinates the road and streams in the two locations
+
+@ 43:20
+HE: תְּכַבְּדֵ֙נִי֙ חַיַּ֣ת הַשָּׂדֶ֔ה תַּנִּ֖ים וּבְנ֣וֹת יַֽעֲנָ֑ה כִּֽי־נָתַ֨תִּי בַמִּדְבָּ֜ר מַ֗יִם נְהָרוֹת֙ בִּֽישִׁימֹ֔ן לְהַשְׁק֖וֹת עַמִּ֥י בְחִירִֽי׃
+TOK: 0:תְּכַבְּדֵ֙נִי֙ 1:חַיַּ֣ת 2:הַשָּׂדֶ֔ה 3:תַּנִּ֖ים 4:וּבְנ֣וֹת 5:יַֽעֲנָ֑ה 6:כִּֽי־ 7:נָתַ֨תִּי 8:בַמִּדְבָּ֜ר 9:מַ֗יִם 10:נְהָרוֹת֙ 11:בִּֽישִׁימֹ֔ן 12:לְהַשְׁק֖וֹת 13:עַמִּ֥י 14:בְחִירִֽי׃
+EN: The beasts of the#0 field will honor Me, the#1 jackals and#0 the#2 ostriches, because I provide water in#0 the#3 wilderness and#1 rivers in#1 the#4 desert, to#0 give drink to#1 My chosen people.
+g 0 = will honor Me
+g 1 = The beasts
+g 2 = of the field
+g 3 = the#1 jackals
+g 6 = because
+g 7 = I provide
+g 8 = in#0 the wilderness
+g 9 = water
+g 10 = rivers
+g 11 = in#1 the desert
+g 4 5 = and#0 the ostriches
+g 12 = to#0 give drink + to#1
+g 13 = My + people
+g 14 = chosen
+t and#1 = English coordinates the second provision with the already stated provision of water
+
+@ 43:21
+HE: עַם־זוּ֙ יָצַ֣רְתִּי לִ֔י תְּהִלָּתִ֖י יְסַפֵּֽרוּ׃
+TOK: 0:עַם־ 1:זוּ֙ 2:יָצַ֣רְתִּי 3:לִ֔י 4:תְּהִלָּתִ֖י 5:יְסַפֵּֽרוּ׃
+EN: The people I formed for Myself will declare My praise.
+g 0 = The people
+g 2 = I formed
+g 3 = for Myself
+g 4 = My praise
+g 5 = will declare
+s 1 = the relative marker has no separate English word after “people”
+
+@ 43:22
+HE: וְלֹא־אֹתִ֥י קָרָ֖אתָ יַֽעֲקֹ֑ב כִּֽי־יָגַ֥עְתָּ בִּ֖י יִשְׂרָאֵֽל׃
+TOK: 0:וְלֹא־ 1:אֹתִ֥י 2:קָרָ֖אתָ 3:יַֽעֲקֹ֑ב 4:כִּֽי־ 5:יָגַ֥עְתָּ 6:בִּ֖י 7:יִשְׂרָאֵֽל׃
+EN: But you#0 have#0 not called on Me#0, O#0 Jacob, because you#1 have#1 grown weary of Me#1, O#1 Israel.
+g 4 = because
+g 5 = you#1 have grown weary
+g 6 = of Me
+g 0 = But + not
+g 1 = Me#0
+g 2 = you#0 + have#0 + called on
+g 3 = Jacob
+g 7 = Israel
+t O#0 = English marks direct address to Jacob
+t O#1 = English marks direct address to Israel
+
+@ 43:23
+HE: לֹֽא־הֵבֵ֤יאתָ לִּי֙ שֵׂ֣ה עֹלֹתֶ֔יךָ וּזְבָחֶ֖יךָ לֹ֣א כִבַּדְתָּ֑נִי לֹ֤א הֶעֱבַדְתִּ֙יךָ֙ בְּמִנְחָ֔ה וְלֹ֥א הוֹגַעְתִּ֖יךָ בִּלְבוֹנָֽה׃
+TOK: 0:לֹֽא־ 1:הֵבֵ֤יאתָ 2:לִּי֙ 3:שֵׂ֣ה 4:עֹלֹתֶ֔יךָ 5:וּזְבָחֶ֖יךָ 6:לֹ֣א 7:כִבַּדְתָּ֑נִי 8:לֹ֤א 9:הֶעֱבַדְתִּ֙יךָ֙ 10:בְּמִנְחָ֔ה 11:וְלֹ֥א 12:הוֹגַעְתִּ֖יךָ 13:בִּלְבוֹנָֽה׃
+EN: You have#0 not#0 brought Me#0 sheep for burnt offerings#0, nor#0 honored Me#1 with#0 your sacrifices. I have#1 not#1 burdened you#0 with#1 offerings#1, nor#1 wearied you#1 with#2 frankincense.
+g 2 = Me#0
+g 3 = sheep
+g 4 = for burnt offerings
+g 5 = with#0 your sacrifices
+g 10 = with#1 offerings
+g 11 = nor#1
+g 0 = not#0
+g 1 = You have + brought
+g 6 = nor#0
+g 7 = honored Me
+g 8 = not#1
+g 9 = I have + burdened you
+g 12 = wearied you
+g 13 = with#2 frankincense
+
+@ 43:24
+HE: לֹא־קָנִ֨יתָ לִּ֤י בַכֶּ֙סֶף֙ קָנֶ֔ה וְחֵ֥לֶב זְבָחֶ֖יךָ לֹ֣א הִרְוִיתָ֑נִי אַ֗ךְ הֶעֱבַדְתַּ֙נִי֙ בְּחַטֹּאותֶ֔יךָ הוֹגַעְתַּ֖נִי בַּעֲוֺנֹתֶֽיךָ׃
+TOK: 0:לֹא־ 1:קָנִ֨יתָ 2:לִּ֤י 3:בַכֶּ֙סֶף֙ 4:קָנֶ֔ה 5:וְחֵ֥לֶב 6:זְבָחֶ֖יךָ 7:לֹ֣א 8:הִרְוִיתָ֑נִי 9:אַ֗ךְ 10:הֶעֱבַדְתַּ֙נִי֙ 11:בְּחַטֹּאותֶ֔יךָ 12:הוֹגַעְתַּ֖נִי 13:בַּעֲוֺנֹתֶֽיךָ׃
+EN: You have#0 not bought Me#0 sweet cane with#0 your#0 silver, nor satisfied Me#1 with#1 the fat of your#1 sacrifices. But you#0 have#1 burdened Me#2 with#2 your#2 sins; you#1 have#2 wearied Me#3 with#3 your#3 iniquities.
+g 2 = Me#0
+g 3 = with#0 + silver
+g 4 = sweet cane
+g 5 = with#1 the fat
+g 6 = of your sacrifices
+g 7 = nor
+g 8 = satisfied Me
+g 9 = But
+g 10 = you#0 have burdened Me
+g 11 = with#2 your sins
+g 12 = you#1 have wearied Me
+g 13 = with#3 your iniquities
+g 0 = not
+g 1 = You have + bought
+t your#0 = English supplies ownership of the silver
+
+@ 43:25
+HE: אָנֹכִ֨י אָנֹכִ֥י ה֛וּא מֹחֶ֥ה פְשָׁעֶ֖יךָ לְמַעֲנִ֑י וְחַטֹּאתֶ֖יךָ לֹ֥א אֶזְכֹּֽר׃
+TOK: 0:אָנֹכִ֨י 1:אָנֹכִ֥י 2:ה֛וּא 3:מֹחֶ֥ה 4:פְשָׁעֶ֖יךָ 5:לְמַעֲנִ֑י 6:וְחַטֹּאתֶ֖יךָ 7:לֹ֥א 8:אֶזְכֹּֽר׃
+EN: I#0, yes I#1, am He who blots out your#0 transgressions for My own sake and remembers your#1 sins no more.
+g 0 = I#0
+g 1 = yes I
+g 3 = who blots out
+g 4 = your#0 transgressions
+g 5 = for My own sake
+g 2 = He
+g 6 = and + your#1 sins
+g 7 = no
+g 8 = remembers
+t am = English adds the copula before “He”
+t more = English supplies the temporal sense in “no more”
+
+@ 43:26
+HE: הַזְכִּירֵ֕נִי נִשָּׁפְטָ֖ה יָ֑חַד סַפֵּ֥ר אַתָּ֖ה לְמַ֥עַן תִּצְדָּֽק׃
+TOK: 0:הַזְכִּירֵ֕נִי 1:נִשָּׁפְטָ֖ה 2:יָ֑חַד 3:סַפֵּ֥ר 4:אַתָּ֖ה 5:לְמַ֥עַן 6:תִּצְדָּֽק׃
+EN: Remind Me, let us argue the matter together. State your case, so that you may be vindicated.
+g 0 = Remind Me
+g 2 = together
+g 4 = you
+g 5 = so that
+g 6 = may be vindicated
+g 1 = let us argue
+g 3 = State
+t the matter = English supplies the issue of the dispute
+t your case = English supplies the object of the instruction to recount or state
+
+@ 43:27
+HE: אָבִ֥יךָ הָרִאשׁ֖וֹן חָטָ֑א וּמְלִיצֶ֖יךָ פָּ֥שְׁעוּ בִֽי׃
+TOK: 0:אָבִ֥יךָ 1:הָרִאשׁ֖וֹן 2:חָטָ֑א 3:וּמְלִיצֶ֖יךָ 4:פָּ֥שְׁעוּ 5:בִֽי׃
+EN: Your first father sinned, and your spokesmen rebelled against Me.
+g 0 = Your + father
+g 1 = first
+g 2 = sinned
+g 3 = and your spokesmen
+g 4 = rebelled
+g 5 = against Me
+
+@ 43:28
+HE: וַאֲחַלֵּ֖ל שָׂ֣רֵי קֹ֑דֶשׁ וְאֶתְּנָ֤ה לַחֵ֙רֶם֙ יַעֲקֹ֔ב וְיִשְׂרָאֵ֖ל לְגִדּוּפִֽים׃
+TOK: 0:וַאֲחַלֵּ֖ל 1:שָׂ֣רֵי 2:קֹ֑דֶשׁ 3:וְאֶתְּנָ֤ה 4:לַחֵ֙רֶם֙ 5:יַעֲקֹ֔ב 6:וְיִשְׂרָאֵ֖ל 7:לְגִדּוּפִֽים׃
+EN: So I#0 will#0 disgrace the princes of your sanctuary, and#0 I#1 will#1 devote Jacob to#0 destruction and#1 Israel to#1 reproach.”
+g 0 = So I will disgrace
+g 1 = the princes
+g 3 = and#0 I will devote
+g 4 = to#0 destruction
+g 5 = Jacob
+g 6 = and#1 Israel
+g 7 = to#1 reproach
+g 2 = of + sanctuary
+t your = English supplies the possessive of the sanctuary

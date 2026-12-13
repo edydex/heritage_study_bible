@@ -1,0 +1,535 @@
+# Old Testament BSB review: Ezra 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַֽיִּשְׁמְע֔וּ צָרֵ֥י יְהוּדָ֖ה וּבִנְיָמִ֑ן כִּֽי־בְנֵ֤י הַגּוֹלָה֙ בּוֹנִ֣ים הֵיכָ֔ל לַיהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַֽיִּשְׁמְע֔וּ 1:צָרֵ֥י 2:יְהוּדָ֖ה 3:וּבִנְיָמִ֑ן 4:כִּֽי־ 5:בְנֵ֤י 6:הַגּוֹלָה֙ 7:בּוֹנִ֣ים 8:הֵיכָ֔ל 9:לַיהוָ֖ה 10:אֱלֹהֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: When the#0 enemies of#0 Judah and Benjamin heard that the#1 exiles were building a temple for the#2 LORD, the#3 God of#1 Israel,
+g 2 = of#0 Judah
+g 3 = and Benjamin
+g 4 = that
+g 7 = were building
+g 8 = a temple
+g 9 = for the LORD
+g 10 = the#3 God
+g 11 = of#1 Israel
+g 0 = When + heard
+g 1 = the#0 enemies
+g 5 6 = the#1 exiles
+
+@ 4:2
+HE: וַיִּגְּשׁ֨וּ אֶל־זְרֻבָּבֶ֜ל וְאֶל־רָאשֵׁ֣י הָֽאָב֗וֹת וַיֹּאמְר֤וּ לָהֶם֙ נִבְנֶ֣ה עִמָּכֶ֔ם כִּ֣י כָכֶ֔ם נִדְר֖וֹשׁ לֵֽאלֹהֵיכֶ֑ם ולא׀ אֲנַ֣חְנוּ זֹבְחִ֗ים מִימֵי֙ אֵסַ֤ר חַדֹּן֙ מֶ֣לֶךְ אַשּׁ֔וּר הַמַּעֲלֶ֥ה אֹתָ֖נוּ פֹּֽה׃
+TOK: 0:וַיִּגְּשׁ֨וּ 1:אֶל־ 2:זְרֻבָּבֶ֜ל 3:וְאֶל־ 4:רָאשֵׁ֣י 5:הָֽאָב֗וֹת 6:וַיֹּאמְר֤וּ 7:לָהֶם֙ 8:נִבְנֶ֣ה 9:עִמָּכֶ֔ם 10:כִּ֣י 11:כָכֶ֔ם 12:נִדְר֖וֹשׁ 13:לֵֽאלֹהֵיכֶ֑ם 14:ולא׀ 15:אֲנַ֣חְנוּ 16:זֹבְחִ֗ים 17:מִימֵי֙ 18:אֵסַ֤ר 19:חַדֹּן֙ 20:מֶ֣לֶךְ 21:אַשּׁ֔וּר 22:הַמַּעֲלֶ֥ה 23:אֹתָ֖נוּ 24:פֹּֽה׃
+EN: they approached Zerubbabel and#0 the#0 heads of#0 the#1 families, saying, “Let us#0 build with you#0 because, like you#1, we seek your God and#1 have been sacrificing to Him since the#2 time of#1 King Esar-haddon of#2 Assyria, who brought us#1 here.”
+g 0 = they approached
+g 2 = Zerubbabel
+g 3 = and#0
+g 4 = the#0 heads
+g 5 = of#0 the families
+g 6 = saying
+g 8 = Let us build
+g 9 = with you
+g 10 = because
+g 11 = like you
+g 13 = your God
+g 21 = of#2 Assyria
+g 22 = who brought
+g 23 = us#1
+g 24 = here
+g 12 = seek
+g 14 = and#1 + to Him // Written ולא, and not; the BSB follows qere וְלוֹ, and to Him.
+g 15 = we
+g 16 = have been sacrificing
+g 17 = since the time
+g 18 19 = Esar-haddon
+g 20 = of#1 King
+s 1 = English approach takes a direct object without a separate preposition.
+s 7 = The BSB gives the speech without restating its recipients.
+
+@ 4:3
+HE: וַיֹּאמֶר֩ לָהֶ֨ם זְרֻבָּבֶ֜ל וְיֵשׁ֗וּעַ וּשְׁאָ֨ר רָאשֵׁ֤י הָֽאָבוֹת֙ לְיִשְׂרָאֵ֔ל לֹֽא־לָכֶ֣ם וָלָ֔נוּ לִבְנ֥וֹת בַּ֖יִת לֵאלֹהֵ֑ינוּ כִּי֩ אֲנַ֨חְנוּ יַ֜חַד נִבְנֶ֗ה לַֽיהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל כַּאֲשֶׁ֣ר צִוָּ֔נוּ הַמֶּ֖לֶךְ כּ֥וֹרֶשׁ מֶֽלֶךְ־פָּרָֽס׃
+TOK: 0:וַיֹּאמֶר֩ 1:לָהֶ֨ם 2:זְרֻבָּבֶ֜ל 3:וְיֵשׁ֗וּעַ 4:וּשְׁאָ֨ר 5:רָאשֵׁ֤י 6:הָֽאָבוֹת֙ 7:לְיִשְׂרָאֵ֔ל 8:לֹֽא־ 9:לָכֶ֣ם 10:וָלָ֔נוּ 11:לִבְנ֥וֹת 12:בַּ֖יִת 13:לֵאלֹהֵ֑ינוּ 14:כִּי֩ 15:אֲנַ֨חְנוּ 16:יַ֜חַד 17:נִבְנֶ֗ה 18:לַֽיהוָה֙ 19:אֱלֹהֵ֣י 20:יִשְׂרָאֵ֔ל 21:כַּאֲשֶׁ֣ר 22:צִוָּ֔נוּ 23:הַמֶּ֖לֶךְ 24:כּ֥וֹרֶשׁ 25:מֶֽלֶךְ־ 26:פָּרָֽס׃
+EN: But Zerubbabel, Jeshua, and the#0 other heads of#0 the#1 families of#1 Israel#0 replied, “You have no part with us#0 in building a house for#0 our God#0, since we alone must build it for#1 the#2 LORD, the#3 God#1 of#2 Israel#1, as Cyrus king of#3 Persia has commanded us#1.”
+g 3 = Jeshua
+g 4 = and the other
+g 5 = heads
+g 6 = of#0 the families
+g 7 = of#1 Israel
+g 10 = with us
+g 11 = in building
+g 12 = a house
+g 13 = for#0 our God
+g 14 = since
+g 15 = we
+g 16 = alone
+g 17 = must build
+g 19 = the#3 God
+g 20 = of#2 Israel
+g 21 = as
+g 22 = has commanded us
+g 24 = Cyrus
+g 25 = king
+g 26 = of#3 Persia
+g 0 = But + replied
+g 2 = Zerubbabel
+g 8 9 = You have no
+g 18 = for#1 the LORD
+s 1 = The addressees are implicit in the reply.
+s 23 = The first royal title in Hebrew is not repeated in the BSB.
+t part = English supplies the object of the no-share expression.
+t it = English states the object of building from the previous clause.
+
+@ 4:4
+HE: וַיְהִי֙ עַם־הָאָ֔רֶץ מְרַפִּ֖ים יְדֵ֣י עַם־יְהוּדָ֑ה ומבלהים אוֹתָ֖ם לִבְנֽוֹת׃
+TOK: 0:וַיְהִי֙ 1:עַם־ 2:הָאָ֔רֶץ 3:מְרַפִּ֖ים 4:יְדֵ֣י 5:עַם־ 6:יְהוּדָ֑ה 7:ומבלהים 8:אוֹתָ֖ם 9:לִבְנֽוֹת׃
+EN: Then the#0 people#0 of#0 the#1 land set out to#0 discourage the#2 people#1 of#1 Judah and make them afraid to#1 build.
+g 1 = the#0 people
+g 2 = of#0 the land
+g 5 = the#2 people
+g 6 = of#1 Judah
+g 9 = to#1 build
+g 0 = Then + set out
+g 3 4 = to#0 discourage // They weakened the people's hands.
+g 7 = and make + afraid // Written ומבלהים; read וּמְבַהֲלִים.
+g 8 = them
+
+@ 4:5
+HE: וְסֹכְרִ֧ים עֲלֵיהֶ֛ם יוֹעֲצִ֖ים לְהָפֵ֣ר עֲצָתָ֑ם כָּל־יְמֵ֗י כּ֚וֹרֶשׁ מֶ֣לֶךְ פָּרַ֔ס וְעַד־מַלְכ֖וּת דָּרְיָ֥וֶשׁ מֶֽלֶךְ־פָּרָֽס׃
+TOK: 0:וְסֹכְרִ֧ים 1:עֲלֵיהֶ֛ם 2:יוֹעֲצִ֖ים 3:לְהָפֵ֣ר 4:עֲצָתָ֑ם 5:כָּל־ 6:יְמֵ֗י 7:כּ֚וֹרֶשׁ 8:מֶ֣לֶךְ 9:פָּרַ֔ס 10:וְעַד־ 11:מַלְכ֖וּת 12:דָּרְיָ֥וֶשׁ 13:מֶֽלֶךְ־ 14:פָּרָֽס׃
+EN: They hired counselors against them to#0 frustrate their plans throughout the#0 reign#0 of#0 Cyrus king#0 of#1 Persia#0 and down to#1 the#1 reign#1 of#2 Darius king#1 of#3 Persia#1.
+g 0 = They hired
+g 1 = against them
+g 2 = counselors
+g 3 = to#0 frustrate
+g 4 = their plans
+g 5 = throughout
+g 6 = the#0 reign
+g 7 = of#0 Cyrus
+g 8 = king#0
+g 9 = of#1 Persia
+g 10 = and down to
+g 11 = the#1 reign
+g 12 = of#2 Darius
+g 13 = king#1
+g 14 = of#3 Persia
+
+@ 4:6
+HE: וּבְמַלְכוּת֙ אֲחַשְׁוֵר֔וֹשׁ בִּתְחִלַּ֖ת מַלְכוּת֑וֹ כָּתְב֣וּ שִׂטְנָ֔ה עַל־יֹשְׁבֵ֥י יְהוּדָ֖ה וִירוּשָׁלִָֽם׃
+TOK: 0:וּבְמַלְכוּת֙ 1:אֲחַשְׁוֵר֔וֹשׁ 2:בִּתְחִלַּ֖ת 3:מַלְכוּת֑וֹ 4:כָּתְב֣וּ 5:שִׂטְנָ֔ה 6:עַל־ 7:יֹשְׁבֵ֥י 8:יְהוּדָ֖ה 9:וִירוּשָׁלִָֽם׃
+EN: At the#0 beginning of#0 the#1 reign of#1 Xerxes, an accusation was lodged against the#2 people of#2 Judah and Jerusalem.
+g 0 = of#0 the reign
+g 2 = At the beginning
+g 4 = was lodged
+g 5 = an accusation
+g 6 = against
+g 7 = the#2 people
+g 8 = of#2 Judah
+g 9 = and Jerusalem
+g 1 = of#1 Xerxes // The BSB uses the conventional name Xerxes for Ahasuerus.
+s 3 = The BSB expresses the reign once for both temporal statements.
+
+@ 4:7
+HE: וּבִימֵ֣י אַרְתַּחְשַׁ֗שְׂתָּא כָּתַ֨ב בִּשְׁלָ֜ם מִתְרְדָ֤ת טָֽבְאֵל֙ וּשְׁאָ֣ר כנותו עַל־ארתחששתא מֶ֣לֶךְ פָּרָ֑ס וּכְתָב֙ הַֽנִּשְׁתְּוָ֔ן כָּת֥וּב אֲרָמִ֖ית וּמְתֻרְגָּ֥ם אֲרָמִֽית׃
+TOK: 0:וּבִימֵ֣י 1:אַרְתַּחְשַׁ֗שְׂתָּא 2:כָּתַ֨ב 3:בִּשְׁלָ֜ם 4:מִתְרְדָ֤ת 5:טָֽבְאֵל֙ 6:וּשְׁאָ֣ר 7:כנותו 8:עַל־ 9:ארתחששתא 10:מֶ֣לֶךְ 11:פָּרָ֑ס 12:וּכְתָב֙ 13:הַֽנִּשְׁתְּוָ֔ן 14:כָּת֥וּב 15:אֲרָמִ֖ית 16:וּמְתֻרְגָּ֥ם 17:אֲרָמִֽית׃
+EN: And in#0 the#0 days of#0 Artaxerxes#0 king of#1 Persia, Bishlam, Mithredath, Tabeel, and#0 the#1 rest of#2 his associates wrote a letter to Artaxerxes#1. It was written in#1 Aramaic and#1 then translated.
+g 0 = And in the days
+g 1 = of#0 Artaxerxes
+g 2 = wrote
+g 3 = Bishlam
+g 4 = Mithredath
+g 5 = Tabeel
+g 6 = and#0 the rest of
+g 8 = to
+g 11 = of#1 Persia
+g 14 = was written
+g 15 = in#1 Aramaic
+g 7 = his associates // Written כנותו; read כְּנָוֺתָיו.
+g 9 = Artaxerxes#1 // Written ארתחששתא; read אַרְתַּחְשַׁשְׂתְּ.
+g 10 = king
+g 12 = It // English resumes the letter with a pronoun as the subject of the writing statement.
+g 13 = a letter
+g 16 = and#1 + translated
+s 17 = The BSB states the language once for the writing, leaving the repetition implicit.
+t then = English specifies the sequence of writing and translation.
+
+@ 4:8
+HE: רְח֣וּם בְּעֵל־טְעֵ֗ם וְשִׁמְשַׁי֙ סָֽפְרָ֔א כְּתַ֛בוּ אִגְּרָ֥ה חֲדָ֖ה עַל־יְרוּשְׁלֶ֑ם לְאַרְתַּחְשַׁ֥שְׂתְּא מַלְכָּ֖א כְּנֵֽמָא׃
+TOK: 0:רְח֣וּם 1:בְּעֵל־ 2:טְעֵ֗ם 3:וְשִׁמְשַׁי֙ 4:סָֽפְרָ֔א 5:כְּתַ֛בוּ 6:אִגְּרָ֥ה 7:חֲדָ֖ה 8:עַל־ 9:יְרוּשְׁלֶ֑ם 10:לְאַרְתַּחְשַׁ֥שְׂתְּא 11:מַלְכָּ֖א 12:כְּנֵֽמָא׃
+EN: Rehum the#0 commander and Shimshai the#1 scribe wrote the#2 letter against Jerusalem to King Artaxerxes as follows:
+g 0 = Rehum
+g 3 = and Shimshai
+g 4 = the#1 scribe
+g 5 = wrote
+g 8 = against
+g 9 = Jerusalem
+g 10 = to + Artaxerxes
+g 11 = King
+g 12 = as follows
+g 1 2 = the#0 commander
+g 6 7 = the#2 letter
+
+@ 4:9
+HE: אֱדַ֜יִן רְח֣וּם בְּעֵל־טְעֵ֗ם וְשִׁמְשַׁי֙ סָֽפְרָ֔א וּשְׁאָ֖ר כְּנָוָתְה֑וֹן דִּ֠ינָיֵא וַאֲפַרְסַתְכָיֵ֞א טַרְפְּלָיֵ֣א אֲפָֽרְסָיֵ֗א ארכוי בָבְלָיֵא֙ שֽׁוּשַׁנְכָיֵ֔א דהוא עֵלְמָיֵֽא׃
+TOK: 0:אֱדַ֜יִן 1:רְח֣וּם 2:בְּעֵל־ 3:טְעֵ֗ם 4:וְשִׁמְשַׁי֙ 5:סָֽפְרָ֔א 6:וּשְׁאָ֖ר 7:כְּנָוָתְה֑וֹן 8:דִּ֠ינָיֵא 9:וַאֲפַרְסַתְכָיֵ֞א 10:טַרְפְּלָיֵ֣א 11:אֲפָֽרְסָיֵ֗א 12:ארכוי 13:בָבְלָיֵא֙ 14:שֽׁוּשַׁנְכָיֵ֔א 15:דהוא 16:עֵלְמָיֵֽא׃
+EN: From Rehum the#0 commander, Shimshai the#1 scribe, and#0 the#2 rest of#0 their associates—the#3 judges and#1 officials over Tripolis, Persia, Erech and#2 Babylon, the#4 Elamites of#1 Susa,
+g 4 = Shimshai
+g 5 = the#1 scribe
+g 6 = and#0 the rest
+g 7 = of#0 their associates
+g 8 = the#3 judges
+g 9 = and#1 officials
+g 11 = Persia
+g 14 = of#1 Susa
+g 16 = the#4 Elamites
+g 1 = Rehum
+g 2 3 = the#0 commander
+g 10 = Tripolis
+g 12 = Erech // Written ארכוי; read אַרְכְּוָיֵא.
+g 13 = Babylon
+s 0 = The BSB opens the letter with From in place of the narrative time marker.
+s 15 = The qere דֶּהָיֵא identifies the preceding group and the BSB gives the designation in apposition.
+t From = English uses an epistolary opener to introduce the senders.
+t over = The BSB makes the relation of the officials to the listed places explicit.
+t and#2 = English adds a coordinator between the last two places.
+
+@ 4:10
+HE: וּשְׁאָ֣ר אֻמַּיָּ֗א דִּ֤י הַגְלִי֙ אָסְנַפַּר֙ רַבָּ֣א וְיַקִּירָ֔א וְהוֹתֵ֣ב הִמּ֔וֹ בְּקִרְיָ֖ה דִּ֣י שָׁמְרָ֑יִן וּשְׁאָ֥ר עֲבַֽר־נַהֲרָ֖ה וּכְעֶֽנֶת׃
+TOK: 0:וּשְׁאָ֣ר 1:אֻמַּיָּ֗א 2:דִּ֤י 3:הַגְלִי֙ 4:אָסְנַפַּר֙ 5:רַבָּ֣א 6:וְיַקִּירָ֔א 7:וְהוֹתֵ֣ב 8:הִמּ֔וֹ 9:בְּקִרְיָ֖ה 10:דִּ֣י 11:שָׁמְרָ֑יִן 12:וּשְׁאָ֥ר 13:עֲבַֽר־ 14:נַהֲרָ֖ה 15:וּכְעֶֽנֶת׃
+EN: and#0 the#0 rest of#0 the#1 peoples whom the#2 great and#1 honorable Ashurbanipal deported and#2 settled in the#3 cities of#1 Samaria and#3 elsewhere west of#2 the#4 Euphrates.
+g 0 = and#0 the rest
+g 1 = of#0 the peoples
+g 2 = whom
+g 3 = deported
+g 5 = the#2 great
+g 6 = and#1 honorable
+g 7 = and#2 settled
+g 9 = in the cities
+g 10 = of#1
+g 11 = Samaria
+g 12 = and#3 elsewhere
+g 13 = west
+g 14 = of#2 the Euphrates
+g 4 = Ashurbanipal // The BSB identifies the ruler called Osnappar in Aramaic.
+s 8 = The people are the shared object of deported and settled.
+s 15 = The BSB omits the closing transition and now.
+
+@ 4:11
+HE: דְּנָה֙ פַּרְשֶׁ֣גֶן אִגַּרְתָּ֔א דִּ֚י שְׁלַ֣חוּ עֲל֔וֹהִי עַל־ארתחששתא מַלְכָּ֑א עַבְדָ֛יךְ אֱנָ֥שׁ עֲבַֽר־נַהֲרָ֖ה וּכְעֶֽנֶת׃
+TOK: 0:דְּנָה֙ 1:פַּרְשֶׁ֣גֶן 2:אִגַּרְתָּ֔א 3:דִּ֚י 4:שְׁלַ֣חוּ 5:עֲל֔וֹהִי 6:עַל־ 7:ארתחששתא 8:מַלְכָּ֑א 9:עַבְדָ֛יךְ 10:אֱנָ֥שׁ 11:עֲבַֽר־ 12:נַהֲרָ֖ה 13:וּכְעֶֽנֶת׃
+EN: (This is the#0 text of#0 the#1 letter they sent to him.)  To King Artaxerxes,  From your servants, the#2 men west of#1 the#3 Euphrates:
+g 0 = This
+g 1 = the#0 text
+g 2 = of#0 the letter
+g 4 = they sent
+g 5 = to him
+g 6 = To
+g 7 = Artaxerxes
+g 8 = King
+g 10 = the#2 men
+g 11 = west
+g 12 = of#1 the Euphrates
+g 9 = your servants
+s 3 = English omits the relative particle before they sent.
+s 13 = The BSB omits the transition and now in the salutation.
+t From = English makes the sender of the letter explicit.
+t is = English supplies a copula for the identification of the letter.
+
+@ 4:12
+HE: יְדִ֙יעַ֙ לֶהֱוֵ֣א לְמַלְכָּ֔א דִּ֣י יְהוּדָיֵ֗א דִּ֤י סְלִ֙קוּ֙ מִן־לְוָתָ֔ךְ עֲלֶ֥ינָא אֲת֖וֹ לִירוּשְׁלֶ֑ם קִרְיְתָ֨א מָֽרָדְתָּ֤א ובאישתא בָּנַ֔יִן ושורי אשכללו וְאֻשַּׁיָּ֖א יַחִֽיטוּ׃
+TOK: 0:יְדִ֙יעַ֙ 1:לֶהֱוֵ֣א 2:לְמַלְכָּ֔א 3:דִּ֣י 4:יְהוּדָיֵ֗א 5:דִּ֤י 6:סְלִ֙קוּ֙ 7:מִן־ 8:לְוָתָ֔ךְ 9:עֲלֶ֥ינָא 10:אֲת֖וֹ 11:לִירוּשְׁלֶ֑ם 12:קִרְיְתָ֨א 13:מָֽרָדְתָּ֤א 14:ובאישתא 15:בָּנַ֔יִן 16:ושורי 17:אשכללו 18:וְאֻשַּׁיָּ֖א 19:יַחִֽיטוּ׃
+EN: Let it be known to#0 the#0 king that#0 the#1 Jews who came from you to#1 us have returned to#2 Jerusalem. And they are rebuilding that#1 rebellious and#0 wicked city, restoring its#0 walls, and#1 repairing its#1 foundations.
+g 0 = known
+g 1 = Let it be
+g 2 = to#0 the king
+g 3 = that#0
+g 4 = the#1 Jews
+g 5 = who
+g 6 = came
+g 7 = from
+g 8 = you
+g 9 = to#1 us
+g 10 = have returned
+g 11 = to#2 Jerusalem
+g 12 = city
+g 13 = that#1 rebellious
+g 14 = and#0 wicked // Written ובאישתא; read וּבִישְׁתָּא.
+g 15 = they are rebuilding
+g 16 = walls // Written ושורי; read וְשׁוּרַיָּא.
+g 17 = restoring // Written אשכללו; read שַׁכְלִילוּ.
+g 18 = and#1 + foundations
+g 19 = repairing
+t And = English starts a new coordinated sentence without a waw on the rebuilding verb.
+t its#0 = English supplies the city's relationship to the walls from context.
+t its#1 = English supplies the city's relationship to the foundations from context.
+
+@ 4:13
+HE: כְּעַ֗ן יְדִ֙יעַ֙ לֶהֱוֵ֣א לְמַלְכָּ֔א דִּ֠י הֵ֣ן קִרְיְתָ֥א דָךְ֙ תִּתְבְּנֵ֔א וְשׁוּרַיָּ֖ה יִֽשְׁתַּכְלְל֑וּן מִנְדָּֽה־בְל֤וֹ וַהֲלָךְ֙ לָ֣א יִנְתְּנ֔וּן וְאַפְּתֹ֥ם מַלְכִ֖ים תְּהַנְזִֽק׃
+TOK: 0:כְּעַ֗ן 1:יְדִ֙יעַ֙ 2:לֶהֱוֵ֣א 3:לְמַלְכָּ֔א 4:דִּ֠י 5:הֵ֣ן 6:קִרְיְתָ֥א 7:דָךְ֙ 8:תִּתְבְּנֵ֔א 9:וְשׁוּרַיָּ֖ה 10:יִֽשְׁתַּכְלְל֑וּן 11:מִנְדָּֽה־ 12:בְל֤וֹ 13:וַהֲלָךְ֙ 14:לָ֣א 15:יִנְתְּנ֔וּן 16:וְאַפְּתֹ֥ם 17:מַלְכִ֖ים 18:תְּהַנְזִֽק׃
+EN: Let it now be known to the#0 king that#0 if that#1 city is rebuilt and#0 its walls are restored, they will#0 not pay tribute, duty, or toll, and#1 the#1 royal treasury will#1 suffer.
+g 1 = known
+g 3 = to the king
+g 4 = that#0
+g 5 = if
+g 6 = city
+g 7 = that#1
+g 8 = is rebuilt
+g 10 = are restored
+g 11 = tribute
+g 12 = duty
+g 13 = or toll
+g 16 = and#1 + treasury
+g 17 = the#1 royal
+g 18 = will#1 suffer
+g 0 = now
+g 2 = Let it + be
+g 9 = and#0 + walls
+g 14 15 = they will not pay
+t its = English relates the walls to the city explicitly.
+
+@ 4:14
+HE: כְּעַ֗ן כָּל־קֳבֵל֙ דִּֽי־מְלַ֤ח הֵֽיכְלָא֙ מְלַ֔חְנָא וְעַרְוַ֣ת מַלְכָּ֔א לָ֥א אֲֽרִֽיךְ לַ֖נָא לְמֶֽחֱזֵ֑א עַ֨ל־דְּנָ֔ה שְׁלַ֖חְנָא וְהוֹדַ֥עְנָא לְמַלְכָּֽא׃
+TOK: 0:כְּעַ֗ן 1:כָּל־ 2:קֳבֵל֙ 3:דִּֽי־ 4:מְלַ֤ח 5:הֵֽיכְלָא֙ 6:מְלַ֔חְנָא 7:וְעַרְוַ֣ת 8:מַלְכָּ֔א 9:לָ֥א 10:אֲֽרִֽיךְ 11:לַ֖נָא 12:לְמֶֽחֱזֵ֑א 13:עַ֨ל־ 14:דְּנָ֔ה 15:שְׁלַ֖חְנָא 16:וְהוֹדַ֥עְנָא 17:לְמַלְכָּֽא׃
+EN: Now because we#0 are in the#0 service of the#1 palace and it is not fitting for us to#0 allow the#2 king#0 to#1 be dishonored, we#1 have sent to#2 inform the#3 king#1
+g 0 = Now
+g 5 = of the palace
+g 7 = and + to#1 be dishonored
+g 8 = the#2 king
+g 9 10 = it + not fitting
+g 11 = for us
+g 12 = to#0 allow
+g 15 = we#1 have sent
+g 16 = to#2 inform
+g 17 = the#3 king
+g 1 2 3 = because
+g 4 6 = we#0 are in the service // The Aramaic speaks of eating the palace's salt.
+s 13 14 = The BSB leaves the conclusion implicit when introducing the sending of the notice.
+t is = English supplies a copula in the judgment of what is fitting.
+
+@ 4:15
+HE: דִּ֡י יְבַקַּר֩ בִּֽסְפַר־דָּכְרָ֨נַיָּ֜א דִּ֣י אֲבָהָתָ֗ךְ וּ֠תְהַשְׁכַּח בִּסְפַ֣ר דָּכְרָנַיָּא֮ וְתִנְדַּע֒ דִּי֩ קִרְיְתָ֨א דָ֜ךְ קִרְיָ֣א מָֽרָדָ֗א וּֽמְהַנְזְקַ֤ת מַלְכִין֙ וּמְדִנָ֔ן וְאֶשְׁתַּדּוּר֙ עָבְדִ֣ין בְּגַוַּ֔הּ מִן־יוֹמָ֖ת עָלְמָ֑א עַ֨ל־דְּנָ֔ה קִרְיְתָ֥א דָ֖ךְ הָֽחָרְבַֽת׃
+TOK: 0:דִּ֡י 1:יְבַקַּר֩ 2:בִּֽסְפַר־ 3:דָּכְרָ֨נַיָּ֜א 4:דִּ֣י 5:אֲבָהָתָ֗ךְ 6:וּ֠תְהַשְׁכַּח 7:בִּסְפַ֣ר 8:דָּכְרָנַיָּא֮ 9:וְתִנְדַּע֒ 10:דִּי֩ 11:קִרְיְתָ֨א 12:דָ֜ךְ 13:קִרְיָ֣א 14:מָֽרָדָ֗א 15:וּֽמְהַנְזְקַ֤ת 16:מַלְכִין֙ 17:וּמְדִנָ֔ן 18:וְאֶשְׁתַּדּוּר֙ 19:עָבְדִ֣ין 20:בְּגַוַּ֔הּ 21:מִן־ 22:יוֹמָ֖ת 23:עָלְמָ֑א 24:עַ֨ל־ 25:דְּנָ֔ה 26:קִרְיְתָ֥א 27:דָ֖ךְ 28:הָֽחָרְבַֽת׃
+EN: that#0 a#0 search should be made of#0 the#0 record books#0 of#1 your fathers. In these books#1 you will discover and#0 verify that#1 the#1 city#0 is#0 a#1 rebellious city#1, harmful to kings and#1 provinces, inciting sedition from ancient times. That is#1 why this city#2 was destroyed.
+g 0 = that#0
+g 1 = a#0 search should be made
+g 4 = of#1
+g 5 = your fathers
+g 6 = you will discover
+g 7 = In + books#1
+g 9 = and#0 verify
+g 10 = that#1
+g 11 = the#1 city
+g 13 = city#1
+g 14 = a#1 rebellious
+g 15 = harmful
+g 16 = to kings
+g 17 = and#1 provinces
+g 18 = sedition
+g 19 = inciting
+g 21 = from
+g 22 = times
+g 23 = ancient
+g 26 = city#2
+g 28 = was destroyed
+g 2 = of#0 the + books#0
+g 3 = record
+g 24 25 = That is why
+g 27 = this
+s 8 = The BSB suppresses the repeated description of the same records.
+s 12 = The first demonstrative for the city is implicit in the BSB.
+s 20 = The BSB leaves the location of the activities implicit in the subject the city.
+t these = English refers to the books just named.
+t is#0 = English supplies a finite copula for the city's description.
+
+@ 4:16
+HE: מְהוֹדְעִ֤ין אֲנַ֙חְנָה֙ לְמַלְכָּ֔א דִּ֠י הֵ֣ן קִרְיְתָ֥א דָךְ֙ תִּתְבְּנֵ֔א וְשׁוּרַיָּ֖ה יִֽשְׁתַּכְלְל֑וּן לָקֳבֵ֣ל דְּנָ֔ה חֲלָק֙ בַּעֲבַ֣ר נַהֲרָ֔א לָ֥א אִיתַ֖י לָֽךְ׃
+TOK: 0:מְהוֹדְעִ֤ין 1:אֲנַ֙חְנָה֙ 2:לְמַלְכָּ֔א 3:דִּ֠י 4:הֵ֣ן 5:קִרְיְתָ֥א 6:דָךְ֙ 7:תִּתְבְּנֵ֔א 8:וְשׁוּרַיָּ֖ה 9:יִֽשְׁתַּכְלְל֑וּן 10:לָקֳבֵ֣ל 11:דְּנָ֔ה 12:חֲלָק֙ 13:בַּעֲבַ֣ר 14:נַהֲרָ֔א 15:לָ֥א 16:אִיתַ֖י 17:לָֽךְ׃
+EN: We advise the#0 king that if this city is rebuilt and its walls are restored, you will have no dominion west of the#1 Euphrates.
+g 0 = advise
+g 1 = We
+g 2 = the#0 king
+g 3 = that
+g 4 = if
+g 5 = city
+g 6 = this
+g 7 = is rebuilt
+g 9 = are restored
+g 12 = dominion
+g 13 = west
+g 14 = of the Euphrates
+g 8 = and + walls
+g 15 16 = will have no
+g 17 = you
+s 10 11 = The consequence is understood from the if clause.
+t its = English supplies the city's relationship to the walls.
+
+@ 4:17
+HE: פִּתְגָמָ֞א שְׁלַ֣ח מַלְכָּ֗א עַל־רְח֤וּם בְּעֵל־טְעֵם֙ וְשִׁמְשַׁ֣י סָֽפְרָ֔א וּשְׁאָר֙ כְּנָוָ֣תְה֔וֹן דִּ֥י יָתְבִ֖ין בְּשָֽׁמְרָ֑יִן וּשְׁאָ֧ר עֲבַֽר־נַהֲרָ֛ה שְׁלָ֖ם וּכְעֶֽת׃
+TOK: 0:פִּתְגָמָ֞א 1:שְׁלַ֣ח 2:מַלְכָּ֗א 3:עַל־ 4:רְח֤וּם 5:בְּעֵל־ 6:טְעֵם֙ 7:וְשִׁמְשַׁ֣י 8:סָֽפְרָ֔א 9:וּשְׁאָר֙ 10:כְּנָוָ֣תְה֔וֹן 11:דִּ֥י 12:יָתְבִ֖ין 13:בְּשָֽׁמְרָ֑יִן 14:וּשְׁאָ֧ר 15:עֲבַֽר־ 16:נַהֲרָ֛ה 17:שְׁלָ֖ם 18:וּכְעֶֽת׃
+EN: Then the#0 king sent this reply:  To Rehum the#1 commander, Shimshai the#2 scribe, and#0 the#3 rest of#0 your associates living in#0 Samaria and#1 elsewhere in#1 the#4 region west of#1 the#5 Euphrates:  Greetings.
+g 0 = this reply
+g 1 = sent
+g 2 = the#0 king
+g 3 = To
+g 4 = Rehum
+g 7 = Shimshai
+g 8 = the#2 scribe
+g 9 = and#0 the rest
+g 10 = of#0 your associates
+g 12 = living
+g 13 = in#0 Samaria
+g 14 = and#1 elsewhere
+g 15 = in#1 the region west
+g 16 = of#1 the Euphrates
+g 17 = Greetings
+g 5 6 = the#1 commander
+s 11 = English gives the modifier living without a separate relative particle.
+s 18 = The BSB omits the transition and now after the greeting.
+t Then = English marks the start of the reply with a temporal connector.
+
+@ 4:18
+HE: נִשְׁתְּוָנָ֕א דִּ֥י שְׁלַחְתּ֖וּן עֲלֶ֑ינָא מְפָרַ֥שׁ קֱרִ֖י קָדָמָֽי׃
+TOK: 0:נִשְׁתְּוָנָ֕א 1:דִּ֥י 2:שְׁלַחְתּ֖וּן 3:עֲלֶ֑ינָא 4:מְפָרַ֥שׁ 5:קֱרִ֖י 6:קָדָמָֽי׃
+EN: The letter you sent us has been translated and read in my presence.
+g 0 = The letter
+g 2 = you sent
+g 3 = us
+g 4 = has been translated
+g 6 = in my presence
+g 5 = read
+s 1 = English omits the relative particle before you sent us.
+t and = English separates translation from reading with a coordinator.
+
+@ 4:19
+HE: וּמִנִּי֮ שִׂ֣ים טְעֵם֒ וּבַקַּ֣רוּ וְהַשְׁכַּ֔חוּ דִּ֚י קִרְיְתָ֣א דָ֔ךְ מִן־יוֹמָת֙ עָֽלְמָ֔א עַל־מַלְכִ֖ין מִֽתְנַשְּׂאָ֑ה וּמְרַ֥ד וְאֶשְׁתַּדּ֖וּר מִתְעֲבֶד־בַּֽהּ׃
+TOK: 0:וּמִנִּי֮ 1:שִׂ֣ים 2:טְעֵם֒ 3:וּבַקַּ֣רוּ 4:וְהַשְׁכַּ֔חוּ 5:דִּ֚י 6:קִרְיְתָ֣א 7:דָ֔ךְ 8:מִן־ 9:יוֹמָת֙ 10:עָֽלְמָ֔א 11:עַל־ 12:מַלְכִ֖ין 13:מִֽתְנַשְּׂאָ֑ה 14:וּמְרַ֥ד 15:וְאֶשְׁתַּדּ֖וּר 16:מִתְעֲבֶד־ 17:בַּֽהּ׃
+EN: I issued a#0 decree, and#0 a#1 search was#0 conducted. It was#1 discovered that this city has revolted against kings from ancient times, engaging in rebellion and#1 sedition.
+g 0 1 = I issued
+g 2 = a#0 decree
+g 3 = and#0 a search was conducted
+g 4 = It was discovered
+g 5 = that
+g 6 = city
+g 7 = this
+g 9 = times
+g 11 = against
+g 12 = kings
+g 13 = has revolted
+g 15 = and#1 sedition
+g 8 = from
+g 10 = ancient
+g 14 = rebellion
+g 16 = engaging in
+s 17 = The city is the subject in the BSB and its location is implicit.
+
+@ 4:20
+HE: וּמַלְכִ֣ין תַּקִּיפִ֗ין הֲווֹ֙ עַל־יְר֣וּשְׁלֶ֔ם וְשַׁ֨לִּיטִ֔ין בְּכֹ֖ל עֲבַ֣ר נַהֲרָ֑ה וּמִדָּ֥ה בְל֛וֹ וַהֲלָ֖ךְ מִתְיְהֵ֥ב לְהֽוֹן׃
+TOK: 0:וּמַלְכִ֣ין 1:תַּקִּיפִ֗ין 2:הֲווֹ֙ 3:עַל־ 4:יְר֣וּשְׁלֶ֔ם 5:וְשַׁ֨לִּיטִ֔ין 6:בְּכֹ֖ל 7:עֲבַ֣ר 8:נַהֲרָ֑ה 9:וּמִדָּ֥ה 10:בְל֛וֹ 11:וַהֲלָ֖ךְ 12:מִתְיְהֵ֥ב 13:לְהֽוֹן׃
+EN: And mighty kings have ruled over#0 Jerusalem and#0 exercised authority over#1 the#0 whole region west of the#1 Euphrates; and#1 tribute, duty, and#2 toll were paid to them.
+g 0 = And + kings
+g 1 = mighty
+g 4 = Jerusalem
+g 5 = and#0 exercised authority
+g 6 = over#1 the whole
+g 7 = region west
+g 8 = of the Euphrates
+g 9 = and#1 tribute
+g 10 = duty
+g 11 = and#2 toll
+g 12 = were paid
+g 13 = to them
+g 2 = have ruled
+g 3 = over#0
+
+@ 4:21
+HE: כְּעַן֙ שִׂ֣ימוּ טְּעֵ֔ם לְבַטָּלָ֖א גֻּבְרַיָּ֣א אִלֵּ֑ךְ וְקִרְיְתָ֥א דָךְ֙ לָ֣א תִתְבְּנֵ֔א עַד־מִנִּ֖י טַעְמָ֥א יִתְּשָֽׂם׃
+TOK: 0:כְּעַן֙ 1:שִׂ֣ימוּ 2:טְּעֵ֔ם 3:לְבַטָּלָ֖א 4:גֻּבְרַיָּ֣א 5:אִלֵּ֑ךְ 6:וְקִרְיְתָ֥א 7:דָךְ֙ 8:לָ֣א 9:תִתְבְּנֵ֔א 10:עַד־ 11:מִנִּ֖י 12:טַעְמָ֥א 13:יִתְּשָֽׂם׃
+EN: Now, therefore, issue an order#0 for these men to stop, so#0 that this city will not be rebuilt until I so#1 order#1.
+g 1 = issue
+g 2 = an order
+g 3 = to stop
+g 4 = men
+g 6 = so#0 that + city
+g 7 = this
+g 10 = until
+g 11 = I
+g 0 = Now
+g 5 = these
+g 8 9 = will not be rebuilt
+g 12 13 = order#1
+t therefore = English makes the inference explicit.
+t for = English marks the addressees of the order.
+t so#1 = English refers to the previously described order.
+
+@ 4:22
+HE: וּזְהִירִ֥ין הֱו֛וֹ שָׁל֖וּ לְמֶעְבַּ֣ד עַל־דְּנָ֑ה לְמָה֙ יִשְׂגֵּ֣א חֲבָלָ֔א לְהַנְזָקַ֖ת מַלְכִֽין׃
+TOK: 0:וּזְהִירִ֥ין 1:הֱו֛וֹ 2:שָׁל֖וּ 3:לְמֶעְבַּ֣ד 4:עַל־ 5:דְּנָ֑ה 6:לְמָה֙ 7:יִשְׂגֵּ֣א 8:חֲבָלָ֔א 9:לְהַנְזָקַ֖ת 10:מַלְכִֽין׃
+EN: See that you do not neglect this#0 matter. Why allow this#1 threat to#0 increase and the royal interests to#1 suffer?
+g 6 = Why
+g 7 = to#0 increase
+g 0 1 = See that you
+g 2 3 = do not neglect
+g 4 5 = this#0 matter
+g 8 = threat
+g 9 = to#1 suffer
+g 10 = the royal interests
+t allow this = English recasts the question about the threat's growth as permission to increase.
+t and = English coordinates the increase and the resulting damage.
+
+@ 4:23
+HE: אֱדַ֗יִן מִן־דִּ֞י פַּרְשֶׁ֤גֶן נִשְׁתְּוָנָא֙ דִּ֚י ארתחששתא מַלְכָּ֔א קֱרִ֧י קֳדָם־רְח֛וּם וְשִׁמְשַׁ֥י סָפְרָ֖א וּכְנָוָתְה֑וֹן אֲזַ֨לוּ בִבְהִיל֤וּ לִירֽוּשְׁלֶם֙ עַל־יְה֣וּדָיֵ֔א וּבַטִּ֥לוּ הִמּ֖וֹ בְּאֶדְרָ֥ע וְחָֽיִל׃
+TOK: 0:אֱדַ֗יִן 1:מִן־ 2:דִּ֞י 3:פַּרְשֶׁ֤גֶן 4:נִשְׁתְּוָנָא֙ 5:דִּ֚י 6:ארתחששתא 7:מַלְכָּ֔א 8:קֱרִ֧י 9:קֳדָם־ 10:רְח֛וּם 11:וְשִׁמְשַׁ֥י 12:סָפְרָ֖א 13:וּכְנָוָתְה֑וֹן 14:אֲזַ֨לוּ 15:בִבְהִיל֤וּ 16:לִירֽוּשְׁלֶם֙ 17:עַל־ 18:יְה֣וּדָיֵ֔א 19:וּבַטִּ֥לוּ 20:הִמּ֖וֹ 21:בְּאֶדְרָ֥ע 22:וְחָֽיִל׃
+EN: When the#0 text of the#1 letter from King Artaxerxes was read to#0 Rehum, Shimshai the#2 scribe, and#0 their associates, they went immediately to#1 the#3 Jews in Jerusalem and#1 forcibly stopped them.
+g 3 = the#0 text
+g 4 = of the letter
+g 8 = was read
+g 9 = to#0
+g 10 = Rehum
+g 11 = Shimshai
+g 12 = the#2 scribe
+g 13 = and#0 their associates
+g 14 = they went
+g 15 = immediately
+g 16 = in Jerusalem
+g 17 = to#1
+g 18 = the#3 Jews
+g 19 = and#1 + stopped
+g 20 = them
+g 1 2 = When
+g 5 = from
+g 6 = Artaxerxes // Written ארתחששתא; read אַרְתַּחְשַׁשְׂתְּ.
+g 7 = King
+g 21 22 = forcibly
+s 0 = The BSB leaves the narrative Then implicit in the temporal clause.
+
+@ 4:24
+HE: בֵּאדַ֗יִן בְּטֵלַת֙ עֲבִידַ֣ת בֵּית־אֱלָהָ֔א דִּ֖י בִּירוּשְׁלֶ֑ם וַהֲוָת֙ בָּֽטְלָ֔א עַ֚ד שְׁנַ֣ת תַּרְתֵּ֔ין לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ מֶֽלֶךְ־פָּרָֽס׃
+TOK: 0:בֵּאדַ֗יִן 1:בְּטֵלַת֙ 2:עֲבִידַ֣ת 3:בֵּית־ 4:אֱלָהָ֔א 5:דִּ֖י 6:בִּירוּשְׁלֶ֑ם 7:וַהֲוָת֙ 8:בָּֽטְלָ֔א 9:עַ֚ד 10:שְׁנַ֣ת 11:תַּרְתֵּ֔ין 12:לְמַלְכ֖וּת 13:דָּרְיָ֥וֶשׁ 14:מֶֽלֶךְ־ 15:פָּרָֽס׃
+EN: Thus the#0 construction of#0 the#1 house of#1 God in Jerusalem ceased, and it remained at a standstill until the#2 second year of#2 the#3 reign of#3 Darius king of#4 Persia.
+g 0 = Thus
+g 1 = ceased
+g 2 = the#0 construction
+g 3 = of#0 the house
+g 4 = of#1 God
+g 6 = in Jerusalem
+g 7 = and it remained
+g 8 = at a standstill
+g 9 = until
+g 10 = year
+g 11 = the#2 second
+g 12 = of#2 the reign
+g 13 = of#3 Darius
+g 14 = king
+g 15 = of#4 Persia
+s 5 = English gives the temple's location without a separate relative particle.

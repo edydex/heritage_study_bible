@@ -1,0 +1,450 @@
+# Old Testament BSB review: 2 Chronicles 31
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 31:1
+HE: וּכְכַלּ֣וֹת כָּל־זֹ֗את יָצְא֨וּ כָּל־יִשְׂרָאֵ֥ל הַֽנִּמְצְאִים֮ לְעָרֵ֣י יְהוּדָה֒ וַיְשַׁבְּר֣וּ הַמַּצֵּב֣וֹת וַיְגַדְּע֣וּ הָאֲשֵׁרִ֡ים וַיְנַתְּצ֣וּ אֶת־הַ֠בָּמוֹת וְאֶת־הַֽמִּזְבְּחֹ֞ת מִכָּל־יְהוּדָ֧ה וּבִנְיָמִ֛ן וּבְאֶפְרַ֥יִם וּמְנַשֶּׁ֖ה עַד־לְכַלֵּ֑ה וַיָּשׁ֜וּבוּ כָּל־בְּנֵ֧י יִשְׂרָאֵ֛ל אִ֥ישׁ לַאֲחֻזָּת֖וֹ לְעָרֵיהֶֽם׃
+TOK: 0:וּכְכַלּ֣וֹת 1:כָּל־ 2:זֹ֗את 3:יָצְא֨וּ 4:כָּל־ 5:יִשְׂרָאֵ֥ל 6:הַֽנִּמְצְאִים֮ 7:לְעָרֵ֣י 8:יְהוּדָה֒ 9:וַיְשַׁבְּר֣וּ 10:הַמַּצֵּב֣וֹת 11:וַיְגַדְּע֣וּ 12:הָאֲשֵׁרִ֡ים 13:וַיְנַתְּצ֣וּ 14:אֶת־ 15:הַ֠בָּמוֹת 16:וְאֶת־ 17:הַֽמִּזְבְּחֹ֞ת 18:מִכָּל־ 19:יְהוּדָ֧ה 20:וּבִנְיָמִ֛ן 21:וּבְאֶפְרַ֥יִם 22:וּמְנַשֶּׁ֖ה 23:עַד־ 24:לְכַלֵּ֑ה 25:וַיָּשׁ֜וּבוּ 26:כָּל־ 27:בְּנֵ֧י 28:יִשְׂרָאֵ֛ל 29:אִ֥ישׁ 30:לַאֲחֻזָּת֖וֹ 31:לְעָרֵיהֶֽם׃
+EN: When all#0 this had#0 ended, the#0 Israelites#0 in#0 attendance went out to#0 the#1 cities#0 of Judah#0 and#0 broke up the#2 sacred pillars, chopped down#0 the#3 Asherah poles, and#1 tore down#1 the#4 high places and#2 altars throughout Judah#1 and#3 Benjamin, as#0 well as#1 in#1 Ephraim and#4 Manasseh, until they had#1 utterly destroyed them all#1. Then all#2 the#5 Israelites#1 returned to#1 their cities#1, each to#2 his own property.
+g 0 = When + had#0 ended
+g 1 = all#0
+g 2 = this
+g 3 = went out
+g 4 5 = the#0 Israelites
+g 6 = in#0 attendance
+g 7 = to#0 the cities
+g 8 = of Judah
+g 9 = and#0 broke up
+g 10 = the#2 sacred pillars
+g 11 = chopped down
+g 12 = the#3 Asherah poles
+g 13 = and#1 tore down
+g 15 = the#4 high places
+g 16 = and#2
+g 17 = altars
+g 18 = throughout
+g 19 = Judah#1
+g 20 = and#3 Benjamin
+g 21 = as#0 well as in Ephraim
+g 22 = and#4 Manasseh
+g 23 = until
+g 24 = they had utterly destroyed them all
+g 25 = Then + returned
+g 26 = all#2
+g 29 = each
+g 30 = to#2 his own property
+g 31 = to#1 their cities
+g 27 28 = the#5 Israelites
+s 14 = The direct-object marker has no separate English word.
+
+@ 31:2
+HE: וַיַּעֲמֵ֣ד יְחִזְקִיָּ֡הוּ אֶת־מַחְלְק֣וֹת הַכֹּהֲנִ֣ים וְ֠הַלְוִיִּם עַֽל־מַחְלְקוֹתָ֞ם אִ֣ישׁ׀ כְּפִ֣י עֲבֹדָת֗וֹ לַכֹּהֲנִים֙ וְלַלְוִיִּ֔ם לְעֹלָ֖ה וְלִשְׁלָמִ֑ים לְשָׁרֵת֙ וּלְהֹד֣וֹת וּלְהַלֵּ֔ל בְּשַׁעֲרֵ֖י מַחֲנ֥וֹת יְהוָֽה׃
+TOK: 0:וַיַּעֲמֵ֣ד 1:יְחִזְקִיָּ֡הוּ 2:אֶת־ 3:מַחְלְק֣וֹת 4:הַכֹּהֲנִ֣ים 5:וְ֠הַלְוִיִּם 6:עַֽל־ 7:מַחְלְקוֹתָ֞ם 8:אִ֣ישׁ׀ 9:כְּפִ֣י 10:עֲבֹדָת֗וֹ 11:לַכֹּהֲנִים֙ 12:וְלַלְוִיִּ֔ם 13:לְעֹלָ֖ה 14:וְלִשְׁלָמִ֑ים 15:לְשָׁרֵת֙ 16:וּלְהֹד֣וֹת 17:וּלְהַלֵּ֔ל 18:בְּשַׁעֲרֵ֖י 19:מַחֲנ֥וֹת 20:יְהוָֽה׃
+EN: Hezekiah reestablished the#0 divisions of#0 the#1 priests#0 and#0 Levites#0—each of#1 them according to their duties as priests#1 or Levites#1—for#0 the#2 burnt offerings#0 and#1 peace offerings#1, for#1 ministry, for#2 giving thanks, and#2 for#3 singing praises at the#3 gates of#2 the#4 LORD’s dwelling.
+g 0 = reestablished
+g 1 = Hezekiah
+g 3 = the#0 divisions
+g 4 = of#0 the priests
+g 5 = and#0 Levites
+g 8 = each of them
+g 9 = according to
+g 10 = their duties
+g 11 = as priests
+g 12 = or Levites
+g 13 = for#0 the burnt offerings
+g 14 = and#1 peace offerings
+g 15 = for#1 ministry
+g 16 = for#2 giving thanks
+g 17 = and#2 for singing praises
+g 18 = at the gates
+g 19 = dwelling
+g 20 = of#2 the LORD’s
+s 2 = The direct-object marker has no separate English word.
+s 6 7 = English states the divisions once and leaves the repeated allocation phrase implicit.
+
+@ 31:3
+HE: וּמְנָת֩ הַמֶּ֨לֶךְ מִן־רְכוּשׁ֜וֹ לָעֹל֗וֹת לְעֹלוֹת֙ הַבֹּ֣קֶר וְהָעֶ֔רֶב וְהָ֣עֹל֔וֹת לַשַּׁבָּת֖וֹת וְלֶחֳדָשִׁ֣ים וְלַמֹּעֲדִ֑ים כַּכָּת֖וּב בְּתוֹרַ֥ת יְהוָֽה׃
+TOK: 0:וּמְנָת֩ 1:הַמֶּ֨לֶךְ 2:מִן־ 3:רְכוּשׁ֜וֹ 4:לָעֹל֗וֹת 5:לְעֹלוֹת֙ 6:הַבֹּ֣קֶר 7:וְהָעֶ֔רֶב 8:וְהָ֣עֹל֔וֹת 9:לַשַּׁבָּת֖וֹת 10:וְלֶחֳדָשִׁ֣ים 11:וְלַמֹּעֲדִ֑ים 12:כַּכָּת֖וּב 13:בְּתוֹרַ֥ת 14:יְהוָֽה׃
+EN: The king contributed from his own possessions for#0 the#0 regular morning and#0 evening burnt#0 offerings#0 and#1 for#1 the#1 burnt#1 offerings#1 on the#2 Sabbaths, New Moons, and#2 appointed feasts, as written in the#3 Law of the#4 LORD.
+g 0 = contributed
+g 1 = The king
+g 2 = from
+g 3 = his own possessions
+g 7 = and#0 evening
+g 9 = on the Sabbaths
+g 10 = New Moons
+g 11 = and#2 appointed feasts
+g 12 = as written
+g 13 = in the Law
+g 14 = of the LORD
+g 4 = for#0 + burnt#0 offerings
+g 6 = the#0 + morning
+g 8 = and#1 for the burnt offerings
+s 5 = English states the daily burnt offering only once and shares it with both times.
+t regular = English supplies the description of the daily pattern.
+
+@ 31:4
+HE: וַיֹּ֤אמֶר לָעָם֙ לְיוֹשְׁבֵ֣י יְרוּשָׁלִַ֔ם לָתֵ֕ת מְנָ֥ת הַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם לְמַ֥עַן יֶחֶזְק֖וּ בְּתוֹרַ֥ת יְהוָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:לָעָם֙ 2:לְיוֹשְׁבֵ֣י 3:יְרוּשָׁלִַ֔ם 4:לָתֵ֕ת 5:מְנָ֥ת 6:הַכֹּהֲנִ֖ים 7:וְהַלְוִיִּ֑ם 8:לְמַ֥עַן 9:יֶחֶזְק֖וּ 10:בְּתוֹרַ֥ת 11:יְהוָֽה׃
+EN: Moreover, he commanded the#0 people living in Jerusalem to#0 make a contribution for the#1 priests and Levites so that they could devote themselves to#1 the#2 Law of the#3 LORD.
+g 0 = Moreover, he commanded
+g 1 = the#0 people
+g 2 = living
+g 3 = in Jerusalem
+g 4 = to#0 make
+g 5 = a contribution
+g 6 = for the priests
+g 7 = and Levites
+g 8 = so that
+g 9 = they could devote themselves
+g 10 = to#1 the Law
+g 11 = of the LORD
+
+@ 31:5
+HE: וְכִפְרֹ֣ץ הַדָּבָ֗ר הִרְבּ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ רֵאשִׁ֣ית דָּגָ֗ן תִּיר֤וֹשׁ וְיִצְהָר֙ וּדְבַ֔שׁ וְכֹ֖ל תְּבוּאַ֣ת שָׂדֶ֑ה וּמַעְשַׂ֥ר הַכֹּ֛ל לָרֹ֖ב הֵבִֽיאוּ׃
+TOK: 0:וְכִפְרֹ֣ץ 1:הַדָּבָ֗ר 2:הִרְבּ֤וּ 3:בְנֵֽי־ 4:יִשְׂרָאֵל֙ 5:רֵאשִׁ֣ית 6:דָּגָ֗ן 7:תִּיר֤וֹשׁ 8:וְיִצְהָר֙ 9:וּדְבַ֔שׁ 10:וְכֹ֖ל 11:תְּבוּאַ֣ת 12:שָׂדֶ֑ה 13:וּמַעְשַׂ֥ר 14:הַכֹּ֛ל 15:לָרֹ֖ב 16:הֵבִֽיאוּ׃
+EN: As soon as the#0 order went out, the#1 Israelites generously provided the#2 firstfruits of#0 the#3 grain, new wine, oil, and#0 honey, and#1 of#1 all the#4 produce of#2 the#5 field, and#2 they brought in an abundance—a tithe of#3 everything.
+g 2 = generously provided
+g 5 = the#2 firstfruits
+g 6 = of#0 the grain
+g 7 = new wine
+g 8 = oil
+g 9 = and#0 honey
+g 10 = and#1 of all
+g 11 = the#4 produce
+g 12 = of#2 the field
+g 13 = a tithe
+g 14 = of#3 everything
+g 15 = an abundance
+g 16 = and#2 they brought in
+g 0 = As soon as + went out
+g 1 = the#0 order
+g 3 4 = the#1 Israelites
+
+@ 31:6
+HE: וּבְנֵ֧י יִשְׂרָאֵ֣ל וִֽיהוּדָ֗ה הַיּֽוֹשְׁבִים֮ בְּעָרֵ֣י יְהוּדָה֒ גַּם־הֵ֗ם מַעְשַׂ֤ר בָּקָר֙ וָצֹ֔אן וּמַעְשַׂ֣ר קָֽדָשִׁ֔ים הַמְקֻדָּשִׁ֖ים לַיהוָ֣ה אֱלֹהֵיהֶ֑ם הֵבִ֕יאוּ וַֽיִּתְּנ֖וּ עֲרֵמ֥וֹת עֲרֵמֽוֹת׃
+TOK: 0:וּבְנֵ֧י 1:יִשְׂרָאֵ֣ל 2:וִֽיהוּדָ֗ה 3:הַיּֽוֹשְׁבִים֮ 4:בְּעָרֵ֣י 5:יְהוּדָה֒ 6:גַּם־ 7:הֵ֗ם 8:מַעְשַׂ֤ר 9:בָּקָר֙ 10:וָצֹ֔אן 11:וּמַעְשַׂ֣ר 12:קָֽדָשִׁ֔ים 13:הַמְקֻדָּשִׁ֖ים 14:לַיהוָ֣ה 15:אֱלֹהֵיהֶ֑ם 16:הֵבִ֕יאוּ 17:וַֽיִּתְּנ֖וּ 18:עֲרֵמ֥וֹת 19:עֲרֵמֽוֹת׃
+EN: And the#0 Israelites and#0 Judahites who lived in#0 the#1 cities of#0 Judah also brought a#0 tithe#0 of#1 their#0 herds and#1 flocks and#2 a#1 tithe#1 of#2 the#2 holy things consecrated to the#3 LORD their#1 God, and#3 they laid them in#1 large heaps.
+g 2 = and#0 Judahites
+g 3 = who lived
+g 4 = in#0 the cities
+g 5 = of#0 Judah
+g 6 = also
+g 8 = a#0 tithe
+g 9 = of#1 their herds
+g 10 = and#1 flocks
+g 11 = and#2 a tithe
+g 12 = of#2 + holy things
+g 13 = the#2 + consecrated
+g 14 = to the LORD
+g 15 = their#1 God
+g 16 = brought
+g 17 = and#3 they laid them
+g 18 19 = in#1 large heaps
+g 0 1 = And the Israelites
+s 7 = English gives the clause’s agents in the two named groups without repeating the pronoun.
+
+@ 31:7
+HE: בַּחֹ֙דֶשׁ֙ הַשְּׁלִשִׁ֔י הֵחֵ֥לּוּ הָעֲרֵמ֖וֹת לְיִסּ֑וֹד וּבַחֹ֥דֶשׁ הַשְּׁבִיעִ֖י כִּלּֽוּ׃
+TOK: 0:בַּחֹ֙דֶשׁ֙ 1:הַשְּׁלִשִׁ֔י 2:הֵחֵ֥לּוּ 3:הָעֲרֵמ֖וֹת 4:לְיִסּ֑וֹד 5:וּבַחֹ֥דֶשׁ 6:הַשְּׁבִיעִ֖י 7:כִּלּֽוּ׃
+EN: In the#0 third month#0 they#0 began building up the#1 heaps, and they#1 finished in the#2 seventh month#1.
+g 0 = In + month#0
+g 1 = the#0 third
+g 2 = they#0 began
+g 3 = the#1 heaps
+g 4 = building up
+g 6 = the#2 seventh
+g 5 = and + in + month#1
+g 7 = they#1 finished
+
+@ 31:8
+HE: וַיָּבֹ֙אוּ֙ יְחִזְקִיָּ֣הוּ וְהַשָּׂרִ֔ים וַיִּרְא֖וּ אֶת־הָעֲרֵמ֑וֹת וַֽיְבָרֲכוּ֙ אֶת־יְהוָ֔ה וְאֵ֖ת עַמּ֥וֹ יִשְׂרָאֵֽל׃
+TOK: 0:וַיָּבֹ֙אוּ֙ 1:יְחִזְקִיָּ֣הוּ 2:וְהַשָּׂרִ֔ים 3:וַיִּרְא֖וּ 4:אֶת־ 5:הָעֲרֵמ֑וֹת 6:וַֽיְבָרֲכוּ֙ 7:אֶת־ 8:יְהוָ֔ה 9:וְאֵ֖ת 10:עַמּ֥וֹ 11:יִשְׂרָאֵֽל׃
+EN: When Hezekiah and#0 his officials came and#1 viewed the#0 heaps, they blessed the#1 LORD and#2 His people Israel.
+g 2 = and#0 his officials
+g 3 = and#1 viewed
+g 5 = the#0 heaps
+g 6 = they blessed
+g 8 = the#1 LORD
+g 9 = and#2
+g 10 = His people
+g 11 = Israel
+g 0 = When + came
+g 1 = Hezekiah
+s 4 7 = The direct-object markers have no separate English words.
+
+@ 31:9
+HE: וַיִּדְרֹ֣שׁ יְחִזְקִיָּ֗הוּ עַל־הַכֹּֽהֲנִ֛ים וְהַלְוִיִּ֖ם עַל־הָעֲרֵמֽוֹת׃
+TOK: 0:וַיִּדְרֹ֣שׁ 1:יְחִזְקִיָּ֗הוּ 2:עַל־ 3:הַכֹּֽהֲנִ֛ים 4:וְהַלְוִיִּ֖ם 5:עַל־ 6:הָעֲרֵמֽוֹת׃
+EN: Then Hezekiah questioned the#0 priests and Levites about the#1 heaps,
+g 0 = Then + questioned
+g 1 = Hezekiah
+g 3 = the#0 priests
+g 4 = and Levites
+g 6 = the#1 heaps
+g 5 = about
+s 2 = English uses questioned transitively for the two groups without a separate preposition.
+
+@ 31:10
+HE: וַיֹּ֣אמֶר אֵלָ֗יו עֲזַרְיָ֧הוּ הַכֹּהֵ֛ן הָרֹ֖אשׁ לְבֵ֣ית צָד֑וֹק וַ֠יֹּאמֶר מֵהָחֵ֨ל הַתְּרוּמָ֜ה לָבִ֣יא בֵית־יְהוָ֗ה אָכ֨וֹל וְשָׂב֤וֹעַ וְהוֹתֵר֙ עַד־לָר֔וֹב כִּ֤י יְהוָה֙ בֵּרַ֣ךְ אֶת־עַמּ֔וֹ וְהַנּוֹתָ֖ר אֶת־הֶהָמ֥וֹן הַזֶּֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלָ֗יו 2:עֲזַרְיָ֧הוּ 3:הַכֹּהֵ֛ן 4:הָרֹ֖אשׁ 5:לְבֵ֣ית 6:צָד֑וֹק 7:וַ֠יֹּאמֶר 8:מֵהָחֵ֨ל 9:הַתְּרוּמָ֜ה 10:לָבִ֣יא 11:בֵית־ 12:יְהוָ֗ה 13:אָכ֨וֹל 14:וְשָׂב֤וֹעַ 15:וְהוֹתֵר֙ 16:עַד־ 17:לָר֔וֹב 18:כִּ֤י 19:יְהוָה֙ 20:בֵּרַ֣ךְ 21:אֶת־ 22:עַמּ֔וֹ 23:וְהַנּוֹתָ֖ר 24:אֶת־ 25:הֶהָמ֥וֹן 26:הַזֶּֽה׃
+EN: and#0 Azariah, the#0 chief priest of#0 the#1 household of#1 Zadok, answered him, “Since the#2 people#0 began to#0 bring their contributions into the#3 house of#2 the#4 LORD#0, we have had enough to#1 eat and#1 there is#0 plenty left#0 over#0, because the#5 LORD#1 has blessed His people#1; this great abundance is#1 what is#2 left#1 over#1.”
+g 1 = him
+g 3 = priest
+g 4 = the#0 chief
+g 5 = of#0 the household
+g 6 = of#1 Zadok
+g 8 = Since + began
+g 9 = their contributions
+g 10 = to#0 bring
+g 11 = into the house
+g 12 = of#2 the LORD
+g 13 = to#1 eat
+g 14 = we have had enough
+g 15 = and#1 + left#0 over
+g 18 = because
+g 19 = the#5 LORD
+g 20 = has blessed
+g 22 = His people
+g 25 = great abundance
+g 26 = this
+g 0 = and#0 + answered
+g 2 = Azariah
+g 16 17 = there is plenty
+g 23 = what is left over
+s 7 = English introduces the direct speech with a comma without repeating the verb of speaking.
+s 21 24 = The direct-object and emphatic markers have no separate English words.
+t the#2 people = English names the people who brought the contributions, as inferred from context.
+t is#1 = English supplies the copula introducing the final remainder.
+
+@ 31:11
+HE: וַיֹּ֣אמֶר יְחִזְקִיָּ֗הוּ לְהָכִ֧ין לְשָׁכ֛וֹת בְּבֵ֥ית יְהוָ֖ה וַיָּכִֽינוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְחִזְקִיָּ֗הוּ 2:לְהָכִ֧ין 3:לְשָׁכ֛וֹת 4:בְּבֵ֥ית 5:יְהוָ֖ה 6:וַיָּכִֽינוּ׃
+EN: Then Hezekiah commanded them to prepare storerooms in the#0 house of the#1 LORD, and they did so.
+g 1 = Hezekiah
+g 2 = to prepare
+g 3 = storerooms
+g 4 = in the house
+g 5 = of the LORD
+g 6 = and they did so
+g 0 = Then + commanded
+t them = English supplies the persons charged with the preparations.
+
+@ 31:12
+HE: וַיָּבִ֨יאוּ אֶת־הַתְּרוּמָ֧ה וְהַֽמַּעֲשֵׂ֛ר וְהַקֳּדָשִׁ֖ים בֶּאֱמוּנָ֑ה וַעֲלֵיהֶ֤ם נָגִיד֙ כונניהו הַלֵּוִ֔י וְשִׁמְעִ֥י אָחִ֖יהוּ מִשְׁנֶֽה׃
+TOK: 0:וַיָּבִ֨יאוּ 1:אֶת־ 2:הַתְּרוּמָ֧ה 3:וְהַֽמַּעֲשֵׂ֛ר 4:וְהַקֳּדָשִׁ֖ים 5:בֶּאֱמוּנָ֑ה 6:וַעֲלֵיהֶ֤ם 7:נָגִיד֙ 8:כונניהו 9:הַלֵּוִ֔י 10:וְשִׁמְעִ֥י 11:אָחִ֖יהוּ 12:מִשְׁנֶֽה׃
+EN: And they faithfully brought in#0 the#0 contributions, tithes, and#0 dedicated gifts. Conaniah the#1 Levite was#0 the#2 officer in#1 charge of them, and#1 his brother Shimei was#1 second.
+g 2 = the#0 contributions
+g 3 = tithes
+g 4 = and#0 dedicated gifts
+g 6 = in#1 charge of them
+g 7 = the#2 officer
+g 8 = Conaniah
+g 9 = the#1 Levite
+g 10 = and#1 + Shimei
+g 11 = his brother
+g 12 = second
+g 0 = And they + brought in
+g 5 = faithfully
+s 1 = The direct-object marker has no separate English word.
+t was#0 = English supplies the copula before the office.
+t was#1 = English supplies the copula before the rank.
+
+@ 31:13
+HE: וִֽיחִיאֵ֡ל וַ֠עֲזַזְיָהוּ וְנַ֨חַת וַעֲשָׂהאֵ֜ל וִֽירִימ֤וֹת וְיוֹזָבָד֙ וֶאֱלִיאֵ֣ל וְיִסְמַכְיָ֔הוּ וּמַ֖חַת וּבְנָיָ֑הוּ פְּקִידִ֗ים מִיַּ֤ד כונניהו וְשִׁמְעִ֣י אָחִ֔יו בְּמִפְקַד֙ יְחִזְקִיָּ֣הוּ הַמֶּ֔לֶךְ וַעֲזַרְיָ֖הוּ נְגִ֥יד בֵּית־הָאֱלֹהִֽים׃
+TOK: 0:וִֽיחִיאֵ֡ל 1:וַ֠עֲזַזְיָהוּ 2:וְנַ֨חַת 3:וַעֲשָׂהאֵ֜ל 4:וִֽירִימ֤וֹת 5:וְיוֹזָבָד֙ 6:וֶאֱלִיאֵ֣ל 7:וְיִסְמַכְיָ֔הוּ 8:וּמַ֖חַת 9:וּבְנָיָ֑הוּ 10:פְּקִידִ֗ים 11:מִיַּ֤ד 12:כונניהו 13:וְשִׁמְעִ֣י 14:אָחִ֔יו 15:בְּמִפְקַד֙ 16:יְחִזְקִיָּ֣הוּ 17:הַמֶּ֔לֶךְ 18:וַעֲזַרְיָ֖הוּ 19:נְגִ֥יד 20:בֵּית־ 21:הָאֱלֹהִֽים׃
+EN: Jehiel, Azaziah, Nahath, Asahel, Jerimoth, Jozabad, Eliel, Ismachiah, Mahath, and#0 Benaiah were overseers under the#0 authority of#0 Conaniah and#1 his brother Shimei, by appointment of#1 King Hezekiah and#2 of#2 Azariah the#1 chief official of#3 the#2 house of#4 God.
+g 0 = Jehiel
+g 1 = Azaziah
+g 2 = Nahath
+g 3 = Asahel
+g 4 = Jerimoth
+g 5 = Jozabad
+g 6 = Eliel
+g 7 = Ismachiah
+g 8 = Mahath
+g 9 = and#0 Benaiah
+g 10 = overseers
+g 11 = under the authority
+g 12 = of#0 Conaniah
+g 13 = and#1 + Shimei
+g 14 = his brother
+g 15 = by appointment
+g 16 = Hezekiah
+g 17 = of#1 King
+g 18 = and#2 of Azariah
+g 19 = the#1 chief official
+g 20 = of#3 the house
+g 21 = of#4 God
+t were = English supplies the copula before the office.
+
+@ 31:14
+HE: וְקוֹרֵ֨א בֶן־יִמְנָ֤ה הַלֵּוִי֙ הַשּׁוֹעֵ֣ר לַמִּזְרָ֔חָה עַ֖ל נִדְב֣וֹת הָאֱלֹהִ֑ים לָתֵת֙ תְּרוּמַ֣ת יְהוָ֔ה וְקָדְשֵׁ֖י הַקֳּדָשִֽׁים׃
+TOK: 0:וְקוֹרֵ֨א 1:בֶן־ 2:יִמְנָ֤ה 3:הַלֵּוִי֙ 4:הַשּׁוֹעֵ֣ר 5:לַמִּזְרָ֔חָה 6:עַ֖ל 7:נִדְב֣וֹת 8:הָאֱלֹהִ֑ים 9:לָתֵת֙ 10:תְּרוּמַ֣ת 11:יְהוָ֔ה 12:וְקָדְשֵׁ֖י 13:הַקֳּדָשִֽׁים׃
+EN: Kore son of#0 Imnah the#0 Levite, the#1 keeper of#1 the#2 East Gate, was in charge of#2 the#3 freewill offerings given to#0 God, distributing the#4 contributions to#1 the#5 LORD and the#6 consecrated gifts.
+g 0 = Kore
+g 1 = son
+g 2 = of#0 Imnah
+g 3 = the#0 Levite
+g 6 = was in charge
+g 7 = of#2 the freewill offerings
+g 9 = distributing
+g 10 = the#4 contributions
+g 11 = to#1 the LORD
+g 12 13 = and the consecrated gifts
+g 4 5 = the#1 keeper of the East Gate
+g 8 = God
+t given to = English supplies the donation relation to God in the first offering phrase.
+
+@ 31:15
+HE: וְעַל־יָד֡וֹ עֵ֣דֶן וּ֠מִנְיָמִן וְיֵשׁ֨וּעַ וּֽשְׁמַֽעְיָ֜הוּ אֲמַרְיָ֧הוּ וּשְׁכַנְיָ֛הוּ בְּעָרֵ֥י הַכֹּהֲנִ֖ים בֶּאֱמוּנָ֑ה לָתֵ֤ת לַאֲחֵיהֶם֙ בְּמַחְלְק֔וֹת כַּגָּד֖וֹל כַּקָּטָֽן׃
+TOK: 0:וְעַל־ 1:יָד֡וֹ 2:עֵ֣דֶן 3:וּ֠מִנְיָמִן 4:וְיֵשׁ֨וּעַ 5:וּֽשְׁמַֽעְיָ֜הוּ 6:אֲמַרְיָ֧הוּ 7:וּשְׁכַנְיָ֛הוּ 8:בְּעָרֵ֥י 9:הַכֹּהֲנִ֖ים 10:בֶּאֱמוּנָ֑ה 11:לָתֵ֤ת 12:לַאֲחֵיהֶם֙ 13:בְּמַחְלְק֔וֹת 14:כַּגָּד֖וֹל 15:כַּקָּטָֽן׃
+EN: Under his authority, Eden, Miniamin, Jeshua, Shemaiah, Amariah, and#0 Shecaniah faithfully distributed portions to#0 their#0 fellow priests in their#1 cities, according to#1 their#2 divisions, old and#1 young alike.
+g 0 = Under
+g 1 = his authority
+g 2 = Eden
+g 3 = Miniamin
+g 4 = Jeshua
+g 5 = Shemaiah
+g 6 = Amariah
+g 7 = and#0 Shecaniah
+g 8 = in + cities
+g 10 = faithfully
+g 11 = distributed
+g 12 = to#0 their fellow priests
+g 13 = according to their divisions
+g 14 = old
+g 15 = young alike
+g 9 = their#1
+t portions = English supplies the distribution object from context.
+t and#1 = English supplies the conjunction between the two age descriptions.
+
+@ 31:16
+HE: מִלְּבַ֞ד הִתְיַחְשָׂ֣ם לִזְכָרִ֗ים מִבֶּ֨ן שָׁל֤וֹשׁ שָׁנִים֙ וּלְמַ֔עְלָה לְכָל־הַבָּ֥א לְבֵית־יְהוָ֖ה לִדְבַר־י֣וֹם בְּיוֹמ֑וֹ לַעֲב֣וֹדָתָ֔ם בְּמִשְׁמְרוֹתָ֖ם כְּמַחְלְקוֹתֵיהֶֽם׃
+TOK: 0:מִלְּבַ֞ד 1:הִתְיַחְשָׂ֣ם 2:לִזְכָרִ֗ים 3:מִבֶּ֨ן 4:שָׁל֤וֹשׁ 5:שָׁנִים֙ 6:וּלְמַ֔עְלָה 7:לְכָל־ 8:הַבָּ֥א 9:לְבֵית־ 10:יְהוָ֖ה 11:לִדְבַר־ 12:י֣וֹם 13:בְּיוֹמ֑וֹ 14:לַעֲב֣וֹדָתָ֔ם 15:בְּמִשְׁמְרוֹתָ֖ם 16:כְּמַחְלְקוֹתֵיהֶֽם׃
+EN: In addition, they distributed portions to#0 the#0 males registered by genealogy who#0 were three years of#0 age or older—to#1 all who#1 would enter the#1 house of#1 the#2 LORD for#0 their#0 daily duties for#1 service in the#3 responsibilities of#2 their#1 divisions—
+g 0 = In addition
+g 1 = registered by genealogy
+g 2 = to#0 the males
+g 6 = or older
+g 7 = to#1 all
+g 8 = who#1 would enter
+g 9 = the#1 house
+g 10 = of#1 the LORD
+g 11 = for#0 + duties
+g 12 13 = their#0 daily
+g 14 = for#1 service
+g 15 = in the responsibilities
+g 16 = of#2 their divisions
+g 3 = of age
+g 4 = three
+g 5 = years
+t they distributed portions = English supplies the main clause from the distribution under discussion.
+t who were = English supplies the subject and copula introducing the eligible age.
+
+@ 31:17
+HE: וְאֵ֨ת הִתְיַחֵ֤שׂ הַכֹּהֲנִים֙ לְבֵ֣ית אֲבוֹתֵיהֶ֔ם וְהַ֨לְוִיִּ֔ם מִבֶּ֛ן עֶשְׂרִ֥ים שָׁנָ֖ה וּלְמָ֑עְלָה בְּמִשְׁמְרוֹתֵיהֶ֖ם בְּמַחְלְקוֹתֵיהֶֽם׃
+TOK: 0:וְאֵ֨ת 1:הִתְיַחֵ֤שׂ 2:הַכֹּהֲנִים֙ 3:לְבֵ֣ית 4:אֲבוֹתֵיהֶ֔ם 5:וְהַ֨לְוִיִּ֔ם 6:מִבֶּ֛ן 7:עֶשְׂרִ֥ים 8:שָׁנָ֖ה 9:וּלְמָ֑עְלָה 10:בְּמִשְׁמְרוֹתֵיהֶ֖ם 11:בְּמַחְלְקוֹתֵיהֶֽם׃
+EN: and#0 to#0 the#0 priests enrolled according#0 to#1 their#0 families in the#1 genealogy, as#0 well as#1 to#2 the#2 Levites twenty years of age or older, according#1 to#3 their#1 duties and#1 divisions.
+g 0 = and#0
+g 1 = in the genealogy
+g 2 = to#0 the priests
+g 5 = as#0 well as to the Levites
+g 9 = or older
+g 3 4 = enrolled according to their families
+g 6 = of age
+g 7 = twenty
+g 8 = years
+g 10 = according#1 to their duties
+g 11 = divisions
+t and#1 = English supplies the connector between the two categories.
+
+@ 31:18
+HE: וּלְהִתְיַחֵ֗שׂ בְּכָל־טַפָּ֛ם נְשֵׁיהֶ֛ם וּבְנֵיהֶ֥ם וּבְנוֹתֵיהֶ֖ם לְכָל־קָהָ֑ל כִּ֥י בֶאֱמוּנָתָ֖ם יִתְקַדְּשׁוּ־קֹֽדֶשׁ׃
+TOK: 0:וּלְהִתְיַחֵ֗שׂ 1:בְּכָל־ 2:טַפָּ֛ם 3:נְשֵׁיהֶ֛ם 4:וּבְנֵיהֶ֥ם 5:וּבְנוֹתֵיהֶ֖ם 6:לְכָל־ 7:קָהָ֑ל 8:כִּ֥י 9:בֶאֱמוּנָתָ֖ם 10:יִתְקַדְּשׁוּ־ 11:קֹֽדֶשׁ׃
+EN: The genealogy included all the#0 little ones, wives, sons, and daughters in the#1 whole assembly. For they had faithfully consecrated themselves as holy.
+g 0 = The genealogy
+g 1 = included all
+g 2 = the#0 little ones
+g 3 = wives
+g 4 = sons
+g 5 = and daughters
+g 7 = assembly
+g 8 = For
+g 9 = they had faithfully
+g 10 = consecrated themselves
+g 11 = as holy
+g 6 = in the whole
+
+@ 31:19
+HE: וְלִבְנֵי֩ אַהֲרֹ֨ן הַכֹּהֲנִ֜ים בִּשְׂדֵ֨י מִגְרַ֤שׁ עָרֵיהֶם֙ בְּכָל־עִ֣יר וָעִ֔יר אֲנָשִׁ֕ים אֲשֶׁ֥ר נִקְּב֖וּ בְּשֵׁמ֑וֹת לָתֵ֣ת מָנ֗וֹת לְכָל־זָכָר֙ בַּכֹּ֣הֲנִ֔ים וּלְכָל־הִתְיַחֵ֖שׂ בַּלְוִיִּֽם׃
+TOK: 0:וְלִבְנֵי֩ 1:אַהֲרֹ֨ן 2:הַכֹּהֲנִ֜ים 3:בִּשְׂדֵ֨י 4:מִגְרַ֤שׁ 5:עָרֵיהֶם֙ 6:בְּכָל־ 7:עִ֣יר 8:וָעִ֔יר 9:אֲנָשִׁ֕ים 10:אֲשֶׁ֥ר 11:נִקְּב֖וּ 12:בְּשֵׁמ֑וֹת 13:לָתֵ֣ת 14:מָנ֗וֹת 15:לְכָל־ 16:זָכָר֙ 17:בַּכֹּ֣הֲנִ֔ים 18:וּלְכָל־ 19:הִתְיַחֵ֖שׂ 20:בַּלְוִיִּֽם׃
+EN: As for the#0 priests#0, the#1 descendants of#0 Aaron, who lived on the#2 farmlands around each of#1 their cities or in any other city, men were designated by#0 name to#0 distribute a portion to#1 every#0 male among the#3 priests#1 and to#2 every#1 Levite listed by#1 the#4 genealogies.
+g 0 = the#1 descendants
+g 1 = of#0 Aaron
+g 2 = As for the priests
+g 5 = each of their cities
+g 6 = or in any other
+g 7 8 = city
+g 9 = men
+g 11 = were designated
+g 12 = by#0 name
+g 13 = to#0 distribute
+g 14 = a portion
+g 15 = to#1 every
+g 16 = male
+g 17 = among the priests
+g 18 = and to every
+g 19 = listed by the genealogies
+g 20 = Levite
+g 3 4 = on the farmlands around
+s 10 = English uses a zero relative in the designation of the men.
+t who lived = English supplies the relative clause before the residence phrase.
+
+@ 31:20
+HE: וַיַּ֧עַשׂ כָּזֹ֛את יְחִזְקִיָּ֖הוּ בְּכָל־יְהוּדָ֑ה וַיַּ֨עַשׂ הַטּ֤וֹב וְהַיָּשָׁר֙ וְהָ֣אֱמֶ֔ת לִפְנֵ֖י יְהוָ֥ה אֱלֹהָֽיו׃
+TOK: 0:וַיַּ֧עַשׂ 1:כָּזֹ֛את 2:יְחִזְקִיָּ֖הוּ 3:בְּכָל־ 4:יְהוּדָ֑ה 5:וַיַּ֨עַשׂ 6:הַטּ֤וֹב 7:וְהַיָּשָׁר֙ 8:וְהָ֣אֱמֶ֔ת 9:לִפְנֵ֖י 10:יְהוָ֥ה 11:אֱלֹהָֽיו׃
+EN: So this is what#0 Hezekiah did#0 throughout Judah. He did#1 what#1 was good and#0 upright and#1 true before the LORD his God.
+g 0 = So + did#0
+g 2 = Hezekiah
+g 3 = throughout
+g 4 = Judah
+g 5 = He did
+g 6 = what#1 + good
+g 7 = and#0 upright
+g 8 = and#1 true
+g 9 = before
+g 10 = the LORD
+g 11 = his God
+g 1 = this
+t is what = English supplies the cleft construction framing the statement.
+t was = English supplies the copula before the description.
+
+@ 31:21
+HE: וּבְכָֽל־מַעֲשֶׂ֞ה אֲשֶׁר־הֵחֵ֣ל׀ בַּעֲבוֹדַ֣ת בֵּית־הָאֱלֹהִ֗ים וּבַתּוֹרָה֙ וּבַמִּצְוָ֔ה לִדְרֹ֖שׁ לֵֽאלֹהָ֑יו בְּכָל־לְבָב֥וֹ עָשָׂ֖ה וְהִצְלִֽיחַ׃
+TOK: 0:וּבְכָֽל־ 1:מַעֲשֶׂ֞ה 2:אֲשֶׁר־ 3:הֵחֵ֣ל׀ 4:בַּעֲבוֹדַ֣ת 5:בֵּית־ 6:הָאֱלֹהִ֗ים 7:וּבַתּוֹרָה֙ 8:וּבַמִּצְוָ֔ה 9:לִדְרֹ֖שׁ 10:לֵֽאלֹהָ֑יו 11:בְּכָל־ 12:לְבָב֥וֹ 13:עָשָׂ֖ה 14:וְהִצְלִֽיחַ׃
+EN: He was diligent in#0 every work that he#0 began in#1 the#0 service of#0 the#1 house of#1 God#0, and#0 in#2 the#2 law and#1 the#3 commandments, in#3 order to seek his God#1. And so he#1 prospered.
+g 1 = work
+g 2 = that
+g 3 = he#0 began
+g 4 = in#1 the service
+g 5 = of#0 the house
+g 6 = of#1 God
+g 7 = and#0 in the law
+g 8 = and#1 the commandments
+g 9 = in#3 order to seek
+g 10 = his God
+g 14 = And so he prospered
+g 0 = in#0 every
+g 11 12 13 = He was diligent

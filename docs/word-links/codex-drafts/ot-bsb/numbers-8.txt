@@ -1,0 +1,487 @@
+# Old Testament BSB review: Numbers 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = “Saying” is implicit in the speech introduction.
+
+@ 8:2
+HE: דַּבֵּר֙ אֶֽל־אַהֲרֹ֔ן וְאָמַרְתָּ֖ אֵלָ֑יו בְּהַעֲלֹֽתְךָ֙ אֶת־הַנֵּרֹ֔ת אֶל־מוּל֙ פְּנֵ֣י הַמְּנוֹרָ֔ה יָאִ֖ירוּ שִׁבְעַ֥ת הַנֵּרֽוֹת׃
+TOK: 0:דַּבֵּר֙ 1:אֶֽל־ 2:אַהֲרֹ֔ן 3:וְאָמַרְתָּ֖ 4:אֵלָ֑יו 5:בְּהַעֲלֹֽתְךָ֙ 6:אֶת־ 7:הַנֵּרֹ֔ת 8:אֶל־ 9:מוּל֙ 10:פְּנֵ֣י 11:הַמְּנוֹרָ֔ה 12:יָאִ֖ירוּ 13:שִׁבְעַ֥ת 14:הַנֵּרֽוֹת׃
+EN: “Speak to#0 Aaron and tell him: ‘When you set up the#0 seven lamps, they are to#1 light the#1 area in front of the#2 lampstand.’”
+g 0 = Speak
+g 1 = to#0
+g 2 = Aaron
+g 3 = and tell
+g 4 = him
+g 5 = When you set up
+s 6 = Untranslated direct-object marker.
+g 7 = lamps
+g 8 9 10 = in front
+g 11 = of the lampstand
+g 12 = are to light
+g 13 = the#0 seven
+g 14 = they // BSB refers to the second “lamps” by pronoun.
+t the#1 area = BSB supplies the object of “light.”
+
+@ 8:3
+HE: וַיַּ֤עַשׂ כֵּן֙ אַהֲרֹ֔ן אֶל־מוּל֙ פְּנֵ֣י הַמְּנוֹרָ֔ה הֶעֱלָ֖ה נֵרֹתֶ֑יהָ כַּֽאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיַּ֤עַשׂ 1:כֵּן֙ 2:אַהֲרֹ֔ן 3:אֶל־ 4:מוּל֙ 5:פְּנֵ֣י 6:הַמְּנוֹרָ֔ה 7:הֶעֱלָ֖ה 8:נֵרֹתֶ֑יהָ 9:כַּֽאֲשֶׁ֛ר 10:צִוָּ֥ה 11:יְהוָ֖ה 12:אֶת־ 13:מֹשֶֽׁה׃
+EN: And Aaron did so; he set up the#0 lamps facing toward the#1 front of the#2 lampstand, just as the#3 LORD had commanded Moses.
+g 0 = And + did
+g 1 = so
+g 2 = Aaron
+g 3 4 5 = facing toward the front
+g 6 = of the lampstand
+g 7 = he set up
+g 8 = the#0 lamps
+g 9 = just as
+g 10 = had commanded
+g 11 = the#3 LORD
+s 12 = Untranslated direct-object marker.
+g 13 = Moses
+
+@ 8:4
+HE: וְזֶ֨ה מַעֲשֵׂ֤ה הַמְּנֹרָה֙ מִקְשָׁ֣ה זָהָ֔ב עַד־יְרֵכָ֥הּ עַד־פִּרְחָ֖הּ מִקְשָׁ֣ה הִ֑וא כַּמַּרְאֶ֗ה אֲשֶׁ֨ר הֶרְאָ֤ה יְהוָה֙ אֶת־מֹשֶׁ֔ה כֵּ֥ן עָשָׂ֖ה אֶת־הַמְּנֹרָֽה׃
+TOK: 0:וְזֶ֨ה 1:מַעֲשֵׂ֤ה 2:הַמְּנֹרָה֙ 3:מִקְשָׁ֣ה 4:זָהָ֔ב 5:עַד־ 6:יְרֵכָ֥הּ 7:עַד־ 8:פִּרְחָ֖הּ 9:מִקְשָׁ֣ה 10:הִ֑וא 11:כַּמַּרְאֶ֗ה 12:אֲשֶׁ֨ר 13:הֶרְאָ֤ה 14:יְהוָה֙ 15:אֶת־ 16:מֹשֶׁ֔ה 17:כֵּ֥ן 18:עָשָׂ֖ה 19:אֶת־ 20:הַמְּנֹרָֽה׃
+EN: This is how the#0 lampstand was#0 constructed: it was#1 made of hammered gold from its#0 base to#0 its#1 blossoms, fashioned according to#1 the#1 pattern the#2 LORD had shown Moses.
+g 0 = This + how
+g 1 = was#0 constructed
+g 2 = the#0 lampstand
+g 3 = was#1 made of hammered
+g 4 = gold
+g 5 = from
+g 6 = its#0 base
+g 7 = to#0
+g 8 = its#1 blossoms
+s 9 = BSB states the type of work once for the repeated Hebrew term.
+g 10 = it
+g 11 = according to the pattern
+s 12 = The relative pronoun is implicit in “pattern the LORD had shown.”
+g 13 = had shown
+g 14 = the#2 LORD
+s 15 19 = Untranslated direct-object markers.
+g 16 = Moses
+s 17 = Hebrew “thus” is implicit in the English comparison “according to the pattern.”
+g 18 = fashioned
+s 20 = The second “lampstand” is implicit in the description of how it was fashioned.
+t is = Supplied copula after the demonstrative.
+
+@ 8:5
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Again the LORD spoke to Moses, saying,
+g 0 = Again + spoke
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = saying
+
+@ 8:6
+HE: קַ֚ח אֶת־הַלְוִיִּ֔ם מִתּ֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וְטִהַרְתָּ֖ אֹתָֽם׃
+TOK: 0:קַ֚ח 1:אֶת־ 2:הַלְוִיִּ֔ם 3:מִתּ֖וֹךְ 4:בְּנֵ֣י 5:יִשְׂרָאֵ֑ל 6:וְטִהַרְתָּ֖ 7:אֹתָֽם׃
+EN: “Take the#0 Levites from among the#1 Israelites and make them ceremonially clean.
+g 0 = Take
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 Levites
+g 3 = from among
+g 4 5 = the#1 Israelites
+g 6 = and make + ceremonially clean
+g 7 = them
+
+@ 8:7
+HE: וְכֹֽה־תַעֲשֶׂ֤ה לָהֶם֙ לְטַֽהֲרָ֔ם הַזֵּ֥ה עֲלֵיהֶ֖ם מֵ֣י חַטָּ֑את וְהֶעֱבִ֤ירוּ תַ֙עַר֙ עַל־כָּל־בְּשָׂרָ֔ם וְכִבְּס֥וּ בִגְדֵיהֶ֖ם וְהִטֶּהָֽרוּ׃
+TOK: 0:וְכֹֽה־ 1:תַעֲשֶׂ֤ה 2:לָהֶם֙ 3:לְטַֽהֲרָ֔ם 4:הַזֵּ֥ה 5:עֲלֵיהֶ֖ם 6:מֵ֣י 7:חַטָּ֑את 8:וְהֶעֱבִ֤ירוּ 9:תַ֙עַר֙ 10:עַל־ 11:כָּל־ 12:בְּשָׂרָ֔ם 13:וְכִבְּס֥וּ 14:בִגְדֵיהֶ֖ם 15:וְהִטֶּהָֽרוּ׃
+EN: This is what you must do to cleanse them#0: Sprinkle them#1 with the water of purification. Have them#2 shave their#0 whole bodies and#0 wash their#1 clothes, and#1 so purify themselves.
+g 0 = This + what
+g 1 = you must do
+s 2 = Hebrew “for them” is implicit in the English instruction.
+g 3 = to cleanse them
+g 4 = Sprinkle + with
+g 5 = them#1
+g 6 = the water
+g 7 = of purification
+g 8 9 = Have them shave // Hebrew “have them pass a razor” names the action and instrument.
+s 10 = The Hebrew preposition “over” is implicit in the direct-object construction “shave their bodies.”
+g 11 = whole
+g 12 = their#0 + bodies
+g 13 = and#0 wash
+g 14 = their#1 clothes
+g 15 = and#1 so purify themselves
+t is = Supplied copula after the demonstrative.
+
+@ 8:8
+HE: וְלָֽקְחוּ֙ פַּ֣ר בֶּן־בָּקָ֔ר וּמִנְחָת֔וֹ סֹ֖לֶת בְּלוּלָ֣ה בַשָּׁ֑מֶן וּפַר־שֵׁנִ֥י בֶן־בָּקָ֖ר תִּקַּ֥ח לְחַטָּֽאת׃
+TOK: 0:וְלָֽקְחוּ֙ 1:פַּ֣ר 2:בֶּן־ 3:בָּקָ֔ר 4:וּמִנְחָת֔וֹ 5:סֹ֖לֶת 6:בְּלוּלָ֣ה 7:בַשָּׁ֑מֶן 8:וּפַר־ 9:שֵׁנִ֥י 10:בֶן־ 11:בָּקָ֖ר 12:תִּקַּ֥ח 13:לְחַטָּֽאת׃
+EN: Then have them take#0 a#0 young#0 bull#0 with#0 its grain offering#0 of fine flour mixed with#1 oil, and you are to take#1 a#1 second young#1 bull#1 for a#2 sin offering#1.
+g 0 = Then have them take
+g 1 = a#0 + bull#0
+g 2 3 = young#0
+g 4 = with#0 its grain offering
+g 5 = of fine flour
+g 6 = mixed
+g 7 = with#1 oil
+g 8 = and + bull#1
+g 9 = a#1 second
+g 10 11 = young#1
+g 12 = you are to take
+g 13 = for a sin offering
+
+@ 8:9
+HE: וְהִקְרַבְתָּ֙ אֶת־הַלְוִיִּ֔ם לִפְנֵ֖י אֹ֣הֶל מוֹעֵ֑ד וְהִ֨קְהַלְתָּ֔ אֶֽת־כָּל־עֲדַ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהִקְרַבְתָּ֙ 1:אֶת־ 2:הַלְוִיִּ֔ם 3:לִפְנֵ֖י 4:אֹ֣הֶל 5:מוֹעֵ֑ד 6:וְהִ֨קְהַלְתָּ֔ 7:אֶֽת־ 8:כָּל־ 9:עֲדַ֖ת 10:בְּנֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: Bring the#0 Levites before the#1 Tent of#0 Meeting and assemble the#2 whole congregation of#1 Israel.
+g 0 = Bring
+s 1 7 = Untranslated direct-object markers.
+g 2 = the#0 Levites
+g 3 = before
+g 4 = the#1 Tent
+g 5 = of#0 Meeting
+g 6 = and assemble
+g 8 = the#2 whole
+g 9 = congregation
+g 10 11 = of#1 Israel
+
+@ 8:10
+HE: וְהִקְרַבְתָּ֥ אֶת־הַלְוִיִּ֖ם לִפְנֵ֣י יְהוָ֑ה וְסָמְכ֧וּ בְנֵי־יִשְׂרָאֵ֛ל אֶת־יְדֵיהֶ֖ם עַל־הַלְוִיִּֽם׃
+TOK: 0:וְהִקְרַבְתָּ֥ 1:אֶת־ 2:הַלְוִיִּ֖ם 3:לִפְנֵ֣י 4:יְהוָ֑ה 5:וְסָמְכ֧וּ 6:בְנֵי־ 7:יִשְׂרָאֵ֛ל 8:אֶת־ 9:יְדֵיהֶ֖ם 10:עַל־ 11:הַלְוִיִּֽם׃
+EN: You are to present the#0 Levites before the#1 LORD and have the#2 Israelites lay their hands upon them.
+g 0 = You are to present
+s 1 8 = Untranslated direct-object markers.
+g 2 = the#0 Levites
+g 3 = before
+g 4 = the#1 LORD
+g 5 = and have + lay
+g 6 7 = the#2 Israelites
+g 9 = their hands
+g 10 = upon
+g 11 = them
+
+@ 8:11
+HE: וְהֵנִיף֩ אַהֲרֹ֨ן אֶת־הַלְוִיִּ֤ם תְּנוּפָה֙ לִפְנֵ֣י יְהוָ֔ה מֵאֵ֖ת בְּנֵ֣י יִשְׂרָאֵ֑ל וְהָי֕וּ לַעֲבֹ֖ד אֶת־עֲבֹדַ֥ת יְהוָֽה׃
+TOK: 0:וְהֵנִיף֩ 1:אַהֲרֹ֨ן 2:אֶת־ 3:הַלְוִיִּ֤ם 4:תְּנוּפָה֙ 5:לִפְנֵ֣י 6:יְהוָ֔ה 7:מֵאֵ֖ת 8:בְּנֵ֣י 9:יִשְׂרָאֵ֑ל 10:וְהָי֕וּ 11:לַעֲבֹ֖ד 12:אֶת־ 13:עֲבֹדַ֥ת 14:יְהוָֽה׃
+EN: Aaron is to present the#0 Levites before the#1 LORD#0 as a wave offering from the#2 sons of#0 Israel, so that they may perform the#3 service of#1 the#4 LORD#1.
+g 0 = is to present
+g 1 = Aaron
+s 2 12 = Untranslated direct-object markers.
+g 3 = the#0 Levites
+g 4 = as a wave offering
+g 5 = before
+g 6 = the#1 LORD
+g 7 = from // H854 with source prefix, “from among.”
+g 8 = the#2 sons
+g 9 = of#0 Israel
+g 10 = so that they may
+g 11 = perform
+g 13 = the#3 service
+g 14 = of#1 the LORD
+
+@ 8:12
+HE: וְהַלְוִיִּם֙ יִסְמְכ֣וּ אֶת־יְדֵיהֶ֔ם עַ֖ל רֹ֣אשׁ הַפָּרִ֑ים וַ֠עֲשֵׂה אֶת־הָאֶחָ֨ד חַטָּ֜את וְאֶת־הָאֶחָ֤ד עֹלָה֙ לַֽיהוָ֔ה לְכַפֵּ֖ר עַל־הַלְוִיִּֽם׃
+TOK: 0:וְהַלְוִיִּם֙ 1:יִסְמְכ֣וּ 2:אֶת־ 3:יְדֵיהֶ֔ם 4:עַ֖ל 5:רֹ֣אשׁ 6:הַפָּרִ֑ים 7:וַ֠עֲשֵׂה 8:אֶת־ 9:הָאֶחָ֨ד 10:חַטָּ֜את 11:וְאֶת־ 12:הָאֶחָ֤ד 13:עֹלָה֙ 14:לַֽיהוָ֔ה 15:לְכַפֵּ֖ר 16:עַל־ 17:הַלְוִיִּֽם׃
+EN: And the#0 Levites#0 are to#0 lay their hands on the#1 heads of the#2 bulls, and#0 offer to#1 the#3 LORD one as#0 a#0 sin offering#0 and#1 the#4 other as#1 a#1 burnt offering#1, to#2 make atonement for the#5 Levites#1.
+g 0 = And the Levites
+g 1 = are to lay
+s 2 8 = Untranslated direct-object markers.
+g 3 = their hands
+g 4 = on
+g 5 = the#1 heads
+g 6 = of the bulls
+g 7 = and#0 offer
+g 9 = one
+g 10 = as#0 a sin offering
+g 11 = and#1
+g 12 = the#4 other
+g 13 = as#1 a burnt offering
+g 14 = to#1 the LORD
+g 15 = to#2 make atonement
+g 16 = for
+g 17 = the#5 Levites
+
+@ 8:13
+HE: וְהַֽעֲמַדְתָּ֙ אֶת־הַלְוִיִּ֔ם לִפְנֵ֥י אַהֲרֹ֖ן וְלִפְנֵ֣י בָנָ֑יו וְהֵנַפְתָּ֥ אֹתָ֛ם תְּנוּפָ֖ה לַֽיהוָֽה׃
+TOK: 0:וְהַֽעֲמַדְתָּ֙ 1:אֶת־ 2:הַלְוִיִּ֔ם 3:לִפְנֵ֥י 4:אַהֲרֹ֖ן 5:וְלִפְנֵ֣י 6:בָנָ֑יו 7:וְהֵנַפְתָּ֥ 8:אֹתָ֛ם 9:תְּנוּפָ֖ה 10:לַֽיהוָֽה׃
+EN: You are to have the#0 Levites stand before#0 Aaron and#0 his sons and#1 then present them before#1 the#1 LORD as a wave offering.
+g 0 = You are to have + stand
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 Levites
+g 3 = before#0
+g 4 = Aaron
+g 5 = and#0
+g 6 = his sons
+g 7 = and#1 then present
+g 8 = them
+g 9 = as a wave offering
+g 10 = before#1 the LORD
+
+@ 8:14
+HE: וְהִבְדַּלְתָּ֙ אֶת־הַלְוִיִּ֔ם מִתּ֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וְהָ֥יוּ לִ֖י הַלְוִיִּֽם׃
+TOK: 0:וְהִבְדַּלְתָּ֙ 1:אֶת־ 2:הַלְוִיִּ֔ם 3:מִתּ֖וֹךְ 4:בְּנֵ֣י 5:יִשְׂרָאֵ֑ל 6:וְהָ֥יוּ 7:לִ֖י 8:הַלְוִיִּֽם׃
+EN: In this way you shall separate the#0 Levites#0 from the#1 rest of the#2 Israelites, and the#3 Levites#1 will belong to Me.
+g 0 = In this way you shall separate
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 Levites
+g 3 = from the rest of
+g 4 5 = the#2 Israelites
+g 6 = and + will belong
+g 7 = to Me
+g 8 = the#3 Levites
+
+@ 8:15
+HE: וְאַֽחֲרֵי־כֵן֙ יָבֹ֣אוּ הַלְוִיִּ֔ם לַעֲבֹ֖ד אֶת־אֹ֣הֶל מוֹעֵ֑ד וְטִֽהַרְתָּ֣ אֹתָ֔ם וְהֵנַפְתָּ֥ אֹתָ֖ם תְּנוּפָֽה׃
+TOK: 0:וְאַֽחֲרֵי־ 1:כֵן֙ 2:יָבֹ֣אוּ 3:הַלְוִיִּ֔ם 4:לַעֲבֹ֖ד 5:אֶת־ 6:אֹ֣הֶל 7:מוֹעֵ֑ד 8:וְטִֽהַרְתָּ֣ 9:אֹתָ֔ם 10:וְהֵנַפְתָּ֥ 11:אֹתָ֖ם 12:תְּנוּפָֽה׃
+EN: After you have cleansed them#0 and presented them#1 as a wave offering, they may come to serve at the Tent of Meeting.
+g 0 = After
+s 1 = The pointing word “that” is implicit in “after” and the two preparatory clauses.
+g 2 = may come
+g 3 = they
+g 4 = to serve at
+s 5 = Untranslated direct-object marker.
+g 6 = the Tent
+g 7 = of Meeting
+g 8 = you have cleansed
+g 9 = them#0
+g 10 = and presented
+g 11 = them#1
+g 12 = as a wave offering
+
+@ 8:16
+HE: כִּי֩ נְתֻנִ֨ים נְתֻנִ֥ים הֵ֙מָּה֙ לִ֔י מִתּ֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל תַּחַת֩ פִּטְרַ֨ת כָּל־רֶ֜חֶם בְּכ֥וֹר כֹּל֙ מִבְּנֵ֣י יִשְׂרָאֵ֔ל לָקַ֥חְתִּי אֹתָ֖ם לִֽי׃
+TOK: 0:כִּי֩ 1:נְתֻנִ֨ים 2:נְתֻנִ֥ים 3:הֵ֙מָּה֙ 4:לִ֔י 5:מִתּ֖וֹךְ 6:בְּנֵ֣י 7:יִשְׂרָאֵ֑ל 8:תַּחַת֩ 9:פִּטְרַ֨ת 10:כָּל־ 11:רֶ֜חֶם 12:בְּכ֥וֹר 13:כֹּל֙ 14:מִבְּנֵ֣י 15:יִשְׂרָאֵ֔ל 16:לָקַ֥חְתִּי 17:אֹתָ֖ם 18:לִֽי׃
+EN: For the#0 Levites have#0 been wholly given to Me from#0 among the#1 sons#0 of#0 Israel#0. I have#1 taken them for Myself in place of#1 all#0 who come first from#1 the#2 womb, the#3 firstborn of#2 all#1 the#4 sons#1 of#3 Israel#1.
+g 0 = For
+g 1 2 = have#0 been wholly given
+g 3 = the#0 Levites
+g 4 = to Me
+g 5 = from#0 among
+g 6 = the#1 sons
+g 7 = of#0 Israel
+g 8 = in place of
+g 9 = who come first
+g 10 = all#0
+g 11 = from#1 the womb
+g 12 = the#3 firstborn
+g 13 = of#2 all
+g 14 = the#4 sons
+g 15 = of#3 Israel
+g 16 = I have taken
+g 17 = them
+g 18 = for Myself
+
+@ 8:17
+HE: כִּ֣י לִ֤י כָל־בְּכוֹר֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל בָּאָדָ֖ם וּבַבְּהֵמָ֑ה בְּי֗וֹם הַכֹּתִ֤י כָל־בְּכוֹר֙ בְּאֶ֣רֶץ מִצְרַ֔יִם הִקְדַּ֥שְׁתִּי אֹתָ֖ם לִֽי׃
+TOK: 0:כִּ֣י 1:לִ֤י 2:כָל־ 3:בְּכוֹר֙ 4:בִּבְנֵ֣י 5:יִשְׂרָאֵ֔ל 6:בָּאָדָ֖ם 7:וּבַבְּהֵמָ֑ה 8:בְּי֗וֹם 9:הַכֹּתִ֤י 10:כָל־ 11:בְּכוֹר֙ 12:בְּאֶ֣רֶץ 13:מִצְרַ֔יִם 14:הִקְדַּ֥שְׁתִּי 15:אֹתָ֖ם 16:לִֽי׃
+EN: For every firstborn#0 male in#0 Israel is Mine, both man and beast. I#0 set them apart for Myself on the#0 day I#1 struck down all the#1 firstborn#1 in#1 the#2 land of Egypt.
+g 0 = For
+g 1 = Mine
+g 2 = every
+g 3 = firstborn#0 male
+g 4 5 = in#0 Israel
+g 6 = man
+g 7 = and beast
+g 8 = on the day
+g 9 = I#1 struck down
+g 10 = all
+g 11 = the#1 firstborn
+g 12 = in#1 the land
+g 13 = of Egypt
+g 14 = I#0 set + apart
+g 15 = them
+g 16 = for Myself
+t is = Supplied copula in the Hebrew possessive clause.
+t both = BSB makes the two scopes of the firstborn requirement explicit.
+
+@ 8:18
+HE: וָאֶקַּח֙ אֶת־הַלְוִיִּ֔ם תַּ֥חַת כָּל־בְּכ֖וֹר בִּבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וָאֶקַּח֙ 1:אֶת־ 2:הַלְוִיִּ֔ם 3:תַּ֥חַת 4:כָּל־ 5:בְּכ֖וֹר 6:בִּבְנֵ֥י 7:יִשְׂרָאֵֽל׃
+EN: But I have taken the#0 Levites in place of#0 all the#1 firstborn among the#2 sons of#1 Israel.
+g 0 = But I have taken
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 Levites
+g 3 = in place of
+g 4 = all
+g 5 = the#1 firstborn
+g 6 = among the sons
+g 7 = of#1 Israel
+
+@ 8:19
+HE: וָאֶתְּנָ֨ה אֶת־הַלְוִיִּ֜ם נְתֻנִ֣ים׀ לְאַהֲרֹ֣ן וּלְבָנָ֗יו מִתּוֹךְ֮ בְּנֵ֣י יִשְׂרָאֵל֒ לַעֲבֹ֞ד אֶת־עֲבֹדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ בְּאֹ֣הֶל מוֹעֵ֔ד וּלְכַפֵּ֖ר עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֨א יִהְיֶ֜ה בִּבְנֵ֤י יִשְׂרָאֵל֙ נֶ֔גֶף בְּגֶ֥שֶׁת בְּנֵֽי־יִשְׂרָאֵ֖ל אֶל־הַקֹּֽדֶשׁ׃
+TOK: 0:וָאֶתְּנָ֨ה 1:אֶת־ 2:הַלְוִיִּ֜ם 3:נְתֻנִ֣ים׀ 4:לְאַהֲרֹ֣ן 5:וּלְבָנָ֗יו 6:מִתּוֹךְ֮ 7:בְּנֵ֣י 8:יִשְׂרָאֵל֒ 9:לַעֲבֹ֞ד 10:אֶת־ 11:עֲבֹדַ֤ת 12:בְּנֵֽי־ 13:יִשְׂרָאֵל֙ 14:בְּאֹ֣הֶל 15:מוֹעֵ֔ד 16:וּלְכַפֵּ֖ר 17:עַל־ 18:בְּנֵ֣י 19:יִשְׂרָאֵ֑ל 20:וְלֹ֨א 21:יִהְיֶ֜ה 22:בִּבְנֵ֤י 23:יִשְׂרָאֵל֙ 24:נֶ֔גֶף 25:בְּגֶ֥שֶׁת 26:בְּנֵֽי־ 27:יִשְׂרָאֵ֖ל 28:אֶל־ 29:הַקֹּֽדֶשׁ׃
+EN: And I have given the#0 Levites as a gift to#0 Aaron and#0 his sons from among the#1 Israelites#0, to#1 perform the#2 service for the#3 Israelites#1 at the#4 Tent of Meeting and#1 to#2 make atonement on their behalf, so that no plague will come against the#5 Israelites#2 when they approach the#6 sanctuary.”
+g 0 = And I have given
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 Levites
+g 3 = as a gift
+g 4 = to#0 Aaron
+g 5 = and#0 his sons
+g 6 = from among
+g 7 8 = the#1 Israelites
+g 9 = to#1 perform
+s 10 = Untranslated direct-object marker.
+g 11 = the#2 service
+g 12 13 = for the Israelites
+g 14 = at the Tent
+g 15 = of Meeting
+g 16 = and#1 to make atonement
+g 17 = on + behalf
+g 18 19 = their
+g 20 = so that no
+g 21 = will come
+g 22 23 = against the Israelites
+g 24 = plague
+g 25 = when + approach
+g 26 27 = they
+s 28 = The direction marker is implicit in the transitive “approach.”
+g 29 = the#6 sanctuary
+
+@ 8:20
+HE: וַיַּ֨עַשׂ מֹשֶׁ֧ה וְאַהֲרֹ֛ן וְכָל־עֲדַ֥ת בְּנֵי־יִשְׂרָאֵ֖ל לַלְוִיִּ֑ם כְּ֠כֹל אֲשֶׁר־צִוָּ֨ה יְהוָ֤ה אֶת־מֹשֶׁה֙ לַלְוִיִּ֔ם כֵּן־עָשׂ֥וּ לָהֶ֖ם בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֨עַשׂ 1:מֹשֶׁ֧ה 2:וְאַהֲרֹ֛ן 3:וְכָל־ 4:עֲדַ֥ת 5:בְּנֵי־ 6:יִשְׂרָאֵ֖ל 7:לַלְוִיִּ֑ם 8:כְּ֠כֹל 9:אֲשֶׁר־ 10:צִוָּ֨ה 11:יְהוָ֤ה 12:אֶת־ 13:מֹשֶׁה֙ 14:לַלְוִיִּ֔ם 15:כֵּן־ 16:עָשׂ֥וּ 17:לָהֶ֖ם 18:בְּנֵ֥י 19:יִשְׂרָאֵֽל׃
+EN: So Moses#0, Aaron, and the#0 whole congregation of Israel did with the#1 Levites everything that the#2 LORD had commanded Moses#1 they should do.
+g 0 = So + did
+g 1 = Moses#0
+g 2 = Aaron
+g 3 = and the whole
+g 4 = congregation
+g 5 6 = of Israel
+g 7 = with the Levites
+g 8 = everything
+g 9 = that
+g 10 = had commanded
+g 11 = the#2 LORD
+s 12 = Untranslated direct-object marker.
+g 13 = Moses#1
+s 14 17 = The repeated reference to the Levites is implicit in the English account of what was done.
+s 15 = “Thus” is implicit in “did … everything.”
+g 16 = should do
+g 18 19 = they
+
+@ 8:21
+HE: וַיִּֽתְחַטְּא֣וּ הַלְוִיִּ֗ם וַֽיְכַבְּסוּ֙ בִּגְדֵיהֶ֔ם וַיָּ֨נֶף אַהֲרֹ֥ן אֹתָ֛ם תְּנוּפָ֖ה לִפְנֵ֣י יְהוָ֑ה וַיְכַפֵּ֧ר עֲלֵיהֶ֛ם אַהֲרֹ֖ן לְטַהֲרָֽם׃
+TOK: 0:וַיִּֽתְחַטְּא֣וּ 1:הַלְוִיִּ֗ם 2:וַֽיְכַבְּסוּ֙ 3:בִּגְדֵיהֶ֔ם 4:וַיָּ֨נֶף 5:אַהֲרֹ֥ן 6:אֹתָ֛ם 7:תְּנוּפָ֖ה 8:לִפְנֵ֣י 9:יְהוָ֑ה 10:וַיְכַפֵּ֧ר 11:עֲלֵיהֶ֛ם 12:אַהֲרֹ֖ן 13:לְטַהֲרָֽם׃
+EN: The Levites purified themselves and#0 washed their clothes, and#1 Aaron#0 presented them#0 as a wave offering before the LORD. Aaron#1 also made atonement for them#1 to cleanse them#2.
+g 0 = purified themselves
+g 1 = The Levites
+g 2 = and#0 washed
+g 3 = their clothes
+g 4 = and#1 + presented
+g 5 = Aaron#0
+g 6 = them#0
+g 7 = as a wave offering
+g 8 = before
+g 9 = the LORD
+g 10 = also made atonement
+g 11 = for them
+g 12 = Aaron#1
+g 13 = to cleanse them
+
+@ 8:22
+HE: וְאַחֲרֵי־כֵ֞ן בָּ֣אוּ הַלְוִיִּ֗ם לַעֲבֹ֤ד אֶת־עֲבֹֽדָתָם֙ בְּאֹ֣הֶל מוֹעֵ֔ד לִפְנֵ֥י אַהֲרֹ֖ן וְלִפְנֵ֣י בָנָ֑יו כַּאֲשֶׁר֩ צִוָּ֨ה יְהוָ֤ה אֶת־מֹשֶׁה֙ עַל־הַלְוִיִּ֔ם כֵּ֖ן עָשׂ֥וּ לָהֶֽם׃
+TOK: 0:וְאַחֲרֵי־ 1:כֵ֞ן 2:בָּ֣אוּ 3:הַלְוִיִּ֗ם 4:לַעֲבֹ֤ד 5:אֶת־ 6:עֲבֹֽדָתָם֙ 7:בְּאֹ֣הֶל 8:מוֹעֵ֔ד 9:לִפְנֵ֥י 10:אַהֲרֹ֖ן 11:וְלִפְנֵ֣י 12:בָנָ֑יו 13:כַּאֲשֶׁר֩ 14:צִוָּ֨ה 15:יְהוָ֤ה 16:אֶת־ 17:מֹשֶׁה֙ 18:עַל־ 19:הַלְוִיִּ֔ם 20:כֵּ֖ן 21:עָשׂ֥וּ 22:לָהֶֽם׃
+EN: After that, the#0 Levites#0 came to perform their service at the#1 Tent of#0 Meeting in the#2 presence of#1 Aaron and his sons. Thus they did with the#3 Levites#1 just as the#4 LORD had commanded Moses.
+g 0 = After
+g 1 = that
+g 2 = came
+g 3 = the#0 Levites
+g 4 = to perform
+s 5 = Untranslated direct-object marker.
+g 6 = their service
+g 7 = at the Tent
+g 8 = of#0 Meeting
+g 9 = in the presence
+g 10 = of#1 Aaron
+g 11 = and
+g 12 = his sons
+g 13 = just as
+g 14 = had commanded
+g 15 = the#4 LORD
+s 16 = Untranslated direct-object marker.
+g 17 = Moses
+g 18 = with
+g 19 = the#3 Levites
+g 20 = Thus
+g 21 = they did
+s 22 = The final “to them” refers to the Levites already named.
+
+@ 8:23
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = “Saying” is implicit in the speech introduction.
+
+@ 8:24
+HE: זֹ֖את אֲשֶׁ֣ר לַלְוִיִּ֑ם מִבֶּן֩ חָמֵ֨שׁ וְעֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה יָבוֹא֙ לִצְבֹ֣א צָבָ֔א בַּעֲבֹדַ֖ת אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:זֹ֖את 1:אֲשֶׁ֣ר 2:לַלְוִיִּ֑ם 3:מִבֶּן֩ 4:חָמֵ֨שׁ 5:וְעֶשְׂרִ֤ים 6:שָׁנָה֙ 7:וָמַ֔עְלָה 8:יָבוֹא֙ 9:לִצְבֹ֣א 10:צָבָ֔א 11:בַּעֲבֹדַ֖ת 12:אֹ֥הֶל 13:מוֹעֵֽד׃
+EN: “This applies to#0 the#0 Levites: Men twenty-five years of#0 age or older shall enter to#1 perform the#1 service in the#2 work at the#3 Tent of#1 Meeting.
+g 0 = This
+s 1 = The relative pronoun is implicit in the BSB's introductory clause.
+g 2 = to#0 the Levites
+g 3 = of#0 age
+g 4 5 = twenty-five
+g 6 = years
+g 7 = or older
+g 8 = shall enter
+g 9 = to#1 perform
+g 10 = the#1 service
+g 11 = in the work
+g 12 = at the Tent
+g 13 = of#1 Meeting
+t applies = BSB supplies a verb for the Hebrew nominal clause.
+t Men = BSB makes the subjects of the age requirement explicit.
+
+@ 8:25
+HE: וּמִבֶּן֙ חֲמִשִּׁ֣ים שָׁנָ֔ה יָשׁ֖וּב מִצְּבָ֣א הָעֲבֹדָ֑ה וְלֹ֥א יַעֲבֹ֖ד עֽוֹד׃
+TOK: 0:וּמִבֶּן֙ 1:חֲמִשִּׁ֣ים 2:שָׁנָ֔ה 3:יָשׁ֖וּב 4:מִצְּבָ֣א 5:הָעֲבֹדָ֑ה 6:וְלֹ֥א 7:יַעֲבֹ֖ד 8:עֽוֹד׃
+EN: But at the#0 age of fifty, they must retire from performing the#1 work and no longer serve.
+g 0 = But at the age
+g 1 = of fifty
+s 2 = “Years” is implicit in BSB’s expression “at the age of fifty.”
+g 3 = they must retire
+g 4 = from performing
+g 5 = the#1 work
+g 6 = and no
+g 7 = serve
+g 8 = longer
+
+@ 8:26
+HE: וְשֵׁרֵ֨ת אֶת־אֶחָ֜יו בְּאֹ֤הֶל מוֹעֵד֙ לִשְׁמֹ֣ר מִשְׁמֶ֔רֶת וַעֲבֹדָ֖ה לֹ֣א יַעֲבֹ֑ד כָּ֛כָה תַּעֲשֶׂ֥ה לַלְוִיִּ֖ם בְּמִשְׁמְרֹתָֽם׃
+TOK: 0:וְשֵׁרֵ֨ת 1:אֶת־ 2:אֶחָ֜יו 3:בְּאֹ֤הֶל 4:מוֹעֵד֙ 5:לִשְׁמֹ֣ר 6:מִשְׁמֶ֔רֶת 7:וַעֲבֹדָ֖ה 8:לֹ֣א 9:יַעֲבֹ֑ד 10:כָּ֛כָה 11:תַּעֲשֶׂ֥ה 12:לַלְוִיִּ֖ם 13:בְּמִשְׁמְרֹתָֽם׃
+EN: After that, they#0 may assist their#0 brothers in fulfilling their#1 duties at the#0 Tent of Meeting, but they#1 themselves are#0 not to#0 do the#1 work. This is how you are#1 to#1 assign responsibilities to#2 the#2 Levites.”
+g 0 = After that, they may assist
+s 1 = Untranslated direct-object marker.
+g 2 = their#0 brothers
+g 3 = at the Tent
+g 4 = of Meeting
+g 5 = in fulfilling
+g 6 = duties
+g 7 = but + the#1 work
+g 8 = not
+g 9 = they#1 themselves are + to#0 do
+g 10 = This + how
+g 11 = you are to assign
+g 12 = to#2 the Levites
+g 13 = responsibilities
+t their#1 = BSB supplies the possessive before “duties.”
+t is = Supplied copula after the demonstrative.

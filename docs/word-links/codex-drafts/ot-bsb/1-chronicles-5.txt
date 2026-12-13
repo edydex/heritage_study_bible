@@ -1,0 +1,460 @@
+# Old Testament BSB review: 1 Chronicles 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וּבְנֵ֨י רְאוּבֵ֥ן בְּכֽוֹר־יִשְׂרָאֵל֮ כִּ֣י ה֣וּא הַבְּכוֹר֒ וּֽבְחַלְּלוֹ֙ יְצוּעֵ֣י אָבִ֔יו נִתְּנָה֙ בְּכֹ֣רָת֔וֹ לִבְנֵ֥י יוֹסֵ֖ף בֶּן־יִשְׂרָאֵ֑ל וְלֹ֥א לְהִתְיַחֵ֖שׂ לַבְּכֹרָֽה׃
+TOK: 0:וּבְנֵ֨י 1:רְאוּבֵ֥ן 2:בְּכֽוֹר־ 3:יִשְׂרָאֵל֮ 4:כִּ֣י 5:ה֣וּא 6:הַבְּכוֹר֒ 7:וּֽבְחַלְּלוֹ֙ 8:יְצוּעֵ֣י 9:אָבִ֔יו 10:נִתְּנָה֙ 11:בְּכֹ֣רָת֔וֹ 12:לִבְנֵ֥י 13:יוֹסֵ֖ף 14:בֶּן־ 15:יִשְׂרָאֵ֑ל 16:וְלֹ֥א 17:לְהִתְיַחֵ֖שׂ 18:לַבְּכֹרָֽה׃
+EN: These were the#0 sons#0 of#0 Reuben#0 the#1 firstborn#0 of#1 Israel#0. Though he#0 was#0 the#2 firstborn#1, his#0 birthright#0 was#1 given to#0 the#3 sons#1 of#2 Joseph son of#3 Israel#1, because Reuben#1 defiled his#1 father’s bed. So he#1 is not reckoned according to#1 birthright#1.
+g 1 = of#0 Reuben
+g 2 = the#1 firstborn
+g 3 = of#1 Israel
+g 6 = the#2 firstborn
+g 8 = bed
+g 9 = his#1 father’s
+g 10 = was#1 given
+g 11 = his#0 birthright
+g 12 = to#0 the sons
+g 13 = of#2 Joseph
+g 14 = son
+g 15 = of#3 Israel
+g 18 = according to birthright
+g 0 = the#0 sons
+g 4 = Though
+g 5 = he#0
+g 7 = because + defiled
+g 16 = So + not
+g 17 = he#1 is + reckoned
+t These were = BSB introduces the opening genealogy
+t was#0 = supplied copula linking Reuben to his rank
+t Reuben#1 = BSB names the subject of the infinitive suffix
+
+@ 5:2
+HE: כִּ֤י יְהוּדָה֙ גָּבַ֣ר בְּאֶחָ֔יו וּלְנָגִ֖יד מִמֶּ֑נּוּ וְהַבְּכֹרָ֖ה לְיוֹסֵֽף׃
+TOK: 0:כִּ֤י 1:יְהוּדָה֙ 2:גָּבַ֣ר 3:בְּאֶחָ֔יו 4:וּלְנָגִ֖יד 5:מִמֶּ֑נּוּ 6:וְהַבְּכֹרָ֖ה 7:לְיוֹסֵֽף׃
+EN: And though Judah prevailed over his brothers and a ruler came from him, the birthright belonged to Joseph.
+g 0 = And though
+g 1 = Judah
+g 2 = prevailed
+g 3 = over his brothers
+g 4 = and a ruler
+g 6 = the birthright
+g 7 = belonged to Joseph
+g 5 = from him
+t came = verb supplied for the Hebrew prepositional clause
+
+@ 5:3
+HE: בְּנֵ֥י רְאוּבֵ֖ן בְּכ֣וֹר יִשְׂרָאֵ֑ל חֲנ֥וֹךְ וּפַלּ֖וּא חֶצְר֥וֹן וְכַרְמִֽי׃
+TOK: 0:בְּנֵ֥י 1:רְאוּבֵ֖ן 2:בְּכ֣וֹר 3:יִשְׂרָאֵ֑ל 4:חֲנ֥וֹךְ 5:וּפַלּ֖וּא 6:חֶצְר֥וֹן 7:וְכַרְמִֽי׃
+EN: The sons of#0 Reuben, the firstborn of#1 Israel:  Hanoch, Pallu, Hezron, and Carmi.
+g 0 = The sons
+g 1 = of#0 Reuben
+g 2 = the firstborn
+g 3 = of#1 Israel
+g 4 = Hanoch
+g 5 = Pallu
+g 6 = Hezron
+g 7 = and Carmi
+
+@ 5:4
+HE: בְּנֵ֖י יוֹאֵ֑ל שְׁמַֽעְיָ֥ה בְנ֛וֹ גּ֥וֹג בְּנ֖וֹ שִׁמְעִ֥י בְנֽוֹ׃
+TOK: 0:בְּנֵ֖י 1:יוֹאֵ֑ל 2:שְׁמַֽעְיָ֥ה 3:בְנ֛וֹ 4:גּ֥וֹג 5:בְּנ֖וֹ 6:שִׁמְעִ֥י 7:בְנֽוֹ׃
+EN: The descendants of Joel:
+g 0 = The descendants
+g 1 = of Joel
+s 2 3 4 5 6 7 = the three descendants and their lineage terms open BSB 5:5
+
+@ 5:5
+HE: מִיכָ֥ה בְנ֛וֹ רְאָיָ֥ה בְנ֖וֹ בַּ֥עַל בְּנֽוֹ׃
+TOK: 0:מִיכָ֥ה 1:בְנ֛וֹ 2:רְאָיָ֥ה 3:בְנ֖וֹ 4:בַּ֥עַל 5:בְּנֽוֹ׃
+EN: Shemaiah his#0 son#0, Gog his#1 son#1, Shimei his#2 son#2, Micah his#3 son#3, Reaiah his#4 son#4, Baal his#5 son#5,
+g 0 = Micah
+g 1 = his#3 son
+g 2 = Reaiah
+g 3 = his#4 son
+g 4 = Baal
+g 5 = his#5 son
+t Shemaiah his son, Gog his son, Shimei his son = opening names and kinship terms come from Hebrew 5:4
+
+@ 5:6
+HE: בְּאֵרָ֣ה בְנ֔וֹ אֲשֶׁ֣ר הֶגְלָ֔ה תִּלְּגַ֥ת פִּלְנְאֶ֖סֶר מֶ֣לֶךְ אַשֻּׁ֑ר ה֥וּא נָשִׂ֖יא לָרֽאוּבֵנִֽי׃
+TOK: 0:בְּאֵרָ֣ה 1:בְנ֔וֹ 2:אֲשֶׁ֣ר 3:הֶגְלָ֔ה 4:תִּלְּגַ֥ת 5:פִּלְנְאֶ֖סֶר 6:מֶ֣לֶךְ 7:אַשֻּׁ֑ר 8:ה֥וּא 9:נָשִׂ֖יא 10:לָרֽאוּבֵנִֽי׃
+EN: and Beerah his son, whom Tiglath-pileser king of Assyria carried into exile.
+g 1 = his son
+g 2 = whom
+g 3 = carried into exile
+g 4 5 = Tiglath-pileser
+g 6 = king
+g 7 = of Assyria
+g 0 = Beerah
+s 8 9 10 = the pronoun, rank, and clan are rendered at the beginning of BSB 5:7
+t and = BSB closes the genealogy with a conjunction
+
+@ 5:7
+HE: וְאֶחָיו֙ לְמִשְׁפְּחֹתָ֔יו בְּהִתְיַחֵ֖שׂ לְתֹלְדוֹתָ֑ם הָרֹ֥אשׁ יְעִיאֵ֖ל וּזְכַרְיָֽהוּ׃
+TOK: 0:וְאֶחָיו֙ 1:לְמִשְׁפְּחֹתָ֔יו 2:בְּהִתְיַחֵ֖שׂ 3:לְתֹלְדוֹתָ֑ם 4:הָרֹ֥אשׁ 5:יְעִיאֵ֖ל 6:וּזְכַרְיָֽהוּ׃
+EN: Beerah was a leader of the Reubenites. His relatives by their#0 clans are recorded in their#1 genealogy:
+g 0 = His relatives
+g 1 = by their clans
+g 2 = are recorded
+g 3 = in their genealogy
+s 4 5 6 = rank and following names open BSB 5:8
+t Beerah was a leader of the Reubenites = opening clause renders the end of Hebrew 5:6
+
+@ 5:8
+HE: וּבֶ֙לַע֙ בֶּן־עָזָ֔ז בֶּן־שֶׁ֖מַע בֶּן־יוֹאֵ֑ל ה֚וּא יוֹשֵׁ֣ב בַּעֲרֹעֵ֔ר וְעַד־נְב֖וֹ וּבַ֥עַל מְעֽוֹן׃
+TOK: 0:וּבֶ֙לַע֙ 1:בֶּן־ 2:עָזָ֔ז 3:בֶּן־ 4:שֶׁ֖מַע 5:בֶּן־ 6:יוֹאֵ֑ל 7:ה֚וּא 8:יוֹשֵׁ֣ב 9:בַּעֲרֹעֵ֔ר 10:וְעַד־ 11:נְב֖וֹ 12:וּבַ֥עַל 13:מְעֽוֹן׃
+EN: Jeiel the#0 chief, Zechariah, and#0 Bela son#0 of#0 Azaz, the#1 son#1 of#1 Shema, the#2 son#2 of#2 Joel. They settled in Aroer and#1 as#0 far as#1 Nebo and#2 Baal-meon.
+g 0 = and#0 Bela
+g 1 = son#0
+g 2 = of#0 Azaz
+g 3 = the#1 son
+g 4 = of#1 Shema
+g 5 = the#2 son
+g 6 = of#2 Joel
+g 7 = They
+g 8 = settled
+g 9 = in Aroer
+g 10 = and#1 as far as
+g 11 = Nebo
+g 12 13 = and#2 Baal-meon
+t Jeiel the chief, Zechariah = words at the end of Hebrew 5:7
+
+@ 5:9
+HE: וְלַמִּזְרָ֗ח יָשַׁב֙ עַד־לְב֣וֹא מִדְבָּ֔רָה לְמִן־הַנָּהָ֖ר פְּרָ֑ת כִּ֧י מִקְנֵיהֶ֛ם רָב֖וּ בְּאֶ֥רֶץ גִּלְעָֽד׃
+TOK: 0:וְלַמִּזְרָ֗ח 1:יָשַׁב֙ 2:עַד־ 3:לְב֣וֹא 4:מִדְבָּ֔רָה 5:לְמִן־ 6:הַנָּהָ֖ר 7:פְּרָ֑ת 8:כִּ֧י 9:מִקְנֵיהֶ֛ם 10:רָב֖וּ 11:בְּאֶ֥רֶץ 12:גִּלְעָֽד׃
+EN: They also settled in#0 the#0 east as#0 far as#1 the#1 edge of#0 the#2 desert that extends to the#3 Euphrates River, because their livestock had increased in#1 the#4 land of#1 Gilead.
+g 2 = as#0 far as
+g 6 = River
+g 8 = because
+g 9 = their livestock
+g 10 = had increased
+g 11 = in#1 the land
+g 12 = of#1 Gilead
+g 0 = also + in#0 the east
+g 1 = They + settled
+g 3 = the#1 edge of
+g 4 = the#2 desert
+g 5 = to
+g 7 = the#3 Euphrates
+t that extends = BSB expresses the territorial relationship with a relative clause
+
+@ 5:10
+HE: וּבִימֵ֣י שָׁא֗וּל עָשׂ֤וּ מִלְחָמָה֙ עִם־הַֽהַגְרִאִ֔ים וַֽיִּפְּל֖וּ בְּיָדָ֑ם וַיֵּשְׁבוּ֙ בְּאָ֣הֳלֵיהֶ֔ם עַֽל־כָּל־פְּנֵ֖י מִזְרָ֥ח לַגִּלְעָֽד׃
+TOK: 0:וּבִימֵ֣י 1:שָׁא֗וּל 2:עָשׂ֤וּ 3:מִלְחָמָה֙ 4:עִם־ 5:הַֽהַגְרִאִ֔ים 6:וַֽיִּפְּל֖וּ 7:בְּיָדָ֑ם 8:וַיֵּשְׁבוּ֙ 9:בְּאָ֣הֳלֵיהֶ֔ם 10:עַֽל־ 11:כָּל־ 12:פְּנֵ֖י 13:מִזְרָ֥ח 14:לַגִּלְעָֽד׃
+EN: During the#0 days of#0 Saul they#0 waged war against the#1 Hagrites#0, who were defeated at their hands, and they#1 occupied the#2 homes of#1 the#3 Hagrites#1 throughout the#4 region east of#2 Gilead.
+g 0 = During the days
+g 1 = of#0 Saul
+g 2 = they#0 waged
+g 3 = war
+g 4 = against
+g 5 = the#1 Hagrites
+g 6 = who were defeated
+g 7 = at their hands
+g 8 = and they occupied
+g 12 = the#4 region
+g 13 = east
+g 14 = of#2 Gilead
+g 9 = the#2 homes
+g 10 11 = throughout
+t of#1 the Hagrites = BSB expands the possessive suffix with the clan name
+
+@ 5:11
+HE: וּבְנֵי־גָ֣ד לְנֶגְדָּ֗ם יָֽשְׁב֛וּ בְּאֶ֥רֶץ הַבָּשָׁ֖ן עַד־סַלְכָֽה׃
+TOK: 0:וּבְנֵי־ 1:גָ֣ד 2:לְנֶגְדָּ֗ם 3:יָֽשְׁב֛וּ 4:בְּאֶ֥רֶץ 5:הַבָּשָׁ֖ן 6:עַד־ 7:סַלְכָֽה׃
+EN: The descendants of#0 Gad lived next to the#0 Reubenites in the#1 land of#1 Bashan, as#0 far as#1 Salecah:
+g 0 = The descendants
+g 1 = of#0 Gad
+g 3 = lived
+g 4 = in the land
+g 5 = of#1 Bashan
+g 2 = next to
+g 6 = as#0 far as
+g 7 = Salecah
+t the#0 Reubenites = BSB expands the pronoun suffix to the named clan
+
+@ 5:12
+HE: יוֹאֵ֣ל הָרֹ֔אשׁ וְשָׁפָ֖ם הַמִּשְׁנֶ֑ה וְיַעְנַ֥י וְשָׁפָ֖ט בַּבָּשָֽׁן׃
+TOK: 0:יוֹאֵ֣ל 1:הָרֹ֔אשׁ 2:וְשָׁפָ֖ם 3:הַמִּשְׁנֶ֑ה 4:וְיַעְנַ֥י 5:וְשָׁפָ֖ט 6:בַּבָּשָֽׁן׃
+EN: Joel was the#0 chief, Shapham the#1 second, then Jaanai and Shaphat, who lived in Bashan.
+g 0 = Joel
+g 1 = the#0 chief
+g 2 = Shapham
+g 3 = the#1 second
+g 4 = then Jaanai
+g 5 = and Shaphat
+g 6 = in Bashan
+t was = supplied copula between the name and rank
+t who lived = supplied relative clause before the Hebrew location
+
+@ 5:13
+HE: וַאֲחֵיהֶ֞ם לְבֵ֣ית אֲבוֹתֵיהֶ֗ם מִֽיכָאֵ֡ל וּמְשֻׁלָּ֡ם וְ֠שֶׁבַע וְיוֹרַ֧י וְיַעְכָּ֛ן וְזִ֥יעַ וָעֵ֖בֶר שִׁבְעָֽה׃
+TOK: 0:וַאֲחֵיהֶ֞ם 1:לְבֵ֣ית 2:אֲבוֹתֵיהֶ֗ם 3:מִֽיכָאֵ֡ל 4:וּמְשֻׁלָּ֡ם 5:וְ֠שֶׁבַע 6:וְיוֹרַ֧י 7:וְיַעְכָּ֛ן 8:וְזִ֥יעַ 9:וָעֵ֖בֶר 10:שִׁבְעָֽה׃
+EN: Their kinsmen by families were Michael, Meshullam, Sheba, Jorai, Jacan, Zia, and Eber—seven in all.
+g 0 = Their kinsmen
+g 3 = Michael
+g 4 = Meshullam
+g 5 = Sheba
+g 6 = Jorai
+g 7 = Jacan
+g 8 = Zia
+g 9 = and Eber
+g 10 = seven
+g 1 2 = by families
+t were = supplied copula before the list
+t in all = BSB makes the scope of the headcount explicit
+
+@ 5:14
+HE: אֵ֣לֶּה׀ בְּנֵ֣י אֲבִיחַ֗יִל בֶּן־חוּרִ֡י בֶּן־יָ֠רוֹחַ בֶּן־גִּלְעָ֧ד בֶּן־מִיכָאֵ֛ל בֶּן־יְשִׁישַׁ֥י בֶּן־יַחְדּ֖וֹ בֶּן־בּֽוּז׃
+TOK: 0:אֵ֣לֶּה׀ 1:בְּנֵ֣י 2:אֲבִיחַ֗יִל 3:בֶּן־ 4:חוּרִ֡י 5:בֶּן־ 6:יָ֠רוֹחַ 7:בֶּן־ 8:גִּלְעָ֧ד 9:בֶּן־ 10:מִיכָאֵ֛ל 11:בֶּן־ 12:יְשִׁישַׁ֥י 13:בֶּן־ 14:יַחְדּ֖וֹ 15:בֶּן־ 16:בּֽוּז׃
+EN: These were the#0 sons of#0 Abihail son#0 of#1 Huri, the#1 son#1 of#2 Jaroah, the#2 son#2 of#3 Gilead, the#3 son#3 of#4 Michael, the#4 son#4 of#5 Jeshishai, the#5 son#5 of#6 Jahdo, the#6 son#6 of#7 Buz.
+g 0 = These
+g 1 = the#0 sons
+g 2 = of#0 Abihail
+g 3 = son#0
+g 4 = of#1 Huri
+g 5 = the#1 son
+g 6 = of#2 Jaroah
+g 7 = the#2 son
+g 8 = of#3 Gilead
+g 9 = the#3 son
+g 10 = of#4 Michael
+g 11 = the#4 son
+g 12 = of#5 Jeshishai
+g 13 = the#5 son
+g 14 = of#6 Jahdo
+g 15 = the#6 son
+g 16 = of#7 Buz
+t were = supplied copula before the genealogy
+
+@ 5:15
+HE: אֲחִי֙ בֶּן־עַבְדִּיאֵ֣ל בֶּן־גּוּנִ֔י רֹ֖אשׁ לְבֵ֥ית אֲבוֹתָֽם׃
+TOK: 0:אֲחִי֙ 1:בֶּן־ 2:עַבְדִּיאֵ֣ל 3:בֶּן־ 4:גּוּנִ֔י 5:רֹ֖אשׁ 6:לְבֵ֥ית 7:אֲבוֹתָֽם׃
+EN: Ahi son#0 of#0 Abdiel, the son#1 of#1 Guni, was head of#2 their family.
+g 0 = Ahi
+g 1 = son#0
+g 2 = of#0 Abdiel
+g 3 = the son
+g 4 = of#1 Guni
+g 5 = head
+g 6 7 = of#2 their family
+t was = supplied copula before the rank
+
+@ 5:16
+HE: וַיֵּֽשְׁב֛וּ בַּגִּלְעָ֥ד בַּבָּשָׁ֖ן וּבִבְנֹתֶ֑יהָ וּבְכָֽל־מִגְרְשֵׁ֥י שָׁר֖וֹן עַל־תּוֹצְאוֹתָֽם׃
+TOK: 0:וַיֵּֽשְׁב֛וּ 1:בַּגִּלְעָ֥ד 2:בַּבָּשָׁ֖ן 3:וּבִבְנֹתֶ֑יהָ 4:וּבְכָֽל־ 5:מִגְרְשֵׁ֥י 6:שָׁר֖וֹן 7:עַל־ 8:תּוֹצְאוֹתָֽם׃
+EN: They lived in#0 Gilead, in#1 Bashan and#0 its towns, and#1 throughout the pasturelands of Sharon.
+g 0 = They lived
+g 1 = in#0 Gilead
+g 2 = in#1 Bashan
+g 3 = and#0 its towns
+g 4 = and#1 throughout
+g 5 = the pasturelands
+g 6 = of Sharon
+s 7 8 = literal extent to the boundaries compressed into the preceding throughout phrase
+
+@ 5:17
+HE: כֻּלָּם֙ הִתְיַחְשׂ֔וּ בִּימֵ֖י יוֹתָ֣ם מֶֽלֶךְ־יְהוּדָ֑ה וּבִימֵ֖י יָרָבְעָ֥ם מֶֽלֶךְ־יִשְׂרָאֵֽל׃
+TOK: 0:כֻּלָּם֙ 1:הִתְיַחְשׂ֔וּ 2:בִּימֵ֖י 3:יוֹתָ֣ם 4:מֶֽלֶךְ־ 5:יְהוּדָ֑ה 6:וּבִימֵ֖י 7:יָרָבְעָ֥ם 8:מֶֽלֶךְ־ 9:יִשְׂרָאֵֽל׃
+EN: All of#0 them were reckoned in the#0 genealogies during the#1 reigns of#1 Jotham king#0 of#2 Judah and Jeroboam king#1 of#3 Israel.
+g 0 = All of them
+g 3 = of#1 Jotham
+g 4 = king#0
+g 5 = of#2 Judah
+g 6 = and
+g 7 = Jeroboam
+g 8 = king#1
+g 9 = of#3 Israel
+g 1 = were reckoned in the genealogies
+g 2 = during the reigns
+
+@ 5:18
+HE: בְּנֵֽי־רְאוּבֵ֨ן וְגָדִ֜י וַחֲצִ֥י שֵֽׁבֶט־מְנַשֶּׁה֮ מִן־בְּנֵי־חַיִל֒ אֲ֠נָשִׁים נֹשְׂאֵ֨י מָגֵ֤ן וְחֶ֙רֶב֙ וְדֹ֣רְכֵי קֶ֔שֶׁת וּלְמוּדֵ֖י מִלְחָמָ֑ה אַרְבָּעִ֨ים וְאַרְבָּעָ֥ה אֶ֛לֶף וּשְׁבַע־מֵא֥וֹת וְשִׁשִּׁ֖ים יֹצְאֵ֥י צָבָֽא׃
+TOK: 0:בְּנֵֽי־ 1:רְאוּבֵ֨ן 2:וְגָדִ֜י 3:וַחֲצִ֥י 4:שֵֽׁבֶט־ 5:מְנַשֶּׁה֮ 6:מִן־ 7:בְּנֵי־ 8:חַיִל֒ 9:אֲ֠נָשִׁים 10:נֹשְׂאֵ֨י 11:מָגֵ֤ן 12:וְחֶ֙רֶב֙ 13:וְדֹ֣רְכֵי 14:קֶ֔שֶׁת 15:וּלְמוּדֵ֖י 16:מִלְחָמָ֑ה 17:אַרְבָּעִ֨ים 18:וְאַרְבָּעָ֥ה 19:אֶ֛לֶף 20:וּשְׁבַע־ 21:מֵא֥וֹת 22:וְשִׁשִּׁ֖ים 23:יֹצְאֵ֥י 24:צָבָֽא׃
+EN: The Reubenites, the#0 Gadites, and#0 the#1 half-tribe of Manasseh had 44,760 warriors—valiant men who carried the#2 shield and#1 sword, drew the#3 bow, and#2 were trained for battle.
+g 2 = the#0 Gadites
+g 5 = of Manasseh
+g 7 8 = valiant
+g 9 = men
+g 10 = who carried
+g 11 = the#2 shield
+g 12 = and#1 sword
+g 13 = drew
+g 14 = the#3 bow
+g 15 = and#2 were trained
+g 16 = for battle
+g 0 1 = The Reubenites
+g 3 4 = and#0 the half-tribe
+g 17 18 19 20 21 22 = 44,760
+g 23 24 = warriors
+s 6 = partitive marker implicit in BSB's recast sentence
+t had = BSB supplies a possession construction for the muster
+
+@ 5:19
+HE: וַיַּעֲשׂ֥וּ מִלְחָמָ֖ה עִם־הַֽהַגְרִיאִ֑ים וִיט֥וּר וְנָפִ֖ישׁ וְנוֹדָֽב׃
+TOK: 0:וַיַּעֲשׂ֥וּ 1:מִלְחָמָ֖ה 2:עִם־ 3:הַֽהַגְרִיאִ֑ים 4:וִיט֥וּר 5:וְנָפִ֖ישׁ 6:וְנוֹדָֽב׃
+EN: They waged war against the Hagrites, as#0 well as#1 Jetur, Naphish, and Nodab.
+g 0 = They waged
+g 1 = war
+g 2 = against
+g 3 = the Hagrites
+g 4 = as#0 well as Jetur
+g 5 = Naphish
+g 6 = and Nodab
+
+@ 5:20
+HE: וַיֵּעָזְר֣וּ עֲלֵיהֶ֔ם וַיִּנָּתְנ֤וּ בְיָדָם֙ הַֽהַגְרִיאִ֔ים וְכֹ֖ל שֶׁ֣עִמָּהֶ֑ם כִּ֠י לֵאלֹהִ֤ים זָעֲקוּ֙ בַּמִּלְחָמָ֔ה וְנַעְתּ֥וֹר לָהֶ֖ם כִּי־בָ֥טְחוּ בֽוֹ׃
+TOK: 0:וַיֵּעָזְר֣וּ 1:עֲלֵיהֶ֔ם 2:וַיִּנָּתְנ֤וּ 3:בְיָדָם֙ 4:הַֽהַגְרִיאִ֔ים 5:וְכֹ֖ל 6:שֶׁ֣עִמָּהֶ֑ם 7:כִּ֠י 8:לֵאלֹהִ֤ים 9:זָעֲקוּ֙ 10:בַּמִּלְחָמָ֔ה 11:וְנַעְתּ֥וֹר 12:לָהֶ֖ם 13:כִּי־ 14:בָ֥טְחוּ 15:בֽוֹ׃
+EN: And because they#0 cried out to God#0 in#0 battle, they#1 were#0 helped against their#0 enemies, and#0 the Hagrites and#1 all their#1 allies were#1 delivered into their#2 hands. Because they#2 put their#3 trust in#1 God#1, He answered their#4 prayers.
+g 0 = they#1 were helped
+g 3 = into their hands
+g 5 = and#1 all
+g 6 = their#1 allies
+g 7 = And because
+g 8 = to God
+g 9 = they#0 cried out
+g 10 = in#0 battle
+g 13 = Because
+g 14 = they#2 put their trust
+g 1 = against
+g 2 = and#0 + were#1 delivered
+g 4 = the Hagrites
+g 11 = He answered
+g 12 = their#4
+g 15 = in#1
+t their#0 enemies = BSB names the referent of the suffix
+t prayers = BSB supplies an object for the response to their appeal
+t God#1 = BSB names the referent of the suffix
+
+@ 5:21
+HE: וַיִּשְׁבּ֣וּ מִקְנֵיהֶ֗ם גְּֽמַלֵּיהֶ֞ם חֲמִשִּׁ֥ים אֶ֙לֶף֙ וְצֹ֗אן מָאתַ֤יִם וַחֲמִשִּׁים֙ אֶ֔לֶף וַחֲמוֹרִ֖ים אַלְפָּ֑יִם וְנֶ֥פֶשׁ אָדָ֖ם מֵ֥אָה אָֽלֶף׃
+TOK: 0:וַיִּשְׁבּ֣וּ 1:מִקְנֵיהֶ֗ם 2:גְּֽמַלֵּיהֶ֞ם 3:חֲמִשִּׁ֥ים 4:אֶ֙לֶף֙ 5:וְצֹ֗אן 6:מָאתַ֤יִם 7:וַחֲמִשִּׁים֙ 8:אֶ֔לֶף 9:וַחֲמוֹרִ֖ים 10:אַלְפָּ֑יִם 11:וְנֶ֥פֶשׁ 12:אָדָ֖ם 13:מֵ֥אָה 14:אָֽלֶף׃
+EN: They#0 seized the#0 livestock of the#1 Hagrites—50,000#0 camels, 250,000#1 sheep, and 2,000#2 donkeys. They#1 also took 100,000#3 captives,
+g 2 = camels
+g 3 4 = 50,000
+g 5 = sheep
+g 13 14 = 100,000
+g 0 = They#0 seized + took
+g 1 = the#0 livestock
+g 6 7 8 = 250,000
+g 9 = and + donkeys
+g 10 = 2,000
+g 11 12 = captives
+t of the Hagrites = BSB names the referent of the possessive suffix
+t They#1 also = BSB starts a second sentence for the restated seizure
+
+@ 5:22
+HE: כִּֽי־חֲלָלִ֤ים רַבִּים֙ נָפָ֔לוּ כִּ֥י מֵהָאֱלֹהִ֖ים הַמִּלְחָמָ֑ה וַיֵּשְׁב֥וּ תַחְתֵּיהֶ֖ם עַד־הַגֹּלָֽה׃
+TOK: 0:כִּֽי־ 1:חֲלָלִ֤ים 2:רַבִּים֙ 3:נָפָ֔לוּ 4:כִּ֥י 5:מֵהָאֱלֹהִ֖ים 6:הַמִּלְחָמָ֑ה 7:וַיֵּשְׁב֥וּ 8:תַחְתֵּיהֶ֖ם 9:עַד־ 10:הַגֹּלָֽה׃
+EN: and many others fell slain, because the#0 battle belonged to God. And they occupied the#1 land until the#2 exile.
+g 0 = and
+g 1 = slain
+g 3 = fell
+g 4 = because
+g 5 = belonged to God
+g 6 = the#0 battle
+g 7 = And they occupied
+g 9 = until
+g 10 = the#2 exile
+g 2 = many
+g 8 = the#1 land // BSB makes their place territorial
+t others = BSB supplies a noun for the wounded or slain
+
+@ 5:23
+HE: וּבְנֵ֗י חֲצִי֙ שֵׁ֣בֶט מְנַשֶּׁ֔ה יָשְׁב֖וּ בָּאָ֑רֶץ מִבָּשָׁ֞ן עַד־בַּ֧עַל חֶרְמ֛וֹן וּשְׂנִ֥יר וְהַר־חֶרְמ֖וֹן הֵ֥מָּה רָבֽוּ׃
+TOK: 0:וּבְנֵ֗י 1:חֲצִי֙ 2:שֵׁ֣בֶט 3:מְנַשֶּׁ֔ה 4:יָשְׁב֖וּ 5:בָּאָ֑רֶץ 6:מִבָּשָׁ֞ן 7:עַד־ 8:בַּ֧עַל 9:חֶרְמ֛וֹן 10:וּשְׂנִ֥יר 11:וְהַר־ 12:חֶרְמ֖וֹן 13:הֵ֥מָּה 14:רָבֽוּ׃
+EN: Now the#0 people of#0 the#1 half-tribe of#1 Manasseh were numerous. They settled in the#2 land from Bashan to Baal-hermon (that is, Senir, also known as Mount Hermon).
+g 0 = Now the people
+g 3 = of#1 Manasseh
+g 4 = They settled
+g 5 = in the land
+g 6 = from Bashan
+g 7 = to
+g 10 = Senir
+g 11 = Mount
+g 12 = Hermon
+g 1 2 = of#0 the half-tribe
+g 8 9 = Baal-hermon
+g 14 = were numerous
+s 13 = independent pronoun implicit in the subject of the recast first sentence
+t that is = BSB treats the following location as an identification
+t also known as = BSB identifies the coordinate location with the preceding name
+
+@ 5:24
+HE: וְאֵ֖לֶּה רָאשֵׁ֣י בֵית־אֲבוֹתָ֑ם וְעֵ֡פֶר וְיִשְׁעִ֡י וֶאֱלִיאֵ֡ל וְ֠עַזְרִיאֵל וְיִרְמְיָ֨ה וְהוֹדַוְיָ֜ה וְיַחְדִּיאֵ֗ל אֲנָשִׁים֙ גִּבּ֣וֹרֵי חַ֔יִל אַנְשֵׁ֣י שֵׁמ֔וֹת רָאשִׁ֖ים לְבֵ֥ית אֲבוֹתָֽם׃
+TOK: 0:וְאֵ֖לֶּה 1:רָאשֵׁ֣י 2:בֵית־ 3:אֲבוֹתָ֑ם 4:וְעֵ֡פֶר 5:וְיִשְׁעִ֡י 6:וֶאֱלִיאֵ֡ל 7:וְ֠עַזְרִיאֵל 8:וְיִרְמְיָ֨ה 9:וְהוֹדַוְיָ֜ה 10:וְיַחְדִּיאֵ֗ל 11:אֲנָשִׁים֙ 12:גִּבּ֣וֹרֵי 13:חַ֔יִל 14:אַנְשֵׁ֣י 15:שֵׁמ֔וֹת 16:רָאשִׁ֖ים 17:לְבֵ֥ית 18:אֲבוֹתָֽם׃
+EN: These were the heads of their families:  Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel.
+g 0 = These
+g 1 = the heads
+g 4 = Epher
+g 5 = Ishi
+g 6 = Eliel
+g 7 = Azriel
+g 8 = Jeremiah
+g 9 = Hodaviah
+g 10 = and Jahdiel
+g 2 3 = of their families
+s 11 12 13 14 15 16 17 18 = the closing description of the chiefs opens BSB 5:25
+t were = supplied copula before the rank
+
+@ 5:25
+HE: וַיִּֽמְעֲל֔וּ בֵּאלֹהֵ֖י אֲבוֹתֵיהֶ֑ם וַיִּזְנ֗וּ אַחֲרֵי֙ אֱלֹהֵ֣י עַמֵּי־הָאָ֔רֶץ אֲשֶׁר־הִשְׁמִ֥יד אֱלֹהִ֖ים מִפְּנֵיהֶֽם׃
+TOK: 0:וַיִּֽמְעֲל֔וּ 1:בֵּאלֹהֵ֖י 2:אֲבוֹתֵיהֶ֑ם 3:וַיִּזְנ֗וּ 4:אַחֲרֵי֙ 5:אֱלֹהֵ֣י 6:עַמֵּי־ 7:הָאָ֔רֶץ 8:אֲשֶׁר־ 9:הִשְׁמִ֥יד 10:אֱלֹהִ֖ים 11:מִפְּנֵיהֶֽם׃
+EN: They were#0 mighty men#0 of#0 valor, famous men#1, and#0 heads of#1 their#0 families. But they#0 were#1 unfaithful to the#0 God#0 of#2 their#1 fathers, and#1 they#1 prostituted themselves with the#1 gods of#3 the#2 peoples of#4 the#3 land, whom God#1 had destroyed before them.
+g 0 = But they were unfaithful
+g 1 = to the God
+g 2 = of#2 their fathers
+g 5 = the#1 gods
+g 6 = of#3 the peoples
+g 7 = of#4 the land
+g 8 = whom
+g 9 = had destroyed
+g 10 = God#1
+g 11 = before them
+g 3 = and#1 they prostituted themselves
+g 4 = with
+t They were mighty men of valor, famous men, and heads of their families = the Hebrew 5:24 closing description is printed at the start of BSB 5:25
+
+@ 5:26
+HE: וַיָּעַר֩ אֱלֹהֵ֨י יִשְׂרָאֵ֜ל אֶת־ר֣וּחַ׀ פּ֣וּל מֶֽלֶךְ־אַשּׁ֗וּר וְאֶת־ר֙וּחַ֙ תִּלְּגַ֤ת פִּלְנֶ֙סֶר֙ מֶ֣לֶךְ אַשּׁ֔וּר וַיַּגְלֵם֙ לָראוּבֵנִ֣י וְלַגָּדִ֔י וְלַחֲצִ֖י שֵׁ֣בֶט מְנַשֶּׁ֑ה וַ֠יְבִיאֵם לַחְלַ֨ח וְחָב֤וֹר וְהָרָא֙ וּנְהַ֣ר גּוֹזָ֔ן עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיָּעַר֩ 1:אֱלֹהֵ֨י 2:יִשְׂרָאֵ֜ל 3:אֶת־ 4:ר֣וּחַ׀ 5:פּ֣וּל 6:מֶֽלֶךְ־ 7:אַשּׁ֗וּר 8:וְאֶת־ 9:ר֙וּחַ֙ 10:תִּלְּגַ֤ת 11:פִּלְנֶ֙סֶר֙ 12:מֶ֣לֶךְ 13:אַשּׁ֔וּר 14:וַיַּגְלֵם֙ 15:לָראוּבֵנִ֣י 16:וְלַגָּדִ֔י 17:וְלַחֲצִ֖י 18:שֵׁ֣בֶט 19:מְנַשֶּׁ֑ה 20:וַ֠יְבִיאֵם 21:לַחְלַ֨ח 22:וְחָב֤וֹר 23:וְהָרָא֙ 24:וּנְהַ֣ר 25:גּוֹזָ֔ן 26:עַ֖ד 27:הַיּ֥וֹם 28:הַזֶּֽה׃
+EN: So the#0 God of#0 Israel stirred up the#1 spirit of#1 Pul king#0 of#2 Assyria#0 (that is, Tiglath-pileser king#1 of#3 Assyria#1) to#0 take the#2 Reubenites, the#3 Gadites, and#0 the#4 half-tribe of#4 Manasseh into exile. And he brought them to#1 Halah, Habor, Hara, and#1 the#5 river of#5 Gozan, where they remain to#2 this day.
+g 0 = So + stirred up
+g 1 = the#0 God
+g 2 = of#0 Israel
+g 4 = the#1 spirit
+g 5 = of#1 Pul
+g 6 = king#0
+g 7 = of#2 Assyria
+g 10 11 = Tiglath-pileser
+g 12 = king#1
+g 13 = of#3 Assyria
+g 16 = the#3 Gadites
+g 19 = of#4 Manasseh
+g 20 = And he brought them
+g 21 = to#1 Halah
+g 22 = Habor
+g 23 = Hara
+g 24 = and#1 the river
+g 25 = of#5 Gozan
+g 27 = day
+g 28 = this
+g 14 = to#0 take + into exile
+g 15 = the#2 Reubenites
+g 17 18 = and#0 the half-tribe
+g 26 = to#2
+s 3 8 = grammatical object markers without separate English words
+s 9 = Hebrew repeats spirit before the second royal name
+t that is = BSB identifies Pul with Tiglath-pileser
+t where they remain = BSB supplies a location and continuance clause

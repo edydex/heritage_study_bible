@@ -1,0 +1,588 @@
+# Old Testament BSB review: 1 Kings 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַֽיְהִי֙ הַמֶּ֣לֶךְ שְׁלֹמֹ֔ה מֶ֖לֶךְ עַל־כָּל־יִשְׂרָאֵֽל׃
+TOK: 0:וַֽיְהִי֙ 1:הַמֶּ֣לֶךְ 2:שְׁלֹמֹ֔ה 3:מֶ֖לֶךְ 4:עַל־ 5:כָּל־ 6:יִשְׂרָאֵֽל׃
+EN: So King Solomon ruled over Israel,
+g 2 = Solomon
+g 4 = over
+g 6 = Israel
+g 0 3 = So + ruled
+g 1 = King
+s 5 = English gives the entirety of the nation by the country name.
+
+@ 4:2
+HE: וְאֵ֥לֶּה הַשָּׂרִ֖ים אֲשֶׁר־ל֑וֹ עֲזַרְיָ֥הוּ בֶן־צָד֖וֹק הַכֹּהֵֽן׃
+TOK: 0:וְאֵ֥לֶּה 1:הַשָּׂרִ֖ים 2:אֲשֶׁר־ 3:ל֑וֹ 4:עֲזַרְיָ֥הוּ 5:בֶן־ 6:צָד֖וֹק 7:הַכֹּהֵֽן׃
+EN: and these were his chief officials:  Azariah son of Zadok was the priest;
+g 0 = and these
+g 4 = Azariah
+g 5 = son
+g 6 = of Zadok
+g 7 = the priest
+g 1 = chief officials
+g 3 = his
+s 2 = English reduces the relative possession to a possessive pronoun.
+t were = English supplies the copula introducing the list of officials.
+t was = English supplies the copula in the appointment.
+
+@ 4:3
+HE: אֱלִיחֹ֧רֶף וַאֲחִיָּ֛ה בְּנֵ֥י שִׁישָׁ֖א סֹפְרִ֑ים יְהוֹשָׁפָ֥ט בֶּן־אֲחִיל֖וּד הַמַּזְכִּֽיר׃
+TOK: 0:אֱלִיחֹ֧רֶף 1:וַאֲחִיָּ֛ה 2:בְּנֵ֥י 3:שִׁישָׁ֖א 4:סֹפְרִ֑ים 5:יְהוֹשָׁפָ֥ט 6:בֶּן־ 7:אֲחִיל֖וּד 8:הַמַּזְכִּֽיר׃
+EN: Elihoreph and Ahijah, the#0 sons of#0 Shisha, were secretaries;   Jehoshaphat son of#1 Ahilud was the#1 recorder;
+g 0 = Elihoreph
+g 1 = and Ahijah
+g 2 = the#0 sons
+g 3 = of#0 Shisha
+g 4 = secretaries
+g 5 = Jehoshaphat
+g 6 = son
+g 7 = of#1 Ahilud
+g 8 = the#1 recorder
+t were = English supplies the copula in the plural appointment.
+t was = English supplies the copula in the singular appointment.
+
+@ 4:4
+HE: וּבְנָיָ֥הוּ בֶן־יְהוֹיָדָ֖ע עַל־הַצָּבָ֑א וְצָד֥וֹק וְאֶבְיָתָ֖ר כֹּהֲנִֽים׃
+TOK: 0:וּבְנָיָ֥הוּ 1:בֶן־ 2:יְהוֹיָדָ֖ע 3:עַל־ 4:הַצָּבָ֑א 5:וְצָד֥וֹק 6:וְאֶבְיָתָ֖ר 7:כֹּהֲנִֽים׃
+EN: Benaiah son of#0 Jehoiada was in charge of#1 the army;   Zadok and Abiathar were priests;
+g 0 = Benaiah
+g 1 = son
+g 2 = of#0 Jehoiada
+g 3 = in charge of
+g 4 = the army
+g 5 = Zadok
+g 6 = and Abiathar
+g 7 = priests
+t was = English supplies the copula before the charge.
+t were = English supplies the copula before the priestly role.
+
+@ 4:5
+HE: וַעֲזַרְיָ֥הוּ בֶן־נָתָ֖ן עַל־הַנִּצָּבִ֑ים וְזָב֧וּד בֶּן־נָתָ֛ן כֹּהֵ֖ן רֵעֶ֥ה הַמֶּֽלֶךְ׃
+TOK: 0:וַעֲזַרְיָ֥הוּ 1:בֶן־ 2:נָתָ֖ן 3:עַל־ 4:הַנִּצָּבִ֑ים 5:וְזָב֧וּד 6:בֶּן־ 7:נָתָ֛ן 8:כֹּהֵ֖ן 9:רֵעֶ֥ה 10:הַמֶּֽלֶךְ׃
+EN: Azariah son#0 of#0 Nathan#0 was#0 in charge of#1 the#0 governors;   Zabud son#1 of#2 Nathan#1 was#1 a priest and adviser to the#1 king;
+g 0 = Azariah
+g 1 = son#0
+g 2 = of#0 Nathan
+g 3 = in charge of
+g 4 = the#0 governors
+g 5 = Zabud
+g 6 = son#1
+g 7 = of#2 Nathan
+g 8 = a priest
+g 10 = to the king
+g 9 = adviser
+t and = English supplies the conjunction between the two roles.
+t was#0 = English supplies the copula before the oversight phrase.
+t was#1 = English supplies the copula before the occupational roles.
+
+@ 4:6
+HE: וַאֲחִישָׁ֖ר עַל־הַבָּ֑יִת וַאֲדֹנִירָ֥ם בֶּן־עַבְדָּ֖א עַל־הַמַּֽס׃
+TOK: 0:וַאֲחִישָׁ֖ר 1:עַל־ 2:הַבָּ֑יִת 3:וַאֲדֹנִירָ֥ם 4:בֶּן־ 5:עַבְדָּ֖א 6:עַל־ 7:הַמַּֽס׃
+EN: Ahishar was#0 in#0 charge#0 of#0 the#0 palace;   and Adoniram son of#1 Abda was#1 in#1 charge#1 of#2 the#1 forced labor.
+g 0 = Ahishar
+g 1 = in#0 charge of
+g 2 = the#0 palace
+g 3 = and Adoniram
+g 4 = son
+g 5 = of#1 Abda
+g 6 = in#1 charge of
+g 7 = the#1 forced labor
+t was#0 = English supplies the copula before the oversight phrase for Ahishar.
+t was#1 = English supplies the copula before the oversight phrase for Adoniram.
+
+@ 4:7
+HE: וְלִשְׁלֹמֹ֞ה שְׁנֵים־עָשָׂ֤ר נִצָּבִים֙ עַל־כָּל־יִשְׂרָאֵ֔ל וְכִלְכְּל֥וּ אֶת־הַמֶּ֖לֶךְ וְאֶת־בֵּית֑וֹ חֹ֧דֶשׁ בַּשָּׁנָ֛ה יִהְיֶ֥ה עַל־אחד לְכַלְכֵּֽל׃
+TOK: 0:וְלִשְׁלֹמֹ֞ה 1:שְׁנֵים־ 2:עָשָׂ֤ר 3:נִצָּבִים֙ 4:עַל־ 5:כָּל־ 6:יִשְׂרָאֵ֔ל 7:וְכִלְכְּל֥וּ 8:אֶת־ 9:הַמֶּ֖לֶךְ 10:וְאֶת־ 11:בֵּית֑וֹ 12:חֹ֧דֶשׁ 13:בַּשָּׁנָ֛ה 14:יִהְיֶ֥ה 15:עַל־ 16:אחד 17:לְכַלְכֵּֽל׃
+EN: Solomon had twelve governors over all Israel to provide food for#0 the#0 king and his household. Each one#0 would arrange provisions for#1 one#1 month of the#1 year,
+g 3 = governors
+g 4 = over
+g 5 = all
+g 6 = Israel
+g 10 = and
+g 11 = his household
+g 12 = for#1 one month
+g 13 = of the year
+g 0 = Solomon + had
+g 1 2 = twelve
+g 7 = to provide food for
+g 9 = the#0 king
+g 14 17 = would arrange provisions
+g 15 16 = Each one
+s 8 = The direct-object marker has no separate English word.
+
+@ 4:8
+HE: וְאֵ֣לֶּה שְׁמוֹתָ֔ם בֶּן־ח֖וּר בְּהַ֥ר אֶפְרָֽיִם׃
+TOK: 0:וְאֵ֣לֶּה 1:שְׁמוֹתָ֔ם 2:בֶּן־ 3:ח֖וּר 4:בְּהַ֥ר 5:אֶפְרָֽיִם׃
+EN: and these were their names:  Ben-hur in the hill country of Ephraim;
+g 0 = and these
+g 1 = their names
+g 2 3 = Ben-hur
+g 4 = in the hill country
+g 5 = of Ephraim
+t were = English supplies the copula introducing the list of names.
+
+@ 4:9
+HE: בֶּן־דֶּ֛קֶר בְּמָקַ֥ץ וּבְשַֽׁעַלְבִ֖ים וּבֵ֣ית שָׁ֑מֶשׁ וְאֵיל֖וֹן בֵּ֥ית חָנָֽן׃
+TOK: 0:בֶּן־ 1:דֶּ֛קֶר 2:בְּמָקַ֥ץ 3:וּבְשַֽׁעַלְבִ֖ים 4:וּבֵ֣ית 5:שָׁ֑מֶשׁ 6:וְאֵיל֖וֹן 7:בֵּ֥ית 8:חָנָֽן׃
+EN: Ben-deker in#0 Makaz, in#1 Shaalbim, in#2 Beth-shemesh, and in#3 Elon-beth-hanan;
+g 0 1 = Ben-deker
+g 2 = in#0 Makaz
+g 3 = in#1 Shaalbim
+g 4 5 = Beth-shemesh
+g 6 7 8 = and + Elon-beth-hanan
+t in#2 = English supplies the preposition before the bare district name.
+t in#3 = English supplies the preposition before the bare district name.
+
+@ 4:10
+HE: בֶּן־חֶ֖סֶד בָּֽאֲרֻבּ֑וֹת ל֥וֹ שֹׂכֹ֖ה וְכָל־אֶ֥רֶץ חֵֽפֶר׃
+TOK: 0:בֶּן־ 1:חֶ֖סֶד 2:בָּֽאֲרֻבּ֑וֹת 3:ל֥וֹ 4:שֹׂכֹ֖ה 5:וְכָל־ 6:אֶ֥רֶץ 7:חֵֽפֶר׃
+EN: Ben-hesed in Arubboth (Socoh and all the land of Hepher belonged to him);
+g 0 1 = Ben-hesed
+g 2 = in Arubboth
+g 3 = belonged to him
+g 4 = Socoh
+g 5 = and all
+g 6 = the land
+g 7 = of Hepher
+
+@ 4:11
+HE: בֶּן־אֲבִֽינָדָ֖ב כָּל־נָ֣פַת דֹּ֑אר טָפַת֙ בַּת־שְׁלֹמֹ֔ה הָ֥יְתָה לּ֖וֹ לְאִשָּֽׁה׃
+TOK: 0:בֶּן־ 1:אֲבִֽינָדָ֖ב 2:כָּל־ 3:נָ֣פַת 4:דֹּ֑אר 5:טָפַת֙ 6:בַּת־ 7:שְׁלֹמֹ֔ה 8:הָ֥יְתָה 9:לּ֖וֹ 10:לְאִשָּֽׁה׃
+EN: Ben-abinadab in Naphath-dor (Taphath, a daughter of Solomon, was his wife);
+g 0 1 = Ben-abinadab
+g 5 = Taphath
+g 6 = a daughter
+g 7 = of Solomon
+g 8 = was
+g 9 = his
+g 10 = wife
+g 3 4 = Naphath-dor
+s 2 = English leaves the extent of the district to the place name.
+t in = English supplies the preposition for the district.
+
+@ 4:12
+HE: בַּֽעֲנָא֙ בֶּן־אֲחִיל֔וּד תַּעְנַ֖ךְ וּמְגִדּ֑וֹ וְכָל־בֵּ֣ית שְׁאָ֡ן אֲשֶׁר֩ אֵ֨צֶל צָרְתַ֜נָה מִתַּ֣חַת לְיִזְרְעֶ֗אל מִבֵּ֤ית שְׁאָן֙ עַ֚ד אָבֵ֣ל מְחוֹלָ֔ה עַ֖ד מֵעֵ֥בֶר לְיָקְמֳעָֽם׃
+TOK: 0:בַּֽעֲנָא֙ 1:בֶּן־ 2:אֲחִיל֔וּד 3:תַּעְנַ֖ךְ 4:וּמְגִדּ֑וֹ 5:וְכָל־ 6:בֵּ֣ית 7:שְׁאָ֡ן 8:אֲשֶׁר֩ 9:אֵ֨צֶל 10:צָרְתַ֜נָה 11:מִתַּ֣חַת 12:לְיִזְרְעֶ֗אל 13:מִבֵּ֤ית 14:שְׁאָן֙ 15:עַ֚ד 16:אָבֵ֣ל 17:מְחוֹלָ֔ה 18:עַ֖ד 19:מֵעֵ֥בֶר 20:לְיָקְמֳעָֽם׃
+EN: Baana son of#0 Ahilud in#0 Taanach, in#1 Megiddo, and#0 in#2 all of#1 Beth#0-shean#0 next to#0 Zarethan below Jezreel, from Beth#1-shean#1 to#1 Abel-meholah and#1 on past Jokmeam;
+g 0 = Baana
+g 1 = son
+g 2 = of#0 Ahilud
+g 5 = and#0 in all
+g 6 7 = of#1 Beth-shean
+g 9 = next to
+g 10 = Zarethan
+g 11 = below
+g 12 = Jezreel
+g 13 14 = from Beth-shean
+g 15 = to#1
+g 16 17 = Abel-meholah
+g 20 = Jokmeam
+g 3 = Taanach
+g 4 = Megiddo
+g 18 19 = and#1 on past
+s 8 = English gives the adjacent location in a reduced relative construction.
+t in#0 = English supplies the preposition before the bare district name.
+t in#1 = English supplies the preposition before the bare district name.
+
+@ 4:13
+HE: בֶּן־גֶּ֖בֶר בְּרָמֹ֣ת גִּלְעָ֑ד ל֡וֹ חַוֺּת֩ יָאִ֨יר בֶּן־מְנַשֶּׁ֜ה אֲשֶׁ֣ר בַּגִּלְעָ֗ד ל֚וֹ חֶ֤בֶל אַרְגֹּב֙ אֲשֶׁ֣ר בַּבָּשָׁ֔ן שִׁשִּׁים֙ עָרִ֣ים גְּדֹל֔וֹת חוֹמָ֖ה וּבְרִ֥יחַ נְחֹֽשֶׁת׃
+TOK: 0:בֶּן־ 1:גֶּ֖בֶר 2:בְּרָמֹ֣ת 3:גִּלְעָ֑ד 4:ל֡וֹ 5:חַוֺּת֩ 6:יָאִ֨יר 7:בֶּן־ 8:מְנַשֶּׁ֜ה 9:אֲשֶׁ֣ר 10:בַּגִּלְעָ֗ד 11:ל֚וֹ 12:חֶ֤בֶל 13:אַרְגֹּב֙ 14:אֲשֶׁ֣ר 15:בַּבָּשָׁ֔ן 16:שִׁשִּׁים֙ 17:עָרִ֣ים 18:גְּדֹל֔וֹת 19:חוֹמָ֖ה 20:וּבְרִ֥יחַ 21:נְחֹֽשֶׁת׃
+EN: Ben-geber in#0 Ramoth-gilead (the#0 villages of#0 Jair son of#1 Manasseh in#1 Gilead belonged to him, as#0 well as#1 the#1 region of#2 Argob in#2 Bashan with#0 its sixty great cities with#1 walls and bronze bars);
+g 0 1 = Ben-geber
+g 4 = belonged to him
+g 5 = the#0 villages
+g 6 = of#0 Jair
+g 13 = of#2 Argob
+g 15 = in#2 Bashan
+g 17 = cities
+g 18 = great
+g 19 = with#1 walls
+g 20 = and + bars
+g 21 = bronze
+g 2 3 = in#0 Ramoth-gilead
+g 7 = son
+g 8 = of#1 Manasseh
+g 10 = in#1 Gilead
+g 12 = the#1 region
+g 16 = sixty
+s 9 14 = English uses reduced relative phrases for the locations.
+s 11 = The second possessive relation shares the previously expressed belonged to him.
+t as#0 well as = English supplies a connector between the two holdings.
+t with#0 its = English supplies the preposition and possessive before the city's count.
+
+@ 4:14
+HE: אֲחִֽינָדָ֥ב בֶּן־עִדֹּ֖א מַחֲנָֽיְמָה׃
+TOK: 0:אֲחִֽינָדָ֥ב 1:בֶּן־ 2:עִדֹּ֖א 3:מַחֲנָֽיְמָה׃
+EN: Ahinadab son of Iddo in Mahanaim;
+g 0 = Ahinadab
+g 1 = son
+g 2 = of Iddo
+g 3 = Mahanaim
+t in = English supplies the preposition for the directional form of the district name.
+
+@ 4:15
+HE: אֲחִימַ֖עַץ בְּנַפְתָּלִ֑י גַּם־ה֗וּא לָקַ֛ח אֶת־בָּשְׂמַ֥ת בַּת־שְׁלֹמֹ֖ה לְאִשָּֽׁה׃
+TOK: 0:אֲחִימַ֖עַץ 1:בְּנַפְתָּלִ֑י 2:גַּם־ 3:ה֗וּא 4:לָקַ֛ח 5:אֶת־ 6:בָּשְׂמַ֥ת 7:בַּת־ 8:שְׁלֹמֹ֖ה 9:לְאִשָּֽׁה׃
+EN: Ahimaaz in Naphtali (he had married Basemath, a daughter of Solomon);
+g 0 = Ahimaaz
+g 1 = in Naphtali
+g 3 = he
+g 6 = Basemath
+g 7 = a daughter
+g 8 = of Solomon
+g 4 9 = had married
+s 2 = English leaves the additive emphasis implicit in the account.
+s 5 = The direct-object marker has no separate English word.
+
+@ 4:16
+HE: בַּֽעֲנָא֙ בֶּן־חוּשָׁ֔י בְּאָשֵׁ֖ר וּבְעָלֽוֹת׃
+TOK: 0:בַּֽעֲנָא֙ 1:בֶּן־ 2:חוּשָׁ֔י 3:בְּאָשֵׁ֖ר 4:וּבְעָלֽוֹת׃
+EN: Baana son of Hushai in#0 Asher and in#1 Aloth;
+g 0 = Baana
+g 1 = son
+g 2 = of Hushai
+g 3 = in#0 Asher
+g 4 = and in Aloth
+
+@ 4:17
+HE: יְהוֹשָׁפָ֥ט בֶּן־פָּר֖וּחַ בְּיִשָׂשכָֽר׃
+TOK: 0:יְהוֹשָׁפָ֥ט 1:בֶּן־ 2:פָּר֖וּחַ 3:בְּיִשָׂשכָֽר׃
+EN: Jehoshaphat son of Paruah in Issachar;
+g 0 = Jehoshaphat
+g 1 = son
+g 2 = of Paruah
+g 3 = in Issachar
+
+@ 4:18
+HE: שִׁמְעִ֥י בֶן־אֵלָ֖א בְּבִנְיָמִֽן׃
+TOK: 0:שִׁמְעִ֥י 1:בֶן־ 2:אֵלָ֖א 3:בְּבִנְיָמִֽן׃
+EN: Shimei son of Ela in Benjamin;
+g 0 = Shimei
+g 1 = son
+g 2 = of Ela
+g 3 = in Benjamin
+
+@ 4:19
+HE: גֶּ֥בֶר בֶּן־אֻרִ֖י בְּאֶ֣רֶץ גִּלְעָ֑ד אֶ֜רֶץ סִיח֣וֹן׀ מֶ֣לֶךְ הָאֱמֹרִ֗י וְעֹג֙ מֶ֣לֶךְ הַבָּשָׁ֔ן וּנְצִ֥יב אֶחָ֖ד אֲשֶׁ֥ר בָּאָֽרֶץ׃
+TOK: 0:גֶּ֥בֶר 1:בֶּן־ 2:אֻרִ֖י 3:בְּאֶ֣רֶץ 4:גִּלְעָ֑ד 5:אֶ֜רֶץ 6:סִיח֣וֹן׀ 7:מֶ֣לֶךְ 8:הָאֱמֹרִ֗י 9:וְעֹג֙ 10:מֶ֣לֶךְ 11:הַבָּשָׁ֔ן 12:וּנְצִ֥יב 13:אֶחָ֖ד 14:אֲשֶׁ֥ר 15:בָּאָֽרֶץ׃
+EN: Geber son of#0 Uri in#0 the#0 land#0 of#1 Gilead, including the#1 territories of#2 Sihon king#0 of#3 the#2 Amorites and of#4 Og king#1 of#5 Bashan.   There was also one governor in#1 the#3 land#1 of#6 Judah.
+g 0 = Geber
+g 1 = son
+g 2 = of#0 Uri
+g 3 = in#0 the land
+g 4 = of#1 Gilead
+g 6 = of#2 Sihon
+g 7 = king#0
+g 8 = of#3 the Amorites
+g 9 = and of Og
+g 10 = king#1
+g 11 = of#5 Bashan
+g 5 = the#1 territories
+g 12 = also + governor
+g 13 = one
+s 14 = English gives the residence as a prepositional phrase rather than a relative clause.
+s 15 = BSB follows the Septuagint's specification of the land at 1kgs-4-19.
+t including = English supplies the connective for the appositional district.
+t There was = English supplies the existential expression before one governor.
+t in#1 the land of Judah = BSB follows the Septuagint at 1kgs-4-19.
+
+@ 4:20
+HE: יְהוּדָ֤ה וְיִשְׂרָאֵל֙ רַבִּ֔ים כַּח֥וֹל אֲשֶׁר־עַל־הַיָּ֖ם לָרֹ֑ב אֹכְלִ֥ים וְשֹׁתִ֖ים וּשְׂמֵחִֽים׃
+TOK: 0:יְהוּדָ֤ה 1:וְיִשְׂרָאֵל֙ 2:רַבִּ֔ים 3:כַּח֥וֹל 4:אֲשֶׁר־ 5:עַל־ 6:הַיָּ֖ם 7:לָרֹ֑ב 8:אֹכְלִ֥ים 9:וְשֹׁתִ֖ים 10:וּשְׂמֵחִֽים׃
+EN: The people of Judah and#0 Israel were#0 as#0 numerous as#1 the#0 sand on the#1 seashore, and#1 they were#1 eating and#2 drinking and#3 rejoicing.
+g 0 = Judah
+g 1 = and#0 Israel
+g 3 = as#1 the sand
+g 5 = on
+g 6 = the#1 seashore
+g 9 = and#2 drinking
+g 10 = and#3 rejoicing
+g 2 = as#0 numerous
+g 8 = they were eating
+s 4 = English gives the location without a relative marker.
+s 7 = English expresses the magnitude of the comparison once.
+t The people of = English supplies the collective description of Judah and Israel.
+t were#0 = English supplies the copula before the comparison.
+t and#1 = English supplies the connective before the eating clause.
+
+@ 4:21
+HE: וּשְׁלֹמֹ֗ה הָיָ֤ה מוֹשֵׁל֙ בְּכָל־הַמַּמְלָכ֔וֹת מִן־הַנָּהָר֙ אֶ֣רֶץ פְּלִשְׁתִּ֔ים וְעַ֖ד גְּב֣וּל מִצְרָ֑יִם מַגִּשִׁ֥ים מִנְחָ֛ה וְעֹבְדִ֥ים אֶת־שְׁלֹמֹ֖ה כָּל־יְמֵ֥י חַיָּֽיו׃
+TOK: 0:וּשְׁלֹמֹ֗ה 1:הָיָ֤ה 2:מוֹשֵׁל֙ 3:בְּכָל־ 4:הַמַּמְלָכ֔וֹת 5:מִן־ 6:הַנָּהָר֙ 7:אֶ֣רֶץ 8:פְּלִשְׁתִּ֔ים 9:וְעַ֖ד 10:גְּב֣וּל 11:מִצְרָ֑יִם 12:מַגִּשִׁ֥ים 13:מִנְחָ֛ה 14:וְעֹבְדִ֥ים 15:אֶת־ 16:שְׁלֹמֹ֖ה 17:כָּל־ 18:יְמֵ֥י 19:חַיָּֽיו׃
+EN: And Solomon#0 reigned over all#0 the#0 kingdoms#0 from the#1 Euphrates to the#2 land of#0 the#3 Philistines, as#0 far as#1 the#4 border of#1 Egypt. These kingdoms#1 offered tribute and served Solomon#1 all#1 the#5 days of#2 his life.
+g 0 = And Solomon
+g 3 = over all
+g 4 = the#0 kingdoms
+g 5 = from
+g 6 = the#1 Euphrates
+g 8 = of#0 the Philistines
+g 9 = as#0 far as
+g 10 = the#4 border
+g 11 = of#1 Egypt
+g 12 = offered
+g 13 = tribute
+g 14 = and served
+g 16 = Solomon#1
+g 17 = all#1
+g 18 = the#5 days
+g 19 = of#2 his life
+g 1 2 = reigned
+g 7 = the#2 land
+s 15 = The direct-object marker has no separate English word.
+t to = English supplies the routing preposition before the land.
+t These kingdoms = English explicitly names the implicit subject of offering and serving.
+
+@ 4:22
+HE: וַיְהִ֥י לֶֽחֶם־שְׁלֹמֹ֖ה לְי֣וֹם אֶחָ֑ד שְׁלֹשִׁ֥ים כֹּר֙ סֹ֔לֶת וְשִׁשִּׁ֥ים כֹּ֖ר קָֽמַח׃
+TOK: 0:וַיְהִ֥י 1:לֶֽחֶם־ 2:שְׁלֹמֹ֖ה 3:לְי֣וֹם 4:אֶחָ֑ד 5:שְׁלֹשִׁ֥ים 6:כֹּר֙ 7:סֹ֔לֶת 8:וְשִׁשִּׁ֥ים 9:כֹּ֖ר 10:קָֽמַח׃
+EN: Solomon’s provisions for a single day were thirty cors#0 of#0 fine flour, sixty cors#1 of#1 meal,
+g 0 = were
+g 1 = provisions
+g 2 = Solomon’s
+g 3 = for + day
+g 4 = a single
+g 5 = thirty
+g 6 = cors#0
+g 7 = of#0 fine flour
+g 8 = sixty
+g 9 = cors#1
+g 10 = of#1 meal
+
+@ 4:23
+HE: עֲשָׂרָ֨ה בָקָ֜ר בְּרִאִ֗ים וְעֶשְׂרִ֥ים בָּקָ֛ר רְעִ֖י וּמֵ֣אָה צֹ֑אן לְ֠בַד מֵֽאַיָּ֤ל וּצְבִי֙ וְיַחְמ֔וּר וּבַרְבֻּרִ֖ים אֲבוּסִֽים׃
+TOK: 0:עֲשָׂרָ֨ה 1:בָקָ֜ר 2:בְּרִאִ֗ים 3:וְעֶשְׂרִ֥ים 4:בָּקָ֛ר 5:רְעִ֖י 6:וּמֵ֣אָה 7:צֹ֑אן 8:לְ֠בַד 9:מֵֽאַיָּ֤ל 10:וּצְבִי֙ 11:וְיַחְמ֔וּר 12:וּבַרְבֻּרִ֖ים 13:אֲבוּסִֽים׃
+EN: ten fat oxen#0, twenty range oxen#1, and#0 a hundred sheep, as#0 well as#1 deer, gazelles, roebucks, and#1 fattened poultry.
+g 0 = ten
+g 1 = oxen#0
+g 2 = fat
+g 3 = twenty
+g 4 = oxen#1
+g 5 = range
+g 6 = and#0 a hundred
+g 7 = sheep
+g 8 = as#0 well as
+g 9 = deer
+g 10 = gazelles
+g 11 = roebucks
+g 12 = and#1 + poultry
+g 13 = fattened
+
+@ 4:24
+HE: כִּי־ה֞וּא רֹדֶ֣ה׀ בְּכָל־עֵ֣בֶר הַנָּהָ֗ר מִתִּפְסַח֙ וְעַד־עַזָּ֔ה בְּכָל־מַלְכֵ֖י עֵ֣בֶר הַנָּהָ֑ר וְשָׁל֗וֹם הָ֥יָה ל֛וֹ מִכָּל־עֲבָרָ֖יו מִסָּבִֽיב׃
+TOK: 0:כִּי־ 1:ה֞וּא 2:רֹדֶ֣ה׀ 3:בְּכָל־ 4:עֵ֣בֶר 5:הַנָּהָ֗ר 6:מִתִּפְסַח֙ 7:וְעַד־ 8:עַזָּ֔ה 9:בְּכָל־ 10:מַלְכֵ֖י 11:עֵ֣בֶר 12:הַנָּהָ֑ר 13:וְשָׁל֗וֹם 14:הָ֥יָה 15:ל֛וֹ 16:מִכָּל־ 17:עֲבָרָ֖יו 18:מִסָּבִֽיב׃
+EN: For Solomon had#0 dominion over#0 everything west of the#0 Euphrates—over#1 all#0 the#1 kingdoms from Tiphsah to Gaza—and he had#1 peace on all#1 sides.
+g 0 = For
+g 1 = Solomon
+g 2 = had#0 dominion
+g 3 = over#0 everything
+g 4 = west
+g 5 = of the Euphrates
+g 6 = from Tiphsah
+g 7 = to
+g 8 = Gaza
+g 9 = over#1 all
+g 10 = the#1 kingdoms
+g 16 = on all
+g 17 = sides
+g 13 = and + peace
+g 14 15 = he had
+s 11 12 = English does not repeat the Euphrates definition of the region.
+s 18 = English compresses “around him” in the already expressed on all sides.
+
+@ 4:25
+HE: וַיֵּשֶׁב֩ יְהוּדָ֨ה וְיִשְׂרָאֵ֜ל לָבֶ֗טַח אִ֣ישׁ תַּ֤חַת גַּפְנוֹ֙ וְתַ֣חַת תְּאֵֽנָת֔וֹ מִדָּ֖ן וְעַד־בְּאֵ֣ר שָׁ֑בַע כֹּ֖ל יְמֵ֥י שְׁלֹמֹֽה׃
+TOK: 0:וַיֵּשֶׁב֩ 1:יְהוּדָ֨ה 2:וְיִשְׂרָאֵ֜ל 3:לָבֶ֗טַח 4:אִ֣ישׁ 5:תַּ֤חַת 6:גַּפְנוֹ֙ 7:וְתַ֣חַת 8:תְּאֵֽנָת֔וֹ 9:מִדָּ֖ן 10:וְעַד־ 11:בְּאֵ֣ר 12:שָׁ֑בַע 13:כֹּ֖ל 14:יְמֵ֥י 15:שְׁלֹמֹֽה׃
+EN: Throughout the days of Solomon, Judah and#0 Israel dwelt securely from Dan to Beersheba, each man under his#0 own#0 vine and#1 his#1 own#1 fig tree.
+g 0 = dwelt
+g 1 = Judah
+g 2 = and#0 Israel
+g 3 = securely
+g 4 = each man
+g 5 = under
+g 7 = and#1
+g 9 = from Dan
+g 10 = to
+g 11 12 = Beersheba
+g 13 = Throughout
+g 14 = the days
+g 15 = of Solomon
+g 6 = his#0 + vine
+g 8 = his#1 + fig tree
+t own#0 = English emphasizes the possessive for the vine.
+t own#1 = English emphasizes the possessive for the fig tree.
+
+@ 4:26
+HE: וַיְהִ֣י לִשְׁלֹמֹ֗ה אַרְבָּעִ֥ים אֶ֛לֶף אֻרְוֺ֥ת סוּסִ֖ים לְמֶרְכָּב֑וֹ וּשְׁנֵים־עָשָׂ֥ר אֶ֖לֶף פָּרָשִֽׁים׃
+TOK: 0:וַיְהִ֣י 1:לִשְׁלֹמֹ֗ה 2:אַרְבָּעִ֥ים 3:אֶ֛לֶף 4:אֻרְוֺ֥ת 5:סוּסִ֖ים 6:לְמֶרְכָּב֑וֹ 7:וּשְׁנֵים־ 8:עָשָׂ֥ר 9:אֶ֖לֶף 10:פָּרָשִֽׁים׃
+EN: Solomon had 4,000#0 stalls for his chariot horses#0 and 12,000#1 horses#1.
+g 0 = had
+g 1 = Solomon
+g 4 = stalls
+g 5 = horses#0
+g 6 = for his chariot
+g 10 = horses#1
+g 7 8 9 = and 12,000
+s 2 = BSB follows the lower count in some Septuagint manuscripts at 1kgs-4-26.
+s 3 = This thousand is part of the unlinked numeral in the count at 1kgs-4-26.
+t 4,000 = BSB follows some Septuagint manuscripts and the count in Chronicles at 1kgs-4-26.
+
+@ 4:27
+HE: וְכִלְכְּלוּ֩ הַנִּצָּבִ֨ים הָאֵ֜לֶּה אֶת־הַמֶּ֣לֶךְ שְׁלֹמֹ֗ה וְאֵ֧ת כָּל־הַקָּרֵ֛ב אֶל־שֻׁלְחַ֥ן הַמֶּֽלֶךְ־שְׁלֹמֹ֖ה אִ֣ישׁ חָדְשׁ֑וֹ לֹ֥א יְעַדְּר֖וּ דָּבָֽר׃
+TOK: 0:וְכִלְכְּלוּ֩ 1:הַנִּצָּבִ֨ים 2:הָאֵ֜לֶּה 3:אֶת־ 4:הַמֶּ֣לֶךְ 5:שְׁלֹמֹ֗ה 6:וְאֵ֧ת 7:כָּל־ 8:הַקָּרֵ֛ב 9:אֶל־ 10:שֻׁלְחַ֥ן 11:הַמֶּֽלֶךְ־ 12:שְׁלֹמֹ֖ה 13:אִ֣ישׁ 14:חָדְשׁ֑וֹ 15:לֹ֥א 16:יְעַדְּר֖וּ 17:דָּבָֽר׃
+EN: Each month the governors in turn provided food for King Solomon and all who came to#0 his table. They saw to#1 it that nothing was lacking.
+g 1 = the governors
+g 5 = Solomon
+g 6 = and
+g 7 = all
+g 8 = who came
+g 9 = to#0
+g 10 = table
+g 11 = his
+g 14 = month
+g 0 = provided food for
+g 4 = King
+g 13 = Each + in turn
+g 15 17 = nothing
+g 16 = They saw to it that + was lacking
+s 2 = English leaves the demonstrative implicit before governors.
+s 3 = The direct-object marker has no separate English word.
+s 12 = BSB refers back to the named king rather than restating Solomon.
+
+@ 4:28
+HE: וְהַשְּׂעֹרִ֣ים וְהַתֶּ֔בֶן לַסּוּסִ֖ים וְלָרָ֑כֶשׁ יָבִ֗אוּ אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר יִֽהְיֶה־שָּׁ֔ם אִ֖ישׁ כְּמִשְׁפָּטֽוֹ׃
+TOK: 0:וְהַשְּׂעֹרִ֣ים 1:וְהַתֶּ֔בֶן 2:לַסּוּסִ֖ים 3:וְלָרָ֑כֶשׁ 4:יָבִ֗אוּ 5:אֶל־ 6:הַמָּקוֹם֙ 7:אֲשֶׁ֣ר 8:יִֽהְיֶה־ 9:שָּׁ֔ם 10:אִ֖ישׁ 11:כְּמִשְׁפָּטֽוֹ׃
+EN: Each one also brought to the#0 required place their quotas of barley and#0 straw for the#1 chariot horses#0 and#1 other horses#1.
+g 1 = and#0 straw
+g 4 = also brought
+g 5 = to
+g 10 = Each one
+g 0 = of barley
+g 2 = for the + other horses
+g 3 = and#1 + chariot horses
+g 6 = the#0 + place
+g 7 8 9 = required
+g 11 = their quotas
+
+@ 4:29
+HE: וַיִּתֵּן֩ אֱלֹהִ֨ים חָכְמָ֧ה לִשְׁלֹמֹ֛ה וּתְבוּנָ֖ה הַרְבֵּ֣ה מְאֹ֑ד וְרֹ֣חַב לֵ֔ב כַּח֕וֹל אֲשֶׁ֖ר עַל־שְׂפַ֥ת הַיָּֽם׃
+TOK: 0:וַיִּתֵּן֩ 1:אֱלֹהִ֨ים 2:חָכְמָ֧ה 3:לִשְׁלֹמֹ֛ה 4:וּתְבוּנָ֖ה 5:הַרְבֵּ֣ה 6:מְאֹ֑ד 7:וְרֹ֣חַב 8:לֵ֔ב 9:כַּח֕וֹל 10:אֲשֶׁ֖ר 11:עַל־ 12:שְׂפַ֥ת 13:הַיָּֽם׃
+EN: And God gave Solomon wisdom, exceedingly deep insight, and understanding beyond measure, like the#0 sand on the#1 seashore.
+g 0 = And + gave
+g 1 = God
+g 2 = wisdom
+g 3 = Solomon
+g 4 = insight
+g 5 = deep
+g 6 = exceedingly
+g 7 = and + beyond measure
+g 8 = understanding
+g 9 = like the sand
+g 11 = on
+g 12 13 = the#1 seashore
+s 10 = English gives the location without a relative marker.
+
+@ 4:30
+HE: וַתֵּ֙רֶב֙ חָכְמַ֣ת שְׁלֹמֹ֔ה מֵֽחָכְמַ֖ת כָּל־בְּנֵי־קֶ֑דֶם וּמִכֹּ֖ל חָכְמַ֥ת מִצְרָֽיִם׃
+TOK: 0:וַתֵּ֙רֶב֙ 1:חָכְמַ֣ת 2:שְׁלֹמֹ֔ה 3:מֵֽחָכְמַ֖ת 4:כָּל־ 5:בְּנֵי־ 6:קֶ֑דֶם 7:וּמִכֹּ֖ל 8:חָכְמַ֥ת 9:מִצְרָֽיִם׃
+EN: Solomon’s wisdom#0 was greater#0 than#0 that of#0 all#0 the#0 men of#1 the#1 East, greater#1 than#1 all#1 the#2 wisdom#1 of#2 Egypt.
+g 1 = wisdom#0
+g 2 = Solomon’s
+g 4 = of#0 all
+g 5 = the#0 men
+g 6 = of#1 the East
+g 8 = the#2 wisdom
+g 9 = of#2 Egypt
+g 0 = was greater + greater#1
+g 3 = than#0 that
+g 7 = than#1 all
+
+@ 4:31
+HE: וַיֶּחְכַּם֮ מִכָּל־הָֽאָדָם֒ מֵאֵיתָ֣ן הָאֶזְרָחִ֗י וְהֵימָ֧ן וְכַלְכֹּ֛ל וְדַרְדַּ֖ע בְּנֵ֣י מָח֑וֹל וַיְהִֽי־שְׁמ֥וֹ בְכָֽל־הַגּוֹיִ֖ם סָבִֽיב׃
+TOK: 0:וַיֶּחְכַּם֮ 1:מִכָּל־ 2:הָֽאָדָם֒ 3:מֵאֵיתָ֣ן 4:הָאֶזְרָחִ֗י 5:וְהֵימָ֧ן 6:וְכַלְכֹּ֛ל 7:וְדַרְדַּ֖ע 8:בְּנֵ֣י 9:מָח֑וֹל 10:וַיְהִֽי־ 11:שְׁמ֥וֹ 12:בְכָֽל־ 13:הַגּוֹיִ֖ם 14:סָבִֽיב׃
+EN: He was wiser#0 than#0 all men—wiser#1 than#1 Ethan the#0 Ezrahite, and#0 wiser#2 than#2 Heman, Calcol, and#1 Darda, the#1 sons of Mahol. And his fame spread throughout the#2 surrounding nations.
+g 1 = than#0 all
+g 2 = men
+g 4 = the#0 Ezrahite
+g 6 = Calcol
+g 7 = and#1 Darda
+g 8 = the#1 sons
+g 9 = of Mahol
+g 10 = And + spread
+g 11 = his fame
+g 12 = throughout
+g 0 = He was wiser + wiser#1 + wiser#2
+g 3 = than#1 Ethan + than#2
+g 5 = and#0 + Heman
+g 13 = the#2 + nations
+g 14 = surrounding
+
+@ 4:32
+HE: וַיְדַבֵּ֕ר שְׁלֹ֥שֶׁת אֲלָפִ֖ים מָשָׁ֑ל וַיְהִ֥י שִׁיר֖וֹ חֲמִשָּׁ֥ה וָאָֽלֶף׃
+TOK: 0:וַיְדַבֵּ֕ר 1:שְׁלֹ֥שֶׁת 2:אֲלָפִ֖ים 3:מָשָׁ֑ל 4:וַיְהִ֥י 5:שִׁיר֖וֹ 6:חֲמִשָּׁ֥ה 7:וָאָֽלֶף׃
+EN: Solomon composed three thousand#0 proverbs, and#0 his songs numbered a thousand#1 and#1 five.
+g 1 = three
+g 2 = thousand#0
+g 3 = proverbs
+g 4 = and#0 + numbered
+g 5 = his songs
+g 0 = composed
+g 6 7 = a thousand and five
+t Solomon = English names the implicit subject of composed.
+
+@ 4:33
+HE: וַיְדַבֵּר֮ עַל־הָֽעֵצִים֒ מִן־הָאֶ֙רֶז֙ אֲשֶׁ֣ר בַּלְּבָנ֔וֹן וְעַד֙ הָאֵז֔וֹב אֲשֶׁ֥ר יֹצֵ֖א בַּקִּ֑יר וַיְדַבֵּר֙ עַל־הַבְּהֵמָ֣ה וְעַל־הָע֔וֹף וְעַל־הָרֶ֖מֶשׂ וְעַל־הַדָּגִֽים׃
+TOK: 0:וַיְדַבֵּר֮ 1:עַל־ 2:הָֽעֵצִים֒ 3:מִן־ 4:הָאֶ֙רֶז֙ 5:אֲשֶׁ֣ר 6:בַּלְּבָנ֔וֹן 7:וְעַד֙ 8:הָאֵז֔וֹב 9:אֲשֶׁ֥ר 10:יֹצֵ֖א 11:בַּקִּ֑יר 12:וַיְדַבֵּר֙ 13:עַל־ 14:הַבְּהֵמָ֣ה 15:וְעַל־ 16:הָע֔וֹף 17:וְעַל־ 18:הָרֶ֖מֶשׂ 19:וְעַל־ 20:הַדָּגִֽים׃
+EN: He spoke of trees, from the#0 cedar in#0 Lebanon to the#1 hyssop growing in#1 the#2 wall, and#0 he taught about animals, birds, reptiles, and#1 fish.
+g 0 = He spoke
+g 1 = of
+g 2 = trees
+g 3 = from
+g 4 = the#0 cedar
+g 6 = in#0 Lebanon
+g 7 = to
+g 8 = the#1 hyssop
+g 10 = growing
+g 11 = in#1 the wall
+g 12 = and#0 he taught
+g 13 = about
+g 14 = animals
+g 16 = birds
+g 18 = reptiles
+g 19 = and#1
+g 20 = fish
+s 5 9 = English gives the local details without explicit relative markers.
+s 15 17 = English gives the shared teaching preposition once before the list.
+
+@ 4:34
+HE: וַיָּבֹ֙אוּ֙ מִכָּל־הָ֣עַמִּ֔ים לִשְׁמֹ֕עַ אֵ֖ת חָכְמַ֣ת שְׁלֹמֹ֑ה מֵאֵת֙ כָּל־מַלְכֵ֣י הָאָ֔רֶץ אֲשֶׁ֥ר שָׁמְע֖וּ אֶת־חָכְמָתֽוֹ׃
+TOK: 0:וַיָּבֹ֙אוּ֙ 1:מִכָּל־ 2:הָ֣עַמִּ֔ים 3:לִשְׁמֹ֕עַ 4:אֵ֖ת 5:חָכְמַ֣ת 6:שְׁלֹמֹ֑ה 7:מֵאֵת֙ 8:כָּל־ 9:מַלְכֵ֣י 10:הָאָ֔רֶץ 11:אֲשֶׁ֥ר 12:שָׁמְע֖וּ 13:אֶת־ 14:חָכְמָתֽוֹ׃
+EN: So men of#0 all#0 nations came to#0 listen to#1 Solomon’s wisdom#0, sent by all#1 the#0 kings of#1 the#1 earth, who had heard of#2 his wisdom#1.
+g 0 = So + came
+g 2 = nations
+g 9 = the#0 kings
+g 10 = of#1 the earth
+g 11 = who
+g 1 = of#0 all
+g 3 = to#0 listen to
+g 5 = wisdom#0
+g 6 = Solomon’s
+g 7 = by
+g 8 = all#1
+g 12 = had heard of
+g 14 = his wisdom
+s 4 13 = These direct-object markers have no separate English words.
+t men = English identifies the implicit subjects of came.
+t sent = English supplies the act of sending in the description of who came.

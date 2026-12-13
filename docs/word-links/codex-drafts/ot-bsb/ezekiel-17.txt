@@ -1,0 +1,530 @@
+# Old Testament BSB review: Ezekiel 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Now the#0 word of the#1 LORD came to me, saying,
+g 0 = Now + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 17:2
+HE: בֶּן־אָדָ֕ם ח֥וּד חִידָ֖ה וּמְשֹׁ֣ל מָשָׁ֑ל אֶל־בֵּ֖ית יִשְׂרָאֵֽל׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:ח֥וּד 3:חִידָ֖ה 4:וּמְשֹׁ֣ל 5:מָשָׁ֑ל 6:אֶל־ 7:בֵּ֖ית 8:יִשְׂרָאֵֽל׃
+EN: “Son of#0 man, pose a#0 riddle; speak a#1 parable to the house of#1 Israel
+g 0 = Son
+g 1 = of#0 man
+g 2 = pose
+g 3 = a#0 riddle
+g 6 = to
+g 7 = the house
+g 8 = of#1 Israel
+g 4 = speak
+g 5 = a#1 parable
+
+@ 17:3
+HE: וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר׀ אֲדֹנָ֣י יְהוִ֗ה הַנֶּ֤שֶׁר הַגָּדוֹל֙ גְּד֤וֹל הַכְּנָפַ֙יִם֙ אֶ֣רֶךְ הָאֵ֔בֶר מָלֵא֙ הַנּוֹצָ֔ה אֲשֶׁר־ל֖וֹ הָֽרִקְמָ֑ה בָּ֚א אֶל־הַלְּבָנ֔וֹן וַיִּקַּ֖ח אֶת־צַמֶּ֥רֶת הָאָֽרֶז׃
+TOK: 0:וְאָמַרְתָּ֞ 1:כֹּה־ 2:אָמַ֣ר׀ 3:אֲדֹנָ֣י 4:יְהוִ֗ה 5:הַנֶּ֤שֶׁר 6:הַגָּדוֹל֙ 7:גְּד֤וֹל 8:הַכְּנָפַ֙יִם֙ 9:אֶ֣רֶךְ 10:הָאֵ֔בֶר 11:מָלֵא֙ 12:הַנּוֹצָ֔ה 13:אֲשֶׁר־ 14:ל֖וֹ 15:הָֽרִקְמָ֑ה 16:בָּ֚א 17:אֶל־ 18:הַלְּבָנ֔וֹן 19:וַיִּקַּ֖ח 20:אֶת־ 21:צַמֶּ֥רֶת 22:הָאָֽרֶז׃
+EN: and#0 tell them that this is what the#0 Lord GOD says:  ‘A great#0 eagle with great#1 wings and#1 long pinions, full of#0 feathers of#1 many colors, came to Lebanon and#2 took away the#1 top of#2 the#2 cedar.
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 8 = wings
+g 10 = pinions
+g 11 = full
+g 12 = of#0 feathers
+g 15 = of#1 many colors
+g 16 = came
+g 17 = to
+g 18 = Lebanon
+g 19 = and#2 took away
+g 21 = the#1 top
+g 22 = of#2 the cedar
+g 0 = and#0 tell
+g 5 = A + eagle
+g 6 = great#0
+g 7 = with great
+g 9 = long
+s 13 14 = The attributive possession is implicit in the English color phrase.
+s 20 = Direct-object marker without a separate English word.
+t them that = BSB supplies the addressee and complement marker.
+t and#1 = English coordinates two asyndetic descriptions.
+
+@ 17:4
+HE: אֵ֛ת רֹ֥אשׁ יְנִֽיקוֹתָ֖יו קָטָ֑ף וַיְבִיאֵ֙הוּ֙ אֶל־אֶ֣רֶץ כְּנַ֔עַן בְּעִ֥יר רֹכְלִ֖ים שָׂמֽוֹ׃
+TOK: 0:אֵ֛ת 1:רֹ֥אשׁ 2:יְנִֽיקוֹתָ֖יו 3:קָטָ֑ף 4:וַיְבִיאֵ֙הוּ֙ 5:אֶל־ 6:אֶ֣רֶץ 7:כְּנַ֔עַן 8:בְּעִ֥יר 9:רֹכְלִ֖ים 10:שָׂמֽוֹ׃
+EN: He plucked off its topmost shoot, carried it#0 to the land of#0 merchants, and planted it#1 in a city of#1 traders.
+g 1 = topmost
+g 2 = its + shoot
+g 3 = He plucked off
+g 4 = carried it
+g 5 = to
+g 6 = the land
+g 7 = of#0 merchants
+g 9 = of#1 traders
+g 8 = in a city
+g 10 = and planted it
+s 0 = Direct-object marker without a separate English word.
+
+@ 17:5
+HE: וַיִּקַּח֙ מִזֶּ֣רַע הָאָ֔רֶץ וַֽיִתְּנֵ֖הוּ בִּשְׂדֵה־זָ֑רַע קָ֚ח עַל־מַ֣יִם רַבִּ֔ים צַפְצָפָ֖ה שָׂמֽוֹ׃
+TOK: 0:וַיִּקַּח֙ 1:מִזֶּ֣רַע 2:הָאָ֔רֶץ 3:וַֽיִתְּנֵ֖הוּ 4:בִּשְׂדֵה־ 5:זָ֑רַע 6:קָ֚ח 7:עַל־ 8:מַ֣יִם 9:רַבִּ֔ים 10:צַפְצָפָ֖ה 11:שָׂמֽוֹ׃
+EN: He took some of#0 the#0 seed of#1 the#1 land and#0 planted it#0 in fertile soil; he placed it#1 by abundant waters and#1 set it#2 out like a willow.
+g 0 = He took
+g 1 = some of the seed
+g 2 = of#1 the land
+g 6 = he placed
+g 7 = by
+g 8 = waters
+g 9 = abundant
+g 10 = like a willow
+g 11 = set it out
+g 3 = and#0 planted it
+g 4 = in + soil
+g 5 = fertile
+t it#1 = English makes the implicit object of the second action explicit.
+t and#1 = English supplies a conjunction before the final verb.
+
+@ 17:6
+HE: וַיִּצְמַ֡ח וַיְהִי֩ לְגֶ֨פֶן סֹרַ֜חַת שִׁפְלַ֣ת קוֹמָ֗ה לִפְנ֤וֹת דָּלִיּוֹתָיו֙ אֵלָ֔יו וְשָׁרָשָׁ֖יו תַּחְתָּ֣יו יִֽהְי֑וּ וַתְּהִ֣י לְגֶ֔פֶן וַתַּ֣עַשׂ בַּדִּ֔ים וַתְּשַׁלַּ֖ח פֹּארֽוֹת׃
+TOK: 0:וַיִּצְמַ֡ח 1:וַיְהִי֩ 2:לְגֶ֨פֶן 3:סֹרַ֜חַת 4:שִׁפְלַ֣ת 5:קוֹמָ֗ה 6:לִפְנ֤וֹת 7:דָּלִיּוֹתָיו֙ 8:אֵלָ֔יו 9:וְשָׁרָשָׁ֖יו 10:תַּחְתָּ֣יו 11:יִֽהְי֑וּ 12:וַתְּהִ֣י 13:לְגֶ֔פֶן 14:וַתַּ֣עַשׂ 15:בַּדִּ֔ים 16:וַתְּשַׁלַּ֖ח 17:פֹּארֽוֹת׃
+EN: It sprouted and#0 became#0 a#0 spreading vine#0, low in height, with branches#0 turned toward him; yet its roots remained where it#0 stood. So it#1 became#1 a#1 vine#1 and#1 yielded branches#1 and#2 sent out shoots.
+g 0 = It sprouted
+g 1 = and#0 became
+g 4 = low
+g 5 = in height
+g 6 = turned
+g 8 = toward him
+g 9 = yet its roots
+g 12 = So it became
+g 13 = a#1 vine
+g 14 = and#1 yielded
+g 15 = branches#1
+g 16 = and#2 sent out
+g 17 = shoots
+g 2 = a#0 + vine#0
+g 3 = spreading
+g 7 = with branches
+g 10 = where it stood
+g 11 = remained
+
+@ 17:7
+HE: וַיְהִ֤י נֶֽשֶׁר־אֶחָד֙ גָּד֔וֹל גְּד֥וֹל כְּנָפַ֖יִם וְרַב־נוֹצָ֑ה וְהִנֵּה֩ הַגֶּ֨פֶן הַזֹּ֜את כָּֽפְנָ֧ה שָׁרֳשֶׁ֣יהָ עָלָ֗יו וְדָֽלִיּוֹתָיו֙ שִׁלְחָה־לּ֔וֹ לְהַשְׁק֣וֹת אוֹתָ֔הּ מֵעֲרֻג֖וֹת מַטָּעָֽהּ׃
+TOK: 0:וַיְהִ֤י 1:נֶֽשֶׁר־ 2:אֶחָד֙ 3:גָּד֔וֹל 4:גְּד֥וֹל 5:כְּנָפַ֖יִם 6:וְרַב־ 7:נוֹצָ֑ה 8:וְהִנֵּה֩ 9:הַגֶּ֨פֶן 10:הַזֹּ֜את 11:כָּֽפְנָ֧ה 12:שָׁרֳשֶׁ֣יהָ 13:עָלָ֗יו 14:וְדָֽלִיּוֹתָיו֙ 15:שִׁלְחָה־ 16:לּ֔וֹ 17:לְהַשְׁק֣וֹת 18:אוֹתָ֔הּ 19:מֵעֲרֻג֖וֹת 20:מַטָּעָֽהּ׃
+EN: But there was another great#0 eagle with great#1 wings and many feathers. And behold, this vine bent its#0 roots toward him#0. It stretched out its#1 branches to him#1 from its#2 planting bed, so that he might water it.
+g 0 = But there was
+g 1 = eagle
+g 2 = another
+g 3 = great#0
+g 4 = with great
+g 5 = wings
+g 6 = and many
+g 7 = feathers
+g 8 = And behold
+g 9 = vine
+g 10 = this
+g 11 = bent
+g 12 = its#0 roots
+g 13 = toward him
+g 14 = its#1 branches
+g 15 = It stretched out
+g 16 = to him
+g 19 = from + bed
+g 20 = its#2 planting
+g 17 = so that he might water
+g 18 = it
+
+@ 17:8
+HE: אֶל־שָׂ֥דֶה טּ֛וֹב אֶל־מַ֥יִם רַבִּ֖ים הִ֣יא שְׁתוּלָ֑ה לַעֲשׂ֤וֹת עָנָף֙ וְלָשֵׂ֣את פֶּ֔רִי לִהְי֖וֹת לְגֶ֥פֶן אַדָּֽרֶת׃
+TOK: 0:אֶל־ 1:שָׂ֥דֶה 2:טּ֛וֹב 3:אֶל־ 4:מַ֥יִם 5:רַבִּ֖ים 6:הִ֣יא 7:שְׁתוּלָ֑ה 8:לַעֲשׂ֤וֹת 9:עָנָף֙ 10:וְלָשֵׂ֣את 11:פֶּ֔רִי 12:לִהְי֖וֹת 13:לְגֶ֥פֶן 14:אַדָּֽרֶת׃
+EN: It had been planted in#0 good soil by abundant waters in#1 order to yield branches and#0 bear fruit and#1 become a splendid vine.’
+g 0 = in#0
+g 1 = soil
+g 2 = good
+g 3 = by
+g 4 = waters
+g 5 = abundant
+g 6 = It
+g 7 = had been planted
+g 8 = in#1 order to yield
+g 9 = branches
+g 10 = and#0 bear
+g 11 = fruit
+g 12 = and#1 become
+g 13 = a + vine
+g 14 = splendid
+
+@ 17:9
+HE: אֱמֹ֗ר כֹּ֥ה אָמַ֛ר אֲדֹנָ֥י יְהֹוִ֖ה תִּצְלָ֑ח הֲלוֹא֩ אֶת־שָׁרָשֶׁ֨יהָ יְנַתֵּ֜ק וְאֶת־פִּרְיָ֣הּ׀ יְקוֹסֵ֣ס וְיָבֵ֗שׁ כָּל־טַרְפֵּ֤י צִמְחָהּ֙ תִּיבָ֔שׁ וְלֹֽא־בִזְרֹ֤עַ גְּדוֹלָה֙ וּבְעַם־רָ֔ב לְמַשְׂא֥וֹת אוֹתָ֖הּ מִשָּׁרָשֶֽׁיהָ׃
+TOK: 0:אֱמֹ֗ר 1:כֹּ֥ה 2:אָמַ֛ר 3:אֲדֹנָ֥י 4:יְהֹוִ֖ה 5:תִּצְלָ֑ח 6:הֲלוֹא֩ 7:אֶת־ 8:שָׁרָשֶׁ֨יהָ 9:יְנַתֵּ֜ק 10:וְאֶת־ 11:פִּרְיָ֣הּ׀ 12:יְקוֹסֵ֣ס 13:וְיָבֵ֗שׁ 14:כָּל־ 15:טַרְפֵּ֤י 16:צִמְחָהּ֙ 17:תִּיבָ֔שׁ 18:וְלֹֽא־ 19:בִזְרֹ֤עַ 20:גְּדוֹלָה֙ 21:וּבְעַם־ 22:רָ֔ב 23:לְמַשְׂא֥וֹת 24:אוֹתָ֖הּ 25:מִשָּׁרָשֶֽׁיהָ׃
+EN: So you are to#0 tell them that#0 this is what the Lord GOD says:  ‘Will#0 it#0 flourish? Will#1 it#1 not#0 be uprooted and stripped of its#0 fruit so that#1 it#2 shrivels? All its#1 foliage will#0 wither! It will#1 not#1 take a strong arm or many people to#1 pull it#3 up by its#2 roots.
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 5 = Will#0 it flourish
+g 13 = so that it shrivels
+g 14 = All
+g 17 = will#0 wither
+g 25 = by its roots
+g 0 = you are to tell
+g 1 = this is what
+g 6 = not#0
+g 8 9 = Will#1 it + be uprooted
+g 10 = and
+g 11 = its#0 fruit
+g 12 = stripped of
+g 15 = foliage
+g 16 = its#1
+g 18 = not#1
+g 19 = a + arm
+g 20 = strong
+g 21 = or + people
+g 22 = many
+g 23 = to#1 pull + up
+g 24 = it#3
+s 7 = Direct-object marker without a separate English word.
+t So = English supplies the transition into the command.
+t them that = English supplies the addressee and complement marker.
+t It will = English makes the instrumental clause an impersonal finite clause.
+t take = English adds this impersonal predicate.
+
+@ 17:10
+HE: וְהִנֵּ֥ה שְׁתוּלָ֖ה הֲתִצְלָ֑ח הֲלוֹא֩ כְגַ֨עַת בָּ֜הּ ר֤וּחַ הַקָּדִים֙ תִּיבַ֣שׁ יָבֹ֔שׁ עַל־עֲרֻגֹ֥ת צִמְחָ֖הּ תִּיבָֽשׁ׃
+TOK: 0:וְהִנֵּ֥ה 1:שְׁתוּלָ֖ה 2:הֲתִצְלָ֑ח 3:הֲלוֹא֩ 4:כְגַ֨עַת 5:בָּ֜הּ 6:ר֤וּחַ 7:הַקָּדִים֙ 8:תִּיבַ֣שׁ 9:יָבֹ֔שׁ 10:עַל־ 11:עֲרֻגֹ֥ת 12:צִמְחָ֖הּ 13:תִּיבָֽשׁ׃
+EN: Even if it#0 is transplanted, will#0 it#1 flourish? Will it#2 not completely wither#0 when the#0 east wind strikes? It will#1 wither#1 on the#1 bed where it#3 sprouted.’”
+g 2 = will#0 it flourish
+g 3 = Will it not
+g 6 = wind
+g 8 9 = completely wither
+g 10 = on
+g 11 = the#1 bed
+g 12 = where it sprouted
+g 13 = It will wither
+g 0 = Even if
+g 1 = it#0 is transplanted
+g 4 = when + strikes
+g 7 = the#0 east
+s 5 = The struck vine is implicit in the intransitive English strikes.
+
+@ 17:11
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 17:12
+HE: אֱמָר־נָא֙ לְבֵ֣ית הַמֶּ֔רִי הֲלֹ֥א יְדַעְתֶּ֖ם מָה־אֵ֑לֶּה אֱמֹ֗ר הִנֵּה־בָ֨א מֶֽלֶךְ־בָּבֶ֤ל יְרוּשָׁלִַ֙ם֙ וַיִּקַּ֤ח אֶת־מַלְכָּהּ֙ וְאֶת־שָׂרֶ֔יהָ וַיָּבֵ֥א אוֹתָ֛ם אֵלָ֖יו בָּבֶֽלָה׃
+TOK: 0:אֱמָר־ 1:נָא֙ 2:לְבֵ֣ית 3:הַמֶּ֔רִי 4:הֲלֹ֥א 5:יְדַעְתֶּ֖ם 6:מָה־ 7:אֵ֑לֶּה 8:אֱמֹ֗ר 9:הִנֵּה־ 10:בָ֨א 11:מֶֽלֶךְ־ 12:בָּבֶ֤ל 13:יְרוּשָׁלִַ֙ם֙ 14:וַיִּקַּ֤ח 15:אֶת־ 16:מַלְכָּהּ֙ 17:וְאֶת־ 18:שָׂרֶ֔יהָ 19:וַיָּבֵ֥א 20:אוֹתָ֛ם 21:אֵלָ֖יו 22:בָּבֶֽלָה׃
+EN: “Now say to#0 this rebellious house: ‘Do you not know what these things mean?’  Tell them#0, ‘Behold, the king#0 of Babylon#0 came to#1 Jerusalem, carried off its king#1 and#0 officials, and#1 brought them#1 back with him to#2 Babylon#1.
+g 1 = Now
+g 4 = Do you not
+g 5 = know
+g 6 = what
+g 8 = Tell
+g 9 = Behold
+g 11 = the king
+g 12 = of Babylon
+g 14 = carried off
+g 16 = its king
+g 17 = and#0
+g 18 = officials
+g 21 = with him
+g 22 = to#2 Babylon
+g 0 = say
+g 2 = to#0 + house
+g 3 = rebellious
+g 7 = these things
+g 10 = came to
+g 13 = Jerusalem
+g 19 = and#1 brought + back
+g 20 = them#1
+s 15 = Direct-object marker without a separate English word.
+t this = English supplies a demonstrative before rebellious house.
+t mean = English supplies the predicate in what these things mean.
+t them#0 = English makes the address after Tell explicit.
+
+@ 17:13
+HE: וַיִּקַּח֙ מִזֶּ֣רַע הַמְּלוּכָ֔ה וַיִּכְרֹ֥ת אִתּ֖וֹ בְּרִ֑ית וַיָּבֵ֤א אֹתוֹ֙ בְּאָלָ֔ה וְאֶת־אֵילֵ֥י הָאָ֖רֶץ לָקָֽח׃
+TOK: 0:וַיִּקַּח֙ 1:מִזֶּ֣רַע 2:הַמְּלוּכָ֔ה 3:וַיִּכְרֹ֥ת 4:אִתּ֖וֹ 5:בְּרִ֑ית 6:וַיָּבֵ֤א 7:אֹתוֹ֙ 8:בְּאָלָ֔ה 9:וְאֶת־ 10:אֵילֵ֥י 11:הָאָ֖רֶץ 12:לָקָֽח׃
+EN: He took a#0 member of#0 the#0 royal family and made a#1 covenant with him#0, putting him#1 under oath. Then he carried away the#1 leading men of#1 the#2 land,
+g 0 = He took
+g 3 = and made
+g 4 = with him
+g 5 = a#1 covenant
+g 6 = putting
+g 7 = him#1
+g 8 = under oath
+g 10 = the#1 leading men
+g 11 = of#1 the land
+g 12 = Then he carried away
+g 1 = a#0 member of the + family
+g 2 = royal
+s 9 = Its connective is implicit at the transition to the final sentence, with no separate object-marker word.
+
+@ 17:14
+HE: לִֽהְיוֹת֙ מַמְלָכָ֣ה שְׁפָלָ֔ה לְבִלְתִּ֖י הִתְנַשֵּׂ֑א לִשְׁמֹ֥ר אֶת־בְּרִית֖וֹ לְעָמְדָֽהּ׃
+TOK: 0:לִֽהְיוֹת֙ 1:מַמְלָכָ֣ה 2:שְׁפָלָ֔ה 3:לְבִלְתִּ֖י 4:הִתְנַשֵּׂ֑א 5:לִשְׁמֹ֥ר 6:אֶת־ 7:בְּרִית֖וֹ 8:לְעָמְדָֽהּ׃
+EN: so that the kingdom would be brought low, unable to lift itself up, surviving only by keeping his covenant.
+g 2 = brought low
+g 3 = unable
+g 4 = to lift itself up
+g 5 = by keeping
+g 7 = his covenant
+g 8 = surviving
+g 0 = so that + would be
+g 1 = the kingdom
+s 6 = Direct-object marker without a separate English word.
+t only = BSB explicitly makes covenant observance the condition of survival.
+
+@ 17:15
+HE: וַיִּמְרָד־בּ֗וֹ לִשְׁלֹ֤חַ מַלְאָכָיו֙ מִצְרַ֔יִם לָֽתֶת־ל֥וֹ סוּסִ֖ים וְעַם־רָ֑ב הֲיִצְלָ֤ח הֲיִמָּלֵט֙ הָעֹשֵׂ֣ה אֵ֔לֶּה וְהֵפֵ֥ר בְּרִ֖ית וְנִמְלָֽט׃
+TOK: 0:וַיִּמְרָד־ 1:בּ֗וֹ 2:לִשְׁלֹ֤חַ 3:מַלְאָכָיו֙ 4:מִצְרַ֔יִם 5:לָֽתֶת־ 6:ל֥וֹ 7:סוּסִ֖ים 8:וְעַם־ 9:רָ֑ב 10:הֲיִצְלָ֤ח 11:הֲיִמָּלֵט֙ 12:הָעֹשֵׂ֣ה 13:אֵ֔לֶּה 14:וְהֵפֵ֥ר 15:בְּרִ֖ית 16:וְנִמְלָֽט׃
+EN: But this king rebelled against Babylon by sending his envoys to#0 Egypt to#1 ask for horses and#0 a#0 large army. Will#0 he#0 flourish? Will#1 the one who does such things escape#0? Can he#1 break a#1 covenant and#1 yet escape#1?’
+g 1 = against Babylon
+g 2 = by sending
+g 3 = his envoys
+g 4 = to#0 Egypt
+g 5 = to#1 ask for
+g 7 = horses
+g 8 = and#0 + army
+g 9 = a#0 large
+g 10 = Will#0 he flourish
+g 14 = Can he break
+g 15 = a#1 covenant
+g 16 = and#1 yet escape
+g 0 = But + rebelled
+g 11 = Will#1 + escape#0
+g 12 = the one who does
+g 13 = such things
+s 6 = The benefit to the king is implicit in the English request.
+t this king = BSB supplies the specific identification of the subject.
+
+@ 17:16
+HE: חַי־אָ֗נִי נְאֻם֮ אֲדֹנָ֣י יְהוִה֒ אִם־לֹ֗א בִּמְקוֹם֙ הַמֶּ֙לֶךְ֙ הַמַּמְלִ֣יךְ אֹת֔וֹ אֲשֶׁ֤ר בָּזָה֙ אֶת־אָ֣לָת֔וֹ וַאֲשֶׁ֥ר הֵפֵ֖ר אֶת־בְּרִית֑וֹ אִתּ֥וֹ בְתוֹךְ־בָּבֶ֖ל יָמֽוּת׃
+TOK: 0:חַי־ 1:אָ֗נִי 2:נְאֻם֮ 3:אֲדֹנָ֣י 4:יְהוִה֒ 5:אִם־ 6:לֹ֗א 7:בִּמְקוֹם֙ 8:הַמֶּ֙לֶךְ֙ 9:הַמַּמְלִ֣יךְ 10:אֹת֔וֹ 11:אֲשֶׁ֤ר 12:בָּזָה֙ 13:אֶת־ 14:אָ֣לָת֔וֹ 15:וַאֲשֶׁ֥ר 16:הֵפֵ֖ר 17:אֶת־ 18:בְּרִית֑וֹ 19:אִתּ֥וֹ 20:בְתוֹךְ־ 21:בָּבֶ֖ל 22:יָמֽוּת׃
+EN: ‘As surely as I live,’ declares the#0 Lord GOD, ‘he#0 will die in#0 Babylon, in#1 the#1 land of the#2 king who enthroned him, whose#0 oath he#1 despised and whose#1 covenant he#2 broke.
+g 1 = I
+g 2 = declares
+g 3 = the#0 Lord
+g 4 = GOD
+g 7 = in#1 the land
+g 8 = of the king
+g 12 = he#1 despised
+g 16 = he#2 broke
+g 20 = in#0
+g 21 = Babylon
+g 22 = he#0 will die
+g 0 = As surely as + live
+g 9 = who enthroned
+g 10 = him
+g 14 = whose#0 oath
+g 15 = and
+g 18 = whose#1 covenant
+s 5 6 = The oath's conditional polarity is implicit in the affirmative English statement.
+s 11 = The relative is absorbed into the possessive whose.
+s 13 17 = Direct-object markers without separate English words.
+s 19 = The covenant partner is understood from whose covenant.
+
+@ 17:17
+HE: וְלֹא֩ בְחַ֨יִל גָּד֜וֹל וּבְקָהָ֣ל רָ֗ב יַעֲשֶׂ֨ה אוֹת֤וֹ פַרְעֹה֙ בַּמִּלְחָמָ֔ה בִּשְׁפֹּ֥ךְ סֹלְלָ֖ה וּבִבְנ֣וֹת דָּיֵ֑ק לְהַכְרִ֖ית נְפָשׁ֥וֹת רַבּֽוֹת׃
+TOK: 0:וְלֹא֩ 1:בְחַ֨יִל 2:גָּד֜וֹל 3:וּבְקָהָ֣ל 4:רָ֗ב 5:יַעֲשֶׂ֨ה 6:אוֹת֤וֹ 7:פַרְעֹה֙ 8:בַּמִּלְחָמָ֔ה 9:בִּשְׁפֹּ֥ךְ 10:סֹלְלָ֖ה 11:וּבִבְנ֣וֹת 12:דָּיֵ֑ק 13:לְהַכְרִ֖ית 14:נְפָשׁ֥וֹת 15:רַבּֽוֹת׃
+EN: Pharaoh with his mighty army and#0 vast horde will not help him in battle, when ramps are built and#1 siege walls constructed to destroy many lives.
+g 1 = with + army
+g 2 = mighty
+g 3 = and#0 + horde
+g 4 = vast
+g 6 = him
+g 7 = Pharaoh
+g 8 = in battle
+g 11 = and#1 + constructed
+g 12 = siege walls
+g 13 = to destroy
+g 14 = lives
+g 15 = many
+g 0 = not
+g 5 = will + help
+g 9 = when + are built
+g 10 = ramps
+t his = The noun for army has no overt possessor.
+
+@ 17:18
+HE: וּבָזָ֥ה אָלָ֖ה לְהָפֵ֣ר בְּרִ֑ית וְהִנֵּ֨ה נָתַ֥ן יָד֛וֹ וְכָל־אֵ֥לֶּה עָשָׂ֖ה לֹ֥א יִמָּלֵֽט׃
+TOK: 0:וּבָזָ֥ה 1:אָלָ֖ה 2:לְהָפֵ֣ר 3:בְּרִ֑ית 4:וְהִנֵּ֨ה 5:נָתַ֥ן 6:יָד֛וֹ 7:וְכָל־ 8:אֵ֥לֶּה 9:עָשָׂ֖ה 10:לֹ֥א 11:יִמָּלֵֽט׃
+EN: He despised the#0 oath by breaking the#1 covenant. Seeing that he#0 gave his hand in pledge yet did all these things, he#1 will not escape!’
+g 0 = He despised
+g 1 = the#0 oath
+g 2 = by breaking
+g 3 = the#1 covenant
+g 4 = Seeing that
+g 5 = he#0 gave
+g 6 = his hand in pledge
+g 8 = these things
+g 7 = yet + all
+g 9 = did
+g 10 = not
+g 11 = he#1 will + escape
+
+@ 17:19
+HE: לָכֵ֞ן כֹּה־אָמַ֨ר אֲדֹנָ֣י יְהוִה֮ חַי־אָנִי֒ אִם־לֹ֗א אָֽלָתִי֙ אֲשֶׁ֣ר בָּזָ֔ה וּבְרִיתִ֖י אֲשֶׁ֣ר הֵפִ֑יר וּנְתַתִּ֖יו בְּרֹאשֽׁוֹ׃
+TOK: 0:לָכֵ֞ן 1:כֹּה־ 2:אָמַ֨ר 3:אֲדֹנָ֣י 4:יְהוִה֮ 5:חַי־ 6:אָנִי֒ 7:אִם־ 8:לֹ֗א 9:אָֽלָתִי֙ 10:אֲשֶׁ֣ר 11:בָּזָ֔ה 12:וּבְרִיתִ֖י 13:אֲשֶׁ֣ר 14:הֵפִ֑יר 15:וּנְתַתִּ֖יו 16:בְּרֹאשֽׁוֹ׃
+EN: Therefore this is what the Lord GOD says: ‘As surely as I#0 live, I#1 will bring down upon his head My#0 oath that#0 he#0 despised and My#1 covenant that#1 he#1 broke.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 9 = My#0 oath
+g 10 = that#0
+g 11 = he#0 despised
+g 12 = and My covenant
+g 13 = that#1
+g 14 = he#1 broke
+g 15 = I#1 will bring down
+g 16 = upon his head
+g 5 = As surely as + live
+g 6 = I#0
+s 7 8 = The oath's conditional polarity is implicit in the affirmative English promise.
+
+@ 17:20
+HE: וּפָרַשְׂתִּ֤י עָלָיו֙ רִשְׁתִּ֔י וְנִתְפַּ֖שׂ בִּמְצֽוּדָתִ֑י וַהֲבִיאוֹתִ֣יהוּ בָבֶ֗לָה וְנִשְׁפַּטְתִּ֤י אִתּוֹ֙ שָׁ֔ם מַעֲל֖וֹ אֲשֶׁ֥ר מָֽעַל־בִּֽי׃
+TOK: 0:וּפָרַשְׂתִּ֤י 1:עָלָיו֙ 2:רִשְׁתִּ֔י 3:וְנִתְפַּ֖שׂ 4:בִּמְצֽוּדָתִ֑י 5:וַהֲבִיאוֹתִ֣יהוּ 6:בָבֶ֗לָה 7:וְנִשְׁפַּטְתִּ֤י 8:אִתּוֹ֙ 9:שָׁ֔ם 10:מַעֲל֖וֹ 11:אֲשֶׁ֥ר 12:מָֽעַל־ 13:בִּֽי׃
+EN: I#0 will#0 spread My#0 net over him#0 and#0 catch him#1 in My#1 snare. I#1 will#1 bring him#2 to Babylon and#1 execute judgment upon him#3 there for the treason he committed against Me.
+g 0 = I#0 will spread
+g 1 = over him
+g 2 = My#0 net
+g 3 = and#0 catch him
+g 4 = in My snare
+g 5 = I#1 will bring him
+g 6 = to Babylon
+g 7 = and#1 execute judgment
+g 8 = upon him
+g 9 = there
+g 13 = against Me
+g 10 = for the treason
+g 12 = he committed
+s 11 = English contact relative omits its pronoun.
+
+@ 17:21
+HE: וְאֵ֨ת כָּל־מברחו בְּכָל־אֲגַפָּיו֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וְהַנִּשְׁאָרִ֖ים לְכָל־ר֣וּחַ יִפָּרֵ֑שׂוּ וִידַעְתֶּ֕ם כִּ֛י אֲנִ֥י יְהוָ֖ה דִּבַּֽרְתִּי׃
+TOK: 0:וְאֵ֨ת 1:כָּל־ 2:מברחו 3:בְּכָל־ 4:אֲגַפָּיו֙ 5:בַּחֶ֣רֶב 6:יִפֹּ֔לוּ 7:וְהַנִּשְׁאָרִ֖ים 8:לְכָל־ 9:ר֣וּחַ 10:יִפָּרֵ֑שׂוּ 11:וִידַעְתֶּ֕ם 12:כִּ֛י 13:אֲנִ֥י 14:יְהוָ֖ה 15:דִּבַּֽרְתִּי׃
+EN: All his choice troops will#0 fall by the#0 sword, and those who survive will#1 be scattered to every wind. Then you will#2 know that I, the#1 LORD, have spoken.’
+g 1 = All
+g 5 = by the sword
+g 6 = will#0 fall
+g 7 = and those who survive
+g 8 = to every
+g 9 = wind
+g 10 = will#1 be scattered
+g 11 = Then you will know
+g 12 = that
+g 13 = I
+g 14 = the#1 LORD
+g 15 = have spoken
+g 4 = his + troops
+s 2 = The installed fleeing-troops reading differs from BSB's choice.
+s 0 = The initial conjunction and case marker are implicit in the English sentence opening.
+s 3 = The separate all in every unit is implicit after BSB prints the first all.
+t choice = BSB cites other Hebrew manuscripts. The displayed qere reads fleeing troops.
+
+@ 17:22
+HE: כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וְלָקַ֣חְתִּי אָ֗נִי מִצַּמֶּ֧רֶת הָאֶ֛רֶז הָרָמָ֖ה וְנָתָ֑תִּי מֵרֹ֤אשׁ יֹֽנְקוֹתָיו֙ רַ֣ךְ אֶקְטֹ֔ף וְשָׁתַ֣לְתִּי אָ֔נִי עַ֥ל הַר־גָּבֹ֖הַ וְתָלֽוּל׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:וְלָקַ֣חְתִּי 5:אָ֗נִי 6:מִצַּמֶּ֧רֶת 7:הָאֶ֛רֶז 8:הָרָמָ֖ה 9:וְנָתָ֑תִּי 10:מֵרֹ֤אשׁ 11:יֹֽנְקוֹתָיו֙ 12:רַ֣ךְ 13:אֶקְטֹ֔ף 14:וְשָׁתַ֣לְתִּי 15:אָ֔נִי 16:עַ֥ל 17:הַר־ 18:גָּבֹ֖הַ 19:וְתָלֽוּל׃
+EN: This is what the#0 Lord GOD says:  ‘I#0 will#0 take a#0 shoot from#0 the#1 lofty#0 top of the#2 cedar, and#0 I#1 will#1 set it#0 out. I#2 will#2 pluck a#1 tender sprig from#1 its topmost shoots, and#1 I#3 will#3 plant it#1 on a#2 high and#2 lofty#1 mountain.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 5 = I#0
+g 7 = of the cedar
+g 9 = and#0 I will set + out
+g 10 = from#1 + topmost
+g 11 = its + shoots
+g 12 = a#1 tender sprig
+g 13 = I#2 will pluck
+g 14 = and#1 + will#3 plant it
+g 15 = I#3
+g 16 = on
+g 19 = and#2 lofty
+g 4 = will#0 take
+g 6 = from#0 the + top
+g 8 = lofty#0
+g 17 = a#2 + mountain
+g 18 = high
+t a#0 shoot = BSB supplies the object of the first take.
+t it#0 = BSB supplies the object of setting out.
+
+@ 17:23
+HE: בְּהַ֨ר מְר֤וֹם יִשְׂרָאֵל֙ אֶשְׁתֳּלֶ֔נּוּ וְנָשָׂ֤א עָנָף֙ וְעָ֣שָׂה פֶ֔רִי וְהָיָ֖ה לְאֶ֣רֶז אַדִּ֑יר וְשָׁכְנ֣וּ תַחְתָּ֗יו כֹּ֚ל צִפּ֣וֹר כָּל־כָּנָ֔ף בְּצֵ֥ל דָּלִיּוֹתָ֖יו תִּשְׁכֹּֽנָּה׃
+TOK: 0:בְּהַ֨ר 1:מְר֤וֹם 2:יִשְׂרָאֵל֙ 3:אֶשְׁתֳּלֶ֔נּוּ 4:וְנָשָׂ֤א 5:עָנָף֙ 6:וְעָ֣שָׂה 7:פֶ֔רִי 8:וְהָיָ֖ה 9:לְאֶ֣רֶז 10:אַדִּ֑יר 11:וְשָׁכְנ֣וּ 12:תַחְתָּ֗יו 13:כֹּ֚ל 14:צִפּ֣וֹר 15:כָּל־ 16:כָּנָ֔ף 17:בְּצֵ֥ל 18:דָּלִיּוֹתָ֖יו 19:תִּשְׁכֹּֽנָּה׃
+EN: I will#0 plant it#0 on the#0 mountain heights of#0 Israel so that it#1 will#1 bear branches#0; it#2 will#2 yield fruit and become a majestic cedar. Birds of#1 every kind will#3 nest under it#3, taking shelter in the#1 shade of#2 its branches#1.
+g 0 = on the mountain
+g 1 = heights
+g 2 = of#0 Israel
+g 3 = I will plant it
+g 4 = so that it will bear
+g 5 = branches#0
+g 6 = it#2 will yield
+g 7 = fruit
+g 8 = and become
+g 11 = will#3 nest
+g 12 = under it
+g 14 = Birds
+g 15 = of#1 every
+g 16 = kind
+g 17 = in the shade
+g 18 = of#2 its branches
+g 19 = taking shelter
+g 9 = a + cedar
+g 10 = majestic
+s 13 = The first all attached to birds is implicit under the second every in BSB.
+
+@ 17:24
+HE: וְֽיָדְע֞וּ כָּל־עֲצֵ֣י הַשָּׂדֶ֗ה כִּ֣י אֲנִ֤י יְהוָה֙ הִשְׁפַּ֣לְתִּי׀ עֵ֣ץ גָּבֹ֗הַ הִגְבַּ֙הְתִּי֙ עֵ֣ץ שָׁפָ֔ל הוֹבַ֙שְׁתִּי֙ עֵ֣ץ לָ֔ח וְהִפְרַ֖חְתִּי עֵ֣ץ יָבֵ֑שׁ אֲנִ֥י יְהוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי׃
+TOK: 0:וְֽיָדְע֞וּ 1:כָּל־ 2:עֲצֵ֣י 3:הַשָּׂדֶ֗ה 4:כִּ֣י 5:אֲנִ֤י 6:יְהוָה֙ 7:הִשְׁפַּ֣לְתִּי׀ 8:עֵ֣ץ 9:גָּבֹ֗הַ 10:הִגְבַּ֙הְתִּי֙ 11:עֵ֣ץ 12:שָׁפָ֔ל 13:הוֹבַ֙שְׁתִּי֙ 14:עֵ֣ץ 15:לָ֔ח 16:וְהִפְרַ֖חְתִּי 17:עֵ֣ץ 18:יָבֵ֑שׁ 19:אֲנִ֥י 20:יְהוָ֖ה 21:דִּבַּ֥רְתִּי 22:וְעָשִֽׂיתִי׃
+EN: Then all the#0 trees of the#1 field will know that I#0 am the#2 LORD#0. I#1 bring the#3 tall#0 tree#0 down and#0 make#0 the#4 low tree#1 tall#1. I#2 dry up the#5 green tree#2 and#1 make#1 the#6 withered tree#3 flourish. I#3, the#7 LORD#1, have#0 spoken, and#2 I#4 have#1 done it.’”
+g 0 = Then + will know
+g 1 = all
+g 2 = the#0 trees
+g 3 = of the field
+g 4 = that
+g 5 = I#0
+g 13 = I#2 dry up
+g 19 = I#3
+g 20 = the#7 LORD
+g 21 = have#0 spoken
+g 22 = and#2 I have done
+g 6 = the#2 LORD
+g 7 = I#1 bring + down
+g 8 = the#3 + tree#0
+g 9 = tall#0
+g 10 = make#0 + tall#1
+g 11 = the#4 + tree#1
+g 12 = low
+g 14 = the#5 + tree#2
+g 15 = green
+g 16 = and#1 make + flourish
+g 17 = the#6 + tree#3
+g 18 = withered
+t am = English copula supplied in the source identification.
+t and#0 = English marks the contrast between the first two tree actions.
+t it = BSB supplies the object of the last do.

@@ -1,0 +1,629 @@
+# Old Testament BSB review: Numbers 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 5:2
+HE: צַ֚ו אֶת־בְּנֵ֣י יִשְׂרָאֵ֔ל וִֽישַׁלְּחוּ֙ מִן־הַֽמַּחֲנֶ֔ה כָּל־צָר֖וּעַ וְכָל־זָ֑ב וְכֹ֖ל טָמֵ֥א לָנָֽפֶשׁ׃
+TOK: 0:צַ֚ו 1:אֶת־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וִֽישַׁלְּחוּ֙ 5:מִן־ 6:הַֽמַּחֲנֶ֔ה 7:כָּל־ 8:צָר֖וּעַ 9:וְכָל־ 10:זָ֑ב 11:וְכֹ֖ל 12:טָמֵ֥א 13:לָנָֽפֶשׁ׃
+EN: “Command the#0 Israelites to send away from the#1 camp anyone#0 with a#0 skin disease, anyone#1 who#0 has a#1 bodily discharge, and anyone#2 who#1 is defiled by a#2 dead body.
+g 0 = Command
+g 2 3 = the#0 Israelites
+g 4 = to send away
+g 5 = from
+g 6 = the#1 camp
+g 7 = anyone#0
+g 8 = with a skin disease
+g 9 = anyone#1
+g 10 = who#0 has a bodily discharge
+g 11 = and anyone
+g 12 = who#1 + defiled
+g 13 = by a dead body
+s 1 = The object marker has no English counterpart.
+t is = Supplied copula in the description of the final person.
+
+@ 5:3
+HE: מִזָּכָ֤ר עַד־נְקֵבָה֙ תְּשַׁלֵּ֔חוּ אֶל־מִח֥וּץ לַֽמַּחֲנֶ֖ה תְּשַׁלְּח֑וּם וְלֹ֤א יְטַמְּאוּ֙ אֶת־מַ֣חֲנֵיהֶ֔ם אֲשֶׁ֥ר אֲנִ֖י שֹׁכֵ֥ן בְּתוֹכָֽם׃
+TOK: 0:מִזָּכָ֤ר 1:עַד־ 2:נְקֵבָה֙ 3:תְּשַׁלֵּ֔חוּ 4:אֶל־ 5:מִח֥וּץ 6:לַֽמַּחֲנֶ֖ה 7:תְּשַׁלְּח֑וּם 8:וְלֹ֤א 9:יְטַמְּאוּ֙ 10:אֶת־ 11:מַ֣חֲנֵיהֶ֔ם 12:אֲשֶׁ֥ר 13:אֲנִ֖י 14:שֹׁכֵ֥ן 15:בְּתוֹכָֽם׃
+EN: You must send#0 away male and female alike; send#1 them#0 outside the camp#0 so they will not defile their camp#1, where I dwell among them#1.”
+g 0 = male
+g 1 = and
+g 2 = female alike
+g 3 = You must send away
+g 5 = outside
+g 6 = the camp
+g 7 = send#1 them
+g 8 = so + not
+g 9 = they will + defile
+g 11 = their camp
+g 12 = where
+g 13 = I
+g 14 = dwell
+g 15 = among them
+s 4 = The direction “to outside” is expressed by “outside”.
+s 10 = The object marker has no English counterpart.
+
+@ 5:4
+HE: וַיַּֽעֲשׂוּ־כֵן֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיְשַׁלְּח֣וּ אוֹתָ֔ם אֶל־מִח֖וּץ לַֽמַּחֲנֶ֑ה כַּאֲשֶׁ֨ר דִּבֶּ֤ר יְהוָה֙ אֶל־מֹשֶׁ֔ה כֵּ֥ן עָשׂ֖וּ בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּֽעֲשׂוּ־ 1:כֵן֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וַיְשַׁלְּח֣וּ 5:אוֹתָ֔ם 6:אֶל־ 7:מִח֖וּץ 8:לַֽמַּחֲנֶ֑ה 9:כַּאֲשֶׁ֨ר 10:דִּבֶּ֤ר 11:יְהוָה֙ 12:אֶל־ 13:מֹשֶׁ֔ה 14:כֵּ֥ן 15:עָשׂ֖וּ 16:בְּנֵ֥י 17:יִשְׂרָאֵֽל׃
+EN: So the#0 Israelites did#0 this, sending such people outside the#1 camp. They did#1 just as the#2 LORD had instructed Moses.
+g 0 = So + did#0
+g 1 = this
+g 2 3 = the#0 Israelites
+g 4 = sending
+g 5 = such people
+g 6 7 = outside
+g 8 = the#1 camp
+g 9 = just as
+g 10 = had instructed
+g 11 = the#2 LORD
+g 13 = Moses
+g 15 = did#1
+g 16 17 = They
+s 12 = The direction is implicit in the transitive verb “instructed”.
+s 14 = Reiterated “so” is implicit in “just as”.
+
+@ 5:5
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 5:6
+HE: דַּבֵּר֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ אִ֣ישׁ אֽוֹ־אִשָּׁ֗ה כִּ֤י יַעֲשׂוּ֙ מִכָּל־חַטֹּ֣את הָֽאָדָ֔ם לִמְעֹ֥ל מַ֖עַל בַּיהוָ֑ה וְאָֽשְׁמָ֖ה הַנֶּ֥פֶשׁ הַהִֽוא׃
+TOK: 0:דַּבֵּר֮ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵל֒ 4:אִ֣ישׁ 5:אֽוֹ־ 6:אִשָּׁ֗ה 7:כִּ֤י 8:יַעֲשׂוּ֙ 9:מִכָּל־ 10:חַטֹּ֣את 11:הָֽאָדָ֔ם 12:לִמְעֹ֥ל 13:מַ֖עַל 14:בַּיהוָ֑ה 15:וְאָֽשְׁמָ֖ה 16:הַנֶּ֥פֶשׁ 17:הַהִֽוא׃
+EN: “Tell the#0 Israelites that#0 when a man or woman acts unfaithfully against#0 the#1 LORD by committing any sin against#1 another, that#1 person is guilty
+g 0 = Tell
+g 2 3 = the#0 Israelites
+g 4 = a man
+g 5 = or
+g 6 = woman
+g 7 = when
+g 8 = by committing
+g 9 = any
+g 10 = sin
+g 11 = against#1 another
+g 12 = acts
+g 13 = unfaithfully
+g 14 = against#0 the LORD
+g 15 = is guilty
+g 16 = person
+g 17 = that#1
+s 1 = The direction is implicit in the transitive verb “tell”.
+t that#0 = Supplied conjunction introducing the instruction.
+
+@ 5:7
+HE: וְהִתְוַדּ֗וּ אֶֽת־חַטָּאתָם֮ אֲשֶׁ֣ר עָשׂוּ֒ וְהֵשִׁ֤יב אֶת־אֲשָׁמוֹ֙ בְּרֹאשׁ֔וֹ וַחֲמִישִׁת֖וֹ יֹסֵ֣ף עָלָ֑יו וְנָתַ֕ן לַאֲשֶׁ֖ר אָשַׁ֥ם לֽוֹ׃
+TOK: 0:וְהִתְוַדּ֗וּ 1:אֶֽת־ 2:חַטָּאתָם֮ 3:אֲשֶׁ֣ר 4:עָשׂוּ֒ 5:וְהֵשִׁ֤יב 6:אֶת־ 7:אֲשָׁמוֹ֙ 8:בְּרֹאשׁ֔וֹ 9:וַחֲמִישִׁת֖וֹ 10:יֹסֵ֣ף 11:עָלָ֑יו 12:וְנָתַ֕ן 13:לַאֲשֶׁ֖ר 14:אָשַׁ֥ם 15:לֽוֹ׃
+EN: and#0 must#0 confess the#0 sin he#0 has#0 committed. He must#1 make full restitution, add a fifth to#0 its value, and#1 give all this to#1 the#1 one he#1 has#1 wronged.
+g 0 = and#0 must confess
+g 2 = the#0 sin
+g 4 = he#0 has committed
+g 5 = He must make
+g 7 = restitution
+g 8 = full
+g 9 = a fifth
+g 10 = add
+g 11 = to#0 its value
+g 12 = and#1 give
+g 13 = to#1 the one
+g 14 = he#1 has wronged
+s 1 6 = The object markers have no English counterpart.
+s 3 = The relative is implicit in “the sin he has committed”.
+s 15 = The complement is implicit in the transitive verb “wronged”.
+t all this = Supplied object of the verb “give”.
+
+@ 5:8
+HE: וְאִם־אֵ֨ין לָאִ֜ישׁ גֹּאֵ֗ל לְהָשִׁ֤יב הָאָשָׁם֙ אֵלָ֔יו הָאָשָׁ֛ם הַמּוּשָׁ֥ב לַיהוָ֖ה לַכֹּהֵ֑ן מִלְּבַ֗ד אֵ֚יל הַכִּפֻּרִ֔ים אֲשֶׁ֥ר יְכַפֶּר־בּ֖וֹ עָלָֽיו׃
+TOK: 0:וְאִם־ 1:אֵ֨ין 2:לָאִ֜ישׁ 3:גֹּאֵ֗ל 4:לְהָשִׁ֤יב 5:הָאָשָׁם֙ 6:אֵלָ֔יו 7:הָאָשָׁ֛ם 8:הַמּוּשָׁ֥ב 9:לַיהוָ֖ה 10:לַכֹּהֵ֑ן 11:מִלְּבַ֗ד 12:אֵ֚יל 13:הַכִּפֻּרִ֔ים 14:אֲשֶׁ֥ר 15:יְכַפֶּר־ 16:בּ֖וֹ 17:עָלָֽיו׃
+EN: But if the#0 man has no relative to#0 whom restitution#0 can be#0 made#0 for#0 the#1 wrong, the#2 restitution#1 belongs to#1 the#3 LORD and must be#1 given to#2 the#4 priest along with the#5 ram of atonement#0, by which the#6 atonement#1 is made#1 for#1 him.
+g 0 = But if
+g 1 = has no
+g 2 = the#0 man
+g 3 = relative
+g 4 = restitution#0 can be made + for#0
+g 5 = the#1 wrong
+g 6 = to#0 whom
+g 7 8 = the#2 restitution
+g 9 = to#1 the LORD
+g 10 = to#2 the priest
+g 11 = along with
+g 12 = the#5 ram
+g 13 = of atonement
+g 14 = which
+g 15 = the#6 atonement is made
+g 16 = by
+g 17 = for#1 him
+t belongs = Supplied verb expressing the lamed possession phrase.
+t and must be given = Supplied connective and verb specifying the transfer to the priest.
+
+@ 5:9
+HE: וְכָל־תְּרוּמָ֞ה לְכָל־קָדְשֵׁ֧י בְנֵי־יִשְׂרָאֵ֛ל אֲשֶׁר־יַקְרִ֥יבוּ לַכֹּהֵ֖ן ל֥וֹ יִהְיֶֽה׃
+TOK: 0:וְכָל־ 1:תְּרוּמָ֞ה 2:לְכָל־ 3:קָדְשֵׁ֧י 4:בְנֵי־ 5:יִשְׂרָאֵ֛ל 6:אֲשֶׁר־ 7:יַקְרִ֥יבוּ 8:לַכֹּהֵ֖ן 9:ל֥וֹ 10:יִהְיֶֽה׃
+EN: Every sacred contribution the#0 Israelites bring to#0 the#1 priest shall belong to#1 him.
+g 0 = Every
+g 1 = contribution
+g 3 = sacred
+g 4 5 = the#0 Israelites
+g 7 = bring
+g 8 = to#0 the priest
+g 9 = to#1 him
+g 10 = shall belong
+s 2 = The repeated “every” is expressed once for sacred contributions.
+s 6 = The relative is implicit in “contribution the Israelites bring”.
+
+@ 5:10
+HE: וְאִ֥ישׁ אֶת־קֳדָשָׁ֖יו ל֣וֹ יִהְי֑וּ אִ֛ישׁ אֲשֶׁר־יִתֵּ֥ן לַכֹּהֵ֖ן ל֥וֹ יִהְיֶֽה׃
+TOK: 0:וְאִ֥ישׁ 1:אֶת־ 2:קֳדָשָׁ֖יו 3:ל֣וֹ 4:יִהְי֑וּ 5:אִ֛ישׁ 6:אֲשֶׁר־ 7:יִתֵּ֥ן 8:לַכֹּהֵ֖ן 9:ל֥וֹ 10:יִהְיֶֽה׃
+EN: Each man’s sacred gifts are his own, but whatever he gives to#0 the#0 priest#0 will belong to#1 the#1 priest#1.”
+g 0 = Each man’s
+g 2 = sacred gifts
+g 3 = his own
+g 4 = are
+g 5 = he
+g 6 = but whatever
+g 7 = gives
+g 8 = to#0 the priest
+g 9 = to#1 the priest
+g 10 = will belong
+s 1 = The object marker has no English counterpart.
+
+@ 5:11
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 5:12
+HE: דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם אִ֥ישׁ אִישׁ֙ כִּֽי־תִשְׂטֶ֣ה אִשְׁתּ֔וֹ וּמָעֲלָ֥ה ב֖וֹ מָֽעַל׃
+TOK: 0:דַּבֵּר֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְאָמַרְתָּ֖ 5:אֲלֵהֶ֑ם 6:אִ֥ישׁ 7:אִישׁ֙ 8:כִּֽי־ 9:תִשְׂטֶ֣ה 10:אִשְׁתּ֔וֹ 11:וּמָעֲלָ֥ה 12:ב֖וֹ 13:מָֽעַל׃
+EN: “Speak to#0 the Israelites and#0 tell them that if any man’s wife goes astray and#1 is unfaithful to#1 him
+g 0 = Speak
+g 1 = to#0
+g 2 3 = the Israelites
+g 4 = and#0 tell
+g 5 = them
+g 6 7 = any man’s
+g 8 = if
+g 9 = goes astray
+g 10 = wife
+g 11 = and#1 is unfaithful
+g 12 = to#1 him
+s 13 = The reiterated word for the unfaithful act is implicit in “is unfaithful”.
+t that = Supplied conjunction introducing the instruction.
+
+@ 5:13
+HE: וְשָׁכַ֨ב אִ֣ישׁ אֹתָהּ֮ שִׁכְבַת־זֶרַע֒ וְנֶעְלַם֙ מֵעֵינֵ֣י אִישָׁ֔הּ וְנִסְתְּרָ֖ה וְהִ֣יא נִטְמָ֑אָה וְעֵד֙ אֵ֣ין בָּ֔הּ וְהִ֖וא לֹ֥א נִתְפָּֽשָׂה׃
+TOK: 0:וְשָׁכַ֨ב 1:אִ֣ישׁ 2:אֹתָהּ֮ 3:שִׁכְבַת־ 4:זֶרַע֒ 5:וְנֶעְלַם֙ 6:מֵעֵינֵ֣י 7:אִישָׁ֔הּ 8:וְנִסְתְּרָ֖ה 9:וְהִ֣יא 10:נִטְמָ֑אָה 11:וְעֵד֙ 12:אֵ֣ין 13:בָּ֔הּ 14:וְהִ֖וא 15:לֹ֥א 16:נִתְפָּֽשָׂה׃
+EN: by sleeping with another man, and#0 it is#0 concealed from her#0 husband and#1 her#1 impurity is#1 undetected (since there is#2 no witness against her#2 and#2 she was not caught in the act),
+g 0 = by sleeping with
+g 1 = another man
+g 5 = and#0 it is concealed
+g 6 = from
+g 7 = her#0 husband
+g 8 = is#1 undetected
+g 9 = and#1 her
+g 10 = impurity
+g 11 = witness
+g 12 = since there is no
+g 13 = against her
+g 14 = and#2 she
+g 15 = not
+g 16 = was + caught in the act
+s 2 = The woman's object pronoun is implicit in her role in the preceding clause.
+s 3 4 = The idiomatic specification of the act is implicit in “sleeping with”.
+
+@ 5:14
+HE: וְעָבַ֨ר עָלָ֧יו רֽוּחַ־קִנְאָ֛ה וְקִנֵּ֥א אֶת־אִשְׁתּ֖וֹ וְהִ֣וא נִטְמָ֑אָה אוֹ־עָבַ֨ר עָלָ֤יו רֽוּחַ־קִנְאָה֙ וְקִנֵּ֣א אֶת־אִשְׁתּ֔וֹ וְהִ֖יא לֹ֥א נִטְמָֽאָה׃
+TOK: 0:וְעָבַ֨ר 1:עָלָ֧יו 2:רֽוּחַ־ 3:קִנְאָ֛ה 4:וְקִנֵּ֥א 5:אֶת־ 6:אִשְׁתּ֖וֹ 7:וְהִ֣וא 8:נִטְמָ֑אָה 9:אוֹ־ 10:עָבַ֨ר 11:עָלָ֤יו 12:רֽוּחַ־ 13:קִנְאָה֙ 14:וְקִנֵּ֣א 15:אֶת־ 16:אִשְׁתּ֔וֹ 17:וְהִ֖יא 18:לֹ֥א 19:נִטְמָֽאָה׃
+EN: and#0 if#0 a#0 feeling#0 of#0 jealousy#0 comes#0 over#0 her#0 husband and#1 he#0 suspects#0 his wife who has#0 defiled#0 herself#0—or if#1 a#1 feeling#1 of#1 jealousy#1 comes#1 over#1 him and#2 he#1 suspects#1 her#1 even though she has#1 not defiled#1 herself#1—
+g 0 = and#0 + comes#0
+g 1 = over#0 + husband
+g 2 = a#0 feeling
+g 3 = of#0 jealousy
+g 4 = and#1 he suspects
+g 6 = his wife
+g 7 = who
+g 8 = has#0 defiled herself
+g 9 = or if
+g 10 = comes#1
+g 11 = over#1 him
+g 12 = a#1 feeling
+g 13 = of#1 jealousy
+g 14 = and#2 he suspects
+g 16 = her#1
+g 17 = even though she
+g 18 = not
+g 19 = has#1 + defiled#1 herself
+s 5 15 = The object markers have no English counterpart.
+t if#0 = Supplied conjunction making the first condition explicit.
+t her#0 = Supplied possessive identifying the relationship of the husband.
+
+@ 5:15
+HE: וְהֵבִ֨יא הָאִ֣ישׁ אֶת־אִשְׁתּוֹ֮ אֶל־הַכֹּהֵן֒ וְהֵבִ֤יא אֶת־קָרְבָּנָהּ֙ עָלֶ֔יהָ עֲשִׂירִ֥ת הָאֵיפָ֖ה קֶ֣מַח שְׂעֹרִ֑ים לֹֽא־יִצֹ֨ק עָלָ֜יו שֶׁ֗מֶן וְלֹֽא־יִתֵּ֤ן עָלָיו֙ לְבֹנָ֔ה כִּֽי־מִנְחַ֤ת קְנָאֹת֙ ה֔וּא מִנְחַ֥ת זִכָּר֖וֹן מַזְכֶּ֥רֶת עָוֺֽן׃
+TOK: 0:וְהֵבִ֨יא 1:הָאִ֣ישׁ 2:אֶת־ 3:אִשְׁתּוֹ֮ 4:אֶל־ 5:הַכֹּהֵן֒ 6:וְהֵבִ֤יא 7:אֶת־ 8:קָרְבָּנָהּ֙ 9:עָלֶ֔יהָ 10:עֲשִׂירִ֥ת 11:הָאֵיפָ֖ה 12:קֶ֣מַח 13:שְׂעֹרִ֑ים 14:לֹֽא־ 15:יִצֹ֨ק 16:עָלָ֜יו 17:שֶׁ֗מֶן 18:וְלֹֽא־ 19:יִתֵּ֤ן 20:עָלָיו֙ 21:לְבֹנָ֔ה 22:כִּֽי־ 23:מִנְחַ֤ת 24:קְנָאֹת֙ 25:ה֔וּא 26:מִנְחַ֥ת 27:זִכָּר֖וֹן 28:מַזְכֶּ֥רֶת 29:עָוֺֽן׃
+EN: then he is#0 to#0 bring#0 his wife to#1 the priest.  He#0 must also bring#1 for#0 her an#0 offering#0 of#0 a#0 tenth of#1 an#1 ephah of#2 barley flour. He#1 is#1 not to#2 pour oil over it#0 or put frankincense on it#1, because it#2 is#2 a#1 grain offering#1 for#1 jealousy, an#2 offering#2 of#3 memorial as a#2 reminder of#4 iniquity.
+g 0 = then + is#0 to bring
+g 1 = he
+g 3 = his wife
+g 4 = to#1
+g 5 = the priest
+g 6 = He#0 must also bring
+g 8 = an#0 offering
+g 9 = for#0 her
+g 10 = of#0 a tenth
+g 11 = of#1 an ephah
+g 12 = flour
+g 13 = of#2 barley
+g 14 = not
+g 15 = He#1 is + to#2 pour
+g 16 = over it
+g 17 = oil
+g 18 = or
+g 19 = put
+g 20 = on it
+g 21 = frankincense
+g 22 = because
+g 23 = a#1 grain offering
+g 24 = for#1 jealousy
+g 25 = it#2
+g 26 = an#2 offering
+g 27 = of#3 memorial
+g 28 = as a reminder
+g 29 = of#4 iniquity
+s 2 7 = The object markers have no English counterpart.
+t is#2 = Supplied copula identifying the offering.
+
+@ 5:16
+HE: וְהִקְרִ֥יב אֹתָ֖הּ הַכֹּהֵ֑ן וְהֶֽעֱמִדָ֖הּ לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְהִקְרִ֥יב 1:אֹתָ֖הּ 2:הַכֹּהֵ֑ן 3:וְהֶֽעֱמִדָ֖הּ 4:לִפְנֵ֥י 5:יְהוָֽה׃
+EN: The priest is to bring the#0 wife forward and have her stand before the#1 LORD.
+g 0 = is to bring + forward
+g 1 = the#0 wife
+g 2 = The priest
+g 3 = and have her stand
+g 4 = before
+g 5 = the#1 LORD
+
+@ 5:17
+HE: וְלָקַ֧ח הַכֹּהֵ֛ן מַ֥יִם קְדֹשִׁ֖ים בִּכְלִי־חָ֑רֶשׂ וּמִן־הֶֽעָפָ֗ר אֲשֶׁ֤ר יִהְיֶה֙ בְּקַרְקַ֣ע הַמִּשְׁכָּ֔ן יִקַּ֥ח הַכֹּהֵ֖ן וְנָתַ֥ן אֶל־הַמָּֽיִם׃
+TOK: 0:וְלָקַ֧ח 1:הַכֹּהֵ֛ן 2:מַ֥יִם 3:קְדֹשִׁ֖ים 4:בִּכְלִי־ 5:חָ֑רֶשׂ 6:וּמִן־ 7:הֶֽעָפָ֗ר 8:אֲשֶׁ֤ר 9:יִהְיֶה֙ 10:בְּקַרְקַ֣ע 11:הַמִּשְׁכָּ֔ן 12:יִקַּ֥ח 13:הַכֹּהֵ֖ן 14:וְנָתַ֥ן 15:אֶל־ 16:הַמָּֽיִם׃
+EN: Then he is to take some#0 holy water#0 in a clay jar and put some#1 of the#0 dust from the#1 tabernacle floor into the#2 water#1.
+g 0 = Then + is to take
+g 1 = he
+g 2 = water#0
+g 3 = holy
+g 4 = in + jar
+g 5 = a clay
+g 6 = some#1 of
+g 7 = the#0 dust
+g 10 = from + floor
+g 11 = the#1 tabernacle
+g 14 = and put
+g 15 = into
+g 16 = the#2 water
+s 8 9 = The construction “which is” is implicit in “from the tabernacle floor”.
+s 12 13 = The second “the priest shall take” is implicit after the first taking instruction.
+t some#0 = Supplied quantity of the holy water.
+
+@ 5:18
+HE: וְהֶעֱמִ֨יד הַכֹּהֵ֥ן אֶֽת־הָאִשָּׁה֮ לִפְנֵ֣י יְהוָה֒ וּפָרַע֙ אֶת־רֹ֣אשׁ הָֽאִשָּׁ֔ה וְנָתַ֣ן עַל־כַּפֶּ֗יהָ אֵ֚ת מִנְחַ֣ת הַזִּכָּר֔וֹן מִנְחַ֥ת קְנָאֹ֖ת הִ֑וא וּבְיַ֤ד הַכֹּהֵן֙ יִהְי֔וּ מֵ֥י הַמָּרִ֖ים הַמְאָֽרֲרִֽים׃
+TOK: 0:וְהֶעֱמִ֨יד 1:הַכֹּהֵ֥ן 2:אֶֽת־ 3:הָאִשָּׁה֮ 4:לִפְנֵ֣י 5:יְהוָה֒ 6:וּפָרַע֙ 7:אֶת־ 8:רֹ֣אשׁ 9:הָֽאִשָּׁ֔ה 10:וְנָתַ֣ן 11:עַל־ 12:כַּפֶּ֗יהָ 13:אֵ֚ת 14:מִנְחַ֣ת 15:הַזִּכָּר֔וֹן 16:מִנְחַ֥ת 17:קְנָאֹ֖ת 18:הִ֑וא 19:וּבְיַ֤ד 20:הַכֹּהֵן֙ 21:יִהְי֔וּ 22:מֵ֥י 23:הַמָּרִ֖ים 24:הַמְאָֽרֲרִֽים׃
+EN: After the#0 priest#0 has the#1 woman stand before the#2 LORD, he is#0 to#0 let down her#0 hair and place in her#1 hands the#3 grain#0 offering#0 of memorial, which is#1 the#4 grain#1 offering#1 for jealousy. The priest#1 is#2 to#1 hold the#5 bitter water that brings a curse.
+g 0 = After + has + stand
+g 1 = the#0 priest
+g 3 = the#1 woman
+g 4 = before
+g 5 = the#2 LORD
+g 6 = he is to let down
+g 8 = hair
+g 9 = her#0
+g 10 = and place
+g 11 = in
+g 12 = her#1 hands
+g 14 = the#3 grain offering
+g 15 = of memorial
+g 16 = the#4 grain offering
+g 17 = for jealousy
+g 18 = which
+g 19 = to#1 hold
+g 20 = The priest
+g 21 = is#2
+g 22 = water
+g 23 = the#5 bitter
+g 24 = that brings a curse
+s 2 7 13 = The object markers have no English counterpart.
+t is#1 = Supplied copula identifying the offering.
+
+@ 5:19
+HE: וְהִשְׁבִּ֨יעַ אֹתָ֜הּ הַכֹּהֵ֗ן וְאָמַ֤ר אֶל־הָֽאִשָּׁה֙ אִם־לֹ֨א שָׁכַ֥ב אִישׁ֙ אֹתָ֔ךְ וְאִם־לֹ֥א שָׂטִ֛ית טֻמְאָ֖ה תַּ֣חַת אִישֵׁ֑ךְ הִנָּקִ֕י מִמֵּ֛י הַמָּרִ֥ים הַֽמְאָרֲרִ֖ים הָאֵֽלֶּה׃
+TOK: 0:וְהִשְׁבִּ֨יעַ 1:אֹתָ֜הּ 2:הַכֹּהֵ֗ן 3:וְאָמַ֤ר 4:אֶל־ 5:הָֽאִשָּׁה֙ 6:אִם־ 7:לֹ֨א 8:שָׁכַ֥ב 9:אִישׁ֙ 10:אֹתָ֔ךְ 11:וְאִם־ 12:לֹ֥א 13:שָׂטִ֛ית 14:טֻמְאָ֖ה 15:תַּ֣חַת 16:אִישֵׁ֑ךְ 17:הִנָּקִ֕י 18:מִמֵּ֛י 19:הַמָּרִ֥ים 20:הַֽמְאָרֲרִ֖ים 21:הָאֵֽלֶּה׃
+EN: And he is to#0 put the woman under#0 oath and#0 say to#1 her, ‘If no other man has slept with you#0 and#1 you#1 have not gone astray and#2 become defiled while under#1 your husband’s authority, may you#2 be immune to#2 this bitter water that brings a curse.
+g 0 = And + is to put + under#0 oath
+g 1 = the woman
+g 2 = he
+g 3 = and#0 say
+g 4 = to#1
+g 5 = her
+g 6 = If
+g 7 = no
+g 8 = has slept with
+g 9 = man
+g 10 = you#0
+g 11 = and#1
+g 12 = not
+g 13 = you#1 have + gone astray
+g 14 = and#2 become defiled
+g 15 = while under
+g 16 = your husband’s
+g 17 = may you be immune
+g 18 = to#2 + water
+g 19 = bitter
+g 20 = that brings a curse
+g 21 = this
+t other = Supplied clarification that the man is someone other than the husband.
+t authority = Supplied noun specifying the relation to the husband.
+
+@ 5:20
+HE: וְאַ֗תְּ כִּ֥י שָׂטִ֛ית תַּ֥חַת אִישֵׁ֖ךְ וְכִ֣י נִטְמֵ֑את וַיִּתֵּ֨ן אִ֥ישׁ בָּךְ֙ אֶת־שְׁכָבְתּ֔וֹ מִֽבַּלְעֲדֵ֖י אִישֵֽׁךְ׃
+TOK: 0:וְאַ֗תְּ 1:כִּ֥י 2:שָׂטִ֛ית 3:תַּ֥חַת 4:אִישֵׁ֖ךְ 5:וְכִ֣י 6:נִטְמֵ֑את 7:וַיִּתֵּ֨ן 8:אִ֥ישׁ 9:בָּךְ֙ 10:אֶת־ 11:שְׁכָבְתּ֔וֹ 12:מִֽבַּלְעֲדֵ֖י 13:אִישֵֽׁךְ׃
+EN: But if you have#0 gone astray while under your#0 husband’s authority and#0 have#1 defiled yourself and#1 lain carnally with a man other than your#1 husband’—
+g 0 = But + you
+g 1 = if
+g 2 = have#0 gone astray
+g 3 = while under
+g 4 = your#0 husband’s
+g 5 = and#0
+g 6 = have#1 defiled yourself
+g 7 = and#1 lain + with
+g 8 = a man
+g 11 = carnally
+g 12 = other than
+g 13 = your#1 husband
+s 9 = The literal direction toward the woman is implicit once BSB makes her the subject of the clause.
+s 10 = The object marker has no English counterpart.
+t authority = Supplied noun specifying the relation to the husband.
+
+@ 5:21
+HE: וְהִשְׁבִּ֨יעַ הַכֹּהֵ֥ן אֶֽת־הָֽאִשָּׁה֮ בִּשְׁבֻעַ֣ת הָאָלָה֒ וְאָמַ֤ר הַכֹּהֵן֙ לָֽאִשָּׁ֔ה יִתֵּ֨ן יְהוָ֥ה אוֹתָ֛ךְ לְאָלָ֥ה וְלִשְׁבֻעָ֖ה בְּת֣וֹךְ עַמֵּ֑ךְ בְּתֵ֨ת יְהוָ֤ה אֶת־יְרֵכֵךְ֙ נֹפֶ֔לֶת וְאֶת־בִּטְנֵ֖ךְ צָבָֽה׃
+TOK: 0:וְהִשְׁבִּ֨יעַ 1:הַכֹּהֵ֥ן 2:אֶֽת־ 3:הָֽאִשָּׁה֮ 4:בִּשְׁבֻעַ֣ת 5:הָאָלָה֒ 6:וְאָמַ֤ר 7:הַכֹּהֵן֙ 8:לָֽאִשָּׁ֔ה 9:יִתֵּ֨ן 10:יְהוָ֥ה 11:אוֹתָ֛ךְ 12:לְאָלָ֥ה 13:וְלִשְׁבֻעָ֖ה 14:בְּת֣וֹךְ 15:עַמֵּ֑ךְ 16:בְּתֵ֨ת 17:יְהוָ֤ה 18:אֶת־ 19:יְרֵכֵךְ֙ 20:נֹפֶ֔לֶת 21:וְאֶת־ 22:בִּטְנֵ֖ךְ 23:צָבָֽה׃
+EN: and#0 the#0 priest shall have the#1 woman swear under the#2 oath of the#3 curse#0—‘then may the#4 LORD make you an attested curse#1 among your#0 people by making your#1 thigh shrivel and#1 your#2 belly swell.
+g 0 = and#0 + shall have + swear
+g 1 = the#0 priest
+g 3 = the#1 woman
+g 4 = under the oath
+g 5 = of the curse
+g 6 = then
+g 9 = may + make
+g 10 = the#4 LORD
+g 11 = you
+g 12 13 = an attested curse
+g 14 = among
+g 15 = your#0 people
+g 16 = by making
+g 19 = your#1 thigh
+g 20 = shrivel
+g 21 = and#1
+g 22 = your#2 belly
+g 23 = swell
+s 2 18 = The object markers have no English counterpart.
+s 7 8 = The second speech introduction is implicit in the resumed quotation.
+s 17 = The repeated named subject is understood in “by making”.
+
+@ 5:22
+HE: וּ֠בָאוּ הַמַּ֨יִם הַמְאָרְרִ֤ים הָאֵ֙לֶּה֙ בְּֽמֵעַ֔יִךְ לַצְבּ֥וֹת בֶּ֖טֶן וְלַנְפִּ֣ל יָרֵ֑ךְ וְאָמְרָ֥ה הָאִשָּׁ֖ה אָמֵ֥ן׀ אָמֵֽן׃
+TOK: 0:וּ֠בָאוּ 1:הַמַּ֨יִם 2:הַמְאָרְרִ֤ים 3:הָאֵ֙לֶּה֙ 4:בְּֽמֵעַ֔יִךְ 5:לַצְבּ֥וֹת 6:בֶּ֖טֶן 7:וְלַנְפִּ֣ל 8:יָרֵ֑ךְ 9:וְאָמְרָ֥ה 10:הָאִשָּׁ֖ה 11:אָמֵ֥ן׀ 12:אָמֵֽן׃
+EN: May this water that brings a curse enter your#0 stomach and#0 cause your#1 belly to#0 swell and#1 your#2 thigh to#1 shrivel.’  Then the woman is to#2 say, ‘Amen#0, Amen#1.’
+g 0 = May + enter
+g 1 = water
+g 2 = that brings a curse
+g 3 = this
+g 4 = your#0 stomach
+g 5 = cause + to#0 swell
+g 6 = belly
+g 7 = and#1 + to#1 shrivel
+g 8 = thigh
+g 9 = Then + is to say
+g 10 = the woman
+g 11 = Amen#0
+g 12 = Amen#1
+t and#0 = Supplied connector joining the effects to the entry of the water.
+t your#1 = Supplied possessive identifying the woman's belly.
+t your#2 = Supplied possessive identifying the woman's thigh.
+
+@ 5:23
+HE: וְ֠כָתַב אֶת־הָאָלֹ֥ת הָאֵ֛לֶּה הַכֹּהֵ֖ן בַּסֵּ֑פֶר וּמָחָ֖ה אֶל־מֵ֥י הַמָּרִֽים׃
+TOK: 0:וְ֠כָתַב 1:אֶת־ 2:הָאָלֹ֥ת 3:הָאֵ֛לֶּה 4:הַכֹּהֵ֖ן 5:בַּסֵּ֑פֶר 6:וּמָחָ֖ה 7:אֶל־ 8:מֵ֥י 9:הַמָּרִֽים׃
+EN: And the#0 priest shall write these curses on a scroll and wash them off into the#1 bitter water.
+g 0 = And + shall write
+g 2 = curses
+g 3 = these
+g 4 = the#0 priest
+g 5 = on a scroll
+g 6 = and wash + off
+g 7 = into
+g 8 = water
+g 9 = the#1 bitter
+s 1 = The object marker has no English counterpart.
+t them = Supplied object of “wash off”, referring to the written curses.
+
+@ 5:24
+HE: וְהִשְׁקָה֙ אֶת־הָ֣אִשָּׁ֔ה אֶת־מֵ֥י הַמָּרִ֖ים הַמְאָֽרֲרִ֑ים וּבָ֥אוּ בָ֛הּ הַמַּ֥יִם הַֽמְאָרֲרִ֖ים לְמָרִֽים׃
+TOK: 0:וְהִשְׁקָה֙ 1:אֶת־ 2:הָ֣אִשָּׁ֔ה 3:אֶת־ 4:מֵ֥י 5:הַמָּרִ֖ים 6:הַמְאָֽרֲרִ֑ים 7:וּבָ֥אוּ 8:בָ֛הּ 9:הַמַּ֥יִם 10:הַֽמְאָרֲרִ֖ים 11:לְמָרִֽים׃
+EN: He is to have the#0 woman drink the#1 bitter#0 water that brings a curse, and#0 it will enter her#0 and#1 cause her#1 bitter#1 suffering.
+g 0 = He is to have + drink
+g 2 = the#0 woman
+g 4 = water
+g 5 = the#1 bitter
+g 6 = that brings a curse
+g 7 = and#0 + will enter
+g 8 = her#0
+g 9 = it
+g 11 = cause + bitter#1 suffering
+s 1 3 = The object markers have no English counterpart.
+s 10 = The repeated description of the water as bringing a curse is stated once.
+t and#1 = Supplied conjunction introducing the consequence of drinking.
+t her#1 = Supplied beneficiary of the suffering.
+
+@ 5:25
+HE: וְלָקַ֤ח הַכֹּהֵן֙ מִיַּ֣ד הָֽאִשָּׁ֔ה אֵ֖ת מִנְחַ֣ת הַקְּנָאֹ֑ת וְהֵנִ֤יף אֶת־הַמִּנְחָה֙ לִפְנֵ֣י יְהוָ֔ה וְהִקְרִ֥יב אֹתָ֖הּ אֶל־הַמִּזְבֵּֽחַ׃
+TOK: 0:וְלָקַ֤ח 1:הַכֹּהֵן֙ 2:מִיַּ֣ד 3:הָֽאִשָּׁ֔ה 4:אֵ֖ת 5:מִנְחַ֣ת 6:הַקְּנָאֹ֑ת 7:וְהֵנִ֤יף 8:אֶת־ 9:הַמִּנְחָה֙ 10:לִפְנֵ֣י 11:יְהוָ֔ה 12:וְהִקְרִ֥יב 13:אֹתָ֖הּ 14:אֶל־ 15:הַמִּזְבֵּֽחַ׃
+EN: The priest shall take from her hand the#0 grain offering for jealousy, wave it#0 before the#1 LORD, and bring it#1 to the#2 altar.
+g 0 = shall take
+g 1 = The priest
+g 2 = from + hand
+g 3 = her
+g 5 = the#0 grain offering
+g 6 = for jealousy
+g 7 = wave
+g 9 = it#0
+g 10 = before
+g 11 = the#1 LORD
+g 12 = and bring
+g 13 = it#1
+g 14 = to
+g 15 = the#2 altar
+s 4 8 = The object markers have no English counterpart.
+
+@ 5:26
+HE: וְקָמַ֨ץ הַכֹּהֵ֤ן מִן־הַמִּנְחָה֙ אֶת־אַזְכָּ֣רָתָ֔הּ וְהִקְטִ֖יר הַמִּזְבֵּ֑חָה וְאַחַ֛ר יַשְׁקֶ֥ה אֶת־הָאִשָּׁ֖ה אֶת־הַמָּֽיִם׃
+TOK: 0:וְקָמַ֨ץ 1:הַכֹּהֵ֤ן 2:מִן־ 3:הַמִּנְחָה֙ 4:אֶת־ 5:אַזְכָּ֣רָתָ֔הּ 6:וְהִקְטִ֖יר 7:הַמִּזְבֵּ֑חָה 8:וְאַחַ֛ר 9:יַשְׁקֶ֥ה 10:אֶת־ 11:הָאִשָּׁ֖ה 12:אֶת־ 13:הַמָּֽיִם׃
+EN: Then the#0 priest is#0 to#0 take a#0 handful of the#1 grain offering as a#1 memorial portion and burn it on the#2 altar; after that he is#1 to#1 have the#3 woman drink the#4 water.
+g 0 = Then + is#0 to take a handful
+g 1 = the#0 priest
+g 2 = of
+g 3 = the#1 grain offering
+g 5 = as a memorial portion
+g 6 = and burn
+g 7 = on the altar
+g 8 = after that
+g 9 = he is to have + drink
+g 11 = the#3 woman
+g 13 = the#4 water
+s 4 10 12 = The object markers have no English counterpart.
+t it = Supplied object of “burn”, referring to the memorial portion.
+
+@ 5:27
+HE: וְהִשְׁקָ֣הּ אֶת־הַמַּ֗יִם וְהָיְתָ֣ה אִֽם־נִטְמְאָה֮ וַתִּמְעֹ֣ל מַ֣עַל בְּאִישָׁהּ֒ וּבָ֨אוּ בָ֜הּ הַמַּ֤יִם הַמְאָֽרֲרִים֙ לְמָרִ֔ים וְצָבְתָ֣ה בִטְנָ֔הּ וְנָפְלָ֖ה יְרֵכָ֑הּ וְהָיְתָ֧ה הָאִשָּׁ֛ה לְאָלָ֖ה בְּקֶ֥רֶב עַמָּֽהּ׃
+TOK: 0:וְהִשְׁקָ֣הּ 1:אֶת־ 2:הַמַּ֗יִם 3:וְהָיְתָ֣ה 4:אִֽם־ 5:נִטְמְאָה֮ 6:וַתִּמְעֹ֣ל 7:מַ֣עַל 8:בְּאִישָׁהּ֒ 9:וּבָ֨אוּ 10:בָ֜הּ 11:הַמַּ֤יִם 12:הַמְאָֽרֲרִים֙ 13:לְמָרִ֔ים 14:וְצָבְתָ֣ה 15:בִטְנָ֔הּ 16:וְנָפְלָ֖ה 17:יְרֵכָ֑הּ 18:וְהָיְתָ֧ה 19:הָאִשָּׁ֛ה 20:לְאָלָ֖ה 21:בְּקֶ֥רֶב 22:עַמָּֽהּ׃
+EN: When he has#0 made her#0 drink the#0 water#0, if she#0 has#1 defiled herself and#0 been unfaithful to her#1 husband, then the#1 water#1 that brings a curse will#0 enter her#2 and#1 cause bitter suffering; her#3 belly will#1 swell, her#4 thigh will#2 shrivel, and#2 she#1 will#3 become accursed among her#5 people.
+g 0 = When he has made her drink
+g 2 = the#0 water
+g 4 = if
+g 5 = she#0 has defiled herself
+g 6 = and#0 been unfaithful
+g 8 = to her husband
+g 9 = then + will#0 enter
+g 10 = her#2
+g 11 = the#1 water
+g 12 = that brings a curse
+g 13 = cause bitter suffering
+g 14 = will#1 swell
+g 15 = her#3 belly
+g 16 = will#2 shrivel
+g 17 = her#4 thigh
+g 18 = and#2 + will#3 become
+g 19 = she#1
+g 20 = accursed
+g 21 = among
+g 22 = her#5 people
+s 1 = The object marker has no English counterpart.
+s 3 = The verb of occurrence is implicit in the following condition.
+s 7 = The cognate noun is implicit in the verb “been unfaithful”.
+t and#1 = Supplied conjunction introducing the consequence of drinking.
+
+@ 5:28
+HE: וְאִם־לֹ֤א נִטְמְאָה֙ הָֽאִשָּׁ֔ה וּטְהֹרָ֖ה הִ֑וא וְנִקְּתָ֖ה וְנִזְרְעָ֥ה זָֽרַע׃
+TOK: 0:וְאִם־ 1:לֹ֤א 2:נִטְמְאָה֙ 3:הָֽאִשָּׁ֔ה 4:וּטְהֹרָ֖ה 5:הִ֑וא 6:וְנִקְּתָ֖ה 7:וְנִזְרְעָ֥ה 8:זָֽרַע׃
+EN: But if the woman has not defiled herself and#0 is clean, she will be unaffected and#1 able to conceive children.
+g 0 = But if
+g 1 = not
+g 2 = has + defiled herself
+g 3 = the woman
+g 4 = and#0 + clean
+g 5 = is
+g 6 = she will be unaffected
+g 7 = and#1 able to conceive
+g 8 = children
+
+@ 5:29
+HE: זֹ֥את תּוֹרַ֖ת הַקְּנָאֹ֑ת אֲשֶׁ֨ר תִּשְׂטֶ֥ה אִשָּׁ֛ה תַּ֥חַת אִישָׁ֖הּ וְנִטְמָֽאָה׃
+TOK: 0:זֹ֥את 1:תּוֹרַ֖ת 2:הַקְּנָאֹ֑ת 3:אֲשֶׁ֨ר 4:תִּשְׂטֶ֥ה 5:אִשָּׁ֛ה 6:תַּ֥חַת 7:אִישָׁ֖הּ 8:וְנִטְמָֽאָה׃
+EN: This is the law of jealousy when a wife goes astray and defiles herself while under her husband’s authority,
+g 0 = This
+g 1 = the law
+g 2 = of jealousy
+g 3 = when
+g 4 = goes astray
+g 5 = a wife
+g 6 = while under
+g 7 = her husband’s
+g 8 = and defiles herself
+t is = Supplied copula introducing the law.
+t authority = Supplied noun specifying the relation to the husband.
+
+@ 5:30
+HE: א֣וֹ אִ֗ישׁ אֲשֶׁ֨ר תַּעֲבֹ֥ר עָלָ֛יו ר֥וּחַ קִנְאָ֖ה וְקִנֵּ֣א אֶת־אִשְׁתּ֑וֹ וְהֶעֱמִ֤יד אֶת־הָֽאִשָּׁה֙ לִפְנֵ֣י יְהוָ֔ה וְעָ֤שָׂה לָהּ֙ הַכֹּהֵ֔ן אֵ֥ת כָּל־הַתּוֹרָ֖ה הַזֹּֽאת׃
+TOK: 0:א֣וֹ 1:אִ֗ישׁ 2:אֲשֶׁ֨ר 3:תַּעֲבֹ֥ר 4:עָלָ֛יו 5:ר֥וּחַ 6:קִנְאָ֖ה 7:וְקִנֵּ֣א 8:אֶת־ 9:אִשְׁתּ֑וֹ 10:וְהֶעֱמִ֤יד 11:אֶת־ 12:הָֽאִשָּׁה֙ 13:לִפְנֵ֣י 14:יְהוָ֔ה 15:וְעָ֤שָׂה 16:לָהּ֙ 17:הַכֹּהֵ֔ן 18:אֵ֥ת 19:כָּל־ 20:הַתּוֹרָ֖ה 21:הַזֹּֽאת׃
+EN: or when a#0 feeling of jealousy comes over a#1 husband and#0 he suspects his wife. He is#0 to#0 have the#0 woman stand before the#1 LORD, and#1 the#2 priest is#1 to#1 apply to#2 her this entire law.
+g 0 = or
+g 1 = a#1 husband
+g 2 = when
+g 3 = comes
+g 4 = over
+g 5 = a#0 feeling
+g 6 = of jealousy
+g 7 = and#0 he suspects
+g 9 = his wife
+g 10 = He is to have + stand
+g 12 = the#0 woman
+g 13 = before
+g 14 = the#1 LORD
+g 15 = and#1 + is#1 to apply
+g 16 = to#2 her
+g 17 = the#2 priest
+g 19 = entire
+g 20 = law
+g 21 = this
+s 8 11 18 = The object markers have no English counterpart.
+
+@ 5:31
+HE: וְנִקָּ֥ה הָאִ֖ישׁ מֵעָוֺ֑ן וְהָאִשָּׁ֣ה הַהִ֔וא תִּשָּׂ֖א אֶת־עֲוֺנָֽהּ׃
+TOK: 0:וְנִקָּ֥ה 1:הָאִ֖ישׁ 2:מֵעָוֺ֑ן 3:וְהָאִשָּׁ֣ה 4:הַהִ֔וא 5:תִּשָּׂ֖א 6:אֶת־ 7:עֲוֺנָֽהּ׃
+EN: The husband will be free from guilt, but the woman shall bear her iniquity.”
+g 0 = will be free
+g 1 = The husband
+g 2 = from guilt
+g 3 = but + woman
+g 4 = the
+g 5 = shall bear
+g 7 = her iniquity
+s 6 = The object marker has no English counterpart.

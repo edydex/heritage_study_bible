@@ -1,0 +1,623 @@
+# Old Testament BSB review: Exodus 35
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 35:1
+HE: וַיַּקְהֵ֣ל מֹשֶׁ֗ה אֶֽת־כָּל־עֲדַ֛ת בְּנֵ֥י יִשְׂרָאֵ֖ל וַיֹּ֣אמֶר אֲלֵהֶ֑ם אֵ֚לֶּה הַדְּבָרִ֔ים אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה לַעֲשֹׂ֥ת אֹתָֽם׃
+TOK: 0:וַיַּקְהֵ֣ל 1:מֹשֶׁ֗ה 2:אֶֽת־ 3:כָּל־ 4:עֲדַ֛ת 5:בְּנֵ֥י 6:יִשְׂרָאֵ֖ל 7:וַיֹּ֣אמֶר 8:אֲלֵהֶ֑ם 9:אֵ֚לֶּה 10:הַדְּבָרִ֔ים 11:אֲשֶׁר־ 12:צִוָּ֥ה 13:יְהוָ֖ה 14:לַעֲשֹׂ֥ת 15:אֹתָֽם׃
+EN: Then Moses assembled the#0 whole congregation of Israel and said to#0 them, “These are the#1 things that the#2 LORD has commanded you to#1 do:
+g 0 = Then + assembled
+g 1 = Moses
+g 3 = the#0 whole
+g 4 = congregation
+g 6 = of Israel
+g 7 = and said
+g 8 = to#0 them
+g 9 = These
+g 10 = the#1 things
+g 11 = that
+g 12 = has commanded
+g 13 = the#2 LORD
+g 14 = to#1 do
+s 2 = The object marker has no English counterpart.
+s 5 = “Sons of Israel” is compressed to “of Israel”.
+s 15 = An explicit pronominal object is implicit in the relative clause “that … to do”.
+t are = Supplied copula introducing the instructions.
+t you = Supplied object of “commanded”.
+
+@ 35:2
+HE: שֵׁ֣שֶׁת יָמִים֮ תֵּעָשֶׂ֣ה מְלָאכָה֒ וּבַיּ֣וֹם הַשְּׁבִיעִ֗י יִהְיֶ֨ה לָכֶ֥ם קֹ֛דֶשׁ שַׁבַּ֥ת שַׁבָּת֖וֹן לַיהוָ֑ה כָּל־הָעֹשֶׂ֥ה ב֛וֹ מְלָאכָ֖ה יוּמָֽת׃
+TOK: 0:שֵׁ֣שֶׁת 1:יָמִים֮ 2:תֵּעָשֶׂ֣ה 3:מְלָאכָה֒ 4:וּבַיּ֣וֹם 5:הַשְּׁבִיעִ֗י 6:יִהְיֶ֨ה 7:לָכֶ֥ם 8:קֹ֛דֶשׁ 9:שַׁבַּ֥ת 10:שַׁבָּת֖וֹן 11:לַיהוָ֑ה 12:כָּל־ 13:הָעֹשֶׂ֥ה 14:ב֛וֹ 15:מְלָאכָ֖ה 16:יוּמָֽת׃
+EN: For six days work#0 may be#0 done, but the#0 seventh day#0 shall be#1 your holy day#1, a Sabbath of complete rest to#0 the#1 LORD. Whoever does any work#1 on that day#2 must be#2 put to#1 death.
+g 0 = six
+g 1 = For + days
+g 2 = may be done
+g 3 = work#0
+g 4 = but + day#0
+g 5 = the#0 seventh
+g 6 = shall be
+g 7 = your
+g 8 = holy
+g 9 = a Sabbath
+g 10 = of complete rest
+g 11 = to#0 the LORD
+g 12 = Whoever
+g 13 = does
+g 14 = on that day
+g 15 = work#1
+g 16 = must be put to death
+t day#1 = Supplied noun identifying the time called holy.
+t any = Supplied quantifier in the prohibition.
+
+@ 35:3
+HE: לֹא־תְבַעֲר֣וּ אֵ֔שׁ בְּכֹ֖ל מֹשְׁבֹֽתֵיכֶ֑ם בְּי֖וֹם הַשַׁבָּֽת׃
+TOK: 0:לֹא־ 1:תְבַעֲר֣וּ 2:אֵ֔שׁ 3:בְּכֹ֖ל 4:מֹשְׁבֹֽתֵיכֶ֑ם 5:בְּי֖וֹם 6:הַשַׁבָּֽת׃
+EN: Do not light a fire in any of your dwellings on the Sabbath day.”
+g 0 = Do not
+g 1 = light
+g 2 = a fire
+g 3 = in any
+g 4 = of your dwellings
+g 5 = on + day
+g 6 = the Sabbath
+
+@ 35:4
+HE: וַיֹּ֣אמֶר מֹשֶׁ֔ה אֶל־כָּל־עֲדַ֥ת בְּנֵֽי־יִשְׂרָאֵ֖ל לֵאמֹ֑ר זֶ֣ה הַדָּבָ֔ר אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה לֵאמֹֽר׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֹשֶׁ֔ה 2:אֶל־ 3:כָּל־ 4:עֲדַ֥ת 5:בְּנֵֽי־ 6:יִשְׂרָאֵ֖ל 7:לֵאמֹ֑ר 8:זֶ֣ה 9:הַדָּבָ֔ר 10:אֲשֶׁר־ 11:צִוָּ֥ה 12:יְהוָ֖ה 13:לֵאמֹֽר׃
+EN: Moses also told the#0 whole congregation of Israel, “This is what the#1 LORD has commanded:
+g 0 = also + told
+g 1 = Moses
+g 3 = the#0 whole
+g 4 = congregation
+g 6 = of Israel
+g 8 = This
+g 9 10 = what
+g 11 = has commanded
+g 12 = the#1 LORD
+s 2 = The direction is implicit in the transitive verb “told”.
+s 5 = “Sons of Israel” is compressed to “of Israel”.
+s 7 13 = The two speech formulas are implicit in the quoted introduction.
+t is = Supplied copula introducing the command.
+
+@ 35:5
+HE: קְח֨וּ מֵֽאִתְּכֶ֤ם תְּרוּמָה֙ לַֽיהוָ֔ה כֹּ֚ל נְדִ֣יב לִבּ֔וֹ יְבִיאֶ֕הָ אֵ֖ת תְּרוּמַ֣ת יְהוָ֑ה זָהָ֥ב וָכֶ֖סֶף וּנְחֹֽשֶׁת׃
+TOK: 0:קְח֨וּ 1:מֵֽאִתְּכֶ֤ם 2:תְּרוּמָה֙ 3:לַֽיהוָ֔ה 4:כֹּ֚ל 5:נְדִ֣יב 6:לִבּ֔וֹ 7:יְבִיאֶ֕הָ 8:אֵ֖ת 9:תְּרוּמַ֣ת 10:יְהוָ֑ה 11:זָהָ֥ב 12:וָכֶ֖סֶף 13:וּנְחֹֽשֶׁת׃
+EN: Take from among you an#0 offering#0 to#0 the#0 LORD#0. Let everyone whose heart is willing bring an#1 offering#1 to#1 the#1 LORD#1:  gold, silver, and bronze;
+g 0 = Take
+g 1 = from among you
+g 2 = an#0 offering
+g 3 = to#0 the LORD
+g 4 = everyone
+g 5 = willing
+g 6 = whose heart
+g 7 = Let + bring
+g 9 = an#1 offering
+g 10 = to#1 the LORD
+g 11 = gold
+g 12 = silver
+g 13 = and bronze
+s 8 = The object marker has no English counterpart.
+t is = Supplied copula in the clause about the person's willingness.
+
+@ 35:6
+HE: וּתְכֵ֧לֶת וְאַרְגָּמָ֛ן וְתוֹלַ֥עַת שָׁנִ֖י וְשֵׁ֥שׁ וְעִזִּֽים׃
+TOK: 0:וּתְכֵ֧לֶת 1:וְאַרְגָּמָ֛ן 2:וְתוֹלַ֥עַת 3:שָׁנִ֖י 4:וְשֵׁ֥שׁ 5:וְעִזִּֽים׃
+EN: blue, purple, and#0 scarlet yarn;   fine linen and#1 goat hair;
+g 0 = blue
+g 1 = purple
+g 2 3 = and#0 scarlet yarn
+g 4 = fine linen
+g 5 = and#1 goat hair
+
+@ 35:7
+HE: וְעֹרֹ֨ת אֵילִ֧ם מְאָדָּמִ֛ים וְעֹרֹ֥ת תְּחָשִׁ֖ים וַעֲצֵ֥י שִׂטִּֽים׃
+TOK: 0:וְעֹרֹ֨ת 1:אֵילִ֧ם 2:מְאָדָּמִ֛ים 3:וְעֹרֹ֥ת 4:תְּחָשִׁ֖ים 5:וַעֲצֵ֥י 6:שִׂטִּֽים׃
+EN: ram skins dyed red and fine leather;   acacia wood;
+g 0 = skins
+g 1 = ram
+g 2 = dyed red
+g 3 4 = and fine leather
+g 5 = wood
+g 6 = acacia
+
+@ 35:8
+HE: וְשֶׁ֖מֶן לַמָּא֑וֹר וּבְשָׂמִים֙ לְשֶׁ֣מֶן הַמִּשְׁחָ֔ה וְלִקְטֹ֖רֶת הַסַּמִּֽים׃
+TOK: 0:וְשֶׁ֖מֶן 1:לַמָּא֑וֹר 2:וּבְשָׂמִים֙ 3:לְשֶׁ֣מֶן 4:הַמִּשְׁחָ֔ה 5:וְלִקְטֹ֖רֶת 6:הַסַּמִּֽים׃
+EN: olive oil#0 for#0 the#0 light;   spices for#1 the#1 anointing oil#1 and for#2 the#2 fragrant incense;
+g 0 = olive oil
+g 1 = for#0 the light
+g 2 = spices
+g 3 = for#1 + oil#1
+g 4 = the#1 anointing
+g 5 = and for + incense
+g 6 = the#2 fragrant
+
+@ 35:9
+HE: וְאַ֨בְנֵי־שֹׁ֔הַם וְאַבְנֵ֖י מִלֻּאִ֑ים לָאֵפ֖וֹד וְלַחֹֽשֶׁן׃
+TOK: 0:וְאַ֨בְנֵי־ 1:שֹׁ֔הַם 2:וְאַבְנֵ֖י 3:מִלֻּאִ֑ים 4:לָאֵפ֖וֹד 5:וְלַחֹֽשֶׁן׃
+EN: and#0 onyx stones and#1 gemstones to be mounted on the ephod and#2 breastpiece.
+g 0 1 = and#0 onyx stones
+g 2 = and#1 gemstones
+g 3 = to be mounted
+g 4 = on the ephod
+g 5 = and#2 breastpiece
+
+@ 35:10
+HE: וְכָל־חֲכַם־לֵ֖ב בָּכֶ֑ם יָבֹ֣אוּ וְיַעֲשׂ֔וּ אֵ֛ת כָּל־אֲשֶׁ֥ר צִוָּ֖ה יְהוָֽה׃
+TOK: 0:וְכָל־ 1:חֲכַם־ 2:לֵ֖ב 3:בָּכֶ֑ם 4:יָבֹ֣אוּ 5:וְיַעֲשׂ֔וּ 6:אֵ֛ת 7:כָּל־ 8:אֲשֶׁ֥ר 9:צִוָּ֖ה 10:יְהוָֽה׃
+EN: Let every skilled craftsman among you come and make everything that the LORD has commanded:
+g 0 = every
+g 1 2 = skilled craftsman
+g 3 = among you
+g 4 = Let + come
+g 5 = and make
+g 7 = everything
+g 8 = that
+g 9 = has commanded
+g 10 = the LORD
+s 6 = The object marker has no English counterpart.
+
+@ 35:11
+HE: אֶת־הַ֨מִּשְׁכָּ֔ן אֶֽת־אָהֳל֖וֹ וְאֶת־מִכְסֵ֑הוּ אֶת־קְרָסָיו֙ וְאֶת־קְרָשָׁ֔יו אֶת־בְּרִיחָ֕ו אֶת־עַמֻּדָ֖יו וְאֶת־אֲדָנָֽיו׃
+TOK: 0:אֶת־ 1:הַ֨מִּשְׁכָּ֔ן 2:אֶֽת־ 3:אָהֳל֖וֹ 4:וְאֶת־ 5:מִכְסֵ֑הוּ 6:אֶת־ 7:קְרָסָיו֙ 8:וְאֶת־ 9:קְרָשָׁ֔יו 10:אֶת־ 11:בְּרִיחָ֕ו 12:אֶת־ 13:עַמֻּדָ֖יו 14:וְאֶת־ 15:אֲדָנָֽיו׃
+EN: the tabernacle with its#0 tent and#0 covering, its#1 clasps and#1 frames, its#2 crossbars, posts, and#2 bases;
+g 1 = the tabernacle
+g 3 = with its tent
+g 4 = and#0
+g 5 = covering
+g 7 = its#1 clasps
+g 8 = and#1
+g 9 = frames
+g 11 = its#2 crossbars
+g 13 = posts
+g 14 = and#2
+g 15 = bases
+s 0 2 6 10 12 = The object markers have no English counterpart.
+
+@ 35:12
+HE: אֶת־הָאָרֹ֥ן וְאֶת־בַּדָּ֖יו אֶת־הַכַּפֹּ֑רֶת וְאֵ֖ת פָּרֹ֥כֶת הַמָּסָֽךְ׃
+TOK: 0:אֶת־ 1:הָאָרֹ֥ן 2:וְאֶת־ 3:בַּדָּ֖יו 4:אֶת־ 5:הַכַּפֹּ֑רֶת 6:וְאֵ֖ת 7:פָּרֹ֥כֶת 8:הַמָּסָֽךְ׃
+EN: the#0 ark with its poles and#0 mercy seat, and#1 the#1 veil to shield it;
+g 1 = the#0 ark
+g 2 = with
+g 3 = its poles
+g 5 = mercy seat
+g 6 = and#1
+g 7 = the#1 veil
+g 8 = to shield
+s 0 4 = The object markers have no English counterpart.
+t and#0 = Supplied connective before the mercy seat.
+t it = Supplied object of “shield”, referring to the ark.
+
+@ 35:13
+HE: אֶת־הַשֻּׁלְחָ֥ן וְאֶת־בַּדָּ֖יו וְאֶת־כָּל־כֵּלָ֑יו וְאֵ֖ת לֶ֥חֶם הַפָּנִֽים׃
+TOK: 0:אֶת־ 1:הַשֻּׁלְחָ֥ן 2:וְאֶת־ 3:בַּדָּ֖יו 4:וְאֶת־ 5:כָּל־ 6:כֵּלָ֑יו 7:וְאֵ֖ת 8:לֶ֥חֶם 9:הַפָּנִֽים׃
+EN: the#0 table with its#0 poles, all its#1 utensils, and the#1 Bread of the#2 Presence;
+g 1 = the#0 table
+g 2 = with
+g 3 = its#0 poles
+g 5 = all
+g 6 = its#1 utensils
+g 7 = and
+g 8 = the#1 Bread
+g 9 = of the Presence
+s 0 4 = The object markers have no independent English counterpart.
+
+@ 35:14
+HE: וְאֶת־מְנֹרַ֧ת הַמָּא֛וֹר וְאֶת־כֵּלֶ֖יהָ וְאֶת־נֵרֹתֶ֑יהָ וְאֵ֖ת שֶׁ֥מֶן הַמָּאֽוֹר׃
+TOK: 0:וְאֶת־ 1:מְנֹרַ֧ת 2:הַמָּא֛וֹר 3:וְאֶת־ 4:כֵּלֶ֖יהָ 5:וְאֶת־ 6:נֵרֹתֶ֑יהָ 7:וְאֵ֖ת 8:שֶׁ֥מֶן 9:הַמָּאֽוֹר׃
+EN: the#0 lampstand for#0 light#0 with its accessories and#0 lamps and#1 oil for#1 the#1 light#1;
+g 1 = the#0 lampstand
+g 2 = for#0 light
+g 3 = with
+g 4 = its accessories
+g 5 = and#0
+g 6 = lamps
+g 7 = and#1
+g 8 = oil
+g 9 = for#1 the light
+s 0 = The Hebrew connective and object marker are unexpressed in the English list.
+
+@ 35:15
+HE: וְאֶת־מִזְבַּ֤ח הַקְּטֹ֙רֶת֙ וְאֶת־בַּדָּ֔יו וְאֵת֙ שֶׁ֣מֶן הַמִּשְׁחָ֔ה וְאֵ֖ת קְטֹ֣רֶת הַסַּמִּ֑ים וְאֶת־מָסַ֥ךְ הַפֶּ֖תַח לְפֶ֥תַח הַמִּשְׁכָּֽן׃
+TOK: 0:וְאֶת־ 1:מִזְבַּ֤ח 2:הַקְּטֹ֙רֶת֙ 3:וְאֶת־ 4:בַּדָּ֔יו 5:וְאֵת֙ 6:שֶׁ֣מֶן 7:הַמִּשְׁחָ֔ה 8:וְאֵ֖ת 9:קְטֹ֣רֶת 10:הַסַּמִּ֑ים 11:וְאֶת־ 12:מָסַ֥ךְ 13:הַפֶּ֖תַח 14:לְפֶ֥תַח 15:הַמִּשְׁכָּֽן׃
+EN: the#0 altar of incense#0 with its poles;   the#1 anointing oil and fragrant incense#1;   the#2 curtain for the#3 doorway at the#4 entrance to the#5 tabernacle;
+g 1 = the#0 altar
+g 2 = of incense
+g 3 = with
+g 4 = its poles
+g 6 = oil
+g 7 = the#1 anointing
+g 8 = and
+g 9 = incense#1
+g 10 = fragrant
+g 12 = the#2 curtain
+g 13 = for the doorway
+g 14 = at the entrance
+g 15 = to the tabernacle
+s 0 5 11 = The introductory connectives and object markers are implicit in the English list.
+
+@ 35:16
+HE: אֵ֣ת׀ מִזְבַּ֣ח הָעֹלָ֗ה וְאֶת־מִכְבַּ֤ר הַנְּחֹ֙שֶׁת֙ אֲשֶׁר־ל֔וֹ אֶת־בַּדָּ֖יו וְאֶת־כָּל־כֵּלָ֑יו אֶת־הַכִּיֹּ֖ר וְאֶת־כַּנּֽוֹ׃
+TOK: 0:אֵ֣ת׀ 1:מִזְבַּ֣ח 2:הָעֹלָ֗ה 3:וְאֶת־ 4:מִכְבַּ֤ר 5:הַנְּחֹ֙שֶׁת֙ 6:אֲשֶׁר־ 7:ל֔וֹ 8:אֶת־ 9:בַּדָּ֖יו 10:וְאֶת־ 11:כָּל־ 12:כֵּלָ֑יו 13:אֶת־ 14:הַכִּיֹּ֖ר 15:וְאֶת־ 16:כַּנּֽוֹ׃
+EN: the#0 altar of burnt offering with#0 its#0 bronze grate, its#1 poles, and all its#2 utensils;   the#1 basin with#1 its#3 stand;
+g 1 = the#0 altar
+g 2 = of burnt offering
+g 3 = with#0
+g 4 = grate
+g 5 = bronze
+g 7 = its#0
+g 9 = its#1 poles
+g 10 = and
+g 11 = all
+g 12 = its#2 utensils
+g 14 = the#1 basin
+g 15 = with#1
+g 16 = its#3 stand
+s 0 8 13 = The object markers have no English counterpart.
+s 6 = The relative is implicit in the possessive “its”.
+
+@ 35:17
+HE: אֵ֚ת קַלְעֵ֣י הֶחָצֵ֔ר אֶת־עַמֻּדָ֖יו וְאֶת־אֲדָנֶ֑יהָ וְאֵ֕ת מָסַ֖ךְ שַׁ֥עַר הֶחָצֵֽר׃
+TOK: 0:אֵ֚ת 1:קַלְעֵ֣י 2:הֶחָצֵ֔ר 3:אֶת־ 4:עַמֻּדָ֖יו 5:וְאֶת־ 6:אֲדָנֶ֑יהָ 7:וְאֵ֕ת 8:מָסַ֖ךְ 9:שַׁ֥עַר 10:הֶחָצֵֽר׃
+EN: the#0 curtains of#0 the#1 courtyard#0 with its posts and#0 bases, and#1 the#2 curtain for the#3 gate of#1 the#4 courtyard#1;
+g 1 = the#0 curtains
+g 2 = of#0 the courtyard
+g 4 = with its posts
+g 5 = and#0
+g 6 = bases
+g 7 = and#1
+g 8 = the#2 curtain
+g 9 = for the gate
+g 10 = of#1 the courtyard
+s 0 3 = The object markers have no English counterpart.
+
+@ 35:18
+HE: אֶת־יִתְדֹ֧ת הַמִּשְׁכָּ֛ן וְאֶת־יִתְדֹ֥ת הֶחָצֵ֖ר וְאֶת־מֵיתְרֵיהֶֽם׃
+TOK: 0:אֶת־ 1:יִתְדֹ֧ת 2:הַמִּשְׁכָּ֛ן 3:וְאֶת־ 4:יִתְדֹ֥ת 5:הֶחָצֵ֖ר 6:וְאֶת־ 7:מֵיתְרֵיהֶֽם׃
+EN: the#0 tent pegs for#0 the#1 tabernacle and for#1 the#2 courtyard, along with their ropes;
+g 1 = the#0 tent pegs
+g 2 = for#0 the tabernacle
+g 3 = and
+g 5 = for#1 the courtyard
+g 6 = along with
+g 7 = their ropes
+s 0 = The object marker has no English counterpart.
+s 4 = “Tent pegs” is expressed once for both the tabernacle and the courtyard.
+
+@ 35:19
+HE: אֶת־בִּגְדֵ֥י הַשְּׂרָ֖ד לְשָׁרֵ֣ת בַּקֹּ֑דֶשׁ אֶת־בִּגְדֵ֤י הַקֹּ֙דֶשׁ֙ לְאַהֲרֹ֣ן הַכֹּהֵ֔ן וְאֶת־בִּגְדֵ֥י בָנָ֖יו לְכַהֵֽן׃
+TOK: 0:אֶת־ 1:בִּגְדֵ֥י 2:הַשְּׂרָ֖ד 3:לְשָׁרֵ֣ת 4:בַּקֹּ֑דֶשׁ 5:אֶת־ 6:בִּגְדֵ֤י 7:הַקֹּ֙דֶשׁ֙ 8:לְאַהֲרֹ֣ן 9:הַכֹּהֵ֔ן 10:וְאֶת־ 11:בִּגְדֵ֥י 12:בָנָ֖יו 13:לְכַהֵֽן׃
+EN: and#0 the#0 woven garments#0 for#0 ministering in the#1 holy#0 place—both the#2 holy#1 garments#1 for#1 Aaron the#3 priest and#1 the#4 garments#2 for#2 his sons to serve as priests.”
+g 1 = the#0 + garments#0
+g 2 = woven
+g 3 = for#0 ministering
+g 4 = in the holy
+g 6 = garments#1
+g 7 = the#2 holy
+g 8 = for#1 Aaron
+g 9 = the#3 priest
+g 10 = and#1
+g 11 = the#4 garments
+g 12 = for#2 his sons
+g 13 = to serve as priests
+s 0 5 = The object markers have no English counterpart.
+t and#0 = Supplied opening connective in the English list.
+t both = Supplied distributive introducing the two categories.
+t place = Supplied noun for the sanctuary called “the holy”.
+
+@ 35:20
+HE: וַיֵּֽצְא֛וּ כָּל־עֲדַ֥ת בְּנֵֽי־יִשְׂרָאֵ֖ל מִלִּפְנֵ֥י מֹשֶֽׁה׃
+TOK: 0:וַיֵּֽצְא֛וּ 1:כָּל־ 2:עֲדַ֥ת 3:בְּנֵֽי־ 4:יִשְׂרָאֵ֖ל 5:מִלִּפְנֵ֥י 6:מֹשֶֽׁה׃
+EN: Then the#0 whole congregation of#0 Israel withdrew from the#1 presence of#1 Moses.
+g 0 = Then + withdrew
+g 1 = the#0 whole
+g 2 = congregation
+g 4 = of#0 Israel
+g 5 = from the presence
+g 6 = of#1 Moses
+s 3 = “Sons of Israel” is compressed to “of Israel”.
+
+@ 35:21
+HE: וַיָּבֹ֕אוּ כָּל־אִ֖ישׁ אֲשֶׁר־נְשָׂא֣וֹ לִבּ֑וֹ וְכֹ֡ל אֲשֶׁר֩ נָדְבָ֨ה רוּח֜וֹ אֹת֗וֹ הֵ֠בִיאוּ אֶת־תְּרוּמַ֨ת יְהוָ֜ה לִמְלֶ֨אכֶת אֹ֤הֶל מוֹעֵד֙ וּלְכָל־עֲבֹ֣דָת֔וֹ וּלְבִגְדֵ֖י הַקֹּֽדֶשׁ׃
+TOK: 0:וַיָּבֹ֕אוּ 1:כָּל־ 2:אִ֖ישׁ 3:אֲשֶׁר־ 4:נְשָׂא֣וֹ 5:לִבּ֑וֹ 6:וְכֹ֡ל 7:אֲשֶׁר֩ 8:נָדְבָ֨ה 9:רוּח֜וֹ 10:אֹת֗וֹ 11:הֵ֠בִיאוּ 12:אֶת־ 13:תְּרוּמַ֨ת 14:יְהוָ֜ה 15:לִמְלֶ֨אכֶת 16:אֹ֤הֶל 17:מוֹעֵד֙ 18:וּלְכָל־ 19:עֲבֹ֣דָת֔וֹ 20:וּלְבִגְדֵ֖י 21:הַקֹּֽדֶשׁ׃
+EN: And everyone whose#0 heart stirred him#0 and#0 whose#1 spirit prompted him#1 came and#1 brought an offering to the#0 LORD for#0 the#1 work on the#2 Tent of Meeting, for#1 all its services, and#2 for#2 the#3 holy garments.
+g 0 = And + came
+g 1 2 = everyone
+g 3 = whose#0
+g 4 = stirred him
+g 5 = heart
+g 6 = and#0
+g 7 = whose#1
+g 8 = prompted
+g 9 = spirit
+g 10 = him#1
+g 11 = brought
+g 13 = an offering
+g 14 = to the LORD
+g 15 = for#0 the work
+g 16 17 = on the Tent of Meeting
+g 18 = for#1 all
+g 19 = its services
+g 20 = and#2 for + garments
+g 21 = the#3 holy
+s 12 = The object marker has no English counterpart.
+t and#1 = Supplied connective coordinating the verbs “came” and “brought”.
+
+@ 35:22
+HE: וַיָּבֹ֥אוּ הָאֲנָשִׁ֖ים עַל־הַנָּשִׁ֑ים כֹּ֣ל׀ נְדִ֣יב לֵ֗ב הֵ֠בִיאוּ חָ֣ח וָנֶ֜זֶם וְטַבַּ֤עַת וְכוּמָז֙ כָּל־כְּלִ֣י זָהָ֔ב וְכָל־אִ֕ישׁ אֲשֶׁ֥ר הֵנִ֛יף תְּנוּפַ֥ת זָהָ֖ב לַיהוָֽה׃
+TOK: 0:וַיָּבֹ֥אוּ 1:הָאֲנָשִׁ֖ים 2:עַל־ 3:הַנָּשִׁ֑ים 4:כֹּ֣ל׀ 5:נְדִ֣יב 6:לֵ֗ב 7:הֵ֠בִיאוּ 8:חָ֣ח 9:וָנֶ֜זֶם 10:וְטַבַּ֤עַת 11:וְכוּמָז֙ 12:כָּל־ 13:כְּלִ֣י 14:זָהָ֔ב 15:וְכָל־ 16:אִ֕ישׁ 17:אֲשֶׁ֥ר 18:הֵנִ֛יף 19:תְּנוּפַ֥ת 20:זָהָ֖ב 21:לַיהוָֽה׃
+EN: So all#0 who had willing hearts, both men and#0 women, came and#1 brought brooches and#2 earrings, rings and#3 necklaces, and#4 all#1 kinds of gold#0 jewelry. And they all#2 presented their gold#1 as a wave offering to the LORD.
+g 0 = So + came
+g 1 = men
+g 2 = and#0
+g 3 = women
+g 4 = all#0
+g 5 = who had willing
+g 6 = hearts
+g 7 = brought
+g 8 = brooches
+g 9 = and#2 earrings
+g 10 = rings
+g 11 = and#3 necklaces
+g 12 = all#1
+g 13 = jewelry
+g 14 = of gold
+g 15 = And + all#2
+g 16 = they
+g 18 = presented
+g 19 = as a wave offering
+g 20 = gold#1
+g 21 = to the LORD
+s 17 = The relative construction is implicit in “they all presented”.
+t both = Supplied distributive before “men and women”.
+t and#1 = Supplied connective coordinating “came” and “brought”.
+t and#4 = Supplied connective before the general reference to gold jewelry.
+t kinds = Supplied classifier in the expression “all kinds of gold jewelry”.
+t their = Supplied possessive for the gold contributions.
+
+@ 35:23
+HE: וְכָל־אִ֞ישׁ אֲשֶׁר־נִמְצָ֣א אִתּ֗וֹ תְּכֵ֧לֶת וְאַרְגָּמָ֛ן וְתוֹלַ֥עַת שָׁנִ֖י וְשֵׁ֣שׁ וְעִזִּ֑ים וְעֹרֹ֨ת אֵילִ֧ם מְאָדָּמִ֛ים וְעֹרֹ֥ת תְּחָשִׁ֖ים הֵבִֽיאוּ׃
+TOK: 0:וְכָל־ 1:אִ֞ישׁ 2:אֲשֶׁר־ 3:נִמְצָ֣א 4:אִתּ֗וֹ 5:תְּכֵ֧לֶת 6:וְאַרְגָּמָ֛ן 7:וְתוֹלַ֥עַת 8:שָׁנִ֖י 9:וְשֵׁ֣שׁ 10:וְעִזִּ֑ים 11:וְעֹרֹ֨ת 12:אֵילִ֧ם 13:מְאָדָּמִ֛ים 14:וְעֹרֹ֥ת 15:תְּחָשִׁ֖ים 16:הֵבִֽיאוּ׃
+EN: Everyone who had blue, purple, or#0 scarlet yarn, or#1 fine#0 linen, goat hair, ram skins dyed red, or#2 articles of fine#1 leather, brought them.
+g 0 1 = Everyone
+g 2 = who
+g 3 4 = had
+g 5 = blue
+g 6 = purple
+g 7 8 = or#0 scarlet yarn
+g 9 = or#1 fine linen
+g 10 = goat hair
+g 11 = skins
+g 12 = ram
+g 13 = dyed red
+g 14 15 = or#2 articles of fine leather
+g 16 = brought
+t them = Supplied object of “brought”, referring to the donated materials.
+
+@ 35:24
+HE: כָּל־מֵרִ֗ים תְּר֤וּמַת כֶּ֙סֶף֙ וּנְחֹ֔שֶׁת הֵבִ֕יאוּ אֵ֖ת תְּרוּמַ֣ת יְהוָ֑ה וְכֹ֡ל אֲשֶׁר֩ נִמְצָ֨א אִתּ֜וֹ עֲצֵ֥י שִׁטִּ֛ים לְכָל־מְלֶ֥אכֶת הָעֲבֹדָ֖ה הֵבִֽיאוּ׃
+TOK: 0:כָּל־ 1:מֵרִ֗ים 2:תְּר֤וּמַת 3:כֶּ֙סֶף֙ 4:וּנְחֹ֔שֶׁת 5:הֵבִ֕יאוּ 6:אֵ֖ת 7:תְּרוּמַ֣ת 8:יְהוָ֑ה 9:וְכֹ֡ל 10:אֲשֶׁר֩ 11:נִמְצָ֨א 12:אִתּ֜וֹ 13:עֲצֵ֥י 14:שִׁטִּ֛ים 15:לְכָל־ 16:מְלֶ֥אכֶת 17:הָעֲבֹדָ֖ה 18:הֵבִֽיאוּ׃
+EN: And all who#0 could present an offering of#0 silver or bronze brought#0 it#0 as a contribution to the#0 LORD. Also, everyone who#1 had acacia wood for any part of#1 the#1 service brought#1 it#1.
+g 0 = all
+g 1 = who#0 could present
+g 2 = an offering
+g 3 = of#0 silver
+g 4 = or bronze
+g 5 = brought#0
+g 7 = as a contribution
+g 8 = to the LORD
+g 9 = Also, everyone
+g 10 = who#1
+g 11 12 = had
+g 13 = wood
+g 14 = acacia
+g 15 = for any
+g 16 = part
+g 17 = of#1 the service
+g 18 = brought#1
+s 6 = The object marker has no English counterpart.
+t And = Supplied connective joining this contribution to the preceding list.
+t it#0 = Supplied pronoun referring to the silver or bronze donation.
+t it#1 = Supplied object of “brought”, referring to the acacia wood.
+
+@ 35:25
+HE: וְכָל־אִשָּׁ֥ה חַכְמַת־לֵ֖ב בְּיָדֶ֣יהָ טָו֑וּ וַיָּבִ֣יאוּ מַטְוֶ֗ה אֶֽת־הַתְּכֵ֙לֶת֙ וְאֶת־הָֽאַרְגָּמָ֔ן אֶת־תּוֹלַ֥עַת הַשָּׁנִ֖י וְאֶת־הַשֵּֽׁשׁ׃
+TOK: 0:וְכָל־ 1:אִשָּׁ֥ה 2:חַכְמַת־ 3:לֵ֖ב 4:בְּיָדֶ֣יהָ 5:טָו֑וּ 6:וַיָּבִ֣יאוּ 7:מַטְוֶ֗ה 8:אֶֽת־ 9:הַתְּכֵ֙לֶת֙ 10:וְאֶת־ 11:הָֽאַרְגָּמָ֔ן 12:אֶת־ 13:תּוֹלַ֥עַת 14:הַשָּׁנִ֖י 15:וְאֶת־ 16:הַשֵּֽׁשׁ׃
+EN: Every skilled woman spun#0 with her hands and brought what she had spun#1: blue, purple, or#0 scarlet yarn, or#1 fine linen.
+g 0 = Every
+g 1 = woman
+g 2 3 = skilled
+g 4 = with her hands
+g 5 = spun#0
+g 6 = and brought
+g 7 = what she had spun
+g 9 = blue
+g 11 = purple
+g 13 14 = scarlet yarn
+g 15 = or#1
+g 16 = fine linen
+s 8 10 12 = The object markers have no independent English counterpart.
+t or#0 = Supplied connective before the scarlet yarn.
+
+@ 35:26
+HE: וְכָל־הַ֨נָּשִׁ֔ים אֲשֶׁ֨ר נָשָׂ֥א לִבָּ֛ן אֹתָ֖נָה בְּחָכְמָ֑ה טָוּ֖וּ אֶת־הָעִזִּֽים׃
+TOK: 0:וְכָל־ 1:הַ֨נָּשִׁ֔ים 2:אֲשֶׁ֨ר 3:נָשָׂ֥א 4:לִבָּ֛ן 5:אֹתָ֖נָה 6:בְּחָכְמָ֑ה 7:טָוּ֖וּ 8:אֶת־ 9:הָעִזִּֽים׃
+EN: And all the#0 skilled women whose hearts were stirred spun the#1 goat hair.
+g 0 = And all
+g 1 = the#0 + women
+g 2 = whose
+g 3 = were stirred
+g 4 = hearts
+g 6 = skilled
+g 7 = spun
+g 9 = the#1 goat hair
+s 5 = The explicit object is implicit in “whose hearts were stirred”.
+s 8 = The object marker has no English counterpart.
+
+@ 35:27
+HE: וְהַנְּשִׂאִ֣ם הֵבִ֔יאוּ אֵ֚ת אַבְנֵ֣י הַשֹּׁ֔הַם וְאֵ֖ת אַבְנֵ֣י הַמִּלֻּאִ֑ים לָאֵפ֖וֹד וְלַחֹֽשֶׁן׃
+TOK: 0:וְהַנְּשִׂאִ֣ם 1:הֵבִ֔יאוּ 2:אֵ֚ת 3:אַבְנֵ֣י 4:הַשֹּׁ֔הַם 5:וְאֵ֖ת 6:אַבְנֵ֣י 7:הַמִּלֻּאִ֑ים 8:לָאֵפ֖וֹד 9:וְלַחֹֽשֶׁן׃
+EN: The leaders brought onyx stones and#0 gemstones to mount on the ephod and#1 breastpiece,
+g 0 = The leaders
+g 1 = brought
+g 3 4 = onyx stones
+g 5 = and#0
+g 6 = gemstones
+g 7 = to mount
+g 8 = on the ephod
+g 9 = and#1 breastpiece
+s 2 = The object marker has no English counterpart.
+
+@ 35:28
+HE: וְאֶת־הַבֹּ֖שֶׂם וְאֶת־הַשָּׁ֑מֶן לְמָא֕וֹר וּלְשֶׁ֙מֶן֙ הַמִּשְׁחָ֔ה וְלִקְטֹ֖רֶת הַסַּמִּֽים׃
+TOK: 0:וְאֶת־ 1:הַבֹּ֖שֶׂם 2:וְאֶת־ 3:הַשָּׁ֑מֶן 4:לְמָא֕וֹר 5:וּלְשֶׁ֙מֶן֙ 6:הַמִּשְׁחָ֔ה 7:וְלִקְטֹ֖רֶת 8:הַסַּמִּֽים׃
+EN: as#0 well as#1 spices and#0 olive oil#0 for#0 the#0 light, for#1 the#1 anointing oil#1, and#1 for#2 the#2 fragrant incense.
+g 0 = as#0 well as
+g 1 = spices
+g 2 = and#0
+g 3 = olive oil
+g 4 = for#0 the light
+g 5 = for#1 + oil#1
+g 6 = the#1 anointing
+g 7 = and#1 for + incense
+g 8 = the#2 fragrant
+
+@ 35:29
+HE: כָּל־אִ֣ישׁ וְאִשָּׁ֗ה אֲשֶׁ֨ר נָדַ֣ב לִבָּם֮ אֹתָם֒ לְהָבִיא֙ לְכָל־הַמְּלָאכָ֔ה אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה לַעֲשׂ֖וֹת בְּיַד־מֹשֶׁ֑ה הֵבִ֧יאוּ בְנֵי־יִשְׂרָאֵ֛ל נְדָבָ֖ה לַיהוָֽה׃
+TOK: 0:כָּל־ 1:אִ֣ישׁ 2:וְאִשָּׁ֗ה 3:אֲשֶׁ֨ר 4:נָדַ֣ב 5:לִבָּם֮ 6:אֹתָם֒ 7:לְהָבִיא֙ 8:לְכָל־ 9:הַמְּלָאכָ֔ה 10:אֲשֶׁ֨ר 11:צִוָּ֧ה 12:יְהוָ֛ה 13:לַעֲשׂ֖וֹת 14:בְּיַד־ 15:מֹשֶׁ֑ה 16:הֵבִ֧יאוּ 17:בְנֵי־ 18:יִשְׂרָאֵ֛ל 19:נְדָבָ֖ה 20:לַיהוָֽה׃
+EN: So all#0 the#0 men and women of the#1 Israelites whose hearts prompted them#0 brought a freewill offering to#0 the#2 LORD#0 for all#1 the#3 work that the#4 LORD#1 through Moses had commanded them#1 to#1 do.
+g 0 = all#0
+g 1 = the#0 men
+g 2 = and women
+g 3 = whose
+g 4 = prompted
+g 5 = hearts
+g 6 = them#0
+g 8 = for all
+g 9 = the#3 work
+g 10 = that
+g 11 = had commanded
+g 12 = the#4 LORD
+g 13 = to#1 do
+g 14 = through
+g 15 = Moses
+g 16 = brought
+g 17 18 = of the Israelites
+g 19 = a freewill offering
+g 20 = to#0 the LORD
+s 7 = The earlier infinitive “to bring” is picked up by the finite verb “brought”.
+t So = Supplied connector introducing the summary of the contributions.
+t them#1 = Supplied object of “commanded”.
+
+@ 35:30
+HE: וַיֹּ֤אמֶר מֹשֶׁה֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל רְא֛וּ קָרָ֥א יְהוָ֖ה בְּשֵׁ֑ם בְּצַלְאֵ֛ל בֶּן־אוּרִ֥י בֶן־ח֖וּר לְמַטֵּ֥ה יְהוּדָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:מֹשֶׁה֙ 2:אֶל־ 3:בְּנֵ֣י 4:יִשְׂרָאֵ֔ל 5:רְא֛וּ 6:קָרָ֥א 7:יְהוָ֖ה 8:בְּשֵׁ֑ם 9:בְּצַלְאֵ֛ל 10:בֶּן־ 11:אוּרִ֥י 12:בֶן־ 13:ח֖וּר 14:לְמַטֵּ֥ה 15:יְהוּדָֽה׃
+EN: Then Moses said to the#0 Israelites, “See, the#1 LORD has called by name Bezalel son#0 of#0 Uri, the#2 son#1 of#1 Hur, of#2 the#3 tribe of#3 Judah.
+g 0 = Then + said
+g 1 = Moses
+g 2 = to
+g 3 4 = the#0 Israelites
+g 5 = See
+g 6 = has called
+g 7 = the#1 LORD
+g 8 = by name
+g 9 = Bezalel
+g 10 = son#0
+g 11 = of#0 Uri
+g 12 = the#2 son
+g 13 = of#1 Hur
+g 14 = of#2 the tribe
+g 15 = of#3 Judah
+
+@ 35:31
+HE: וַיְמַלֵּ֥א אֹת֖וֹ ר֣וּחַ אֱלֹהִ֑ים בְּחָכְמָ֛ה בִּתְבוּנָ֥ה וּבְדַ֖עַת וּבְכָל־מְלָאכָֽה׃
+TOK: 0:וַיְמַלֵּ֥א 1:אֹת֖וֹ 2:ר֣וּחַ 3:אֱלֹהִ֑ים 4:בְּחָכְמָ֛ה 5:בִּתְבוּנָ֥ה 6:וּבְדַ֖עַת 7:וּבְכָל־ 8:מְלָאכָֽה׃
+EN: And He has filled him with#0 the Spirit of#0 God, with#1 skill, ability, and knowledge in all kinds of#1 craftsmanship,
+g 0 = And He has filled + with#0
+g 1 = him
+g 2 = the Spirit
+g 3 = of#0 God
+g 4 = with#1 skill
+g 5 = ability
+g 6 = and knowledge
+g 7 = in all kinds
+g 8 = of#1 craftsmanship
+
+@ 35:32
+HE: וְלַחְשֹׁ֖ב מַֽחַשָׁבֹ֑ת לַעֲשֹׂ֛ת בַּזָּהָ֥ב וּבַכֶּ֖סֶף וּבַנְּחֹֽשֶׁת׃
+TOK: 0:וְלַחְשֹׁ֖ב 1:מַֽחַשָׁבֹ֑ת 2:לַעֲשֹׂ֛ת 3:בַּזָּהָ֥ב 4:וּבַכֶּ֖סֶף 5:וּבַנְּחֹֽשֶׁת׃
+EN: to design artistic works in gold, silver, and bronze,
+g 0 = to design
+g 1 = artistic
+g 2 = works
+g 3 = in gold
+g 4 = silver
+g 5 = and bronze
+
+@ 35:33
+HE: וּבַחֲרֹ֥שֶׁת אֶ֛בֶן לְמַלֹּ֖את וּבַחֲרֹ֣שֶׁת עֵ֑ץ לַעֲשׂ֖וֹת בְּכָל־מְלֶ֥אכֶת מַחֲשָֽׁבֶת׃
+TOK: 0:וּבַחֲרֹ֥שֶׁת 1:אֶ֛בֶן 2:לְמַלֹּ֖את 3:וּבַחֲרֹ֣שֶׁת 4:עֵ֑ץ 5:לַעֲשׂ֖וֹת 6:בְּכָל־ 7:מְלֶ֥אכֶת 8:מַחֲשָֽׁבֶת׃
+EN: to#0 cut gemstones for settings, and to#1 carve wood, so that he may be a master of every artistic craft.
+g 0 = to#0 cut
+g 1 = gemstones
+g 2 = for settings
+g 3 = and to carve
+g 4 = wood
+g 5 = so that he may be a master
+g 6 = of every
+g 7 = craft
+g 8 = artistic
+
+@ 35:34
+HE: וּלְהוֹרֹ֖ת נָתַ֣ן בְּלִבּ֑וֹ ה֕וּא וְאָֽהֳלִיאָ֥ב בֶּן־אֲחִיסָמָ֖ךְ לְמַטֵּה־דָֽן׃
+TOK: 0:וּלְהוֹרֹ֖ת 1:נָתַ֣ן 2:בְּלִבּ֑וֹ 3:ה֕וּא 4:וְאָֽהֳלִיאָ֥ב 5:בֶּן־ 6:אֲחִיסָמָ֖ךְ 7:לְמַטֵּה־ 8:דָֽן׃
+EN: And the#0 LORD has given both him and Oholiab son of#0 Ahisamach, of#1 the#1 tribe of#2 Dan, the#2 ability to teach others.
+g 0 = And + to teach
+g 1 = has given
+g 3 = him
+g 4 = and Oholiab
+g 5 = son
+g 6 = of#0 Ahisamach
+g 7 = of#1 the tribe
+g 8 = of#2 Dan
+s 2 = “In his heart” is implicit in the BSB's statement of the imparted ability.
+t the#0 LORD = Supplied explicit subject of “has given”.
+t both = Supplied distributive before the two recipients.
+t the#2 ability = Supplied noun for what was given to enable teaching.
+t others = Supplied object of “teach”.
+
+@ 35:35
+HE: מִלֵּ֨א אֹתָ֜ם חָכְמַת־לֵ֗ב לַעֲשׂוֹת֮ כָּל־מְלֶ֣אכֶת חָרָ֣שׁ׀ וְחֹשֵׁב֒ וְרֹקֵ֞ם בַּתְּכֵ֣לֶת וּבָֽאַרְגָּמָ֗ן בְּתוֹלַ֧עַת הַשָּׁנִ֛י וּבַשֵּׁ֖שׁ וְאֹרֵ֑ג עֹשֵׂי֙ כָּל־מְלָאכָ֔ה וְחֹשְׁבֵ֖י מַחֲשָׁבֹֽת׃
+TOK: 0:מִלֵּ֨א 1:אֹתָ֜ם 2:חָכְמַת־ 3:לֵ֗ב 4:לַעֲשׂוֹת֮ 5:כָּל־ 6:מְלֶ֣אכֶת 7:חָרָ֣שׁ׀ 8:וְחֹשֵׁב֒ 9:וְרֹקֵ֞ם 10:בַּתְּכֵ֣לֶת 11:וּבָֽאַרְגָּמָ֗ן 12:בְּתוֹלַ֧עַת 13:הַשָּׁנִ֛י 14:וּבַשֵּׁ֖שׁ 15:וְאֹרֵ֑ג 16:עֹשֵׂי֙ 17:כָּל־ 18:מְלָאכָ֔ה 19:וְחֹשְׁבֵ֖י 20:מַחֲשָׁבֹֽת׃
+EN: He has filled them with skill to do all kinds of#0 work as#0 engravers, designers#0, embroiderers in blue, purple, and#0 scarlet yarn and#1 fine linen, and#2 as#1 weavers—as#2 artistic designers#1 of#1 every kind of#2 craft.
+g 0 = He has filled + with
+g 1 = them
+g 2 3 = skill
+g 4 = to do
+g 5 = all kinds
+g 6 = of#0 work
+g 7 = as#0 engravers
+g 8 = designers#0
+g 9 = embroiderers
+g 10 = in blue
+g 11 = purple
+g 12 13 = scarlet yarn
+g 14 = and#1 fine linen
+g 15 = and#2 as weavers
+g 17 = of#1 every kind
+g 18 = of#2 craft
+g 19 20 = as#2 artistic designers
+s 16 = BSB compresses the description “doers of every work” into its final statement about the designers.
+t and#0 = Supplied connective before the scarlet yarn.

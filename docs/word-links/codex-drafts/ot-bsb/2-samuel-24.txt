@@ -1,0 +1,592 @@
+# Old Testament BSB review: 2 Samuel 24
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 24:1
+HE: וַיֹּ֙סֶף֙ אַף־יְהוָ֔ה לַחֲר֖וֹת בְּיִשְׂרָאֵ֑ל וַיָּ֨סֶת אֶת־דָּוִ֤ד בָּהֶם֙ לֵאמֹ֔ר לֵ֛ךְ מְנֵ֥ה אֶת־יִשְׂרָאֵ֖ל וְאֶת־יְהוּדָֽה׃
+TOK: 0:וַיֹּ֙סֶף֙ 1:אַף־ 2:יְהוָ֔ה 3:לַחֲר֖וֹת 4:בְּיִשְׂרָאֵ֑ל 5:וַיָּ֨סֶת 6:אֶת־ 7:דָּוִ֤ד 8:בָּהֶם֙ 9:לֵאמֹ֔ר 10:לֵ֛ךְ 11:מְנֵ֥ה 12:אֶת־ 13:יִשְׂרָאֵ֖ל 14:וְאֶת־ 15:יְהוּדָֽה׃
+EN: Again the#0 anger of#0 the#1 LORD burned against#0 Israel#0, and#0 He stirred up David against#1 them, saying, “Go and#1 take a census of#1 Israel#1 and#2 Judah.”
+g 0 = Again
+g 1 = the#0 anger
+g 2 = of#0 the LORD
+g 3 = burned
+g 4 = against#0 Israel
+g 5 = and#0 He stirred up
+g 7 = David
+g 8 = against#1 them
+g 9 = saying
+g 10 = Go
+g 11 = take a census
+g 13 = of#1 Israel
+g 14 = and#2
+g 15 = Judah
+s 6 12 = Direct-object markers without English words.
+t and#1 = Supplied English conjunction between the two asyndetic imperatives "Go" and "take a census".
+
+@ 24:2
+HE: וַיֹּ֨אמֶר הַמֶּ֜לֶךְ אֶל־יוֹאָ֣ב׀ שַׂר־הַחַ֣יִל אֲשֶׁר־אִתּ֗וֹ שֽׁוּט־נָ֞א בְּכָל־שִׁבְטֵ֤י יִשְׂרָאֵל֙ מִדָּן֙ וְעַד־בְּאֵ֣ר שֶׁ֔בַע וּפִקְד֖וּ אֶת־הָעָ֑ם וְיָ֣דַעְתִּ֔י אֵ֖ת מִסְפַּ֥ר הָעָֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:הַמֶּ֜לֶךְ 2:אֶל־ 3:יוֹאָ֣ב׀ 4:שַׂר־ 5:הַחַ֣יִל 6:אֲשֶׁר־ 7:אִתּ֗וֹ 8:שֽׁוּט־ 9:נָ֞א 10:בְּכָל־ 11:שִׁבְטֵ֤י 12:יִשְׂרָאֵל֙ 13:מִדָּן֙ 14:וְעַד־ 15:בְּאֵ֣ר 16:שֶׁ֔בַע 17:וּפִקְד֖וּ 18:אֶת־ 19:הָעָ֑ם 20:וְיָ֣דַעְתִּ֔י 21:אֵ֖ת 22:מִסְפַּ֥ר 23:הָעָֽם׃
+EN: So the#0 king said to#0 Joab the#1 commander of#0 his army, who was with him, “Go now throughout the#2 tribes of#1 Israel from Dan to#1 Beersheba and register the#3 troops, so that I may know their number.”
+g 0 = So + said
+g 1 = the#0 king
+g 2 = to#0
+g 3 = Joab
+g 4 = the#1 commander
+g 6 = who
+g 7 = with him
+g 8 = Go
+g 9 = now
+g 10 = throughout
+g 11 = the#2 tribes
+g 12 = of#1 Israel
+g 13 = from Dan
+g 14 = to#1
+g 15 16 = Beersheba
+g 17 = and register
+g 19 = the#3 troops
+g 20 = so that I may know
+g 5 = of#0 + army
+g 22 = number
+g 23 = their // The repeated troop noun is expressed as the possessor in "their number".
+s 18 21 = Direct-object markers without English words.
+t his = Supplied possessive. The source has "the army" without a suffix.
+t was = Supplied copula before "with him".
+
+@ 24:3
+HE: וַיֹּ֨אמֶר יוֹאָ֜ב אֶל־הַמֶּ֗לֶךְ וְיוֹסֵ֣ף יְהוָה֩ אֱלֹהֶ֨יךָ אֶל־הָעָ֜ם כָּהֵ֤ם׀ וְכָהֵם֙ מֵאָ֣ה פְעָמִ֔ים וְעֵינֵ֥י אֲדֹנִֽי־הַמֶּ֖לֶךְ רֹא֑וֹת וַאדֹנִ֣י הַמֶּ֔לֶךְ לָ֥מָּה חָפֵ֖ץ בַּדָּבָ֥ר הַזֶּֽה׃
+TOK: 0:וַיֹּ֨אמֶר 1:יוֹאָ֜ב 2:אֶל־ 3:הַמֶּ֗לֶךְ 4:וְיוֹסֵ֣ף 5:יְהוָה֩ 6:אֱלֹהֶ֨יךָ 7:אֶל־ 8:הָעָ֜ם 9:כָּהֵ֤ם׀ 10:וְכָהֵם֙ 11:מֵאָ֣ה 12:פְעָמִ֔ים 13:וְעֵינֵ֥י 14:אֲדֹנִֽי־ 15:הַמֶּ֖לֶךְ 16:רֹא֑וֹת 17:וַאדֹנִ֣י 18:הַמֶּ֔לֶךְ 19:לָ֥מָּה 20:חָפֵ֖ץ 21:בַּדָּבָ֥ר 22:הַזֶּֽה׃
+EN: But#0 Joab replied to#0 the#0 king#0, “May the#1 LORD your God multiply the#2 troops a#0 hundred times over, and may the#3 eyes of my#0 lord#0 the#4 king#1 see it. But#1 why does my#1 lord#1 the#5 king#2 want to#1 do such a#1 thing?”
+g 0 = But#0 + replied
+g 1 = Joab
+g 2 = to#0
+g 3 = the#0 king
+g 4 = May + multiply
+g 5 = the#1 LORD
+g 6 = your God
+g 8 = the#2 troops
+g 11 = a#0 hundred
+g 12 = times
+g 14 = of my lord
+g 15 = the#4 king
+g 18 = the#5 king
+g 19 = why
+g 21 = a#1 thing
+g 9 10 = over // The doubled Hebrew proportional expression gives "times over" with the neighboring "times".
+g 13 = and + the#3 eyes
+g 16 = may + see // The optative auxiliary belongs to seeing.
+g 17 = But#1 + my#1 lord
+g 20 = does + want // The auxiliary belongs to the verb in the question.
+g 22 = such
+s 7 = Direction "to" is built into "multiply" with the troops as object in English.
+t it = Supplied object. "See" has no printed object or suffix.
+t to#1 do = BSB expands the complement of "want" with a verb the Hebrew does not print.
+
+@ 24:4
+HE: וַיֶּחֱזַ֤ק דְּבַר־הַמֶּ֙לֶךְ֙ אֶל־יוֹאָ֔ב וְעַ֖ל שָׂרֵ֣י הֶחָ֑יִל וַיֵּצֵ֨א יוֹאָ֜ב וְשָׂרֵ֤י הַחַ֙יִל֙ לִפְנֵ֣י הַמֶּ֔לֶךְ לִפְקֹ֥ד אֶת־הָעָ֖ם אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֶּחֱזַ֤ק 1:דְּבַר־ 2:הַמֶּ֙לֶךְ֙ 3:אֶל־ 4:יוֹאָ֔ב 5:וְעַ֖ל 6:שָׂרֵ֣י 7:הֶחָ֑יִל 8:וַיֵּצֵ֨א 9:יוֹאָ֜ב 10:וְשָׂרֵ֤י 11:הַחַ֙יִל֙ 12:לִפְנֵ֣י 13:הַמֶּ֔לֶךְ 14:לִפְקֹ֥ד 15:אֶת־ 16:הָעָ֖ם 17:אֶת־ 18:יִשְׂרָאֵֽל׃
+EN: Nevertheless, the#0 king’s word prevailed against#0 Joab#0 and#0 against#1 the#1 commanders#0 of#0 the#2 army#0. So Joab#1 and#1 the#3 commanders#1 of#1 the#4 army#1 departed from the#5 presence of#2 the#6 king to count the#7 troops of#3 Israel.
+g 1 = word
+g 3 = against#0
+g 4 = Joab#0
+g 5 = and#0 against
+g 6 = the#1 commanders
+g 7 = of#0 the army
+g 10 = and#1 the commanders
+g 11 = of#1 the army
+g 12 = from the presence
+g 13 = of#2 the king
+g 16 = the#7 troops
+g 18 = of#3 Israel
+g 0 = Nevertheless + prevailed
+g 2 = the#0 king’s
+g 8 = So + departed
+g 9 = Joab#1
+g 14 = to count
+s 15 17 = Direct-object markers without English words.
+
+@ 24:5
+HE: וַיַּעַבְר֖וּ אֶת־הַיַּרְדֵּ֑ן וַיַּחֲנ֣וּ בַעֲרוֹעֵ֗ר יְמִ֥ין הָעִ֛יר אֲשֶׁ֛ר בְּתוֹךְ־הַנַּ֥חַל הַגָּ֖ד וְאֶל־יַעְזֵֽר׃
+TOK: 0:וַיַּעַבְר֖וּ 1:אֶת־ 2:הַיַּרְדֵּ֑ן 3:וַיַּחֲנ֣וּ 4:בַעֲרוֹעֵ֗ר 5:יְמִ֥ין 6:הָעִ֛יר 7:אֲשֶׁ֛ר 8:בְּתוֹךְ־ 9:הַנַּ֥חַל 10:הַגָּ֖ד 11:וְאֶל־ 12:יַעְזֵֽר׃
+EN: They crossed the#0 Jordan and#0 camped near Aroer, south of#0 the#1 town in the#2 middle of#1 the#3 valley, and#1 proceeded toward Gad and#2 Jazer.
+g 0 = They crossed
+g 2 = the#0 Jordan
+g 3 = and#0 camped
+g 4 = near Aroer
+g 5 = south
+g 6 = of#0 the town
+g 8 = in the middle
+g 9 = of#1 the valley
+g 12 = Jazer
+g 10 = Gad // BSB reads Gad as part of the travel itinerary; the Hebrew has the name without a motion verb.
+g 11 = toward + and#2 // The BSB's single directional preposition extends to Jazer.
+s 1 = Direct-object marker with no English word.
+s 7 = Relative word has no separate English equivalent in the locative phrase.
+t and#1 proceeded = BSB supplies a connective and motion verb before Gad.
+
+@ 24:6
+HE: וַיָּבֹ֙אוּ֙ הַגִּלְעָ֔דָה וְאֶל־אֶ֥רֶץ תַּחְתִּ֖ים חָדְשִׁ֑י וַיָּבֹ֙אוּ֙ דָּ֣נָה יַּ֔עַן וְסָבִ֖יב אֶל־צִידֽוֹן׃
+TOK: 0:וַיָּבֹ֙אוּ֙ 1:הַגִּלְעָ֔דָה 2:וְאֶל־ 3:אֶ֥רֶץ 4:תַּחְתִּ֖ים 5:חָדְשִׁ֑י 6:וַיָּבֹ֙אוּ֙ 7:דָּ֣נָה 8:יַּ֔עַן 9:וְסָבִ֖יב 10:אֶל־ 11:צִידֽוֹן׃
+EN: Then they went to#0 Gilead and#0 the land of Tahtim-hodshi, and#1 on to#1 Dan-jaan and#2 around to#2 Sidon.
+g 0 = Then they went
+g 1 = to#0 Gilead
+g 2 = and#0
+g 3 = the land
+g 4 5 = of Tahtim-hodshi
+g 9 = and#2 around
+g 10 = to#2
+g 11 = Sidon
+g 6 = and#1 on // The source restates the motion verb, left implicit in English.
+g 7 8 = to#1 Dan-jaan // The directional form of the first name contributes "to".
+
+@ 24:7
+HE: וַיָּבֹ֙אוּ֙ מִבְצַר־צֹ֔ר וְכָל־עָרֵ֥י הַחִוִּ֖י וְהַֽכְּנַעֲנִ֑י וַיֵּֽצְא֛וּ אֶל־נֶ֥גֶב יְהוּדָ֖ה בְּאֵ֥ר שָֽׁבַע׃
+TOK: 0:וַיָּבֹ֙אוּ֙ 1:מִבְצַר־ 2:צֹ֔ר 3:וְכָל־ 4:עָרֵ֥י 5:הַחִוִּ֖י 6:וְהַֽכְּנַעֲנִ֑י 7:וַיֵּֽצְא֛וּ 8:אֶל־ 9:נֶ֥גֶב 10:יְהוּדָ֖ה 11:בְּאֵ֥ר 12:שָֽׁבַע׃
+EN: They went#0 toward the#0 fortress of#0 Tyre and#0 all the#1 cities of#1 the#2 Hivites and#1 Canaanites. Finally, they went#1 on to#0 the#3 Negev of#2 Judah, to#1 Beersheba.
+g 2 = of#0 Tyre
+g 3 = and#0 all
+g 4 = the#1 cities
+g 5 = of#1 the Hivites
+g 6 = and#1 Canaanites
+g 8 = to#0
+g 9 = the#3 Negev
+g 10 = of#2 Judah
+g 11 12 = Beersheba
+g 0 = They went + toward // English supplies a preposition with the bare destination of the motion verb.
+g 1 = the#0 fortress
+g 7 = Finally, they went on + to#1 // "To" before the bare Beersheba destination belongs to the motion verb.
+
+@ 24:8
+HE: וַיָּשֻׁ֖טוּ בְּכָל־הָאָ֑רֶץ וַיָּבֹ֜אוּ מִקְצֵ֨ה תִשְׁעָ֧ה חֳדָשִׁ֛ים וְעֶשְׂרִ֥ים י֖וֹם יְרוּשָׁלִָֽם׃
+TOK: 0:וַיָּשֻׁ֖טוּ 1:בְּכָל־ 2:הָאָ֑רֶץ 3:וַיָּבֹ֜אוּ 4:מִקְצֵ֨ה 5:תִשְׁעָ֧ה 6:חֳדָשִׁ֛ים 7:וְעֶשְׂרִ֥ים 8:י֖וֹם 9:יְרוּשָׁלִָֽם׃
+EN: At the#0 end of nine months and twenty days, having gone through the#1 whole land, they returned to Jerusalem.
+g 0 = having gone
+g 1 = through the whole
+g 2 = land
+g 4 = At the end
+g 5 = of nine
+g 6 = months
+g 7 = and twenty
+g 8 = days
+g 3 = they returned to // Jerusalem is the bare goal of the motion verb.
+g 9 = Jerusalem
+
+@ 24:9
+HE: וַיִּתֵּ֥ן יוֹאָ֛ב אֶת־מִסְפַּ֥ר מִפְקַד־הָעָ֖ם אֶל־הַמֶּ֑לֶךְ וַתְּהִ֣י יִשְׂרָאֵ֡ל שְׁמֹנֶה֩ מֵא֨וֹת אֶ֤לֶף אִֽישׁ־חַ֙יִל֙ שֹׁ֣לֵֽף חֶ֔רֶב וְאִ֣ישׁ יְהוּדָ֔ה חֲמֵשׁ־מֵא֥וֹת אֶ֖לֶף אִֽישׁ׃
+TOK: 0:וַיִּתֵּ֥ן 1:יוֹאָ֛ב 2:אֶת־ 3:מִסְפַּ֥ר 4:מִפְקַד־ 5:הָעָ֖ם 6:אֶל־ 7:הַמֶּ֑לֶךְ 8:וַתְּהִ֣י 9:יִשְׂרָאֵ֡ל 10:שְׁמֹנֶה֩ 11:מֵא֨וֹת 12:אֶ֤לֶף 13:אִֽישׁ־ 14:חַ֙יִל֙ 15:שֹׁ֣לֵֽף 16:חֶ֔רֶב 17:וְאִ֣ישׁ 18:יְהוּדָ֔ה 19:חֲמֵשׁ־ 20:מֵא֥וֹת 21:אֶ֖לֶף 22:אִֽישׁ׃
+EN: And Joab reported to the#0 king the#1 total number of#0 the#2 troops. In Israel there#0 were#0 800,000#0 men of#1 valor who drew the#3 sword, and in Judah there#1 were#1 500,000#1.
+g 0 = And + reported
+g 1 = Joab
+g 3 = the#1 total
+g 4 = number
+g 5 = of#0 the troops
+g 8 = there#0 were
+g 9 = In Israel
+g 13 = men
+g 14 = of#1 valor
+g 15 = who drew
+g 16 = the#3 sword
+g 17 = and
+g 18 = in Judah
+g 6 = to
+g 7 = the#0 king
+g 10 11 12 = 800,000 // The entire Hebrew count includes the thousands word.
+g 19 20 21 = 500,000 // The Hebrew count includes the thousands word.
+s 2 = Direct-object marker with no English word.
+s 22 = "Men" is explicit in Hebrew for the second count, implied by the first count in BSB.
+t there#1 were = Supplied existential expression in the Judah clause, where the verb of being is implicit.
+
+@ 24:10
+HE: וַיַּ֤ךְ לֵב־דָּוִד֙ אֹת֔וֹ אַחֲרֵי־כֵ֖ן סָפַ֣ר אֶת־הָעָ֑ם וַיֹּ֨אמֶר דָּוִ֜ד אֶל־יְהוָ֗ה חָטָ֤אתִי מְאֹד֙ אֲשֶׁ֣ר עָשִׂ֔יתִי וְעַתָּ֣ה יְהוָ֗ה הַֽעֲבֶר־נָא֙ אֶת־עֲוֺ֣ן עַבְדְּךָ֔ כִּ֥י נִסְכַּ֖לְתִּי מְאֹֽד׃
+TOK: 0:וַיַּ֤ךְ 1:לֵב־ 2:דָּוִד֙ 3:אֹת֔וֹ 4:אַחֲרֵי־ 5:כֵ֖ן 6:סָפַ֣ר 7:אֶת־ 8:הָעָ֑ם 9:וַיֹּ֨אמֶר 10:דָּוִ֜ד 11:אֶל־ 12:יְהוָ֗ה 13:חָטָ֤אתִי 14:מְאֹד֙ 15:אֲשֶׁ֣ר 16:עָשִׂ֔יתִי 17:וְעַתָּ֣ה 18:יְהוָ֗ה 19:הַֽעֲבֶר־ 20:נָא֙ 21:אֶת־ 22:עֲוֺ֣ן 23:עַבְדְּךָ֔ 24:כִּ֥י 25:נִסְכַּ֖לְתִּי 26:מְאֹֽד׃
+EN: After David had numbered the#0 troops, his conscience was stricken and he said to#0 the#1 LORD#0, “I#0 have#0 sinned greatly in what I#1 have#1 done. Now, O LORD#1, I#2 beg You to#1 take away the#2 iniquity of Your servant, for I#3 have#2 acted very foolishly.”
+g 0 = was stricken
+g 1 = conscience
+g 6 = had numbered
+g 8 = the#0 troops
+g 9 = and + said
+g 10 = he
+g 11 = to#0
+g 12 = the#1 LORD
+g 13 = I#0 have sinned
+g 14 = greatly
+g 15 = in what
+g 16 = I#1 have done
+g 17 = Now
+g 18 = O LORD
+g 19 = to#1 take away
+g 20 = I#2 beg You
+g 22 = the#2 iniquity
+g 23 = of Your servant
+g 24 = for
+g 2 = David // The BSB brings the Hebrew name forward into its temporal clause.
+g 3 = his // BSB recasts "David's heart struck him" as "his conscience was stricken," giving the explicit object pronoun a possessive role.
+g 4 5 = After // "After this" supplies the temporal relation.
+g 25 = I#3 have acted + foolishly
+g 26 = very
+s 7 21 = Direct-object markers without English words.
+
+@ 24:11
+HE: וַיָּ֥קָם דָּוִ֖ד בַּבֹּ֑קֶר וּדְבַר־יְהוָ֗ה הָיָה֙ אֶל־גָּ֣ד הַנָּבִ֔יא חֹזֵ֥ה דָוִ֖ד לֵאמֹֽר׃
+TOK: 0:וַיָּ֥קָם 1:דָּוִ֖ד 2:בַּבֹּ֑קֶר 3:וּדְבַר־ 4:יְהוָ֗ה 5:הָיָה֙ 6:אֶל־ 7:גָּ֣ד 8:הַנָּבִ֔יא 9:חֹזֵ֥ה 10:דָוִ֖ד 11:לֵאמֹֽר׃
+EN: When David got up in the#0 morning, a revelation from the#1 LORD had come to Gad the#2 prophet, David’s seer:
+g 0 = When + got up
+g 1 = David
+g 2 = in the morning
+g 5 = had come
+g 6 = to
+g 7 = Gad
+g 8 = the#2 prophet
+g 9 = seer
+g 10 = David’s
+g 3 = a revelation
+g 4 = from the LORD // BSB renders the source relation in the construct phrase "word of the LORD".
+s 11 = "Saying" is expressed with the colon introducing the speech.
+
+@ 24:12
+HE: הָל֞וֹךְ וְדִבַּרְתָּ֣ אֶל־דָּוִ֗ד כֹּ֚ה אָמַ֣ר יְהוָ֔ה שָׁלֹ֕שׁ אָנֹכִ֖י נוֹטֵ֣ל עָלֶ֑יךָ בְּחַר־לְךָ֥ אַֽחַת־מֵהֶ֖ם וְאֶֽעֱשֶׂה־לָּֽךְ׃
+TOK: 0:הָל֞וֹךְ 1:וְדִבַּרְתָּ֣ 2:אֶל־ 3:דָּוִ֗ד 4:כֹּ֚ה 5:אָמַ֣ר 6:יְהוָ֔ה 7:שָׁלֹ֕שׁ 8:אָנֹכִ֖י 9:נוֹטֵ֣ל 10:עָלֶ֑יךָ 11:בְּחַר־ 12:לְךָ֥ 13:אַֽחַת־ 14:מֵהֶ֖ם 15:וְאֶֽעֱשֶׂה־ 16:לָּֽךְ׃
+EN: “Go and#0 tell David that this is what the LORD says: ‘I#0 am offering you#0 three options. Choose one of them, and#1 I#1 will carry it out against you#1.’”
+g 0 = Go
+g 1 = and#0 tell
+g 3 = David
+g 4 = that this is what
+g 5 = says
+g 6 = the LORD
+g 8 = I#0
+g 9 = am offering
+g 11 = Choose
+g 13 = one
+g 14 = of them
+g 16 = against you
+g 7 = three
+g 10 = you#0 // The directional preposition and its suffix give the recipient of the offer.
+g 15 = and#1 I will carry + out
+s 2 = The preposition is implicit in the English verb "tell".
+s 12 = The reflexive dative adds "for yourself"; it has no separate English word.
+t options = Supplied noun after the number.
+t it = BSB supplies an object. The verb "do" has no object word or suffix.
+
+@ 24:13
+HE: וַיָּבֹא־גָ֥ד אֶל־דָּוִ֖ד וַיַּגֶּד־ל֑וֹ וַיֹּ֣אמֶר ל֡וֹ הֲתָב֣וֹא לְךָ֣ שֶֽׁבַע־שָׁנִ֣ים׀ רָעָ֣ב׀ בְּאַרְצֶ֡ךָ אִם־שְׁלֹשָׁ֣ה חֳ֠דָשִׁים נֻסְךָ֨ לִפְנֵֽי־צָרֶ֜יךָ וְה֣וּא רֹדְפֶ֗ךָ וְאִם־הֱ֠יוֹת שְׁלֹ֨שֶׁת יָמִ֥ים דֶּ֙בֶר֙ בְּאַרְצֶ֔ךָ עַתָּה֙ דַּ֣ע וּרְאֵ֔ה מָה־אָשִׁ֥יב שֹׁלְחִ֖י דָּבָֽר׃
+TOK: 0:וַיָּבֹא־ 1:גָ֥ד 2:אֶל־ 3:דָּוִ֖ד 4:וַיַּגֶּד־ 5:ל֑וֹ 6:וַיֹּ֣אמֶר 7:ל֡וֹ 8:הֲתָב֣וֹא 9:לְךָ֣ 10:שֶֽׁבַע־ 11:שָׁנִ֣ים׀ 12:רָעָ֣ב׀ 13:בְּאַרְצֶ֡ךָ 14:אִם־ 15:שְׁלֹשָׁ֣ה 16:חֳ֠דָשִׁים 17:נֻסְךָ֨ 18:לִפְנֵֽי־ 19:צָרֶ֜יךָ 20:וְה֣וּא 21:רֹדְפֶ֗ךָ 22:וְאִם־ 23:הֱ֠יוֹת 24:שְׁלֹ֨שֶׁת 25:יָמִ֥ים 26:דֶּ֙בֶר֙ 27:בְּאַרְצֶ֔ךָ 28:עַתָּה֙ 29:דַּ֣ע 30:וּרְאֵ֔ה 31:מָה־ 32:אָשִׁ֥יב 33:שֹׁלְחִ֖י 34:דָּבָֽר׃
+EN: So Gad went and#0 said to#0 David, “Do you choose to#1 endure three#0 years of#0 famine in your#0 land#0, three#1 months of#1 fleeing the pursuit of#2 your#1 enemies, or three#2 days of#3 plague upon your#2 land#1? Now then, think it over and#1 decide how I should reply to#2 Him who sent me.”
+g 0 = So + went
+g 1 = Gad
+g 2 = to#0
+g 3 = David
+g 4 = and#0 said
+g 11 = years
+g 12 = of#0 famine
+g 13 = in your land
+g 15 = three#1
+g 16 = months
+g 17 = of#1 fleeing
+g 18 = of#2
+g 19 = your#1 enemies
+g 20 21 = the pursuit
+g 22 = or
+g 24 = three#2
+g 25 = days
+g 27 = upon your land
+g 28 = Now then
+g 29 = think it over
+g 30 = and#1 decide
+g 31 = how
+g 33 = to#2 Him who sent me
+g 8 = to#1 endure // BSB recasts the question about what would come upon David as what he would endure.
+g 9 = you // The Hebrew dative "to you" supplies the participant.
+g 26 = of#3 plague
+g 32 = I should reply
+s 5 6 7 = Second saying verb and the personal datives are implicit in the single declaration "said to David".
+s 10 = Variant 2sam-24-13: the installed Hebrew reads "seven", while BSB follows the Septuagint's three years.
+s 14 = The first alternative conjunction is implicit in the ordered list.
+s 23 = The existential verb "be" is implicit in the third offered consequence.
+s 34 = The noun "word" is implicit in the answering verb, which BSB renders "reply".
+t Do = Supplied auxiliary in the BSB's question about choosing.
+t choose = BSB carries the choice into the question from the preceding verse; no verb meaning "choose" occurs here.
+t three#0 = Variant 2sam-24-13: the BSB cites the Septuagint and compares 1 Chronicles 21:12.
+
+@ 24:14
+HE: וַיֹּ֧אמֶר דָּוִ֛ד אֶל־גָּ֖ד צַר־לִ֣י מְאֹ֑ד נִפְּלָה־נָּ֤א בְיַד־יְהוָה֙ כִּֽי־רַבִּ֣ים רחמו וּבְיַד־אָדָ֖ם אַל־אֶפֹּֽלָה׃
+TOK: 0:וַיֹּ֧אמֶר 1:דָּוִ֛ד 2:אֶל־ 3:גָּ֖ד 4:צַר־ 5:לִ֣י 6:מְאֹ֑ד 7:נִפְּלָה־ 8:נָּ֤א 9:בְיַד־ 10:יְהוָה֙ 11:כִּֽי־ 12:רַבִּ֣ים 13:רחמו 14:וּבְיַד־ 15:אָדָ֖ם 16:אַל־ 17:אֶפֹּֽלָה׃
+EN: David answered Gad, “I am deeply distressed. Please, let#0 us fall#0 into#0 the#0 hand of#0 the#1 LORD, for His mercies are great; but do not let#1 me fall#1 into#1 the#2 hands of#1 men.”
+g 0 = answered
+g 1 = David
+g 3 = Gad
+g 6 = deeply
+g 7 = let#0 us fall
+g 8 = Please
+g 9 = into#0 the hand
+g 10 = of#0 the LORD
+g 11 = for
+g 12 = great
+g 15 = of#1 men
+g 4 = am + distressed
+g 5 = I // The dative "to me" becomes the English subject.
+g 13 = His mercies // BSB plural agrees with qere רַחֲמָיו over written רחמו.
+g 14 = but + into#1 the hands
+g 16 = do not let me // The full prohibition belongs to the negator (rules 25 and 51).
+g 17 = fall#1
+s 2 = The preposition "to" is implicit with the English verb "answered".
+t are = Supplied copula before the adjective "great".
+
+@ 24:15
+HE: וַיִּתֵּ֨ן יְהוָ֥ה דֶּ֙בֶר֙ בְּיִשְׂרָאֵ֔ל מֵהַבֹּ֖קֶר וְעַד־עֵ֣ת מוֹעֵ֑ד וַיָּ֣מָת מִן־הָעָ֗ם מִדָּן֙ וְעַד־בְּאֵ֣ר שֶׁ֔בַע שִׁבְעִ֥ים אֶ֖לֶף אִֽישׁ׃
+TOK: 0:וַיִּתֵּ֨ן 1:יְהוָ֥ה 2:דֶּ֙בֶר֙ 3:בְּיִשְׂרָאֵ֔ל 4:מֵהַבֹּ֖קֶר 5:וְעַד־ 6:עֵ֣ת 7:מוֹעֵ֑ד 8:וַיָּ֣מָת 9:מִן־ 10:הָעָ֗ם 11:מִדָּן֙ 12:וְעַד־ 13:בְּאֵ֣ר 14:שֶׁ֔בַע 15:שִׁבְעִ֥ים 16:אֶ֖לֶף 17:אִֽישׁ׃
+EN: So the#0 LORD sent a plague upon Israel from#0 that morning until the#1 appointed time, and seventy thousand of the#2 people from#1 Dan to Beersheba died.
+g 0 = So + sent
+g 1 = the#0 LORD
+g 2 = a plague
+g 3 = upon Israel
+g 4 = from#0 that morning
+g 5 = until
+g 13 14 = Beersheba
+g 15 = seventy
+g 16 = thousand
+g 6 = the#1 + time
+g 7 = appointed
+g 8 = and + died
+g 9 = of
+g 10 = the#2 people
+g 11 = from#1 Dan
+g 12 = to
+s 17 = The count is expressed as "of the people"; the Hebrew "men" has no separate English word.
+
+@ 24:16
+HE: וַיִּשְׁלַח֩ יָד֨וֹ הַמַּלְאָ֥ךְ׀ יְרֽוּשָׁלַם֮ לְשַׁחֲתָהּ֒ וַיִּנָּ֤חֶם יְהוָה֙ אֶל־הָ֣רָעָ֔ה וַ֠יֹּאמֶר לַמַּלְאָ֞ךְ הַמַּשְׁחִ֤ית בָּעָם֙ רַ֔ב עַתָּ֖ה הֶ֣רֶף יָדֶ֑ךָ וּמַלְאַ֤ךְ יְהוָה֙ הָיָ֔ה עִם־גֹּ֖רֶן האורנה הַיְבֻסִֽי׃
+TOK: 0:וַיִּשְׁלַח֩ 1:יָד֨וֹ 2:הַמַּלְאָ֥ךְ׀ 3:יְרֽוּשָׁלַם֮ 4:לְשַׁחֲתָהּ֒ 5:וַיִּנָּ֤חֶם 6:יְהוָה֙ 7:אֶל־ 8:הָ֣רָעָ֔ה 9:וַ֠יֹּאמֶר 10:לַמַּלְאָ֞ךְ 11:הַמַּשְׁחִ֤ית 12:בָּעָם֙ 13:רַ֔ב 14:עַתָּ֖ה 15:הֶ֣רֶף 16:יָדֶ֑ךָ 17:וּמַלְאַ֤ךְ 18:יְהוָה֙ 19:הָיָ֔ה 20:עִם־ 21:גֹּ֖רֶן 22:האורנה 23:הַיְבֻסִֽי׃
+EN: But when the#0 angel#0 stretched out his hand#0 to#0 destroy Jerusalem, the#1 LORD#0 relented from the#2 calamity and said to#1 the#3 angel#1 who was#0 destroying the#4 people, “Enough! Withdraw your hand#1 now!” At that time the#5 angel#2 of#0 the#6 LORD#1 was#1 by the#7 threshing floor of#1 Araunah the#8 Jebusite.
+g 3 = Jerusalem
+g 4 = to#0 destroy
+g 5 = relented
+g 6 = the#1 LORD
+g 7 = from
+g 8 = the#2 calamity
+g 9 = and said
+g 10 = to#1 the angel
+g 11 = who was destroying
+g 12 = the#4 people
+g 13 = Enough
+g 14 = now
+g 15 = Withdraw
+g 16 = your hand
+g 17 = At that time the angel
+g 18 = of#0 the LORD
+g 19 = was#1
+g 20 = by
+g 21 = the#7 threshing floor
+g 23 = the#8 Jebusite
+g 0 = But when + stretched out // The opening connective introduces the temporal clause; "out" belongs to the stretched verb.
+g 1 = his hand
+g 2 = the#0 angel
+g 22 = of#1 Araunah // BSB follows the name as read, הָאֲרַוְנָה, for written האורנה.
+
+@ 24:17
+HE: וַיֹּאמֶר֩ דָּוִ֨ד אֶל־יְהוָ֜ה בִּרְאֹת֣וֹ׀ אֶֽת־הַמַּלְאָ֣ךְ׀ הַמַּכֶּ֣ה בָעָ֗ם וַיֹּ֙אמֶר֙ הִנֵּ֨ה אָנֹכִ֤י חָטָ֙אתִי֙ וְאָנֹכִ֣י הֶעֱוֵ֔יתִי וְאֵ֥לֶּה הַצֹּ֖אן מֶ֣ה עָשׂ֑וּ תְּהִ֨י נָ֥א יָדְךָ֛ בִּ֖י וּבְבֵ֥ית אָבִֽי׃
+TOK: 0:וַיֹּאמֶר֩ 1:דָּוִ֨ד 2:אֶל־ 3:יְהוָ֜ה 4:בִּרְאֹת֣וֹ׀ 5:אֶֽת־ 6:הַמַּלְאָ֣ךְ׀ 7:הַמַּכֶּ֣ה 8:בָעָ֗ם 9:וַיֹּ֙אמֶר֙ 10:הִנֵּ֨ה 11:אָנֹכִ֤י 12:חָטָ֙אתִי֙ 13:וְאָנֹכִ֣י 14:הֶעֱוֵ֔יתִי 15:וְאֵ֥לֶּה 16:הַצֹּ֖אן 17:מֶ֣ה 18:עָשׂ֑וּ 19:תְּהִ֨י 20:נָ֥א 21:יָדְךָ֛ 22:בִּ֖י 23:וּבְבֵ֥ית 24:אָבִֽי׃
+EN: When David saw the#0 angel striking down the#1 people, he said to the#2 LORD, “Surely I, the#3 shepherd, have#0 sinned and#0 acted wickedly. But these sheep, what have#1 they done? Please, let Your hand fall upon me and#1 my father’s house.”
+g 0 = he said
+g 2 = to
+g 3 = the#2 LORD
+g 6 = the#0 angel
+g 7 = striking down
+g 8 = the#1 people
+g 10 = Surely
+g 12 = have#0 sinned
+g 14 = acted wickedly
+g 15 = But these
+g 16 = sheep
+g 17 = what
+g 18 = have#1 they done
+g 20 = Please
+g 23 = and#1 + house
+g 24 = my father’s
+g 1 = David
+g 4 = When + saw // The temporal prefix ב on the seeing verb gives "When".
+g 11 = I
+g 19 = let + fall // The jussive carries "let" and the predicate.
+g 21 = Your hand
+g 22 = upon me // The Hebrew preposition and suffix express "upon me".
+s 5 = Direct-object marker with no English word.
+s 9 = Repeated "and he said" is expressed only once in BSB.
+s 13 = Variant 2sam-24-17: the register excludes the neighbor "and I" beside the added shepherd description.
+t the#3 shepherd = Variant 2sam-24-17: BSB footnotes the added description from 4QSamᵃ and the Septuagint.
+t and#0 = Beside the 2sam-24-17 addition, BSB coordinates the predicates without restating "I"; preserve the registered neighboring gap.
+
+@ 24:18
+HE: וַיָּבֹא־גָ֥ד אֶל־דָּוִ֖ד בַּיּ֣וֹם הַה֑וּא וַיֹּ֣אמֶר ל֗וֹ עֲלֵה֙ הָקֵ֤ם לַֽיהוָה֙ מִזְבֵּ֔חַ בְּגֹ֖רֶן ארניה הַיְבֻסִֽי׃
+TOK: 0:וַיָּבֹא־ 1:גָ֥ד 2:אֶל־ 3:דָּוִ֖ד 4:בַּיּ֣וֹם 5:הַה֑וּא 6:וַיֹּ֣אמֶר 7:ל֗וֹ 8:עֲלֵה֙ 9:הָקֵ֤ם 10:לַֽיהוָה֙ 11:מִזְבֵּ֔חַ 12:בְּגֹ֖רֶן 13:ארניה 14:הַיְבֻסִֽי׃
+EN: And that day Gad came to#0 David and#0 said to#1 him, “Go up and#1 build an altar to#2 the#0 LORD on the#1 threshing floor of Araunah the#2 Jebusite.”
+g 0 = And + came
+g 1 = Gad
+g 2 = to#0
+g 3 = David
+g 4 = day
+g 5 = that
+g 6 = and#0 said
+g 7 = to#1 him
+g 8 = Go up
+g 10 = to#2 the LORD
+g 11 = an altar
+g 12 = on the threshing floor
+g 14 = the#2 Jebusite
+g 9 = build
+g 13 = of Araunah // BSB follows qere אֲרַוְנָה for written ארניה.
+t and#1 = Supplied English conjunction between the two Hebrew imperatives.
+
+@ 24:19
+HE: וַיַּ֤עַל דָּוִד֙ כִּדְבַר־גָּ֔ד כַּאֲשֶׁ֖ר צִוָּ֥ה יְהוָֽה׃
+TOK: 0:וַיַּ֤עַל 1:דָּוִד֙ 2:כִּדְבַר־ 3:גָּ֔ד 4:כַּאֲשֶׁ֖ר 5:צִוָּ֥ה 6:יְהוָֽה׃
+EN: So David went up at the#0 word of Gad, just as the#1 LORD had commanded.
+g 0 = So + went up
+g 1 = David
+g 2 = at the word
+g 3 = of Gad
+g 4 = just as
+g 5 = had commanded
+g 6 = the#1 LORD
+
+@ 24:20
+HE: וַיַּשְׁקֵ֣ף אֲרַ֗וְנָה וַיַּ֤רְא אֶת־הַמֶּ֙לֶךְ֙ וְאֶת־עֲבָדָ֔יו עֹבְרִ֖ים עָלָ֑יו וַיֵּצֵ֣א אֲרַ֔וְנָה וַיִּשְׁתַּ֧חוּ לַמֶּ֛לֶךְ אַפָּ֖יו אָֽרְצָה׃
+TOK: 0:וַיַּשְׁקֵ֣ף 1:אֲרַ֗וְנָה 2:וַיַּ֤רְא 3:אֶת־ 4:הַמֶּ֙לֶךְ֙ 5:וְאֶת־ 6:עֲבָדָ֔יו 7:עֹבְרִ֖ים 8:עָלָ֑יו 9:וַיֵּצֵ֣א 10:אֲרַ֔וְנָה 11:וַיִּשְׁתַּ֧חוּ 12:לַמֶּ֛לֶךְ 13:אַפָּ֖יו 14:אָֽרְצָה׃
+EN: When Araunah looked out#0 and#0 saw the#0 king#0 and#1 his servants coming toward him, he went out#1 and#2 bowed facedown before the#1 king#1.
+g 0 = When + looked out
+g 1 = Araunah
+g 2 = and#0 saw
+g 4 = the#0 king
+g 5 = and#1
+g 6 = his servants
+g 7 = coming
+g 8 = toward him
+g 9 = went out
+g 10 = he
+g 11 = and#2 bowed
+g 12 = before the king
+g 13 14 = facedown // "Face toward the ground" is compressed into one English word.
+s 3 = Direct-object marker with no English word.
+
+@ 24:21
+HE: וַיֹּ֣אמֶר אֲרַ֔וְנָה מַדּ֛וּעַ בָּ֥א אֲדֹנִֽי־הַמֶּ֖לֶךְ אֶל־עַבְדּ֑וֹ וַיֹּ֨אמֶר דָּוִ֜ד לִקְנ֧וֹת מֵעִמְּךָ֣ אֶת־הַגֹּ֗רֶן לִבְנ֤וֹת מִזְבֵּ֙חַ֙ לַֽיהוָ֔ה וְתֵעָצַ֥ר הַמַּגֵּפָ֖ה מֵעַ֥ל הָעָֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֲרַ֔וְנָה 2:מַדּ֛וּעַ 3:בָּ֥א 4:אֲדֹנִֽי־ 5:הַמֶּ֖לֶךְ 6:אֶל־ 7:עַבְדּ֑וֹ 8:וַיֹּ֨אמֶר 9:דָּוִ֜ד 10:לִקְנ֧וֹת 11:מֵעִמְּךָ֣ 12:אֶת־ 13:הַגֹּ֗רֶן 14:לִבְנ֤וֹת 15:מִזְבֵּ֙חַ֙ 16:לַֽיהוָ֔ה 17:וְתֵעָצַ֥ר 18:הַמַּגֵּפָ֖ה 19:מֵעַ֥ל 20:הָעָֽם׃
+EN: “Why has my lord the#0 king come to#0 his servant?” Araunah said.  “To buy your threshing floor,” David replied, “that#0 I may#0 build an altar to#1 the#1 LORD, so that#1 the#2 plague upon the#3 people may#1 be halted.”
+g 0 = said
+g 1 = Araunah
+g 2 = Why
+g 5 = the#0 king
+g 6 = to#0
+g 7 = his servant
+g 8 = replied
+g 9 = David
+g 10 = To buy
+g 14 = that#0 I may build
+g 15 = an altar
+g 16 = to#1 the LORD
+g 17 = so that + may#1 be halted
+g 18 = the#2 plague
+g 19 = upon
+g 20 = the#3 people
+g 3 = has + come
+g 4 = my lord
+g 11 = your // BSB recasts "buy from you" as "buy your threshing floor"; the suffix supplies the possessor.
+g 13 = threshing floor
+s 12 = Direct-object marker with no English word.
+
+@ 24:22
+HE: וַיֹּ֤אמֶר אֲרַ֙וְנָה֙ אֶל־דָּוִ֔ד יִקַּ֥ח וְיַ֛עַל אֲדֹנִ֥י הַמֶּ֖לֶךְ הַטּ֣וֹב בעינו רְאֵה֙ הַבָּקָ֣ר לָעֹלָ֔ה וְהַמֹּרִגִּ֛ים וּכְלֵ֥י הַבָּקָ֖ר לָעֵצִֽים׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֲרַ֙וְנָה֙ 2:אֶל־ 3:דָּוִ֔ד 4:יִקַּ֥ח 5:וְיַ֛עַל 6:אֲדֹנִ֥י 7:הַמֶּ֖לֶךְ 8:הַטּ֣וֹב 9:בעינו 10:רְאֵה֙ 11:הַבָּקָ֣ר 12:לָעֹלָ֔ה 13:וְהַמֹּרִגִּ֛ים 14:וּכְלֵ֥י 15:הַבָּקָ֖ר 16:לָעֵצִֽים׃
+EN: Araunah said to David, “My lord the#0 king may take whatever seems good and#0 offer it up. Here are the#1 oxen for#0 a burnt offering and#1 the#2 threshing sledges and#2 ox yokes for#1 the#3 wood.
+g 0 = said
+g 1 = Araunah
+g 2 = to
+g 3 = David
+g 7 = the#0 king
+g 12 = for#0 a burnt offering
+g 13 = and#1 the threshing sledges
+g 14 = and#2 + yokes
+g 15 = ox
+g 16 = for#1 the wood
+g 4 = may take // The permissive auxiliary belongs to the jussive.
+g 5 = and#0 offer + up
+g 6 = My lord
+g 8 = whatever + good // The substantivized adjective denotes what is good.
+g 9 = seems // "In his eyes" underlies "seems"; the BSB leaves written and read forms indistinguishable.
+g 10 = Here // The attention command "See" introduces the oxen.
+g 11 = the#1 oxen
+t are = Supplied copula presenting the oxen.
+t it = Supplied object of the offering verb, with no object suffix.
+
+@ 24:23
+HE: הַכֹּ֗ל נָתַ֛ן אֲרַ֥וְנָה הַמֶּ֖לֶךְ לַמֶּ֑לֶךְ וַיֹּ֤אמֶר אֲרַ֙וְנָה֙ אֶל־הַמֶּ֔לֶךְ יְהוָ֥ה אֱלֹהֶ֖יךָ יִרְצֶֽךָ׃
+TOK: 0:הַכֹּ֗ל 1:נָתַ֛ן 2:אֲרַ֥וְנָה 3:הַמֶּ֖לֶךְ 4:לַמֶּ֑לֶךְ 5:וַיֹּ֤אמֶר 6:אֲרַ֙וְנָה֙ 7:אֶל־ 8:הַמֶּ֔לֶךְ 9:יְהוָ֥ה 10:אֱלֹהֶ֖יךָ 11:יִרְצֶֽךָ׃
+EN: O king#0, Araunah gives all these to#0 the#0 king#1.” He also said to#1 the#1 king#2, “May the#2 LORD your God accept you.”
+g 0 = all these
+g 1 = gives
+g 2 = Araunah
+g 3 = O king
+g 4 = to#0 the king
+g 7 = to#1
+g 8 = the#1 king
+g 10 = your God
+g 5 = also said // The conjunction on the saying verb gives "also".
+g 6 = He // The source repeats Araunah's name, which BSB replaces with a pronoun.
+g 9 = the#2 LORD
+g 11 = May + accept you // The wish belongs to the verb.
+
+@ 24:24
+HE: וַיֹּ֨אמֶר הַמֶּ֜לֶךְ אֶל־אֲרַ֗וְנָה לֹ֚א כִּֽי־קָנ֨וֹ אֶקְנֶ֤ה מֵאֽוֹתְךָ֙ בִּמְחִ֔יר וְלֹ֧א אַעֲלֶ֛ה לַיהוָ֥ה אֱלֹהַ֖י עֹל֣וֹת חִנָּ֑ם וַיִּ֨קֶן דָּוִ֤ד אֶת־הַגֹּ֙רֶן֙ וְאֶת־הַבָּקָ֔ר בְּכֶ֖סֶף שְׁקָלִ֥ים חֲמִשִּֽׁים׃
+TOK: 0:וַיֹּ֨אמֶר 1:הַמֶּ֜לֶךְ 2:אֶל־ 3:אֲרַ֗וְנָה 4:לֹ֚א 5:כִּֽי־ 6:קָנ֨וֹ 7:אֶקְנֶ֤ה 8:מֵאֽוֹתְךָ֙ 9:בִּמְחִ֔יר 10:וְלֹ֧א 11:אַעֲלֶ֛ה 12:לַיהוָ֥ה 13:אֱלֹהַ֖י 14:עֹל֣וֹת 15:חִנָּ֑ם 16:וַיִּ֨קֶן 17:דָּוִ֤ד 18:אֶת־ 19:הַגֹּ֙רֶן֙ 20:וְאֶת־ 21:הַבָּקָ֔ר 22:בְּכֶ֖סֶף 23:שְׁקָלִ֥ים 24:חֲמִשִּֽׁים׃
+EN: “No,” replied the#0 king, “I#0 insist on paying a price, for#0 I#1 will not offer to the#1 LORD my God burnt offerings that cost me nothing.”  So David bought the#2 threshing floor and the#3 oxen for#1 fifty shekels of silver.
+g 0 = replied
+g 1 = the#0 king
+g 4 = No
+g 6 7 = I#0 insist on paying
+g 9 = a price
+g 12 = to the LORD
+g 13 = my God
+g 14 = burnt offerings
+g 15 = that cost me nothing
+g 16 = So + bought
+g 17 = David
+g 19 = the#2 threshing floor
+g 20 = and
+g 21 = the#3 oxen
+g 23 = shekels
+g 10 = for#0 + not
+g 11 = I#1 will + offer
+g 22 = for#1 + of silver // The Hebrew ב introduces the price in silver.
+g 24 = fifty
+s 2 3 = "To Araunah" is implicit in the reply.
+s 5 = The emphatic transition after "no" has no separate English word.
+s 8 = The purchase's "from you" is left implicit.
+s 18 = Direct-object marker with no English word.
+
+@ 24:25
+HE: וַיִּבֶן֩ שָׁ֨ם דָּוִ֤ד מִזְבֵּ֙חַ֙ לַֽיהוָ֔ה וַיַּ֥עַל עֹל֖וֹת וּשְׁלָמִ֑ים וַיֵּעָתֵ֤ר יְהוָה֙ לָאָ֔רֶץ וַתֵּעָצַ֥ר הַמַּגֵּפָ֖ה מֵעַ֥ל יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּבֶן֩ 1:שָׁ֨ם 2:דָּוִ֤ד 3:מִזְבֵּ֙חַ֙ 4:לַֽיהוָ֔ה 5:וַיַּ֥עַל 6:עֹל֖וֹת 7:וּשְׁלָמִ֑ים 8:וַיֵּעָתֵ֤ר 9:יְהוָה֙ 10:לָאָ֔רֶץ 11:וַתֵּעָצַ֥ר 12:הַמַּגֵּפָ֖ה 13:מֵעַ֥ל 14:יִשְׂרָאֵֽל׃
+EN: And there he built an altar to the#0 LORD#0 and#0 offered burnt offerings#0 and#1 peace offerings#1.  Then the#1 LORD#1 answered the#2 prayers on behalf of the#3 land, and#2 the#4 plague upon Israel was halted.
+g 1 = there
+g 3 = an altar
+g 4 = to the LORD
+g 5 = and#0 offered
+g 6 = burnt offerings
+g 7 = and#1 peace offerings
+g 8 = Then + answered the prayers
+g 9 = the#1 LORD
+g 10 = on behalf of the land
+g 11 = and#2 + was halted
+g 12 = the#4 plague
+g 13 = upon
+g 14 = Israel
+g 0 = And + built
+g 2 = he // The source explicitly names David. BSB uses a pronoun.

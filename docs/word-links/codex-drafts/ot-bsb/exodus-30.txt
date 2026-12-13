@@ -1,0 +1,664 @@
+# Old Testament BSB review: Exodus 30
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 30:1
+HE: וְעָשִׂ֥יתָ מִזְבֵּ֖חַ מִקְטַ֣ר קְטֹ֑רֶת עֲצֵ֥י שִׁטִּ֖ים תַּעֲשֶׂ֥ה אֹתֽוֹ׃
+TOK: 0:וְעָשִׂ֥יתָ 1:מִזְבֵּ֖חַ 2:מִקְטַ֣ר 3:קְטֹ֑רֶת 4:עֲצֵ֥י 5:שִׁטִּ֖ים 6:תַּעֲשֶׂ֥ה 7:אֹתֽוֹ׃
+EN: “You are also to make an altar of#0 acacia wood for the burning of#1 incense.
+g 0 = You are also to make
+g 1 = an altar
+g 2 = for the burning
+g 3 = of#1 incense
+g 4 = of#0 + wood
+g 5 = acacia
+s 6 7 = BSB conveys the instruction to make the altar and its object once.
+
+@ 30:2
+HE: אַמָּ֨ה אָרְכּ֜וֹ וְאַמָּ֤ה רָחְבּוֹ֙ רָב֣וּעַ יִהְיֶ֔ה וְאַמָּתַ֖יִם קֹמָת֑וֹ מִמֶּ֖נּוּ קַרְנֹתָֽיו׃
+TOK: 0:אַמָּ֨ה 1:אָרְכּ֜וֹ 2:וְאַמָּ֤ה 3:רָחְבּוֹ֙ 4:רָב֣וּעַ 5:יִהְיֶ֔ה 6:וְאַמָּתַ֖יִם 7:קֹמָת֑וֹ 8:מִמֶּ֖נּוּ 9:קַרְנֹתָֽיו׃
+EN: It is to be#0 square, a#0 cubit#0 long, a#1 cubit#1 wide, and two cubits high. Its horns must be#1 of one piece.
+g 0 = a#0 cubit
+g 1 = long
+g 2 = a#1 cubit
+g 3 = wide
+g 4 = square
+g 5 = It is to be
+g 6 = and two cubits
+g 7 = high
+g 8 = of one piece
+g 9 = Its horns
+t must be = English supplies the copula for the horn construction.
+
+@ 30:3
+HE: וְצִפִּיתָ֨ אֹת֜וֹ זָהָ֣ב טָה֗וֹר אֶת־גַּגּ֧וֹ וְאֶת־קִירֹתָ֛יו סָבִ֖יב וְאֶת־קַרְנֹתָ֑יו וְעָשִׂ֥יתָ לּ֛וֹ זֵ֥ר זָהָ֖ב סָבִֽיב׃
+TOK: 0:וְצִפִּיתָ֨ 1:אֹת֜וֹ 2:זָהָ֣ב 3:טָה֗וֹר 4:אֶת־ 5:גַּגּ֧וֹ 6:וְאֶת־ 7:קִירֹתָ֛יו 8:סָבִ֖יב 9:וְאֶת־ 10:קַרְנֹתָ֑יו 11:וְעָשִׂ֥יתָ 12:לּ֛וֹ 13:זֵ֥ר 14:זָהָ֖ב 15:סָבִֽיב׃
+EN: Overlay with pure gold#0 the#0 top and#0 all the#1 sides and#1 horns, and#2 make a molding of gold#1 around it.
+g 0 = Overlay with
+g 2 = gold#0
+g 3 = pure
+g 5 = the#0 top
+g 6 = and#0
+g 7 = the#1 sides
+g 8 = all
+g 9 = and#1
+g 10 = horns
+g 11 = and#2 make
+g 12 = it
+g 13 = a molding
+g 14 = of gold
+g 15 = around
+s 1 = BSB gives the parts of the altar directly instead of following an opening it.
+s 4 = The object marker has no English counterpart.
+
+@ 30:4
+HE: וּשְׁתֵּי֩ טַבְּעֹ֨ת זָהָ֜ב תַּֽעֲשֶׂה־לּ֣וֹ׀ מִתַּ֣חַת לְזֵר֗וֹ עַ֚ל שְׁתֵּ֣י צַלְעֹתָ֔יו תַּעֲשֶׂ֖ה עַל־שְׁנֵ֣י צִדָּ֑יו וְהָיָה֙ לְבָתִּ֣ים לְבַדִּ֔ים לָשֵׂ֥את אֹת֖וֹ בָּהֵֽמָּה׃
+TOK: 0:וּשְׁתֵּי֩ 1:טַבְּעֹ֨ת 2:זָהָ֜ב 3:תַּֽעֲשֶׂה־ 4:לּ֣וֹ׀ 5:מִתַּ֣חַת 6:לְזֵר֗וֹ 7:עַ֚ל 8:שְׁתֵּ֣י 9:צַלְעֹתָ֔יו 10:תַּעֲשֶׂ֖ה 11:עַל־ 12:שְׁנֵ֣י 13:צִדָּ֑יו 14:וְהָיָה֙ 15:לְבָתִּ֣ים 16:לְבַדִּ֔ים 17:לָשֵׂ֥את 18:אֹת֖וֹ 19:בָּהֵֽמָּה׃
+EN: And make two gold rings below the#0 molding on opposite sides to#0 hold the#1 poles used to#1 carry it.
+g 0 = two
+g 1 = rings
+g 2 = gold
+g 3 = And make
+g 5 = below
+g 6 = the#0 molding
+g 7 = on
+g 8 = opposite
+g 9 = sides
+g 15 = to#0 hold
+g 16 = the#1 poles
+g 17 = used to carry
+g 18 = it
+s 4 = The beneficiary is implicit in the position of the rings.
+s 10 = BSB gives the instruction to make the rings once.
+s 11 12 13 = BSB states the repeated two-side placement once.
+s 14 = BSB expresses the purpose of the rings without a separate finite predicate.
+s 19 = The means of carrying is implicit in the English description of the poles.
+
+@ 30:5
+HE: וְעָשִׂ֥יתָ אֶת־הַבַּדִּ֖ים עֲצֵ֣י שִׁטִּ֑ים וְצִפִּיתָ֥ אֹתָ֖ם זָהָֽב׃
+TOK: 0:וְעָשִׂ֥יתָ 1:אֶת־ 2:הַבַּדִּ֖ים 3:עֲצֵ֣י 4:שִׁטִּ֑ים 5:וְצִפִּיתָ֥ 6:אֹתָ֖ם 7:זָהָֽב׃
+EN: Make the poles of acacia wood and overlay them with gold.
+g 0 = Make
+g 2 = the poles
+g 3 = of + wood
+g 4 = acacia
+g 5 = and overlay + with
+g 6 = them
+g 7 = gold
+s 1 = The object marker has no English counterpart.
+
+@ 30:6
+HE: וְנָתַתָּ֤ה אֹתוֹ֙ לִפְנֵ֣י הַפָּרֹ֔כֶת אֲשֶׁ֖ר עַל־אֲרֹ֣ן הָעֵדֻ֑ת לִפְנֵ֣י הַכַּפֹּ֗רֶת אֲשֶׁר֙ עַל־הָ֣עֵדֻ֔ת אֲשֶׁ֛ר אִוָּעֵ֥ד לְךָ֖ שָֽׁמָּה׃
+TOK: 0:וְנָתַתָּ֤ה 1:אֹתוֹ֙ 2:לִפְנֵ֣י 3:הַפָּרֹ֔כֶת 4:אֲשֶׁ֖ר 5:עַל־ 6:אֲרֹ֣ן 7:הָעֵדֻ֑ת 8:לִפְנֵ֣י 9:הַכַּפֹּ֗רֶת 10:אֲשֶׁר֙ 11:עַל־ 12:הָ֣עֵדֻ֔ת 13:אֲשֶׁ֛ר 14:אִוָּעֵ֥ד 15:לְךָ֖ 16:שָֽׁמָּה׃
+EN: Place the#0 altar in front of#0 the#1 veil that#0 is#0 before#0 the#2 ark of#1 the#3 Testimony#0—before#1 the#4 mercy seat that#1 is#1 over the#5 Testimony#1—where I will meet with you.
+g 0 = Place
+g 1 = the#0 altar
+g 2 = in front of
+g 3 = the#1 veil
+g 4 = that#0
+g 5 = before#0
+g 6 = the#2 ark
+g 7 = of#1 the Testimony
+g 8 = before#1
+g 9 = the#4 mercy seat
+g 10 = that#1
+g 11 = over
+g 12 = the#5 Testimony
+g 13 16 = where // The relative and resumptive locative together mark where the meeting occurs.
+g 14 = I will meet
+g 15 = with you
+t is#0 = Supplied copula in the first relative clause.
+t is#1 = Supplied copula in the second relative clause.
+
+@ 30:7
+HE: וְהִקְטִ֥יר עָלָ֛יו אַהֲרֹ֖ן קְטֹ֣רֶת סַמִּ֑ים בַּבֹּ֣קֶר בַּבֹּ֗קֶר בְּהֵיטִיב֛וֹ אֶת־הַנֵּרֹ֖ת יַקְטִירֶֽנָּה׃
+TOK: 0:וְהִקְטִ֥יר 1:עָלָ֛יו 2:אַהֲרֹ֖ן 3:קְטֹ֣רֶת 4:סַמִּ֑ים 5:בַּבֹּ֣קֶר 6:בַּבֹּ֗קֶר 7:בְּהֵיטִיב֛וֹ 8:אֶת־ 9:הַנֵּרֹ֖ת 10:יַקְטִירֶֽנָּה׃
+EN: And Aaron is to burn fragrant incense on it every morning when he tends the lamps.
+g 0 = And + is to burn
+g 1 = on it
+g 2 = Aaron
+g 3 = incense
+g 4 = fragrant
+g 5 6 = every morning
+g 7 = when he tends
+g 9 = the lamps
+s 8 = The object marker has no English counterpart.
+s 10 = BSB expresses burning the incense once in the sentence.
+
+@ 30:8
+HE: וּבְהַעֲלֹ֨ת אַהֲרֹ֧ן אֶת־הַנֵּרֹ֛ת בֵּ֥ין הָעֲרְבַּ֖יִם יַקְטִירֶ֑נָּה קְטֹ֧רֶת תָּמִ֛יד לִפְנֵ֥י יְהוָ֖ה לְדֹרֹתֵיכֶֽם׃
+TOK: 0:וּבְהַעֲלֹ֨ת 1:אַהֲרֹ֧ן 2:אֶת־ 3:הַנֵּרֹ֛ת 4:בֵּ֥ין 5:הָעֲרְבַּ֖יִם 6:יַקְטִירֶ֑נָּה 7:קְטֹ֧רֶת 8:תָּמִ֛יד 9:לִפְנֵ֥י 10:יְהוָ֖ה 11:לְדֹרֹתֵיכֶֽם׃
+EN: When Aaron sets up the#0 lamps at twilight, he must burn the#1 incense perpetually before the#2 LORD for the#3 generations to come.
+g 0 = When + sets up
+g 1 = Aaron
+g 3 = the#0 lamps
+g 4 = at
+g 5 = twilight
+g 6 = he must burn
+g 7 = the#1 incense
+g 8 = perpetually
+g 9 = before
+g 10 = the#2 LORD
+g 11 = for the generations to come
+s 2 = The object marker has no English counterpart.
+
+@ 30:9
+HE: לֹא־תַעֲל֥וּ עָלָ֛יו קְטֹ֥רֶת זָרָ֖ה וְעֹלָ֣ה וּמִנְחָ֑ה וְנֵ֕סֶךְ לֹ֥א תִסְּכ֖וּ עָלָֽיו׃
+TOK: 0:לֹא־ 1:תַעֲל֥וּ 2:עָלָ֛יו 3:קְטֹ֥רֶת 4:זָרָ֖ה 5:וְעֹלָ֣ה 6:וּמִנְחָ֑ה 7:וְנֵ֕סֶךְ 8:לֹ֥א 9:תִסְּכ֖וּ 10:עָלָֽיו׃
+EN: On this altar you#0 must not offer unauthorized incense or#0 a#0 burnt offering#0 or#1 grain offering#1; nor are you#1 to pour a#1 drink offering#2 on it.
+g 0 = not
+g 1 = you#0 must + offer
+g 2 = On this altar
+g 3 = incense
+g 4 = unauthorized
+g 5 = or#0 a burnt offering
+g 6 = or#1 grain offering
+g 7 = a#1 drink offering
+g 8 = nor
+g 9 = are you to pour
+g 10 = on it
+
+@ 30:10
+HE: וְכִפֶּ֤ר אַהֲרֹן֙ עַל־קַרְנֹתָ֔יו אַחַ֖ת בַּשָּׁנָ֑ה מִדַּ֞ם חַטַּ֣את הַכִּפֻּרִ֗ים אַחַ֤ת בַּשָּׁנָה֙ יְכַפֵּ֤ר עָלָיו֙ לְדֹרֹ֣תֵיכֶ֔ם קֹֽדֶשׁ־קָֽדָשִׁ֥ים ה֖וּא לַיהוָֽה׃
+TOK: 0:וְכִפֶּ֤ר 1:אַהֲרֹן֙ 2:עַל־ 3:קַרְנֹתָ֔יו 4:אַחַ֖ת 5:בַּשָּׁנָ֑ה 6:מִדַּ֞ם 7:חַטַּ֣את 8:הַכִּפֻּרִ֗ים 9:אַחַ֤ת 10:בַּשָּׁנָה֙ 11:יְכַפֵּ֤ר 12:עָלָיו֙ 13:לְדֹרֹ֣תֵיכֶ֔ם 14:קֹֽדֶשׁ־ 15:קָֽדָשִׁ֥ים 16:ה֖וּא 17:לַיהוָֽה׃
+EN: Once a year Aaron shall#0 make#0 atonement#0 on#0 the#0 horns of#0 the#1 altar#0. Throughout your generations he shall#1 make#1 atonement#1 on#1 it annually with the#2 blood of#1 the#3 sin offering of#2 atonement#2. The altar#1 is most holy to the#4 LORD.”
+g 0 = shall#0 make atonement
+g 1 = Aaron
+g 2 = on#0
+g 3 = the#0 horns of the altar
+g 4 = Once
+g 5 = a year
+g 6 = with the blood
+g 7 = of#1 the sin offering
+g 8 = of#2 atonement
+g 9 10 = annually
+g 11 = he shall make atonement
+g 12 = on#1 it
+g 13 = Throughout your generations
+g 14 = holy
+g 15 = most
+g 16 = The altar
+g 17 = to the LORD
+t is = Supplied copula in the final nominal clause.
+
+@ 30:11
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 30:12
+HE: כִּ֣י תִשָּׂ֞א אֶת־רֹ֥אשׁ בְּנֵֽי־יִשְׂרָאֵל֘ לִפְקֻדֵיהֶם֒ וְנָ֨תְנ֜וּ אִ֣ישׁ כֹּ֧פֶר נַפְשׁ֛וֹ לַיהוָ֖ה בִּפְקֹ֣ד אֹתָ֑ם וְלֹא־יִהְיֶ֥ה בָהֶ֛ם נֶ֖גֶף בִּפְקֹ֥ד אֹתָֽם׃
+TOK: 0:כִּ֣י 1:תִשָּׂ֞א 2:אֶת־ 3:רֹ֥אשׁ 4:בְּנֵֽי־ 5:יִשְׂרָאֵל֘ 6:לִפְקֻדֵיהֶם֒ 7:וְנָ֨תְנ֜וּ 8:אִ֣ישׁ 9:כֹּ֧פֶר 10:נַפְשׁ֛וֹ 11:לַיהוָ֖ה 12:בִּפְקֹ֣ד 13:אֹתָ֑ם 14:וְלֹא־ 15:יִהְיֶ֥ה 16:בָהֶ֛ם 17:נֶ֖גֶף 18:בִּפְקֹ֥ד 19:אֹתָֽם׃
+EN: “When you take a#0 census of the#0 Israelites to number them#0, each man must pay the#1 LORD a#1 ransom for his life when#0 he is counted. Then no plague will come upon them#1 when#1 they are numbered.
+g 0 = When
+g 1 3 = you take a census // BSB translates the head-counting idiom as a census.
+g 4 5 = of the Israelites
+g 6 = to number them
+g 7 = must pay
+g 8 = each man
+g 9 = a#1 ransom
+g 10 = for his life
+g 11 = the#1 LORD
+g 12 13 = when#0 he is counted // BSB uses a distributive passive for the active counting clause.
+g 14 = Then no
+g 15 = will come
+g 16 = upon them
+g 17 = plague
+g 18 19 = when#1 they are numbered // BSB also recasts the repeated active clause as passive.
+s 2 = The object marker has no English counterpart.
+
+@ 30:13
+HE: זֶ֣ה׀ יִתְּנ֗וּ כָּל־הָעֹבֵר֙ עַל־הַפְּקֻדִ֔ים מַחֲצִ֥ית הַשֶּׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ עֶשְׂרִ֤ים גֵּרָה֙ הַשֶּׁ֔קֶל מַחֲצִ֣ית הַשֶּׁ֔קֶל תְּרוּמָ֖ה לַֽיהוָֽה׃
+TOK: 0:זֶ֣ה׀ 1:יִתְּנ֗וּ 2:כָּל־ 3:הָעֹבֵר֙ 4:עַל־ 5:הַפְּקֻדִ֔ים 6:מַחֲצִ֥ית 7:הַשֶּׁ֖קֶל 8:בְּשֶׁ֣קֶל 9:הַקֹּ֑דֶשׁ 10:עֶשְׂרִ֤ים 11:גֵּרָה֙ 12:הַשֶּׁ֔קֶל 13:מַחֲצִ֣ית 14:הַשֶּׁ֔קֶל 15:תְּרוּמָ֖ה 16:לַֽיהוָֽה׃
+EN: Everyone who crosses over to#0 those counted must pay a half#0 shekel#0, according to#1 the#0 sanctuary shekel#1, which weighs twenty gerahs. This half#1 shekel#2 is an offering to#2 the#1 LORD.
+g 0 = This // BSB places the demonstrative next to the repeated amount it identifies.
+g 1 = must pay
+g 2 = Everyone
+g 3 = who crosses over
+g 4 = to#0
+g 5 = those counted
+g 6 = a half
+g 7 = shekel#0
+g 8 = according to + shekel#1
+g 9 = the#0 sanctuary
+g 10 = twenty
+g 11 = gerahs
+g 13 = half#1
+g 14 = shekel#2
+g 15 = an offering
+g 16 = to#2 the LORD
+s 12 = BSB repeats the unit in concept rather than printing shekel for a third time.
+t which weighs = English introduces the stated unit equivalence as a relative clause.
+t is = Supplied copula in the final nominal clause.
+
+@ 30:14
+HE: כֹּ֗ל הָעֹבֵר֙ עַל־הַפְּקֻדִ֔ים מִבֶּ֛ן עֶשְׂרִ֥ים שָׁנָ֖ה וָמָ֑עְלָה יִתֵּ֖ן תְּרוּמַ֥ת יְהוָֽה׃
+TOK: 0:כֹּ֗ל 1:הָעֹבֵר֙ 2:עַל־ 3:הַפְּקֻדִ֔ים 4:מִבֶּ֛ן 5:עֶשְׂרִ֥ים 6:שָׁנָ֖ה 7:וָמָ֑עְלָה 8:יִתֵּ֖ן 9:תְּרוּמַ֥ת 10:יְהוָֽה׃
+EN: Everyone twenty years of age or older who crosses over must give this offering to the LORD.
+g 0 = Everyone
+g 1 = who crosses over
+g 4 = of age
+g 5 = twenty
+g 6 = years
+g 7 = or older
+g 8 = must give
+g 9 = this offering
+g 10 = to the LORD
+s 2 3 = BSB does not repeat the destination of the crossing stated in verse 13.
+
+@ 30:15
+HE: הֶֽעָשִׁ֣יר לֹֽא־יַרְבֶּ֗ה וְהַדַּל֙ לֹ֣א יַמְעִ֔יט מִֽמַּחֲצִ֖ית הַשָּׁ֑קֶל לָתֵת֙ אֶת־תְּרוּמַ֣ת יְהוָ֔ה לְכַפֵּ֖ר עַל־נַפְשֹׁתֵיכֶֽם׃
+TOK: 0:הֶֽעָשִׁ֣יר 1:לֹֽא־ 2:יַרְבֶּ֗ה 3:וְהַדַּל֙ 4:לֹ֣א 5:יַמְעִ֔יט 6:מִֽמַּחֲצִ֖ית 7:הַשָּׁ֑קֶל 8:לָתֵת֙ 9:אֶת־ 10:תְּרוּמַ֣ת 11:יְהוָ֔ה 12:לְכַפֵּ֖ר 13:עַל־ 14:נַפְשֹׁתֵיכֶֽם׃
+EN: In making the#0 offering to#0 the#1 LORD to#1 atone for your lives, the#2 rich shall#0 not give#0 more than a half shekel, nor shall#1 the#3 poor give#1 less.
+g 0 = the#2 rich
+g 1 = not
+g 2 = shall#0 + give#0 more
+g 3 = the#3 poor
+g 4 = nor
+g 5 = shall#1 + give#1 less
+g 6 = than a half
+g 7 = shekel
+g 8 = In making
+g 10 = the#0 offering
+g 11 = to#0 the LORD
+g 12 = to#1 atone
+g 13 = for
+g 14 = your lives
+s 9 = The object marker has no English counterpart.
+
+@ 30:16
+HE: וְלָקַחְתָּ֞ אֶת־כֶּ֣סֶף הַכִּפֻּרִ֗ים מֵאֵת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְנָתַתָּ֣ אֹת֔וֹ עַל־עֲבֹדַ֖ת אֹ֣הֶל מוֹעֵ֑ד וְהָיָה֩ לִבְנֵ֨י יִשְׂרָאֵ֤ל לְזִכָּרוֹן֙ לִפְנֵ֣י יְהוָ֔ה לְכַפֵּ֖ר עַל־נַפְשֹׁתֵיכֶֽם׃
+TOK: 0:וְלָקַחְתָּ֞ 1:אֶת־ 2:כֶּ֣סֶף 3:הַכִּפֻּרִ֗ים 4:מֵאֵת֙ 5:בְּנֵ֣י 6:יִשְׂרָאֵ֔ל 7:וְנָתַתָּ֣ 8:אֹת֔וֹ 9:עַל־ 10:עֲבֹדַ֖ת 11:אֹ֣הֶל 12:מוֹעֵ֑ד 13:וְהָיָה֩ 14:לִבְנֵ֨י 15:יִשְׂרָאֵ֤ל 16:לְזִכָּרוֹן֙ 17:לִפְנֵ֣י 18:יְהוָ֔ה 19:לְכַפֵּ֖ר 20:עַל־ 21:נַפְשֹׁתֵיכֶֽם׃
+EN: Take the#0 atonement#0 money from the#1 Israelites#0 and use it for#0 the#2 service of#0 the#3 Tent of#1 Meeting. It will serve as a memorial for#1 the#4 Israelites#1 before the#5 LORD to make atonement#1 for#2 your lives.”
+g 0 = Take
+g 2 = money
+g 3 = the#0 atonement
+g 4 = from
+g 5 6 = the#1 Israelites
+g 7 = and use
+g 8 = it
+g 9 = for#0
+g 10 = the#2 service
+g 11 = of#0 the Tent
+g 12 = of#1 Meeting
+g 13 = It will serve as
+g 14 15 = for#1 the Israelites
+g 16 = a memorial
+g 17 = before
+g 18 = the#5 LORD
+g 19 = to make atonement
+g 20 = for#2
+g 21 = your lives
+s 1 = The object marker has no English counterpart.
+
+@ 30:17
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 30:18
+HE: וְעָשִׂ֜יתָ כִּיּ֥וֹר נְחֹ֛שֶׁת וְכַנּ֥וֹ נְחֹ֖שֶׁת לְרָחְצָ֑ה וְנָתַתָּ֣ אֹת֗וֹ בֵּֽין־אֹ֤הֶל מוֹעֵד֙ וּבֵ֣ין הַמִּזְבֵּ֔חַ וְנָתַתָּ֥ שָׁ֖מָּה מָֽיִם׃
+TOK: 0:וְעָשִׂ֜יתָ 1:כִּיּ֥וֹר 2:נְחֹ֛שֶׁת 3:וְכַנּ֥וֹ 4:נְחֹ֖שֶׁת 5:לְרָחְצָ֑ה 6:וְנָתַתָּ֣ 7:אֹת֗וֹ 8:בֵּֽין־ 9:אֹ֤הֶל 10:מוֹעֵד֙ 11:וּבֵ֣ין 12:הַמִּזְבֵּ֔חַ 13:וְנָתַתָּ֥ 14:שָׁ֖מָּה 15:מָֽיִם׃
+EN: “You are to make a#0 bronze#0 basin with a#1 bronze#1 stand for washing. Set it#0 between the#0 Tent of Meeting and#0 the#1 altar, and#1 put water in it#1,
+g 0 = You are to make
+g 1 = a#0 + basin
+g 2 = bronze#0
+g 3 = with a + stand
+g 4 = bronze#1
+g 5 = for washing
+g 6 = Set
+g 7 = it#0
+g 8 = between
+g 9 = the#0 Tent
+g 10 = of Meeting
+g 11 = and#0
+g 12 = the#1 altar
+g 13 = and#1 put
+g 14 = in it
+g 15 = water
+
+@ 30:19
+HE: וְרָחֲצ֛וּ אַהֲרֹ֥ן וּבָנָ֖יו מִמֶּ֑נּוּ אֶת־יְדֵיהֶ֖ם וְאֶת־רַגְלֵיהֶֽם׃
+TOK: 0:וְרָחֲצ֛וּ 1:אַהֲרֹ֥ן 2:וּבָנָ֖יו 3:מִמֶּ֑נּוּ 4:אֶת־ 5:יְדֵיהֶ֖ם 6:וְאֶת־ 7:רַגְלֵיהֶֽם׃
+EN: with which Aaron and#0 his sons are to wash their hands and#1 feet.
+g 0 = are to wash
+g 1 = Aaron
+g 2 = and#0 his sons
+g 3 = with which
+g 5 = their hands
+g 6 = and#1
+g 7 = feet
+s 4 = The object marker has no English counterpart.
+
+@ 30:20
+HE: בְּבֹאָ֞ם אֶל־אֹ֧הֶל מוֹעֵ֛ד יִרְחֲצוּ־מַ֖יִם וְלֹ֣א יָמֻ֑תוּ א֣וֹ בְגִשְׁתָּ֤ם אֶל־הַמִּזְבֵּ֙חַ֙ לְשָׁרֵ֔ת לְהַקְטִ֥יר אִשֶּׁ֖ה לַֽיהוָֽה׃
+TOK: 0:בְּבֹאָ֞ם 1:אֶל־ 2:אֹ֧הֶל 3:מוֹעֵ֛ד 4:יִרְחֲצוּ־ 5:מַ֖יִם 6:וְלֹ֣א 7:יָמֻ֑תוּ 8:א֣וֹ 9:בְגִשְׁתָּ֤ם 10:אֶל־ 11:הַמִּזְבֵּ֙חַ֙ 12:לְשָׁרֵ֔ת 13:לְהַקְטִ֥יר 14:אִשֶּׁ֖ה 15:לַֽיהוָֽה׃
+EN: Whenever they#0 enter the#0 Tent of Meeting or approach the#1 altar to#0 minister by#0 presenting an offering made by#1 fire to#1 the#2 LORD, they#1 must wash with water so that they#2 will not die.
+g 0 = Whenever they enter
+g 2 = the#0 Tent
+g 3 = of Meeting
+g 4 = they#1 must wash
+g 5 = with water
+g 6 = so that + not
+g 7 = they#2 will + die
+g 8 = or
+g 9 = approach
+g 11 = the#1 altar
+g 12 = to#0 minister
+g 13 = by#0 presenting
+g 14 = an offering made by fire
+g 15 = to#1 the LORD
+s 1 = The destination preposition is implicit after transitive enter.
+s 10 = The destination preposition is implicit after transitive approach.
+
+@ 30:21
+HE: וְרָחֲצ֛וּ יְדֵיהֶ֥ם וְרַגְלֵיהֶ֖ם וְלֹ֣א יָמֻ֑תוּ וְהָיְתָ֨ה לָהֶ֧ם חָק־עוֹלָ֛ם ל֥וֹ וּלְזַרְע֖וֹ לְדֹרֹתָֽם׃
+TOK: 0:וְרָחֲצ֛וּ 1:יְדֵיהֶ֥ם 2:וְרַגְלֵיהֶ֖ם 3:וְלֹ֣א 4:יָמֻ֑תוּ 5:וְהָיְתָ֨ה 6:לָהֶ֧ם 7:חָק־ 8:עוֹלָ֛ם 9:ל֥וֹ 10:וּלְזַרְע֖וֹ 11:לְדֹרֹתָֽם׃
+EN: Thus they#0 are to#0 wash their hands and#0 feet so that they#1 will not die; this shall be a permanent statute for#0 Aaron and#1 his descendants for#1 the generations to#1 come.”
+g 0 = Thus they are to wash
+g 1 = their hands
+g 2 = and#0 feet
+g 3 = so that + not
+g 4 = they#1 will + die
+g 5 = this shall be
+g 7 = a + statute
+g 8 = permanent
+g 9 = for#0 // The masculine suffix refers to Aaron.
+g 10 = and#1 his descendants
+g 11 = for#1 the generations to come
+s 6 = BSB leaves the general recipients implicit before specifying them.
+t Aaron = English names the referent of the preceding prepositional suffix.
+
+@ 30:22
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 30:23
+HE: וְאַתָּ֣ה קַח־לְךָ֮ בְּשָׂמִ֣ים רֹאשׁ֒ מָר־דְּרוֹר֙ חֲמֵ֣שׁ מֵא֔וֹת וְקִנְּמָן־בֶּ֥שֶׂם מַחֲצִית֖וֹ חֲמִשִּׁ֣ים וּמָאתָ֑יִם וּקְנֵה־בֹ֖שֶׂם חֲמִשִּׁ֥ים וּמָאתָֽיִם׃
+TOK: 0:וְאַתָּ֣ה 1:קַח־ 2:לְךָ֮ 3:בְּשָׂמִ֣ים 4:רֹאשׁ֒ 5:מָר־ 6:דְּרוֹר֙ 7:חֲמֵ֣שׁ 8:מֵא֔וֹת 9:וְקִנְּמָן־ 10:בֶּ֥שֶׂם 11:מַחֲצִית֖וֹ 12:חֲמִשִּׁ֣ים 13:וּמָאתָ֑יִם 14:וּקְנֵה־ 15:בֹ֖שֶׂם 16:חֲמִשִּׁ֥ים 17:וּמָאתָֽיִם׃
+EN: “Take the finest spices: 500 shekels#0 of#0 liquid myrrh, half that amount (250#0 shekels#1) of#1 fragrant#0 cinnamon, 250#1 shekels#2 of#2 fragrant#1 cane,
+g 1 = Take
+g 3 = spices
+g 4 = the finest
+g 5 = of#0 + myrrh
+g 6 = liquid
+g 7 8 = 500
+g 9 = of#1 + cinnamon
+g 10 = fragrant#0
+g 11 = half that amount
+g 12 13 = 250#0
+g 14 = of#2 + cane
+g 15 = fragrant#1
+g 16 17 = 250#1
+s 0 = The opening independent subject is implicit in the English imperative.
+s 2 = BSB leaves the reflexive beneficiary implicit.
+t shekels#0 = English supplies the unit specified in verse 24.
+t shekels#1 = English supplies the unit specified in verse 24.
+t shekels#2 = English supplies the unit specified in verse 24.
+
+@ 30:24
+HE: וְקִדָּ֕ה חֲמֵ֥שׁ מֵא֖וֹת בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ וְשֶׁ֥מֶן זַ֖יִת הִֽין׃
+TOK: 0:וְקִדָּ֕ה 1:חֲמֵ֥שׁ 2:מֵא֖וֹת 3:בְּשֶׁ֣קֶל 4:הַקֹּ֑דֶשׁ 5:וְשֶׁ֥מֶן 6:זַ֖יִת 7:הִֽין׃
+EN: 500 shekels of#0 cassia—all according to the sanctuary shekel—and a hin of#1 olive oil.
+g 0 = of#0 cassia
+g 1 2 = 500
+g 3 = according to + shekel
+g 4 = the sanctuary
+g 5 = and + of#1 + oil
+g 6 = olive
+g 7 = a hin
+t shekels#0 = English repeats the unit from the following sanctuary standard.
+t all = English makes the scope of the sanctuary standard explicit.
+
+@ 30:25
+HE: וְעָשִׂ֣יתָ אֹת֗וֹ שֶׁ֚מֶן מִשְׁחַת־קֹ֔דֶשׁ רֹ֥קַח מִרְקַ֖חַת מַעֲשֵׂ֣ה רֹקֵ֑חַ שֶׁ֥מֶן מִשְׁחַת־קֹ֖דֶשׁ יִהְיֶֽה׃
+TOK: 0:וְעָשִׂ֣יתָ 1:אֹת֗וֹ 2:שֶׁ֚מֶן 3:מִשְׁחַת־ 4:קֹ֔דֶשׁ 5:רֹ֥קַח 6:מִרְקַ֖חַת 7:מַעֲשֵׂ֣ה 8:רֹקֵ֑חַ 9:שֶׁ֥מֶן 10:מִשְׁחַת־ 11:קֹ֖דֶשׁ 12:יִהְיֶֽה׃
+EN: Prepare from these a#0 sacred#0 anointing#0 oil#0, a#1 fragrant blend, the work of a#2 perfumer; it will be a#3 sacred#1 anointing#1 oil#1.
+g 0 = Prepare
+g 1 = from these // BSB takes the singular source object as the mixture of the previously listed ingredients.
+g 2 = a#0 + oil#0
+g 3 = anointing#0
+g 4 = sacred#0
+g 5 6 = a#1 fragrant blend
+g 7 = the work
+g 8 = of a perfumer
+g 9 = oil#1
+g 10 = anointing#1
+g 11 = a#3 sacred
+g 12 = it will be
+
+@ 30:26
+HE: וּמָשַׁחְתָּ֥ ב֖וֹ אֶת־אֹ֣הֶל מוֹעֵ֑ד וְאֵ֖ת אֲר֥וֹן הָעֵדֻֽת׃
+TOK: 0:וּמָשַׁחְתָּ֥ 1:ב֖וֹ 2:אֶת־ 3:אֹ֣הֶל 4:מוֹעֵ֑ד 5:וְאֵ֖ת 6:אֲר֥וֹן 7:הָעֵדֻֽת׃
+EN: Use this oil to anoint the#0 Tent of#0 Meeting, the#1 ark of#1 the#2 Testimony,
+g 0 = to anoint
+g 1 = Use this oil // BSB expresses the named referent of the instrumental prepositional suffix as the object of use.
+g 3 = the#0 Tent
+g 4 = of#0 Meeting
+g 6 = the#1 ark
+g 7 = of#1 the Testimony
+s 2 5 = The object marker has no English counterpart.
+
+@ 30:27
+HE: וְאֶת־הַשֻּׁלְחָן֙ וְאֶת־כָּל־כֵּלָ֔יו וְאֶת־הַמְּנֹרָ֖ה וְאֶת־כֵּלֶ֑יהָ וְאֵ֖ת מִזְבַּ֥ח הַקְּטֹֽרֶת׃
+TOK: 0:וְאֶת־ 1:הַשֻּׁלְחָן֙ 2:וְאֶת־ 3:כָּל־ 4:כֵּלָ֔יו 5:וְאֶת־ 6:הַמְּנֹרָ֖ה 7:וְאֶת־ 8:כֵּלֶ֑יהָ 9:וְאֵ֖ת 10:מִזְבַּ֥ח 11:הַקְּטֹֽרֶת׃
+EN: the#0 table and#0 all its#0 utensils#0, the#1 lampstand and#1 its#1 utensils#1, the#2 altar of incense,
+g 1 = the#0 table
+g 2 = and#0
+g 3 = all
+g 4 = its#0 utensils
+g 6 = the#1 lampstand
+g 7 = and#1
+g 8 = its#1 utensils
+g 10 = the#2 altar
+g 11 = of incense
+s 0 5 9 = The object marker has no English counterpart.
+
+@ 30:28
+HE: וְאֶת־מִזְבַּ֥ח הָעֹלָ֖ה וְאֶת־כָּל־כֵּלָ֑יו וְאֶת־הַכִּיֹּ֖ר וְאֶת־כַּנּֽוֹ׃
+TOK: 0:וְאֶת־ 1:מִזְבַּ֥ח 2:הָעֹלָ֖ה 3:וְאֶת־ 4:כָּל־ 5:כֵּלָ֑יו 6:וְאֶת־ 7:הַכִּיֹּ֖ר 8:וְאֶת־ 9:כַּנּֽוֹ׃
+EN: the#0 altar of burnt offering and#0 all its#0 utensils, and#1 the#1 basin with its#1 stand.
+g 1 = the#0 altar
+g 2 = of burnt offering
+g 3 = and#0
+g 4 = all
+g 5 = its#0 utensils
+g 6 = and#1
+g 7 = the#1 basin
+g 8 = with
+g 9 = its stand
+s 0 = The object marker and its conjunction have no separate English counterpart before the first item.
+
+@ 30:29
+HE: וְקִדַּשְׁתָּ֣ אֹתָ֔ם וְהָי֖וּ קֹ֣דֶשׁ קָֽדָשִׁ֑ים כָּל־הַנֹּגֵ֥עַ בָּהֶ֖ם יִקְדָּֽשׁ׃
+TOK: 0:וְקִדַּשְׁתָּ֣ 1:אֹתָ֔ם 2:וְהָי֖וּ 3:קֹ֣דֶשׁ 4:קָֽדָשִׁ֑ים 5:כָּל־ 6:הַנֹּגֵ֥עַ 7:בָּהֶ֖ם 8:יִקְדָּֽשׁ׃
+EN: You are to consecrate them#0 so that they will be#0 most holy#0. Whatever touches them#1 shall be#1 holy#1.
+g 0 = You are to consecrate
+g 1 = them#0
+g 2 = so that they will be
+g 3 = holy#0
+g 4 = most
+g 5 = Whatever
+g 6 = touches
+g 7 = them#1
+g 8 = shall be holy
+
+@ 30:30
+HE: וְאֶת־אַהֲרֹ֥ן וְאֶת־בָּנָ֖יו תִּמְשָׁ֑ח וְקִדַּשְׁתָּ֥ אֹתָ֖ם לְכַהֵ֥ן לִֽי׃
+TOK: 0:וְאֶת־ 1:אַהֲרֹ֥ן 2:וְאֶת־ 3:בָּנָ֖יו 4:תִּמְשָׁ֑ח 5:וְקִדַּשְׁתָּ֥ 6:אֹתָ֖ם 7:לְכַהֵ֥ן 8:לִֽי׃
+EN: Anoint Aaron and#0 his sons and#1 consecrate them to serve Me as priests.
+g 1 = Aaron
+g 2 = and#0
+g 3 = his sons
+g 4 = Anoint
+g 5 = and#1 consecrate
+g 6 = them
+g 7 = to serve + as priests
+g 8 = Me
+s 0 = The object marker has no English counterpart.
+
+@ 30:31
+HE: וְאֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל תְּדַבֵּ֣ר לֵאמֹ֑ר שֶׁ֠מֶן מִשְׁחַת־קֹ֨דֶשׁ יִהְיֶ֥ה זֶ֛ה לִ֖י לְדֹרֹתֵיכֶֽם׃
+TOK: 0:וְאֶל־ 1:בְּנֵ֥י 2:יִשְׂרָאֵ֖ל 3:תְּדַבֵּ֣ר 4:לֵאמֹ֑ר 5:שֶׁ֠מֶן 6:מִשְׁחַת־ 7:קֹ֨דֶשׁ 8:יִהְיֶ֥ה 9:זֶ֛ה 10:לִ֖י 11:לְדֹרֹתֵיכֶֽם׃
+EN: And you are to#0 tell the#0 Israelites, ‘This will be My sacred anointing oil for the#1 generations to#1 come.
+g 0 = And // English tell does not repeat the destination preposition.
+g 1 2 = the#0 Israelites
+g 3 = you are to tell
+g 5 = oil
+g 6 = anointing
+g 7 = sacred
+g 8 = will be
+g 9 = This
+g 10 = My
+g 11 = for the generations to come
+s 4 = The speech formula is implicit after tell.
+
+@ 30:32
+HE: עַל־בְּשַׂ֤ר אָדָם֙ לֹ֣א יִיסָ֔ךְ וּבְמַ֨תְכֻּנְתּ֔וֹ לֹ֥א תַעֲשׂ֖וּ כָּמֹ֑הוּ קֹ֣דֶשׁ ה֔וּא קֹ֖דֶשׁ יִהְיֶ֥ה לָכֶֽם׃
+TOK: 0:עַל־ 1:בְּשַׂ֤ר 2:אָדָם֙ 3:לֹ֣א 4:יִיסָ֔ךְ 5:וּבְמַ֨תְכֻּנְתּ֔וֹ 6:לֹ֥א 7:תַעֲשׂ֖וּ 8:כָּמֹ֑הוּ 9:קֹ֣דֶשׁ 10:ה֔וּא 11:קֹ֖דֶשׁ 12:יִהְיֶ֥ה 13:לָכֶֽם׃
+EN: It#0 must#0 not#0 be#0 used to#0 anoint an ordinary man, and#0 you#0 must#1 not#1 make anything like it#0 with the same formula. It#1 is holy#0, and#1 it#1 must#2 be#1 holy#1 to#1 you#1.
+g 1 2 = an ordinary man // BSB describes the human-flesh recipient of the oil.
+g 3 = not#0
+g 4 = It#0 must + be#0 used to anoint
+g 5 = and#0 + with the same formula
+g 6 = not#1
+g 7 = you#0 must + make
+g 8 = like it
+g 9 = holy#0
+g 10 = It#1
+g 11 = holy#1
+g 12 = it must be
+g 13 = to#1 you
+s 0 = The application preposition is implicit after transitive anoint.
+t anything = English supplies an indefinite object.
+t is = Supplied copula in the first holiness clause.
+t and#1 = English coordinates the two holiness clauses.
+
+@ 30:33
+HE: אִ֚ישׁ אֲשֶׁ֣ר יִרְקַ֣ח כָּמֹ֔הוּ וַאֲשֶׁ֥ר יִתֵּ֛ן מִמֶּ֖נּוּ עַל־זָ֑ר וְנִכְרַ֖ת מֵעַמָּֽיו׃
+TOK: 0:אִ֚ישׁ 1:אֲשֶׁ֣ר 2:יִרְקַ֣ח 3:כָּמֹ֔הוּ 4:וַאֲשֶׁ֥ר 5:יִתֵּ֛ן 6:מִמֶּ֖נּוּ 7:עַל־ 8:זָ֑ר 9:וְנִכְרַ֖ת 10:מֵעַמָּֽיו׃
+EN: Anyone who mixes perfume like it#0 or puts it#1 on an outsider shall be cut off from his people.’”
+g 0 = Anyone
+g 1 = who
+g 2 = mixes perfume
+g 3 = like it
+g 4 = or
+g 5 = puts
+g 6 = it#1
+g 7 = on
+g 8 = an outsider
+g 9 = shall be cut off
+g 10 = from his people
+
+@ 30:34
+HE: וַיֹּאמֶר֩ יְהוָ֨ה אֶל־מֹשֶׁ֜ה קַח־לְךָ֣ סַמִּ֗ים נָטָ֤ף׀ וּשְׁחֵ֙לֶת֙ וְחֶלְבְּנָ֔ה סַמִּ֖ים וּלְבֹנָ֣ה זַכָּ֑ה בַּ֥ד בְּבַ֖ד יִהְיֶֽה׃
+TOK: 0:וַיֹּאמֶר֩ 1:יְהוָ֨ה 2:אֶל־ 3:מֹשֶׁ֜ה 4:קַח־ 5:לְךָ֣ 6:סַמִּ֗ים 7:נָטָ֤ף׀ 8:וּשְׁחֵ֙לֶת֙ 9:וְחֶלְבְּנָ֔ה 10:סַמִּ֖ים 11:וּלְבֹנָ֣ה 12:זַכָּ֑ה 13:בַּ֥ד 14:בְּבַ֖ד 15:יִהְיֶֽה׃
+EN: The LORD also said to Moses, “Take fragrant spices—gum resin, onycha, galbanum, and pure frankincense—in equal measures,
+g 0 = also + said
+g 1 = The LORD
+g 2 = to
+g 3 = Moses
+g 4 = Take
+g 6 = fragrant spices
+g 7 = gum resin
+g 8 = onycha
+g 9 = galbanum
+g 11 = and + frankincense
+g 12 = pure
+g 13 14 = in equal measures
+s 5 = BSB leaves the reflexive beneficiary implicit.
+s 10 = BSB names the spices once before listing them.
+s 15 = English expresses equal measure as a modifier without a finite predicate.
+
+@ 30:35
+HE: וְעָשִׂ֤יתָ אֹתָהּ֙ קְטֹ֔רֶת רֹ֖קַח מַעֲשֵׂ֣ה רוֹקֵ֑חַ מְמֻלָּ֖ח טָה֥וֹר קֹֽדֶשׁ׃
+TOK: 0:וְעָשִׂ֤יתָ 1:אֹתָהּ֙ 2:קְטֹ֔רֶת 3:רֹ֖קַח 4:מַעֲשֵׂ֣ה 5:רוֹקֵ֑חַ 6:מְמֻלָּ֖ח 7:טָה֥וֹר 8:קֹֽדֶשׁ׃
+EN: and#0 make a#0 fragrant blend of#0 incense, the work of#1 a#1 perfumer, seasoned with salt, pure and#1 holy.
+g 0 = and#0 make
+g 2 = of#0 incense
+g 3 = a#0 fragrant blend
+g 4 = the work
+g 5 = of#1 a perfumer
+g 6 = seasoned with salt
+g 7 = pure
+g 8 = holy
+s 1 = BSB names the resulting incense without separately repeating the source object pronoun.
+t and#1 = English coordinates the last two adjectives.
+
+@ 30:36
+HE: וְשָֽׁחַקְתָּ֣ מִמֶּנָּה֮ הָדֵק֒ וְנָתַתָּ֨ה מִמֶּ֜נָּה לִפְנֵ֤י הָעֵדֻת֙ בְּאֹ֣הֶל מוֹעֵ֔ד אֲשֶׁ֛ר אִוָּעֵ֥ד לְךָ֖ שָׁ֑מָּה קֹ֥דֶשׁ קָֽדָשִׁ֖ים תִּהְיֶ֥ה לָכֶֽם׃
+TOK: 0:וְשָֽׁחַקְתָּ֣ 1:מִמֶּנָּה֮ 2:הָדֵק֒ 3:וְנָתַתָּ֨ה 4:מִמֶּ֜נָּה 5:לִפְנֵ֤י 6:הָעֵדֻת֙ 7:בְּאֹ֣הֶל 8:מוֹעֵ֔ד 9:אֲשֶׁ֛ר 10:אִוָּעֵ֥ד 11:לְךָ֖ 12:שָׁ֑מָּה 13:קֹ֥דֶשׁ 14:קָֽדָשִׁ֖ים 15:תִּהְיֶ֥ה 16:לָכֶֽם׃
+EN: Grind some of#0 it#0 into fine powder and place it#1 in#0 front of#1 the#0 Testimony in#1 the#1 Tent of#2 Meeting, where I will meet with you#0. It shall be most holy to you#1.
+g 0 = Grind
+g 1 = some of it
+g 2 = into fine powder
+g 3 = and place
+g 4 = it#1
+g 5 = in#0 front of
+g 6 = the#0 Testimony
+g 7 = in#1 the Tent
+g 8 = of#2 Meeting
+g 9 12 = where // The relative and resumptive locative together mark where the meeting occurs.
+g 10 = I will meet
+g 11 = with you
+g 13 = holy
+g 14 = most
+g 15 = It shall be
+g 16 = to you
+
+@ 30:37
+HE: וְהַקְּטֹ֙רֶת֙ אֲשֶׁ֣ר תַּעֲשֶׂ֔ה בְּמַ֨תְכֻּנְתָּ֔הּ לֹ֥א תַעֲשׂ֖וּ לָכֶ֑ם קֹ֛דֶשׁ תִּהְיֶ֥ה לְךָ֖ לַיהוָֽה׃
+TOK: 0:וְהַקְּטֹ֙רֶת֙ 1:אֲשֶׁ֣ר 2:תַּעֲשֶׂ֔ה 3:בְּמַ֨תְכֻּנְתָּ֔הּ 4:לֹ֥א 5:תַעֲשׂ֖וּ 6:לָכֶ֑ם 7:קֹ֛דֶשׁ 8:תִּהְיֶ֥ה 9:לְךָ֖ 10:לַיהוָֽה׃
+EN: You are never to#0 use this formula to#1 make incense for yourselves; you shall regard it as holy to#2 the LORD.
+g 0 = incense
+g 3 = this formula
+g 4 = never
+g 5 = You are + to#0 + to#1 make
+g 6 = for yourselves
+g 7 = holy
+g 8 = shall regard it as // BSB makes the obligation of regarding the incense as holy explicit.
+g 9 = you
+g 10 = to#2 the LORD
+s 1 2 = BSB condenses the first making clause into the identification of this formula.
+t use = English supplies a separate verb to express making according to the formula.
+
+@ 30:38
+HE: אִ֛ישׁ אֲשֶׁר־יַעֲשֶׂ֥ה כָמ֖וֹהָ לְהָרִ֣יחַ בָּ֑הּ וְנִכְרַ֖ת מֵעַמָּֽיו׃
+TOK: 0:אִ֛ישׁ 1:אֲשֶׁר־ 2:יַעֲשֶׂ֥ה 3:כָמ֖וֹהָ 4:לְהָרִ֣יחַ 5:בָּ֑הּ 6:וְנִכְרַ֖ת 7:מֵעַמָּֽיו׃
+EN: Anyone who makes something like it to enjoy its fragrance shall be cut off from his people.”
+g 0 = Anyone
+g 1 = who
+g 2 = makes
+g 3 = like it
+g 4 = to enjoy + fragrance
+g 5 = its
+g 6 = shall be cut off
+g 7 = from his people
+t something = English supplies an indefinite object.

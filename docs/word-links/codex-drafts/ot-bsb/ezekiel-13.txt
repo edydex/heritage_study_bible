@@ -1,0 +1,491 @@
+# Old Testament BSB review: Ezekiel 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 13:2
+HE: בֶּן־אָדָ֕ם הִנָּבֵ֛א אֶל־נְבִיאֵ֥י יִשְׂרָאֵ֖ל הַנִּבָּאִ֑ים וְאָֽמַרְתָּ֙ לִנְבִיאֵ֣י מִלִּבָּ֔ם שִׁמְע֖וּ דְּבַר־יְהוָֽה׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:הִנָּבֵ֛א 3:אֶל־ 4:נְבִיאֵ֥י 5:יִשְׂרָאֵ֖ל 6:הַנִּבָּאִ֑ים 7:וְאָֽמַרְתָּ֙ 8:לִנְבִיאֵ֣י 9:מִלִּבָּ֔ם 10:שִׁמְע֖וּ 11:דְּבַר־ 12:יְהוָֽה׃
+EN: “Son of#0 man, prophesy#0 against the#0 prophets of#1 Israel who#0 are now prophesying. Tell those who#1 prophesy#1 out of#2 their own imagination: Hear the#1 word of#3 the#2 LORD!
+g 0 = Son
+g 1 = of#0 man
+g 2 = prophesy#0
+g 3 = against
+g 4 = the#0 prophets
+g 5 = of#1 Israel
+g 7 = Tell
+g 8 = those who prophesy
+g 9 = out of their own imagination
+g 10 = Hear
+g 11 = the#1 word
+g 12 = of#3 the LORD
+g 6 = who#0 are + prophesying
+t now = BSB makes the participle's contemporaneity explicit.
+
+@ 13:3
+HE: כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה ה֖וֹי עַל־הַנְּבִיאִ֣ים הַנְּבָלִ֑ים אֲשֶׁ֥ר הֹלְכִ֛ים אַחַ֥ר רוּחָ֖ם וּלְבִלְתִּ֥י רָאֽוּ׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:ה֖וֹי 5:עַל־ 6:הַנְּבִיאִ֣ים 7:הַנְּבָלִ֑ים 8:אֲשֶׁ֥ר 9:הֹלְכִ֛ים 10:אַחַ֥ר 11:רוּחָ֖ם 12:וּלְבִלְתִּ֥י 13:רָאֽוּ׃
+EN: This is what the#0 Lord GOD says: Woe to the#1 foolish prophets who follow their own spirit, yet have seen nothing.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = Woe
+g 5 = to
+g 8 = who
+g 11 = their own spirit
+g 6 = the#1 + prophets
+g 7 = foolish
+g 9 10 = follow
+g 12 = yet + nothing
+g 13 = have seen
+
+@ 13:4
+HE: כְּשֻׁעָלִ֖ים בָּחֳרָב֑וֹת נְבִיאֶ֥יךָ יִשְׂרָאֵ֖ל הָיֽוּ׃
+TOK: 0:כְּשֻׁעָלִ֖ים 1:בָּחֳרָב֑וֹת 2:נְבִיאֶ֥יךָ 3:יִשְׂרָאֵ֖ל 4:הָיֽוּ׃
+EN: Your prophets, O Israel, are like foxes among the ruins.
+g 0 = like foxes
+g 1 = among the ruins
+g 2 = Your prophets
+g 4 = are
+g 3 = Israel
+t O = English vocative marker with no separate Hebrew form.
+
+@ 13:5
+HE: לֹ֤א עֲלִיתֶם֙ בַּפְּרָצ֔וֹת וַתִּגְדְּר֥וּ גָדֵ֖ר עַל־בֵּ֣ית יִשְׂרָאֵ֑ל לַעֲמֹ֥ד בַּמִּלְחָמָ֖ה בְּי֥וֹם יְהוָֽה׃
+TOK: 0:לֹ֤א 1:עֲלִיתֶם֙ 2:בַּפְּרָצ֔וֹת 3:וַתִּגְדְּר֥וּ 4:גָדֵ֖ר 5:עַל־ 6:בֵּ֣ית 7:יִשְׂרָאֵ֑ל 8:לַעֲמֹ֥ד 9:בַּמִּלְחָמָ֖ה 10:בְּי֥וֹם 11:יְהוָֽה׃
+EN: You did not go up to the#0 gaps or restore the#1 wall around the#2 house of#0 Israel so that it would stand in the#3 battle on the#4 Day of#1 the#5 LORD.
+g 2 = to the gaps
+g 3 = or restore
+g 4 = the#1 wall
+g 5 = around
+g 6 = the#2 house
+g 7 = of#0 Israel
+g 9 = in the battle
+g 10 = on the Day
+g 11 = of#1 the LORD
+g 0 = not
+g 1 = You did + go up
+g 8 = so that + would stand
+t it = The infinitive has no overt subject.
+
+@ 13:6
+HE: חָ֤זוּ שָׁוְא֙ וְקֶ֣סֶם כָּזָ֔ב הָאֹֽמְרִים֙ נְאֻם־יְהוָ֔ה וַֽיהוָ֖ה לֹ֣א שְׁלָחָ֑ם וְיִֽחֲל֖וּ לְקַיֵּ֥ם דָּבָֽר׃
+TOK: 0:חָ֤זוּ 1:שָׁוְא֙ 2:וְקֶ֣סֶם 3:כָּזָ֔ב 4:הָאֹֽמְרִים֙ 5:נְאֻם־ 6:יְהוָ֔ה 7:וַֽיהוָ֖ה 8:לֹ֣א 9:שְׁלָחָ֑ם 10:וְיִֽחֲל֖וּ 11:לְקַיֵּ֥ם 12:דָּבָֽר׃
+EN: They#0 see false visions and speak lying divinations. They#1 claim, ‘Thus declares the#0 LORD#0,’ when the#1 LORD#1 did not send them; yet they wait for the#2 fulfillment of their message.
+g 0 = They#0 see
+g 1 = false visions
+g 2 = and + divinations
+g 4 = They#1 claim
+g 5 = Thus declares
+g 6 = the#0 LORD
+g 7 = when the LORD
+g 10 = yet they wait
+g 11 = for the fulfillment
+g 3 = lying
+g 8 = not
+g 9 = did + send them
+g 12 = of + message
+t speak = BSB supplies a verb for the second object of seeing.
+t their = No Hebrew possessive accompanies message.
+
+@ 13:7
+HE: הֲל֤וֹא מַֽחֲזֵה־שָׁוְא֙ חֲזִיתֶ֔ם וּמִקְסַ֥ם כָּזָ֖ב אֲמַרְתֶּ֑ם וְאֹֽמְרִים֙ נְאֻם־יְהוָ֔ה וַאֲנִ֖י לֹ֥א דִבַּֽרְתִּי׃
+TOK: 0:הֲל֤וֹא 1:מַֽחֲזֵה־ 2:שָׁוְא֙ 3:חֲזִיתֶ֔ם 4:וּמִקְסַ֥ם 5:כָּזָ֖ב 6:אֲמַרְתֶּ֑ם 7:וְאֹֽמְרִים֙ 8:נְאֻם־ 9:יְהוָ֔ה 10:וַאֲנִ֖י 11:לֹ֥א 12:דִבַּֽרְתִּי׃
+EN: Haven’t you#0 seen a#0 false vision and spoken#0 a#1 lying divination when you#1 proclaim, ‘Thus declares the LORD,’ even though I have not spoken#1?
+g 0 = Haven’t you
+g 3 = seen
+g 8 = Thus declares
+g 9 = the LORD
+g 10 = even though I
+g 1 = a#0 + vision
+g 2 = false
+g 4 = and + a#1 + divination
+g 5 = lying
+g 6 = spoken#0
+g 7 = when you proclaim
+g 11 = not
+g 12 = have + spoken#1
+
+@ 13:8
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֚עַן דַּבֶּרְכֶ֣ם שָׁ֔וְא וַחֲזִיתֶ֖ם כָּזָ֑ב לָכֵן֙ הִנְנִ֣י אֲלֵיכֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:יַ֚עַן 6:דַּבֶּרְכֶ֣ם 7:שָׁ֔וְא 8:וַחֲזִיתֶ֖ם 9:כָּזָ֑ב 10:לָכֵן֙ 11:הִנְנִ֣י 12:אֲלֵיכֶ֔ם 13:נְאֻ֖ם 14:אֲדֹנָ֥י 15:יְהוִֽה׃
+EN: Therefore this is what the#0 Lord#0 GOD#0 says: Because you#0 have uttered vain words and seen false visions, I am against you#1, declares the#1 Lord#1 GOD#1.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD#0
+g 5 = Because
+g 6 = you#0 have uttered
+g 7 = vain words
+g 8 = and seen
+g 9 = false visions
+g 13 = declares
+g 14 = the#1 Lord
+g 15 = GOD#1
+g 11 = I
+g 12 = against + you#1
+s 10 = BSB expresses the repeated consequential connector once at the start.
+t am = English copula supplied in the presentative clause.
+
+@ 13:9
+HE: וְהָיְתָ֣ה יָדִ֗י אֶֽל־הַנְּבִיאִ֞ים הַחֹזִ֣ים שָׁוְא֮ וְהַקֹּסְמִ֣ים כָּזָב֒ בְּס֧וֹד עַמִּ֣י לֹֽא־יִהְי֗וּ וּבִכְתָ֤ב בֵּֽית־יִשְׂרָאֵל֙ לֹ֣א יִכָּתֵ֔בוּ וְאֶל־אַדְמַ֥ת יִשְׂרָאֵ֖ל לֹ֣א יָבֹ֑אוּ וִידַעְתֶּ֕ם כִּ֥י אֲנִ֖י אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וְהָיְתָ֣ה 1:יָדִ֗י 2:אֶֽל־ 3:הַנְּבִיאִ֞ים 4:הַחֹזִ֣ים 5:שָׁוְא֮ 6:וְהַקֹּסְמִ֣ים 7:כָּזָב֒ 8:בְּס֧וֹד 9:עַמִּ֣י 10:לֹֽא־ 11:יִהְי֗וּ 12:וּבִכְתָ֤ב 13:בֵּֽית־ 14:יִשְׂרָאֵל֙ 15:לֹ֣א 16:יִכָּתֵ֔בוּ 17:וְאֶל־ 18:אַדְמַ֥ת 19:יִשְׂרָאֵ֖ל 20:לֹ֣א 21:יָבֹ֑אוּ 22:וִידַעְתֶּ֕ם 23:כִּ֥י 24:אֲנִ֖י 25:אֲדֹנָ֥י 26:יְהוִֽה׃
+EN: My#0 hand will#0 be#0 against the#0 prophets who see false visions and speak lying divinations. They will#1 not belong to the#1 council of#0 My#1 people or be#1 recorded in the#2 register of#1 the#3 house of#2 Israel#0, nor will#2 they enter the#4 land of#3 Israel#1. Then you will#3 know that I am the#5 Lord GOD.
+g 0 = will#0 be
+g 1 = My#0 hand
+g 2 = against
+g 3 = the#0 prophets
+g 4 = who see
+g 5 = false visions
+g 8 = to the council
+g 9 = of#0 My people
+g 12 = in the register
+g 13 = of#1 the house
+g 14 = of#2 Israel
+g 18 = the#4 land
+g 19 = of#3 Israel
+g 22 = Then you will know
+g 23 = that
+g 24 = I
+g 25 = the#5 Lord
+g 26 = GOD
+g 6 = and speak + divinations
+g 7 = lying
+g 10 = not
+g 11 = They will + belong
+g 15 = or
+g 16 = be#1 recorded
+g 20 = nor
+g 21 = will#2 they enter
+s 17 = The prefixed conjunction and marker of movement to the land are implicit in English enter, with nor carrying the negative coordination.
+t am = English copula absent from the source identification.
+
+@ 13:10
+HE: יַ֣עַן וּבְיַ֜עַן הִטְע֧וּ אֶת־עַמִּ֛י לֵאמֹ֥ר שָׁל֖וֹם וְאֵ֣ין שָׁל֑וֹם וְהוּא֙ בֹּ֣נֶה חַ֔יִץ וְהִנָּ֛ם טָחִ֥ים אֹת֖וֹ תָּפֵֽל׃
+TOK: 0:יַ֣עַן 1:וּבְיַ֜עַן 2:הִטְע֧וּ 3:אֶת־ 4:עַמִּ֛י 5:לֵאמֹ֥ר 6:שָׁל֖וֹם 7:וְאֵ֣ין 8:שָׁל֑וֹם 9:וְהוּא֙ 10:בֹּ֣נֶה 11:חַ֔יִץ 12:וְהִנָּ֛ם 13:טָחִ֥ים 14:אֹת֖וֹ 15:תָּפֵֽל׃
+EN: Because they have led My people astray, saying, ‘Peace,’ when there is#0 no peace, and whitewashing any flimsy wall that is#1 built,
+g 0 1 = Because
+g 5 = saying
+g 6 = Peace
+g 7 = when there is no
+g 8 = peace
+g 10 = that is built
+g 11 = any flimsy wall
+g 2 = they have led + astray
+g 4 = My people
+g 12 = and
+g 13 15 = whitewashing
+s 3 = Direct-object marker without a separate English word.
+s 9 = Subject of building is implicit in BSB's passive.
+s 14 = BSB recasts the object of whitewashing as the wall already named.
+
+@ 13:11
+HE: אֱמֹ֛ר אֶל־טָחֵ֥י תָפֵ֖ל וְיִפֹּ֑ל הָיָ֣ה׀ גֶּ֣שֶׁם שׁוֹטֵ֗ף וְאַתֵּ֜נָה אַבְנֵ֤י אֶלְגָּבִישׁ֙ תִּפֹּ֔לְנָה וְר֥וּחַ סְעָר֖וֹת תְּבַקֵּֽעַ׃
+TOK: 0:אֱמֹ֛ר 1:אֶל־ 2:טָחֵ֥י 3:תָפֵ֖ל 4:וְיִפֹּ֑ל 5:הָיָ֣ה׀ 6:גֶּ֣שֶׁם 7:שׁוֹטֵ֗ף 8:וְאַתֵּ֜נָה 9:אַבְנֵ֤י 10:אֶלְגָּבִישׁ֙ 11:תִּפֹּ֔לְנָה 12:וְר֥וּחַ 13:סְעָר֖וֹת 14:תְּבַקֵּֽעַ׃
+EN: tell those whitewashing the wall that it will#0 fall. Rain will#1 come in torrents, I will#2 send hailstones plunging down, and a windstorm will#3 burst forth.
+g 0 = tell
+g 4 = that it will fall
+g 5 = will#1 come
+g 6 = Rain
+g 7 = in torrents
+g 11 = plunging down
+g 14 = will#3 burst forth
+g 2 3 = those whitewashing
+g 9 10 = hailstones
+g 12 13 = and a windstorm
+s 1 = Tell governs a direct recipient in the English.
+s 8 = BSB recasts the address to the stones as a first-person sending clause.
+t I will send = Supplied predicate where Hebrew addresses the falling hailstones.
+t the wall = BSB supplies the object of whitewashing.
+
+@ 13:12
+HE: וְהִנֵּ֖ה נָפַ֣ל הַקִּ֑יר הֲלוֹא֙ יֵאָמֵ֣ר אֲלֵיכֶ֔ם אַיֵּ֥ה הַטִּ֖יחַ אֲשֶׁ֥ר טַחְתֶּֽם׃
+TOK: 0:וְהִנֵּ֖ה 1:נָפַ֣ל 2:הַקִּ֑יר 3:הֲלוֹא֙ 4:יֵאָמֵ֣ר 5:אֲלֵיכֶ֔ם 6:אַיֵּ֥ה 7:הַטִּ֖יחַ 8:אֲשֶׁ֥ר 9:טַחְתֶּֽם׃
+EN: Surely when the#0 wall has fallen, you#0 will not be asked, ‘Where is the#1 whitewash with which you#1 covered it?’
+g 1 = has fallen
+g 4 = be asked
+g 6 = Where
+g 7 = the#1 whitewash
+g 8 = with which
+g 9 = you#1 covered it
+g 0 = Surely when
+g 2 = the#0 wall
+g 3 = will not
+g 5 = you#0
+t is = English copula supplied in the quoted question.
+
+@ 13:13
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וּבִקַּעְתִּ֥י רֽוּחַ־סְעָר֖וֹת בַּֽחֲמָתִ֑י וְגֶ֤שֶׁם שֹׁטֵף֙ בְּאַפִּ֣י יִֽהְיֶ֔ה וְאַבְנֵ֥י אֶלְגָּבִ֖ישׁ בְּחֵמָ֥ה לְכָלָֽה׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:וּבִקַּעְתִּ֥י 6:רֽוּחַ־ 7:סְעָר֖וֹת 8:בַּֽחֲמָתִ֑י 9:וְגֶ֤שֶׁם 10:שֹׁטֵף֙ 11:בְּאַפִּ֣י 12:יִֽהְיֶ֔ה 13:וְאַבְנֵ֥י 14:אֶלְגָּבִ֖ישׁ 15:בְּחֵמָ֥ה 16:לְכָלָֽה׃
+EN: Therefore this is what the Lord GOD says: In My#0 wrath I will#0 release a windstorm, and#0 in My#1 anger torrents of rain and#1 hail will#1 fall with destructive fury.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 5 = I will release
+g 8 = In My wrath
+g 9 = and#0 + of rain
+g 10 = torrents
+g 11 = in My anger
+g 6 7 = a windstorm
+g 12 = will#1 fall
+g 13 14 = and#1 hail
+g 15 = with + fury
+g 16 = destructive
+
+@ 13:14
+HE: וְהָ֨רַסְתִּ֜י אֶת־הַקִּ֨יר אֲשֶׁר־טַחְתֶּ֥ם תָּפֵ֛ל וְהִגַּעְתִּ֥יהוּ אֶל־הָאָ֖רֶץ וְנִגְלָ֣ה יְסֹד֑וֹ וְנָֽפְלָה֙ וּכְלִיתֶ֣ם בְּתוֹכָ֔הּ וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְהָ֨רַסְתִּ֜י 1:אֶת־ 2:הַקִּ֨יר 3:אֲשֶׁר־ 4:טַחְתֶּ֥ם 5:תָּפֵ֛ל 6:וְהִגַּעְתִּ֥יהוּ 7:אֶל־ 8:הָאָ֖רֶץ 9:וְנִגְלָ֣ה 10:יְסֹד֑וֹ 11:וְנָֽפְלָה֙ 12:וּכְלִיתֶ֣ם 13:בְּתוֹכָ֔הּ 14:וִֽידַעְתֶּ֖ם 15:כִּֽי־ 16:אֲנִ֥י 17:יְהוָֽה׃
+EN: I#0 will#0 tear down the#0 wall you#0 whitewashed and#0 level it#0 to the#1 ground, so that#0 its foundation is exposed. The city will#1 fall, and#1 you#1 will#2 be destroyed within it#1. Then you#2 will#3 know that#1 I#1 am the#2 LORD.
+g 0 = I#0 will tear down
+g 2 = the#0 wall
+g 4 = you#0 whitewashed
+g 8 = the#1 ground
+g 9 = so that + is exposed
+g 10 = its foundation
+g 11 = The city will fall
+g 12 = and#1 you will be destroyed
+g 13 = within it
+g 14 = Then you will know
+g 15 = that#1
+g 16 = I#1
+g 17 = the#2 LORD
+g 6 = and#0 level it
+g 7 = to
+s 1 = Direct-object marker without a separate English word.
+s 3 = English contact relative omits its pronoun.
+s 5 = Wall falling is implied by BSB's leveling action. The later feminine fall is printed of the city.
+t am = English copula supplied in the source identification.
+
+@ 13:15
+HE: וְכִלֵּיתִ֤י אֶת־חֲמָתִי֙ בַּקִּ֔יר וּבַטָּחִ֥ים אֹת֖וֹ תָּפֵ֑ל וְאֹמַ֤ר לָכֶם֙ אֵ֣ין הַקִּ֔יר וְאֵ֖ין הַטָּחִ֥ים אֹתֽוֹ׃
+TOK: 0:וְכִלֵּיתִ֤י 1:אֶת־ 2:חֲמָתִי֙ 3:בַּקִּ֔יר 4:וּבַטָּחִ֥ים 5:אֹת֖וֹ 6:תָּפֵ֑ל 7:וְאֹמַ֤ר 8:לָכֶם֙ 9:אֵ֣ין 10:הַקִּ֔יר 11:וְאֵ֖ין 12:הַטָּחִ֥ים 13:אֹתֽוֹ׃
+EN: And after I#0 have vented My wrath against#0 the wall#0 and#0 against#1 those#0 who#0 whitewashed#0 it#0, I#1 will say to you: ‘The wall#1 is gone, and#1 so are those#1 who#1 whitewashed#1 it#1—
+g 0 = And after I have vented
+g 2 = My wrath
+g 3 = against#0 the wall
+g 7 = I#1 will say
+g 8 = to you
+g 9 = is gone
+g 10 = The wall
+g 13 = it#1
+g 4 6 = and#0 against those who whitewashed
+g 5 = it#0
+g 11 = and#1 so are
+g 12 = those#1 who whitewashed
+s 1 = Direct-object marker without a separate English word.
+
+@ 13:16
+HE: נְבִיאֵ֣י יִשְׂרָאֵ֗ל הַֽנִבְּאִים֙ אֶל־יְר֣וּשָׁלִַ֔ם וְהַחֹזִ֥ים לָ֖הּ חֲז֣וֹן שָׁלֹ֑ם וְאֵ֣ין שָׁלֹ֔ם נְאֻ֖ם אֲדֹנָ֥י יְהֹוִֽה׃
+TOK: 0:נְבִיאֵ֣י 1:יִשְׂרָאֵ֗ל 2:הַֽנִבְּאִים֙ 3:אֶל־ 4:יְר֣וּשָׁלִַ֔ם 5:וְהַחֹזִ֥ים 6:לָ֖הּ 7:חֲז֣וֹן 8:שָׁלֹ֑ם 9:וְאֵ֣ין 10:שָׁלֹ֔ם 11:נְאֻ֖ם 12:אֲדֹנָ֥י 13:יְהֹוִֽה׃
+EN: those prophets of#0 Israel who prophesied to Jerusalem and saw a vision of#1 peace#0 for her when there was no peace#1, declares the Lord GOD.’
+g 0 = those prophets
+g 1 = of#0 Israel
+g 2 = who prophesied
+g 3 = to
+g 4 = Jerusalem
+g 5 = and saw
+g 6 = for her
+g 7 = a vision
+g 8 = of#1 peace
+g 9 = when there was no
+g 10 = peace#1
+g 11 = declares
+g 12 = the Lord
+g 13 = GOD
+
+@ 13:17
+HE: וְאַתָּ֣ה בֶן־אָדָ֗ם שִׂ֤ים פָּנֶ֙יךָ֙ אֶל־בְּנ֣וֹת עַמְּךָ֔ הַמִּֽתְנַבְּא֖וֹת מִֽלִבְּהֶ֑ן וְהִנָּבֵ֖א עֲלֵיהֶֽן׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֗ם 3:שִׂ֤ים 4:פָּנֶ֙יךָ֙ 5:אֶל־ 6:בְּנ֣וֹת 7:עַמְּךָ֔ 8:הַמִּֽתְנַבְּא֖וֹת 9:מִֽלִבְּהֶ֑ן 10:וְהִנָּבֵ֖א 11:עֲלֵיהֶֽן׃
+EN: Now, O son of#0 man, set your#0 face against#0 the daughters of#1 your#1 people who prophesy out of#2 their own imagination. Prophesy against#1 them
+g 0 = Now
+g 1 = O son
+g 2 = of#0 man
+g 3 = set
+g 4 = your#0 face
+g 5 = against#0
+g 6 = the daughters
+g 7 = of#1 your people
+g 8 = who prophesy
+g 9 = out of their own imagination
+g 10 = Prophesy
+g 11 = against#1 them
+
+@ 13:18
+HE: וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר׀ אֲדֹנָ֣י יְהוִ֗ה הוֹי֩ לִֽמְתַפְּר֨וֹת כְּסָת֜וֹת עַ֣ל׀ כָּל־אַצִּילֵ֣י יָדַ֗י וְעֹשׂ֧וֹת הַמִּסְפָּח֛וֹת עַל־רֹ֥אשׁ כָּל־קוֹמָ֖ה לְצוֹדֵ֣ד נְפָשׁ֑וֹת הַנְּפָשׁוֹת֙ תְּצוֹדֵ֣דְנָה לְעַמִּ֔י וּנְפָשׁ֖וֹת לָכֶ֥נָה תְחַיֶּֽינָה׃
+TOK: 0:וְאָמַרְתָּ֞ 1:כֹּה־ 2:אָמַ֣ר׀ 3:אֲדֹנָ֣י 4:יְהוִ֗ה 5:הוֹי֩ 6:לִֽמְתַפְּר֨וֹת 7:כְּסָת֜וֹת 8:עַ֣ל׀ 9:כָּל־ 10:אַצִּילֵ֣י 11:יָדַ֗י 12:וְעֹשׂ֧וֹת 13:הַמִּסְפָּח֛וֹת 14:עַל־ 15:רֹ֥אשׁ 16:כָּל־ 17:קוֹמָ֖ה 18:לְצוֹדֵ֣ד 19:נְפָשׁ֑וֹת 20:הַנְּפָשׁוֹת֙ 21:תְּצוֹדֵ֣דְנָה 22:לְעַמִּ֔י 23:וּנְפָשׁ֖וֹת 24:לָכֶ֥נָה 25:תְחַיֶּֽינָה׃
+EN: and#0 tell them that this is what the#0 Lord GOD says: Woe to#0 the#1 women who sew magic charms on their#0 wrists and#1 make veils for the#2 heads of#0 people#0 of#1 every height, in order to#1 ensnare#0 their#1 souls#0. Will you ensnare#1 the#3 souls#1 of#2 My people#1 but preserve your own?
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = Woe
+g 7 = magic charms
+g 8 = on
+g 12 = and#1 make
+g 13 = veils
+g 14 = for
+g 15 = the#2 heads
+g 18 = in order to ensnare
+g 20 = the#3 souls
+g 21 = Will you ensnare
+g 22 = of#2 My people
+g 0 = and#0 tell
+g 6 = to#0 + who sew
+g 10 11 = wrists
+g 16 = every
+g 17 = of#0 people of + height
+g 19 = souls#0
+g 23 = but
+g 24 = your own
+g 25 = preserve
+s 9 = The first all is implicit in the English plural wrists.
+t them that = Explicit addressee and complement marker supplied by BSB.
+t the#1 women = Feminine plural participle supplies the gender, with the noun made explicit in English.
+t their#0 = BSB's possessive departs from the displayed Hebrew hand suffix.
+t their#1 = The first occurrence of souls has no overt possessor.
+
+@ 13:19
+HE: וַתְּחַלֶּלְ֨נָה אֹתִ֜י אֶל־עַמִּ֗י בְּשַׁעֲלֵ֣י שְׂעֹרִים֮ וּבִפְת֣וֹתֵי לֶחֶם֒ לְהָמִ֤ית נְפָשׁוֹת֙ אֲשֶׁ֣ר לֹֽא־תְמוּתֶ֔נָה וּלְחַיּ֥וֹת נְפָשׁ֖וֹת אֲשֶׁ֣ר לֹא־תִֽחְיֶ֑ינָה בְּכַ֨זֶּבְכֶ֔ם לְעַמִּ֖י שֹׁמְעֵ֥י כָזָֽב׃
+TOK: 0:וַתְּחַלֶּלְ֨נָה 1:אֹתִ֜י 2:אֶל־ 3:עַמִּ֗י 4:בְּשַׁעֲלֵ֣י 5:שְׂעֹרִים֮ 6:וּבִפְת֣וֹתֵי 7:לֶחֶם֒ 8:לְהָמִ֤ית 9:נְפָשׁוֹת֙ 10:אֲשֶׁ֣ר 11:לֹֽא־ 12:תְמוּתֶ֔נָה 13:וּלְחַיּ֥וֹת 14:נְפָשׁ֖וֹת 15:אֲשֶׁ֣ר 16:לֹא־ 17:תִֽחְיֶ֑ינָה 18:בְּכַ֨זֶּבְכֶ֔ם 19:לְעַמִּ֖י 20:שֹׁמְעֵ֥י 21:כָזָֽב׃
+EN: You have#0 profaned Me among My#0 people#0 for handfuls of#0 barley and#0 scraps of#1 bread. By lying to My#1 people#1 who#0 would listen, you have#1 killed those#0 who#1 should#0 not#0 have#2 died and#1 spared those#1 who#2 should#1 not#1 have#3 lived.
+g 0 = You have profaned
+g 1 = Me
+g 2 = among
+g 3 = My#0 people
+g 4 = for handfuls
+g 5 = of#0 barley
+g 6 = and#0 scraps
+g 7 = of#1 bread
+g 8 = you have killed
+g 9 = those#0
+g 10 = who#1
+g 11 = should#0 not
+g 12 = have#2 died
+g 13 = and#1 spared
+g 14 = those#1
+g 15 = who#2
+g 16 = should#1 not
+g 17 = have#3 lived
+g 18 = By lying
+g 19 = to My people
+g 20 = who#0 would listen
+s 21 = BSB expresses deception on the first occurrence and leaves the object of listening implicit.
+
+@ 13:20
+HE: לָכֵ֞ן כֹּה־אָמַ֣ר׀ אֲדֹנָ֣י יְהוִ֗ה הִנְנִ֤י אֶל־כִּסְּתוֹתֵיכֶ֙נָה֙ אֲשֶׁ֣ר אַ֠תֵּנָה מְצֹדְד֨וֹת שָׁ֤ם אֶת־הַנְּפָשׁוֹת֙ לְפֹ֣רְח֔וֹת וְקָרַעְתִּ֣י אֹתָ֔ם מֵעַ֖ל זְרוֹעֹֽתֵיכֶ֑ם וְשִׁלַּחְתִּי֙ אֶת־הַנְּפָשׁ֔וֹת אֲשֶׁ֥ר אַתֶּ֛ם מְצֹדְד֥וֹת אֶת־נְפָשִׁ֖ים לְפֹרְחֹֽת׃
+TOK: 0:לָכֵ֞ן 1:כֹּה־ 2:אָמַ֣ר׀ 3:אֲדֹנָ֣י 4:יְהוִ֗ה 5:הִנְנִ֤י 6:אֶל־ 7:כִּסְּתוֹתֵיכֶ֙נָה֙ 8:אֲשֶׁ֣ר 9:אַ֠תֵּנָה 10:מְצֹדְד֨וֹת 11:שָׁ֤ם 12:אֶת־ 13:הַנְּפָשׁוֹת֙ 14:לְפֹ֣רְח֔וֹת 15:וְקָרַעְתִּ֣י 16:אֹתָ֔ם 17:מֵעַ֖ל 18:זְרוֹעֹֽתֵיכֶ֑ם 19:וְשִׁלַּחְתִּי֙ 20:אֶת־ 21:הַנְּפָשׁ֔וֹת 22:אֲשֶׁ֥ר 23:אַתֶּ֛ם 24:מְצֹדְד֥וֹת 25:אֶת־ 26:נְפָשִׁ֖ים 27:לְפֹרְחֹֽת׃
+EN: Therefore this is what the#0 Lord GOD says: See, I#0 am against the#1 magic charms with which you#0 ensnare souls#0 like#0 birds#0, and I#1 will#0 tear them from your arms. So I#2 will#1 free the#2 souls#1 you#1 have ensnared like#1 birds#1.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 7 = the#1 magic charms
+g 8 = with which
+g 9 = you#0
+g 10 = ensnare
+g 13 = souls#0
+g 14 = like#0 birds
+g 15 = and I will tear
+g 16 = them
+g 17 = from
+g 18 = your arms
+g 19 = So I will free
+g 21 = the#2 souls
+g 23 = you#1
+g 24 = have ensnared
+g 27 = like#1 birds
+g 5 = See + I#0
+g 6 = against
+s 11 = The local there is implicit in the charms with which people are ensnared.
+s 12 20 25 = Direct-object markers with no separate English word.
+s 22 = English contact relative omits its pronoun.
+s 26 = BSB shares the named souls with the following relative clause and omits this repeated noun.
+t am = English copula supplied in the presentative clause.
+
+@ 13:21
+HE: וְקָרַעְתִּ֞י אֶת־מִסְפְּחֹֽתֵיכֶ֗ם וְהִצַּלְתִּ֤י אֶת־עַמִּי֙ מִיֶּדְכֶ֔ן וְלֹֽא־יִהְי֥וּ ע֛וֹד בְּיֶדְכֶ֖ן לִמְצוּדָ֑ה וִֽידַעְתֶּ֖ן כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְקָרַעְתִּ֞י 1:אֶת־ 2:מִסְפְּחֹֽתֵיכֶ֗ם 3:וְהִצַּלְתִּ֤י 4:אֶת־ 5:עַמִּי֙ 6:מִיֶּדְכֶ֔ן 7:וְלֹֽא־ 8:יִהְי֥וּ 9:ע֛וֹד 10:בְּיֶדְכֶ֖ן 11:לִמְצוּדָ֑ה 12:וִֽידַעְתֶּ֖ן 13:כִּֽי־ 14:אֲנִ֥י 15:יְהוָֽה׃
+EN: I#0 will#0 also tear off your#0 veils and deliver My people from your#1 hands#0, so that#0 they will#1 no longer be prey in your#2 hands#1. Then you will#2 know that#1 I#1 am the LORD.
+g 0 = I#0 will also tear off
+g 2 = your#0 veils
+g 3 = and deliver
+g 5 = My people
+g 6 = from your hands
+g 9 = longer
+g 10 = in your hands
+g 11 = prey
+g 12 = Then you will know
+g 13 = that#1
+g 14 = I#1
+g 15 = the LORD
+g 7 = so that + no
+g 8 = they will + be
+s 1 4 = Direct-object markers with no separate English word.
+t am = English copula supplied in the source identification.
+
+@ 13:22
+HE: יַ֣עַן הַכְא֤וֹת לֵב־צַדִּיק֙ שֶׁ֔קֶר וַאֲנִ֖י לֹ֣א הִכְאַבְתִּ֑יו וּלְחַזֵּק֙ יְדֵ֣י רָשָׁ֔ע לְבִלְתִּי־שׁ֛וּב מִדַּרְכּ֥וֹ הָרָ֖ע לְהַחֲיֹתֽוֹ׃
+TOK: 0:יַ֣עַן 1:הַכְא֤וֹת 2:לֵב־ 3:צַדִּיק֙ 4:שֶׁ֔קֶר 5:וַאֲנִ֖י 6:לֹ֣א 7:הִכְאַבְתִּ֑יו 8:וּלְחַזֵּק֙ 9:יְדֵ֣י 10:רָשָׁ֔ע 11:לְבִלְתִּי־ 12:שׁ֛וּב 13:מִדַּרְכּ֥וֹ 14:הָרָ֖ע 15:לְהַחֲיֹתֽוֹ׃
+EN: Because you#0 have#0 disheartened the#0 righteous with your lies, even though I have#1 caused them no grief, and because you#1 have#2 encouraged the#1 wicked not to#0 turn from their#0 evil ways to#1 save their#1 lives,
+g 0 = Because
+g 3 = the#0 righteous
+g 5 = even though I
+g 11 = not
+g 12 = to#0 turn
+g 15 = to#1 save their lives
+g 1 2 = you#0 have disheartened
+g 4 = with + lies
+g 6 = no
+g 7 = have#1 caused them + grief
+g 8 9 = and because you have encouraged
+g 10 = the#1 wicked
+g 13 = from their + ways
+g 14 = evil
+t your = BSB supplies ownership of the lies.
+
+@ 13:23
+HE: לָכֵ֗ן שָׁ֚וְא לֹ֣א תֶחֱזֶ֔ינָה וְקֶ֖סֶם לֹא־תִקְסַ֣מְנָה ע֑וֹד וְהִצַּלְתִּ֤י אֶת־עַמִּי֙ מִיֶּדְכֶ֔ן וִֽידַעְתֶּ֖ן כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:לָכֵ֗ן 1:שָׁ֚וְא 2:לֹ֣א 3:תֶחֱזֶ֔ינָה 4:וְקֶ֖סֶם 5:לֹא־ 6:תִקְסַ֣מְנָה 7:ע֑וֹד 8:וְהִצַּלְתִּ֤י 9:אֶת־ 10:עַמִּי֙ 11:מִיֶּדְכֶ֔ן 12:וִֽידַעְתֶּ֖ן 13:כִּֽי־ 14:אֲנִ֥י 15:יְהוָֽה׃
+EN: therefore you#0 will#0 no longer see false visions or practice divination. I#0 will#1 deliver My people from your hands. Then you#1 will#2 know that I#1 am the LORD.”
+g 0 = therefore
+g 1 = false visions
+g 7 = longer
+g 8 = I#0 will deliver
+g 10 = My people
+g 11 = from your hands
+g 12 = Then you will know
+g 13 = that
+g 14 = I#1
+g 15 = the LORD
+g 2 = no
+g 3 = you#0 will + see
+g 4 = or + divination
+g 6 = practice
+s 5 = English shares the first negative across the coordinated predicates.
+s 9 = Direct-object marker without a separate English word.
+t am = English copula supplied in the source identification.

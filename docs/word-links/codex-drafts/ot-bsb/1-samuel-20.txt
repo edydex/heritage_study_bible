@@ -1,0 +1,933 @@
+# Old Testament BSB review: 1 Samuel 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: וַיִּבְרַ֣ח דָּוִ֔ד מנוות בָּרָמָ֑ה וַיָּבֹ֞א וַיֹּ֣אמֶר׀ לִפְנֵ֣י יְהוֹנָתָ֗ן מֶ֤ה עָשִׂ֙יתִי֙ מֶֽה־עֲוֺנִ֤י וּמֶֽה־חַטָּאתִי֙ לִפְנֵ֣י אָבִ֔יךָ כִּ֥י מְבַקֵּ֖שׁ אֶת־נַפְשִֽׁי׃
+TOK: 0:וַיִּבְרַ֣ח 1:דָּוִ֔ד 2:מנוות 3:בָּרָמָ֑ה 4:וַיָּבֹ֞א 5:וַיֹּ֣אמֶר׀ 6:לִפְנֵ֣י 7:יְהוֹנָתָ֗ן 8:מֶ֤ה 9:עָשִׂ֙יתִי֙ 10:מֶֽה־ 11:עֲוֺנִ֤י 12:וּמֶֽה־ 13:חַטָּאתִי֙ 14:לִפְנֵ֣י 15:אָבִ֔יךָ 16:כִּ֥י 17:מְבַקֵּ֖שׁ 18:אֶת־ 19:נַפְשִֽׁי׃
+EN: Then David fled from Naioth in Ramah. He came to#0 Jonathan and asked, “What#0 have#0 I#0 done? What#1 is my#0 iniquity? How have#1 I#1 sinned against your father, that he wants to#1 take my#1 life?”
+g 0 = Then + fled
+g 1 = David
+g 2 = from Naioth
+g 3 = in Ramah
+g 4 = He came
+g 5 = and asked
+g 6 = to#0
+g 7 = Jonathan
+g 8 = What#0
+g 9 = have#0 I done
+g 10 = What#1
+g 11 = my#0 iniquity
+g 12 = How
+g 13 = have#1 I sinned
+g 14 = against
+g 15 = your father
+g 16 = that
+g 17 = he wants to take
+g 19 = my#1 life
+s 18 = Direct-object marker.
+t is = BSB supplies the copula.
+
+@ 20:2
+HE: וַיֹּ֨אמֶר ל֣וֹ חָלִילָה֮ לֹ֣א תָמוּת֒ הִנֵּ֡ה לו־עשה אָבִ֜י דָּבָ֣ר גָּד֗וֹל א֚וֹ דָּבָ֣ר קָטֹ֔ן וְלֹ֥א יִגְלֶ֖ה אֶת־אָזְנִ֑י וּמַדּוּעַ֩ יַסְתִּ֨יר אָבִ֥י מִמֶּ֛נִּי אֶת־הַדָּבָ֥ר הַזֶּ֖ה אֵ֥ין זֹֽאת׃
+TOK: 0:וַיֹּ֨אמֶר 1:ל֣וֹ 2:חָלִילָה֮ 3:לֹ֣א 4:תָמוּת֒ 5:הִנֵּ֡ה 6:לו־ 7:עשה 8:אָבִ֜י 9:דָּבָ֣ר 10:גָּד֗וֹל 11:א֚וֹ 12:דָּבָ֣ר 13:קָטֹ֔ן 14:וְלֹ֥א 15:יִגְלֶ֖ה 16:אֶת־ 17:אָזְנִ֑י 18:וּמַדּוּעַ֩ 19:יַסְתִּ֨יר 20:אָבִ֥י 21:מִמֶּ֛נִּי 22:אֶת־ 23:הַדָּבָ֥ר 24:הַזֶּ֖ה 25:אֵ֥ין 26:זֹֽאת׃
+EN: “Far from#0 it!” Jonathan replied. “You will not die. Indeed, my father does nothing, great or small, without telling me#0. So why would he hide this matter from#1 me#1? This cannot be true!”
+g 2 = Far from it
+g 5 = Indeed
+g 8 = my father
+g 10 = great
+g 11 = or
+g 13 = small
+g 14 = without
+g 15 = telling
+g 17 = me#0
+g 18 = So why
+g 21 = from#1 me
+g 23 = matter
+g 24 = this
+g 0 = replied
+g 3 = not
+g 4 = You will + die
+g 6 7 9 = does nothing // Written לו־עשה; read לֹא־יַעֲשֶׂה. BSB incorporates the first matter in nothing.
+g 19 = would + hide
+g 20 = he // BSB refers back to the explicit my father with a pronoun.
+g 25 = cannot be true
+g 26 = This
+s 1 = The recipient suffix is implicit in the dialogue.
+s 12 = BSB states the repeated matter once.
+s 16 22 = Direct-object markers.
+t Jonathan = BSB identifies the speaker from context.
+
+@ 20:3
+HE: וַיִּשָּׁבַ֨ע ע֜וֹד דָּוִ֗ד וַיֹּ֙אמֶר֙ יָדֹ֨עַ יָדַ֜ע אָבִ֗יךָ כִּֽי־מָצָ֤אתִי חֵן֙ בְּעֵינֶ֔יךָ וַיֹּ֛אמֶר אַל־יֵֽדַע־זֹ֥את יְהוֹנָתָ֖ן פֶּן־יֵֽעָצֵ֑ב וְאוּלָ֗ם חַי־יְהוָה֙ וְחֵ֣י נַפְשֶׁ֔ךָ כִּ֣י כְפֶ֔שַׂע בֵּינִ֖י וּבֵ֥ין הַמָּֽוֶת׃
+TOK: 0:וַיִּשָּׁבַ֨ע 1:ע֜וֹד 2:דָּוִ֗ד 3:וַיֹּ֙אמֶר֙ 4:יָדֹ֨עַ 5:יָדַ֜ע 6:אָבִ֗יךָ 7:כִּֽי־ 8:מָצָ֤אתִי 9:חֵן֙ 10:בְּעֵינֶ֔יךָ 11:וַיֹּ֛אמֶר 12:אַל־ 13:יֵֽדַע־ 14:זֹ֥את 15:יְהוֹנָתָ֖ן 16:פֶּן־ 17:יֵֽעָצֵ֑ב 18:וְאוּלָ֗ם 19:חַי־ 20:יְהוָה֙ 21:וְחֵ֣י 22:נַפְשֶׁ֔ךָ 23:כִּ֣י 24:כְפֶ֔שַׂע 25:בֵּינִ֖י 26:וּבֵ֥ין 27:הַמָּֽוֶת׃
+EN: But David again vowed, “Your father knows very well that I have found favor in your eyes, and#0 he#0 has said, ‘Jonathan must not know of this, or he#1 will be grieved.’ As surely as#0 the LORD lives and#1 as#1 you yourself live, there is but a step between me and#2 death.”
+g 0 = But + vowed
+g 1 = again
+g 2 = David
+g 4 5 = knows very well
+g 6 = Your father
+g 7 = that
+g 8 = I have found
+g 9 = favor
+g 10 = in your eyes
+g 11 = and#0 he has said
+g 12 = must not
+g 13 = know
+g 14 = of this
+g 15 = Jonathan
+g 16 = or
+g 17 = he#1 will be grieved
+g 20 = the LORD
+g 21 = and#1 + yourself live
+g 22 = as#1 you
+g 25 = between me
+g 26 = and#2
+g 27 = death
+g 19 = As surely as + lives
+g 24 = but a step
+s 3 = BSB introduces the quotation directly after vowed.
+s 18 = BSB leaves the contrastive transition implicit.
+s 23 = BSB directly states the content of the oath.
+t there is = BSB supplies the existential frame.
+
+@ 20:4
+HE: וַיֹּ֥אמֶר יְהוֹנָתָ֖ן אֶל־דָּוִ֑ד מַה־תֹּאמַ֥ר נַפְשְׁךָ֖ וְאֶֽעֱשֶׂה־לָּֽךְ׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוֹנָתָ֖ן 2:אֶל־ 3:דָּוִ֑ד 4:מַה־ 5:תֹּאמַ֥ר 6:נַפְשְׁךָ֖ 7:וְאֶֽעֱשֶׂה־ 8:לָּֽךְ׃
+EN: Then Jonathan said to David, “Whatever you#0 desire, I will do for you#1.”
+g 0 = Then + said
+g 1 = Jonathan
+g 2 = to
+g 3 = David
+g 4 = Whatever
+g 5 = desire
+g 6 = you#0
+g 7 = I will do
+g 8 = for you
+
+@ 20:5
+HE: וַיֹּ֨אמֶר דָּוִ֜ד אֶל־יְהוֹנָתָ֗ן הִֽנֵּה־חֹ֙דֶשׁ֙ מָחָ֔ר וְאָנֹכִ֛י יָשֹׁב־אֵשֵׁ֥ב עִם־הַמֶּ֖לֶךְ לֶאֱכ֑וֹל וְשִׁלַּחְתַּ֙נִי֙ וְנִסְתַּרְתִּ֣י בַשָּׂדֶ֔ה עַ֖ד הָעֶ֥רֶב הַשְּׁלִשִֽׁית׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜ד 2:אֶל־ 3:יְהוֹנָתָ֗ן 4:הִֽנֵּה־ 5:חֹ֙דֶשׁ֙ 6:מָחָ֔ר 7:וְאָנֹכִ֛י 8:יָשֹׁב־ 9:אֵשֵׁ֥ב 10:עִם־ 11:הַמֶּ֖לֶךְ 12:לֶאֱכ֑וֹל 13:וְשִׁלַּחְתַּ֙נִי֙ 14:וְנִסְתַּרְתִּ֣י 15:בַשָּׂדֶ֔ה 16:עַ֖ד 17:הָעֶ֥רֶב 18:הַשְּׁלִשִֽׁית׃
+EN: So David told him, “Look, tomorrow is the#0 New Moon, and#0 I am supposed to dine with the#1 king. Instead, let me go and#1 hide in the#2 field until the#3 third evening from now.
+g 0 = So + told
+g 1 = David
+g 3 = him
+g 4 = Look
+g 5 = the#0 New Moon
+g 6 = tomorrow
+g 10 = with
+g 11 = the#1 king
+g 14 = and#1 hide
+g 15 = in the field
+g 16 = until
+g 18 = the#3 third
+s 2 = The recipient preposition is implicit in told him.
+g 7 = and#0 I
+g 8 9 = am supposed
+g 12 = to dine
+g 13 = Instead, let me go
+g 17 = evening
+t from now = BSB makes the starting point of the count explicit.
+t is = BSB supplies the copula.
+
+@ 20:6
+HE: אִם־פָּקֹ֥ד יִפְקְדֵ֖נִי אָבִ֑יךָ וְאָמַרְתָּ֗ נִשְׁאֹל֩ נִשְׁאַ֨ל מִמֶּ֤נִּי דָוִד֙ לָרוּץ֙ בֵּֽית־לֶ֣חֶם עִיר֔וֹ כִּ֣י זֶ֧בַח הַיָּמִ֛ים שָׁ֖ם לְכָל־הַמִּשְׁפָּחָֽה׃
+TOK: 0:אִם־ 1:פָּקֹ֥ד 2:יִפְקְדֵ֖נִי 3:אָבִ֑יךָ 4:וְאָמַרְתָּ֗ 5:נִשְׁאֹל֩ 6:נִשְׁאַ֨ל 7:מִמֶּ֤נִּי 8:דָוִד֙ 9:לָרוּץ֙ 10:בֵּֽית־ 11:לֶ֣חֶם 12:עִיר֔וֹ 13:כִּ֣י 14:זֶ֧בַח 15:הַיָּמִ֛ים 16:שָׁ֖ם 17:לְכָל־ 18:הַמִּשְׁפָּחָֽה׃
+EN: If your father misses me at all, tell him, ‘David urgently requested my permission to#0 hurry to#1 Bethlehem, his#0 hometown, because there is an annual sacrifice for his#1 whole clan.’
+g 0 = If
+g 1 2 = misses me at all
+g 3 = your father
+g 5 6 = urgently requested
+g 7 = my permission
+g 8 = David
+g 9 = to#0 hurry
+g 10 11 = to#1 Bethlehem
+g 12 = his#0 hometown
+g 13 = because
+g 14 = sacrifice
+g 15 = an annual
+g 18 = clan
+g 4 = tell
+g 16 = there
+g 17 = for + whole
+t him = BSB supplies the addressee of tell.
+t is = BSB supplies the existential copula.
+t his#1 = BSB supplies the clan's possessor.
+
+@ 20:7
+HE: אִם־כֹּ֥ה יֹאמַ֛ר ט֖וֹב שָׁל֣וֹם לְעַבְדֶּ֑ךָ וְאִם־חָרֹ֤ה יֶֽחֱרֶה֙ ל֔וֹ דַּ֕ע כִּֽי־כָלְתָ֥ה הָרָעָ֖ה מֵעִמּֽוֹ׃
+TOK: 0:אִם־ 1:כֹּ֥ה 2:יֹאמַ֛ר 3:ט֖וֹב 4:שָׁל֣וֹם 5:לְעַבְדֶּ֑ךָ 6:וְאִם־ 7:חָרֹ֤ה 8:יֶֽחֱרֶה֙ 9:ל֔וֹ 10:דַּ֕ע 11:כִּֽי־ 12:כָלְתָ֥ה 13:הָרָעָ֖ה 14:מֵעִמּֽוֹ׃
+EN: If he#0 says, ‘Good,’ then your servant is#0 safe, but if he#1 is#1 enraged, you will know he#2 has evil intentions.
+g 0 = If
+g 2 = he#0 says
+g 3 = Good
+g 4 = safe
+g 6 = but if
+g 7 8 = he#1 is enraged
+g 10 = you will know
+g 5 = your servant
+g 12 13 = has evil intentions
+g 14 = he#2 // BSB expresses the personal source as subject of the intention.
+s 1 = BSB directly quotes the word after says.
+s 9 = The dative subject is expressed in the anger phrase.
+s 11 = The complement particle is implicit after know.
+t then = BSB supplies the result connector.
+t is#0 = BSB supplies the copula in the safety clause.
+
+@ 20:8
+HE: וְעָשִׂ֤יתָ חֶ֙סֶד֙ עַל־עַבְדֶּ֔ךָ כִּ֚י בִּבְרִ֣ית יְהוָ֔ה הֵבֵ֥אתָ אֶֽת־עַבְדְּךָ֖ עִמָּ֑ךְ וְאִם־יֶשׁ־בִּ֤י עָוֺן֙ הֲמִיתֵ֣נִי אַ֔תָּה וְעַד־אָבִ֖יךָ לָמָּה־זֶּ֥ה תְבִיאֵֽנִי׃
+TOK: 0:וְעָשִׂ֤יתָ 1:חֶ֙סֶד֙ 2:עַל־ 3:עַבְדֶּ֔ךָ 4:כִּ֚י 5:בִּבְרִ֣ית 6:יְהוָ֔ה 7:הֵבֵ֥אתָ 8:אֶֽת־ 9:עַבְדְּךָ֖ 10:עִמָּ֑ךְ 11:וְאִם־ 12:יֶשׁ־ 13:בִּ֤י 14:עָוֺן֙ 15:הֲמִיתֵ֣נִי 16:אַ֔תָּה 17:וְעַד־ 18:אָבִ֖יךָ 19:לָמָּה־ 20:זֶּ֥ה 21:תְבִיאֵֽנִי׃
+EN: Therefore deal faithfully with#0 your#0 servant, for you#0 have brought me#0 into a covenant with#1 you#1 before the LORD. If there is iniquity in me#1, then kill me#2 yourself; why should you#2 bring me#3 to your#1 father?”
+g 3 = your#0 servant
+g 4 = for
+g 5 = into a covenant
+g 7 = you#0 have brought
+g 9 = me#0
+g 11 = If
+g 12 = there is
+g 13 = in me
+g 14 = iniquity
+g 15 = then kill me
+g 16 = yourself
+g 17 = to
+g 18 = your#1 father
+g 19 = why
+g 21 = should you bring me
+g 0 = Therefore + deal
+g 1 = faithfully
+g 2 = with#0
+g 6 = before the LORD
+g 10 = with#1 you
+s 8 = Direct-object marker.
+s 20 = The deictic question particle is implicit in English.
+
+@ 20:9
+HE: וַיֹּ֥אמֶר יְהוֹנָתָ֖ן חָלִ֣ילָה לָּ֑ךְ כִּ֣י׀ אִם־יָדֹ֣עַ אֵדַ֗ע כִּֽי־כָלְתָ֨ה הָרָעָ֜ה מֵעִ֤ם אָבִי֙ לָב֣וֹא עָלֶ֔יךָ וְלֹ֥א אֹתָ֖הּ אַגִּ֥יד לָֽךְ׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוֹנָתָ֖ן 2:חָלִ֣ילָה 3:לָּ֑ךְ 4:כִּ֣י׀ 5:אִם־ 6:יָדֹ֣עַ 7:אֵדַ֗ע 8:כִּֽי־ 9:כָלְתָ֨ה 10:הָרָעָ֜ה 11:מֵעִ֤ם 12:אָבִי֙ 13:לָב֣וֹא 14:עָלֶ֔יךָ 15:וְלֹ֥א 16:אֹתָ֖הּ 17:אַגִּ֥יד 18:לָֽךְ׃
+EN: “Never!” Jonathan replied. “If I#0 ever found out that my father had evil intentions against you#0, would I#1 not tell you#1?”
+g 0 = replied
+g 1 = Jonathan
+g 2 = Never
+g 5 = If
+g 6 7 = I#0 ever found out
+g 8 = that
+g 14 = against you
+g 18 = you#1
+g 9 10 = had evil intentions
+g 11 12 = my father
+g 15 = not
+g 17 = would I + tell
+s 3 = The recipient suffix is implicit in Never.
+s 4 = The explanation connective is implicit before If.
+s 13 = BSB leaves the coming of the harm implicit in intentions against you.
+s 16 = BSB leaves the object pronoun implicit after tell.
+
+@ 20:10
+HE: וַיֹּ֤אמֶר דָּוִד֙ אֶל־יְה֣וֹנָתָ֔ן מִ֖י יַגִּ֣יד לִ֑י א֛וֹ מַה־יַּעַנְךָ֥ אָבִ֖יךָ קָשָֽׁה׃
+TOK: 0:וַיֹּ֤אמֶר 1:דָּוִד֙ 2:אֶל־ 3:יְה֣וֹנָתָ֔ן 4:מִ֖י 5:יַגִּ֣יד 6:לִ֑י 7:א֛וֹ 8:מַה־ 9:יַּעַנְךָ֥ 10:אָבִ֖יךָ 11:קָשָֽׁה׃
+EN: Then David asked Jonathan, “Who will tell me if your father answers you harshly?”
+g 1 = David
+g 3 = Jonathan
+g 4 = Who
+g 5 = will tell
+g 6 = me
+g 7 = if
+g 10 = your father
+g 0 2 = Then + asked
+g 9 = answers you
+g 11 = harshly
+s 8 = BSB expresses the alternative punctuation through the if clause.
+
+@ 20:11
+HE: וַיֹּ֤אמֶר יְהֽוֹנָתָן֙ אֶל־דָּוִ֔ד לְכָ֖ה וְנֵצֵ֣א הַשָּׂדֶ֑ה וַיֵּצְא֥וּ שְׁנֵיהֶ֖ם הַשָּׂדֶֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהֽוֹנָתָן֙ 2:אֶל־ 3:דָּוִ֔ד 4:לְכָ֖ה 5:וְנֵצֵ֣א 6:הַשָּׂדֶ֑ה 7:וַיֵּצְא֥וּ 8:שְׁנֵיהֶ֖ם 9:הַשָּׂדֶֽה׃
+EN: “Come,” he replied, “let us go out#0 to the#0 field#0.”  So the#1 two of them went out#1 into the#2 field#1,
+g 1 = he
+g 4 = Come
+g 0 2 = replied
+g 5 = let us go out + to
+g 6 = the#0 field
+g 7 = So + went out + into
+g 8 = the#1 two of them
+g 9 = the#2 field
+s 3 = The named addressee is implicit in the dialogue.
+
+@ 20:12
+HE: וַיֹּ֨אמֶר יְהוֹנָתָ֜ן אֶל־דָּוִ֗ד יְהוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ כִּֽי־אֶחְקֹ֣ר אֶת־אָבִ֗י כָּעֵ֤ת׀ מָחָר֙ הַשְּׁלִשִׁ֔ית וְהִנֵּה־ט֖וֹב אֶל־דָּוִ֑ד וְלֹֽא־אָז֙ אֶשְׁלַ֣ח אֵלֶ֔יךָ וְגָלִ֖יתִי אֶת־אָזְנֶֽךָ׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוֹנָתָ֜ן 2:אֶל־ 3:דָּוִ֗ד 4:יְהוָ֞ה 5:אֱלֹהֵ֤י 6:יִשְׂרָאֵל֙ 7:כִּֽי־ 8:אֶחְקֹ֣ר 9:אֶת־ 10:אָבִ֗י 11:כָּעֵ֤ת׀ 12:מָחָר֙ 13:הַשְּׁלִשִׁ֔ית 14:וְהִנֵּה־ 15:ט֖וֹב 16:אֶל־ 17:דָּוִ֑ד 18:וְלֹֽא־ 19:אָז֙ 20:אֶשְׁלַ֣ח 21:אֵלֶ֔יךָ 22:וְגָלִ֖יתִי 23:אֶת־ 24:אָזְנֶֽךָ׃
+EN: and#0 Jonathan said, “By the#0 LORD, the#1 God of Israel, I#0 will#0 sound out my father by this time tomorrow or the#2 next day. If he is favorable toward you#0, will#1 I#1 not send for you#1 and#1 tell you#2?
+g 0 = and#0 + said
+g 1 = Jonathan
+g 4 = By the LORD
+g 5 = the#1 God
+g 6 = of Israel
+g 8 = I#0 will sound out
+g 10 = my father
+g 11 = by this time
+g 12 = tomorrow
+g 13 = or the next day
+g 14 = If
+g 16 = toward
+g 17 = you#0
+g 21 = for you
+g 22 = and#1 tell
+g 24 = you#2
+g 15 = favorable
+g 18 = not
+g 20 = will#1 I + send
+s 2 3 = BSB leaves the addressee implicit in the dialogue.
+s 7 = BSB states the oath directly.
+s 9 23 = Direct-object markers.
+s 19 = The consequence marker is implicit in the question.
+t he is = BSB supplies subject and copula to the adjective clause.
+
+@ 20:13
+HE: כֹּֽה־יַעֲשֶׂה֩ יְהוָ֨ה לִֽיהוֹנָתָ֜ן וְכֹ֣ה יֹסִ֗יף כִּֽי־יֵיטִ֨ב אֶל־אָבִ֤י אֶת־הָֽרָעָה֙ עָלֶ֔יךָ וְגָלִ֙יתִי֙ אֶת־אָזְנֶ֔ךָ וְשִׁלַּחְתִּ֖יךָ וְהָלַכְתָּ֣ לְשָׁל֑וֹם וִיהִ֤י יְהוָה֙ עִמָּ֔ךְ כַּאֲשֶׁ֥ר הָיָ֖ה עִם־אָבִֽי׃
+TOK: 0:כֹּֽה־ 1:יַעֲשֶׂה֩ 2:יְהוָ֨ה 3:לִֽיהוֹנָתָ֜ן 4:וְכֹ֣ה 5:יֹסִ֗יף 6:כִּֽי־ 7:יֵיטִ֨ב 8:אֶל־ 9:אָבִ֤י 10:אֶת־ 11:הָֽרָעָה֙ 12:עָלֶ֔יךָ 13:וְגָלִ֙יתִי֙ 14:אֶת־ 15:אָזְנֶ֔ךָ 16:וְשִׁלַּחְתִּ֖יךָ 17:וְהָלַכְתָּ֣ 18:לְשָׁל֑וֹם 19:וִיהִ֤י 20:יְהוָה֙ 21:עִמָּ֔ךְ 22:כַּאֲשֶׁ֥ר 23:הָיָ֖ה 24:עִם־ 25:אָבִֽי׃
+EN: But if#0 my#0 father#0 intends to bring evil on#0 you#0, then may the#0 LORD#0 punish me, and#0 ever so severely, if#1 I do not tell you#1 and#1 send you#2 on#1 your way in safety. May the#1 LORD#1 be with#0 you#3, just as He has been with#1 my#1 father#1.
+g 3 = me
+g 6 = But if
+g 9 = my#0 father
+g 12 = on#0 you
+g 15 = you#1
+g 18 = in safety
+g 19 = May + be
+g 20 = the#1 LORD
+g 21 = with#0 you
+g 22 = just as
+g 23 = He has been
+g 24 = with#1
+g 25 = my#1 father
+g 0 1 = may + punish
+g 2 = the#0 LORD
+g 4 = and#0 + so
+g 5 = ever + severely
+g 7 = intends
+g 11 = evil
+g 13 = I do + tell
+g 16 = and#1 send you
+g 17 = on#1 your way
+s 8 = The direction toward the father is implicit in the description of his intention.
+s 10 14 = Direct-object markers.
+t then = BSB supplies the result connector.
+t to bring = BSB supplies a verb after intends to express the threatened action.
+t if#1 = BSB states the condition of the oath explicitly.
+t not = BSB states the oath's implied negative condition.
+
+@ 20:14
+HE: וְלֹ֖א אִם־עוֹדֶ֣נִּי חָ֑י וְלֹֽא־תַעֲשֶׂ֧ה עִמָּדִ֛י חֶ֥סֶד יְהוָ֖ה וְלֹ֥א אָמֽוּת׃
+TOK: 0:וְלֹ֖א 1:אִם־ 2:עוֹדֶ֣נִּי 3:חָ֑י 4:וְלֹֽא־ 5:תַעֲשֶׂ֧ה 6:עִמָּדִ֛י 7:חֶ֥סֶד 8:יְהוָ֖ה 9:וְלֹ֥א 10:אָמֽוּת׃
+EN: And as#0 long as#1 I#0 live, treat me with the LORD’s loving devotion, that I#1 may not die,
+g 0 = And
+g 5 = treat
+g 6 = me
+g 1 2 = as#0 long as
+g 3 = I#0 live
+g 7 = with + loving devotion
+g 8 = the LORD’s
+g 9 = that + not
+g 10 = I#1 may + die
+s 4 = BSB expresses the negative rhetorical question as a positive request.
+
+@ 20:15
+HE: וְלֹֽא־תַכְרִ֧ת אֶֽת־חַסְדְּךָ֛ מֵעִ֥ם בֵּיתִ֖י עַד־עוֹלָ֑ם וְלֹ֗א בְּהַכְרִ֤ת יְהוָה֙ אֶת־אֹיְבֵ֣י דָוִ֔ד אִ֕ישׁ מֵעַ֖ל פְּנֵ֥י הָאֲדָמָֽה׃
+TOK: 0:וְלֹֽא־ 1:תַכְרִ֧ת 2:אֶֽת־ 3:חַסְדְּךָ֛ 4:מֵעִ֥ם 5:בֵּיתִ֖י 6:עַד־ 7:עוֹלָ֑ם 8:וְלֹ֗א 9:בְּהַכְרִ֤ת 10:יְהוָה֙ 11:אֶת־ 12:אֹיְבֵ֣י 13:דָוִ֔ד 14:אִ֕ישׁ 15:מֵעַ֖ל 16:פְּנֵ֥י 17:הָאֲדָמָֽה׃
+EN: and do not#0 ever cut off#0 your loving devotion from#0 my household—not#1 even when the#0 LORD cuts off#1 every one of#0 David’s enemies from#1 the#1 face of#1 the#2 earth.”
+g 0 = and do not
+g 1 = cut off
+g 3 = your loving devotion
+g 4 = from#0
+g 5 = my household
+g 8 = not#1
+g 12 = enemies
+g 13 = of#0 David’s
+g 14 = every one
+g 15 = from#1
+g 16 = the#1 face
+g 17 = of#1 the earth
+g 6 7 = ever
+g 9 = when + cuts off
+g 10 = the#0 LORD
+s 2 11 = Direct-object markers.
+t even = BSB makes the scope of the second negative explicit.
+
+@ 20:16
+HE: וַיִּכְרֹ֥ת יְהוֹנָתָ֖ן עִם־בֵּ֣ית דָּוִ֑ד וּבִקֵּ֣שׁ יְהוָ֔ה מִיַּ֖ד אֹיְבֵ֥י דָוִֽד׃
+TOK: 0:וַיִּכְרֹ֥ת 1:יְהוֹנָתָ֖ן 2:עִם־ 3:בֵּ֣ית 4:דָּוִ֑ד 5:וּבִקֵּ֣שׁ 6:יְהוָ֔ה 7:מִיַּ֖ד 8:אֹיְבֵ֥י 9:דָוִֽד׃
+EN: So Jonathan made a covenant with the#0 house of David, saying, “May the#1 LORD hold David’s enemies accountable.”
+g 0 = So + made a covenant
+g 1 = Jonathan
+g 2 = with
+g 3 = the#0 house
+g 4 = of David
+g 8 = enemies
+g 9 = David’s
+g 5 = May + hold + accountable
+g 6 = the#1 LORD
+s 7 = The Hebrew source relation is implicit in the recast account-holding phrase.
+t saying = BSB supplies the speech verb.
+
+@ 20:17
+HE: וַיּ֤וֹסֶף יְהֽוֹנָתָן֙ לְהַשְׁבִּ֣יעַ אֶת־דָּוִ֔ד בְּאַהֲבָת֖וֹ אֹת֑וֹ כִּֽי־אַהֲבַ֥ת נַפְשׁ֖וֹ אֲהֵבֽוֹ׃
+TOK: 0:וַיּ֤וֹסֶף 1:יְהֽוֹנָתָן֙ 2:לְהַשְׁבִּ֣יעַ 3:אֶת־ 4:דָּוִ֔ד 5:בְּאַהֲבָת֖וֹ 6:אֹת֑וֹ 7:כִּֽי־ 8:אַהֲבַ֥ת 9:נַפְשׁ֖וֹ 10:אֲהֵבֽוֹ׃
+EN: And Jonathan#0 had David#0 reaffirm his vow out of love for#0 him, for#1 Jonathan#1 loved#0 David#1 as he loved#1 himself.
+g 0 = And + reaffirm
+g 1 = Jonathan#0
+g 5 = out of love
+g 6 = for#0 him
+g 7 = for#1
+g 8 = as he loved
+g 9 = himself
+g 10 = loved#0
+g 2 = had + his vow
+g 4 = David#0
+s 3 = Direct-object marker.
+t Jonathan#1 = BSB names the subject of loved from context.
+t David#1 = BSB names the object suffix of loved.
+
+@ 20:18
+HE: וַיֹּֽאמֶר־ל֥וֹ יְהוֹנָתָ֖ן מָחָ֣ר חֹ֑דֶשׁ וְנִפְקַ֕דְתָּ כִּ֥י יִפָּקֵ֖ד מוֹשָׁבֶֽךָ׃
+TOK: 0:וַיֹּֽאמֶר־ 1:ל֥וֹ 2:יְהוֹנָתָ֖ן 3:מָחָ֣ר 4:חֹ֑דֶשׁ 5:וְנִפְקַ֕דְתָּ 6:כִּ֥י 7:יִפָּקֵ֖ד 8:מוֹשָׁבֶֽךָ׃
+EN: Then Jonathan said to David, “Tomorrow is#0 the New Moon, and you will be missed if your seat is#1 empty.
+g 0 = Then + said
+g 2 = Jonathan
+g 3 = Tomorrow
+g 5 = and you will be missed
+g 8 = your seat
+g 1 = to
+g 4 = the New Moon
+g 6 = if
+g 7 = is#1 empty
+t David = BSB names the recipient suffix on said.
+t is#0 = BSB supplies the first copula.
+
+@ 20:19
+HE: וְשִׁלַּשְׁתָּ֙ תֵּרֵ֣ד מְאֹ֔ד וּבָאתָ֙ אֶל־הַמָּק֔וֹם אֲשֶׁר־נִסְתַּ֥רְתָּ שָּׁ֖ם בְּי֣וֹם הַֽמַּעֲשֶׂ֑ה וְיָ֣שַׁבְתָּ֔ אֵ֖צֶל הָאֶ֥בֶן הָאָֽזֶל׃
+TOK: 0:וְשִׁלַּשְׁתָּ֙ 1:תֵּרֵ֣ד 2:מְאֹ֔ד 3:וּבָאתָ֙ 4:אֶל־ 5:הַמָּק֔וֹם 6:אֲשֶׁר־ 7:נִסְתַּ֥רְתָּ 8:שָּׁ֖ם 9:בְּי֣וֹם 10:הַֽמַּעֲשֶׂ֑ה 11:וְיָ֣שַׁבְתָּ֔ 12:אֵ֖צֶל 13:הָאֶ֥בֶן 14:הָאָֽזֶל׃
+EN: When you#0 have stayed three days, hurry down to the#0 place you#1 hid on the#1 day this trouble began, and remain beside the#2 stone Ezel.
+g 0 = you#0 have stayed three days
+g 1 = down
+g 2 = hurry
+g 4 = to
+g 5 = the#0 place
+g 7 = you#1 hid
+g 9 = on the day
+g 10 = this trouble began
+g 11 = and remain
+g 12 = beside
+g 13 = the#2 stone
+g 14 = Ezel
+s 3 = BSB gives down and arrival together in hurry down to.
+s 6 = Relative particle implicit after place.
+s 8 = The locative adverb is implicit in the clause after place.
+t When = BSB supplies the temporal conjunction.
+
+@ 20:20
+HE: וַאֲנִ֕י שְׁלֹ֥שֶׁת הַחִצִּ֖ים צִדָּ֣ה אוֹרֶ֑ה לְשַֽׁלַּֽח־לִ֖י לְמַטָּרָֽה׃
+TOK: 0:וַאֲנִ֕י 1:שְׁלֹ֥שֶׁת 2:הַחִצִּ֖ים 3:צִדָּ֣ה 4:אוֹרֶ֑ה 5:לְשַֽׁלַּֽח־ 6:לִ֖י 7:לְמַטָּרָֽה׃
+EN: I#0 will shoot three arrows to the side of it, as if I#1 were aiming at a target.
+g 0 = I#0
+g 1 = three
+g 2 = arrows
+g 3 = to the side of it
+g 4 = will shoot
+g 5 = as if I were aiming
+g 7 = at a target
+s 6 = BSB leaves the speaker's reflexive dative implicit in aiming.
+
+@ 20:21
+HE: וְהִנֵּה֙ אֶשְׁלַ֣ח אֶת־הַנַּ֔עַר לֵ֖ךְ מְצָ֣א אֶת־הַחִצִּ֑ים אִם־אָמֹר֩ אֹמַ֨ר לַנַּ֜עַר הִנֵּ֥ה הַחִצִּ֣ים׀ מִמְּךָ֣ וָהֵ֗נָּה קָחֶ֧נּוּ׀ וָבֹ֛אָה כִּֽי־שָׁל֥וֹם לְךָ֛ וְאֵ֥ין דָּבָ֖ר חַי־יְהוָֽה׃
+TOK: 0:וְהִנֵּה֙ 1:אֶשְׁלַ֣ח 2:אֶת־ 3:הַנַּ֔עַר 4:לֵ֖ךְ 5:מְצָ֣א 6:אֶת־ 7:הַחִצִּ֑ים 8:אִם־ 9:אָמֹר֩ 10:אֹמַ֨ר 11:לַנַּ֜עַר 12:הִנֵּ֥ה 13:הַחִצִּ֣ים׀ 14:מִמְּךָ֣ 15:וָהֵ֗נָּה 16:קָחֶ֧נּוּ׀ 17:וָבֹ֛אָה 18:כִּֽי־ 19:שָׁל֥וֹם 20:לְךָ֛ 21:וְאֵ֥ין 22:דָּבָ֖ר 23:חַי־ 24:יְהוָֽה׃
+EN: Then I#0 will send a boy and#0 say#0, ‘Go, find the#0 arrows#0!’ Now, if I#1 expressly say#1 to him, ‘Look, the#1 arrows#1 are on this side of you#0; bring them,’ then come, because as#0 surely as#1 the#2 LORD lives, it is#0 safe for you#1 and#1 there is#1 no danger.
+g 0 = Then
+g 1 = I#0 will send
+g 3 = a boy
+g 4 = Go
+g 5 = find
+g 7 = the#0 arrows
+g 8 = Now, if
+g 9 10 = I#1 expressly say
+g 11 = to him
+g 12 = Look
+g 13 = the#1 arrows
+g 14 = of you
+g 16 = bring them
+g 17 = then come
+g 18 = because
+g 19 = safe
+g 20 = for you
+g 22 = danger
+g 15 = on this side
+g 21 = and#1 there is no
+g 23 = as#0 surely as + lives
+g 24 = the#2 LORD
+s 2 6 = Direct-object markers.
+t and#0 say = BSB supplies the speech introduction.
+t are = BSB supplies the locative copula.
+t it is = BSB supplies the subject and copula in the safety clause.
+
+@ 20:22
+HE: וְאִם־כֹּ֤ה אֹמַר֙ לָעֶ֔לֶם הִנֵּ֥ה הַחִצִּ֖ים מִמְּךָ֣ וָהָ֑לְאָה לֵ֕ךְ כִּ֥י שִֽׁלַּחֲךָ֖ יְהוָֽה׃
+TOK: 0:וְאִם־ 1:כֹּ֤ה 2:אֹמַר֙ 3:לָעֶ֔לֶם 4:הִנֵּ֥ה 5:הַחִצִּ֖ים 6:מִמְּךָ֣ 7:וָהָ֑לְאָה 8:לֵ֕ךְ 9:כִּ֥י 10:שִֽׁלַּחֲךָ֖ 11:יְהוָֽה׃
+EN: But if I say to the#0 young man, ‘Look, the#1 arrows are beyond you#0,’ then you#1 must go, for the#2 LORD has sent you#2 away.
+g 0 = But if
+g 2 = I say
+g 3 = to the young man
+g 4 = Look
+g 5 = the#1 arrows
+g 8 = you#1 must go
+g 9 = for
+g 10 = has sent you away
+g 11 = the#2 LORD
+g 6 7 = beyond you
+s 1 = The deictic thus is implicit before the quotation.
+t then = BSB supplies the result connector.
+t are = BSB supplies the locative copula.
+
+@ 20:23
+HE: וְהַ֨דָּבָ֔ר אֲשֶׁ֥ר דִּבַּ֖רְנוּ אֲנִ֣י וָאָ֑תָּה הִנֵּ֧ה יְהוָ֛ה בֵּינִ֥י וּבֵינְךָ֖ עַד־עוֹלָֽם׃
+TOK: 0:וְהַ֨דָּבָ֔ר 1:אֲשֶׁ֥ר 2:דִּבַּ֖רְנוּ 3:אֲנִ֣י 4:וָאָ֑תָּה 5:הִנֵּ֧ה 6:יְהוָ֛ה 7:בֵּינִ֥י 8:וּבֵינְךָ֖ 9:עַד־ 10:עוֹלָֽם׃
+EN: And as for the#0 matter you#0 and#0 I have discussed, the#1 LORD is a witness between you#1 and#1 me forever.”
+g 0 = And as for the matter
+g 2 = have discussed
+g 6 = the#1 LORD
+g 3 = I
+g 4 = you#0 + and#0
+g 7 = between + me
+g 8 = you#1 + and#1
+g 9 10 = forever
+s 1 = Relative particle implicit after matter.
+s 5 = The attention particle is implicit before the LORD.
+t is a witness = BSB makes the nature of the LORD's presence explicit.
+
+@ 20:24
+HE: וַיִּסָּתֵ֥ר דָּוִ֖ד בַּשָּׂדֶ֑ה וַיְהִ֣י הַחֹ֔דֶשׁ וַיֵּ֧שֶׁב הַמֶּ֛לֶךְ על־הַלֶּ֖חֶם לֶאֱכֽוֹל׃
+TOK: 0:וַיִּסָּתֵ֥ר 1:דָּוִ֖ד 2:בַּשָּׂדֶ֑ה 3:וַיְהִ֣י 4:הַחֹ֔דֶשׁ 5:וַיֵּ֧שֶׁב 6:הַמֶּ֛לֶךְ 7:על־ 8:הַלֶּ֖חֶם 9:לֶאֱכֽוֹל׃
+EN: So David hid in the#0 field, and when the#1 New Moon had come, the#2 king sat down to eat.
+g 0 = So + hid
+g 1 = David
+g 2 = in the field
+g 5 = sat down
+g 6 = the#2 king
+g 9 = to eat
+g 3 = and when + had come
+g 4 = the#1 New Moon
+s 7 8 = BSB leaves the dining destination implicit before to eat; written על, read אֶל.
+
+@ 20:25
+HE: וַיֵּ֣שֶׁב הַ֠מֶּלֶךְ עַל־מ֨וֹשָׁב֜וֹ כְּפַ֣עַם׀ בְּפַ֗עַם אֶל־מוֹשַׁב֙ הַקִּ֔יר וַיָּ֙קָם֙ יְה֣וֹנָתָ֔ן וַיֵּ֥שֶׁב אַבְנֵ֖ר מִצַּ֣ד שָׁא֑וּל וַיִּפָּקֵ֖ד מְק֥וֹם דָּוִֽד׃
+TOK: 0:וַיֵּ֣שֶׁב 1:הַ֠מֶּלֶךְ 2:עַל־ 3:מ֨וֹשָׁב֜וֹ 4:כְּפַ֣עַם׀ 5:בְּפַ֗עַם 6:אֶל־ 7:מוֹשַׁב֙ 8:הַקִּ֔יר 9:וַיָּ֙קָם֙ 10:יְה֣וֹנָתָ֔ן 11:וַיֵּ֥שֶׁב 12:אַבְנֵ֖ר 13:מִצַּ֣ד 14:שָׁא֑וּל 15:וַיִּפָּקֵ֖ד 16:מְק֥וֹם 17:דָּוִֽד׃
+EN: He sat in his usual place#0 by the wall, opposite Jonathan and beside Abner, but David’s place#1 was empty.
+g 0 = sat
+g 1 = He
+g 2 = in
+g 3 = his + place#0
+g 4 5 = usual
+g 11 = and
+g 12 = Abner
+g 13 = beside
+g 15 = but + was empty
+g 16 = place#1
+g 17 = David’s
+g 6 = by
+g 8 = the wall
+s 7 = BSB states the seating noun once.
+s 14 = BSB gives the seating relation from Saul's point of view.
+s 9 10 = BSB follows the alternate reading at 1sam-20-25.
+t opposite Jonathan = BSB follows the Septuagint at 1sam-20-25.
+
+@ 20:26
+HE: וְלֹֽא־דִבֶּ֥ר שָׁא֛וּל מְא֖וּמָה בַּיּ֣וֹם הַה֑וּא כִּ֤י אָמַר֙ מִקְרֶ֣ה ה֔וּא בִּלְתִּ֥י טָה֛וֹר ה֖וּא כִּֽי־לֹ֥א טָהֽוֹר׃
+TOK: 0:וְלֹֽא־ 1:דִבֶּ֥ר 2:שָׁא֛וּל 3:מְא֖וּמָה 4:בַּיּ֣וֹם 5:הַה֑וּא 6:כִּ֤י 7:אָמַר֙ 8:מִקְרֶ֣ה 9:ה֔וּא 10:בִּלְתִּ֥י 11:טָה֛וֹר 12:ה֖וּא 13:כִּֽי־ 14:לֹ֥א 15:טָהֽוֹר׃
+EN: Saul said nothing that day because he#0 thought, “Something has happened to#0 David to#1 make him ceremonially unclean#0—surely he#1 is unclean#1.”
+g 1 = said
+g 2 = Saul
+g 4 = day
+g 5 = that
+g 6 = because
+g 7 = he#0 thought
+g 8 = Something has happened to
+g 12 = he#1
+g 13 = surely
+g 0 3 = nothing
+g 10 11 = ceremonially unclean
+g 14 15 = unclean#1
+s 9 = BSB states the subject of the event as something.
+t David = BSB names the implied person affected.
+t to#1 make him = BSB supplies a result clause for the first description of impurity.
+t is = BSB supplies the copula in the second description.
+
+@ 20:27
+HE: וַיְהִ֗י מִֽמָּחֳרַ֤ת הַחֹ֙דֶשׁ֙ הַשֵּׁנִ֔י וַיִּפָּקֵ֖ד מְק֣וֹם דָּוִ֑ד וַיֹּ֤אמֶר שָׁאוּל֙ אֶל־יְהוֹנָתָ֣ן בְּנ֔וֹ מַדּ֜וּעַ לֹא־בָ֧א בֶן־יִשַׁ֛י גַּם־תְּמ֥וֹל גַּם־הַיּ֖וֹם אֶל־הַלָּֽחֶם׃
+TOK: 0:וַיְהִ֗י 1:מִֽמָּחֳרַ֤ת 2:הַחֹ֙דֶשׁ֙ 3:הַשֵּׁנִ֔י 4:וַיִּפָּקֵ֖ד 5:מְק֣וֹם 6:דָּוִ֑ד 7:וַיֹּ֤אמֶר 8:שָׁאוּל֙ 9:אֶל־ 10:יְהוֹנָתָ֣ן 11:בְּנ֔וֹ 12:מַדּ֜וּעַ 13:לֹא־ 14:בָ֧א 15:בֶן־ 16:יִשַׁ֛י 17:גַּם־ 18:תְּמ֥וֹל 19:גַּם־ 20:הַיּ֖וֹם 21:אֶל־ 22:הַלָּֽחֶם׃
+EN: But on the#0 day#0 after the#1 New Moon, the#2 second day#1, David’s place was still empty, and Saul asked his son#0 Jonathan, “Why hasn’t the#3 son#1 of Jesse come to the#4 meal either yesterday or today?”
+g 0 = But
+g 1 = on the day after
+g 2 = the#1 New Moon
+g 3 = the#2 second
+g 5 = place
+g 6 = David’s
+g 8 = Saul
+g 10 = Jonathan
+g 11 = his son
+g 12 = Why
+g 13 = hasn’t
+g 14 = come
+g 15 = the#3 son
+g 16 = of Jesse
+g 17 = either
+g 18 = yesterday
+g 22 = the#4 meal
+g 4 = was + empty
+g 7 9 = and + asked
+g 19 = or
+g 20 = today
+g 21 = to
+t day#1 = BSB supplies the second occurrence of day.
+t still = BSB makes the persistence of the empty place explicit.
+
+@ 20:28
+HE: וַיַּ֥עַן יְהוֹנָתָ֖ן אֶת־שָׁא֑וּל נִשְׁאֹ֨ל נִשְׁאַ֥ל דָּוִ֛ד מֵעִמָּדִ֖י עַד־בֵּ֥ית לָֽחֶם׃
+TOK: 0:וַיַּ֥עַן 1:יְהוֹנָתָ֖ן 2:אֶת־ 3:שָׁא֑וּל 4:נִשְׁאֹ֨ל 5:נִשְׁאַ֥ל 6:דָּוִ֛ד 7:מֵעִמָּדִ֖י 8:עַד־ 9:בֵּ֥ית 10:לָֽחֶם׃
+EN: Jonathan answered, “David urgently requested my permission to#0 go to#1 Bethlehem,
+g 0 = answered
+g 1 = Jonathan
+g 4 5 = urgently requested
+g 6 = David
+g 7 = my permission
+g 8 = to#1
+g 9 10 = Bethlehem
+s 2 = Direct-object marker.
+s 3 = BSB leaves the addressee Saul implicit before the reported speech.
+t to#0 go = BSB supplies the verb of motion.
+
+@ 20:29
+HE: וַיֹּ֡אמֶר שַׁלְּחֵ֣נִי נָ֡א כִּ֣י זֶבַח֩ מִשְׁפָּחָ֨ה לָ֜נוּ בָּעִ֗יר וְה֤וּא צִוָּֽה־לִי֙ אָחִ֔י וְעַתָּ֗ה אִם־מָצָ֤אתִי חֵן֙ בְּעֵינֶ֔יךָ אִמָּ֥לְטָה נָּ֖א וְאֶרְאֶ֣ה אֶת־אֶחָ֑י עַל־כֵּ֣ן לֹא־בָ֔א אֶל־שֻׁלְחַ֖ן הַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּ֡אמֶר 1:שַׁלְּחֵ֣נִי 2:נָ֡א 3:כִּ֣י 4:זֶבַח֩ 5:מִשְׁפָּחָ֨ה 6:לָ֜נוּ 7:בָּעִ֗יר 8:וְה֤וּא 9:צִוָּֽה־ 10:לִי֙ 11:אָחִ֔י 12:וְעַתָּ֗ה 13:אִם־ 14:מָצָ֤אתִי 15:חֵן֙ 16:בְּעֵינֶ֔יךָ 17:אִמָּ֥לְטָה 18:נָּ֖א 19:וְאֶרְאֶ֣ה 20:אֶת־ 21:אֶחָ֑י 22:עַל־ 23:כֵּ֣ן 24:לֹא־ 25:בָ֔א 26:אֶל־ 27:שֻׁלְחַ֖ן 28:הַמֶּֽלֶךְ׃
+EN: saying, ‘Please let#0 me#0 go#0, because our clan is#0 holding a sacrifice in#0 the#0 city, and#0 my#0 brother has told me#1 to#0 be there. So now, if I have found favor in#1 your eyes, please let#1 me#2 go#1 and#1 see my#1 brothers.’ That is#1 why he did not come to#1 the#1 king’s table.”
+g 0 = saying
+g 1 = let#0 me go
+g 2 = Please
+g 3 = because
+g 7 = in#0 the city
+g 12 = So now
+g 13 = if
+g 14 = I have found
+g 15 = favor
+g 16 = in#1 your eyes
+g 17 = let#1 me go
+g 18 = please
+g 19 = and#1 see
+g 21 = my#1 brothers
+g 26 = to#1
+g 27 = table
+g 28 = the#1 king’s
+g 4 = a sacrifice
+g 5 = clan
+g 6 = our
+g 8 = and#0
+g 9 = has told
+g 10 = me#1
+g 11 = my brother
+g 22 23 = That is why
+g 24 = not
+g 25 = he did + come
+s 20 = Direct-object marker.
+t is holding = BSB supplies a verb for the event, which Hebrew expresses with a noun.
+t to#0 be there = BSB supplies the understood instruction.
+
+@ 20:30
+HE: וַיִּֽחַר־אַ֤ף שָׁאוּל֙ בִּיה֣וֹנָתָ֔ן וַיֹּ֣אמֶר ל֔וֹ בֶּֽן־נַעֲוַ֖ת הַמַּרְדּ֑וּת הֲל֣וֹא יָדַ֗עְתִּי כִּֽי־בֹחֵ֤ר אַתָּה֙ לְבֶן־יִשַׁ֔י לְבָ֨שְׁתְּךָ֔ וּלְבֹ֖שֶׁת עֶרְוַ֥ת אִמֶּֽךָ׃
+TOK: 0:וַיִּֽחַר־ 1:אַ֤ף 2:שָׁאוּל֙ 3:בִּיה֣וֹנָתָ֔ן 4:וַיֹּ֣אמֶר 5:ל֔וֹ 6:בֶּֽן־ 7:נַעֲוַ֖ת 8:הַמַּרְדּ֑וּת 9:הֲל֣וֹא 10:יָדַ֗עְתִּי 11:כִּֽי־ 12:בֹחֵ֤ר 13:אַתָּה֙ 14:לְבֶן־ 15:יִשַׁ֔י 16:לְבָ֨שְׁתְּךָ֔ 17:וּלְבֹ֖שֶׁת 18:עֶרְוַ֥ת 19:אִמֶּֽךָ׃
+EN: Then Saul’s anger burned against Jonathan, and#0 he said to#0 him, “You son#0 of#0 a perverse and#1 rebellious woman! Do I not know that you#0 have chosen the#0 son#1 of#1 Jesse to#1 your own shame and#2 to#2 the#1 disgrace of#2 the#2 mother who bore you#1?
+g 0 = Then + burned
+g 1 = anger
+g 2 = Saul’s
+g 3 = against Jonathan
+g 4 = and#0 he said
+g 5 = to#0 him
+g 6 = You son
+g 7 = of#0 a perverse
+g 11 = that
+g 12 = have chosen
+g 13 = you#0
+g 14 = the#0 son
+g 15 = of#1 Jesse
+g 16 = to#1 your own shame
+g 18 = who bore you
+g 19 = of#2 the mother
+g 8 = and#1 rebellious
+g 9 = not
+g 10 = Do I + know
+g 17 = and#2 to the disgrace
+t woman = BSB supplies the noun interpreted from the feminine description.
+
+@ 20:31
+HE: כִּ֣י כָל־הַיָּמִ֗ים אֲשֶׁ֤ר בֶּן־יִשַׁי֙ חַ֣י עַל־הָאֲדָמָ֔ה לֹ֥א תִכּ֖וֹן אַתָּ֣ה וּמַלְכוּתֶ֑ךָ וְעַתָּ֗ה שְׁלַ֨ח וְקַ֤ח אֹתוֹ֙ אֵלַ֔י כִּ֥י בֶן־מָ֖וֶת הֽוּא׃
+TOK: 0:כִּ֣י 1:כָל־ 2:הַיָּמִ֗ים 3:אֲשֶׁ֤ר 4:בֶּן־ 5:יִשַׁי֙ 6:חַ֣י 7:עַל־ 8:הָאֲדָמָ֔ה 9:לֹ֥א 10:תִכּ֖וֹן 11:אַתָּ֣ה 12:וּמַלְכוּתֶ֑ךָ 13:וְעַתָּ֗ה 14:שְׁלַ֨ח 15:וְקַ֤ח 16:אֹתוֹ֙ 17:אֵלַ֔י 18:כִּ֥י 19:בֶן־ 20:מָ֖וֶת 21:הֽוּא׃
+EN: For as#0 long as#1 the son of Jesse lives on this earth, neither you nor your kingship shall be established. Now send for#0 him#0 and bring him#1 to me, for#1 he must surely die!”
+g 0 = For
+g 1 2 = as#0 long as
+g 4 = the son
+g 5 = of Jesse
+g 6 = lives
+g 7 = on
+g 8 = earth
+g 9 = neither
+g 10 = shall be established
+g 11 = you
+g 13 = Now
+g 14 = send for him
+g 15 = and bring
+g 16 = him#1
+g 17 = to me
+g 18 = for#1
+g 21 = he
+g 12 = nor your kingship
+g 19 20 = must surely die
+s 3 = The relative particle is implicit in the duration phrase.
+t this = BSB supplies a demonstrative on earth.
+
+@ 20:32
+HE: וַיַּ֙עַן֙ יְה֣וֹנָתָ֔ן אֶת־שָׁא֖וּל אָבִ֑יו וַיֹּ֧אמֶר אֵלָ֛יו לָ֥מָּה יוּמַ֖ת מֶ֥ה עָשָֽׂה׃
+TOK: 0:וַיַּ֙עַן֙ 1:יְה֣וֹנָתָ֔ן 2:אֶת־ 3:שָׁא֖וּל 4:אָבִ֑יו 5:וַיֹּ֧אמֶר 6:אֵלָ֛יו 7:לָ֥מָּה 8:יוּמַ֖ת 9:מֶ֥ה 10:עָשָֽׂה׃
+EN: “Why must he#0 be put to death?” Jonathan replied. “What has he#1 done?”
+g 0 = replied
+g 1 = Jonathan
+g 7 = Why
+g 8 = must he be put to death
+g 9 = What
+g 10 = has he done
+s 2 = Direct-object marker.
+s 3 4 6 = BSB leaves the addressed father implicit.
+s 5 = BSB states the two speech verbs once as replied.
+
+@ 20:33
+HE: וַיָּ֨טֶל שָׁא֧וּל אֶֽת־הַחֲנִ֛ית עָלָ֖יו לְהַכֹּת֑וֹ וַיֵּ֙דַע֙ יְה֣וֹנָתָ֔ן כִּֽי־כָ֥לָה הִ֛יא מֵעִ֥ם אָבִ֖יו לְהָמִ֥ית אֶת־דָּוִֽד׃
+TOK: 0:וַיָּ֨טֶל 1:שָׁא֧וּל 2:אֶֽת־ 3:הַחֲנִ֛ית 4:עָלָ֖יו 5:לְהַכֹּת֑וֹ 6:וַיֵּ֙דַע֙ 7:יְה֣וֹנָתָ֔ן 8:כִּֽי־ 9:כָ֥לָה 10:הִ֛יא 11:מֵעִ֥ם 12:אָבִ֖יו 13:לְהָמִ֥ית 14:אֶת־ 15:דָּוִֽד׃
+EN: Then Saul hurled his#0 spear at Jonathan#0 to#0 kill#0 him; so Jonathan#1 knew that his#1 father was determined to#1 kill#1 David.
+g 0 = Then + hurled
+g 1 = Saul
+g 5 = to#0 kill him
+g 6 = so + knew
+g 7 = Jonathan#1
+g 8 = that
+g 13 = to#1 kill
+g 15 = David
+g 3 = spear
+g 4 = at
+g 9 = was determined
+g 11 12 = his#1 father
+s 2 14 = Direct-object markers.
+s 10 = The independent pronoun is implicit in BSB's recast determination clause.
+t his#0 = BSB supplies the possessive on spear.
+t Jonathan#0 = BSB names the person represented by the suffix on at.
+
+@ 20:34
+HE: וַיָּ֧קָם יְהוֹנָתָ֛ן מֵעִ֥ם הַשֻּׁלְחָ֖ן בָּחֳרִי־אָ֑ף וְלֹא־אָכַ֞ל בְּיוֹם־הַחֹ֤דֶשׁ הַשֵּׁנִי֙ לֶ֔חֶם כִּ֤י נֶעְצַב֙ אֶל־דָּוִ֔ד כִּ֥י הִכְלִמ֖וֹ אָבִֽיו׃
+TOK: 0:וַיָּ֧קָם 1:יְהוֹנָתָ֛ן 2:מֵעִ֥ם 3:הַשֻּׁלְחָ֖ן 4:בָּחֳרִי־ 5:אָ֑ף 6:וְלֹא־ 7:אָכַ֞ל 8:בְּיוֹם־ 9:הַחֹ֤דֶשׁ 10:הַשֵּׁנִי֙ 11:לֶ֔חֶם 12:כִּ֤י 13:נֶעְצַב֙ 14:אֶל־ 15:דָּוִ֔ד 16:כִּ֥י 17:הִכְלִמ֖וֹ 18:אָבִֽיו׃
+EN: Jonathan got up from the#0 table in fierce anger and did not eat any food that second day of#0 the#1 month, for he was grieved by his father’s shameful treatment of#1 David.
+g 0 = got up
+g 1 = Jonathan
+g 2 = from
+g 3 = the#0 table
+g 4 = in fierce
+g 5 = anger
+g 8 = day
+g 9 = of#0 the month
+g 10 = that second
+g 11 = any food
+g 12 = for
+g 13 = he was grieved
+g 15 = David
+g 18 = his father’s
+g 6 = and + not
+g 7 = did + eat
+g 14 = of#1
+g 16 = by
+g 17 = shameful treatment
+
+@ 20:35
+HE: וַיְהִ֣י בַבֹּ֔קֶר וַיֵּצֵ֧א יְהוֹנָתָ֛ן הַשָּׂדֶ֖ה לְמוֹעֵ֣ד דָּוִ֑ד וְנַ֥עַר קָטֹ֖ן עִמּֽוֹ׃
+TOK: 0:וַיְהִ֣י 1:בַבֹּ֔קֶר 2:וַיֵּצֵ֧א 3:יְהוֹנָתָ֛ן 4:הַשָּׂדֶ֖ה 5:לְמוֹעֵ֣ד 6:דָּוִ֑ד 7:וְנַ֥עַר 8:קָטֹ֖ן 9:עִמּֽוֹ׃
+EN: In the#0 morning Jonathan went out to the#1 field for the#2 appointment with#0 David, and a small boy was with#1 him.
+g 1 = In the morning
+g 3 = Jonathan
+g 5 = for the appointment
+g 6 = with#0 David
+g 7 = and + boy
+g 8 = a small
+g 2 = went out to
+g 4 = the#1 field
+g 9 = with#1 him
+s 0 = The opening narrative verb is implicit before the morning expression.
+t was = BSB supplies the copula.
+
+@ 20:36
+HE: וַיֹּ֣אמֶר לְנַעֲר֔וֹ רֻ֗ץ מְצָ֥א נָא֙ אֶת־הַ֣חִצִּ֔ים אֲשֶׁ֥ר אָנֹכִ֖י מוֹרֶ֑ה הַנַּ֣עַר רָ֔ץ וְהֽוּא־יָרָ֥ה הַחֵ֖צִי לְהַעֲבִרֽוֹ׃
+TOK: 0:וַיֹּ֣אמֶר 1:לְנַעֲר֔וֹ 2:רֻ֗ץ 3:מְצָ֥א 4:נָא֙ 5:אֶת־ 6:הַ֣חִצִּ֔ים 7:אֲשֶׁ֥ר 8:אָנֹכִ֖י 9:מוֹרֶ֑ה 10:הַנַּ֣עַר 11:רָ֔ץ 12:וְהֽוּא־ 13:יָרָ֥ה 14:הַחֵ֖צִי 15:לְהַעֲבִרֽוֹ׃
+EN: He said to the#0 boy#0, “Run and find the#1 arrows I shoot.” And as the#2 boy#1 ran, Jonathan shot an arrow beyond him.
+g 0 = He said
+g 1 = to the boy
+g 2 = Run
+g 6 = the#1 arrows
+g 8 = I
+g 9 = shoot
+g 13 = shot
+g 14 = an arrow
+g 15 = beyond him
+g 3 = find
+g 10 = the#2 boy
+g 11 = ran
+g 12 = And + Jonathan // BSB names the referent of the independent pronoun.
+s 4 = BSB leaves the entreaty particle implicit.
+s 5 = Direct-object marker.
+s 7 = Relative particle implicit before I shoot.
+t and = BSB supplies the connective between the two imperatives.
+t as = BSB supplies the temporal connector.
+
+@ 20:37
+HE: וַיָּבֹ֤א הַנַּ֙עַר֙ עַד־מְק֣וֹם הַחֵ֔צִי אֲשֶׁ֥ר יָרָ֖ה יְהוֹנָתָ֑ן וַיִּקְרָ֨א יְהוֹנָתָ֜ן אַחֲרֵ֤י הַנַּ֙עַר֙ וַיֹּ֔אמֶר הֲל֥וֹא הַחֵ֖צִי מִמְּךָ֥ וָהָֽלְאָה׃
+TOK: 0:וַיָּבֹ֤א 1:הַנַּ֙עַר֙ 2:עַד־ 3:מְק֣וֹם 4:הַחֵ֔צִי 5:אֲשֶׁ֥ר 6:יָרָ֖ה 7:יְהוֹנָתָ֑ן 8:וַיִּקְרָ֨א 9:יְהוֹנָתָ֜ן 10:אַחֲרֵ֤י 11:הַנַּ֙עַר֙ 12:וַיֹּ֔אמֶר 13:הֲל֥וֹא 14:הַחֵ֖צִי 15:מִמְּךָ֥ 16:וָהָֽלְאָה׃
+EN: When the#0 boy reached the#1 place where Jonathan’s arrow#0 had fallen, Jonathan called to him, “Isn’t the#2 arrow#1 beyond you?”
+g 1 = the#0 boy
+g 4 = arrow#0
+g 6 = had fallen
+g 7 = Jonathan’s
+g 8 = called
+g 9 = Jonathan
+g 10 = to
+g 11 = him
+g 14 = the#2 arrow
+g 0 2 = When + reached
+g 3 = the#1 place
+g 5 = where
+g 13 = Isn’t
+g 15 16 = beyond you
+s 12 = BSB gives the two speech verbs once as called.
+
+@ 20:38
+HE: וַיִּקְרָ֤א יְהֽוֹנָתָן֙ אַחֲרֵ֣י הַנַּ֔עַר מְהֵרָ֥ה ח֖וּשָׁה אַֽל־תַּעֲמֹ֑ד וַיְלַקֵּ֞ט נַ֤עַר יְהֽוֹנָתָן֙ אֶת־החצי וַיָּבֹ֖א אֶל־אֲדֹנָֽיו׃
+TOK: 0:וַיִּקְרָ֤א 1:יְהֽוֹנָתָן֙ 2:אַחֲרֵ֣י 3:הַנַּ֔עַר 4:מְהֵרָ֥ה 5:ח֖וּשָׁה 6:אַֽל־ 7:תַּעֲמֹ֑ד 8:וַיְלַקֵּ֞ט 9:נַ֤עַר 10:יְהֽוֹנָתָן֙ 11:אֶת־ 12:החצי 13:וַיָּבֹ֖א 14:אֶל־ 15:אֲדֹנָֽיו׃
+EN: Then Jonathan cried out, “Hurry! Make haste! Do not delay!” So the#0 boy picked up the#1 arrow and returned to his master.
+g 0 = Then + cried out
+g 1 = Jonathan
+g 4 = Hurry
+g 5 = Make haste
+g 6 = Do not
+g 7 = delay
+g 9 = the#0 boy
+g 13 = and returned
+g 14 = to
+g 15 = his master
+g 8 = So + picked up
+g 12 = the#1 arrow // Written החצי is singular, as BSB reads. Qere הַחִצִּים is plural.
+s 2 3 = BSB leaves the recipient of the call implicit.
+s 10 = BSB leaves the boy's named master implicit.
+s 11 = Direct-object marker.
+
+@ 20:39
+HE: וְהַנַּ֖עַר לֹֽא־יָדַ֣ע מְא֑וּמָה אַ֤ךְ יְהֽוֹנָתָן֙ וְדָוִ֔ד יָדְע֖וּ אֶת־הַדָּבָֽר׃
+TOK: 0:וְהַנַּ֖עַר 1:לֹֽא־ 2:יָדַ֣ע 3:מְא֑וּמָה 4:אַ֤ךְ 5:יְהֽוֹנָתָן֙ 6:וְדָוִ֔ד 7:יָדְע֖וּ 8:אֶת־ 9:הַדָּבָֽר׃
+EN: But the#0 boy did not know anything; only Jonathan and David knew the#1 arrangement.
+g 0 = But the boy
+g 3 = anything
+g 4 = only
+g 5 = Jonathan
+g 6 = and David
+g 7 = knew
+g 9 = the#1 arrangement
+g 1 = not
+g 2 = did + know
+s 8 = Direct-object marker.
+
+@ 20:40
+HE: וַיִּתֵּ֤ן יְהֽוֹנָתָן֙ אֶת־כֵּלָ֔יו אֶל־הַנַּ֖עַר אֲשֶׁר־ל֑וֹ וַיֹּ֣אמֶר ל֔וֹ לֵ֖ךְ הָבֵ֥יא הָעִֽיר׃
+TOK: 0:וַיִּתֵּ֤ן 1:יְהֽוֹנָתָן֙ 2:אֶת־ 3:כֵּלָ֔יו 4:אֶל־ 5:הַנַּ֖עַר 6:אֲשֶׁר־ 7:ל֑וֹ 8:וַיֹּ֣אמֶר 9:ל֔וֹ 10:לֵ֖ךְ 11:הָבֵ֥יא 12:הָעִֽיר׃
+EN: Then Jonathan gave his equipment to#0 the#0 boy and said, “Go, take it back to#1 the#1 city.”
+g 0 = Then + gave
+g 1 = Jonathan
+g 3 = his equipment
+g 4 = to#0
+g 5 = the#0 boy
+g 8 = and said
+g 10 = Go
+g 11 = take + to#1
+g 12 = the#1 city
+s 2 = Direct-object marker.
+s 6 7 = BSB leaves the appended possessive construction implicit.
+s 9 = BSB leaves the speaker's addressee implicit.
+t it = BSB supplies an object referring to equipment.
+t back = BSB supplies the direction relative to the scene.
+
+@ 20:41
+HE: הַנַּעַר֮ בָּא֒ וְדָוִ֗ד קָ֚ם מֵאֵ֣צֶל הַנֶּ֔גֶב וַיִּפֹּ֨ל לְאַפָּ֥יו אַ֛רְצָה וַיִּשְׁתַּ֖חוּ שָׁלֹ֣שׁ פְּעָמִ֑ים וַֽיִּשְּׁק֣וּ׀ אִ֣ישׁ אֶת־רֵעֵ֗הוּ וַיִּבְכּוּ֙ אִ֣ישׁ אֶת־רֵעֵ֔הוּ עַד־דָּוִ֖ד הִגְדִּֽיל׃
+TOK: 0:הַנַּעַר֮ 1:בָּא֒ 2:וְדָוִ֗ד 3:קָ֚ם 4:מֵאֵ֣צֶל 5:הַנֶּ֔גֶב 6:וַיִּפֹּ֨ל 7:לְאַפָּ֥יו 8:אַ֛רְצָה 9:וַיִּשְׁתַּ֖חוּ 10:שָׁלֹ֣שׁ 11:פְּעָמִ֑ים 12:וַֽיִּשְּׁק֣וּ׀ 13:אִ֣ישׁ 14:אֶת־ 15:רֵעֵ֗הוּ 16:וַיִּבְכּוּ֙ 17:אִ֣ישׁ 18:אֶת־ 19:רֵעֵ֔הוּ 20:עַד־ 21:דָּוִ֖ד 22:הִגְדִּֽיל׃
+EN: When the#0 young man had gone, David#0 got up from the#1 south side of the#2 stone, fell facedown, and#0 bowed three times. Then he and#1 Jonathan kissed each other and#2 wept#0 together—though David#1 wept#1 more.
+g 2 = David#0
+g 3 = got up
+g 4 = from + side
+g 5 = the#1 south
+g 6 = fell
+g 9 = and#0 bowed
+g 10 = three
+g 11 = times
+g 13 = each
+g 15 = other
+g 20 = though
+g 21 = David#1
+g 0 = the#0 young man
+g 1 = When + had gone
+g 7 8 = facedown
+g 12 = Then he + kissed
+g 16 = and#2 wept
+g 17 19 = together
+g 22 = wept#1 more
+s 14 18 = Direct-object markers.
+t of the stone = BSB supplies the location from context.
+t and#1 Jonathan = BSB names the second participant of the reciprocal action.
+
+@ 20:42
+HE: וַיֹּ֧אמֶר יְהוֹנָתָ֛ן לְדָוִ֖ד לֵ֣ךְ לְשָׁל֑וֹם אֲשֶׁר֩ נִשְׁבַּ֨עְנוּ שְׁנֵ֜ינוּ אֲנַ֗חְנוּ בְּשֵׁ֤ם יְהוָה֙ לֵאמֹ֔ר יְהוָ֞ה יִֽהְיֶ֣ה׀ בֵּינִ֣י וּבֵינֶ֗ךָ וּבֵ֥ין זַרְעִ֛י וּבֵ֥ין זַרְעֲךָ֖ עַד־עוֹלָֽם׃ וַיָּ֖קָם וַיֵּלַ֑ךְ וִיהוֹנָתָ֖ן בָּ֥א הָעִֽיר׃
+TOK: 0:וַיֹּ֧אמֶר 1:יְהוֹנָתָ֛ן 2:לְדָוִ֖ד 3:לֵ֣ךְ 4:לְשָׁל֑וֹם 5:אֲשֶׁר֩ 6:נִשְׁבַּ֨עְנוּ 7:שְׁנֵ֜ינוּ 8:אֲנַ֗חְנוּ 9:בְּשֵׁ֤ם 10:יְהוָה֙ 11:לֵאמֹ֔ר 12:יְהוָ֞ה 13:יִֽהְיֶ֣ה׀ 14:בֵּינִ֣י 15:וּבֵינֶ֗ךָ 16:וּבֵ֥ין 17:זַרְעִ֛י 18:וּבֵ֥ין 19:זַרְעֲךָ֖ 20:עַד־ 21:עוֹלָֽם׃ 22:וַיָּ֖קָם 23:וַיֵּלַ֑ךְ 24:וִיהוֹנָתָ֖ן 25:בָּ֥א 26:הָעִֽיר׃
+EN: And Jonathan#0 said to David#0, “Go in#0 peace, for the#0 two of#0 us have sworn in#1 the#1 name of#1 the#2 LORD#0, saying, ‘May the#3 LORD#1 be a witness between#0 you and#0 me, and#1 between#1 your descendants and#2 mine forever.’” Then David#1 got up and#3 departed, and#4 Jonathan#1 went back into the#4 city.
+g 0 = And + said
+g 1 = Jonathan#0
+g 2 = to David
+g 3 = Go
+g 4 = in#0 peace
+g 5 = for
+g 6 = have sworn
+g 7 = the#0 two
+g 8 = of#0 us
+g 9 = in#1 the name
+g 10 = of#1 the LORD
+g 11 = saying
+g 12 = the#3 LORD
+g 23 = and#3 departed
+g 24 = and#4 Jonathan
+g 13 = May + be
+g 14 = between#0 + me
+g 15 = you + and#0
+g 16 = and#1 between
+g 17 = mine
+g 18 = and#2
+g 19 = your descendants
+g 20 21 = forever
+g 22 = Then + got up
+g 25 = went + into
+g 26 = the#4 city
+t a witness = BSB makes the nature of the LORD's presence explicit.
+t David#1 = BSB names the subject of got up from context.
+t back = BSB supplies the return direction to the city.

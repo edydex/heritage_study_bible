@@ -1,0 +1,270 @@
+# Old Testament BSB review: Isaiah 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: בִּשְׁנַת־מוֹת֙ הַמֶּ֣לֶךְ עֻזִּיָּ֔הוּ וָאֶרְאֶ֧ה אֶת־אֲדֹנָ֛י יֹשֵׁ֥ב עַל־כִּסֵּ֖א רָ֣ם וְנִשָּׂ֑א וְשׁוּלָ֖יו מְלֵאִ֥ים אֶת־הַהֵיכָֽל׃
+TOK: 0:בִּשְׁנַת־ 1:מוֹת֙ 2:הַמֶּ֣לֶךְ 3:עֻזִּיָּ֔הוּ 4:וָאֶרְאֶ֧ה 5:אֶת־ 6:אֲדֹנָ֛י 7:יֹשֵׁ֥ב 8:עַל־ 9:כִּסֵּ֖א 10:רָ֣ם 11:וְנִשָּׂ֑א 12:וְשׁוּלָ֖יו 13:מְלֵאִ֥ים 14:אֶת־ 15:הַהֵיכָֽל׃
+EN: In the#0 year that King Uzziah died, I saw the#1 Lord seated on a throne, high and#0 exalted; and#1 the#2 train of His robe filled the#3 temple.
+g 0 = In the year
+g 3 = Uzziah
+g 4 = I saw
+g 6 = the#1 Lord
+g 7 = seated
+g 8 = on
+g 9 = a throne
+g 10 = high
+g 11 = and#0 exalted
+g 12 = and#1 the train of His robe
+g 13 = filled
+g 15 = the#3 temple
+g 1 = that + died
+g 2 = King
+s 5 14 = unrendered direct-object markers
+
+@ 6:2
+HE: שְׂרָפִ֨ים עֹמְדִ֤ים׀ מִמַּ֙עַל֙ ל֔וֹ שֵׁ֧שׁ כְּנָפַ֛יִם שֵׁ֥שׁ כְּנָפַ֖יִם לְאֶחָ֑ד בִּשְׁתַּ֣יִם׀ יְכַסֶּ֣ה פָנָ֗יו וּבִשְׁתַּ֛יִם יְכַסֶּ֥ה רַגְלָ֖יו וּבִשְׁתַּ֥יִם יְעוֹפֵֽף׃
+TOK: 0:שְׂרָפִ֨ים 1:עֹמְדִ֤ים׀ 2:מִמַּ֙עַל֙ 3:ל֔וֹ 4:שֵׁ֧שׁ 5:כְּנָפַ֛יִם 6:שֵׁ֥שׁ 7:כְּנָפַ֖יִם 8:לְאֶחָ֑ד 9:בִּשְׁתַּ֣יִם׀ 10:יְכַסֶּ֣ה 11:פָנָ֗יו 12:וּבִשְׁתַּ֛יִם 13:יְכַסֶּ֥ה 14:רַגְלָ֖יו 15:וּבִשְׁתַּ֥יִם 16:יְעוֹפֵֽף׃
+EN: Above Him stood seraphim, each having six wings#0: With two#0 wings#1 they#0 covered#0 their#0 faces, with#0 two#1 they#1 covered#1 their#1 feet, and with#1 two#2 they#2 were flying.
+g 0 = seraphim
+g 1 = stood
+g 2 = Above
+g 3 = Him
+g 5 = wings#0
+g 8 = each
+g 9 = With two
+g 10 = they#0 covered
+g 11 = their#0 faces
+g 12 = with#0 two
+g 13 = they#1 covered
+g 14 = their#1 feet
+g 15 = and with two
+g 16 = they#2 were flying
+g 4 = six
+s 6 7 = Hebrew repeats six wings and BSB states it once
+t having = English supplies a possessive predicate
+t wings#1 = English clarifies what two refers to
+
+@ 6:3
+HE: וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר קָד֧וֹשׁ׀ קָד֛וֹשׁ קָד֖וֹשׁ יְהוָ֣ה צְבָא֑וֹת מְלֹ֥א כָל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃
+TOK: 0:וְקָרָ֨א 1:זֶ֤ה 2:אֶל־ 3:זֶה֙ 4:וְאָמַ֔ר 5:קָד֧וֹשׁ׀ 6:קָד֛וֹשׁ 7:קָד֖וֹשׁ 8:יְהוָ֣ה 9:צְבָא֑וֹת 10:מְלֹ֥א 11:כָל־ 12:הָאָ֖רֶץ 13:כְּבוֹדֽוֹ׃
+EN: And they were calling out to one another:  “Holy, holy#0, holy#1 is#0 the#0 LORD of#0 Hosts; all the#1 earth is#1 full of#1 His glory.”
+g 5 = Holy
+g 6 = holy#0
+g 7 = holy#1
+g 8 = the#0 LORD
+g 9 = of#0 Hosts
+g 10 = full
+g 11 = all
+g 12 = the#1 earth
+g 13 = of#1 His glory
+g 0 4 = And + were calling out
+g 1 2 3 = they + to one another
+t is#0 = supplied copula
+t is#1 = supplied copula
+
+@ 6:4
+HE: וַיָּנֻ֙עוּ֙ אַמּ֣וֹת הַסִּפִּ֔ים מִקּ֖וֹל הַקּוֹרֵ֑א וְהַבַּ֖יִת יִמָּלֵ֥א עָשָֽׁן׃
+TOK: 0:וַיָּנֻ֙עוּ֙ 1:אַמּ֣וֹת 2:הַסִּפִּ֔ים 3:מִקּ֖וֹל 4:הַקּוֹרֵ֑א 5:וְהַבַּ֖יִת 6:יִמָּלֵ֥א 7:עָשָֽׁן׃
+EN: At the#0 sound of their voices the#1 doorposts and#0 thresholds shook, and#1 the#2 temple was filled with smoke.
+g 3 = At the sound
+g 4 = of their voices
+g 5 = and#1 the temple
+g 6 = was filled
+g 7 = with smoke
+g 0 = shook
+g 1 = the#1 doorposts
+g 2 = thresholds
+t and#0 = English coordinates the parts of the Hebrew doorway expression
+
+@ 6:5
+HE: וָאֹמַ֞ר אֽוֹי־לִ֣י כִֽי־נִדְמֵ֗יתִי כִּ֣י אִ֤ישׁ טְמֵֽא־שְׂפָתַ֙יִם֙ אָנֹ֔כִי וּבְתוֹךְ֙ עַם־טְמֵ֣א שְׂפָתַ֔יִם אָנֹכִ֖י יוֹשֵׁ֑ב כִּ֗י אֶת־הַמֶּ֛לֶךְ יְהוָ֥ה צְבָא֖וֹת רָא֥וּ עֵינָֽי׃
+TOK: 0:וָאֹמַ֞ר 1:אֽוֹי־ 2:לִ֣י 3:כִֽי־ 4:נִדְמֵ֗יתִי 5:כִּ֣י 6:אִ֤ישׁ 7:טְמֵֽא־ 8:שְׂפָתַ֙יִם֙ 9:אָנֹ֔כִי 10:וּבְתוֹךְ֙ 11:עַם־ 12:טְמֵ֣א 13:שְׂפָתַ֔יִם 14:אָנֹכִ֖י 15:יוֹשֵׁ֑ב 16:כִּ֗י 17:אֶת־ 18:הַמֶּ֛לֶךְ 19:יְהוָ֥ה 20:צְבָא֖וֹת 21:רָא֥וּ 22:עֵינָֽי׃
+EN: Then I#0 said:  “Woe is me, for#0 I#1 am#0 ruined, because I#2 am#1 a#0 man of#0 unclean#0 lips#0 dwelling among a#1 people of#1 unclean#1 lips#1; for#1 my eyes have seen the#0 King, the#1 LORD of#2 Hosts.”
+g 0 = Then I said
+g 1 = Woe
+g 3 = for#0
+g 4 = I#1 am ruined
+g 5 = because
+g 6 = a#0 man
+g 7 = of#0 unclean
+g 8 = lips#0
+g 9 = I#2
+g 10 = among
+g 11 = a#1 people
+g 12 = of#1 unclean
+g 13 = lips#1
+g 15 = dwelling
+g 16 = for#1
+g 18 = the#0 King
+g 19 = the#1 LORD
+g 20 = of#2 Hosts
+g 21 = have seen
+g 22 = my eyes
+g 2 = me
+s 14 = the second embedded I is shared by the English clause
+s 17 = unrendered direct-object marker
+t is = copula in the idiom Woe is me
+t am#1 = supplied copula
+
+@ 6:6
+HE: וַיָּ֣עָף אֵלַ֗י אֶחָד֙ מִן־הַשְּׂרָפִ֔ים וּבְיָד֖וֹ רִצְפָּ֑ה בְּמֶ֨לְקַחַ֔יִם לָקַ֖ח מֵעַ֥ל הַמִּזְבֵּֽחַ׃
+TOK: 0:וַיָּ֣עָף 1:אֵלַ֗י 2:אֶחָד֙ 3:מִן־ 4:הַשְּׂרָפִ֔ים 5:וּבְיָד֖וֹ 6:רִצְפָּ֑ה 7:בְּמֶ֨לְקַחַ֔יִם 8:לָקַ֖ח 9:מֵעַ֥ל 10:הַמִּזְבֵּֽחַ׃
+EN: Then one of the#0 seraphim flew to me, and in his hand was a glowing coal that he had taken with tongs from the#1 altar.
+g 0 = Then + flew
+g 1 = to me
+g 2 = one
+g 3 = of
+g 4 = the#0 seraphim
+g 5 = and in his hand
+g 7 = with tongs
+g 9 = from
+g 10 = the#1 altar
+g 6 = a glowing coal
+g 8 = that he had taken
+t was = supplied copula
+
+@ 6:7
+HE: וַיַּגַּ֣ע עַל־פִּ֔י וַיֹּ֕אמֶר הִנֵּ֛ה נָגַ֥ע זֶ֖ה עַל־שְׂפָתֶ֑יךָ וְסָ֣ר עֲוֺנֶ֔ךָ וְחַטָּאתְךָ֖ תְּכֻפָּֽר׃
+TOK: 0:וַיַּגַּ֣ע 1:עַל־ 2:פִּ֔י 3:וַיֹּ֕אמֶר 4:הִנֵּ֛ה 5:נָגַ֥ע 6:זֶ֖ה 7:עַל־ 8:שְׂפָתֶ֑יךָ 9:וְסָ֣ר 10:עֲוֺנֶ֔ךָ 11:וְחַטָּאתְךָ֖ 12:תְּכֻפָּֽר׃
+EN: And with it he touched#0 my mouth and#0 said:  “Now that this has touched#1 your#0 lips, your#1 iniquity is#0 removed and#1 your#2 sin is#1 atoned for.”
+g 2 = my mouth
+g 3 = and#0 said
+g 4 = Now that
+g 6 = this
+g 8 = your#0 lips
+g 9 = is#0 removed
+g 10 = your#1 iniquity
+g 11 = and#1 your sin
+g 12 = is#1 atoned for
+g 0 1 = And + he touched
+g 5 7 = has touched
+t with it = explicit instrument carried over from the glowing coal of verse 6
+
+@ 6:8
+HE: וָאֶשְׁמַ֞ע אֶת־ק֤וֹל אֲדֹנָי֙ אֹמֵ֔ר אֶת־מִ֥י אֶשְׁלַ֖ח וּמִ֣י יֵֽלֶךְ־לָ֑נוּ וָאֹמַ֖ר הִנְנִ֥י שְׁלָחֵֽנִי׃
+TOK: 0:וָאֶשְׁמַ֞ע 1:אֶת־ 2:ק֤וֹל 3:אֲדֹנָי֙ 4:אֹמֵ֔ר 5:אֶת־ 6:מִ֥י 7:אֶשְׁלַ֖ח 8:וּמִ֣י 9:יֵֽלֶךְ־ 10:לָ֑נוּ 11:וָאֹמַ֖ר 12:הִנְנִ֥י 13:שְׁלָחֵֽנִי׃
+EN: Then I#0 heard the#0 voice of the#1 Lord saying:  “Whom shall I#1 send? Who will go for Us?”   And I#2 said:  “Here am I#3. Send me!”
+g 0 = Then I heard
+g 2 = the#0 voice
+g 3 = of the Lord
+g 4 = saying
+g 6 = Whom
+g 7 = shall I send
+g 8 = Who
+g 9 = will go
+g 10 = for Us
+g 11 = And I said
+g 13 = Send me
+g 12 = Here + I#3
+s 1 5 = unrendered object markers
+t am = supplied copula
+
+@ 6:9
+HE: וַיֹּ֕אמֶר לֵ֥ךְ וְאָמַרְתָּ֖ לָעָ֣ם הַזֶּ֑ה שִׁמְע֤וּ שָׁמ֙וֹעַ֙ וְאַל־תָּבִ֔ינוּ וּרְא֥וּ רָא֖וֹ וְאַל־תֵּדָֽעוּ׃
+TOK: 0:וַיֹּ֕אמֶר 1:לֵ֥ךְ 2:וְאָמַרְתָּ֖ 3:לָעָ֣ם 4:הַזֶּ֑ה 5:שִׁמְע֤וּ 6:שָׁמ֙וֹעַ֙ 7:וְאַל־ 8:תָּבִ֔ינוּ 9:וּרְא֥וּ 10:רָא֖וֹ 11:וְאַל־ 12:תֵּדָֽעוּ׃
+EN: And He replied:  “Go and tell this people, ‘Be ever#0 hearing, but#0 never#0 understanding; be ever#1 seeing, but#1 never#1 perceiving.’
+g 0 = And He replied
+g 1 = Go
+g 2 = and tell
+g 3 = people
+g 4 = this
+g 5 6 = Be ever hearing
+g 7 = but#0 never
+g 8 = understanding
+g 9 10 = be ever seeing
+g 11 = but#1 never
+g 12 = perceiving
+
+@ 6:10
+HE: הַשְׁמֵן֙ לֵב־הָעָ֣ם הַזֶּ֔ה וְאָזְנָ֥יו הַכְבֵּ֖ד וְעֵינָ֣יו הָשַׁ֑ע פֶּן־יִרְאֶ֨ה בְעֵינָ֜יו וּבְאָזְנָ֣יו יִשְׁמָ֗ע וּלְבָב֥וֹ יָבִ֛ין וָשָׁ֖ב וְרָ֥פָא לֽוֹ׃
+TOK: 0:הַשְׁמֵן֙ 1:לֵב־ 2:הָעָ֣ם 3:הַזֶּ֔ה 4:וְאָזְנָ֥יו 5:הַכְבֵּ֖ד 6:וְעֵינָ֣יו 7:הָשַׁ֑ע 8:פֶּן־ 9:יִרְאֶ֨ה 10:בְעֵינָ֜יו 11:וּבְאָזְנָ֣יו 12:יִשְׁמָ֗ע 13:וּלְבָב֥וֹ 14:יָבִ֛ין 15:וָשָׁ֖ב 16:וְרָ֥פָא 17:לֽוֹ׃
+EN: Make the hearts#0 of this people calloused; deafen their#0 ears#0 and#0 close their#1 eyes#0. Otherwise they might see with#0 their#2 eyes#1, hear with#1 their#3 ears#1, understand with#2 their#4 hearts#1, and#1 turn and#2 be healed.”
+g 4 = their#0 ears
+g 5 = deafen
+g 8 = Otherwise
+g 9 = they might see
+g 10 = with#0 their eyes
+g 11 = with#1 their ears
+g 12 = hear
+g 13 = with#2 their hearts
+g 14 = understand
+g 15 = and#1 turn
+g 16 = and#2 be healed
+g 0 = Make + calloused
+g 1 = the hearts
+g 2 = of + people
+g 3 = this
+g 6 = and#0 + their#1 eyes
+g 7 = close
+s 17 = recipient implicit in English passive be healed
+
+@ 6:11
+HE: וָאֹמַ֕ר עַד־מָתַ֖י אֲדֹנָ֑י וַיֹּ֡אמֶר עַ֣ד אֲשֶׁר֩ אִם־שָׁא֨וּ עָרִ֜ים מֵאֵ֣ין יוֹשֵׁ֗ב וּבָתִּים֙ מֵאֵ֣ין אָדָ֔ם וְהָאֲדָמָ֖ה תִּשָּׁאֶ֥ה שְׁמָמָֽה׃
+TOK: 0:וָאֹמַ֕ר 1:עַד־ 2:מָתַ֖י 3:אֲדֹנָ֑י 4:וַיֹּ֡אמֶר 5:עַ֣ד 6:אֲשֶׁר֩ 7:אִם־ 8:שָׁא֨וּ 9:עָרִ֜ים 10:מֵאֵ֣ין 11:יוֹשֵׁ֗ב 12:וּבָתִּים֙ 13:מֵאֵ֣ין 14:אָדָ֔ם 15:וְהָאֲדָמָ֖ה 16:תִּשָּׁאֶ֥ה 17:שְׁמָמָֽה׃
+EN: Then I asked:  “How long, O Lord?”   And He replied:  “Until the#0 cities lie ruined and#0 without inhabitant, until the#1 houses are left unoccupied and#1 the#2 land is desolate and#2 ravaged,
+g 0 = Then I asked
+g 4 = And He replied
+g 8 = lie ruined
+g 9 = the#0 cities
+g 11 = inhabitant
+g 15 = and#1 the land
+g 1 2 = How long
+g 3 = Lord
+g 5 6 7 = Until + until
+g 10 = without
+g 12 = the#1 houses
+g 13 14 = are left unoccupied
+g 16 = desolate
+g 17 = ravaged
+t O = English vocative marker
+t and#0 = English coordination of the two aspects of the ruined cities
+t is = supplied copula
+t and#2 = English coordinates the two words for desolation
+
+@ 6:12
+HE: וְרִחַ֥ק יְהוָ֖ה אֶת־הָאָדָ֑ם וְרַבָּ֥ה הָעֲזוּבָ֖ה בְּקֶ֥רֶב הָאָֽרֶץ׃
+TOK: 0:וְרִחַ֥ק 1:יְהוָ֖ה 2:אֶת־ 3:הָאָדָ֑ם 4:וְרַבָּ֥ה 5:הָעֲזוּבָ֖ה 6:בְּקֶ֥רֶב 7:הָאָֽרֶץ׃
+EN: until the#0 LORD has driven men far away and the#1 land is utterly forsaken.
+g 5 = forsaken
+g 0 = has driven + far away
+g 1 = the#0 LORD
+g 3 = men
+g 4 = and + utterly
+g 7 = the#1 land
+s 2 = unrendered direct-object marker
+s 6 = location in the land is recast as the English subject
+t until = repeats the preceding verse’s temporal relation
+t is = supplied copula
+
+@ 6:13
+HE: וְע֥וֹד בָּהּ֙ עֲשִׂ֣רִיָּ֔ה וְשָׁ֖בָה וְהָיְתָ֣ה לְבָעֵ֑ר כָּאֵלָ֣ה וְכָאַלּ֗וֹן אֲשֶׁ֤ר בְּשַׁלֶּ֙כֶת֙ מַצֶּ֣בֶת בָּ֔ם זֶ֥רַע קֹ֖דֶשׁ מַצַּבְתָּֽהּ׃
+TOK: 0:וְע֥וֹד 1:בָּהּ֙ 2:עֲשִׂ֣רִיָּ֔ה 3:וְשָׁ֖בָה 4:וְהָיְתָ֣ה 5:לְבָעֵ֑ר 6:כָּאֵלָ֣ה 7:וְכָאַלּ֗וֹן 8:אֲשֶׁ֤ר 9:בְּשַׁלֶּ֙כֶת֙ 10:מַצֶּ֣בֶת 11:בָּ֔ם 12:זֶ֥רַע 13:קֹ֖דֶשׁ 14:מַצַּבְתָּֽהּ׃
+EN: And though a#0 tenth remains in#0 the#0 land#0, it will#0 be#0 burned again. As the#1 terebinth and oak leave stumps when felled, so the#2 holy seed will#1 be#1 a#1 stump in#1 the#3 land#1.”
+g 1 = in#0 the land
+g 2 = a#0 tenth
+g 3 = again
+g 4 = it will be
+g 5 = burned
+g 6 = As the terebinth
+g 7 = and oak
+g 9 = when felled
+g 12 = seed
+g 0 = And though + remains
+g 10 11 = leave stumps
+g 13 = the#2 holy
+g 14 = a#1 stump in the land
+s 8 = relative clause is recast as a comparison with felled trees
+t so = English introduces the result of the comparison
+t will#1 be = supplied verbal predicate of the Hebrew nominal clause

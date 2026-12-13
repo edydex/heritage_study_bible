@@ -1,0 +1,705 @@
+# Old Testament BSB review: 1 Kings 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וּבִשְׁנַת֙ שְׁמֹנֶ֣ה עֶשְׂרֵ֔ה לַמֶּ֖לֶךְ יָרָבְעָ֣ם בֶּן־נְבָ֑ט מָלַ֥ךְ אֲבִיָּ֖ם עַל־יְהוּדָֽה׃
+TOK: 0:וּבִשְׁנַת֙ 1:שְׁמֹנֶ֣ה 2:עֶשְׂרֵ֔ה 3:לַמֶּ֖לֶךְ 4:יָרָבְעָ֣ם 5:בֶּן־ 6:נְבָ֑ט 7:מָלַ֥ךְ 8:אֲבִיָּ֖ם 9:עַל־ 10:יְהוּדָֽה׃
+EN: In the#0 eighteenth year of#0 the#1 reign of#1 Jeroboam son of#2 Nebat, Abijam became king of#3 Judah,
+g 0 = In + year
+g 1 2 = the#0 eighteenth
+g 3 = of#0 the reign
+g 4 = of#1 Jeroboam
+g 5 = son
+g 6 = of#2 Nebat
+g 7 = became king
+g 8 = Abijam
+g 9 = of#3
+g 10 = Judah
+
+@ 15:2
+HE: שָׁלֹ֣שׁ שָׁנִ֔ים מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ מַעֲכָ֖ה בַּת־אֲבִישָׁלֽוֹם׃
+TOK: 0:שָׁלֹ֣שׁ 1:שָׁנִ֔ים 2:מָלַ֖ךְ 3:בִּירוּשָׁלִָ֑ם 4:וְשֵׁ֣ם 5:אִמּ֔וֹ 6:מַעֲכָ֖ה 7:בַּת־ 8:אֲבִישָׁלֽוֹם׃
+EN: and he reigned in Jerusalem three years. His mother’s name was Maacah daughter of Abishalom.
+g 0 = three
+g 1 = years
+g 3 = in Jerusalem
+g 4 = name
+g 5 = His mother’s
+g 6 = Maacah
+g 7 = daughter
+g 8 = of Abishalom
+g 2 = he reigned
+t and = English supplies a connective to continue the previous verse's formula.
+t was = Supplied copula before the mother's name.
+
+@ 15:3
+HE: וַיֵּ֕לֶךְ בְּכָל־חַטֹּ֥אות אָבִ֖יו אֲשֶׁר־עָשָׂ֣ה לְפָנָ֑יו וְלֹא־הָיָ֨ה לְבָב֤וֹ שָׁלֵם֙ עִם־יְהוָ֣ה אֱלֹהָ֔יו כִּלְבַ֖ב דָּוִ֥ד אָבִֽיו׃
+TOK: 0:וַיֵּ֕לֶךְ 1:בְּכָל־ 2:חַטֹּ֥אות 3:אָבִ֖יו 4:אֲשֶׁר־ 5:עָשָׂ֣ה 6:לְפָנָ֑יו 7:וְלֹא־ 8:הָיָ֨ה 9:לְבָב֤וֹ 10:שָׁלֵם֙ 11:עִם־ 12:יְהוָ֣ה 13:אֱלֹהָ֔יו 14:כִּלְבַ֖ב 15:דָּוִ֥ד 16:אָבִֽיו׃
+EN: And Abijam walked in all the#0 sins that his#0 father before him had#0 committed, and his#1 heart#0 was not as#0 fully devoted to the#1 LORD his#2 God as#1 the#2 heart#1 of David his#3 forefather had#1 been.
+g 1 = in all
+g 2 = the#0 sins
+g 5 = had#0 committed
+g 6 = before him
+g 7 = and + not
+g 8 = was
+g 9 = his#1 heart
+g 10 = as#0 fully devoted
+g 11 = to
+g 12 = the#1 LORD
+g 13 = his#2 God
+g 14 = as#1 the heart
+g 15 = of David
+g 16 = his#3 forefather
+g 0 = And + walked
+g 3 = his#0 father
+g 4 = that
+t Abijam = BSB supplies the subject's proper name from the source context.
+t had#1 been = BSB supplies the predicate in the comparison to David's heart.
+
+@ 15:4
+HE: כִּ֚י לְמַ֣עַן דָּוִ֔ד נָתַן֩ יְהוָ֨ה אֱלֹהָ֥יו ל֛וֹ נִ֖יר בִּירוּשָׁלִָ֑ם לְהָקִ֤ים אֶת־בְּנוֹ֙ אַחֲרָ֔יו וּֽלְהַעֲמִ֖יד אֶת־יְרוּשָׁלִָֽם׃
+TOK: 0:כִּ֚י 1:לְמַ֣עַן 2:דָּוִ֔ד 3:נָתַן֩ 4:יְהוָ֨ה 5:אֱלֹהָ֥יו 6:ל֛וֹ 7:נִ֖יר 8:בִּירוּשָׁלִָ֑ם 9:לְהָקִ֤ים 10:אֶת־ 11:בְּנוֹ֙ 12:אַחֲרָ֔יו 13:וּֽלְהַעֲמִ֖יד 14:אֶת־ 15:יְרוּשָׁלִָֽם׃
+EN: Nevertheless, for the#0 sake of David, the#1 LORD his God gave him#0 a#0 lamp in Jerusalem#0 by raising up a#1 son to#0 succeed him#1 and to#1 make Jerusalem#1 strong.
+g 0 = Nevertheless
+g 1 = for the sake
+g 2 = of David
+g 3 = gave
+g 4 = the#1 LORD
+g 5 = his God
+g 6 = him#0
+g 7 = a#0 lamp
+g 8 = in Jerusalem
+g 9 = by raising up
+g 11 = a#1 son
+g 12 = to#0 succeed him
+g 13 = and to make + strong
+g 15 = Jerusalem#1
+s 10 14 = Direct-object markers without English words.
+
+@ 15:5
+HE: אֲשֶׁ֨ר עָשָׂ֥ה דָוִ֛ד אֶת־הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה וְלֹֽא־סָ֞ר מִכֹּ֣ל אֲשֶׁר־צִוָּ֗הוּ כֹּ֚ל יְמֵ֣י חַיָּ֔יו רַ֕ק בִּדְבַ֖ר אוּרִיָּ֥ה הַחִתִּֽי׃
+TOK: 0:אֲשֶׁ֨ר 1:עָשָׂ֥ה 2:דָוִ֛ד 3:אֶת־ 4:הַיָּשָׁ֖ר 5:בְּעֵינֵ֣י 6:יְהוָ֑ה 7:וְלֹֽא־ 8:סָ֞ר 9:מִכֹּ֣ל 10:אֲשֶׁר־ 11:צִוָּ֗הוּ 12:כֹּ֚ל 13:יְמֵ֣י 14:חַיָּ֔יו 15:רַ֕ק 16:בִּדְבַ֖ר 17:אוּרִיָּ֥ה 18:הַחִתִּֽי׃
+EN: For David had#0 done what was right in#0 the#0 eyes of#0 the#1 LORD#0 and had#1 not turned aside from anything the#2 LORD#1 commanded all the#3 days of#1 his life, except in#1 the#4 matter of#2 Uriah the#5 Hittite.
+g 0 = For
+g 1 = had#0 done
+g 2 = David
+g 4 = what + right
+g 5 = in#0 the eyes
+g 6 = of#0 the LORD
+g 9 = from anything
+g 11 = commanded
+g 12 = all
+g 13 = the#3 days
+g 14 = of#1 his life
+g 15 = except
+g 16 = in#1 the matter
+g 17 = of#2 Uriah
+g 18 = the#5 Hittite
+g 7 = and + not
+g 8 = had#1 + turned aside
+s 3 = Direct-object marker with no English word.
+s 10 = BSB uses a zero relative after "anything".
+t was = Supplied copula before "right".
+t the#2 LORD = BSB supplies the repeated name for the command verb's implicit subject.
+
+@ 15:6
+HE: וּמִלְחָמָ֨ה הָיְתָ֧ה בֵין־רְחַבְעָ֛ם וּבֵ֥ין יָרָבְעָ֖ם כָּל־יְמֵ֥י חַיָּֽיו׃
+TOK: 0:וּמִלְחָמָ֨ה 1:הָיְתָ֧ה 2:בֵין־ 3:רְחַבְעָ֛ם 4:וּבֵ֥ין 5:יָרָבְעָ֖ם 6:כָּל־ 7:יְמֵ֥י 8:חַיָּֽיו׃
+EN: And there was war between the#0 houses of#0 Rehoboam and Jeroboam all the#1 days of#1 Abijam’s life.
+g 2 = between
+g 3 = Rehoboam
+g 4 = and
+g 5 = Jeroboam
+g 6 = all
+g 7 = the#1 days
+g 0 = And + war // The opening conjunction is prefixed to the war noun.
+g 1 = there was
+g 8 = of#1 + life
+t the#0 houses of = BSB supplies a dynasty description before the name Rehoboam.
+t Abijam’s = The BSB names the bearer of the life noun's third-person suffix and makes the time reference explicit.
+
+@ 15:7
+HE: וְיֶ֨תֶר דִּבְרֵ֤י אֲבִיָּם֙ וְכָל־אֲשֶׁ֣ר עָשָׂ֔ה הֲלֽוֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֣י יְהוּדָ֑ה וּמִלְחָמָ֥ה הָיְתָ֛ה בֵּ֥ין אֲבִיָּ֖ם וּבֵ֥ין יָרָבְעָֽם׃
+TOK: 0:וְיֶ֨תֶר 1:דִּבְרֵ֤י 2:אֲבִיָּם֙ 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֔ה 6:הֲלֽוֹא־ 7:הֵ֣ם 8:כְּתוּבִ֗ים 9:עַל־ 10:סֵ֛פֶר 11:דִּבְרֵ֥י 12:הַיָּמִ֖ים 13:לְמַלְכֵ֣י 14:יְהוּדָ֑ה 15:וּמִלְחָמָ֥ה 16:הָיְתָ֛ה 17:בֵּ֥ין 18:אֲבִיָּ֖ם 19:וּבֵ֥ין 20:יָרָבְעָֽם׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Abijam#0, along with all his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Judah? And there was war between Abijam#1 and Jeroboam.
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Abijam
+g 3 = along with all
+g 6 = not
+g 7 = they
+g 9 = in
+g 10 = the#2 Book
+g 13 = of#3 the Kings
+g 14 = of#4 Judah
+g 17 = between
+g 18 = Abijam#1
+g 19 = and
+g 20 = Jeroboam
+g 4 5 = his accomplishments // The relative "what he did" becomes a noun phrase.
+g 8 = are + written
+g 11 12 = of#2 the Chronicles // "Words of the days" gives one title word.
+g 15 = And + war
+g 16 = there was
+
+@ 15:8
+HE: וַיִּשְׁכַּ֤ב אֲבִיָּם֙ עִם־אֲבֹתָ֔יו וַיִּקְבְּר֥וּ אֹת֖וֹ בְּעִ֣יר דָּוִ֑ד וַיִּמְלֹ֛ךְ אָסָ֥א בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:אֲבִיָּם֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּקְבְּר֥וּ 5:אֹת֖וֹ 6:בְּעִ֣יר 7:דָּוִ֑ד 8:וַיִּמְלֹ֛ךְ 9:אָסָ֥א 10:בְנ֖וֹ 11:תַּחְתָּֽיו׃
+EN: And Abijam rested with his#0 fathers and#0 was buried in#0 the City of David, and#1 his#1 son Asa reigned in#1 his#2 place.
+g 0 = And + rested
+g 1 = Abijam
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and#0 was buried
+g 6 = in#0 the City
+g 7 = of David
+g 8 = and#1 + reigned
+g 9 = Asa
+g 10 = his#1 son
+g 11 = in#1 his place
+s 5 = The suffixed object marker is implicit because BSB makes Abijam the passive subject rather than the burial object.
+
+@ 15:9
+HE: וּבִשְׁנַ֣ת עֶשְׂרִ֔ים לְיָרָבְעָ֖ם מֶ֣לֶךְ יִשְׂרָאֵ֑ל מָלַ֥ךְ אָסָ֖א מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:וּבִשְׁנַ֣ת 1:עֶשְׂרִ֔ים 2:לְיָרָבְעָ֖ם 3:מֶ֣לֶךְ 4:יִשְׂרָאֵ֑ל 5:מָלַ֥ךְ 6:אָסָ֖א 7:מֶ֥לֶךְ 8:יְהוּדָֽה׃
+EN: In the twentieth year of#0 Jeroboam’s reign over Israel, Asa became king of#1 Judah,
+g 0 = In + year
+g 1 = the twentieth
+g 2 = of#0 Jeroboam’s
+g 3 = reign
+g 4 = over Israel
+g 6 = Asa
+g 8 = of#1 Judah
+g 5 7 = became king // A single English expression combines the reign verb and the king title.
+
+@ 15:10
+HE: וְאַרְבָּעִ֤ים וְאַחַת֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ מַעֲכָ֖ה בַּת־אֲבִישָׁלֽוֹם׃
+TOK: 0:וְאַרְבָּעִ֤ים 1:וְאַחַת֙ 2:שָׁנָ֔ה 3:מָלַ֖ךְ 4:בִּירוּשָׁלִָ֑ם 5:וְשֵׁ֣ם 6:אִמּ֔וֹ 7:מַעֲכָ֖ה 8:בַּת־ 9:אֲבִישָׁלֽוֹם׃
+EN: and he reigned in Jerusalem forty-one years. His grandmother’s name was Maacah daughter of Abishalom.
+g 2 = years
+g 4 = in Jerusalem
+g 5 = name
+g 6 = His grandmother’s
+g 7 = Maacah
+g 8 = daughter
+g 9 = of Abishalom
+g 0 1 = and + forty-one // Both words supply the age count; the connective on the first links to "and".
+g 3 = he reigned
+t was = Supplied copula before the mother's name.
+
+@ 15:11
+HE: וַיַּ֧עַשׂ אָסָ֛א הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה כְּדָוִ֖ד אָבִֽיו׃
+TOK: 0:וַיַּ֧עַשׂ 1:אָסָ֛א 2:הַיָּשָׁ֖ר 3:בְּעֵינֵ֣י 4:יְהוָ֑ה 5:כְּדָוִ֖ד 6:אָבִֽיו׃
+EN: And Asa did what was right in the#0 eyes of the#1 LORD, as his father David had done.
+g 0 = And + did
+g 1 = Asa
+g 2 = what + right
+g 3 = in the eyes
+g 4 = of the LORD
+g 5 = as + David
+g 6 = his father
+t was = Supplied copula before the predicate adjective.
+t had done = Supplied predicate in the comparison with David.
+
+@ 15:12
+HE: וַיַּעֲבֵ֥ר הַקְּדֵשִׁ֖ים מִן־הָאָ֑רֶץ וַיָּ֙סַר֙ אֶת־כָּל־הַגִּלֻּלִ֔ים אֲשֶׁ֥ר עָשׂ֖וּ אֲבֹתָֽיו׃
+TOK: 0:וַיַּעֲבֵ֥ר 1:הַקְּדֵשִׁ֖ים 2:מִן־ 3:הָאָ֑רֶץ 4:וַיָּ֙סַר֙ 5:אֶת־ 6:כָּל־ 7:הַגִּלֻּלִ֔ים 8:אֲשֶׁ֥ר 9:עָשׂ֖וּ 10:אֲבֹתָֽיו׃
+EN: He banished the#0 male shrine prostitutes from the#1 land and removed all the#2 idols that his fathers had made.
+g 0 = He banished
+g 1 = the#0 male shrine prostitutes
+g 2 = from
+g 3 = the#1 land
+g 4 = and removed
+g 6 = all
+g 7 = the#2 idols
+g 8 = that
+g 9 = had made
+g 10 = his fathers
+s 5 = Direct-object marker with no English word.
+
+@ 15:13
+HE: וְגַ֣ם׀ אֶת־מַעֲכָ֣ה אִמּ֗וֹ וַיְסִרֶ֙הָ֙ מִגְּבִירָ֔ה אֲשֶׁר־עָשְׂתָ֥ה מִפְלֶ֖צֶת לָאֲשֵׁרָ֑ה וַיִּכְרֹ֤ת אָסָא֙ אֶת־מִפְלַצְתָּ֔הּ וַיִּשְׂרֹ֖ף בְּנַ֥חַל קִדְרֽוֹן׃
+TOK: 0:וְגַ֣ם׀ 1:אֶת־ 2:מַעֲכָ֣ה 3:אִמּ֗וֹ 4:וַיְסִרֶ֙הָ֙ 5:מִגְּבִירָ֔ה 6:אֲשֶׁר־ 7:עָשְׂתָ֥ה 8:מִפְלֶ֖צֶת 9:לָאֲשֵׁרָ֑ה 10:וַיִּכְרֹ֤ת 11:אָסָא֙ 12:אֶת־ 13:מִפְלַצְתָּ֔הּ 14:וַיִּשְׂרֹ֖ף 15:בְּנַ֥חַל 16:קִדְרֽוֹן׃
+EN: He also removed his grandmother Maacah from her position as queen mother because she had made a detestable Asherah pole#0. Asa chopped down the#0 pole#1 and burned it in the#1 Kidron Valley.
+g 2 = Maacah
+g 3 = his grandmother
+g 5 = from + queen mother
+g 6 = because
+g 7 = she had made
+g 10 = chopped down
+g 11 = Asa
+g 13 = the#0 pole
+g 0 = also
+g 4 = He + removed
+g 8 = a detestable + pole#0 // The source denotes an abhorrent object; the BSB identifies the artifact as a pole.
+g 9 = Asherah // Hebrew "for Asherah" becomes the English description of the pole.
+g 14 = and burned
+g 15 = in the + Valley
+g 16 = Kidron
+s 1 12 = Direct-object markers without English words.
+t her position as = BSB supplies the words of office before the title "queen mother".
+t it = BSB supplies the pole as the object of burning. The verb has no object suffix.
+
+@ 15:14
+HE: וְהַבָּמ֖וֹת לֹא־סָ֑רוּ רַ֣ק לְבַב־אָסָ֗א הָיָ֥ה שָׁלֵ֛ם עִם־יְהוָ֖ה כָּל־יָמָֽיו׃
+TOK: 0:וְהַבָּמ֖וֹת 1:לֹא־ 2:סָ֑רוּ 3:רַ֣ק 4:לְבַב־ 5:אָסָ֗א 6:הָיָ֥ה 7:שָׁלֵ֛ם 8:עִם־ 9:יְהוָ֖ה 10:כָּל־ 11:יָמָֽיו׃
+EN: The high places were not removed, but Asa’s heart was fully devoted to the LORD all his days.
+g 0 = The high places
+g 3 = but
+g 4 = heart
+g 5 = Asa’s
+g 6 = was
+g 7 = fully devoted
+g 8 = to
+g 9 = the LORD
+g 10 = all
+g 11 = his days
+g 1 = not
+g 2 = were + removed // BSB uses the passive auxiliary with the removal predicate.
+
+@ 15:15
+HE: וַיָּבֵא֙ אֶת־קָדְשֵׁ֣י אָבִ֔יו וקדשו בֵּ֣ית יְהוָ֑ה כֶּ֥סֶף וְזָהָ֖ב וְכֵלִֽים׃
+TOK: 0:וַיָּבֵא֙ 1:אֶת־ 2:קָדְשֵׁ֣י 3:אָבִ֔יו 4:וקדשו 5:בֵּ֣ית 6:יְהוָ֑ה 7:כֶּ֥סֶף 8:וְזָהָ֖ב 9:וְכֵלִֽים׃
+EN: And he#0 brought into the#0 house of the#1 LORD the#2 silver and#0 gold and#1 other articles that he#1 and#2 his father had dedicated.
+g 6 = of the LORD
+g 7 = the#2 silver
+g 8 = and#0 gold
+g 0 = And he brought into // The motion verb takes the unmarked destination.
+g 2 = that + had dedicated // The dedicated-object noun becomes an English relative clause.
+g 3 = his father
+g 4 = he#1 + and#2 // BSB includes Asa in the dedicating subject. The written וקדשו makes explicit "his dedicated thing"; qere וְקָדְשֵׁי marks the dedication noun plural.
+g 5 = the#0 house
+g 9 = and#1 + articles
+s 1 = Direct-object marker with no English word.
+t other = A supplied modifier on the last item in the list.
+
+@ 15:16
+HE: וּמִלְחָמָ֨ה הָיְתָ֜ה בֵּ֣ין אָסָ֗א וּבֵ֛ין בַּעְשָׁ֥א מֶֽלֶךְ־יִשְׂרָאֵ֖ל כָּל־יְמֵיהֶֽם׃
+TOK: 0:וּמִלְחָמָ֨ה 1:הָיְתָ֜ה 2:בֵּ֣ין 3:אָסָ֗א 4:וּבֵ֛ין 5:בַּעְשָׁ֥א 6:מֶֽלֶךְ־ 7:יִשְׂרָאֵ֖ל 8:כָּל־ 9:יְמֵיהֶֽם׃
+EN: Now there was war between Asa and Baasha king of Israel throughout their days.
+g 2 = between
+g 3 = Asa
+g 4 = and
+g 5 = Baasha
+g 6 = king
+g 7 = of Israel
+g 8 = throughout
+g 9 = their days
+g 0 = Now + war
+g 1 = there was
+
+@ 15:17
+HE: וַיַּ֨עַל בַּעְשָׁ֤א מֶֽלֶךְ־יִשְׂרָאֵל֙ עַל־יְהוּדָ֔ה וַיִּ֖בֶן אֶת־הָרָמָ֑ה לְבִלְתִּ֗י תֵּ֚ת יֹצֵ֣א וָבָ֔א לְאָסָ֖א מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:וַיַּ֨עַל 1:בַּעְשָׁ֤א 2:מֶֽלֶךְ־ 3:יִשְׂרָאֵל֙ 4:עַל־ 5:יְהוּדָ֔ה 6:וַיִּ֖בֶן 7:אֶת־ 8:הָרָמָ֑ה 9:לְבִלְתִּ֗י 10:תֵּ֚ת 11:יֹצֵ֣א 12:וָבָ֔א 13:לְאָסָ֖א 14:מֶ֥לֶךְ 15:יְהוּדָֽה׃
+EN: Baasha king#0 of#0 Israel went to#0 war against Judah#0 and fortified Ramah to#1 prevent anyone from leaving or entering the territory of#1 Asa king#1 of#2 Judah#1.
+g 0 = went to war
+g 1 = Baasha
+g 2 = king#0
+g 3 = of#0 Israel
+g 4 = against
+g 5 = Judah#0
+g 6 = and fortified
+g 8 = Ramah
+g 9 10 = to#1 prevent
+g 14 = king#1
+g 15 = of#2 Judah
+g 11 = anyone from leaving // The noun-like participle "one leaving" supplies the indefinite person.
+g 12 = or entering // The second participle shares the first's person reference.
+g 13 = of#1 Asa // The source preposition identifies whose realm is in view.
+s 7 = Direct-object marker with no English word.
+t the territory = BSB supplies a political noun for the relation denoted by "to Asa".
+
+@ 15:18
+HE: וַיִּקַּ֣ח אָ֠סָא אֶת־כָּל־הַכֶּ֨סֶף וְהַזָּהָ֜ב הַֽנּוֹתָרִ֣ים׀ בְּאוֹצְר֣וֹת בֵּית־יְהוָ֗ה וְאֶת־אֽוֹצְרוֹת֙ בֵּ֣ית מלך וַֽיִּתְּנֵ֖ם בְּיַד־עֲבָדָ֑יו וַיִּשְׁלָחֵ֞ם הַמֶּ֣לֶךְ אָסָ֗א אֶל־בֶּן־הֲ֠דַד בֶּן־טַבְרִמֹּ֤ן בֶּן־חֶזְיוֹן֙ מֶ֣לֶךְ אֲרָ֔ם הַיֹּשֵׁ֥ב בְּדַמֶּ֖שֶׂק לֵאמֹֽר׃
+TOK: 0:וַיִּקַּ֣ח 1:אָ֠סָא 2:אֶת־ 3:כָּל־ 4:הַכֶּ֨סֶף 5:וְהַזָּהָ֜ב 6:הַֽנּוֹתָרִ֣ים׀ 7:בְּאוֹצְר֣וֹת 8:בֵּית־ 9:יְהוָ֗ה 10:וְאֶת־ 11:אֽוֹצְרוֹת֙ 12:בֵּ֣ית 13:מלך 14:וַֽיִּתְּנֵ֖ם 15:בְּיַד־ 16:עֲבָדָ֑יו 17:וַיִּשְׁלָחֵ֞ם 18:הַמֶּ֣לֶךְ 19:אָסָ֗א 20:אֶל־ 21:בֶּן־ 22:הֲ֠דַד 23:בֶּן־ 24:טַבְרִמֹּ֤ן 25:בֶּן־ 26:חֶזְיוֹן֙ 27:מֶ֣לֶךְ 28:אֲרָ֔ם 29:הַיֹּשֵׁ֥ב 30:בְּדַמֶּ֖שֶׂק 31:לֵאמֹֽר׃
+EN: So Asa withdrew all the#0 silver and#0 gold that remained in#0 the#1 treasuries of#0 the#2 house of#1 the#3 LORD and#1 the#4 royal palace. He entrusted it to#0 his servants and#2 sent them with this message to#1 Ben-hadad son#0 of#2 Tabrimmon, the#5 son#1 of#3 Hezion king of#4 Aram, who was ruling in#1 Damascus:
+g 0 = So + withdrew
+g 1 = Asa
+g 3 = all
+g 4 = the#0 silver
+g 5 = and#0 gold
+g 6 = that remained
+g 7 = in#0 the treasuries
+g 8 = of#0 the house
+g 9 = of#1 the LORD
+g 10 = and#1
+g 12 = palace
+g 14 = He entrusted it
+g 17 = and#2 sent them
+g 20 = to#1
+g 21 22 = Ben-hadad
+g 23 = son#0
+g 24 = of#2 Tabrimmon
+g 25 = the#5 son
+g 26 = of#3 Hezion
+g 28 = of#4 Aram
+g 29 = who was ruling
+g 30 = in#1 Damascus
+g 31 = with this message
+g 13 = the#4 royal // The article agrees with qere הַמֶּלֶךְ against the written מלך.
+g 15 = to#0 // "In the hand of" becomes the recipient expression under "entrusted".
+g 16 = his servants
+g 27 = king
+s 2 = Direct-object marker with no English word.
+s 11 = The repetition of "treasuries" is covered by the first one in BSB.
+s 18 19 = The BSB does not repeat the printed title and Asa's name in the sending clause.
+
+@ 15:19
+HE: בְּרִית֙ בֵּינִ֣י וּבֵינֶ֔ךָ בֵּ֥ין אָבִ֖י וּבֵ֣ין אָבִ֑יךָ הִנֵּה֩ שָׁלַ֨חְתִּֽי לְךָ֥ שֹׁ֙חַד֙ כֶּ֣סֶף וְזָהָ֔ב לֵ֣ךְ הָפֵ֗רָה אֶת־בְּרִֽיתְךָ֙ אֶת־בַּעְשָׁ֣א מֶֽלֶךְ־יִשְׂרָאֵ֔ל וְיַעֲלֶ֖ה מֵעָלָֽי׃
+TOK: 0:בְּרִית֙ 1:בֵּינִ֣י 2:וּבֵינֶ֔ךָ 3:בֵּ֥ין 4:אָבִ֖י 5:וּבֵ֣ין 6:אָבִ֑יךָ 7:הִנֵּה֩ 8:שָׁלַ֨חְתִּֽי 9:לְךָ֥ 10:שֹׁ֙חַד֙ 11:כֶּ֣סֶף 12:וְזָהָ֔ב 13:לֵ֣ךְ 14:הָפֵ֗רָה 15:אֶת־ 16:בְּרִֽיתְךָ֙ 17:אֶת־ 18:בַּעְשָׁ֣א 19:מֶֽלֶךְ־ 20:יִשְׂרָאֵ֔ל 21:וְיַעֲלֶ֖ה 22:מֵעָלָֽי׃
+EN: “Let there be a#0 treaty#0 between#0 me#0 and#0 you#0, between#1 my father#0 and#1 your#0 father#1. See, I have sent you#1 a#1 gift of#0 silver and#2 gold. Now go and#3 break your#1 treaty#1 with Baasha king of#1 Israel, so that he will withdraw from me#1.”
+g 0 = a#0 treaty
+g 4 = my father
+g 5 = and#1
+g 6 = your#0 father
+g 7 = See
+g 8 = I have sent
+g 9 = you#1
+g 10 = a#1 gift
+g 11 = of#0 silver
+g 12 = and#2 gold
+g 16 = your#1 treaty
+g 17 = with
+g 18 = Baasha
+g 19 = king
+g 20 = of#1 Israel
+g 21 = so that he will withdraw
+g 22 = from me
+g 1 = between#0 me
+g 2 = and#0 you // The conjunction and suffixed second "between" express the second party.
+g 3 = between#1
+g 13 = go
+g 14 = break
+s 15 = Direct-object marker with no English word.
+t Let there be = The BSB makes the verbless treaty proposal explicit with a wish.
+t Now = Supplied discourse marker before the imperative "go".
+t and#3 = BSB supplies coordination between two asyndetic imperatives.
+
+@ 15:20
+HE: וַיִּשְׁמַ֨ע בֶּן־הֲדַ֜ד אֶל־הַמֶּ֣לֶךְ אָסָ֗א וַ֠יִּשְׁלַח אֶת־שָׂרֵ֨י הַחֲיָלִ֤ים אֲשֶׁר־לוֹ֙ עַל־עָרֵ֣י יִשְׂרָאֵ֔ל וַיַּךְ֙ אֶת־עִיּ֣וֹן וְאֶת־דָּ֔ן וְאֵ֖ת אָבֵ֣ל בֵּֽית־מַעֲכָ֑ה וְאֵת֙ כָּל־כִּנְר֔וֹת עַ֖ל כָּל־אֶ֥רֶץ נַפְתָּלִֽי׃
+TOK: 0:וַיִּשְׁמַ֨ע 1:בֶּן־ 2:הֲדַ֜ד 3:אֶל־ 4:הַמֶּ֣לֶךְ 5:אָסָ֗א 6:וַ֠יִּשְׁלַח 7:אֶת־ 8:שָׂרֵ֨י 9:הַחֲיָלִ֤ים 10:אֲשֶׁר־ 11:לוֹ֙ 12:עַל־ 13:עָרֵ֣י 14:יִשְׂרָאֵ֔ל 15:וַיַּךְ֙ 16:אֶת־ 17:עִיּ֣וֹן 18:וְאֶת־ 19:דָּ֔ן 20:וְאֵ֖ת 21:אָבֵ֣ל 22:בֵּֽית־ 23:מַעֲכָ֑ה 24:וְאֵת֙ 25:כָּל־ 26:כִּנְר֔וֹת 27:עַ֖ל 28:כָּל־ 29:אֶ֥רֶץ 30:נַפְתָּלִֽי׃
+EN: And Ben-hadad listened to King Asa and#0 sent the#0 commanders of#0 his armies against the#1 cities of#1 Israel, conquering Ijon, Dan, Abel-beth-maacah, and#1 the#2 whole land of#2 Naphtali, including the#3 region of#3 Chinnereth.
+g 0 = And + listened
+g 1 2 = Ben-hadad
+g 3 = to
+g 4 = King
+g 5 = Asa
+g 6 = and#0 sent
+g 8 = the#0 commanders
+g 12 = against
+g 13 = the#1 cities
+g 14 = of#1 Israel
+g 15 = conquering
+g 17 = Ijon
+g 19 = Dan
+g 24 = including
+g 25 = the#3 region
+g 26 = of#3 Chinnereth
+g 27 = and#1
+g 28 = the#2 whole
+g 29 = land
+g 30 = of#2 Naphtali
+g 9 = of#0 + armies
+g 11 = his // The dative possession construction supplies "his".
+g 21 22 23 = Abel-beth-maacah // All three Hebrew name components form one English name.
+s 7 16 18 20 = Object markers without separate English wording in this list.
+s 10 = BSB contracts the relative possession phrase to the possessive "his".
+
+@ 15:21
+HE: וַֽיְהִי֙ כִּשְׁמֹ֣עַ בַּעְשָׁ֔א וַיֶּחְדַּ֕ל מִבְּנ֖וֹת אֶת־הָֽרָמָ֑ה וַיֵּ֖שֶׁב בְּתִרְצָֽה׃
+TOK: 0:וַֽיְהִי֙ 1:כִּשְׁמֹ֣עַ 2:בַּעְשָׁ֔א 3:וַיֶּחְדַּ֕ל 4:מִבְּנ֖וֹת 5:אֶת־ 6:הָֽרָמָ֑ה 7:וַיֵּ֖שֶׁב 8:בְּתִרְצָֽה׃
+EN: When Baasha learned of this, he stopped fortifying Ramah and withdrew to Tirzah.
+g 2 = Baasha
+g 3 = he stopped
+g 4 = fortifying
+g 6 = Ramah
+g 8 = to Tirzah
+g 1 = When + learned // The prefixed כ introduces the temporal clause.
+g 7 = and withdrew // BSB describes moving away from the Ramah project into residence at Tirzah; installed וַיֵּשֶׁב is the dwelling verb.
+s 0 = The introductory narrative verb is implicit in the temporal setup.
+s 5 = Direct-object marker with no English word.
+t of this = The BSB supplies the content of the hearing from the preceding event.
+
+@ 15:22
+HE: וְהַמֶּ֨לֶךְ אָסָ֜א הִשְׁמִ֤יעַ אֶת־כָּל־יְהוּדָה֙ אֵ֣ין נָקִ֔י וַיִּשְׂא֞וּ אֶת־אַבְנֵ֤י הָֽרָמָה֙ וְאֶת־עֵצֶ֔יהָ אֲשֶׁ֥ר בָּנָ֖ה בַּעְשָׁ֑א וַיִּ֤בֶן בָּם֙ הַמֶּ֣לֶךְ אָסָ֔א אֶת־גֶּ֥בַע בִּנְיָמִ֖ן וְאֶת־הַמִּצְפָּֽה׃
+TOK: 0:וְהַמֶּ֨לֶךְ 1:אָסָ֜א 2:הִשְׁמִ֤יעַ 3:אֶת־ 4:כָּל־ 5:יְהוּדָה֙ 6:אֵ֣ין 7:נָקִ֔י 8:וַיִּשְׂא֞וּ 9:אֶת־ 10:אַבְנֵ֤י 11:הָֽרָמָה֙ 12:וְאֶת־ 13:עֵצֶ֔יהָ 14:אֲשֶׁ֥ר 15:בָּנָ֖ה 16:בַּעְשָׁ֑א 17:וַיִּ֤בֶן 18:בָּם֙ 19:הַמֶּ֣לֶךְ 20:אָסָ֔א 21:אֶת־ 22:גֶּ֥בַע 23:בִּנְיָמִ֖ן 24:וְאֶת־ 25:הַמִּצְפָּֽה׃
+EN: Then King#0 Asa#0 summoned all the#0 men of#0 Judah, with#0 no exceptions, and#0 they carried away the#1 stones of#1 Ramah and#1 the#2 timbers Baasha had used for building. And with#1 these materials King#1 Asa#1 built up Geba of#2 Benjamin, as#0 well as#1 Mizpah.
+g 0 = Then King
+g 1 = Asa#0
+g 2 = summoned
+g 4 = all
+g 5 = of#0 Judah
+g 6 = with#0 no
+g 7 = exceptions
+g 8 = and#0 they carried away
+g 10 = the#1 stones
+g 11 = of#1 Ramah
+g 12 = and#1
+g 13 = the#2 timbers
+g 15 = had used for building
+g 16 = Baasha
+g 19 = King#1
+g 20 = Asa#1
+g 22 = Geba
+g 23 = of#2 Benjamin
+g 24 = as#0 well as
+g 25 = Mizpah
+g 17 = And + built up
+g 18 = with#1 these materials // The object suffix names the carried materials as an instrument.
+s 3 9 21 = Direct-object markers without English words.
+s 14 = English uses a zero relative after "timbers".
+t the#0 men = The BSB makes the inhabitants explicit where Hebrew says "all Judah".
+
+@ 15:23
+HE: וְיֶ֣תֶר כָּל־דִּבְרֵֽי־אָ֠סָא וְכָל־גְּב֨וּרָת֜וֹ וְכָל־אֲשֶׁ֣ר עָשָׂ֗ה וְהֶֽעָרִים֙ אֲשֶׁ֣ר בָּנָ֔ה הֲלֹֽא־הֵ֣מָּה כְתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֣י יְהוּדָ֑ה רַ֚ק לְעֵ֣ת זִקְנָת֔וֹ חָלָ֖ה אֶת־רַגְלָֽיו׃
+TOK: 0:וְיֶ֣תֶר 1:כָּל־ 2:דִּבְרֵֽי־ 3:אָ֠סָא 4:וְכָל־ 5:גְּב֨וּרָת֜וֹ 6:וְכָל־ 7:אֲשֶׁ֣ר 8:עָשָׂ֗ה 9:וְהֶֽעָרִים֙ 10:אֲשֶׁ֣ר 11:בָּנָ֔ה 12:הֲלֹֽא־ 13:הֵ֣מָּה 14:כְתוּבִ֗ים 15:עַל־ 16:סֵ֛פֶר 17:דִּבְרֵ֥י 18:הַיָּמִ֖ים 19:לְמַלְכֵ֣י 20:יְהוּדָ֑ה 21:רַ֚ק 22:לְעֵ֣ת 23:זִקְנָת֔וֹ 24:חָלָ֖ה 25:אֶת־ 26:רַגְלָֽיו׃
+EN: Now the#0 rest of#0 the#1 acts of#1 Asa, along with all#0 his#0 might, all#1 his#1 accomplishments, and the#2 cities he#0 built, are they not written in#0 the#3 Book of#2 the#4 Chronicles of#3 the#5 Kings of#4 Judah? In his#2 old age, however, he#1 became diseased in#1 his#3 feet.
+g 0 = Now the rest
+g 2 = of#0 the acts
+g 3 = of#1 Asa
+g 5 = his#0 might
+g 9 = and the cities
+g 11 = he#0 built
+g 12 = not
+g 13 = they
+g 15 = in#0
+g 16 = the#3 Book
+g 19 = of#3 the Kings
+g 20 = of#4 Judah
+g 21 = however
+g 22 23 = In his old age
+g 24 = he#1 became diseased
+g 4 = along with all
+g 6 = all#1
+g 7 8 = his#1 accomplishments // "What he did" is nominalized.
+g 14 = are + written
+g 17 18 = of#2 the Chronicles // "Words of the days" is a single title unit.
+g 25 = in#1 // H854 is rendered with a locative rather than "with" in the disease clause.
+g 26 = his#3 feet
+s 1 = "All" qualifies the acts in Hebrew. The BSB expresses the remainder without a separate quantifier.
+s 10 = BSB uses a zero relative in "cities he built".
+
+@ 15:24
+HE: וַיִּשְׁכַּ֤ב אָסָא֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵר֙ עִם־אֲבֹתָ֔יו בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ יְהוֹשָׁפָ֥ט בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:אָסָא֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּקָּבֵר֙ 5:עִם־ 6:אֲבֹתָ֔יו 7:בְּעִ֖יר 8:דָּוִ֣ד 9:אָבִ֑יו 10:וַיִּמְלֹ֛ךְ 11:יְהוֹשָׁפָ֥ט 12:בְּנ֖וֹ 13:תַּחְתָּֽיו׃
+EN: And Asa rested with#0 his#0 fathers and#0 was buried with#1 them in#0 the city of his#1 father David, and#1 his#2 son Jehoshaphat reigned in#1 his#3 place.
+g 0 = And + rested
+g 1 = Asa
+g 2 = with#0
+g 3 = his#0 fathers
+g 4 = and#0 was buried
+g 5 = with#1
+g 6 = them
+g 7 = in#0 the city
+g 8 = David
+g 9 = of his father
+g 10 = and#1 + reigned
+g 11 = Jehoshaphat
+g 12 = his#2 son
+g 13 = in#1 his place
+
+@ 15:25
+HE: וְנָדָ֣ב בֶּן־יָרָבְעָ֗ם מָלַךְ֙ עַל־יִשְׂרָאֵ֔ל בִּשְׁנַ֣ת שְׁתַּ֔יִם לְאָסָ֖א מֶ֣לֶךְ יְהוּדָ֑ה וַיִּמְלֹ֥ךְ עַל־יִשְׂרָאֵ֖ל שְׁנָתָֽיִם׃
+TOK: 0:וְנָדָ֣ב 1:בֶּן־ 2:יָרָבְעָ֗ם 3:מָלַךְ֙ 4:עַל־ 5:יִשְׂרָאֵ֔ל 6:בִּשְׁנַ֣ת 7:שְׁתַּ֔יִם 8:לְאָסָ֖א 9:מֶ֣לֶךְ 10:יְהוּדָ֑ה 11:וַיִּמְלֹ֥ךְ 12:עַל־ 13:יִשְׂרָאֵ֖ל 14:שְׁנָתָֽיִם׃
+EN: In the second year of#0 Asa’s reign over Judah, Nadab son of#1 Jeroboam became king of#2 Israel, and he reigned two years.
+g 0 = Nadab
+g 1 = son
+g 2 = of#1 Jeroboam
+g 3 = became king
+g 4 = of#2
+g 5 = Israel
+g 6 = In + year
+g 7 = the second
+g 8 = of#0 Asa’s
+g 9 = reign
+g 10 = over Judah
+g 11 = and he reigned
+g 14 = two years
+s 12 13 = The reign's domain is repeated in Hebrew, implicit in the second clause of the BSB.
+
+@ 15:26
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה וַיֵּ֙לֶךְ֙ בְּדֶ֣רֶךְ אָבִ֔יו וּבְ֨חַטָּאת֔וֹ אֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:וַיֵּ֙לֶךְ֙ 5:בְּדֶ֣רֶךְ 6:אָבִ֔יו 7:וּבְ֨חַטָּאת֔וֹ 8:אֲשֶׁ֥ר 9:הֶחֱטִ֖יא 10:אֶת־ 11:יִשְׂרָאֵֽל׃
+EN: And he#0 did evil in#0 the#0 sight of#0 the#1 LORD and#0 walked in#1 the#2 way of#1 his#0 father and#1 in#2 his#1 sin, which he#1 had caused Israel to commit.
+g 0 = And he did
+g 1 = evil
+g 2 = in#0 the sight
+g 3 = of#0 the LORD
+g 4 = and#0 walked
+g 5 = in#1 the way
+g 6 = of#1 his father
+g 7 = and#1 in his sin
+g 8 = which
+g 9 = he#1 had caused + to commit
+g 11 = Israel
+s 10 = Direct-object marker with no English word.
+
+@ 15:27
+HE: וַיִּקשֹׁ֨ר עָלָ֜יו בַּעְשָׁ֤א בֶן־אֲחִיָּה֙ לְבֵ֣ית יִשָּׂשכָ֔ר וַיַּכֵּ֣הוּ בַעְשָׁ֔א בְּגִבְּת֖וֹן אֲשֶׁ֣ר לַפְּלִשְׁתִּ֑ים וְנָדָב֙ וְכָל־יִשְׂרָאֵ֔ל צָרִ֖ים עַֽל־גִּבְּתֽוֹן׃
+TOK: 0:וַיִּקשֹׁ֨ר 1:עָלָ֜יו 2:בַּעְשָׁ֤א 3:בֶן־ 4:אֲחִיָּה֙ 5:לְבֵ֣ית 6:יִשָּׂשכָ֔ר 7:וַיַּכֵּ֣הוּ 8:בַעְשָׁ֔א 9:בְּגִבְּת֖וֹן 10:אֲשֶׁ֣ר 11:לַפְּלִשְׁתִּ֑ים 12:וְנָדָב֙ 13:וְכָל־ 14:יִשְׂרָאֵ֔ל 15:צָרִ֖ים 16:עַֽל־ 17:גִּבְּתֽוֹן׃
+EN: Then Baasha#0 son of#0 Ahijah of#1 the#0 house of#2 Issachar conspired against Nadab#0, and#0 Baasha#1 struck him down at Gibbethon of#3 the#1 Philistines while Nadab#1 and#1 all Israel were besieging the#2 city.
+g 0 = Then + conspired
+g 2 = Baasha#0
+g 3 = son
+g 4 = of#0 Ahijah
+g 5 = of#1 the house
+g 6 = of#2 Issachar
+g 7 = and#0 + struck him down
+g 8 = Baasha#1
+g 9 = at Gibbethon
+g 11 = of#3 the Philistines
+g 12 = while Nadab
+g 13 = and#1 all
+g 14 = Israel
+g 15 = were besieging
+g 17 = the#2 city
+g 1 = against
+s 10 = The relative "which belonged" is compressed to the genitive "of the Philistines".
+s 16 = The preposition is implicit with the transitive verb "besieging".
+t Nadab#0 = The BSB names the referent of the preposition's suffix.
+
+@ 15:28
+HE: וַיְּמִתֵ֣הוּ בַעְשָׁ֔א בִּשְׁנַ֣ת שָׁלֹ֔שׁ לְאָסָ֖א מֶ֣לֶךְ יְהוּדָ֑ה וַיִּמְלֹ֖ךְ תַּחְתָּֽיו׃
+TOK: 0:וַיְּמִתֵ֣הוּ 1:בַעְשָׁ֔א 2:בִּשְׁנַ֣ת 3:שָׁלֹ֔שׁ 4:לְאָסָ֖א 5:מֶ֣לֶךְ 6:יְהוּדָ֑ה 7:וַיִּמְלֹ֖ךְ 8:תַּחְתָּֽיו׃
+EN: In the third year of Asa’s reign over Judah, Baasha killed Nadab and reigned in his place.
+g 1 = Baasha
+g 2 = In + year
+g 3 = the third
+g 4 = of Asa’s
+g 5 = reign
+g 6 = over Judah
+g 7 = and reigned
+g 8 = in his place
+g 0 = killed
+t Nadab = BSB supplies a proper name for the killing verb's object suffix.
+
+@ 15:29
+HE: וַיְהִ֣י כְמָלְכ֗וֹ הִכָּה֙ אֶת־כָּל־בֵּ֣ית יָרָבְעָ֔ם לֹֽא־הִשְׁאִ֧יר כָּל־נְשָׁמָ֛ה לְיָרָבְעָ֖ם עַד־הִשְׁמִד֑וֹ כִּדְבַ֣ר יְהוָ֔ה אֲשֶׁ֣ר דִּבֶּ֔ר בְּיַד־עַבְדּ֖וֹ אֲחִיָּ֥ה הַשִּׁילֹנִֽי׃
+TOK: 0:וַיְהִ֣י 1:כְמָלְכ֗וֹ 2:הִכָּה֙ 3:אֶת־ 4:כָּל־ 5:בֵּ֣ית 6:יָרָבְעָ֔ם 7:לֹֽא־ 8:הִשְׁאִ֧יר 9:כָּל־ 10:נְשָׁמָ֛ה 11:לְיָרָבְעָ֖ם 12:עַד־ 13:הִשְׁמִד֑וֹ 14:כִּדְבַ֣ר 15:יְהוָ֔ה 16:אֲשֶׁ֣ר 17:דִּבֶּ֔ר 18:בְּיַד־ 19:עַבְדּ֖וֹ 20:אֲחִיָּ֥ה 21:הַשִּׁילֹנִֽי׃
+EN: As soon as Baasha became king, he struck down the#0 entire household of Jeroboam#0. He did not leave to#0 Jeroboam#1 anyone that#0 breathed, but destroyed them all according to#1 the#1 word that#1 the#2 LORD had spoken through His servant Ahijah the#3 Shilonite,
+g 2 = he struck down
+g 4 = the#0 entire
+g 5 = household
+g 6 = of Jeroboam
+g 11 = to#0 Jeroboam
+g 13 = but destroyed them all
+g 14 = according to the word
+g 15 = the#2 LORD
+g 16 = that#1
+g 17 = had spoken
+g 18 = through
+g 19 = His servant
+g 20 = Ahijah
+g 21 = the#3 Shilonite
+g 1 = As soon as + became king
+g 7 = not
+g 8 = He did + leave
+g 9 10 = anyone that breathed // Hebrew "any breath" is rendered as a person with a defining relative.
+s 0 = The introductory verb is implicit in the temporal clause.
+s 3 = Direct-object marker with no English word.
+s 12 = Hebrew "until" becomes an adversative clause in the English result.
+t Baasha = BSB names the infinitive's third-person participant from context.
+
+@ 15:30
+HE: עַל־חַטֹּ֤אות יָרָבְעָם֙ אֲשֶׁ֣ר חָטָ֔א וַאֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵ֑ל בְּכַעְס֕וֹ אֲשֶׁ֣ר הִכְעִ֔יס אֶת־יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:עַל־ 1:חַטֹּ֤אות 2:יָרָבְעָם֙ 3:אֲשֶׁ֣ר 4:חָטָ֔א 5:וַאֲשֶׁ֥ר 6:הֶחֱטִ֖יא 7:אֶת־ 8:יִשְׂרָאֵ֑ל 9:בְּכַעְס֕וֹ 10:אֲשֶׁ֣ר 11:הִכְעִ֔יס 12:אֶת־ 13:יְהוָ֖ה 14:אֱלֹהֵ֥י 15:יִשְׂרָאֵֽל׃
+EN: because#0 of#0 the#0 sins Jeroboam had#0 committed and#0 had#1 caused Israel#0 to#0 commit, and#1 because#1 he had#2 provoked the#1 LORD, the#2 God of#1 Israel#1, to#1 anger.
+g 2 = Jeroboam
+g 4 = had#0 committed
+g 5 = and#0
+g 13 = the#1 LORD
+g 14 = the#2 God
+g 15 = of#1 Israel
+g 0 = because#0 of
+g 1 = the#0 sins
+g 6 = had#1 caused + to#0 commit
+g 8 = Israel#0
+g 9 = because#1 + to#1 anger // The causal preposition and anger noun underlie this recast.
+g 11 = he had provoked
+s 3 10 = English uses a zero relative in the repeated descriptions of the sin and provocation.
+s 7 12 = Direct-object markers without English words.
+t and#1 = BSB supplies the connective when recasting the last instrumental phrase as a causal clause.
+
+@ 15:31
+HE: וְיֶ֛תֶר דִּבְרֵ֥י נָדָ֖ב וְכָל־אֲשֶׁ֣ר עָשָׂ֑ה הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:נָדָ֖ב 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:הֲלֹא־ 7:הֵ֣ם 8:כְּתוּבִ֗ים 9:עַל־ 10:סֵ֛פֶר 11:דִּבְרֵ֥י 12:הַיָּמִ֖ים 13:לְמַלְכֵ֥י 14:יִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Nadab, along with all his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Israel?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Nadab
+g 3 = along with all
+g 6 = not
+g 7 = they
+g 9 = in
+g 10 = the#2 Book
+g 13 = of#3 the Kings
+g 14 = of#4 Israel
+g 4 5 = his accomplishments // "What he did" becomes a noun phrase.
+g 8 = are + written
+g 11 12 = of#2 the Chronicles // "Words of the days" gives one title word.
+
+@ 15:32
+HE: וּמִלְחָמָ֨ה הָיְתָ֜ה בֵּ֣ין אָסָ֗א וּבֵ֛ין בַּעְשָׁ֥א מֶֽלֶךְ־יִשְׂרָאֵ֖ל כָּל־יְמֵיהֶֽם׃
+TOK: 0:וּמִלְחָמָ֨ה 1:הָיְתָ֜ה 2:בֵּ֣ין 3:אָסָ֗א 4:וּבֵ֛ין 5:בַּעְשָׁ֥א 6:מֶֽלֶךְ־ 7:יִשְׂרָאֵ֖ל 8:כָּל־ 9:יְמֵיהֶֽם׃
+EN: And there was war between Asa and Baasha king of Israel throughout their days.
+g 2 = between
+g 3 = Asa
+g 4 = and
+g 5 = Baasha
+g 6 = king
+g 7 = of Israel
+g 8 = throughout
+g 9 = their days
+g 0 = And + war
+g 1 = there was
+
+@ 15:33
+HE: בִּשְׁנַ֣ת שָׁלֹ֔שׁ לְאָסָ֖א מֶ֣לֶךְ יְהוּדָ֑ה מָ֠לַךְ בַּעְשָׁ֨א בֶן־אֲחִיָּ֤ה עַל־כָּל־יִשְׂרָאֵל֙ בְּתִרְצָ֔ה עֶשְׂרִ֥ים וְאַרְבַּ֖ע שָׁנָֽה׃
+TOK: 0:בִּשְׁנַ֣ת 1:שָׁלֹ֔שׁ 2:לְאָסָ֖א 3:מֶ֣לֶךְ 4:יְהוּדָ֑ה 5:מָ֠לַךְ 6:בַּעְשָׁ֨א 7:בֶן־ 8:אֲחִיָּ֤ה 9:עַל־ 10:כָּל־ 11:יִשְׂרָאֵל֙ 12:בְּתִרְצָ֔ה 13:עֶשְׂרִ֥ים 14:וְאַרְבַּ֖ע 15:שָׁנָֽה׃
+EN: In the third year of#0 Asa’s reign over Judah, Baasha son of#1 Ahijah became king of#2 all Israel, and he reigned in Tirzah twenty-four years.
+g 0 = In + year
+g 1 = the third
+g 2 = of#0 Asa’s
+g 3 = reign
+g 4 = over Judah
+g 5 = became king
+g 6 = Baasha
+g 7 = son
+g 8 = of#1 Ahijah
+g 9 = of#2
+g 10 = all
+g 11 = Israel
+g 15 = years
+g 12 = in Tirzah
+g 13 14 = twenty-four
+t and he reigned = BSB repeats the reign verb in a new clause for the place and duration.
+
+@ 15:34
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה וַיֵּ֙לֶךְ֙ בְּדֶ֣רֶךְ יָרָבְעָ֔ם וּבְ֨חַטָּאת֔וֹ אֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:וַיֵּ֙לֶךְ֙ 5:בְּדֶ֣רֶךְ 6:יָרָבְעָ֔ם 7:וּבְ֨חַטָּאת֔וֹ 8:אֲשֶׁ֥ר 9:הֶחֱטִ֖יא 10:אֶת־ 11:יִשְׂרָאֵֽל׃
+EN: And Baasha did evil in#0 the#0 sight of#0 the#1 LORD and#0 walked in#1 the#2 way of#1 Jeroboam and#1 in#2 his sin, which he had caused Israel to commit.
+g 0 = And + did
+g 1 = evil
+g 2 = in#0 the sight
+g 3 = of#0 the LORD
+g 4 = and#0 walked
+g 5 = in#1 the way
+g 6 = of#1 Jeroboam
+g 7 = and#1 in his sin
+g 8 = which
+g 9 = he had caused + to commit
+g 11 = Israel
+s 10 = Direct-object marker with no English word.
+t Baasha = BSB supplies the named subject expressed by a verb ending.

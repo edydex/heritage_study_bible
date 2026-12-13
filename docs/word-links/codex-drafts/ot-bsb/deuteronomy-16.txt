@@ -1,0 +1,461 @@
+# Old Testament BSB review: Deuteronomy 16
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 16:1
+HE: שָׁמוֹר֙ אֶת־חֹ֣דֶשׁ הָאָבִ֔יב וְעָשִׂ֣יתָ פֶּ֔סַח לַיהוָ֖ה אֱלֹהֶ֑יךָ כִּ֞י בְּחֹ֣דֶשׁ הָֽאָבִ֗יב הוֹצִ֨יאֲךָ֜ יְהוָ֧ה אֱלֹהֶ֛יךָ מִמִּצְרַ֖יִם לָֽיְלָה׃
+TOK: 0:שָׁמוֹר֙ 1:אֶת־ 2:חֹ֣דֶשׁ 3:הָאָבִ֔יב 4:וְעָשִׂ֣יתָ 5:פֶּ֔סַח 6:לַיהוָ֖ה 7:אֱלֹהֶ֑יךָ 8:כִּ֞י 9:בְּחֹ֣דֶשׁ 10:הָֽאָבִ֗יב 11:הוֹצִ֨יאֲךָ֜ 12:יְהוָ֧ה 13:אֱלֹהֶ֛יךָ 14:מִמִּצְרַ֖יִם 15:לָֽיְלָה׃
+EN: Observe the#0 month#0 of#0 Abib#0 and celebrate the#1 Passover to the#2 LORD#0 your#0 God#0, because in the#3 month#1 of#1 Abib#1 the#4 LORD#1 your#1 God#1 brought you out of#2 Egypt by night.
+g 0 = Observe
+g 2 = the#0 month
+g 3 = of#0 Abib
+g 4 = and celebrate
+g 5 = the#1 Passover
+g 6 = to the LORD
+g 7 = your#0 God
+g 8 = because
+g 9 = in the month
+g 10 = of#1 Abib
+g 11 = brought you out
+g 12 = the#4 LORD
+g 13 = your#1 God
+g 14 = of#2 Egypt
+g 15 = by night
+s 1 = The object marker has no English counterpart.
+
+@ 16:2
+HE: וְזָבַ֥חְתָּ פֶּ֛סַח לַיהוָ֥ה אֱלֹהֶ֖יךָ צֹ֣אן וּבָקָ֑ר בַּמָּקוֹם֙ אֲשֶׁר־יִבְחַ֣ר יְהוָ֔ה לְשַׁכֵּ֥ן שְׁמ֖וֹ שָֽׁם׃
+TOK: 0:וְזָבַ֥חְתָּ 1:פֶּ֛סַח 2:לַיהוָ֥ה 3:אֱלֹהֶ֖יךָ 4:צֹ֣אן 5:וּבָקָ֑ר 6:בַּמָּקוֹם֙ 7:אֲשֶׁר־ 8:יִבְחַ֣ר 9:יְהוָ֔ה 10:לְשַׁכֵּ֥ן 11:שְׁמ֖וֹ 12:שָֽׁם׃
+EN: You are to#0 offer to#1 the#0 LORD#0 your God the#1 Passover sacrifice from the#2 herd or flock in the#3 place the#4 LORD#1 will choose as a dwelling for His Name.
+g 0 = You are to offer
+g 1 = the#1 Passover sacrifice
+g 2 = to#1 the LORD
+g 3 = your God
+g 4 = flock
+g 5 = from the herd + or
+g 6 = in the place
+g 8 = will choose
+g 9 = the#4 LORD
+g 10 = as a dwelling
+g 11 = for His Name
+s 7 = English leaves the relative marker in the chosen-place clause unspoken.
+s 12 = The final there is implicit in the choice of a dwelling place.
+
+@ 16:3
+HE: לֹא־תֹאכַ֤ל עָלָיו֙ חָמֵ֔ץ שִׁבְעַ֥ת יָמִ֛ים תֹּֽאכַל־עָלָ֥יו מַצּ֖וֹת לֶ֣חֶם עֹ֑נִי כִּ֣י בְחִפָּז֗וֹן יָצָ֙אתָ֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לְמַ֣עַן תִּזְכֹּר֔ אֶת־י֤וֹם צֵֽאתְךָ֙ מֵאֶ֣רֶץ מִצְרַ֔יִם כֹּ֖ל יְמֵ֥י חַיֶּֽיךָ׃
+TOK: 0:לֹא־ 1:תֹאכַ֤ל 2:עָלָיו֙ 3:חָמֵ֔ץ 4:שִׁבְעַ֥ת 5:יָמִ֛ים 6:תֹּֽאכַל־ 7:עָלָ֥יו 8:מַצּ֖וֹת 9:לֶ֣חֶם 10:עֹ֑נִי 11:כִּ֣י 12:בְחִפָּז֗וֹן 13:יָצָ֙אתָ֙ 14:מֵאֶ֣רֶץ 15:מִצְרַ֔יִם 16:לְמַ֣עַן 17:תִּזְכֹּר֔ 18:אֶת־ 19:י֤וֹם 20:צֵֽאתְךָ֙ 21:מֵאֶ֣רֶץ 22:מִצְרַ֔יִם 23:כֹּ֖ל 24:יְמֵ֥י 25:חַיֶּֽיךָ׃
+EN: You must not eat#0 leavened bread#0 with#0 it#0; for#0 seven days you#0 are to eat#1 with#1 it#1 unleavened bread#1, the#0 bread#2 of#0 affliction, because you#1 left#0 the#1 land#0 of#1 Egypt#0 in haste—so that you#2 may remember for#1 the#2 rest of#2 your life the#3 day you#3 left#1 the#4 land#1 of#3 Egypt#1.
+g 0 = not
+g 1 = You must + eat#0
+g 2 = with#0 it
+g 3 = leavened bread
+g 4 = seven
+g 5 = for#0 + days
+g 6 = you#0 are to eat
+g 7 = with#1 it
+g 8 = unleavened bread
+g 9 = the#0 bread
+g 10 = of#0 affliction
+g 11 = because
+g 12 = in haste
+g 13 = you#1 left
+g 14 = the#1 land
+g 15 = of#1 Egypt
+g 16 = so that
+g 17 = you#2 may remember
+g 19 = the#3 day
+g 20 = you#3 left
+g 21 = the#4 land
+g 22 = of#3 Egypt
+g 23 24 = for#1 the rest
+g 25 = of#2 your life
+s 18 = Direct object marker without separate wording.
+
+@ 16:4
+HE: וְלֹֽא־יֵרָאֶ֨ה לְךָ֥ שְׂאֹ֛ר בְּכָל־גְּבֻלְךָ֖ שִׁבְעַ֣ת יָמִ֑ים וְלֹא־יָלִ֣ין מִן־הַבָּשָׂ֗ר אֲשֶׁ֨ר תִּזְבַּ֥ח בָּעֶ֛רֶב בַּיּ֥וֹם הָרִאשׁ֖וֹן לַבֹּֽקֶר׃
+TOK: 0:וְלֹֽא־ 1:יֵרָאֶ֨ה 2:לְךָ֥ 3:שְׂאֹ֛ר 4:בְּכָל־ 5:גְּבֻלְךָ֖ 6:שִׁבְעַ֣ת 7:יָמִ֑ים 8:וְלֹא־ 9:יָלִ֣ין 10:מִן־ 11:הַבָּשָׂ֗ר 12:אֲשֶׁ֨ר 13:תִּזְבַּ֥ח 14:בָּעֶ֛רֶב 15:בַּיּ֥וֹם 16:הָרִאשׁ֖וֹן 17:לַבֹּֽקֶר׃
+EN: No leaven is to be found in#0 all your land for seven days, and none of#0 the#0 meat you sacrifice in#1 the#1 evening of#1 the#2 first day shall remain until morning.
+g 0 = No
+g 1 = is to be found
+g 3 = leaven
+g 4 = in#0 all
+g 5 = your land
+g 6 = seven
+g 7 = for + days
+g 8 = and none
+g 9 = shall remain
+g 10 = of#0
+g 11 = the#0 meat
+g 13 = you sacrifice
+g 14 = in#1 the evening
+g 15 = of#1 + day
+g 16 = the#2 first
+g 17 = until morning
+s 2 = The addressee is implicit in the prohibition covering your land.
+s 12 = English leaves the relative marker in the sacrifice clause unspoken.
+
+@ 16:5
+HE: לֹ֥א תוּכַ֖ל לִזְבֹּ֣חַ אֶת־הַפָּ֑סַח בְּאַחַ֣ד שְׁעָרֶ֔יךָ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃
+TOK: 0:לֹ֥א 1:תוּכַ֖ל 2:לִזְבֹּ֣חַ 3:אֶת־ 4:הַפָּ֑סַח 5:בְּאַחַ֣ד 6:שְׁעָרֶ֔יךָ 7:אֲשֶׁר־ 8:יְהוָ֥ה 9:אֱלֹהֶ֖יךָ 10:נֹתֵ֥ן 11:לָֽךְ׃
+EN: You are not to sacrifice the#0 Passover animal in any of the#1 towns that the#2 LORD your God is giving you.
+g 0 = not
+g 1 = You are
+g 2 = to sacrifice
+g 4 = the#0 Passover animal
+g 5 = in any
+g 6 = of the towns
+g 7 = that
+g 8 = the#2 LORD
+g 9 = your God
+g 10 = is giving
+g 11 = you
+s 3 = The object marker has no English counterpart.
+
+@ 16:6
+HE: כִּ֠י אִֽם־אֶל־הַמָּק֞וֹם אֲשֶׁר־יִבְחַ֨ר יְהוָ֤ה אֱלֹהֶ֙יךָ֙ לְשַׁכֵּ֣ן שְׁמ֔וֹ שָׁ֛ם תִּזְבַּ֥ח אֶת־הַפֶּ֖סַח בָּעָ֑רֶב כְּב֣וֹא הַשֶּׁ֔מֶשׁ מוֹעֵ֖ד צֵֽאתְךָ֥ מִמִּצְרָֽיִם׃
+TOK: 0:כִּ֠י 1:אִֽם־ 2:אֶל־ 3:הַמָּק֞וֹם 4:אֲשֶׁר־ 5:יִבְחַ֨ר 6:יְהוָ֤ה 7:אֱלֹהֶ֙יךָ֙ 8:לְשַׁכֵּ֣ן 9:שְׁמ֔וֹ 10:שָׁ֛ם 11:תִּזְבַּ֥ח 12:אֶת־ 13:הַפֶּ֖סַח 14:בָּעָ֑רֶב 15:כְּב֣וֹא 16:הַשֶּׁ֔מֶשׁ 17:מוֹעֵ֖ד 18:צֵֽאתְךָ֥ 19:מִמִּצְרָֽיִם׃
+EN: You must only offer the#0 Passover sacrifice at#0 the#1 place the#2 LORD your God will choose as#0 a dwelling for His Name. Do this in the#3 evening as#1 the#4 sun sets, at#1 the#5 same time you departed from Egypt.
+g 0 1 = only
+g 2 = at#0
+g 3 = the#1 place
+g 5 = will choose
+g 6 = the#2 LORD
+g 7 = your God
+g 8 = as#0 a dwelling
+g 9 = for His Name
+g 11 = You must + offer
+g 13 = the#0 Passover sacrifice
+g 14 = in the evening
+g 15 = as#1 + sets
+g 16 = the#4 sun
+g 17 = at#1 the same time
+g 18 = you departed
+g 19 = from Egypt
+s 4 10 = The relative marker and final location word are implicit in the chosen-place clause.
+s 12 = Direct object marker without separate wording.
+t Do this = English restates the offering instruction at the start of a new sentence.
+
+@ 16:7
+HE: וּבִשַּׁלְתָּ֙ וְאָ֣כַלְתָּ֔ בַּמָּק֕וֹם אֲשֶׁ֥ר יִבְחַ֛ר יְהוָ֥ה אֱלֹהֶ֖יךָ בּ֑וֹ וּפָנִ֣יתָ בַבֹּ֔קֶר וְהָלַכְתָּ֖ לְאֹהָלֶֽיךָ׃
+TOK: 0:וּבִשַּׁלְתָּ֙ 1:וְאָ֣כַלְתָּ֔ 2:בַּמָּק֕וֹם 3:אֲשֶׁ֥ר 4:יִבְחַ֛ר 5:יְהוָ֥ה 6:אֱלֹהֶ֖יךָ 7:בּ֑וֹ 8:וּפָנִ֣יתָ 9:בַבֹּ֔קֶר 10:וְהָלַכְתָּ֖ 11:לְאֹהָלֶֽיךָ׃
+EN: And you#0 shall#0 roast it#0 and#0 eat it#1 in#0 the#0 place the#1 LORD your#0 God will choose, and#1 in#1 the#2 morning you#1 shall#1 return to your#1 tents.
+g 0 = And you shall roast
+g 1 = and#0 eat
+g 2 = in#0 the place
+g 4 = will choose
+g 5 = the#1 LORD
+g 6 = your#0 God
+g 8 10 = and#1 + you#1 shall return
+g 9 = in#1 the morning
+g 11 = to your tents
+s 3 7 = The relative marker and resumptive locative in the chosen-place phrase are unspoken.
+t it#0 = English supplies the understood object of roast.
+t it#1 = English supplies the understood object of eat.
+
+@ 16:8
+HE: שֵׁ֥שֶׁת יָמִ֖ים תֹּאכַ֣ל מַצּ֑וֹת וּבַיּ֣וֹם הַשְּׁבִיעִ֗י עֲצֶ֙רֶת֙ לַיהוָ֣ה אֱלֹהֶ֔יךָ לֹ֥א תַעֲשֶׂ֖ה מְלָאכָֽה׃
+TOK: 0:שֵׁ֥שֶׁת 1:יָמִ֖ים 2:תֹּאכַ֣ל 3:מַצּ֑וֹת 4:וּבַיּ֣וֹם 5:הַשְּׁבִיעִ֗י 6:עֲצֶ֙רֶת֙ 7:לַיהוָ֣ה 8:אֱלֹהֶ֔יךָ 9:לֹ֥א 10:תַעֲשֶׂ֖ה 11:מְלָאכָֽה׃
+EN: For six days you#0 must#0 eat unleavened bread, and#0 on the#0 seventh day you#1 shall hold a solemn assembly to the#1 LORD your God, and#1 you#2 must#1 not do any work.
+g 0 = six
+g 1 = For + days
+g 2 = you#0 must eat
+g 3 = unleavened bread
+g 4 = and#0 on + day
+g 5 = the#0 seventh
+g 6 = a solemn assembly
+g 7 = to the LORD
+g 8 = your God
+g 9 = not
+g 10 = you#2 must + do
+g 11 = work
+t you#1 shall hold = English supplies a subject and verb for the assembly phrase.
+t and#1 = English coordinates the final prohibition explicitly.
+t any = English expresses the scope of the work prohibition explicitly.
+
+@ 16:9
+HE: שִׁבְעָ֥ה שָׁבֻעֹ֖ת תִּסְפָּר־לָ֑ךְ מֵהָחֵ֤ל חֶרְמֵשׁ֙ בַּקָּמָ֔ה תָּחֵ֣ל לִסְפֹּ֔ר שִׁבְעָ֖ה שָׁבֻעֽוֹת׃
+TOK: 0:שִׁבְעָ֥ה 1:שָׁבֻעֹ֖ת 2:תִּסְפָּר־ 3:לָ֑ךְ 4:מֵהָחֵ֤ל 5:חֶרְמֵשׁ֙ 6:בַּקָּמָ֔ה 7:תָּחֵ֣ל 8:לִסְפֹּ֔ר 9:שִׁבְעָ֖ה 10:שָׁבֻעֽוֹת׃
+EN: You are to#0 count off seven weeks from the#0 time you first put the#1 sickle to#1 the#2 standing grain.
+g 0 = seven
+g 1 = weeks
+g 2 = You are to count off
+g 4 = from the time + first
+g 5 = the#1 sickle
+g 6 = to#1 the standing grain
+s 3 = English leaves the reflexive beneficiary of count unspoken.
+s 7 8 = The second instruction to start counting shares the printed predicate at token 2.
+s 9 10 = The repeated interval shares the first English seven weeks.
+t you = English supplies a subject for the sickle clause.
+t put = English supplies the action of applying the sickle from the context of starting the harvest.
+
+@ 16:10
+HE: וְעָשִׂ֜יתָ חַ֤ג שָׁבֻעוֹת֙ לַיהוָ֣ה אֱלֹהֶ֔יךָ מִסַּ֛ת נִדְבַ֥ת יָדְךָ֖ אֲשֶׁ֣ר תִּתֵּ֑ן כַּאֲשֶׁ֥ר יְבָרֶכְךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:וְעָשִׂ֜יתָ 1:חַ֤ג 2:שָׁבֻעוֹת֙ 3:לַיהוָ֣ה 4:אֱלֹהֶ֔יךָ 5:מִסַּ֛ת 6:נִדְבַ֥ת 7:יָדְךָ֖ 8:אֲשֶׁ֣ר 9:תִּתֵּ֑ן 10:כַּאֲשֶׁ֥ר 11:יְבָרֶכְךָ֖ 12:יְהוָ֥ה 13:אֱלֹהֶֽיךָ׃
+EN: And you#0 shall celebrate the#0 Feast of Weeks to#0 the#1 LORD#0 your#0 God#0 with a freewill offering that you#1 give in proportion to#1 how the#2 LORD#1 your#1 God#1 has blessed you#2,
+g 0 = And you shall celebrate
+g 1 = the#0 Feast
+g 2 = of Weeks
+g 3 = to#0 the LORD
+g 4 = your#0 God
+g 5 = in proportion to
+g 6 = with a freewill offering
+g 8 = that
+g 9 = you#1 give
+g 10 = how
+g 11 = has blessed you
+g 12 = the#2 LORD
+g 13 = your#1 God
+s 7 = English names the freewill offering without its Hebrew hand qualifier.
+
+@ 16:11
+HE: וְשָׂמַחְתָּ֞ לִפְנֵ֣י׀ יְהוָ֣ה אֱלֹהֶ֗יךָ אַתָּ֨ה וּבִנְךָ֣ וּבִתֶּךָ֮ וְעַבְדְּךָ֣ וַאֲמָתֶךָ֒ וְהַלֵּוִי֙ אֲשֶׁ֣ר בִּשְׁעָרֶ֔יךָ וְהַגֵּ֛ר וְהַיָּת֥וֹם וְהָאַלְמָנָ֖ה אֲשֶׁ֣ר בְּקִרְבֶּ֑ךָ בַּמָּק֗וֹם אֲשֶׁ֤ר יִבְחַר֙ יְהוָ֣ה אֱלֹהֶ֔יךָ לְשַׁכֵּ֥ן שְׁמ֖וֹ שָֽׁם׃
+TOK: 0:וְשָׂמַחְתָּ֞ 1:לִפְנֵ֣י׀ 2:יְהוָ֣ה 3:אֱלֹהֶ֗יךָ 4:אַתָּ֨ה 5:וּבִנְךָ֣ 6:וּבִתֶּךָ֮ 7:וְעַבְדְּךָ֣ 8:וַאֲמָתֶךָ֒ 9:וְהַלֵּוִי֙ 10:אֲשֶׁ֣ר 11:בִּשְׁעָרֶ֔יךָ 12:וְהַגֵּ֛ר 13:וְהַיָּת֥וֹם 14:וְהָאַלְמָנָ֖ה 15:אֲשֶׁ֣ר 16:בְּקִרְבֶּ֑ךָ 17:בַּמָּק֗וֹם 18:אֲשֶׁ֤ר 19:יִבְחַר֙ 20:יְהוָ֣ה 21:אֱלֹהֶ֔יךָ 22:לְשַׁכֵּ֥ן 23:שְׁמ֖וֹ 24:שָֽׁם׃
+EN: and#0 you#0 shall rejoice before the#0 LORD your#0 God in the#1 place He will choose as#0 a dwelling for His Name—you#1, your#1 sons and#1 daughters, your#2 menservants and#2 maidservants, and#3 the#2 Levite within your#3 gates, as#1 well as#2 the#3 foreigner, the#4 fatherless, and#4 the#5 widows among you#2.
+g 0 = and#0 you shall rejoice
+g 1 = before
+g 2 = the#0 LORD
+g 3 = your#0 God
+g 4 = you#1
+g 5 = your#1 sons
+g 6 = and#1 daughters
+g 7 = your#2 menservants
+g 8 = and#2 maidservants
+g 9 = and#3 the Levite
+g 11 = within your gates
+g 12 = as#1 well as the foreigner
+g 13 = the#4 fatherless
+g 14 = and#4 the widows
+g 16 = among you
+g 17 = in the place
+g 19 = will choose
+g 20 = He
+g 22 = as#0 a dwelling
+g 23 = for His Name
+s 10 15 18 = English leaves the relative markers in the three descriptive phrases unspoken.
+s 21 = The words your God after the second LORD are implicit in the pronoun He.
+s 24 = The final there is implicit in the description of the dwelling.
+
+@ 16:12
+HE: וְזָ֣כַרְתָּ֔ כִּי־עֶ֥בֶד הָיִ֖יתָ בְּמִצְרָ֑יִם וְשָׁמַרְתָּ֣ וְעָשִׂ֔יתָ אֶת־הַֽחֻקִּ֖ים הָאֵֽלֶּה׃
+TOK: 0:וְזָ֣כַרְתָּ֔ 1:כִּי־ 2:עֶ֥בֶד 3:הָיִ֖יתָ 4:בְּמִצְרָ֑יִם 5:וְשָׁמַרְתָּ֣ 6:וְעָשִׂ֔יתָ 7:אֶת־ 8:הַֽחֻקִּ֖ים 9:הָאֵֽלֶּה׃
+EN: Remember that you were slaves in Egypt, and carefully follow these statutes.
+g 0 = Remember
+g 1 = that
+g 2 = slaves
+g 3 = you were
+g 4 = in Egypt
+g 5 = and carefully
+g 6 = follow
+g 8 = statutes
+g 9 = these
+s 7 = The object marker has no English counterpart.
+
+@ 16:13
+HE: חַ֧ג הַסֻּכֹּ֛ת תַּעֲשֶׂ֥ה לְךָ֖ שִׁבְעַ֣ת יָמִ֑ים בְּאָ֨סְפְּךָ֔ מִֽגָּרְנְךָ֖ וּמִיִּקְבֶֽךָ׃
+TOK: 0:חַ֧ג 1:הַסֻּכֹּ֛ת 2:תַּעֲשֶׂ֥ה 3:לְךָ֖ 4:שִׁבְעַ֣ת 5:יָמִ֑ים 6:בְּאָ֨סְפְּךָ֔ 7:מִֽגָּרְנְךָ֖ 8:וּמִיִּקְבֶֽךָ׃
+EN: You are to celebrate the#0 Feast of#0 Tabernacles for seven days after you have gathered the#1 produce of#1 your#0 threshing floor and your#1 winepress.
+g 0 = the#0 Feast
+g 1 = of#0 Tabernacles
+g 2 = You are to celebrate
+g 4 = seven
+g 5 = for + days
+g 6 = after you have gathered
+g 7 = of#1 your threshing floor
+g 8 = and your winepress
+s 3 = English leaves the beneficiary of celebrate unspoken.
+t the#1 produce = English supplies the object understood from the threshing floor and winepress.
+
+@ 16:14
+HE: וְשָׂמַחְתָּ֖ בְּחַגֶּ֑ךָ אַתָּ֨ה וּבִנְךָ֤ וּבִתֶּ֙ךָ֙ וְעַבְדְּךָ֣ וַאֲמָתֶ֔ךָ וְהַלֵּוִ֗י וְהַגֵּ֛ר וְהַיָּת֥וֹם וְהָאַלְמָנָ֖ה אֲשֶׁ֥ר בִּשְׁעָרֶֽיךָ׃
+TOK: 0:וְשָׂמַחְתָּ֖ 1:בְּחַגֶּ֑ךָ 2:אַתָּ֨ה 3:וּבִנְךָ֤ 4:וּבִתֶּ֙ךָ֙ 5:וְעַבְדְּךָ֣ 6:וַאֲמָתֶ֔ךָ 7:וְהַלֵּוִ֗י 8:וְהַגֵּ֛ר 9:וְהַיָּת֥וֹם 10:וְהָאַלְמָנָ֖ה 11:אֲשֶׁ֥ר 12:בִּשְׁעָרֶֽיךָ׃
+EN: And you#0 shall rejoice in your#0 feast—you#1, your#1 sons and#0 daughters, your#2 menservants and#1 maidservants, and#2 the#0 Levite, as#0 well as#1 the#1 foreigner, the#2 fatherless, and#3 the#3 widows among you#2.
+g 0 = And you shall rejoice
+g 1 = in your feast
+g 2 = you#1
+g 3 = your#1 sons
+g 4 = and#0 daughters
+g 5 = your#2 menservants
+g 6 = and#1 maidservants
+g 7 = and#2 the Levite
+g 8 = as#0 well as the foreigner
+g 9 = the#2 fatherless
+g 10 = and#3 the widows
+g 12 = among you
+s 11 = English leaves the relative word in the final resident description unspoken.
+
+@ 16:15
+HE: שִׁבְעַ֣ת יָמִ֗ים תָּחֹג֙ לַיהוָ֣ה אֱלֹהֶ֔יךָ בַּמָּק֖וֹם אֲשֶׁר־יִבְחַ֣ר יְהוָ֑ה כִּ֣י יְבָרֶכְךָ֞ יְהוָ֣ה אֱלֹהֶ֗יךָ בְּכֹ֤ל תְּבוּאָֽתְךָ֙ וּבְכֹל֙ מַעֲשֵׂ֣ה יָדֶ֔יךָ וְהָיִ֖יתָ אַ֥ךְ שָׂמֵֽחַ׃
+TOK: 0:שִׁבְעַ֣ת 1:יָמִ֗ים 2:תָּחֹג֙ 3:לַיהוָ֣ה 4:אֱלֹהֶ֔יךָ 5:בַּמָּק֖וֹם 6:אֲשֶׁר־ 7:יִבְחַ֣ר 8:יְהוָ֑ה 9:כִּ֣י 10:יְבָרֶכְךָ֞ 11:יְהוָ֣ה 12:אֱלֹהֶ֗יךָ 13:בְּכֹ֤ל 14:תְּבוּאָֽתְךָ֙ 15:וּבְכֹל֙ 16:מַעֲשֵׂ֣ה 17:יָדֶ֔יךָ 18:וְהָיִ֖יתָ 19:אַ֥ךְ 20:שָׂמֵֽחַ׃
+EN: For seven days you#0 shall celebrate a feast to the#0 LORD#0 your#0 God#0 in#0 the#1 place He will#0 choose, because the#2 LORD#1 your#1 God#1 will#1 bless you#1 in#1 all#0 your#2 produce and in#2 all#1 the#3 work of your#3 hands, so that your#4 joy will#2 be complete.
+g 0 = seven
+g 1 = For + days
+g 2 = you#0 shall celebrate a feast
+g 3 = to the LORD
+g 4 = your#0 God
+g 5 = in#0 the place
+g 7 = will#0 choose
+g 8 = He
+g 9 = because
+g 10 = will#1 bless you
+g 11 = the#2 LORD
+g 12 = your#1 God
+g 13 = in#1 all
+g 14 = your#2 produce
+g 15 = and in all
+g 16 = the#3 work
+g 17 = of your hands
+g 18 = so that + will#2 be
+g 19 = complete
+g 20 = joy
+s 6 = English leaves the relative marker in the chosen-place clause unspoken.
+t your#4 = English supplies a possessive when it recasts you will be joyful as your joy will be complete.
+
+@ 16:16
+HE: שָׁל֣וֹשׁ פְּעָמִ֣ים׀ בַּשָּׁנָ֡ה יֵרָאֶ֨ה כָל־זְכוּרְךָ֜ אֶת־פְּנֵ֣י׀ יְהוָ֣ה אֱלֹהֶ֗יךָ בַּמָּקוֹם֙ אֲשֶׁ֣ר יִבְחָ֔ר בְּחַ֧ג הַמַּצּ֛וֹת וּבְחַ֥ג הַשָּׁבֻע֖וֹת וּבְחַ֣ג הַסֻּכּ֑וֹת וְלֹ֧א יֵרָאֶ֛ה אֶת־פְּנֵ֥י יְהוָ֖ה רֵיקָֽם׃
+TOK: 0:שָׁל֣וֹשׁ 1:פְּעָמִ֣ים׀ 2:בַּשָּׁנָ֡ה 3:יֵרָאֶ֨ה 4:כָל־ 5:זְכוּרְךָ֜ 6:אֶת־ 7:פְּנֵ֣י׀ 8:יְהוָ֣ה 9:אֱלֹהֶ֗יךָ 10:בַּמָּקוֹם֙ 11:אֲשֶׁ֣ר 12:יִבְחָ֔ר 13:בְּחַ֧ג 14:הַמַּצּ֛וֹת 15:וּבְחַ֥ג 16:הַשָּׁבֻע֖וֹת 17:וּבְחַ֣ג 18:הַסֻּכּ֑וֹת 19:וְלֹ֧א 20:יֵרָאֶ֛ה 21:אֶת־ 22:פְּנֵ֥י 23:יְהוָ֖ה 24:רֵיקָֽם׃
+EN: Three times a year all your#0 men are to appear#0 before#0 the#0 LORD#0 your#1 God in the#1 place He will choose: at the#2 Feast#0 of#0 Unleavened Bread, the#3 Feast#1 of#1 Weeks, and the#4 Feast#2 of#2 Tabernacles. No one should appear#1 before#1 the#5 LORD#1 empty-handed.
+g 0 = Three
+g 1 = times
+g 2 = a year
+g 3 = are to appear
+g 4 = all
+g 5 = your#0 men
+g 7 = before#0
+g 8 = the#0 LORD
+g 9 = your#1 God
+g 10 = in the place
+g 12 = He will choose
+g 13 = at the Feast
+g 14 = of#0 Unleavened Bread
+g 15 = the#3 Feast
+g 16 = of#1 Weeks
+g 17 = and the Feast
+g 18 = of#2 Tabernacles
+g 19 = No
+g 20 = should appear
+g 22 = before#1
+g 23 = the#5 LORD
+g 24 = empty-handed
+s 6 21 = The markers have no separate English wording before the two expressions for appearing before the LORD.
+s 11 = English leaves the relative marker in the chosen-place clause unspoken.
+t one = English supplies an indefinite subject for the second appearance clause.
+
+@ 16:17
+HE: אִ֖ישׁ כְּמַתְּנַ֣ת יָד֑וֹ כְּבִרְכַּ֛ת יְהוָ֥ה אֱלֹהֶ֖יךָ אֲשֶׁ֥ר נָֽתַן־לָֽךְ׃
+TOK: 0:אִ֖ישׁ 1:כְּמַתְּנַ֣ת 2:יָד֑וֹ 3:כְּבִרְכַּ֛ת 4:יְהוָ֥ה 5:אֱלֹהֶ֖יךָ 6:אֲשֶׁ֥ר 7:נָֽתַן־ 8:לָֽךְ׃
+EN: Everyone must appear with a gift as he is able, according to the#0 blessing the#1 LORD your God has given you.
+g 0 = Everyone
+g 1 = with a gift
+g 2 = as he + able
+g 3 = according to the blessing
+g 4 = the#1 LORD
+g 5 = your God
+g 7 = has given
+g 8 = you
+s 6 = English leaves the relative marker after blessing unspoken.
+t is = English supplies the finite copula in as he is able.
+t must appear = English repeats the preceding verse's instruction with an explicit verb here.
+
+@ 16:18
+HE: שֹׁפְטִ֣ים וְשֹֽׁטְרִ֗ים תִּֽתֶּן־לְךָ֙ בְּכָל־שְׁעָרֶ֔יךָ אֲשֶׁ֨ר יְהוָ֧ה אֱלֹהֶ֛יךָ נֹתֵ֥ן לְךָ֖ לִשְׁבָטֶ֑יךָ וְשָׁפְט֥וּ אֶת־הָעָ֖ם מִשְׁפַּט־צֶֽדֶק׃
+TOK: 0:שֹׁפְטִ֣ים 1:וְשֹֽׁטְרִ֗ים 2:תִּֽתֶּן־ 3:לְךָ֙ 4:בְּכָל־ 5:שְׁעָרֶ֔יךָ 6:אֲשֶׁ֨ר 7:יְהוָ֧ה 8:אֱלֹהֶ֛יךָ 9:נֹתֵ֥ן 10:לְךָ֖ 11:לִשְׁבָטֶ֑יךָ 12:וְשָׁפְט֥וּ 13:אֶת־ 14:הָעָ֖ם 15:מִשְׁפַּט־ 16:צֶֽדֶק׃
+EN: You are#0 to#0 appoint judges and officials for your#0 tribes in every town that the#0 LORD your#1 God is giving you. They are#1 to#1 judge the#1 people with righteous judgment.
+g 0 = judges
+g 1 = and officials
+g 2 = You are to appoint
+g 4 = in every
+g 5 = town
+g 6 = that
+g 7 = the#0 LORD
+g 8 = your#1 God
+g 9 = is giving
+g 10 = you
+g 11 = for your tribes
+g 12 = They are to judge
+g 14 = the#1 people
+g 15 = with + judgment
+g 16 = righteous
+s 3 = English leaves the beneficiary of the appointment unspoken.
+s 13 = The object marker has no English counterpart.
+
+@ 16:19
+HE: לֹא־תַטֶּ֣ה מִשְׁפָּ֔ט לֹ֥א תַכִּ֖יר פָּנִ֑ים וְלֹא־תִקַּ֣ח שֹׁ֔חַד כִּ֣י הַשֹּׁ֗חַד יְעַוֵּר֙ עֵינֵ֣י חֲכָמִ֔ים וִֽיסַלֵּ֖ף דִּבְרֵ֥י צַדִּיקִֽם׃
+TOK: 0:לֹא־ 1:תַטֶּ֣ה 2:מִשְׁפָּ֔ט 3:לֹ֥א 4:תַכִּ֖יר 5:פָּנִ֑ים 6:וְלֹא־ 7:תִקַּ֣ח 8:שֹׁ֔חַד 9:כִּ֣י 10:הַשֹּׁ֗חַד 11:יְעַוֵּר֙ 12:עֵינֵ֣י 13:חֲכָמִ֔ים 14:וִֽיסַלֵּ֖ף 15:דִּבְרֵ֥י 16:צַדִּיקִֽם׃
+EN: Do#0 not#0 deny justice or show partiality. Do#1 not#1 accept a#0 bribe#0, for a#1 bribe#1 blinds the#0 eyes of#0 the#1 wise and twists the#2 words of#1 the#3 righteous.
+g 0 = Do#0 not
+g 1 = deny
+g 2 = justice
+g 4 5 = show partiality
+g 6 = Do#1 not
+g 7 = accept
+g 8 = a#0 bribe
+g 9 = for
+g 10 = a#1 bribe
+g 11 = blinds
+g 12 = the#0 eyes
+g 13 = of#0 the wise
+g 14 = and twists
+g 15 = the#2 words
+g 16 = of#1 the righteous
+s 3 = The second negative shares the first English Do not.
+t or = English coordinates the first two prohibitions without a separate Hebrew conjunction.
+
+@ 16:20
+HE: צֶ֥דֶק צֶ֖דֶק תִּרְדֹּ֑ף לְמַ֤עַן תִּֽחְיֶה֙ וְיָרַשְׁתָּ֣ אֶת־הָאָ֔רֶץ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃
+TOK: 0:צֶ֥דֶק 1:צֶ֖דֶק 2:תִּרְדֹּ֑ף 3:לְמַ֤עַן 4:תִּֽחְיֶה֙ 5:וְיָרַשְׁתָּ֣ 6:אֶת־ 7:הָאָ֔רֶץ 8:אֲשֶׁר־ 9:יְהוָ֥ה 10:אֱלֹהֶ֖יךָ 11:נֹתֵ֥ן 12:לָֽךְ׃
+EN: Pursue justice#0, and#0 justice#1 alone, so that#0 you#0 may#0 live, and#1 you#1 may#1 possess the#0 land that#1 the#1 LORD your God is giving you#2.
+g 0 = justice#0
+g 1 = justice#1 alone
+g 2 = Pursue
+g 3 = so that
+g 4 = you#0 may live
+g 5 = and#1 you may possess
+g 7 = the#0 land
+g 8 = that#1
+g 9 = the#1 LORD
+g 10 = your God
+g 11 = is giving
+g 12 = you#2
+s 6 = The object marker has no English counterpart.
+t and#0 = English adds a conjunction to the emphatically repeated source noun.
+
+@ 16:21
+HE: לֹֽא־תִטַּ֥ע לְךָ֛ אֲשֵׁרָ֖ה כָּל־עֵ֑ץ אֵ֗צֶל מִזְבַּ֛ח יְהוָ֥ה אֱלֹהֶ֖יךָ אֲשֶׁ֥ר תַּעֲשֶׂה־לָּֽךְ׃
+TOK: 0:לֹֽא־ 1:תִטַּ֥ע 2:לְךָ֛ 3:אֲשֵׁרָ֖ה 4:כָּל־ 5:עֵ֑ץ 6:אֵ֗צֶל 7:מִזְבַּ֛ח 8:יְהוָ֥ה 9:אֱלֹהֶ֖יךָ 10:אֲשֶׁ֥ר 11:תַּעֲשֶׂה־ 12:לָּֽךְ׃
+EN: Do not set up any wooden Asherah pole next to the#0 altar you will build for the#1 LORD your God,
+g 0 = Do not
+g 1 = set up
+g 3 = Asherah pole
+g 4 = any
+g 5 = wooden
+g 6 = next to
+g 7 = the#0 altar
+g 8 = for the LORD
+g 9 = your God
+g 11 = you will build
+s 2 12 = English leaves the beneficiary phrases for yourself unspoken.
+s 10 = English leaves the relative marker after altar unspoken.
+
+@ 16:22
+HE: וְלֹֽא־תָקִ֥ים לְךָ֖ מַצֵּבָ֑ה אֲשֶׁ֥ר שָׂנֵ֖א יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:וְלֹֽא־ 1:תָקִ֥ים 2:לְךָ֖ 3:מַצֵּבָ֑ה 4:אֲשֶׁ֥ר 5:שָׂנֵ֖א 6:יְהוָ֥ה 7:אֱלֹהֶֽיךָ׃
+EN: and do not set up for yourselves a sacred pillar, which the LORD your God hates.
+g 0 = and do not
+g 1 = set up
+g 2 = for yourselves
+g 3 = a sacred pillar
+g 4 = which
+g 5 = hates
+g 6 = the LORD
+g 7 = your God

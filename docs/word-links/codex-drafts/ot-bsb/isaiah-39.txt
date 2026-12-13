@@ -1,0 +1,194 @@
+# Old Testament BSB review: Isaiah 39
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 39:1
+HE: בָּעֵ֣ת הַהִ֡וא שָׁלַ֡ח מְרֹדַ֣ךְ בַּ֠לְאֲדָן בֶּֽן־בַּלְאֲדָ֧ן מֶֽלֶךְ־בָּבֶ֛ל סְפָרִ֥ים וּמִנְחָ֖ה אֶל־חִזְקִיָּ֑הוּ וַיִּשְׁמַ֕ע כִּ֥י חָלָ֖ה וַֽיֶּחֱזָֽק׃
+TOK: 0:בָּעֵ֣ת 1:הַהִ֡וא 2:שָׁלַ֡ח 3:מְרֹדַ֣ךְ 4:בַּ֠לְאֲדָן 5:בֶּֽן־ 6:בַּלְאֲדָ֧ן 7:מֶֽלֶךְ־ 8:בָּבֶ֛ל 9:סְפָרִ֥ים 10:וּמִנְחָ֖ה 11:אֶל־ 12:חִזְקִיָּ֑הוּ 13:וַיִּשְׁמַ֕ע 14:כִּ֥י 15:חָלָ֖ה 16:וַֽיֶּחֱזָֽק׃
+EN: At that time Merodach-baladan son of#0 Baladan king of#1 Babylon sent letters and#0 a gift to Hezekiah, for he had heard about Hezekiah’s illness and#1 recovery.
+g 0 = At + time
+g 1 = that
+g 2 = sent
+g 5 = son
+g 6 = of#0 Baladan
+g 7 = king
+g 8 = of#1 Babylon
+g 9 = letters
+g 10 = and#0 a gift
+g 11 = to
+g 12 = Hezekiah
+g 13 = for he had heard
+g 14 = about
+g 15 = illness
+g 16 = and#1 recovery
+g 3 4 = Merodach-baladan
+t Hezekiah’s = the Hebrew sickness verb leaves the already named subject implicit
+
+@ 39:2
+HE: וַיִּשְׂמַ֣ח עֲלֵיהֶם֮ חִזְקִיָּהוּ֒ וַיַּרְאֵ֣ם אֶת־בֵּ֣ית נכתה אֶת־הַכֶּסֶף֩ וְאֶת־הַזָּהָ֨ב וְאֶת־הַבְּשָׂמִ֜ים וְאֵ֣ת׀ הַשֶּׁ֣מֶן הַטּ֗וֹב וְאֵת֙ כָּל־בֵּ֣ית כֵּלָ֔יו וְאֵ֛ת כָּל־אֲשֶׁ֥ר נִמְצָ֖א בְּאֹֽצְרֹתָ֑יו לֹֽא־הָיָ֣ה דָבָ֗ר אֲ֠שֶׁר לֹֽא־הֶרְאָ֧ם חִזְקִיָּ֛הוּ בְּבֵית֖וֹ וּבְכָל־מֶמְשַׁלְתּֽוֹ׃
+TOK: 0:וַיִּשְׂמַ֣ח 1:עֲלֵיהֶם֮ 2:חִזְקִיָּהוּ֒ 3:וַיַּרְאֵ֣ם 4:אֶת־ 5:בֵּ֣ית 6:נכתה 7:אֶת־ 8:הַכֶּסֶף֩ 9:וְאֶת־ 10:הַזָּהָ֨ב 11:וְאֶת־ 12:הַבְּשָׂמִ֜ים 13:וְאֵ֣ת׀ 14:הַשֶּׁ֣מֶן 15:הַטּ֗וֹב 16:וְאֵת֙ 17:כָּל־ 18:בֵּ֣ית 19:כֵּלָ֔יו 20:וְאֵ֛ת 21:כָּל־ 22:אֲשֶׁ֥ר 23:נִמְצָ֖א 24:בְּאֹֽצְרֹתָ֑יו 25:לֹֽא־ 26:הָיָ֣ה 27:דָבָ֗ר 28:אֲ֠שֶׁר 29:לֹֽא־ 30:הֶרְאָ֧ם 31:חִזְקִיָּ֛הוּ 32:בְּבֵית֖וֹ 33:וּבְכָל־ 34:מֶמְשַׁלְתּֽוֹ׃
+EN: And Hezekiah#0 welcomed the#0 envoys gladly and#0 showed them#0 what was#0 in#0 his#0 treasure house—the#1 silver, the#2 gold, the#3 spices, and#1 the#4 precious oil, as#0 well as#1 his#1 entire armory—all#0 that#0 was#1 found in#1 his#2 storehouses. There was#2 nothing in#2 his#3 palace or in#3 all#1 his#4 dominion that#1 Hezekiah#1 did not show them#1.
+g 2 = Hezekiah#0
+g 3 = and#0 showed them
+g 5 = house
+g 8 = the#1 silver
+g 10 = the#2 gold
+g 12 = the#3 spices
+g 21 = all#0
+g 22 = that#0
+g 23 = was#1 found
+g 24 = in#1 his storehouses
+g 26 = There was
+g 28 = that#1
+g 31 = Hezekiah#1
+g 32 = in#2 his palace
+g 33 = or in all
+g 34 = his#4 dominion
+g 0 = And + welcomed + gladly
+g 1 = the#0 envoys
+s 4 7 9 11 20 = the object markers and unused list connectives have no separate English in these five positions
+g 6 = in#0 his treasure
+g 13 = and#1
+g 14 = the#4 + oil
+g 15 = precious
+g 16 = as#0 well as
+g 17 = entire
+g 18 19 = his#1 + armory
+g 25 27 = nothing
+g 29 = not
+g 30 = did + show them
+t what was = English supplies a relative and a copula to describe the contents of the treasure house
+
+@ 39:3
+HE: וַיָּבֹא֙ יְשַׁעְיָ֣הוּ הַנָּבִ֔יא אֶל־הַמֶּ֖לֶךְ חִזְקִיָּ֑הוּ וַיֹּ֨אמֶר אֵלָ֜יו מָ֥ה אָמְר֣וּ׀ הָאֲנָשִׁ֣ים הָאֵ֗לֶּה וּמֵאַ֙יִן֙ יָבֹ֣אוּ אֵלֶ֔יךָ וַיֹּ֙אמֶר֙ חִזְקִיָּ֔הוּ מֵאֶ֧רֶץ רְחוֹקָ֛ה בָּ֥אוּ אֵלַ֖י מִבָּבֶֽל׃
+TOK: 0:וַיָּבֹא֙ 1:יְשַׁעְיָ֣הוּ 2:הַנָּבִ֔יא 3:אֶל־ 4:הַמֶּ֖לֶךְ 5:חִזְקִיָּ֑הוּ 6:וַיֹּ֨אמֶר 7:אֵלָ֜יו 8:מָ֥ה 9:אָמְר֣וּ׀ 10:הָאֲנָשִׁ֣ים 11:הָאֵ֗לֶּה 12:וּמֵאַ֙יִן֙ 13:יָבֹ֣אוּ 14:אֵלֶ֔יךָ 15:וַיֹּ֙אמֶר֙ 16:חִזְקִיָּ֔הוּ 17:מֵאֶ֧רֶץ 18:רְחוֹקָ֛ה 19:בָּ֥אוּ 20:אֵלַ֖י 21:מִבָּבֶֽל׃
+EN: Then the prophet Isaiah went to#0 King Hezekiah#0 and#0 asked, “Where did#0 those men come from#0, and#1 what did#1 they say to#1 you?”  “They came to#2 me from#1 a distant land,” Hezekiah#1 replied, “from#2 Babylon.”
+g 0 = Then + went
+g 1 = Isaiah
+g 2 = the prophet
+g 3 = to#0
+g 4 = King
+g 5 = Hezekiah#0
+g 6 = and#0 asked
+g 9 = did#1 they say
+g 15 = replied
+g 16 = Hezekiah#1
+g 18 = a distant
+g 19 = They came
+g 20 = to#2 me
+g 21 = from#2 Babylon
+s 7 = the addressee of Isaiah's asking is already explicit in “went to King Hezekiah”
+g 8 = what
+g 10 = men
+g 11 = those
+g 12 = Where + from#0 + and#1
+g 13 = did#0 + come
+g 14 = to#1 you
+g 17 = from#1 + land
+
+@ 39:4
+HE: וַיֹּ֕אמֶר מָ֥ה רָא֖וּ בְּבֵיתֶ֑ךָ וַיֹּ֣אמֶר חִזְקִיָּ֗הוּ אֵ֣ת כָּל־אֲשֶׁ֤ר בְּבֵיתִי֙ רָא֔וּ לֹֽא־הָיָ֥ה דָבָ֛ר אֲשֶׁ֥ר לֹֽא־הִרְאִיתִ֖ים בְּאוֹצְרֹתָֽי׃
+TOK: 0:וַיֹּ֕אמֶר 1:מָ֥ה 2:רָא֖וּ 3:בְּבֵיתֶ֑ךָ 4:וַיֹּ֣אמֶר 5:חִזְקִיָּ֗הוּ 6:אֵ֣ת 7:כָּל־ 8:אֲשֶׁ֤ר 9:בְּבֵיתִי֙ 10:רָא֔וּ 11:לֹֽא־ 12:הָיָ֥ה 13:דָבָ֛ר 14:אֲשֶׁ֥ר 15:לֹֽא־ 16:הִרְאִיתִ֖ים 17:בְּאוֹצְרֹתָֽי׃
+EN: “What have#0 they seen#0 in#0 your palace#0?” Isaiah asked.  “They have#1 seen#1 everything in#1 my#0 palace#1,” answered Hezekiah. “There is nothing among my#1 treasures that I did not show them.”
+g 1 = What
+g 2 = have#0 they seen
+g 3 = in#0 your palace
+g 4 = answered
+g 5 = Hezekiah
+g 9 = in#1 my palace
+g 10 = They have seen
+g 14 = that
+g 17 = among my treasures
+g 0 = asked
+s 6 = the direct-object marker has no separate English word
+g 7 8 = everything
+g 11 13 = nothing
+g 12 = There is
+g 15 = not
+g 16 = I did + show them
+t Isaiah = English names the asker whose identity is implicit in the response verb
+
+@ 39:5
+HE: וַיֹּ֥אמֶר יְשַׁעְיָ֖הוּ אֶל־חִזְקִיָּ֑הוּ שְׁמַ֖ע דְּבַר־יְהוָ֥ה צְבָאֽוֹת׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְשַׁעְיָ֖הוּ 2:אֶל־ 3:חִזְקִיָּ֑הוּ 4:שְׁמַ֖ע 5:דְּבַר־ 6:יְהוָ֥ה 7:צְבָאֽוֹת׃
+EN: Then Isaiah said to Hezekiah, “Hear the#0 word of#0 the#1 LORD of#1 Hosts:
+g 0 = Then + said
+g 1 = Isaiah
+g 2 = to
+g 3 = Hezekiah
+g 4 = Hear
+g 5 = the#0 word
+g 6 = of#0 the LORD
+g 7 = of#1 Hosts
+
+@ 39:6
+HE: הִנֵּה֮ יָמִ֣ים בָּאִים֒ וְנִשָּׂ֣א׀ כָּל־אֲשֶׁ֣ר בְּבֵיתֶ֗ךָ וַאֲשֶׁ֨ר אָצְר֧וּ אֲבֹתֶ֛יךָ עַד־הַיּ֥וֹם הַזֶּ֖ה בָּבֶ֑ל לֹֽא־יִוָּתֵ֥ר דָּבָ֖ר אָמַ֥ר יְהוָֽה׃
+TOK: 0:הִנֵּה֮ 1:יָמִ֣ים 2:בָּאִים֒ 3:וְנִשָּׂ֣א׀ 4:כָּל־ 5:אֲשֶׁ֣ר 6:בְּבֵיתֶ֗ךָ 7:וַאֲשֶׁ֨ר 8:אָצְר֧וּ 9:אֲבֹתֶ֛יךָ 10:עַד־ 11:הַיּ֥וֹם 12:הַזֶּ֖ה 13:בָּבֶ֑ל 14:לֹֽא־ 15:יִוָּתֵ֥ר 16:דָּבָ֖ר 17:אָמַ֥ר 18:יְהוָֽה׃
+EN: The time will#0 surely come when everything in your#0 palace and all that your#1 fathers have stored up until this day will#1 be#0 carried off to Babylon. Nothing will#2 be#1 left, says the LORD.
+g 1 = The time
+g 6 = in your palace
+g 8 = have stored up
+g 9 = your#1 fathers
+g 10 = until
+g 11 = day
+g 12 = this
+g 13 = to Babylon
+g 15 = will#2 be left
+g 17 = says
+g 18 = the LORD
+g 0 = surely
+g 2 = will#0 + come
+g 3 = when + will#1 be carried off
+g 4 = everything
+s 5 = the first relative is implicit in the English locative “in your palace”
+g 7 = and all that
+g 14 16 = Nothing
+
+@ 39:7
+HE: וּמִבָּנֶ֜יךָ אֲשֶׁ֨ר יֵצְא֧וּ מִמְּךָ֛ אֲשֶׁ֥ר תּוֹלִ֖יד יִקָּ֑חוּ וְהָיוּ֙ סָרִיסִ֔ים בְּהֵיכַ֖ל מֶ֥לֶךְ בָּבֶֽל׃
+TOK: 0:וּמִבָּנֶ֜יךָ 1:אֲשֶׁ֨ר 2:יֵצְא֧וּ 3:מִמְּךָ֛ 4:אֲשֶׁ֥ר 5:תּוֹלִ֖יד 6:יִקָּ֑חוּ 7:וְהָיוּ֙ 8:סָרִיסִ֔ים 9:בְּהֵיכַ֖ל 10:מֶ֥לֶךְ 11:בָּבֶֽל׃
+EN: And some of#0 your#0 descendants, your#1 own flesh and blood, will be#0 taken away to be#1 eunuchs in the#0 palace of#1 the#1 king of#2 Babylon.”
+g 0 = And some of your descendants
+g 6 = will be taken away
+g 7 = to be
+g 8 = eunuchs
+g 9 = in the palace
+g 10 = of#1 the king
+g 11 = of#2 Babylon
+s 1 4 = English compresses the two source relatives into a single apposition
+g 2 = flesh and blood
+g 3 = your#1 own
+s 5 = the second description of begetting is implicit in “your own flesh and blood”
+
+@ 39:8
+HE: וַיֹּ֤אמֶר חִזְקִיָּ֙הוּ֙ אֶֽל־יְשַׁעְיָ֔הוּ ט֥וֹב דְּבַר־יְהוָ֖ה אֲשֶׁ֣ר דִּבַּ֑רְתָּ וַיֹּ֕אמֶר כִּ֥י יִהְיֶ֛ה שָׁל֥וֹם וֶאֱמֶ֖ת בְּיָמָֽי׃
+TOK: 0:וַיֹּ֤אמֶר 1:חִזְקִיָּ֙הוּ֙ 2:אֶֽל־ 3:יְשַׁעְיָ֔הוּ 4:ט֥וֹב 5:דְּבַר־ 6:יְהוָ֖ה 7:אֲשֶׁ֣ר 8:דִּבַּ֑רְתָּ 9:וַיֹּ֕אמֶר 10:כִּ֥י 11:יִהְיֶ֛ה 12:שָׁל֥וֹם 13:וֶאֱמֶ֖ת 14:בְּיָמָֽי׃
+EN: But Hezekiah said to Isaiah, “The word of the LORD that you have spoken is good.” For he thought, “At least there will be peace and security in my lifetime.”
+g 0 = But + said
+g 1 = Hezekiah
+g 2 = to
+g 3 = Isaiah
+g 5 = The word
+g 6 = of the LORD
+g 7 = that
+g 8 = you have spoken
+g 11 = there will be
+g 12 = peace
+g 13 = and security
+g 14 = in my lifetime
+g 4 = good
+g 9 = he thought
+g 10 = For
+t is = English supplies the copula before “good”
+t At least = English makes explicit Hezekiah's restriction of peace to his own lifetime

@@ -1,0 +1,517 @@
+# Old Testament BSB review: Ezra 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: בֵּאדַ֛יִן דָּרְיָ֥וֶשׁ מַלְכָּ֖א שָׂ֣ם טְעֵ֑ם וּבַקַּ֣רוּ׀ בְּבֵ֣ית סִפְרַיָּ֗א דִּ֧י גִנְזַיָּ֛א מְהַחֲתִ֥ין תַּמָּ֖ה בְּבָבֶֽל׃
+TOK: 0:בֵּאדַ֛יִן 1:דָּרְיָ֥וֶשׁ 2:מַלְכָּ֖א 3:שָׂ֣ם 4:טְעֵ֑ם 5:וּבַקַּ֣רוּ׀ 6:בְּבֵ֣ית 7:סִפְרַיָּ֗א 8:דִּ֧י 9:גִנְזַיָּ֛א 10:מְהַחֲתִ֥ין 11:תַּמָּ֖ה 12:בְּבָבֶֽל׃
+EN: Thus King Darius ordered a search of#0 the#0 archives stored in the#1 treasury of#1 Babylon.
+g 0 = Thus
+g 1 = Darius
+g 2 = King
+g 5 = a search
+g 10 = stored
+g 3 4 = ordered
+g 6 7 = of#0 the archives
+g 9 = in the treasury
+g 12 = of#1 Babylon
+s 8 = Aramaic relative marker implicit in the stored clause
+s 11 = location there is already identified by the Babylon phrase
+
+@ 6:2
+HE: וְהִשְׁתְּכַ֣ח בְּאַחְמְתָ֗א בְּבִֽירְתָ֛א דִּ֛י בְּמָדַ֥י מְדִינְתָּ֖ה מְגִלָּ֣ה חֲדָ֑ה וְּכֵן־כְּתִ֥יב בְּגַוַּ֖הּ דִּכְרוֹנָֽה׃
+TOK: 0:וְהִשְׁתְּכַ֣ח 1:בְּאַחְמְתָ֗א 2:בְּבִֽירְתָ֛א 3:דִּ֛י 4:בְּמָדַ֥י 5:מְדִינְתָּ֖ה 6:מְגִלָּ֣ה 7:חֲדָ֑ה 8:וְּכֵן־ 9:כְּתִ֥יב 10:בְּגַוַּ֖הּ 11:דִּכְרוֹנָֽה׃
+EN: And a scroll was found in#0 the#0 fortress of#0 Ecbatana, in#1 the#1 province of#1 Media, with the#2 following written on it:  Memorandum:
+g 0 = And + was found
+g 1 = of#0 Ecbatana
+g 2 = in#0 the fortress
+g 4 = of#1 Media
+g 5 = in#1 the province
+g 6 = a scroll
+g 8 = with the following
+g 9 = written
+g 10 = on it
+g 11 = Memorandum
+s 3 = relative marker implicit in the description of the province
+s 7 = the single scroll is implicit in BSB's indefinite article
+
+@ 6:3
+HE: בִּשְׁנַ֨ת חֲדָ֜ה לְכ֣וֹרֶשׁ מַלְכָּ֗א כּ֣וֹרֶשׁ מַלְכָּא֮ שָׂ֣ם טְעֵם֒ בֵּית־אֱלָהָ֤א בִֽירוּשְׁלֶם֙ בַּיְתָ֣א יִתְבְּנֵ֔א אֲתַר֙ דִּֽי־דָבְחִ֣ין דִּבְחִ֔ין וְאֻשּׁ֖וֹהִי מְסֽוֹבְלִ֑ין רוּמֵהּ֙ אַמִּ֣ין שִׁתִּ֔ין פְּתָיֵ֖הּ אַמִּ֥ין שִׁתִּֽין׃
+TOK: 0:בִּשְׁנַ֨ת 1:חֲדָ֜ה 2:לְכ֣וֹרֶשׁ 3:מַלְכָּ֗א 4:כּ֣וֹרֶשׁ 5:מַלְכָּא֮ 6:שָׂ֣ם 7:טְעֵם֒ 8:בֵּית־ 9:אֱלָהָ֤א 10:בִֽירוּשְׁלֶם֙ 11:בַּיְתָ֣א 12:יִתְבְּנֵ֔א 13:אֲתַר֙ 14:דִּֽי־ 15:דָבְחִ֣ין 16:דִּבְחִ֔ין 17:וְאֻשּׁ֖וֹהִי 18:מְסֽוֹבְלִ֑ין 19:רוּמֵהּ֙ 20:אַמִּ֣ין 21:שִׁתִּ֔ין 22:פְּתָיֵ֖הּ 23:אַמִּ֥ין 24:שִׁתִּֽין׃
+EN: In the#0 first year of#0 King Cyrus, he issued a#0 decree concerning the#1 house#0 of#1 God in Jerusalem:  Let the#2 house#1 be#0 rebuilt as a#1 place for offering sacrifices, and#0 let its foundations be#1 firmly laid. It is to be#2 sixty#0 cubits#0 high and#1 sixty#1 cubits#1 wide,
+g 0 = In + year
+g 1 = the#0 first
+g 2 = Cyrus
+g 3 = of#0 King
+g 4 = he
+g 6 = issued
+g 7 = a#0 decree
+g 8 = the#1 house
+g 9 = of#1 God
+g 10 = in Jerusalem
+g 11 = the#2 house
+g 12 = Let + be#0 rebuilt
+g 13 = as a place
+g 14 = for
+g 15 = offering
+g 16 = sacrifices
+g 19 = high
+g 20 = cubits#0
+g 22 = wide
+g 23 = cubits#1
+g 24 = sixty#1
+g 17 = and#0 + its foundations
+g 18 = let + be#1 firmly laid
+g 21 = sixty#0
+s 5 = title repeated with Cyrus in Aramaic, represented by he in BSB
+t concerning = BSB introduces the subject of the decree explicitly
+t It is to be = BSB supplies the dimensional clause
+t and#1 = BSB gives the dimensions a coordinate construction
+
+@ 6:4
+HE: נִדְבָּכִ֞ין דִּי־אֶ֤בֶן גְּלָל֙ תְּלָתָ֔א וְנִדְבָּ֖ךְ דִּי־אָ֣ע חֲדַ֑ת וְנִ֨פְקְתָ֔א מִן־בֵּ֥ית מַלְכָּ֖א תִּתְיְהִֽב׃
+TOK: 0:נִדְבָּכִ֞ין 1:דִּי־ 2:אֶ֤בֶן 3:גְּלָל֙ 4:תְּלָתָ֔א 5:וְנִדְבָּ֖ךְ 6:דִּי־ 7:אָ֣ע 8:חֲדַ֑ת 9:וְנִ֨פְקְתָ֔א 10:מִן־ 11:בֵּ֥ית 12:מַלְכָּ֖א 13:תִּתְיְהִֽב׃
+EN: with three layers of#0 cut stones and one of#1 timbers. The costs are to be paid from the royal treasury.
+g 0 = layers
+g 1 = of#0
+g 6 = of#1
+g 7 = timbers
+g 9 = The costs
+g 10 = from
+g 11 = treasury
+g 12 = the royal
+g 13 = are to be paid
+g 2 3 = cut stones
+g 4 = three
+g 5 = and
+s 8 = variant place ezra-6-4: the Aramaic reads new
+t one = variant place ezra-6-4: BSB prints one from the Greek reading
+t with = BSB supplies a preposition to introduce the layers
+
+@ 6:5
+HE: וְ֠אַף מָאנֵ֣י בֵית־אֱלָהָא֮ דִּ֣י דַהֲבָ֣ה וְכַסְפָּא֒ דִּ֣י נְבֽוּכַדְנֶצַּ֗ר הַנְפֵּ֛ק מִן־הֵיכְלָ֥א דִי־בִירוּשְׁלֶ֖ם וְהֵיבֵ֣ל לְבָבֶ֑ל יַהֲתִיב֗וּן וִ֠יהָךְ לְהֵיכְלָ֤א דִי־בִירֽוּשְׁלֶם֙ לְאַתְרֵ֔הּ וְתַחֵ֖ת בְּבֵ֥ית אֱלָהָֽא׃
+TOK: 0:וְ֠אַף 1:מָאנֵ֣י 2:בֵית־ 3:אֱלָהָא֮ 4:דִּ֣י 5:דַהֲבָ֣ה 6:וְכַסְפָּא֒ 7:דִּ֣י 8:נְבֽוּכַדְנֶצַּ֗ר 9:הַנְפֵּ֛ק 10:מִן־ 11:הֵיכְלָ֥א 12:דִי־ 13:בִירוּשְׁלֶ֖ם 14:וְהֵיבֵ֣ל 15:לְבָבֶ֑ל 16:יַהֲתִיב֗וּן 17:וִ֠יהָךְ 18:לְהֵיכְלָ֤א 19:דִי־ 20:בִירֽוּשְׁלֶם֙ 21:לְאַתְרֵ֔הּ 22:וְתַחֵ֖ת 23:בְּבֵ֥ית 24:אֱלָהָֽא׃
+EN: Furthermore, the#0 gold and#0 silver articles of#0 the#1 house#0 of#1 God#0, which Nebuchadnezzar took from the#2 temple#0 in#0 Jerusalem#0 and#1 carried to#0 Babylon, must also be returned to#1 the#3 temple#1 in#1 Jerusalem#1 and#2 deposited in#2 the#4 house#1 of#2 God#1.
+g 1 = articles
+g 2 = of#0 the house
+g 3 = of#1 God
+g 5 = the#0 gold
+g 6 = and#0 silver
+g 8 = Nebuchadnezzar
+g 9 = took
+g 10 = from
+g 11 = the#2 temple
+g 13 = in#0 Jerusalem
+g 14 = and#1 carried
+g 15 = to#0 Babylon
+g 18 = to#1 the temple
+g 20 = in#1 Jerusalem
+g 22 = and#2 deposited
+g 23 = in#2 the house
+g 24 = of#2 God
+s 4 = marker introducing the material description is implicit in the English modifiers
+g 7 = which
+g 0 = Furthermore + also
+g 16 = must + be returned
+s 12 19 = Aramaic relative markers implicit before the Jerusalem locations
+s 17 = second journey verb is implicit after be returned
+s 21 = destination is repeated in Aramaic as to its place
+
+@ 6:6
+HE: כְּעַ֡ן תַּ֠תְּנַי פַּחַ֨ת עֲבַֽר־נַהֲרָ֜ה שְׁתַ֤ר בּוֹזְנַי֙ וּכְנָוָ֣תְה֔וֹן אֲפַרְסְכָיֵ֔א דִּ֖י בַּעֲבַ֣ר נַהֲרָ֑ה רַחִיקִ֥ין הֲו֖וֹ מִן־תַּמָּֽה׃
+TOK: 0:כְּעַ֡ן 1:תַּ֠תְּנַי 2:פַּחַ֨ת 3:עֲבַֽר־ 4:נַהֲרָ֜ה 5:שְׁתַ֤ר 6:בּוֹזְנַי֙ 7:וּכְנָוָ֣תְה֔וֹן 8:אֲפַרְסְכָיֵ֔א 9:דִּ֖י 10:בַּעֲבַ֣ר 11:נַהֲרָ֑ה 12:רַחִיקִ֥ין 13:הֲו֖וֹ 14:מִן־ 15:תַּמָּֽה׃
+EN: Therefore Darius decreed:  To Tattenai governor of#0 the#0 region#0 west of#1 the#1 Euphrates, Shethar-bozenai, and#0 your associates and#1 officials in the#2 region#1:  You must stay away from that place!
+g 0 = Therefore
+g 1 = To Tattenai
+g 2 = governor
+g 3 = of#0 the region west
+g 4 = of#1 the Euphrates
+g 5 6 = Shethar-bozenai
+g 7 = and#0 your associates
+g 8 = and#1 officials
+g 10 = in the region
+g 12 = away
+g 13 = You must stay
+g 14 = from
+g 15 = that place
+s 9 = relative marker implicit after the official titles
+s 11 = second reference to the river is implicit in the repeated region
+t Darius decreed = BSB supplies a speech attribution before the decree's addressees
+
+@ 6:7
+HE: שְׁבֻ֕קוּ לַעֲבִידַ֖ת בֵּית־אֱלָהָ֣א דֵ֑ךְ פַּחַ֤ת יְהוּדָיֵא֙ וּלְשָׂבֵ֣י יְהוּדָיֵ֔א בֵּית־אֱלָהָ֥א דֵ֖ךְ יִבְנ֥וֹן עַל־אַתְרֵֽהּ׃
+TOK: 0:שְׁבֻ֕קוּ 1:לַעֲבִידַ֖ת 2:בֵּית־ 3:אֱלָהָ֣א 4:דֵ֑ךְ 5:פַּחַ֤ת 6:יְהוּדָיֵא֙ 7:וּלְשָׂבֵ֣י 8:יְהוּדָיֵ֔א 9:בֵּית־ 10:אֱלָהָ֥א 11:דֵ֖ךְ 12:יִבְנ֥וֹן 13:עַל־ 14:אַתְרֵֽהּ׃
+EN: Leave this#0 work on#0 the#0 house#0 of#0 God#0 alone. Let the#1 governor and elders of#1 the#2 Jews rebuild this#1 house#1 of#2 God#1 on#1 its original site.
+g 2 = on#0 the house
+g 3 = of#0 God
+g 6 = of#1 the Jews
+g 7 = and elders
+g 9 = house#1
+g 10 = of#2 God
+g 11 = this#1
+g 13 = on#1
+g 0 = Leave + alone
+g 1 = work
+g 4 = this#0
+g 5 = the#1 governor
+g 12 = Let + rebuild
+g 14 = its + site
+s 8 = the second reference to the Jews is implicit under the shared modifier
+t original = BSB specifies the site indicated by the possessive suffix
+
+@ 6:8
+HE: וּמִנִּי֮ שִׂ֣ים טְעֵם֒ לְמָ֣א דִֽי־תַֽעַבְד֗וּן עִם־שָׂבֵ֤י יְהוּדָיֵא֙ אִלֵּ֔ךְ לְמִבְנֵ֖א בֵּית־אֱלָהָ֣א דֵ֑ךְ וּמִנִּכְסֵ֣י מַלְכָּ֗א דִּ֚י מִדַּת֙ עֲבַ֣ר נַהֲרָ֔ה אָסְפַּ֗רְנָא נִפְקְתָ֛א תֶּהֱוֵ֧א מִֽתְיַהֲבָ֛א לְגֻבְרַיָּ֥א אִלֵּ֖ךְ דִּי־לָ֥א לְבַטָּלָֽא׃
+TOK: 0:וּמִנִּי֮ 1:שִׂ֣ים 2:טְעֵם֒ 3:לְמָ֣א 4:דִֽי־ 5:תַֽעַבְד֗וּן 6:עִם־ 7:שָׂבֵ֤י 8:יְהוּדָיֵא֙ 9:אִלֵּ֔ךְ 10:לְמִבְנֵ֖א 11:בֵּית־ 12:אֱלָהָ֣א 13:דֵ֑ךְ 14:וּמִנִּכְסֵ֣י 15:מַלְכָּ֗א 16:דִּ֚י 17:מִדַּת֙ 18:עֲבַ֣ר 19:נַהֲרָ֔ה 20:אָסְפַּ֗רְנָא 21:נִפְקְתָ֛א 22:תֶּהֱוֵ֧א 23:מִֽתְיַהֲבָ֛א 24:לְגֻבְרַיָּ֥א 25:אִלֵּ֖ךְ 26:דִּי־ 27:לָ֥א 28:לְבַטָּלָֽא׃
+EN: I hereby decree what you must do for these#0 elders of#0 the#0 Jews who are rebuilding this house of#1 God:  The cost is to#0 be#0 paid in full to#1 these#1 men from the#1 royal treasury out of#2 the#2 taxes of#3 the#3 provinces west of#4 the#4 Euphrates, so that the#5 work will not be#1 hindered.
+g 0 = I hereby
+g 1 2 = decree
+g 3 = what
+g 5 = you must do
+g 6 = for
+g 7 = elders
+g 8 = of#0 the Jews
+g 9 = these#0
+g 10 = who are rebuilding
+g 11 = house
+g 12 = of#1 God
+g 13 = this
+g 17 = the#2 taxes
+g 19 = of#4 the Euphrates
+g 20 = in full
+g 21 = The cost
+g 22 = is to be
+g 23 = paid
+g 24 = to#1 + men
+g 25 = these#1
+g 26 = so that
+g 14 = from + the#1 + treasury
+g 15 = royal
+g 16 = out of
+g 18 = of#3 + west
+g 27 = not
+g 28 = will + be#1 hindered
+s 4 = subordinate particle implicit in BSB's what clause
+t the#3 provinces = BSB names the districts beyond the Euphrates
+t the#5 work = BSB supplies the subject of the cessation clause
+
+@ 6:9
+HE: וּמָ֣ה חַשְׁחָ֡ן וּבְנֵ֣י תוֹרִ֣ין וְדִכְרִ֣ין וְאִמְּרִ֣ין׀ לַעֲלָוָ֣ן׀ לֶאֱלָ֪הּ שְׁמַיָּ֟א חִנְטִ֞ין מְלַ֣ח׀ חֲמַ֣ר וּמְשַׁ֗ח כְּמֵאמַ֨ר כָּהֲנַיָּ֤א דִי־בִירֽוּשְׁלֶם֙ לֶהֱוֵ֨א מִתְיְהֵ֥ב לְהֹ֛ם י֥וֹם׀ בְּי֖וֹם דִּי־לָ֥א שָׁלֽוּ׃
+TOK: 0:וּמָ֣ה 1:חַשְׁחָ֡ן 2:וּבְנֵ֣י 3:תוֹרִ֣ין 4:וְדִכְרִ֣ין 5:וְאִמְּרִ֣ין׀ 6:לַעֲלָוָ֣ן׀ 7:לֶאֱלָ֪הּ 8:שְׁמַיָּ֟א 9:חִנְטִ֞ין 10:מְלַ֣ח׀ 11:חֲמַ֣ר 12:וּמְשַׁ֗ח 13:כְּמֵאמַ֨ר 14:כָּהֲנַיָּ֤א 15:דִי־ 16:בִירֽוּשְׁלֶם֙ 17:לֶהֱוֵ֨א 18:מִתְיְהֵ֥ב 19:לְהֹ֛ם 20:י֥וֹם׀ 21:בְּי֖וֹם 22:דִּי־ 23:לָ֥א 24:שָׁלֽוּ׃
+EN: Whatever is needed—young bulls, rams, and#0 lambs for burnt offerings to#0 the#0 God of heaven, as#0 well as#1 wheat, salt, wine, and#1 oil, as#2 requested by the#1 priests in Jerusalem—must be given to#1 them daily without fail.
+g 0 = Whatever
+g 1 = needed
+g 2 = young
+g 3 = bulls
+g 4 = rams
+g 5 = and#0 lambs
+g 6 = for burnt offerings
+g 7 = to#0 the God
+g 8 = of heaven
+g 10 = salt
+g 11 = wine
+g 12 = and#1 oil
+g 13 = as#2 requested
+g 14 = by the priests
+g 16 = in Jerusalem
+g 17 = must be
+g 18 = given
+g 19 = to#1 them
+g 20 21 = daily
+g 22 23 = without
+g 24 = fail
+g 9 = wheat
+s 15 = relative marker implicit in the priests' location
+t as#0 well as = BSB separates the animal and material offerings
+t is = supplied copula before needed
+
+@ 6:10
+HE: דִּֽי־לֶהֱוֺ֧ן מְהַקְרְבִ֛ין נִיחוֹחִ֖ין לֶאֱלָ֣הּ שְׁמַיָּ֑א וּמְצַלַּ֕יִן לְחַיֵּ֥י מַלְכָּ֖א וּבְנֽוֹהִי׃
+TOK: 0:דִּֽי־ 1:לֶהֱוֺ֧ן 2:מְהַקְרְבִ֛ין 3:נִיחוֹחִ֖ין 4:לֶאֱלָ֣הּ 5:שְׁמַיָּ֑א 6:וּמְצַלַּ֕יִן 7:לְחַיֵּ֥י 8:מַלְכָּ֖א 9:וּבְנֽוֹהִי׃
+EN: Then they will be able to#0 offer sacrifices of#0 a sweet aroma to#1 the#0 God of#1 heaven and#0 to#2 pray for the#1 lives of#2 the#2 king and#1 his sons.
+g 0 = Then
+g 1 = they will be able
+g 2 = to#0 offer sacrifices
+g 3 = of#0 a sweet aroma
+g 4 = to#1 the God
+g 5 = of#1 heaven
+g 6 = and#0 to pray
+g 7 = for the lives
+g 8 = of#2 the king
+g 9 = and#1 his sons
+
+@ 6:11
+HE: וּמִנִּי֮ שִׂ֣ים טְעֵם֒ דִּ֣י כָל־אֱנָ֗שׁ דִּ֤י יְהַשְׁנֵא֙ פִּתְגָמָ֣א דְנָ֔ה יִתְנְסַ֥ח אָע֙ מִן־בַּיְתֵ֔הּ וּזְקִ֖יף יִתְמְחֵ֣א עֲלֹ֑הִי וּבַיְתֵ֛הּ נְוָל֥וּ יִתְעֲבֵ֖ד עַל־דְּנָֽה׃
+TOK: 0:וּמִנִּי֮ 1:שִׂ֣ים 2:טְעֵם֒ 3:דִּ֣י 4:כָל־ 5:אֱנָ֗שׁ 6:דִּ֤י 7:יְהַשְׁנֵא֙ 8:פִּתְגָמָ֣א 9:דְנָ֔ה 10:יִתְנְסַ֥ח 11:אָע֙ 12:מִן־ 13:בַּיְתֵ֔הּ 14:וּזְקִ֖יף 15:יִתְמְחֵ֣א 16:עֲלֹ֑הִי 17:וּבַיְתֵ֛הּ 18:נְוָל֥וּ 19:יִתְעֲבֵ֖ד 20:עַל־ 21:דְּנָֽה׃
+EN: I also decree that if any man interferes with this#0 directive, a#0 beam is#0 to#0 be#0 torn from his#0 house#0 and#0 raised up, and#1 he is#1 to#1 be#1 impaled on it. And his#1 own house#1 shall be#2 made a#1 pile of rubble for this#1 offense.
+g 0 = I also
+g 3 = that
+g 5 = man
+g 8 = directive
+g 10 = is#0 to be torn
+g 11 = a#0 beam
+g 12 = from
+g 13 = his#0 house
+g 14 = and#0 raised up
+g 15 = and#1 he is to be impaled
+g 16 = on it
+g 18 = a#1 pile of rubble
+g 19 = shall be made
+g 20 = for
+g 1 2 = decree
+g 4 = any
+g 7 = interferes with
+g 9 = this#0
+g 17 = And his + house#1
+g 21 = this#1
+s 6 = relative marker implicit in the recast conditional clause
+t if = BSB uses an English conditional for the indefinite relative
+t own = BSB emphasizes the possessive suffix
+t offense = BSB identifies what this refers to
+
+@ 6:12
+HE: וֵֽאלָהָ֞א דִּ֣י שַׁכִּ֧ן שְׁמֵ֣הּ תַּמָּ֗ה יְמַגַּ֞ר כָּל־מֶ֤לֶךְ וְעַם֙ דִּ֣י׀ יִשְׁלַ֣ח יְדֵ֗הּ לְהַשְׁנָיָ֛ה לְחַבָּלָ֛ה בֵּית־אֱלָהָ֥א דֵ֖ךְ דִּ֣י בִירוּשְׁלֶ֑ם אֲנָ֤ה דָרְיָ֙וֶשׁ֙ שָׂ֣מֶת טְעֵ֔ם אָסְפַּ֖רְנָא יִתְעֲבִֽד׃
+TOK: 0:וֵֽאלָהָ֞א 1:דִּ֣י 2:שַׁכִּ֧ן 3:שְׁמֵ֣הּ 4:תַּמָּ֗ה 5:יְמַגַּ֞ר 6:כָּל־ 7:מֶ֤לֶךְ 8:וְעַם֙ 9:דִּ֣י׀ 10:יִשְׁלַ֣ח 11:יְדֵ֗הּ 12:לְהַשְׁנָיָ֛ה 13:לְחַבָּלָ֛ה 14:בֵּית־ 15:אֱלָהָ֥א 16:דֵ֖ךְ 17:דִּ֣י 18:בִירוּשְׁלֶ֑ם 19:אֲנָ֤ה 20:דָרְיָ֙וֶשׁ֙ 21:שָׂ֣מֶת 22:טְעֵ֔ם 23:אָסְפַּ֖רְנָא 24:יִתְעֲבִֽד׃
+EN: May God#0, who#0 has caused His Name to#0 dwell there, overthrow any king or#0 people who#1 lifts a hand to#1 alter this#0 decree#0 or#1 to#2 destroy this#1 house of God#1 in Jerusalem.  I, Darius, have issued the decree#1. Let it be carried out with diligence.
+g 1 = who#0
+g 4 = there
+g 6 = any
+g 7 = king
+g 8 = or#0 people
+g 9 = who#1
+g 10 = lifts
+g 11 = a hand
+g 12 = to#1 alter
+g 13 = or#1 to destroy
+g 14 = house
+g 15 = of God
+g 16 = this#1
+g 18 = in Jerusalem
+g 19 = I
+g 20 = Darius
+g 21 = have issued
+g 22 = the decree
+g 23 = with diligence
+g 24 = Let it be carried out
+g 0 = God#0
+g 2 = has caused + to#0 dwell
+g 3 = His Name
+g 5 = May + overthrow
+s 17 = relative marker implicit in the Jerusalem location
+t this#0 decree = BSB names the object of alteration
+
+@ 6:13
+HE: אֱ֠דַיִן תַּתְּנַ֞י פַּחַ֧ת עֲבַֽר־נַהֲרָ֛ה שְׁתַ֥ר בּוֹזְנַ֖י וּכְנָוָתְה֑וֹן לָקֳבֵ֗ל דִּֽי־שְׁלַ֞ח דָּרְיָ֧וֶשׁ מַלְכָּ֛א כְּנֵ֖מָא אָסְפַּ֥רְנָא עֲבַֽדוּ׃
+TOK: 0:אֱ֠דַיִן 1:תַּתְּנַ֞י 2:פַּחַ֧ת 3:עֲבַֽר־ 4:נַהֲרָ֛ה 5:שְׁתַ֥ר 6:בּוֹזְנַ֖י 7:וּכְנָוָתְה֑וֹן 8:לָקֳבֵ֗ל 9:דִּֽי־ 10:שְׁלַ֞ח 11:דָּרְיָ֧וֶשׁ 12:מַלְכָּ֛א 13:כְּנֵ֖מָא 14:אָסְפַּ֥רְנָא 15:עֲבַֽדוּ׃
+EN: In response, Tattenai the#0 governor of#0 the#1 region west of#1 the#2 Euphrates, Shethar-bozenai, and their associates diligently carried out what King Darius had decreed.
+g 1 = Tattenai
+g 2 = the#0 governor
+g 3 = of#0 the region west
+g 4 = of#1 the Euphrates
+g 5 6 = Shethar-bozenai
+g 7 = and their associates
+g 9 = what
+g 10 = had decreed
+g 11 = Darius
+g 12 = King
+g 14 = diligently
+g 15 = carried out
+g 0 8 = In response
+s 13 = manner word is implicit after the statement of compliance
+
+@ 6:14
+HE: וְשָׂבֵ֤י יְהוּדָיֵא֙ בָּנַ֣יִן וּמַצְלְחִ֔ין בִּנְבוּאַת֙ חַגַּ֣י נביאה וּזְכַרְיָ֖ה בַּר־עִדּ֑וֹא וּבְנ֣וֹ וְשַׁכְלִ֗לוּ מִן־טַ֙עַם֙ אֱלָ֣הּ יִשְׂרָאֵ֔ל וּמִטְּעֵם֙ כּ֣וֹרֶשׁ וְדָרְיָ֔וֶשׁ וְאַרְתַּחְשַׁ֖שְׂתְּא מֶ֥לֶךְ פָּרָֽס׃
+TOK: 0:וְשָׂבֵ֤י 1:יְהוּדָיֵא֙ 2:בָּנַ֣יִן 3:וּמַצְלְחִ֔ין 4:בִּנְבוּאַת֙ 5:חַגַּ֣י 6:נביאה 7:וּזְכַרְיָ֖ה 8:בַּר־ 9:עִדּ֑וֹא 10:וּבְנ֣וֹ 11:וְשַׁכְלִ֗לוּ 12:מִן־ 13:טַ֙עַם֙ 14:אֱלָ֣הּ 15:יִשְׂרָאֵ֔ל 16:וּמִטְּעֵם֙ 17:כּ֣וֹרֶשׁ 18:וְדָרְיָ֔וֶשׁ 19:וְאַרְתַּחְשַׁ֖שְׂתְּא 20:מֶ֥לֶךְ 21:פָּרָֽס׃
+EN: So the#0 Jewish elders built and#0 prospered through the#1 prophesying of#0 Haggai the#2 prophet and#1 Zechariah son of#1 Iddo.  They finished building according to the#3 command of#2 the#4 God of#3 Israel and#2 the#5 decrees of#4 Cyrus, Darius, and#3 Artaxerxes, kings of#5 Persia.
+g 0 = So + elders
+g 1 = the#0 Jewish
+g 2 = built
+g 3 = and#0 prospered
+g 4 = through the prophesying
+g 5 = of#0 Haggai
+g 7 = and#1 Zechariah
+g 8 = son
+g 9 = of#1 Iddo
+g 10 = building
+g 11 = They finished
+g 12 = according to
+g 13 = the#3 command
+g 14 = of#2 the God
+g 15 = of#3 Israel
+g 16 = and#2 the decrees
+g 17 = of#4 Cyrus
+g 18 = Darius
+g 19 = and#3 Artaxerxes
+g 20 = kings
+g 21 = of#5 Persia
+g 6 = the#2 prophet // the Aramaic qere preserves the same role
+
+@ 6:15
+HE: וְשֵׁיצִיא֙ בַּיְתָ֣ה דְנָ֔ה עַ֛ד י֥וֹם תְּלָתָ֖ה לִירַ֣ח אֲדָ֑ר דִּי־הִ֣יא שְׁנַת־שֵׁ֔ת לְמַלְכ֖וּת דָּרְיָ֥וֶשׁ מַלְכָּֽא׃
+TOK: 0:וְשֵׁיצִיא֙ 1:בַּיְתָ֣ה 2:דְנָ֔ה 3:עַ֛ד 4:י֥וֹם 5:תְּלָתָ֖ה 6:לִירַ֣ח 7:אֲדָ֑ר 8:דִּי־ 9:הִ֣יא 10:שְׁנַת־ 11:שֵׁ֔ת 12:לְמַלְכ֖וּת 13:דָּרְיָ֥וֶשׁ 14:מַלְכָּֽא׃
+EN: And this temple was completed on the#0 third day of#0 the#1 month of#1 Adar, in the#2 sixth year of#2 the#3 reign of#3 King Darius.
+g 0 = And + was completed
+g 1 = temple
+g 2 = this
+g 3 = on
+g 4 = day
+g 5 = the#0 third
+g 6 = of#0 the month
+g 7 = of#1 Adar
+g 12 = of#2 the reign
+g 13 = Darius
+g 14 = of#3 King
+g 10 = in + year
+g 11 = the#2 sixth
+s 8 9 = relative marker and independent pronoun implicit in the English date phrase
+
+@ 6:16
+HE: וַעֲבַ֣דוּ בְנֵֽי־יִ֠שְׂרָאֵל כָּהֲנַיָּ֨א וְלֵוָיֵ֜א וּשְׁאָ֣ר בְּנֵי־גָלוּתָ֗א חֲנֻכַּ֛ת בֵּית־אֱלָהָ֥א דְנָ֖ה בְּחֶדְוָֽה׃
+TOK: 0:וַעֲבַ֣דוּ 1:בְנֵֽי־ 2:יִ֠שְׂרָאֵל 3:כָּהֲנַיָּ֨א 4:וְלֵוָיֵ֜א 5:וּשְׁאָ֣ר 6:בְּנֵי־ 7:גָלוּתָ֗א 8:חֲנֻכַּ֛ת 9:בֵּית־ 10:אֱלָהָ֥א 11:דְנָ֖ה 12:בְּחֶדְוָֽה׃
+EN: Then the#0 people of#0 Israel—the#1 priests, the#2 Levites, and the#3 rest of#1 the#4 exiles—celebrated the#5 dedication of#2 the#6 house of#3 God with joy.
+g 2 = of#0 Israel
+g 3 = the#1 priests
+g 4 = the#2 Levites
+g 5 = and the rest
+g 8 = the#5 dedication
+g 10 = of#3 God
+g 12 = with joy
+g 0 = Then + celebrated
+g 1 = the#0 people
+g 6 7 = of#1 the exiles
+g 9 = of#2 the house
+s 11 = demonstrative this is implicit in BSB's house reference
+
+@ 6:17
+HE: וְהַקְרִ֗בוּ לַחֲנֻכַּת֮ בֵּית־אֱלָהָ֣א דְנָה֒ תּוֹרִ֣ין מְאָ֔ה דִּכְרִ֣ין מָאתַ֔יִן אִמְּרִ֖ין אַרְבַּ֣ע מְאָ֑ה וּצְפִירֵ֨י עִזִּ֜ין לחטיא עַל־כָּל־יִשְׂרָאֵל֙ תְּרֵֽי־עֲשַׂ֔ר לְמִנְיָ֖ן שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהַקְרִ֗בוּ 1:לַחֲנֻכַּת֮ 2:בֵּית־ 3:אֱלָהָ֣א 4:דְנָה֒ 5:תּוֹרִ֣ין 6:מְאָ֔ה 7:דִּכְרִ֣ין 8:מָאתַ֔יִן 9:אִמְּרִ֖ין 10:אַרְבַּ֣ע 11:מְאָ֑ה 12:וּצְפִירֵ֨י 13:עִזִּ֜ין 14:לחטיא 15:עַל־ 16:כָּל־ 17:יִשְׂרָאֵל֙ 18:תְּרֵֽי־ 19:עֲשַׂ֔ר 20:לְמִנְיָ֖ן 21:שִׁבְטֵ֥י 22:יִשְׂרָאֵֽל׃
+EN: For the#0 dedication of#0 the#1 house of#1 God they offered a#0 hundred#0 bulls, two hundred#1 rams, four hundred#2 lambs, and a#1 sin offering for#0 all Israel#0 of#2 twelve male goats, one for#1 each tribe of#3 Israel#1.
+g 0 = they offered
+g 2 = of#0 the house
+g 3 = of#1 God
+g 5 = bulls
+g 6 = a#0 hundred
+g 7 = rams
+g 8 = two hundred
+g 9 = lambs
+g 15 = for#0
+g 16 = all
+g 17 = Israel#0
+g 18 19 = of#2 twelve
+g 22 = of#3 Israel
+g 1 = For the dedication
+g 10 11 = four hundred
+g 12 13 = and + male goats
+g 14 = a#1 sin offering // Aramaic qere for the sin offering
+g 20 = for#1 each
+g 21 = tribe
+s 4 = demonstrative this is implicit in the BSB house reference
+t one = BSB supplies the distribution of goats by tribe
+
+@ 6:18
+HE: וַהֲקִ֨ימוּ כָהֲנַיָּ֜א בִּפְלֻגָּתְה֗וֹן וְלֵוָיֵא֙ בְּמַחְלְקָ֣תְה֔וֹן עַל־עֲבִידַ֥ת אֱלָהָ֖א דִּ֣י בִירוּשְׁלֶ֑ם כִּכְתָ֖ב סְפַ֥ר מֹשֶֽׁה׃
+TOK: 0:וַהֲקִ֨ימוּ 1:כָהֲנַיָּ֜א 2:בִּפְלֻגָּתְה֗וֹן 3:וְלֵוָיֵא֙ 4:בְּמַחְלְקָ֣תְה֔וֹן 5:עַל־ 6:עֲבִידַ֥ת 7:אֱלָהָ֖א 8:דִּ֣י 9:בִירוּשְׁלֶ֑ם 10:כִּכְתָ֖ב 11:סְפַ֥ר 12:מֹשֶֽׁה׃
+EN: They also appointed the#0 priests by#0 their#0 divisions and the#1 Levites by#1 their#1 groups to#0 the#2 service of#0 God in#0 Jerusalem, according to#1 what is written in#1 the#3 Book of#1 Moses.
+g 1 = the#0 priests
+g 2 = by#0 their divisions
+g 3 = and the Levites
+g 4 = by#1 their groups
+g 5 = to#0
+g 6 = the#2 service
+g 7 = of#0 God
+g 9 = in#0 Jerusalem
+g 10 = according to what + written
+g 11 = in#1 the Book
+g 12 = of#1 Moses
+g 0 = They also appointed
+s 8 = relative marker implicit in the location of service
+t is = supplied copula in the written-law formula
+
+@ 6:19
+HE: וַיַּעֲשׂ֥וּ בְנֵי־הַגּוֹלָ֖ה אֶת־הַפָּ֑סַח בְּאַרְבָּעָ֥ה עָשָׂ֖ר לַחֹ֥דֶשׁ הָרִאשֽׁוֹן׃
+TOK: 0:וַיַּעֲשׂ֥וּ 1:בְנֵי־ 2:הַגּוֹלָ֖ה 3:אֶת־ 4:הַפָּ֑סַח 5:בְּאַרְבָּעָ֥ה 6:עָשָׂ֖ר 7:לַחֹ֥דֶשׁ 8:הָרִאשֽׁוֹן׃
+EN: On the#0 fourteenth day of the#1 first month, the#2 exiles kept the#3 Passover.
+g 0 = kept
+g 4 = the#3 Passover
+g 1 2 = the#2 exiles
+g 5 6 = On the fourteenth
+g 7 = of the + month
+g 8 = first
+s 3 = Hebrew object marker without a separate English word
+t day = BSB supplies the unit of the calendar date
+
+@ 6:20
+HE: כִּ֣י הִֽטַּהֲר֞וּ הַכֹּהֲנִ֧ים וְהַלְוִיִּ֛ם כְּאֶחָ֖ד כֻּלָּ֣ם טְהוֹרִ֑ים וַיִּשְׁחֲט֤וּ הַפֶּ֙סַח֙ לְכָל־בְּנֵ֣י הַגּוֹלָ֔ה וְלַאֲחֵיהֶ֥ם הַכֹּהֲנִ֖ים וְלָהֶֽם׃
+TOK: 0:כִּ֣י 1:הִֽטַּהֲר֞וּ 2:הַכֹּהֲנִ֧ים 3:וְהַלְוִיִּ֛ם 4:כְּאֶחָ֖ד 5:כֻּלָּ֣ם 6:טְהוֹרִ֑ים 7:וַיִּשְׁחֲט֤וּ 8:הַפֶּ֙סַח֙ 9:לְכָל־ 10:בְּנֵ֣י 11:הַגּוֹלָ֔ה 12:וְלַאֲחֵיהֶ֥ם 13:הַכֹּהֲנִ֖ים 14:וְלָהֶֽם׃
+EN: All the#0 priests and#0 Levites#0 had purified themselves#0 and#1 were ceremonially clean.  And the#1 Levites#1 slaughtered the#2 Passover lamb for#0 all the#3 exiles, for#1 their priestly brothers, and#2 for#2 themselves#1.
+g 1 = had purified themselves
+g 2 = the#0 priests
+g 3 = and#0 Levites
+g 5 = All
+g 7 = And + slaughtered
+g 8 = the#2 Passover lamb
+g 9 = for#0 all
+g 12 = for#1 their + brothers
+g 13 = priestly
+g 14 = and#2 for themselves
+g 6 = ceremonially clean
+g 10 11 = the#3 exiles
+s 0 = causal transition is implicit in BSB's separate description
+s 4 = joint performance is implicit under All
+t and#1 were = BSB coordinates the two descriptions and supplies the copula
+t the#1 Levites = BSB supplies the subject of slaughtering
+
+@ 6:21
+HE: וַיֹּאכְל֣וּ בְנֵֽי־יִשְׂרָאֵ֗ל הַשָּׁבִים֙ מֵֽהַגּוֹלָ֔ה וְכֹ֗ל הַנִּבְדָּ֛ל מִטֻּמְאַ֥ת גּוֹיֵֽ־הָאָ֖רֶץ אֲלֵהֶ֑ם לִדְרֹ֕שׁ לַֽיהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּאכְל֣וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֗ל 3:הַשָּׁבִים֙ 4:מֵֽהַגּוֹלָ֔ה 5:וְכֹ֗ל 6:הַנִּבְדָּ֛ל 7:מִטֻּמְאַ֥ת 8:גּוֹיֵֽ־ 9:הָאָ֖רֶץ 10:אֲלֵהֶ֑ם 11:לִדְרֹ֕שׁ 12:לַֽיהוָ֖ה 13:אֱלֹהֵ֥י 14:יִשְׂרָאֵֽל׃
+EN: The Israelites who#0 had#0 returned from#0 exile ate it, together with all who#1 had#1 separated themselves from#1 the#0 uncleanness of#0 the#1 peoples of#1 the#2 land to seek the#3 LORD, the#4 God of#2 Israel.
+g 3 = who#0 had returned
+g 4 = from#0 exile
+g 5 = together with all
+g 6 = who#1 had separated themselves
+g 7 = from#1 the uncleanness
+g 8 = of#0 the peoples
+g 9 = of#1 the land
+g 12 = the#3 LORD
+g 13 = the#4 God
+g 14 = of#2 Israel
+g 0 = ate
+g 1 2 = The Israelites
+g 11 = to seek
+s 10 = return to the Israelites is implicit in the English joining clause
+t it = BSB supplies the object referring to the Passover lamb
+
+@ 6:22
+HE: וַיַּֽעֲשׂ֧וּ חַג־מַצּ֛וֹת שִׁבְעַ֥ת יָמִ֖ים בְּשִׂמְחָ֑ה כִּ֣י׀ שִׂמְּחָ֣ם יְהוָ֗ה וְֽהֵסֵ֞ב לֵ֤ב מֶֽלֶךְ־אַשּׁוּר֙ עֲלֵיהֶ֔ם לְחַזֵּ֣ק יְדֵיהֶ֔ם בִּמְלֶ֥אכֶת בֵּית־הָאֱלֹהִ֖ים אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּֽעֲשׂ֧וּ 1:חַג־ 2:מַצּ֛וֹת 3:שִׁבְעַ֥ת 4:יָמִ֖ים 5:בְּשִׂמְחָ֑ה 6:כִּ֣י׀ 7:שִׂמְּחָ֣ם 8:יְהוָ֗ה 9:וְֽהֵסֵ֞ב 10:לֵ֤ב 11:מֶֽלֶךְ־ 12:אַשּׁוּר֙ 13:עֲלֵיהֶ֔ם 14:לְחַזֵּ֣ק 15:יְדֵיהֶ֔ם 16:בִּמְלֶ֥אכֶת 17:בֵּית־ 18:הָאֱלֹהִ֖ים 19:אֱלֹהֵ֥י 20:יִשְׂרָאֵֽל׃
+EN: For seven days they kept the#0 Feast of#0 Unleavened Bread with joy, because the#1 LORD had made them#0 joyful and turned the#2 heart of#1 the#3 king of#2 Assyria toward them#1 to strengthen their hands in the#4 work on the#5 house of#3 the#6 God of#4 Israel.
+g 0 = they kept
+g 1 = the#0 Feast
+g 2 = of#0 Unleavened Bread
+g 3 = For seven
+g 4 = days
+g 5 = with joy
+g 6 = because
+g 7 = had made them joyful
+g 8 = the#1 LORD
+g 9 = and turned
+g 10 = the#2 heart
+g 11 = of#1 the king
+g 12 = of#2 Assyria
+g 13 = toward them
+g 14 = to strengthen
+g 15 = their hands
+g 16 = in the work
+g 17 = on the house
+g 18 19 = of#3 the God
+g 20 = of#4 Israel

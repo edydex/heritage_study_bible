@@ -1,0 +1,324 @@
+# Old Testament BSB review: Isaiah 34
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 34:1
+HE: קִרְב֤וּ גוֹיִם֙ לִשְׁמֹ֔עַ וּלְאֻמִּ֖ים הַקְשִׁ֑יבוּ תִּשְׁמַ֤ע הָאָ֙רֶץ֙ וּמְלֹאָ֔הּ תֵּבֵ֖ל וְכָל־צֶאֱצָאֶֽיהָ׃
+TOK: 0:קִרְב֤וּ 1:גוֹיִם֙ 2:לִשְׁמֹ֔עַ 3:וּלְאֻמִּ֖ים 4:הַקְשִׁ֑יבוּ 5:תִּשְׁמַ֤ע 6:הָאָ֙רֶץ֙ 7:וּמְלֹאָ֔הּ 8:תֵּבֵ֖ל 9:וְכָל־ 10:צֶאֱצָאֶֽיהָ׃
+EN: Come near, O#0 nations, to listen; pay attention, O#1 peoples. Let the#0 earth hear, and#0 all#0 that#0 fills it#0, the#1 world and#1 all#1 that#1 springs from it#1.
+g 0 = Come near
+g 2 = to listen
+g 4 = pay attention
+g 5 = Let + hear
+g 6 = the#0 earth
+g 7 = and#0 all that fills it
+g 8 = the#1 world
+g 9 = and#1 all
+g 10 = that#1 springs from it
+g 1 = nations
+g 3 = peoples
+t O#0 = English marks the direct address to the nations
+t O#1 = English marks the direct address to the peoples
+
+@ 34:2
+HE: כִּ֣י קֶ֤צֶף לַֽיהוָה֙ עַל־כָּל־הַגּוֹיִ֔ם וְחֵמָ֖ה עַל־כָּל־צְבָאָ֑ם הֶחֱרִימָ֖ם נְתָנָ֥ם לַטָּֽבַח׃
+TOK: 0:כִּ֣י 1:קֶ֤צֶף 2:לַֽיהוָה֙ 3:עַל־ 4:כָּל־ 5:הַגּוֹיִ֔ם 6:וְחֵמָ֖ה 7:עַל־ 8:כָּל־ 9:צְבָאָ֑ם 10:הֶחֱרִימָ֖ם 11:נְתָנָ֥ם 12:לַטָּֽבַח׃
+EN: The LORD is angry with#0 all#0 the nations and furious with#1 all#1 their armies. He#0 will#0 devote them#0 to#0 destruction; He#1 will#1 give them#1 over to#1 slaughter.
+g 1 = angry
+g 2 = The LORD
+g 5 = the nations
+g 6 = and furious
+g 10 = He#0 will devote them to destruction
+g 11 = He#1 will give them over
+g 12 = to#1 slaughter
+s 0 = the introductory causal conjunction is implicit in the relationship to the previous summons
+g 3 = with#0
+g 4 = all#0
+g 7 = with#1
+g 8 = all#1
+g 9 = their armies
+t is = English supplies the copula in the description of the LORD's anger
+
+@ 34:3
+HE: וְחַלְלֵיהֶ֣ם יֻשְׁלָ֔כוּ וּפִגְרֵיהֶ֖ם יַעֲלֶ֣ה בָאְשָׁ֑ם וְנָמַ֥סּוּ הָרִ֖ים מִדָּמָֽם׃
+TOK: 0:וְחַלְלֵיהֶ֣ם 1:יֻשְׁלָ֔כוּ 2:וּפִגְרֵיהֶ֖ם 3:יַעֲלֶ֣ה 4:בָאְשָׁ֑ם 5:וְנָמַ֥סּוּ 6:הָרִ֖ים 7:מִדָּמָֽם׃
+EN: Their slain will#0 be left unburied, and the#0 stench of their#0 corpses will#1 rise; the#1 mountains will#2 flow with their#1 blood.
+g 0 = Their slain
+g 1 = will#0 be left unburied
+g 2 = and + of their corpses
+g 3 = will#1 rise
+g 4 = the#0 stench
+g 5 = will#2 flow
+g 6 = the#1 mountains
+g 7 = with their blood
+
+@ 34:4
+HE: וְנָמַ֙קּוּ֙ כָּל־צְבָ֣א הַשָּׁמַ֔יִם וְנָגֹ֥לּוּ כַסֵּ֖פֶר הַשָּׁמָ֑יִם וְכָל־צְבָאָ֣ם יִבּ֔וֹל כִּנְבֹ֤ל עָלֶה֙ מִגֶּ֔פֶן וּכְנֹבֶ֖לֶת מִתְּאֵנָֽה׃
+TOK: 0:וְנָמַ֙קּוּ֙ 1:כָּל־ 2:צְבָ֣א 3:הַשָּׁמַ֔יִם 4:וְנָגֹ֥לּוּ 5:כַסֵּ֖פֶר 6:הַשָּׁמָ֑יִם 7:וְכָל־ 8:צְבָאָ֣ם 9:יִבּ֔וֹל 10:כִּנְבֹ֤ל 11:עָלֶה֙ 12:מִגֶּ֔פֶן 13:וּכְנֹבֶ֖לֶת 14:מִתְּאֵנָֽה׃
+EN: All the#0 stars#0 of heaven will#0 be#0 dissolved. The skies will#1 be#1 rolled up like#0 a scroll, and all their stars#1 will#2 fall like#1 withered leaves from#0 the#1 vine, like#2 foliage from#1 the#2 fig tree.
+g 0 = will#0 be dissolved
+g 1 = All
+g 2 = the#0 stars
+g 3 = of heaven
+g 4 = will#1 be rolled up
+g 5 = like#0 a scroll
+g 6 = The skies
+g 9 = will#2 fall
+g 10 = like#1 withered
+g 11 = leaves
+g 12 = from#0 the vine
+g 13 = like#2 foliage
+g 14 = from#1 the fig tree
+g 7 = and all
+g 8 = their stars
+
+@ 34:5
+HE: כִּֽי־רִוְּתָ֥ה בַשָּׁמַ֖יִם חַרְבִּ֑י הִנֵּה֙ עַל־אֱד֣וֹם תֵּרֵ֔ד וְעַל־עַ֥ם חֶרְמִ֖י לְמִשְׁפָּֽט׃
+TOK: 0:כִּֽי־ 1:רִוְּתָ֥ה 2:בַשָּׁמַ֖יִם 3:חַרְבִּ֑י 4:הִנֵּה֙ 5:עַל־ 6:אֱד֣וֹם 7:תֵּרֵ֔ד 8:וְעַל־ 9:עַ֥ם 10:חֶרְמִ֖י 11:לְמִשְׁפָּֽט׃
+EN: When My sword has drunk its fill in the#0 heavens, then it will come down upon#0 Edom, upon#1 the#1 people I have devoted to destruction.
+g 0 = When
+g 1 = has drunk its fill
+g 2 = in the heavens
+g 3 = My sword
+g 4 = then
+g 5 = upon#0
+g 6 = Edom
+g 7 = it will come down
+g 8 = upon#1
+g 9 = the#1 people
+g 10 = I have devoted to destruction
+s 11 = the Hebrew says “for judgment” after describing the devoted people
+
+@ 34:6
+HE: חֶ֣רֶב לַיהוָ֞ה מָלְאָ֥ה דָם֙ הֻדַּ֣שְׁנָה מֵחֵ֔לֶב מִדַּ֤ם כָּרִים֙ וְעַתּוּדִ֔ים מֵחֵ֖לֶב כִּלְי֣וֹת אֵילִ֑ים כִּ֣י זֶ֤בַח לַֽיהוָה֙ בְּבָצְרָ֔ה וְטֶ֥בַח גָּד֖וֹל בְּאֶ֥רֶץ אֱדֽוֹם׃
+TOK: 0:חֶ֣רֶב 1:לַיהוָ֞ה 2:מָלְאָ֥ה 3:דָם֙ 4:הֻדַּ֣שְׁנָה 5:מֵחֵ֔לֶב 6:מִדַּ֤ם 7:כָּרִים֙ 8:וְעַתּוּדִ֔ים 9:מֵחֵ֖לֶב 10:כִּלְי֣וֹת 11:אֵילִ֑ים 12:כִּ֣י 13:זֶ֤בַח 14:לַֽיהוָה֙ 15:בְּבָצְרָ֔ה 16:וְטֶ֥בַח 17:גָּד֖וֹל 18:בְּאֶ֥רֶץ 19:אֱדֽוֹם׃
+EN: The sword of#0 the#0 LORD#0 is bathed in#0 blood#0. It drips with#0 fat#0— with#1 the#1 blood#1 of#1 lambs and goats, with#2 the#2 fat#1 of#2 the#3 kidneys of#3 rams. For the#4 LORD#1 has a#0 sacrifice in#1 Bozrah, a#1 great slaughter in#2 the#5 land of#4 Edom.
+g 0 = The sword
+g 1 = of#0 the LORD
+g 4 = It drips
+g 5 = with#0 fat
+g 6 = with#1 the blood
+g 7 = of#1 lambs
+g 8 = and goats
+g 9 = with#2 the fat
+g 10 = of#2 the kidneys
+g 11 = of#3 rams
+g 12 = For
+g 15 = in#1 Bozrah
+g 18 = in#2 the land
+g 19 = of#4 Edom
+g 2 = is bathed + in#0
+g 3 = blood#0
+g 13 = a#0 sacrifice
+g 14 = the#4 LORD has
+g 16 = a#1 + slaughter
+g 17 = great
+
+@ 34:7
+HE: וְיָרְד֤וּ רְאֵמִים֙ עִמָּ֔ם וּפָרִ֖ים עִם־אַבִּירִ֑ים וְרִוְּתָ֤ה אַרְצָם֙ מִדָּ֔ם וַעֲפָרָ֖ם מֵחֵ֥לֶב יְדֻשָּֽׁן׃
+TOK: 0:וְיָרְד֤וּ 1:רְאֵמִים֙ 2:עִמָּ֔ם 3:וּפָרִ֖ים 4:עִם־ 5:אַבִּירִ֑ים 6:וְרִוְּתָ֤ה 7:אַרְצָם֙ 8:מִדָּ֔ם 9:וַעֲפָרָ֖ם 10:מֵחֵ֥לֶב 11:יְדֻשָּֽׁן׃
+EN: And the#0 wild oxen will#0 fall with#0 them, the#1 young bulls with#1 the#2 strong ones. Their land will#1 be#0 drenched with#2 blood, and their soil will#2 be#1 soaked with#3 fat.
+g 0 = And + will#0 fall
+g 1 = the#0 wild oxen
+g 2 = with#0 them
+g 3 = the#1 young bulls
+g 4 = with#1
+g 6 = will#1 be drenched
+g 7 = Their land
+g 8 = with#2 blood
+g 9 = and their soil
+g 10 = with#3 fat
+g 11 = will#2 be soaked
+g 5 = the#2 strong ones
+
+@ 34:8
+HE: כִּ֛י י֥וֹם נָקָ֖ם לַֽיהוָ֑ה שְׁנַ֥ת שִׁלּוּמִ֖ים לְרִ֥יב צִיּֽוֹן׃
+TOK: 0:כִּ֛י 1:י֥וֹם 2:נָקָ֖ם 3:לַֽיהוָ֑ה 4:שְׁנַ֥ת 5:שִׁלּוּמִ֖ים 6:לְרִ֥יב 7:צִיּֽוֹן׃
+EN: For the#0 LORD has a#0 day of#0 vengeance, a#1 year of#1 recompense for the#1 cause of#2 Zion.
+g 0 = For
+g 2 = of#0 vengeance
+g 4 = a#1 year
+g 5 = of#1 recompense
+g 6 = for the cause
+g 7 = of#2 Zion
+g 1 = a#0 day
+g 3 = the#0 LORD has
+
+@ 34:9
+HE: וְנֶהֶפְכ֤וּ נְחָלֶ֙יהָ֙ לְזֶ֔פֶת וַעֲפָרָ֖הּ לְגָפְרִ֑ית וְהָיְתָ֣ה אַרְצָ֔הּ לְזֶ֖פֶת בֹּעֵרָֽה׃
+TOK: 0:וְנֶהֶפְכ֤וּ 1:נְחָלֶ֙יהָ֙ 2:לְזֶ֔פֶת 3:וַעֲפָרָ֖הּ 4:לְגָפְרִ֑ית 5:וְהָיְתָ֣ה 6:אַרְצָ֔הּ 7:לְזֶ֖פֶת 8:בֹּעֵרָֽה׃
+EN: Edom’s streams will#0 be turned to#0 tar, and her#0 soil to#1 sulfur; her#1 land will#1 become a blazing pitch.
+g 0 = will#0 be turned
+g 2 = to#0 tar
+g 3 = and her soil
+g 4 = to#1 sulfur
+g 5 = will#1 become
+g 6 = her#1 land
+g 1 = streams
+g 7 = a + pitch
+g 8 = blazing
+t Edom’s = English names the land referenced by the third-person possessive
+
+@ 34:10
+HE: לַ֤יְלָה וְיוֹמָם֙ לֹ֣א תִכְבֶּ֔ה לְעוֹלָ֖ם יַעֲלֶ֣ה עֲשָׁנָ֑הּ מִדּ֤וֹר לָדוֹר֙ תֶּחֱרָ֔ב לְנֵ֣צַח נְצָחִ֔ים אֵ֥ין עֹבֵ֖ר בָּֽהּ׃
+TOK: 0:לַ֤יְלָה 1:וְיוֹמָם֙ 2:לֹ֣א 3:תִכְבֶּ֔ה 4:לְעוֹלָ֖ם 5:יַעֲלֶ֣ה 6:עֲשָׁנָ֑הּ 7:מִדּ֤וֹר 8:לָדוֹר֙ 9:תֶּחֱרָ֔ב 10:לְנֵ֣צַח 11:נְצָחִ֔ים 12:אֵ֥ין 13:עֹבֵ֖ר 14:בָּֽהּ׃
+EN: It will#0 not be quenched—day or night. Its smoke will#1 ascend forever. From generation#0 to generation#1 it#0 will#2 lie desolate; no one will#3 ever again pass through it#1.
+g 4 = forever
+g 5 = will#1 ascend
+g 6 = Its smoke
+g 7 = From generation
+g 8 = to generation
+g 9 = it#0 will lie desolate
+g 12 = no one
+g 14 = through it
+g 0 = night
+g 1 = day or
+g 2 = not
+g 3 = It + will#0 + be quenched
+g 10 11 = ever again
+g 13 = will#3 + pass
+
+@ 34:11
+HE: וִירֵשׁ֙וּהָ֙ קָאַ֣ת וְקִפּ֔וֹד וְיַנְשׁ֥וֹף וְעֹרֵ֖ב יִשְׁכְּנוּ־בָ֑הּ וְנָטָ֥ה עָלֶ֛יהָ קַֽו־תֹ֖הוּ וְאַבְנֵי־בֹֽהוּ׃
+TOK: 0:וִירֵשׁ֙וּהָ֙ 1:קָאַ֣ת 2:וְקִפּ֔וֹד 3:וְיַנְשׁ֥וֹף 4:וְעֹרֵ֖ב 5:יִשְׁכְּנוּ־ 6:בָ֑הּ 7:וְנָטָ֥ה 8:עָלֶ֛יהָ 9:קַֽו־ 10:תֹ֖הוּ 11:וְאַבְנֵי־ 12:בֹֽהוּ׃
+EN: The#0 desert owl#0 and#0 screech owl#1 will#0 possess it#0, and#1 the great owl#2 and#2 raven will#1 dwell in it#1.   The#1 LORD will#2 stretch out over Edom a#0 measuring line#0 of#0 chaos and#3 a#1 plumb line#1 of#1 destruction.
+g 0 = will#0 possess it
+g 1 = The#0 desert owl
+g 2 = and#0 screech owl
+g 3 = and#1 the great owl
+g 4 = and#2 raven
+g 5 = will#1 dwell
+g 6 = in it
+g 9 = a#0 measuring line
+g 10 = of#0 chaos
+g 11 = and#3 a plumb line
+g 12 = of#1 destruction
+g 7 = will#2 stretch out
+g 8 = over
+t The#1 LORD = English names the implicit subject of stretching out the measuring line
+t Edom = English names the land represented by the pronoun
+
+@ 34:12
+HE: חֹרֶ֥יהָ וְאֵֽין־שָׁ֖ם מְלוּכָ֣ה יִקְרָ֑אוּ וְכָל־שָׂרֶ֖יהָ יִ֥הְיוּ אָֽפֶס׃
+TOK: 0:חֹרֶ֥יהָ 1:וְאֵֽין־ 2:שָׁ֖ם 3:מְלוּכָ֣ה 4:יִקְרָ֑אוּ 5:וְכָל־ 6:שָׂרֶ֖יהָ 7:יִ֥הְיוּ 8:אָֽפֶס׃
+EN: No nobles will#0 be left to#0 proclaim a king, and all her princes will#1 come to#1 nothing.
+g 0 = nobles
+g 3 = a king
+g 5 = and all
+g 6 = her princes
+g 7 = will#1 come
+g 8 = to#1 nothing
+g 1 2 = No + will#0 be left
+g 4 = to#0 proclaim
+
+@ 34:13
+HE: וְעָלְתָ֤ה אַרְמְנֹתֶ֙יהָ֙ סִירִ֔ים קִמּ֥וֹשׂ וָח֖וֹחַ בְּמִבְצָרֶ֑יהָ וְהָיְתָה֙ נְוֵ֣ה תַנִּ֔ים חָצִ֖יר לִבְנ֥וֹת יַעֲנָֽה׃
+TOK: 0:וְעָלְתָ֤ה 1:אַרְמְנֹתֶ֙יהָ֙ 2:סִירִ֔ים 3:קִמּ֥וֹשׂ 4:וָח֖וֹחַ 5:בְּמִבְצָרֶ֑יהָ 6:וְהָיְתָה֙ 7:נְוֵ֣ה 8:תַנִּ֔ים 9:חָצִ֖יר 10:לִבְנ֥וֹת 11:יַעֲנָֽה׃
+EN: Her towers will#0 be overgrown with#0 thorns, her fortresses with#1 thistles and briers. She will#1 become a haunt for#0 jackals, an abode for#1 ostriches.
+g 1 = Her towers
+g 4 = and briers
+g 5 = her fortresses
+g 6 = She will become
+g 7 = a haunt
+g 8 = for#0 jackals
+g 9 = an abode
+g 10 11 = for#1 ostriches
+g 0 = will#0 be overgrown + with#0 + with#1
+g 2 = thorns
+g 3 = thistles
+
+@ 34:14
+HE: וּפָגְשׁ֤וּ צִיִּים֙ אֶת־אִיִּ֔ים וְשָׂעִ֖יר עַל־רֵעֵ֣הוּ יִקְרָ֑א אַךְ־שָׁם֙ הִרְגִּ֣יעָה לִּילִ֔ית וּמָצְאָ֥ה לָ֖הּ מָנֽוֹחַ׃
+TOK: 0:וּפָגְשׁ֤וּ 1:צִיִּים֙ 2:אֶת־ 3:אִיִּ֔ים 4:וְשָׂעִ֖יר 5:עַל־ 6:רֵעֵ֣הוּ 7:יִקְרָ֑א 8:אַךְ־ 9:שָׁם֙ 10:הִרְגִּ֣יעָה 11:לִּילִ֔ית 12:וּמָצְאָ֥ה 13:לָ֖הּ 14:מָנֽוֹחַ׃
+EN: The desert creatures will#0 meet with hyenas, and#0 one wild goat will#1 call to another. There the night creature will#2 settle and#1 find her place of repose.
+g 1 = The desert creatures
+g 4 = and#0 one wild goat
+g 5 = to
+g 6 = another
+g 7 = will#1 call
+g 8 9 = There
+g 10 = will#2 settle
+g 11 = the night creature
+g 12 = and#1 find
+g 13 = her
+g 14 = place of repose
+g 0 = will#0 meet with
+s 2 = the direct-object marker has no spoken equivalent with the hyenas
+g 3 = hyenas
+
+@ 34:15
+HE: שָׁ֣מָּה קִנְּנָ֤ה קִפּוֹז֙ וַתְּמַלֵּ֔ט וּבָקְעָ֖ה וְדָגְרָ֣ה בְצִלָּ֑הּ אַךְ־שָׁ֛ם נִקְבְּצ֥וּ דַיּ֖וֹת אִשָּׁ֥ה רְעוּתָֽהּ׃
+TOK: 0:שָׁ֣מָּה 1:קִנְּנָ֤ה 2:קִפּוֹז֙ 3:וַתְּמַלֵּ֔ט 4:וּבָקְעָ֖ה 5:וְדָגְרָ֣ה 6:בְצִלָּ֑הּ 7:אַךְ־ 8:שָׁ֛ם 9:נִקְבְּצ֥וּ 10:דַיּ֖וֹת 11:אִשָּׁ֥ה 12:רְעוּתָֽהּ׃
+EN: There the#0 owl will#0 make her#0 nest; she will#1 lay and#0 hatch her#1 eggs and#1 gather#0 her#2 brood under her#3 shadow. Even there the#1 birds of prey will#2 gather#1, each with its mate.
+g 0 = There
+g 3 = she will lay
+g 5 = and#1 gather
+g 7 = Even
+g 8 = there
+g 9 = will#2 gather
+g 10 = the#1 birds of prey
+g 11 = each
+g 12 = with its mate
+g 1 = will#0 make her nest
+g 2 = the#0 owl
+g 4 = and#0 hatch
+g 6 = under her shadow
+t her#1 eggs = English supplies the unspoken object that she lays and hatches
+t her#2 brood = English supplies the unspoken young gathered under the owl
+
+@ 34:16
+HE: דִּרְשׁ֨וּ מֵֽעַל־סֵ֤פֶר יְהוָה֙ וּֽקְרָ֔אוּ אַחַ֤ת מֵהֵ֙נָּה֙ לֹ֣א נֶעְדָּ֔רָה אִשָּׁ֥ה רְעוּתָ֖הּ לֹ֣א פָקָ֑דוּ כִּֽי־פִי֙ ה֣וּא צִוָּ֔ה וְרוּח֖וֹ ה֥וּא קִבְּצָֽן׃
+TOK: 0:דִּרְשׁ֨וּ 1:מֵֽעַל־ 2:סֵ֤פֶר 3:יְהוָה֙ 4:וּֽקְרָ֔אוּ 5:אַחַ֤ת 6:מֵהֵ֙נָּה֙ 7:לֹ֣א 8:נֶעְדָּ֔רָה 9:אִשָּׁ֥ה 10:רְעוּתָ֖הּ 11:לֹ֣א 12:פָקָ֑דוּ 13:כִּֽי־ 14:פִי֙ 15:ה֣וּא 16:צִוָּ֔ה 17:וְרוּח֖וֹ 18:ה֥וּא 19:קִבְּצָֽן׃
+EN: Search and#0 read the#0 scroll of#0 the#1 LORD:  Not one#0 of#1 these will#0 go missing, not one#1 will#1 lack her mate, because He#0 has ordered it by#0 His#0 mouth, and#1 He#1 will#2 gather them by#1 His#1 Spirit.
+g 0 = Search
+g 2 = the#0 scroll
+g 3 = of#0 the LORD
+g 4 = and#0 read
+g 5 = one#0
+g 6 = of#1 these
+g 7 = Not
+g 8 = will#0 go missing
+g 10 = her mate
+g 12 = will#1 lack
+g 13 = because
+g 15 = He#0
+g 16 = has ordered
+g 17 = and#1 + by#1 His Spirit
+g 18 = He#1
+g 19 = will#2 gather them
+s 1 = English makes the scroll the direct object of the instruction rather than repeating the Hebrew source preposition
+g 9 = one#1
+g 11 = not
+s 14 = installed פִי is “my mouth” and the registered Isaiah Scroll adds the third-person suffix
+t it = English supplies the object of ordering
+t by His mouth = the BSB renders the third-person reading פיהו of 1QIsaᵃ as an English instrumental phrase
+
+@ 34:17
+HE: וְהֽוּא־הִפִּ֤יל לָהֶן֙ גּוֹרָ֔ל וְיָד֛וֹ חִלְּקַ֥תָּה לָהֶ֖ם בַּקָּ֑ו עַד־עוֹלָם֙ יִֽירָשׁ֔וּהָ לְד֥וֹר וָד֖וֹר יִשְׁכְּנוּ־בָֽהּ׃
+TOK: 0:וְהֽוּא־ 1:הִפִּ֤יל 2:לָהֶן֙ 3:גּוֹרָ֔ל 4:וְיָד֛וֹ 5:חִלְּקַ֥תָּה 6:לָהֶ֖ם 7:בַּקָּ֑ו 8:עַד־ 9:עוֹלָם֙ 10:יִֽירָשׁ֔וּהָ 11:לְד֥וֹר 12:וָד֖וֹר 13:יִשְׁכְּנוּ־ 14:בָֽהּ׃
+EN: He has#0 allotted their portion; His hand has#1 distributed it#0 by measure. They will#0 possess it#1 forever; they will#1 dwell in it#2 from generation#0 to generation#1.
+g 0 = He
+g 1 = has#0 allotted
+g 2 = their
+g 3 = portion
+g 4 = His hand
+g 7 = by measure
+g 11 = from generation
+g 12 = to generation
+g 13 = they will dwell
+g 14 = in it
+g 5 = has#1 distributed it
+s 6 = the recipients “for them” are implicit in the allotment being distributed
+g 8 9 = forever
+g 10 = They will possess it

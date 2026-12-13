@@ -1,0 +1,480 @@
+# Old Testament BSB review: Numbers 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: Then the LORD said to Moses and Aaron,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = The speech formula is implicit after said.
+
+@ 19:2
+HE: זֹ֚את חֻקַּ֣ת הַתּוֹרָ֔ה אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה לֵאמֹ֑ר דַּבֵּ֣ר׀ אֶל־בְּנֵ֣י יִשְׂרָאֵ֗ל וְיִקְח֣וּ אֵלֶיךָ֩ פָרָ֨ה אֲדֻמָּ֜ה תְּמִימָ֗ה אֲשֶׁ֤ר אֵֽין־בָּהּ֙ מ֔וּם אֲשֶׁ֛ר לֹא־עָלָ֥ה עָלֶ֖יהָ עֹֽל׃
+TOK: 0:זֹ֚את 1:חֻקַּ֣ת 2:הַתּוֹרָ֔ה 3:אֲשֶׁר־ 4:צִוָּ֥ה 5:יְהוָ֖ה 6:לֵאמֹ֑ר 7:דַּבֵּ֣ר׀ 8:אֶל־ 9:בְּנֵ֣י 10:יִשְׂרָאֵ֗ל 11:וְיִקְח֣וּ 12:אֵלֶיךָ֩ 13:פָרָ֨ה 14:אֲדֻמָּ֜ה 15:תְּמִימָ֗ה 16:אֲשֶׁ֤ר 17:אֵֽין־ 18:בָּהּ֙ 19:מ֔וּם 20:אֲשֶׁ֛ר 21:לֹא־ 22:עָלָ֥ה 23:עָלֶ֖יהָ 24:עֹֽל׃
+EN: “This is the#0 statute of the#1 law that#0 the#2 LORD has#0 commanded: Instruct the#3 Israelites to bring you an unblemished red heifer that#1 has#1 no defect and has#2 never been placed under a yoke.
+g 0 = This
+g 1 = the#0 statute
+g 2 = of the law
+g 3 = that#0
+g 4 = has#0 commanded
+g 5 = the#2 LORD
+g 7 = Instruct
+g 9 10 = the#3 Israelites
+g 11 = to bring
+g 12 = you
+g 13 = heifer
+g 14 = red
+g 15 = an unblemished
+g 16 = that#1
+g 17 = no
+g 18 = has#1
+g 19 = defect
+g 21 = never
+g 22 = has#2 + been placed
+g 23 = under
+g 24 = a yoke
+s 6 = The speech formula is implicit after commanded.
+s 8 = English instruct takes its recipient as a direct object.
+s 20 = BSB coordinates the two characteristics without repeating the relative marker.
+t and = English coordinates the two descriptions of the heifer.
+t is = Supplied copula in the opening nominal clause.
+
+@ 19:3
+HE: וּנְתַתֶּ֣ם אֹתָ֔הּ אֶל־אֶלְעָזָ֖ר הַכֹּהֵ֑ן וְהוֹצִ֤יא אֹתָהּ֙ אֶל־מִח֣וּץ לַֽמַּחֲנֶ֔ה וְשָׁחַ֥ט אֹתָ֖הּ לְפָנָֽיו׃
+TOK: 0:וּנְתַתֶּ֣ם 1:אֹתָ֔הּ 2:אֶל־ 3:אֶלְעָזָ֖ר 4:הַכֹּהֵ֑ן 5:וְהוֹצִ֤יא 6:אֹתָהּ֙ 7:אֶל־ 8:מִח֣וּץ 9:לַֽמַּחֲנֶ֔ה 10:וְשָׁחַ֥ט 11:אֹתָ֖הּ 12:לְפָנָֽיו׃
+EN: Give it#0 to Eleazar the#0 priest, and#0 he will have it#1 brought outside the#1 camp and#1 slaughtered in his presence.
+g 0 = Give
+g 1 = it#0
+g 2 = to
+g 3 = Eleazar
+g 4 = the#0 priest
+g 5 = and#0 he will have + brought
+g 6 = it#1
+g 8 = outside
+g 9 = the#1 camp
+g 10 = and#1 slaughtered
+g 12 = in his presence
+s 7 = English conveys the direction in outside the camp.
+s 11 = BSB uses one object for the bringing and slaughtering.
+
+@ 19:4
+HE: וְלָקַ֞ח אֶלְעָזָ֧ר הַכֹּהֵ֛ן מִדָּמָ֖הּ בְּאֶצְבָּע֑וֹ וְהִזָּ֞ה אֶל־נֹ֨כַח פְּנֵ֧י אֹֽהֶל־מוֹעֵ֛ד מִדָּמָ֖הּ שֶׁ֥בַע פְּעָמִֽים׃
+TOK: 0:וְלָקַ֞ח 1:אֶלְעָזָ֧ר 2:הַכֹּהֵ֛ן 3:מִדָּמָ֖הּ 4:בְּאֶצְבָּע֑וֹ 5:וְהִזָּ֞ה 6:אֶל־ 7:נֹ֨כַח 8:פְּנֵ֧י 9:אֹֽהֶל־ 10:מוֹעֵ֛ד 11:מִדָּמָ֖הּ 12:שֶׁ֥בַע 13:פְּעָמִֽים׃
+EN: Eleazar the#0 priest is to take some of#0 its blood on his finger and sprinkle it seven times toward the#1 front of#1 the#2 Tent of#2 Meeting.
+g 0 = is to take
+g 1 = Eleazar
+g 2 = the#0 priest
+g 3 = some of its blood
+g 4 = on his finger
+g 5 = and sprinkle
+g 6 7 = toward
+g 8 = the#1 front
+g 9 = of#1 the Tent
+g 10 = of#2 Meeting
+g 11 = it
+g 12 = seven
+g 13 = times
+
+@ 19:5
+HE: וְשָׂרַ֥ף אֶת־הַפָּרָ֖ה לְעֵינָ֑יו אֶת־עֹרָ֤הּ וְאֶת־בְּשָׂרָהּ֙ וְאֶת־דָּמָ֔הּ עַל־פִּרְשָׁ֖הּ יִשְׂרֹֽף׃
+TOK: 0:וְשָׂרַ֥ף 1:אֶת־ 2:הַפָּרָ֖ה 3:לְעֵינָ֑יו 4:אֶת־ 5:עֹרָ֤הּ 6:וְאֶת־ 7:בְּשָׂרָהּ֙ 8:וְאֶת־ 9:דָּמָ֔הּ 10:עַל־ 11:פִּרְשָׁ֖הּ 12:יִשְׂרֹֽף׃
+EN: Then the heifer must be#0 burned#0 in his sight. Its hide, its#0 flesh, and its#1 blood are to be#1 burned#1, along with its#2 dung.
+g 0 = Then + must be burned
+g 2 = the heifer
+g 3 = in his sight
+g 5 = Its hide
+g 7 = its#0 flesh
+g 8 = and
+g 9 = its#1 blood
+g 10 = along with
+g 11 = its#2 dung
+g 12 = are to be burned
+s 1 4 = The object markers have no English counterpart.
+s 6 = English uses a comma without repeating the conjunction before the flesh.
+
+@ 19:6
+HE: וְלָקַ֣ח הַכֹּהֵ֗ן עֵ֥ץ אֶ֛רֶז וְאֵז֖וֹב וּשְׁנִ֣י תוֹלָ֑עַת וְהִשְׁלִ֕יךְ אֶל־תּ֖וֹךְ שְׂרֵפַ֥ת הַפָּרָֽה׃
+TOK: 0:וְלָקַ֣ח 1:הַכֹּהֵ֗ן 2:עֵ֥ץ 3:אֶ֛רֶז 4:וְאֵז֖וֹב 5:וּשְׁנִ֣י 6:תוֹלָ֑עַת 7:וְהִשְׁלִ֕יךְ 8:אֶל־ 9:תּ֖וֹךְ 10:שְׂרֵפַ֥ת 11:הַפָּרָֽה׃
+EN: The priest is to take cedar wood, hyssop, and#0 scarlet wool and#1 throw them onto the burning heifer.
+g 0 = is to take
+g 1 = The priest
+g 2 = wood
+g 3 = cedar
+g 4 = hyssop
+g 5 6 = and#0 scarlet
+g 7 = and#1 throw
+g 8 9 = onto
+g 10 = the burning
+g 11 = heifer
+t wool = English specifies the material of the scarlet item.
+t them = English supplies the materials as the object of throw.
+
+@ 19:7
+HE: וְכִבֶּ֨ס בְּגָדָ֜יו הַכֹּהֵ֗ן וְרָחַ֤ץ בְּשָׂרוֹ֙ בַּמַּ֔יִם וְאַחַ֖ר יָב֣וֹא אֶל־הַֽמַּחֲנֶ֑ה וְטָמֵ֥א הַכֹּהֵ֖ן עַד־הָעָֽרֶב׃
+TOK: 0:וְכִבֶּ֨ס 1:בְּגָדָ֜יו 2:הַכֹּהֵ֗ן 3:וְרָחַ֤ץ 4:בְּשָׂרוֹ֙ 5:בַּמַּ֔יִם 6:וְאַחַ֖ר 7:יָב֣וֹא 8:אֶל־ 9:הַֽמַּחֲנֶ֑ה 10:וְטָמֵ֥א 11:הַכֹּהֵ֖ן 12:עַד־ 13:הָעָֽרֶב׃
+EN: Then the#0 priest must wash his#0 clothes and bathe his#1 body in water; after that he#0 may enter the#1 camp, but he#1 will be ceremonially unclean until evening.
+g 0 = Then + must wash
+g 1 = his#0 clothes
+g 2 = the#0 priest
+g 3 = and bathe
+g 4 = his#1 body
+g 5 = in water
+g 6 = after that
+g 7 = he#0 may enter
+g 9 = the#1 camp
+g 10 = but + will be ceremonially unclean
+g 11 = he#1
+g 12 = until
+g 13 = evening
+s 8 = English enter takes the camp as a direct object.
+
+@ 19:8
+HE: וְהַשֹּׂרֵ֣ף אֹתָ֔הּ יְכַבֵּ֤ס בְּגָדָיו֙ בַּמַּ֔יִם וְרָחַ֥ץ בְּשָׂר֖וֹ בַּמָּ֑יִם וְטָמֵ֖א עַד־הָעָֽרֶב׃
+TOK: 0:וְהַשֹּׂרֵ֣ף 1:אֹתָ֔הּ 2:יְכַבֵּ֤ס 3:בְּגָדָיו֙ 4:בַּמַּ֔יִם 5:וְרָחַ֥ץ 6:בְּשָׂר֖וֹ 7:בַּמָּ֑יִם 8:וְטָמֵ֖א 9:עַד־ 10:הָעָֽרֶב׃
+EN: The one who burned the heifer must also wash his#0 clothes and#0 bathe his#1 body in water, and#1 he too will be ceremonially unclean until evening.
+g 0 = The one who burned
+g 1 = the heifer
+g 2 = must also wash
+g 3 = his#0 clothes
+g 4 = in water
+g 5 = and#0 bathe
+g 6 = his#1 body
+g 8 = and#1 he too will be ceremonially unclean
+g 9 = until
+g 10 = evening
+s 7 = BSB gives the repeated water medium once.
+
+@ 19:9
+HE: וְאָסַ֣ף׀ אִ֣ישׁ טָה֗וֹר אֵ֚ת אֵ֣פֶר הַפָּרָ֔ה וְהִנִּ֛יחַ מִח֥וּץ לַֽמַּחֲנֶ֖ה בְּמָק֣וֹם טָה֑וֹר וְ֠הָיְתָה לַעֲדַ֨ת בְּנֵֽי־יִשְׂרָאֵ֧ל לְמִשְׁמֶ֛רֶת לְמֵ֥י נִדָּ֖ה חַטָּ֥את הִֽוא׃
+TOK: 0:וְאָסַ֣ף׀ 1:אִ֣ישׁ 2:טָה֗וֹר 3:אֵ֚ת 4:אֵ֣פֶר 5:הַפָּרָ֔ה 6:וְהִנִּ֛יחַ 7:מִח֥וּץ 8:לַֽמַּחֲנֶ֖ה 9:בְּמָק֣וֹם 10:טָה֑וֹר 11:וְ֠הָיְתָה 12:לַעֲדַ֨ת 13:בְּנֵֽי־ 14:יִשְׂרָאֵ֧ל 15:לְמִשְׁמֶ֛רֶת 16:לְמֵ֥י 17:נִדָּ֖ה 18:חַטָּ֥את 19:הִֽוא׃
+EN: Then a#0 man who is#0 ceremonially#0 clean#0 is#1 to gather up the#0 ashes of#0 the#1 heifer and store them in a#1 ceremonially#1 clean#1 place outside the#2 camp. They must be kept by the#3 congregation of#1 Israel for#0 preparing the#4 water of#2 purification#0; this is#2 for#1 purification#1 from sin.
+g 0 = Then + is#1 to gather up
+g 1 = a#0 man
+g 2 = ceremonially#0 clean
+g 4 = the#0 ashes
+g 5 = of#0 the heifer
+g 6 = and store
+g 7 = outside
+g 8 = the#2 camp
+g 9 = in + place
+g 10 = a#1 ceremonially clean
+g 11 = They must be
+g 12 = by the congregation
+g 14 = of#1 Israel
+g 15 = kept
+g 16 = for#0 + the#4 water
+g 17 = of#2 purification
+g 18 = for#1 purification from sin
+g 19 = this
+s 3 = The object marker has no English counterpart.
+s 13 = BSB renders the designation of the people simply as Israel.
+t preparing = English supplies the action of preparing the water.
+t who is = English supplies a relative clause around the adjective.
+t them = English supplies the ashes as the object of store.
+t is#2 = Supplied copula where the independent pronoun renders this.
+
+@ 19:10
+HE: וְ֠כִבֶּס הָאֹסֵ֨ף אֶת־אֵ֤פֶר הַפָּרָה֙ אֶת־בְּגָדָ֔יו וְטָמֵ֖א עַד־הָעָ֑רֶב וְֽהָיְתָ֞ה לִבְנֵ֣י יִשְׂרָאֵ֗ל וְלַגֵּ֛ר הַגָּ֥ר בְּתוֹכָ֖ם לְחֻקַּ֥ת עוֹלָֽם׃
+TOK: 0:וְ֠כִבֶּס 1:הָאֹסֵ֨ף 2:אֶת־ 3:אֵ֤פֶר 4:הַפָּרָה֙ 5:אֶת־ 6:בְּגָדָ֔יו 7:וְטָמֵ֖א 8:עַד־ 9:הָעָ֑רֶב 10:וְֽהָיְתָ֞ה 11:לִבְנֵ֣י 12:יִשְׂרָאֵ֗ל 13:וְלַגֵּ֛ר 14:הַגָּ֥ר 15:בְּתוֹכָ֖ם 16:לְחֻקַּ֥ת 17:עוֹלָֽם׃
+EN: The man who has gathered up the#0 ashes of the#1 heifer must also wash his clothes, and#0 he will be ceremonially unclean until evening. This is a permanent statute for#0 the#2 Israelites and#1 for#1 the#3 foreigner residing among them.
+g 0 = must also wash
+g 1 = The man who has gathered up
+g 3 = the#0 ashes
+g 4 = of the heifer
+g 6 = his clothes
+g 7 = and#0 he will be ceremonially unclean
+g 8 = until
+g 9 = evening
+g 10 = is
+g 11 12 = for#0 the Israelites
+g 13 = and#1 for the foreigner
+g 14 = residing
+g 15 = among them
+g 16 = a + statute
+g 17 = permanent
+s 2 5 = The object marker has no English counterpart.
+t This = English supplies the subject of the statute formula.
+
+@ 19:11
+HE: הַנֹּגֵ֥עַ בְּמֵ֖ת לְכָל־נֶ֣פֶשׁ אָדָ֑ם וְטָמֵ֖א שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:הַנֹּגֵ֥עַ 1:בְּמֵ֖ת 2:לְכָל־ 3:נֶ֣פֶשׁ 4:אָדָ֑ם 5:וְטָמֵ֖א 6:שִׁבְעַ֥ת 7:יָמִֽים׃
+EN: Whoever touches any dead body will be unclean for seven days.
+g 0 = Whoever touches
+g 1 = dead
+g 2 = any
+g 3 4 = body
+g 5 = will be unclean
+g 6 = seven
+g 7 = for + days
+
+@ 19:12
+HE: ה֣וּא יִתְחַטָּא־ב֞וֹ בַּיּ֧וֹם הַשְּׁלִישִׁ֛י וּבַיּ֥וֹם הַשְּׁבִיעִ֖י יִטְהָ֑ר וְאִם־לֹ֨א יִתְחַטָּ֜א בַּיּ֧וֹם הַשְּׁלִישִׁ֛י וּבַיּ֥וֹם הַשְּׁבִיעִ֖י לֹ֥א יִטְהָֽר׃
+TOK: 0:ה֣וּא 1:יִתְחַטָּא־ 2:ב֞וֹ 3:בַּיּ֧וֹם 4:הַשְּׁלִישִׁ֛י 5:וּבַיּ֥וֹם 6:הַשְּׁבִיעִ֖י 7:יִטְהָ֑ר 8:וְאִם־ 9:לֹ֨א 10:יִתְחַטָּ֜א 11:בַּיּ֧וֹם 12:הַשְּׁלִישִׁ֛י 13:וּבַיּ֥וֹם 14:הַשְּׁבִיעִ֖י 15:לֹ֥א 16:יִטְהָֽר׃
+EN: He must purify#0 himself#0 with the#0 water on#0 the#1 third#0 day#0 and#0 on#1 the#2 seventh#0 day#1; then he#0 will#0 be#0 clean#0. But if he#1 does not#0 purify#1 himself#1 on#2 the#3 third#1 and#1 seventh#1 days, he#2 will#1 not#1 be#1 clean#1.
+g 0 = He
+g 1 = must purify himself
+g 2 = with the water
+g 3 = on#0 + day#0
+g 4 = the#1 third
+g 5 = and#0 on + day#1
+g 6 = the#2 seventh
+g 7 = then he will be clean
+g 8 = But if
+g 9 = not#0
+g 10 = he#1 does + purify#1 himself
+g 11 = on#2 + days
+g 12 = the#3 third
+g 13 = and#1
+g 14 = seventh#1
+g 15 = not#1
+g 16 = he#2 will + be#1 clean
+
+@ 19:13
+HE: כָּֽל־הַנֹּגֵ֡עַ בְּמֵ֣ת בְּנֶפֶשׁ֩ הָאָדָ֨ם אֲשֶׁר־יָמ֜וּת וְלֹ֣א יִתְחַטָּ֗א אֶת־מִשְׁכַּ֤ן יְהוָה֙ טִמֵּ֔א וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מִיִּשְׂרָאֵ֑ל כִּי֩ מֵ֨י נִדָּ֜ה לֹא־זֹרַ֤ק עָלָיו֙ טָמֵ֣א יִהְיֶ֔ה ע֖וֹד טֻמְאָת֥וֹ בֽוֹ׃
+TOK: 0:כָּֽל־ 1:הַנֹּגֵ֡עַ 2:בְּמֵ֣ת 3:בְּנֶפֶשׁ֩ 4:הָאָדָ֨ם 5:אֲשֶׁר־ 6:יָמ֜וּת 7:וְלֹ֣א 8:יִתְחַטָּ֗א 9:אֶת־ 10:מִשְׁכַּ֤ן 11:יְהוָה֙ 12:טִמֵּ֔א 13:וְנִכְרְתָ֛ה 14:הַנֶּ֥פֶשׁ 15:הַהִ֖וא 16:מִיִּשְׂרָאֵ֑ל 17:כִּי֩ 18:מֵ֨י 19:נִדָּ֜ה 20:לֹא־ 21:זֹרַ֤ק 22:עָלָיו֙ 23:טָמֵ֣א 24:יִהְיֶ֔ה 25:ע֖וֹד 26:טֻמְאָת֥וֹ 27:בֽוֹ׃
+EN: Anyone who touches a human corpse and#0 fails to purify himself defiles the#0 tabernacle of#0 the#1 LORD. That person must be cut off from Israel. He remains unclean, because the#2 water of#1 purification has not been sprinkled on#0 him#0, and#1 his uncleanness is still on#1 him#1.
+g 0 = Anyone
+g 1 = who touches
+g 2 = corpse
+g 3 4 = a human
+g 7 = and#0 fails
+g 8 = to purify himself
+g 10 = the#0 tabernacle
+g 11 = of#0 the LORD
+g 12 = defiles
+g 13 = must be cut off
+g 14 = person
+g 15 = That
+g 16 = from Israel
+g 17 = because
+g 18 = the#2 water
+g 19 = of#1 purification
+g 20 = not
+g 21 = has + been sprinkled
+g 22 = on#0 him
+g 23 = unclean
+g 24 = He remains
+g 25 = still
+g 26 = his uncleanness
+g 27 = on#1 him
+s 5 6 = BSB gives the death in the designation corpse without stating it again.
+s 9 = The object marker has no English counterpart.
+t and#1 = English adds a conjunction before the final statement.
+t is = Supplied copula in the final location clause.
+
+@ 19:14
+HE: זֹ֚את הַתּוֹרָ֔ה אָדָ֖ם כִּֽי־יָמ֣וּת בְּאֹ֑הֶל כָּל־הַבָּ֤א אֶל־הָאֹ֙הֶל֙ וְכָל־אֲשֶׁ֣ר בָּאֹ֔הֶל יִטְמָ֖א שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:זֹ֚את 1:הַתּוֹרָ֔ה 2:אָדָ֖ם 3:כִּֽי־ 4:יָמ֣וּת 5:בְּאֹ֑הֶל 6:כָּל־ 7:הַבָּ֤א 8:אֶל־ 9:הָאֹ֙הֶל֙ 10:וְכָל־ 11:אֲשֶׁ֣ר 12:בָּאֹ֔הֶל 13:יִטְמָ֖א 14:שִׁבְעַ֥ת 15:יָמִֽים׃
+EN: This is the#0 law when a#0 person dies in#0 a#1 tent#0: Everyone who enters the#1 tent#1 and everyone already in#1 the#2 tent#2 will be unclean for seven days,
+g 0 = This
+g 1 = the#0 law
+g 2 = a#0 person
+g 3 = when
+g 4 = dies
+g 5 = in#0 a tent
+g 6 = Everyone
+g 7 = who enters
+g 9 = the#1 tent
+g 10 = and everyone
+g 12 = in#1 the tent
+g 13 = will be unclean
+g 14 = seven
+g 15 = for + days
+s 8 = English enter takes the tent directly as its object.
+s 11 = BSB renders the relative location directly with in.
+t already = English identifies the people who were present beforehand.
+t is = Supplied copula in the opening nominal clause.
+
+@ 19:15
+HE: וְכֹל֙ כְּלִ֣י פָת֔וּחַ אֲשֶׁ֛ר אֵין־צָמִ֥יד פָּתִ֖יל עָלָ֑יו טָמֵ֖א הֽוּא׃
+TOK: 0:וְכֹל֙ 1:כְּלִ֣י 2:פָת֔וּחַ 3:אֲשֶׁ֛ר 4:אֵין־ 5:צָמִ֥יד 6:פָּתִ֖יל 7:עָלָ֑יו 8:טָמֵ֖א 9:הֽוּא׃
+EN: and any open container without a lid fastened on it is unclean.
+g 0 = and any
+g 1 = container
+g 2 = open
+g 4 = without
+g 5 = a lid
+g 6 = fastened
+g 7 = on it
+g 8 = unclean
+g 9 = is // The English copula alone renders the independent pronoun.
+s 3 = BSB expresses the condition with the preposition without instead of a relative clause.
+
+@ 19:16
+HE: וְכֹ֨ל אֲשֶׁר־יִגַּ֜ע עַל־פְּנֵ֣י הַשָּׂדֶ֗ה בַּֽחֲלַל־חֶ֙רֶב֙ א֣וֹ בְמֵ֔ת אֽוֹ־בְעֶ֥צֶם אָדָ֖ם א֣וֹ בְקָ֑בֶר יִטְמָ֖א שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְכֹ֨ל 1:אֲשֶׁר־ 2:יִגַּ֜ע 3:עַל־ 4:פְּנֵ֣י 5:הַשָּׂדֶ֗ה 6:בַּֽחֲלַל־ 7:חֶ֙רֶב֙ 8:א֣וֹ 9:בְמֵ֔ת 10:אֽוֹ־ 11:בְעֶ֥צֶם 12:אָדָ֖ם 13:א֣וֹ 14:בְקָ֑בֶר 15:יִטְמָ֖א 16:שִׁבְעַ֥ת 17:יָמִֽים׃
+EN: Anyone in the#0 open field who#0 touches#0 someone who#1 has#0 been killed by the#1 sword or#0 has#1 died of natural causes, or#1 anyone who#2 touches#1 a#0 human bone or#2 a#1 grave, will be unclean for seven days.
+g 0 = Anyone + anyone
+g 1 = who#0 + who#2
+g 2 = touches#0 + touches#1 // English repeats the verb for the items introduced after the disjunction.
+g 3 = in
+g 4 = the#0 open
+g 5 = field
+g 6 = someone who has been killed
+g 7 = by the sword
+g 8 = or#0
+g 9 = has#1 died of natural causes
+g 10 = or#1
+g 11 = a#0 + bone
+g 12 = human
+g 13 = or#2
+g 14 = a#1 grave
+g 15 = will be unclean
+g 16 = seven
+g 17 = for + days
+
+@ 19:17
+HE: וְלָֽקְחוּ֙ לַטָּמֵ֔א מֵעֲפַ֖ר שְׂרֵפַ֣ת הַֽחַטָּ֑את וְנָתַ֥ן עָלָ֛יו מַ֥יִם חַיִּ֖ים אֶל־כֶּֽלִי׃
+TOK: 0:וְלָֽקְחוּ֙ 1:לַטָּמֵ֔א 2:מֵעֲפַ֖ר 3:שְׂרֵפַ֣ת 4:הַֽחַטָּ֑את 5:וְנָתַ֥ן 6:עָלָ֛יו 7:מַ֥יִם 8:חַיִּ֖ים 9:אֶל־ 10:כֶּֽלִי׃
+EN: For the#0 purification of#0 the#1 unclean person, take some of#1 the#2 ashes of#2 the#3 burnt sin offering, put them#0 in a jar, and pour fresh water over them#1.
+g 0 = take
+g 1 = of#0 the unclean person
+g 2 = some of the ashes
+g 3 = of#2 the burnt
+g 4 = sin offering
+g 5 = put + and pour // English states putting the ashes and pouring the water as two actions.
+g 6 = over them
+g 7 = water
+g 8 = fresh
+g 9 = in
+g 10 = a jar
+t them#0 = English supplies the ashes as the object of put.
+t For the purification = English makes the purpose of preparing the water explicit.
+
+@ 19:18
+HE: וְלָקַ֨ח אֵז֜וֹב וְטָבַ֣ל בַּמַּיִם֮ אִ֣ישׁ טָהוֹר֒ וְהִזָּ֤ה עַל־הָאֹ֙הֶל֙ וְעַל־כָּל־הַכֵּלִ֔ים וְעַל־הַנְּפָשׁ֖וֹת אֲשֶׁ֣ר הָֽיוּ־שָׁ֑ם וְעַל־הַנֹּגֵ֗עַ בַּעֶ֙צֶם֙ א֣וֹ בֶֽחָלָ֔ל א֥וֹ בַמֵּ֖ת א֥וֹ בַקָּֽבֶר׃
+TOK: 0:וְלָקַ֨ח 1:אֵז֜וֹב 2:וְטָבַ֣ל 3:בַּמַּיִם֮ 4:אִ֣ישׁ 5:טָהוֹר֒ 6:וְהִזָּ֤ה 7:עַל־ 8:הָאֹ֙הֶל֙ 9:וְעַל־ 10:כָּל־ 11:הַכֵּלִ֔ים 12:וְעַל־ 13:הַנְּפָשׁ֖וֹת 14:אֲשֶׁ֣ר 15:הָֽיוּ־ 16:שָׁ֑ם 17:וְעַל־ 18:הַנֹּגֵ֗עַ 19:בַּעֶ֙צֶם֙ 20:א֣וֹ 21:בֶֽחָלָ֔ל 22:א֥וֹ 23:בַמֵּ֖ת 24:א֥וֹ 25:בַקָּֽבֶר׃
+EN: Then a#0 man who#0 is#0 ceremonially clean is#1 to#0 take some hyssop, dip it in the#0 water, and#0 sprinkle#0 the#1 tent, all the#2 furnishings, and#1 the#3 people who#1 were there. He is#2 also to#1 sprinkle#1 the#4 one who#2 touched a#1 bone, a#2 grave, or#0 a#3 person who#3 has died or#1 been slain.
+g 0 = Then + is#1 to take
+g 1 = some hyssop
+g 2 = dip
+g 3 = in the water
+g 4 = a#0 man
+g 5 = ceremonially clean
+g 6 = and#0 sprinkle + sprinkle#1 // English repeats the sprinkling action in the second instruction.
+g 8 = the#1 tent
+g 10 = all
+g 11 = the#2 furnishings
+g 12 = and#1
+g 13 = the#3 people
+g 14 = who#1
+g 15 = were
+g 16 = there
+g 18 = the#4 one who touched
+g 19 = a#1 bone
+g 20 = or#1
+g 21 = been slain
+g 22 = or#0
+g 23 = a#3 person who has died
+g 25 = a#2 grave
+s 7 9 17 = English sprinkle takes these objects directly without repeating the preposition.
+s 24 = English separates the grave from the preceding item with a comma.
+t it = English supplies the hyssop as the object of dip.
+t who#0 is = English supplies a relative clause around the clean adjective.
+t He is also to = English supplies the subject and auxiliary when it repeats the sprinkling instruction.
+
+@ 19:19
+HE: וְהִזָּ֤ה הַטָּהֹר֙ עַל־הַטָּמֵ֔א בַּיּ֥וֹם הַשְּׁלִישִׁ֖י וּבַיּ֣וֹם הַשְּׁבִיעִ֑י וְחִטְּאוֹ֙ בַּיּ֣וֹם הַשְּׁבִיעִ֔י וְכִבֶּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָהֵ֥ר בָּעָֽרֶב׃
+TOK: 0:וְהִזָּ֤ה 1:הַטָּהֹר֙ 2:עַל־ 3:הַטָּמֵ֔א 4:בַּיּ֥וֹם 5:הַשְּׁלִישִׁ֖י 6:וּבַיּ֣וֹם 7:הַשְּׁבִיעִ֑י 8:וְחִטְּאוֹ֙ 9:בַּיּ֣וֹם 10:הַשְּׁבִיעִ֔י 11:וְכִבֶּ֧ס 12:בְּגָדָ֛יו 13:וְרָחַ֥ץ 14:בַּמַּ֖יִם 15:וְטָהֵ֥ר 16:בָּעָֽרֶב׃
+EN: The man who is#0 ceremonially clean#0 is#1 to sprinkle the#0 unclean#0 person#0 on#0 the#1 third day#0 and#0 on#1 the#2 seventh#0 day#1. After he#0 purifies the#3 unclean#1 person#1 on#2 the#4 seventh#1 day#2, the#5 one being cleansed must wash his clothes and#1 bathe in water, and#2 that evening he#1 will be clean#1.
+g 0 = is#1 to sprinkle
+g 1 = The man + ceremonially clean
+g 3 = the#0 unclean person
+g 4 = on#0 + day#0
+g 5 = the#1 third
+g 6 = and#0 on + day#1
+g 7 = the#2 seventh
+g 8 = After he purifies the unclean person // English names the referent of the expressed object suffix.
+g 9 = on#2 + day#2
+g 10 = the#4 seventh
+g 11 = must wash
+g 12 = his clothes
+g 13 = and#1 bathe
+g 14 = in water
+g 15 = and#2 + he#1 will be clean
+g 16 = that evening
+s 2 = English sprinkle takes the unclean person as its direct object.
+t who is = English supplies a relative clause around the clean adjective.
+t the#5 one being cleansed = English names the subject represented by the washing verb ending.
+
+@ 19:20
+HE: וְאִ֤ישׁ אֲשֶׁר־יִטְמָא֙ וְלֹ֣א יִתְחַטָּ֔א וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מִתּ֣וֹךְ הַקָּהָ֑ל כִּי֩ אֶת־מִקְדַּ֨שׁ יְהוָ֜ה טִמֵּ֗א מֵ֥י נִדָּ֛ה לֹא־זֹרַ֥ק עָלָ֖יו טָמֵ֥א הֽוּא׃
+TOK: 0:וְאִ֤ישׁ 1:אֲשֶׁר־ 2:יִטְמָא֙ 3:וְלֹ֣א 4:יִתְחַטָּ֔א 5:וְנִכְרְתָ֛ה 6:הַנֶּ֥פֶשׁ 7:הַהִ֖וא 8:מִתּ֣וֹךְ 9:הַקָּהָ֑ל 10:כִּי֩ 11:אֶת־ 12:מִקְדַּ֨שׁ 13:יְהוָ֜ה 14:טִמֵּ֗א 15:מֵ֥י 16:נִדָּ֛ה 17:לֹא־ 18:זֹרַ֥ק 19:עָלָ֖יו 20:טָמֵ֥א 21:הֽוּא׃
+EN: But if a person who is#0 unclean#0 does not#0 purify himself, he#0 will be cut off from the#0 assembly, because he#1 has#0 defiled the#1 sanctuary of#0 the#2 LORD. The water of#1 purification has#1 not#1 been sprinkled on him; he#2 is#1 unclean#1.
+g 0 = But if a person
+g 1 = who
+g 2 = is#0 unclean
+g 3 = not#0
+g 4 = does + purify himself
+g 5 = will be cut off
+g 6 7 = he#0
+g 8 = from
+g 9 = the#0 assembly
+g 10 = because
+g 12 = the#1 sanctuary
+g 13 = of#0 the LORD
+g 14 = he#1 has defiled
+g 15 = The water
+g 16 = of#1 purification
+g 17 = not#1
+g 18 = has#1 + been sprinkled
+g 19 = on him
+g 20 = unclean#1
+g 21 = he#2
+s 11 = The object marker has no English counterpart.
+t is#1 = Supplied copula where the independent pronoun renders he.
+
+@ 19:21
+HE: וְהָיְתָ֥ה לָּהֶ֖ם לְחֻקַּ֣ת עוֹלָ֑ם וּמַזֵּ֤ה מֵֽי־הַנִּדָּה֙ יְכַבֵּ֣ס בְּגָדָ֔יו וְהַנֹּגֵ֙עַ֙ בְּמֵ֣י הַנִּדָּ֔ה יִטְמָ֖א עַד־הָעָֽרֶב׃
+TOK: 0:וְהָיְתָ֥ה 1:לָּהֶ֖ם 2:לְחֻקַּ֣ת 3:עוֹלָ֑ם 4:וּמַזֵּ֤ה 5:מֵֽי־ 6:הַנִּדָּה֙ 7:יְכַבֵּ֣ס 8:בְּגָדָ֔יו 9:וְהַנֹּגֵ֙עַ֙ 10:בְּמֵ֣י 11:הַנִּדָּ֔ה 12:יִטְמָ֖א 13:עַד־ 14:הָעָֽרֶב׃
+EN: This is a permanent statute for the#0 people: The one who sprinkles the#1 water#0 of#0 purification#0 must wash his clothes, and whoever touches the#2 water#1 of#1 purification#1 will be unclean until evening.
+g 0 = is
+g 1 = for the people
+g 2 = a + statute
+g 3 = permanent
+g 4 = The one who sprinkles
+g 5 = the#1 water
+g 6 = of#0 purification
+g 7 = must wash
+g 8 = his clothes
+g 9 = and whoever touches
+g 10 = the#2 water
+g 11 = of#1 purification
+g 12 = will be unclean
+g 13 = until
+g 14 = evening
+t This = English supplies the subject of the statute formula.
+
+@ 19:22
+HE: וְכֹ֛ל אֲשֶׁר־יִגַּע־בּ֥וֹ הַטָּמֵ֖א יִטְמָ֑א וְהַנֶּ֥פֶשׁ הַנֹּגַ֖עַת תִּטְמָ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכֹ֛ל 1:אֲשֶׁר־ 2:יִגַּע־ 3:בּ֥וֹ 4:הַטָּמֵ֖א 5:יִטְמָ֑א 6:וְהַנֶּ֥פֶשׁ 7:הַנֹּגַ֖עַת 8:תִּטְמָ֥א 9:עַד־ 10:הָעָֽרֶב׃
+EN: Anything the unclean#0 person touches#0 will#0 become unclean#1, and anyone who touches#1 it will#1 be unclean#2 until evening.”
+g 0 = Anything
+g 2 = touches#0
+g 4 = the unclean person
+g 5 = will#0 become unclean
+g 6 = and anyone
+g 7 = who touches
+g 8 = will#1 be unclean
+g 9 = until
+g 10 = evening
+s 1 = The English relative clause leaves that unspoken.
+s 3 = English gives the relative object as the initial anything.
+t it = English supplies the object of the second touching verb.

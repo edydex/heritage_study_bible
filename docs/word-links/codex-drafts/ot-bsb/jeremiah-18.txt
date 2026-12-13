@@ -1,0 +1,467 @@
+# Old Testament BSB review: Jeremiah 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: הַדָּבָר֙ אֲשֶׁ֣ר הָיָ֣ה אֶֽל־יִרְמְיָ֔הוּ מֵאֵ֥ת יְהוָ֖ה לֵאמֹֽר׃
+TOK: 0:הַדָּבָר֙ 1:אֲשֶׁ֣ר 2:הָיָ֣ה 3:אֶֽל־ 4:יִרְמְיָ֔הוּ 5:מֵאֵ֥ת 6:יְהוָ֖ה 7:לֵאמֹֽר׃
+EN: This is the#0 word that came to Jeremiah from the#1 LORD:
+g 1 = that
+g 2 = came
+g 3 = to
+g 4 = Jeremiah
+g 0 = the#0 word
+g 5 = from
+g 6 = the#1 LORD
+s 7 = speech marker represented by the colon
+t This is = supplied introduction to the Hebrew word formula
+
+@ 18:2
+HE: ק֥וּם וְיָרַדְתָּ֖ בֵּ֣ית הַיּוֹצֵ֑ר וְשָׁ֖מָּה אַשְׁמִֽיעֲךָ֥ אֶת־דְּבָרָֽי׃
+TOK: 0:ק֥וּם 1:וְיָרַדְתָּ֖ 2:בֵּ֣ית 3:הַיּוֹצֵ֑ר 4:וְשָׁ֖מָּה 5:אַשְׁמִֽיעֲךָ֥ 6:אֶת־ 7:דְּבָרָֽי׃
+EN: “Go down at once to#0 the potter’s house, and there I will reveal My message to#1 you.”
+g 0 = at once
+g 4 = and there
+g 7 = My message
+g 1 = Go + down + to#0
+g 2 = the + house
+g 3 = potter’s
+g 5 = I will reveal + to#1 you
+s 6 = direct-object marker before the message
+
+@ 18:3
+HE: וָאֵרֵ֖ד בֵּ֣ית הַיּוֹצֵ֑ר והנהו עֹשֶׂ֥ה מְלָאכָ֖ה עַל־הָאָבְנָֽיִם׃
+TOK: 0:וָאֵרֵ֖ד 1:בֵּ֣ית 2:הַיּוֹצֵ֑ר 3:והנהו 4:עֹשֶׂ֥ה 5:מְלָאכָ֖ה 6:עַל־ 7:הָאָבְנָֽיִם׃
+EN: So I went down to the#0 potter’s house and saw him working at the#1 wheel.
+g 3 = and saw him
+g 6 = at
+g 7 = the#1 wheel
+g 0 = So I went down to
+g 1 = the#0 + house
+g 2 = potter’s
+g 4 5 = working
+
+@ 18:4
+HE: וְנִשְׁחַ֣ת הַכְּלִ֗י אֲשֶׁ֨ר ה֥וּא עֹשֶׂ֛ה בַּחֹ֖מֶר בְּיַ֣ד הַיּוֹצֵ֑ר וְשָׁ֗ב וַֽיַּעֲשֵׂ֙הוּ֙ כְּלִ֣י אַחֵ֔ר כַּאֲשֶׁ֥ר יָשַׁ֛ר בְּעֵינֵ֥י הַיּוֹצֵ֖ר לַעֲשֽׂוֹת׃
+TOK: 0:וְנִשְׁחַ֣ת 1:הַכְּלִ֗י 2:אֲשֶׁ֨ר 3:ה֥וּא 4:עֹשֶׂ֛ה 5:בַּחֹ֖מֶר 6:בְּיַ֣ד 7:הַיּוֹצֵ֑ר 8:וְשָׁ֗ב 9:וַֽיַּעֲשֵׂ֙הוּ֙ 10:כְּלִ֣י 11:אַחֵ֔ר 12:כַּאֲשֶׁ֥ר 13:יָשַׁ֛ר 14:בְּעֵינֵ֥י 15:הַיּוֹצֵ֖ר 16:לַעֲשֽׂוֹת׃
+EN: But the#0 vessel#0 that he#0 was shaping from the#1 clay became flawed in his hand; so he#1 formed it#0 into another vessel#1, as it#1 seemed best for him to do.
+g 0 = But + became flawed
+g 1 = the#0 vessel
+g 2 = that
+g 3 = he#0
+g 4 = was shaping
+g 5 = from the clay
+g 10 = vessel#1
+g 12 = as
+g 16 = to do
+g 6 = in + hand
+g 7 = his
+g 8 = so
+g 9 = he#1 formed it into
+g 11 = another
+g 13 = it#1 seemed best
+g 14 15 = for him
+
+@ 18:5
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֽוֹר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֽוֹר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 18:6
+HE: הֲכַיּוֹצֵ֨ר הַזֶּ֜ה לֹא־אוּכַ֨ל לַעֲשׂ֥וֹת לָכֶ֛ם בֵּ֥ית יִשְׂרָאֵ֖ל נְאֻם־יְהוָ֑ה הִנֵּ֤ה כַחֹ֙מֶר֙ בְּיַ֣ד הַיּוֹצֵ֔ר כֵּן־אַתֶּ֥ם בְּיָדִ֖י בֵּ֥ית יִשְׂרָאֵֽל׃
+TOK: 0:הֲכַיּוֹצֵ֨ר 1:הַזֶּ֜ה 2:לֹא־ 3:אוּכַ֨ל 4:לַעֲשׂ֥וֹת 5:לָכֶ֛ם 6:בֵּ֥ית 7:יִשְׂרָאֵ֖ל 8:נְאֻם־ 9:יְהוָ֑ה 10:הִנֵּ֤ה 11:כַחֹ֙מֶר֙ 12:בְּיַ֣ד 13:הַיּוֹצֵ֔ר 14:כֵּן־ 15:אַתֶּ֥ם 16:בְּיָדִ֖י 17:בֵּ֥ית 18:יִשְׂרָאֵֽל׃
+EN: “O#0 house#0 of#0 Israel#0, declares the#0 LORD, can I not treat you#0 as this potter treats his clay#0? Just like clay#1 in#0 the#1 potter’s hand#0, so are you#1 in#1 My hand#1, O#1 house#1 of#1 Israel#1.
+g 0 = as + potter
+g 1 = this
+g 4 = treat
+g 5 = you#0
+g 7 = of#0 Israel
+g 8 = declares
+g 9 = the#0 LORD
+g 10 = Just
+g 11 = like clay
+g 14 = so
+g 15 = you#1
+g 16 = in#1 My hand
+g 18 = of#1 Israel
+g 2 = not
+g 3 = can I
+g 6 = house#0
+g 12 = in#0 + hand#0
+g 13 = the#1 potter’s
+g 17 = house#1
+t O#0 = English vocative before the first house of Israel
+t O#1 = English vocative before the repeated address
+t treats his clay = action and object supplied inside the comparison to the potter
+t are = copula supplied after the comparative so
+
+@ 18:7
+HE: רֶ֣גַע אֲדַבֵּ֔ר עַל־גּ֖וֹי וְעַל־מַמְלָכָ֑ה לִנְת֥וֹשׁ וְלִנְת֖וֹץ וּֽלְהַאֲבִֽיד׃
+TOK: 0:רֶ֣גַע 1:אֲדַבֵּ֔ר 2:עַל־ 3:גּ֖וֹי 4:וְעַל־ 5:מַמְלָכָ֑ה 6:לִנְת֥וֹשׁ 7:וְלִנְת֖וֹץ 8:וּֽלְהַאֲבִֽיד׃
+EN: At any time I might announce that a nation or kingdom will be uprooted, torn down, and destroyed.
+g 0 = At any time
+g 1 = I might announce
+g 2 = that
+g 3 = a nation
+g 6 = will be uprooted
+g 7 = torn down
+g 8 = and destroyed
+g 4 = or
+g 5 = kingdom
+
+@ 18:8
+HE: וְשָׁב֙ הַגּ֣וֹי הַה֔וּא מֵרָ֣עָת֔וֹ אֲשֶׁ֥ר דִּבַּ֖רְתִּי עָלָ֑יו וְנִֽחַמְתִּי֙ עַל־הָ֣רָעָ֔ה אֲשֶׁ֥ר חָשַׁ֖בְתִּי לַעֲשׂ֥וֹת לֽוֹ׃
+TOK: 0:וְשָׁב֙ 1:הַגּ֣וֹי 2:הַה֔וּא 3:מֵרָ֣עָת֔וֹ 4:אֲשֶׁ֥ר 5:דִּבַּ֖רְתִּי 6:עָלָ֑יו 7:וְנִֽחַמְתִּי֙ 8:עַל־ 9:הָ֣רָעָ֔ה 10:אֲשֶׁ֥ר 11:חָשַׁ֖בְתִּי 12:לַעֲשׂ֥וֹת 13:לֽוֹ׃
+EN: But if that nation I#0 warned turns from its evil, then I#1 will relent of the disaster I#2 had planned to bring.
+g 0 = But + turns
+g 1 = nation
+g 3 = from its evil
+g 5 = I#0 warned
+g 7 = then I will relent
+g 8 = of
+g 9 = the disaster
+g 11 = I#2 had planned
+g 12 = to bring
+g 2 = that
+s 4 = relative marker is implicit in the nation-I-warned clause
+s 6 = against it is represented by giving warned an object in English
+s 10 = relative marker implicit after disaster
+s 13 = recipient of the disaster is implicit in the English bring
+t if = conditional relation supplied in the English rendering of the turn
+
+@ 18:9
+HE: וְרֶ֣גַע אֲדַבֵּ֔ר עַל־גּ֖וֹי וְעַל־מַמְלָכָ֑ה לִבְנֹ֖ת וְלִנְטֹֽעַ׃
+TOK: 0:וְרֶ֣גַע 1:אֲדַבֵּ֔ר 2:עַל־ 3:גּ֖וֹי 4:וְעַל־ 5:מַמְלָכָ֑ה 6:לִבְנֹ֖ת 7:וְלִנְטֹֽעַ׃
+EN: And if at another time I#0 announce that I#1 will build up and establish a nation or kingdom,
+g 1 = I#0 announce
+g 3 = a nation
+g 7 = and establish
+g 0 = And + at another time
+g 2 = that
+g 4 = or
+g 5 = kingdom
+g 6 = I#1 will build up
+t if = conditional relation supplied in the parallel announcement
+
+@ 18:10
+HE: וְעָשָׂ֤ה הרעה בְּעֵינַ֔י לְבִלְתִּ֖י שְׁמֹ֣עַ בְּקוֹלִ֑י וְנִֽחַמְתִּי֙ עַל־הַטּוֹבָ֔ה אֲשֶׁ֥ר אָמַ֖רְתִּי לְהֵיטִ֥יב אוֹתֽוֹ׃
+TOK: 0:וְעָשָׂ֤ה 1:הרעה 2:בְּעֵינַ֔י 3:לְבִלְתִּ֖י 4:שְׁמֹ֣עַ 5:בְּקוֹלִ֑י 6:וְנִֽחַמְתִּי֙ 7:עַל־ 8:הַטּוֹבָ֔ה 9:אֲשֶׁ֥ר 10:אָמַ֖רְתִּי 11:לְהֵיטִ֥יב 12:אוֹתֽוֹ׃
+EN: and#0 if it#0 does#0 evil in My#0 sight and#1 does#1 not listen to My#1 voice, then I#0 will relent of the good I#1 had intended for it#1.
+g 1 = evil
+g 2 = in My sight
+g 5 = to My voice
+g 6 = then I will relent
+g 7 = of
+g 8 = the good
+g 0 = and#0 + it does
+g 3 = and#1 + not
+g 4 = does#1 + listen
+g 10 = I#1 had intended
+g 12 = for it
+s 9 = relative marker implicit after the good
+s 11 = doing good is represented by the object the good
+t if = condition supplied in the English rendering of the first verb
+
+@ 18:11
+HE: וְעַתָּ֡ה אֱמָר־נָ֣א אֶל־אִישׁ־יְהוּדָה֩ וְעַל־יוֹשְׁבֵ֨י יְרוּשָׁלִַ֜ם לֵאמֹ֗ר כֹּ֚ה אָמַ֣ר יְהוָ֔ה הִנֵּ֨ה אָנֹכִ֜י יוֹצֵ֤ר עֲלֵיכֶם֙ רָעָ֔ה וְחֹשֵׁ֥ב עֲלֵיכֶ֖ם מַֽחֲשָׁבָ֑ה שׁ֣וּבוּ נָ֗א אִ֚ישׁ מִדַּרְכּ֣וֹ הָֽרָעָ֔ה וְהֵיטִ֥יבוּ דַרְכֵיכֶ֖ם וּמַעַלְלֵיכֶֽם׃
+TOK: 0:וְעַתָּ֡ה 1:אֱמָר־ 2:נָ֣א 3:אֶל־ 4:אִישׁ־ 5:יְהוּדָה֩ 6:וְעַל־ 7:יוֹשְׁבֵ֨י 8:יְרוּשָׁלִַ֜ם 9:לֵאמֹ֗ר 10:כֹּ֚ה 11:אָמַ֣ר 12:יְהוָ֔ה 13:הִנֵּ֨ה 14:אָנֹכִ֜י 15:יוֹצֵ֤ר 16:עֲלֵיכֶם֙ 17:רָעָ֔ה 18:וְחֹשֵׁ֥ב 19:עֲלֵיכֶ֖ם 20:מַֽחֲשָׁבָ֑ה 21:שׁ֣וּבוּ 22:נָ֗א 23:אִ֚ישׁ 24:מִדַּרְכּ֣וֹ 25:הָֽרָעָ֔ה 26:וְהֵיטִ֥יבוּ 27:דַרְכֵיכֶ֖ם 28:וּמַעַלְלֵיכֶֽם׃
+EN: Now therefore, tell the#0 men of#0 Judah and#0 the#1 residents of#1 Jerusalem that this is what the#2 LORD says: ‘Behold, I am planning a#0 disaster for you#0 and#1 devising a#1 plan against you#1. Turn now, each of#2 you#2, from your#0 evil ways#0, and#2 correct your#1 ways#1 and#3 deeds.’
+g 1 = tell
+g 4 = the#0 men
+g 5 = of#0 Judah
+g 6 = and#0
+g 7 = the#1 residents
+g 8 = of#1 Jerusalem
+g 12 = the#2 LORD
+g 13 = Behold
+g 14 = I
+g 15 = am planning
+g 16 = for you
+g 17 = a#0 disaster
+g 18 = and#1 devising
+g 19 = against you
+g 20 = a#1 plan
+g 21 = Turn
+g 22 = now
+g 26 = and#2 correct
+g 27 = your#1 ways
+g 28 = and#3 deeds
+g 0 = Now therefore
+g 9 = that
+g 10 = this is what
+g 11 = says
+g 23 = each
+g 24 = from your + ways#0
+g 25 = evil
+s 2 = please particle implicit in the opening instruction to tell
+s 3 = directional preposition implicit when the men are the direct object of tell
+t of#2 you = English specifies the group addressed by each
+
+@ 18:12
+HE: וְאָמְר֖וּ נוֹאָ֑שׁ כִּֽי־אַחֲרֵ֤י מַחְשְׁבוֹתֵ֙ינוּ֙ נֵלֵ֔ךְ וְאִ֛ישׁ שְׁרִר֥וּת לִבּֽוֹ־הָרָ֖ע נַעֲשֶֽׂה׃
+TOK: 0:וְאָמְר֖וּ 1:נוֹאָ֑שׁ 2:כִּֽי־ 3:אַחֲרֵ֤י 4:מַחְשְׁבוֹתֵ֙ינוּ֙ 5:נֵלֵ֔ךְ 6:וְאִ֛ישׁ 7:שְׁרִר֥וּת 8:לִבּֽוֹ־ 9:הָרָ֖ע 10:נַעֲשֶֽׂה׃
+EN: But they will#0 reply, ‘It is hopeless. We will#1 follow our own plans, and each of#0 us will#2 act according to the stubbornness of#1 his evil heart.’”
+g 0 = But they will reply
+g 4 = our own plans
+g 1 = hopeless
+g 3 5 = We will follow
+g 6 = and each
+g 7 = the stubbornness
+g 8 = of#1 his + heart
+g 9 = evil
+g 10 = will#2 act according to
+s 2 = explanatory particle implicit as the reply continues after the period
+t It is = supplied subject and copula with hopeless
+t of#0 us = English specifies the group described by each
+
+@ 18:13
+HE: לָכֵ֗ן כֹּ֚ה אָמַ֣ר יְהוָ֔ה שַֽׁאֲלוּ־נָא֙ בַּגּוֹיִ֔ם מִ֥י שָׁמַ֖ע כָּאֵ֑לֶּה שַֽׁעֲרֻרִת֙ עָשְׂתָ֣ה מְאֹ֔ד בְּתוּלַ֖ת יִשְׂרָאֵֽל׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֚ה 2:אָמַ֣ר 3:יְהוָ֔ה 4:שַֽׁאֲלוּ־ 5:נָא֙ 6:בַּגּוֹיִ֔ם 7:מִ֥י 8:שָׁמַ֖ע 9:כָּאֵ֑לֶּה 10:שַֽׁעֲרֻרִת֙ 11:עָשְׂתָ֣ה 12:מְאֹ֔ד 13:בְּתוּלַ֖ת 14:יִשְׂרָאֵֽל׃
+EN: Therefore this is what the#0 LORD says:  “Inquire among the#1 nations: Who has#0 ever heard things like these? Virgin Israel has#1 done a most terrible thing.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 6 = among the nations
+g 7 = Who
+g 11 = has#1 done
+g 13 = Virgin
+g 14 = Israel
+g 4 5 = Inquire
+g 8 = has#0 + heard
+g 9 = like these
+g 10 = a + terrible thing
+g 12 = most
+t ever = English emphasis supplied in the rhetorical question
+t things = noun supplied for the comparison to these
+
+@ 18:14
+HE: הֲיַעֲזֹ֥ב מִצּ֛וּר שָׂדַ֖י שֶׁ֣לֶג לְבָנ֑וֹן אִם־יִנָּתְשׁ֗וּ מַ֛יִם זָרִ֥ים קָרִ֖ים נוֹזְלִֽים׃
+TOK: 0:הֲיַעֲזֹ֥ב 1:מִצּ֛וּר 2:שָׂדַ֖י 3:שֶׁ֣לֶג 4:לְבָנ֑וֹן 5:אִם־ 6:יִנָּתְשׁ֗וּ 7:מַ֛יִם 8:זָרִ֥ים 9:קָרִ֖ים 10:נוֹזְלִֽים׃
+EN: Does the snow of Lebanon ever#0 leave its#0 rocky slopes? Or do its#1 cool waters flowing from a distance ever#1 run dry?
+g 4 = of Lebanon
+g 5 = Or
+g 7 = waters
+g 8 = from a distance
+g 10 = flowing
+g 0 = Does + leave
+g 1 2 = rocky slopes
+g 3 = the snow
+g 6 = do + run dry
+g 9 = cool
+t ever#0 = English emphasis in the first rhetorical question
+t ever#1 = English emphasis in the second rhetorical question
+t its#0 = possessive supplied for the slopes of Lebanon
+t its#1 = possessive supplied for the waters
+
+@ 18:15
+HE: כִּֽי־שְׁכֵחֻ֥נִי עַמִּ֖י לַשָּׁ֣וְא יְקַטֵּ֑רוּ וַיַּכְשִׁל֤וּם בְּדַרְכֵיהֶם֙ שְׁבִילֵ֣י עוֹלָ֔ם לָלֶ֣כֶת נְתִיב֔וֹת דֶּ֖רֶךְ לֹ֥א סְלוּלָֽה׃
+TOK: 0:כִּֽי־ 1:שְׁכֵחֻ֥נִי 2:עַמִּ֖י 3:לַשָּׁ֣וְא 4:יְקַטֵּ֑רוּ 5:וַיַּכְשִׁל֤וּם 6:בְּדַרְכֵיהֶם֙ 7:שְׁבִילֵ֣י 8:עוֹלָ֔ם 9:לָלֶ֣כֶת 10:נְתִיב֔וֹת 11:דֶּ֖רֶךְ 12:לֹ֥א 13:סְלוּלָֽה׃
+EN: Yet My people have forgotten Me. They burn incense to#0 worthless idols that make them stumble in their ways, leaving the#0 ancient roads to#1 walk on#0 rutted bypaths instead of on#1 the#1 highway.
+g 0 = Yet
+g 1 = have forgotten Me
+g 2 = My people
+g 4 = They burn incense
+g 5 = that make them stumble
+g 6 = in their ways
+g 9 = to#1 walk
+g 12 = instead of
+g 13 = on#1 the highway
+g 3 = to#0 worthless
+g 7 = the#0 + roads
+g 8 = ancient
+g 10 11 = on#0 + bypaths
+t idols = noun supplied for the recipients of the incense
+t leaving = action supplied for the switch away from the ancient roads
+t rutted = description supplied for the bypaths in contrast to the raised highway
+
+@ 18:16
+HE: לָשׂ֥וּם אַרְצָ֛ם לְשַׁמָּ֖ה שרוקת עוֹלָ֑ם כֹּ֚ל עוֹבֵ֣ר עָלֶ֔יהָ יִשֹּׁ֖ם וְיָנִ֥יד בְּרֹאשֽׁוֹ׃
+TOK: 0:לָשׂ֥וּם 1:אַרְצָ֛ם 2:לְשַׁמָּ֖ה 3:שרוקת 4:עוֹלָ֑ם 5:כֹּ֚ל 6:עוֹבֵ֣ר 7:עָלֶ֔יהָ 8:יִשֹּׁ֖ם 9:וְיָנִ֥יד 10:בְּרֹאשֽׁוֹ׃
+EN: They have made their#0 land a#0 desolation, a#1 perpetual object of scorn; all who pass by will be appalled and shake their#1 heads.
+g 0 = They have made
+g 1 = their#0 land
+g 2 = a#0 desolation
+g 5 = all
+g 6 = who pass
+g 7 = by
+g 8 = will be appalled
+g 9 = and shake
+g 10 = their#1 heads
+g 3 = a#1 + object of scorn
+g 4 = perpetual
+
+@ 18:17
+HE: כְּרֽוּחַ־קָדִ֥ים אֲפִיצֵ֖ם לִפְנֵ֣י אוֹיֵ֑ב עֹ֧רֶף וְלֹֽא־פָנִ֛ים אֶרְאֵ֖ם בְּי֥וֹם אֵידָֽם׃
+TOK: 0:כְּרֽוּחַ־ 1:קָדִ֥ים 2:אֲפִיצֵ֖ם 3:לִפְנֵ֣י 4:אוֹיֵ֑ב 5:עֹ֧רֶף 6:וְלֹֽא־ 7:פָנִ֛ים 8:אֶרְאֵ֖ם 9:בְּי֥וֹם 10:אֵידָֽם׃
+EN: I#0 will#0 scatter them#0 before the#0 enemy like the#1 east wind. I#1 will#1 show them#1 My#0 back and not My#1 face in the#2 day of their calamity.”
+g 0 = like + wind
+g 1 = the#1 east
+g 2 = I#0 will scatter them
+g 3 = before
+g 4 = the#0 enemy
+g 6 = and not
+g 9 = in the day
+g 10 = of their calamity
+g 5 = back
+g 7 = face
+s 8 = active variant jer-18-17: installed “I will see them” differs from the Greek show construction
+t I#1 will show them = active variant jer-18-17: BSB follows Greek δείξω αὐτοῖς
+t My#0 = possessive supplied with back
+t My#1 = possessive supplied with face
+
+@ 18:18
+HE: וַיֹּאמְר֗וּ לְכ֨וּ וְנַחְשְׁבָ֥ה עַֽל־יִרְמְיָהוּ֮ מַחֲשָׁבוֹת֒ כִּי֩ לֹא־תֹאבַ֨ד תּוֹרָ֜ה מִכֹּהֵ֗ן וְעֵצָה֙ מֵֽחָכָ֔ם וְדָבָ֖ר מִנָּבִ֑יא לְכוּ֙ וְנַכֵּ֣הוּ בַלָּשׁ֔וֹן וְאַל־נַקְשִׁ֖יבָה אֶל־כָּל־דְּבָרָֽיו׃
+TOK: 0:וַיֹּאמְר֗וּ 1:לְכ֨וּ 2:וְנַחְשְׁבָ֥ה 3:עַֽל־ 4:יִרְמְיָהוּ֮ 5:מַחֲשָׁבוֹת֒ 6:כִּי֩ 7:לֹא־ 8:תֹאבַ֨ד 9:תּוֹרָ֜ה 10:מִכֹּהֵ֗ן 11:וְעֵצָה֙ 12:מֵֽחָכָ֔ם 13:וְדָבָ֖ר 14:מִנָּבִ֑יא 15:לְכוּ֙ 16:וְנַכֵּ֣הוּ 17:בַלָּשׁ֔וֹן 18:וְאַל־ 19:נַקְשִׁ֖יבָה 20:אֶל־ 21:כָּל־ 22:דְּבָרָֽיו׃
+EN: Then some said, “Come#0, let#0 us#0 make plans against Jeremiah, for the#0 law will never be lost to#0 the#1 priest, nor#0 counsel to#1 the#2 wise, nor#1 an oracle to#2 the#3 prophet. Come#1, let#1 us#1 denounce him and pay no heed to#3 any of his words.”
+g 0 = Then + said
+g 1 = Come#0
+g 3 = against
+g 4 = Jeremiah
+g 6 = for
+g 9 = the#0 law
+g 10 = to#0 the priest
+g 11 = nor#0 counsel
+g 12 = to#1 the wise
+g 13 = nor#1 an oracle
+g 14 = to#2 the prophet
+g 15 = Come#1
+g 16 = let#1 us denounce him
+g 20 = to#3
+g 21 = any
+g 22 = of his words
+g 2 = let#0 us make
+g 5 = plans
+g 7 = never
+g 8 = will + be lost
+g 18 = and + no
+g 19 = pay + heed
+s 17 = Hebrew tongue is implicit in the English act of denouncing
+t some = subject supplied for the speaking verb
+
+@ 18:19
+HE: הַקְשִׁ֥יבָה יְהוָ֖ה אֵלָ֑י וּשְׁמַ֖ע לְק֥וֹל יְרִיבָֽי׃
+TOK: 0:הַקְשִׁ֥יבָה 1:יְהוָ֖ה 2:אֵלָ֑י 3:וּשְׁמַ֖ע 4:לְק֥וֹל 5:יְרִיבָֽי׃
+EN: Attend to me, O LORD. Hear what my accusers are saying!
+g 0 = Attend
+g 2 = to me
+g 3 = Hear
+g 1 = LORD
+g 4 = what + saying
+g 5 = my accusers
+t O = English vocative before the LORD
+t are = copula supplied in the recast clause about the accusers' voice
+
+@ 18:20
+HE: הַיְשֻׁלַּ֤ם תַּֽחַת־טוֹבָה֙ רָעָ֔ה כִּֽי־כָר֥וּ שׁוּחָ֖ה לְנַפְשִׁ֑י זְכֹ֣ר׀ עָמְדִ֣י לְפָנֶ֗יךָ לְדַבֵּ֤ר עֲלֵיהֶם֙ טוֹבָ֔ה לְהָשִׁ֥יב אֶת־חֲמָתְךָ֖ מֵהֶֽם׃
+TOK: 0:הַיְשֻׁלַּ֤ם 1:תַּֽחַת־ 2:טוֹבָה֙ 3:רָעָ֔ה 4:כִּֽי־ 5:כָר֥וּ 6:שׁוּחָ֖ה 7:לְנַפְשִׁ֑י 8:זְכֹ֣ר׀ 9:עָמְדִ֣י 10:לְפָנֶ֗יךָ 11:לְדַבֵּ֤ר 12:עֲלֵיהֶם֙ 13:טוֹבָ֔ה 14:לְהָשִׁ֥יב 15:אֶת־ 16:חֲמָתְךָ֖ 17:מֵהֶֽם׃
+EN: Should good#0 be repaid with evil? Yet they have dug a pit for me. Remember how I stood before You to#0 speak good#1 on their behalf, to#1 turn Your wrath from them.
+g 1 = with
+g 3 = evil
+g 4 = Yet
+g 5 = they have dug
+g 6 = a pit
+g 7 = for me
+g 8 = Remember
+g 9 = how I stood
+g 10 = before You
+g 11 = to#0 speak
+g 12 = on their behalf
+g 13 = good#1
+g 14 = to#1 turn
+g 16 = Your wrath
+g 17 = from them
+g 0 = Should + be repaid
+g 2 = good#0
+s 15 = direct-object marker before wrath
+
+@ 18:21
+HE: לָכֵן֩ תֵּ֨ן אֶת־בְּנֵיהֶ֜ם לָרָעָ֗ב וְהַגִּרֵם֮ עַל־יְדֵי־חֶרֶב֒ וְתִֽהְיֶ֨נָה נְשֵׁיהֶ֤ם שַׁכֻּלוֹת֙ וְאַלְמָנ֔וֹת וְאַ֨נְשֵׁיהֶ֔ם יִֽהְי֖וּ הֲרֻ֣גֵי מָ֑וֶת בַּח֣וּרֵיהֶ֔ם מֻכֵּי־חֶ֖רֶב בַּמִּלְחָמָֽה׃
+TOK: 0:לָכֵן֩ 1:תֵּ֨ן 2:אֶת־ 3:בְּנֵיהֶ֜ם 4:לָרָעָ֗ב 5:וְהַגִּרֵם֮ 6:עַל־ 7:יְדֵי־ 8:חֶרֶב֒ 9:וְתִֽהְיֶ֨נָה 10:נְשֵׁיהֶ֤ם 11:שַׁכֻּלוֹת֙ 12:וְאַלְמָנ֔וֹת 13:וְאַ֨נְשֵׁיהֶ֔ם 14:יִֽהְי֖וּ 15:הֲרֻ֣גֵי 16:מָ֑וֶת 17:בַּח֣וּרֵיהֶ֔ם 18:מֻכֵּי־ 19:חֶ֖רֶב 20:בַּמִּלְחָמָֽה׃
+EN: Therefore, hand their#0 children over to famine; pour out the#0 power of the#1 sword#0 upon them. Let their#1 wives become childless and widowed; let their#2 husbands be slain by#0 disease, their#3 young men struck down by#1 the#2 sword#1 in battle.
+g 0 = Therefore
+g 4 = to famine
+g 7 = the#0 power
+g 8 = of the sword
+g 9 = Let + become
+g 10 = their#1 wives
+g 11 = childless
+g 12 = and widowed
+g 16 = by#0 disease
+g 17 = their#3 young men
+g 18 = struck down
+g 19 = by#1 the sword
+g 20 = in battle
+g 1 = hand + over
+g 3 = their#0 children
+g 5 = pour out + them
+g 6 = upon
+g 13 = their#2 husbands
+g 14 = let + be
+g 15 = slain
+s 2 = direct-object marker before children
+
+@ 18:22
+HE: תִּשָּׁמַ֤ע זְעָקָה֙ מִבָּ֣תֵּיהֶ֔ם כִּֽי־תָבִ֧יא עֲלֵיהֶ֛ם גְּד֖וּד פִּתְאֹ֑ם כִּֽי־כָר֤וּ שיחה לְלָכְדֵ֔נִי וּפַחִ֖ים טָמְנ֥וּ לְרַגְלָֽי׃
+TOK: 0:תִּשָּׁמַ֤ע 1:זְעָקָה֙ 2:מִבָּ֣תֵּיהֶ֔ם 3:כִּֽי־ 4:תָבִ֧יא 5:עֲלֵיהֶ֛ם 6:גְּד֖וּד 7:פִּתְאֹ֑ם 8:כִּֽי־ 9:כָר֤וּ 10:שיחה 11:לְלָכְדֵ֔נִי 12:וּפַחִ֖ים 13:טָמְנ֥וּ 14:לְרַגְלָֽי׃
+EN: Let a#0 cry be heard from their houses when You suddenly bring raiders against them, for#0 they have#0 dug a#1 pit to capture me and have#1 hidden snares for#1 my feet.
+g 0 = Let + be heard
+g 1 = a#0 cry
+g 2 = from their houses
+g 3 = when
+g 5 = against them
+g 6 = raiders
+g 8 = for#0
+g 9 = they have dug
+g 10 = a#1 pit
+g 11 = to capture me
+g 14 = for#1 my feet
+g 4 = You + bring
+g 7 = suddenly
+g 12 = and + snares
+g 13 = have#1 hidden
+
+@ 18:23
+HE: וְאַתָּ֣ה יְ֠הוָה יָדַ֜עְתָּ אֶֽת־כָּל־עֲצָתָ֤ם עָלַי֙ לַמָּ֔וֶת אַל־תְּכַפֵּר֙ עַל־עֲוֺנָ֔ם וְחַטָּאתָ֖ם מִלְּפָנֶ֣יךָ אַל־תֶּ֑מְחִי והיו מֻכְשָׁלִים֙ לְפָנֶ֔יךָ בְּעֵ֥ת אַפְּךָ֖ עֲשֵׂ֥ה בָהֶֽם׃
+TOK: 0:וְאַתָּ֣ה 1:יְ֠הוָה 2:יָדַ֜עְתָּ 3:אֶֽת־ 4:כָּל־ 5:עֲצָתָ֤ם 6:עָלַי֙ 7:לַמָּ֔וֶת 8:אַל־ 9:תְּכַפֵּר֙ 10:עַל־ 11:עֲוֺנָ֔ם 12:וְחַטָּאתָ֖ם 13:מִלְּפָנֶ֣יךָ 14:אַל־ 15:תֶּ֑מְחִי 16:והיו 17:מֻכְשָׁלִים֙ 18:לְפָנֶ֔יךָ 19:בְּעֵ֥ת 20:אַפְּךָ֖ 21:עֲשֵׂ֥ה 22:בָהֶֽם׃
+EN: But You#0, O LORD, know all their#0 deadly plots against me. Do not wipe out#0 their#1 guilt or blot out#1 their#2 sin from Your#0 sight. Let them#0 be overthrown before You#1; deal with them#1 in the time of Your#1 anger.
+g 0 = But You
+g 2 = know
+g 4 = all
+g 6 = against me
+g 8 = Do not
+g 9 = wipe out
+g 11 = their#1 guilt
+g 12 = their#2 sin
+g 13 = from Your sight
+g 14 = or
+g 15 = blot out
+g 18 = before You
+g 19 = in the time
+g 20 = of Your anger
+g 21 = deal
+g 22 = with them
+g 1 = LORD
+g 5 = their#0 + plots
+g 7 = deadly
+g 16 = Let them be
+g 17 = overthrown
+s 3 = direct-object marker before the plots
+s 10 = preposition before the forgiven guilt is implicit when wiping out takes a direct object
+t O = English vocative before the LORD

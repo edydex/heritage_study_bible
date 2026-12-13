@@ -1,0 +1,332 @@
+# Old Testament BSB review: 2 Chronicles 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: וַיִּמְלֹ֛ךְ יְהוֹשָׁפָ֥ט בְּנ֖וֹ תַּחְתָּ֑יו וַיִּתְחַזֵּ֖ק עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּמְלֹ֛ךְ 1:יְהוֹשָׁפָ֥ט 2:בְּנ֖וֹ 3:תַּחְתָּ֑יו 4:וַיִּתְחַזֵּ֖ק 5:עַל־ 6:יִשְׂרָאֵֽל׃
+EN: Asa’s son Jehoshaphat reigned in his place, and he strengthened himself against Israel.
+g 0 = reigned
+g 1 = Jehoshaphat
+g 3 = in his place
+g 4 = and he strengthened himself
+g 5 = against
+g 6 = Israel
+g 2 = son
+t Asa’s = BSB specifies the proper name corresponding to the possessive suffix.
+
+@ 17:2
+HE: וַיִּ֨תֶּן־חַ֔יִל בְּכָל־עָרֵ֥י יְהוּדָ֖ה הַבְּצֻר֑וֹת וַיִּתֵּ֤ן נְצִיבִים֙ בְּאֶ֣רֶץ יְהוּדָ֔ה וּבְעָרֵ֣י אֶפְרַ֔יִם אֲשֶׁ֥ר לָכַ֖ד אָסָ֥א אָבִֽיו׃
+TOK: 0:וַיִּ֨תֶּן־ 1:חַ֔יִל 2:בְּכָל־ 3:עָרֵ֥י 4:יְהוּדָ֖ה 5:הַבְּצֻר֑וֹת 6:וַיִּתֵּ֤ן 7:נְצִיבִים֙ 8:בְּאֶ֣רֶץ 9:יְהוּדָ֔ה 10:וּבְעָרֵ֣י 11:אֶפְרַ֔יִם 12:אֲשֶׁ֥ר 13:לָכַ֖ד 14:אָסָ֥א 15:אָבִֽיו׃
+EN: He stationed troops in#0 every fortified city of#0 Judah#0 and#0 put garrisons in#1 the#0 land of#1 Judah#1 and#1 in#2 the#1 cities of#2 Ephraim that his father Asa had captured.
+g 0 = He stationed
+g 1 = troops
+g 2 = in#0 every
+g 3 = city
+g 4 = of#0 Judah
+g 5 = fortified
+g 6 = and#0 put
+g 7 = garrisons
+g 8 = in#1 the land
+g 9 = of#1 Judah
+g 10 = and#1 in the cities
+g 11 = of#2 Ephraim
+g 12 = that
+g 13 = had captured
+g 14 = Asa
+g 15 = his father
+
+@ 17:3
+HE: וַיְהִ֥י יְהוָ֖ה עִם־יְהוֹשָׁפָ֑ט כִּ֣י הָלַ֗ךְ בְּדַרְכֵ֞י דָּוִ֤יד אָבִיו֙ הָרִ֣אשֹׁנִ֔ים וְלֹ֥א דָרַ֖שׁ לַבְּעָלִֽים׃
+TOK: 0:וַיְהִ֥י 1:יְהוָ֖ה 2:עִם־ 3:יְהוֹשָׁפָ֑ט 4:כִּ֣י 5:הָלַ֗ךְ 6:בְּדַרְכֵ֞י 7:דָּוִ֤יד 8:אָבִיו֙ 9:הָרִ֣אשֹׁנִ֔ים 10:וְלֹ֥א 11:דָרַ֖שׁ 12:לַבְּעָלִֽים׃
+EN: Now the#0 LORD was with Jehoshaphat because he walked in the#1 earlier ways of his father David. He did not seek out the#2 Baals,
+g 0 = Now + was
+g 1 = the#0 LORD
+g 2 = with
+g 3 = Jehoshaphat
+g 4 = because
+g 5 = he walked
+g 7 = David
+g 8 = of his father
+g 12 = the#2 Baals
+g 6 = in#0 + ways
+g 9 = the#1 earlier
+g 10 = not
+g 11 = He did + seek out
+
+@ 17:4
+HE: כִּ֠י לֵֽאלֹהֵ֤י אָבִיו֙ דָּרָ֔שׁ וּבְמִצְוֺתָ֖יו הָלָ֑ךְ וְלֹ֖א כְּמַעֲשֵׂ֥ה יִשְׂרָאֵֽל׃
+TOK: 0:כִּ֠י 1:לֵֽאלֹהֵ֤י 2:אָבִיו֙ 3:דָּרָ֔שׁ 4:וּבְמִצְוֺתָ֖יו 5:הָלָ֑ךְ 6:וְלֹ֖א 7:כְּמַעֲשֵׂ֥ה 8:יִשְׂרָאֵֽל׃
+EN: but he sought the#0 God of#0 his father and walked by His commandments rather than the#1 practices of#1 Israel.
+g 0 = but
+g 1 = the#0 God
+g 2 = of#0 his father
+g 3 = he sought
+g 6 = rather than
+g 7 = the#1 practices
+g 8 = of#1 Israel
+g 4 = and + by His commandments
+g 5 = walked
+
+@ 17:5
+HE: וַיָּ֨כֶן יְהוָ֤ה אֶת־הַמַּמְלָכָה֙ בְּיָד֔וֹ וַיִּתְּנ֧וּ כָל־יְהוּדָ֛ה מִנְחָ֖ה לִיהוֹשָׁפָ֑ט וַֽיְהִי־ל֥וֹ עֹֽשֶׁר־וְכָב֖וֹד לָרֹֽב׃
+TOK: 0:וַיָּ֨כֶן 1:יְהוָ֤ה 2:אֶת־ 3:הַמַּמְלָכָה֙ 4:בְּיָד֔וֹ 5:וַיִּתְּנ֧וּ 6:כָל־ 7:יְהוּדָ֛ה 8:מִנְחָ֖ה 9:לִיהוֹשָׁפָ֑ט 10:וַֽיְהִי־ 11:ל֥וֹ 12:עֹֽשֶׁר־ 13:וְכָב֖וֹד 14:לָרֹֽב׃
+EN: So the#0 LORD established the#1 kingdom in his hand, and#0 all Judah brought him tribute, so that he had an abundance of riches and#1 honor.
+g 0 = So + established
+g 1 = the#0 LORD
+g 3 = the#1 kingdom
+g 4 = in his hand
+g 5 = and#0 + brought
+g 6 = all
+g 7 = Judah
+g 8 = tribute
+g 9 = him
+g 12 = of riches
+g 13 = and#1 honor
+g 14 = an abundance
+g 10 = so that + had // BSB makes the Hebrew existence construction a statement of possession.
+g 11 = he // The dative suffix expresses the possessor.
+s 2 = Direct-object marker before the kingdom.
+
+@ 17:6
+HE: וַיִּגְבַּ֥הּ לִבּ֖וֹ בְּדַרְכֵ֣י יְהוָ֑ה וְע֗וֹד הֵסִ֛יר אֶת־הַבָּמ֥וֹת וְאֶת־הָאֲשֵׁרִ֖ים מִיהוּדָֽה׃
+TOK: 0:וַיִּגְבַּ֥הּ 1:לִבּ֖וֹ 2:בְּדַרְכֵ֣י 3:יְהוָ֑ה 4:וְע֗וֹד 5:הֵסִ֛יר 6:אֶת־ 7:הַבָּמ֥וֹת 8:וְאֶת־ 9:הָאֲשֵׁרִ֖ים 10:מִיהוּדָֽה׃
+EN: And his heart took delight in the#0 ways of the#1 LORD; furthermore, he removed the#2 high places and Asherah poles from Judah.
+g 0 = And + took delight
+g 1 = his heart
+g 2 = in the ways
+g 3 = of the LORD
+g 4 = furthermore
+g 5 = he removed
+g 7 = the#2 high places
+g 8 = and
+g 9 = Asherah poles
+g 10 = from Judah
+s 6 = Direct-object marker before the first set of places removed.
+
+@ 17:7
+HE: וּבִשְׁנַ֨ת שָׁל֜וֹשׁ לְמָלְכ֗וֹ שָׁלַ֤ח לְשָׂרָיו֙ לְבֶן־חַ֙יִל֙ וּלְעֹבַדְיָ֣ה וְלִזְכַרְיָ֔ה וְלִנְתַנְאֵ֖ל וּלְמִיכָיָ֑הוּ לְלַמֵּ֖ד בְּעָרֵ֥י יְהוּדָֽה׃
+TOK: 0:וּבִשְׁנַ֨ת 1:שָׁל֜וֹשׁ 2:לְמָלְכ֗וֹ 3:שָׁלַ֤ח 4:לְשָׂרָיו֙ 5:לְבֶן־ 6:חַ֙יִל֙ 7:וּלְעֹבַדְיָ֣ה 8:וְלִזְכַרְיָ֔ה 9:וְלִנְתַנְאֵ֖ל 10:וּלְמִיכָיָ֑הוּ 11:לְלַמֵּ֖ד 12:בְּעָרֵ֥י 13:יְהוּדָֽה׃
+EN: In the#0 third year of#0 his#0 reign, Jehoshaphat sent his#1 officials Ben-hail, Obadiah, Zechariah, Nethanel, and Micaiah to teach in the#1 cities of#1 Judah,
+g 0 = In + year
+g 1 = the#0 third
+g 2 = of#0 his reign
+g 4 = his#1 officials
+g 5 6 = Ben-hail
+g 7 = Obadiah
+g 8 = Zechariah
+g 9 = Nethanel
+g 10 = and Micaiah
+g 11 = to teach
+g 12 = in the cities
+g 13 = of#1 Judah
+g 3 = sent
+t Jehoshaphat = BSB supplies the name of the subject expressed in the verb.
+
+@ 17:8
+HE: וְעִמָּהֶ֣ם הַלְוִיִּ֗ם שְֽׁמַֽעְיָ֡הוּ וּנְתַנְיָ֡הוּ וּזְבַדְיָ֡הוּ וַעֲשָׂהאֵ֡ל ושמרימות וִֽיהוֹנָתָן֩ וַאֲדֹ֨נִיָּ֧הוּ וְטֽוֹבִיָּ֛הוּ וְט֥וֹב אֲדוֹנִיָּ֖ה הַלְוִיִּ֑ם וְעִמָּהֶ֛ם אֱלִישָׁמָ֥ע וִֽיהוֹרָ֖ם הַכֹּהֲנִֽים׃
+TOK: 0:וְעִמָּהֶ֣ם 1:הַלְוִיִּ֗ם 2:שְֽׁמַֽעְיָ֡הוּ 3:וּנְתַנְיָ֡הוּ 4:וּזְבַדְיָ֡הוּ 5:וַעֲשָׂהאֵ֡ל 6:ושמרימות 7:וִֽיהוֹנָתָן֩ 8:וַאֲדֹ֨נִיָּ֧הוּ 9:וְטֽוֹבִיָּ֛הוּ 10:וְט֥וֹב 11:אֲדוֹנִיָּ֖ה 12:הַלְוִיִּ֑ם 13:וְעִמָּהֶ֛ם 14:אֱלִישָׁמָ֥ע 15:וִֽיהוֹרָ֖ם 16:הַכֹּהֲנִֽים׃
+EN: accompanied by certain Levites—Shemaiah, Nethaniah, Zebadiah, Asahel, Shemiramoth, Jehonathan, Adonijah, Tobijah, and#0 Tob-adonijah—along with the priests Elishama and#1 Jehoram.
+g 0 = accompanied by
+g 2 = Shemaiah
+g 3 = Nethaniah
+g 4 = Zebadiah
+g 5 = Asahel
+g 7 = Jehonathan
+g 8 = Adonijah
+g 9 = Tobijah
+g 10 11 = and#0 Tob-adonijah
+g 13 = along with
+g 14 = Elishama
+g 15 = and#1 Jehoram
+g 16 = the priests
+g 1 = Levites
+g 6 = Shemiramoth // The read and written spellings identify the same person.
+s 12 = Hebrew restates the title “the Levites” after the names; BSB expresses it once at the beginning.
+t certain = BSB adds a descriptor to the Hebrew designation “the Levites.”
+
+@ 17:9
+HE: וַֽיְלַמְּדוּ֙ בִּֽיהוּדָ֔ה וְעִ֨מָּהֶ֔ם סֵ֖פֶר תּוֹרַ֣ת יְהוָ֑ה וַיָּסֹ֙בּוּ֙ בְּכָל־עָרֵ֣י יְהוּדָ֔ה וַֽיְלַמְּד֖וּ בָּעָֽם׃
+TOK: 0:וַֽיְלַמְּדוּ֙ 1:בִּֽיהוּדָ֔ה 2:וְעִ֨מָּהֶ֔ם 3:סֵ֖פֶר 4:תּוֹרַ֣ת 5:יְהוָ֑ה 6:וַיָּסֹ֙בּוּ֙ 7:בְּכָל־ 8:עָרֵ֣י 9:יְהוּדָ֔ה 10:וַֽיְלַמְּד֖וּ 11:בָּעָֽם׃
+EN: They#0 taught#0 throughout#0 Judah#0, taking with them the#0 Book of#0 the#1 Law of#1 the#2 LORD. They#1 went throughout#1 the#3 towns of#2 Judah#1 and taught#1 the#4 people.
+g 0 = They#0 taught
+g 1 = throughout#0 Judah
+g 3 = the#0 Book
+g 4 = of#0 the Law
+g 5 = of#1 the LORD
+g 6 = They#1 went
+g 7 = throughout#1
+g 8 = the#3 towns
+g 9 = of#2 Judah
+g 10 = and taught
+g 11 = the#4 people
+g 2 = with them
+t taking = English turns the separate prepositional description into a dependent action.
+
+@ 17:10
+HE: וַיְהִ֣י׀ פַּ֣חַד יְהוָ֗ה עַ֚ל כָּל־מַמְלְכ֣וֹת הָֽאֲרָצ֔וֹת אֲשֶׁ֖ר סְבִיב֣וֹת יְהוּדָ֑ה וְלֹ֥א נִלְחֲמ֖וּ עִם־יְהוֹשָׁפָֽט׃
+TOK: 0:וַיְהִ֣י׀ 1:פַּ֣חַד 2:יְהוָ֗ה 3:עַ֚ל 4:כָּל־ 5:מַמְלְכ֣וֹת 6:הָֽאֲרָצ֔וֹת 7:אֲשֶׁ֖ר 8:סְבִיב֣וֹת 9:יְהוּדָ֑ה 10:וְלֹ֥א 11:נִלְחֲמ֖וּ 12:עִם־ 13:יְהוֹשָׁפָֽט׃
+EN: And the#0 dread of#0 the#1 LORD fell upon all the#2 kingdoms of#1 the#3 lands that#0 surrounded Judah, so that#1 they did not make war against Jehoshaphat.
+g 0 = And + fell
+g 1 = the#0 dread
+g 2 = of#0 the LORD
+g 3 = upon
+g 4 = all
+g 5 = the#2 kingdoms
+g 6 = of#1 the lands
+g 7 = that#0
+g 8 = surrounded
+g 9 = Judah
+g 12 = against
+g 13 = Jehoshaphat
+g 10 = so that + not
+g 11 = they did + make war
+
+@ 17:11
+HE: וּמִן־פְּלִשְׁתִּ֗ים מְבִיאִ֧ים לִֽיהוֹשָׁפָ֛ט מִנְחָ֖ה וְכֶ֣סֶף מַשָּׂ֑א גַּ֣ם הָֽעַרְבִיאִ֗ים מְבִיאִ֥ים לוֹ֙ צֹ֕אן אֵילִ֔ים שִׁבְעַ֤ת אֲלָפִים֙ וּשְׁבַ֣ע מֵא֔וֹת וּתְיָשִׁ֕ים שִׁבְעַ֥ת אֲלָפִ֖ים וּשְׁבַ֥ע מֵאֽוֹת׃
+TOK: 0:וּמִן־ 1:פְּלִשְׁתִּ֗ים 2:מְבִיאִ֧ים 3:לִֽיהוֹשָׁפָ֛ט 4:מִנְחָ֖ה 5:וְכֶ֣סֶף 6:מַשָּׂ֑א 7:גַּ֣ם 8:הָֽעַרְבִיאִ֗ים 9:מְבִיאִ֥ים 10:לוֹ֙ 11:צֹ֕אן 12:אֵילִ֔ים 13:שִׁבְעַ֤ת 14:אֲלָפִים֙ 15:וּשְׁבַ֣ע 16:מֵא֔וֹת 17:וּתְיָשִׁ֕ים 18:שִׁבְעַ֥ת 19:אֲלָפִ֖ים 20:וּשְׁבַ֥ע 21:מֵאֽוֹת׃
+EN: Some Philistines also brought#0 gifts and#0 silver as tribute to Jehoshaphat, and#1 the Arabs brought#1 him 7#0,700#0 rams and#2 7#1,700#1 goats from their flocks.
+g 1 = Philistines
+g 3 = to Jehoshaphat
+g 4 = gifts
+g 5 = and#0 silver
+g 6 = as tribute
+g 7 = and#1
+g 8 = the Arabs
+g 9 = brought#1
+g 10 = him
+g 12 = rams
+g 0 = Some + also
+g 2 = brought#0
+g 11 = from + flocks
+g 13 14 15 16 = 7#0,700
+g 17 = and#2 + goats
+g 18 19 20 21 = 7#1,700
+t their = The flock noun does not carry a possessive suffix.
+
+@ 17:12
+HE: וַיְהִ֧י יְהוֹשָׁפָ֛ט הֹלֵ֥ךְ וְגָדֵ֖ל עַד־לְמָ֑עְלָה וַיִּ֧בֶן בִּֽיהוּדָ֛ה בִּירָנִיּ֖וֹת וְעָרֵ֥י מִסְכְּנֽוֹת׃
+TOK: 0:וַיְהִ֧י 1:יְהוֹשָׁפָ֛ט 2:הֹלֵ֥ךְ 3:וְגָדֵ֖ל 4:עַד־ 5:לְמָ֑עְלָה 6:וַיִּ֧בֶן 7:בִּֽיהוּדָ֛ה 8:בִּירָנִיּ֖וֹת 9:וְעָרֵ֥י 10:מִסְכְּנֽוֹת׃
+EN: Jehoshaphat grew stronger#0 and#0 stronger#1, and#1 he built fortresses and#2 store cities in Judah
+g 1 = Jehoshaphat
+g 6 = and#1 he built
+g 7 = in Judah
+g 8 = fortresses
+g 9 = and#2 + cities
+g 10 = store
+g 0 2 3 4 5 = grew stronger and stronger // The auxiliary, ongoing action, growth and height all contribute to the English idiom.
+
+@ 17:13
+HE: וּמְלָאכָ֥ה רַבָּ֛ה הָ֥יָה ל֖וֹ בְּעָרֵ֣י יְהוּדָ֑ה וְאַנְשֵׁ֧י מִלְחָמָ֛ה גִּבּ֥וֹרֵי חַ֖יִל בִּירוּשָׁלִָֽם׃
+TOK: 0:וּמְלָאכָ֥ה 1:רַבָּ֛ה 2:הָ֥יָה 3:ל֖וֹ 4:בְּעָרֵ֣י 5:יְהוּדָ֑ה 6:וְאַנְשֵׁ֧י 7:מִלְחָמָ֛ה 8:גִּבּ֥וֹרֵי 9:חַ֖יִל 10:בִּירוּשָׁלִָֽם׃
+EN: and kept vast supplies in#0 the cities of#0 Judah. He also had warriors in#1 Jerusalem who were mighty men of#1 valor.
+g 0 = and + supplies
+g 4 = in#0 the cities
+g 5 = of#0 Judah
+g 8 = mighty men
+g 9 = of#1 valor
+g 10 = in#1 Jerusalem
+g 1 = vast
+g 2 = kept + had // The Hebrew existence verb expresses possession of supplies; English reuses that relation in the following verbless phrase.
+g 3 = He // The dative's pronominal suffix becomes the possessor.
+g 6 7 = also + warriors // The construct identifies the men by their military function.
+t who were = BSB supplies a clause to describe the warriors.
+
+@ 17:14
+HE: וְאֵ֥לֶּה פְקֻדָּתָ֖ם לְבֵ֣ית אֲבוֹתֵיהֶ֑ם לִֽיהוּדָה֙ שָׂרֵ֣י אֲלָפִ֔ים עַדְנָ֣ה הַשָּׂ֔ר וְעִמּוֹ֙ גִּבּ֣וֹרֵי חַ֔יִל שְׁלֹ֥שׁ מֵא֖וֹת אָֽלֶף׃
+TOK: 0:וְאֵ֥לֶּה 1:פְקֻדָּתָ֖ם 2:לְבֵ֣ית 3:אֲבוֹתֵיהֶ֑ם 4:לִֽיהוּדָה֙ 5:שָׂרֵ֣י 6:אֲלָפִ֔ים 7:עַדְנָ֣ה 8:הַשָּׂ֔ר 9:וְעִמּוֹ֙ 10:גִּבּ֣וֹרֵי 11:חַ֔יִל 12:שְׁלֹ֥שׁ 13:מֵא֖וֹת 14:אָֽלֶף׃
+EN: These are their#0 numbers according to the#0 houses of#0 their#1 fathers:  From Judah, the#1 commanders of#1 thousands:   Adnah the#2 commander, and with him 300,000 mighty men of#2 valor;
+g 0 = These
+g 1 = their#0 numbers
+g 2 = according to the houses
+g 3 = of#0 their fathers
+g 4 = From Judah
+g 5 = the#1 commanders
+g 6 = of#1 thousands
+g 7 = Adnah
+g 8 = the#2 commander
+g 9 = and with him
+g 10 = mighty men
+g 11 = of#2 valor
+g 12 13 14 = 300,000
+t are = Supplied copula in the introductory formula.
+
+@ 17:15
+HE: וְעַל־יָד֖וֹ יְהוֹחָנָ֣ן הַשָּׂ֑ר וְעִמּ֕וֹ מָאתַ֥יִם וּשְׁמוֹנִ֖ים אָֽלֶף׃
+TOK: 0:וְעַל־ 1:יָד֖וֹ 2:יְהוֹחָנָ֣ן 3:הַשָּׂ֑ר 4:וְעִמּ֕וֹ 5:מָאתַ֥יִם 6:וּשְׁמוֹנִ֖ים 7:אָֽלֶף׃
+EN: next to him#0, Jehohanan the commander, and with him#1 280,000;
+g 2 = Jehohanan
+g 3 = the commander
+g 4 = and with him
+g 0 1 = next to him // The Hebrew “at his hand” is an idiom for the next position.
+g 5 6 7 = 280,000
+
+@ 17:16
+HE: וְעַל־יָדוֹ֙ עֲמַסְיָ֣ה בֶן־זִכְרִ֔י הַמִּתְנַדֵּ֖ב לַיהוָ֑ה וְעִמּ֛וֹ מָאתַ֥יִם אֶ֖לֶף גִּבּ֥וֹר חָֽיִל׃
+TOK: 0:וְעַל־ 1:יָדוֹ֙ 2:עֲמַסְיָ֣ה 3:בֶן־ 4:זִכְרִ֔י 5:הַמִּתְנַדֵּ֖ב 6:לַיהוָ֑ה 7:וְעִמּ֛וֹ 8:מָאתַ֥יִם 9:אֶ֖לֶף 10:גִּבּ֥וֹר 11:חָֽיִל׃
+EN: and#0 next to him#0, Amasiah son of#0 Zichri, the#0 volunteer for the#1 LORD, and#1 with him#1 200,000 mighty men of#1 valor.
+g 2 = Amasiah
+g 3 = son
+g 4 = of#0 Zichri
+g 5 = the#0 volunteer
+g 6 = for the LORD
+g 7 = and#1 with him
+g 8 9 = 200,000
+g 10 = mighty men
+g 11 = of#1 valor
+g 0 1 = and#0 next to him
+
+@ 17:17
+HE: וּמִ֨ן־בִּנְיָמִ֔ן גִּבּ֥וֹר חַ֖יִל אֶלְיָדָ֑ע וְעִמּ֛וֹ נֹֽשְׁקֵי־קֶ֥שֶׁת וּמָגֵ֖ן מָאתַ֥יִם אָֽלֶף׃
+TOK: 0:וּמִ֨ן־ 1:בִּנְיָמִ֔ן 2:גִּבּ֥וֹר 3:חַ֖יִל 4:אֶלְיָדָ֑ע 5:וְעִמּ֛וֹ 6:נֹֽשְׁקֵי־ 7:קֶ֥שֶׁת 8:וּמָגֵ֖ן 9:מָאתַ֥יִם 10:אָֽלֶף׃
+EN: From Benjamin:   Eliada, a mighty man of valor, and#0 with#0 him 200,000 armed with#1 bows and#1 shields;
+g 0 = From
+g 1 = Benjamin
+g 2 = a mighty man
+g 3 = of valor
+g 4 = Eliada
+g 5 = and#0 with him
+g 8 = and#1 shields
+g 9 10 = 200,000
+g 6 = armed with
+g 7 = bows
+
+@ 17:18
+HE: וְעַל־יָד֖וֹ יְהוֹזָבָ֑ד וְעִמּ֛וֹ מֵאָֽה־וּשְׁמוֹנִ֥ים אֶ֖לֶף חֲלוּצֵ֥י צָבָֽא׃
+TOK: 0:וְעַל־ 1:יָד֖וֹ 2:יְהוֹזָבָ֑ד 3:וְעִמּ֛וֹ 4:מֵאָֽה־ 5:וּשְׁמוֹנִ֥ים 6:אֶ֖לֶף 7:חֲלוּצֵ֥י 8:צָבָֽא׃
+EN: and#0 next to him#0, Jehozabad, and#1 with him#1 180,000 armed for battle.
+g 2 = Jehozabad
+g 3 = and#1 with him
+g 7 = armed
+g 8 = for battle
+g 0 1 = and#0 next to him
+g 4 5 6 = 180,000
+
+@ 17:19
+HE: אֵ֖לֶּה הַמְשָׁרְתִ֣ים אֶת־הַמֶּ֑לֶךְ מִלְּבַ֞ד אֲשֶׁר־נָתַ֥ן הַמֶּ֛לֶךְ בְּעָרֵ֥י הַמִּבְצָ֖ר בְּכָל־יְהוּדָֽה׃
+TOK: 0:אֵ֖לֶּה 1:הַמְשָׁרְתִ֣ים 2:אֶת־ 3:הַמֶּ֑לֶךְ 4:מִלְּבַ֞ד 5:אֲשֶׁר־ 6:נָתַ֥ן 7:הַמֶּ֛לֶךְ 8:בְּעָרֵ֥י 9:הַמִּבְצָ֖ר 10:בְּכָל־ 11:יְהוּדָֽה׃
+EN: These were the#0 men who served the#1 king, besides those he stationed in the#2 fortified cities throughout Judah.
+g 3 = the#1 king
+g 4 = besides
+g 5 = those
+g 6 = stationed
+g 7 = he
+g 8 = in + cities
+g 9 = the#2 fortified
+g 10 = throughout
+g 11 = Judah
+g 0 = These
+g 1 = the#0 men who served
+s 2 = Direct-object marker for the king.
+t were = Supplied copula before the articular serving participle.

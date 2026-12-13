@@ -1,0 +1,595 @@
+# Old Testament BSB review: Ezra 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: וְאַחַר֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה בְּמַלְכ֖וּת אַרְתַּחְשַׁ֣סְתְּא מֶֽלֶךְ־פָּרָ֑ס עֶזְרָא֙ בֶּן־שְׂרָיָ֔ה בֶּן־עֲזַרְיָ֖ה בֶּן־חִלְקִיָּֽה׃
+TOK: 0:וְאַחַר֙ 1:הַדְּבָרִ֣ים 2:הָאֵ֔לֶּה 3:בְּמַלְכ֖וּת 4:אַרְתַּחְשַׁ֣סְתְּא 5:מֶֽלֶךְ־ 6:פָּרָ֑ס 7:עֶזְרָא֙ 8:בֶּן־ 9:שְׂרָיָ֔ה 10:בֶּן־ 11:עֲזַרְיָ֖ה 12:בֶּן־ 13:חִלְקִיָּֽה׃
+EN: Many years later, during the#0 reign of#0 Artaxerxes king of#1 Persia, Ezra son#0 of#2 Seraiah, the#1 son#1 of#3 Azariah, the#2 son#2 of#4 Hilkiah,
+g 3 = during the reign
+g 4 = of#0 Artaxerxes
+g 5 = king
+g 6 = of#1 Persia
+g 7 = Ezra
+g 8 = son#0
+g 9 = of#2 Seraiah
+g 10 = the#1 son
+g 11 = of#3 Azariah
+g 12 = the#2 son
+g 13 = of#4 Hilkiah
+g 0 = later
+s 1 2 = Hebrew temporal anchor after these things is recast as an elapsed period
+t Many years = BSB supplies the extent of the elapsed time
+
+@ 7:2
+HE: בֶּן־שַׁלּ֥וּם בֶּן־צָד֖וֹק בֶּן־אֲחִיטֽוּב׃
+TOK: 0:בֶּן־ 1:שַׁלּ֥וּם 2:בֶּן־ 3:צָד֖וֹק 4:בֶּן־ 5:אֲחִיטֽוּב׃
+EN: the#0 son#0 of#0 Shallum, the#1 son#1 of#1 Zadok, the#2 son#2 of#2 Ahitub,
+g 0 = the#0 son
+g 1 = of#0 Shallum
+g 2 = the#1 son
+g 3 = of#1 Zadok
+g 4 = the#2 son
+g 5 = of#2 Ahitub
+
+@ 7:3
+HE: בֶּן־אֲמַרְיָ֥ה בֶן־עֲזַרְיָ֖ה בֶּן־מְרָיֽוֹת׃
+TOK: 0:בֶּן־ 1:אֲמַרְיָ֥ה 2:בֶן־ 3:עֲזַרְיָ֖ה 4:בֶּן־ 5:מְרָיֽוֹת׃
+EN: the#0 son#0 of#0 Amariah, the#1 son#1 of#1 Azariah, the#2 son#2 of#2 Meraioth,
+g 0 = the#0 son
+g 1 = of#0 Amariah
+g 2 = the#1 son
+g 3 = of#1 Azariah
+g 4 = the#2 son
+g 5 = of#2 Meraioth
+
+@ 7:4
+HE: בֶּן־זְרַֽחְיָ֥ה בֶן־עֻזִּ֖י בֶּן־בֻּקִּֽי׃
+TOK: 0:בֶּן־ 1:זְרַֽחְיָ֥ה 2:בֶן־ 3:עֻזִּ֖י 4:בֶּן־ 5:בֻּקִּֽי׃
+EN: the#0 son#0 of#0 Zerahiah, the#1 son#1 of#1 Uzzi, the#2 son#2 of#2 Bukki,
+g 0 = the#0 son
+g 1 = of#0 Zerahiah
+g 2 = the#1 son
+g 3 = of#1 Uzzi
+g 4 = the#2 son
+g 5 = of#2 Bukki
+
+@ 7:5
+HE: בֶּן־אֲבִישׁ֗וּעַ בֶּן־פִּֽינְחָס֙ בֶּן־אֶלְעָזָ֔ר בֶּן־אַהֲרֹ֥ן הַכֹּהֵ֖ן הָרֹֽאשׁ׃
+TOK: 0:בֶּן־ 1:אֲבִישׁ֗וּעַ 2:בֶּן־ 3:פִּֽינְחָס֙ 4:בֶּן־ 5:אֶלְעָזָ֔ר 6:בֶּן־ 7:אַהֲרֹ֥ן 8:הַכֹּהֵ֖ן 9:הָרֹֽאשׁ׃
+EN: the#0 son#0 of#0 Abishua, the#1 son#1 of#1 Phinehas, the#2 son#2 of#2 Eleazar, the#3 son#3 of#3 Aaron the#4 chief priest—
+g 0 = the#0 son
+g 1 = of#0 Abishua
+g 2 = the#1 son
+g 3 = of#1 Phinehas
+g 4 = the#2 son
+g 5 = of#2 Eleazar
+g 6 = the#3 son
+g 7 = of#3 Aaron
+g 8 = priest
+g 9 = the#4 chief
+
+@ 7:6
+HE: ה֤וּא עֶזְרָא֙ עָלָ֣ה מִבָּבֶ֔ל וְהֽוּא־סֹפֵ֤ר מָהִיר֙ בְּתוֹרַ֣ת מֹשֶׁ֔ה אֲשֶׁר־נָתַ֥ן יְהוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וַיִּתֶּן־ל֣וֹ הַמֶּ֗לֶךְ כְּיַד־יְהוָ֤ה אֱלֹהָיו֙ עָלָ֔יו כֹּ֖ל בַּקָּשָׁתֽוֹ׃
+TOK: 0:ה֤וּא 1:עֶזְרָא֙ 2:עָלָ֣ה 3:מִבָּבֶ֔ל 4:וְהֽוּא־ 5:סֹפֵ֤ר 6:מָהִיר֙ 7:בְּתוֹרַ֣ת 8:מֹשֶׁ֔ה 9:אֲשֶׁר־ 10:נָתַ֥ן 11:יְהוָ֖ה 12:אֱלֹהֵ֣י 13:יִשְׂרָאֵ֑ל 14:וַיִּתֶּן־ 15:ל֣וֹ 16:הַמֶּ֗לֶךְ 17:כְּיַד־ 18:יְהוָ֤ה 19:אֱלֹהָיו֙ 20:עָלָ֔יו 21:כֹּ֖ל 22:בַּקָּשָׁתֽוֹ׃
+EN: this Ezra#0 came up from Babylon. He was#0 a scribe skilled in the#0 Law of#0 Moses, which the#1 LORD#0, the#2 God#0 of#1 Israel, had#0 given.  The king had#1 granted Ezra#1 all his#0 requests, for the#3 hand of#2 the#4 LORD#1 his#1 God#1 was#1 upon him.
+g 0 = this
+g 1 = Ezra#0
+g 2 = came up
+g 3 = from Babylon
+g 4 = He
+g 5 = a scribe
+g 6 = skilled
+g 7 = in the Law
+g 8 = of#0 Moses
+g 9 = which
+g 10 = had#0 given
+g 11 = the#1 LORD
+g 12 = the#2 God
+g 13 = of#1 Israel
+g 14 = had#1 granted
+g 16 = The king
+g 17 = for the hand
+g 18 = of#2 the LORD
+g 19 = his#1 God
+g 21 = all
+g 22 = his#0 requests
+s 15 = pronoun suffix replaced with Ezra in the BSB
+g 20 = upon him
+t Ezra#1 = BSB names the referent of the recipient suffix
+t was#0 = supplied copula before the description of the scribe
+t was#1 = supplied copula before the presence phrase
+
+@ 7:7
+HE: וַיַּֽעֲל֣וּ מִבְּנֵֽי־יִ֠שְׂרָאֵל וּמִן־הַכֹּהֲנִ֨ים וְהַלְוִיִּ֜ם וְהַמְשֹׁרְרִ֧ים וְהַשֹּׁעֲרִ֛ים וְהַנְּתִינִ֖ים אֶל־יְרוּשָׁלִָ֑ם בִּשְׁנַת־שֶׁ֖בַע לְאַרְתַּחְשַׁ֥סְתְּא הַמֶּֽלֶךְ׃
+TOK: 0:וַיַּֽעֲל֣וּ 1:מִבְּנֵֽי־ 2:יִ֠שְׂרָאֵל 3:וּמִן־ 4:הַכֹּהֲנִ֨ים 5:וְהַלְוִיִּ֜ם 6:וְהַמְשֹׁרְרִ֧ים 7:וְהַשֹּׁעֲרִ֛ים 8:וְהַנְּתִינִ֖ים 9:אֶל־ 10:יְרוּשָׁלִָ֑ם 11:בִּשְׁנַת־ 12:שֶׁ֖בַע 13:לְאַרְתַּחְשַׁ֥סְתְּא 14:הַמֶּֽלֶךְ׃
+EN: So in the#0 seventh year of#0 King Artaxerxes, he went up to Jerusalem with some of#1 the#1 Israelites, including priests, Levites, singers, gatekeepers, and temple servants.
+g 5 = Levites
+g 6 = singers
+g 7 = gatekeepers
+g 8 = and temple servants
+g 9 = to
+g 10 = Jerusalem
+g 11 = in + year
+g 13 = Artaxerxes
+g 14 = of#0 King
+g 0 = So + went up
+g 1 2 = some of the Israelites
+g 3 = including
+g 4 = priests
+g 12 = the#0 seventh
+t he = BSB makes Ezra the singular subject of the journey
+t with = BSB places the written plural subject in the companion phrase
+
+@ 7:8
+HE: וַיָּבֹ֥א יְרוּשָׁלִַ֖ם בַּחֹ֣דֶשׁ הַחֲמִישִׁ֑י הִ֛יא שְׁנַ֥ת הַשְּׁבִיעִ֖ית לַמֶּֽלֶךְ׃
+TOK: 0:וַיָּבֹ֥א 1:יְרוּשָׁלִַ֖ם 2:בַּחֹ֣דֶשׁ 3:הַחֲמִישִׁ֑י 4:הִ֛יא 5:שְׁנַ֥ת 6:הַשְּׁבִיעִ֖ית 7:לַמֶּֽלֶךְ׃
+EN: Ezra arrived in#0 Jerusalem in#1 the#0 fifth month of#0 the#1 seventh year of#1 the#2 king.
+g 1 = in#0 Jerusalem
+g 2 = in#1 + month
+g 3 = the#0 fifth
+g 5 = year
+g 6 = of#0 the seventh
+g 7 = of#1 the king
+g 0 = arrived
+s 4 = Hebrew independent pronoun implicit in the date phrase
+t Ezra = BSB names the singular subject of the arrival
+
+@ 7:9
+HE: כִּ֗י בְּאֶחָד֙ לַחֹ֣דֶשׁ הָרִאשׁ֔וֹן ה֣וּא יְסֻ֔ד הַֽמַּעֲלָ֖ה מִבָּבֶ֑ל וּבְאֶחָ֞ד לַחֹ֣דֶשׁ הַחֲמִישִׁ֗י בָּ֚א אֶל־יְר֣וּשָׁלִַ֔ם כְּיַד־אֱלֹהָ֖יו הַטּוֹבָ֥ה עָלָֽיו׃
+TOK: 0:כִּ֗י 1:בְּאֶחָד֙ 2:לַחֹ֣דֶשׁ 3:הָרִאשׁ֔וֹן 4:ה֣וּא 5:יְסֻ֔ד 6:הַֽמַּעֲלָ֖ה 7:מִבָּבֶ֑ל 8:וּבְאֶחָ֞ד 9:לַחֹ֣דֶשׁ 10:הַחֲמִישִׁ֗י 11:בָּ֚א 12:אֶל־ 13:יְר֣וּשָׁלִַ֔ם 14:כְּיַד־ 15:אֱלֹהָ֖יו 16:הַטּוֹבָ֥ה 17:עָלָֽיו׃
+EN: He had begun the#0 journey from Babylon on#0 the#1 first#0 day#0 of#0 the#2 first#1 month#0, and he arrived in Jerusalem on#1 the#3 first#2 day#1 of#1 the#4 fifth month#1, for the#5 gracious hand of#2 his God was upon him.
+g 1 = on#0 the first
+g 4 = He
+g 5 = had begun
+g 6 = the#0 journey
+g 7 = from Babylon
+g 8 = on#1 the first
+g 11 = and he arrived
+g 12 = in
+g 13 = Jerusalem
+g 15 = of#2 his God
+g 2 = of#0 + month#0
+g 3 = the#2 first
+g 9 = of#1 + month#1
+g 10 = the#4 fifth
+g 14 = for + hand
+g 16 = the#5 gracious
+g 17 = upon him
+s 0 = BSB opens with a new sentence rather than repeating the preceding explanation
+t day#0 = BSB supplies the first unit of the calendar date
+t day#1 = BSB supplies the second unit of the calendar date
+t was = supplied copula before the presence phrase
+
+@ 7:10
+HE: כִּ֤י עֶזְרָא֙ הֵכִ֣ין לְבָב֔וֹ לִדְר֛וֹשׁ אֶת־תּוֹרַ֥ת יְהוָ֖ה וְלַעֲשֹׂ֑ת וּלְלַמֵּ֥ד בְּיִשְׂרָאֵ֖ל חֹ֥ק וּמִשְׁפָּֽט׃
+TOK: 0:כִּ֤י 1:עֶזְרָא֙ 2:הֵכִ֣ין 3:לְבָב֔וֹ 4:לִדְר֛וֹשׁ 5:אֶת־ 6:תּוֹרַ֥ת 7:יְהוָ֖ה 8:וְלַעֲשֹׂ֑ת 9:וּלְלַמֵּ֥ד 10:בְּיִשְׂרָאֵ֖ל 11:חֹ֥ק 12:וּמִשְׁפָּֽט׃
+EN: For Ezra had set his heart to#0 study the#0 Law of the#1 LORD, to#1 practice it, and#0 to#2 teach its statutes and#1 ordinances in Israel.
+g 0 = For
+g 1 = Ezra
+g 2 = had set
+g 3 = his heart
+g 4 = to#0 study
+g 6 = the#0 Law
+g 7 = of the LORD
+g 9 = and#0 to teach
+g 10 = in Israel
+g 12 = and#1 ordinances
+g 8 = to#1 practice
+g 11 = statutes
+s 5 = Hebrew object marker without a separate English word
+t it = BSB supplies the object referring to the Law
+t its = BSB supplies a possessive for the statutes governed by the Law
+
+@ 7:11
+HE: וְזֶ֣ה׀ פַּרְשֶׁ֣גֶן הַֽנִּשְׁתְּוָ֗ן אֲשֶׁ֤ר נָתַן֙ הַמֶּ֣לֶךְ אַרְתַּחְשַׁ֔סְתְּא לְעֶזְרָ֥א הַכֹּהֵ֖ן הַסֹּפֵ֑ר סֹפֵ֞ר דִּבְרֵ֧י מִצְוֺת־יְהוָ֛ה וְחֻקָּ֖יו עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וְזֶ֣ה׀ 1:פַּרְשֶׁ֣גֶן 2:הַֽנִּשְׁתְּוָ֗ן 3:אֲשֶׁ֤ר 4:נָתַן֙ 5:הַמֶּ֣לֶךְ 6:אַרְתַּחְשַׁ֔סְתְּא 7:לְעֶזְרָ֥א 8:הַכֹּהֵ֖ן 9:הַסֹּפֵ֑ר 10:סֹפֵ֞ר 11:דִּבְרֵ֧י 12:מִצְוֺת־ 13:יְהוָ֛ה 14:וְחֻקָּ֖יו 15:עַל־ 16:יִשְׂרָאֵֽל׃
+EN: This is the#0 text of#0 the#1 letter King Artaxerxes had given to#0 Ezra the#2 priest and#0 scribe, an expert in the#3 commandments and#1 statutes of#1 the#4 LORD to#1 Israel:
+g 0 = This
+g 1 = the#0 text
+g 2 = of#0 the letter
+g 4 = had given
+g 5 = King
+g 6 = Artaxerxes
+g 7 = to#0 Ezra
+g 8 = the#2 priest
+g 9 = scribe
+g 10 = an expert
+g 11 12 = in the commandments
+g 13 = of#1 the LORD
+g 14 = and#1 statutes
+g 15 = to#1
+g 16 = Israel
+s 3 = relative marker implicit in the description of the letter
+t is = supplied copula before the document description
+t and#0 = BSB supplies a conjunction between the two roles
+
+@ 7:12
+HE: אַ֨רְתַּחְשַׁ֔סְתְּא מֶ֖לֶךְ מַלְכַיָּ֑א לְעֶזְרָ֣א כָ֠הֲנָא סָפַ֨ר דָּתָ֜א דִּֽי־אֱלָ֧הּ שְׁמַיָּ֛א גְּמִ֖יר וּכְעֶֽנֶת׃
+TOK: 0:אַ֨רְתַּחְשַׁ֔סְתְּא 1:מֶ֖לֶךְ 2:מַלְכַיָּ֑א 3:לְעֶזְרָ֣א 4:כָ֠הֲנָא 5:סָפַ֨ר 6:דָּתָ֜א 7:דִּֽי־ 8:אֱלָ֧הּ 9:שְׁמַיָּ֛א 10:גְּמִ֖יר 11:וּכְעֶֽנֶת׃
+EN: Artaxerxes, king of#0 kings.  To Ezra the#0 priest, the#1 scribe of#1 the#2 Law of#2 the#3 God of#3 heaven:  Greetings.
+g 0 = Artaxerxes
+g 1 = king
+g 2 = of#0 kings
+g 3 = To Ezra
+g 4 = the#0 priest
+g 5 = the#1 scribe
+g 6 = of#1 the Law
+g 7 = of#2
+g 8 = the#3 God
+g 9 = of#3 heaven
+g 10 11 = Greetings // the Aramaic salutation conventionally rendered in English
+
+@ 7:13
+HE: מִנִּי֮ שִׂ֣ים טְעֵם֒ דִּ֣י כָל־מִתְנַדַּ֣ב בְּמַלְכוּתִי֩ מִן־עַמָּ֨ה יִשְׂרָאֵ֜ל וְכָהֲנ֣וֹהִי וְלֵוָיֵ֗א לִמְהָ֧ךְ לִֽירוּשְׁלֶ֛ם עִמָּ֖ךְ יְהָֽךְ׃
+TOK: 0:מִנִּי֮ 1:שִׂ֣ים 2:טְעֵם֒ 3:דִּ֣י 4:כָל־ 5:מִתְנַדַּ֣ב 6:בְּמַלְכוּתִי֩ 7:מִן־ 8:עַמָּ֨ה 9:יִשְׂרָאֵ֜ל 10:וְכָהֲנ֣וֹהִי 11:וְלֵוָיֵ֗א 12:לִמְהָ֧ךְ 13:לִֽירוּשְׁלֶ֛ם 14:עִמָּ֖ךְ 15:יְהָֽךְ׃
+EN: I hereby decree that any volunteers among the#0 Israelites in my kingdom, including the#1 priests and Levites, may go up with you to Jerusalem.
+g 3 = that
+g 4 = any
+g 5 = volunteers
+g 6 = in my kingdom
+g 10 = including the priests
+g 11 = and Levites
+g 13 = to Jerusalem
+g 14 = with you
+g 15 = may go up
+g 0 = I hereby
+g 1 2 = decree
+g 7 8 9 = among the Israelites
+s 12 = the wish to go is implicit under the later permission to go
+
+@ 7:14
+HE: כָּל־קֳבֵ֗ל דִּי֩ מִן־קֳדָ֨ם מַלְכָּ֜א וְשִׁבְעַ֤ת יָעֲטֹ֙הִי֙ שְׁלִ֔יחַ לְבַקָּרָ֥א עַל־יְה֖וּד וְלִֽירוּשְׁלֶ֑ם בְּדָ֥ת אֱלָהָ֖ךְ דִּ֥י בִידָֽךְ׃
+TOK: 0:כָּל־ 1:קֳבֵ֗ל 2:דִּי֩ 3:מִן־ 4:קֳדָ֨ם 5:מַלְכָּ֜א 6:וְשִׁבְעַ֤ת 7:יָעֲטֹ֙הִי֙ 8:שְׁלִ֔יחַ 9:לְבַקָּרָ֥א 10:עַל־ 11:יְה֖וּד 12:וְלִֽירוּשְׁלֶ֑ם 13:בְּדָ֥ת 14:אֱלָהָ֖ךְ 15:דִּ֥י 16:בִידָֽךְ׃
+EN: You are sent by the#0 king and#0 his seven counselors to#0 evaluate Judah and#1 Jerusalem according to#1 the#1 Law of your#0 God, which is in your#1 hand.
+g 5 = the#0 king
+g 8 = You are sent
+g 9 = to#0 evaluate
+g 11 = Judah
+g 12 = and#1 Jerusalem
+g 13 = according to the Law
+g 14 = of your God
+g 15 = which
+g 16 = in your hand
+g 3 4 = by
+g 6 = and#0 + seven
+g 7 = his + counselors
+s 0 1 2 = opening connective implicit in the continuation of the decree
+s 10 = scope preposition implicit in the English evaluate construction
+t is = supplied copula before the location of the Law
+
+@ 7:15
+HE: וּלְהֵיבָלָ֖ה כְּסַ֣ף וּדְהַ֑ב דִּֽי־מַלְכָּ֣א וְיָעֲט֗וֹהִי הִתְנַדַּ֙בוּ֙ לֶאֱלָ֣הּ יִשְׂרָאֵ֔ל דִּ֥י בִֽירוּשְׁלֶ֖ם מִשְׁכְּנֵֽהּ׃
+TOK: 0:וּלְהֵיבָלָ֖ה 1:כְּסַ֣ף 2:וּדְהַ֑ב 3:דִּֽי־ 4:מַלְכָּ֣א 5:וְיָעֲט֗וֹהִי 6:הִתְנַדַּ֙בוּ֙ 7:לֶאֱלָ֣הּ 8:יִשְׂרָאֵ֔ל 9:דִּ֥י 10:בִֽירוּשְׁלֶ֖ם 11:מִשְׁכְּנֵֽהּ׃
+EN: Moreover, you#0 are to#0 take with you#1 the#0 silver and#0 gold that the#1 king and#1 his counselors have freely offered to#1 the#2 God of Israel, whose dwelling is in Jerusalem,
+g 1 = the#0 silver
+g 2 = and#0 gold
+g 3 = that
+g 4 = the#1 king
+g 5 = and#1 his counselors
+g 6 = have freely offered
+g 7 = to#1 the God
+g 8 = of Israel
+g 9 = whose
+g 10 = in Jerusalem
+g 11 = dwelling
+g 0 = Moreover + you#0 are to take
+t with you = BSB makes the accompaniment explicit in the transfer
+t is = supplied copula for the location of God's dwelling
+
+@ 7:16
+HE: וְכֹל֙ כְּסַ֣ף וּדְהַ֔ב דִּ֣י תְהַשְׁכַּ֔ח בְּכֹ֖ל מְדִינַ֣ת בָּבֶ֑ל עִם֩ הִתְנַדָּב֨וּת עַמָּ֤א וְכָֽהֲנַיָּא֙ מִֽתְנַדְּבִ֔ין לְבֵ֥ית אֱלָהֲהֹ֖ם דִּ֥י בִירוּשְׁלֶֽם׃
+TOK: 0:וְכֹל֙ 1:כְּסַ֣ף 2:וּדְהַ֔ב 3:דִּ֣י 4:תְהַשְׁכַּ֔ח 5:בְּכֹ֖ל 6:מְדִינַ֣ת 7:בָּבֶ֑ל 8:עִם֩ 9:הִתְנַדָּב֨וּת 10:עַמָּ֤א 11:וְכָֽהֲנַיָּא֙ 12:מִֽתְנַדְּבִ֔ין 13:לְבֵ֥ית 14:אֱלָהֲהֹ֖ם 15:דִּ֥י 16:בִירוּשְׁלֶֽם׃
+EN: together with all#0 the#0 silver and#0 gold you may find in#0 all#1 the#1 province of#0 Babylon, as#0 well as#1 the#2 freewill offerings of#1 the#3 people and#1 priests to the#4 house of#2 their God in#1 Jerusalem.
+g 0 = together with all
+g 1 = the#0 silver
+g 2 = and#0 gold
+g 4 = you may find
+g 5 = in#0 all
+g 6 = the#1 province
+g 7 = of#0 Babylon
+g 8 = as#0 well as
+g 9 = the#2 freewill offerings
+g 10 = of#1 the people
+g 11 = and#1 priests
+g 13 = to the house
+g 14 = of#2 their God
+g 16 = in#1 Jerusalem
+s 3 15 = relative markers are implicit in the recast description
+s 12 = Aramaic restates the making of a freewill offering after naming it
+
+@ 7:17
+HE: כָּל־קֳבֵ֣ל דְּנָה֩ אָסְפַּ֨רְנָא תִקְנֵ֜א בְּכַסְפָּ֣א דְנָ֗ה תּוֹרִ֤ין׀ דִּכְרִין֙ אִמְּרִ֔ין וּמִנְחָתְה֖וֹן וְנִסְכֵּיה֑וֹן וּתְקָרֵ֣ב הִמּ֔וֹ עַֽל־מַדְבְּחָ֔ה דִּ֛י בֵּ֥ית אֱלָהֲכֹ֖ם דִּ֥י בִירוּשְׁלֶֽם׃
+TOK: 0:כָּל־ 1:קֳבֵ֣ל 2:דְּנָה֩ 3:אָסְפַּ֨רְנָא 4:תִקְנֵ֜א 5:בְּכַסְפָּ֣א 6:דְנָ֗ה 7:תּוֹרִ֤ין׀ 8:דִּכְרִין֙ 9:אִמְּרִ֔ין 10:וּמִנְחָתְה֖וֹן 11:וְנִסְכֵּיה֑וֹן 12:וּתְקָרֵ֣ב 13:הִמּ֔וֹ 14:עַֽל־ 15:מַדְבְּחָ֔ה 16:דִּ֛י 17:בֵּ֥ית 18:אֱלָהֲכֹ֖ם 19:דִּ֥י 20:בִירוּשְׁלֶֽם׃
+EN: With this money, therefore, you are to buy as#0 many bulls, rams, and#0 lambs as#1 needed, together with their grain offerings#0 and#1 drink offerings#1, and#2 offer them on the#0 altar at the#1 house of your God in Jerusalem.
+g 4 = you are to buy
+g 5 = With + money
+g 6 = this
+g 8 = rams
+g 10 = together with their grain offerings
+g 11 = and#1 drink offerings
+g 12 = and#2 offer
+g 13 = them
+g 14 = on
+g 15 = the#0 altar
+g 17 = at the house
+g 18 = of your God
+g 20 = in Jerusalem
+g 0 1 2 = therefore
+g 7 = bulls
+g 9 = lambs
+s 3 = the Aramaic manner term concerns diligence; BSB gives a quantity prescription
+s 16 19 = relative markers implicit in the location clauses
+t as#0 many = BSB sets the quantities according to need
+t as#1 needed = BSB completes the quantity expression
+t and#0 = BSB supplies a conjunction at the last animal
+
+@ 7:18
+HE: וּמָ֣ה דִי֩ עליך וְעַל־אחיך יֵיטַ֗ב בִּשְׁאָ֛ר כַּסְפָּ֥א וְדַהֲבָ֖ה לְמֶעְבַּ֑ד כִּרְע֥וּת אֱלָהֲכֹ֖ם תַּעַבְדֽוּן׃
+TOK: 0:וּמָ֣ה 1:דִי֩ 2:עליך 3:וְעַל־ 4:אחיך 5:יֵיטַ֗ב 6:בִּשְׁאָ֛ר 7:כַּסְפָּ֥א 8:וְדַהֲבָ֖ה 9:לְמֶעְבַּ֑ד 10:כִּרְע֥וּת 11:אֱלָהֲכֹ֖ם 12:תַּעַבְדֽוּן׃
+EN: You and#0 your#0 brothers may do whatever seems best with the#0 rest of#0 the#1 silver and#1 gold, according to the#2 will of#1 your#1 God.
+g 0 = whatever
+g 5 = seems best
+g 6 = with the rest
+g 7 = of#0 the silver
+g 8 = and#1 gold
+g 10 = according to the will
+g 11 = of#1 your God
+g 2 = You // independent suffix, whose read form retains the singular addressee
+g 3 = and#0
+g 4 = your#0 brothers // reflects the Aramaic read form
+g 12 = may do
+s 1 = relative particle implicit in whatever
+s 9 = Aramaic repeats doing, which BSB states once
+
+@ 7:19
+HE: וּמָֽאנַיָּא֙ דִּֽי־מִתְיַהֲבִ֣ין לָ֔ךְ לְפָלְחָ֖ן בֵּ֣ית אֱלָהָ֑ךְ הַשְׁלֵ֕ם קֳדָ֖ם אֱלָ֥הּ יְרוּשְׁלֶֽם׃
+TOK: 0:וּמָֽאנַיָּא֙ 1:דִּֽי־ 2:מִתְיַהֲבִ֣ין 3:לָ֔ךְ 4:לְפָלְחָ֖ן 5:בֵּ֣ית 6:אֱלָהָ֑ךְ 7:הַשְׁלֵ֕ם 8:קֳדָ֖ם 9:אֱלָ֥הּ 10:יְרוּשְׁלֶֽם׃
+EN: You must deliver to#0 the#0 God#0 of#0 Jerusalem all the#1 articles given to#1 you for the#2 service of#1 the#3 house of#2 your God#1.
+g 2 = given
+g 3 = to#1 you
+g 4 = for the service
+g 5 = of#1 the house
+g 7 = You must deliver
+g 8 = to#0
+g 10 = of#0 Jerusalem
+g 0 = the#1 articles
+g 6 = of#2 your God
+g 9 = the#0 God
+s 1 = Aramaic relative marker implicit before the participle
+t all = BSB supplies a totality for the items to be delivered
+
+@ 7:20
+HE: וּשְׁאָ֗ר חַשְׁחוּת֙ בֵּ֣ית אֱלָהָ֔ךְ דִּ֥י יִפַּל־לָ֖ךְ לְמִנְתַּ֑ן תִּנְתֵּ֕ן מִן־בֵּ֖ית גִּנְזֵ֥י מַלְכָּֽא׃
+TOK: 0:וּשְׁאָ֗ר 1:חַשְׁחוּת֙ 2:בֵּ֣ית 3:אֱלָהָ֔ךְ 4:דִּ֥י 5:יִפַּל־ 6:לָ֖ךְ 7:לְמִנְתַּ֑ן 8:תִּנְתֵּ֕ן 9:מִן־ 10:בֵּ֖ית 11:גִּנְזֵ֥י 12:מַלְכָּֽא׃
+EN: And if anything else is needed for#0 the#0 house of your God that you#0 may#0 have occasion to supply, you#1 may#1 pay for#1 it from the#1 royal treasury.
+g 0 = And if anything else
+g 1 = needed
+g 2 = for#0 the house
+g 3 = of your God
+g 4 = that
+g 5 = may#0 have occasion
+g 6 = you#0
+g 7 = to supply
+g 8 = you#1 may pay
+g 9 = from
+g 10 11 = treasury
+g 12 = the#1 royal
+t is = supplied copula before needed
+t for#1 it = BSB gives an explicit object to the supplying payment
+
+@ 7:21
+HE: וּ֠מִנִּי אֲנָ֞ה אַרְתַּחְשַׁ֤סְתְּא מַלְכָּא֙ שִׂ֣ים טְעֵ֔ם לְכֹל֙ גִּזַּֽבְרַיָּ֔א דִּ֖י בַּעֲבַ֣ר נַהֲרָ֑ה דִּ֣י כָל־דִּ֣י יִ֠שְׁאֲלֶנְכוֹן עֶזְרָ֨א כָהֲנָ֜ה סָפַ֤ר דָּתָא֙ דִּֽי־אֱלָ֣הּ שְׁמַיָּ֔א אָסְפַּ֖רְנָא יִתְעֲבִֽד׃
+TOK: 0:וּ֠מִנִּי 1:אֲנָ֞ה 2:אַרְתַּחְשַׁ֤סְתְּא 3:מַלְכָּא֙ 4:שִׂ֣ים 5:טְעֵ֔ם 6:לְכֹל֙ 7:גִּזַּֽבְרַיָּ֔א 8:דִּ֖י 9:בַּעֲבַ֣ר 10:נַהֲרָ֑ה 11:דִּ֣י 12:כָל־ 13:דִּ֣י 14:יִ֠שְׁאֲלֶנְכוֹן 15:עֶזְרָ֨א 16:כָהֲנָ֜ה 17:סָפַ֤ר 18:דָּתָא֙ 19:דִּֽי־ 20:אֱלָ֣הּ 21:שְׁמַיָּ֔א 22:אָסְפַּ֖רְנָא 23:יִתְעֲבִֽד׃
+EN: I, King Artaxerxes, decree to all the#0 treasurers west of#0 the#1 Euphrates: Whatever Ezra the#2 priest, the#3 scribe of#1 the#4 Law of#2 the#5 God of#3 heaven, may require of#4 you, it must be provided promptly,
+g 1 = I
+g 2 = Artaxerxes
+g 3 = King
+g 4 5 = decree
+g 6 = to all
+g 7 = the#0 treasurers
+g 9 = west
+g 10 = of#0 the Euphrates
+g 12 = Whatever
+g 14 = may require of you
+g 15 = Ezra
+g 16 = the#2 priest
+g 17 = the#3 scribe
+g 18 = of#1 the Law
+g 20 = of#2 the God
+g 21 = of#3 heaven
+g 22 = promptly
+g 23 = it must be provided
+s 0 = Aramaic repeats the formula from me before the independent I
+s 8 19 = relative particles implicit in the English phrases
+s 11 13 = scope marker and relative particle implicit in Whatever
+
+@ 7:22
+HE: עַד־כְּסַף֮ כַּכְּרִ֣ין מְאָה֒ וְעַד־חִנְטִין֙ כֹּרִ֣ין מְאָ֔ה וְעַד־חֲמַר֙ בַּתִּ֣ין מְאָ֔ה וְעַד־בַּתִּ֥ין מְשַׁ֖ח מְאָ֑ה וּמְלַ֖ח דִּי־לָ֥א כְתָֽב׃
+TOK: 0:עַד־ 1:כְּסַף֮ 2:כַּכְּרִ֣ין 3:מְאָה֒ 4:וְעַד־ 5:חִנְטִין֙ 6:כֹּרִ֣ין 7:מְאָ֔ה 8:וְעַד־ 9:חֲמַר֙ 10:בַּתִּ֣ין 11:מְאָ֔ה 12:וְעַד־ 13:בַּתִּ֥ין 14:מְשַׁ֖ח 15:מְאָ֑ה 16:וּמְלַ֖ח 17:דִּי־ 18:לָ֥א 19:כְתָֽב׃
+EN: up to a#0 hundred#0 talents of#0 silver, a#1 hundred#1 cors of#1 wheat, a#2 hundred#2 baths#0 of#2 wine, a#3 hundred#3 baths#1 of#3 olive oil, and salt without limit.
+g 0 = up to
+g 1 = of#0 silver
+g 2 = talents
+g 3 = a#0 hundred
+g 5 = of#1 wheat
+g 6 = cors
+g 7 = a#1 hundred
+g 9 = of#2 wine
+g 10 = baths#0
+g 11 = a#2 hundred
+g 13 = baths#1
+g 14 = of#3 olive oil
+g 15 = a#3 hundred
+g 16 = and salt
+g 18 = without
+g 19 = limit
+s 4 8 12 = repeated upper limits are implicit after the first up to
+s 17 = relative marker implicit in the description of salt
+
+@ 7:23
+HE: כָּל־דִּ֗י מִן־טַ֙עַם֙ אֱלָ֣הּ שְׁמַיָּ֔א יִתְעֲבֵד֙ אַדְרַזְדָּ֔א לְבֵ֖ית אֱלָ֣הּ שְׁמַיָּ֑א דִּֽי־לְמָ֤ה לֶֽהֱוֵא֙ קְצַ֔ף עַל־מַלְכ֥וּת מַלְכָּ֖א וּבְנֽוֹהִי׃
+TOK: 0:כָּל־ 1:דִּ֗י 2:מִן־ 3:טַ֙עַם֙ 4:אֱלָ֣הּ 5:שְׁמַיָּ֔א 6:יִתְעֲבֵד֙ 7:אַדְרַזְדָּ֔א 8:לְבֵ֖ית 9:אֱלָ֣הּ 10:שְׁמַיָּ֑א 11:דִּֽי־ 12:לְמָ֤ה 13:לֶֽהֱוֵא֙ 14:קְצַ֔ף 15:עַל־ 16:מַלְכ֥וּת 17:מַלְכָּ֖א 18:וּבְנֽוֹהִי׃
+EN: Whatever is commanded by the#0 God of#0 heaven must be done diligently for His house. For why should wrath fall on the#1 realm of#1 the#2 king and his sons?
+g 0 = Whatever
+g 2 = by
+g 3 = commanded
+g 4 = the#0 God
+g 5 = of#0 heaven
+g 6 = must be done
+g 7 = diligently
+g 8 = for + house
+g 11 = For
+g 12 = why
+g 15 = on
+g 16 = the#1 realm
+g 17 = of#1 the king
+g 18 = and his sons
+g 13 = should + fall
+g 14 = wrath
+s 1 = relative marker implicit in Whatever
+s 9 10 = BSB uses a possessive for the repeated God of heaven
+t is = supplied copula before commanded
+t His = BSB substitutes a possessive for the repeated divine title
+
+@ 7:24
+HE: וּלְכֹ֣ם מְהוֹדְעִ֗ין דִּ֣י כָל־כָּהֲנַיָּ֣א וְ֠לֵוָיֵא זַמָּ֨רַיָּ֤א תָרָֽעַיָּא֙ נְתִ֣ינַיָּ֔א וּפָ֣לְחֵ֔י בֵּ֖ית אֱלָהָ֣א דְנָ֑ה מִנְדָּ֤ה בְלוֹ֙ וַהֲלָ֔ךְ לָ֥א שַׁלִּ֖יט לְמִרְמֵ֥א עֲלֵיהֹֽם׃
+TOK: 0:וּלְכֹ֣ם 1:מְהוֹדְעִ֗ין 2:דִּ֣י 3:כָל־ 4:כָּהֲנַיָּ֣א 5:וְ֠לֵוָיֵא 6:זַמָּ֨רַיָּ֤א 7:תָרָֽעַיָּא֙ 8:נְתִ֣ינַיָּ֔א 9:וּפָ֣לְחֵ֔י 10:בֵּ֖ית 11:אֱלָהָ֣א 12:דְנָ֑ה 13:מִנְדָּ֤ה 14:בְלוֹ֙ 15:וַהֲלָ֔ךְ 16:לָ֥א 17:שַׁלִּ֖יט 18:לְמִרְמֵ֥א 19:עֲלֵיהֹֽם׃
+EN: And be advised that you have no authority to impose tribute, duty, or#0 toll on any of#0 the priests, Levites, singers, doorkeepers, temple servants#0, or#1 other servants#1 of#1 this house of#2 God.
+g 2 = that
+g 3 = any
+g 4 = of#0 the priests
+g 5 = Levites
+g 6 = singers
+g 7 = doorkeepers
+g 8 = temple servants
+g 9 = or#1 other servants
+g 10 = house
+g 11 = of#2 God
+g 12 = of#1 this
+g 13 = tribute
+g 14 = duty
+g 15 = or#0 toll
+g 18 = to impose
+g 19 = on
+g 0 = And
+g 1 = be advised
+g 16 = no
+g 17 = you have + authority
+
+@ 7:25
+HE: וְאַ֣נְתְּ עֶזְרָ֗א כְּחָכְמַ֨ת אֱלָהָ֤ךְ דִּֽי־בִידָךְ֙ מֶ֣נִּי שָׁפְטִ֞ין וְדַיָּנִ֗ין דִּי־לֶהֱוֺ֤ן דאנין לְכָל־עַמָּה֙ דִּ֚י בַּעֲבַ֣ר נַהֲרָ֔ה לְכָל־יָדְעֵ֖י דָּתֵ֣י אֱלָהָ֑ךְ וְדִ֧י לָ֦א יָדַ֖ע תְּהוֹדְעֽוּן׃
+TOK: 0:וְאַ֣נְתְּ 1:עֶזְרָ֗א 2:כְּחָכְמַ֨ת 3:אֱלָהָ֤ךְ 4:דִּֽי־ 5:בִידָךְ֙ 6:מֶ֣נִּי 7:שָׁפְטִ֞ין 8:וְדַיָּנִ֗ין 9:דִּי־ 10:לֶהֱוֺ֤ן 11:דאנין 12:לְכָל־ 13:עַמָּה֙ 14:דִּ֚י 15:בַּעֲבַ֣ר 16:נַהֲרָ֔ה 17:לְכָל־ 18:יָדְעֵ֖י 19:דָּתֵ֣י 20:אֱלָהָ֑ךְ 21:וְדִ֧י 22:לָ֦א 23:יָדַ֖ע 24:תְּהוֹדְעֽוּן׃
+EN: And#0 you#0, Ezra, according to#0 the#0 wisdom of#0 your#0 God#0 which you#1 possess, are#0 to#1 appoint magistrates and judges to#2 judge all#0 the#1 people west of#1 the#2 Euphrates—all#1 who#0 know#0 the#3 laws#0 of#2 your#1 God#1. And#1 you#2 are#1 to#3 teach these laws#1 to#4 anyone who#1 does not know#1 them.
+g 0 = And#0 you
+g 1 = Ezra
+g 2 = according to the wisdom
+g 3 = of#0 your God
+g 6 = are#0 to appoint
+g 7 = magistrates
+g 8 = and judges
+g 12 = all#0
+g 13 = the#1 people
+g 15 = west
+g 16 = of#1 the Euphrates
+g 17 = all#1
+g 18 = who#0 know
+g 19 = the#3 laws
+g 20 = of#2 your God
+g 4 = which
+g 5 = you#1 possess // Aramaic places the wisdom in Ezra's hand
+g 11 = to#2 judge // follows the read form of the same judicial action
+g 21 = And#1 + to#4 anyone who
+g 22 = not
+g 23 = does + know#1
+g 24 = you#2 are to teach
+s 9 10 = Aramaic relative and future auxiliary become an English infinitive of purpose
+s 14 = relative marker implicit in the administrative location phrase
+t these laws = BSB repeats the common object of knowledge and teaching
+t them = BSB gives the object of knowing as a supplied pronoun
+
+@ 7:26
+HE: וְכָל־דִּי־לָא֩ לֶהֱוֵ֨א עָבֵ֜ד דָּתָ֣א דִֽי־אֱלָהָ֗ךְ וְדָתָא֙ דִּ֣י מַלְכָּ֔א אָסְפַּ֕רְנָא דִּינָ֕ה לֶהֱוֵ֥א מִתְעֲבֵ֖ד מִנֵּ֑הּ הֵ֤ן לְמוֹת֙ הֵ֣ן לשרשו הֵן־לַעֲנָ֥שׁ נִכְסִ֖ין וְלֶאֱסוּרִֽין׃
+TOK: 0:וְכָל־ 1:דִּי־ 2:לָא֩ 3:לֶהֱוֵ֨א 4:עָבֵ֜ד 5:דָּתָ֣א 6:דִֽי־ 7:אֱלָהָ֗ךְ 8:וְדָתָא֙ 9:דִּ֣י 10:מַלְכָּ֔א 11:אָסְפַּ֕רְנָא 12:דִּינָ֕ה 13:לֶהֱוֵ֥א 14:מִתְעֲבֵ֖ד 15:מִנֵּ֑הּ 16:הֵ֤ן 17:לְמוֹת֙ 18:הֵ֣ן 19:לשרשו 20:הֵן־ 21:לַעֲנָ֥שׁ 22:נִכְסִ֖ין 23:וְלֶאֱסוּרִֽין׃
+EN: If anyone does not keep the#0 law#0 of#0 your God and the#1 law#1 of#1 the#2 king, let a strict judgment be executed against him, whether death, banishment, confiscation of#2 property, or imprisonment.
+g 2 = not
+g 3 = does
+g 4 = keep
+g 5 = the#0 law
+g 6 = of#0
+g 7 = your God
+g 8 = and the law
+g 9 = of#1
+g 10 = the#2 king
+g 13 = be
+g 15 = against him
+g 16 = whether
+g 17 = death
+g 21 = confiscation
+g 22 = of#2 property
+g 23 = or imprisonment
+g 0 1 = If anyone
+g 11 = strict
+g 12 = a + judgment
+g 14 = let + executed
+g 19 = banishment // read form of the Aramaic punishment term
+s 18 20 = additional alternatives are implicit after the first whether
+
+@ 7:27
+HE: בָּר֥וּךְ יְהוָ֖ה אֱלֹהֵ֣י אֲבוֹתֵ֑ינוּ אֲשֶׁ֨ר נָתַ֤ן כָּזֹאת֙ בְּלֵ֣ב הַמֶּ֔לֶךְ לְפָאֵ֕ר אֶת־בֵּ֥ית יְהוָ֖ה אֲשֶׁ֥ר בִּירוּשָׁלִָֽם׃
+TOK: 0:בָּר֥וּךְ 1:יְהוָ֖ה 2:אֱלֹהֵ֣י 3:אֲבוֹתֵ֑ינוּ 4:אֲשֶׁ֨ר 5:נָתַ֤ן 6:כָּזֹאת֙ 7:בְּלֵ֣ב 8:הַמֶּ֔לֶךְ 9:לְפָאֵ֕ר 10:אֶת־ 11:בֵּ֥ית 12:יְהוָ֖ה 13:אֲשֶׁ֥ר 14:בִּירוּשָׁלִָֽם׃
+EN: Blessed be the#0 LORD#0, the#1 God of#0 our fathers, who has put into the#2 heart of#1 the#3 king to so honor the#4 house of#2 the#5 LORD#1 in Jerusalem,
+g 1 = the#0 LORD
+g 2 = the#1 God
+g 3 = of#0 our fathers
+g 4 = who
+g 5 = has put
+g 7 = into the heart
+g 8 = of#1 the king
+g 11 = the#4 house
+g 12 = of#2 the LORD
+g 14 = in Jerusalem
+g 0 = Blessed be
+g 6 = so
+g 9 = to + honor
+s 10 = object marker without a separate English word
+s 13 = relative marker implicit in the location phrase
+
+@ 7:28
+HE: וְעָלַ֣י הִטָּה־חֶ֗סֶד לִפְנֵ֤י הַמֶּ֙לֶךְ֙ וְיֽוֹעֲצָ֔יו וּלְכָל־שָׂרֵ֥י הַמֶּ֖לֶךְ הַגִּבֹּרִ֑ים וַאֲנִ֣י הִתְחַזַּ֗קְתִּי כְּיַד־יְהוָ֤ה אֱלֹהַי֙ עָלַ֔י וָאֶקְבְּצָ֧ה מִיִּשְׂרָאֵ֛ל רָאשִׁ֖ים לַעֲל֥וֹת עִמִּֽי׃
+TOK: 0:וְעָלַ֣י 1:הִטָּה־ 2:חֶ֗סֶד 3:לִפְנֵ֤י 4:הַמֶּ֙לֶךְ֙ 5:וְיֽוֹעֲצָ֔יו 6:וּלְכָל־ 7:שָׂרֵ֥י 8:הַמֶּ֖לֶךְ 9:הַגִּבֹּרִ֑ים 10:וַאֲנִ֣י 11:הִתְחַזַּ֗קְתִּי 12:כְּיַד־ 13:יְהוָ֤ה 14:אֱלֹהַי֙ 15:עָלַ֔י 16:וָאֶקְבְּצָ֧ה 17:מִיִּשְׂרָאֵ֛ל 18:רָאשִׁ֖ים 19:לַעֲל֥וֹת 20:עִמִּֽי׃
+EN: and#0 who has shown me#0 favor before the#0 king, his#0 counselors, and#1 all his#1 powerful officials.  And because the#1 hand of#0 the#2 LORD my God was upon me#1, I took courage and#2 gathered the#3 leaders of#1 Israel to return with me#2.
+g 2 = favor
+g 3 = before
+g 4 = the#0 king
+g 5 = his#0 counselors
+g 6 = and#1 all
+g 7 = officials
+g 8 = his#1
+g 9 = powerful
+g 11 = took courage
+g 13 = of#0 the LORD
+g 14 = my God
+g 15 = upon me
+g 16 = and#2 gathered
+g 17 = of#1 Israel
+g 18 = the#3 leaders
+g 19 = to return
+g 20 = with me
+g 0 = and#0 + me#0
+g 1 = has shown
+g 10 = And + I
+g 12 = because the hand
+t who = BSB continues the relative clause from the preceding verse
+t was = supplied copula for the presence phrase

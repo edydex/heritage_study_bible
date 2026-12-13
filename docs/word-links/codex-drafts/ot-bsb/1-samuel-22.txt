@@ -1,0 +1,559 @@
+# Old Testament BSB review: 1 Samuel 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: וַיֵּ֤לֶךְ דָּוִד֙ מִשָּׁ֔ם וַיִּמָּלֵ֖ט אֶל־מְעָרַ֣ת עֲדֻלָּ֑ם וַיִּשְׁמְע֤וּ אֶחָיו֙ וְכָל־בֵּ֣ית אָבִ֔יו וַיֵּרְד֥וּ אֵלָ֖יו שָֽׁמָּה׃
+TOK: 0:וַיֵּ֤לֶךְ 1:דָּוִד֙ 2:מִשָּׁ֔ם 3:וַיִּמָּלֵ֖ט 4:אֶל־ 5:מְעָרַ֣ת 6:עֲדֻלָּ֑ם 7:וַיִּשְׁמְע֤וּ 8:אֶחָיו֙ 9:וְכָל־ 10:בֵּ֣ית 11:אָבִ֔יו 12:וַיֵּרְד֥וּ 13:אֵלָ֖יו 14:שָֽׁמָּה׃
+EN: So David left Gath and#0 took refuge in the#0 cave of#0 Adullam. When his#0 brothers and#1 the#1 rest of#1 his#1 father’s household heard about it, they went down to him there.
+g 0 = So + left
+g 1 = David
+g 3 = and#0 took refuge
+g 4 = in
+g 5 = the#0 cave
+g 6 = of#0 Adullam
+g 10 = household
+g 12 = they went down
+g 13 = to him
+g 14 = there
+g 2 = Gath // BSB names the place referred to by the independent directional adverb.
+g 7 = When + heard about
+g 8 = his#0 brothers
+g 9 = and#1 the rest
+g 11 = of#1 his father’s
+t it = BSB supplies the object reported to the family.
+
+@ 22:2
+HE: וַיִּֽתְקַבְּצ֣וּ אֵ֠לָיו כָּל־אִ֨ישׁ מָצ֜וֹק וְכָל־אִ֨ישׁ אֲשֶׁר־ל֤וֹ נֹשֶׁא֙ וְכָל־אִ֣ישׁ מַר־נֶ֔פֶשׁ וַיְהִ֥י עֲלֵיהֶ֖ם לְשָׂ֑ר וַיִּהְי֣וּ עִמּ֔וֹ כְּאַרְבַּ֥ע מֵא֖וֹת אִֽישׁ׃
+TOK: 0:וַיִּֽתְקַבְּצ֣וּ 1:אֵ֠לָיו 2:כָּל־ 3:אִ֨ישׁ 4:מָצ֜וֹק 5:וְכָל־ 6:אִ֨ישׁ 7:אֲשֶׁר־ 8:ל֤וֹ 9:נֹשֶׁא֙ 10:וְכָל־ 11:אִ֣ישׁ 12:מַר־ 13:נֶ֔פֶשׁ 14:וַיְהִ֥י 15:עֲלֵיהֶ֖ם 16:לְשָׂ֑ר 17:וַיִּהְי֣וּ 18:עִמּ֔וֹ 19:כְּאַרְבַּ֥ע 20:מֵא֖וֹת 21:אִֽישׁ׃
+EN: And all who were#0 distressed or#0 indebted or#1 discontented rallied around him#0, and he became their leader. About four hundred men were#1 with him#1.
+g 1 = around him
+g 5 = or#0
+g 14 = and he became
+g 15 = their
+g 16 = leader
+g 17 = were#1
+g 18 = with him
+g 19 = About four
+g 20 = hundred
+g 21 = men
+g 0 = And + rallied
+g 2 = all
+g 3 = who
+g 4 = distressed
+g 8 9 = indebted
+g 10 = or#1
+g 12 13 = discontented
+s 6 7 11 = BSB gives the repeated noun man and the relative particle once in who.
+t were#0 = BSB supplies the copula in the relative clause.
+
+@ 22:3
+HE: וַיֵּ֧לֶךְ דָּוִ֛ד מִשָּׁ֖ם מִצְפֵּ֣ה מוֹאָ֑ב וַיֹּ֣אמֶר׀ אֶל־מֶ֣לֶךְ מוֹאָ֗ב יֵֽצֵא־נָ֞א אָבִ֤י וְאִמִּי֙ אִתְּכֶ֔ם עַ֚ד אֲשֶׁ֣ר אֵדַ֔ע מַה־יַּֽעֲשֶׂה־לִּ֖י אֱלֹהִֽים׃
+TOK: 0:וַיֵּ֧לֶךְ 1:דָּוִ֛ד 2:מִשָּׁ֖ם 3:מִצְפֵּ֣ה 4:מוֹאָ֑ב 5:וַיֹּ֣אמֶר׀ 6:אֶל־ 7:מֶ֣לֶךְ 8:מוֹאָ֗ב 9:יֵֽצֵא־ 10:נָ֞א 11:אָבִ֤י 12:וְאִמִּי֙ 13:אִתְּכֶ֔ם 14:עַ֚ד 15:אֲשֶׁ֣ר 16:אֵדַ֔ע 17:מַה־ 18:יַּֽעֲשֶׂה־ 19:לִּ֖י 20:אֱלֹהִֽים׃
+EN: From there David went to#0 Mizpeh of#0 Moab#0, where he said to#1 the king of#1 Moab#1, “Please let my father and mother stay with you until I learn what God will do for me.”
+g 1 = David
+g 2 = From there
+g 4 = of#0 Moab
+g 6 = to#1
+g 7 = the king
+g 8 = of#1 Moab
+g 10 = Please
+g 12 = and mother
+g 13 = with you
+g 14 = until
+g 16 = I learn
+g 17 = what
+g 18 = will do
+g 19 = for me
+g 20 = God
+g 0 = went to
+g 3 = Mizpeh
+g 5 = he said
+g 11 = my father
+s 9 = BSB's stay differs from installed go forth; its footnote names Syriac and Vulgate (rule 43).
+s 15 = Relative particle implicit after until.
+t where = BSB supplies the locative relative connector.
+t let = BSB makes the directive explicit when rendering the variant verb.
+t stay = BSB cites Syriac and Vulgate for stay (rule 43).
+
+@ 22:4
+HE: וַיַּנְחֵ֕ם אֶת־פְּנֵ֖י מֶ֣לֶךְ מוֹאָ֑ב וַיֵּשְׁב֣וּ עִמּ֔וֹ כָּל־יְמֵ֥י הֱיוֹת־דָּוִ֖ד בַּמְּצוּדָֽה׃
+TOK: 0:וַיַּנְחֵ֕ם 1:אֶת־ 2:פְּנֵ֖י 3:מֶ֣לֶךְ 4:מוֹאָ֑ב 5:וַיֵּשְׁב֣וּ 6:עִמּ֔וֹ 7:כָּל־ 8:יְמֵ֥י 9:הֱיוֹת־ 10:דָּוִ֖ד 11:בַּמְּצוּדָֽה׃
+EN: So he left them in#0 the#0 care of#0 the#1 king of#1 Moab, and they stayed with him the#2 whole time David was in#1 the#3 stronghold.
+g 0 = So he left them
+g 3 = of#0 the king
+g 4 = of#1 Moab
+g 5 = and they stayed
+g 6 = with him
+g 7 = the#2 whole
+g 8 = time
+g 9 = was
+g 10 = David
+g 11 = in#1 the stronghold
+g 1 2 = in#0 the care // BSB renders the Hebrew expression for being in the king's presence as being in his care.
+
+@ 22:5
+HE: וַיֹּאמֶר֩ גָּ֨ד הַנָּבִ֜יא אֶל־דָּוִ֗ד לֹ֤א תֵשֵׁב֙ בַּמְּצוּדָ֔ה לֵ֥ךְ וּבָֽאתָ־לְּךָ֖ אֶ֣רֶץ יְהוּדָ֑ה וַיֵּ֣לֶךְ דָּוִ֔ד וַיָּבֹ֖א יַ֥עַר חָֽרֶת׃
+TOK: 0:וַיֹּאמֶר֩ 1:גָּ֨ד 2:הַנָּבִ֜יא 3:אֶל־ 4:דָּוִ֗ד 5:לֹ֤א 6:תֵשֵׁב֙ 7:בַּמְּצוּדָ֔ה 8:לֵ֥ךְ 9:וּבָֽאתָ־ 10:לְּךָ֖ 11:אֶ֣רֶץ 12:יְהוּדָ֑ה 13:וַיֵּ֣לֶךְ 14:דָּוִ֔ד 15:וַיָּבֹ֖א 16:יַ֥עַר 17:חָֽרֶת׃
+EN: Then the#0 prophet Gad said to#0 David#0, “Do not stay in the#1 stronghold. Depart and#0 go into the#2 land of#0 Judah.” So David#1 left and#1 went to#1 the#3 forest of#1 Hereth.
+g 0 = Then + said
+g 1 = Gad
+g 2 = the#0 prophet
+g 3 = to#0
+g 4 = David#0
+g 5 = Do not
+g 6 = stay
+g 7 = in the stronghold
+g 8 = Depart
+g 11 = the#2 land
+g 12 = of#0 Judah
+g 13 = So + left
+g 14 = David#1
+g 17 = of#1 Hereth
+g 9 = and#0 go into
+g 15 = and#1 went to
+g 16 = the#3 forest
+s 10 = The reflexive dative is implicit in go.
+
+@ 22:6
+HE: וַיִּשְׁמַ֣ע שָׁא֔וּל כִּ֚י נוֹדַ֣ע דָּוִ֔ד וַאֲנָשִׁ֖ים אֲשֶׁ֣ר אִתּ֑וֹ וְשָׁאוּל֩ יוֹשֵׁ֨ב בַּגִּבְעָ֜ה תַּֽחַת־הָאֶ֤שֶׁל בָּֽרָמָה֙ וַחֲנִית֣וֹ בְיָד֔וֹ וְכָל־עֲבָדָ֖יו נִצָּבִ֥ים עָלָֽיו׃
+TOK: 0:וַיִּשְׁמַ֣ע 1:שָׁא֔וּל 2:כִּ֚י 3:נוֹדַ֣ע 4:דָּוִ֔ד 5:וַאֲנָשִׁ֖ים 6:אֲשֶׁ֣ר 7:אִתּ֑וֹ 8:וְשָׁאוּל֩ 9:יוֹשֵׁ֨ב 10:בַּגִּבְעָ֜ה 11:תַּֽחַת־ 12:הָאֶ֤שֶׁל 13:בָּֽרָמָה֙ 14:וַחֲנִית֣וֹ 15:בְיָד֔וֹ 16:וְכָל־ 17:עֲבָדָ֖יו 18:נִצָּבִ֥ים 19:עָלָֽיו׃
+EN: Soon Saul#0 learned that#0 David and#0 his#0 men had been discovered. At that#1 time Saul#1 was in#0 Gibeah#0, sitting under the#0 tamarisk tree on the#1 hill at Gibeah#1, with his#1 spear in#1 hand and#1 all his#2 servants standing around him.
+g 0 = learned
+g 2 = that#0
+g 3 = had been discovered
+g 4 = David
+g 11 = under
+g 12 = the#0 tamarisk tree
+g 13 = on the hill
+g 15 = in#1 hand
+g 16 = and#1 all
+g 17 = his#2 servants
+g 18 = standing
+g 19 = around him
+g 1 = Saul#0
+g 5 = and#0 + men
+g 7 = his#0 // The men with him become his men.
+g 8 = Saul#1
+g 9 = sitting
+g 10 = in#0 Gibeah + at Gibeah
+g 14 = with his spear
+s 6 = The relative fragment is implicit in the possessive construction.
+t Soon = BSB supplies the timing of Saul's hearing.
+t At that time = BSB supplies the timing of the following setting.
+t was = BSB supplies the copula introducing the location.
+
+@ 22:7
+HE: וַיֹּ֣אמֶר שָׁא֗וּל לַֽעֲבָדָיו֙ הַנִּצָּבִ֣ים עָלָ֔יו שִׁמְעוּ־נָ֖א בְּנֵ֣י יְמִינִ֑י גַּם־לְכֻלְּכֶ֗ם יִתֵּ֤ן בֶּן־יִשַׁי֙ שָׂד֣וֹת וּכְרָמִ֔ים לְכֻלְּכֶ֣ם יָשִׂ֔ים שָׂרֵ֥י אֲלָפִ֖ים וְשָׂרֵ֥י מֵאֽוֹת׃
+TOK: 0:וַיֹּ֣אמֶר 1:שָׁא֗וּל 2:לַֽעֲבָדָיו֙ 3:הַנִּצָּבִ֣ים 4:עָלָ֔יו 5:שִׁמְעוּ־ 6:נָ֖א 7:בְּנֵ֣י 8:יְמִינִ֑י 9:גַּם־ 10:לְכֻלְּכֶ֗ם 11:יִתֵּ֤ן 12:בֶּן־ 13:יִשַׁי֙ 14:שָׂד֣וֹת 15:וּכְרָמִ֔ים 16:לְכֻלְּכֶ֣ם 17:יָשִׂ֔ים 18:שָׂרֵ֥י 19:אֲלָפִ֖ים 20:וְשָׂרֵ֥י 21:מֵאֽוֹת׃
+EN: Then Saul said to his servants, “Listen, men of#0 Benjamin! Is the son of#1 Jesse giving all of#2 you#0 fields and#0 vineyards and#1 making you#1 commanders of#3 thousands or hundreds?
+g 0 = Then + said
+g 1 = Saul
+g 2 = to his servants
+g 5 = Listen
+g 7 = men
+g 8 = of#0 Benjamin
+g 11 = giving
+g 12 = the son
+g 13 = of#1 Jesse
+g 15 = and#0 vineyards
+g 16 = you#1
+g 17 = making
+g 19 = of#3 thousands
+g 21 = hundreds
+g 10 = all of you
+g 14 = fields
+g 18 = commanders
+g 20 = or
+s 3 4 = BSB leaves the position of the servants implicit at the address.
+s 6 = The entreaty particle is implicit in the command.
+s 9 = The additive particle is implicit in the rhetorical question.
+t Is = BSB supplies the question's auxiliary.
+t and#1 = BSB joins the parallel verbs explicitly.
+
+@ 22:8
+HE: כִּי֩ קְשַׁרְתֶּ֨ם כֻּלְּכֶ֜ם עָלַ֗י וְאֵין־גֹּלֶ֤ה אֶת־אָזְנִי֙ בִּכְרָת־בְּנִ֣י עִם־בֶּן־יִשַׁ֔י וְאֵין־חֹלֶ֥ה מִכֶּ֛ם עָלַ֖י וְגֹלֶ֣ה אֶת־אָזְנִ֑י כִּ֣י הֵקִים֩ בְּנִ֨י אֶת־עַבְדִּ֥י עָלַ֛י לְאֹרֵ֖ב כַּיּ֥וֹם הַזֶּֽה׃
+TOK: 0:כִּי֩ 1:קְשַׁרְתֶּ֨ם 2:כֻּלְּכֶ֜ם 3:עָלַ֗י 4:וְאֵין־ 5:גֹּלֶ֤ה 6:אֶת־ 7:אָזְנִי֙ 8:בִּכְרָת־ 9:בְּנִ֣י 10:עִם־ 11:בֶּן־ 12:יִשַׁ֔י 13:וְאֵין־ 14:חֹלֶ֥ה 15:מִכֶּ֛ם 16:עָלַ֖י 17:וְגֹלֶ֣ה 18:אֶת־ 19:אָזְנִ֑י 20:כִּ֣י 21:הֵקִים֩ 22:בְּנִ֨י 23:אֶת־ 24:עַבְדִּ֥י 25:עָלַ֛י 26:לְאֹרֵ֖ב 27:כַּיּ֥וֹם 28:הַזֶּֽה׃
+EN: Is that#0 why all of#0 you#0 have conspired against#0 me#0? Not#0 one#0 of#1 you#1 told me#1 that#1 my#0 own#0 son#0 had made a covenant with the#0 son#1 of#2 Jesse. Not#1 one#1 of#3 you#2 has#0 shown concern for me#2 or revealed to#0 me#3 that#2 my#1 son#2 has#1 stirred up my#2 own#1 servant to#1 lie in wait against#1 me#4, as is the#1 case today.”
+g 0 = that#0
+g 3 = against#0 me
+g 4 = Not#0 one
+g 10 = with
+g 11 = the#0 son
+g 12 = of#2 Jesse
+g 13 = Not#1 one
+g 14 = has#0 shown concern
+g 15 = of#3 you
+g 16 = for me
+g 17 = or revealed
+g 19 = to#0 me
+g 20 = that#2
+g 21 = has#1 stirred up
+g 22 = my#1 son
+g 25 = against#1 me
+g 26 = to#1 lie in wait
+g 1 = have conspired
+g 2 = all of you
+g 5 7 = told me
+g 8 = that#1 + had made a covenant
+g 9 = my#0 + son#0
+g 24 = my#2 + servant
+g 27 28 = as + today
+s 6 18 23 = Direct-object markers.
+t Is = BSB supplies the question’s copula.
+t why = BSB supplies the interrogative frame.
+t of#1 you = BSB supplies the group the first negative refers to.
+t own#0 = BSB emphasizes the possessive on son.
+t own#1 = BSB emphasizes the possessive on servant.
+t is the case = BSB supplies the predicate linking the comparison to today.
+
+@ 22:9
+HE: וַיַּ֜עַן דֹּאֵ֣ג הָאֲדֹמִ֗י וְה֛וּא נִצָּ֥ב עַל־עַבְדֵֽי־שָׁא֖וּל וַיֹּאמַ֑ר רָאִ֙יתִי֙ אֶת־בֶּן־יִשַׁ֔י בָּ֣א נֹ֔בֶה אֶל־אֲחִימֶ֖לֶךְ בֶּן־אֲחִטֽוּב׃
+TOK: 0:וַיַּ֜עַן 1:דֹּאֵ֣ג 2:הָאֲדֹמִ֗י 3:וְה֛וּא 4:נִצָּ֥ב 5:עַל־ 6:עַבְדֵֽי־ 7:שָׁא֖וּל 8:וַיֹּאמַ֑ר 9:רָאִ֙יתִי֙ 10:אֶת־ 11:בֶּן־ 12:יִשַׁ֔י 13:בָּ֣א 14:נֹ֔בֶה 15:אֶל־ 16:אֲחִימֶ֖לֶךְ 17:בֶּן־ 18:אֲחִטֽוּב׃
+EN: But Doeg the#0 Edomite, who had stationed himself with Saul’s servants, answered: “I saw the#1 son#0 of#0 Jesse come to Ahimelech son#1 of#1 Ahitub at Nob.
+g 2 = the#0 Edomite
+g 3 = who
+g 4 = had stationed himself
+g 5 = with
+g 6 = servants
+g 7 = Saul’s
+g 9 = I saw
+g 11 = the#1 son
+g 12 = of#0 Jesse
+g 13 = come
+g 14 = at Nob
+g 15 = to
+g 16 = Ahimelech
+g 17 = son#1
+g 18 = of#1 Ahitub
+g 0 = But + answered
+g 1 = Doeg
+s 8 = BSB states the two speech verbs once.
+s 10 = Direct-object marker.
+
+@ 22:10
+HE: וַיִּשְׁאַל־לוֹ֙ בַּֽיהוָ֔ה וְצֵידָ֖ה נָ֣תַן ל֑וֹ וְאֵ֗ת חֶ֛רֶב גָּלְיָ֥ת הַפְּלִשְׁתִּ֖י נָ֥תַן לֽוֹ׃
+TOK: 0:וַיִּשְׁאַל־ 1:לוֹ֙ 2:בַּֽיהוָ֔ה 3:וְצֵידָ֖ה 4:נָ֣תַן 5:ל֑וֹ 6:וְאֵ֗ת 7:חֶ֛רֶב 8:גָּלְיָ֥ת 9:הַפְּלִשְׁתִּ֖י 10:נָ֥תַן 11:לֽוֹ׃
+EN: Ahimelech inquired of#0 the#0 LORD for him#0 and gave#0 him#1 provisions. He also gave#1 him#2 the#1 sword of#1 Goliath the#2 Philistine.”
+g 1 = for him
+g 2 = of#0 the LORD
+g 5 = him#1
+g 7 = the#1 sword
+g 8 = of#1 Goliath
+g 9 = the#2 Philistine
+g 11 = him#2
+g 0 = inquired
+g 3 = and + provisions
+g 4 = gave#0
+g 6 = also
+g 10 = He + gave#1
+t Ahimelech = BSB names the subject of inquired from context.
+
+@ 22:11
+HE: וַיִּשְׁלַ֣ח הַמֶּ֡לֶךְ לִקְרֹא֩ אֶת־אֲחִימֶ֨לֶךְ בֶּן־אֲחִיט֜וּב הַכֹּהֵ֗ן וְאֵ֨ת כָּל־בֵּ֥ית אָבִ֛יו הַכֹּהֲנִ֖ים אֲשֶׁ֣ר בְּנֹ֑ב וַיָּבֹ֥אוּ כֻלָּ֖ם אֶל־הַמֶּֽלֶךְ׃
+TOK: 0:וַיִּשְׁלַ֣ח 1:הַמֶּ֡לֶךְ 2:לִקְרֹא֩ 3:אֶת־ 4:אֲחִימֶ֨לֶךְ 5:בֶּן־ 6:אֲחִיט֜וּב 7:הַכֹּהֵ֗ן 8:וְאֵ֨ת 9:כָּל־ 10:בֵּ֥ית 11:אָבִ֛יו 12:הַכֹּהֲנִ֖ים 13:אֲשֶׁ֣ר 14:בְּנֹ֑ב 15:וַיָּבֹ֥אוּ 16:כֻלָּ֖ם 17:אֶל־ 18:הַמֶּֽלֶךְ׃
+EN: Then the#0 king#0 sent messengers to#0 summon Ahimelech the#1 priest, the#2 son of#0 Ahitub, and his father’s whole family, who were priests at Nob. And all of#1 them came to#1 the#3 king#1.
+g 0 = Then + sent
+g 1 = the#0 king
+g 4 = Ahimelech
+g 5 = the#2 son
+g 6 = of#0 Ahitub
+g 7 = the#1 priest
+g 9 = whole
+g 10 = family
+g 12 = priests
+g 13 = who
+g 14 = at Nob
+g 17 = to#1
+g 18 = the#3 king
+g 2 = to#0 summon
+g 8 = and
+g 11 = his father’s
+g 15 = And + came
+g 16 = all of them
+s 3 = Direct-object marker.
+t messengers = BSB supplies the object of sent.
+t were = BSB supplies the copula.
+
+@ 22:12
+HE: וַיֹּ֣אמֶר שָׁא֔וּל שְֽׁמַֽע־נָ֖א בֶּן־אֲחִיט֑וּב וַיֹּ֖אמֶר הִנְנִ֥י אֲדֹנִֽי׃
+TOK: 0:וַיֹּ֣אמֶר 1:שָׁא֔וּל 2:שְֽׁמַֽע־ 3:נָ֖א 4:בֶּן־ 5:אֲחִיט֑וּב 6:וַיֹּ֖אמֶר 7:הִנְנִ֥י 8:אֲדֹנִֽי׃
+EN: “Listen now, son of Ahitub,” said Saul.  “Here I am, my lord,” he replied.
+g 0 = said
+g 1 = Saul
+g 2 = Listen
+g 3 = now
+g 4 = son
+g 5 = of Ahitub
+g 6 = he replied
+g 7 = Here I am
+g 8 = my lord
+
+@ 22:13
+HE: וַיֹּ֤אמֶר אלו שָׁא֔וּל לָ֚מָּה קְשַׁרְתֶּ֣ם עָלַ֔י אַתָּ֖ה וּבֶן־יִשָׁ֑י בְּתִתְּךָ֨ ל֜וֹ לֶ֣חֶם וְחֶ֗רֶב וְשָׁא֥וֹל לוֹ֙ בֵּֽאלֹהִ֔ים לָק֥וּם אֵלַ֛י לְאֹרֵ֖ב כַּיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אלו 2:שָׁא֔וּל 3:לָ֚מָּה 4:קְשַׁרְתֶּ֣ם 5:עָלַ֔י 6:אַתָּ֖ה 7:וּבֶן־ 8:יִשָׁ֑י 9:בְּתִתְּךָ֨ 10:ל֜וֹ 11:לֶ֣חֶם 12:וְחֶ֗רֶב 13:וְשָׁא֥וֹל 14:לוֹ֙ 15:בֵּֽאלֹהִ֔ים 16:לָק֥וּם 17:אֵלַ֛י 18:לְאֹרֵ֖ב 19:כַּיּ֥וֹם 20:הַזֶּֽה׃
+EN: And Saul asked him#0, “Why have you and#0 the son of#0 Jesse conspired against#0 me#0? You gave him#1 bread and#1 a sword and#2 inquired of#1 God for him#2 so that he#0 could rise up against#1 me#1 to lie in wait, as he#1 is doing today.”
+g 0 = And + asked
+g 1 = him#0
+g 2 = Saul
+g 3 = Why
+g 5 = against#0 me
+g 7 = and#0 the son
+g 8 = of#0 Jesse
+g 9 = You gave
+g 10 = him#1
+g 11 = bread
+g 12 = and#1 a sword
+g 13 = and#2 inquired
+g 14 = for him
+g 15 = of#1 God
+g 16 = so that he could rise up
+g 17 = against#1 me
+g 18 = to lie in wait
+g 4 = have + conspired
+g 6 = you
+g 19 20 = as + today
+t he#1 is doing = BSB supplies a clause to spell out the comparison.
+
+@ 22:14
+HE: וַיַּ֧עַן אֲחִימֶ֛לֶךְ אֶת־הַמֶּ֖לֶךְ וַיֹּאמַ֑ר וּמִ֤י בְכָל־עֲבָדֶ֙יךָ֙ כְּדָוִ֣ד נֶאֱמָ֔ן וַחֲתַ֥ן הַמֶּ֛לֶךְ וְסָ֥ר אֶל־מִשְׁמַעְתֶּ֖ךָ וְנִכְבָּ֥ד בְּבֵיתֶֽךָ׃
+TOK: 0:וַיַּ֧עַן 1:אֲחִימֶ֛לֶךְ 2:אֶת־ 3:הַמֶּ֖לֶךְ 4:וַיֹּאמַ֑ר 5:וּמִ֤י 6:בְכָל־ 7:עֲבָדֶ֙יךָ֙ 8:כְּדָוִ֣ד 9:נֶאֱמָ֔ן 10:וַחֲתַ֥ן 11:הַמֶּ֛לֶךְ 12:וְסָ֥ר 13:אֶל־ 14:מִשְׁמַעְתֶּ֖ךָ 15:וְנִכְבָּ֥ד 16:בְּבֵיתֶֽךָ׃
+EN: Ahimelech answered the#0 king, “Who among all your#0 servants is#0 as#0 faithful as#1 David, the#1 king’s son-in#0-law, the#2 captain of your#1 bodyguard who is#1 honored in#1 your#2 house?
+g 0 = answered
+g 1 = Ahimelech
+g 3 = the#0 king
+g 5 = Who
+g 6 = among all
+g 7 = your#0 servants
+g 8 = as#1 David
+g 10 = son-in-law
+g 11 = the#1 king’s
+g 13 = of
+g 14 = your#1 bodyguard
+g 16 = in#1 your house
+g 9 = as#0 faithful
+g 15 = honored
+s 2 = Direct-object marker.
+s 4 = BSB states the two speech verbs once.
+s 12 = BSB follows the Greek reading at 1sam-22-14.
+t the#2 captain = BSB follows the Septuagint at 1sam-22-14.
+t is#0 = BSB supplies the copula for faithful.
+t who is = BSB supplies the relative and copula before honored.
+
+@ 22:15
+HE: הַיּ֧וֹם הַחִלֹּ֛תִי לשאול־ל֥וֹ בֵאלֹהִ֖ים חָלִ֣ילָה לִּ֑י אַל־יָשֵׂם֩ הַמֶּ֨לֶךְ בְּעַבְדּ֤וֹ דָבָר֙ בְּכָל־בֵּ֣ית אָבִ֔י כִּ֠י לֹֽא־יָדַ֤ע עַבְדְּךָ֙ בְּכָל־זֹ֔את דָּבָ֥ר קָטֹ֖ן א֥וֹ גָדֽוֹל׃
+TOK: 0:הַיּ֧וֹם 1:הַחִלֹּ֛תִי 2:לשאול־ 3:ל֥וֹ 4:בֵאלֹהִ֖ים 5:חָלִ֣ילָה 6:לִּ֑י 7:אַל־ 8:יָשֵׂם֩ 9:הַמֶּ֨לֶךְ 10:בְּעַבְדּ֤וֹ 11:דָבָר֙ 12:בְּכָל־ 13:בֵּ֣ית 14:אָבִ֔י 15:כִּ֠י 16:לֹֽא־ 17:יָדַ֤ע 18:עַבְדְּךָ֙ 19:בְּכָל־ 20:זֹ֔את 21:דָּבָ֥ר 22:קָטֹ֖ן 23:א֥וֹ 24:גָדֽוֹל׃
+EN: Was that day the#0 first time I inquired of#0 God for#0 him? Far be it from me! Let not#0 the#1 king accuse your#0 servant#0 or#0 any of#1 my father’s household, for#1 your#1 servant#1 knew nothing of#2 this whole#0 affair—not#1 in#0 part or#1 in#1 whole#1.”
+g 2 = I inquired
+g 3 = for#0 him
+g 4 = of#0 God
+g 5 = Far be it
+g 6 = from me
+g 9 = the#1 king
+g 10 = your#0 servant
+g 12 = or#0 any
+g 13 = household
+g 14 = of#1 my father’s
+g 15 = for#1
+g 16 = nothing
+g 17 = knew
+g 18 = your#1 servant
+g 19 = whole#0
+g 20 = of#2 this
+g 23 = or#1
+g 24 = in#1 whole
+g 0 = that day
+g 1 = Was + the#0 first time
+g 7 = Let not
+g 8 = accuse
+g 21 = affair
+g 22 = in#0 part
+s 11 = BSB expresses laying an accusation as the verb accuse.
+t not#1 = BSB restates the earlier negation.
+
+@ 22:16
+HE: וַיֹּ֣אמֶר הַמֶּ֔לֶךְ מ֥וֹת תָּמ֖וּת אֲחִימֶ֑לֶךְ אַתָּ֖ה וְכָל־בֵּ֥ית אָבִֽיךָ׃
+TOK: 0:וַיֹּ֣אמֶר 1:הַמֶּ֔לֶךְ 2:מ֥וֹת 3:תָּמ֖וּת 4:אֲחִימֶ֑לֶךְ 5:אַתָּ֖ה 6:וְכָל־ 7:בֵּ֥ית 8:אָבִֽיךָ׃
+EN: But the king replied, “You will surely die, Ahimelech, you and all your father’s house!”
+g 0 = But + replied
+g 1 = the king
+g 2 3 = You will surely die
+g 4 = Ahimelech
+g 5 = you
+g 6 = and all
+g 7 = house
+g 8 = your father’s
+
+@ 22:17
+HE: וַיֹּ֣אמֶר הַמֶּ֡לֶךְ לָרָצִים֩ הַנִּצָּבִ֨ים עָלָ֜יו סֹ֥בּוּ וְהָמִ֣יתוּ׀ כֹּהֲנֵ֣י יְהוָ֗ה כִּ֤י גַם־יָדָם֙ עִם־דָּוִ֔ד וְכִ֤י יָֽדְעוּ֙ כִּֽי־בֹרֵ֣חַ ה֔וּא וְלֹ֥א גָל֖וּ אֶת־אזנו וְלֹֽא־אָב֞וּ עַבְדֵ֤י הַמֶּ֙לֶךְ֙ לִשְׁלֹ֣חַ אֶת־יָדָ֔ם לִפְגֹ֖עַ בְּכֹהֲנֵ֥י יְהוָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:הַמֶּ֡לֶךְ 2:לָרָצִים֩ 3:הַנִּצָּבִ֨ים 4:עָלָ֜יו 5:סֹ֥בּוּ 6:וְהָמִ֣יתוּ׀ 7:כֹּהֲנֵ֣י 8:יְהוָ֗ה 9:כִּ֤י 10:גַם־ 11:יָדָם֙ 12:עִם־ 13:דָּוִ֔ד 14:וְכִ֤י 15:יָֽדְעוּ֙ 16:כִּֽי־ 17:בֹרֵ֣חַ 18:ה֔וּא 19:וְלֹ֥א 20:גָל֖וּ 21:אֶת־ 22:אזנו 23:וְלֹֽא־ 24:אָב֞וּ 25:עַבְדֵ֤י 26:הַמֶּ֙לֶךְ֙ 27:לִשְׁלֹ֣חַ 28:אֶת־ 29:יָדָ֔ם 30:לִפְגֹ֖עַ 31:בְּכֹהֲנֵ֥י 32:יְהוָֽה׃
+EN: Then the#0 king ordered the#1 guards at his side, “Turn and kill the#2 priests#0 of#0 the#3 LORD#0, because they#0 too sided with David. For they#1 knew he was fleeing, but they#2 did not#0 tell me.”  But the#4 king’s servants would not#1 lift a hand to strike the#5 priests#1 of#1 the#6 LORD#1.
+g 0 = Then + ordered
+g 1 = the#0 king
+g 2 = the#1 guards
+g 5 = Turn
+g 6 = and kill
+g 7 = the#2 priests
+g 8 = of#0 the LORD
+g 9 = because
+g 13 = David
+g 14 = For
+g 15 = they#1 knew
+g 17 = was fleeing
+g 18 = he
+g 22 = me
+g 23 = But + not#1
+g 24 = would
+g 25 = servants
+g 26 = the#4 king’s
+g 27 = lift
+g 29 = a hand
+g 30 = to strike
+g 31 = the#5 priests
+g 32 = of#1 the LORD
+g 3 4 = at his side
+g 10 = too
+g 11 = they#0 + sided
+g 12 = with
+g 19 = but + not#0
+g 20 = they#2 did + tell
+s 16 = Complement particle implicit before he was fleeing.
+s 21 28 = Direct-object markers.
+
+@ 22:18
+HE: וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ לדויג סֹ֣ב אַתָּ֔ה וּפְגַ֖ע בַּכֹּהֲנִ֑ים וַיִּסֹּ֞ב דויג הָאֲדֹמִ֗י וַיִּפְגַּע־הוּא֙ בַּכֹּ֣הֲנִ֔ים וַיָּ֣מֶת׀ בַּיּ֣וֹם הַה֗וּא שְׁמֹנִ֤ים וַחֲמִשָּׁה֙ אִ֔ישׁ נֹשֵׂ֖א אֵפ֥וֹד בָּֽד׃
+TOK: 0:וַיֹּ֤אמֶר 1:הַמֶּ֙לֶךְ֙ 2:לדויג 3:סֹ֣ב 4:אַתָּ֔ה 5:וּפְגַ֖ע 6:בַּכֹּהֲנִ֑ים 7:וַיִּסֹּ֞ב 8:דויג 9:הָאֲדֹמִ֗י 10:וַיִּפְגַּע־ 11:הוּא֙ 12:בַּכֹּ֣הֲנִ֔ים 13:וַיָּ֣מֶת׀ 14:בַּיּ֣וֹם 15:הַה֗וּא 16:שְׁמֹנִ֤ים 17:וַחֲמִשָּׁה֙ 18:אִ֔ישׁ 19:נֹשֵׂ֖א 20:אֵפ֥וֹד 21:בָּֽד׃
+EN: So the#0 king ordered Doeg#0, “You turn and#0 strike down#0 the#1 priests#0!”  And Doeg#1 the#2 Edomite turned and#1 struck down#1 the#3 priests#1 himself. On that day he killed eighty-five men who wore the#4 linen ephod.
+g 0 = So + ordered
+g 1 = the#0 king
+g 2 = Doeg#0
+g 3 = turn
+g 4 = You
+g 5 = and#0 strike down
+g 6 = the#1 priests
+g 7 = And + turned
+g 8 = Doeg#1
+g 9 = the#2 Edomite
+g 10 = and#1 struck down
+g 11 = himself
+g 12 = the#3 priests
+g 13 = he killed
+g 14 = On + day
+g 15 = that
+g 18 = men
+g 19 = who wore
+g 16 17 = eighty-five
+g 20 = the#4 + ephod
+g 21 = linen
+
+@ 22:19
+HE: וְאֵ֨ת נֹ֤ב עִיר־הַכֹּֽהֲנִים֙ הִכָּ֣ה לְפִי־חֶ֔רֶב מֵאִישׁ֙ וְעַד־אִשָּׁ֔ה מֵעוֹלֵ֖ל וְעַד־יוֹנֵ֑ק וְשׁ֧וֹר וַחֲמ֛וֹר וָשֶׂ֖ה לְפִי־חָֽרֶב׃
+TOK: 0:וְאֵ֨ת 1:נֹ֤ב 2:עִיר־ 3:הַכֹּֽהֲנִים֙ 4:הִכָּ֣ה 5:לְפִי־ 6:חֶ֔רֶב 7:מֵאִישׁ֙ 8:וְעַד־ 9:אִשָּׁ֔ה 10:מֵעוֹלֵ֖ל 11:וְעַד־ 12:יוֹנֵ֑ק 13:וְשׁ֧וֹר 14:וַחֲמ֛וֹר 15:וָשֶׂ֖ה 16:לְפִי־ 17:חָֽרֶב׃
+EN: He also put to the#0 sword Nob, the#1 city of the#2 priests, with its men and#0 women, children and#1 infants, oxen, donkeys, and#2 sheep.
+g 1 = Nob
+g 2 = the#1 city
+g 3 = of the priests
+g 5 6 = to the sword
+g 8 = and#0
+g 9 = women
+g 10 = children
+g 11 = and#1
+g 12 = infants
+g 13 = oxen
+g 14 = donkeys
+g 15 = and#2 sheep
+g 0 = also
+g 4 = He + put
+g 7 = with + men
+s 16 17 = BSB states the repeated sword phrase once.
+t its = BSB supplies the possessive on men.
+
+@ 22:20
+HE: וַיִּמָּלֵ֣ט בֵּן־אֶחָ֗ד לַאֲחִימֶ֙לֶךְ֙ בֶּן־אֲחִט֔וּב וּשְׁמ֖וֹ אֶבְיָתָ֑ר וַיִּבְרַ֖ח אַחֲרֵ֥י דָוִֽד׃
+TOK: 0:וַיִּמָּלֵ֣ט 1:בֵּן־ 2:אֶחָ֗ד 3:לַאֲחִימֶ֙לֶךְ֙ 4:בֶּן־ 5:אֲחִט֔וּב 6:וּשְׁמ֖וֹ 7:אֶבְיָתָ֑ר 8:וַיִּבְרַ֖ח 9:אַחֲרֵ֥י 10:דָוִֽד׃
+EN: But one of#0 the sons of#1 Ahimelech son of#2 Ahitub escaped. His name was Abiathar, and he fled to David.
+g 0 = But + escaped
+g 1 = of#0 the sons
+g 2 = one
+g 3 = of#1 Ahimelech
+g 4 = son
+g 5 = of#2 Ahitub
+g 6 = His name
+g 8 = and he fled
+g 9 = to
+g 10 = David
+g 7 = Abiathar
+t was = BSB supplies the copula of naming.
+
+@ 22:21
+HE: וַיַּגֵּ֥ד אֶבְיָתָ֖ר לְדָוִ֑ד כִּ֚י הָרַ֣ג שָׁא֔וּל אֵ֖ת כֹּהֲנֵ֥י יְהוָֽה׃
+TOK: 0:וַיַּגֵּ֥ד 1:אֶבְיָתָ֖ר 2:לְדָוִ֑ד 3:כִּ֚י 4:הָרַ֣ג 5:שָׁא֔וּל 6:אֵ֖ת 7:כֹּהֲנֵ֥י 8:יְהוָֽה׃
+EN: And Abiathar told David that Saul had killed the#0 priests of the#1 LORD.
+g 0 = And + told
+g 1 = Abiathar
+g 2 = David
+g 3 = that
+g 4 = had killed
+g 5 = Saul
+g 7 = the#0 priests
+g 8 = of the LORD
+s 6 = Direct-object marker.
+
+@ 22:22
+HE: וַיֹּ֨אמֶר דָּוִ֜ד לְאֶבְיָתָ֗ר יָדַ֜עְתִּי בַּיּ֤וֹם הַהוּא֙ כִּֽי־שָׁם֙ דויג הָאֲדֹמִ֔י כִּֽי־הַגֵּ֥ד יַגִּ֖יד לְשָׁא֑וּל אָנֹכִ֣י סַבֹּ֔תִי בְּכָל־נֶ֖פֶשׁ בֵּ֥ית אָבִֽיךָ׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜ד 2:לְאֶבְיָתָ֗ר 3:יָדַ֜עְתִּי 4:בַּיּ֤וֹם 5:הַהוּא֙ 6:כִּֽי־ 7:שָׁם֙ 8:דויג 9:הָאֲדֹמִ֔י 10:כִּֽי־ 11:הַגֵּ֥ד 12:יַגִּ֖יד 13:לְשָׁא֑וּל 14:אָנֹכִ֣י 15:סַבֹּ֔תִי 16:בְּכָל־ 17:נֶ֖פֶשׁ 18:בֵּ֥ית 19:אָבִֽיךָ׃
+EN: Then David said to#0 Abiathar, “I#0 knew that#0 Doeg the#0 Edomite was#0 there that#1 day, and that#2 he was#1 sure to#1 tell Saul. I#1 myself am responsible for the#1 lives of everyone in your father’s house.
+g 0 = Then + said
+g 1 = David
+g 2 = to#0 Abiathar
+g 3 = I#0 knew
+g 4 = day
+g 5 = that#1
+g 9 = the#0 Edomite
+g 11 12 = he was sure to tell
+g 13 = Saul
+g 14 = I#1 myself
+g 15 = am responsible
+g 6 = that#0
+g 7 = there
+g 8 = Doeg
+g 10 = that#2
+g 16 = of everyone
+g 17 = for the lives
+g 18 = in + house
+g 19 = your father’s
+t and = BSB supplies the conjunction between the content clauses.
+t was#0 = BSB supplies the locative copula.
+
+@ 22:23
+HE: שְׁבָ֤ה אִתִּי֙ אַל־תִּירָ֔א כִּ֛י אֲשֶׁר־יְבַקֵּ֥שׁ אֶת־נַפְשִׁ֖י יְבַקֵּ֣שׁ אֶת־נַפְשֶׁ֑ךָ כִּֽי־מִשְׁמֶ֥רֶת אַתָּ֖ה עִמָּדִֽי׃
+TOK: 0:שְׁבָ֤ה 1:אִתִּי֙ 2:אַל־ 3:תִּירָ֔א 4:כִּ֛י 5:אֲשֶׁר־ 6:יְבַקֵּ֥שׁ 7:אֶת־ 8:נַפְשִׁ֖י 9:יְבַקֵּ֣שׁ 10:אֶת־ 11:נַפְשֶׁ֑ךָ 12:כִּֽי־ 13:מִשְׁמֶ֥רֶת 14:אַתָּ֖ה 15:עִמָּדִֽי׃
+EN: Stay with#0 me#0; do not be#0 afraid, for he who seeks your life is seeking mine as well. You will be#1 safe with#1 me#1.”
+g 0 = Stay
+g 1 = with#0 me
+g 2 = do not
+g 3 = be#0 afraid
+g 4 = for
+g 5 = he who
+g 6 = is seeking
+g 9 = seeks
+g 11 = your life
+g 14 = You
+g 15 = with#1 me
+g 8 = mine
+g 13 = safe
+s 7 10 = Direct-object markers.
+s 12 = The explanation connector is implicit before the reassurance.
+t as well = BSB states the overlap of the two threats explicitly.
+t will be = BSB supplies a finite predicate to the nominal reassurance.

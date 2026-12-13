@@ -1,0 +1,316 @@
+# Old Testament BSB review: Isaiah 58
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 58:1
+HE: קְרָ֤א בְגָרוֹן֙ אַל־תַּחְשֹׂ֔ךְ כַּשּׁוֹפָ֖ר הָרֵ֣ם קוֹלֶ֑ךָ וְהַגֵּ֤ד לְעַמִּי֙ פִּשְׁעָ֔ם וּלְבֵ֥ית יַעֲקֹ֖ב חַטֹּאתָֽם׃
+TOK: 0:קְרָ֤א 1:בְגָרוֹן֙ 2:אַל־ 3:תַּחְשֹׂ֔ךְ 4:כַּשּׁוֹפָ֖ר 5:הָרֵ֣ם 6:קוֹלֶ֑ךָ 7:וְהַגֵּ֤ד 8:לְעַמִּי֙ 9:פִּשְׁעָ֔ם 10:וּלְבֵ֥ית 11:יַעֲקֹ֖ב 12:חַטֹּאתָֽם׃
+EN: “Cry aloud, do not hold back! Raise your voice like a ram’s horn. Declare to#0 My people their#0 transgression and to#1 the house of Jacob their#1 sins.
+g 0 = Cry
+g 1 = aloud
+g 2 = do not
+g 3 = hold back
+g 4 = like a ram’s horn
+g 5 = Raise
+g 6 = your voice
+g 7 = Declare
+g 8 = to#0 My people
+g 9 = their#0 transgression
+g 10 = and to the house
+g 11 = of Jacob
+g 12 = their#1 sins
+
+@ 58:2
+HE: וְאוֹתִ֗י י֥וֹם יוֹם֙ יִדְרֹשׁ֔וּן וְדַ֥עַת דְּרָכַ֖י יֶחְפָּצ֑וּן כְּג֞וֹי אֲשֶׁר־צְדָקָ֣ה עָשָׂ֗ה וּמִשְׁפַּ֤ט אֱלֹהָיו֙ לֹ֣א עָזָ֔ב יִשְׁאָל֙וּנִי֙ מִשְׁפְּטֵי־צֶ֔דֶק קִרְבַ֥ת אֱלֹהִ֖ים יֶחְפָּצֽוּן׃
+TOK: 0:וְאוֹתִ֗י 1:י֥וֹם 2:יוֹם֙ 3:יִדְרֹשׁ֔וּן 4:וְדַ֥עַת 5:דְּרָכַ֖י 6:יֶחְפָּצ֑וּן 7:כְּג֞וֹי 8:אֲשֶׁר־ 9:צְדָקָ֣ה 10:עָשָׂ֗ה 11:וּמִשְׁפַּ֤ט 12:אֱלֹהָיו֙ 13:לֹ֣א 14:עָזָ֔ב 15:יִשְׁאָל֙וּנִי֙ 16:מִשְׁפְּטֵי־ 17:צֶ֔דֶק 18:קִרְבַ֥ת 19:אֱלֹהִ֖ים 20:יֶחְפָּצֽוּן׃
+EN: For day#0 after day#1 they#0 seek Me#0 and#0 delight#0 to know My ways, like a nation that does#0 what is right and#1 does#1 not forsake the#0 justice of#0 their God#0. They ask Me#1 for righteous judgments; they#1 delight#1 in the#1 nearness of#1 God#1.”
+g 1 = day#0
+g 2 = after day
+g 5 = My ways
+g 7 = like a nation
+g 8 = that
+g 9 = what + right
+g 10 = does#0
+g 12 = of#0 their God
+g 14 = forsake
+g 16 = judgments
+g 18 = in the nearness
+g 19 = of#1 God
+g 20 = they#1 delight
+g 0 = For + Me#0
+g 3 = they#0 seek
+g 4 = and#0 + to know
+g 6 = delight#0
+g 11 = and#1 + the#0 justice
+g 13 = does#1 not
+g 15 = They ask Me for
+g 17 = righteous
+t is = supplied copula in what is right
+
+@ 58:3
+HE: לָ֤מָּה צַּ֙מְנוּ֙ וְלֹ֣א רָאִ֔יתָ עִנִּ֥ינוּ נַפְשֵׁ֖נוּ וְלֹ֣א תֵדָ֑ע הֵ֣ן בְּי֤וֹם צֹֽמְכֶם֙ תִּמְצְאוּ־חֵ֔פֶץ וְכָל־עַצְּבֵיכֶ֖ם תִּנְגֹּֽשׂוּ׃
+TOK: 0:לָ֤מָּה 1:צַּ֙מְנוּ֙ 2:וְלֹ֣א 3:רָאִ֔יתָ 4:עִנִּ֥ינוּ 5:נַפְשֵׁ֖נוּ 6:וְלֹ֣א 7:תֵדָ֑ע 8:הֵ֣ן 9:בְּי֤וֹם 10:צֹֽמְכֶם֙ 11:תִּמְצְאוּ־ 12:חֵ֔פֶץ 13:וְכָל־ 14:עַצְּבֵיכֶ֖ם 15:תִּנְגֹּֽשׂוּ׃
+EN: “Why#0 have#0 we#0 fasted, and#0 You#0 have#1 not#0 seen? Why#1 have#2 we#1 humbled ourselves, and#1 You#1 have#3 not#1 noticed?”   “Behold, on the day of your#0 fast, you#0 do as you#1 please, and#2 you#2 oppress all your#1 workers.
+g 0 = Why#0
+g 1 = have#0 we fasted
+g 2 = and#0 You have not
+g 3 = seen
+g 4 = have#2 we humbled
+g 5 = ourselves
+g 6 = and#1 You have not
+g 7 = noticed
+g 8 = Behold
+g 9 = on the day
+g 10 = of your fast
+g 11 = you#0 do
+g 12 = as you please
+g 14 = your#1 workers
+g 13 = and#2 + all
+g 15 = you#2 oppress
+t Why#1 = English repeats the first question particle
+
+@ 58:4
+HE: הֵ֣ן לְרִ֤יב וּמַצָּה֙ תָּצ֔וּמוּ וּלְהַכּ֖וֹת בְּאֶגְרֹ֣ף רֶ֑שַׁע לֹא־תָצ֣וּמוּ כַיּ֔וֹם לְהַשְׁמִ֥יעַ בַּמָּר֖וֹם קוֹלְכֶֽם׃
+TOK: 0:הֵ֣ן 1:לְרִ֤יב 2:וּמַצָּה֙ 3:תָּצ֔וּמוּ 4:וּלְהַכּ֖וֹת 5:בְּאֶגְרֹ֣ף 6:רֶ֑שַׁע 7:לֹא־ 8:תָצ֣וּמוּ 9:כַיּ֔וֹם 10:לְהַשְׁמִ֥יעַ 11:בַּמָּר֖וֹם 12:קוֹלְכֶֽם׃
+EN: You#0 fast#0 with#0 contention and#0 strife to strike viciously with#1 your#0 fist. You#1 cannot fast#1 as you do today and#1 have your#1 voice be heard on high.
+g 1 = with#0 contention
+g 2 = and#0 strife
+g 3 = You#0 fast
+g 4 = to strike
+g 5 = with#1 your fist
+g 6 = viciously
+g 7 = You#1 cannot
+g 8 = fast#1
+g 9 = as you do today
+g 11 = on high
+g 10 = and#1 have + be heard
+g 12 = your#1 voice
+s 0 = attention particle implicit at the start of the accusation
+
+@ 58:5
+HE: הֲכָזֶ֗ה יִֽהְיֶה֙ צ֣וֹם אֶבְחָרֵ֔הוּ י֛וֹם עַנּ֥וֹת אָדָ֖ם נַפְשׁ֑וֹ הֲלָכֹ֨ף כְּאַגְמֹ֜ן רֹאשׁ֗וֹ וְשַׂ֤ק וָאֵ֙פֶר֙ יַצִּ֔יעַ הֲלָזֶה֙ תִּקְרָא־צ֔וֹם וְי֥וֹם רָצ֖וֹן לַיהוָֽה׃
+TOK: 0:הֲכָזֶ֗ה 1:יִֽהְיֶה֙ 2:צ֣וֹם 3:אֶבְחָרֵ֔הוּ 4:י֛וֹם 5:עַנּ֥וֹת 6:אָדָ֖ם 7:נַפְשׁ֑וֹ 8:הֲלָכֹ֨ף 9:כְּאַגְמֹ֜ן 10:רֹאשׁ֗וֹ 11:וְשַׂ֤ק 12:וָאֵ֙פֶר֙ 13:יַצִּ֔יעַ 14:הֲלָזֶה֙ 15:תִּקְרָא־ 16:צ֔וֹם 17:וְי֥וֹם 18:רָצ֖וֹן 19:לַיהוָֽה׃
+EN: Is this#0 the#0 fast#0 I have chosen: a#0 day#0 for a#1 man to#0 deny himself, to#1 bow his head like a#2 reed, and#0 to#2 spread out sackcloth and#1 ashes? Will you call this#1 a#3 fast#1 and#2 a#4 day#1 acceptable to#3 the#1 LORD?
+g 0 = this#0
+g 1 = Is
+g 2 = the#0 fast
+g 3 = I have chosen
+g 4 = a#0 day
+g 5 = to#0 deny
+g 6 = for a man
+g 7 = himself
+g 8 = to#1 bow
+g 9 = like a reed
+g 10 = his head
+g 11 = sackcloth
+g 12 = and#1 ashes
+g 13 = and#0 to spread out
+g 14 = this#1
+g 15 = Will you call
+g 16 = a#3 fast
+g 17 = and#2 a day
+g 18 = acceptable
+g 19 = to#3 the LORD
+
+@ 58:6
+HE: הֲל֣וֹא זֶה֮ צ֣וֹם אֶבְחָרֵהוּ֒ פַּתֵּ֙חַ֙ חַרְצֻבּ֣וֹת רֶ֔שַׁע הַתֵּ֖ר אֲגֻדּ֣וֹת מוֹטָ֑ה וְשַׁלַּ֤ח רְצוּצִים֙ חָפְשִׁ֔ים וְכָל־מוֹטָ֖ה תְּנַתֵּֽקוּ׃
+TOK: 0:הֲל֣וֹא 1:זֶה֮ 2:צ֣וֹם 3:אֶבְחָרֵהוּ֒ 4:פַּתֵּ֙חַ֙ 5:חַרְצֻבּ֣וֹת 6:רֶ֔שַׁע 7:הַתֵּ֖ר 8:אֲגֻדּ֣וֹת 9:מוֹטָ֑ה 10:וְשַׁלַּ֤ח 11:רְצוּצִים֙ 12:חָפְשִׁ֔ים 13:וְכָל־ 14:מוֹטָ֖ה 15:תְּנַתֵּֽקוּ׃
+EN: Isn’t this the#0 fast that I have chosen: to#0 break the#1 chains of#0 wickedness, to#1 untie the#2 cords of#1 the#3 yoke#0, to#2 set the#4 oppressed free and tear off every yoke#1?
+g 0 = Isn’t
+g 1 = this
+g 2 = the#0 fast
+g 3 = that I have chosen
+g 4 = to#0 break
+g 5 = the#1 chains
+g 6 = of#0 wickedness
+g 7 = to#1 untie
+g 8 = the#2 cords
+g 9 = of#1 the yoke
+g 10 = to#2 set
+g 11 = the#4 oppressed
+g 12 = free
+g 14 = yoke#1
+g 13 = and + every
+g 15 = tear off
+
+@ 58:7
+HE: הֲל֨וֹא פָרֹ֤ס לָֽרָעֵב֙ לַחְמֶ֔ךָ וַעֲנִיִּ֥ים מְרוּדִ֖ים תָּ֣בִיא בָ֑יִת כִּֽי־תִרְאֶ֤ה עָרֹם֙ וְכִסִּית֔וֹ וּמִבְּשָׂרְךָ֖ לֹ֥א תִתְעַלָּֽם׃
+TOK: 0:הֲל֨וֹא 1:פָרֹ֤ס 2:לָֽרָעֵב֙ 3:לַחְמֶ֔ךָ 4:וַעֲנִיִּ֥ים 5:מְרוּדִ֖ים 6:תָּ֣בִיא 7:בָ֑יִת 8:כִּֽי־ 9:תִרְאֶ֤ה 10:עָרֹם֙ 11:וְכִסִּית֔וֹ 12:וּמִבְּשָׂרְךָ֖ 13:לֹ֥א 14:תִתְעַלָּֽם׃
+EN: Isn’t it to#0 share your#0 bread with the#0 hungry, to#1 bring the#1 poor and#0 homeless into your#1 home, to#2 clothe the#2 naked when you see him, and#1 not to#3 turn away from your#2 own flesh and#2 blood?
+g 0 = Isn’t
+g 1 = to#0 share
+g 2 = with the hungry
+g 3 = your#0 bread
+g 8 = when
+g 9 = you see him
+g 10 = the#2 naked
+g 11 = to#2 clothe
+g 14 = to#3 turn away
+g 4 = the#1 poor
+g 5 = homeless
+g 6 = to#1 bring
+g 7 = into + home
+g 12 = and#1 + from your own flesh and blood
+g 13 = not
+t it = supplied pronoun in the negative question
+t and#0 = English coordinates the parts of the description
+t your#1 = English makes the relation to home explicit
+
+@ 58:8
+HE: אָ֣ז יִבָּקַ֤ע כַּשַּׁ֙חַר֙ אוֹרֶ֔ךָ וַאֲרֻכָתְךָ֖ מְהֵרָ֣ה תִצְמָ֑ח וְהָלַ֤ךְ לְפָנֶ֙יךָ֙ צִדְקֶ֔ךָ כְּב֥וֹד יְהוָ֖ה יַאַסְפֶֽךָ׃
+TOK: 0:אָ֣ז 1:יִבָּקַ֤ע 2:כַּשַּׁ֙חַר֙ 3:אוֹרֶ֔ךָ 4:וַאֲרֻכָתְךָ֖ 5:מְהֵרָ֣ה 6:תִצְמָ֑ח 7:וְהָלַ֤ךְ 8:לְפָנֶ֙יךָ֙ 9:צִדְקֶ֔ךָ 10:כְּב֥וֹד 11:יְהוָ֖ה 12:יַאַסְפֶֽךָ׃
+EN: Then your#0 light will#0 break forth like the#0 dawn, and#0 your#1 healing will#1 come quickly. Your righteousness will#2 go before you, and#1 the#1 glory of the#2 LORD will#3 be your#2 rear guard.
+g 0 = Then
+g 1 = will#0 break forth
+g 2 = like the dawn
+g 3 = your#0 light
+g 4 = and#0 your healing
+g 5 = quickly
+g 6 = will#1 come
+g 7 = will#2 go
+g 8 = before you
+g 9 = Your righteousness
+g 11 = of the LORD
+g 12 = will#3 be your rear guard
+g 10 = the#1 glory
+t and#1 = English coordinates the two final clauses
+
+@ 58:9
+HE: אָ֤ז תִּקְרָא֙ וַיהוָ֣ה יַעֲנֶ֔ה תְּשַׁוַּ֖ע וְיֹאמַ֣ר הִנֵּ֑נִי אִם־תָּסִ֤יר מִתּֽוֹכְךָ֙ מוֹטָ֔ה שְׁלַ֥ח אֶצְבַּ֖ע וְדַבֶּר־אָֽוֶן׃
+TOK: 0:אָ֤ז 1:תִּקְרָא֙ 2:וַיהוָ֣ה 3:יַעֲנֶ֔ה 4:תְּשַׁוַּ֖ע 5:וְיֹאמַ֣ר 6:הִנֵּ֑נִי 7:אִם־ 8:תָּסִ֤יר 9:מִתּֽוֹכְךָ֙ 10:מוֹטָ֔ה 11:שְׁלַ֥ח 12:אֶצְבַּ֖ע 13:וְדַבֶּר־ 14:אָֽוֶן׃
+EN: Then you#0 will#0 call, and#0 the#0 LORD will#1 answer; you#1 will#2 cry out, and#1 He will#3 say, ‘Here I am.’ If you#2 remove the#1 yoke from your midst, the#2 pointing of the#3 finger and#2 malicious talk,
+g 0 = Then
+g 1 = you#0 will call
+g 2 = and#0 the LORD
+g 3 = will#1 answer
+g 4 = you#1 will cry out
+g 5 = and#1 He will say
+g 6 = Here I am
+g 7 = If
+g 8 = you#2 remove
+g 9 = from your midst
+g 10 = the#1 yoke
+g 11 = the#2 pointing
+g 12 = of the finger
+g 13 = and#2 + talk
+g 14 = malicious
+
+@ 58:10
+HE: וְתָפֵ֤ק לָֽרָעֵב֙ נַפְשֶׁ֔ךָ וְנֶ֥פֶשׁ נַעֲנָ֖ה תַּשְׂבִּ֑יעַ וְזָרַ֤ח בַּחֹ֙שֶׁךְ֙ אוֹרֶ֔ךָ וַאֲפֵלָתְךָ֖ כַּֽצָּהֳרָֽיִם׃
+TOK: 0:וְתָפֵ֤ק 1:לָֽרָעֵב֙ 2:נַפְשֶׁ֔ךָ 3:וְנֶ֥פֶשׁ 4:נַעֲנָ֖ה 5:תַּשְׂבִּ֑יעַ 6:וְזָרַ֤ח 7:בַּחֹ֙שֶׁךְ֙ 8:אוֹרֶ֔ךָ 9:וַאֲפֵלָתְךָ֖ 10:כַּֽצָּהֳרָֽיִם׃
+EN: and#0 if you give yourself to the#0 hungry and#1 satisfy the#1 afflicted soul, then your#0 light will#0 go forth in the#2 darkness, and#2 your#1 night will#1 be like noonday.
+g 1 = to the hungry
+g 2 = yourself
+g 4 = the#1 afflicted
+g 6 = then + will#0 go forth
+g 7 = in the darkness
+g 8 = your#0 light
+g 9 = and#2 your night
+g 0 = and#0 + you give
+g 3 = and#1 + soul
+g 5 = satisfy
+g 10 = like noonday
+t if = English repeats the preceding conditional particle
+t will#1 be = supplied copula in the noonday comparison
+
+@ 58:11
+HE: וְנָחֲךָ֣ יְהוָה֮ תָּמִיד֒ וְהִשְׂבִּ֤יעַ בְּצַחְצָחוֹת֙ נַפְשֶׁ֔ךָ וְעַצְמֹתֶ֖יךָ יַחֲלִ֑יץ וְהָיִ֙יתָ֙ כְּגַ֣ן רָוֶ֔ה וּכְמוֹצָ֣א מַ֔יִם אֲשֶׁ֥ר לֹא־יְכַזְּב֖וּ מֵימָֽיו׃
+TOK: 0:וְנָחֲךָ֣ 1:יְהוָה֮ 2:תָּמִיד֒ 3:וְהִשְׂבִּ֤יעַ 4:בְּצַחְצָחוֹת֙ 5:נַפְשֶׁ֔ךָ 6:וְעַצְמֹתֶ֖יךָ 7:יַחֲלִ֑יץ 8:וְהָיִ֙יתָ֙ 9:כְּגַ֣ן 10:רָוֶ֔ה 11:וּכְמוֹצָ֣א 12:מַ֔יִם 13:אֲשֶׁ֥ר 14:לֹא־ 15:יְכַזְּב֖וּ 16:מֵימָֽיו׃
+EN: The LORD will#0 always guide you#0; He will#1 satisfy you#1 in a#0 sun-scorched land and strengthen your frame. You will#2 be like#0 a#1 well-watered garden, like#1 a#2 spring whose waters never fail.
+g 1 = The LORD
+g 3 = He will satisfy
+g 4 = in a sun-scorched land
+g 5 = you#1
+g 8 = You will be
+g 14 = never
+g 15 = fail
+g 0 = will#0 + guide you
+g 2 = always
+g 6 = and + your frame
+g 7 = strengthen
+g 9 = like#0 a + garden
+g 10 = well-watered
+g 11 12 = like#1 a spring
+g 13 = whose
+g 16 = waters
+
+@ 58:12
+HE: וּבָנ֤וּ מִמְּךָ֙ חָרְב֣וֹת עוֹלָ֔ם מוֹסְדֵ֥י דוֹר־וָד֖וֹר תְּקוֹמֵ֑ם וְקֹרָ֤א לְךָ֙ גֹּדֵ֣ר פֶּ֔רֶץ מְשֹׁבֵ֥ב נְתִיב֖וֹת לָשָֽׁבֶת׃
+TOK: 0:וּבָנ֤וּ 1:מִמְּךָ֙ 2:חָרְב֣וֹת 3:עוֹלָ֔ם 4:מוֹסְדֵ֥י 5:דוֹר־ 6:וָד֖וֹר 7:תְּקוֹמֵ֑ם 8:וְקֹרָ֤א 9:לְךָ֙ 10:גֹּדֵ֣ר 11:פֶּ֔רֶץ 12:מְשֹׁבֵ֥ב 13:נְתִיב֖וֹת 14:לָשָֽׁבֶת׃
+EN: Your people will#0 rebuild the#0 ancient ruins; you#0 will#1 restore the#1 age-old foundations; you#1 will#2 be called Repairer of#0 the#2 Breach, Restorer of#1 the#3 Streets of#2 Dwelling.
+g 0 = will#0 rebuild
+g 1 = Your people
+g 2 = ruins
+g 3 = the#0 ancient
+g 7 = you#0 will restore
+g 10 = Repairer
+g 11 = of#0 the Breach
+g 12 = Restorer
+g 13 = of#1 the Streets
+g 14 = of#2 Dwelling
+g 4 = foundations
+g 5 6 = the#1 age-old
+g 8 9 = you#1 will be called
+
+@ 58:13
+HE: אִם־תָּשִׁ֤יב מִשַּׁבָּת֙ רַגְלֶ֔ךָ עֲשׂ֥וֹת חֲפָצֶ֖יךָ בְּי֣וֹם קָדְשִׁ֑י וְקָרָ֨אתָ לַשַּׁבָּ֜ת עֹ֗נֶג לִקְד֤וֹשׁ יְהוָה֙ מְכֻבָּ֔ד וְכִבַּדְתּוֹ֙ מֵעֲשׂ֣וֹת דְּרָכֶ֔יךָ מִמְּצ֥וֹא חֶפְצְךָ֖ וְדַבֵּ֥ר דָּבָֽר׃
+TOK: 0:אִם־ 1:תָּשִׁ֤יב 2:מִשַּׁבָּת֙ 3:רַגְלֶ֔ךָ 4:עֲשׂ֥וֹת 5:חֲפָצֶ֖יךָ 6:בְּי֣וֹם 7:קָדְשִׁ֑י 8:וְקָרָ֨אתָ 9:לַשַּׁבָּ֜ת 10:עֹ֗נֶג 11:לִקְד֤וֹשׁ 12:יְהוָה֙ 13:מְכֻבָּ֔ד 14:וְכִבַּדְתּוֹ֙ 15:מֵעֲשׂ֣וֹת 16:דְּרָכֶ֔יךָ 17:מִמְּצ֥וֹא 18:חֶפְצְךָ֖ 19:וְדַבֵּ֥ר 20:דָּבָֽר׃
+EN: If you#0 turn your#0 foot from#0 breaking the#0 Sabbath#0, from#1 doing as you#1 please on My holy#0 day#0, if#0 you#2 call the#1 Sabbath#1 a delight, and the#2 LORD’s holy#1 day#1 honorable, if#1 you#3 honor it by not going your#1 own#0 way or#0 seeking your#2 own#1 pleasure or#1 speaking idle words,
+g 0 = If
+g 1 = you#0 turn
+g 2 = from#0 + the#0 Sabbath
+g 3 = your#0 foot
+g 4 = from#1 doing
+g 5 = as you please
+g 6 = on + day#0
+g 7 = My holy
+g 9 = the#1 Sabbath
+g 10 = a delight
+g 11 = holy#1
+g 13 = honorable
+g 15 = by not going
+g 16 = your#1 own way
+g 17 = or#0 seeking
+g 18 = your#2 own pleasure
+g 19 = or#1 speaking
+g 20 = idle words
+g 8 = you#2 call
+g 12 = the#2 LORD’s
+g 14 = you#3 honor it
+t breaking = supplied description of the action avoided on the Sabbath
+t day#1 = English makes the referent of the holy explicit
+t if#0 = English repeats the conditional marker
+t if#1 = English repeats the conditional marker again
+t and = English coordinates the two nouns for the Sabbath
+
+@ 58:14
+HE: אָ֗ז תִּתְעַנַּג֙ עַל־יְהוָ֔ה וְהִרְכַּבְתִּ֖יךָ עַל־בָּ֣מֳותֵי אָ֑רֶץ וְהַאֲכַלְתִּ֗יךָ נַחֲלַת֙ יַעֲקֹ֣ב אָבִ֔יךָ כִּ֛י פִּ֥י יְהוָ֖ה דִּבֵּֽר׃
+TOK: 0:אָ֗ז 1:תִּתְעַנַּג֙ 2:עַל־ 3:יְהוָ֔ה 4:וְהִרְכַּבְתִּ֖יךָ 5:עַל־ 6:בָּ֣מֳותֵי 7:אָ֑רֶץ 8:וְהַאֲכַלְתִּ֗יךָ 9:נַחֲלַת֙ 10:יַעֲקֹ֣ב 11:אָבִ֔יךָ 12:כִּ֛י 13:פִּ֥י 14:יְהוָ֖ה 15:דִּבֵּֽר׃
+EN: then you#0 will#0 delight yourself in the#0 LORD#0, and#0 I will#1 make you#1 ride on the#1 heights of#0 the#2 land and#1 feed you#2 with the#3 heritage of#1 your father Jacob.” For the#4 mouth of#2 the#5 LORD#1 has spoken.
+g 0 = then
+g 3 = the#0 LORD
+g 4 = and#0 I will make you ride
+g 5 = on
+g 6 = the#1 heights
+g 7 = of#0 the land
+g 8 = and#1 feed you
+g 9 = with the heritage
+g 10 = Jacob
+g 11 = of#1 your father
+g 12 = For
+g 13 = the#4 mouth
+g 14 = of#2 the LORD
+g 15 = has spoken
+g 1 = you#0 will delight yourself
+g 2 = in

@@ -1,0 +1,181 @@
+# Old Testament BSB review: Joshua 16
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 16:1
+HE: וַיֵּצֵ֨א הַגּוֹרָ֜ל לִבְנֵ֤י יוֹסֵף֙ מִיַּרְדֵּ֣ן יְרִיח֔וֹ לְמֵ֥י יְרִיח֖וֹ מִזְרָ֑חָה הַמִּדְבָּ֗ר עֹלֶ֧ה מִירִיח֛וֹ בָּהָ֖ר בֵּֽית־אֵֽל׃
+TOK: 0:וַיֵּצֵ֨א 1:הַגּוֹרָ֜ל 2:לִבְנֵ֤י 3:יוֹסֵף֙ 4:מִיַּרְדֵּ֣ן 5:יְרִיח֔וֹ 6:לְמֵ֥י 7:יְרִיח֖וֹ 8:מִזְרָ֑חָה 9:הַמִּדְבָּ֗ר 10:עֹלֶ֧ה 11:מִירִיח֛וֹ 12:בָּהָ֖ר 13:בֵּֽית־ 14:אֵֽל׃
+EN: The allotment for the#0 descendants of#0 Joseph extended from#0 the#1 Jordan at Jericho#0 to the#2 waters of#1 Jericho#1 on the#3 east, through the#4 wilderness that goes up from#1 Jericho#2 into the#5 hill country of#2 Bethel.
+g 0 = extended + through
+g 1 = The allotment
+g 2 = for the descendants
+g 3 = of#0 Joseph
+g 4 = from#0 the Jordan
+g 5 = at Jericho
+g 6 = to the waters
+g 7 = of#1 Jericho
+g 8 = on the east
+g 9 = the#4 wilderness
+g 10 = that goes up
+g 11 = from#1 Jericho
+g 12 = into the hill country
+g 13 14 = of#2 Bethel
+
+@ 16:2
+HE: וְיָצָ֥א מִבֵּֽית־אֵ֖ל ל֑וּזָה וְעָבַ֛ר אֶל־גְּב֥וּל הָאַרְכִּ֖י עֲטָרֽוֹת׃
+TOK: 0:וְיָצָ֥א 1:מִבֵּֽית־ 2:אֵ֖ל 3:ל֑וּזָה 4:וְעָבַ֛ר 5:אֶל־ 6:גְּב֥וּל 7:הָאַרְכִּ֖י 8:עֲטָרֽוֹת׃
+EN: It went on from Bethel (that is, Luz) and proceeded to the#0 border of the#1 Archites in Ataroth.
+g 0 = It went on
+g 4 = and proceeded
+g 5 = to
+g 6 = the#0 border
+g 7 = of the Archites
+g 8 = in Ataroth
+s 1 2 3 = variant place josh-16-2: installed Hebrew distinguishes departing Bethel from arriving at Luz.
+t from Bethel (that is, Luz = variant place josh-16-2: BSB follows the Septuagint identification of Bethel with Luz. The pinned Greek words occur at the end of Swete 16:1.
+
+@ 16:3
+HE: וְיָֽרַד־יָ֜מָּה אֶל־גְּב֣וּל הַיַּפְלֵטִ֗י עַ֣ד גְּב֧וּל בֵּית־חוֹרֹ֛ן תַּחְתּ֖וֹן וְעַד־גָּ֑זֶר וְהָי֥וּ תצאתו יָֽמָּה׃
+TOK: 0:וְיָֽרַד־ 1:יָ֜מָּה 2:אֶל־ 3:גְּב֣וּל 4:הַיַּפְלֵטִ֗י 5:עַ֣ד 6:גְּב֧וּל 7:בֵּית־ 8:חוֹרֹ֛ן 9:תַּחְתּ֖וֹן 10:וְעַד־ 11:גָּ֑זֶר 12:וְהָי֥וּ 13:תצאתו 14:יָֽמָּה׃
+EN: Then it#0 descended westward to#0 the#0 border#0 of#0 the#1 Japhletites as#0 far as#1 the#2 border#1 of#1 Lower Beth-horon and#0 on to#1 Gezer, and#1 it#1 ended at the#3 Sea.
+g 0 = Then it descended
+g 1 = westward
+g 2 = to#0
+g 3 = the#0 border
+g 4 = of#0 the Japhletites
+g 5 = as#0 far as
+g 6 = the#2 border
+g 7 8 = of#1 + Beth-horon
+g 9 = Lower
+g 10 = and#0 on to
+g 11 = Gezer
+g 12 = and#1
+g 13 = it#1 ended
+g 14 = at the Sea
+
+@ 16:4
+HE: וַיִּנְחֲל֥וּ בְנֵי־יוֹסֵ֖ף מְנַשֶּׁ֥ה וְאֶפְרָֽיִם׃
+TOK: 0:וַיִּנְחֲל֥וּ 1:בְנֵי־ 2:יוֹסֵ֖ף 3:מְנַשֶּׁ֥ה 4:וְאֶפְרָֽיִם׃
+EN: So Ephraim and Manasseh, the sons of Joseph, received their inheritance.
+g 0 = So + received their inheritance
+g 1 = the sons
+g 2 = of Joseph
+g 3 = Manasseh
+g 4 = Ephraim + and
+
+@ 16:5
+HE: וַיְהִ֛י גְּב֥וּל בְּנֵֽי־אֶפְרַ֖יִם לְמִשְׁפְּחֹתָ֑ם וַיְהִ֞י גְּב֤וּל נַחֲלָתָם֙ מִזְרָ֔חָה עַטְר֣וֹת אַדָּ֔ר עַד־בֵּ֥ית חוֹרֹ֖ן עֶלְיֽוֹן׃
+TOK: 0:וַיְהִ֛י 1:גְּב֥וּל 2:בְּנֵֽי־ 3:אֶפְרַ֖יִם 4:לְמִשְׁפְּחֹתָ֑ם 5:וַיְהִ֞י 6:גְּב֤וּל 7:נַחֲלָתָם֙ 8:מִזְרָ֔חָה 9:עַטְר֣וֹת 10:אַדָּ֔ר 11:עַד־ 12:בֵּ֥ית 13:חוֹרֹ֖ן 14:עֶלְיֽוֹן׃
+EN: This was the#0 territory of#0 the#1 descendants of#1 Ephraim by their#0 clans:  The border of#2 their#1 inheritance went from Ataroth-addar in the#2 east to Upper Beth-horon
+g 0 = was
+g 1 = the#0 territory
+g 2 = of#0 the descendants
+g 3 = of#1 Ephraim
+g 4 = by their clans
+g 5 = went from
+g 6 = The border
+g 7 = of#2 their inheritance
+g 8 = in the east
+g 9 10 = Ataroth-addar
+g 11 = to
+g 12 13 = Beth-horon
+g 14 = Upper
+t This = English supplies an introductory demonstrative for the territory description.
+
+@ 16:6
+HE: וְיָצָ֨א הַגְּב֜וּל הַיָּ֗מָּה הַֽמִּכְמְתָת֙ מִצָּפ֔וֹן וְנָסַ֧ב הַגְּב֛וּל מִזְרָ֖חָה תַּאֲנַ֣ת שִׁלֹ֑ה וְעָבַ֣ר אוֹת֔וֹ מִמִּזְרַ֖ח יָנֽוֹחָה׃
+TOK: 0:וְיָצָ֨א 1:הַגְּב֜וּל 2:הַיָּ֗מָּה 3:הַֽמִּכְמְתָת֙ 4:מִצָּפ֔וֹן 5:וְנָסַ֧ב 6:הַגְּב֛וּל 7:מִזְרָ֖חָה 8:תַּאֲנַ֣ת 9:שִׁלֹ֑ה 10:וְעָבַ֣ר 11:אוֹת֔וֹ 12:מִמִּזְרַ֖ח 13:יָנֽוֹחָה׃
+EN: and#0 out toward#0 the#0 Sea. From Michmethath on#0 the#1 north it#0 turned eastward toward#1 Taanath-shiloh and#1 passed by it#1 to Janoah on#1 the#2 east.
+g 0 = and#0 out
+g 2 = toward#0 the Sea
+g 3 = From Michmethath
+g 4 = on#0 the north
+g 5 = turned + toward#1
+g 6 = it#0
+g 7 = eastward
+g 8 9 = Taanath-shiloh
+g 10 = and#1 passed by
+g 11 = it#1
+g 12 = on#1 the east
+g 13 = to Janoah
+s 1 = English carries the border forward as the subject without repeating the noun.
+
+@ 16:7
+HE: וְיָרַ֥ד מִיָּנ֖וֹחָה עֲטָר֣וֹת וְנַעֲרָ֑תָה וּפָגַע֙ בִּֽירִיח֔וֹ וְיָצָ֖א הַיַּרְדֵּֽן׃
+TOK: 0:וְיָרַ֥ד 1:מִיָּנ֖וֹחָה 2:עֲטָר֣וֹת 3:וְנַעֲרָ֑תָה 4:וּפָגַע֙ 5:בִּֽירִיח֔וֹ 6:וְיָצָ֖א 7:הַיַּרְדֵּֽן׃
+EN: From Janoah it went down to Ataroth and#0 Naarah, and#1 then reached Jericho and#2 came out at the Jordan.
+g 0 = it went down + to
+g 1 = From Janoah
+g 2 = Ataroth
+g 3 = and#0 Naarah
+g 4 = and#1 then reached
+g 5 = Jericho
+g 6 = and#2 came out at
+g 7 = the Jordan
+
+@ 16:8
+HE: מִתַּפּ֜וּחַ יֵלֵ֨ךְ הַגְּב֥וּל יָ֙מָּה֙ נַ֣חַל קָנָ֔ה וְהָי֥וּ תֹצְאֹתָ֖יו הַיָּ֑מָּה זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־אֶפְרַ֖יִם לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:מִתַּפּ֜וּחַ 1:יֵלֵ֨ךְ 2:הַגְּב֥וּל 3:יָ֙מָּה֙ 4:נַ֣חַל 5:קָנָ֔ה 6:וְהָי֥וּ 7:תֹצְאֹתָ֖יו 8:הַיָּ֑מָּה 9:זֹ֗את 10:נַחֲלַ֛ת 11:מַטֵּ֥ה 12:בְנֵי־ 13:אֶפְרַ֖יִם 14:לְמִשְׁפְּחֹתָֽם׃
+EN: From Tappuah the#0 border went westward to the#1 Brook of#0 Kanah and ended at the#2 Sea.  This was the#3 inheritance of#1 the#4 clans of#2 the#5 tribe of#3 Ephraim,
+g 0 = From Tappuah
+g 1 = went + to
+g 2 = the#0 border
+g 3 = westward
+g 4 = the#1 Brook
+g 5 = of#0 Kanah
+g 6 = and
+g 7 = ended
+g 8 = at the Sea
+g 9 = This
+g 10 = the#3 inheritance
+g 11 = of#2 the tribe
+g 12 13 = of#3 Ephraim
+g 14 = of#1 the clans
+t was = English supplies the copula after This.
+
+@ 16:9
+HE: וְהֶעָרִ֗ים הַמִּבְדָּלוֹת֙ לִבְנֵ֣י אֶפְרַ֔יִם בְּת֖וֹךְ נַחֲלַ֣ת בְּנֵֽי־מְנַשֶּׁ֑ה כָּֽל־הֶעָרִ֖ים וְחַצְרֵיהֶֽן׃
+TOK: 0:וְהֶעָרִ֗ים 1:הַמִּבְדָּלוֹת֙ 2:לִבְנֵ֣י 3:אֶפְרַ֔יִם 4:בְּת֖וֹךְ 5:נַחֲלַ֣ת 6:בְּנֵֽי־ 7:מְנַשֶּׁ֑ה 8:כָּֽל־ 9:הֶעָרִ֖ים 10:וְחַצְרֵיהֶֽן׃
+EN: along with all the#0 cities and villages set apart for the#1 descendants of#0 Ephraim within the#2 inheritance of#1 Manasseh.
+g 0 = along with + the#0 cities
+g 1 = set apart
+g 2 = for the descendants
+g 3 = of#0 Ephraim
+g 4 = within
+g 5 = the#2 inheritance
+g 6 7 = of#1 Manasseh
+g 8 = all
+g 10 = and villages
+s 9 = The repeated noun cities shares one printed occurrence with token 0.
+
+@ 16:10
+HE: וְלֹ֣א הוֹרִ֔ישׁוּ אֶת־הַֽכְּנַעֲנִ֖י הַיּוֹשֵׁ֣ב בְּגָ֑זֶר וַיֵּ֨שֶׁב הַֽכְּנַעֲנִ֜י בְּקֶ֤רֶב אֶפְרַ֙יִם֙ עַד־הַיּ֣וֹם הַזֶּ֔ה וַיְהִ֖י לְמַס־עֹבֵֽד׃
+TOK: 0:וְלֹ֣א 1:הוֹרִ֔ישׁוּ 2:אֶת־ 3:הַֽכְּנַעֲנִ֖י 4:הַיּוֹשֵׁ֣ב 5:בְּגָ֑זֶר 6:וַיֵּ֨שֶׁב 7:הַֽכְּנַעֲנִ֜י 8:בְּקֶ֤רֶב 9:אֶפְרַ֙יִם֙ 10:עַד־ 11:הַיּ֣וֹם 12:הַזֶּ֔ה 13:וַיְהִ֖י 14:לְמַס־ 15:עֹבֵֽד׃
+EN: But they#0 did not drive out the#0 Canaanites#0 who lived in Gezer. So the#1 Canaanites#1 dwell among the#2 Ephraimites to this day, but they#1 are forced laborers.
+g 0 = But + not
+g 1 = they#0 did + drive out
+g 3 = the#0 Canaanites
+g 4 = who lived
+g 5 = in Gezer
+g 6 = So + dwell
+g 7 = the#1 Canaanites
+g 8 = among
+g 9 = the#2 Ephraimites
+g 10 = to
+g 11 = day
+g 12 = this
+g 13 = but they are
+g 14 = forced
+g 15 = laborers
+s 2 = The object marker has no English counterpart.

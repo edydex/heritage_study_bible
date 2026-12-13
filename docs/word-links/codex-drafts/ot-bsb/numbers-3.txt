@@ -1,0 +1,841 @@
+# Old Testament BSB review: Numbers 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וְאֵ֛לֶּה תּוֹלְדֹ֥ת אַהֲרֹ֖ן וּמֹשֶׁ֑ה בְּי֗וֹם דִּבֶּ֧ר יְהוָ֛ה אֶת־מֹשֶׁ֖ה בְּהַ֥ר סִינָֽי׃
+TOK: 0:וְאֵ֛לֶּה 1:תּוֹלְדֹ֥ת 2:אַהֲרֹ֖ן 3:וּמֹשֶׁ֑ה 4:בְּי֗וֹם 5:דִּבֶּ֧ר 6:יְהוָ֛ה 7:אֶת־ 8:מֹשֶׁ֖ה 9:בְּהַ֥ר 10:סִינָֽי׃
+EN: This is the#0 account of Aaron and Moses#0 at the#1 time the#2 LORD spoke with Moses#1 on Mount Sinai.
+g 0 = This
+g 1 = the#0 account
+g 2 = of Aaron
+g 3 = and Moses
+g 4 = at the time
+g 5 = spoke
+g 6 = the#2 LORD
+g 7 = with
+g 8 = Moses#1
+g 9 10 = on Mount Sinai
+t is = Supplied copula introducing the account.
+
+@ 3:2
+HE: וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־אַהֲרֹ֖ן הַבְּכ֣וֹר׀ נָדָ֑ב וַאֲבִיה֕וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃
+TOK: 0:וְאֵ֛לֶּה 1:שְׁמ֥וֹת 2:בְּֽנֵי־ 3:אַהֲרֹ֖ן 4:הַבְּכ֣וֹר׀ 5:נָדָ֑ב 6:וַאֲבִיה֕וּא 7:אֶלְעָזָ֖ר 8:וְאִיתָמָֽר׃
+EN: These are the#0 names of#0 the#1 sons of#1 Aaron: Nadab the#2 firstborn, then Abihu, Eleazar, and Ithamar.
+g 0 = These
+g 1 = the#0 names
+g 2 = of#0 the sons
+g 3 = of#1 Aaron
+g 4 = the#2 firstborn
+g 5 = Nadab
+g 6 = then Abihu
+g 7 = Eleazar
+g 8 = and Ithamar
+t are = Supplied copula introducing the names.
+
+@ 3:3
+HE: אֵ֗לֶּה שְׁמוֹת֙ בְּנֵ֣י אַהֲרֹ֔ן הַכֹּהֲנִ֖ים הַמְּשֻׁחִ֑ים אֲשֶׁר־מִלֵּ֥א יָדָ֖ם לְכַהֵֽן׃
+TOK: 0:אֵ֗לֶּה 1:שְׁמוֹת֙ 2:בְּנֵ֣י 3:אַהֲרֹ֔ן 4:הַכֹּהֲנִ֖ים 5:הַמְּשֻׁחִ֑ים 6:אֲשֶׁר־ 7:מִלֵּ֥א 8:יָדָ֖ם 9:לְכַהֵֽן׃
+EN: These were#0 Aaron’s sons, the anointed priests#0, who were#1 ordained to serve as priests#1.
+g 0 = These
+g 2 = sons
+g 3 = Aaron’s
+g 4 = priests#0
+g 5 = the anointed
+g 6 = who
+g 7 8 = were#1 ordained
+g 9 = to serve as priests
+s 1 = The repeated reference to the names is implicit in the identification of the sons.
+t were#0 = Supplied copula identifying the anointed sons.
+
+@ 3:4
+HE: וַיָּ֣מָת נָדָ֣ב וַאֲבִיה֣וּא לִפְנֵ֣י יְהוָ֡ה בְּֽהַקְרִבָם֩ אֵ֨שׁ זָרָ֜ה לִפְנֵ֤י יְהוָה֙ בְּמִדְבַּ֣ר סִינַ֔י וּבָנִ֖ים לֹא־הָי֣וּ לָהֶ֑ם וַיְכַהֵ֤ן אֶלְעָזָר֙ וְאִ֣יתָמָ֔ר עַל־פְּנֵ֖י אַהֲרֹ֥ן אֲבִיהֶֽם׃
+TOK: 0:וַיָּ֣מָת 1:נָדָ֣ב 2:וַאֲבִיה֣וּא 3:לִפְנֵ֣י 4:יְהוָ֡ה 5:בְּֽהַקְרִבָם֩ 6:אֵ֨שׁ 7:זָרָ֜ה 8:לִפְנֵ֤י 9:יְהוָה֙ 10:בְּמִדְבַּ֣ר 11:סִינַ֔י 12:וּבָנִ֖ים 13:לֹא־ 14:הָי֣וּ 15:לָהֶ֑ם 16:וַיְכַהֵ֤ן 17:אֶלְעָזָר֙ 18:וְאִ֣יתָמָ֔ר 19:עַל־ 20:פְּנֵ֖י 21:אַהֲרֹ֥ן 22:אֲבִיהֶֽם׃
+EN: Nadab and#0 Abihu, however, died in#0 the#0 presence of#0 the#1 LORD#0 when they#0 offered unauthorized fire before the#2 LORD#1 in#1 the#3 Wilderness of#1 Sinai. And since they#1 had no sons, only Eleazar and#1 Ithamar served as priests during the#4 lifetime of#2 their father Aaron.
+g 0 = however + died
+g 1 = Nadab
+g 2 = and#0 Abihu
+g 3 = in#0 the presence of
+g 4 = the#1 LORD
+g 5 = when they offered
+g 6 = fire
+g 7 = unauthorized
+g 8 = before
+g 9 = the#2 LORD
+g 10 11 = in#1 the Wilderness of Sinai
+g 12 = And + sons
+g 13 = no
+g 14 = had
+g 15 = they#1
+g 16 = served as priests
+g 17 = Eleazar
+g 18 = and#1 Ithamar
+g 19 = during
+g 20 = the#4 lifetime
+g 21 = Aaron
+g 22 = of#2 their father
+t since = Supplied connector expressing the causal relation between these clauses.
+t only = Supplied emphasis on the two sons who served.
+
+@ 3:5
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 3:6
+HE: הַקְרֵב֙ אֶת־מַטֵּ֣ה לֵוִ֔י וְהַֽעֲמַדְתָּ֣ אֹת֔וֹ לִפְנֵ֖י אַהֲרֹ֣ן הַכֹּהֵ֑ן וְשֵׁרְת֖וּ אֹתֽוֹ׃
+TOK: 0:הַקְרֵב֙ 1:אֶת־ 2:מַטֵּ֣ה 3:לֵוִ֔י 4:וְהַֽעֲמַדְתָּ֣ 5:אֹת֔וֹ 6:לִפְנֵ֖י 7:אַהֲרֹ֣ן 8:הַכֹּהֵ֑ן 9:וְשֵׁרְת֖וּ 10:אֹתֽוֹ׃
+EN: “Bring the#0 tribe of Levi and present them to#0 Aaron the#1 priest to#1 assist him.
+g 0 = Bring
+g 2 = the#0 tribe
+g 3 = of Levi
+g 4 = and present
+g 5 = them
+g 6 = to#0
+g 7 = Aaron
+g 8 = the#1 priest
+g 9 = to#1 assist
+g 10 = him
+s 1 = The object marker has no English counterpart.
+
+@ 3:7
+HE: וְשָׁמְר֣וּ אֶת־מִשְׁמַרְתּ֗וֹ וְאֶת־מִשְׁמֶ֙רֶת֙ כָּל־הָ֣עֵדָ֔ה לִפְנֵ֖י אֹ֣הֶל מוֹעֵ֑ד לַעֲבֹ֖ד אֶת־עֲבֹדַ֥ת הַמִּשְׁכָּֽן׃
+TOK: 0:וְשָׁמְר֣וּ 1:אֶת־ 2:מִשְׁמַרְתּ֗וֹ 3:וְאֶת־ 4:מִשְׁמֶ֙רֶת֙ 5:כָּל־ 6:הָ֣עֵדָ֔ה 7:לִפְנֵ֖י 8:אֹ֣הֶל 9:מוֹעֵ֑ד 10:לַעֲבֹ֖ד 11:אֶת־ 12:עֲבֹדַ֥ת 13:הַמִּשְׁכָּֽן׃
+EN: They are to#0 perform duties for#0 him and for#1 the#0 whole congregation before the#1 Tent of#0 Meeting, attending to#1 the#2 service of#1 the#3 tabernacle.
+g 0 = They are to perform
+g 2 = duties for him
+g 3 = and
+g 4 = for#1
+g 5 = the#0 whole
+g 6 = congregation
+g 7 = before
+g 8 9 = the#1 Tent of Meeting
+g 10 = attending to
+g 12 = the#2 service
+g 13 = of#1 the tabernacle
+s 1 11 = The object markers have no English counterpart.
+
+@ 3:8
+HE: וְשָׁמְר֗וּ אֶֽת־כָּל־כְּלֵי֙ אֹ֣הֶל מוֹעֵ֔ד וְאֶת־מִשְׁמֶ֖רֶת בְּנֵ֣י יִשְׂרָאֵ֑ל לַעֲבֹ֖ד אֶת־עֲבֹדַ֥ת הַמִּשְׁכָּֽן׃
+TOK: 0:וְשָׁמְר֗וּ 1:אֶֽת־ 2:כָּל־ 3:כְּלֵי֙ 4:אֹ֣הֶל 5:מוֹעֵ֔ד 6:וְאֶת־ 7:מִשְׁמֶ֖רֶת 8:בְּנֵ֣י 9:יִשְׂרָאֵ֑ל 10:לַעֲבֹ֖ד 11:אֶת־ 12:עֲבֹדַ֥ת 13:הַמִּשְׁכָּֽן׃
+EN: They shall take care of#0 all the#0 furnishings of#1 the#1 Tent of#2 Meeting and fulfill obligations for the#2 Israelites by attending to the#3 service of#3 the#4 tabernacle.
+g 0 = They shall take care of
+g 2 = all
+g 3 = the#0 furnishings
+g 4 5 = of#1 the Tent of Meeting
+g 6 = and
+g 7 = obligations
+g 8 9 = for the Israelites
+g 10 = by attending to
+g 12 = the#3 service
+g 13 = of#3 the tabernacle
+s 1 11 = The object markers have no English counterpart.
+t fulfill = Supplied verb making the second coordinated duty explicit.
+
+@ 3:9
+HE: וְנָתַתָּה֙ אֶת־הַלְוִיִּ֔ם לְאַהֲרֹ֖ן וּלְבָנָ֑יו נְתוּנִ֨ם נְתוּנִ֥ם הֵ֙מָּה֙ ל֔וֹ מֵאֵ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְנָתַתָּה֙ 1:אֶת־ 2:הַלְוִיִּ֔ם 3:לְאַהֲרֹ֖ן 4:וּלְבָנָ֑יו 5:נְתוּנִ֨ם 6:נְתוּנִ֥ם 7:הֵ֙מָּה֙ 8:ל֔וֹ 9:מֵאֵ֖ת 10:בְּנֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: Assign the#0 Levites to#0 Aaron and his sons; they have been given exclusively to#1 him from among the#1 Israelites.
+g 0 = Assign
+g 2 = the#0 Levites
+g 3 = to#0 Aaron
+g 4 = and his sons
+g 5 6 = have been given exclusively
+g 7 = they
+g 8 = to#1 him
+g 9 = from among
+g 10 11 = the#1 Israelites
+s 1 = The object marker has no English counterpart.
+
+@ 3:10
+HE: וְאֶת־אַהֲרֹ֤ן וְאֶת־בָּנָיו֙ תִּפְקֹ֔ד וְשָׁמְר֖וּ אֶת־כְּהֻנָּתָ֑ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃
+TOK: 0:וְאֶת־ 1:אַהֲרֹ֤ן 2:וְאֶת־ 3:בָּנָיו֙ 4:תִּפְקֹ֔ד 5:וְשָׁמְר֖וּ 6:אֶת־ 7:כְּהֻנָּתָ֑ם 8:וְהַזָּ֥ר 9:הַקָּרֵ֖ב 10:יוּמָֽת׃
+EN: So you shall appoint Aaron and his sons to#0 carry out the#0 duties of the#1 priesthood; but any outsider who approaches the#2 tabernacle must be put to#1 death.”
+g 0 = So
+g 1 = Aaron
+g 2 = and
+g 3 = his sons
+g 4 = you shall appoint
+g 5 = to#0 carry out
+g 7 = the#0 duties of the priesthood
+g 8 = but any outsider
+g 9 = who approaches
+g 10 = must be put to death
+s 6 = The object marker has no English counterpart.
+t the#2 tabernacle = Supplied destination of “approaches”.
+
+@ 3:11
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Again the LORD spoke to Moses, saying,
+g 0 = Again + spoke
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = saying
+
+@ 3:12
+HE: וַאֲנִ֞י הִנֵּ֧ה לָקַ֣חְתִּי אֶת־הַלְוִיִּ֗ם מִתּוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל תַּ֧חַת כָּל־בְּכ֛וֹר פֶּ֥טֶר רֶ֖חֶם מִבְּנֵ֣י יִשְׂרָאֵ֑ל וְהָ֥יוּ לִ֖י הַלְוִיִּֽם׃
+TOK: 0:וַאֲנִ֞י 1:הִנֵּ֧ה 2:לָקַ֣חְתִּי 3:אֶת־ 4:הַלְוִיִּ֗ם 5:מִתּוֹךְ֙ 6:בְּנֵ֣י 7:יִשְׂרָאֵ֔ל 8:תַּ֧חַת 9:כָּל־ 10:בְּכ֛וֹר 11:פֶּ֥טֶר 12:רֶ֖חֶם 13:מִבְּנֵ֣י 14:יִשְׂרָאֵ֑ל 15:וְהָ֥יוּ 16:לִ֖י 17:הַלְוִיִּֽם׃
+EN: “Behold, I have taken the#0 Levites#0 from#0 among the#1 children of#0 Israel in place of#1 every firstborn Israelite from#1 the#2 womb. The Levites#1 belong to Me,
+g 0 = I
+g 1 = Behold
+g 2 = have taken
+g 4 = the#0 Levites
+g 5 = from#0 among
+g 6 = the#1 children
+g 7 = of#0 Israel
+g 8 = in place of
+g 9 = every
+g 10 11 = firstborn
+g 12 = from#1 the womb
+g 13 14 = Israelite
+g 15 = belong
+g 16 = to Me
+g 17 = The Levites
+s 3 = The object marker has no English counterpart.
+
+@ 3:13
+HE: כִּ֣י לִי֮ כָּל־בְּכוֹר֒ בְּיוֹם֩ הַכֹּתִ֨י כָל־בְּכ֜וֹר בְּאֶ֣רֶץ מִצְרַ֗יִם הִקְדַּ֨שְׁתִּי לִ֤י כָל־בְּכוֹר֙ בְּיִשְׂרָאֵ֔ל מֵאָדָ֖ם עַד־בְּהֵמָ֑ה לִ֥י יִהְי֖וּ אֲנִ֥י יְהוָֽה׃
+TOK: 0:כִּ֣י 1:לִי֮ 2:כָּל־ 3:בְּכוֹר֒ 4:בְּיוֹם֩ 5:הַכֹּתִ֨י 6:כָל־ 7:בְּכ֜וֹר 8:בְּאֶ֣רֶץ 9:מִצְרַ֗יִם 10:הִקְדַּ֨שְׁתִּי 11:לִ֤י 12:כָל־ 13:בְּכוֹר֙ 14:בְּיִשְׂרָאֵ֔ל 15:מֵאָדָ֖ם 16:עַד־ 17:בְּהֵמָ֑ה 18:לִ֥י 19:יִהְי֖וּ 20:אֲנִ֥י 21:יְהוָֽה׃
+EN: for all#0 the#0 firstborn#0 are#0 Mine#0. On the#1 day I#0 struck down every firstborn#1 in#0 the#2 land of Egypt, I#1 consecrated to Myself all#1 the#3 firstborn#2 in#1 Israel, both man and beast. They are#1 Mine#1; I#2 am the#4 LORD.”
+g 0 = for
+g 1 = Mine#0
+g 2 = all#0
+g 3 = the#0 firstborn
+g 4 = On the day
+g 5 = I#0 struck down
+g 6 = every
+g 7 = firstborn#1
+g 8 = in#0 the land
+g 9 = of Egypt
+g 10 = I#1 consecrated
+g 11 = to Myself
+g 12 = all#1
+g 13 = the#3 firstborn
+g 14 = in#1 Israel
+g 15 = both man
+g 16 = and
+g 17 = beast
+g 18 = Mine#1
+g 19 = They are
+g 20 = I#2
+g 21 = the#4 LORD
+t are#0 = Supplied copula in the opening possessive statement.
+t am = Supplied copula identifying the speaker.
+
+@ 3:14
+HE: וַיְדַבֵּ֤ר יְהוָה֙ אֶל־מֹשֶׁ֔ה בְּמִדְבַּ֥ר סִינַ֖י לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֤ר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:בְּמִדְבַּ֥ר 5:סִינַ֖י 6:לֵאמֹֽר׃
+EN: Then the#0 LORD spoke to Moses in the#1 Wilderness of Sinai, saying,
+g 0 = Then + spoke
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 5 = in the Wilderness of Sinai
+g 6 = saying
+
+@ 3:15
+HE: פְּקֹד֙ אֶת־בְּנֵ֣י לֵוִ֔י לְבֵ֥ית אֲבֹתָ֖ם לְמִשְׁפְּחֹתָ֑ם כָּל־זָכָ֛ר מִבֶּן־חֹ֥דֶשׁ וָמַ֖עְלָה תִּפְקְדֵֽם׃
+TOK: 0:פְּקֹד֙ 1:אֶת־ 2:בְּנֵ֣י 3:לֵוִ֔י 4:לְבֵ֥ית 5:אֲבֹתָ֖ם 6:לְמִשְׁפְּחֹתָ֑ם 7:כָּל־ 8:זָכָ֛ר 9:מִבֶּן־ 10:חֹ֥דֶשׁ 11:וָמַ֖עְלָה 12:תִּפְקְדֵֽם׃
+EN: “Number the Levites by their families and clans. You are to count every male a month old or more.”
+g 0 = Number
+g 2 3 = the Levites
+g 4 5 = by their families
+g 6 = clans
+g 7 = every
+g 8 = male
+g 9 = old
+g 10 = a month
+g 11 = or more
+g 12 = You are to count
+s 1 = The object marker has no English counterpart.
+t and = Supplied coordinator between families and clans.
+
+@ 3:16
+HE: וַיִּפְקֹ֥ד אֹתָ֛ם מֹשֶׁ֖ה עַל־פִּ֣י יְהוָ֑ה כַּאֲשֶׁ֖ר צֻוָּֽה׃
+TOK: 0:וַיִּפְקֹ֥ד 1:אֹתָ֛ם 2:מֹשֶׁ֖ה 3:עַל־ 4:פִּ֣י 5:יְהוָ֑ה 6:כַּאֲשֶׁ֖ר 7:צֻוָּֽה׃
+EN: So Moses numbered them according to the#0 word of the#1 LORD, as he had been commanded.
+g 0 = So + numbered
+g 1 = them
+g 2 = Moses
+g 3 = according to
+g 4 = the#0 word
+g 5 = of the LORD
+g 6 = as
+g 7 = he had been commanded
+
+@ 3:17
+HE: וַיִּֽהְיוּ־אֵ֥לֶּה בְנֵֽי־לֵוִ֖י בִּשְׁמֹתָ֑ם גֵּרְשׁ֕וֹן וּקְהָ֖ת וּמְרָרִֽי׃
+TOK: 0:וַיִּֽהְיוּ־ 1:אֵ֥לֶּה 2:בְנֵֽי־ 3:לֵוִ֖י 4:בִּשְׁמֹתָ֑ם 5:גֵּרְשׁ֕וֹן 6:וּקְהָ֖ת 7:וּמְרָרִֽי׃
+EN: These were the sons of Levi by name: Gershon, Kohath, and Merari.
+g 0 = were
+g 1 = These
+g 2 = the sons
+g 3 = of Levi
+g 4 = by name
+g 5 = Gershon
+g 6 = Kohath
+g 7 = and Merari
+
+@ 3:18
+HE: וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־גֵרְשׁ֖וֹן לְמִשְׁפְּחֹתָ֑ם לִבְנִ֖י וְשִׁמְעִֽי׃
+TOK: 0:וְאֵ֛לֶּה 1:שְׁמ֥וֹת 2:בְּֽנֵי־ 3:גֵרְשׁ֖וֹן 4:לְמִשְׁפְּחֹתָ֑ם 5:לִבְנִ֖י 6:וְשִׁמְעִֽי׃
+EN: These were the#0 names of#0 the#1 sons of#1 Gershon by their clans: Libni and Shimei.
+g 0 = These
+g 1 = the#0 names
+g 2 = of#0 the sons
+g 3 = of#1 Gershon
+g 4 = by their clans
+g 5 = Libni
+g 6 = and Shimei
+t were = Supplied copula introducing the names.
+
+@ 3:19
+HE: וּבְנֵ֥י קְהָ֖ת לְמִשְׁפְּחֹתָ֑ם עַמְרָ֣ם וְיִצְהָ֔ר חֶבְר֖וֹן וְעֻזִּיאֵֽל׃
+TOK: 0:וּבְנֵ֥י 1:קְהָ֖ת 2:לְמִשְׁפְּחֹתָ֑ם 3:עַמְרָ֣ם 4:וְיִצְהָ֔ר 5:חֶבְר֖וֹן 6:וְעֻזִּיאֵֽל׃
+EN: The sons of Kohath by their clans were Amram, Izhar, Hebron, and Uzziel.
+g 0 = The sons
+g 1 = of Kohath
+g 2 = by their clans
+g 3 = Amram
+g 4 = Izhar
+g 5 = Hebron
+g 6 = and Uzziel
+t were = Supplied copula introducing the names.
+
+@ 3:20
+HE: וּבְנֵ֧י מְרָרִ֛י לְמִשְׁפְּחֹתָ֖ם מַחְלִ֣י וּמוּשִׁ֑י אֵ֥לֶּה הֵ֛ם מִשְׁפְּחֹ֥ת הַלֵּוִ֖י לְבֵ֥ית אֲבֹתָֽם׃
+TOK: 0:וּבְנֵ֧י 1:מְרָרִ֛י 2:לְמִשְׁפְּחֹתָ֖ם 3:מַחְלִ֣י 4:וּמוּשִׁ֑י 5:אֵ֥לֶּה 6:הֵ֛ם 7:מִשְׁפְּחֹ֥ת 8:הַלֵּוִ֖י 9:לְבֵ֥ית 10:אֲבֹתָֽם׃
+EN: And the#0 sons of#0 Merari by their#0 clans#0 were#0 Mahli and Mushi. These were#1 the#1 clans#1 of#1 the#2 Levites, according to their#1 families.
+g 0 = And the sons
+g 1 = of#0 Merari
+g 2 = by their clans
+g 3 = Mahli
+g 4 = and Mushi
+g 5 = These
+g 6 = were#1
+g 7 = the#1 clans
+g 8 = of#1 the Levites
+g 9 10 = according to their families
+t were#0 = Supplied copula introducing the names.
+
+@ 3:21
+HE: לְגֵ֣רְשׁ֔וֹן מִשְׁפַּ֙חַת֙ הַלִּבְנִ֔י וּמִשְׁפַּ֖חַת הַשִּׁמְעִ֑י אֵ֣לֶּה הֵ֔ם מִשְׁפְּחֹ֖ת הַגֵּרְשֻׁנִּֽי׃
+TOK: 0:לְגֵ֣רְשׁ֔וֹן 1:מִשְׁפַּ֙חַת֙ 2:הַלִּבְנִ֔י 3:וּמִשְׁפַּ֖חַת 4:הַשִּׁמְעִ֑י 5:אֵ֣לֶּה 6:הֵ֔ם 7:מִשְׁפְּחֹ֖ת 8:הַגֵּרְשֻׁנִּֽי׃
+EN: From Gershon came the#0 Libnite clan#0 and the#1 Shimeite clan#1; these were the#2 Gershonite clans.
+g 0 = From Gershon
+g 1 = clan#0
+g 2 = the#0 Libnite
+g 3 = and + clan#1
+g 4 = the#1 Shimeite
+g 5 = these
+g 6 = were
+g 7 = clans
+g 8 = the#2 Gershonite
+t came = Supplied verb describing descent.
+
+@ 3:22
+HE: פְּקֻדֵיהֶם֙ בְּמִסְפַּ֣ר כָּל־זָכָ֔ר מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה פְּקֻ֣דֵיהֶ֔ם שִׁבְעַ֥ת אֲלָפִ֖ים וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶם֙ 1:בְּמִסְפַּ֣ר 2:כָּל־ 3:זָכָ֔ר 4:מִבֶּן־ 5:חֹ֖דֶשׁ 6:וָמָ֑עְלָה 7:פְּקֻ֣דֵיהֶ֔ם 8:שִׁבְעַ֥ת 9:אֲלָפִ֖ים 10:וַחֲמֵ֥שׁ 11:מֵאֽוֹת׃
+EN: The number of all the males a month old or more was 7,500.
+g 0 = The number
+g 2 = of all
+g 3 = the males
+g 4 = old
+g 5 = a month
+g 6 = or more
+g 8 9 10 11 = 7,500
+s 1 7 = The BSB states the repeated enrollment and counting language once.
+t was = Supplied copula introducing the count.
+
+@ 3:23
+HE: מִשְׁפְּחֹ֖ת הַגֵּרְשֻׁנִּ֑י אַחֲרֵ֧י הַמִּשְׁכָּ֛ן יַחֲנ֖וּ יָֽמָּה׃
+TOK: 0:מִשְׁפְּחֹ֖ת 1:הַגֵּרְשֻׁנִּ֑י 2:אַחֲרֵ֧י 3:הַמִּשְׁכָּ֛ן 4:יַחֲנ֖וּ 5:יָֽמָּה׃
+EN: The Gershonite clans were to camp on the#0 west, behind the#1 tabernacle,
+g 0 = clans
+g 1 = The Gershonite
+g 2 = behind
+g 3 = the#1 tabernacle
+g 4 = were to camp
+g 5 = on the west
+
+@ 3:24
+HE: וּנְשִׂ֥יא בֵֽית־אָ֖ב לַגֵּרְשֻׁנִּ֑י אֶלְיָסָ֖ף בֶּן־לָאֵֽל׃
+TOK: 0:וּנְשִׂ֥יא 1:בֵֽית־ 2:אָ֖ב 3:לַגֵּרְשֻׁנִּ֑י 4:אֶלְיָסָ֖ף 5:בֶּן־ 6:לָאֵֽל׃
+EN: and the#0 leader of#0 the#1 families of#1 the#2 Gershonites was Eliasaph son of#2 Lael.
+g 0 = and the leader
+g 1 2 = of#0 the families
+g 3 = of#1 the Gershonites
+g 4 = Eliasaph
+g 5 = son
+g 6 = of#2 Lael
+t was = Supplied copula naming the leader.
+
+@ 3:25
+HE: וּמִשְׁמֶ֤רֶת בְּנֵֽי־גֵרְשׁוֹן֙ בְּאֹ֣הֶל מוֹעֵ֔ד הַמִּשְׁכָּ֖ן וְהָאֹ֑הֶל מִכְסֵ֕הוּ וּמָסַ֕ךְ פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וּמִשְׁמֶ֤רֶת 1:בְּנֵֽי־ 2:גֵרְשׁוֹן֙ 3:בְּאֹ֣הֶל 4:מוֹעֵ֔ד 5:הַמִּשְׁכָּ֖ן 6:וְהָאֹ֑הֶל 7:מִכְסֵ֕הוּ 8:וּמָסַ֕ךְ 9:פֶּ֖תַח 10:אֹ֥הֶל 11:מוֹעֵֽד׃
+EN: The duties of#0 the#0 Gershonites at the#1 Tent#0 of#1 Meeting#0 were the#2 tabernacle and tent, its covering, the#3 curtain for the#4 entrance to the#5 Tent#1 of#2 Meeting#1,
+g 0 = The duties
+g 1 2 = of#0 the Gershonites
+g 3 4 = at the Tent of Meeting
+g 5 = the#2 tabernacle
+g 6 = and tent
+g 7 = its covering
+g 8 = the#3 curtain
+g 9 = for the entrance
+g 10 11 = to the Tent of Meeting
+t were = Supplied copula introducing the duties.
+
+@ 3:26
+HE: וְקַלְעֵ֣י הֶֽחָצֵ֗ר וְאֶת־מָסַךְ֙ פֶּ֣תַח הֶֽחָצֵ֔ר אֲשֶׁ֧ר עַל־הַמִּשְׁכָּ֛ן וְעַל־הַמִּזְבֵּ֖חַ סָבִ֑יב וְאֵת֙ מֵֽיתָרָ֔יו לְכֹ֖ל עֲבֹדָתֽוֹ׃
+TOK: 0:וְקַלְעֵ֣י 1:הֶֽחָצֵ֗ר 2:וְאֶת־ 3:מָסַךְ֙ 4:פֶּ֣תַח 5:הֶֽחָצֵ֔ר 6:אֲשֶׁ֧ר 7:עַל־ 8:הַמִּשְׁכָּ֛ן 9:וְעַל־ 10:הַמִּזְבֵּ֖חַ 11:סָבִ֑יב 12:וְאֵת֙ 13:מֵֽיתָרָ֔יו 14:לְכֹ֖ל 15:עֲבֹדָתֽוֹ׃
+EN: the#0 curtains of the#1 courtyard#0, the#2 curtain for#0 the#3 entrance to the#4 courtyard#1 that surrounds the#5 tabernacle and#0 altar, and#1 the#6 cords—all the#7 service for#1 these items.
+g 0 = the#0 curtains
+g 1 = of the courtyard
+g 3 = the#2 curtain
+g 4 = for#0 the entrance
+g 5 = to the courtyard
+g 6 = that
+g 8 = the#5 tabernacle
+g 9 = and#0
+g 10 = altar
+g 11 = surrounds
+g 12 = and#1
+g 13 = the#6 cords
+g 14 = all
+g 15 = the#7 service for these items
+s 2 = The conjunction is implicit in the continuing list and the object marker has no English counterpart.
+s 7 = The preposition is implicit in the transitive verb “surrounds”.
+
+@ 3:27
+HE: וְלִקְהָ֗ת מִשְׁפַּ֤חַת הַֽעַמְרָמִי֙ וּמִשְׁפַּ֣חַת הַיִּצְהָרִ֔י וּמִשְׁפַּ֙חַת֙ הַֽחֶבְרֹנִ֔י וּמִשְׁפַּ֖חַת הָֽעָזִּיאֵלִ֑י אֵ֥לֶּה הֵ֖ם מִשְׁפְּחֹ֥ת הַקְּהָתִֽי׃
+TOK: 0:וְלִקְהָ֗ת 1:מִשְׁפַּ֤חַת 2:הַֽעַמְרָמִי֙ 3:וּמִשְׁפַּ֣חַת 4:הַיִּצְהָרִ֔י 5:וּמִשְׁפַּ֙חַת֙ 6:הַֽחֶבְרֹנִ֔י 7:וּמִשְׁפַּ֖חַת 8:הָֽעָזִּיאֵלִ֑י 9:אֵ֥לֶּה 10:הֵ֖ם 11:מִשְׁפְּחֹ֥ת 12:הַקְּהָתִֽי׃
+EN: From Kohath came the#0 clans#0 of#0 the#1 Amramites, the#2 Izharites, the#3 Hebronites, and the#4 Uzzielites; these were the#5 clans#1 of#1 the#6 Kohathites.
+g 0 = From Kohath
+g 1 = the#0 clans
+g 2 = of#0 the Amramites
+g 4 = the#2 Izharites
+g 6 = the#3 Hebronites
+g 7 = and
+g 8 = the#4 Uzzielites
+g 9 = these
+g 10 = were
+g 11 = the#5 clans
+g 12 = of#1 the Kohathites
+s 3 5 = The recurring “clan of” is expressed once for the list.
+t came = Supplied verb describing descent.
+
+@ 3:28
+HE: בְּמִסְפַּר֙ כָּל־זָכָ֔ר מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה שְׁמֹנַ֤ת אֲלָפִים֙ וְשֵׁ֣שׁ מֵא֔וֹת שֹׁמְרֵ֖י מִשְׁמֶ֥רֶת הַקֹּֽדֶשׁ׃
+TOK: 0:בְּמִסְפַּר֙ 1:כָּל־ 2:זָכָ֔ר 3:מִבֶּן־ 4:חֹ֖דֶשׁ 5:וָמָ֑עְלָה 6:שְׁמֹנַ֤ת 7:אֲלָפִים֙ 8:וְשֵׁ֣שׁ 9:מֵא֔וֹת 10:שֹׁמְרֵ֖י 11:מִשְׁמֶ֥רֶת 12:הַקֹּֽדֶשׁ׃
+EN: The number of#0 all the#0 males a month old or more was 8,600. They were responsible for the#1 duties of#1 the#2 sanctuary.
+g 0 = The number
+g 1 = of#0 all
+g 2 = the#0 males
+g 3 = old
+g 4 = a month
+g 5 = or more
+g 6 7 8 9 = 8,600
+g 10 = They were responsible for
+g 11 = the#1 duties
+g 12 = of#1 the sanctuary
+t was = Supplied copula introducing the count.
+
+@ 3:29
+HE: מִשְׁפְּחֹ֥ת בְּנֵי־קְהָ֖ת יַחֲנ֑וּ עַ֛ל יֶ֥רֶךְ הַמִּשְׁכָּ֖ן תֵּימָֽנָה׃
+TOK: 0:מִשְׁפְּחֹ֥ת 1:בְּנֵי־ 2:קְהָ֖ת 3:יַחֲנ֑וּ 4:עַ֛ל 5:יֶ֥רֶךְ 6:הַמִּשְׁכָּ֖ן 7:תֵּימָֽנָה׃
+EN: The clans of#0 the#0 Kohathites were to camp on the#1 south side of#1 the#2 tabernacle,
+g 0 = The clans
+g 1 2 = of#0 the Kohathites
+g 3 = were to camp
+g 4 = on
+g 5 = side
+g 6 = of#1 the tabernacle
+g 7 = the#1 south
+
+@ 3:30
+HE: וּנְשִׂ֥יא בֵֽית־אָ֖ב לְמִשְׁפְּחֹ֣ת הַקְּהָתִ֑י אֶלִיצָפָ֖ן בֶּן־עֻזִּיאֵֽל׃
+TOK: 0:וּנְשִׂ֥יא 1:בֵֽית־ 2:אָ֖ב 3:לְמִשְׁפְּחֹ֣ת 4:הַקְּהָתִ֑י 5:אֶלִיצָפָ֖ן 6:בֶּן־ 7:עֻזִּיאֵֽל׃
+EN: and the#0 leader of#0 the#1 families of#1 the#2 Kohathites was Elizaphan son of#2 Uzziel.
+g 0 = and the leader
+g 1 2 = of#0 the families
+g 4 = of#1 the Kohathites
+g 5 = Elizaphan
+g 6 = son
+g 7 = of#2 Uzziel
+s 3 = The Hebrew description of clans is implicit in “families of the Kohathites”.
+t was = Supplied copula naming the leader.
+
+@ 3:31
+HE: וּמִשְׁמַרְתָּ֗ם הָאָרֹ֤ן וְהַשֻּׁלְחָן֙ וְהַמְּנֹרָ֣ה וְהַֽמִּזְבְּחֹ֔ת וּכְלֵ֣י הַקֹּ֔דֶשׁ אֲשֶׁ֥ר יְשָׁרְת֖וּ בָּהֶ֑ם וְהַ֨מָּסָ֔ךְ וְכֹ֖ל עֲבֹדָתֽוֹ׃
+TOK: 0:וּמִשְׁמַרְתָּ֗ם 1:הָאָרֹ֤ן 2:וְהַשֻּׁלְחָן֙ 3:וְהַמְּנֹרָ֣ה 4:וְהַֽמִּזְבְּחֹ֔ת 5:וּכְלֵ֣י 6:הַקֹּ֔דֶשׁ 7:אֲשֶׁ֥ר 8:יְשָׁרְת֖וּ 9:בָּהֶ֑ם 10:וְהַ֨מָּסָ֔ךְ 11:וְכֹ֖ל 12:עֲבֹדָתֽוֹ׃
+EN: Their duties were the#0 ark, the#1 table, the#2 lampstand, the#3 altars, the#4 articles of the#5 sanctuary used with them, and the#6 curtain—all the#7 service for these items.
+g 0 = Their duties
+g 1 = the#0 ark
+g 2 = the#1 table
+g 3 = the#2 lampstand
+g 4 = the#3 altars
+g 5 = the#4 articles
+g 6 = of the sanctuary
+g 8 = used
+g 9 = with them
+g 10 = and the curtain
+g 11 = all
+g 12 = the#7 service for these items
+s 7 = The relative is implicit in the reduced description “used with them”.
+t were = Supplied copula introducing the duties.
+
+@ 3:32
+HE: וּנְשִׂיא֙ נְשִׂיאֵ֣י הַלֵּוִ֔י אֶלְעָזָ֖ר בֶּן־אַהֲרֹ֣ן הַכֹּהֵ֑ן פְּקֻדַּ֕ת שֹׁמְרֵ֖י מִשְׁמֶ֥רֶת הַקֹּֽדֶשׁ׃
+TOK: 0:וּנְשִׂיא֙ 1:נְשִׂיאֵ֣י 2:הַלֵּוִ֔י 3:אֶלְעָזָ֖ר 4:בֶּן־ 5:אַהֲרֹ֣ן 6:הַכֹּהֵ֑ן 7:פְּקֻדַּ֕ת 8:שֹׁמְרֵ֖י 9:מִשְׁמֶ֥רֶת 10:הַקֹּֽדֶשׁ׃
+EN: The chief of#0 the#0 leaders of#1 the#1 Levites was Eleazar son of#2 Aaron the#2 priest; he oversaw those responsible for the#3 duties of#3 the#4 sanctuary.
+g 0 = The chief
+g 1 = of#0 the leaders
+g 2 = of#1 the Levites
+g 3 = Eleazar
+g 4 = son
+g 5 = of#2 Aaron
+g 6 = the#2 priest
+g 7 = he oversaw
+g 8 = those responsible for
+g 9 = the#3 duties
+g 10 = of#3 the sanctuary
+t was = Supplied copula naming the chief.
+
+@ 3:33
+HE: לִמְרָרִ֕י מִשְׁפַּ֙חַת֙ הַמַּחְלִ֔י וּמִשְׁפַּ֖חַת הַמּוּשִׁ֑י אֵ֥לֶּה הֵ֖ם מִשְׁפְּחֹ֥ת מְרָרִֽי׃
+TOK: 0:לִמְרָרִ֕י 1:מִשְׁפַּ֙חַת֙ 2:הַמַּחְלִ֔י 3:וּמִשְׁפַּ֖חַת 4:הַמּוּשִׁ֑י 5:אֵ֥לֶּה 6:הֵ֖ם 7:מִשְׁפְּחֹ֥ת 8:מְרָרִֽי׃
+EN: From Merari came the#0 clans#0 of the#1 Mahlites and Mushites; these were the#2 Merarite clans#1.
+g 0 = From Merari
+g 1 = the#0 clans
+g 2 = of the Mahlites
+g 3 = and
+g 4 = Mushites
+g 5 = these
+g 6 = were
+g 7 = clans#1
+g 8 = the#2 Merarite
+t came = Supplied verb describing descent.
+
+@ 3:34
+HE: וּפְקֻדֵיהֶם֙ בְּמִסְפַּ֣ר כָּל־זָכָ֔ר מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה שֵׁ֥שֶׁת אֲלָפִ֖ים וּמָאתָֽיִם׃
+TOK: 0:וּפְקֻדֵיהֶם֙ 1:בְּמִסְפַּ֣ר 2:כָּל־ 3:זָכָ֔ר 4:מִבֶּן־ 5:חֹ֖דֶשׁ 6:וָמָ֑עְלָה 7:שֵׁ֥שֶׁת 8:אֲלָפִ֖ים 9:וּמָאתָֽיִם׃
+EN: The number of all the males a month old or more was 6,200.
+g 0 = The number
+g 2 = of all
+g 3 = the males
+g 4 = old
+g 5 = a month
+g 6 = or more
+g 7 8 9 = 6,200
+s 1 = Repeated counting language is expressed once.
+t was = Supplied copula introducing the count.
+
+@ 3:35
+HE: וּנְשִׂ֤יא בֵֽית־אָב֙ לְמִשְׁפְּחֹ֣ת מְרָרִ֔י צוּרִיאֵ֖ל בֶּן־אֲבִיחָ֑יִל עַ֣ל יֶ֧רֶךְ הַמִּשְׁכָּ֛ן יַחֲנ֖וּ צָפֹֽנָה׃
+TOK: 0:וּנְשִׂ֤יא 1:בֵֽית־ 2:אָב֙ 3:לְמִשְׁפְּחֹ֣ת 4:מְרָרִ֔י 5:צוּרִיאֵ֖ל 6:בֶּן־ 7:אֲבִיחָ֑יִל 8:עַ֣ל 9:יֶ֧רֶךְ 10:הַמִּשְׁכָּ֛ן 11:יַחֲנ֖וּ 12:צָפֹֽנָה׃
+EN: The leader of#0 the#0 families of#1 the#1 Merarites was Zuriel son of#2 Abihail; they were to camp on the#2 north side of#3 the#3 tabernacle.
+g 0 = The leader
+g 1 2 = of#0 the families
+g 4 = of#1 the Merarites
+g 5 = Zuriel
+g 6 = son
+g 7 = of#2 Abihail
+g 8 = on
+g 9 = side
+g 10 = of#3 the tabernacle
+g 11 = they were to camp
+g 12 = the#2 north
+s 3 = The Hebrew description of clans is implicit in “families of the Merarites”.
+t was = Supplied copula naming the leader.
+
+@ 3:36
+HE: וּפְקֻדַּ֣ת מִשְׁמֶרֶת֮ בְּנֵ֣י מְרָרִי֒ קַרְשֵׁי֙ הַמִּשְׁכָּ֔ן וּבְרִיחָ֖יו וְעַמֻּדָ֣יו וַאֲדָנָ֑יו וְכָל־כֵּלָ֔יו וְכֹ֖ל עֲבֹדָתֽוֹ׃
+TOK: 0:וּפְקֻדַּ֣ת 1:מִשְׁמֶרֶת֮ 2:בְּנֵ֣י 3:מְרָרִי֒ 4:קַרְשֵׁי֙ 5:הַמִּשְׁכָּ֔ן 6:וּבְרִיחָ֖יו 7:וְעַמֻּדָ֣יו 8:וַאֲדָנָ֑יו 9:וְכָל־ 10:כֵּלָ֔יו 11:וְכֹ֖ל 12:עֲבֹדָתֽוֹ׃
+EN: The duties assigned to the#0 sons of Merari were the#1 tabernacle’s frames, crossbars, posts, bases, and all#0 its equipment—all#1 the#2 service for these items,
+g 0 = assigned
+g 1 = The duties
+g 2 = to the sons
+g 3 = of Merari
+g 4 = frames
+g 5 = the#1 tabernacle’s
+g 6 = crossbars
+g 7 = posts
+g 8 = bases
+g 9 = and all
+g 10 = its equipment
+g 11 = all#1
+g 12 = the#2 service for these items
+t were = Supplied copula introducing the duties.
+
+@ 3:37
+HE: וְעַמֻּדֵ֧י הֶחָצֵ֛ר סָבִ֖יב וְאַדְנֵיהֶ֑ם וִיתֵדֹתָ֖ם וּמֵֽיתְרֵיהֶֽם׃
+TOK: 0:וְעַמֻּדֵ֧י 1:הֶחָצֵ֛ר 2:סָבִ֖יב 3:וְאַדְנֵיהֶ֑ם 4:וִיתֵדֹתָ֖ם 5:וּמֵֽיתְרֵיהֶֽם׃
+EN: as#0 well as#1 the#0 posts of the#1 surrounding courtyard with their bases, tent pegs, and ropes.
+g 0 = as#0 well as the posts
+g 1 = of the + courtyard
+g 2 = surrounding
+g 3 = with their bases
+g 4 = tent pegs
+g 5 = and ropes
+
+@ 3:38
+HE: וְהַחֹנִ֣ים לִפְנֵ֣י הַמִּשְׁכָּ֡ן קֵ֣דְמָה לִפְנֵי֩ אֹֽהֶל־מוֹעֵ֨ד׀ מִזְרָ֜חָה מֹשֶׁ֣ה׀ וְאַהֲרֹ֣ן וּבָנָ֗יו שֹֽׁמְרִים֙ מִשְׁמֶ֣רֶת הַמִּקְדָּ֔שׁ לְמִשְׁמֶ֖רֶת בְּנֵ֣י יִשְׂרָאֵ֑ל וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃
+TOK: 0:וְהַחֹנִ֣ים 1:לִפְנֵ֣י 2:הַמִּשְׁכָּ֡ן 3:קֵ֣דְמָה 4:לִפְנֵי֩ 5:אֹֽהֶל־ 6:מוֹעֵ֨ד׀ 7:מִזְרָ֜חָה 8:מֹשֶׁ֣ה׀ 9:וְאַהֲרֹ֣ן 10:וּבָנָ֗יו 11:שֹֽׁמְרִים֙ 12:מִשְׁמֶ֣רֶת 13:הַמִּקְדָּ֔שׁ 14:לְמִשְׁמֶ֖רֶת 15:בְּנֵ֣י 16:יִשְׂרָאֵ֑ל 17:וְהַזָּ֥ר 18:הַקָּרֵ֖ב 19:יוּמָֽת׃
+EN: Moses, Aaron, and Aaron’s sons were#0 to#0 camp to#1 the#0 east of#0 the#1 tabernacle, toward the#2 sunrise, before the#3 Tent of#1 Meeting. They were#1 to#2 perform the#4 duties of#2 the#5 sanctuary#0 as a service on behalf of#3 the#6 Israelites; but any outsider who approached the#7 sanctuary#1 was to#3 be put to#4 death.
+g 0 = were#0 to camp
+g 2 = of#0 the tabernacle
+g 3 = to#1 the east
+g 4 = before
+g 5 6 = the#3 Tent of Meeting
+g 7 = toward the sunrise
+g 8 = Moses
+g 9 = Aaron
+g 10 = and Aaron’s sons
+g 11 = They were to perform
+g 12 = the#4 duties
+g 13 = of#2 the sanctuary
+g 14 = as a service
+g 15 16 = on behalf of the Israelites
+g 17 = but any outsider
+g 18 = who approached
+g 19 = was to be put to death
+s 1 = The first “before” is implicit in the specification of the east side of the tabernacle.
+t the#7 sanctuary = Supplied destination of “approached”.
+
+@ 3:39
+HE: כָּל־פְּקוּדֵ֨י הַלְוִיִּ֜ם אֲשֶׁר֩ פָּקַ֨ד מֹשֶׁ֧ה וְׄאַׄהֲׄרֹ֛ׄןׄ עַל־פִּ֥י יְהוָ֖ה לְמִשְׁפְּחֹתָ֑ם כָּל־זָכָר֙ מִבֶּן־חֹ֣דֶשׁ וָמַ֔עְלָה שְׁנַ֥יִם וְעֶשְׂרִ֖ים אָֽלֶף׃
+TOK: 0:כָּל־ 1:פְּקוּדֵ֨י 2:הַלְוִיִּ֜ם 3:אֲשֶׁר֩ 4:פָּקַ֨ד 5:מֹשֶׁ֧ה 6:וְׄאַׄהֲׄרֹ֛ׄןׄ 7:עַל־ 8:פִּ֥י 9:יְהוָ֖ה 10:לְמִשְׁפְּחֹתָ֑ם 11:כָּל־ 12:זָכָר֙ 13:מִבֶּן־ 14:חֹ֣דֶשׁ 15:וָמַ֔עְלָה 16:שְׁנַ֥יִם 17:וְעֶשְׂרִ֖ים 18:אָֽלֶף׃
+EN: The total number of Levites that Moses and Aaron counted by their clans at the#0 LORD’s command, including all the#1 males a month old or more, was 22,000.
+g 0 = The total
+g 1 = number
+g 2 = of Levites
+g 3 = that
+g 4 = counted
+g 5 = Moses
+g 6 = and Aaron
+g 7 = at
+g 8 = command
+g 9 = the#0 LORD’s
+g 10 = by their clans
+g 11 = all
+g 12 = the#1 males
+g 13 = old
+g 14 = a month
+g 15 = or more
+g 16 17 18 = 22,000
+t including = Supplied connective explaining which males were counted.
+t was = Supplied copula introducing the count.
+
+@ 3:40
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה פְּקֹ֨ד כָּל־בְּכֹ֤ר זָכָר֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל מִבֶּן־חֹ֖דֶשׁ וָמָ֑עְלָה וְשָׂ֕א אֵ֖ת מִסְפַּ֥ר שְׁמֹתָֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:פְּקֹ֨ד 5:כָּל־ 6:בְּכֹ֤ר 7:זָכָר֙ 8:לִבְנֵ֣י 9:יִשְׂרָאֵ֔ל 10:מִבֶּן־ 11:חֹ֖דֶשׁ 12:וָמָ֑עְלָה 13:וְשָׂ֕א 14:אֵ֖ת 15:מִסְפַּ֥ר 16:שְׁמֹתָֽם׃
+EN: Then the#0 LORD said to Moses, “Number every firstborn male of the#1 Israelites a month old or more, and list their names.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Number
+g 5 = every
+g 6 = firstborn
+g 7 = male
+g 8 9 = of the Israelites
+g 10 = old
+g 11 = a month
+g 12 = or more
+g 13 15 = and list
+g 16 = their names
+s 14 = The object marker has no English counterpart.
+
+@ 3:41
+HE: וְלָקַחְתָּ֨ אֶת־הַלְוִיִּ֥ם לִי֙ אֲנִ֣י יְהוָ֔ה תַּ֥חַת כָּל־בְּכֹ֖ר בִּבְנֵ֣י יִשְׂרָאֵ֑ל וְאֵת֙ בֶּהֱמַ֣ת הַלְוִיִּ֔ם תַּ֣חַת כָּל־בְּכ֔וֹר בְּבֶהֱמַ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְלָקַחְתָּ֨ 1:אֶת־ 2:הַלְוִיִּ֥ם 3:לִי֙ 4:אֲנִ֣י 5:יְהוָ֔ה 6:תַּ֥חַת 7:כָּל־ 8:בְּכֹ֖ר 9:בִּבְנֵ֣י 10:יִשְׂרָאֵ֑ל 11:וְאֵת֙ 12:בֶּהֱמַ֣ת 13:הַלְוִיִּ֔ם 14:תַּ֣חַת 15:כָּל־ 16:בְּכ֔וֹר 17:בְּבֶהֱמַ֖ת 18:בְּנֵ֥י 19:יִשְׂרָאֵֽל׃
+EN: You are to take the#0 Levites#0 for Me—I am the#1 LORD—in#0 place#0 of#0 all#0 the#2 firstborn#0 of#1 Israel, and the#3 livestock#0 of#2 the#4 Levites#1 in#1 place#1 of#3 all#1 the#5 firstborn#1 of#4 the#6 livestock#1 of#5 the#7 Israelites.”
+g 0 = You are to take
+g 2 = the#0 Levites
+g 3 = for Me
+g 4 = I
+g 5 = the#1 LORD
+g 6 = in#0 place of
+g 7 = all#0
+g 8 = the#2 firstborn
+g 9 10 = of#1 Israel
+g 11 = and
+g 12 = the#3 livestock
+g 13 = of#2 the Levites
+g 14 = in#1 place of
+g 15 = all#1
+g 16 = the#5 firstborn
+g 17 = of#4 the livestock
+g 18 19 = of#5 the Israelites
+s 1 = The object marker has no English counterpart.
+t am = Supplied copula identifying the speaker.
+
+@ 3:42
+HE: וַיִּפְקֹ֣ד מֹשֶׁ֔ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֹת֑וֹ אֶֽת־כָּל־בְּכֹ֖ר בִּבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּפְקֹ֣ד 1:מֹשֶׁ֔ה 2:כַּאֲשֶׁ֛ר 3:צִוָּ֥ה 4:יְהוָ֖ה 5:אֹת֑וֹ 6:אֶֽת־ 7:כָּל־ 8:בְּכֹ֖ר 9:בִּבְנֵ֥י 10:יִשְׂרָאֵֽל׃
+EN: So Moses numbered all the#0 firstborn of the#1 Israelites, as the#2 LORD had commanded him.
+g 0 = So + numbered
+g 1 = Moses
+g 2 = as
+g 3 = had commanded
+g 4 = the#2 LORD
+g 5 = him
+g 7 = all
+g 8 = the#0 firstborn
+g 9 10 = of the Israelites
+s 6 = The object marker has no English counterpart.
+
+@ 3:43
+HE: וַיְהִי֩ כָל־בְּכ֨וֹר זָכָ֜ר בְּמִסְפַּ֥ר שֵׁמ֛וֹת מִבֶּן־חֹ֥דֶשׁ וָמַ֖עְלָה לִפְקֻדֵיהֶ֑ם שְׁנַ֤יִם וְעֶשְׂרִים֙ אֶ֔לֶף שְׁלֹשָׁ֥ה וְשִׁבְעִ֖ים וּמָאתָֽיִם׃
+TOK: 0:וַיְהִי֩ 1:כָל־ 2:בְּכ֨וֹר 3:זָכָ֜ר 4:בְּמִסְפַּ֥ר 5:שֵׁמ֛וֹת 6:מִבֶּן־ 7:חֹ֥דֶשׁ 8:וָמַ֖עְלָה 9:לִפְקֻדֵיהֶ֑ם 10:שְׁנַ֤יִם 11:וְעֶשְׂרִים֙ 12:אֶ֔לֶף 13:שְׁלֹשָׁ֥ה 14:וְשִׁבְעִ֖ים 15:וּמָאתָֽיִם׃
+EN: The total number of the firstborn males a month old or more, listed by name, was 22,273.
+g 0 = was
+g 1 = The total
+g 2 = of the firstborn
+g 3 = males
+g 4 = listed
+g 5 = by name
+g 6 = old
+g 7 = a month
+g 8 = or more
+g 9 = number
+g 10 11 12 13 14 15 = 22,273
+
+@ 3:44
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Again the LORD spoke to Moses, saying,
+g 0 = Again + spoke
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = saying
+
+@ 3:45
+HE: קַ֣ח אֶת־הַלְוִיִּ֗ם תַּ֤חַת כָּל־בְּכוֹר֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל וְאֶת־בֶּהֱמַ֥ת הַלְוִיִּ֖ם תַּ֣חַת בְּהֶמְתָּ֑ם וְהָיוּ־לִ֥י הַלְוִיִּ֖ם אֲנִ֥י יְהוָֽה׃
+TOK: 0:קַ֣ח 1:אֶת־ 2:הַלְוִיִּ֗ם 3:תַּ֤חַת 4:כָּל־ 5:בְּכוֹר֙ 6:בִּבְנֵ֣י 7:יִשְׂרָאֵ֔ל 8:וְאֶת־ 9:בֶּהֱמַ֥ת 10:הַלְוִיִּ֖ם 11:תַּ֣חַת 12:בְּהֶמְתָּ֑ם 13:וְהָיוּ־ 14:לִ֥י 15:הַלְוִיִּ֖ם 16:אֲנִ֥י 17:יְהוָֽה׃
+EN: “Take the#0 Levites#0 in#0 place#0 of#0 all the#1 firstborn of#1 Israel, and the#2 livestock#0 of#2 the#3 Levites#1 in#1 place#1 of#3 their livestock#1. The Levites#2 belong to Me; I am the#4 LORD.
+g 0 = Take
+g 2 = the#0 Levites
+g 3 = in#0 place of
+g 4 = all
+g 5 = the#1 firstborn
+g 6 7 = of#1 Israel
+g 8 = and
+g 9 = the#2 livestock
+g 10 = of#2 the Levites
+g 11 = in#1 place of
+g 12 = their livestock
+g 13 = belong
+g 14 = to Me
+g 15 = The Levites
+g 16 = I
+g 17 = the#4 LORD
+s 1 = The object marker has no English counterpart.
+t am = Supplied copula identifying the speaker.
+
+@ 3:46
+HE: וְאֵת֙ פְּדוּיֵ֣י הַשְּׁלֹשָׁ֔ה וְהַשִּׁבְעִ֖ים וְהַמָּאתָ֑יִם הָעֹֽדְפִים֙ עַל־הַלְוִיִּ֔ם מִבְּכ֖וֹר בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְאֵת֙ 1:פְּדוּיֵ֣י 2:הַשְּׁלֹשָׁ֔ה 3:וְהַשִּׁבְעִ֖ים 4:וְהַמָּאתָ֑יִם 5:הָעֹֽדְפִים֙ 6:עַל־ 7:הַלְוִיִּ֔ם 8:מִבְּכ֖וֹר 9:בְּנֵ֥י 10:יִשְׂרָאֵֽל׃
+EN: To redeem the#0 273 firstborn Israelites who outnumber the#1 Levites,
+g 1 = To redeem
+g 2 3 4 = the#0 273
+g 5 = who outnumber
+g 7 = the#1 Levites
+g 8 = firstborn
+g 9 10 = Israelites
+s 0 = The object marker has no English counterpart.
+s 6 = The preposition is implicit in the transitive verb “outnumber”.
+
+@ 3:47
+HE: וְלָקַחְתָּ֗ חֲמֵ֧שֶׁת חֲמֵ֛שֶׁת שְׁקָלִ֖ים לַגֻּלְגֹּ֑לֶת בְּשֶׁ֤קֶל הַקֹּ֙דֶשׁ֙ תִּקָּ֔ח עֶשְׂרִ֥ים גֵּרָ֖ה הַשָּֽׁקֶל׃
+TOK: 0:וְלָקַחְתָּ֗ 1:חֲמֵ֧שֶׁת 2:חֲמֵ֛שֶׁת 3:שְׁקָלִ֖ים 4:לַגֻּלְגֹּ֑לֶת 5:בְּשֶׁ֤קֶל 6:הַקֹּ֙דֶשׁ֙ 7:תִּקָּ֔ח 8:עֶשְׂרִ֥ים 9:גֵּרָ֖ה 10:הַשָּֽׁקֶל׃
+EN: you are to#0 collect five shekels for each one, according to#1 the sanctuary shekel of twenty gerahs.
+g 0 = you are to collect
+g 1 2 = five
+g 3 = shekels
+g 4 = for each one
+g 5 = according to + shekel
+g 6 = the sanctuary
+g 8 = twenty
+g 9 = of + gerahs
+s 7 = The repeated collecting verb is expressed once.
+s 10 = The repeated shekel unit is implicit in the statement of its equivalent.
+
+@ 3:48
+HE: וְנָתַתָּ֣ה הַכֶּ֔סֶף לְאַהֲרֹ֖ן וּלְבָנָ֑יו פְּדוּיֵ֕י הָעֹדְפִ֖ים בָּהֶֽם׃
+TOK: 0:וְנָתַתָּ֣ה 1:הַכֶּ֔סֶף 2:לְאַהֲרֹ֖ן 3:וּלְבָנָ֑יו 4:פְּדוּיֵ֕י 5:הָעֹדְפִ֖ים 6:בָּהֶֽם׃
+EN: Give the#0 money to Aaron and his sons as the#1 redemption price for the#2 excess among the#3 Israelites.”
+g 0 = Give
+g 1 = the#0 money
+g 2 = to Aaron
+g 3 = and his sons
+g 4 = as the redemption price
+g 5 = for the excess
+g 6 = among the Israelites
+
+@ 3:49
+HE: וַיִּקַּ֣ח מֹשֶׁ֔ה אֵ֖ת כֶּ֣סֶף הַפִּדְי֑וֹם מֵאֵת֙ הָעֹ֣דְפִ֔ים עַ֖ל פְּדוּיֵ֥י הַלְוִיִּֽם׃
+TOK: 0:וַיִּקַּ֣ח 1:מֹשֶׁ֔ה 2:אֵ֖ת 3:כֶּ֣סֶף 4:הַפִּדְי֑וֹם 5:מֵאֵת֙ 6:הָעֹ֣דְפִ֔ים 7:עַ֖ל 8:פְּדוּיֵ֥י 9:הַלְוִיִּֽם׃
+EN: So Moses collected the#0 redemption money from those in excess of the#1 number redeemed by the#2 Levites.
+g 0 = So + collected
+g 1 = Moses
+g 3 = money
+g 4 = the#0 redemption
+g 5 = from
+g 6 = those in excess
+g 7 = of
+g 8 = the#1 number redeemed
+g 9 = by the Levites
+s 2 = The object marker has no English counterpart.
+
+@ 3:50
+HE: מֵאֵ֗ת בְּכ֛וֹר בְּנֵ֥י יִשְׂרָאֵ֖ל לָקַ֣ח אֶת־הַכָּ֑סֶף חֲמִשָּׁ֨ה וְשִׁשִּׁ֜ים וּשְׁלֹ֥שׁ מֵא֛וֹת וָאֶ֖לֶף בְּשֶׁ֥קֶל הַקֹּֽדֶשׁ׃
+TOK: 0:מֵאֵ֗ת 1:בְּכ֛וֹר 2:בְּנֵ֥י 3:יִשְׂרָאֵ֖ל 4:לָקַ֣ח 5:אֶת־ 6:הַכָּ֑סֶף 7:חֲמִשָּׁ֨ה 8:וְשִׁשִּׁ֜ים 9:וּשְׁלֹ֥שׁ 10:מֵא֛וֹת 11:וָאֶ֖לֶף 12:בְּשֶׁ֥קֶל 13:הַקֹּֽדֶשׁ׃
+EN: He collected the#0 money from the#1 firstborn of the#2 Israelites: 1,365 shekels, according to the#3 sanctuary shekel.
+g 0 = from
+g 1 = the#1 firstborn
+g 2 3 = of the Israelites
+g 4 = He collected
+g 6 = the#0 money
+g 7 8 9 10 11 = 1,365
+g 12 = shekels + according to + shekel
+g 13 = the#3 sanctuary
+s 5 = The object marker has no English counterpart.
+
+@ 3:51
+HE: וַיִּתֵּ֨ן מֹשֶׁ֜ה אֶת־כֶּ֧סֶף הַפְּדֻיִ֛ם לְאַהֲרֹ֥ן וּלְבָנָ֖יו עַל־פִּ֣י יְהוָ֑ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיִּתֵּ֨ן 1:מֹשֶׁ֜ה 2:אֶת־ 3:כֶּ֧סֶף 4:הַפְּדֻיִ֛ם 5:לְאַהֲרֹ֥ן 6:וּלְבָנָ֖יו 7:עַל־ 8:פִּ֣י 9:יְהוָ֑ה 10:כַּאֲשֶׁ֛ר 11:צִוָּ֥ה 12:יְהוָ֖ה 13:אֶת־ 14:מֹשֶֽׁה׃
+EN: And Moses gave the#0 redemption money to#0 Aaron and his sons in obedience to#1 the#1 word of the#2 LORD#0, just as the#3 LORD#1 had commanded him.
+g 0 = And + gave
+g 1 = Moses
+g 3 = money
+g 4 = the#0 redemption
+g 5 = to#0 Aaron
+g 6 = and his sons
+g 7 = in obedience to
+g 8 = the#1 word
+g 9 = of the LORD
+g 10 = just as
+g 11 = had commanded
+g 12 = the#3 LORD
+g 14 = him
+s 2 13 = The object markers have no English counterpart.

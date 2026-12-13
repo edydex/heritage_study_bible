@@ -1,0 +1,748 @@
+# Old Testament BSB review: Joshua 21
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 21:1
+HE: וַֽיִּגְּשׁ֗וּ רָאשֵׁי֙ אֲב֣וֹת הַלְוִיִּ֔ם אֶל־אֶלְעָזָר֙ הַכֹּהֵ֔ן וְאֶל־יְהוֹשֻׁ֖עַ בִּן־נ֑וּן וְאֶל־רָאשֵׁ֛י אֲב֥וֹת הַמַּטּ֖וֹת לִבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַֽיִּגְּשׁ֗וּ 1:רָאשֵׁי֙ 2:אֲב֣וֹת 3:הַלְוִיִּ֔ם 4:אֶל־ 5:אֶלְעָזָר֙ 6:הַכֹּהֵ֔ן 7:וְאֶל־ 8:יְהוֹשֻׁ֖עַ 9:בִּן־ 10:נ֑וּן 11:וְאֶל־ 12:רָאשֵׁ֛י 13:אֲב֥וֹת 14:הַמַּטּ֖וֹת 15:לִבְנֵ֥י 16:יִשְׂרָאֵֽל׃
+EN: Now the#0 family heads#0 of#0 the#1 Levites approached Eleazar the#2 priest, Joshua son of#1 Nun, and the#3 heads#1 of#2 the#4 other tribes of#3 Israel
+g 0 = Now + approached
+g 1 = heads#0
+g 2 = the#0 family
+g 3 = of#0 the Levites
+g 5 = Eleazar
+g 6 = the#2 priest
+g 8 = Joshua
+g 9 = son
+g 10 = of#1 Nun
+g 11 = and
+g 12 = the#3 heads
+g 14 = of#2 the + tribes
+g 15 16 = of#3 Israel
+s 4 7 = The directions toward the first two officials are expressed by the direct objects of “approached”.
+s 13 = The second occurrence of the family relationship is implicit in the phrase about the heads.
+t other = Supplied distinction between these tribes and the Levites.
+
+@ 21:2
+HE: וַיְדַבְּר֨וּ אֲלֵיהֶ֜ם בְּשִׁלֹ֗ה בְּאֶ֤רֶץ כְּנַ֙עַן֙ לֵאמֹ֔ר יְהוָה֙ צִוָּ֣ה בְיַד־מֹשֶׁ֔ה לָֽתֶת־לָ֥נוּ עָרִ֖ים לָשָׁ֑בֶת וּמִגְרְשֵׁיהֶ֖ן לִבְהֶמְתֵּֽנוּ׃
+TOK: 0:וַיְדַבְּר֨וּ 1:אֲלֵיהֶ֜ם 2:בְּשִׁלֹ֗ה 3:בְּאֶ֤רֶץ 4:כְּנַ֙עַן֙ 5:לֵאמֹ֔ר 6:יְהוָה֙ 7:צִוָּ֣ה 8:בְיַד־ 9:מֹשֶׁ֔ה 10:לָֽתֶת־ 11:לָ֥נוּ 12:עָרִ֖ים 13:לָשָׁ֑בֶת 14:וּמִגְרְשֵׁיהֶ֖ן 15:לִבְהֶמְתֵּֽנוּ׃
+EN: at Shiloh in#0 the land of Canaan and said to#0 them, “The LORD commanded through Moses that we be given cities in#1 which to#1 live, together with pasturelands for our livestock.”
+g 0 = and said
+g 1 = to#0 them
+g 2 = at Shiloh
+g 3 = in#0 the land
+g 4 = of Canaan
+g 6 = The LORD
+g 7 = commanded
+g 8 = through
+g 9 = Moses
+g 10 = that + be given
+g 11 = we
+g 12 = cities
+g 13 = in#1 which to live
+g 14 = together with pasturelands
+g 15 = for our livestock
+s 5 = The introductory speech formula is implicit with “said”.
+
+@ 21:3
+HE: וַיִּתְּנ֨וּ בְנֵי־יִשְׂרָאֵ֧ל לַלְוִיִּ֛ם מִנַּחֲלָתָ֖ם אֶל־פִּ֣י יְהוָ֑ה אֶת־הֶעָרִ֥ים הָאֵ֖לֶּה וְאֶת־מִגְרְשֵׁיהֶֽן׃
+TOK: 0:וַיִּתְּנ֨וּ 1:בְנֵי־ 2:יִשְׂרָאֵ֧ל 3:לַלְוִיִּ֛ם 4:מִנַּחֲלָתָ֖ם 5:אֶל־ 6:פִּ֣י 7:יְהוָ֑ה 8:אֶת־ 9:הֶעָרִ֥ים 10:הָאֵ֖לֶּה 11:וְאֶת־ 12:מִגְרְשֵׁיהֶֽן׃
+EN: So by the#0 command of#0 the#1 LORD, the#2 Israelites gave the#3 Levites these cities and their#0 pasturelands out of#1 their#1 own inheritance:
+g 0 = So + gave
+g 1 2 = the#2 Israelites
+g 3 = the#3 Levites
+g 4 = out of their own inheritance
+g 5 = by
+g 6 = the#0 command
+g 7 = of#0 the LORD
+g 9 = cities
+g 10 = these
+g 11 = and
+g 12 = their#0 pasturelands
+s 8 = The object marker has no English counterpart.
+
+@ 21:4
+HE: וַיֵּצֵ֥א הַגּוֹרָ֖ל לְמִשְׁפְּחֹ֣ת הַקְּהָתִ֑י וַיְהִ֡י לִבְנֵי֩ אַהֲרֹ֨ן הַכֹּהֵ֜ן מִן־הַלְוִיִּ֗ם מִמַּטֵּ֣ה יְ֠הוּדָה וּמִמַּטֵּ֨ה הַשִּׁמְעֹנִ֜י וּמִמַּטֵּ֤ה בִנְיָמִן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃
+TOK: 0:וַיֵּצֵ֥א 1:הַגּוֹרָ֖ל 2:לְמִשְׁפְּחֹ֣ת 3:הַקְּהָתִ֑י 4:וַיְהִ֡י 5:לִבְנֵי֩ 6:אַהֲרֹ֨ן 7:הַכֹּהֵ֜ן 8:מִן־ 9:הַלְוִיִּ֗ם 10:מִמַּטֵּ֣ה 11:יְ֠הוּדָה 12:וּמִמַּטֵּ֨ה 13:הַשִּׁמְעֹנִ֜י 14:וּמִמַּטֵּ֤ה 15:בִנְיָמִן֙ 16:בַּגּוֹרָ֔ל 17:עָרִ֖ים 18:שְׁלֹ֥שׁ 19:עֶשְׂרֵֽה׃
+EN: The#0 first lot#0 came out for the#0 Kohathite clans. The#1 Levites who were descendants of#0 Aaron the#1 priest received thirteen cities by lot#1 from the#2 tribes of#1 Judah, Simeon, and Benjamin.
+g 0 = came out
+g 1 = The#0 + lot#0
+g 2 = for + clans
+g 3 = the#0 Kohathite
+g 4 = received
+g 5 = who + descendants
+g 6 = of#0 Aaron
+g 7 = the#1 priest
+g 9 = The#1 Levites
+g 10 = from the tribes
+g 11 = of#1 Judah
+g 13 = Simeon
+g 14 = and
+g 15 = Benjamin
+g 16 = by lot
+g 17 = cities
+g 18 19 = thirteen
+s 8 = Selection from among the Levites is implicit in the relative clause.
+s 12 = “From the tribe” is shared across the source tribes.
+t first = Supplied position in the order of drawing lots.
+t were = Supplied copula in the relative clause.
+
+@ 21:5
+HE: וְלִבְנֵ֨י קְהָ֜ת הַנּוֹתָרִ֗ים מִמִּשְׁפְּחֹ֣ת מַטֵּֽה־אֶ֠פְרַיִם וּֽמִמַּטֵּה־דָ֞ן וּמֵחֲצִ֨י מַטֵּ֧ה מְנַשֶּׁ֛ה בַּגּוֹרָ֖ל עָרִ֥ים עָֽשֶׂר׃
+TOK: 0:וְלִבְנֵ֨י 1:קְהָ֜ת 2:הַנּוֹתָרִ֗ים 3:מִמִּשְׁפְּחֹ֣ת 4:מַטֵּֽה־ 5:אֶ֠פְרַיִם 6:וּֽמִמַּטֵּה־ 7:דָ֞ן 8:וּמֵחֲצִ֨י 9:מַטֵּ֧ה 10:מְנַשֶּׁ֛ה 11:בַּגּוֹרָ֖ל 12:עָרִ֥ים 13:עָֽשֶׂר׃
+EN: The remaining descendants of#0 Kohath received ten cities by lot from the#0 tribes of#1 Ephraim, Dan, and the#1 half-tribe of#2 Manasseh.
+g 0 = descendants
+g 1 = of#0 Kohath
+g 2 = The remaining
+g 3 4 = from the tribes
+g 5 = of#1 Ephraim
+g 7 = Dan
+g 8 9 = and the half-tribe
+g 10 = of#2 Manasseh
+g 11 = by lot
+g 12 = cities
+g 13 = ten
+s 6 = The repeated “from the tribe” is expressed once.
+t received = Supplied verb introducing this number of cities.
+
+@ 21:6
+HE: וְלִבְנֵ֣י גֵרְשׁ֗וֹן מִמִּשְׁפְּח֣וֹת מַטֵּֽה־יִשָׂשכָ֣ר וּמִמַּטֵּֽה־אָ֠שֵׁר וּמִמַּטֵּ֨ה נַפְתָּלִ֜י וּ֠מֵחֲצִי מַטֵּ֨ה מְנַשֶּׁ֤ה בַבָּשָׁן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃
+TOK: 0:וְלִבְנֵ֣י 1:גֵרְשׁ֗וֹן 2:מִמִּשְׁפְּח֣וֹת 3:מַטֵּֽה־ 4:יִשָׂשכָ֣ר 5:וּמִמַּטֵּֽה־ 6:אָ֠שֵׁר 7:וּמִמַּטֵּ֨ה 8:נַפְתָּלִ֜י 9:וּ֠מֵחֲצִי 10:מַטֵּ֨ה 11:מְנַשֶּׁ֤ה 12:בַבָּשָׁן֙ 13:בַּגּוֹרָ֔ל 14:עָרִ֖ים 15:שְׁלֹ֥שׁ 16:עֶשְׂרֵֽה׃
+EN: The descendants of#0 Gershon received thirteen cities by lot from the#0 tribes of#1 Issachar, Asher, Naphtali, and the#1 half-tribe of#2 Manasseh in Bashan.
+g 0 = The descendants
+g 1 = of#0 Gershon
+g 2 3 = from the tribes
+g 4 = of#1 Issachar
+g 6 = Asher
+g 8 = Naphtali
+g 9 10 = and the half-tribe
+g 11 = of#2 Manasseh
+g 12 = in Bashan
+g 13 = by lot
+g 14 = cities
+g 15 16 = thirteen
+s 5 7 = The repeated “from the tribe” is expressed once.
+t received = Supplied verb introducing this number of cities.
+
+@ 21:7
+HE: לִבְנֵ֨י מְרָרִ֜י לְמִשְׁפְּחֹתָ֗ם מִמַּטֵּ֨ה רְאוּבֵ֤ן וּמִמַּטֵּה־גָד֙ וּמִמַּטֵּ֣ה זְבוּלֻ֔ן עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה׃
+TOK: 0:לִבְנֵ֨י 1:מְרָרִ֜י 2:לְמִשְׁפְּחֹתָ֗ם 3:מִמַּטֵּ֨ה 4:רְאוּבֵ֤ן 5:וּמִמַּטֵּה־ 6:גָד֙ 7:וּמִמַּטֵּ֣ה 8:זְבוּלֻ֔ן 9:עָרִ֖ים 10:שְׁתֵּ֥ים 11:עֶשְׂרֵֽה׃
+EN: And the#0 descendants of#0 Merari received twelve cities from the#1 tribes of#1 Reuben, Gad, and Zebulun.
+g 0 = the#0 descendants
+g 1 = of#0 Merari
+g 2 3 = from the tribes
+g 4 = of#1 Reuben
+g 6 = Gad
+g 7 = and
+g 8 = Zebulun
+g 9 = cities
+g 10 11 = twelve
+s 5 = The second “from the tribe” is expressed once for the group.
+t And = Supplied conjunction introducing Merari's allocation.
+t received = Supplied verb introducing this number of cities.
+
+@ 21:8
+HE: וַיִּתְּנ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ לַלְוִיִּ֔ם אֶת־הֶעָרִ֥ים הָאֵ֖לֶּה וְאֶת־מִגְרְשֵׁיהֶ֑ן כַּאֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה בְּיַד־מֹשֶׁ֖ה בַּגּוֹרָֽל׃
+TOK: 0:וַיִּתְּנ֤וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵל֙ 3:לַלְוִיִּ֔ם 4:אֶת־ 5:הֶעָרִ֥ים 6:הָאֵ֖לֶּה 7:וְאֶת־ 8:מִגְרְשֵׁיהֶ֑ן 9:כַּאֲשֶׁ֨ר 10:צִוָּ֧ה 11:יְהוָ֛ה 12:בְּיַד־ 13:מֹשֶׁ֖ה 14:בַּגּוֹרָֽל׃
+EN: So the#0 Israelites allotted to the#1 Levites these cities, together with their pasturelands, as the#2 LORD had commanded through Moses.
+g 0 = So + allotted
+g 1 2 = the#0 Israelites
+g 3 = to the Levites
+g 5 = cities
+g 6 = these
+g 7 = together with
+g 8 = their pasturelands
+g 9 = as
+g 10 = had commanded
+g 11 = the#2 LORD
+g 12 = through
+g 13 = Moses
+s 4 = The object marker has no English counterpart.
+s 14 = The use of the lot is implicit in “allotted”.
+
+@ 21:9
+HE: וַֽיִּתְּנ֗וּ מִמַּטֵּה֙ בְּנֵ֣י יְהוּדָ֔ה וּמִמַּטֵּ֖ה בְּנֵ֣י שִׁמְע֑וֹן אֵ֚ת הֶֽעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־יִקְרָ֥א אֶתְהֶ֖ן בְּשֵֽׁם׃
+TOK: 0:וַֽיִּתְּנ֗וּ 1:מִמַּטֵּה֙ 2:בְּנֵ֣י 3:יְהוּדָ֔ה 4:וּמִמַּטֵּ֖ה 5:בְּנֵ֣י 6:שִׁמְע֑וֹן 7:אֵ֚ת 8:הֶֽעָרִ֣ים 9:הָאֵ֔לֶּה 10:אֲשֶׁר־ 11:יִקְרָ֥א 12:אֶתְהֶ֖ן 13:בְּשֵֽׁם׃
+EN: From the tribes of Judah and Simeon, they designated these cities by name
+g 0 = they designated
+g 1 = From the tribes
+g 2 3 = of Judah
+g 4 = and
+g 6 = Simeon
+g 8 = cities
+g 9 = these
+g 13 = by name
+s 5 = The tribal relationship is already expressed by “tribes”.
+s 7 = The object marker has no English counterpart.
+s 10 11 12 = The relative description of calling the cities by name is recast as “designated these cities by name”.
+
+@ 21:10
+HE: וַֽיְהִי֙ לִבְנֵ֣י אַהֲרֹ֔ן מִמִּשְׁפְּח֥וֹת הַקְּהָתִ֖י מִבְּנֵ֣י לֵוִ֑י כִּ֥י לָהֶ֛ם הָיָ֥ה הַגּוֹרָ֖ל רִיאשֹׁנָֽה׃
+TOK: 0:וַֽיְהִי֙ 1:לִבְנֵ֣י 2:אַהֲרֹ֔ן 3:מִמִּשְׁפְּח֥וֹת 4:הַקְּהָתִ֖י 5:מִבְּנֵ֣י 6:לֵוִ֑י 7:כִּ֥י 8:לָהֶ֛ם 9:הָיָ֥ה 10:הַגּוֹרָ֖ל 11:רִיאשֹׁנָֽה׃
+EN: to#0 the#0 descendants of#0 Aaron from the#1 Kohathite clans of#1 the#2 Levites, because the#3 first lot fell to#1 them:
+g 1 = to#0 the descendants
+g 2 = of#0 Aaron
+g 3 = from + clans
+g 4 = the#1 Kohathite
+g 5 6 = of#1 the Levites
+g 7 = because
+g 8 = to#1 them
+g 9 = fell
+g 10 = the#3 + lot
+g 11 = first
+s 0 = The allotment is expressed by the preceding “designated”.
+
+@ 21:11
+HE: וַיִּתְּנ֨וּ לָהֶ֜ם אֶת־קִרְיַת֩ אַרְבַּ֨ע אֲבִ֧י הָֽעֲנ֛וֹק הִ֥יא חֶבְר֖וֹן בְּהַ֣ר יְהוּדָ֑ה וְאֶת־מִגְרָשֶׁ֖הָ סְבִיבֹתֶֽיהָ׃
+TOK: 0:וַיִּתְּנ֨וּ 1:לָהֶ֜ם 2:אֶת־ 3:קִרְיַת֩ 4:אַרְבַּ֨ע 5:אֲבִ֧י 6:הָֽעֲנ֛וֹק 7:הִ֥יא 8:חֶבְר֖וֹן 9:בְּהַ֣ר 10:יְהוּדָ֑ה 11:וְאֶת־ 12:מִגְרָשֶׁ֖הָ 13:סְבִיבֹתֶֽיהָ׃
+EN: They gave them Kiriath-arba (that is, Hebron), with its surrounding pasturelands, in the#0 hill country of#0 Judah. (Arba was the#1 father of#1 Anak.)
+g 0 = They gave
+g 1 = them
+g 3 4 = Kiriath-arba + Arba // The English states the personal name again in the parenthesis.
+g 5 = the#1 father
+g 6 = of#1 Anak
+g 7 = that
+g 8 = Hebron
+g 9 = in the hill country
+g 10 = of#0 Judah
+g 11 = with
+g 12 = its + pasturelands
+g 13 = surrounding
+s 2 = The object marker has no English counterpart.
+t is = Supplied copula in the identification of Kiriath-arba.
+t was = Supplied copula in the explanation of Arba's relationship to Anak.
+
+@ 21:12
+HE: וְאֶת־שְׂדֵ֥ה הָעִ֖יר וְאֶת־חֲצֵרֶ֑יהָ נָֽתְנ֛וּ לְכָלֵ֥ב בֶּן־יְפֻנֶּ֖ה בַּאֲחֻזָּתֽוֹ׃
+TOK: 0:וְאֶת־ 1:שְׂדֵ֥ה 2:הָעִ֖יר 3:וְאֶת־ 4:חֲצֵרֶ֑יהָ 5:נָֽתְנ֛וּ 6:לְכָלֵ֥ב 7:בֶּן־ 8:יְפֻנֶּ֖ה 9:בַּאֲחֻזָּתֽוֹ׃
+EN: But they had given the#0 fields and villages around the#1 city to Caleb son of Jephunneh as his possession.
+g 0 = But
+g 1 = the#0 fields
+g 2 = around the city
+g 3 = and
+g 4 = villages
+g 5 = they had given
+g 6 = to Caleb
+g 7 = son
+g 8 = of Jephunneh
+g 9 = as his possession
+
+@ 21:13
+HE: וְלִבְנֵ֣י׀ אַהֲרֹ֣ן הַכֹּהֵ֗ן נָֽתְנוּ֙ אֶת־עִיר֙ מִקְלַ֣ט הָרֹצֵ֔חַ אֶת־חֶבְר֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ וְאֶת־לִבְנָ֖ה וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וְלִבְנֵ֣י׀ 1:אַהֲרֹ֣ן 2:הַכֹּהֵ֗ן 3:נָֽתְנוּ֙ 4:אֶת־ 5:עִיר֙ 6:מִקְלַ֣ט 7:הָרֹצֵ֔חַ 8:אֶת־ 9:חֶבְר֖וֹן 10:וְאֶת־ 11:מִגְרָשֶׁ֑הָ 12:וְאֶת־ 13:לִבְנָ֖ה 14:וְאֶת־ 15:מִגְרָשֶֽׁהָ׃
+EN: So to the#0 descendants of#0 Aaron the#1 priest they gave these cities, together with their pasturelands: Hebron, a city of#1 refuge for the#2 manslayer, Libnah,
+g 0 = So to the descendants
+g 1 = of#0 Aaron
+g 2 = the#1 priest
+g 3 = they gave
+g 5 = a city
+g 6 = of#1 refuge
+g 7 = for the manslayer
+g 9 = Hebron
+g 10 = together with
+g 11 = their pasturelands
+g 13 = Libnah
+s 4 8 12 14 = The object markers have no English counterparts.
+s 15 = The repeated reference to the named city's pasturelands is expressed once in the preceding shared phrase.
+t these cities = Supplied introduction to the enumeration.
+
+@ 21:14
+HE: וְאֶת־יַתִּר֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־אֶשְׁתְּמֹ֖עַ וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וְאֶת־ 1:יַתִּר֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:וְאֶת־ 5:אֶשְׁתְּמֹ֖עַ 6:וְאֶת־ 7:מִגְרָשֶֽׁהָ׃
+EN: Jattir, Eshtemoa,
+g 1 = Jattir
+g 5 = Eshtemoa
+s 0 2 4 6 = The object markers have no English counterparts.
+s 3 7 = The repeated pastureland phrases are expressed collectively at 21:13 and 21:16.
+
+@ 21:15
+HE: וְאֶת־חֹלֹן֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־דְּבִ֖ר וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וְאֶת־ 1:חֹלֹן֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:וְאֶת־ 5:דְּבִ֖ר 6:וְאֶת־ 7:מִגְרָשֶֽׁהָ׃
+EN: Holon, Debir,
+g 1 = Holon
+g 5 = Debir
+s 0 2 4 6 = The object markers have no English counterparts.
+s 3 7 = The repeated pastureland phrases are expressed collectively at 21:13 and 21:16.
+
+@ 21:16
+HE: וְאֶת־עַ֣יִן וְאֶת־מִגְרָשֶׁ֗הָ וְאֶת־יֻטָּה֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֣ים תֵּ֔שַׁע מֵאֵ֕ת שְׁנֵ֥י הַשְּׁבָטִ֖ים הָאֵֽלֶּה׃
+TOK: 0:וְאֶת־ 1:עַ֣יִן 2:וְאֶת־ 3:מִגְרָשֶׁ֗הָ 4:וְאֶת־ 5:יֻטָּה֙ 6:וְאֶת־ 7:מִגְרָשֶׁ֔הָ 8:אֶת־ 9:בֵּ֥ית 10:שֶׁ֖מֶשׁ 11:וְאֶת־ 12:מִגְרָשֶׁ֑הָ 13:עָרִ֣ים 14:תֵּ֔שַׁע 15:מֵאֵ֕ת 16:שְׁנֵ֥י 17:הַשְּׁבָטִ֖ים 18:הָאֵֽלֶּה׃
+EN: Ain, Juttah, and Beth-shemesh—nine cities from these two tribes, together with their pasturelands.
+g 1 = Ain
+g 2 = together with
+g 3 = their pasturelands
+g 5 = Juttah
+g 9 10 = Beth-shemesh
+g 13 = cities
+g 14 = nine
+g 15 = from
+g 16 = two
+g 17 = tribes
+g 18 = these
+s 0 4 6 8 11 = The object markers have no English counterparts.
+s 7 12 = The repeated pastureland phrases are expressed once.
+t and = Supplied coordinator before Beth-shemesh.
+
+@ 21:17
+HE: וּמִמַּטֵּ֣ה בִנְיָמִ֔ן אֶת־גִּבְע֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ אֶת־גֶּ֖בַע וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:בִנְיָמִ֔ן 2:אֶת־ 3:גִּבְע֖וֹן 4:וְאֶת־ 5:מִגְרָשֶׁ֑הָ 6:אֶת־ 7:גֶּ֖בַע 8:וְאֶת־ 9:מִגְרָשֶֽׁהָ׃
+EN: And from the tribe of Benjamin they gave them Gibeon, Geba,
+g 0 = And from the tribe
+g 1 = of Benjamin
+g 3 = Gibeon
+g 7 = Geba
+s 2 4 6 8 = The object markers have no English counterparts.
+s 5 9 = The pasturelands are given collectively in the BSB tally at 21:18.
+t they gave them = Supplied verb and pronouns introducing the cities from Benjamin.
+
+@ 21:18
+HE: אֶת־עֲנָתוֹת֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־עַלְמ֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:אֶת־ 1:עֲנָתוֹת֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:וְאֶת־ 5:עַלְמ֖וֹן 6:וְאֶת־ 7:מִגְרָשֶׁ֑הָ 8:עָרִ֖ים 9:אַרְבַּֽע׃
+EN: Anathoth, and Almon—four cities, together with their pasturelands.
+g 1 = Anathoth
+g 2 = together with
+g 3 = their pasturelands
+g 4 = and
+g 5 = Almon
+g 8 = cities
+g 9 = four
+s 0 6 = The object markers have no English counterparts.
+s 7 = The repeated pastureland phrase is expressed once.
+
+@ 21:19
+HE: כָּל־עָרֵ֥י בְנֵֽי־אַהֲרֹ֖ן הַכֹּֽהֲנִ֑ים שְׁלֹשׁ־עֶשְׂרֵ֥ה עָרִ֖ים וּמִגְרְשֵׁיהֶֽן׃
+TOK: 0:כָּל־ 1:עָרֵ֥י 2:בְנֵֽי־ 3:אַהֲרֹ֖ן 4:הַכֹּֽהֲנִ֑ים 5:שְׁלֹשׁ־ 6:עֶשְׂרֵ֥ה 7:עָרִ֖ים 8:וּמִגְרְשֵׁיהֶֽן׃
+EN: In all, thirteen cities, together with their pasturelands, were given to the#0 priests, the#1 descendants of Aaron.
+g 0 = In all
+g 1 = cities
+g 2 = the#1 descendants
+g 3 = of Aaron
+g 4 = the#0 priests
+g 5 6 = thirteen
+g 8 = together with their pasturelands
+s 7 = The repeated city unit is stated once in the tally.
+t were given to = Supplied verb and preposition introducing the recipients.
+
+@ 21:20
+HE: וּלְמִשְׁפְּח֤וֹת בְּנֵֽי־קְהָת֙ הַלְוִיִּ֔ם הַנּוֹתָרִ֖ים מִבְּנֵ֣י קְהָ֑ת וַֽיְהִי֙ עָרֵ֣י גֽוֹרָלָ֔ם מִמַּטֵּ֖ה אֶפְרָֽיִם׃
+TOK: 0:וּלְמִשְׁפְּח֤וֹת 1:בְּנֵֽי־ 2:קְהָת֙ 3:הַלְוִיִּ֔ם 4:הַנּוֹתָרִ֖ים 5:מִבְּנֵ֣י 6:קְהָ֑ת 7:וַֽיְהִי֙ 8:עָרֵ֣י 9:גֽוֹרָלָ֔ם 10:מִמַּטֵּ֖ה 11:אֶפְרָֽיִם׃
+EN: The remaining Kohathite clans of the Levites were allotted these cities:
+g 0 = clans
+g 1 2 = Kohathite
+g 3 = of the Levites
+g 4 = The remaining
+g 7 = were
+g 8 = cities
+g 9 = allotted
+s 5 6 = The second identification of the Kohathite descendants is expressed once.
+s 10 11 = The attribution to Ephraim is printed in BSB 21:21.
+t these = Supplied demonstrative introducing the named cities.
+
+@ 21:21
+HE: וַיִּתְּנ֨וּ לָהֶ֜ם אֶת־עִ֨יר מִקְלַ֧ט הָרֹצֵ֛חַ אֶת־שְׁכֶ֥ם וְאֶת־מִגְרָשֶׁ֖הָ בְּהַ֣ר אֶפְרָ֑יִם וְאֶת־גֶּ֖זֶר וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וַיִּתְּנ֨וּ 1:לָהֶ֜ם 2:אֶת־ 3:עִ֨יר 4:מִקְלַ֧ט 5:הָרֹצֵ֛חַ 6:אֶת־ 7:שְׁכֶ֥ם 8:וְאֶת־ 9:מִגְרָשֶׁ֖הָ 10:בְּהַ֣ר 11:אֶפְרָ֑יִם 12:וְאֶת־ 13:גֶּ֖זֶר 14:וְאֶת־ 15:מִגְרָשֶֽׁהָ׃
+EN: From the#0 tribe of#0 Ephraim#0 they were given Shechem in the#1 hill country of#1 Ephraim#1 (a city of#2 refuge for the#2 manslayer), Gezer,
+g 0 = were given
+g 1 = they
+g 3 = a city
+g 4 = of#2 refuge
+g 5 = for the manslayer
+g 7 = Shechem
+g 10 = in the hill country
+g 11 = of#1 Ephraim
+g 13 = Gezer
+s 2 6 8 12 14 = The object markers have no English counterparts.
+s 9 15 = The pasturelands are given collectively in the BSB tally at 21:22.
+t From the tribe of Ephraim = The corresponding Hebrew attribution is in 21:20.
+
+@ 21:22
+HE: וְאֶת־קִבְצַ֙יִם֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־בֵּ֥ית חוֹרֹ֖ן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:וְאֶת־ 1:קִבְצַ֙יִם֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:וְאֶת־ 5:בֵּ֥ית 6:חוֹרֹ֖ן 7:וְאֶת־ 8:מִגְרָשֶׁ֑הָ 9:עָרִ֖ים 10:אַרְבַּֽע׃
+EN: Kibzaim, and Beth-horon—four cities, together with their pasturelands.
+g 1 = Kibzaim
+g 2 = together with
+g 3 = their pasturelands
+g 4 = and
+g 5 6 = Beth-horon
+g 9 = cities
+g 10 = four
+s 0 7 = The object markers have no English counterparts.
+s 8 = The repeated pastureland phrase is expressed once.
+
+@ 21:23
+HE: וּמִמַּ֨טֵּה־דָ֔ן אֶֽת־אֶלְתְּקֵ֖א וְאֶת־מִגְרָשֶׁ֑הָ אֶֽת־גִּבְּת֖וֹן וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וּמִמַּ֨טֵּה־ 1:דָ֔ן 2:אֶֽת־ 3:אֶלְתְּקֵ֖א 4:וְאֶת־ 5:מִגְרָשֶׁ֑הָ 6:אֶֽת־ 7:גִּבְּת֖וֹן 8:וְאֶת־ 9:מִגְרָשֶֽׁהָ׃
+EN: From the tribe of Dan they were given Elteke, Gibbethon,
+g 0 = From the tribe
+g 1 = of Dan
+g 3 = Elteke
+g 7 = Gibbethon
+s 2 4 6 8 = The object markers have no English counterparts.
+s 5 9 = The pasturelands are given collectively in the BSB tally at 21:24.
+t they were given = Supplied verb and subject introducing the cities from Dan.
+
+@ 21:24
+HE: אֶת־אַיָּלוֹן֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־גַּת־רִמּ֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:אֶת־ 1:אַיָּלוֹן֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:אֶת־ 5:גַּת־ 6:רִמּ֖וֹן 7:וְאֶת־ 8:מִגְרָשֶׁ֑הָ 9:עָרִ֖ים 10:אַרְבַּֽע׃
+EN: Aijalon, and Gath-rimmon—four cities, together with their pasturelands.
+g 1 = Aijalon
+g 2 = together with
+g 3 = their pasturelands
+g 5 6 = Gath-rimmon
+g 9 = cities
+g 10 = four
+s 0 4 7 = The object markers have no English counterparts.
+s 8 = The repeated pastureland phrase is expressed once.
+t and = Supplied coordinator before Gath-rimmon.
+
+@ 21:25
+HE: וּמִֽמַּחֲצִית֙ מַטֵּ֣ה מְנַשֶּׁ֔ה אֶת־תַּעְנַךְ֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־גַּת־רִמּ֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים שְׁתָּֽיִם׃
+TOK: 0:וּמִֽמַּחֲצִית֙ 1:מַטֵּ֣ה 2:מְנַשֶּׁ֔ה 3:אֶת־ 4:תַּעְנַךְ֙ 5:וְאֶת־ 6:מִגְרָשֶׁ֔הָ 7:וְאֶת־ 8:גַּת־ 9:רִמּ֖וֹן 10:וְאֶת־ 11:מִגְרָשֶׁ֑הָ 12:עָרִ֖ים 13:שְׁתָּֽיִם׃
+EN: And from the half-tribe of Manasseh they were given Taanach and Gath-rimmon—two cities, together with their pasturelands.
+g 0 1 = And from the half-tribe
+g 2 = of Manasseh
+g 4 = Taanach
+g 5 = together with
+g 6 = their pasturelands
+g 7 = and
+g 8 9 = Gath-rimmon
+g 12 = cities
+g 13 = two
+s 3 10 = The object markers have no English counterparts.
+s 11 = The repeated pastureland phrase is expressed once.
+t they were given = Supplied verb and subject introducing the cities from Manasseh.
+
+@ 21:26
+HE: כָּל־עָרִ֥ים עֶ֖שֶׂר וּמִגְרְשֵׁיהֶ֑ן לְמִשְׁפְּח֥וֹת בְּנֵֽי־קְהָ֖ת הַנּוֹתָרִֽים׃
+TOK: 0:כָּל־ 1:עָרִ֥ים 2:עֶ֖שֶׂר 3:וּמִגְרְשֵׁיהֶ֑ן 4:לְמִשְׁפְּח֥וֹת 5:בְּנֵֽי־ 6:קְהָ֖ת 7:הַנּוֹתָרִֽים׃
+EN: In all, ten cities, together with their pasturelands, were given to the#0 rest of the#1 Kohathite clans.
+g 0 = In all
+g 1 = cities
+g 2 = ten
+g 3 = together with their pasturelands
+g 4 = to + clans
+g 5 6 = of the Kohathite
+g 7 = the#0 rest
+t were given = Supplied verb introducing the recipients in the tally.
+
+@ 21:27
+HE: וְלִבְנֵ֣י גֵרְשׁוֹן֮ מִמִּשְׁפְּחֹ֣ת הַלְוִיִּם֒ מֵחֲצִ֞י מַטֵּ֣ה מְנַשֶּׁ֗ה אֶת־עִיר֙ מִקְלַ֣ט הָרֹצֵ֔חַ אֶת־גלון בַּבָּשָׁן֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶֽת־בְּעֶשְׁתְּרָ֖ה וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים שְׁתָּֽיִם׃
+TOK: 0:וְלִבְנֵ֣י 1:גֵרְשׁוֹן֮ 2:מִמִּשְׁפְּחֹ֣ת 3:הַלְוִיִּם֒ 4:מֵחֲצִ֞י 5:מַטֵּ֣ה 6:מְנַשֶּׁ֗ה 7:אֶת־ 8:עִיר֙ 9:מִקְלַ֣ט 10:הָרֹצֵ֔חַ 11:אֶת־ 12:גלון 13:בַּבָּשָׁן֙ 14:וְאֶת־ 15:מִגְרָשֶׁ֔הָ 16:וְאֶֽת־ 17:בְּעֶשְׁתְּרָ֖ה 18:וְאֶת־ 19:מִגְרָשֶׁ֑הָ 20:עָרִ֖ים 21:שְׁתָּֽיִם׃
+EN: This is what the#0 Levite clans of#0 the#1 Gershonites were#0 given#0:  From the#2 half-tribe of#1 Manasseh they were#1 given#1 Golan in Bashan, a city of#2 refuge for the#3 manslayer, and Beeshterah—two cities, together with their pasturelands.
+g 0 1 = of#0 the Gershonites
+g 2 = clans
+g 3 = the#0 Levite
+g 4 5 = From the half-tribe
+g 6 = of#1 Manasseh
+g 8 = a city
+g 9 = of#2 refuge
+g 10 = for the manslayer
+g 12 = Golan // BSB reflects the name read as qere גּוֹלָן beside written גלון.
+g 13 = in Bashan
+g 14 = together with
+g 15 = their pasturelands
+g 16 = and
+g 17 = Beeshterah
+g 20 = cities
+g 21 = two
+s 7 11 18 = The object markers have no English counterparts.
+s 19 = The repeated pastureland phrase is expressed once.
+t This is what = Supplied introduction to the Gershonites' allotment.
+t were#0 given = Supplied verb introducing the Gershonites' allotment.
+t they were given = Supplied verb and subject introducing the cities from Manasseh.
+
+@ 21:28
+HE: וּמִמַּטֵּ֣ה יִשָׂשכָ֔ר אֶת־קִשְׁי֖וֹן וְאֶת־מִגְרָשֶׁ֑הָ אֶת־דָּֽבְרַ֖ת וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:יִשָׂשכָ֔ר 2:אֶת־ 3:קִשְׁי֖וֹן 4:וְאֶת־ 5:מִגְרָשֶׁ֑הָ 6:אֶת־ 7:דָּֽבְרַ֖ת 8:וְאֶת־ 9:מִגְרָשֶֽׁהָ׃
+EN: From the tribe of Issachar they were given Kishion, Daberath,
+g 0 = From the tribe
+g 1 = of Issachar
+g 3 = Kishion
+g 7 = Daberath
+s 2 4 6 8 = The object markers have no English counterparts.
+s 5 9 = The pasturelands are given collectively in the BSB tally at 21:29.
+t they were given = Supplied verb and subject introducing the cities from Issachar.
+
+@ 21:29
+HE: אֶת־יַרְמוּת֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־עֵ֥ין גַּנִּ֖ים וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:אֶת־ 1:יַרְמוּת֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:אֶת־ 5:עֵ֥ין 6:גַּנִּ֖ים 7:וְאֶת־ 8:מִגְרָשֶׁ֑הָ 9:עָרִ֖ים 10:אַרְבַּֽע׃
+EN: Jarmuth, and En-gannim—four cities, together with their pasturelands.
+g 1 = Jarmuth
+g 2 = together with
+g 3 = their pasturelands
+g 5 6 = En-gannim
+g 9 = cities
+g 10 = four
+s 0 4 7 = The object markers have no English counterparts.
+s 8 = The repeated pastureland phrase is expressed once.
+t and = Supplied coordinator before En-gannim.
+
+@ 21:30
+HE: וּמִמַּטֵּ֣ה אָשֵׁ֔ר אֶת־מִשְׁאָ֖ל וְאֶת־מִגְרָשֶׁ֑הָ אֶת־עַבְדּ֖וֹן וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:אָשֵׁ֔ר 2:אֶת־ 3:מִשְׁאָ֖ל 4:וְאֶת־ 5:מִגְרָשֶׁ֑הָ 6:אֶת־ 7:עַבְדּ֖וֹן 8:וְאֶת־ 9:מִגְרָשֶֽׁהָ׃
+EN: From the tribe of Asher they were given Mishal, Abdon,
+g 0 = From the tribe
+g 1 = of Asher
+g 3 = Mishal
+g 7 = Abdon
+s 2 4 6 8 = The object markers have no English counterparts.
+s 5 9 = The pasturelands are given collectively in the BSB tally at 21:31.
+t they were given = Supplied verb and subject introducing the cities from Asher.
+
+@ 21:31
+HE: אֶת־חֶלְקָת֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־רְחֹ֖ב וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:אֶת־ 1:חֶלְקָת֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:וְאֶת־ 5:רְחֹ֖ב 6:וְאֶת־ 7:מִגְרָשֶׁ֑הָ 8:עָרִ֖ים 9:אַרְבַּֽע׃
+EN: Helkath, and Rehob—four cities, together with their pasturelands.
+g 1 = Helkath
+g 2 = together with
+g 3 = their pasturelands
+g 4 = and
+g 5 = Rehob
+g 8 = cities
+g 9 = four
+s 0 6 = The object markers have no English counterparts.
+s 7 = The repeated pastureland phrase is expressed once.
+
+@ 21:32
+HE: וּמִמַּטֵּ֨ה נַפְתָּלִ֜י אֶת־עִ֣יר׀ מִקְלַ֣ט הָֽרֹצֵ֗חַ אֶת־קֶ֨דֶשׁ בַּגָּלִ֤יל וְאֶת־מִגְרָשֶׁ֙הָ֙ וְאֶת־חַמֹּ֥ת דֹּאר֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־קַרְתָּ֖ן וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים שָׁלֹֽשׁ׃
+TOK: 0:וּמִמַּטֵּ֨ה 1:נַפְתָּלִ֜י 2:אֶת־ 3:עִ֣יר׀ 4:מִקְלַ֣ט 5:הָֽרֹצֵ֗חַ 6:אֶת־ 7:קֶ֨דֶשׁ 8:בַּגָּלִ֤יל 9:וְאֶת־ 10:מִגְרָשֶׁ֙הָ֙ 11:וְאֶת־ 12:חַמֹּ֥ת 13:דֹּאר֙ 14:וְאֶת־ 15:מִגְרָשֶׁ֔הָ 16:וְאֶת־ 17:קַרְתָּ֖ן 18:וְאֶת־ 19:מִגְרָשֶׁ֑הָ 20:עָרִ֖ים 21:שָׁלֹֽשׁ׃
+EN: And from the#0 tribe of#0 Naphtali they were given Kedesh in Galilee (a city of#1 refuge for the#1 manslayer), Hammoth-dor, and Kartan—three cities, together with their pasturelands.
+g 0 = And from the tribe
+g 1 = of#0 Naphtali
+g 3 = a city
+g 4 = of#1 refuge
+g 5 = for the manslayer
+g 7 = Kedesh
+g 8 = in Galilee
+g 9 = together with
+g 10 = their pasturelands
+g 12 13 = Hammoth-dor
+g 16 = and
+g 17 = Kartan
+g 20 = cities
+g 21 = three
+s 2 6 11 14 18 = The object markers have no English counterparts.
+s 15 19 = The repeated pastureland phrases are expressed once.
+t they were given = Supplied verb and subject introducing the cities from Naphtali.
+
+@ 21:33
+HE: כָּל־עָרֵ֥י הַגֵּרְשֻׁנִּ֖י לְמִשְׁפְּחֹתָ֑ם שְׁלֹשׁ־עֶשְׂרֵ֥ה עִ֖יר וּמִגְרְשֵׁיהֶֽן׃
+TOK: 0:כָּל־ 1:עָרֵ֥י 2:הַגֵּרְשֻׁנִּ֖י 3:לְמִשְׁפְּחֹתָ֑ם 4:שְׁלֹשׁ־ 5:עֶשְׂרֵ֥ה 6:עִ֖יר 7:וּמִגְרְשֵׁיהֶֽן׃
+EN: In all, thirteen cities, together with their pasturelands, were given to the Gershonite clans.
+g 0 = In all
+g 1 = cities
+g 2 = the Gershonite
+g 3 = to + clans
+g 4 5 = thirteen
+g 7 = together with their pasturelands
+s 6 = The repeated city unit is stated once in the tally.
+t were given = Supplied verb introducing the recipients in the tally.
+
+@ 21:34
+HE: וּלְמִשְׁפְּח֣וֹת בְּנֵֽי־מְרָרִי֮ הַלְוִיִּ֣ם הַנּוֹתָרִים֒ מֵאֵת֙ מַטֵּ֣ה זְבוּלֻ֔ן אֶֽת־יָקְנְעָ֖ם וְאֶת־מִגְרָשֶׁ֑הָ אֶת־קַרְתָּ֖ה וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וּלְמִשְׁפְּח֣וֹת 1:בְּנֵֽי־ 2:מְרָרִי֮ 3:הַלְוִיִּ֣ם 4:הַנּוֹתָרִים֒ 5:מֵאֵת֙ 6:מַטֵּ֣ה 7:זְבוּלֻ֔ן 8:אֶֽת־ 9:יָקְנְעָ֖ם 10:וְאֶת־ 11:מִגְרָשֶׁ֑הָ 12:אֶת־ 13:קַרְתָּ֖ה 14:וְאֶת־ 15:מִגְרָשֶֽׁהָ׃
+EN: This is what the#0 Merarite clan (the#1 rest of the#2 Levites) were given:
+g 0 = clan
+g 1 2 = the#0 Merarite
+g 3 = the#2 Levites
+g 4 = the#1 rest of
+s 5 6 7 8 9 12 13 = The Hebrew lists Zebulun, Jokneam and Kartah here. The BSB prints those names in 21:35.
+s 10 14 = The object markers have no English counterparts.
+s 11 15 = The pasturelands appear collectively in the BSB tally at 21:35.
+t This is what = Supplied introduction to the Merarites' allotment.
+t were given = Supplied verb introducing the particular cities.
+
+@ 21:35
+HE: אֶת־דִּמְנָה֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶֽת־נַהֲלָ֖ל וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:אֶת־ 1:דִּמְנָה֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:אֶֽת־ 5:נַהֲלָ֖ל 6:וְאֶת־ 7:מִגְרָשֶׁ֑הָ 8:עָרִ֖ים 9:אַרְבַּֽע׃
+EN: From the tribe of Zebulun they were given Jokneam, Kartah, Dimnah, and Nahalal—four cities, together with their pasturelands.
+g 1 = Dimnah
+g 2 = together with
+g 3 = their pasturelands
+g 5 = Nahalal
+g 8 = cities
+g 9 = four
+s 0 4 6 = The object markers have no English counterparts.
+s 7 = The repeated pastureland phrase is expressed once.
+t From the tribe of Zebulun = The corresponding Hebrew attribution is in 21:34.
+t they were given = Supplied verb and subject introducing the cities from Zebulun.
+t Jokneam, Kartah = The corresponding Hebrew names are in 21:34.
+t and = Supplied coordinator before Nahalal.
+
+@ 21:36
+HE: וּמִמַּטֵּ֣ה רְאוּבֵ֔ן אֶת־בֶּ֖צֶר וְאֶת־מִגְרָשֶׁ֑הָ וְאֶת־יַ֖הְצָה וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:רְאוּבֵ֔ן 2:אֶת־ 3:בֶּ֖צֶר 4:וְאֶת־ 5:מִגְרָשֶׁ֑הָ 6:וְאֶת־ 7:יַ֖הְצָה 8:וְאֶת־ 9:מִגְרָשֶֽׁהָ׃
+EN: From the tribe of Reuben they were given Bezer, Jahaz,
+g 0 = From the tribe
+g 1 = of Reuben
+g 3 = Bezer
+g 7 = Jahaz
+s 2 4 6 8 = The object markers have no English counterparts.
+s 5 9 = The pasturelands are given collectively in the BSB tally at 21:37.
+t they were given = Supplied verb and subject introducing the cities from Reuben.
+
+@ 21:37
+HE: אֶת־קְדֵמוֹת֙ וְאֶת־מִגְרָשֶׁ֔הָ וְאֶת־מֵיפָ֖עַת וְאֶת־מִגְרָשֶׁ֑הָ עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:אֶת־ 1:קְדֵמוֹת֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:וְאֶת־ 5:מֵיפָ֖עַת 6:וְאֶת־ 7:מִגְרָשֶׁ֑הָ 8:עָרִ֖ים 9:אַרְבַּֽע׃
+EN: Kedemoth, and Mephaath—four cities, together with their pasturelands.
+g 1 = Kedemoth
+g 2 = together with
+g 3 = their pasturelands
+g 4 = and
+g 5 = Mephaath
+g 8 = cities
+g 9 = four
+s 0 6 = The object markers have no English counterparts.
+s 7 = The repeated pastureland phrase is expressed once.
+
+@ 21:38
+HE: וּמִמַּטֵּה־גָ֗ד אֶת־עִיר֙ מִקְלַ֣ט הָרֹצֵ֔חַ אֶת־רָמֹ֥ת בַּגִּלְעָ֖ד וְאֶת־מִגְרָשֶׁ֑הָ וְאֶֽת־מַחֲנַ֖יִם וְאֶת־מִגְרָשֶֽׁהָ׃
+TOK: 0:וּמִמַּטֵּה־ 1:גָ֗ד 2:אֶת־ 3:עִיר֙ 4:מִקְלַ֣ט 5:הָרֹצֵ֔חַ 6:אֶת־ 7:רָמֹ֥ת 8:בַּגִּלְעָ֖ד 9:וְאֶת־ 10:מִגְרָשֶׁ֑הָ 11:וְאֶֽת־ 12:מַחֲנַ֖יִם 13:וְאֶת־ 14:מִגְרָשֶֽׁהָ׃
+EN: And from the#0 tribe of#0 Gad they were given Ramoth in Gilead, a city of#1 refuge for the#1 manslayer, Mahanaim,
+g 0 = And from the tribe
+g 1 = of#0 Gad
+g 3 = a city
+g 4 = of#1 refuge
+g 5 = for the manslayer
+g 7 = Ramoth
+g 8 = in Gilead
+g 12 = Mahanaim
+s 2 6 9 11 13 = The object markers have no English counterparts.
+s 10 14 = The pasturelands are given collectively in the BSB tally at 21:39.
+t they were given = Supplied verb and subject introducing the cities from Gad.
+
+@ 21:39
+HE: אֶת־חֶשְׁבּוֹן֙ וְאֶת־מִגְרָשֶׁ֔הָ אֶת־יַעְזֵ֖ר וְאֶת־מִגְרָשֶׁ֑הָ כָּל־עָרִ֖ים אַרְבַּֽע׃
+TOK: 0:אֶת־ 1:חֶשְׁבּוֹן֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔הָ 4:אֶת־ 5:יַעְזֵ֖ר 6:וְאֶת־ 7:מִגְרָשֶׁ֑הָ 8:כָּל־ 9:עָרִ֖ים 10:אַרְבַּֽע׃
+EN: Heshbon, and Jazer—four cities in all, together with their pasturelands.
+g 1 = Heshbon
+g 2 = together with
+g 3 = their pasturelands
+g 5 = Jazer
+g 8 = in all
+g 9 = cities
+g 10 = four
+s 0 4 6 = The object markers have no English counterparts.
+s 7 = The repeated pastureland phrase is expressed once.
+t and = Supplied coordinator before Jazer.
+
+@ 21:40
+HE: כָּל־הֶ֨עָרִ֜ים לִבְנֵ֤י מְרָרִי֙ לְמִשְׁפְּחֹתָ֔ם הַנּוֹתָרִ֖ים מִמִּשְׁפְּח֣וֹת הַלְוִיִּ֑ם וַיְהִי֙ גּוֹרָלָ֔ם עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה׃
+TOK: 0:כָּל־ 1:הֶ֨עָרִ֜ים 2:לִבְנֵ֤י 3:מְרָרִי֙ 4:לְמִשְׁפְּחֹתָ֔ם 5:הַנּוֹתָרִ֖ים 6:מִמִּשְׁפְּח֣וֹת 7:הַלְוִיִּ֑ם 8:וַיְהִי֙ 9:גּוֹרָלָ֔ם 10:עָרִ֖ים 11:שְׁתֵּ֥ים 12:עֶשְׂרֵֽה׃
+EN: In all, twelve cities were allotted to the#0 clans#0 of Merari, the#1 remaining Levite clans#1.
+g 0 = In all
+g 1 = cities
+g 3 = of Merari
+g 4 = to the clans
+g 5 = the#1 remaining
+g 6 = clans#1
+g 7 = Levite
+g 8 = were
+g 9 = allotted
+g 11 12 = twelve
+s 2 = The family relationship is already expressed by the clan description.
+s 10 = The repeated city unit is stated once in the tally.
+
+@ 21:41
+HE: כֹּ֚ל עָרֵ֣י הַלְוִיִּ֔ם בְּת֖וֹךְ אֲחֻזַּ֣ת בְּנֵֽי־יִשְׂרָאֵ֑ל עָרִ֛ים אַרְבָּעִ֥ים וּשְׁמֹנֶ֖ה וּמִגְרְשֵׁיהֶֽן׃
+TOK: 0:כֹּ֚ל 1:עָרֵ֣י 2:הַלְוִיִּ֔ם 3:בְּת֖וֹךְ 4:אֲחֻזַּ֣ת 5:בְּנֵֽי־ 6:יִשְׂרָאֵ֑ל 7:עָרִ֛ים 8:אַרְבָּעִ֥ים 9:וּשְׁמֹנֶ֖ה 10:וּמִגְרְשֵׁיהֶֽן׃
+EN: For the#0 Levites, then, there were forty-eight cities in all, together with their pasturelands, within the#1 territory of the#2 Israelites.
+g 0 = in all
+g 1 = cities
+g 2 = For the Levites
+g 3 = within
+g 4 = the#1 territory
+g 5 6 = of the Israelites
+g 8 9 = forty-eight
+g 10 = together with their pasturelands
+s 7 = The repeated city unit is stated once in the tally.
+t then = Supplied connector opening the summary.
+t there were = Supplied presentational clause introducing the tally.
+
+@ 21:42
+HE: תִּֽהְיֶ֙ינָה֙ הֶעָרִ֣ים הָאֵ֔לֶּה עִ֣יר עִ֔יר וּמִגְרָשֶׁ֖יהָ סְבִיבֹתֶ֑יהָ כֵּ֖ן לְכָל־הֶעָרִ֥ים הָאֵֽלֶּה׃
+TOK: 0:תִּֽהְיֶ֙ינָה֙ 1:הֶעָרִ֣ים 2:הָאֵ֔לֶּה 3:עִ֣יר 4:עִ֔יר 5:וּמִגְרָשֶׁ֖יהָ 6:סְבִיבֹתֶ֑יהָ 7:כֵּ֖ן 8:לְכָל־ 9:הֶעָרִ֥ים 10:הָאֵֽלֶּה׃
+EN: Each of these cities#0 had its own surrounding pasturelands; this was true for all the cities#1.
+g 0 = had
+g 1 = cities#0
+g 2 = these
+g 3 4 = Each of
+g 5 = its own + pasturelands
+g 6 = surrounding
+g 7 = this + true
+g 8 = for all
+g 9 = the + cities#1
+s 10 = The closing demonstrative is implicit in the reference to all those cities.
+t was = Supplied copula in the summary.
+
+@ 21:43
+HE: וַיִתֵּ֤ן יְהוָה֙ לְיִשְׂרָאֵ֔ל אֶת־כָּ֨ל־הָאָ֔רֶץ אֲשֶׁ֥ר נִשְׁבַּ֖ע לָתֵ֣ת לַאֲבוֹתָ֑ם וַיִּרָשׁ֖וּהָ וַיֵּ֥שְׁבוּ בָֽהּ׃
+TOK: 0:וַיִתֵּ֤ן 1:יְהוָה֙ 2:לְיִשְׂרָאֵ֔ל 3:אֶת־ 4:כָּ֨ל־ 5:הָאָ֔רֶץ 6:אֲשֶׁ֥ר 7:נִשְׁבַּ֖ע 8:לָתֵ֣ת 9:לַאֲבוֹתָ֑ם 10:וַיִּרָשׁ֖וּהָ 11:וַיֵּ֥שְׁבוּ 12:בָֽהּ׃
+EN: Thus the#0 LORD gave Israel all the#1 land He had sworn to give their fathers, and#0 they took possession of it#0 and#1 settled in it#1.
+g 0 = Thus + gave
+g 1 = the#0 LORD
+g 2 = Israel
+g 4 = all
+g 5 = the#1 land
+g 7 = He had sworn
+g 8 = to give
+g 9 = their fathers
+g 10 = and#0 they took possession of it
+g 11 = and#1 settled
+g 12 = in it
+s 3 = The object marker has no English counterpart.
+s 6 = The relative is implicit in “the land He had sworn to give”.
+
+@ 21:44
+HE: וַיָּ֨נַח יְהוָ֤ה לָהֶם֙ מִסָּבִ֔יב כְּכֹ֥ל אֲשֶׁר־נִשְׁבַּ֖ע לַאֲבוֹתָ֑ם וְלֹא־עָ֨מַד אִ֤ישׁ בִּפְנֵיהֶם֙ מִכָּל־אֹ֣יְבֵיהֶ֔ם אֵ֚ת כָּל־אֹ֣יְבֵיהֶ֔ם נָתַ֥ן יְהוָ֖ה בְּיָדָֽם׃
+TOK: 0:וַיָּ֨נַח 1:יְהוָ֤ה 2:לָהֶם֙ 3:מִסָּבִ֔יב 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:נִשְׁבַּ֖ע 7:לַאֲבוֹתָ֑ם 8:וְלֹא־ 9:עָ֨מַד 10:אִ֤ישׁ 11:בִּפְנֵיהֶם֙ 12:מִכָּל־ 13:אֹ֣יְבֵיהֶ֔ם 14:אֵ֚ת 15:כָּל־ 16:אֹ֣יְבֵיהֶ֔ם 17:נָתַ֥ן 18:יְהוָ֖ה 19:בְּיָדָֽם׃
+EN: And the#0 LORD#0 gave them#0 rest on every side, just as He had sworn to their#0 fathers. None of their#1 enemies#0 could stand against them#1, for the#1 LORD#1 delivered all their#2 enemies#1 into their#3 hand.
+g 0 = And + gave + rest
+g 1 = the#0 LORD
+g 2 = them#0
+g 3 = on every side
+g 4 = just as
+g 6 = He had sworn
+g 7 = to their fathers
+g 8 10 = None
+g 9 = could stand
+g 11 = against them
+g 12 = of
+g 13 = their#1 enemies
+g 15 = all
+g 16 = their#2 enemies
+g 17 = delivered
+g 18 = the#1 LORD
+g 19 = into their hand
+s 5 = The relative is implicit in the comparison “just as He had sworn”.
+s 14 = The object marker has no English counterpart.
+t for = Supplied cause marker before the final deliverance clause.
+
+@ 21:45
+HE: לֹֽא־נָפַ֣ל דָּבָ֔ר מִכֹּל֙ הַדָּבָ֣ר הַטּ֔וֹב אֲשֶׁר־דִּבֶּ֥ר יְהוָ֖ה אֶל־בֵּ֣ית יִשְׂרָאֵ֑ל הַכֹּ֖ל בָּֽא׃
+TOK: 0:לֹֽא־ 1:נָפַ֣ל 2:דָּבָ֔ר 3:מִכֹּל֙ 4:הַדָּבָ֣ר 5:הַטּ֔וֹב 6:אֲשֶׁר־ 7:דִּבֶּ֥ר 8:יְהוָ֖ה 9:אֶל־ 10:בֵּ֣ית 11:יִשְׂרָאֵ֑ל 12:הַכֹּ֖ל 13:בָּֽא׃
+EN: Not one of#0 all the#0 LORD’s good promises to the#1 house of#1 Israel had failed; everything was fulfilled.
+g 0 = Not
+g 1 = had failed
+g 2 = one
+g 3 = of#0 all
+g 4 = promises
+g 5 = good
+g 8 = the#0 LORD’s
+g 9 = to
+g 10 = the#1 house
+g 11 = of#1 Israel
+g 12 = everything
+g 13 = was fulfilled
+s 6 7 = The speaking of these words is implicit in “the LORD’s good promises”.

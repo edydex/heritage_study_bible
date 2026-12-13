@@ -1,0 +1,481 @@
+# Old Testament BSB review: Exodus 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: אָ֣ז יָשִֽׁיר־מֹשֶׁה֩ וּבְנֵ֨י יִשְׂרָאֵ֜ל אֶת־הַשִּׁירָ֤ה הַזֹּאת֙ לַֽיהוָ֔ה וַיֹּאמְר֖וּ לֵאמֹ֑ר אָשִׁ֤ירָה לַֽיהוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃
+TOK: 0:אָ֣ז 1:יָשִֽׁיר־ 2:מֹשֶׁה֩ 3:וּבְנֵ֨י 4:יִשְׂרָאֵ֜ל 5:אֶת־ 6:הַשִּׁירָ֤ה 7:הַזֹּאת֙ 8:לַֽיהוָ֔ה 9:וַיֹּאמְר֖וּ 10:לֵאמֹ֑ר 11:אָשִׁ֤ירָה 12:לַֽיהוָה֙ 13:כִּֽי־ 14:גָאֹ֣ה 15:גָּאָ֔ה 16:ס֥וּס 17:וְרֹכְב֖וֹ 18:רָמָ֥ה 19:בַיָּֽם׃
+EN: Then Moses and#0 the#0 Israelites sang this song to#0 the#1 LORD#0:  “I will sing to#1 the#2 LORD#1, for He#0 is highly exalted. The horse and#1 rider He#1 has thrown into the#3 sea.
+g 0 = Then
+g 1 = sang
+g 2 = Moses
+g 6 = song
+g 7 = this
+g 8 = to#0 the LORD
+g 11 = I will sing
+g 12 = to#1 the LORD
+g 13 = for
+g 14 15 = He#0 is highly exalted
+g 16 = The horse
+g 17 = and#1 rider
+g 18 = He#1 has thrown
+g 19 = into the sea
+g 3 4 = and#0 the Israelites
+s 5 = The object marker has no English counterpart.
+s 9 10 = BSB introduces the song with punctuation and leaves the reported speech formula implicit.
+
+@ 15:2
+HE: עָזִּ֤י וְזִמְרָת֙ יָ֔הּ וַֽיְהִי־לִ֖י לִֽישׁוּעָ֑ה זֶ֤ה אֵלִי֙ וְאַנְוֵ֔הוּ אֱלֹהֵ֥י אָבִ֖י וַאֲרֹמְמֶֽנְהוּ׃
+TOK: 0:עָזִּ֤י 1:וְזִמְרָת֙ 2:יָ֔הּ 3:וַֽיְהִי־ 4:לִ֖י 5:לִֽישׁוּעָ֑ה 6:זֶ֤ה 7:אֵלִי֙ 8:וְאַנְוֵ֔הוּ 9:אֱלֹהֵ֥י 10:אָבִ֖י 11:וַאֲרֹמְמֶֽנְהוּ׃
+EN: The LORD is#0 my#0 strength and#0 my#1 song, and#1 He#0 has become my#2 salvation. He#1 is#1 my#3 God#0, and#2 I#0 will#0 praise Him#0, my#4 father’s God#1, and#3 I#1 will#1 exalt Him#1.
+g 0 = my#0 strength
+g 2 = The LORD
+g 3 = and#1 He has become
+g 4 = my#2
+g 5 = salvation
+g 6 = He#1
+g 7 = my#3 God
+g 8 = and#2 I will praise Him
+g 9 = God#1
+g 10 = my#4 father’s
+g 11 = and#3 I will exalt Him
+g 1 = and#0 + song
+t my#1 = BSB supplies a possessive before the unsuffixed noun for song, as in Psalm 118:14.
+t is#0 = BSB supplies the copula in the clause naming the LORD as strength.
+t is#1 = BSB supplies the copula after the demonstrative.
+
+@ 15:3
+HE: יְהוָ֖ה אִ֣ישׁ מִלְחָמָ֑ה יְהוָ֖ה שְׁמֽוֹ׃
+TOK: 0:יְהוָ֖ה 1:אִ֣ישׁ 2:מִלְחָמָ֑ה 3:יְהוָ֖ה 4:שְׁמֽוֹ׃
+EN: The LORD#0 is#0 a warrior, the LORD#1 is#1 His name.
+g 0 = The LORD
+g 3 = the LORD
+g 4 = His name
+g 1 2 = a warrior // “A man of war” is the composite expression for a warrior.
+t is#0 = BSB supplies a copula before “a warrior.”
+t is#1 = BSB supplies a copula before “His name.”
+
+@ 15:4
+HE: מַרְכְּבֹ֥ת פַּרְעֹ֛ה וְחֵיל֖וֹ יָרָ֣ה בַיָּ֑ם וּמִבְחַ֥ר שָֽׁלִשָׁ֖יו טֻבְּע֥וּ בְיַם־סֽוּף׃
+TOK: 0:מַרְכְּבֹ֥ת 1:פַּרְעֹ֛ה 2:וְחֵיל֖וֹ 3:יָרָ֣ה 4:בַיָּ֑ם 5:וּמִבְחַ֥ר 6:שָֽׁלִשָׁ֖יו 7:טֻבְּע֥וּ 8:בְיַם־ 9:סֽוּף׃
+EN: Pharaoh’s chariots and army He has cast into the#0 sea; the#1 finest of his officers are drowned in the#2 Red Sea.
+g 0 = chariots
+g 1 = Pharaoh’s
+g 2 = and army
+g 3 = He has cast
+g 4 = into the sea
+g 5 = the#1 finest
+g 6 = of his officers
+g 7 = are drowned
+g 8 9 = in the Red Sea // The place name is expressed together with the source prefix.
+
+@ 15:5
+HE: תְּהֹמֹ֖ת יְכַסְיֻ֑מוּ יָרְד֥וּ בִמְצוֹלֹ֖ת כְּמוֹ־אָֽבֶן׃
+TOK: 0:תְּהֹמֹ֖ת 1:יְכַסְיֻ֑מוּ 2:יָרְד֥וּ 3:בִמְצוֹלֹ֖ת 4:כְּמוֹ־ 5:אָֽבֶן׃
+EN: The depths have covered them; they sank there like a stone.
+g 0 = The depths
+g 1 = have covered them
+g 2 = they sank
+g 3 = there
+g 4 = like
+g 5 = a stone
+
+@ 15:6
+HE: יְמִֽינְךָ֣ יְהוָ֔ה נֶאְדָּרִ֖י בַּכֹּ֑חַ יְמִֽינְךָ֥ יְהוָ֖ה תִּרְעַ֥ץ אוֹיֵֽב׃
+TOK: 0:יְמִֽינְךָ֣ 1:יְהוָ֔ה 2:נֶאְדָּרִ֖י 3:בַּכֹּ֑חַ 4:יְמִֽינְךָ֥ 5:יְהוָ֖ה 6:תִּרְעַ֥ץ 7:אוֹיֵֽב׃
+EN: Your#0 right#0 hand#0, O#0 LORD#0, is majestic in power; Your#1 right#1 hand#1, O#1 LORD#1, has shattered the enemy.
+g 0 = Your#0 right hand
+g 1 = O#0 LORD
+g 3 = in power
+g 4 = Your#1 right hand
+g 5 = O#1 LORD
+g 6 = has shattered
+g 7 = the enemy
+g 2 = majestic
+t is = BSB supplies a copula before its adjectival rendering of the participle.
+
+@ 15:7
+HE: וּבְרֹ֥ב גְּאוֹנְךָ֖ תַּהֲרֹ֣ס קָמֶ֑יךָ תְּשַׁלַּח֙ חֲרֹ֣נְךָ֔ יֹאכְלֵ֖מוֹ כַּקַּֽשׁ׃
+TOK: 0:וּבְרֹ֥ב 1:גְּאוֹנְךָ֖ 2:תַּהֲרֹ֣ס 3:קָמֶ֑יךָ 4:תְּשַׁלַּח֙ 5:חֲרֹ֣נְךָ֔ 6:יֹאכְלֵ֖מוֹ 7:כַּקַּֽשׁ׃
+EN: You#0 overthrew Your#0 adversaries by Your#1 great majesty. You#1 unleashed Your#2 burning wrath; it consumed them like stubble.
+g 0 = by + great
+g 1 = Your#1 + majesty
+g 2 = You#0 overthrew
+g 3 = Your#0 adversaries
+g 4 = You#1 unleashed
+g 5 = Your#2 burning wrath
+g 6 = it consumed them
+g 7 = like stubble
+
+@ 15:8
+HE: וּבְר֤וּחַ אַפֶּ֙יךָ֙ נֶ֣עֶרְמוּ מַ֔יִם נִצְּב֥וּ כְמוֹ־נֵ֖ד נֹזְלִ֑ים קָֽפְא֥וּ תְהֹמֹ֖ת בְּלֶב־יָֽם׃
+TOK: 0:וּבְר֤וּחַ 1:אַפֶּ֙יךָ֙ 2:נֶ֣עֶרְמוּ 3:מַ֔יִם 4:נִצְּב֥וּ 5:כְמוֹ־ 6:נֵ֖ד 7:נֹזְלִ֑ים 8:קָֽפְא֥וּ 9:תְהֹמֹ֖ת 10:בְּלֶב־ 11:יָֽם׃
+EN: At the#0 blast of#0 Your nostrils the#1 waters piled up; like a wall the#2 currents stood firm; the#3 depths congealed in the#4 heart of#1 the#5 sea.
+g 0 = At the blast
+g 1 = of#0 Your nostrils
+g 2 = piled up
+g 3 = the#1 waters
+g 4 = stood firm
+g 5 = like
+g 6 = a wall
+g 7 = the#2 currents
+g 8 = congealed
+g 9 = the#3 depths
+g 10 = in the heart
+g 11 = of#1 the sea
+
+@ 15:9
+HE: אָמַ֥ר אוֹיֵ֛ב אֶרְדֹּ֥ף אַשִּׂ֖יג אֲחַלֵּ֣ק שָׁלָ֑ל תִּמְלָאֵ֣מוֹ נַפְשִׁ֔י אָרִ֣יק חַרְבִּ֔י תּוֹרִישֵׁ֖מוֹ יָדִֽי׃
+TOK: 0:אָמַ֥ר 1:אוֹיֵ֛ב 2:אֶרְדֹּ֥ף 3:אַשִּׂ֖יג 4:אֲחַלֵּ֣ק 5:שָׁלָ֑ל 6:תִּמְלָאֵ֣מוֹ 7:נַפְשִׁ֔י 8:אָרִ֣יק 9:חַרְבִּ֔י 10:תּוֹרִישֵׁ֖מוֹ 11:יָדִֽי׃
+EN: The enemy declared, ‘I#0 will#0 pursue, I#1 will#1 overtake. I#2 will#2 divide the spoils; I#3 will#3 gorge myself on them#0. I#4 will#4 draw my#0 sword; my#1 hand will#5 destroy them#1.’
+g 0 = declared
+g 1 = The enemy
+g 2 = I#0 will pursue
+g 3 = I#1 will overtake
+g 4 = I#2 will divide
+g 5 = the spoils
+g 8 = I#4 will draw
+g 9 = my#0 sword
+g 10 = will#5 destroy them
+g 11 = my#1 hand
+g 6 = will#3 gorge + on them
+g 7 = I#3 + myself // The BSB recasts “my soul” as the subject and reflexive in “gorge myself.”
+
+@ 15:10
+HE: נָשַׁ֥פְתָּ בְרוּחֲךָ֖ כִּסָּ֣מוֹ יָ֑ם צָֽלֲלוּ֙ כַּֽעוֹפֶ֔רֶת בְּמַ֖יִם אַדִּירִֽים׃
+TOK: 0:נָשַׁ֥פְתָּ 1:בְרוּחֲךָ֖ 2:כִּסָּ֣מוֹ 3:יָ֑ם 4:צָֽלֲלוּ֙ 5:כַּֽעוֹפֶ֔רֶת 6:בְּמַ֖יִם 7:אַדִּירִֽים׃
+EN: But You blew with Your breath, and the#0 sea covered them. They sank like lead in the#1 mighty waters.
+g 1 = with Your breath
+g 2 = covered them
+g 4 = They sank
+g 5 = like lead
+g 6 = in + waters
+g 7 = the#1 mighty
+g 0 = You blew
+g 3 = the#0 sea
+t But = BSB supplies the opening contrast.
+t and = BSB supplies the conjunction before the clause about the sea.
+
+@ 15:11
+HE: מִֽי־כָמֹ֤כָה בָּֽאֵלִם֙ יְהוָ֔ה מִ֥י כָּמֹ֖כָה נֶאְדָּ֣ר בַּקֹּ֑דֶשׁ נוֹרָ֥א תְהִלֹּ֖ת עֹ֥שֵׂה פֶֽלֶא׃
+TOK: 0:מִֽי־ 1:כָמֹ֤כָה 2:בָּֽאֵלִם֙ 3:יְהוָ֔ה 4:מִ֥י 5:כָּמֹ֖כָה 6:נֶאְדָּ֣ר 7:בַּקֹּ֑דֶשׁ 8:נוֹרָ֥א 9:תְהִלֹּ֖ת 10:עֹ֥שֵׂה 11:פֶֽלֶא׃
+EN: Who#0 among the gods is#0 like#0 You#0, O LORD? Who#1 is#1 like#1 You#1—majestic in holiness, revered with praises, performing wonders?
+g 0 = Who#0
+g 2 = among the gods
+g 3 = O LORD
+g 4 = Who#1
+g 6 = majestic
+g 7 = in holiness
+g 8 = revered
+g 9 = with praises
+g 10 = performing
+g 11 = wonders
+g 1 = like#0 You
+g 5 = like#1 You
+t is#0 = BSB supplies the copula in the first question.
+t is#1 = BSB supplies the copula in the repeated question.
+
+@ 15:12
+HE: נָטִ֙יתָ֙ יְמִ֣ינְךָ֔ תִּבְלָעֵ֖מוֹ אָֽרֶץ׃
+TOK: 0:נָטִ֙יתָ֙ 1:יְמִ֣ינְךָ֔ 2:תִּבְלָעֵ֖מוֹ 3:אָֽרֶץ׃
+EN: You stretched out Your right hand, and the earth swallowed them up.
+g 0 = You stretched out
+g 1 = Your right hand
+g 2 = swallowed them up
+g 3 = the earth
+t and = BSB supplies the clause connector.
+
+@ 15:13
+HE: נָחִ֥יתָ בְחַסְדְּךָ֖ עַם־ז֣וּ גָּאָ֑לְתָּ נֵהַ֥לְתָּ בְעָזְּךָ֖ אֶל־נְוֵ֥ה קָדְשֶֽׁךָ׃
+TOK: 0:נָחִ֥יתָ 1:בְחַסְדְּךָ֖ 2:עַם־ 3:ז֣וּ 4:גָּאָ֑לְתָּ 5:נֵהַ֥לְתָּ 6:בְעָזְּךָ֖ 7:אֶל־ 8:נְוֵ֥ה 9:קָדְשֶֽׁךָ׃
+EN: With loving devotion You#0 will#0 lead the people You#1 have redeemed; with Your#0 strength You#2 will#1 guide them to Your#1 holy dwelling.
+g 0 = You#0 will lead
+g 1 = With loving devotion
+g 2 = the people
+g 4 = You#1 have redeemed
+g 6 = with Your strength
+g 7 = to
+g 8 = dwelling
+g 9 = Your#1 holy
+g 5 = You#2 will guide
+s 3 = The relative pronoun has no separate English before “You have redeemed.”
+t them = BSB supplies the object of “guide” from the preceding clause.
+
+@ 15:14
+HE: שָֽׁמְע֥וּ עַמִּ֖ים יִרְגָּז֑וּן חִ֣יל אָחַ֔ז יֹשְׁבֵ֖י פְּלָֽשֶׁת׃
+TOK: 0:שָֽׁמְע֥וּ 1:עַמִּ֖ים 2:יִרְגָּז֑וּן 3:חִ֣יל 4:אָחַ֔ז 5:יֹשְׁבֵ֖י 6:פְּלָֽשֶׁת׃
+EN: The nations will#0 hear and tremble; anguish will#1 grip the dwellers of Philistia.
+g 0 = will#0 hear
+g 1 = The nations
+g 2 = tremble
+g 3 = anguish
+g 4 = will#1 grip
+g 5 = the dwellers
+g 6 = of Philistia
+t and = BSB joins the two predicates in English.
+
+@ 15:15
+HE: אָ֤ז נִבְהֲלוּ֙ אַלּוּפֵ֣י אֱד֔וֹם אֵילֵ֣י מוֹאָ֔ב יֹֽאחֲזֵ֖מוֹ רָ֑עַד נָמֹ֕גוּ כֹּ֖ל יֹשְׁבֵ֥י כְנָֽעַן׃
+TOK: 0:אָ֤ז 1:נִבְהֲלוּ֙ 2:אַלּוּפֵ֣י 3:אֱד֔וֹם 4:אֵילֵ֣י 5:מוֹאָ֔ב 6:יֹֽאחֲזֵ֖מוֹ 7:רָ֑עַד 8:נָמֹ֕גוּ 9:כֹּ֖ל 10:יֹשְׁבֵ֥י 11:כְנָֽעַן׃
+EN: Then the#0 chiefs of#0 Edom will#0 be dismayed; trembling will#1 seize the#1 leaders of#1 Moab; those who dwell in Canaan will#2 melt away,
+g 0 = Then
+g 1 = will#0 be dismayed
+g 2 = the#0 chiefs
+g 3 = of#0 Edom
+g 4 = the#1 leaders
+g 5 = of#1 Moab
+g 6 = will#1 seize
+g 7 = trembling
+g 8 = will#2 melt away
+g 10 = those who dwell
+g 11 = in Canaan
+s 9 = BSB leaves the quantifier “all” implicit in the collective subject.
+
+@ 15:16
+HE: תִּפֹּ֨ל עֲלֵיהֶ֤ם אֵימָ֙תָה֙ וָפַ֔חַד בִּגְדֹ֥ל זְרוֹעֲךָ֖ יִדְּמ֣וּ כָּאָ֑בֶן עַד־יַעֲבֹ֤ר עַמְּךָ֙ יְהוָ֔ה עַֽד־יַעֲבֹ֖ר עַם־ז֥וּ קָנִֽיתָ׃
+TOK: 0:תִּפֹּ֨ל 1:עֲלֵיהֶ֤ם 2:אֵימָ֙תָה֙ 3:וָפַ֔חַד 4:בִּגְדֹ֥ל 5:זְרוֹעֲךָ֖ 6:יִדְּמ֣וּ 7:כָּאָ֑בֶן 8:עַד־ 9:יַעֲבֹ֤ר 10:עַמְּךָ֙ 11:יְהוָ֔ה 12:עַֽד־ 13:יַעֲבֹ֖ר 14:עַם־ 15:ז֥וּ 16:קָנִֽיתָ׃
+EN: and#0 terror and#1 dread will#0 fall on them. By the#0 power of Your#0 arm they will#1 be as#0 still as#1 a stone until#0 Your#1 people#0 pass#0 by#0, O LORD, until#1 the#1 people#1 You have bought pass#1 by#1.
+g 0 = will#0 fall
+g 1 = on them
+g 3 = and#1 dread
+g 4 = By the power
+g 5 = of Your arm
+g 8 = until#0
+g 9 = pass#0 by
+g 10 = Your#1 people
+g 11 = O LORD
+g 12 = until#1
+g 13 = pass#1 by
+g 14 = the#1 people
+g 16 = You have bought
+g 2 = terror
+g 6 = they will be + still
+g 7 = as#0 + as#1 a stone // BSB states the comparison with the paired “as” construction.
+s 15 = BSB leaves the relative pronoun implicit before “You have bought.”
+t and#0 = BSB supplies the clause-opening connective.
+
+@ 15:17
+HE: תְּבִאֵ֗מוֹ וְתִטָּעֵ֙מוֹ֙ בְּהַ֣ר נַחֲלָֽתְךָ֔ מָכ֧וֹן לְשִׁבְתְּךָ֛ פָּעַ֖לְתָּ יְהוָ֑ה מִקְּדָ֕שׁ אֲדֹנָ֖י כּוֹנְנ֥וּ יָדֶֽיךָ׃
+TOK: 0:תְּבִאֵ֗מוֹ 1:וְתִטָּעֵ֙מוֹ֙ 2:בְּהַ֣ר 3:נַחֲלָֽתְךָ֔ 4:מָכ֧וֹן 5:לְשִׁבְתְּךָ֛ 6:פָּעַ֖לְתָּ 7:יְהוָ֑ה 8:מִקְּדָ֕שׁ 9:אֲדֹנָ֖י 10:כּוֹנְנ֥וּ 11:יָדֶֽיךָ׃
+EN: You#0 will bring them#0 in and plant them#1 on the#0 mountain of Your#0 inheritance— the#1 place, O#0 LORD, You#1 have#0 prepared for Your#1 dwelling, the#2 sanctuary, O#1 Lord, Your#2 hands have#1 established.
+g 0 = You#0 will bring them in
+g 1 = and plant them
+g 2 = on the mountain
+g 3 = of Your inheritance
+g 4 = the#1 place
+g 5 = for Your dwelling
+g 6 = You#1 have prepared
+g 7 = O#0 LORD
+g 8 = the#2 sanctuary
+g 9 = O#1 Lord
+g 10 = have#1 established
+g 11 = Your#2 hands
+
+@ 15:18
+HE: יְהוָ֥ה׀ יִמְלֹ֖ךְ לְעֹלָ֥ם וָעֶֽד׃
+TOK: 0:יְהוָ֥ה׀ 1:יִמְלֹ֖ךְ 2:לְעֹלָ֥ם 3:וָעֶֽד׃
+EN: The LORD will reign forever and ever!”
+g 0 = The LORD
+g 1 = will reign
+g 2 = forever
+g 3 = and ever
+
+@ 15:19
+HE: כִּ֣י בָא֩ ס֨וּס פַּרְעֹ֜ה בְּרִכְבּ֤וֹ וּבְפָרָשָׁיו֙ בַּיָּ֔ם וַיָּ֧שֶׁב יְהוָ֛ה עֲלֵהֶ֖ם אֶת־מֵ֣י הַיָּ֑ם וּבְנֵ֧י יִשְׂרָאֵ֛ל הָלְכ֥וּ בַיַּבָּשָׁ֖ה בְּת֥וֹךְ הַיָּֽם׃
+TOK: 0:כִּ֣י 1:בָא֩ 2:ס֨וּס 3:פַּרְעֹ֜ה 4:בְּרִכְבּ֤וֹ 5:וּבְפָרָשָׁיו֙ 6:בַּיָּ֔ם 7:וַיָּ֧שֶׁב 8:יְהוָ֛ה 9:עֲלֵהֶ֖ם 10:אֶת־ 11:מֵ֣י 12:הַיָּ֑ם 13:וּבְנֵ֧י 14:יִשְׂרָאֵ֛ל 15:הָלְכ֥וּ 16:בַיַּבָּשָׁ֖ה 17:בְּת֥וֹךְ 18:הַיָּֽם׃
+EN: For when Pharaoh’s horses, chariots, and horsemen went into the#0 sea#0, the#1 LORD brought the#2 waters of the#3 sea#1 back over them. But the#4 Israelites walked through the#5 sea#2 on dry ground.
+g 0 = For when
+g 1 = went
+g 2 = horses
+g 3 = Pharaoh’s
+g 4 = chariots
+g 5 = and horsemen
+g 6 = into the sea
+g 8 = the#1 LORD
+g 9 = over them
+g 12 = of the sea
+g 15 = walked
+g 16 = on dry ground
+g 17 = through
+g 18 = the#5 sea
+g 7 = brought + back
+g 11 = the#2 waters
+g 13 14 = But the Israelites
+s 10 = The object marker has no English counterpart.
+
+@ 15:20
+HE: וַתִּקַּח֩ מִרְיָ֨ם הַנְּבִיאָ֜ה אֲח֧וֹת אַהֲרֹ֛ן אֶת־הַתֹּ֖ף בְּיָדָ֑הּ וַתֵּצֶ֤אןָ כָֽל־הַנָּשִׁים֙ אַחֲרֶ֔יהָ בְּתֻפִּ֖ים וּבִמְחֹלֹֽת׃
+TOK: 0:וַתִּקַּח֩ 1:מִרְיָ֨ם 2:הַנְּבִיאָ֜ה 3:אֲח֧וֹת 4:אַהֲרֹ֛ן 5:אֶת־ 6:הַתֹּ֖ף 7:בְּיָדָ֑הּ 8:וַתֵּצֶ֤אןָ 9:כָֽל־ 10:הַנָּשִׁים֙ 11:אַחֲרֶ֔יהָ 12:בְּתֻפִּ֖ים 13:וּבִמְחֹלֹֽת׃
+EN: Then Miriam the#0 prophetess, Aaron’s sister, took a tambourine in her#0 hand, and#0 all the#1 women followed her#1 with tambourines and#1 dancing.
+g 2 = the#0 prophetess
+g 3 = sister
+g 4 = Aaron’s
+g 6 = a tambourine
+g 7 = in her hand
+g 9 = all
+g 10 = the#1 women
+g 12 = with tambourines
+g 13 = and#1 dancing
+g 0 = Then + took
+g 1 = Miriam
+g 8 = and#0 + followed
+g 11 = her#1 // The pronoun from “after her” becomes the object of “followed.”
+s 5 = The object marker has no English counterpart.
+
+@ 15:21
+HE: וַתַּ֥עַן לָהֶ֖ם מִרְיָ֑ם שִׁ֤ירוּ לַֽיהוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃
+TOK: 0:וַתַּ֥עַן 1:לָהֶ֖ם 2:מִרְיָ֑ם 3:שִׁ֤ירוּ 4:לַֽיהוָה֙ 5:כִּֽי־ 6:גָאֹ֣ה 7:גָּאָ֔ה 8:ס֥וּס 9:וְרֹכְב֖וֹ 10:רָמָ֥ה 11:בַיָּֽם׃
+EN: And Miriam sang back to#0 them:  “Sing to#1 the#0 LORD, for He#0 is highly exalted; the#1 horse and rider He#1 has thrown into the#2 sea.”
+g 0 = And + sang back
+g 1 = to#0 them
+g 2 = Miriam
+g 3 = Sing
+g 4 = to#1 the LORD
+g 5 = for
+g 6 7 = He#0 is highly exalted
+g 8 = the#1 horse
+g 9 = and rider
+g 10 = He#1 has thrown
+g 11 = into the sea
+
+@ 15:22
+HE: וַיַּסַּ֨ע מֹשֶׁ֤ה אֶת־יִשְׂרָאֵל֙ מִיַּם־ס֔וּף וַיֵּצְא֖וּ אֶל־מִדְבַּר־שׁ֑וּר וַיֵּלְכ֧וּ שְׁלֹֽשֶׁת־יָמִ֛ים בַּמִּדְבָּ֖ר וְלֹא־מָ֥צְאוּ מָֽיִם׃
+TOK: 0:וַיַּסַּ֨ע 1:מֹשֶׁ֤ה 2:אֶת־ 3:יִשְׂרָאֵל֙ 4:מִיַּם־ 5:ס֔וּף 6:וַיֵּצְא֖וּ 7:אֶל־ 8:מִדְבַּר־ 9:שׁ֑וּר 10:וַיֵּלְכ֧וּ 11:שְׁלֹֽשֶׁת־ 12:יָמִ֛ים 13:בַּמִּדְבָּ֖ר 14:וְלֹא־ 15:מָ֥צְאוּ 16:מָֽיִם׃
+EN: Then Moses led Israel from the#0 Red Sea, and they#0 went out into the#1 Desert of Shur. For three days they#1 walked in the#2 desert without finding water.
+g 0 = Then + led
+g 1 = Moses
+g 3 = Israel
+g 6 = and they went out
+g 7 = into
+g 8 = the#1 Desert
+g 9 = of Shur
+g 10 = they#1 walked
+g 13 = in the desert
+g 14 = without
+g 15 = finding
+g 16 = water
+g 4 5 = from the Red Sea // The place name is expressed together with the source prefix.
+g 11 = three
+g 12 = For + days
+s 2 = The object marker has no English counterpart.
+
+@ 15:23
+HE: וַיָּבֹ֣אוּ מָרָ֔תָה וְלֹ֣א יָֽכְל֗וּ לִשְׁתֹּ֥ת מַ֙יִם֙ מִמָּרָ֔ה כִּ֥י מָרִ֖ים הֵ֑ם עַל־כֵּ֥ן קָרָֽא־שְׁמָ֖הּ מָרָֽה׃
+TOK: 0:וַיָּבֹ֣אוּ 1:מָרָ֔תָה 2:וְלֹ֣א 3:יָֽכְל֗וּ 4:לִשְׁתֹּ֥ת 5:מַ֙יִם֙ 6:מִמָּרָ֔ה 7:כִּ֥י 8:מָרִ֖ים 9:הֵ֑ם 10:עַל־ 11:כֵּ֥ן 12:קָרָֽא־ 13:שְׁמָ֖הּ 14:מָרָֽה׃
+EN: And when they#0 came to Marah#0, they#1 could not drink the water there because it#0 was#0 bitter. (That is why it#1 was#1 named Marah#1.)
+g 0 = And when they came
+g 1 = to Marah
+g 2 = not
+g 3 = they#1 could
+g 4 = drink
+g 5 = the water
+g 6 = there
+g 7 = because
+g 8 = bitter
+g 9 = it#0
+g 14 = Marah#1
+g 10 11 = That is why
+g 12 = was#1 named
+g 13 = it#1 // The suffix of “its name” becomes the subject of the English passive.
+t was#0 = BSB supplies a copula before “bitter.”
+
+@ 15:24
+HE: וַיִּלֹּ֧נוּ הָעָ֛ם עַל־מֹשֶׁ֥ה לֵּאמֹ֖ר מַה־נִּשְׁתֶּֽה׃
+TOK: 0:וַיִּלֹּ֧נוּ 1:הָעָ֛ם 2:עַל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹ֖ר 5:מַה־ 6:נִּשְׁתֶּֽה׃
+EN: So the people grumbled against Moses, saying, “What are we to drink?”
+g 0 = So + grumbled
+g 1 = the people
+g 2 = against
+g 3 = Moses
+g 4 = saying
+g 5 = What
+g 6 = are we to drink
+
+@ 15:25
+HE: וַיִּצְעַ֣ק אֶל־יְהוָ֗ה וַיּוֹרֵ֤הוּ יְהוָה֙ עֵ֔ץ וַיַּשְׁלֵךְ֙ אֶל־הַמַּ֔יִם וַֽיִּמְתְּק֖וּ הַמָּ֑יִם שָׁ֣ם שָׂ֥ם ל֛וֹ חֹ֥ק וּמִשְׁפָּ֖ט וְשָׁ֥ם נִסָּֽהוּ׃
+TOK: 0:וַיִּצְעַ֣ק 1:אֶל־ 2:יְהוָ֗ה 3:וַיּוֹרֵ֤הוּ 4:יְהוָה֙ 5:עֵ֔ץ 6:וַיַּשְׁלֵךְ֙ 7:אֶל־ 8:הַמַּ֔יִם 9:וַֽיִּמְתְּק֖וּ 10:הַמָּ֑יִם 11:שָׁ֣ם 12:שָׂ֥ם 13:ל֛וֹ 14:חֹ֥ק 15:וּמִשְׁפָּ֖ט 16:וְשָׁ֥ם 17:נִסָּֽהוּ׃
+EN: And#0 Moses cried out to the#0 LORD#0, and#0 the#1 LORD#1 showed him a#0 log. And#1 when he cast it into the#2 waters, they were sweetened.  There the#3 LORD#2 made for them#0 a#1 statute and#1 an ordinance, and#2 there He tested them#1,
+g 0 = And#0 + cried out
+g 1 = to
+g 2 = the#0 LORD
+g 3 = and#0 + showed him
+g 4 = the#1 LORD
+g 5 = a#0 log
+g 7 = into
+g 8 = the#2 waters
+g 9 = were sweetened
+g 10 = they
+g 11 = There
+g 12 = made
+g 13 = for them
+g 14 = a#1 statute
+g 15 = and#1 an ordinance
+g 16 = and#2 there
+g 17 = He tested them
+g 6 = And#1 when he cast
+t it = BSB supplies the object of “cast.”
+t Moses = BSB names the subject implied by “cried out.”
+t the#3 LORD = BSB names the subject implied by “made.”
+
+@ 15:26
+HE: וַיֹּאמֶר֩ אִם־שָׁמ֨וֹעַ תִּשְׁמַ֜ע לְק֣וֹל׀ יְהוָ֣ה אֱלֹהֶ֗יךָ וְהַיָּשָׁ֤ר בְּעֵינָיו֙ תַּעֲשֶׂ֔ה וְהַֽאֲזַנְתָּ֙ לְמִצְוֺתָ֔יו וְשָׁמַרְתָּ֖ כָּל־חֻקָּ֑יו כָּֽל־הַמַּֽחֲלָ֞ה אֲשֶׁר־שַׂ֤מְתִּי בְמִצְרַ֙יִם֙ לֹא־אָשִׂ֣ים עָלֶ֔יךָ כִּ֛י אֲנִ֥י יְהוָ֖ה רֹפְאֶֽךָ׃
+TOK: 0:וַיֹּאמֶר֩ 1:אִם־ 2:שָׁמ֨וֹעַ 3:תִּשְׁמַ֜ע 4:לְק֣וֹל׀ 5:יְהוָ֣ה 6:אֱלֹהֶ֗יךָ 7:וְהַיָּשָׁ֤ר 8:בְּעֵינָיו֙ 9:תַּעֲשֶׂ֔ה 10:וְהַֽאֲזַנְתָּ֙ 11:לְמִצְוֺתָ֔יו 12:וְשָׁמַרְתָּ֖ 13:כָּל־ 14:חֻקָּ֑יו 15:כָּֽל־ 16:הַמַּֽחֲלָ֞ה 17:אֲשֶׁר־ 18:שַׂ֤מְתִּי 19:בְמִצְרַ֙יִם֙ 20:לֹא־ 21:אָשִׂ֣ים 22:עָלֶ֔יךָ 23:כִּ֛י 24:אֲנִ֥י 25:יְהוָ֖ה 26:רֹפְאֶֽךָ׃
+EN: saying, “If you#0 will#0 listen carefully to#0 the#0 voice of#0 the#1 LORD#0 your God, and#0 do what is right in His#0 eyes, and#1 pay attention to#1 His#1 commands, and#2 keep all His#2 statutes, then I#0 will#1 not bring on#0 you#1 any of#1 the#2 diseases I#1 inflicted on#1 the#3 Egyptians. For I#2 am the#4 LORD#1 who heals you#2.”
+g 0 = saying
+g 1 = If
+g 2 3 = you#0 will listen carefully
+g 4 = to#0 the voice
+g 5 = of#0 the LORD
+g 6 = your God
+g 8 = in His eyes
+g 10 = and#1 pay attention
+g 11 = to#1 His commands
+g 12 = and#2 keep
+g 13 = all
+g 14 = His#2 statutes
+g 15 = any
+g 16 = of#1 the diseases
+g 19 = on#1 the Egyptians
+g 22 = on#0 you
+g 23 = For
+g 24 = I#2
+g 26 = who heals you
+g 7 = and#0 + what + right
+g 9 = do
+g 18 = I#1 inflicted
+g 20 = not
+g 21 = I#0 will + bring
+g 25 = the#4 LORD
+s 17 = BSB omits the relative marker before “I inflicted.”
+t is = BSB supplies the copula in the phrase “what is right.”
+t am = BSB supplies the copula between “I” and “the LORD.”
+t then = BSB supplies the consequent marker.
+
+@ 15:27
+HE: וַיָּבֹ֣אוּ אֵילִ֔מָה וְשָׁ֗ם שְׁתֵּ֥ים עֶשְׂרֵ֛ה עֵינֹ֥ת מַ֖יִם וְשִׁבְעִ֣ים תְּמָרִ֑ים וַיַּחֲנוּ־שָׁ֖ם עַל־הַמָּֽיִם׃
+TOK: 0:וַיָּבֹ֣אוּ 1:אֵילִ֔מָה 2:וְשָׁ֗ם 3:שְׁתֵּ֥ים 4:עֶשְׂרֵ֛ה 5:עֵינֹ֥ת 6:מַ֖יִם 7:וְשִׁבְעִ֣ים 8:תְּמָרִ֑ים 9:וַיַּחֲנוּ־ 10:שָׁ֖ם 11:עַל־ 12:הַמָּֽיִם׃
+EN: Then they#0 came to Elim, where there#0 were twelve springs of water and#0 seventy palm trees, and#1 they#1 camped there#1 by the waters.
+g 0 = Then they came
+g 1 = to Elim
+g 5 = springs
+g 6 = of water
+g 7 = and#0 seventy
+g 8 = palm trees
+g 9 = and#1 they camped
+g 10 = there#1
+g 11 = by
+g 12 = the waters
+g 2 = where there // The location adverb is rendered with an existential relative clause.
+g 3 4 = twelve
+t were = BSB supplies the existential verb.

@@ -1,0 +1,403 @@
+# Old Testament BSB review: Isaiah 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: כִּי֩ הִנֵּ֨ה הָאָד֜וֹן יְהוָ֣ה צְבָא֗וֹת מֵסִ֤יר מִירוּשָׁלִַ֙ם֙ וּמִ֣יהוּדָ֔ה מַשְׁעֵ֖ן וּמַשְׁעֵנָ֑ה כֹּ֚ל מִשְׁעַן־לֶ֔חֶם וְכֹ֖ל מִשְׁעַן־מָֽיִם׃
+TOK: 0:כִּי֩ 1:הִנֵּ֨ה 2:הָאָד֜וֹן 3:יְהוָ֣ה 4:צְבָא֗וֹת 5:מֵסִ֤יר 6:מִירוּשָׁלִַ֙ם֙ 7:וּמִ֣יהוּדָ֔ה 8:מַשְׁעֵ֖ן 9:וּמַשְׁעֵנָ֑ה 10:כֹּ֚ל 11:מִשְׁעַן־ 12:לֶ֔חֶם 13:וְכֹ֖ל 14:מִשְׁעַן־ 15:מָֽיִם׃
+EN: For behold, the#0 Lord GOD of#0 Hosts is about to remove from Jerusalem and#0 Judah both supply#0 and#1 support: the#1 whole supply#1 of#1 food and#2 water,
+g 0 = For
+g 1 = behold
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = of#0 Hosts
+g 5 = is about to remove
+g 6 = from Jerusalem
+g 7 = and#0 Judah
+g 9 = and#1 support
+g 11 = supply#1
+g 12 = of#1 food
+g 8 = supply#0
+g 10 = the#1 whole
+g 13 = and#2
+s 14 = the second supply is expressed once for the combined food and water
+g 15 = water
+t both = English introduces the paired terms
+
+@ 3:2
+HE: גִּבּ֖וֹר וְאִ֣ישׁ מִלְחָמָ֑ה שׁוֹפֵ֥ט וְנָבִ֖יא וְקֹסֵ֥ם וְזָקֵֽן׃
+TOK: 0:גִּבּ֖וֹר 1:וְאִ֣ישׁ 2:מִלְחָמָ֑ה 3:שׁוֹפֵ֥ט 4:וְנָבִ֖יא 5:וְקֹסֵ֥ם 6:וְזָקֵֽן׃
+EN: the#0 mighty man and#0 the#1 warrior, the#2 judge and#1 the#3 prophet, the#4 soothsayer and#2 the#5 elder,
+g 0 = the#0 mighty man
+g 3 = the#2 judge
+g 4 = and#1 the prophet
+g 5 = the#4 soothsayer
+g 6 = and#2 the elder
+g 1 2 = and#0 the warrior
+
+@ 3:3
+HE: שַׂר־חֲמִשִּׁ֖ים וּנְשׂ֣וּא פָנִ֑ים וְיוֹעֵ֛ץ וַחֲכַ֥ם חֲרָשִׁ֖ים וּנְב֥וֹן לָֽחַשׁ׃
+TOK: 0:שַׂר־ 1:חֲמִשִּׁ֖ים 2:וּנְשׂ֣וּא 3:פָנִ֑ים 4:וְיוֹעֵ֛ץ 5:וַחֲכַ֥ם 6:חֲרָשִׁ֖ים 7:וּנְב֥וֹן 8:לָֽחַשׁ׃
+EN: the#0 commander of fifty and#0 the#1 dignitary, the#2 counselor, the#3 cunning magician, and#1 the#4 clever enchanter.
+g 0 = the#0 commander
+g 1 = of fifty
+g 4 = the#2 counselor
+g 5 = the#3 cunning
+g 6 = magician
+g 7 = and#1 the clever
+g 8 = enchanter
+g 2 3 = and#0 the dignitary
+
+@ 3:4
+HE: וְנָתַתִּ֥י נְעָרִ֖ים שָׂרֵיהֶ֑ם וְתַעֲלוּלִ֖ים יִמְשְׁלוּ־בָֽם׃
+TOK: 0:וְנָתַתִּ֥י 1:נְעָרִ֖ים 2:שָׂרֵיהֶ֑ם 3:וְתַעֲלוּלִ֖ים 4:יִמְשְׁלוּ־ 5:בָֽם׃
+EN: “I will#0 make mere lads their leaders, and children will#1 rule over them.”
+g 0 = I will make
+g 2 = their leaders
+g 3 = and children
+g 4 = will#1 rule
+g 5 = over them
+g 1 = lads
+t mere = English emphasis inferred from the youths becoming leaders
+
+@ 3:5
+HE: וְנִגַּ֣שׂ הָעָ֔ם אִ֥ישׁ בְּאִ֖ישׁ וְאִ֣ישׁ בְּרֵעֵ֑הוּ יִרְהֲב֗וּ הַנַּ֙עַר֙ בַּזָּקֵ֔ן וְהַנִּקְלֶ֖ה בַּנִּכְבָּֽד׃
+TOK: 0:וְנִגַּ֣שׂ 1:הָעָ֔ם 2:אִ֥ישׁ 3:בְּאִ֖ישׁ 4:וְאִ֣ישׁ 5:בְּרֵעֵ֑הוּ 6:יִרְהֲב֗וּ 7:הַנַּ֙עַר֙ 8:בַּזָּקֵ֔ן 9:וְהַנִּקְלֶ֖ה 10:בַּנִּכְבָּֽד׃
+EN: The people will#0 oppress one another, man#0 against#0 man#1, neighbor#0 against#1 neighbor#1; the#0 young will#1 rise up against#2 the#1 old, and the#2 base against#3 the#3 honorable.
+g 1 = The people
+g 6 = will#1 rise up
+g 7 = the#0 young
+g 8 = against#2 the old
+g 9 = and the base
+g 10 = against#3 the honorable
+g 0 = will#0 oppress
+g 2 = one + man#0
+g 3 = another + against#0 man
+g 4 = neighbor#0
+g 5 = against#1 neighbor
+
+@ 3:6
+HE: כִּֽי־יִתְפֹּ֨שׂ אִ֤ישׁ בְּאָחִיו֙ בֵּ֣ית אָבִ֔יו שִׂמְלָ֣ה לְכָ֔ה קָצִ֖ין תִּֽהְיֶה־לָּ֑נוּ וְהַמַּכְשֵׁלָ֥ה הַזֹּ֖את תַּ֥חַת יָדֶֽךָ׃
+TOK: 0:כִּֽי־ 1:יִתְפֹּ֨שׂ 2:אִ֤ישׁ 3:בְּאָחִיו֙ 4:בֵּ֣ית 5:אָבִ֔יו 6:שִׂמְלָ֣ה 7:לְכָ֔ה 8:קָצִ֖ין 9:תִּֽהְיֶה־ 10:לָּ֑נוּ 11:וְהַמַּכְשֵׁלָ֥ה 12:הַזֹּ֖את 13:תַּ֥חַת 14:יָדֶֽךָ׃
+EN: A man will seize his#0 brother within his#1 father’s house: “You have a cloak—you be our leader! Take charge of#0 this heap of#1 rubble.”
+g 1 = will seize
+g 2 = A man
+g 3 = his#0 brother
+g 8 = leader
+g 9 = you be
+g 10 = our
+g 4 = within + house
+g 5 = his#1 father’s
+g 6 = a cloak
+g 7 = You have
+g 11 = heap of rubble
+g 12 = this
+g 13 14 = Take charge of
+s 0 = explanatory connector left implicit at the start of the BSB sentence
+
+@ 3:7
+HE: יִשָּׂא֩ בַיּ֨וֹם הַה֤וּא׀ לֵאמֹר֙ לֹא־אֶהְיֶ֣ה חֹבֵ֔שׁ וּבְבֵיתִ֕י אֵ֥ין לֶ֖חֶם וְאֵ֣ין שִׂמְלָ֑ה לֹ֥א תְשִׂימֻ֖נִי קְצִ֥ין עָֽם׃
+TOK: 0:יִשָּׂא֩ 1:בַיּ֨וֹם 2:הַה֤וּא׀ 3:לֵאמֹר֙ 4:לֹא־ 5:אֶהְיֶ֣ה 6:חֹבֵ֔שׁ 7:וּבְבֵיתִ֕י 8:אֵ֥ין 9:לֶ֖חֶם 10:וְאֵ֣ין 11:שִׂמְלָ֑ה 12:לֹ֥א 13:תְשִׂימֻ֖נִי 14:קְצִ֥ין 15:עָֽם׃
+EN: On that day he will cry aloud: “I#0 am not#0 a healer. I#1 have no food or clothing in my house. Do not#1 make me leader of the people!”
+g 0 = he will cry aloud
+g 1 = On + day
+g 2 = that
+g 4 = not#0
+g 5 = I#0 am
+g 6 = a healer
+g 7 = in my house
+g 8 = I#1 have no
+g 9 = food
+g 12 = Do not
+g 13 = make me
+g 14 = leader
+g 15 = of the people
+g 10 = or
+g 11 = clothing
+s 3 = direct speech introduced with a colon after cry aloud
+
+@ 3:8
+HE: כִּ֤י כָשְׁלָה֙ יְר֣וּשָׁלִַ֔ם וִיהוּדָ֖ה נָפָ֑ל כִּֽי־לְשׁוֹנָ֤ם וּמַֽעַלְלֵיהֶם֙ אֶל־יְהוָ֔ה לַמְר֖וֹת עֵנֵ֥י כְבוֹדֽוֹ׃
+TOK: 0:כִּ֤י 1:כָשְׁלָה֙ 2:יְר֣וּשָׁלִַ֔ם 3:וִיהוּדָ֖ה 4:נָפָ֑ל 5:כִּֽי־ 6:לְשׁוֹנָ֤ם 7:וּמַֽעַלְלֵיהֶם֙ 8:אֶל־ 9:יְהוָ֔ה 10:לַמְר֖וֹת 11:עֵנֵ֥י 12:כְבוֹדֽוֹ׃
+EN: For Jerusalem has#0 stumbled and#0 Judah has#1 fallen because they spoke and#1 acted against the LORD, defying His glorious presence.
+g 0 = For
+g 1 = has#0 stumbled
+g 2 = Jerusalem
+g 3 = and#0 Judah
+g 4 = has#1 fallen
+g 5 = because
+g 6 = they spoke
+g 7 = and#1 acted
+g 8 = against
+g 9 = the LORD
+g 10 = defying
+g 11 = presence
+g 12 = His glorious
+
+@ 3:9
+HE: הַכָּרַ֤ת פְּנֵיהֶם֙ עָ֣נְתָה בָּ֔ם וְחַטָּאתָ֛ם כִּסְדֹ֥ם הִגִּ֖ידוּ לֹ֣א כִחֵ֑דוּ א֣וֹי לְנַפְשָׁ֔ם כִּֽי־גָמְל֥וּ לָהֶ֖ם רָעָֽה׃
+TOK: 0:הַכָּרַ֤ת 1:פְּנֵיהֶם֙ 2:עָ֣נְתָה 3:בָּ֔ם 4:וְחַטָּאתָ֛ם 5:כִּסְדֹ֥ם 6:הִגִּ֖ידוּ 7:לֹ֣א 8:כִחֵ֑דוּ 9:א֣וֹי 10:לְנַפְשָׁ֔ם 11:כִּֽי־ 12:גָמְל֥וּ 13:לָהֶ֖ם 14:רָעָֽה׃
+EN: The expression on their#0 faces testifies against them#0, and like Sodom they#0 flaunt their#1 sin; they#1 do not conceal it. Woe to them#1, for they#2 have brought disaster upon themselves.
+g 0 = The expression
+g 1 = on their faces
+g 2 = testifies
+g 3 = against them
+g 4 = and + their#1 sin
+g 5 = like Sodom
+g 6 = they#0 flaunt
+g 9 = Woe
+g 10 = to them
+g 11 = for
+g 12 = they#2 have brought
+g 13 = upon themselves
+g 14 = disaster
+g 7 = not
+g 8 = they#1 do + conceal it
+
+@ 3:10
+HE: אִמְר֥וּ צַדִּ֖יק כִּי־ט֑וֹב כִּֽי־פְרִ֥י מַעַלְלֵיהֶ֖ם יֹאכֵֽלוּ׃
+TOK: 0:אִמְר֥וּ 1:צַדִּ֖יק 2:כִּי־ 3:ט֑וֹב 4:כִּֽי־ 5:פְרִ֥י 6:מַעַלְלֵיהֶ֖ם 7:יֹאכֵֽלוּ׃
+EN: Tell the#0 righteous it will#0 be well with them, for they will#1 enjoy the#1 fruit of their labor.
+g 0 = Tell
+g 1 = the#0 righteous
+g 5 = the#1 fruit
+g 6 = of their labor
+g 3 = well
+g 4 = for
+g 7 = they will enjoy
+s 2 = complementizer implicit after Tell
+t it will be = English subject and copula of the predicate
+t with them = English identifies recipient of the good
+
+@ 3:11
+HE: א֖וֹי לְרָשָׁ֣ע רָ֑ע כִּֽי־גְמ֥וּל יָדָ֖יו יֵעָ֥שֶׂה לּֽוֹ׃
+TOK: 0:א֖וֹי 1:לְרָשָׁ֣ע 2:רָ֑ע 3:כִּֽי־ 4:גְמ֥וּל 5:יָדָ֖יו 6:יֵעָ֥שֶׂה 7:לּֽוֹ׃
+EN: Woe to the wicked; disaster is upon them! For they will be repaid with what their hands have done.
+g 0 = Woe
+g 1 = to the wicked
+g 2 = disaster
+g 3 = For
+g 4 = with what
+g 5 = their hands
+g 6 = will be repaid + have done
+g 7 = they
+t is upon them = supplied English predicate of disaster
+
+@ 3:12
+HE: עַמִּי֙ נֹגְשָׂ֣יו מְעוֹלֵ֔ל וְנָשִׁ֖ים מָ֣שְׁלוּ ב֑וֹ עַמִּי֙ מְאַשְּׁרֶ֣יךָ מַתְעִ֔ים וְדֶ֥רֶךְ אֹֽרְחֹתֶ֖יךָ בִּלֵּֽעוּ׃
+TOK: 0:עַמִּי֙ 1:נֹגְשָׂ֣יו 2:מְעוֹלֵ֔ל 3:וְנָשִׁ֖ים 4:מָ֣שְׁלוּ 5:ב֑וֹ 6:עַמִּי֙ 7:מְאַשְּׁרֶ֣יךָ 8:מַתְעִ֔ים 9:וְדֶ֥רֶךְ 10:אֹֽרְחֹתֶ֖יךָ 11:בִּלֵּֽעוּ׃
+EN: Youths oppress My#0 people#0, and women rule over them. O My#1 people#1, your#0 guides mislead you#0; they turn you#1 from your#1 paths.
+g 0 = My#0 people
+g 1 = oppress
+g 2 = Youths
+g 3 = and women
+g 4 = rule
+g 5 = over them
+g 7 = your#0 guides
+g 8 = mislead you
+g 6 = My#1 people
+t O = English vocative marker
+g 9 10 = from your paths
+g 11 = they turn you
+
+@ 3:13
+HE: נִצָּ֥ב לָרִ֖יב יְהוָ֑ה וְעֹמֵ֖ד לָדִ֥ין עַמִּֽים׃
+TOK: 0:נִצָּ֥ב 1:לָרִ֖יב 2:יְהוָ֑ה 3:וְעֹמֵ֖ד 4:לָדִ֥ין 5:עַמִּֽים׃
+EN: The LORD arises to#0 contend; He stands to#1 judge the people.
+g 0 = arises
+g 1 = to#0 contend
+g 2 = The LORD
+g 3 = He stands
+g 4 = to#1 judge
+g 5 = the people
+
+@ 3:14
+HE: יְהוָה֙ בְּמִשְׁפָּ֣ט יָב֔וֹא עִם־זִקְנֵ֥י עַמּ֖וֹ וְשָׂרָ֑יו וְאַתֶּם֙ בִּֽעַרְתֶּ֣ם הַכֶּ֔רֶם גְּזֵלַ֥ת הֶֽעָנִ֖י בְּבָתֵּיכֶֽם׃
+TOK: 0:יְהוָה֙ 1:בְּמִשְׁפָּ֣ט 2:יָב֔וֹא 3:עִם־ 4:זִקְנֵ֥י 5:עַמּ֖וֹ 6:וְשָׂרָ֑יו 7:וְאַתֶּם֙ 8:בִּֽעַרְתֶּ֣ם 9:הַכֶּ֔רֶם 10:גְּזֵלַ֥ת 11:הֶֽעָנִ֖י 12:בְּבָתֵּיכֶֽם׃
+EN: The LORD brings this charge against the#0 elders and leaders of#0 His people: “You have devoured the#1 vineyard; the#2 plunder of#1 the#3 poor is in your houses.
+g 0 = The LORD
+g 2 = brings
+g 3 = against
+g 4 = the#0 elders
+g 5 = of#0 His people
+g 7 = You
+g 8 = have devoured
+g 9 = the#1 vineyard
+g 10 = the#2 plunder
+g 11 = of#1 the poor
+g 12 = in your houses
+g 1 = charge
+g 6 = and leaders
+t this = English demonstrative supplies introduction to the quotation
+t is = supplied copula
+
+@ 3:15
+HE: מלכם תְּדַכְּא֣וּ עַמִּ֔י וּפְנֵ֥י עֲנִיִּ֖ים תִּטְחָ֑נוּ נְאֻם־אֲדֹנָ֥י יְהוִ֖ה צְבָאֽוֹת׃
+TOK: 0:מלכם 1:תְּדַכְּא֣וּ 2:עַמִּ֔י 3:וּפְנֵ֥י 4:עֲנִיִּ֖ים 5:תִּטְחָ֑נוּ 6:נְאֻם־ 7:אֲדֹנָ֥י 8:יְהוִ֖ה 9:צְבָאֽוֹת׃
+EN: Why do you crush My people and grind the#0 faces of#0 the#1 poor?” declares the#2 Lord GOD of#1 Hosts.
+g 0 = Why
+g 1 = do you crush
+g 2 = My people
+g 4 = of#0 the poor
+g 6 = declares
+g 7 = the#2 Lord
+g 8 = GOD
+g 9 = of#1 Hosts
+g 3 = and + the#0 faces
+g 5 = grind
+
+@ 3:16
+HE: וַיֹּ֣אמֶר יְהוָ֗ה יַ֚עַן כִּ֤י גָֽבְהוּ֙ בְּנ֣וֹת צִיּ֔וֹן וַתֵּלַ֙כְנָה֙ נטוות גָּר֔וֹן וּֽמְשַׂקְּר֖וֹת עֵינָ֑יִם הָל֤וֹךְ וְטָפֹף֙ תֵּלַ֔כְנָה וּבְרַגְלֵיהֶ֖ם תְּעַכַּֽסְנָה׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָ֗ה 2:יַ֚עַן 3:כִּ֤י 4:גָֽבְהוּ֙ 5:בְּנ֣וֹת 6:צִיּ֔וֹן 7:וַתֵּלַ֙כְנָה֙ 8:נטוות 9:גָּר֔וֹן 10:וּֽמְשַׂקְּר֖וֹת 11:עֵינָ֑יִם 12:הָל֤וֹךְ 13:וְטָפֹף֙ 14:תֵּלַ֔כְנָה 15:וּבְרַגְלֵיהֶ֖ם 16:תְּעַכַּֽסְנָה׃
+EN: The LORD also says:   “Because the#0 daughters of Zion are haughty— walking with heads held high and#0 wanton eyes, prancing and#1 skipping as they go, jingling the#1 bracelets on their ankles—
+g 0 = also says
+g 1 = The LORD
+g 4 = are haughty
+g 5 = the#0 daughters
+g 6 = of Zion
+g 7 = walking
+g 10 = and#0 wanton
+g 11 = eyes
+g 2 3 = Because
+g 8 9 = with heads held high
+g 12 14 = as they go
+g 13 = skipping
+g 15 = on their ankles
+g 16 = jingling the bracelets
+t prancing and = English elaborates the gait expressed by the Hebrew walking and skipping
+
+@ 3:17
+HE: וְשִׂפַּ֣ח אֲדֹנָ֔י קָדְקֹ֖ד בְּנ֣וֹת צִיּ֑וֹן וַיהוָ֖ה פָּתְהֵ֥ן יְעָרֶֽה׃
+TOK: 0:וְשִׂפַּ֣ח 1:אֲדֹנָ֔י 2:קָדְקֹ֖ד 3:בְּנ֣וֹת 4:צִיּ֑וֹן 5:וַיהוָ֖ה 6:פָּתְהֵ֥ן 7:יְעָרֶֽה׃
+EN: the#0 Lord will#0 bring sores on the#1 heads of#0 the#2 daughters of#1 Zion, and the#3 LORD will#1 make their foreheads bare.”
+g 0 = will#0 bring sores
+g 1 = the#0 Lord
+g 2 = on the heads
+g 3 = of#0 the daughters
+g 4 = of#1 Zion
+g 5 = and the LORD
+g 6 = their foreheads
+g 7 = will#1 make + bare
+
+@ 3:18
+HE: בַּיּ֨וֹם הַה֜וּא יָסִ֣יר אֲדֹנָ֗י אֵ֣ת תִּפְאֶ֧רֶת הָעֲכָסִ֛ים וְהַשְּׁבִיסִ֖ים וְהַשַּׂהֲרֹנִֽים׃
+TOK: 0:בַּיּ֨וֹם 1:הַה֜וּא 2:יָסִ֣יר 3:אֲדֹנָ֗י 4:אֵ֣ת 5:תִּפְאֶ֧רֶת 6:הָעֲכָסִ֛ים 7:וְהַשְּׁבִיסִ֖ים 8:וְהַשַּׂהֲרֹנִֽים׃
+EN: In that day the Lord will take away their#0 finery: their#1 anklets and#0 headbands and#1 crescents;
+g 0 = In + day
+g 1 = that
+g 2 = will take away
+g 3 = the Lord
+g 6 = anklets
+g 7 = and#0 headbands
+g 8 = and#1 crescents
+g 5 = finery
+s 4 = unrendered direct-object marker
+t their#0 = English supplies possession of the finery
+t their#1 = English supplies possession of the anklets
+
+@ 3:19
+HE: הַנְּטִיפ֥וֹת וְהַשֵּׁיר֖וֹת וְהָֽרְעָלֽוֹת׃
+TOK: 0:הַנְּטִיפ֥וֹת 1:וְהַשֵּׁיר֖וֹת 2:וְהָֽרְעָלֽוֹת׃
+EN: their pendants, bracelets, and veils;
+g 0 = pendants
+g 1 = bracelets
+g 2 = and veils
+t their = English supplies possession
+
+@ 3:20
+HE: הַפְּאֵרִ֤ים וְהַצְּעָדוֹת֙ וְהַקִּשֻּׁרִ֔ים וּבָתֵּ֥י הַנֶּ֖פֶשׁ וְהַלְּחָשִֽׁים׃
+TOK: 0:הַפְּאֵרִ֤ים 1:וְהַצְּעָדוֹת֙ 2:וְהַקִּשֻּׁרִ֔ים 3:וּבָתֵּ֥י 4:הַנֶּ֖פֶשׁ 5:וְהַלְּחָשִֽׁים׃
+EN: their#0 headdresses, ankle chains, and#0 sashes; their#1 perfume bottles and#1 charms;
+g 0 = headdresses
+g 1 = ankle chains
+g 2 = and#0 sashes
+g 5 = and#1 charms
+g 3 4 = perfume bottles
+t their#0 = English supplies possession
+t their#1 = English supplies possession
+
+@ 3:21
+HE: הַטַּבָּע֖וֹת וְנִזְמֵ֥י הָאָֽף׃
+TOK: 0:הַטַּבָּע֖וֹת 1:וְנִזְמֵ֥י 2:הָאָֽף׃
+EN: their signet rings#0 and nose rings#1;
+g 0 = signet rings
+g 1 = and + rings#1
+g 2 = nose
+t their = English supplies possession
+
+@ 3:22
+HE: הַמַּֽחֲלָצוֹת֙ וְהַמַּ֣עֲטָפ֔וֹת וְהַמִּטְפָּח֖וֹת וְהָחֲרִיטִֽים׃
+TOK: 0:הַמַּֽחֲלָצוֹת֙ 1:וְהַמַּ֣עֲטָפ֔וֹת 2:וְהַמִּטְפָּח֖וֹת 3:וְהָחֲרִיטִֽים׃
+EN: their festive robes, capes, cloaks, and purses;
+g 0 = festive robes
+g 1 = capes
+g 2 = cloaks
+g 3 = and purses
+t their = English supplies possession
+
+@ 3:23
+HE: וְהַגִּלְיֹנִים֙ וְהַסְּדִינִ֔ים וְהַצְּנִיפ֖וֹת וְהָרְדִידִֽים׃
+TOK: 0:וְהַגִּלְיֹנִים֙ 1:וְהַסְּדִינִ֔ים 2:וְהַצְּנִיפ֖וֹת 3:וְהָרְדִידִֽים׃
+EN: and#0 their mirrors, linen garments, tiaras, and#1 shawls.
+g 0 = and#0 + mirrors
+g 1 = linen garments
+g 2 = tiaras
+g 3 = and#1 shawls
+t their = English supplies possession
+
+@ 3:24
+HE: וְהָיָה֩ תַ֨חַת בֹּ֜שֶׂם מַ֣ק יִֽהְיֶ֗ה וְתַ֨חַת חֲגוֹרָ֤ה נִקְפָּה֙ וְתַ֨חַת מַעֲשֶׂ֤ה מִקְשֶׁה֙ קָרְחָ֔ה וְתַ֥חַת פְּתִיגִ֖יל מַחֲגֹ֣רֶת שָׂ֑ק כִּי־תַ֖חַת יֹֽפִי׃
+TOK: 0:וְהָיָה֩ 1:תַ֨חַת 2:בֹּ֜שֶׂם 3:מַ֣ק 4:יִֽהְיֶ֗ה 5:וְתַ֨חַת 6:חֲגוֹרָ֤ה 7:נִקְפָּה֙ 8:וְתַ֨חַת 9:מַעֲשֶׂ֤ה 10:מִקְשֶׁה֙ 11:קָרְחָ֔ה 12:וְתַ֥חַת 13:פְּתִיגִ֖יל 14:מַחֲגֹ֣רֶת 15:שָׂ֑ק 16:כִּי־ 17:תַ֖חַת 18:יֹֽפִי׃
+EN: Instead of#0 fragrance there will be a#0 stench; instead#0 of#1 a#1 belt, a#2 rope; instead#1 of#2 styled hair, baldness; instead#2 of#3 fine clothing, sackcloth; instead#3 of#4 beauty, shame.
+g 1 = Instead of
+g 2 = fragrance
+g 3 = a#0 stench
+g 5 = instead#0 of
+g 6 = a#1 belt
+g 7 = a#2 rope
+g 8 = instead#1 of
+g 9 = styled
+g 10 = hair
+g 11 = baldness
+g 12 = instead#2 of
+g 13 = fine clothing
+g 17 = instead#3 of
+s 0 = introductory it will happen not stated separately in English
+g 4 = there will be
+g 14 15 = sackcloth
+s 16 = isa-3-24: the BSB prints shame instead of Hebrew branding
+g 18 = beauty
+t shame = isa-3-24: the BSB prints the 1QIsaᵃ addition
+
+@ 3:25
+HE: מְתַ֖יִךְ בַּחֶ֣רֶב יִפֹּ֑לוּ וּגְבוּרָתֵ֖ךְ בַּמִּלְחָמָֽה׃
+TOK: 0:מְתַ֖יִךְ 1:בַּחֶ֣רֶב 2:יִפֹּ֑לוּ 3:וּגְבוּרָתֵ֖ךְ 4:בַּמִּלְחָמָֽה׃
+EN: Your men will fall by the sword, and your warriors in battle.
+g 0 = Your men
+g 1 = by the sword
+g 2 = will fall
+g 3 = and your warriors
+g 4 = in battle
+
+@ 3:26
+HE: וְאָנ֥וּ וְאָבְל֖וּ פְּתָחֶ֑יהָ וְנִקָּ֖תָה לָאָ֥רֶץ תֵּשֵֽׁב׃
+TOK: 0:וְאָנ֥וּ 1:וְאָבְל֖וּ 2:פְּתָחֶ֑יהָ 3:וְנִקָּ֖תָה 4:לָאָ֥רֶץ 5:תֵּשֵֽׁב׃
+EN: And the#0 gates of Zion will#0 lament and mourn; destitute, she will#1 sit on the#1 ground.
+g 1 = and mourn
+g 3 = destitute
+g 4 = on the ground
+g 5 = she will sit
+g 0 = And + will#0 lament
+g 2 = the#0 gates
+t of Zion = BSB makes the feminine possessor of the gates explicit

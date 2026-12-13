@@ -1,0 +1,430 @@
+# Old Testament BSB review: 1 Samuel 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וְהַנַּ֧עַר שְׁמוּאֵ֛ל מְשָׁרֵ֥ת אֶת־יְהוָ֖ה לִפְנֵ֣י עֵלִ֑י וּדְבַר־יְהוָ֗ה הָיָ֤ה יָקָר֙ בַּיָּמִ֣ים הָהֵ֔ם אֵ֥ין חָז֖וֹן נִפְרָֽץ׃
+TOK: 0:וְהַנַּ֧עַר 1:שְׁמוּאֵ֛ל 2:מְשָׁרֵ֥ת 3:אֶת־ 4:יְהוָ֖ה 5:לִפְנֵ֣י 6:עֵלִ֑י 7:וּדְבַר־ 8:יְהוָ֗ה 9:הָיָ֤ה 10:יָקָר֙ 11:בַּיָּמִ֣ים 12:הָהֵ֔ם 13:אֵ֥ין 14:חָז֖וֹן 15:נִפְרָֽץ׃
+EN: And the#0 boy Samuel ministered to the#1 LORD#0 before Eli.  Now in those days the#2 word of the#3 LORD#1 was rare and visions were scarce.
+g 0 = And the boy
+g 1 = Samuel
+g 4 = the#1 LORD
+g 5 = before
+g 6 = Eli
+g 7 = Now + the#2 word
+g 8 = of the LORD
+g 9 = was
+g 10 = rare
+g 11 = in + days
+g 12 = those
+g 2 = ministered to
+g 13 15 = were scarce
+g 14 = visions
+s 3 = Direct-object marker.
+t and = BSB supplies the conjunction for the last clause.
+
+@ 3:2
+HE: וַֽיְהִי֙ בַּיּ֣וֹם הַה֔וּא וְעֵלִ֖י שֹׁכֵ֣ב בִּמְקֹמ֑וֹ ועינו הֵחֵ֣לּוּ כֵה֔וֹת לֹ֥א יוּכַ֖ל לִרְאֽוֹת׃
+TOK: 0:וַֽיְהִי֙ 1:בַּיּ֣וֹם 2:הַה֔וּא 3:וְעֵלִ֖י 4:שֹׁכֵ֣ב 5:בִּמְקֹמ֑וֹ 6:ועינו 7:הֵחֵ֣לּוּ 8:כֵה֔וֹת 9:לֹ֥א 10:יוּכַ֖ל 11:לִרְאֽוֹת׃
+EN: And at that#0 time Eli, whose eyesight had grown so dim that#1 he could not see, was lying in his room.
+g 0 = And
+g 3 = Eli
+g 4 = was lying
+g 5 = in his room
+g 7 8 = had grown so dim
+g 9 = not
+g 11 = see
+g 1 = at + time
+g 2 = that#0
+g 6 = eyesight // Written ועינו; read וְעֵינָיו. English uses a collective noun for his eyes.
+g 10 = he could
+t whose = BSB supplies the relative connector and recasts the possessive suffix.
+t that#1 = BSB links the effect to the preceding degree phrase.
+
+@ 3:3
+HE: וְנֵ֤ר אֱלֹהִים֙ טֶ֣רֶם יִכְבֶּ֔ה וּשְׁמוּאֵ֖ל שֹׁכֵ֑ב בְּהֵיכַ֣ל יְהוָ֔ה אֲשֶׁר־שָׁ֖ם אֲר֥וֹן אֱלֹהִֽים׃
+TOK: 0:וְנֵ֤ר 1:אֱלֹהִים֙ 2:טֶ֣רֶם 3:יִכְבֶּ֔ה 4:וּשְׁמוּאֵ֖ל 5:שֹׁכֵ֑ב 6:בְּהֵיכַ֣ל 7:יְהוָ֔ה 8:אֲשֶׁר־ 9:שָׁ֖ם 10:אֲר֥וֹן 11:אֱלֹהִֽים׃
+EN: Before the#0 lamp of#0 God#0 had gone out, Samuel was#0 lying down in the#1 temple of#1 the#2 LORD, where the#3 ark of#2 God#1 was#1 located.
+g 0 = the#0 lamp
+g 1 = of#0 God
+g 2 = Before
+g 3 = had gone out
+g 4 = Samuel
+g 5 = was#0 lying down
+g 6 = in the temple
+g 7 = of#1 the LORD
+g 8 = where
+g 10 = the#3 ark
+g 11 = of#2 God
+g 9 = located
+t was#1 = BSB supplies an auxiliary in the locative clause.
+
+@ 3:4
+HE: וַיִּקְרָ֧א יְהוָ֛ה אֶל־שְׁמוּאֵ֖ל וַיֹּ֥אמֶר הִנֵּֽנִי׃
+TOK: 0:וַיִּקְרָ֧א 1:יְהוָ֛ה 2:אֶל־ 3:שְׁמוּאֵ֖ל 4:וַיֹּ֥אמֶר 5:הִנֵּֽנִי׃
+EN: Then the LORD called to Samuel, and he answered, “Here I am.”
+g 0 = Then + called
+g 1 = the LORD
+g 4 = and he answered
+g 5 = Here I am
+g 2 = to
+g 3 = Samuel
+
+@ 3:5
+HE: וַיָּ֣רָץ אֶל־עֵלִ֗י וַיֹּ֤אמֶר הִנְנִי֙ כִּֽי־קָרָ֣אתָ לִּ֔י וַיֹּ֥אמֶר לֹֽא־קָרָ֖אתִי שׁ֣וּב שְׁכָ֑ב וַיֵּ֖לֶךְ וַיִּשְׁכָּֽב׃
+TOK: 0:וַיָּ֣רָץ 1:אֶל־ 2:עֵלִ֗י 3:וַיֹּ֤אמֶר 4:הִנְנִי֙ 5:כִּֽי־ 6:קָרָ֣אתָ 7:לִּ֔י 8:וַיֹּ֥אמֶר 9:לֹֽא־ 10:קָרָ֖אתִי 11:שׁ֣וּב 12:שְׁכָ֑ב 13:וַיֵּ֖לֶךְ 14:וַיִּשְׁכָּֽב׃
+EN: He ran to Eli#0 and#0 said, “Here I#0 am, for you have called me.”  “I#1 did not call,” Eli#1 replied. “Go back and#1 lie down#0.”  So he went and#2 lay down#1.
+g 0 = He ran
+g 1 = to
+g 2 = Eli#0
+g 3 = and#0 said
+g 4 = Here I am
+g 5 = for
+g 6 = you have called
+g 7 = me
+g 11 = Go back
+g 13 = So he went
+g 14 = and#2 lay down
+g 8 = replied
+g 9 = not
+g 10 = I#1 did + call
+g 12 = lie down
+t and#1 = BSB connects two successive imperatives.
+t Eli#1 = BSB names the subject from context.
+
+@ 3:6
+HE: וַיֹּ֣סֶף יְהוָ֗ה קְרֹ֣א עוֹד֮ שְׁמוּאֵל֒ וַיָּ֤קָם שְׁמוּאֵל֙ וַיֵּ֣לֶךְ אֶל־עֵלִ֔י וַיֹּ֣אמֶר הִנְנִ֔י כִּ֥י קָרָ֖אתָ לִ֑י וַיֹּ֛אמֶר לֹֽא־קָרָ֥אתִי בְנִ֖י שׁ֥וּב שְׁכָֽב׃
+TOK: 0:וַיֹּ֣סֶף 1:יְהוָ֗ה 2:קְרֹ֣א 3:עוֹד֮ 4:שְׁמוּאֵל֒ 5:וַיָּ֤קָם 6:שְׁמוּאֵל֙ 7:וַיֵּ֣לֶךְ 8:אֶל־ 9:עֵלִ֔י 10:וַיֹּ֣אמֶר 11:הִנְנִ֔י 12:כִּ֥י 13:קָרָ֖אתָ 14:לִ֑י 15:וַיֹּ֛אמֶר 16:לֹֽא־ 17:קָרָ֥אתִי 18:בְנִ֖י 19:שׁ֥וּב 20:שְׁכָֽב׃
+EN: Once again the LORD called#0, “Samuel#0!”  So Samuel#1 got up, went to Eli#0, and#0 said, “Here I#0 am, for you have called#1 me.”  “My son, I#1 did not call,” Eli#1 replied. “Go back and#1 lie down.”
+g 1 = the LORD
+g 2 = called#0
+g 4 = Samuel#0
+g 5 = So + got up
+g 6 = Samuel#1
+g 7 = went
+g 8 = to
+g 9 = Eli#0
+g 10 = and#0 said
+g 11 = Here I am
+g 12 = for
+g 13 = you have called
+g 14 = me
+g 18 = My son
+g 19 = Go back
+g 0 3 = Once again
+g 15 = replied
+g 16 = not
+g 17 = I#1 did + call
+g 20 = lie down
+t and#1 = BSB connects two successive imperatives.
+t Eli#1 = BSB names the subject from context.
+
+@ 3:7
+HE: וּשְׁמוּאֵ֕ל טֶ֖רֶם יָדַ֣ע אֶת־יְהוָ֑ה וְטֶ֛רֶם יִגָּלֶ֥ה אֵלָ֖יו דְּבַר־יְהוָֽה׃
+TOK: 0:וּשְׁמוּאֵ֕ל 1:טֶ֖רֶם 2:יָדַ֣ע 3:אֶת־ 4:יְהוָ֑ה 5:וְטֶ֛רֶם 6:יִגָּלֶ֥ה 7:אֵלָ֖יו 8:דְּבַר־ 9:יְהוָֽה׃
+EN: Now Samuel did not#0 yet#0 know the#0 LORD#0, because the#1 word of the#2 LORD#1 had not#1 yet#1 been revealed to him.
+g 0 = Now Samuel
+g 4 = the#0 LORD
+g 7 = to him
+g 9 = of the LORD
+g 1 = not#0 yet
+g 2 = did + know
+g 5 = not#1 yet
+g 6 = had + been revealed
+g 8 = the#1 word
+s 3 = Direct-object marker.
+t because = BSB recasts the written coordination as a causal clause.
+
+@ 3:8
+HE: וַיֹּ֨סֶף יְהוָ֥ה קְרֹא־שְׁמוּאֵל֮ בַּשְּׁלִשִׁית֒ וַיָּ֙קָם֙ וַיֵּ֣לֶךְ אֶל־עֵלִ֔י וַיֹּ֣אמֶר הִנְנִ֔י כִּ֥י קָרָ֖אתָ לִ֑י וַיָּ֣בֶן עֵלִ֔י כִּ֥י יְהוָ֖ה קֹרֵ֥א לַנָּֽעַר׃
+TOK: 0:וַיֹּ֨סֶף 1:יְהוָ֥ה 2:קְרֹא־ 3:שְׁמוּאֵל֮ 4:בַּשְּׁלִשִׁית֒ 5:וַיָּ֙קָם֙ 6:וַיֵּ֣לֶךְ 7:אֶל־ 8:עֵלִ֔י 9:וַיֹּ֣אמֶר 10:הִנְנִ֔י 11:כִּ֥י 12:קָרָ֖אתָ 13:לִ֑י 14:וַיָּ֣בֶן 15:עֵלִ֔י 16:כִּ֥י 17:יְהוָ֖ה 18:קֹרֵ֥א 19:לַנָּֽעַר׃
+EN: Once again, for#0 the#0 third time, the#1 LORD#0 called#0 to#0 Samuel. He got up, went to#1 Eli#0, and said, “Here I am, for#1 you have called#1 me.”  Then Eli#1 realized that it was#0 the#2 LORD#1 who was#1 calling the#3 boy.
+g 0 = Once again
+g 1 = the#1 LORD
+g 4 = for#0 the third time
+g 5 = He got up
+g 6 = went
+g 7 = to#1
+g 8 = Eli#0
+g 9 = and said
+g 10 = Here I am
+g 11 = for#1
+g 12 = you have called
+g 13 = me
+g 14 = Then + realized
+g 15 = Eli#1
+g 19 = the#3 boy
+g 2 = called#0 to
+g 3 = Samuel
+g 16 = that
+g 17 = the#2 LORD
+g 18 = was#1 calling
+t it was = BSB supplies a cleft frame to emphasize the caller.
+t who = BSB supplies the cleft's relative connector.
+
+@ 3:9
+HE: וַיֹּ֨אמֶר עֵלִ֣י לִשְׁמוּאֵל֮ לֵ֣ךְ׀ שְׁכָב֒ וְהָיָה֙ אִם־יִקְרָ֣א אֵלֶ֔יךָ וְאָֽמַרְתָּ֙ דַּבֵּ֣ר יְהוָ֔ה כִּ֥י שֹׁמֵ֖עַ עַבְדֶּ֑ךָ וַיֵּ֣לֶךְ שְׁמוּאֵ֔ל וַיִּשְׁכַּ֖ב בִּמְקוֹמֽוֹ׃
+TOK: 0:וַיֹּ֨אמֶר 1:עֵלִ֣י 2:לִשְׁמוּאֵל֮ 3:לֵ֣ךְ׀ 4:שְׁכָב֒ 5:וְהָיָה֙ 6:אִם־ 7:יִקְרָ֣א 8:אֵלֶ֔יךָ 9:וְאָֽמַרְתָּ֙ 10:דַּבֵּ֣ר 11:יְהוָ֔ה 12:כִּ֥י 13:שֹׁמֵ֖עַ 14:עַבְדֶּ֑ךָ 15:וַיֵּ֣לֶךְ 16:שְׁמוּאֵ֔ל 17:וַיִּשְׁכַּ֖ב 18:בִּמְקוֹמֽוֹ׃
+EN: “Go and#0 lie down#0,” he said to Samuel#0, “and#1 if He calls you, say, ‘Speak, LORD, for Your servant is listening.’”  So Samuel#1 went and#2 lay down#1 in his place.
+g 0 = said
+g 1 = he
+g 2 = to Samuel
+g 3 = Go
+g 5 = and#1
+g 6 = if
+g 9 = say
+g 10 = Speak
+g 11 = LORD
+g 12 = for
+g 13 = is listening
+g 14 = Your servant
+g 15 = So + went
+g 16 = Samuel#1
+g 17 = and#2 lay down
+g 18 = in his place
+g 4 = lie down
+g 7 = He calls
+g 8 = you
+t and#0 = BSB connects two successive imperatives.
+
+@ 3:10
+HE: וַיָּבֹ֤א יְהוָה֙ וַיִּתְיַצַּ֔ב וַיִּקְרָ֥א כְפַֽעַם־בְּפַ֖עַם שְׁמוּאֵ֣ל׀ שְׁמוּאֵ֑ל וַיֹּ֤אמֶר שְׁמוּאֵל֙ דַּבֵּ֔ר כִּ֥י שֹׁמֵ֖עַ עַבְדֶּֽךָ׃
+TOK: 0:וַיָּבֹ֤א 1:יְהוָה֙ 2:וַיִּתְיַצַּ֔ב 3:וַיִּקְרָ֥א 4:כְפַֽעַם־ 5:בְּפַ֖עַם 6:שְׁמוּאֵ֣ל׀ 7:שְׁמוּאֵ֑ל 8:וַיֹּ֤אמֶר 9:שְׁמוּאֵל֙ 10:דַּבֵּ֔ר 11:כִּ֥י 12:שֹׁמֵ֖עַ 13:עַבְדֶּֽךָ׃
+EN: Then the LORD came and stood there, calling as before, “Samuel#0! Samuel#1!”  And Samuel#2 answered, “Speak, for Your servant is listening.”
+g 0 = Then + came
+g 1 = the LORD
+g 3 = calling
+g 4 5 = as before
+g 6 = Samuel#0
+g 7 = Samuel#1
+g 8 = And + answered
+g 9 = Samuel#2
+g 10 = Speak
+g 11 = for
+g 12 = is listening
+g 13 = Your servant
+g 2 = and stood
+t there = BSB supplies the location of stood.
+
+@ 3:11
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־שְׁמוּאֵ֔ל הִנֵּ֧ה אָנֹכִ֛י עֹשֶׂ֥ה דָבָ֖ר בְּיִשְׂרָאֵ֑ל אֲשֶׁר֙ כָּל־שֹׁ֣מְע֔וֹ תְּצִלֶּ֖ינָה שְׁתֵּ֥י אָזְנָֽיו׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:שְׁמוּאֵ֔ל 4:הִנֵּ֧ה 5:אָנֹכִ֛י 6:עֹשֶׂ֥ה 7:דָבָ֖ר 8:בְּיִשְׂרָאֵ֑ל 9:אֲשֶׁר֙ 10:כָּל־ 11:שֹׁ֣מְע֔וֹ 12:תְּצִלֶּ֖ינָה 13:שְׁתֵּ֥י 14:אָזְנָֽיו׃
+EN: Then the#0 LORD said to#0 Samuel, “I am about to#1 do something in Israel at which the#1 ears of all who hear it will tingle.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Samuel
+g 5 = I
+g 6 = am about to do
+g 7 = something
+g 8 = in Israel
+g 9 = at which
+g 10 = of all
+g 11 = who hear it
+g 12 = will tingle
+g 13 14 = the#1 ears
+s 4 = Opening attention particle implicit before the announcement.
+
+@ 3:12
+HE: בַּיּ֤וֹם הַהוּא֙ אָקִ֣ים אֶל־עֵלִ֔י אֵ֛ת כָּל־אֲשֶׁ֥ר דִּבַּ֖רְתִּי אֶל־בֵּית֑וֹ הָחֵ֖ל וְכַלֵּֽה׃
+TOK: 0:בַּיּ֤וֹם 1:הַהוּא֙ 2:אָקִ֣ים 3:אֶל־ 4:עֵלִ֔י 5:אֵ֛ת 6:כָּל־ 7:אֲשֶׁ֥ר 8:דִּבַּ֖רְתִּי 9:אֶל־ 10:בֵּית֑וֹ 11:הָחֵ֖ל 12:וְכַלֵּֽה׃
+EN: On that day I#0 will carry out against Eli everything I#1 have spoken about his family, from beginning to end.
+g 0 = On + day
+g 1 = that
+g 2 = I#0 will carry out
+g 3 = against
+g 4 = Eli
+g 6 = everything
+g 8 = I#1 have spoken
+g 9 = about
+g 11 = from beginning
+g 12 = to end
+g 10 = his family
+s 5 = Direct-object marker.
+s 7 = Relative particle implicit in the English construction after everything.
+
+@ 3:13
+HE: וְהִגַּ֣דְתִּי ל֔וֹ כִּֽי־שֹׁפֵ֥ט אֲנִ֛י אֶת־בֵּית֖וֹ עַד־עוֹלָ֑ם בַּעֲוֺ֣ן אֲשֶׁר־יָדַ֗ע כִּֽי־מְקַֽלְלִ֤ים לָהֶם֙ בָּנָ֔יו וְלֹ֥א כִהָ֖ה בָּֽם׃
+TOK: 0:וְהִגַּ֣דְתִּי 1:ל֔וֹ 2:כִּֽי־ 3:שֹׁפֵ֥ט 4:אֲנִ֛י 5:אֶת־ 6:בֵּית֖וֹ 7:עַד־ 8:עוֹלָ֑ם 9:בַּעֲוֺ֣ן 10:אֲשֶׁר־ 11:יָדַ֗ע 12:כִּֽי־ 13:מְקַֽלְלִ֤ים 14:לָהֶם֙ 15:בָּנָ֔יו 16:וְלֹ֥א 17:כִהָ֖ה 18:בָּֽם׃
+EN: I#0 told him that I#1 would judge his#0 house forever for the iniquity of which he#0 knows, because his#1 sons blasphemed God and he#1 did not restrain them.
+g 0 = I#0 told
+g 1 = him
+g 2 = that
+g 3 = would judge
+g 4 = I#1
+g 6 = his#0 house
+g 7 8 = forever
+g 9 = for the iniquity
+g 10 = of which
+g 11 = he#0 knows
+g 12 = because
+g 15 = his#1 sons
+g 18 = them
+g 13 = blasphemed
+g 16 = and + not
+g 17 = he#1 did + restrain
+s 5 = Direct-object marker.
+s 14 = BSB follows the Greek reading at 1sam-3-13.
+t God = BSB follows the Septuagint at 1sam-3-13.
+
+@ 3:14
+HE: וְלָכֵ֥ן נִשְׁבַּ֖עְתִּי לְבֵ֣ית עֵלִ֑י אִֽם־יִתְכַּפֵּ֞ר עֲוֺ֧ן בֵּית־עֵלִ֛י בְּזֶ֥בַח וּבְמִנְחָ֖ה עַד־עוֹלָֽם׃
+TOK: 0:וְלָכֵ֥ן 1:נִשְׁבַּ֖עְתִּי 2:לְבֵ֣ית 3:עֵלִ֑י 4:אִֽם־ 5:יִתְכַּפֵּ֞ר 6:עֲוֺ֧ן 7:בֵּית־ 8:עֵלִ֛י 9:בְּזֶ֥בַח 10:וּבְמִנְחָ֖ה 11:עַד־ 12:עוֹלָֽם׃
+EN: Therefore I have sworn to the house#0 of#0 Eli, ‘The iniquity of#1 Eli’s house#1 shall never be atoned for by sacrifice or offering.’”
+g 0 = Therefore
+g 1 = I have sworn
+g 2 = to the house
+g 3 = of#0 Eli
+g 6 = The iniquity
+g 7 = house#1
+g 8 = of#1 Eli’s
+g 9 = by sacrifice
+g 10 = or offering
+g 4 = never
+g 5 = shall + be atoned for
+s 11 12 = The duration is conveyed by the emphatic denial never.
+
+@ 3:15
+HE: וַיִּשְׁכַּ֤ב שְׁמוּאֵל֙ עַד־הַבֹּ֔קֶר וַיִּפְתַּ֖ח אֶת־דַּלְת֣וֹת בֵּית־יְהוָ֑ה וּשְׁמוּאֵ֣ל יָרֵ֔א מֵהַגִּ֥יד אֶת־הַמַּרְאָ֖ה אֶל־עֵלִֽי׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:שְׁמוּאֵל֙ 2:עַד־ 3:הַבֹּ֔קֶר 4:וַיִּפְתַּ֖ח 5:אֶת־ 6:דַּלְת֣וֹת 7:בֵּית־ 8:יְהוָ֑ה 9:וּשְׁמוּאֵ֣ל 10:יָרֵ֔א 11:מֵהַגִּ֥יד 12:אֶת־ 13:הַמַּרְאָ֖ה 14:אֶל־ 15:עֵלִֽי׃
+EN: Samuel lay down until the#0 morning; then he opened the#1 doors of#0 the#2 house of#1 the#3 LORD. He was afraid to tell Eli the#4 vision,
+g 0 = lay down
+g 1 = Samuel
+g 2 = until
+g 3 = the#0 morning
+g 4 = then he opened
+g 6 = the#1 doors
+g 7 = of#0 the house
+g 8 = of#1 the LORD
+g 9 = He
+g 10 = was afraid
+g 13 = the#4 vision
+g 15 = Eli
+g 11 14 = to tell // The English double-object construction absorbs the Hebrew recipient preposition.
+s 5 12 = Direct-object markers.
+
+@ 3:16
+HE: וַיִּקְרָ֤א עֵלִי֙ אֶת־שְׁמוּאֵ֔ל וַיֹּ֖אמֶר שְׁמוּאֵ֣ל בְּנִ֑י וַיֹּ֖אמֶר הִנֵּֽנִי׃
+TOK: 0:וַיִּקְרָ֤א 1:עֵלִי֙ 2:אֶת־ 3:שְׁמוּאֵ֔ל 4:וַיֹּ֖אמֶר 5:שְׁמוּאֵ֣ל 6:בְּנִ֑י 7:וַיֹּ֖אמֶר 8:הִנֵּֽנִי׃
+EN: but Eli called to him and said, “Samuel#0, my son.”  “Here I am,” answered Samuel#1.
+g 1 = Eli
+g 4 = and said
+g 5 = Samuel#0
+g 6 = my son
+g 7 = answered Samuel
+g 8 = Here I am
+g 0 = but + called to
+g 3 = him // BSB uses a pronoun for the named recipient.
+s 2 = Direct-object marker.
+
+@ 3:17
+HE: וַיֹּ֗אמֶר מָ֤ה הַדָּבָר֙ אֲשֶׁ֣ר דִּבֶּ֣ר אֵלֶ֔יךָ אַל־נָ֥א תְכַחֵ֖ד מִמֶּ֑נִּי כֹּ֣ה יַעֲשֶׂה־לְּךָ֤ אֱלֹהִים֙ וְכֹ֣ה יוֹסִ֔יף אִם־תְּכַחֵ֤ד מִמֶּ֙נִּי֙ דָּבָ֔ר מִכָּל־הַדָּבָ֖ר אֲשֶׁר־דִּבֶּ֥ר אֵלֶֽיךָ׃
+TOK: 0:וַיֹּ֗אמֶר 1:מָ֤ה 2:הַדָּבָר֙ 3:אֲשֶׁ֣ר 4:דִּבֶּ֣ר 5:אֵלֶ֔יךָ 6:אַל־ 7:נָ֥א 8:תְכַחֵ֖ד 9:מִמֶּ֑נִּי 10:כֹּ֣ה 11:יַעֲשֶׂה־ 12:לְּךָ֤ 13:אֱלֹהִים֙ 14:וְכֹ֣ה 15:יוֹסִ֔יף 16:אִם־ 17:תְּכַחֵ֤ד 18:מִמֶּ֙נִּי֙ 19:דָּבָ֔ר 20:מִכָּל־ 21:הַדָּבָ֖ר 22:אֲשֶׁר־ 23:דִּבֶּ֥ר 24:אֵלֶֽיךָ׃
+EN: “What was the message He#0 gave you#0?” Eli asked. “Do not hide#0 it from#0 me#0. May God punish you#1, and ever so severely, if you#2 hide#1 from#1 me#1 anything He#1 said to you#3.”
+g 1 = What
+g 6 = Do not
+g 8 = hide#0
+g 12 = you#1
+g 16 = if
+g 17 = you#2 hide
+g 18 = from#1 me
+g 23 = He#1 said
+g 24 = to you
+g 0 = asked
+g 2 = the message
+g 4 = He#0 gave
+g 5 = you#0
+g 9 = from#0 me
+g 10 11 = May + punish // The English gives the force of the Hebrew oath formula.
+g 13 = God
+g 14 = and + so
+g 15 = ever + severely
+g 19 20 21 = anything
+s 3 22 = Relative particles implicit in the English constructions.
+s 7 = BSB leaves the entreaty particle implicit.
+t Eli = BSB names the subject of asked from context.
+t was = BSB supplies the copula.
+t it = BSB supplies the object of the first hide.
+
+@ 3:18
+HE: וַיַּגֶּד־ל֤וֹ שְׁמוּאֵל֙ אֶת־כָּל־הַדְּבָרִ֔ים וְלֹ֥א כִחֵ֖ד מִמֶּ֑נּוּ וַיֹּאמַ֕ר יְהוָ֣ה ה֔וּא הַטּ֥וֹב בְּעֵינָ֖ו יַעֲשֶֽׂה׃
+TOK: 0:וַיַּגֶּד־ 1:ל֤וֹ 2:שְׁמוּאֵל֙ 3:אֶת־ 4:כָּל־ 5:הַדְּבָרִ֔ים 6:וְלֹ֥א 7:כִחֵ֖ד 8:מִמֶּ֑נּוּ 9:וַיֹּאמַ֕ר 10:יְהוָ֣ה 11:ה֔וּא 12:הַטּ֥וֹב 13:בְּעֵינָ֖ו 14:יַעֲשֶֽׂה׃
+EN: So Samuel told him#0 everything and did not hide a thing from him#1.  “He is#0 the LORD,” replied Eli. “Let Him do what is#1 good in His eyes.”
+g 0 = So + told
+g 1 = him#0
+g 2 = Samuel
+g 11 = He
+g 13 = in His eyes
+g 14 = Let Him do
+g 4 5 = everything
+g 6 = and + not
+g 7 = did + hide
+g 8 = from him
+g 9 = replied
+g 10 = the LORD
+g 12 = good
+s 3 = Direct-object marker.
+t a thing = BSB supplies the object of hide.
+t Eli = BSB names the subject of replied from context.
+t is#0 = BSB supplies the first copula.
+t what is = BSB supplies the relative and copula for the substantival adjective.
+
+@ 3:19
+HE: וַיִּגְדַּ֖ל שְׁמוּאֵ֑ל וַֽיהוָה֙ הָיָ֣ה עִמּ֔וֹ וְלֹֽא־הִפִּ֥יל מִכָּל־דְּבָרָ֖יו אָֽרְצָה׃
+TOK: 0:וַיִּגְדַּ֖ל 1:שְׁמוּאֵ֑ל 2:וַֽיהוָה֙ 3:הָיָ֣ה 4:עִמּ֔וֹ 5:וְלֹֽא־ 6:הִפִּ֥יל 7:מִכָּל־ 8:דְּבָרָ֖יו 9:אָֽרְצָה׃
+EN: And Samuel grew, and#0 the#0 LORD was with him, and#1 He let none of Samuel’s words fall to the#1 ground.
+g 0 = And + grew
+g 1 = Samuel
+g 2 = and#0 the LORD
+g 3 = was
+g 4 = with him
+g 7 = of
+g 9 = to the ground
+g 5 = and#1 + none
+g 6 = He let + fall
+g 8 = words
+t Samuel’s = BSB replaces the possessive suffix with a name (rule 36).
+
+@ 3:20
+HE: וַיֵּ֙דַע֙ כָּל־יִשְׂרָאֵ֔ל מִדָּ֖ן וְעַד־בְּאֵ֣ר שָׁ֑בַע כִּ֚י נֶאֱמָ֣ן שְׁמוּאֵ֔ל לְנָבִ֖יא לַיהוָֽה׃
+TOK: 0:וַיֵּ֙דַע֙ 1:כָּל־ 2:יִשְׂרָאֵ֔ל 3:מִדָּ֖ן 4:וְעַד־ 5:בְּאֵ֣ר 6:שָׁ֑בַע 7:כִּ֚י 8:נֶאֱמָ֣ן 9:שְׁמוּאֵ֔ל 10:לְנָבִ֖יא 11:לַיהוָֽה׃
+EN: So all Israel from Dan to Beersheba knew that Samuel was confirmed as a prophet of the LORD.
+g 0 = So + knew
+g 1 = all
+g 2 = Israel
+g 3 = from Dan
+g 4 = to
+g 5 6 = Beersheba
+g 7 = that
+g 8 = was confirmed
+g 9 = Samuel
+g 10 = as a prophet
+g 11 = of the LORD
+
+@ 3:21
+HE: וַיֹּ֥סֶף יְהוָ֖ה לְהֵרָאֹ֣ה בְשִׁלֹ֑ה כִּֽי־נִגְלָ֨ה יְהוָ֧ה אֶל־שְׁמוּאֵ֛ל בְּשִׁל֖וֹ בִּדְבַ֥ר יְהוָֽה׃
+TOK: 0:וַיֹּ֥סֶף 1:יְהוָ֖ה 2:לְהֵרָאֹ֣ה 3:בְשִׁלֹ֑ה 4:כִּֽי־ 5:נִגְלָ֨ה 6:יְהוָ֧ה 7:אֶל־ 8:שְׁמוּאֵ֛ל 9:בְּשִׁל֖וֹ 10:בִּדְבַ֥ר 11:יְהוָֽה׃
+EN: And the LORD continued to#0 appear at Shiloh, because there He revealed Himself to#1 Samuel by His word.
+g 0 = And + continued
+g 1 = the LORD
+g 2 = to#0 appear
+g 3 = at Shiloh
+g 4 = because
+g 5 = revealed Himself
+g 6 = He
+g 7 = to#1
+g 8 = Samuel
+g 9 = there
+g 10 = by + word
+g 11 = His // BSB recasts the repeated divine name as a possessive.
