@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Exodus 21–27, 216 installed verses. Both passes complete. 2,542 link groups. The peer revised decisions in 3 verses. Registered readings by decision: source-text (2).
 - Exodus 13–20, 210 installed verses. Both passes complete. 2,903 link groups. The peer revised decisions in 4 verses. Registered readings by decision: source-text (8).
 - Exodus 1–12, 335 installed verses. Both passes complete. 4,698 link groups. The peer revised decisions in 11 verses. Registered readings by decision: follow-G (1), source-text (11). Verified 21 cross-row source references.
 - Genesis 36–50, 492 installed verses. Both passes complete. 6,467 link groups. The peer revised decisions in 7 verses. Registered readings by decision: follow-S (1), source-text (18), uncertain (1).
