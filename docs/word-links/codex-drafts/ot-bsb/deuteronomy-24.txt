@@ -1,0 +1,449 @@
+# Old Testament BSB review: Deuteronomy 24
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 24:1
+HE: כִּֽי־יִקַּ֥ח אִ֛ישׁ אִשָּׁ֖ה וּבְעָלָ֑הּ וְהָיָ֞ה אִם־לֹ֧א תִמְצָא־חֵ֣ן בְּעֵינָ֗יו כִּי־מָ֤צָא בָהּ֙ עֶרְוַ֣ת דָּבָ֔ר וְכָ֨תַב לָ֜הּ סֵ֤פֶר כְּרִיתֻת֙ וְנָתַ֣ן בְּיָדָ֔הּ וְשִׁלְּחָ֖הּ מִבֵּיתֽוֹ׃
+TOK: 0:כִּֽי־ 1:יִקַּ֥ח 2:אִ֛ישׁ 3:אִשָּׁ֖ה 4:וּבְעָלָ֑הּ 5:וְהָיָ֞ה 6:אִם־ 7:לֹ֧א 8:תִמְצָא־ 9:חֵ֣ן 10:בְּעֵינָ֗יו 11:כִּי־ 12:מָ֤צָא 13:בָהּ֙ 14:עֶרְוַ֣ת 15:דָּבָ֔ר 16:וְכָ֨תַב 17:לָ֜הּ 18:סֵ֤פֶר 19:כְּרִיתֻת֙ 20:וְנָתַ֣ן 21:בְּיָדָ֔הּ 22:וְשִׁלְּחָ֖הּ 23:מִבֵּיתֽוֹ׃
+EN: If a#0 man marries a#1 woman, but she becomes displeasing to#0 him because he#0 finds some indecency in her#0, he#1 may write her#1 a#2 certificate of divorce, hand it to#1 her#2, and send her#3 away from his house.
+g 0 = If
+g 2 = a#0 man
+g 3 = a#1 woman
+g 4 = marries
+g 5 = but
+g 7 8 9 = she becomes displeasing
+g 10 = to#0 him
+g 11 = because
+g 12 = he#0 finds
+g 13 = in her
+g 14 = indecency
+g 15 = some
+g 16 = he#1 may write
+g 17 = her#1
+g 18 = a#2 certificate
+g 19 = of divorce
+g 20 = hand
+g 21 = to#1 her
+g 22 = and send her away
+g 23 = from his house
+s 1 = Taking the woman as wife is implicit in “marries”.
+s 6 = The second condition is carried by the preceding “If”.
+t it = Supplied object of handing over, referring to the certificate.
+
+@ 24:2
+HE: וְיָצְאָ֖ה מִבֵּית֑וֹ וְהָלְכָ֖ה וְהָיְתָ֥ה לְאִישׁ־אַחֵֽר׃
+TOK: 0:וְיָצְאָ֖ה 1:מִבֵּית֑וֹ 2:וְהָלְכָ֖ה 3:וְהָיְתָ֥ה 4:לְאִישׁ־ 5:אַחֵֽר׃
+EN: If, after leaving his house, she goes and becomes another man’s wife,
+g 0 = after leaving
+g 1 = his house
+g 2 = she goes
+g 3 = and becomes
+g 4 = man’s
+g 5 = another
+t If = Supplied continuation of the earlier condition.
+t wife = Supplied role in the expression about becoming another man's.
+
+@ 24:3
+HE: וּשְׂנֵאָהּ֮ הָאִ֣ישׁ הָאַחֲרוֹן֒ וְכָ֨תַב לָ֜הּ סֵ֤פֶר כְּרִיתֻת֙ וְנָתַ֣ן בְּיָדָ֔הּ וְשִׁלְּחָ֖הּ מִבֵּית֑וֹ א֣וֹ כִ֤י יָמוּת֙ הָאִ֣ישׁ הָאַחֲר֔וֹן אֲשֶׁר־לְקָחָ֥הּ ל֖וֹ לְאִשָּֽׁה׃
+TOK: 0:וּשְׂנֵאָהּ֮ 1:הָאִ֣ישׁ 2:הָאַחֲרוֹן֒ 3:וְכָ֨תַב 4:לָ֜הּ 5:סֵ֤פֶר 6:כְּרִיתֻת֙ 7:וְנָתַ֣ן 8:בְּיָדָ֔הּ 9:וְשִׁלְּחָ֖הּ 10:מִבֵּית֑וֹ 11:א֣וֹ 12:כִ֤י 13:יָמוּת֙ 14:הָאִ֣ישׁ 15:הָאַחֲר֔וֹן 16:אֲשֶׁר־ 17:לְקָחָ֥הּ 18:ל֖וֹ 19:לְאִשָּֽׁה׃
+EN: and#0 the second man hates her#0, writes her#1 a certificate of divorce, hands it to her#2, and#1 sends her#3 away from his house, or if he dies,
+g 0 = and#0 + hates her
+g 1 = the + man
+g 2 = second
+g 3 = writes
+g 4 = her#1
+g 5 = a certificate
+g 6 = of divorce
+g 7 = hands
+g 8 = to her
+g 9 = and#1 sends her away
+g 10 = from his house
+g 11 = or
+g 12 = if
+g 13 = dies
+g 14 15 = he // The pronoun represents the second man already named.
+s 16 17 18 19 = The omitted relative clause identifies this man as the second husband.
+t it = Supplied object of handing over, referring to the certificate.
+
+@ 24:4
+HE: לֹא־יוּכַ֣ל בַּעְלָ֣הּ הָרִאשׁ֣וֹן אֲשֶֽׁר־שִׁ֠לְּחָהּ לָשׁ֨וּב לְקַחְתָּ֜הּ לִהְי֧וֹת ל֣וֹ לְאִשָּׁ֗ה אַחֲרֵי֙ אֲשֶׁ֣ר הֻטַּמָּ֔אָה כִּֽי־תוֹעֵבָ֥ה הִ֖וא לִפְנֵ֣י יְהוָ֑ה וְלֹ֤א תַחֲטִיא֙ אֶת־הָאָ֔רֶץ אֲשֶׁר֙ יְהוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָֽה׃
+TOK: 0:לֹא־ 1:יוּכַ֣ל 2:בַּעְלָ֣הּ 3:הָרִאשׁ֣וֹן 4:אֲשֶֽׁר־ 5:שִׁ֠לְּחָהּ 6:לָשׁ֨וּב 7:לְקַחְתָּ֜הּ 8:לִהְי֧וֹת 9:ל֣וֹ 10:לְאִשָּׁ֗ה 11:אַחֲרֵי֙ 12:אֲשֶׁ֣ר 13:הֻטַּמָּ֔אָה 14:כִּֽי־ 15:תוֹעֵבָ֥ה 16:הִ֖וא 17:לִפְנֵ֣י 18:יְהוָ֑ה 19:וְלֹ֤א 20:תַחֲטִיא֙ 21:אֶת־ 22:הָאָ֔רֶץ 23:אֲשֶׁר֙ 24:יְהוָ֣ה 25:אֱלֹהֶ֔יךָ 26:נֹתֵ֥ן 27:לְךָ֖ 28:נַחֲלָֽה׃
+EN: then the#0 husband who divorced her#0 first may not#0 remarry her#1 after she has been defiled, for that#0 is#0 an#0 abomination to the#1 LORD#0. You must not#1 bring sin upon the#2 land that#1 the#3 LORD#1 your God is#1 giving you as an#1 inheritance.
+g 0 = not#0
+g 1 = may
+g 2 = the#0 husband
+g 3 = first
+g 4 = who
+g 5 = divorced her
+g 6 7 = remarry her
+g 11 12 = after
+g 13 = she has been defiled
+g 14 = for
+g 15 = an#0 abomination
+g 16 = that#0
+g 17 = to
+g 18 = the#1 LORD
+g 19 = not#1
+g 20 = You must + bring sin upon
+g 22 = the#2 land
+g 23 = that#1
+g 24 = the#3 LORD
+g 25 = your God
+g 26 = is#1 giving
+g 27 = you
+g 28 = an#1 inheritance
+s 8 9 10 = Becoming his wife is implicit in remarrying.
+s 21 = The object marker has no English counterpart.
+t then = Supplied continuation marker of the condition.
+t is#0 = Supplied copula after the stated demonstrative.
+t as = Supplied description of the land's function as an inheritance.
+
+@ 24:5
+HE: כִּֽי־יִקַּ֥ח אִישׁ֙ אִשָּׁ֣ה חֲדָשָׁ֔ה לֹ֤א יֵצֵא֙ בַּצָּבָ֔א וְלֹא־יַעֲבֹ֥ר עָלָ֖יו לְכָל־דָּבָ֑ר נָקִ֞י יִהְיֶ֤ה לְבֵיתוֹ֙ שָׁנָ֣ה אֶחָ֔ת וְשִׂמַּ֖ח אֶת־אִשְׁתּ֥וֹ אֲשֶׁר־לָקָֽח׃
+TOK: 0:כִּֽי־ 1:יִקַּ֥ח 2:אִישׁ֙ 3:אִשָּׁ֣ה 4:חֲדָשָׁ֔ה 5:לֹ֤א 6:יֵצֵא֙ 7:בַּצָּבָ֔א 8:וְלֹא־ 9:יַעֲבֹ֥ר 10:עָלָ֖יו 11:לְכָל־ 12:דָּבָ֑ר 13:נָקִ֞י 14:יִהְיֶ֤ה 15:לְבֵיתוֹ֙ 16:שָׁנָ֣ה 17:אֶחָ֔ת 18:וְשִׂמַּ֖ח 19:אֶת־ 20:אִשְׁתּ֥וֹ 21:אֲשֶׁר־ 22:לָקָֽח׃
+EN: If a man is#0 newly married#0, he#0 must not be#0 sent to#0 war or be#1 pressed into any duty. For one year he#1 is#1 free to#1 stay at home and bring joy to#2 the wife he#2 has married#1.
+g 0 = If
+g 1 3 4 = is#0 newly married
+g 2 = a man
+g 5 = not
+g 6 = he#0 must + be#0 sent
+g 7 = to#0 war
+g 8 = or
+g 9 10 = be#1 pressed into
+g 11 = any
+g 12 = duty
+g 13 = free
+g 14 = he#1 is
+g 15 = at home
+g 16 = For + year
+g 17 = one
+g 18 = and bring joy to
+g 20 = the wife
+g 22 = he#2 has married
+s 19 = The object marker has no English counterpart.
+s 21 = The relative is implicit in “the wife he has married”.
+t to#1 stay = Supplied description of remaining at home while free from service and duties.
+
+@ 24:6
+HE: לֹא־יַחֲבֹ֥ל רֵחַ֖יִם וָרָ֑כֶב כִּי־נֶ֖פֶשׁ ה֥וּא חֹבֵֽל׃
+TOK: 0:לֹא־ 1:יַחֲבֹ֥ל 2:רֵחַ֖יִם 3:וָרָ֑כֶב 4:כִּי־ 5:נֶ֖פֶשׁ 6:ה֥וּא 7:חֹבֵֽל׃
+EN: Do not take a#0 pair of millstones or even an upper millstone as#0 security#0 for a#1 debt, because that would be taking one’s livelihood as#1 security#1.
+g 0 = Do not
+g 1 = take + as#0 security
+g 2 = a#0 pair of millstones
+g 3 = or even an upper millstone
+g 4 = because
+g 5 = one’s livelihood
+g 6 = that
+g 7 = would be taking + as#1 security
+t for a debt = Supplied explanation of the purpose of the security.
+
+@ 24:7
+HE: כִּי־יִמָּצֵ֣א אִ֗ישׁ גֹּנֵ֨ב נֶ֤פֶשׁ מֵאֶחָיו֙ מִבְּנֵ֣י יִשְׂרָאֵ֔ל וְהִתְעַמֶּר־בּ֖וֹ וּמְכָר֑וֹ וּמֵת֙ הַגַּנָּ֣ב הַה֔וּא וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃
+TOK: 0:כִּי־ 1:יִמָּצֵ֣א 2:אִ֗ישׁ 3:גֹּנֵ֨ב 4:נֶ֤פֶשׁ 5:מֵאֶחָיו֙ 6:מִבְּנֵ֣י 7:יִשְׂרָאֵ֔ל 8:וְהִתְעַמֶּר־ 9:בּ֖וֹ 10:וּמְכָר֑וֹ 11:וּמֵת֙ 12:הַגַּנָּ֣ב 13:הַה֔וּא 14:וּבִֽעַרְתָּ֥ 15:הָרָ֖ע 16:מִקִּרְבֶּֽךָ׃
+EN: If a#0 man is caught kidnapping one of his Israelite brothers, whether he treats him#0 as a#1 slave or sells him#1, the#0 kidnapper must#0 die. So you#0 must#1 purge the#1 evil from among you#1.
+g 0 = If
+g 1 = is caught
+g 2 = a#0 man
+g 3 = kidnapping
+g 4 = one
+g 5 = of + his + brothers
+g 6 7 = Israelite
+g 8 = he treats + as a slave
+g 9 = him#0
+g 10 = or sells him
+g 11 = must#0 die
+g 12 = the#0 kidnapper
+g 14 = So you must purge
+g 15 = the#1 evil
+g 16 = from among you
+s 13 = The demonstrative is implicit in the identification of the kidnapper.
+t whether = Supplied introduction to the two cases.
+
+@ 24:8
+HE: הִשָּׁ֧מֶר בְּנֶֽגַע־הַצָּרַ֛עַת לִשְׁמֹ֥ר מְאֹ֖ד וְלַעֲשׂ֑וֹת כְּכֹל֩ אֲשֶׁר־יוֹר֨וּ אֶתְכֶ֜ם הַכֹּהֲנִ֧ים הַלְוִיִּ֛ם כַּאֲשֶׁ֥ר צִוִּיתִ֖ם תִּשְׁמְר֥וּ לַעֲשֽׂוֹת׃
+TOK: 0:הִשָּׁ֧מֶר 1:בְּנֶֽגַע־ 2:הַצָּרַ֛עַת 3:לִשְׁמֹ֥ר 4:מְאֹ֖ד 5:וְלַעֲשׂ֑וֹת 6:כְּכֹל֩ 7:אֲשֶׁר־ 8:יוֹר֨וּ 9:אֶתְכֶ֜ם 10:הַכֹּהֲנִ֧ים 11:הַלְוִיִּ֛ם 12:כַּאֲשֶׁ֥ר 13:צִוִּיתִ֖ם 14:תִּשְׁמְר֥וּ 15:לַעֲשֽׂוֹת׃
+EN: In cases of infectious skin diseases, be careful#0 to#0 diligently follow everything the Levitical priests instruct you. Be careful#1 to#1 do as I have commanded them.
+g 0 = be careful
+g 1 = In cases of
+g 2 = infectious skin diseases
+g 3 5 = to#0 + follow
+g 4 = diligently
+g 6 = everything
+g 8 = instruct
+g 9 = you
+g 10 = the + priests
+g 11 = Levitical
+g 12 = as
+g 13 = I have commanded them
+g 14 = Be careful
+g 15 = to#1 do
+s 7 = The relative is implicit in “everything the Levitical priests instruct you”.
+
+@ 24:9
+HE: זָכ֕וֹר אֵ֧ת אֲשֶׁר־עָשָׂ֛ה יְהוָ֥ה אֱלֹהֶ֖יךָ לְמִרְיָ֑ם בַּדֶּ֖רֶךְ בְּצֵאתְכֶ֥ם מִמִּצְרָֽיִם׃
+TOK: 0:זָכ֕וֹר 1:אֵ֧ת 2:אֲשֶׁר־ 3:עָשָׂ֛ה 4:יְהוָ֥ה 5:אֱלֹהֶ֖יךָ 6:לְמִרְיָ֑ם 7:בַּדֶּ֖רֶךְ 8:בְּצֵאתְכֶ֥ם 9:מִמִּצְרָֽיִם׃
+EN: Remember what the#0 LORD your God did to Miriam on the#1 journey after you came out of Egypt.
+g 0 = Remember
+g 2 = what
+g 3 = did
+g 4 = the#0 LORD
+g 5 = your God
+g 6 = to Miriam
+g 7 = on the journey
+g 8 = after you came out
+g 9 = of Egypt
+s 1 = The object marker has no English counterpart.
+
+@ 24:10
+HE: כִּֽי־תַשֶּׁ֥ה בְרֵֽעֲךָ מַשַּׁ֣את מְא֑וּמָה לֹא־תָבֹ֥א אֶל־בֵּית֖וֹ לַעֲבֹ֥ט עֲבֹטֽוֹ׃
+TOK: 0:כִּֽי־ 1:תַשֶּׁ֥ה 2:בְרֵֽעֲךָ 3:מַשַּׁ֣את 4:מְא֑וּמָה 5:לֹא־ 6:תָבֹ֥א 7:אֶל־ 8:בֵּית֖וֹ 9:לַעֲבֹ֥ט 10:עֲבֹטֽוֹ׃
+EN: When you lend anything to#0 your neighbor, do not enter his house to#1 collect security.
+g 0 = When
+g 1 = you lend
+g 2 = to#0 your neighbor
+g 3 4 = anything
+g 5 = do not
+g 6 = enter
+g 8 = his house
+g 9 = to#1 collect
+g 10 = security
+s 7 = The direction is implicit in the transitive verb “enter”.
+
+@ 24:11
+HE: בַּח֖וּץ תַּעֲמֹ֑ד וְהָאִ֗ישׁ אֲשֶׁ֤ר אַתָּה֙ נֹשֶׁ֣ה ב֔וֹ יוֹצִ֥יא אֵלֶ֛יךָ אֶֽת־הַעֲב֖וֹט הַחֽוּצָה׃
+TOK: 0:בַּח֖וּץ 1:תַּעֲמֹ֑ד 2:וְהָאִ֗ישׁ 3:אֲשֶׁ֤ר 4:אַתָּה֙ 5:נֹשֶׁ֣ה 6:ב֔וֹ 7:יוֹצִ֥יא 8:אֵלֶ֛יךָ 9:אֶֽת־ 10:הַעֲב֖וֹט 11:הַחֽוּצָה׃
+EN: You are#0 to#0 stand outside while the#0 man to#1 whom you#0 are#1 lending brings the#1 security out to#2 you#1.
+g 0 = outside
+g 1 = You are to stand
+g 2 = while the man
+g 3 = whom
+g 4 = you#0
+g 5 = are#1 lending
+g 6 = to#1
+g 7 = brings
+g 8 = to#2 you
+g 10 = the#1 security
+g 11 = out
+s 9 = The object marker has no English counterpart.
+
+@ 24:12
+HE: וְאִם־אִ֥ישׁ עָנִ֖י ה֑וּא לֹ֥א תִשְׁכַּ֖ב בַּעֲבֹטֽוֹ׃
+TOK: 0:וְאִם־ 1:אִ֥ישׁ 2:עָנִ֖י 3:ה֑וּא 4:לֹ֥א 5:תִשְׁכַּ֖ב 6:בַּעֲבֹטֽוֹ׃
+EN: If he is a poor man, you must not go to sleep with the security in your possession;
+g 0 = If
+g 1 = a + man
+g 2 = poor
+g 3 = he
+g 4 = not
+g 5 = you must + go to sleep
+g 6 = with the security
+t is = Supplied copula after the stated pronoun.
+t in your possession = Supplied description of the security being retained.
+
+@ 24:13
+HE: הָשֵׁב֩ תָּשִׁ֨יב ל֤וֹ אֶֽת־הַעֲבוֹט֙ כְּבֹ֣א הַשֶּׁ֔מֶשׁ וְשָׁכַ֥ב בְּשַׂלְמָת֖וֹ וּבֵֽרֲכֶ֑ךָּ וּלְךָ֙ תִּהְיֶ֣ה צְדָקָ֔ה לִפְנֵ֖י יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:הָשֵׁב֩ 1:תָּשִׁ֨יב 2:ל֤וֹ 3:אֶֽת־ 4:הַעֲבוֹט֙ 5:כְּבֹ֣א 6:הַשֶּׁ֔מֶשׁ 7:וְשָׁכַ֥ב 8:בְּשַׂלְמָת֖וֹ 9:וּבֵֽרֲכֶ֑ךָּ 10:וּלְךָ֙ 11:תִּהְיֶ֣ה 12:צְדָקָ֔ה 13:לִפְנֵ֖י 14:יְהוָ֥ה 15:אֱלֹהֶֽיךָ׃
+EN: be#0 sure to#0 return it to#1 him by sunset, so that he may sleep in his own cloak and#0 bless you#0, and#1 this will be#1 credited to#2 you#1 as righteousness before the LORD your God.
+g 0 1 = be#0 sure to return
+g 2 = to#1 him
+g 4 = it
+g 5 6 = by sunset
+g 7 = so that he may sleep
+g 8 = in his own cloak
+g 9 = and#0 bless you
+g 10 = and#1 + to#2 you
+g 11 = this will be
+g 12 = righteousness
+g 13 = before
+g 14 = the LORD
+g 15 = your God
+s 3 = The object marker has no English counterpart.
+t credited = Supplied accounting language for the clause about righteousness.
+t as = Supplied relationship connecting what is credited with righteousness.
+
+@ 24:14
+HE: לֹא־תַעֲשֹׁ֥ק שָׂכִ֖יר עָנִ֣י וְאֶבְי֑וֹן מֵאַחֶ֕יךָ א֧וֹ מִגֵּרְךָ֛ אֲשֶׁ֥ר בְּאַרְצְךָ֖ בִּשְׁעָרֶֽיךָ׃
+TOK: 0:לֹא־ 1:תַעֲשֹׁ֥ק 2:שָׂכִ֖יר 3:עָנִ֣י 4:וְאֶבְי֑וֹן 5:מֵאַחֶ֕יךָ 6:א֧וֹ 7:מִגֵּרְךָ֛ 8:אֲשֶׁ֥ר 9:בְּאַרְצְךָ֖ 10:בִּשְׁעָרֶֽיךָ׃
+EN: Do not oppress a#0 hired hand who is#0 poor and needy, whether he is#1 a#1 brother or a#2 foreigner residing in one of your towns.
+g 0 = Do not
+g 1 = oppress
+g 2 = a#0 hired hand
+g 3 = poor
+g 4 = and needy
+g 5 = a#1 brother
+g 6 = or
+g 7 = a#2 foreigner
+g 10 = in one of your towns
+s 8 = The relative is implicit in the statement about the foreigner.
+s 9 = The location in the land is expressed by the more specific reference to a town.
+t who is = Supplied subject and copula before the description of the worker.
+t whether he is = Supplied introduction to the two kinds of worker.
+t residing = Supplied predicate in the relative description of the foreigner.
+
+@ 24:15
+HE: בְּיוֹמוֹ֩ תִתֵּ֨ן שְׂכָר֜וֹ וְֽלֹא־תָב֧וֹא עָלָ֣יו הַשֶּׁ֗מֶשׁ כִּ֤י עָנִי֙ ה֔וּא וְאֵלָ֕יו ה֥וּא נֹשֵׂ֖א אֶת־נַפְשׁ֑וֹ וְלֹֽא־יִקְרָ֤א עָלֶ֙יךָ֙ אֶל־יְהוָ֔ה וְהָיָ֥ה בְךָ֖ חֵֽטְא׃
+TOK: 0:בְּיוֹמוֹ֩ 1:תִתֵּ֨ן 2:שְׂכָר֜וֹ 3:וְֽלֹא־ 4:תָב֧וֹא 5:עָלָ֣יו 6:הַשֶּׁ֗מֶשׁ 7:כִּ֤י 8:עָנִי֙ 9:ה֔וּא 10:וְאֵלָ֕יו 11:ה֥וּא 12:נֹשֵׂ֖א 13:אֶת־ 14:נַפְשׁ֑וֹ 15:וְלֹֽא־ 16:יִקְרָ֤א 17:עָלֶ֙יךָ֙ 18:אֶל־ 19:יְהוָ֔ה 20:וְהָיָ֥ה 21:בְךָ֖ 22:חֵֽטְא׃
+EN: You are to#0 pay his wages each day before sunset, because he#0 is poor and#0 depends on them. Otherwise he#1 may cry out to#1 the LORD against you#0, and#1 you#1 will be guilty of sin.
+g 0 = each day
+g 1 = You are to pay
+g 2 = his wages
+g 3 4 6 = before sunset
+g 7 = because
+g 8 = poor
+g 9 = he#0
+g 10 = and#0 + on them
+g 12 14 = depends
+g 15 = Otherwise
+g 16 = he#1 may cry out
+g 17 = against you
+g 18 = to#1
+g 19 = the LORD
+g 20 = and#1 + will be
+g 21 = you#1
+g 22 = guilty of sin
+s 5 = Sunset over the worker is implicit in the temporal limit.
+s 11 = The subject pronoun is expressed once for both predicates.
+s 13 = The object marker has no English counterpart.
+t is = Supplied copula after the stated pronoun.
+
+@ 24:16
+HE: לֹֽא־יוּמְת֤וּ אָבוֹת֙ עַל־בָּנִ֔ים וּבָנִ֖ים לֹא־יוּמְת֣וּ עַל־אָב֑וֹת אִ֥יש בְּחֶטְא֖וֹ יוּמָֽתוּ׃
+TOK: 0:לֹֽא־ 1:יוּמְת֤וּ 2:אָבוֹת֙ 3:עַל־ 4:בָּנִ֔ים 5:וּבָנִ֖ים 6:לֹא־ 7:יוּמְת֣וּ 8:עַל־ 9:אָב֑וֹת 10:אִ֥יש 11:בְּחֶטְא֖וֹ 12:יוּמָֽתוּ׃
+EN: Fathers shall not be put to#0 death for#0 their#0 children#0, nor children#1 for#1 their#1 fathers; each is to#1 die for#2 his own sin.
+g 0 = not
+g 1 = shall + be put to death
+g 2 = Fathers
+g 3 = for#0
+g 4 = children#0
+g 5 6 = nor children
+g 8 = for#1
+g 9 = fathers
+g 10 = each
+g 11 = for#2 his own sin
+g 12 = is to die
+s 7 = The repeated passive verb is expressed once.
+t their#0 = Supplied possessive identifying whose children are meant.
+t their#1 = Supplied possessive identifying whose fathers are meant.
+
+@ 24:17
+HE: לֹ֣א תַטֶּ֔ה מִשְׁפַּ֖ט גֵּ֣ר יָת֑וֹם וְלֹ֣א תַחֲבֹ֔ל בֶּ֖גֶד אַלְמָנָֽה׃
+TOK: 0:לֹ֣א 1:תַטֶּ֔ה 2:מִשְׁפַּ֖ט 3:גֵּ֣ר 4:יָת֑וֹם 5:וְלֹ֣א 6:תַחֲבֹ֔ל 7:בֶּ֖גֶד 8:אַלְמָנָֽה׃
+EN: Do not#0 deny justice to the#0 foreigner or the#1 fatherless, and do not#1 take a widow’s cloak as security.
+g 0 = Do not
+g 1 = deny
+g 2 = justice
+g 3 = to the foreigner
+g 4 = the#1 fatherless
+g 5 = and do not
+g 6 = take + as security
+g 7 = cloak
+g 8 = a widow’s
+t or = Supplied coordinator between the two recipients of justice.
+
+@ 24:18
+HE: וְזָכַרְתָּ֗ כִּ֣י עֶ֤בֶד הָיִ֙יתָ֙ בְּמִצְרַ֔יִם וַֽיִּפְדְּךָ֛ יְהוָ֥ה אֱלֹהֶ֖יךָ מִשָּׁ֑ם עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לַעֲשׂ֔וֹת אֶת־הַדָּבָ֖ר הַזֶּֽה׃
+TOK: 0:וְזָכַרְתָּ֗ 1:כִּ֣י 2:עֶ֤בֶד 3:הָיִ֙יתָ֙ 4:בְּמִצְרַ֔יִם 5:וַֽיִּפְדְּךָ֛ 6:יְהוָ֥ה 7:אֱלֹהֶ֖יךָ 8:מִשָּׁ֑ם 9:עַל־ 10:כֵּ֞ן 11:אָנֹכִ֤י 12:מְצַוְּךָ֙ 13:לַעֲשׂ֔וֹת 14:אֶת־ 15:הַדָּבָ֖ר 16:הַזֶּֽה׃
+EN: Remember that#0 you#0 were slaves in Egypt, and the LORD your God redeemed you#1 from that#1 place. Therefore I am commanding you#2 to do this.
+g 0 = Remember
+g 1 = that#0
+g 2 = slaves
+g 3 = you#0 were
+g 4 = in Egypt
+g 5 = and + redeemed you
+g 6 = the LORD
+g 7 = your God
+g 8 = from that place
+g 9 10 = Therefore
+g 11 = I
+g 12 = am commanding you
+g 13 = to do
+g 15 16 = this
+s 14 = The object marker has no English counterpart.
+
+@ 24:19
+HE: כִּ֣י תִקְצֹר֩ קְצִֽירְךָ֨ בְשָׂדֶ֜ךָ וְשָֽׁכַחְתָּ֧ עֹ֣מֶר בַּשָּׂדֶ֗ה לֹ֤א תָשׁוּב֙ לְקַחְתּ֔וֹ לַגֵּ֛ר לַיָּת֥וֹם וְלָאַלְמָנָ֖ה יִהְיֶ֑ה לְמַ֤עַן יְבָרֶכְךָ֙ יְהוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל מַעֲשֵׂ֥ה יָדֶֽיךָ׃
+TOK: 0:כִּ֣י 1:תִקְצֹר֩ 2:קְצִֽירְךָ֨ 3:בְשָׂדֶ֜ךָ 4:וְשָֽׁכַחְתָּ֧ 5:עֹ֣מֶר 6:בַּשָּׂדֶ֗ה 7:לֹ֤א 8:תָשׁוּב֙ 9:לְקַחְתּ֔וֹ 10:לַגֵּ֛ר 11:לַיָּת֥וֹם 12:וְלָאַלְמָנָ֖ה 13:יִהְיֶ֑ה 14:לְמַ֤עַן 15:יְבָרֶכְךָ֙ 16:יְהוָ֣ה 17:אֱלֹהֶ֔יךָ 18:בְּכֹ֖ל 19:מַעֲשֵׂ֥ה 20:יָדֶֽיךָ׃
+EN: If you#0 are harvesting in#0 your#0 field and#0 forget a sheaf there, do not go back to#0 get it. It is to#1 be left for the#0 foreigner, the#1 fatherless, and#1 the#2 widow, so that the#3 LORD your#1 God may bless you#1 in#1 all the#4 work of your#2 hands.
+g 0 = If
+g 1 2 = you#0 are harvesting
+g 3 = in#0 your field
+g 4 = and#0 forget
+g 5 = a sheaf
+g 6 = there
+g 7 = do not
+g 8 = go back
+g 9 = to#0 get it
+g 10 = for the foreigner
+g 11 = the#1 fatherless
+g 12 = and#1 the widow
+g 13 = It is
+g 14 = so that
+g 15 = may bless you
+g 16 = the#3 LORD
+g 17 = your#1 God
+g 18 = in#1 all
+g 19 = the#4 work
+g 20 = of your hands
+t to#1 be left = Supplied action specifying how the sheaf will remain for its recipients.
+
+@ 24:20
+HE: כִּ֤י תַחְבֹּט֙ זֵֽיתְךָ֔ לֹ֥א תְפַאֵ֖ר אַחֲרֶ֑יךָ לַגֵּ֛ר לַיָּת֥וֹם וְלָאַלְמָנָ֖ה יִהְיֶֽה׃
+TOK: 0:כִּ֤י 1:תַחְבֹּט֙ 2:זֵֽיתְךָ֔ 3:לֹ֥א 4:תְפַאֵ֖ר 5:אַחֲרֶ֑יךָ 6:לַגֵּ֛ר 7:לַיָּת֥וֹם 8:וְלָאַלְמָנָ֖ה 9:יִהְיֶֽה׃
+EN: When you#0 beat the#0 olives from your trees, you#1 must not go over the#1 branches again. What remains will be for the#2 foreigner, the#3 fatherless, and the#4 widow.
+g 0 = When
+g 1 = you#0 beat
+g 2 = the#0 olives from your trees
+g 3 = not
+g 4 = you#1 must + go over the branches
+g 5 = again
+g 6 = for the foreigner
+g 7 = the#3 fatherless
+g 8 = and the widow
+g 9 = will be
+t What remains = Supplied subject naming the produce designated for the listed recipients.
+
+@ 24:21
+HE: כִּ֤י תִבְצֹר֙ כַּרְמְךָ֔ לֹ֥א תְעוֹלֵ֖ל אַחֲרֶ֑יךָ לַגֵּ֛ר לַיָּת֥וֹם וְלָאַלְמָנָ֖ה יִהְיֶֽה׃
+TOK: 0:כִּ֤י 1:תִבְצֹר֙ 2:כַּרְמְךָ֔ 3:לֹ֥א 4:תְעוֹלֵ֖ל 5:אַחֲרֶ֑יךָ 6:לַגֵּ֛ר 7:לַיָּת֥וֹם 8:וְלָאַלְמָנָ֖ה 9:יִהְיֶֽה׃
+EN: When you#0 gather the#0 grapes of your vineyard, you#1 must not go over the#1 vines again. What remains will be for the#2 foreigner, the#3 fatherless, and the#4 widow.
+g 0 = When
+g 1 = you#0 gather the grapes
+g 2 = of your vineyard
+g 3 = not
+g 4 = you#1 must + go over
+g 5 = again
+g 6 = for the foreigner
+g 7 = the#3 fatherless
+g 8 = and the widow
+g 9 = will be
+t What remains = Supplied subject naming the produce designated for the listed recipients.
+t the#1 vines = Supplied object of the second gathering.
+
+@ 24:22
+HE: וְזָ֣כַרְתָּ֔ כִּי־עֶ֥בֶד הָיִ֖יתָ בְּאֶ֣רֶץ מִצְרָ֑יִם עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לַעֲשׂ֔וֹת אֶת־הַדָּבָ֖ר הַזֶּֽה׃
+TOK: 0:וְזָ֣כַרְתָּ֔ 1:כִּי־ 2:עֶ֥בֶד 3:הָיִ֖יתָ 4:בְּאֶ֣רֶץ 5:מִצְרָ֑יִם 6:עַל־ 7:כֵּ֞ן 8:אָנֹכִ֤י 9:מְצַוְּךָ֙ 10:לַעֲשׂ֔וֹת 11:אֶת־ 12:הַדָּבָ֖ר 13:הַזֶּֽה׃
+EN: Remember that you#0 were slaves in the land of Egypt. Therefore I am commanding you#1 to do this.
+g 0 = Remember
+g 1 = that
+g 2 = slaves
+g 3 = you#0 were
+g 4 = in the land
+g 5 = of Egypt
+g 6 7 = Therefore
+g 8 = I
+g 9 = am commanding you
+g 10 = to do
+g 12 13 = this
+s 11 = The object marker has no English counterpart.

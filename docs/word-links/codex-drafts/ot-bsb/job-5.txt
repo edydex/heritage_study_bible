@@ -1,0 +1,359 @@
+# Old Testament BSB review: Job 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: קְֽרָא־נָ֭א הֲיֵ֣שׁ עוֹנֶ֑ךָּ וְאֶל־מִ֖י מִקְּדֹשִׁ֣ים תִּפְנֶֽה׃
+TOK: 0:קְֽרָא־ 1:נָ֭א 2:הֲיֵ֣שׁ 3:עוֹנֶ֑ךָּ 4:וְאֶל־ 5:מִ֖י 6:מִקְּדֹשִׁ֣ים 7:תִּפְנֶֽה׃
+EN: “Call out if you#0 please, but who will#0 answer? To which of the holy ones will#1 you#1 turn?
+g 0 = Call out
+g 1 = if you please
+g 5 = which
+g 6 = of the holy ones
+g 7 = will#1 you turn
+g 2 3 = who will answer
+g 4 = To
+t but = English transition to the first question
+
+@ 5:2
+HE: כִּֽי־לֶֽ֭אֱוִיל יַהֲרָג־כָּ֑עַשׂ וּ֝פֹתֶ֗ה תָּמִ֥ית קִנְאָֽה׃
+TOK: 0:כִּֽי־ 1:לֶֽ֭אֱוִיל 2:יַהֲרָג־ 3:כָּ֑עַשׂ 4:וּ֝פֹתֶ֗ה 5:תָּמִ֥ית 6:קִנְאָֽה׃
+EN: For resentment kills a fool, and envy slays the simple.
+g 0 = For
+g 1 = a fool
+g 2 = kills
+g 3 = resentment
+g 4 = and + the simple
+g 5 = slays
+g 6 = envy
+
+@ 5:3
+HE: אֲֽנִי־רָ֭אִיתִי אֱוִ֣יל מַשְׁרִ֑ישׁ וָאֶקּ֖וֹב נָוֵ֣הוּ פִתְאֹֽם׃
+TOK: 0:אֲֽנִי־ 1:רָ֭אִיתִי 2:אֱוִ֣יל 3:מַשְׁרִ֑ישׁ 4:וָאֶקּ֖וֹב 5:נָוֵ֣הוּ 6:פִתְאֹֽם׃
+EN: I have seen a fool taking root, but suddenly his house was cursed.
+g 0 = I
+g 1 = have seen
+g 2 = a fool
+g 3 = taking root
+g 5 = his house
+g 4 = but + was cursed
+g 6 = suddenly
+
+@ 5:4
+HE: יִרְחֲק֣וּ בָנָ֣יו מִיֶּ֑שַׁע וְיִֽדַּכְּא֥וּ בַ֝שַּׁ֗עַר וְאֵ֣ין מַצִּֽיל׃
+TOK: 0:יִרְחֲק֣וּ 1:בָנָ֣יו 2:מִיֶּ֑שַׁע 3:וְיִֽדַּכְּא֥וּ 4:בַ֝שַּׁ֗עַר 5:וְאֵ֣ין 6:מַצִּֽיל׃
+EN: His sons are far from safety, crushed in court without a defender.
+g 0 = are far
+g 1 = His sons
+g 2 = from safety
+g 3 = crushed
+g 4 = in court
+g 5 = without
+g 6 = a defender
+
+@ 5:5
+HE: אֲשֶׁ֤ר קְצִיר֨וֹ׀ רָ֘עֵ֤ב יֹאכֵ֗ל וְאֶֽל־מִצִנִּ֥ים יִקָּחֵ֑הוּ וְשָׁאַ֖ף צַמִּ֣ים חֵילָֽם׃
+TOK: 0:אֲשֶׁ֤ר 1:קְצִיר֨וֹ׀ 2:רָ֘עֵ֤ב 3:יֹאכֵ֗ל 4:וְאֶֽל־ 5:מִצִנִּ֥ים 6:יִקָּחֵ֑הוּ 7:וְשָׁאַ֖ף 8:צַמִּ֣ים 9:חֵילָֽם׃
+EN: The hungry consume his#0 harvest, taking it even from the#0 thorns, and the#1 thirsty pant after his#1 wealth.
+g 1 = his#0 harvest
+g 2 = The hungry
+g 3 = consume
+g 5 = from the thorns
+g 7 = and + pant after
+g 8 = the#1 thirsty
+g 9 = his#1 wealth
+g 4 = even
+g 6 = taking it
+s 0 = Hebrew relative introducing the statement about his harvest is implicit in English
+
+@ 5:6
+HE: כִּ֤י׀ לֹא־יֵצֵ֣א מֵעָפָ֣ר אָ֑וֶן וּ֝מֵאֲדָמָ֗ה לֹא־יִצְמַ֥ח עָמָֽל׃
+TOK: 0:כִּ֤י׀ 1:לֹא־ 2:יֵצֵ֣א 3:מֵעָפָ֣ר 4:אָ֑וֶן 5:וּ֝מֵאֲדָמָ֗ה 6:לֹא־ 7:יִצְמַ֥ח 8:עָמָֽל׃
+EN: For distress does#0 not#0 spring from#0 the#0 dust, and trouble does#1 not#1 sprout from#1 the#1 ground.
+g 0 = For
+g 3 = from#0 the dust
+g 4 = distress
+g 5 = and + from#1 the ground
+g 8 = trouble
+g 1 = not#0
+g 2 = does#0 + spring
+g 6 = not#1
+g 7 = does#1 + sprout
+
+@ 5:7
+HE: כִּֽי־אָ֭דָם לְעָמָ֣ל יוּלָּ֑ד וּבְנֵי־רֶ֝֗שֶׁף יַגְבִּ֥יהוּ עֽוּף׃
+TOK: 0:כִּֽי־ 1:אָ֭דָם 2:לְעָמָ֣ל 3:יוּלָּ֑ד 4:וּבְנֵי־ 5:רֶ֝֗שֶׁף 6:יַגְבִּ֥יהוּ 7:עֽוּף׃
+EN: Yet man is born to trouble as#0 surely as#1 sparks fly upward.
+g 0 = Yet
+g 1 = man
+g 2 = to trouble
+g 3 = is born
+g 6 = upward
+g 7 = fly
+g 4 5 = sparks
+t as#0 surely as = BSB makes the Hebrew parallel an explicit comparison
+
+@ 5:8
+HE: אוּלָ֗ם אֲ֭נִי אֶדְרֹ֣שׁ אֶל־אֵ֑ל וְאֶל־אֱ֝לֹהִ֗ים אָשִׂ֥ים דִּבְרָתִֽי׃
+TOK: 0:אוּלָ֗ם 1:אֲ֭נִי 2:אֶדְרֹ֣שׁ 3:אֶל־ 4:אֵ֑ל 5:וְאֶל־ 6:אֱ֝לֹהִ֗ים 7:אָשִׂ֥ים 8:דִּבְרָתִֽי׃
+EN: However, if I#0 were you, I#1 would appeal to God and lay my cause before Him—
+g 0 = However
+g 2 = I#1 would appeal
+g 3 = to
+g 4 = God
+g 8 = my cause
+g 1 = I#0
+g 5 = and + before
+g 6 = Him
+g 7 = lay
+t if = English conditional recasting
+t were you = English recasting of the Hebrew emphatic as for me
+
+@ 5:9
+HE: עֹשֶׂ֣ה גְ֭דֹלוֹת וְאֵ֣ין חֵ֑קֶר נִ֝פְלָא֗וֹת עַד־אֵ֥ין מִסְפָּֽר׃
+TOK: 0:עֹשֶׂ֣ה 1:גְ֭דֹלוֹת 2:וְאֵ֣ין 3:חֵ֑קֶר 4:נִ֝פְלָא֗וֹת 5:עַד־ 6:אֵ֥ין 7:מִסְפָּֽר׃
+EN: the One who does great and unsearchable things, wonders without number.
+g 1 = great
+g 4 = wonders
+g 7 = number
+g 0 = the One who does
+g 2 = and
+g 3 = unsearchable
+g 5 6 = without
+t things = English noun for the substantivized descriptions
+
+@ 5:10
+HE: הַנֹּתֵ֣ן מָ֭טָר עַל־פְּנֵי־אָ֑רֶץ וְשֹׁ֥לֵֽחַ מַ֝יִם עַל־פְּנֵ֥י חוּצֽוֹת׃
+TOK: 0:הַנֹּתֵ֣ן 1:מָ֭טָר 2:עַל־ 3:פְּנֵי־ 4:אָ֑רֶץ 5:וְשֹׁ֥לֵֽחַ 6:מַ֝יִם 7:עַל־ 8:פְּנֵ֥י 9:חוּצֽוֹת׃
+EN: He gives rain to the#0 earth and sends water upon the#1 fields.
+g 0 = He gives
+g 1 = rain
+g 4 = the#0 earth
+g 5 = and sends
+g 6 = water
+g 9 = the#1 fields
+g 2 3 = to
+g 7 8 = upon
+
+@ 5:11
+HE: לָשׂ֣וּם שְׁפָלִ֣ים לְמָר֑וֹם וְ֝קֹדְרִ֗ים שָׂ֣גְבוּ יֶֽשַׁע׃
+TOK: 0:לָשׂ֣וּם 1:שְׁפָלִ֣ים 2:לְמָר֑וֹם 3:וְ֝קֹדְרִ֗ים 4:שָׂ֣גְבוּ 5:יֶֽשַׁע׃
+EN: He sets the lowly on high, so that mourners are lifted to safety.
+g 0 = He sets
+g 1 = the lowly
+g 2 = on high
+g 4 = are lifted
+g 5 = to safety
+g 3 = so that + mourners
+
+@ 5:12
+HE: מֵ֭פֵר מַחְשְׁב֣וֹת עֲרוּמִ֑ים וְֽלֹא־תַעֲשֶׂ֥ינָה יְ֝דֵיהֶ֗ם תּוּשִׁיָּֽה׃
+TOK: 0:מֵ֭פֵר 1:מַחְשְׁב֣וֹת 2:עֲרוּמִ֑ים 3:וְֽלֹא־ 4:תַעֲשֶׂ֥ינָה 5:יְ֝דֵיהֶ֗ם 6:תּוּשִׁיָּֽה׃
+EN: He thwarts the#0 schemes of the#1 crafty, so that their hands find no success.
+g 0 = He thwarts
+g 1 = the#0 schemes
+g 2 = of the crafty
+g 3 = so that + no
+g 4 = find
+g 5 = their hands
+g 6 = success
+
+@ 5:13
+HE: לֹכֵ֣ד חֲכָמִ֣ים בְּעָרְמָ֑ם וַעֲצַ֖ת נִפְתָּלִ֣ים נִמְהָֽרָה׃
+TOK: 0:לֹכֵ֣ד 1:חֲכָמִ֣ים 2:בְּעָרְמָ֑ם 3:וַעֲצַ֖ת 4:נִפְתָּלִ֣ים 5:נִמְהָֽרָה׃
+EN: He catches the#0 wise in their craftiness, and sweeps away the#1 plans of the#2 cunning.
+g 0 = He catches
+g 1 = the#0 wise
+g 2 = in their craftiness
+g 4 = of the cunning
+g 3 = and + the#1 plans
+g 5 = sweeps away
+
+@ 5:14
+HE: יוֹמָ֥ם יְפַגְּשׁוּ־חֹ֑שֶׁךְ וְ֝כַלַּ֗יְלָה יְֽמַשְׁשׁ֥וּ בַֽצָּהֳרָֽיִם׃
+TOK: 0:יוֹמָ֥ם 1:יְפַגְּשׁוּ־ 2:חֹ֑שֶׁךְ 3:וְ֝כַלַּ֗יְלָה 4:יְֽמַשְׁשׁ֥וּ 5:בַֽצָּהֳרָֽיִם׃
+EN: They encounter darkness by day and grope at noon as in the night.
+g 0 = by day
+g 1 = They encounter
+g 2 = darkness
+g 5 = at noon
+g 3 = and + as in the night
+g 4 = grope
+
+@ 5:15
+HE: וַיֹּ֣שַׁע מֵ֭חֶרֶב מִפִּיהֶ֑ם וּמִיַּ֖ד חָזָ֣ק אֶבְיֽוֹן׃
+TOK: 0:וַיֹּ֣שַׁע 1:מֵ֭חֶרֶב 2:מִפִּיהֶ֑ם 3:וּמִיַּ֖ד 4:חָזָ֣ק 5:אֶבְיֽוֹן׃
+EN: He saves the#0 needy from#0 the#1 sword in their mouth and from#1 the#2 clutches of the#3 powerful.
+g 0 = He saves
+g 1 = from#0 the sword
+g 2 = in their mouth
+g 3 = and from the clutches
+g 4 = of the powerful
+g 5 = the#0 needy
+
+@ 5:16
+HE: וַתְּהִ֣י לַדַּ֣ל תִּקְוָ֑ה וְ֝עֹלָ֗תָה קָ֣פְצָה פִּֽיהָ׃
+TOK: 0:וַתְּהִ֣י 1:לַדַּ֣ל 2:תִּקְוָ֑ה 3:וְ֝עֹלָ֗תָה 4:קָ֣פְצָה 5:פִּֽיהָ׃
+EN: So the poor have hope, and injustice shuts its mouth.
+g 0 = So + have
+g 1 = the poor
+g 2 = hope
+g 3 = and injustice
+g 4 = shuts
+g 5 = its mouth
+
+@ 5:17
+HE: הִנֵּ֤ה אַשְׁרֵ֣י אֱ֭נוֹשׁ יוֹכִחֶ֣נּֽוּ אֱל֑וֹהַּ וּמוּסַ֥ר שַׁ֝דַּ֗י אַל־תִּמְאָֽס׃
+TOK: 0:הִנֵּ֤ה 1:אַשְׁרֵ֣י 2:אֱ֭נוֹשׁ 3:יוֹכִחֶ֣נּֽוּ 4:אֱל֑וֹהַּ 5:וּמוּסַ֥ר 6:שַׁ֝דַּ֗י 7:אַל־ 8:תִּמְאָֽס׃
+EN: Blessed indeed is the#0 man whom God corrects; so do not despise the#1 discipline of the#2 Almighty.
+g 0 = indeed
+g 1 = Blessed
+g 2 = the#0 man
+g 4 = God
+g 6 = of the Almighty
+g 3 = whom + corrects
+g 5 = so + the#1 discipline
+g 7 = not
+g 8 = do + despise
+t is = supplied copula
+
+@ 5:18
+HE: כִּ֤י ה֣וּא יַכְאִ֣יב וְיֶחְבָּ֑שׁ יִ֝מְחַ֗ץ וידו תִּרְפֶּֽינָה׃
+TOK: 0:כִּ֤י 1:ה֣וּא 2:יַכְאִ֣יב 3:וְיֶחְבָּ֑שׁ 4:יִ֝מְחַ֗ץ 5:וידו 6:תִּרְפֶּֽינָה׃
+EN: For He#0 wounds, but#0 He#1 also#0 binds; He#2 strikes, but#1 His hands also#1 heal.
+g 0 = For
+g 1 = He#0
+g 2 = wounds
+g 4 = He#2 strikes
+g 3 = but#0 He also binds
+g 5 = but#1 + His hands
+g 6 = heal
+t also#1 = English balancing of the clauses
+
+@ 5:19
+HE: בְּשֵׁ֣שׁ צָ֭רוֹת יַצִּילֶ֑ךָּ וּבְשֶׁ֓בַע׀ לֹא־יִגַּ֖ע בְּךָ֣ רָֽע׃
+TOK: 0:בְּשֵׁ֣שׁ 1:צָ֭רוֹת 2:יַצִּילֶ֑ךָּ 3:וּבְשֶׁ֓בַע׀ 4:לֹא־ 5:יִגַּ֖ע 6:בְּךָ֣ 7:רָֽע׃
+EN: He will#0 rescue you#0 from six calamities; no harm will#1 touch you#1 in seven.
+g 1 = calamities
+g 3 = in seven
+g 4 = no
+g 5 = will#1 touch
+g 6 = you#1
+g 7 = harm
+g 0 = from six
+g 2 = He will rescue you
+
+@ 5:20
+HE: בְּ֭רָעָב פָּֽדְךָ֣ מִמָּ֑וֶת וּ֝בְמִלְחָמָ֗ה מִ֣ידֵי חָֽרֶב׃
+TOK: 0:בְּ֭רָעָב 1:פָּֽדְךָ֣ 2:מִמָּ֑וֶת 3:וּ֝בְמִלְחָמָ֗ה 4:מִ֣ידֵי 5:חָֽרֶב׃
+EN: In famine He will redeem you from#0 death, and in battle from#1 the#0 stroke of the#1 sword.
+g 0 = In famine
+g 1 = He will redeem you
+g 2 = from#0 death
+g 3 = and in battle
+g 4 = from#1 the stroke
+g 5 = of the sword
+
+@ 5:21
+HE: בְּשׁ֣וֹט לָ֭שׁוֹן תֵּחָבֵ֑א וְֽלֹא־תִירָ֥א מִ֝שֹּׁ֗ד כִּ֣י יָבֽוֹא׃
+TOK: 0:בְּשׁ֣וֹט 1:לָ֭שׁוֹן 2:תֵּחָבֵ֑א 3:וְֽלֹא־ 4:תִירָ֥א 5:מִ֝שֹּׁ֗ד 6:כִּ֣י 7:יָבֽוֹא׃
+EN: You will#0 be hidden from the#0 scourge of the#1 tongue, and will#1 not fear havoc when it comes.
+g 0 = from the scourge
+g 1 = of the tongue
+g 2 = You will be hidden
+g 6 = when
+g 7 = it comes
+g 3 = and + not
+g 4 = will#1 + fear
+g 5 = havoc
+
+@ 5:22
+HE: לְשֹׁ֣ד וּלְכָפָ֣ן תִּשְׂחָ֑ק וּֽמֵחַיַּ֥ת הָ֝אָ֗רֶץ אַל־תִּירָֽא׃
+TOK: 0:לְשֹׁ֣ד 1:וּלְכָפָ֣ן 2:תִּשְׂחָ֑ק 3:וּֽמֵחַיַּ֥ת 4:הָ֝אָ֗רֶץ 5:אַל־ 6:תִּירָֽא׃
+EN: You will laugh at destruction and#0 famine, and#1 need not fear the#0 beasts of the#1 earth.
+g 0 = at destruction
+g 1 = and#0 famine
+g 2 = You will laugh
+g 4 = of the earth
+g 6 = fear
+g 3 = and#1 + the#0 beasts
+g 5 = need not
+
+@ 5:23
+HE: כִּ֤י עִם־אַבְנֵ֣י הַשָּׂדֶ֣ה בְרִיתֶ֑ךָ וְחַיַּ֥ת הַ֝שָּׂדֶ֗ה הָשְׁלְמָה־לָֽךְ׃
+TOK: 0:כִּ֤י 1:עִם־ 2:אַבְנֵ֣י 3:הַשָּׂדֶ֣ה 4:בְרִיתֶ֑ךָ 5:וְחַיַּ֥ת 6:הַ֝שָּׂדֶ֗ה 7:הָשְׁלְמָה־ 8:לָֽךְ׃
+EN: For you#0 will#0 have a covenant with#0 the#0 stones of the#1 field, and the#2 wild animals will#1 be at peace with#1 you#1.
+g 0 = For
+g 1 = with#0
+g 2 = the#0 stones
+g 3 = of the field
+g 4 = you#0 will have a covenant
+g 5 = and + animals
+g 6 = the#2 wild
+g 7 = will#1 be at peace
+g 8 = with#1 you
+
+@ 5:24
+HE: וְֽ֭יָדַעְתָּ כִּי־שָׁל֣וֹם אָהֳלֶ֑ךָ וּֽפָקַדְתָּ֥ נָ֝וְךָ וְלֹ֣א תֶחֱטָֽא׃
+TOK: 0:וְֽ֭יָדַעְתָּ 1:כִּי־ 2:שָׁל֣וֹם 3:אָהֳלֶ֑ךָ 4:וּֽפָקַדְתָּ֥ 5:נָ֝וְךָ 6:וְלֹ֣א 7:תֶחֱטָֽא׃
+EN: You will know that your#0 tent is secure, and find nothing amiss when inspecting your#1 home.
+g 0 = You will know
+g 1 = that
+g 2 = secure
+g 3 = your#0 tent
+g 5 = your#1 home
+g 4 = and + when inspecting
+g 6 = nothing
+g 7 = find + amiss
+t is = supplied copula
+
+@ 5:25
+HE: וְֽ֭יָדַעְתָּ כִּי־רַ֣ב זַרְעֶ֑ךָ וְ֝צֶאֱצָאֶ֗יךָ כְּעֵ֣שֶׂב הָאָֽרֶץ׃
+TOK: 0:וְֽ֭יָדַעְתָּ 1:כִּי־ 2:רַ֣ב 3:זַרְעֶ֑ךָ 4:וְ֝צֶאֱצָאֶ֗יךָ 5:כְּעֵ֣שֶׂב 6:הָאָֽרֶץ׃
+EN: You will#0 know that your#0 offspring will#1 be many, your#1 descendants like the#0 grass of the#1 earth.
+g 0 = You will know
+g 1 = that
+g 3 = your#0 offspring
+g 4 = your#1 descendants
+g 5 = like the grass
+g 6 = of the earth
+g 2 = many
+t will#1 be = supplied future copula
+
+@ 5:26
+HE: תָּב֣וֹא בְכֶ֣לַח אֱלֵי־קָ֑בֶר כַּעֲל֖וֹת גָּדִ֣ישׁ בְּעִתּֽוֹ׃
+TOK: 0:תָּב֣וֹא 1:בְכֶ֣לַח 2:אֱלֵי־ 3:קָ֑בֶר 4:כַּעֲל֖וֹת 5:גָּדִ֣ישׁ 6:בְּעִתּֽוֹ׃
+EN: You will come to the grave in#0 full vigor, like a sheaf of grain gathered in#1 season.
+g 0 = You will come
+g 1 = in#0 full vigor
+g 2 = to
+g 3 = the grave
+g 4 = like + gathered
+g 5 = a sheaf of grain
+g 6 = in#1 season
+
+@ 5:27
+HE: הִנֵּה־זֹ֭את חֲקַרְנ֥וּהָ כֶּֽן־הִ֑יא שְׁ֝מָעֶ֗נָּה וְאַתָּ֥ה דַֽע־לָֽךְ׃
+TOK: 0:הִנֵּה־ 1:זֹ֭את 2:חֲקַרְנ֥וּהָ 3:כֶּֽן־ 4:הִ֑יא 5:שְׁ֝מָעֶ֗נָּה 6:וְאַתָּ֥ה 7:דַֽע־ 8:לָֽךְ׃
+EN: Indeed, we have investigated, and#0 it#0 is true! So hear it#1 and#1 know for yourself.”
+g 0 = Indeed
+g 3 = is true
+g 8 = for yourself
+g 1 2 = we have investigated
+g 4 = it#0
+g 5 = hear it
+g 6 = and#1
+g 7 = know
+t and#0 = English coordination
+t So = English transition to the command

@@ -1,0 +1,452 @@
+# Old Testament BSB review: Jeremiah 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֵלַ֔י אִם־יַעֲמֹ֨ד מֹשֶׁ֤ה וּשְׁמוּאֵל֙ לְפָנַ֔י אֵ֥ין נַפְשִׁ֖י אֶל־הָעָ֣ם הַזֶּ֑ה שַׁלַּ֥ח מֵֽעַל־פָּנַ֖י וְיֵצֵֽאוּ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֵלַ֔י 3:אִם־ 4:יַעֲמֹ֨ד 5:מֹשֶׁ֤ה 6:וּשְׁמוּאֵל֙ 7:לְפָנַ֔י 8:אֵ֥ין 9:נַפְשִׁ֖י 10:אֶל־ 11:הָעָ֣ם 12:הַזֶּ֑ה 13:שַׁלַּ֥ח 14:מֵֽעַל־ 15:פָּנַ֖י 16:וְיֵצֵֽאוּ׃
+EN: Then the LORD said to#0 me: “Even if Moses and#0 Samuel should stand before Me, My#0 heart would not go#0 out to#1 this people. Send them#0 from My#1 presence, and#1 let them#1 go#1.
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to#0 me
+g 3 = Even if
+g 4 = should stand
+g 5 = Moses
+g 6 = and#0 Samuel
+g 7 = before Me
+g 9 = My#0 heart
+g 11 = people
+g 12 = this
+g 14 = from
+g 15 = My#1 presence
+g 16 = and#1 let them go
+g 8 = would not + go#0 out
+g 10 = to#1
+g 13 = Send
+t them#0 = supplied object of the sending command
+
+@ 15:2
+HE: וְהָיָ֛ה כִּֽי־יֹאמְר֥וּ אֵלֶ֖יךָ אָ֣נָה נֵצֵ֑א וְאָמַרְתָּ֨ אֲלֵיהֶ֜ם כֹּֽה־אָמַ֣ר יְהוָ֗ה אֲשֶׁ֨ר לַמָּ֤וֶת לַמָּ֙וֶת֙ וַאֲשֶׁ֤ר לַחֶ֙רֶב֙ לַחֶ֔רֶב וַאֲשֶׁ֤ר לָֽרָעָב֙ לָֽרָעָ֔ב וַאֲשֶׁ֥ר לַשְּׁבִ֖י לַשֶּֽׁבִי׃
+TOK: 0:וְהָיָ֛ה 1:כִּֽי־ 2:יֹאמְר֥וּ 3:אֵלֶ֖יךָ 4:אָ֣נָה 5:נֵצֵ֑א 6:וְאָמַרְתָּ֨ 7:אֲלֵיהֶ֜ם 8:כֹּֽה־ 9:אָמַ֣ר 10:יְהוָ֗ה 11:אֲשֶׁ֨ר 12:לַמָּ֤וֶת 13:לַמָּ֙וֶת֙ 14:וַאֲשֶׁ֤ר 15:לַחֶ֙רֶב֙ 16:לַחֶ֔רֶב 17:וַאֲשֶׁ֤ר 18:לָֽרָעָב֙ 19:לָֽרָעָ֔ב 20:וַאֲשֶׁ֥ר 21:לַשְּׁבִ֖י 22:לַשֶּֽׁבִי׃
+EN: If they ask you#0, ‘Where shall we go?’ you#1 are to#0 tell them that this is what the#0 LORD says:  ‘Those destined#0 for#0 death#0, to#1 death#1; those#0 destined#1 for#1 the#1 sword#0, to#2 the#2 sword#1; those#1 destined#2 for#2 famine#0, to#3 famine#1; and those#2 destined#3 for#3 captivity#0, to#4 captivity#1.’
+g 1 = If
+g 4 = Where
+g 5 = shall we go
+g 8 = this is what
+g 9 = says
+g 10 = the#0 LORD
+g 11 = Those
+g 13 = to#1 death
+g 14 = those#0
+g 16 = to#2 the sword
+g 17 = those#1
+g 19 = to#3 famine
+g 20 = and those
+g 22 = to#4 captivity
+g 2 = they ask
+g 3 = you#0
+g 6 = you#1 are to tell
+g 7 = them
+g 12 = for#0 death
+g 15 = for#1 the sword
+g 18 = for#2 famine
+g 21 = for#3 captivity
+s 0 = Hebrew narrative setup implicit before the condition
+t that = supplied introduction of quoted words
+t destined#0 = English makes the implied destination predicate explicit
+t destined#1 = English makes the implied destination predicate explicit
+t destined#2 = English makes the implied destination predicate explicit
+t destined#3 = English makes the implied destination predicate explicit
+
+@ 15:3
+HE: וּפָקַדְתִּ֨י עֲלֵיהֶ֜ם אַרְבַּ֤ע מִשְׁפָּחוֹת֙ נְאֻם־יְהוָ֔ה אֶת־הַחֶ֣רֶב לַֽהֲרֹ֔ג וְאֶת־הַכְּלָבִ֖ים לִסְחֹ֑ב וְאֶת־ע֧וֹף הַשָּׁמַ֛יִם וְאֶת־בֶּהֱמַ֥ת הָאָ֖רֶץ לֶאֱכֹ֥ל וּלְהַשְׁחִֽית׃
+TOK: 0:וּפָקַדְתִּ֨י 1:עֲלֵיהֶ֜ם 2:אַרְבַּ֤ע 3:מִשְׁפָּחוֹת֙ 4:נְאֻם־ 5:יְהוָ֔ה 6:אֶת־ 7:הַחֶ֣רֶב 8:לַֽהֲרֹ֔ג 9:וְאֶת־ 10:הַכְּלָבִ֖ים 11:לִסְחֹ֑ב 12:וְאֶת־ 13:ע֧וֹף 14:הַשָּׁמַ֛יִם 15:וְאֶת־ 16:בֶּהֱמַ֥ת 17:הָאָ֖רֶץ 18:לֶאֱכֹ֥ל 19:וּלְהַשְׁחִֽית׃
+EN: I will appoint over them four kinds of#0 destroyers, declares the#0 LORD: the#1 sword to#0 kill, the#2 dogs to#1 drag away, and#0 the#3 birds of#1 the#4 air and#1 beasts of#2 the#5 earth to#2 devour and#2 destroy.
+g 0 = I will appoint
+g 1 = over them
+g 2 = four
+g 4 = declares
+g 5 = the#0 LORD
+g 7 = the#1 sword
+g 8 = to#0 kill
+g 10 = the#2 dogs
+g 11 = to#1 drag away
+g 12 = and#0
+g 13 = the#3 birds
+g 14 = of#1 the air
+g 15 = and#1
+g 16 = beasts
+g 17 = of#2 the earth
+g 18 = to#2 devour
+g 19 = and#2 destroy
+g 3 = kinds
+s 6 = unrendered direct-object marker
+s 9 = coordination implicit in punctuation
+t of#0 destroyers = supplied description of the four kinds
+
+@ 15:4
+HE: וּנְתַתִּ֣ים לזועה לְכֹ֖ל מַמְלְכ֣וֹת הָאָ֑רֶץ בִּ֠גְלַל מְנַשֶּׁ֤ה בֶן־יְחִזְקִיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה עַ֥ל אֲשֶׁר־עָשָׂ֖ה בִּירוּשָׁלִָֽם׃
+TOK: 0:וּנְתַתִּ֣ים 1:לזועה 2:לְכֹ֖ל 3:מַמְלְכ֣וֹת 4:הָאָ֑רֶץ 5:בִּ֠גְלַל 6:מְנַשֶּׁ֤ה 7:בֶן־ 8:יְחִזְקִיָּ֙הוּ֙ 9:מֶ֣לֶךְ 10:יְהוּדָ֔ה 11:עַ֥ל 12:אֲשֶׁר־ 13:עָשָׂ֖ה 14:בִּירוּשָׁלִָֽם׃
+EN: I will make them a horror to all the#0 kingdoms of#0 the#1 earth because of#1 what Manasseh son of#2 Hezekiah king of#3 Judah did in Jerusalem.
+g 0 = I will make them
+g 1 = a horror
+g 2 = to all
+g 3 = the#0 kingdoms
+g 4 = of#0 the earth
+g 6 = Manasseh
+g 7 = son
+g 8 = of#2 Hezekiah
+g 9 = king
+g 10 = of#3 Judah
+g 13 = did
+g 14 = in Jerusalem
+g 5 11 = because of
+g 12 = what
+
+@ 15:5
+HE: כִּ֠י מִֽי־יַחְמֹ֤ל עָלַ֙יִךְ֙ יְר֣וּשָׁלִַ֔ם וּמִ֖י יָנ֣וּד לָ֑ךְ וּמִ֣י יָס֔וּר לִשְׁאֹ֥ל לְשָׁלֹ֖ם לָֽךְ׃
+TOK: 0:כִּ֠י 1:מִֽי־ 2:יַחְמֹ֤ל 3:עָלַ֙יִךְ֙ 4:יְר֣וּשָׁלִַ֔ם 5:וּמִ֖י 6:יָנ֣וּד 7:לָ֑ךְ 8:וּמִ֣י 9:יָס֔וּר 10:לִשְׁאֹ֥ל 11:לְשָׁלֹ֖ם 12:לָֽךְ׃
+EN: Who#0 will#0 have pity on you#0, O Jerusalem? Who#1 will#1 mourn for you#1? Who#2 will#2 turn aside to ask about your welfare?
+g 1 = Who#0
+g 2 = will#0 have pity
+g 3 = on you
+g 5 = Who#1
+g 6 = will#1 mourn
+g 7 = for you
+g 8 = Who#2
+g 9 = will#2 turn aside
+g 10 = to ask
+g 4 = Jerusalem
+g 11 = about + welfare
+g 12 = your
+s 0 = explanatory transition implicit in the repeated questions
+t O = English vocative marker
+
+@ 15:6
+HE: אַ֣תְּ נָטַ֥שְׁתְּ אֹתִ֛י נְאֻם־יְהוָ֖ה אָח֣וֹר תֵּלֵ֑כִי וָאַ֨ט אֶת־יָדִ֤י עָלַ֙יִךְ֙ וָֽאַשְׁחִיתֵ֔ךְ נִלְאֵ֖יתִי הִנָּחֵֽם׃
+TOK: 0:אַ֣תְּ 1:נָטַ֥שְׁתְּ 2:אֹתִ֛י 3:נְאֻם־ 4:יְהוָ֖ה 5:אָח֣וֹר 6:תֵּלֵ֑כִי 7:וָאַ֨ט 8:אֶת־ 9:יָדִ֤י 10:עָלַ֙יִךְ֙ 11:וָֽאַשְׁחִיתֵ֔ךְ 12:נִלְאֵ֖יתִי 13:הִנָּחֵֽם׃
+EN: You#0 have#0 forsaken Me, declares the LORD. You#1 have#1 turned your back. So I#0 will#0 stretch out My hand against you#0 and I#1 will#1 destroy you#1; I#2 am weary of showing compassion.
+g 0 = You#0
+g 1 = have#0 forsaken
+g 2 = Me
+g 3 = declares
+g 4 = the LORD
+g 7 = So I will stretch out
+g 9 = My hand
+g 10 = against you
+g 11 = and I will destroy you
+g 12 = I#2 am weary
+g 13 = of showing compassion
+g 5 = your back
+g 6 = You#1 have turned
+s 8 = unrendered direct-object marker
+
+@ 15:7
+HE: וָאֶזְרֵ֥ם בְּמִזְרֶ֖ה בְּשַׁעֲרֵ֣י הָאָ֑רֶץ שִׁכַּ֤לְתִּי אִבַּ֙דְתִּי֙ אֶת־עַמִּ֔י מִדַּרְכֵיהֶ֖ם לוֹא־שָֽׁבוּ׃
+TOK: 0:וָאֶזְרֵ֥ם 1:בְּמִזְרֶ֖ה 2:בְּשַׁעֲרֵ֣י 3:הָאָ֑רֶץ 4:שִׁכַּ֤לְתִּי 5:אִבַּ֙דְתִּי֙ 6:אֶת־ 7:עַמִּ֔י 8:מִדַּרְכֵיהֶ֖ם 9:לוֹא־ 10:שָֽׁבוּ׃
+EN: I#0 will#0 scatter them with a winnowing fork at the#0 gates of the#1 land. I#1 will#1 bereave and destroy My people who have not turned from their ways.
+g 0 = I#0 will scatter them
+g 1 = with a winnowing fork
+g 2 = at the gates
+g 3 = of the land
+g 4 = I#1 will bereave
+g 5 = and destroy
+g 7 = My people
+g 8 = from their ways
+g 9 = not
+g 10 = have + turned
+s 6 = unrendered direct-object marker
+t who = relative link supplied to the previous clause
+
+@ 15:8
+HE: עָֽצְמוּ־לִ֤י אַלְמְנֹתָו֙ מֵח֣וֹל יַמִּ֔ים הֵבֵ֨אתִי לָהֶ֥ם עַל־אֵ֛ם בָּח֖וּר שֹׁדֵ֣ד בַּֽצָּהֳרָ֑יִם הִפַּ֤לְתִּי עָלֶ֙יהָ֙ פִּתְאֹ֔ם עִ֖יר וּבֶהָלֽוֹת׃
+TOK: 0:עָֽצְמוּ־ 1:לִ֤י 2:אַלְמְנֹתָו֙ 3:מֵח֣וֹל 4:יַמִּ֔ים 5:הֵבֵ֨אתִי 6:לָהֶ֥ם 7:עַל־ 8:אֵ֛ם 9:בָּח֖וּר 10:שֹׁדֵ֣ד 11:בַּֽצָּהֳרָ֑יִם 12:הִפַּ֤לְתִּי 13:עָלֶ֙יהָ֙ 14:פִּתְאֹ֔ם 15:עִ֖יר 16:וּבֶהָלֽוֹת׃
+EN: I#0 will#0 make their widows more numerous than the#0 sand of#0 the#1 sea. I#1 will#1 bring#0 a destroyer at noon against the#2 mothers of#1 young men. I#2 will#2 suddenly bring#1 upon them anguish and dismay.
+g 3 = than the sand
+g 4 = of#0 the sea
+g 5 = I#1 will bring
+g 7 = against
+g 8 = the#2 mothers
+g 9 = of#1 young men
+g 10 = a destroyer
+g 11 = at noon
+g 13 = upon them
+g 15 = anguish
+g 16 = and dismay
+g 0 = I#0 will make + more numerous
+g 2 = their widows
+g 12 = I#2 will + bring#1
+g 14 = suddenly
+s 1 = first-person dative incorporated in the causative recast
+s 6 = indirect recipient implicit beside against the mothers
+
+@ 15:9
+HE: אֻמְלְלָ֞ה יֹלֶ֣דֶת הַשִּׁבְעָ֗ה נָפְחָ֥ה נַפְשָׁ֛הּ באה שִׁמְשָׁ֛הּ בְּעֹ֥ד יוֹמָ֖ם בּ֣וֹשָׁה וְחָפֵ֑רָה וּשְׁאֵֽרִיתָ֗ם לַחֶ֧רֶב אֶתֵּ֛ן לִפְנֵ֥י אֹיְבֵיהֶ֖ם נְאֻם־יְהוָֽה׃
+TOK: 0:אֻמְלְלָ֞ה 1:יֹלֶ֣דֶת 2:הַשִּׁבְעָ֗ה 3:נָפְחָ֥ה 4:נַפְשָׁ֛הּ 5:באה 6:שִׁמְשָׁ֛הּ 7:בְּעֹ֥ד 8:יוֹמָ֖ם 9:בּ֣וֹשָׁה 10:וְחָפֵ֑רָה 11:וּשְׁאֵֽרִיתָ֗ם 12:לַחֶ֧רֶב 13:אֶתֵּ֛ן 14:לִפְנֵ֥י 15:אֹיְבֵיהֶ֖ם 16:נְאֻם־ 17:יְהוָֽה׃
+EN: The mother of#0 seven will#0 grow faint; she#0 will#1 breathe her last breath. Her sun will#2 set while it is still day; she#1 will#3 be disgraced and humiliated. And the#0 rest I will#4 put to the#1 sword in the#2 presence of#1 their enemies,” declares the#3 LORD.
+g 0 = will#0 grow faint
+g 1 = The mother
+g 2 = of#0 seven
+g 3 = she#0 will breathe
+g 4 = her last breath
+g 5 = will#2 set
+g 6 = Her sun
+g 7 = while it is still
+g 8 = day
+g 9 = she#1 will be disgraced
+g 10 = and humiliated
+g 11 = And the rest
+g 12 = to the sword
+g 13 = I will put
+g 14 = in the presence
+g 15 = of#1 their enemies
+g 16 = declares
+g 17 = the#3 LORD
+
+@ 15:10
+HE: אֽוֹי־לִ֣י אִמִּ֔י כִּ֣י יְלִדְתִּ֗נִי אִ֥ישׁ רִ֛יב וְאִ֥ישׁ מָד֖וֹן לְכָל־הָאָ֑רֶץ לֹֽא־נָשִׁ֥יתִי וְלֹא־נָֽשׁוּ־בִ֖י כֻּלֹּ֥ה מְקַלְלַֽונִי׃
+TOK: 0:אֽוֹי־ 1:לִ֣י 2:אִמִּ֔י 3:כִּ֣י 4:יְלִדְתִּ֗נִי 5:אִ֥ישׁ 6:רִ֛יב 7:וְאִ֥ישׁ 8:מָד֖וֹן 9:לְכָל־ 10:הָאָ֑רֶץ 11:לֹֽא־ 12:נָשִׁ֥יתִי 13:וְלֹא־ 14:נָֽשׁוּ־ 15:בִ֖י 16:כֻּלֹּ֥ה 17:מְקַלְלַֽונִי׃
+EN: Woe to me#0, my mother, that you have#0 borne me#1, a man of strife and conflict in all the land. I have#1 neither lent nor borrowed, yet everyone curses me#2.
+g 0 = Woe
+g 1 = to me
+g 2 = my mother
+g 3 = that
+g 4 = you have borne me
+g 5 = a man
+g 6 = of strife
+g 8 = conflict
+g 9 = in all
+g 10 = the land
+g 13 = nor
+g 14 = borrowed
+g 17 = curses me
+g 7 = and
+g 11 = neither
+g 12 = I have + lent
+g 16 = everyone
+s 15 = Hebrew named speaker is the object of their lending, which BSB recasts as borrowing
+t yet = supplied contrast
+
+@ 15:11
+HE: אָמַ֣ר יְהוָ֔ה אִם־לֹ֥א שרותך לְט֑וֹב אִם־ל֣וֹא׀ הִפְגַּ֣עְתִּֽי בְךָ֗ בְּעֵ֥ת רָעָ֛ה וּבְעֵ֥ת צָרָ֖ה אֶת־הָאֹיֵֽב׃
+TOK: 0:אָמַ֣ר 1:יְהוָ֔ה 2:אִם־ 3:לֹ֥א 4:שרותך 5:לְט֑וֹב 6:אִם־ 7:ל֣וֹא׀ 8:הִפְגַּ֣עְתִּֽי 9:בְךָ֗ 10:בְּעֵ֥ת 11:רָעָ֛ה 12:וּבְעֵ֥ת 13:צָרָ֖ה 14:אֶת־ 15:הָאֹיֵֽב׃
+EN: The LORD said:  “Surely I#0 will#0 deliver you for a good purpose; surely I#1 will#1 intercede with your#0 enemy in#0 your#1 time#0 of#0 trouble, in#1 your#2 time#1 of#1 distress.
+g 0 = said
+g 1 = The LORD
+g 4 = I#0 will deliver you
+g 5 = for a good purpose
+g 11 = of#0 trouble
+g 13 = of#1 distress
+g 2 3 = Surely
+g 6 7 = surely
+g 8 = I#1 will intercede
+g 10 = in#0 + time#0
+g 12 = in#1 + time#1
+g 15 = with + enemy
+s 9 = the beneficiary of intercession is implicit in the BSB
+s 14 = object of meeting marked by direct-object particle
+t your#0 = supplied possessive of enemy
+t your#1 = supplied reference to the addressee
+t your#2 = supplied reference to the addressee
+
+@ 15:12
+HE: הֲיָרֹ֨עַ בַּרְזֶ֧ל׀ בַּרְזֶ֛ל מִצָּפ֖וֹן וּנְחֹֽשֶׁת׃
+TOK: 0:הֲיָרֹ֨עַ 1:בַּרְזֶ֧ל׀ 2:בַּרְזֶ֛ל 3:מִצָּפ֖וֹן 4:וּנְחֹֽשֶׁת׃
+EN: Can anyone smash iron#0— iron#1 from the north—or bronze?
+g 1 = iron#0
+g 2 = iron#1
+g 3 = from the north
+g 4 = or bronze
+g 0 = Can + smash
+t anyone = English indefinite agent of the question
+
+@ 15:13
+HE: חֵילְךָ֧ וְאוֹצְרוֹתֶ֛יךָ לָבַ֥ז אֶתֵּ֖ן לֹ֣א בִמְחִ֑יר וּבְכָל־חַטֹּאותֶ֖יךָ וּבְכָל־גְּבוּלֶֽיךָ׃
+TOK: 0:חֵילְךָ֧ 1:וְאוֹצְרוֹתֶ֛יךָ 2:לָבַ֥ז 3:אֶתֵּ֖ן 4:לֹ֣א 5:בִמְחִ֑יר 6:וּבְכָל־ 7:חַטֹּאותֶ֖יךָ 8:וּבְכָל־ 9:גְּבוּלֶֽיךָ׃
+EN: Your wealth and your#0 treasures I will give up as plunder, without charge for all#0 your#1 sins within all#1 your#2 borders.
+g 0 = Your wealth
+g 1 = and your treasures
+g 2 = as plunder
+g 3 = I will give up
+g 4 = without
+g 5 = charge
+g 6 = for all
+g 7 = your#1 sins
+g 8 = within all
+g 9 = your#2 borders
+
+@ 15:14
+HE: וְהַֽעֲבַרְתִּי֙ אֶת־אֹ֣יְבֶ֔יךָ בְּאֶ֖רֶץ לֹ֣א יָדָ֑עְתָּ כִּֽי־אֵ֛שׁ קָדְחָ֥ה בְאַפִּ֖י עֲלֵיכֶ֥ם תּוּקָֽד׃
+TOK: 0:וְהַֽעֲבַרְתִּי֙ 1:אֶת־ 2:אֹ֣יְבֶ֔יךָ 3:בְּאֶ֖רֶץ 4:לֹ֣א 5:יָדָ֑עְתָּ 6:כִּֽי־ 7:אֵ֛שׁ 8:קָדְחָ֥ה 9:בְאַפִּ֖י 10:עֲלֵיכֶ֥ם 11:תּוּקָֽד׃
+EN: Then I will#0 enslave you#0 to your enemies in a#0 land you#1 do not know, for My anger will#1 kindle a#1 fire that will#2 burn against you#2.”
+g 2 = your enemies
+g 3 = in a land
+g 6 = for
+g 7 = a#1 fire
+g 8 = will#1 kindle
+g 9 = My anger
+g 10 = against you
+g 11 = that will burn
+g 4 = not
+g 5 = you#1 do + know
+s 0 = jer-15-14: BSB prints the alternate enslavement verb
+s 1 = unrendered direct-object marker in the Hebrew construction
+t Then I will enslave you = jer-15-14: BSB follows the enslavement reading attested by Swete
+t to = English preposition governed by the alternative verb
+
+@ 15:15
+HE: אַתָּ֧ה יָדַ֣עְתָּ יְהוָ֗ה זָכְרֵ֤נִי וּפָקְדֵ֙נִי֙ וְהִנָּ֤קֶם לִי֙ מֵרֹ֣דְפַ֔י אַל־לְאֶ֥רֶךְ אַפְּךָ֖ תִּקָּחֵ֑נִי דַּ֕ע שְׂאֵתִ֥י עָלֶ֖יךָ חֶרְפָּֽה׃
+TOK: 0:אַתָּ֧ה 1:יָדַ֣עְתָּ 2:יְהוָ֗ה 3:זָכְרֵ֤נִי 4:וּפָקְדֵ֙נִי֙ 5:וְהִנָּ֤קֶם 6:לִי֙ 7:מֵרֹ֣דְפַ֔י 8:אַל־ 9:לְאֶ֥רֶךְ 10:אַפְּךָ֖ 11:תִּקָּחֵ֑נִי 12:דַּ֕ע 13:שְׂאֵתִ֥י 14:עָלֶ֖יךָ 15:חֶרְפָּֽה׃
+EN: You understand, O LORD; remember me#0 and attend to me#1. Avenge me#2 against my persecutors. In Your#0 patience, do not take me#3 away. Know that I endure reproach for Your#1 honor.
+g 0 = You
+g 1 = understand
+g 3 = remember me
+g 4 = and attend to me
+g 13 = I endure
+g 15 = reproach
+g 2 = LORD
+g 5 = Avenge
+g 6 = me#2
+g 7 = against my persecutors
+g 8 = not
+g 9 10 = In Your patience
+g 11 = do + take me away
+g 12 = Know
+g 14 = for Your
+t O = English vocative marker
+t that = supplied clause marker after Know
+t honor = supplied sense of the “for You” idiom
+
+@ 15:16
+HE: נִמְצְא֤וּ דְבָרֶ֙יךָ֙ וָאֹ֣כְלֵ֔ם וַיְהִ֤י דבריך לִ֔י לְשָׂשׂ֖וֹן וּלְשִׂמְחַ֣ת לְבָבִ֑י כִּֽי־נִקְרָ֤א שִׁמְךָ֙ עָלַ֔י יְהוָ֖ה אֱלֹהֵ֥י צְבָאֽוֹת׃
+TOK: 0:נִמְצְא֤וּ 1:דְבָרֶ֙יךָ֙ 2:וָאֹ֣כְלֵ֔ם 3:וַיְהִ֤י 4:דבריך 5:לִ֔י 6:לְשָׂשׂ֖וֹן 7:וּלְשִׂמְחַ֣ת 8:לְבָבִ֑י 9:כִּֽי־ 10:נִקְרָ֤א 11:שִׁמְךָ֙ 12:עָלַ֔י 13:יְהוָ֖ה 14:אֱלֹהֵ֥י 15:צְבָאֽוֹת׃
+EN: Your#0 words#0 were found, and#0 I#0 ate them. Your#1 words#1 became my#0 joy and#1 my#1 heart’s delight. For I#1 bear Your#2 name, O LORD God of Hosts.
+g 0 = were found
+g 1 = Your#0 words
+g 2 = and#0 I ate them
+g 3 = became
+g 4 = Your#1 words
+g 7 = and#1 + delight
+g 8 = my#1 heart’s
+g 9 = For
+g 11 = Your#2 name
+g 14 = God
+g 15 = of Hosts
+g 5 = my#0
+g 6 = joy
+g 10 12 = I#1 bear
+g 13 = LORD
+t O = English vocative marker
+
+@ 15:17
+HE: לֹֽא־יָשַׁ֥בְתִּי בְסוֹד־מְשַׂחֲקִ֖ים וָֽאֶעְלֹ֑ז מִפְּנֵ֤י יָֽדְךָ֙ בָּדָ֣ד יָשַׁ֔בְתִּי כִּֽי־זַ֖עַם מִלֵּאתָֽנִי׃
+TOK: 0:לֹֽא־ 1:יָשַׁ֥בְתִּי 2:בְסוֹד־ 3:מְשַׂחֲקִ֖ים 4:וָֽאֶעְלֹ֑ז 5:מִפְּנֵ֤י 6:יָֽדְךָ֙ 7:בָּדָ֣ד 8:יָשַׁ֔בְתִּי 9:כִּֽי־ 10:זַ֖עַם 11:מִלֵּאתָֽנִי׃
+EN: I#0 never sat#0 with#0 the band of revelers, nor did I#1 celebrate with#1 them. Because Your hand was on me#0, I#2 sat#1 alone, for You have filled me#1 with#2 indignation.
+g 2 = with#0 the band
+g 3 = of revelers
+g 7 = alone
+g 8 = I#2 sat
+g 9 = for
+g 10 = with#2 indignation
+g 11 = You have filled me
+g 0 = never
+g 1 = I#0 + sat#0
+g 4 = nor did I celebrate
+g 5 6 = Because Your hand was on me
+t with#1 them = supplied companions of celebration
+
+@ 15:18
+HE: לָ֣מָּה הָיָ֤ה כְאֵבִי֙ נֶ֔צַח וּמַכָּתִ֖י אֲנוּשָׁ֑ה מֵֽאֲנָה֙ הֵֽרָפֵ֔א הָי֨וֹ תִֽהְיֶ֥ה לִי֙ כְּמ֣וֹ אַכְזָ֔ב מַ֖יִם לֹ֥א נֶאֱמָֽנוּ׃
+TOK: 0:לָ֣מָּה 1:הָיָ֤ה 2:כְאֵבִי֙ 3:נֶ֔צַח 4:וּמַכָּתִ֖י 5:אֲנוּשָׁ֑ה 6:מֵֽאֲנָה֙ 7:הֵֽרָפֵ֔א 8:הָי֨וֹ 9:תִֽהְיֶ֥ה 10:לִי֙ 11:כְּמ֣וֹ 12:אַכְזָ֔ב 13:מַ֖יִם 14:לֹ֥א 15:נֶאֱמָֽנוּ׃
+EN: Why is#0 my#0 pain unending, and my#1 wound incurable, refusing to#0 be healed? You have indeed become like a mirage to#1 me— water that is#1 not there.
+g 0 = Why
+g 1 = is#0
+g 2 = my#0 pain
+g 3 = unending
+g 4 = and my wound
+g 5 = incurable
+g 6 = refusing
+g 7 = to#0 be healed
+g 8 9 = You have indeed become
+g 10 = to#1 me
+g 13 = water
+g 11 = like
+g 12 = a mirage
+g 14 15 = not there
+t that is = supplied relative and copula
+
+@ 15:19
+HE: לָכֵ֞ן כֹּֽה־אָמַ֣ר יְהוָ֗ה אִם־תָּשׁ֤וּב וַאֲשִֽׁיבְךָ֙ לְפָנַ֣י תַּֽעֲמֹ֔ד וְאִם־תּוֹצִ֥יא יָקָ֛ר מִזּוֹלֵ֖ל כְּפִ֣י תִֽהְיֶ֑ה יָשֻׁ֤בוּ הֵ֙מָּה֙ אֵלֶ֔יךָ וְאַתָּ֖ה לֹֽא־תָשׁ֥וּב אֲלֵיהֶֽם׃
+TOK: 0:לָכֵ֞ן 1:כֹּֽה־ 2:אָמַ֣ר 3:יְהוָ֗ה 4:אִם־ 5:תָּשׁ֤וּב 6:וַאֲשִֽׁיבְךָ֙ 7:לְפָנַ֣י 8:תַּֽעֲמֹ֔ד 9:וְאִם־ 10:תּוֹצִ֥יא 11:יָקָ֛ר 12:מִזּוֹלֵ֖ל 13:כְּפִ֣י 14:תִֽהְיֶ֑ה 15:יָשֻׁ֤בוּ 16:הֵ֙מָּה֙ 17:אֵלֶ֔יךָ 18:וְאַתָּ֖ה 19:לֹֽא־ 20:תָשׁ֥וּב 21:אֲלֵיהֶֽם׃
+EN: Therefore this is#0 what the LORD says:  “If you#0 return, I will#0 restore you#1; you#2 will#1 stand in My#0 presence. And if you#3 speak words that are noble instead of worthless, you#4 will#2 be My#1 spokesman. It is#1 they who must#0 turn#0 to#0 you#5, but you#6 must#1 not turn#1 to#1 them.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the LORD
+g 4 = If
+g 5 = you#0 return
+g 6 = I will restore you
+g 7 = in My presence
+g 8 = you#2 will stand
+g 9 = And if
+g 10 = you#3 speak
+g 12 = instead of worthless
+g 13 = My#1 spokesman
+g 14 = you#4 will be
+g 17 = to#0 you
+g 18 = but you
+g 21 = to#1 them
+g 11 = noble
+g 15 = must#0 turn
+g 16 = they
+g 19 = not
+g 20 = must#1 + turn#1
+t words that are = supplied head and relative predicate
+t It is = supplied cleft emphasis
+t who = supplied relative connector
+
+@ 15:20
+HE: וּנְתַתִּ֜יךָ לָעָ֣ם הַזֶּ֗ה לְחוֹמַ֤ת נְחֹ֙שֶׁת֙ בְּצוּרָ֔ה וְנִלְחֲמ֥וּ אֵלֶ֖יךָ וְלֹא־י֣וּכְלוּ לָ֑ךְ כִּֽי־אִתְּךָ֥ אֲנִ֛י לְהוֹשִֽׁיעֲךָ֥ וּלְהַצִּילֶ֖ךָ נְאֻם־יְהוָֽה׃
+TOK: 0:וּנְתַתִּ֜יךָ 1:לָעָ֣ם 2:הַזֶּ֗ה 3:לְחוֹמַ֤ת 4:נְחֹ֙שֶׁת֙ 5:בְּצוּרָ֔ה 6:וְנִלְחֲמ֥וּ 7:אֵלֶ֖יךָ 8:וְלֹא־ 9:י֣וּכְלוּ 10:לָ֑ךְ 11:כִּֽי־ 12:אִתְּךָ֥ 13:אֲנִ֛י 14:לְהוֹשִֽׁיעֲךָ֥ 15:וּלְהַצִּילֶ֖ךָ 16:נְאֻם־ 17:יְהוָֽה׃
+EN: Then I#0 will#0 make you#0 a#0 wall#0 to#0 this people, a#1 fortified wall#1 of bronze; they will#1 fight against you#1 but will#2 not overcome you#2, for I#1 am with you#3 to#1 save and deliver you#4, declares the LORD.
+g 0 = Then I will make you
+g 1 = to#0 + people
+g 2 = this
+g 4 = of bronze
+g 6 = they will fight
+g 7 = against you
+g 10 = you#2
+g 11 = for
+g 13 = I#1
+g 14 = to#1 save
+g 15 = and deliver you
+g 16 = declares
+g 17 = the LORD
+g 3 = a#0 wall + a#1 + wall#1
+g 5 = fortified
+g 8 = but + not
+g 9 = will#2 + overcome
+g 12 = with you
+t am = supplied copula
+
+@ 15:21
+HE: וְהִצַּלְתִּ֖יךָ מִיַּ֣ד רָעִ֑ים וּפְדִתִ֖יךָ מִכַּ֥ף עָרִצִֽים׃
+TOK: 0:וְהִצַּלְתִּ֖יךָ 1:מִיַּ֣ד 2:רָעִ֑ים 3:וּפְדִתִ֖יךָ 4:מִכַּ֥ף 5:עָרִצִֽים׃
+EN: I will deliver you#0 from#0 the#0 hand of#0 the#1 wicked and redeem you#1 from#1 the#2 grasp of#1 the#3 ruthless.”
+g 0 = I will deliver you
+g 1 = from#0 the hand
+g 2 = of#0 the wicked
+g 3 = and redeem you
+g 4 = from#1 the grasp
+g 5 = of#1 the ruthless

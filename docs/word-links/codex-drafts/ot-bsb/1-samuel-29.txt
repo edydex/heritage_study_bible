@@ -1,0 +1,295 @@
+# Old Testament BSB review: 1 Samuel 29
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 29:1
+HE: וַיִּקְבְּצ֧וּ פְלִשְׁתִּ֛ים אֶת־כָּל־מַחֲנֵיהֶ֖ם אֲפֵ֑קָה וְיִשְׂרָאֵ֣ל חֹנִ֔ים בַּעַ֖יִן אֲשֶׁ֥ר בְּיִזְרְעֶֽאל׃
+TOK: 0:וַיִּקְבְּצ֧וּ 1:פְלִשְׁתִּ֛ים 2:אֶת־ 3:כָּל־ 4:מַחֲנֵיהֶ֖ם 5:אֲפֵ֑קָה 6:וְיִשְׂרָאֵ֣ל 7:חֹנִ֔ים 8:בַּעַ֖יִן 9:אֲשֶׁ֥ר 10:בְּיִזְרְעֶֽאל׃
+EN: Now the#0 Philistines brought all their forces together at Aphek, while Israel camped by the#1 spring in Jezreel.
+g 1 = the#0 Philistines
+g 4 = their forces
+g 6 = while Israel
+g 7 = camped
+g 8 = by the spring
+g 10 = in Jezreel
+g 0 = Now + brought + together + at
+g 3 = all
+g 5 = Aphek
+s 2 = Direct-object marker.
+s 9 = BSB gives the location as a direct modifier without a relative word.
+
+@ 29:2
+HE: וְסַרְנֵ֤י פְלִשְׁתִּים֙ עֹֽבְרִ֔ים לְמֵא֖וֹת וְלַאֲלָפִ֑ים וְדָוִ֣ד וַאֲנָשָׁ֗יו עֹֽבְרִ֛ים בָּאַחֲרֹנָ֖ה עִם־אָכִֽישׁ׃
+TOK: 0:וְסַרְנֵ֤י 1:פְלִשְׁתִּים֙ 2:עֹֽבְרִ֔ים 3:לְמֵא֖וֹת 4:וְלַאֲלָפִ֑ים 5:וְדָוִ֣ד 6:וַאֲנָשָׁ֗יו 7:עֹֽבְרִ֛ים 8:בָּאַחֲרֹנָ֖ה 9:עִם־ 10:אָכִֽישׁ׃
+EN: As the Philistine leaders marched#0 out their units of hundreds and#0 thousands, David and#1 his men marched#1 behind them with Achish.
+g 4 = and#0 thousands
+g 5 = David
+g 6 = and#1 his men
+g 7 = marched#1
+g 8 = behind them
+g 9 = with
+g 10 = Achish
+g 0 = As the + leaders
+g 1 = Philistine
+g 2 = marched#0 out
+g 3 = of hundreds
+t their units = BSB makes the grouped troops the object of their leaders' march.
+
+@ 29:3
+HE: וַיֹּֽאמְרוּ֙ שָׂרֵ֣י פְלִשְׁתִּ֔ים מָ֖ה הָעִבְרִ֣ים הָאֵ֑לֶּה וַיֹּ֨אמֶר אָכִ֜ישׁ אֶל־שָׂרֵ֣י פְלִשְׁתִּ֗ים הֲלֽוֹא־זֶ֨ה דָוִ֜ד עֶ֣בֶד׀ שָׁא֣וּל מֶֽלֶךְ־יִשְׂרָאֵ֗ל אֲשֶׁ֨ר הָיָ֤ה אִתִּי֙ זֶ֤ה יָמִים֙ אוֹ־זֶ֣ה שָׁנִ֔ים וְלֹֽא־מָצָ֤אתִי בוֹ֙ מְא֔וּמָה מִיּ֥וֹם נָפְל֖וֹ עַד־הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיֹּֽאמְרוּ֙ 1:שָׂרֵ֣י 2:פְלִשְׁתִּ֔ים 3:מָ֖ה 4:הָעִבְרִ֣ים 5:הָאֵ֑לֶּה 6:וַיֹּ֨אמֶר 7:אָכִ֜ישׁ 8:אֶל־ 9:שָׂרֵ֣י 10:פְלִשְׁתִּ֗ים 11:הֲלֽוֹא־ 12:זֶ֨ה 13:דָוִ֜ד 14:עֶ֣בֶד׀ 15:שָׁא֣וּל 16:מֶֽלֶךְ־ 17:יִשְׂרָאֵ֗ל 18:אֲשֶׁ֨ר 19:הָיָ֤ה 20:אִתִּי֙ 21:זֶ֤ה 22:יָמִים֙ 23:אוֹ־ 24:זֶ֣ה 25:שָׁנִ֔ים 26:וְלֹֽא־ 27:מָצָ֤אתִי 28:בוֹ֙ 29:מְא֔וּמָה 30:מִיּ֥וֹם 31:נָפְל֖וֹ 32:עַד־ 33:הַיּ֥וֹם 34:הַזֶּֽה׃
+EN: Then the#0 commanders of#0 the#1 Philistines asked, “What about these#0 Hebrews?”  Achish replied, “Is this not David, the#2 servant of#1 King Saul of#2 Israel? He has been with me all these#1 days, even years, and from the#3 day he defected until today I have found no fault in him.”
+g 0 = Then + asked
+g 1 = the#0 commanders
+g 2 = of#0 the Philistines
+g 3 = What
+g 4 = Hebrews
+g 5 = these#0
+g 6 = replied
+g 7 = Achish
+g 11 = not
+g 12 = this
+g 13 = David
+g 14 = the#2 servant
+g 17 = of#2 Israel
+g 18 = He
+g 19 = has been
+g 20 = with me
+g 22 = days
+g 23 = even
+g 25 = years
+g 27 = I have found
+g 28 = in him
+g 31 = he defected
+g 15 = of#1 + Saul
+g 16 = King
+g 21 = these#1
+g 26 = and + no
+g 29 = fault
+g 30 = from the day
+g 32 = until
+g 33 34 = today
+s 8 9 10 = BSB leaves the addressees implicit after replied.
+s 24 = BSB leaves the second demonstrative implicit before years.
+t all = BSB supplies the totalizing emphasis on days.
+t about = BSB supplies the preposition in the elliptical “What about” question.
+t Is = BSB supplies the copula in the verbless identification question.
+
+@ 29:4
+HE: וַיִּקְצְפ֨וּ עָלָ֜יו שָׂרֵ֣י פְלִשְׁתִּ֗ים וַיֹּ֣אמְרוּ לוֹ֩ שָׂרֵ֨י פְלִשְׁתִּ֜ים הָשֵׁ֣ב אֶת־הָאִ֗ישׁ וְיָשֹׁב֙ אֶל־מְקוֹמוֹ֙ אֲשֶׁ֣ר הִפְקַדְתּ֣וֹ שָׁ֔ם וְלֹֽא־יֵרֵ֤ד עִמָּ֙נוּ֙ בַּמִּלְחָמָ֔ה וְלֹא־יִֽהְיֶה־לָּ֥נוּ לְשָׂטָ֖ן בַּמִּלְחָמָ֑ה וּבַמֶּ֗ה יִתְרַצֶּ֥ה זֶה֙ אֶל־אֲדֹנָ֔יו הֲל֕וֹא בְּרָאשֵׁ֖י הָאֲנָשִׁ֥ים הָהֵֽם׃
+TOK: 0:וַיִּקְצְפ֨וּ 1:עָלָ֜יו 2:שָׂרֵ֣י 3:פְלִשְׁתִּ֗ים 4:וַיֹּ֣אמְרוּ 5:לוֹ֩ 6:שָׂרֵ֨י 7:פְלִשְׁתִּ֜ים 8:הָשֵׁ֣ב 9:אֶת־ 10:הָאִ֗ישׁ 11:וְיָשֹׁב֙ 12:אֶל־ 13:מְקוֹמוֹ֙ 14:אֲשֶׁ֣ר 15:הִפְקַדְתּ֣וֹ 16:שָׁ֔ם 17:וְלֹֽא־ 18:יֵרֵ֤ד 19:עִמָּ֙נוּ֙ 20:בַּמִּלְחָמָ֔ה 21:וְלֹא־ 22:יִֽהְיֶה־ 23:לָּ֥נוּ 24:לְשָׂטָ֖ן 25:בַּמִּלְחָמָ֑ה 26:וּבַמֶּ֗ה 27:יִתְרַצֶּ֥ה 28:זֶה֙ 29:אֶל־ 30:אֲדֹנָ֔יו 31:הֲל֕וֹא 32:בְּרָאשֵׁ֖י 33:הָאֲנָשִׁ֥ים 34:הָהֵֽם׃
+EN: But the#0 commanders of#0 the#1 Philistines were angry with#0 Achish and#0 told him#0, “Send that man back and#1 let him#1 return to#0 the#2 place you assigned him#2. He must not go down with#1 us into battle only to#1 become our#0 adversary during the#3 war. What better way for him#3 to#2 regain the#4 favor of#1 his master than with#2 the#5 heads of#2 our#1 men?
+g 0 = But + were angry
+g 2 = the#0 commanders
+g 3 = of#0 the Philistines
+g 4 = and#0 told
+g 5 = him#0
+g 11 = and#1 let him return
+g 12 = to#0
+g 13 = the#2 place
+g 19 = with#1 us
+g 20 = into battle
+g 21 = only
+g 22 = to#1 become
+g 23 = our#0
+g 24 = adversary
+g 25 = during the war
+g 26 = What better way
+g 31 = than
+g 32 = with#2 the heads
+g 1 = with#0
+g 8 = Send + back
+g 10 = that man
+g 15 = you assigned him
+g 17 = not
+g 18 = He must + go down
+g 27 = to#2 regain
+g 28 = for him
+g 29 = of#1
+g 30 = his master
+g 33 = of#2 + men
+s 6 7 = BSB states the Philistine commanders once for both predicates.
+s 9 = Direct-object marker.
+s 14 = The relative marker is implicit in you assigned.
+s 16 = BSB makes the assignment's location implicit after place.
+s 34 = The distal demonstrative is implicit for the troops.
+t Achish = BSB names the referent of the prepositional suffix.
+t the#4 favor = BSB gives the object of regain to express the restoration of the relationship.
+t our#1 = BSB supplies the possessive identifying the troops.
+
+@ 29:5
+HE: הֲלוֹא־זֶ֣ה דָוִ֔ד אֲשֶׁ֧ר יַעֲנוּ־ל֛וֹ בַּמְּחֹל֖וֹת לֵאמֹ֑ר הִכָּ֤ה שָׁאוּל֙ בַּֽאֲלָפָ֔יו וְדָוִ֖ד ברבבתו׃
+TOK: 0:הֲלוֹא־ 1:זֶ֣ה 2:דָוִ֔ד 3:אֲשֶׁ֧ר 4:יַעֲנוּ־ 5:ל֛וֹ 6:בַּמְּחֹל֖וֹת 7:לֵאמֹ֑ר 8:הִכָּ֤ה 9:שָׁאוּל֙ 10:בַּֽאֲלָפָ֔יו 11:וְדָוִ֖ד 12:ברבבתו׃
+EN: Is this not the David#0 about whom they sing in their dances:  ‘Saul has slain his#0 thousands#0, and David#1 his#1 tens of thousands#1’?”
+g 0 = not
+g 1 = this
+g 2 = the David
+g 4 = they sing
+g 8 = has slain
+g 9 = Saul
+g 10 = his#0 thousands
+g 11 = and David
+g 3 = whom
+g 5 = about
+g 6 = in + dances
+g 12 = his#1 tens of thousands // Written ברבבתו; read בְּרִבְבֹתָיו; both use the possessive plural count in the refrain.
+s 7 = The quotation begins directly after sing.
+t their = BSB supplies the dance possessive from the singers.
+t Is = BSB supplies the copula in the verbless question.
+
+@ 29:6
+HE: וַיִּקְרָ֨א אָכִ֜ישׁ אֶל־דָּוִ֗ד וַיֹּ֣אמֶר אֵ֠לָיו חַי־יְהוָ֞ה כִּי־יָשָׁ֣ר אַתָּ֗ה וְט֣וֹב בְּ֠עֵינַי צֵאתְךָ֨ וּבֹאֲךָ֤ אִתִּי֙ בַּֽמַּחֲנֶ֔ה כִּ֠י לֹֽא־מָצָ֤אתִֽי בְךָ֙ רָעָ֔ה מִיּ֛וֹם בֹּאֲךָ֥ אֵלַ֖י עַד־הַיּ֣וֹם הַזֶּ֑ה וּבְעֵינֵ֥י הַסְּרָנִ֖ים לֹֽא־ט֥וֹב אָֽתָּה׃
+TOK: 0:וַיִּקְרָ֨א 1:אָכִ֜ישׁ 2:אֶל־ 3:דָּוִ֗ד 4:וַיֹּ֣אמֶר 5:אֵ֠לָיו 6:חַי־ 7:יְהוָ֞ה 8:כִּי־ 9:יָשָׁ֣ר 10:אַתָּ֗ה 11:וְט֣וֹב 12:בְּ֠עֵינַי 13:צֵאתְךָ֨ 14:וּבֹאֲךָ֤ 15:אִתִּי֙ 16:בַּֽמַּחֲנֶ֔ה 17:כִּ֠י 18:לֹֽא־ 19:מָצָ֤אתִֽי 20:בְךָ֙ 21:רָעָ֔ה 22:מִיּ֛וֹם 23:בֹּאֲךָ֥ 24:אֵלַ֖י 25:עַד־ 26:הַיּ֣וֹם 27:הַזֶּ֑ה 28:וּבְעֵינֵ֥י 29:הַסְּרָנִ֖ים 30:לֹֽא־ 31:ט֥וֹב 32:אָֽתָּה׃
+EN: So Achish summoned David and#0 told him, “As surely as the#0 LORD lives, you#0 have#0 been upright in#0 my sight#0, and#1 it seems right that you#1 should march in#1 and#2 out with me#0 in#2 the#1 army, because I have#1 found no#0 fault in#3 you#2 from the#2 day#0 you#3 came to me#1 until this day#1. But you#4 have#2 no#1 favor in#4 the#3 sight#1 of the#4 leaders.
+g 0 = So + summoned
+g 1 = Achish
+g 3 = David
+g 10 = you#0
+g 15 = with me
+g 16 = in#2 the army
+g 17 = because
+g 18 = no#0
+g 19 = I have found
+g 20 = in#3 you
+g 21 = fault
+g 22 = from the day
+g 23 = you#3 came
+g 24 = to me
+g 25 = until
+g 26 = day#1
+g 27 = this
+g 28 = But + in#4 the sight
+g 29 = of the leaders
+g 32 = you#4
+g 4 = and#0 told
+g 5 = him
+g 6 = As surely as + lives
+g 7 = the#0 LORD
+g 9 = upright
+g 11 = and#1 + right
+g 12 = in#0 my sight
+g 13 = you#1 should march + out
+g 14 = in#1 + and#2
+g 30 = no#1
+g 31 = favor
+s 2 = BSB takes a direct object after summoned.
+s 8 = BSB introduces the statement directly after the oath.
+t have#0 been = BSB supplies the copula before upright.
+t it seems = BSB supplies an English subject and predicate before right.
+t that = BSB supplies the clause connector before the motion.
+t have#2 = BSB supplies the possessive predicate before favor.
+
+@ 29:7
+HE: וְעַתָּ֥ה שׁ֖וּב וְלֵ֣ךְ בְּשָׁל֑וֹם וְלֹֽא־תַעֲשֶׂ֣ה רָ֔ע בְּעֵינֵ֖י סַרְנֵ֥י פְלִשְׁתִּֽים׃
+TOK: 0:וְעַתָּ֥ה 1:שׁ֖וּב 2:וְלֵ֣ךְ 3:בְּשָׁל֑וֹם 4:וְלֹֽא־ 5:תַעֲשֶׂ֣ה 6:רָ֔ע 7:בְּעֵינֵ֖י 8:סַרְנֵ֥י 9:פְלִשְׁתִּֽים׃
+EN: Therefore turn back now and go in peace, so that you will not do anything to displease the#0 leaders of the#1 Philistines.”
+g 2 = and go
+g 3 = in peace
+g 7 = to displease
+g 8 = the#0 leaders
+g 9 = of the Philistines
+g 0 = Therefore + now
+g 1 = turn back
+g 4 = so that + not
+g 5 = you will + do
+g 6 = anything // BSB replaces doing evil in their eyes with the phrase for displeasing them.
+
+@ 29:8
+HE: וַיֹּ֨אמֶר דָּוִ֜ד אֶל־אָכִ֗ישׁ כִּ֣י מֶ֤ה עָשִׂ֙יתִי֙ וּמַה־מָּצָ֣אתָ בְעַבְדְּךָ֔ מִיּוֹם֙ אֲשֶׁ֣ר הָיִ֣יתִי לְפָנֶ֔יךָ עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּ֣י לֹ֤א אָבוֹא֙ וְנִלְחַ֔מְתִּי בְּאֹיְבֵ֖י אֲדֹנִ֥י הַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜ד 2:אֶל־ 3:אָכִ֗ישׁ 4:כִּ֣י 5:מֶ֤ה 6:עָשִׂ֙יתִי֙ 7:וּמַה־ 8:מָּצָ֣אתָ 9:בְעַבְדְּךָ֔ 10:מִיּוֹם֙ 11:אֲשֶׁ֣ר 12:הָיִ֣יתִי 13:לְפָנֶ֔יךָ 14:עַ֖ד 15:הַיּ֣וֹם 16:הַזֶּ֑ה 17:כִּ֣י 18:לֹ֤א 19:אָבוֹא֙ 20:וְנִלְחַ֔מְתִּי 21:בְּאֹיְבֵ֖י 22:אֲדֹנִ֥י 23:הַמֶּֽלֶךְ׃
+EN: “But what have#0 I#0 done?” David replied. “What have#1 you#0 found against#0 your servant, from#0 the#0 day I#1 came to#0 you#1 until today, to#1 keep me from#1 going along to#2 fight against#1 the#1 enemies of my lord the#2 king?”
+g 0 = replied
+g 1 = David
+g 4 = But
+g 5 = what
+g 6 = have#0 I done
+g 7 = What
+g 8 = have#1 you found
+g 9 = against#0 your servant
+g 10 = from#0 the day
+g 12 = I#1 came
+g 13 = to#0 you
+g 17 = to#1
+g 20 = to#2 fight
+g 21 = against#1 the enemies
+g 22 = of my lord
+g 23 = the#2 king
+g 14 = until
+g 15 16 = today
+g 18 = from#1
+g 19 = going along
+s 2 3 = BSB leaves the addressee implicit after replied.
+s 11 = The relative marker is implicit in I came.
+t keep me = BSB recasts the negative consequence as the transitive predicate keep.
+
+@ 29:9
+HE: וַיַּ֣עַן אָכִישׁ֮ וַיֹּ֣אמֶר אֶל־דָּוִד֒ יָדַ֕עְתִּי כִּ֣י ט֥וֹב אַתָּ֛ה בְּעֵינַ֖י כְּמַלְאַ֣ךְ אֱלֹהִ֑ים אַ֣ךְ שָׂרֵ֤י פְלִשְׁתִּים֙ אָֽמְר֔וּ לֹֽא־יַעֲלֶ֥ה עִמָּ֖נוּ בַּמִּלְחָמָֽה׃
+TOK: 0:וַיַּ֣עַן 1:אָכִישׁ֮ 2:וַיֹּ֣אמֶר 3:אֶל־ 4:דָּוִד֒ 5:יָדַ֕עְתִּי 6:כִּ֣י 7:ט֥וֹב 8:אַתָּ֛ה 9:בְּעֵינַ֖י 10:כְּמַלְאַ֣ךְ 11:אֱלֹהִ֑ים 12:אַ֣ךְ 13:שָׂרֵ֤י 14:פְלִשְׁתִּים֙ 15:אָֽמְר֔וּ 16:לֹֽא־ 17:יַעֲלֶ֥ה 18:עִמָּ֖נוּ 19:בַּמִּלְחָמָֽה׃
+EN: Achish replied, “I know that you are as#0 pleasing in my sight as#1 an angel of#0 God. But the#0 commanders of#1 the#1 Philistines have said, ‘He must not go into battle with us.’
+g 0 = replied
+g 1 = Achish
+g 5 = I know
+g 6 = that
+g 7 = as#0 pleasing
+g 8 = you
+g 9 = in my sight
+g 10 = as#1 an angel
+g 11 = of#0 God
+g 12 = But
+g 13 = the#0 commanders
+g 14 = of#1 the Philistines
+g 15 = have said
+g 18 = with us
+g 19 = into battle
+g 16 = not
+g 17 = He must + go
+s 2 = BSB uses one speech verb for the answer.
+s 3 4 = BSB leaves the addressee implicit.
+t are = BSB supplies the copula before pleasing.
+
+@ 29:10
+HE: וְעַתָּה֙ הַשְׁכֵּ֣ם בַּבֹּ֔קֶר וְעַבְדֵ֥י אֲדֹנֶ֖יךָ אֲשֶׁר־בָּ֣אוּ אִתָּ֑ךְ וְהִשְׁכַּמְתֶּ֣ם בַּבֹּ֔קֶר וְא֥וֹר לָכֶ֖ם וָלֵֽכוּ׃
+TOK: 0:וְעַתָּה֙ 1:הַשְׁכֵּ֣ם 2:בַּבֹּ֔קֶר 3:וְעַבְדֵ֥י 4:אֲדֹנֶ֖יךָ 5:אֲשֶׁר־ 6:בָּ֣אוּ 7:אִתָּ֑ךְ 8:וְהִשְׁכַּמְתֶּ֣ם 9:בַּבֹּ֔קֶר 10:וְא֥וֹר 11:לָכֶ֖ם 12:וָלֵֽכוּ׃
+EN: Now then, get up early in the morning, along with#0 your master’s servants who came with#1 you, and go as#0 soon as#1 it is light.”
+g 0 = Now then
+g 1 = get up early
+g 2 = in the morning
+g 5 = who
+g 6 = came
+g 7 = with#1 you
+g 12 = and go
+g 3 = along with + servants
+g 4 = your master’s
+g 10 = as soon as + light
+s 8 9 = BSB states the repeated instruction to get up early once.
+s 11 = The intended beneficiaries of the dawn timing are implicit.
+t it is = BSB supplies the subject and copula before light.
+
+@ 29:11
+HE: וַיַּשְׁכֵּ֨ם דָּוִ֜ד ה֤וּא וַֽאֲנָשָׁיו֙ לָלֶ֣כֶת בַּבֹּ֔קֶר לָשׁ֖וּב אֶל־אֶ֣רֶץ פְּלִשְׁתִּ֑ים וּפְלִשְׁתִּ֖ים עָל֥וּ יִזְרְעֶֽאל׃
+TOK: 0:וַיַּשְׁכֵּ֨ם 1:דָּוִ֜ד 2:ה֤וּא 3:וַֽאֲנָשָׁיו֙ 4:לָלֶ֣כֶת 5:בַּבֹּ֔קֶר 6:לָשׁ֖וּב 7:אֶל־ 8:אֶ֣רֶץ 9:פְּלִשְׁתִּ֑ים 10:וּפְלִשְׁתִּ֖ים 11:עָל֥וּ 12:יִזְרְעֶֽאל׃
+EN: So David and his men got up#0 early in the#0 morning to#0 return to#1 the#1 land of the#2 Philistines#0. And the#3 Philistines#1 went up#1 to#2 Jezreel.
+g 3 = and his men
+g 5 = in the morning
+g 6 = to#0 return
+g 7 = to#1
+g 8 = the#1 land
+g 9 = of the Philistines
+g 10 = And the Philistines
+g 0 = So + got up early
+g 1 = David
+g 11 = went up to
+g 12 = Jezreel
+s 2 = BSB does not restate David as a pronoun in the second statement of the subject.
+s 4 = BSB expresses the journey once with the more specific return verb.

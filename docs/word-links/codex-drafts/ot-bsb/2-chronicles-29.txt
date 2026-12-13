@@ -1,0 +1,740 @@
+# Old Testament BSB review: 2 Chronicles 29
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 29:1
+HE: יְחִזְקִיָּ֣הוּ מָלַ֗ךְ בֶּן־עֶשְׂרִ֤ים וְחָמֵשׁ֙ שָׁנָ֔ה וְעֶשְׂרִ֤ים וָתֵ֙שַׁע֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ אֲבִיָּ֖ה בַּת־זְכַרְיָֽהוּ׃
+TOK: 0:יְחִזְקִיָּ֣הוּ 1:מָלַ֗ךְ 2:בֶּן־ 3:עֶשְׂרִ֤ים 4:וְחָמֵשׁ֙ 5:שָׁנָ֔ה 6:וְעֶשְׂרִ֤ים 7:וָתֵ֙שַׁע֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:אֲבִיָּ֖ה 14:בַּת־ 15:זְכַרְיָֽהוּ׃
+EN: Hezekiah was#0 twenty#0-five years#0 old when he#0 became king, and he#1 reigned in Jerusalem twenty#1-nine years#1. His mother’s name was#1 Abijah, the daughter of Zechariah.
+g 0 = Hezekiah
+g 1 = when he became king
+g 8 = years#1
+g 9 = and he reigned
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 13 = Abijah
+g 14 = the daughter
+g 15 = of Zechariah
+g 2 = old
+g 3 4 = twenty#0-five
+g 5 = years#0
+g 6 7 = twenty#1-nine
+t was#0 = English supplies the copula before the king’s age.
+t was#1 = English supplies the copula before the name of his mother.
+
+@ 29:2
+HE: וַיַּ֥עַשׂ הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה דָּוִ֥יד אָבִֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הַיָּשָׁ֖ר 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשָׂ֖ה 7:דָּוִ֥יד 8:אָבִֽיו׃
+EN: And he did what was right in the#0 eyes of the#1 LORD, just as his father David had done.
+g 0 = And he did
+g 1 = right
+g 2 = in the eyes
+g 3 = of the LORD
+g 4 = just as
+g 6 = had done
+g 7 = David
+g 8 = his father
+s 5 = English uses a zero relative in the comparison.
+t what was = English makes the substantive adjective an explicit relative clause.
+
+@ 29:3
+HE: ה֣וּא בַשָּׁנָה֩ הָרִאשׁוֹנָ֨ה לְמָלְכ֜וֹ בַּחֹ֣דֶשׁ הָרִאשׁ֗וֹן פָּתַ֛ח אֶת־דַּלְת֥וֹת בֵּית־יְהוָ֖ה וַֽיְחַזְּקֵֽם׃
+TOK: 0:ה֣וּא 1:בַשָּׁנָה֩ 2:הָרִאשׁוֹנָ֨ה 3:לְמָלְכ֜וֹ 4:בַּחֹ֣דֶשׁ 5:הָרִאשׁ֗וֹן 6:פָּתַ֛ח 7:אֶת־ 8:דַּלְת֥וֹת 9:בֵּית־ 10:יְהוָ֖ה 11:וַֽיְחַזְּקֵֽם׃
+EN: In the#0 first#0 month of#0 the#1 first#1 year of#1 his reign, Hezekiah opened and repaired the#2 doors of#2 the#3 house of#3 the#4 LORD.
+g 1 = year
+g 2 = of#0 the first
+g 3 = of#1 his reign
+g 4 = In + month
+g 5 = the#0 first
+g 6 = opened
+g 8 = the#2 doors
+g 9 = of#2 the house
+g 10 = of#3 the LORD
+g 11 = and repaired
+g 0 = Hezekiah
+s 7 = The direct-object marker has no separate English word.
+
+@ 29:4
+HE: וַיָּבֵ֥א אֶת־הַכֹּהֲנִ֖ים וְאֶת־הַלְוִיִּ֑ם וַיַּֽאַסְפֵ֖ם לִרְח֥וֹב הַמִּזְרָֽח׃
+TOK: 0:וַיָּבֵ֥א 1:אֶת־ 2:הַכֹּהֲנִ֖ים 3:וְאֶת־ 4:הַלְוִיִּ֑ם 5:וַיַּֽאַסְפֵ֖ם 6:לִרְח֥וֹב 7:הַמִּזְרָֽח׃
+EN: Then he brought in#0 the#0 priests and#0 Levites and#1 gathered them in#1 the#1 square on the#2 east side.
+g 0 = Then he brought in
+g 2 = the#0 priests
+g 3 = and#0
+g 4 = Levites
+g 5 = and#1 gathered them
+g 6 = in#1 the square
+g 7 = on the east side
+s 1 = The direct-object marker has no separate English word.
+
+@ 29:5
+HE: וַיֹּ֥אמֶר לָהֶ֖ם שְׁמָע֣וּנִי הַלְוִיִּ֑ם עַתָּ֣ה הִֽתְקַדְּשׁ֗וּ וְקַדְּשׁוּ֙ אֶת־בֵּ֤ית יְהוָה֙ אֱלֹהֵ֣י אֲבֹתֵיכֶ֔ם וְהוֹצִ֥יאוּ אֶת־הַנִּדָּ֖ה מִן־הַקֹּֽדֶשׁ׃
+TOK: 0:וַיֹּ֥אמֶר 1:לָהֶ֖ם 2:שְׁמָע֣וּנִי 3:הַלְוִיִּ֑ם 4:עַתָּ֣ה 5:הִֽתְקַדְּשׁ֗וּ 6:וְקַדְּשׁוּ֙ 7:אֶת־ 8:בֵּ֤ית 9:יְהוָה֙ 10:אֱלֹהֵ֣י 11:אֲבֹתֵיכֶ֔ם 12:וְהוֹצִ֥יאוּ 13:אֶת־ 14:הַנִּדָּ֖ה 15:מִן־ 16:הַקֹּֽדֶשׁ׃
+EN: “Listen to me, O Levites,” he said. “Consecrate yourselves now and consecrate the#0 house of#0 the#1 LORD, the#2 God of#1 your fathers. Remove from the#3 Holy Place every impurity.
+g 0 = he said
+g 2 = Listen to me
+g 3 = O Levites
+g 6 = and consecrate
+g 8 = the#0 house
+g 9 = of#0 the LORD
+g 10 = the#2 God
+g 11 = of#1 your fathers
+g 12 = Remove
+g 14 = every impurity
+g 15 = from
+g 16 = the#3 Holy Place
+g 4 = now
+g 5 = Consecrate yourselves
+s 1 = The recipients of the speech are expressed by the vocative.
+s 7 13 = The direct-object markers have no separate English words.
+
+@ 29:6
+HE: כִּֽי־מָעֲל֣וּ אֲבֹתֵ֗ינוּ וְעָשׂ֥וּ הָרַ֛ע בְּעֵינֵ֥י יְהוָֽה־אֱלֹהֵ֖ינוּ וַיַּֽעַזְבֻ֑הוּ וַיַּסֵּ֧בּוּ פְנֵיהֶ֛ם מִמִּשְׁכַּ֥ן יְהוָ֖ה וַיִּתְּנוּ־עֹֽרֶף׃
+TOK: 0:כִּֽי־ 1:מָעֲל֣וּ 2:אֲבֹתֵ֗ינוּ 3:וְעָשׂ֥וּ 4:הָרַ֛ע 5:בְּעֵינֵ֥י 6:יְהוָֽה־ 7:אֱלֹהֵ֖ינוּ 8:וַיַּֽעַזְבֻ֑הוּ 9:וַיַּסֵּ֧בּוּ 10:פְנֵיהֶ֛ם 11:מִמִּשְׁכַּ֥ן 12:יְהוָ֖ה 13:וַיִּתְּנוּ־ 14:עֹֽרֶף׃
+EN: For our#0 fathers were unfaithful and#0 did evil in the#0 sight of#0 the#1 LORD#0 our#1 God. They abandoned Him#0, turned#0 their#0 faces away from the#2 dwelling place of#1 the#3 LORD#1, and#1 turned#1 their#1 backs on Him#1.
+g 0 = For
+g 1 = were unfaithful
+g 2 = our#0 fathers
+g 3 = and#0 did
+g 4 = evil
+g 5 = in the sight
+g 6 = of#0 the LORD
+g 7 = our#1 God
+g 8 = They abandoned Him
+g 11 = from the dwelling place
+g 12 = of#1 the LORD
+g 13 = and#1 turned
+g 9 = turned#0 + away
+g 10 = their#0 faces
+g 14 = their#1 backs
+t on Him = English identifies the implicit object of the rejection.
+
+@ 29:7
+HE: גַּ֣ם סָֽגְר֞וּ דַּלְת֣וֹת הָאוּלָ֗ם וַיְכַבּוּ֙ אֶת־הַנֵּר֔וֹת וּקְטֹ֖רֶת לֹ֣א הִקְטִ֑ירוּ וְעֹלָה֙ לֹא־הֶעֱל֣וּ בַקֹּ֔דֶשׁ לֵאלֹהֵ֖י יִשְׂרָאֵֽל׃
+TOK: 0:גַּ֣ם 1:סָֽגְר֞וּ 2:דַּלְת֣וֹת 3:הָאוּלָ֗ם 4:וַיְכַבּוּ֙ 5:אֶת־ 6:הַנֵּר֔וֹת 7:וּקְטֹ֖רֶת 8:לֹ֣א 9:הִקְטִ֑ירוּ 10:וְעֹלָה֙ 11:לֹא־ 12:הֶעֱל֣וּ 13:בַקֹּ֔דֶשׁ 14:לֵאלֹהֵ֖י 15:יִשְׂרָאֵֽל׃
+EN: They#0 also shut the#0 doors of#0 the#1 portico and extinguished the#2 lamps. They#1 did not burn incense or present burnt offerings in the#3 Holy Place of#1 the#4 God of#2 Israel.
+g 0 = They#0 also
+g 1 = shut
+g 2 = the#0 doors
+g 3 = of#0 the portico
+g 4 = and extinguished
+g 6 = the#2 lamps
+g 7 = incense
+g 8 = They#1 did not
+g 9 = burn
+g 10 = burnt offerings
+g 11 = or
+g 12 = present
+g 13 = in the Holy Place
+g 14 = of#1 the God
+g 15 = of#2 Israel
+s 5 = The direct-object marker has no separate English word.
+
+@ 29:8
+HE: וַיְהִי֙ קֶ֣צֶף יְהוָ֔ה עַל־יְהוּדָ֖ה וִירוּשָׁלִָ֑ם וַיִּתְּנֵ֤ם לזועה לְשַׁמָּ֣ה וְלִשְׁרֵקָ֔ה כַּאֲשֶׁ֛ר אַתֶּ֥ם רֹאִ֖ים בְּעֵינֵיכֶֽם׃
+TOK: 0:וַיְהִי֙ 1:קֶ֣צֶף 2:יְהוָ֔ה 3:עַל־ 4:יְהוּדָ֖ה 5:וִירוּשָׁלִָ֑ם 6:וַיִּתְּנֵ֤ם 7:לזועה 8:לְשַׁמָּ֣ה 9:וְלִשְׁרֵקָ֔ה 10:כַּאֲשֶׁ֛ר 11:אַתֶּ֥ם 12:רֹאִ֖ים 13:בְּעֵינֵיכֶֽם׃
+EN: Therefore, the#0 wrath of#0 the#1 LORD has#0 fallen upon Judah and#0 Jerusalem, and#1 He has#1 made them an object of#1 terror, horror, and#2 mockery, as you can see with your own eyes.
+g 2 = of#0 the LORD
+g 3 = upon
+g 4 = Judah
+g 5 = and#0 Jerusalem
+g 6 = and#1 He has made them
+g 7 = an object of terror
+g 8 = horror
+g 10 = as
+g 11 = you
+g 12 = can see
+g 13 = with your own eyes
+g 0 = Therefore + has#0 fallen
+g 1 = the wrath
+g 9 = and#2 mockery
+
+@ 29:9
+HE: וְהִנֵּ֛ה נָפְל֥וּ אֲבוֹתֵ֖ינוּ בֶּחָ֑רֶב וּבָנֵ֨ינוּ וּבְנוֹתֵ֧ינוּ וְנָשֵׁ֛ינוּ בַּשְּׁבִ֖י עַל־זֹֽאת׃
+TOK: 0:וְהִנֵּ֛ה 1:נָפְל֥וּ 2:אֲבוֹתֵ֖ינוּ 3:בֶּחָ֑רֶב 4:וּבָנֵ֨ינוּ 5:וּבְנוֹתֵ֧ינוּ 6:וְנָשֵׁ֛ינוּ 7:בַּשְּׁבִ֖י 8:עַל־ 9:זֹֽאת׃
+EN: For behold, this is why our#0 fathers have fallen by the sword, and#0 our#1 sons and#1 daughters and#2 wives are in captivity.
+g 0 = For behold
+g 1 = have fallen
+g 2 = our#0 fathers
+g 3 = by the sword
+g 4 = and#0 our sons
+g 5 = and#1 daughters
+g 6 = and#2 wives
+g 7 = in captivity
+g 8 = is why
+g 9 = this
+t are = English supplies the copula before the condition of captivity.
+
+@ 29:10
+HE: עַתָּה֙ עִם־לְבָבִ֔י לִכְר֣וֹת בְּרִ֔ית לַיהוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וְיָשֹׁ֥ב מִמֶּ֖נּוּ חֲר֥וֹן אַפּֽוֹ׃
+TOK: 0:עַתָּה֙ 1:עִם־ 2:לְבָבִ֔י 3:לִכְר֣וֹת 4:בְּרִ֔ית 5:לַיהוָ֖ה 6:אֱלֹהֵ֣י 7:יִשְׂרָאֵ֑ל 8:וְיָשֹׁ֥ב 9:מִמֶּ֖נּוּ 10:חֲר֥וֹן 11:אַפּֽוֹ׃
+EN: Now it is in my heart to make a covenant with the#0 LORD, the#1 God of Israel, so that His fierce anger will turn away from us.
+g 0 = Now
+g 1 = it is in
+g 2 = my heart
+g 3 = to make
+g 4 = a covenant
+g 5 = with the LORD
+g 6 = the#1 God
+g 7 = of Israel
+g 8 = so that + will turn away
+g 9 = from us
+g 10 11 = His fierce anger
+
+@ 29:11
+HE: בָּנַ֕י עַתָּ֖ה אַל־תִּשָּׁל֑וּ כִּֽי־בָכֶ֞ם בָּחַ֣ר יְהוָ֗ה לַעֲמֹ֤ד לְפָנָיו֙ לְשָׁ֣רְת֔וֹ וְלִהְי֥וֹת ל֖וֹ מְשָׁרְתִ֥ים וּמַקְטִרִֽים׃
+TOK: 0:בָּנַ֕י 1:עַתָּ֖ה 2:אַל־ 3:תִּשָּׁל֑וּ 4:כִּֽי־ 5:בָכֶ֞ם 6:בָּחַ֣ר 7:יְהוָ֗ה 8:לַעֲמֹ֤ד 9:לְפָנָיו֙ 10:לְשָׁ֣רְת֔וֹ 11:וְלִהְי֥וֹת 12:ל֖וֹ 13:מְשָׁרְתִ֥ים 14:וּמַקְטִרִֽים׃
+EN: Now, my sons, do not be negligent, for the LORD has chosen you to#0 stand before#0 Him#0, to#1 serve Him#1, to#2 minister before#1 Him#2, and to#3 burn incense.”
+g 0 = my sons
+g 1 = Now
+g 2 = do not
+g 3 = be negligent
+g 4 = for
+g 5 = you
+g 6 = has chosen
+g 7 = the LORD
+g 8 = to#0 stand
+g 9 = before#0 Him
+g 10 = to#1 serve Him
+g 11 = to#2
+g 12 = before#1 Him
+g 13 = minister
+g 14 = and to burn incense
+
+@ 29:12
+HE: וַיָּקֻ֣מוּ הַ֠לְוִיִּם מַ֣חַת בֶּן־עֲמָשַׂ֞י וְיוֹאֵ֣ל בֶּן־עֲזַרְיָהוּ֮ מִן־בְּנֵ֣י הַקְּהָתִי֒ וּמִן־בְּנֵ֣י מְרָרִ֔י קִ֚ישׁ בֶּן־עַבְדִּ֔י וַעֲזַרְיָ֖הוּ בֶּן־יְהַלֶּלְאֵ֑ל וּמִן־הַגֵּ֣רְשֻׁנִּ֔י יוֹאָח֙ בֶּן־זִמָּ֔ה וְעֵ֖דֶן בֶּן־יוֹאָֽח׃
+TOK: 0:וַיָּקֻ֣מוּ 1:הַ֠לְוִיִּם 2:מַ֣חַת 3:בֶּן־ 4:עֲמָשַׂ֞י 5:וְיוֹאֵ֣ל 6:בֶּן־ 7:עֲזַרְיָהוּ֮ 8:מִן־ 9:בְּנֵ֣י 10:הַקְּהָתִי֒ 11:וּמִן־ 12:בְּנֵ֣י 13:מְרָרִ֔י 14:קִ֚ישׁ 15:בֶּן־ 16:עַבְדִּ֔י 17:וַעֲזַרְיָ֖הוּ 18:בֶּן־ 19:יְהַלֶּלְאֵ֑ל 20:וּמִן־ 21:הַגֵּ֣רְשֻׁנִּ֔י 22:יוֹאָח֙ 23:בֶּן־ 24:זִמָּ֔ה 25:וְעֵ֖דֶן 26:בֶּן־ 27:יוֹאָֽח׃
+EN: Then the#0 Levites set to work:  Mahath son#0 of#0 Amasai and#0 Joel son#1 of#1 Azariah#0 from#0 the#1 Kohathites;   Kish son#2 of#2 Abdi and#1 Azariah#1 son#3 of#3 Jehallelel from#1 the#2 Merarites;   Joah#0 son#4 of#4 Zimmah and#2 Eden son#5 of#5 Joah#1 from#2 the#3 Gershonites;
+g 0 = Then + set to work
+g 1 = the#0 Levites
+g 2 = Mahath
+g 3 = son#0
+g 4 = of#0 Amasai
+g 5 = and#0 Joel
+g 6 = son#1
+g 7 = of#1 Azariah
+g 8 = from#0
+g 14 = Kish
+g 15 = son#2
+g 16 = of#2 Abdi
+g 17 = and#1 Azariah
+g 18 = son#3
+g 19 = of#3 Jehallelel
+g 20 = from#2
+g 21 = the#3 Gershonites
+g 22 = Joah#0
+g 23 = son#4
+g 24 = of#4 Zimmah
+g 25 = and#2 Eden
+g 26 = son#5
+g 27 = of#5 Joah
+g 9 10 = the#1 Kohathites
+g 11 12 13 = from#1 the Merarites
+
+@ 29:13
+HE: וּמִן־בְּנֵי֙ אֱלִ֣יצָפָ֔ן שִׁמְרִ֖י ויעואל וּמִן־בְּנֵ֣י אָסָ֔ף זְכַרְיָ֖הוּ וּמַתַּנְיָֽהוּ׃
+TOK: 0:וּמִן־ 1:בְּנֵי֙ 2:אֱלִ֣יצָפָ֔ן 3:שִׁמְרִ֖י 4:ויעואל 5:וּמִן־ 6:בְּנֵ֣י 7:אָסָ֔ף 8:זְכַרְיָ֖הוּ 9:וּמַתַּנְיָֽהוּ׃
+EN: Shimri and#0 Jeuel from#0 the#0 Elizaphanites;   Zechariah and#1 Mattaniah from#1 the#1 Asaphites;
+g 0 = from#0
+g 3 = Shimri
+g 4 = and#0 Jeuel
+g 5 = from#1
+g 8 = Zechariah
+g 9 = and#1 Mattaniah
+g 1 2 = the#0 Elizaphanites
+g 6 7 = the#1 Asaphites
+
+@ 29:14
+HE: וּמִן־בְּנֵ֥י הֵימָ֖ן יחואל וְשִׁמְעִ֑י וּמִן־בְּנֵ֣י יְדוּת֔וּן שְׁמַֽעְיָ֖ה וְעֻזִּיאֵֽל׃
+TOK: 0:וּמִן־ 1:בְּנֵ֥י 2:הֵימָ֖ן 3:יחואל 4:וְשִׁמְעִ֑י 5:וּמִן־ 6:בְּנֵ֣י 7:יְדוּת֔וּן 8:שְׁמַֽעְיָ֖ה 9:וְעֻזִּיאֵֽל׃
+EN: Jehiel and#0 Shimei from#0 the#0 Hemanites;   and#1 Shemaiah and#2 Uzziel from#1 the#1 Jeduthunites.
+g 0 = from#0
+g 3 = Jehiel
+g 4 = and#0 Shimei
+g 8 = Shemaiah
+g 9 = and#2 Uzziel
+g 1 2 = the#0 Hemanites
+g 5 = and#1 + from#1
+g 6 7 = the#1 Jeduthunites
+
+@ 29:15
+HE: וַיַּֽאַסְפ֤וּ אֶת־אֲחֵיהֶם֙ וַיִּֽתְקַדְּשׁ֔וּ וַיָּבֹ֥אוּ כְמִצְוַת־הַמֶּ֖לֶךְ בְּדִבְרֵ֣י יְהוָ֑ה לְטַהֵ֖ר בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַיַּֽאַסְפ֤וּ 1:אֶת־ 2:אֲחֵיהֶם֙ 3:וַיִּֽתְקַדְּשׁ֔וּ 4:וַיָּבֹ֥אוּ 5:כְמִצְוַת־ 6:הַמֶּ֖לֶךְ 7:בְּדִבְרֵ֣י 8:יְהוָ֑ה 9:לְטַהֵ֖ר 10:בֵּ֥ית 11:יְהוָֽה׃
+EN: When they#0 had assembled their brothers and consecrated themselves, they#1 went in to#0 cleanse the#0 house of#0 the#1 LORD#0, according to#1 the#2 command of#1 the#3 king by the#4 words of#2 the#5 LORD#1.
+g 0 = When they had assembled
+g 2 = their brothers
+g 3 = and consecrated themselves
+g 4 = they#1 went in
+g 5 = according to the command
+g 6 = of#1 the king
+g 7 = by the words
+g 8 = of#2 the LORD
+g 9 = to#0 cleanse
+g 10 = the#0 house
+g 11 = of#0 the LORD
+s 1 = The direct-object marker has no separate English word.
+
+@ 29:16
+HE: וַיָּבֹ֣אוּ הַ֠כֹּהֲנִים לִפְנִ֣ימָה בֵית־יְהוָה֮ לְטַהֵר֒ וַיּוֹצִ֗יאוּ אֵ֤ת כָּל־הַטֻּמְאָה֙ אֲשֶׁ֤ר מָֽצְאוּ֙ בְּהֵיכַ֣ל יְהוָ֔ה לַחֲצַ֖ר בֵּ֣ית יְהוָ֑ה וַֽיְקַבְּלוּ֙ הַלְוִיִּ֔ם לְהוֹצִ֥יא לְנַֽחַל־קִדְר֖וֹן חֽוּצָה׃
+TOK: 0:וַיָּבֹ֣אוּ 1:הַ֠כֹּהֲנִים 2:לִפְנִ֣ימָה 3:בֵית־ 4:יְהוָה֮ 5:לְטַהֵר֒ 6:וַיּוֹצִ֗יאוּ 7:אֵ֤ת 8:כָּל־ 9:הַטֻּמְאָה֙ 10:אֲשֶׁ֤ר 11:מָֽצְאוּ֙ 12:בְּהֵיכַ֣ל 13:יְהוָ֔ה 14:לַחֲצַ֖ר 15:בֵּ֣ית 16:יְהוָ֑ה 17:וַֽיְקַבְּלוּ֙ 18:הַלְוִיִּ֔ם 19:לְהוֹצִ֥יא 20:לְנַֽחַל־ 21:קִדְר֖וֹן 22:חֽוּצָה׃
+EN: So the#0 priests went inside the#1 house of#0 the#2 LORD#0 to#0 cleanse it, and#0 they#0 brought out#0 to#1 the#3 courtyard all the#4 unclean things#0 that they#1 found in the#5 temple of#1 the#6 LORD#1. Then the#7 Levites took these things#1 and#1 carried them out#1 to#2 the#8 Kidron Valley.
+g 0 = So + went
+g 1 = the#0 priests
+g 2 = inside
+g 3 = the#1 house
+g 4 = of#0 the LORD
+g 5 = to#0 cleanse
+g 6 = and#0 they brought out
+g 8 = all
+g 9 = the#4 unclean things
+g 10 = that
+g 11 = they#1 found
+g 12 = in the temple
+g 13 = of#1 the LORD
+g 14 = to#1 the courtyard
+g 17 = Then + took
+g 18 = the#7 Levites
+g 19 = and#1 carried
+g 20 = to#2 + Valley
+g 21 = the#8 Kidron
+g 22 = out#1
+s 7 = The direct-object marker has no separate English word.
+s 15 16 = English leaves the courtyard's connection to the house of the LORD implicit in the movement narrative.
+t it = English supplies the object of cleansing from the preceding house phrase.
+t these things = English supplies the object of reception from the preceding list.
+t them = English supplies the object of the carrying verb from the preceding list.
+
+@ 29:17
+HE: וַ֠יָּחֵלּוּ בְּאֶחָ֞ד לַחֹ֣דֶשׁ הָרִאשׁוֹן֮ לְקַדֵּשׁ֒ וּבְי֧וֹם שְׁמוֹנָ֣ה לַחֹ֗דֶשׁ בָּ֚אוּ לְאוּלָ֣ם יְהוָ֔ה וַיְקַדְּשׁ֥וּ אֶת־בֵּית־יְהוָ֖ה לְיָמִ֣ים שְׁמוֹנָ֑ה וּבְי֨וֹם שִׁשָּׁ֥ה עָשָׂ֛ר לַחֹ֥דֶשׁ הָרִאשׁ֖וֹן כִּלּֽוּ׃
+TOK: 0:וַ֠יָּחֵלּוּ 1:בְּאֶחָ֞ד 2:לַחֹ֣דֶשׁ 3:הָרִאשׁוֹן֮ 4:לְקַדֵּשׁ֒ 5:וּבְי֧וֹם 6:שְׁמוֹנָ֣ה 7:לַחֹ֗דֶשׁ 8:בָּ֚אוּ 9:לְאוּלָ֣ם 10:יְהוָ֔ה 11:וַיְקַדְּשׁ֥וּ 12:אֶת־ 13:בֵּית־ 14:יְהוָ֖ה 15:לְיָמִ֣ים 16:שְׁמוֹנָ֑ה 17:וּבְי֨וֹם 18:שִׁשָּׁ֥ה 19:עָשָׂ֛ר 20:לַחֹ֥דֶשׁ 21:הָרִאשׁ֖וֹן 22:כִּלּֽוּ׃
+EN: They began the#0 consecration on#0 the#1 first#0 day#0 of#0 the#2 first#1 month#0, and on#1 the#3 eighth day#1 of#1 the#4 month#1 they#0 reached the#5 portico of#2 the#6 LORD#0. For eight more days they#1 consecrated the#7 house of#3 the#8 LORD#1 itself, finishing on#2 the#9 sixteenth day#2 of#4 the#10 first#2 month#2.
+g 0 = They began
+g 4 = the#0 consecration
+g 5 = and on + day#1
+g 6 = the#3 eighth
+g 7 = of#1 the month
+g 8 = they#0 reached
+g 9 = the#5 portico
+g 10 = of#2 the LORD
+g 11 = they#1 consecrated
+g 13 = the#7 house
+g 14 = of#3 the LORD
+g 17 = on#2 + day#2
+g 18 19 = the#9 sixteenth
+g 22 = finishing
+g 1 = on#0 the first
+g 2 = of#0 + month#0
+g 3 = the#2 first
+g 15 = For + days
+g 16 = eight
+g 20 = of#4 + month#2
+g 21 = the#10 first
+s 12 = The direct-object marker has no separate English word.
+t day#0 = English supplies the unit implied by the first ordinal.
+t more = English supplies the expression of additional duration.
+t itself = English supplies the emphasis after distinguishing the house from the portico.
+
+@ 29:18
+HE: וַיָּב֤וֹאוּ פְנִ֙ימָה֙ אֶל־חִזְקִיָּ֣הוּ הַמֶּ֔לֶךְ וַיֹּ֣אמְר֔וּ טִהַ֖רְנוּ אֶת־כָּל־בֵּ֣ית יְהוָ֑ה אֶת־מִזְבַּ֤ח הָעוֹלָה֙ וְאֶת־כָּל־כֵּלָ֔יו וְאֶת־שֻׁלְחַ֥ן הַֽמַּעֲרֶ֖כֶת וְאֶת־כָּל־כֵּלָֽיו׃
+TOK: 0:וַיָּב֤וֹאוּ 1:פְנִ֙ימָה֙ 2:אֶל־ 3:חִזְקִיָּ֣הוּ 4:הַמֶּ֔לֶךְ 5:וַיֹּ֣אמְר֔וּ 6:טִהַ֖רְנוּ 7:אֶת־ 8:כָּל־ 9:בֵּ֣ית 10:יְהוָ֑ה 11:אֶת־ 12:מִזְבַּ֤ח 13:הָעוֹלָה֙ 14:וְאֶת־ 15:כָּל־ 16:כֵּלָ֔יו 17:וְאֶת־ 18:שֻׁלְחַ֥ן 19:הַֽמַּעֲרֶ֖כֶת 20:וְאֶת־ 21:כָּל־ 22:כֵּלָֽיו׃
+EN: Then they went in to King Hezekiah and#0 reported, “We have cleansed the#0 entire house of#0 the#1 LORD, the#2 altar of#1 burnt offering with#0 all#0 its#0 utensils#0, and#1 the#3 table of#2 the#4 showbread with#1 all#1 its#1 utensils#1.
+g 0 = Then they went
+g 1 = in
+g 2 = to
+g 3 = Hezekiah
+g 4 = King
+g 5 = and#0 reported
+g 6 = We have cleansed
+g 8 = the#0 entire
+g 9 = house
+g 10 = of#0 the LORD
+g 12 = the#2 altar
+g 13 = of#1 burnt offering
+g 16 = its#0 utensils
+g 17 = and#1
+g 18 = the#3 table
+g 19 = of#2 the showbread
+g 20 = with#1
+g 21 = all#1
+g 22 = its#1 utensils
+g 14 = with#0
+g 15 = all#0
+s 7 11 = The direct-object markers have no separate English words.
+
+@ 29:19
+HE: וְאֵ֣ת כָּל־הַכֵּלִ֗ים אֲשֶׁ֣ר הִזְנִיחַ֩ הַמֶּ֨לֶךְ אָחָ֧ז בְּמַלְכוּת֛וֹ בְּמַעֲל֖וֹ הֵכַ֣נּוּ וְהִקְדָּ֑שְׁנוּ וְהִנָּ֕ם לִפְנֵ֖י מִזְבַּ֥ח יְהוָֽה׃
+TOK: 0:וְאֵ֣ת 1:כָּל־ 2:הַכֵּלִ֗ים 3:אֲשֶׁ֣ר 4:הִזְנִיחַ֩ 5:הַמֶּ֨לֶךְ 6:אָחָ֧ז 7:בְּמַלְכוּת֛וֹ 8:בְּמַעֲל֖וֹ 9:הֵכַ֣נּוּ 10:וְהִקְדָּ֑שְׁנוּ 11:וְהִנָּ֕ם 12:לִפְנֵ֖י 13:מִזְבַּ֥ח 14:יְהוָֽה׃
+EN: Moreover, we have prepared and consecrated all the#0 articles that King Ahaz in#0 his#0 unfaithfulness cast aside during his#1 reign. They are now in#1 front of#0 the#1 altar of#1 the#2 LORD.”
+g 0 = Moreover
+g 1 = all
+g 2 = the#0 articles
+g 3 = that
+g 4 = cast aside
+g 5 = King
+g 6 = Ahaz
+g 7 = during his reign
+g 8 = in#0 his unfaithfulness
+g 9 = we have prepared
+g 10 = and consecrated
+g 13 = of#0 the altar
+g 14 = of#1 the LORD
+g 11 = They
+g 12 = now in front
+t are = English supplies the copula before the location.
+
+@ 29:20
+HE: וַיַּשְׁכֵּם֙ יְחִזְקִיָּ֣הוּ הַמֶּ֔לֶךְ וַיֶּאֱסֹ֕ף אֵ֖ת שָׂרֵ֣י הָעִ֑יר וַיַּ֖עַל בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַיַּשְׁכֵּם֙ 1:יְחִזְקִיָּ֣הוּ 2:הַמֶּ֔לֶךְ 3:וַיֶּאֱסֹ֕ף 4:אֵ֖ת 5:שָׂרֵ֣י 6:הָעִ֑יר 7:וַיַּ֖עַל 8:בֵּ֥ית 9:יְהוָֽה׃
+EN: Early the#0 next morning King Hezekiah gathered the#1 city officials and went up to the#2 house of the#3 LORD.
+g 0 = Early the next morning
+g 1 = Hezekiah
+g 2 = King
+g 3 = gathered
+g 5 = officials
+g 6 = the#1 city
+g 7 = and went
+g 8 = up to the house
+g 9 = of the LORD
+s 4 = The direct-object marker has no separate English word.
+
+@ 29:21
+HE: וַיָּבִ֣יאוּ פָרִים־שִׁבְעָה֩ וְאֵילִ֨ים שִׁבְעָ֜ה וּכְבָשִׂ֣ים שִׁבְעָ֗ה וּצְפִירֵ֨י עִזִּ֤ים שִׁבְעָה֙ לְחַטָּ֔את עַל־הַמַּמְלָכָ֥ה וְעַל־הַמִּקְדָּ֖שׁ וְעַל־יְהוּדָ֑ה וַיֹּ֗אמֶר לִבְנֵ֤י אַהֲרֹן֙ הַכֹּ֣הֲנִ֔ים לְהַעֲל֖וֹת עַל־מִזְבַּ֥ח יְהוָֽה׃
+TOK: 0:וַיָּבִ֣יאוּ 1:פָרִים־ 2:שִׁבְעָה֩ 3:וְאֵילִ֨ים 4:שִׁבְעָ֜ה 5:וּכְבָשִׂ֣ים 6:שִׁבְעָ֗ה 7:וּצְפִירֵ֨י 8:עִזִּ֤ים 9:שִׁבְעָה֙ 10:לְחַטָּ֔את 11:עַל־ 12:הַמַּמְלָכָ֥ה 13:וְעַל־ 14:הַמִּקְדָּ֖שׁ 15:וְעַל־ 16:יְהוּדָ֑ה 17:וַיֹּ֗אמֶר 18:לִבְנֵ֤י 19:אַהֲרֹן֙ 20:הַכֹּ֣הֲנִ֔ים 21:לְהַעֲל֖וֹת 22:עַל־ 23:מִזְבַּ֥ח 24:יְהוָֽה׃
+EN: They brought seven#0 bulls, seven#1 rams, seven#2 lambs, and#0 seven#3 male goats as a sin offering for#0 the#0 kingdom, for#1 the#1 sanctuary, and#1 for#2 Judah. And the#2 king commanded the#3 priests, the#4 descendants of#0 Aaron, to offer them on the#5 altar of#1 the#6 LORD.
+g 0 = They brought
+g 1 = bulls
+g 2 = seven#0
+g 3 = rams
+g 4 = seven#1
+g 5 = lambs
+g 6 = seven#2
+g 9 = seven#3
+g 10 = as a sin offering
+g 11 = for#0
+g 12 = the#0 kingdom
+g 13 = for#1
+g 14 = the#1 sanctuary
+g 15 = and#1 for
+g 16 = Judah
+g 17 = And + commanded
+g 18 = the#4 descendants
+g 19 = of#0 Aaron
+g 20 = the#3 priests
+g 22 = on
+g 23 = the#5 altar
+g 24 = of#1 the LORD
+g 7 8 = and#0 + male goats
+g 21 = to offer
+t them = English supplies the animals as the object of the offering.
+t the#2 king = English explicitly identifies the subject from context.
+
+@ 29:22
+HE: וַֽיִּשְׁחֲטוּ֙ הַבָּקָ֔ר וַיְקַבְּל֤וּ הַכֹּֽהֲנִים֙ אֶת־הַדָּ֔ם וַֽיִּזְרְק֖וּ הַמִּזְבֵּ֑חָה וַיִּשְׁחֲט֣וּ הָאֵלִ֗ים וַיִּזְרְק֤וּ הַדָּם֙ הַמִּזְבֵּ֔חָה וַֽיִּשְׁחֲטוּ֙ הַכְּבָשִׂ֔ים וַיִּזְרְק֥וּ הַדָּ֖ם הַמִּזְבֵּֽחָה׃
+TOK: 0:וַֽיִּשְׁחֲטוּ֙ 1:הַבָּקָ֔ר 2:וַיְקַבְּל֤וּ 3:הַכֹּֽהֲנִים֙ 4:אֶת־ 5:הַדָּ֔ם 6:וַֽיִּזְרְק֖וּ 7:הַמִּזְבֵּ֑חָה 8:וַיִּשְׁחֲט֣וּ 9:הָאֵלִ֗ים 10:וַיִּזְרְק֤וּ 11:הַדָּם֙ 12:הַמִּזְבֵּ֔חָה 13:וַֽיִּשְׁחֲטוּ֙ 14:הַכְּבָשִׂ֔ים 15:וַיִּזְרְק֥וּ 16:הַדָּ֖ם 17:הַמִּזְבֵּֽחָה׃
+EN: So they#0 slaughtered#0 the#0 bulls, and#0 the#1 priests took the#2 blood#0 and#1 sprinkled#0 it on#0 the#3 altar#0. They slaughtered#1 the#4 rams and#2 sprinkled#1 the#5 blood#1 on#1 the#6 altar#1. And they#1 slaughtered#2 the#7 lambs and#3 sprinkled#2 the#8 blood#2 on#2 the#9 altar#2.
+g 0 = So they slaughtered
+g 1 = the#0 bulls
+g 2 = and#0 + took
+g 3 = the#1 priests
+g 5 = the#2 blood
+g 8 = They slaughtered
+g 9 = the#4 rams
+g 11 = the#5 blood
+g 12 = on#1 the altar
+g 13 = And they slaughtered
+g 14 = the#7 lambs
+g 16 = the#8 blood
+g 17 = on#2 the altar
+g 6 = and#1 sprinkled
+g 7 = on#0 the altar
+g 10 = and#2 sprinkled
+g 15 = and#3 sprinkled
+s 4 = The direct-object marker has no separate English word.
+t it = English supplies the object from the blood just taken.
+
+@ 29:23
+HE: וַיַּגִּ֙ישׁוּ֙ אֶת־שְׂעִירֵ֣י הַֽחַטָּ֔את לִפְנֵ֥י הַמֶּ֖לֶךְ וְהַקָּהָ֑ל וַיִּסְמְכ֥וּ יְדֵיהֶ֖ם עֲלֵיהֶֽם׃
+TOK: 0:וַיַּגִּ֙ישׁוּ֙ 1:אֶת־ 2:שְׂעִירֵ֣י 3:הַֽחַטָּ֔את 4:לִפְנֵ֥י 5:הַמֶּ֖לֶךְ 6:וְהַקָּהָ֑ל 7:וַיִּסְמְכ֥וּ 8:יְדֵיהֶ֖ם 9:עֲלֵיהֶֽם׃
+EN: Then they brought the#0 goats for the#1 sin offering before the#2 king and the#3 assembly, who laid their hands on them.
+g 0 = Then they brought
+g 2 = the#0 goats
+g 3 = for the sin offering
+g 4 = before
+g 5 = the#2 king
+g 6 = and the assembly
+g 7 = who laid
+g 8 = their hands
+g 9 = on them
+s 1 = The direct-object marker has no separate English word.
+
+@ 29:24
+HE: וַיִּשְׁחָטוּם֙ הַכֹּ֣הֲנִ֔ים וַֽיְחַטְּא֤וּ אֶת־דָּמָם֙ הַמִּזְבֵּ֔חָה לְכַפֵּ֖ר עַל־כָּל־יִשְׂרָאֵ֑ל כִּ֤י לְכָל־יִשְׂרָאֵל֙ אָמַ֣ר הַמֶּ֔לֶךְ הָעוֹלָ֖ה וְהַחַטָּֽאת׃
+TOK: 0:וַיִּשְׁחָטוּם֙ 1:הַכֹּ֣הֲנִ֔ים 2:וַֽיְחַטְּא֤וּ 3:אֶת־ 4:דָּמָם֙ 5:הַמִּזְבֵּ֔חָה 6:לְכַפֵּ֖ר 7:עַל־ 8:כָּל־ 9:יִשְׂרָאֵ֑ל 10:כִּ֤י 11:לְכָל־ 12:יִשְׂרָאֵל֙ 13:אָמַ֣ר 14:הַמֶּ֔לֶךְ 15:הָעוֹלָ֖ה 16:וְהַחַטָּֽאת׃
+EN: And the#0 priests slaughtered the#1 goats and#0 put their blood on the#2 altar for#0 a sin#0 offering#0, to make atonement for#1 all#0 Israel#0, because the#3 king had ordered the#4 burnt offering#1 and#1 the#5 sin#1 offering#2 for#2 all#1 Israel#1.
+g 0 = And + slaughtered the goats
+g 1 = the#0 priests
+g 5 = on the altar
+g 6 = to make atonement
+g 7 = for#1
+g 8 = all#0
+g 9 = Israel#0
+g 10 = because
+g 11 = for#2 all
+g 12 = Israel#1
+g 13 = had ordered
+g 14 = the#3 king
+g 15 = the#4 burnt offering
+g 16 = and#1 the sin offering
+g 2 = and#0 put + for#0 a sin offering
+g 4 = their blood
+s 3 = The direct-object marker has no separate English word.
+
+@ 29:25
+HE: וַיַּֽעֲמֵ֨ד אֶת־הַלְוִיִּ֜ם בֵּ֣ית יְהוָ֗ה בִּמְצִלְתַּ֙יִם֙ בִּנְבָלִ֣ים וּבְכִנֹּר֔וֹת בְּמִצְוַ֥ת דָּוִ֛יד וְגָ֥ד חֹזֵֽה־הַמֶּ֖לֶךְ וְנָתָ֣ן הַנָּבִ֑יא כִּ֧י בְיַד־יְהוָ֛ה הַמִּצְוָ֖ה בְּיַד־נְבִיאָֽיו׃
+TOK: 0:וַיַּֽעֲמֵ֨ד 1:אֶת־ 2:הַלְוִיִּ֜ם 3:בֵּ֣ית 4:יְהוָ֗ה 5:בִּמְצִלְתַּ֙יִם֙ 6:בִּנְבָלִ֣ים 7:וּבְכִנֹּר֔וֹת 8:בְּמִצְוַ֥ת 9:דָּוִ֛יד 10:וְגָ֥ד 11:חֹזֵֽה־ 12:הַמֶּ֖לֶךְ 13:וְנָתָ֣ן 14:הַנָּבִ֑יא 15:כִּ֧י 16:בְיַד־ 17:יְהוָ֛ה 18:הַמִּצְוָ֖ה 19:בְּיַד־ 20:נְבִיאָֽיו׃
+EN: Hezekiah stationed the#0 Levites in the#1 house of#0 the#2 LORD#0 with cymbals, harps, and#0 lyres according to the#3 command#0 of#1 David, of#2 Gad the#4 king’s seer, and#1 of#3 Nathan the#5 prophet. For the#6 command#1 had come from the#7 LORD#1 through His prophets.
+g 2 = the#0 Levites
+g 3 = in the house
+g 4 = of#0 the LORD
+g 5 = with cymbals
+g 6 = harps
+g 7 = and#0 lyres
+g 8 = according to the command
+g 9 = of#1 David
+g 10 = of#2 Gad
+g 11 = seer
+g 12 = the#4 king’s
+g 13 = and#1 of Nathan
+g 14 = the#5 prophet
+g 15 = For
+g 16 = had come from
+g 17 = the#7 LORD
+g 18 = the#6 command
+g 19 = through
+g 20 = His prophets
+g 0 = stationed
+s 1 = The direct-object marker has no separate English word.
+t Hezekiah = English explicitly identifies the subject from context.
+
+@ 29:26
+HE: וַיַּֽעַמְד֤וּ הַלְוִיִּם֙ בִּכְלֵ֣י דָוִ֔יד וְהַכֹּהֲנִ֖ים בַּחֲצֹצְרֽוֹת׃
+TOK: 0:וַיַּֽעַמְד֤וּ 1:הַלְוִיִּם֙ 2:בִּכְלֵ֣י 3:דָוִ֔יד 4:וְהַכֹּהֲנִ֖ים 5:בַּחֲצֹצְרֽוֹת׃
+EN: The Levites stood with#0 the#0 instruments of David, and the#1 priests with#1 the#2 trumpets.
+g 0 = stood
+g 1 = The Levites
+g 2 = with#0 the instruments
+g 3 = of David
+g 4 = and the priests
+g 5 = with#1 the trumpets
+
+@ 29:27
+HE: וַיֹּ֙אמֶר֙ חִזְקִיָּ֔הוּ לְהַעֲל֥וֹת הָעֹלָ֖ה לְהַמִּזְבֵּ֑חַ וּבְעֵ֞ת הֵחֵ֣ל הָֽעוֹלָ֗ה הֵחֵ֤ל שִׁיר־יְהוָה֙ וְהַחֲצֹ֣צְר֔וֹת וְעַ֨ל־יְדֵ֔י כְּלֵ֖י דָּוִ֥יד מֶֽלֶךְ־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:חִזְקִיָּ֔הוּ 2:לְהַעֲל֥וֹת 3:הָעֹלָ֖ה 4:לְהַמִּזְבֵּ֑חַ 5:וּבְעֵ֞ת 6:הֵחֵ֣ל 7:הָֽעוֹלָ֗ה 8:הֵחֵ֤ל 9:שִׁיר־ 10:יְהוָה֙ 11:וְהַחֲצֹ֣צְר֔וֹת 12:וְעַ֨ל־ 13:יְדֵ֔י 14:כְּלֵ֖י 15:דָּוִ֥יד 16:מֶֽלֶךְ־ 17:יִשְׂרָאֵֽל׃
+EN: And Hezekiah ordered that the#0 burnt#0 offering#0 be sacrificed on the#1 altar. When the#2 burnt#1 offering#1 began#0, the#3 song of#0 the#4 LORD and the#5 trumpets began#1 as well, accompanied by the#6 instruments of#1 David king of#2 Israel.
+g 0 = And + ordered
+g 1 = Hezekiah
+g 2 = be sacrificed
+g 4 = on the altar
+g 5 = When
+g 6 = began#0
+g 7 = the#2 burnt offering
+g 8 = began#1 as well
+g 9 = the#3 song
+g 10 = of#0 the LORD
+g 11 = and the trumpets
+g 14 = the#6 instruments
+g 15 = of#1 David
+g 16 = king
+g 17 = of#2 Israel
+g 3 = the#0 burnt offering
+g 12 13 = accompanied by
+t that = English supplies the subordinating connector for the order.
+
+@ 29:28
+HE: וְכָל־הַקָּהָל֙ מִֽשְׁתַּחֲוִ֔ים וְהַשִּׁ֣יר מְשׁוֹרֵ֔ר וְהַחֲצֹצְר֖וֹת מחצצרים הַכֹּ֕ל עַ֖ד לִכְל֥וֹת הָעֹלָֽה׃
+TOK: 0:וְכָל־ 1:הַקָּהָל֙ 2:מִֽשְׁתַּחֲוִ֔ים 3:וְהַשִּׁ֣יר 4:מְשׁוֹרֵ֔ר 5:וְהַחֲצֹצְר֖וֹת 6:מחצצרים 7:הַכֹּ֕ל 8:עַ֖ד 9:לִכְל֥וֹת 10:הָעֹלָֽה׃
+EN: The whole assembly was#0 worshiping, the#0 singers were#0 singing, and the#1 trumpeters were#1 playing. All this continued until the#2 burnt offering was#1 completed.
+g 0 = The whole
+g 1 = assembly
+g 2 = was#0 worshiping
+g 3 = the#0 singers
+g 4 = were#0 singing
+g 5 = and the trumpeters
+g 6 = were#1 playing
+g 7 = All this
+g 8 = continued until
+g 9 = was#1 completed
+g 10 = the#2 burnt offering
+
+@ 29:29
+HE: וּכְכַלּ֖וֹת לְהַעֲל֑וֹת כָּרְע֗וּ הַמֶּ֛לֶךְ וְכָֽל־הַנִּמְצְאִ֥ים אִתּ֖וֹ וַיִּֽשְׁתַּחֲוֽוּ׃
+TOK: 0:וּכְכַלּ֖וֹת 1:לְהַעֲל֑וֹת 2:כָּרְע֗וּ 3:הַמֶּ֛לֶךְ 4:וְכָֽל־ 5:הַנִּמְצְאִ֥ים 6:אִתּ֖וֹ 7:וַיִּֽשְׁתַּחֲוֽוּ׃
+EN: When the#0 offerings were completed, the#1 king and#0 all those present with him bowed down and#1 worshiped.
+g 2 = bowed down
+g 3 = the#1 king
+g 4 = and#0 all
+g 5 = those present
+g 6 = with him
+g 7 = and#1 worshiped
+g 0 = When + were completed
+g 1 = the#0 offerings
+
+@ 29:30
+HE: וַ֠יֹּאמֶר יְחִזְקִיָּ֨הוּ הַמֶּ֤לֶךְ וְהַשָּׂרִים֙ לַלְוִיִּ֔ם לְהַלֵּל֙ לַֽיהוָ֔ה בְּדִבְרֵ֥י דָוִ֖יד וְאָסָ֣ף הַחֹזֶ֑ה וַֽיְהַלְלוּ֙ עַד־לְשִׂמְחָ֔ה וַֽיִּקְּד֖וּ וַיִּֽשְׁתַּחֲוֽוּ׃
+TOK: 0:וַ֠יֹּאמֶר 1:יְחִזְקִיָּ֨הוּ 2:הַמֶּ֤לֶךְ 3:וְהַשָּׂרִים֙ 4:לַלְוִיִּ֔ם 5:לְהַלֵּל֙ 6:לַֽיהוָ֔ה 7:בְּדִבְרֵ֥י 8:דָוִ֖יד 9:וְאָסָ֣ף 10:הַחֹזֶ֑ה 11:וַֽיְהַלְלוּ֙ 12:עַד־ 13:לְשִׂמְחָ֔ה 14:וַֽיִּקְּד֖וּ 15:וַיִּֽשְׁתַּחֲוֽוּ׃
+EN: Then King Hezekiah and#0 his officials ordered the#0 Levites to#0 sing praises#0 to#1 the#1 LORD in the#2 words of#0 David and#1 of#1 Asaph the#3 seer. So they sang praises#1 with gladness and#2 bowed their heads and#3 worshiped.
+g 1 = Hezekiah
+g 3 = and#0 his officials
+g 4 = the#0 Levites
+g 5 = to#0 sing praises
+g 6 = to#1 the LORD
+g 7 = in the words
+g 8 = of#0 David
+g 9 = and#1 of Asaph
+g 10 = the#3 seer
+g 11 = So they sang praises
+g 15 = and#3 worshiped
+g 0 = Then + ordered
+g 2 = King
+g 12 = with
+g 13 = gladness
+g 14 = and#2 bowed their heads
+
+@ 29:31
+HE: וַיַּ֨עַן יְחִזְקִיָּ֜הוּ וַיֹּ֗אמֶר עַתָּה֙ מִלֵּאתֶ֤ם יֶדְכֶם֙ לַיהוָ֔ה גֹּ֧שׁוּ וְהָבִ֛יאוּ זְבָחִ֥ים וְתוֹד֖וֹת לְבֵ֣ית יְהוָ֑ה וַיָּבִ֤יאוּ הַקָּהָל֙ זְבָחִ֣ים וְתוֹד֔וֹת וְכָל־נְדִ֥יב לֵ֖ב עֹלֽוֹת׃
+TOK: 0:וַיַּ֨עַן 1:יְחִזְקִיָּ֜הוּ 2:וַיֹּ֗אמֶר 3:עַתָּה֙ 4:מִלֵּאתֶ֤ם 5:יֶדְכֶם֙ 6:לַיהוָ֔ה 7:גֹּ֧שׁוּ 8:וְהָבִ֛יאוּ 9:זְבָחִ֥ים 10:וְתוֹד֖וֹת 11:לְבֵ֣ית 12:יְהוָ֑ה 13:וַיָּבִ֤יאוּ 14:הַקָּהָל֙ 15:זְבָחִ֣ים 16:וְתוֹד֔וֹת 17:וְכָל־ 18:נְדִ֥יב 19:לֵ֖ב 20:עֹלֽוֹת׃
+EN: Then Hezekiah said, “Now that you have consecrated yourselves to#0 the#0 LORD#0, come near and#0 bring sacrifices#0 and#1 thank#0 offerings#0 to#1 the#1 house of the#2 LORD#1.”  So the#3 assembly brought#0 sacrifices#1 and#2 thank#1 offerings#1, and#3 all whose hearts were willing brought#1 burnt offerings#2.
+g 0 = Then
+g 1 = Hezekiah
+g 2 = said
+g 3 = Now
+g 6 = to#0 the LORD
+g 7 = come near
+g 8 = and#0 bring
+g 9 = sacrifices#0
+g 10 = and#1 thank offerings
+g 11 = to#1 the house
+g 12 = of the LORD
+g 13 = So + brought#0
+g 14 = the#3 assembly
+g 15 = sacrifices#1
+g 16 = and#2 thank offerings
+g 17 = and#3 all
+g 18 = willing
+g 19 = whose hearts
+g 4 5 = you have consecrated yourselves
+g 20 = burnt offerings
+t that = English supplies the connector after Now.
+t were = English supplies the copula before the heart’s willingness.
+t brought#1 = English repeats the offering verb for the second group.
+
+@ 29:32
+HE: וַיְהִ֞י מִסְפַּ֣ר הָעֹלָה֮ אֲשֶׁ֣ר הֵבִ֣יאוּ הַקָּהָל֒ בָּקָ֣ר שִׁבְעִ֔ים אֵילִ֥ים מֵאָ֖ה כְּבָשִׂ֣ים מָאתָ֑יִם לְעֹלָ֥ה לַיהוָ֖ה כָּל־אֵֽלֶּה׃
+TOK: 0:וַיְהִ֞י 1:מִסְפַּ֣ר 2:הָעֹלָה֮ 3:אֲשֶׁ֣ר 4:הֵבִ֣יאוּ 5:הַקָּהָל֒ 6:בָּקָ֣ר 7:שִׁבְעִ֔ים 8:אֵילִ֥ים 9:מֵאָ֖ה 10:כְּבָשִׂ֣ים 11:מָאתָ֑יִם 12:לְעֹלָ֥ה 13:לַיהוָ֖ה 14:כָּל־ 15:אֵֽלֶּה׃
+EN: The number of burnt#0 offerings the#0 assembly brought was seventy bulls, a#0 hundred#0 rams, and two hundred#1 lambs; all these were for a#1 burnt#1 offering to the#1 LORD.
+g 0 = was
+g 1 = The number
+g 2 = of burnt offerings
+g 4 = brought
+g 5 = the#0 assembly
+g 6 = bulls
+g 7 = seventy
+g 8 = rams
+g 9 = a#0 hundred
+g 10 = lambs
+g 11 = two hundred
+g 12 = for a burnt offering
+g 13 = to the LORD
+g 14 = all
+g 15 = these
+s 3 = English uses a zero relative after the type of offerings.
+t and = English supplies the final list connector.
+t were = English supplies the copula in the summary.
+
+@ 29:33
+HE: וְֽהַקֳּדָשִׁ֑ים בָּקָר֙ שֵׁ֣שׁ מֵא֔וֹת וְצֹ֖אן שְׁלֹ֥שֶׁת אֲלָפִֽים׃
+TOK: 0:וְֽהַקֳּדָשִׁ֑ים 1:בָּקָר֙ 2:שֵׁ֣שׁ 3:מֵא֔וֹת 4:וְצֹ֖אן 5:שְׁלֹ֥שֶׁת 6:אֲלָפִֽים׃
+EN: And the consecrated offerings were six hundred bulls and three thousand sheep.
+g 0 = And the consecrated offerings
+g 1 = bulls
+g 2 = six
+g 3 = hundred
+g 4 = and + sheep
+g 5 = three
+g 6 = thousand
+t were = English supplies the copula before the quantities.
+
+@ 29:34
+HE: רַ֤ק הַכֹּֽהֲנִים֙ הָי֣וּ לִמְעָ֔ט וְלֹ֣א יָֽכְל֔וּ לְהַפְשִׁ֖יט אֶת־כָּל־הָעֹל֑וֹת וַֽיְּחַזְּק֞וּם אֲחֵיהֶ֣ם הַלְוִיִּ֗ם עַד־כְּל֤וֹת הַמְּלָאכָה֙ וְעַ֣ד יִתְקַדְּשׁ֣וּ הַכֹּֽהֲנִ֔ים כִּ֤י הַלְוִיִּם֙ יִשְׁרֵ֣י לֵבָ֔ב לְהִתְקַדֵּ֖שׁ מֵֽהֲכֹּהֲנִֽים׃
+TOK: 0:רַ֤ק 1:הַכֹּֽהֲנִים֙ 2:הָי֣וּ 3:לִמְעָ֔ט 4:וְלֹ֣א 5:יָֽכְל֔וּ 6:לְהַפְשִׁ֖יט 7:אֶת־ 8:כָּל־ 9:הָעֹל֑וֹת 10:וַֽיְּחַזְּק֞וּם 11:אֲחֵיהֶ֣ם 12:הַלְוִיִּ֗ם 13:עַד־ 14:כְּל֤וֹת 15:הַמְּלָאכָה֙ 16:וְעַ֣ד 17:יִתְקַדְּשׁ֣וּ 18:הַכֹּֽהֲנִ֔ים 19:כִּ֤י 20:הַלְוִיִּם֙ 21:יִשְׁרֵ֣י 22:לֵבָ֔ב 23:לְהִתְקַדֵּ֖שׁ 24:מֵֽהֲכֹּהֲנִֽים׃
+EN: However, since there were not enough priests#0 to skin all the#0 burnt offerings, their Levite brothers helped them until#0 the#1 work was finished and until#1 the#2 priests#1 had#0 been#0 consecrated. For the#3 Levites had#1 been#1 more diligent in consecrating themselves than the#4 priests#2 had#2 been#2.
+g 0 = However
+g 1 = priests#0
+g 2 = since there were
+g 3 = not enough
+g 6 = to skin
+g 8 = all
+g 9 = the#0 burnt offerings
+g 10 = helped them
+g 11 = their + brothers
+g 12 = Levite
+g 13 = until#0
+g 14 = was finished
+g 15 = the#1 work
+g 16 = and until
+g 18 = the#2 priests
+g 19 = For
+g 20 = the#3 Levites
+g 23 = in consecrating themselves
+g 17 = had#0 been consecrated
+g 21 22 = had#1 been more diligent
+g 24 = than the priests
+s 4 5 = English folds the statement of inability into the description of insufficient priests.
+s 7 = The direct-object marker has no separate English word.
+t had#2 been = English supplies the comparison predicate for the priests.
+
+@ 29:35
+HE: וְגַם־עֹלָ֨ה לָרֹ֜ב בְּחֶלְבֵ֧י הַשְּׁלָמִ֛ים וּבַנְּסָכִ֖ים לָעֹלָ֑ה וַתִּכּ֖וֹן עֲבוֹדַ֥ת בֵּית־יְהוָֽה׃
+TOK: 0:וְגַם־ 1:עֹלָ֨ה 2:לָרֹ֜ב 3:בְּחֶלְבֵ֧י 4:הַשְּׁלָמִ֛ים 5:וּבַנְּסָכִ֖ים 6:לָעֹלָ֑ה 7:וַתִּכּ֖וֹן 8:עֲבוֹדַ֥ת 9:בֵּית־ 10:יְהוָֽה׃
+EN: Furthermore, the#0 burnt#0 offerings#0 were abundant, along with the#1 fat of#0 the#2 peace offerings#1 and the#3 drink offerings#2 for the#4 burnt#1 offerings#3. So the#5 service of#1 the#6 house of#2 the#7 LORD was established.
+g 0 = Furthermore
+g 3 = along with the fat
+g 4 = of#0 the peace offerings
+g 5 = and the drink offerings
+g 6 = for the burnt offerings
+g 7 = So + was established
+g 8 = the#5 service
+g 9 = of#1 the house
+g 10 = of#2 the LORD
+g 1 = the#0 burnt offerings
+g 2 = abundant
+t were = English supplies the copula before the description of abundance.
+
+@ 29:36
+HE: וַיִּשְׂמַ֤ח יְחִזְקִיָּ֙הוּ֙ וְכָל־הָעָ֔ם עַ֛ל הַהֵכִ֥ין הָאֱלֹהִ֖ים לָעָ֑ם כִּ֥י בְּפִתְאֹ֖ם הָיָ֥ה הַדָּבָֽר׃
+TOK: 0:וַיִּשְׂמַ֤ח 1:יְחִזְקִיָּ֙הוּ֙ 2:וְכָל־ 3:הָעָ֔ם 4:עַ֛ל 5:הַהֵכִ֥ין 6:הָאֱלֹהִ֖ים 7:לָעָ֑ם 8:כִּ֥י 9:בְּפִתְאֹ֖ם 10:הָיָ֥ה 11:הַדָּבָֽר׃
+EN: Then Hezekiah and all the#0 people#0 rejoiced at what God had#0 prepared for the#1 people#1, because everything had#1 been accomplished so quickly.
+g 2 = and all
+g 3 = the#0 people
+g 4 = at what
+g 5 = had#0 prepared
+g 6 = God
+g 7 = for the people
+g 8 = because
+g 9 = so quickly
+g 10 = had#1 been accomplished
+g 11 = everything
+g 0 = Then + rejoiced
+g 1 = Hezekiah

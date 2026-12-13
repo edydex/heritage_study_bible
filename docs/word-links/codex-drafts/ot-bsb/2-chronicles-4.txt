@@ -1,0 +1,420 @@
+# Old Testament BSB review: 2 Chronicles 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַיַּ֙עַשׂ֙ מִזְבַּ֣ח נְחֹ֔שֶׁת עֶשְׂרִ֤ים אַמָּה֙ אָרְכּ֔וֹ וְעֶשְׂרִ֥ים אַמָּ֖ה רָחְבּ֑וֹ וְעֶ֥שֶׂר אַמּ֖וֹת קוֹמָתֽוֹ׃
+TOK: 0:וַיַּ֙עַשׂ֙ 1:מִזְבַּ֣ח 2:נְחֹ֔שֶׁת 3:עֶשְׂרִ֤ים 4:אַמָּה֙ 5:אָרְכּ֔וֹ 6:וְעֶשְׂרִ֥ים 7:אַמָּ֖ה 8:רָחְבּ֑וֹ 9:וְעֶ֥שֶׂר 10:אַמּ֖וֹת 11:קוֹמָתֽוֹ׃
+EN: He made a bronze altar twenty#0 cubits#0 long, twenty#1 cubits#1 wide, and ten cubits#2 high.
+g 0 = He made
+g 3 = twenty#0
+g 4 = cubits#0
+g 5 = long
+g 6 = twenty#1
+g 7 = cubits#1
+g 8 = wide
+g 9 = and ten
+g 10 = cubits#2
+g 11 = high
+g 1 = a + altar
+g 2 = bronze
+
+@ 4:2
+HE: וַיַּ֥עַשׂ אֶת־הַיָּ֖ם מוּצָ֑ק עֶ֣שֶׂר בָּֽ֠אַמָּה מִשְּׂפָת֨וֹ אֶל־שְׂפָת֜וֹ עָג֣וֹל׀ סָבִ֗יב וְחָמֵ֤שׁ בָּֽאַמָּה֙ קֽוֹמָת֔וֹ וְקָו֙ שְׁלֹשִׁ֣ים בָּֽאַמָּ֔ה יָסֹ֥ב אֹת֖וֹ סָבִֽיב׃
+TOK: 0:וַיַּ֥עַשׂ 1:אֶת־ 2:הַיָּ֖ם 3:מוּצָ֑ק 4:עֶ֣שֶׂר 5:בָּֽ֠אַמָּה 6:מִשְּׂפָת֨וֹ 7:אֶל־ 8:שְׂפָת֜וֹ 9:עָג֣וֹל׀ 10:סָבִ֗יב 11:וְחָמֵ֤שׁ 12:בָּֽאַמָּה֙ 13:קֽוֹמָת֔וֹ 14:וְקָו֙ 15:שְׁלֹשִׁ֣ים 16:בָּֽאַמָּ֔ה 17:יָסֹ֥ב 18:אֹת֖וֹ 19:סָבִֽיב׃
+EN: He also made the Sea of cast metal. It was circular in#0 shape, measuring ten cubits#0 from rim#0 to rim#1, five cubits#1 in#1 height, and thirty cubits#2 in#2 circumference.
+g 0 = He also made
+g 2 = the Sea
+g 3 = of cast metal
+g 5 = cubits#0
+g 6 = from rim
+g 7 = to
+g 8 = rim#1
+g 11 = five
+g 12 = cubits#1
+g 13 = in#1 height
+g 14 = and + in#2 circumference
+g 15 = thirty
+g 16 = cubits#2
+g 4 = ten
+g 9 10 = circular in shape
+s 1 = The direct-object marker has no separate English word.
+s 17 18 19 = English expresses the measured line around the Sea as a circumference without repeating the encircling clause.
+t It was = English supplies the subject and copula before the shape.
+t measuring = English supplies the measurement predicate.
+
+@ 4:3
+HE: וּדְמ֣וּת בְּקָרִים֩ תַּ֨חַת ל֜וֹ סָבִ֤יב׀ סָבִיב֙ סוֹבְבִ֣ים אֹת֔וֹ עֶ֚שֶׂר בָּֽאַמָּ֔ה מַקִּיפִ֥ים אֶת־הַיָּ֖ם סָבִ֑יב שְׁנַ֤יִם טוּרִים֙ הַבָּקָ֔ר יְצוּקִ֖ים בְּמֻֽצַקְתּֽוֹ׃
+TOK: 0:וּדְמ֣וּת 1:בְּקָרִים֩ 2:תַּ֨חַת 3:ל֜וֹ 4:סָבִ֤יב׀ 5:סָבִיב֙ 6:סוֹבְבִ֣ים 7:אֹת֔וֹ 8:עֶ֚שֶׂר 9:בָּֽאַמָּ֔ה 10:מַקִּיפִ֥ים 11:אֶת־ 12:הַיָּ֖ם 13:סָבִ֑יב 14:שְׁנַ֤יִם 15:טוּרִים֙ 16:הַבָּקָ֔ר 17:יְצוּקִ֖ים 18:בְּמֻֽצַקְתּֽוֹ׃
+EN: Below the#0 rim, figures of#0 oxen encircled it, ten per cubit all the#1 way around the#2 Sea#0, cast in two rows as a part of#1 the#3 Sea#1.
+g 0 = figures
+g 1 = of#0 oxen
+g 2 = Below
+g 7 = it
+g 8 = ten
+g 9 = per cubit
+g 10 = all the way
+g 12 = the#2 Sea
+g 13 = around
+g 14 = in two
+g 15 = rows
+g 17 = cast
+g 18 = as a part of the Sea
+g 4 5 6 = encircled
+s 3 = English replaces the reference to the Sea with the specific rim.
+s 11 = The direct-object marker has no separate English word.
+s 16 = English names the oxen only once and leaves their second mention implicit.
+t the#0 rim = English supplies the part of the vessel understood from the preceding verse.
+
+@ 4:4
+HE: עוֹמֵ֞ד עַל־שְׁנֵ֧ים עָשָׂ֣ר בָּקָ֗ר שְׁלֹשָׁ֣ה פֹנִ֣ים׀ צָפ֡וֹנָה וּשְׁלוֹשָׁה֩ פֹנִ֨ים׀ יָ֜מָּה וּשְׁלֹשָׁ֣ה׀ פֹּנִ֣ים נֶ֗גְבָּה וּשְׁלֹשָׁה֙ פֹּנִ֣ים מִזְרָ֔חָה וְהַיָּ֥ם עֲלֵיהֶ֖ם מִלְמָ֑עְלָה וְכָל־אֲחֹרֵיהֶ֖ם בָּֽיְתָה׃
+TOK: 0:עוֹמֵ֞ד 1:עַל־ 2:שְׁנֵ֧ים 3:עָשָׂ֣ר 4:בָּקָ֗ר 5:שְׁלֹשָׁ֣ה 6:פֹנִ֣ים׀ 7:צָפ֡וֹנָה 8:וּשְׁלוֹשָׁה֩ 9:פֹנִ֨ים׀ 10:יָ֜מָּה 11:וּשְׁלֹשָׁ֣ה׀ 12:פֹּנִ֣ים 13:נֶ֗גְבָּה 14:וּשְׁלֹשָׁה֙ 15:פֹּנִ֣ים 16:מִזְרָ֔חָה 17:וְהַיָּ֥ם 18:עֲלֵיהֶ֖ם 19:מִלְמָ֑עְלָה 20:וְכָל־ 21:אֲחֹרֵיהֶ֖ם 22:בָּֽיְתָה׃
+EN: The#0 Sea#0 stood on#0 twelve oxen, three#0 facing#0 north, three#1 facing#1 west, three#2 facing#2 south, and three#3 facing#3 east. The#1 Sea#1 rested on#1 them, with all their hindquarters toward the center.
+g 0 = stood
+g 1 = on#0
+g 2 3 = twelve
+g 4 = oxen
+g 5 = three#0
+g 6 = facing#0
+g 7 = north
+g 8 = three#1
+g 9 = facing#1
+g 10 = west
+g 11 = three#2
+g 12 = facing#2
+g 13 = south
+g 14 = and three
+g 15 = facing#3
+g 16 = east
+g 17 = The#1 Sea
+g 20 = with all
+g 21 = their hindquarters
+g 22 = toward the center
+g 18 19 = rested on them
+t The#0 Sea = English names the object under discussion as the first clause's subject.
+
+@ 4:5
+HE: וְעָבְי֣וֹ טֶ֔פַח וּשְׂפָתוֹ֙ כְּמַעֲשֵׂ֣ה שְׂפַת־כּ֔וֹס פֶּ֖רַח שֽׁוֹשַׁנָּ֑ה מַחֲזִ֣יק בַּתִּ֔ים שְׁלֹ֥שֶׁת אֲלָפִ֖ים יָכִֽיל׃
+TOK: 0:וְעָבְי֣וֹ 1:טֶ֔פַח 2:וּשְׂפָתוֹ֙ 3:כְּמַעֲשֵׂ֣ה 4:שְׂפַת־ 5:כּ֔וֹס 6:פֶּ֖רַח 7:שֽׁוֹשַׁנָּ֑ה 8:מַחֲזִ֣יק 9:בַּתִּ֔ים 10:שְׁלֹ֥שֶׁת 11:אֲלָפִ֖ים 12:יָכִֽיל׃
+EN: It#0 was#0 a#0 handbreadth thick, and its rim was#1 fashioned like#0 the brim of a#1 cup, like#1 a#2 lily blossom. It#1 could hold three thousand baths.
+g 0 = thick
+g 1 = a#0 handbreadth
+g 2 = and its rim
+g 5 = of a cup
+g 6 = blossom
+g 9 = baths
+g 10 = three
+g 11 = thousand
+g 3 = fashioned + like#0
+g 4 = the brim
+g 7 = a#2 lily
+g 8 = could hold
+s 12 = English expresses the vessel’s capacity once using the sense of the first holding word.
+t It#0 was = English supplies the subject and first copula.
+t was#1 = English supplies the copula before the rim’s description.
+t like#1 = English repeats the comparison marker to describe the blossom.
+t It#1 = English supplies the subject before the capacity.
+
+@ 4:6
+HE: וַיַּ֣עַשׂ כִּיּוֹרִים֮ עֲשָׂרָה֒ וַ֠יִּתֵּן חֲמִשָּׁ֨ה מִיָּמִ֜ין וַחֲמִשָּׁ֤ה מִשְּׂמֹאול֙ לְרָחְצָ֣ה בָהֶ֔ם אֶת־מַעֲשֵׂ֥ה הָעוֹלָ֖ה יָדִ֣יחוּ בָ֑ם וְהַיָּ֕ם לְרָחְצָ֥ה לַכֹּהֲנִ֖ים בּֽוֹ׃
+TOK: 0:וַיַּ֣עַשׂ 1:כִּיּוֹרִים֮ 2:עֲשָׂרָה֒ 3:וַ֠יִּתֵּן 4:חֲמִשָּׁ֨ה 5:מִיָּמִ֜ין 6:וַחֲמִשָּׁ֤ה 7:מִשְּׂמֹאול֙ 8:לְרָחְצָ֣ה 9:בָהֶ֔ם 10:אֶת־ 11:מַעֲשֵׂ֥ה 12:הָעוֹלָ֖ה 13:יָדִ֣יחוּ 14:בָ֑ם 15:וְהַיָּ֕ם 16:לְרָחְצָ֥ה 17:לַכֹּהֲנִ֖ים 18:בּֽוֹ׃
+EN: He also made ten basins for#0 washing#0 and#0 placed five#0 on#0 the#0 south side and#1 five#1 on#1 the#1 north. The parts of the#2 burnt offering were rinsed in them, but the#3 priests used the#4 Sea for#1 washing#1.
+g 0 = He also made
+g 1 = basins
+g 2 = ten
+g 3 = and#0 placed
+g 4 = five#0
+g 5 = on#0 the south side
+g 6 = and#1 five
+g 7 = on#1 the north
+g 8 = for#0 washing
+g 11 = The parts
+g 12 = of the burnt offering
+g 13 = were rinsed
+g 14 = in them
+g 15 = but + the#4 Sea
+g 16 = for#1 washing
+g 17 = the#3 priests
+s 9 = English leaves the location of the first washing implicit in the statement of the basins’ purpose.
+s 10 = The direct-object marker has no separate English word.
+s 18 = English switches the Sea from the location of priestly washing to the object of the supplied verb.
+t used = English supplies the verb for the priests’ use of the Sea.
+
+@ 4:7
+HE: וַ֠יַּעַשׂ אֶת־מְנֹר֧וֹת הַזָּהָ֛ב עֶ֖שֶׂר כְּמִשְׁפָּטָ֑ם וַיִּתֵּן֙ בַּֽהֵיכָ֔ל חָמֵ֥שׁ מִיָּמִ֖ין וְחָמֵ֥שׁ מִשְּׂמֹֽאול׃
+TOK: 0:וַ֠יַּעַשׂ 1:אֶת־ 2:מְנֹר֧וֹת 3:הַזָּהָ֛ב 4:עֶ֖שֶׂר 5:כְּמִשְׁפָּטָ֑ם 6:וַיִּתֵּן֙ 7:בַּֽהֵיכָ֔ל 8:חָמֵ֥שׁ 9:מִיָּמִ֖ין 10:וְחָמֵ֥שׁ 11:מִשְּׂמֹֽאול׃
+EN: He made ten gold lampstands according to their specifications and#0 placed them in the#0 temple, five#0 on#0 the#1 south side and#1 five#1 on#1 the#2 north.
+g 0 = He made
+g 2 = lampstands
+g 3 = gold
+g 4 = ten
+g 5 = according to their specifications
+g 6 = and#0 placed
+g 7 = in the temple
+g 8 = five#0
+g 9 = on#0 the south side
+g 10 = and#1 five
+g 11 = on#1 the north
+s 1 = The direct-object marker has no separate English word.
+t them = English supplies the object for the placing verb.
+
+@ 4:8
+HE: וַיַּ֣עַשׂ שֻׁלְחָנוֹת֮ עֲשָׂרָה֒ וַיַּנַּח֙ בַּֽהֵיכָ֔ל חֲמִשָּׁ֥ה מִיָּמִ֖ין וַחֲמִשָּׁ֣ה מִשְּׂמֹ֑אול וַיַּ֛עַשׂ מִזְרְקֵ֥י זָהָ֖ב מֵאָֽה׃
+TOK: 0:וַיַּ֣עַשׂ 1:שֻׁלְחָנוֹת֮ 2:עֲשָׂרָה֒ 3:וַיַּנַּח֙ 4:בַּֽהֵיכָ֔ל 5:חֲמִשָּׁ֥ה 6:מִיָּמִ֖ין 7:וַחֲמִשָּׁ֣ה 8:מִשְּׂמֹ֑אול 9:וַיַּ֛עַשׂ 10:מִזְרְקֵ֥י 11:זָהָ֖ב 12:מֵאָֽה׃
+EN: Additionally, he made#0 ten tables and#0 placed them in the#0 temple, five#0 on#0 the#1 south side and#1 five#1 on#1 the#2 north. He also made#1 a hundred gold bowls.
+g 0 = Additionally, he made
+g 1 = tables
+g 2 = ten
+g 3 = and#0 placed
+g 4 = in the temple
+g 5 = five#0
+g 6 = on#0 the south side
+g 7 = and#1 five
+g 8 = on#1 the north
+g 9 = He also made
+g 10 = bowls
+g 11 = gold
+g 12 = a hundred
+t them = English supplies the object for the placing verb.
+
+@ 4:9
+HE: וַיַּ֙עַשׂ֙ חֲצַ֣ר הַכֹּהֲנִ֔ים וְהָעֲזָרָ֖ה הַגְּדוֹלָ֑ה וּדְלָת֧וֹת לָעֲזָרָ֛ה וְדַלְתוֹתֵיהֶ֖ם צִפָּ֥ה נְחֹֽשֶׁת׃
+TOK: 0:וַיַּ֙עַשׂ֙ 1:חֲצַ֣ר 2:הַכֹּהֲנִ֔ים 3:וְהָעֲזָרָ֖ה 4:הַגְּדוֹלָ֑ה 5:וּדְלָת֧וֹת 6:לָעֲזָרָ֛ה 7:וְדַלְתוֹתֵיהֶ֖ם 8:צִפָּ֥ה 9:נְחֹֽשֶׁת׃
+EN: He made the#0 courtyard of the#1 priests and#0 the#2 large court with#0 its doors#0, and#1 he overlaid the#3 doors#1 with#1 bronze.
+g 0 = He made
+g 1 = the#0 courtyard
+g 2 = of the priests
+g 3 = and#0 + court
+g 4 = the#2 large
+g 7 = the#3 doors
+g 5 = with#0 + doors#0
+g 6 = its
+g 8 = and#1 he overlaid + with#1
+g 9 = bronze
+
+@ 4:10
+HE: וְאֶת־הַיָּ֗ם נָתַ֞ן מִכֶּ֧תֶף הַיְמָנִ֛ית קֵ֖דְמָה מִמּ֥וּל נֶֽגְבָּה׃
+TOK: 0:וְאֶת־ 1:הַיָּ֗ם 2:נָתַ֞ן 3:מִכֶּ֧תֶף 4:הַיְמָנִ֛ית 5:קֵ֖דְמָה 6:מִמּ֥וּל 7:נֶֽגְבָּה׃
+EN: He put the#0 Sea on the#1 south side, at the#2 southeast corner.
+g 1 = the#0 Sea
+g 2 = He put
+g 3 4 = on the south side
+g 5 6 7 = at the southeast corner
+s 0 = The direct-object marker has no separate English word.
+
+@ 4:11
+HE: וַיַּ֣עַשׂ חוּרָ֔ם אֶת־הַ֨סִּיר֔וֹת וְאֶת־הַיָּעִ֖ים וְאֶת־הַמִּזְרָק֑וֹת וַיְכַ֣ל חירם לַעֲשׂוֹת֙ אֶת־הַמְּלָאכָ֔ה אֲשֶׁ֥ר עָשָׂ֛ה לַמֶּ֥לֶךְ שְׁלֹמֹ֖ה בְּבֵ֥ית הָאֱלֹהִֽים׃
+TOK: 0:וַיַּ֣עַשׂ 1:חוּרָ֔ם 2:אֶת־ 3:הַ֨סִּיר֔וֹת 4:וְאֶת־ 5:הַיָּעִ֖ים 6:וְאֶת־ 7:הַמִּזְרָק֑וֹת 8:וַיְכַ֣ל 9:חירם 10:לַעֲשׂוֹת֙ 11:אֶת־ 12:הַמְּלָאכָ֔ה 13:אֲשֶׁ֥ר 14:עָשָׂ֛ה 15:לַמֶּ֥לֶךְ 16:שְׁלֹמֹ֖ה 17:בְּבֵ֥ית 18:הָאֱלֹהִֽים׃
+EN: Additionally, Huram#0 made the#0 pots, shovels, and sprinkling bowls.  So Huram#1 finished the#1 work that he had undertaken for King Solomon in the#2 house of God:
+g 3 = the#0 pots
+g 5 = shovels
+g 6 = and
+g 7 = sprinkling bowls
+g 9 = Huram#1
+g 12 = the#1 work
+g 13 = that
+g 14 = he had undertaken
+g 15 = for King
+g 16 = Solomon
+g 17 = in the house
+g 18 = of God
+g 0 = Additionally + made
+g 1 = Huram#0
+g 8 10 = So + finished
+s 2 4 11 = The object and list markers have no separate English words.
+
+@ 4:12
+HE: עַמּוּדִ֣ים שְׁנַ֔יִם וְהַגֻּלּ֧וֹת וְהַכֹּתָר֛וֹת עַל־רֹ֥אשׁ הָעַמּוּדִ֖ים שְׁתָּ֑יִם וְהַשְּׂבָכ֣וֹת שְׁתַּ֔יִם לְכַסּ֗וֹת אֶת־שְׁתֵּי֙ גֻּלּ֣וֹת הַכֹּֽתָר֔וֹת אֲשֶׁ֖ר עַל־רֹ֥אשׁ הָֽעַמּוּדִֽים׃
+TOK: 0:עַמּוּדִ֣ים 1:שְׁנַ֔יִם 2:וְהַגֻּלּ֧וֹת 3:וְהַכֹּתָר֛וֹת 4:עַל־ 5:רֹ֥אשׁ 6:הָעַמּוּדִ֖ים 7:שְׁתָּ֑יִם 8:וְהַשְּׂבָכ֣וֹת 9:שְׁתַּ֔יִם 10:לְכַסּ֗וֹת 11:אֶת־ 12:שְׁתֵּי֙ 13:גֻּלּ֣וֹת 14:הַכֹּֽתָר֔וֹת 15:אֲשֶׁ֖ר 16:עַל־ 17:רֹ֥אשׁ 18:הָֽעַמּוּדִֽים׃
+EN: the#0 two#0 pillars#0;   the#1 two#1 bowl-shaped capitals#0 atop#0 the#2 pillars#1;   the#3 two#2 sets of#0 network covering both bowls of#1 the#4 capitals#1 atop#1 the#5 pillars#2;
+g 0 = pillars#0
+g 1 = the#0 two
+g 2 = bowl-shaped
+g 3 = capitals#0
+g 4 5 = atop#0
+g 6 = the#2 pillars
+g 7 = the#1 two
+g 8 = the#3 + sets of network
+g 9 = two#2
+g 10 = covering
+g 12 = both
+g 13 = bowls
+g 14 = of#1 the capitals
+g 18 = the#5 pillars
+g 16 17 = atop#1
+s 11 = The direct-object marker has no separate English word.
+s 15 = English places the capitals with a prepositional phrase without a relative marker.
+
+@ 4:13
+HE: וְאֶת־הָֽרִמּוֹנִ֛ים אַרְבַּ֥ע מֵא֖וֹת לִשְׁתֵּ֣י הַשְּׂבָכ֑וֹת שְׁנַ֨יִם טוּרִ֤ים רִמּוֹנִים֙ לַשְּׂבָכָ֣ה הָאֶחָ֔ת לְכַסּ֗וֹת אֶת־שְׁתֵּי֙ גֻּלּ֣וֹת הַכֹּֽתָר֔וֹת אֲשֶׁ֖ר עַל־פְּנֵ֥י הָעַמּוּדִֽים׃
+TOK: 0:וְאֶת־ 1:הָֽרִמּוֹנִ֛ים 2:אַרְבַּ֥ע 3:מֵא֖וֹת 4:לִשְׁתֵּ֣י 5:הַשְּׂבָכ֑וֹת 6:שְׁנַ֨יִם 7:טוּרִ֤ים 8:רִמּוֹנִים֙ 9:לַשְּׂבָכָ֣ה 10:הָאֶחָ֔ת 11:לְכַסּ֗וֹת 12:אֶת־ 13:שְׁתֵּי֙ 14:גֻּלּ֣וֹת 15:הַכֹּֽתָר֔וֹת 16:אֲשֶׁ֖ר 17:עַל־ 18:פְּנֵ֥י 19:הָעַמּוּדִֽים׃
+EN: the#0 four hundred pomegranates#0 for#0 the#1 two#0 sets of#0 network#0 (two#1 rows of#1 pomegranates#1 for#1 each network#1 covering both the#2 bowl-shaped capitals atop the#3 pillars);
+g 1 = pomegranates#0
+g 2 = the#0 four
+g 3 = hundred
+g 4 = for#0 the two
+g 5 = sets of network
+g 6 = two#1
+g 7 = rows
+g 8 = of#1 pomegranates
+g 9 = for#1 + network#1
+g 10 = each
+g 11 = covering
+g 13 = both
+g 14 = the#2 bowl-shaped
+g 15 = capitals
+g 17 18 = atop
+g 19 = the#3 pillars
+s 0 12 = The object and list markers have no separate English words.
+s 16 = English places the capitals with a prepositional phrase without a relative marker.
+
+@ 4:14
+HE: וְאֶת־הַמְּכֹנ֖וֹת עָשָׂ֑ה וְאֶת־הַכִּיֹּר֥וֹת עָשָׂ֖ה עַל־הַמְּכֹנֽוֹת׃
+TOK: 0:וְאֶת־ 1:הַמְּכֹנ֖וֹת 2:עָשָׂ֑ה 3:וְאֶת־ 4:הַכִּיֹּר֥וֹת 5:עָשָׂ֖ה 6:עַל־ 7:הַמְּכֹנֽוֹת׃
+EN: the#0 stands#0;   the#1 basins on the#2 stands#1;
+g 1 = the#0 stands
+g 4 = the#1 basins
+g 6 = on
+g 7 = the#2 stands
+s 0 3 = The object and list markers have no separate English words.
+s 2 5 = English continues the list without either repetition of the making verb.
+
+@ 4:15
+HE: אֶת־הַיָּ֖ם אֶחָ֑ד וְאֶת־הַבָּקָ֥ר שְׁנֵים־עָשָׂ֖ר תַּחְתָּֽיו׃
+TOK: 0:אֶת־ 1:הַיָּ֖ם 2:אֶחָ֑ד 3:וְאֶת־ 4:הַבָּקָ֥ר 5:שְׁנֵים־ 6:עָשָׂ֖ר 7:תַּחְתָּֽיו׃
+EN: the#0 Sea#0;   the#1 twelve oxen underneath the#2 Sea#1;
+g 1 = the#0 Sea
+g 4 = the#1 + oxen
+g 5 6 = twelve
+g 7 = underneath the Sea
+s 0 3 = The object and list markers have no separate English words.
+s 2 = BSB leaves the singular count implicit in the definite name of the vessel.
+
+@ 4:16
+HE: וְאֶת־הַ֠סִּירוֹת וְאֶת־הַיָּעִ֤ים וְאֶת־הַמִּזְלָגוֹת֙ וְאֶת־כָּל־כְּלֵיהֶ֔ם עָשָׂ֞ה חוּרָ֥ם אָבִ֛יו לַמֶּ֥לֶךְ שְׁלֹמֹ֖ה לְבֵ֣ית יְהוָ֑ה נְחֹ֖שֶׁת מָרֽוּק׃
+TOK: 0:וְאֶת־ 1:הַ֠סִּירוֹת 2:וְאֶת־ 3:הַיָּעִ֤ים 4:וְאֶת־ 5:הַמִּזְלָגוֹת֙ 6:וְאֶת־ 7:כָּל־ 8:כְּלֵיהֶ֔ם 9:עָשָׂ֞ה 10:חוּרָ֥ם 11:אָבִ֛יו 12:לַמֶּ֥לֶךְ 13:שְׁלֹמֹ֖ה 14:לְבֵ֣ית 15:יְהוָ֑ה 16:נְחֹ֖שֶׁת 17:מָרֽוּק׃
+EN: and#0 the#0 pots, shovels, meat forks, and#1 all the#1 other articles.   All these objects that Huram-abi made for#0 King Solomon for#1 the#2 house of#0 the#3 LORD were of#1 polished bronze.
+g 0 = and#0
+g 1 = the#0 pots
+g 3 = shovels
+g 5 = meat forks
+g 6 = and#1
+g 7 = all
+g 8 = the#1 other articles
+g 9 = made
+g 12 = for#0 King
+g 13 = Solomon
+g 14 = for#1 the house
+g 15 = of#0 the LORD
+g 10 11 = Huram-abi
+g 16 = of#1 + bronze
+g 17 = polished
+s 2 4 = The object and list markers have no separate English words.
+t All these objects that = English supplies the resumptive phrase to start a new sentence.
+t were = English supplies the copula before the material.
+
+@ 4:17
+HE: בְּכִכַּ֤ר הַיַּרְדֵּן֙ יְצָקָ֣ם הַמֶּ֔לֶךְ בַּעֲבִ֖י הָאֲדָמָ֑ה בֵּ֥ין סֻכּ֖וֹת וּבֵ֥ין צְרֵדָֽתָה׃
+TOK: 0:בְּכִכַּ֤ר 1:הַיַּרְדֵּן֙ 2:יְצָקָ֣ם 3:הַמֶּ֔לֶךְ 4:בַּעֲבִ֖י 5:הָאֲדָמָ֑ה 6:בֵּ֥ין 7:סֻכּ֖וֹת 8:וּבֵ֥ין 9:צְרֵדָֽתָה׃
+EN: The king had them cast in#0 clay molds in#1 the#0 plain of the#1 Jordan between Succoth and Zeredah.
+g 0 = in#1 the plain
+g 1 = of the Jordan
+g 2 = had them cast
+g 3 = The king
+g 6 = between
+g 7 = Succoth
+g 8 = and
+g 9 = Zeredah
+g 4 5 = in#0 clay molds
+
+@ 4:18
+HE: וַיַּ֧עַשׂ שְׁלֹמֹ֛ה כָּל־הַכֵּלִ֥ים הָאֵ֖לֶּה לָרֹ֣ב מְאֹ֑ד כִּ֛י לֹ֥א נֶחְקַ֖ר מִשְׁקַ֥ל הַנְּחֹֽשֶׁת׃
+TOK: 0:וַיַּ֧עַשׂ 1:שְׁלֹמֹ֛ה 2:כָּל־ 3:הַכֵּלִ֥ים 4:הָאֵ֖לֶּה 5:לָרֹ֣ב 6:מְאֹ֑ד 7:כִּ֛י 8:לֹ֥א 9:נֶחְקַ֖ר 10:מִשְׁקַ֥ל 11:הַנְּחֹֽשֶׁת׃
+EN: Solomon made all these articles in such great abundance that the#0 weight of the#1 bronze could not be determined.
+g 0 = made
+g 1 = Solomon
+g 2 = all
+g 3 = articles
+g 4 = these
+g 7 = that
+g 8 = could not
+g 9 = be determined
+g 10 = the#0 weight
+g 11 = of the bronze
+g 5 6 = in such great abundance
+
+@ 4:19
+HE: וַיַּ֣עַשׂ שְׁלֹמֹ֔ה אֵ֚ת כָּל־הַכֵּלִ֔ים אֲשֶׁ֖ר בֵּ֣ית הָאֱלֹהִ֑ים וְאֵת֙ מִזְבַּ֣ח הַזָּהָ֔ב וְאֶת־הַשֻּׁלְחָנ֔וֹת וַעֲלֵיהֶ֖ם לֶ֥חֶם הַפָּנִֽים׃
+TOK: 0:וַיַּ֣עַשׂ 1:שְׁלֹמֹ֔ה 2:אֵ֚ת 3:כָּל־ 4:הַכֵּלִ֔ים 5:אֲשֶׁ֖ר 6:בֵּ֣ית 7:הָאֱלֹהִ֑ים 8:וְאֵת֙ 9:מִזְבַּ֣ח 10:הַזָּהָ֔ב 11:וְאֶת־ 12:הַשֻּׁלְחָנ֔וֹת 13:וַעֲלֵיהֶ֖ם 14:לֶ֥חֶם 15:הַפָּנִֽים׃
+EN: Solomon also made all the#0 furnishings for the#1 house of#0 God:  the#2 golden altar;   the#3 tables on which was placed the#4 Bread of#1 the#5 Presence;
+g 0 = also made
+g 1 = Solomon
+g 3 = all
+g 4 = the#0 furnishings
+g 5 = for
+g 6 = the#1 house
+g 7 = of#0 God
+g 9 = altar
+g 10 = the#2 golden
+g 12 = the#3 tables
+g 14 = the#4 Bread
+g 15 = of#1 the Presence
+g 13 = on which
+s 2 8 11 = The object and list markers have no separate English words.
+t was placed = English supplies the passive placement verb where the Hebrew uses a nominal clause.
+
+@ 4:20
+HE: וְאֶת־הַמְּנֹר֞וֹת וְנֵרֹתֵיהֶ֗ם לְבַעֲרָ֧ם כַּמִּשְׁפָּ֛ט לִפְנֵ֥י הַדְּבִ֖יר זָהָ֥ב סָגֽוּר׃
+TOK: 0:וְאֶת־ 1:הַמְּנֹר֞וֹת 2:וְנֵרֹתֵיהֶ֗ם 3:לְבַעֲרָ֧ם 4:כַּמִּשְׁפָּ֛ט 5:לִפְנֵ֥י 6:הַדְּבִ֖יר 7:זָהָ֥ב 8:סָגֽוּר׃
+EN: the#0 lampstands of#0 pure gold and their lamps, to burn in front of#1 the#1 inner sanctuary as prescribed;
+g 1 = the#0 lampstands
+g 2 = and their lamps
+g 3 = to burn
+g 4 = as prescribed
+g 5 = in front
+g 6 = of#1 the inner sanctuary
+g 7 = of#0 + gold
+g 8 = pure
+s 0 = The object and list marker has no separate English word.
+
+@ 4:21
+HE: וְהַפֶּ֧רַח וְהַנֵּר֛וֹת וְהַמֶּלְקַחַ֖יִם זָהָ֑ב ה֖וּא מִכְל֥וֹת זָהָֽב׃
+TOK: 0:וְהַפֶּ֧רַח 1:וְהַנֵּר֛וֹת 2:וְהַמֶּלְקַחַ֖יִם 3:זָהָ֑ב 4:ה֖וּא 5:מִכְל֥וֹת 6:זָהָֽב׃
+EN: the flowers, lamps, and tongs of#0 gold#0—of#1 purest gold#1;
+g 0 = the flowers
+g 1 = lamps
+g 2 = and tongs
+g 3 = of#0 gold
+g 5 = of#1 purest
+g 6 = gold#1
+s 4 = English uses a phrase of material without the Hebrew resumptive pronoun.
+
+@ 4:22
+HE: וְהַֽמְזַמְּר֧וֹת וְהַמִּזְרָק֛וֹת וְהַכַּפּ֥וֹת וְהַמַּחְתּ֖וֹת זָהָ֣ב סָג֑וּר וּפֶ֣תַח הַ֠בַּיִת דַּלְתוֹתָ֨יו הַפְּנִימִיּ֜וֹת לְקֹ֣דֶשׁ הַקֳּדָשִׁ֗ים וְדַלְתֵ֥י הַבַּ֛יִת לַהֵיכָ֖ל זָהָֽב׃
+TOK: 0:וְהַֽמְזַמְּר֧וֹת 1:וְהַמִּזְרָק֛וֹת 2:וְהַכַּפּ֥וֹת 3:וְהַמַּחְתּ֖וֹת 4:זָהָ֣ב 5:סָג֑וּר 6:וּפֶ֣תַח 7:הַ֠בַּיִת 8:דַּלְתוֹתָ֨יו 9:הַפְּנִימִיּ֜וֹת 10:לְקֹ֣דֶשׁ 11:הַקֳּדָשִׁ֗ים 12:וְדַלְתֵ֥י 13:הַבַּ֛יִת 14:לַהֵיכָ֖ל 15:זָהָֽב׃
+EN: the#0 wick trimmers, sprinkling bowls, ladles, and#0 censers of#0 purest gold#0;   and#1 the#1 gold#1 doors#0 of#1 the#2 temple: the#3 inner doors#1 to the#4 Most Holy Place as#0 well as#1 the#5 doors#2 of#2 the#6 main hall.
+g 0 = the#0 wick trimmers
+g 1 = sprinkling bowls
+g 2 = ladles
+g 3 = and#0 censers
+g 7 = of#1 the temple
+g 8 = doors#1
+g 9 = the#3 inner
+g 10 11 = to the Most Holy Place
+g 12 = as#0 well as the doors
+g 4 = of#0 + gold#0
+g 5 = purest
+g 6 = and#1 + doors#0
+g 13 14 = of#2 the main hall
+g 15 = the#1 gold

@@ -1,0 +1,536 @@
+# Old Testament BSB review: Job 31
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 31:1
+HE: בְּ֭רִית כָּרַ֣תִּי לְעֵינָ֑י וּמָ֥ה אֶ֝תְבּוֹנֵ֗ן עַל־בְּתוּלָֽה׃
+TOK: 0:בְּ֭רִית 1:כָּרַ֣תִּי 2:לְעֵינָ֑י 3:וּמָ֥ה 4:אֶ֝תְבּוֹנֵ֗ן 5:עַל־ 6:בְּתוּלָֽה׃
+EN: “I#0 have made a#0 covenant with#0 my eyes. How then could I#1 gaze with#1 desire at a#1 virgin?
+g 0 = a#0 covenant
+g 1 = I#0 have made
+g 2 = with#0 my eyes
+g 3 = How then
+g 4 = could I gaze
+g 5 = at
+g 6 = a#1 virgin
+t with#1 desire = the BSB specifies the kind of gaze Job excludes in the covenant
+
+@ 31:2
+HE: וּמֶ֤ה׀ חֵ֣לֶק אֱל֣וֹהַּ מִמָּ֑עַל וְֽנַחֲלַ֥ת שַׁ֝דַּ֗י מִמְּרֹמִֽים׃
+TOK: 0:וּמֶ֤ה׀ 1:חֵ֣לֶק 2:אֱל֣וֹהַּ 3:מִמָּ֑עַל 4:וְֽנַחֲלַ֥ת 5:שַׁ֝דַּ֗י 6:מִמְּרֹמִֽים׃
+EN: For what is the#0 allotment of God from#0 above, or the#1 heritage from#1 the#2 Almighty on high?
+g 0 = For what
+g 1 = the#0 allotment
+g 2 = of God
+g 3 = from#0 above
+g 4 = or the heritage
+g 5 = from#1 the Almighty
+g 6 = on high
+t is = English supplies a copula in the two linked questions about the divine allotment
+
+@ 31:3
+HE: הֲלֹא־אֵ֥יד לְעַוָּ֑ל וְ֝נֵ֗כֶר לְפֹ֣עֲלֵי אָֽוֶן׃
+TOK: 0:הֲלֹא־ 1:אֵ֥יד 2:לְעַוָּ֑ל 3:וְ֝נֵ֗כֶר 4:לְפֹ֣עֲלֵי 5:אָֽוֶן׃
+EN: Does not disaster come to#0 the#0 unjust and calamity to#1 the#1 workers of iniquity?
+g 1 = disaster
+g 3 = and calamity
+g 4 = to#1 the workers
+g 5 = of iniquity
+g 0 = not
+g 2 = to#0 the unjust
+t Does = English supplies the auxiliary of the added verb in this nominal question
+t come = English supplies a movement verb for the disaster assigned to the unjust
+
+@ 31:4
+HE: הֲלֹא־ה֭וּא יִרְאֶ֣ה דְרָכָ֑י וְֽכָל־צְעָדַ֥י יִסְפּֽוֹר׃
+TOK: 0:הֲלֹא־ 1:ה֭וּא 2:יִרְאֶ֣ה 3:דְרָכָ֑י 4:וְֽכָל־ 5:צְעָדַ֥י 6:יִסְפּֽוֹר׃
+EN: Does He not see my#0 ways and count my#1 every step?
+g 0 = not
+g 3 = my#0 ways
+g 5 = my#1 + step
+g 1 = He
+g 2 = Does + see
+g 4 = and + every
+g 6 = count
+
+@ 31:5
+HE: אִם־הָלַ֥כְתִּי עִם־שָׁ֑וְא וַתַּ֖חַשׁ עַל־מִרְמָ֣ה רַגְלִֽי׃
+TOK: 0:אִם־ 1:הָלַ֥כְתִּי 2:עִם־ 3:שָׁ֑וְא 4:וַתַּ֖חַשׁ 5:עַל־ 6:מִרְמָ֣ה 7:רַגְלִֽי׃
+EN: If I have walked in falsehood or my foot has rushed to deceit,
+g 0 = If
+g 1 = I have walked
+g 2 = in
+g 3 = falsehood
+g 5 = to
+g 6 = deceit
+g 4 = or + has rushed
+g 7 = my foot
+
+@ 31:6
+HE: יִשְׁקְלֵ֥נִי בְמֹאזְנֵי־צֶ֑דֶק וְיֵדַ֥ע אֱ֝ל֗וֹהַּ תֻּמָּתִֽי׃
+TOK: 0:יִשְׁקְלֵ֥נִי 1:בְמֹאזְנֵי־ 2:צֶ֑דֶק 3:וְיֵדַ֥ע 4:אֱ֝ל֗וֹהַּ 5:תֻּמָּתִֽי׃
+EN: let God weigh me with honest scales, that He may know my integrity.
+g 1 = with + scales
+g 2 = honest
+g 5 = my integrity
+g 0 = let + weigh me
+g 3 = that He may know
+g 4 = God
+
+@ 31:7
+HE: אִ֥ם תִּטֶּ֣ה אַשֻּׁרִי֮ מִנִּ֢י הַ֫דָּ֥רֶךְ וְאַחַ֣ר עֵ֭ינַי הָלַ֣ךְ לִבִּ֑י וּ֝בְכַפַּ֗י דָּ֣בַק מֻאוּֽם׃
+TOK: 0:אִ֥ם 1:תִּטֶּ֣ה 2:אַשֻּׁרִי֮ 3:מִנִּ֢י 4:הַ֫דָּ֥רֶךְ 5:וְאַחַ֣ר 6:עֵ֭ינַי 7:הָלַ֣ךְ 8:לִבִּ֑י 9:וּ֝בְכַפַּ֗י 10:דָּ֣בַק 11:מֻאוּֽם׃
+EN: If my#0 steps have turned from the path, if#0 my#1 heart has#0 followed my#2 eyes, or if#1 impurity has#1 stuck to my#3 hands,
+g 1 = have turned
+g 2 = my#0 steps
+g 3 = from
+g 4 = the path
+g 6 = my#2 eyes
+g 10 = has#1 stuck
+g 0 = If + if#0 + if#1
+g 5 7 = has#0 followed
+g 8 = my#1 heart
+g 9 = or + to my hands
+g 11 = impurity
+
+@ 31:8
+HE: אֶ֭זְרְעָה וְאַחֵ֣ר יֹאכֵ֑ל וְֽצֶאֱצָאַ֥י יְשֹׁרָֽשׁוּ׃
+TOK: 0:אֶ֭זְרְעָה 1:וְאַחֵ֣ר 2:יֹאכֵ֑ל 3:וְֽצֶאֱצָאַ֥י 4:יְשֹׁרָֽשׁוּ׃
+EN: then may#0 another eat what I have sown, and may#1 my crops be uprooted.
+g 0 = what I have sown
+g 1 = another
+g 2 = may#0 + eat
+g 3 = and + my crops
+g 4 = may#1 + be uprooted
+t then = English introduces the outcome of the earlier conditions
+
+@ 31:9
+HE: אִם־נִפְתָּ֣ה לִ֭בִּי עַל־אִשָּׁ֑ה וְעַל־פֶּ֖תַח רֵעִ֣י אָרָֽבְתִּי׃
+TOK: 0:אִם־ 1:נִפְתָּ֣ה 2:לִ֭בִּי 3:עַל־ 4:אִשָּׁ֑ה 5:וְעַל־ 6:פֶּ֖תַח 7:רֵעִ֣י 8:אָרָֽבְתִּי׃
+EN: If my#0 heart has been enticed by my#1 neighbor’s wife, or I have lurked at his door,
+g 0 = If
+g 1 = has been enticed
+g 2 = my#0 heart
+g 3 = by
+g 4 = wife
+g 5 = or + at
+g 6 = door
+g 7 = my#1 neighbor’s + his
+g 8 = I have lurked
+
+@ 31:10
+HE: תִּטְחַ֣ן לְאַחֵ֣ר אִשְׁתִּ֑י וְ֝עָלֶ֗יהָ יִכְרְע֥וּן אֲחֵרִֽין׃
+TOK: 0:תִּטְחַ֣ן 1:לְאַחֵ֣ר 2:אִשְׁתִּ֑י 3:וְ֝עָלֶ֗יהָ 4:יִכְרְע֥וּן 5:אֲחֵרִֽין׃
+EN: then may#0 my own wife grind grain for another, and may#1 other men sleep with her.
+g 1 = for another
+g 3 = and + with her
+g 0 = may#0 + grind
+g 2 = my own wife
+g 4 = may#1 + sleep
+g 5 = other men
+t grain = English supplies the unstated material of the grinding
+t then = English introduces the outcome of the preceding condition
+
+@ 31:11
+HE: כִּי־הוא זִמָּ֑ה והיא עָוֺ֥ן פְּלִילִֽים׃
+TOK: 0:כִּי־ 1:הוא 2:זִמָּ֑ה 3:והיא 4:עָוֺ֥ן 5:פְּלִילִֽים׃
+EN: For that would be#0 a heinous crime, an iniquity to be#1 judged.
+g 0 = For
+g 1 = that
+g 2 = a heinous crime
+g 4 = an iniquity
+g 5 = to be judged
+s 3 = the BSB leaves the second “and it” implicit when it turns the iniquity clause into apposition
+t would be = English supplies the conditional copula after the pronoun
+
+@ 31:12
+HE: כִּ֤י אֵ֣שׁ הִ֭יא עַד־אֲבַדּ֣וֹן תֹּאכֵ֑ל וּֽבְכָל־תְּב֖וּאָתִ֣י תְשָׁרֵֽשׁ׃
+TOK: 0:כִּ֤י 1:אֵ֣שׁ 2:הִ֭יא 3:עַד־ 4:אֲבַדּ֣וֹן 5:תֹּאכֵ֑ל 6:וּֽבְכָל־ 7:תְּב֖וּאָתִ֣י 8:תְשָׁרֵֽשׁ׃
+EN: For it#0 is a fire that burns down to Abaddon; it#1 would root out my entire harvest.
+g 0 = For
+g 2 = it#0
+g 3 = down to
+g 4 = Abaddon
+g 5 = that burns
+g 6 = entire
+g 7 = my + harvest
+g 8 = it#1 would root out
+g 1 = a fire
+t is = English supplies a copula to identify the wrongdoing with the fire
+
+@ 31:13
+HE: אִם־אֶמְאַ֗ס מִשְׁפַּ֣ט עַ֭בְדִּי וַאֲמָתִ֑י בְּ֝רִבָ֗ם עִמָּדִֽי׃
+TOK: 0:אִם־ 1:אֶמְאַ֗ס 2:מִשְׁפַּ֣ט 3:עַ֭בְדִּי 4:וַאֲמָתִ֑י 5:בְּ֝רִבָ֗ם 6:עִמָּדִֽי׃
+EN: If I have rejected the cause of my manservant or maidservant when they made a complaint against me,
+g 0 = If
+g 1 = I have rejected
+g 2 = the cause
+g 3 = of my manservant
+g 4 = or maidservant
+g 5 = when they made a complaint
+g 6 = against me
+
+@ 31:14
+HE: וּמָ֣ה אֶֽ֭עֱשֶׂה כִּֽי־יָק֣וּם אֵ֑ל וְכִֽי־יִ֝פְקֹ֗ד מָ֣ה אֲשִׁיבֶֽנּוּ׃
+TOK: 0:וּמָ֣ה 1:אֶֽ֭עֱשֶׂה 2:כִּֽי־ 3:יָק֣וּם 4:אֵ֑ל 5:וְכִֽי־ 6:יִ֝פְקֹ֗ד 7:מָ֣ה 8:אֲשִׁיבֶֽנּוּ׃
+EN: what will#0 I#0 do when#0 God rises to#0 judge? How will#1 I#1 answer when#1 called to#1 account?
+g 0 = what
+g 1 = will#0 I do
+g 2 = when#0
+g 4 = God
+g 5 = when#1
+g 6 = called to account
+g 7 = How
+g 8 = will#1 I answer
+g 3 = rises
+t to#0 judge = English supplies the purpose of rising to explain the judicial context
+
+@ 31:15
+HE: הֲֽ֝לֹא־בַ֭בֶּטֶן עֹשֵׂ֣נִי עָשָׂ֑הוּ וַ֝יְכֻנֶ֗נּוּ בָּרֶ֥חֶם אֶחָֽד׃
+TOK: 0:הֲֽ֝לֹא־ 1:בַ֭בֶּטֶן 2:עֹשֵׂ֣נִי 3:עָשָׂ֑הוּ 4:וַ֝יְכֻנֶ֗נּוּ 5:בָּרֶ֥חֶם 6:אֶחָֽד׃
+EN: Did#0 not#0 He who made me in#0 the#0 womb#0 also make them? Did#1 not#1 the#1 same One form us in#1 the#2 womb#1?
+g 1 = in#0 the womb
+g 2 = He who made me
+g 5 = in#1 the womb
+g 0 = not#0 + not#1
+g 3 = Did#0 + also make them
+g 4 = Did#1 + form us
+g 6 = the#1 same One
+
+@ 31:16
+HE: אִם־אֶ֭מְנַע מֵחֵ֣פֶץ דַּלִּ֑ים וְעֵינֵ֖י אַלְמָנָ֣ה אֲכַלֶּֽה׃
+TOK: 0:אִם־ 1:אֶ֭מְנַע 2:מֵחֵ֣פֶץ 3:דַּלִּ֑ים 4:וְעֵינֵ֖י 5:אַלְמָנָ֣ה 6:אֲכַלֶּֽה׃
+EN: If I have denied the#0 desires of the#1 poor or allowed the#2 widow’s eyes to fail,
+g 0 = If
+g 1 = I have denied
+g 2 = the#0 desires
+g 3 = of the poor
+g 4 = or + eyes
+g 5 = the#2 widow’s
+g 6 = allowed + to fail
+
+@ 31:17
+HE: וְאֹכַ֣ל פִּתִּ֣י לְבַדִּ֑י וְלֹא־אָכַ֖ל יָת֣וֹם מִמֶּֽנָּה׃
+TOK: 0:וְאֹכַ֣ל 1:פִּתִּ֣י 2:לְבַדִּ֑י 3:וְלֹא־ 4:אָכַ֖ל 5:יָת֣וֹם 6:מִמֶּֽנָּה׃
+EN: if I have eaten my morsel alone, not sharing it with the fatherless—
+g 0 = if I have eaten
+g 1 = my morsel
+g 2 = alone
+g 3 = not
+g 4 = sharing
+g 5 = with the fatherless
+g 6 = it
+
+@ 31:18
+HE: כִּ֣י מִ֭נְּעוּרַי גְּדֵלַ֣נִי כְאָ֑ב וּמִבֶּ֖טֶן אִמִּ֣י אַנְחֶֽנָּה׃
+TOK: 0:כִּ֣י 1:מִ֭נְּעוּרַי 2:גְּדֵלַ֣נִי 3:כְאָ֑ב 4:וּמִבֶּ֖טֶן 5:אִמִּ֣י 6:אַנְחֶֽנָּה׃
+EN: though from#0 my#0 youth I#0 reared him as would a father, and from#1 my#1 mother’s womb I#1 guided the widow—
+g 0 = though
+g 1 = from#0 my youth
+g 2 = I#0 reared him
+g 3 = as would a father
+g 4 = and from + womb
+g 5 = my#1 mother’s
+g 6 = I#1 guided the widow
+
+@ 31:19
+HE: אִם־אֶרְאֶ֣ה א֖וֹבֵד מִבְּלִ֣י לְב֑וּשׁ וְאֵ֥ין כְּ֝ס֗וּת לָאֶבְיֽוֹן׃
+TOK: 0:אִם־ 1:אֶרְאֶ֣ה 2:א֖וֹבֵד 3:מִבְּלִ֣י 4:לְב֑וּשׁ 5:וְאֵ֥ין 6:כְּ֝ס֗וּת 7:לָאֶבְיֽוֹן׃
+EN: if I have seen one perish for lack of clothing, or a#0 needy man without a#1 cloak,
+g 0 = if
+g 1 = I have seen
+g 2 = one perish
+g 6 = a#1 cloak
+g 3 = for lack of
+g 4 = clothing
+g 5 = or + without
+g 7 = a#0 needy man
+
+@ 31:20
+HE: אִם־לֹ֣א בֵרֲכ֣וּנִי חלצו וּמִגֵּ֥ז כְּ֝בָשַׂי יִתְחַמָּֽם׃
+TOK: 0:אִם־ 1:לֹ֣א 2:בֵרֲכ֣וּנִי 3:חלצו 4:וּמִגֵּ֥ז 5:כְּ֝בָשַׂי 6:יִתְחַמָּֽם׃
+EN: if his heart has not blessed me for warming him with the fleece of my sheep,
+g 0 = if
+g 3 = his heart
+g 4 = with the fleece
+g 5 = of my sheep
+g 6 = for warming him
+g 1 = not
+g 2 = has + blessed me
+
+@ 31:21
+HE: אִם־הֲנִיפ֣וֹתִי עַל־יָת֣וֹם יָדִ֑י כִּֽי־אֶרְאֶ֥ה בַ֝שַּׁ֗עַר עֶזְרָתִֽי׃
+TOK: 0:אִם־ 1:הֲנִיפ֣וֹתִי 2:עַל־ 3:יָת֣וֹם 4:יָדִ֑י 5:כִּֽי־ 6:אֶרְאֶ֥ה 7:בַ֝שַּׁ֗עַר 8:עֶזְרָתִֽי׃
+EN: if I#0 have lifted up my hand against the#0 fatherless because I#1 saw that I#2 had support in the#1 gate,
+g 0 = if
+g 2 = against
+g 3 = the#0 fatherless
+g 5 = because
+g 6 = I#1 saw
+g 7 = in the gate
+g 8 = that I had support
+g 1 = I#0 have lifted up
+g 4 = my hand
+
+@ 31:22
+HE: כְּ֭תֵפִי מִשִּׁכְמָ֣ה תִפּ֑וֹל וְ֝אֶזְרֹעִ֗י מִקָּנָ֥ה תִשָּׁבֵֽר׃
+TOK: 0:כְּ֭תֵפִי 1:מִשִּׁכְמָ֣ה 2:תִפּ֑וֹל 3:וְ֝אֶזְרֹעִ֗י 4:מִקָּנָ֥ה 5:תִשָּׁבֵֽר׃
+EN: then may my#0 arm fall from#0 my#1 shoulder and be torn from#1 its socket.
+g 0 1 = from#0 my shoulder
+g 4 = from#1 its socket
+g 2 = may + fall
+g 3 = my#0 arm + and
+g 5 = be torn
+t then = English introduces this stated result of the preceding condition
+
+@ 31:23
+HE: כִּ֤י פַ֣חַד אֵ֭לַי אֵ֣יד אֵ֑ל וּ֝מִשְּׂאֵת֗וֹ לֹ֣א אוּכָֽל׃
+TOK: 0:כִּ֤י 1:פַ֣חַד 2:אֵ֭לַי 3:אֵ֣יד 4:אֵ֑ל 5:וּ֝מִשְּׂאֵת֗וֹ 6:לֹ֣א 7:אוּכָֽל׃
+EN: For calamity from God terrifies me, and His splendor I cannot overpower.
+g 0 = For
+g 1 = terrifies
+g 2 = me
+g 3 = calamity
+g 4 = from God
+g 5 = and His splendor
+g 6 = cannot
+g 7 = I + overpower
+
+@ 31:24
+HE: אִם־שַׂ֣מְתִּי זָהָ֣ב כִּסְלִ֑י וְ֝לַכֶּ֗תֶם אָמַ֥רְתִּי מִבְטַחִֽי׃
+TOK: 0:אִם־ 1:שַׂ֣מְתִּי 2:זָהָ֣ב 3:כִּסְלִ֑י 4:וְ֝לַכֶּ֗תֶם 5:אָמַ֥רְתִּי 6:מִבְטַחִֽי׃
+EN: If I have put my#0 trust in gold#0 or called pure gold#1 my#1 security,
+g 0 = If
+g 3 = my#0 trust
+g 6 = my#1 security
+g 1 = I have put + in
+g 2 = gold#0
+g 4 = or + pure gold
+g 5 = called
+
+@ 31:25
+HE: אִם־אֶ֭שְׂמַח כִּי־רַ֣ב חֵילִ֑י וְכִֽי־כַ֝בִּ֗יר מָצְאָ֥ה יָדִֽי׃
+TOK: 0:אִם־ 1:אֶ֭שְׂמַח 2:כִּי־ 3:רַ֣ב 4:חֵילִ֑י 5:וְכִֽי־ 6:כַ֝בִּ֗יר 7:מָצְאָ֥ה 8:יָדִֽי׃
+EN: if I have rejoiced in my#0 great wealth because my#1 hand had gained so much,
+g 0 = if
+g 1 = I have rejoiced
+g 2 = in
+g 3 = great
+g 4 = my#0 + wealth
+g 5 = because
+g 6 = so much
+g 7 = had gained
+g 8 = my#1 hand
+
+@ 31:26
+HE: אִם־אֶרְאֶ֣ה א֖וֹר כִּ֣י יָהֵ֑ל וְ֝יָרֵ֗חַ יָקָ֥ר הֹלֵֽךְ׃
+TOK: 0:אִם־ 1:אֶרְאֶ֣ה 2:א֖וֹר 3:כִּ֣י 4:יָהֵ֑ל 5:וְ֝יָרֵ֗חַ 6:יָקָ֥ר 7:הֹלֵֽךְ׃
+EN: if I have beheld the#0 sun in#0 its radiance or the#1 moon moving in#1 splendor,
+g 0 = if
+g 1 = I have beheld
+g 2 = the#0 sun
+g 5 = or the moon
+g 3 = in#0
+g 4 = its radiance
+g 6 = splendor
+g 7 = moving + in#1
+
+@ 31:27
+HE: וַיִּ֣פְתְּ בַּסֵּ֣תֶר לִבִּ֑י וַתִּשַּׁ֖ק יָדִ֣י לְפִֽי׃
+TOK: 0:וַיִּ֣פְתְּ 1:בַּסֵּ֣תֶר 2:לִבִּ֑י 3:וַתִּשַּׁ֖ק 4:יָדִ֣י 5:לְפִֽי׃
+EN: so that my#0 heart was secretly enticed and my#1 hand threw a kiss from my#2 mouth,
+g 2 = my#0 heart
+g 3 = and + threw a kiss
+g 4 = my#1 hand
+g 5 = from my mouth
+g 0 = so that + was + enticed
+g 1 = secretly
+
+@ 31:28
+HE: גַּם־ה֖וּא עָוֺ֣ן פְּלִילִ֑י כִּֽי־כִחַ֖שְׁתִּי לָאֵ֣ל מִמָּֽעַל׃
+TOK: 0:גַּם־ 1:ה֖וּא 2:עָוֺ֣ן 3:פְּלִילִ֑י 4:כִּֽי־ 5:כִחַ֖שְׁתִּי 6:לָאֵ֣ל 7:מִמָּֽעַל׃
+EN: this would#0 also be#0 an iniquity to be#1 judged, for I would#1 have denied God on high.
+g 1 = this
+g 2 = an iniquity
+g 3 = to be judged
+g 4 = for
+g 5 = I would have denied
+g 6 = God
+g 7 = on high
+g 0 = also
+t would#0 = English makes the continuing condition explicit with an auxiliary
+t be#0 = English adds a copula to equate the action with a punishable iniquity
+
+@ 31:29
+HE: אִם־אֶ֭שְׂמַח בְּפִ֣יד מְשַׂנְאִ֑י וְ֝הִתְעֹרַ֗רְתִּי כִּֽי־מְצָ֥אוֹ רָֽע׃
+TOK: 0:אִם־ 1:אֶ֭שְׂמַח 2:בְּפִ֣יד 3:מְשַׂנְאִ֑י 4:וְ֝הִתְעֹרַ֗רְתִּי 5:כִּֽי־ 6:מְצָ֥אוֹ 7:רָֽע׃
+EN: If I have rejoiced in my enemy’s ruin, or exulted when evil befell him—
+g 0 = If
+g 1 = I have rejoiced
+g 4 = or exulted
+g 5 = when
+g 6 = befell him
+g 7 = evil
+g 2 = in + ruin
+g 3 = my enemy’s
+
+@ 31:30
+HE: וְלֹא־נָתַ֣תִּי לַחֲטֹ֣א חִכִּ֑י לִשְׁאֹ֖ל בְּאָלָ֣ה נַפְשֽׁוֹ׃
+TOK: 0:וְלֹא־ 1:נָתַ֣תִּי 2:לַחֲטֹ֣א 3:חִכִּ֑י 4:לִשְׁאֹ֖ל 5:בְּאָלָ֣ה 6:נַפְשֽׁוֹ׃
+EN: I have not allowed my mouth to sin by asking for his life with a curse—
+g 2 = to sin
+g 3 = my mouth
+g 4 = by asking for
+g 5 = with a curse
+g 6 = his life
+g 0 = not
+g 1 = I have + allowed
+
+@ 31:31
+HE: אִם־לֹ֣א אָ֭מְרוּ מְתֵ֣י אָהֳלִ֑י מִֽי־יִתֵּ֥ן מִ֝בְּשָׂר֗וֹ לֹ֣א נִשְׂבָּֽע׃
+TOK: 0:אִם־ 1:לֹ֣א 2:אָ֭מְרוּ 3:מְתֵ֣י 4:אָהֳלִ֑י 5:מִֽי־ 6:יִתֵּ֥ן 7:מִ֝בְּשָׂר֗וֹ 8:לֹ֣א 9:נִשְׂבָּֽע׃
+EN: if the men of my house have not#0 said, ‘Who is there who has not#1 had his fill?’—
+g 0 = if
+g 3 = the men
+g 4 = of my house
+g 1 = not#0
+g 2 = have + said
+g 5 6 = Who is there
+s 7 = the BSB leaves understood the meat of which the household had enough
+g 8 = not#1
+g 9 = who has + had his fill
+
+@ 31:32
+HE: בַּ֭חוּץ לֹא־יָלִ֣ין גֵּ֑ר דְּ֝לָתַ֗י לָאֹ֥רַח אֶפְתָּֽח׃
+TOK: 0:בַּ֭חוּץ 1:לֹא־ 2:יָלִ֣ין 3:גֵּ֑ר 4:דְּ֝לָתַ֗י 5:לָאֹ֥רַח 6:אֶפְתָּֽח׃
+EN: but no stranger had to#0 lodge on the#0 street, for my door has been open to#1 the#1 traveler—
+g 0 = on the street
+g 1 = no
+g 2 = had to lodge
+g 3 = stranger
+g 5 = to#1 the traveler
+g 6 = has been open
+g 4 = my door
+t but = English supplies a transition into the contrasting parenthesis
+t for = English marks why no traveler had to lodge outdoors
+
+@ 31:33
+HE: אִם־כִּסִּ֣יתִי כְאָדָ֣ם פְּשָׁעָ֑י לִטְמ֖וֹן בְּחֻבִּ֣י עֲוֺֽנִי׃
+TOK: 0:אִם־ 1:כִּסִּ֣יתִי 2:כְאָדָ֣ם 3:פְּשָׁעָ֑י 4:לִטְמ֖וֹן 5:בְּחֻבִּ֣י 6:עֲוֺֽנִי׃
+EN: if I have covered my#0 transgressions like Adam by hiding my#1 guilt in my#2 heart,
+g 0 = if
+g 1 = I have covered
+g 2 = like Adam
+g 3 = my#0 transgressions
+g 4 = by hiding
+g 5 = in my heart
+g 6 = my#1 guilt
+
+@ 31:34
+HE: כִּ֤י אֶֽעֱר֨וֹץ׀ הָ֘מ֤וֹן רַבָּ֗ה וּבוּז־מִשְׁפָּח֥וֹת יְחִתֵּ֑נִי וָ֝אֶדֹּ֗ם לֹא־אֵ֥צֵא פָֽתַח׃
+TOK: 0:כִּ֤י 1:אֶֽעֱר֨וֹץ׀ 2:הָ֘מ֤וֹן 3:רַבָּ֗ה 4:וּבוּז־ 5:מִשְׁפָּח֥וֹת 6:יְחִתֵּ֑נִי 7:וָ֝אֶדֹּ֗ם 8:לֹא־ 9:אֵ֥צֵא 10:פָֽתַח׃
+EN: because I#0 greatly feared the#0 crowds and#0 the#1 contempt of the#2 clans terrified me, so that I#1 kept silent and#1 would not go outside—
+g 0 = because
+g 2 = the#0 crowds
+g 4 = and#0 the contempt
+g 5 = of the clans
+g 6 = terrified me
+g 7 = so that I kept silent
+g 1 = I#0 + feared
+g 3 = greatly
+g 8 = not
+g 9 = would + go
+g 10 = outside
+t and#1 = English adds the conjunction joining the final result to keeping silent
+
+@ 31:35
+HE: מִ֤י יִתֶּן־לִ֨י׀ שֹׁ֘מֵ֤עַֽ לִ֗י הֶן־תָּ֭וִי שַׁדַּ֣י יַעֲנֵ֑נִי וְסֵ֥פֶר כָּ֝תַ֗ב אִ֣ישׁ רִיבִֽי׃
+TOK: 0:מִ֤י 1:יִתֶּן־ 2:לִ֨י׀ 3:שֹׁ֘מֵ֤עַֽ 4:לִ֗י 5:הֶן־ 6:תָּ֭וִי 7:שַׁדַּ֣י 8:יַעֲנֵ֑נִי 9:וְסֵ֥פֶר 10:כָּ֝תַ֗ב 11:אִ֣ישׁ 12:רִיבִֽי׃
+EN: (Oh, that I had one to hear me#0! Here is my#0 signature. Let the Almighty answer me#1; let my#1 accuser compose an indictment.
+g 3 = one to hear
+g 4 = me#0
+g 5 = Here is
+g 6 = my#0 signature
+g 7 = the Almighty
+g 8 = Let + answer me
+g 9 = an indictment
+g 0 1 2 = Oh, that I had
+g 10 = let + compose
+g 11 12 = my#1 accuser
+
+@ 31:36
+HE: אִם־לֹ֣א עַל־שִׁ֭כְמִי אֶשָּׂאֶ֑נּוּ אֶֽעֶנְדֶ֖נּוּ עֲטָר֣וֹת לִֽי׃
+TOK: 0:אִם־ 1:לֹ֣א 2:עַל־ 3:שִׁ֭כְמִי 4:אֶשָּׂאֶ֑נּוּ 5:אֶֽעֶנְדֶ֖נּוּ 6:עֲטָר֣וֹת 7:לִֽי׃
+EN: Surely I would carry it#0 on my shoulder and wear it#1 like a crown.
+g 2 = on
+g 3 = my shoulder
+g 4 = I would carry it
+g 0 1 = Surely
+g 5 = and wear it
+g 6 = like a crown
+s 7 = the Hebrew “for me” is absorbed in the first-person wearing of the crown
+
+@ 31:37
+HE: מִסְפַּ֣ר צְ֭עָדַי אַגִּידֶ֑נּוּ כְּמוֹ־נָ֝גִ֗יד אֲקָרֲבֶֽנּוּ׃
+TOK: 0:מִסְפַּ֣ר 1:צְ֭עָדַי 2:אַגִּידֶ֑נּוּ 3:כְּמוֹ־ 4:נָ֝גִ֗יד 5:אֲקָרֲבֶֽנּוּ׃
+EN: I#0 would#0 give account of all my steps; I#1 would#1 approach Him like a prince.)—
+g 0 = account
+g 2 = I#0 would give
+g 3 = like
+g 4 = a prince
+g 5 = I#1 would approach Him
+g 1 = of + my steps
+t all = English supplies explicit totality in a phrase that describes counting the steps
+
+@ 31:38
+HE: אִם־עָ֭לַי אַדְמָתִ֣י תִזְעָ֑ק וְ֝יַ֗חַד תְּלָמֶ֥יהָ יִבְכָּיֽוּן׃
+TOK: 0:אִם־ 1:עָ֭לַי 2:אַדְמָתִ֣י 3:תִזְעָ֑ק 4:וְ֝יַ֗חַד 5:תְּלָמֶ֥יהָ 6:יִבְכָּיֽוּן׃
+EN: if my land cries out against me and its furrows weep together,
+g 0 = if
+g 1 = against me
+g 2 = my land
+g 3 = cries out
+g 4 = and + together
+g 5 = its furrows
+g 6 = weep
+
+@ 31:39
+HE: אִם־כֹּ֭חָהּ אָכַ֣לְתִּי בְלִי־כָ֑סֶף וְנֶ֖פֶשׁ בְּעָלֶ֣יהָ הִפָּֽחְתִּי׃
+TOK: 0:אִם־ 1:כֹּ֭חָהּ 2:אָכַ֣לְתִּי 3:בְלִי־ 4:כָ֑סֶף 5:וְנֶ֖פֶשׁ 6:בְּעָלֶ֣יהָ 7:הִפָּֽחְתִּי׃
+EN: if I have devoured its#0 produce without payment or broken the spirit of its#1 tenants,
+g 0 = if
+g 1 = its#0 produce
+g 2 = I have devoured
+g 3 = without
+g 4 = payment
+g 6 = of its tenants
+g 5 = or + the spirit
+g 7 = broken
+
+@ 31:40
+HE: תַּ֤חַת חִטָּ֨ה׀ יֵ֥צֵא ח֗וֹחַ וְתַֽחַת־שְׂעֹרָ֥ה בָאְשָׁ֑ה תַּ֝֗מּוּ דִּבְרֵ֥י אִיּֽוֹב׃
+TOK: 0:תַּ֤חַת 1:חִטָּ֨ה׀ 2:יֵ֥צֵא 3:ח֗וֹחַ 4:וְתַֽחַת־ 5:שְׂעֹרָ֥ה 6:בָאְשָׁ֑ה 7:תַּ֝֗מּוּ 8:דִּבְרֵ֥י 9:אִיּֽוֹב׃
+EN: then let briers grow instead#0 of#0 wheat and stinkweed instead#1 of#1 barley.”   Thus conclude the words of#2 Job.
+g 0 = instead#0 of
+g 1 = wheat
+g 4 = and + instead#1 of
+g 5 = barley
+g 6 = stinkweed
+g 8 = the words
+g 9 = of#2 Job
+g 2 = let + grow
+g 3 = briers
+g 7 = conclude
+t then = English introduces the consequence of the preceding conditions
+t Thus = English supplies the closing discourse marker

@@ -1,0 +1,637 @@
+# Old Testament BSB review: Exodus 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַיַּ֤עַן מֹשֶׁה֙ וַיֹּ֔אמֶר וְהֵן֙ לֹֽא־יַאֲמִ֣ינוּ לִ֔י וְלֹ֥א יִשְׁמְע֖וּ בְּקֹלִ֑י כִּ֣י יֹֽאמְר֔וּ לֹֽא־נִרְאָ֥ה אֵלֶ֖יךָ יְהוָֽה׃
+TOK: 0:וַיַּ֤עַן 1:מֹשֶׁה֙ 2:וַיֹּ֔אמֶר 3:וְהֵן֙ 4:לֹֽא־ 5:יַאֲמִ֣ינוּ 6:לִ֔י 7:וְלֹ֥א 8:יִשְׁמְע֖וּ 9:בְּקֹלִ֑י 10:כִּ֣י 11:יֹֽאמְר֔וּ 12:לֹֽא־ 13:נִרְאָ֥ה 14:אֵלֶ֖יךָ 15:יְהוָֽה׃
+EN: Then Moses answered, “What if they#0 do not#0 believe me or listen to#0 my voice? For they#1 may say, ‘The LORD has not#1 appeared to#1 you.’”
+g 0 = Then + answered
+g 1 = Moses
+s 2 = BSB introduces the reply with “answered” and leaves the repeated speech verb unexpressed.
+g 3 = What if
+g 4 = not#0
+g 5 = they#0 do + believe
+g 6 = me
+g 7 = or
+g 8 = listen
+g 9 = to#0 my voice
+g 10 = For
+g 11 = they#1 may say
+g 12 = not#1
+g 13 = has + appeared
+g 14 = to#1 you
+g 15 = The LORD
+
+@ 4:2
+HE: וַיֹּ֧אמֶר אֵלָ֛יו יְהוָ֖ה מזה בְיָדֶ֑ךָ וַיֹּ֖אמֶר מַטֶּֽה׃
+TOK: 0:וַיֹּ֧אמֶר 1:אֵלָ֛יו 2:יְהוָ֖ה 3:מזה 4:בְיָדֶ֑ךָ 5:וַיֹּ֖אמֶר 6:מַטֶּֽה׃
+EN: And the LORD asked him, “What is that in your hand?”  “A staff,” he replied.
+g 0 = And + asked
+g 1 = him
+g 2 = the LORD
+g 3 = What + that // Written מזה; read מַה־זֶּה “what is this,” which the BSB renders.
+g 4 = in your hand
+g 5 = he replied
+g 6 = A staff
+t is = English supplies the copula between the question word and the demonstrative.
+
+@ 4:3
+HE: וַיֹּ֙אמֶר֙ הַשְׁלִיכֵ֣הוּ אַ֔רְצָה וַיַּשְׁלִיכֵ֥הוּ אַ֖רְצָה וַיְהִ֣י לְנָחָ֑שׁ וַיָּ֥נָס מֹשֶׁ֖ה מִפָּנָֽיו׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:הַשְׁלִיכֵ֣הוּ 2:אַ֔רְצָה 3:וַיַּשְׁלִיכֵ֥הוּ 4:אַ֖רְצָה 5:וַיְהִ֣י 6:לְנָחָ֑שׁ 7:וַיָּ֥נָס 8:מֹשֶׁ֖ה 9:מִפָּנָֽיו׃
+EN: “Throw it#0 on#0 the#0 ground#0,” said the#1 LORD. So Moses threw it#1 on#1 the#2 ground#1, and#0 it#2 became a snake, and#1 he ran from it#3.
+g 0 = said
+g 1 = Throw it
+g 2 = on#0 the ground
+g 3 = So + threw it
+g 4 = on#1 the ground
+g 5 = and#0 it became
+g 6 = a snake
+g 7 = and#1 + ran
+g 8 = he
+g 9 = from it
+t the#1 LORD = BSB names the speaker given only by the Hebrew verb ending.
+t Moses = BSB names the subject given only by the Hebrew verb ending.
+
+@ 4:4
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה שְׁלַח֙ יָֽדְךָ֔ וֶאֱחֹ֖ז בִּזְנָב֑וֹ וַיִּשְׁלַ֤ח יָדוֹ֙ וַיַּ֣חֲזֶק בּ֔וֹ וַיְהִ֥י לְמַטֶּ֖ה בְּכַפּֽוֹ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:שְׁלַח֙ 5:יָֽדְךָ֔ 6:וֶאֱחֹ֖ז 7:בִּזְנָב֑וֹ 8:וַיִּשְׁלַ֤ח 9:יָדוֹ֙ 10:וַיַּ֣חֲזֶק 11:בּ֔וֹ 12:וַיְהִ֥י 13:לְמַטֶּ֖ה 14:בְּכַפּֽוֹ׃
+EN: “Stretch out#0 your hand#0 and#0 grab it#0 by the#0 tail,” the#1 LORD said to Moses, who reached out#1 his#0 hand#1 and#1 caught the#2 snake, and#2 it#1 turned back into a staff in his#1 hand#2.
+g 0 = said
+g 1 = the#1 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Stretch out
+g 5 = your hand
+g 6 = and#0 grab
+g 7 = it#0 + by the tail // BSB recasts the suffix of “its tail” as “it” in “grab it by the tail.”
+g 8 = reached out
+g 9 = his#0 hand
+g 10 = and#1 caught
+g 11 = the#2 snake
+g 12 = and#2 it turned back
+g 13 = into a staff
+g 14 = in his hand
+t who = BSB supplies a relative to introduce Moses’ response.
+
+@ 4:5
+HE: לְמַ֣עַן יַאֲמִ֔ינוּ כִּֽי־נִרְאָ֥ה אֵלֶ֛יךָ יְהוָ֖ה אֱלֹהֵ֣י אֲבֹתָ֑ם אֱלֹהֵ֧י אַבְרָהָ֛ם אֱלֹהֵ֥י יִצְחָ֖ק וֵאלֹהֵ֥י יַעֲקֹֽב׃
+TOK: 0:לְמַ֣עַן 1:יַאֲמִ֔ינוּ 2:כִּֽי־ 3:נִרְאָ֥ה 4:אֵלֶ֛יךָ 5:יְהוָ֖ה 6:אֱלֹהֵ֣י 7:אֲבֹתָ֑ם 8:אֱלֹהֵ֧י 9:אַבְרָהָ֛ם 10:אֱלֹהֵ֥י 11:יִצְחָ֖ק 12:וֵאלֹהֵ֥י 13:יַעֲקֹֽב׃
+EN: “This is so that#0 they may believe that#1 the#0 LORD, the#1 God#0 of#0 their fathers—the#2 God#1 of#1 Abraham, the#3 God#2 of#2 Isaac, and the#4 God#3 of#3 Jacob—has appeared to you.”
+g 0 = so that
+g 1 = they may believe
+g 2 = that#1
+g 3 = has appeared
+g 4 = to you
+g 5 = the#0 LORD
+g 6 = the#1 God
+g 7 = of#0 their fathers
+g 8 = the#2 God
+g 9 = of#1 Abraham
+g 10 = the#3 God
+g 11 = of#2 Isaac
+g 12 = and the God
+g 13 = of#3 Jacob
+t This is = BSB supplies a frame for the purpose clause.
+
+@ 4:6
+HE: וַיֹּאמֶר֩ יְהוָ֨ה ל֜וֹ ע֗וֹד הָֽבֵא־נָ֤א יָֽדְךָ֙ בְּחֵיקֶ֔ךָ וַיָּבֵ֥א יָד֖וֹ בְּחֵיק֑וֹ וַיּ֣וֹצִאָ֔הּ וְהִנֵּ֥ה יָד֖וֹ מְצֹרַ֥עַת כַּשָּֽׁלֶג׃
+TOK: 0:וַיֹּאמֶר֩ 1:יְהוָ֨ה 2:ל֜וֹ 3:ע֗וֹד 4:הָֽבֵא־ 5:נָ֤א 6:יָֽדְךָ֙ 7:בְּחֵיקֶ֔ךָ 8:וַיָּבֵ֥א 9:יָד֖וֹ 10:בְּחֵיק֑וֹ 11:וַיּ֣וֹצִאָ֔הּ 12:וְהִנֵּ֥ה 13:יָד֖וֹ 14:מְצֹרַ֥עַת 15:כַּשָּֽׁלֶג׃
+EN: Furthermore, the LORD said to Moses, “Put your#0 hand#0 inside#0 your#1 cloak#0.” So he#0 put his#0 hand#1 inside#1 his#1 cloak#1, and when he#1 took it out, his#2 hand#2 was leprous, white as snow.
+g 0 = said
+g 1 = the LORD
+g 2 = to
+g 3 = Furthermore
+g 4 = Put
+s 5 = English leaves the Hebrew entreaty particle unexpressed.
+g 6 = your#0 hand
+g 7 = inside#0 your cloak
+g 8 = So he put
+g 9 = his#0 hand
+g 10 = inside#1 his cloak
+g 11 = and when he took it out
+s 12 = English leaves “and behold” implicit in the description of the hand.
+g 13 = his#2 hand
+g 14 = leprous
+g 15 = as snow
+t was = English supplies the copula before the adjective “leprous.”
+t Moses = BSB supplies the proper name for the suffix of לוֹ “to him.”
+t white = BSB supplies the color that the snow comparison implies.
+
+@ 4:7
+HE: וַיֹּ֗אמֶר הָשֵׁ֤ב יָֽדְךָ֙ אֶל־חֵיקֶ֔ךָ וַיָּ֥שֶׁב יָד֖וֹ אֶל־חֵיק֑וֹ וַיּֽוֹצִאָהּ֙ מֵֽחֵיק֔וֹ וְהִנֵּה־שָׁ֖בָה כִּבְשָׂרֽוֹ׃
+TOK: 0:וַיֹּ֗אמֶר 1:הָשֵׁ֤ב 2:יָֽדְךָ֙ 3:אֶל־ 4:חֵיקֶ֔ךָ 5:וַיָּ֥שֶׁב 6:יָד֖וֹ 7:אֶל־ 8:חֵיק֑וֹ 9:וַיּֽוֹצִאָהּ֙ 10:מֵֽחֵיק֔וֹ 11:וְהִנֵּה־ 12:שָׁ֖בָה 13:כִּבְשָׂרֽוֹ׃
+EN: “Put your#0 hand#0 back#0 inside#0 your#1 cloak#0,” said the#0 LORD.  So Moses put his#0 hand#1 back#1 inside#1 his#1 cloak#1, and when he took it#0 out, it#1 was restored, like the#1 rest of his#2 skin.
+g 0 = said
+g 1 = Put + back#0
+g 2 = your#0 hand
+g 3 = inside#0
+g 4 = your#1 cloak
+g 5 = So + put + back#1
+g 6 = his#0 hand
+g 7 = inside#1
+g 8 = his#1 cloak
+g 9 = and when he took it out
+s 10 = BSB leaves “from his bosom” implicit in taking the hand out.
+s 11 = BSB describes the restored hand without an equivalent of “and behold.”
+g 12 = it#1 was restored
+g 13 = like + his#2 skin
+t the#0 LORD = BSB names the speaker given only by the Hebrew verb ending.
+t Moses = BSB names the subject given only by the Hebrew verb ending.
+t the#1 rest of = BSB supplies this comparison with the rest of his skin.
+
+@ 4:8
+HE: וְהָיָה֙ אִם־לֹ֣א יַאֲמִ֣ינוּ לָ֔ךְ וְלֹ֣א יִשְׁמְע֔וּ לְקֹ֖ל הָאֹ֣ת הָרִאשׁ֑וֹן וְהֶֽאֱמִ֔ינוּ לְקֹ֖ל הָאֹ֥ת הָאַחֲרֽוֹן׃
+TOK: 0:וְהָיָה֙ 1:אִם־ 2:לֹ֣א 3:יַאֲמִ֣ינוּ 4:לָ֔ךְ 5:וְלֹ֣א 6:יִשְׁמְע֔וּ 7:לְקֹ֖ל 8:הָאֹ֣ת 9:הָרִאשׁ֑וֹן 10:וְהֶֽאֱמִ֔ינוּ 11:לְקֹ֖ל 12:הָאֹ֥ת 13:הָאַחֲרֽוֹן׃
+EN: And the#0 LORD said, “If they#0 refuse to believe#0 you or heed the#1 witness of#0 the#2 first sign, they#1 may believe#1 that of#1 the#3 second.
+g 0 = And
+g 1 = If
+g 2 = refuse
+g 3 = they#0 + to believe
+g 4 = you
+g 5 = or
+g 6 = heed
+g 7 = the#1 witness
+g 8 = of#0 + sign
+g 9 = the#2 first
+g 10 = they#1 may believe
+g 11 = that
+g 12 = of#1
+g 13 = the#3 second
+t the#0 LORD said = BSB supplies the speaker and speech verb before the conditional.
+
+@ 4:9
+HE: וְהָיָ֡ה אִם־לֹ֣א יַאֲמִ֡ינוּ גַּם֩ לִשְׁנֵ֨י הָאֹת֜וֹת הָאֵ֗לֶּה וְלֹ֤א יִשְׁמְעוּן֙ לְקֹלֶ֔ךָ וְלָקַחְתָּ֙ מִמֵּימֵ֣י הַיְאֹ֔ר וְשָׁפַכְתָּ֖ הַיַּבָּשָׁ֑ה וְהָי֤וּ הַמַּ֙יִם֙ אֲשֶׁ֣ר תִּקַּ֣ח מִן־הַיְאֹ֔ר וְהָי֥וּ לְדָ֖ם בַּיַּבָּֽשֶׁת׃
+TOK: 0:וְהָיָ֡ה 1:אִם־ 2:לֹ֣א 3:יַאֲמִ֡ינוּ 4:גַּם֩ 5:לִשְׁנֵ֨י 6:הָאֹת֜וֹת 7:הָאֵ֗לֶּה 8:וְלֹ֤א 9:יִשְׁמְעוּן֙ 10:לְקֹלֶ֔ךָ 11:וְלָקַחְתָּ֙ 12:מִמֵּימֵ֣י 13:הַיְאֹ֔ר 14:וְשָׁפַכְתָּ֖ 15:הַיַּבָּשָׁ֑ה 16:וְהָי֤וּ 17:הַמַּ֙יִם֙ 18:אֲשֶׁ֣ר 19:תִּקַּ֣ח 20:מִן־ 21:הַיְאֹ֔ר 22:וְהָי֥וּ 23:לְדָ֖ם 24:בַּיַּבָּֽשֶׁת׃
+EN: But if they do not believe even these two signs or listen to your voice, take#0 some water#0 from#0 the#0 Nile#0 and pour it on#0 the#1 dry ground#0. Then the#2 water#1 you take#1 from#1 the#3 Nile#1 will become blood on#1 the#4 ground#1.”
+g 0 = But
+g 1 = if
+g 2 = not
+g 3 = they do + believe
+g 4 = even
+g 5 = two
+g 6 = signs
+g 7 = these
+g 8 = or
+g 9 = listen
+g 10 = to your voice
+g 11 = take#0
+g 12 = some water + from#0
+g 13 = the#0 Nile
+g 14 = and pour + on#0
+g 15 = the#1 dry ground
+g 16 = Then
+g 17 = the#2 water
+s 18 = English leaves the relative implicit in “the water you take.”
+g 19 = you take
+g 20 = from#1
+g 21 = the#3 Nile
+g 22 = will become
+g 23 = blood
+g 24 = on#1 the ground
+t it = English supplies the object of “pour,” which has no Hebrew suffix.
+
+@ 4:10
+HE: וַיֹּ֨אמֶר מֹשֶׁ֣ה אֶל־יְהוָה֮ בִּ֣י אֲדֹנָי֒ לֹא֩ אִ֨ישׁ דְּבָרִ֜ים אָנֹ֗כִי גַּ֤ם מִתְּמוֹל֙ גַּ֣ם מִשִּׁלְשֹׁ֔ם גַּ֛ם מֵאָ֥ז דַּבֶּרְךָ אֶל־עַבְדֶּ֑ךָ כִּ֧י כְבַד־פֶּ֛ה וּכְבַ֥ד לָשׁ֖וֹן אָנֹֽכִי׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֣ה 2:אֶל־ 3:יְהוָה֮ 4:בִּ֣י 5:אֲדֹנָי֒ 6:לֹא֩ 7:אִ֨ישׁ 8:דְּבָרִ֜ים 9:אָנֹ֗כִי 10:גַּ֤ם 11:מִתְּמוֹל֙ 12:גַּ֣ם 13:מִשִּׁלְשֹׁ֔ם 14:גַּ֛ם 15:מֵאָ֥ז 16:דַּבֶּרְךָ 17:אֶל־ 18:עַבְדֶּ֑ךָ 19:כִּ֧י 20:כְבַד־ 21:פֶּ֛ה 22:וּכְבַ֥ד 23:לָשׁ֖וֹן 24:אָנֹֽכִי׃
+EN: “Please, Lord,” Moses replied, “I#0 have#0 never been eloquent, neither in the past nor since You have#1 spoken to Your servant, for I#1 am slow of speech and tongue.”
+g 0 = replied
+g 1 = Moses
+s 2 3 = BSB’s quoted address “Lord” makes the preceding “to the LORD” unnecessary in English.
+g 4 = Please
+g 5 = Lord
+g 6 = never
+g 7 8 = eloquent // אִישׁ דְּבָרִים “a man of words” gives “eloquent.”
+g 9 = I#0
+g 10 = neither
+g 11 = in the past
+s 12 13 = BSB expresses both past time references once as “in the past.”
+g 14 = nor
+g 15 = since
+g 16 = You have spoken
+g 17 = to
+g 18 = Your servant
+g 19 = for
+g 20 = slow
+g 21 = of speech
+g 22 = and
+g 23 = tongue
+g 24 = I#1
+t am = English supplies a copula before “slow.”
+t have#0 = English supplies the tense frame before the adjective.
+t been = English supplies a copula before “eloquent.”
+
+@ 4:11
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֵלָ֗יו מִ֣י שָׂ֣ם פֶּה֮ לָֽאָדָם֒ א֚וֹ מִֽי־יָשׂ֣וּם אִלֵּ֔ם א֣וֹ חֵרֵ֔שׁ א֥וֹ פִקֵּ֖חַ א֣וֹ עִוֵּ֑ר הֲלֹ֥א אָנֹכִ֖י יְהוָֽה׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֵלָ֗יו 3:מִ֣י 4:שָׂ֣ם 5:פֶּה֮ 6:לָֽאָדָם֒ 7:א֚וֹ 8:מִֽי־ 9:יָשׂ֣וּם 10:אִלֵּ֔ם 11:א֣וֹ 12:חֵרֵ֔שׁ 13:א֥וֹ 14:פִקֵּ֖חַ 15:א֣וֹ 16:עִוֵּ֑ר 17:הֲלֹ֥א 18:אָנֹכִ֖י 19:יְהוָֽה׃
+EN: And the#0 LORD#0 said to him, “Who gave man his mouth? Or who makes the#1 mute or#0 the#2 deaf, the#3 sighted or#1 the#4 blind? Is it not I, the#5 LORD#1?
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to him
+g 3 = Who
+g 4 = gave
+g 5 = mouth
+g 6 = man
+g 7 = Or
+g 8 = who
+g 9 = makes
+g 10 = the#1 mute
+g 11 = or#0
+g 12 = the#2 deaf
+s 13 = BSB uses a comma between “the deaf” and “the sighted” instead of “or.”
+g 14 = the#3 sighted
+g 15 = or#1
+g 16 = the#4 blind
+g 17 = not
+g 18 = I
+g 19 = the#5 LORD
+t his = The Hebrew noun for mouth has no possessive suffix.
+t Is it = English supplies the copula and subject of the verbless question.
+
+@ 4:12
+HE: וְעַתָּ֖ה לֵ֑ךְ וְאָנֹכִי֙ אֶֽהְיֶ֣ה עִם־פִּ֔יךָ וְהוֹרֵיתִ֖יךָ אֲשֶׁ֥ר תְּדַבֵּֽר׃
+TOK: 0:וְעַתָּ֖ה 1:לֵ֑ךְ 2:וְאָנֹכִי֙ 3:אֶֽהְיֶ֣ה 4:עִם־ 5:פִּ֔יךָ 6:וְהוֹרֵיתִ֖יךָ 7:אֲשֶׁ֥ר 8:תְּדַבֵּֽר׃
+EN: Now go! I#0 will#0 help you#0 as you#1 speak, and I#1 will#1 teach you#2 what to say.”
+g 0 = Now
+g 1 = go
+g 2 = I#0
+g 3 4 = will#0 help // אֶהְיֶה עִם “I will be with” is rendered “will help.”
+g 5 = you#0 + as you speak // BSB renders “your mouth” as “you as you speak.”
+g 6 = and I will teach you
+g 7 = what
+g 8 = to say
+
+@ 4:13
+HE: וַיֹּ֖אמֶר בִּ֣י אֲדֹנָ֑י שְֽׁלַֽח־נָ֖א בְּיַד־תִּשְׁלָֽח׃
+TOK: 0:וַיֹּ֖אמֶר 1:בִּ֣י 2:אֲדֹנָ֑י 3:שְֽׁלַֽח־ 4:נָ֖א 5:בְּיַד־ 6:תִּשְׁלָֽח׃
+EN: But Moses replied, “Please, Lord, send someone else.”
+g 0 = But + replied
+g 1 = Please
+g 2 = Lord
+g 3 = send
+s 4 = BSB expresses the entreaty once with “Please” at the start.
+g 5 6 = someone else // בְּיַד־תִּשְׁלָח “by the hand of whomever You will send” is rendered “someone else.”
+t Moses = BSB names the speaker given only by the Hebrew verb ending.
+
+@ 4:14
+HE: וַיִּֽחַר־אַ֨ף יְהוָ֜ה בְּמֹשֶׁ֗ה וַיֹּ֙אמֶר֙ הֲלֹ֨א אַהֲרֹ֤ן אָחִ֙יךָ֙ הַלֵּוִ֔י יָדַ֕עְתִּי כִּֽי־דַבֵּ֥ר יְדַבֵּ֖ר ה֑וּא וְגַ֤ם הִנֵּה־הוּא֙ יֹצֵ֣א לִקְרָאתֶ֔ךָ וְרָאֲךָ֖ וְשָׂמַ֥ח בְּלִבּֽוֹ׃
+TOK: 0:וַיִּֽחַר־ 1:אַ֨ף 2:יְהוָ֜ה 3:בְּמֹשֶׁ֗ה 4:וַיֹּ֙אמֶר֙ 5:הֲלֹ֨א 6:אַהֲרֹ֤ן 7:אָחִ֙יךָ֙ 8:הַלֵּוִ֔י 9:יָדַ֕עְתִּי 10:כִּֽי־ 11:דַבֵּ֥ר 12:יְדַבֵּ֖ר 13:ה֑וּא 14:וְגַ֤ם 15:הִנֵּה־ 16:הוּא֙ 17:יֹצֵ֣א 18:לִקְרָאתֶ֔ךָ 19:וְרָאֲךָ֖ 20:וְשָׂמַ֥ח 21:בְּלִבּֽוֹ׃
+EN: Then the#0 anger of the#1 LORD burned against Moses, and#0 He said, “Is not Aaron the#2 Levite your brother? I know that he#0 can speak well, and#1 he#1 is now on his#0 way to meet you#0. When he#2 sees you#1, he#3 will be glad in his#1 heart.
+g 0 = Then + burned
+g 1 = the#0 anger
+g 2 = of the LORD
+g 3 = against Moses
+g 4 = and#0 He said
+g 5 = not
+g 6 = Aaron
+g 7 = your brother
+g 8 = the#2 Levite
+g 9 = I know
+g 10 = that
+g 11 12 = can speak well
+g 13 = he#0
+g 14 = and#1
+g 15 = now
+g 16 = he#1
+g 17 = is + on his way
+g 18 = to meet you
+g 19 = When he sees you
+g 20 = he#3 will be glad
+g 21 = in his heart
+t Is = English supplies the copula of the question about Aaron.
+
+@ 4:15
+HE: וְדִבַּרְתָּ֣ אֵלָ֔יו וְשַׂמְתָּ֥ אֶת־הַדְּבָרִ֖ים בְּפִ֑יו וְאָנֹכִ֗י אֶֽהְיֶ֤ה עִם־פִּ֙יךָ֙ וְעִם־פִּ֔יהוּ וְהוֹרֵיתִ֣י אֶתְכֶ֔ם אֵ֖ת אֲשֶׁ֥ר תַּעֲשֽׂוּן׃
+TOK: 0:וְדִבַּרְתָּ֣ 1:אֵלָ֔יו 2:וְשַׂמְתָּ֥ 3:אֶת־ 4:הַדְּבָרִ֖ים 5:בְּפִ֑יו 6:וְאָנֹכִ֗י 7:אֶֽהְיֶ֤ה 8:עִם־ 9:פִּ֙יךָ֙ 10:וְעִם־ 11:פִּ֔יהוּ 12:וְהוֹרֵיתִ֣י 13:אֶתְכֶ֔ם 14:אֵ֖ת 15:אֲשֶׁ֥ר 16:תַּעֲשֽׂוּן׃
+EN: You are to#0 speak#0 to#1 him and#0 put the words in his mouth. I#0 will#0 help both of you#0 to#2 speak#1, and#1 I#1 will#1 teach you#1 what to#3 do.
+g 0 = You are to speak
+g 1 = to#1 him
+g 2 = and#0 put
+s 3 14 = The object markers have no English counterpart.
+g 4 = the words
+g 5 = in his mouth
+g 6 = I#0
+g 7 8 = will#0 help // אֶהְיֶה עִם “I will be with” is rendered “will help,” as in 4:12.
+g 9 10 11 = both of you to speak // BSB combines “your mouth and his mouth” in this phrase.
+g 12 = and#1 I will teach
+g 13 = you#1
+g 15 = what
+g 16 = to#3 do
+
+@ 4:16
+HE: וְדִבֶּר־ה֥וּא לְךָ֖ אֶל־הָעָ֑ם וְהָ֤יָה הוּא֙ יִֽהְיֶה־לְּךָ֣ לְפֶ֔ה וְאַתָּ֖ה תִּֽהְיֶה־לּ֥וֹ לֵֽאלֹהִֽים׃
+TOK: 0:וְדִבֶּר־ 1:ה֥וּא 2:לְךָ֖ 3:אֶל־ 4:הָעָ֑ם 5:וְהָ֤יָה 6:הוּא֙ 7:יִֽהְיֶה־ 8:לְּךָ֣ 9:לְפֶ֔ה 10:וְאַתָּ֖ה 11:תִּֽהְיֶה־ 12:לּ֥וֹ 13:לֵֽאלֹהִֽים׃
+EN: He#0 will#0 speak to#0 the people for you#0. He#1 will#1 be#0 your spokesman, and it will#2 be#1 as if you#1 were God to#1 him.
+g 0 = will#0 speak
+g 1 = He#0
+g 2 = for you
+g 3 = to#0
+g 4 = the people
+g 5 = and it will be
+g 6 = He#1
+g 7 = will#1 be
+g 8 = your
+g 9 = spokesman
+g 10 = you#1
+g 11 = were
+g 12 = to#1 him
+g 13 = as if + God // The ל of לֵאלֹהִים is rendered in the English comparison.
+
+@ 4:17
+HE: וְאֶת־הַמַּטֶּ֥ה הַזֶּ֖ה תִּקַּ֣ח בְּיָדֶ֑ךָ אֲשֶׁ֥ר תַּעֲשֶׂה־בּ֖וֹ אֶת־הָאֹתֹֽת׃
+TOK: 0:וְאֶת־ 1:הַמַּטֶּ֥ה 2:הַזֶּ֖ה 3:תִּקַּ֣ח 4:בְּיָדֶ֑ךָ 5:אֲשֶׁ֥ר 6:תַּעֲשֶׂה־ 7:בּ֖וֹ 8:אֶת־ 9:הָאֹתֹֽת׃
+EN: But take this staff in your hand so you can perform signs with it.”
+g 0 = But
+g 1 = staff
+g 2 = this
+g 3 = take
+g 4 = in your hand
+g 5 = so
+g 6 = you can perform
+g 7 = with it
+s 8 = The object marker has no English counterpart.
+g 9 = signs
+
+@ 4:18
+HE: וַיֵּ֨לֶךְ מֹשֶׁ֜ה וַיָּ֣שָׁב׀ אֶל־יֶ֣תֶר חֹֽתְנ֗וֹ וַיֹּ֤אמֶר לוֹ֙ אֵ֣לֲכָה נָּ֗א וְאָשׁ֙וּבָה֙ אֶל־אַחַ֣י אֲשֶׁר־בְּמִצְרַ֔יִם וְאֶרְאֶ֖ה הַעוֹדָ֣ם חַיִּ֑ים וַיֹּ֧אמֶר יִתְר֛וֹ לְמֹשֶׁ֖ה לֵ֥ךְ לְשָׁלֽוֹם׃
+TOK: 0:וַיֵּ֨לֶךְ 1:מֹשֶׁ֜ה 2:וַיָּ֣שָׁב׀ 3:אֶל־ 4:יֶ֣תֶר 5:חֹֽתְנ֗וֹ 6:וַיֹּ֤אמֶר 7:לוֹ֙ 8:אֵ֣לֲכָה 9:נָּ֗א 10:וְאָשׁ֙וּבָה֙ 11:אֶל־ 12:אַחַ֣י 13:אֲשֶׁר־ 14:בְּמִצְרַ֔יִם 15:וְאֶרְאֶ֖ה 16:הַעוֹדָ֣ם 17:חַיִּ֑ים 18:וַיֹּ֧אמֶר 19:יִתְר֛וֹ 20:לְמֹשֶׁ֖ה 21:לֵ֥ךְ 22:לְשָׁלֽוֹם׃
+EN: Then Moses went back to#0 his father-in#0-law Jethro#0 and said to#1 him, “Please let me return to#2 my brothers in#1 Egypt to#3 see if they are still alive.”  “Go in#2 peace,” Jethro#1 replied.
+g 0 = Then + went
+g 1 = Moses
+g 2 = back
+g 3 = to#0
+g 4 = Jethro#0
+g 5 = his father-in-law
+g 6 = and said
+g 7 = to#1 him
+s 8 = BSB gives the going and returning once as “let me return.”
+g 9 = Please
+g 10 = let me return
+g 11 = to#2
+g 12 = my brothers
+s 13 = BSB leaves the relative implicit in “my brothers in Egypt.”
+g 14 = in#1 Egypt
+g 15 = to#3 see
+g 16 = if they + still
+g 17 = alive
+g 18 = replied
+g 19 = Jethro#1
+s 20 = BSB leaves the addressee Moses implicit in the reply.
+g 21 = Go
+g 22 = in#2 peace
+t are = English supplies the copula before “alive.”
+
+@ 4:19
+HE: וַיֹּ֨אמֶר יְהוָ֤ה אֶל־מֹשֶׁה֙ בְּמִדְיָ֔ן לֵ֖ךְ שֻׁ֣ב מִצְרָ֑יִם כִּי־מֵ֙תוּ֙ כָּל־הָ֣אֲנָשִׁ֔ים הַֽמְבַקְשִׁ֖ים אֶת־נַפְשֶֽׁךָ׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֤ה 2:אֶל־ 3:מֹשֶׁה֙ 4:בְּמִדְיָ֔ן 5:לֵ֖ךְ 6:שֻׁ֣ב 7:מִצְרָ֑יִם 8:כִּי־ 9:מֵ֙תוּ֙ 10:כָּל־ 11:הָ֣אֲנָשִׁ֔ים 12:הַֽמְבַקְשִׁ֖ים 13:אֶת־ 14:נַפְשֶֽׁךָ׃
+EN: Now the#0 LORD had said to#0 Moses in Midian, “Go back to#1 Egypt, for all the#1 men who sought to#2 kill you are dead.”
+g 0 = Now + had said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = in Midian
+g 5 = Go
+g 6 = back to
+g 7 = Egypt
+g 8 = for
+g 9 = are dead
+g 10 = all
+g 11 = the#1 men
+g 12 = who sought
+s 13 = The object marker has no English counterpart.
+g 14 = to#2 kill you
+
+@ 4:20
+HE: וַיִּקַּ֨ח מֹשֶׁ֜ה אֶת־אִשְׁתּ֣וֹ וְאֶת־בָּנָ֗יו וַיַּרְכִּבֵם֙ עַֽל־הַחֲמֹ֔ר וַיָּ֖שָׁב אַ֣רְצָה מִצְרָ֑יִם וַיִּקַּ֥ח מֹשֶׁ֛ה אֶת־מַטֵּ֥ה הָאֱלֹהִ֖ים בְּיָדֽוֹ׃
+TOK: 0:וַיִּקַּ֨ח 1:מֹשֶׁ֜ה 2:אֶת־ 3:אִשְׁתּ֣וֹ 4:וְאֶת־ 5:בָּנָ֗יו 6:וַיַּרְכִּבֵם֙ 7:עַֽל־ 8:הַחֲמֹ֔ר 9:וַיָּ֖שָׁב 10:אַ֣רְצָה 11:מִצְרָ֑יִם 12:וַיִּקַּ֥ח 13:מֹשֶׁ֛ה 14:אֶת־ 15:מַטֵּ֥ה 16:הָאֱלֹהִ֖ים 17:בְּיָדֽוֹ׃
+EN: So Moses took#0 his#0 wife and#0 sons, put them on a donkey, and#1 headed back to Egypt. And he took#1 the staff of God in his#1 hand.
+g 0 = So + took#0
+g 1 = Moses
+s 2 14 = The object markers have no English counterpart.
+g 3 = his#0 wife
+g 4 = and#0
+g 5 = sons
+g 6 = put them
+g 7 = on
+g 8 = a donkey
+g 9 = and#1 headed back
+g 10 11 = to Egypt
+g 12 = And + took#1
+g 13 = he
+g 15 = the staff
+g 16 = of God
+g 17 = in his hand
+
+@ 4:21
+HE: וַיֹּ֣אמֶר יְהוָה֮ אֶל־מֹשֶׁה֒ בְּלֶכְתְּךָ֙ לָשׁ֣וּב מִצְרַ֔יְמָה רְאֵ֗ה כָּל־הַמֹּֽפְתִים֙ אֲשֶׁר־שַׂ֣מְתִּי בְיָדֶ֔ךָ וַעֲשִׂיתָ֖ם לִפְנֵ֣י פַרְעֹ֑ה וַאֲנִי֙ אֲחַזֵּ֣ק אֶת־לִבּ֔וֹ וְלֹ֥א יְשַׁלַּ֖ח אֶת־הָעָֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָה֮ 2:אֶל־ 3:מֹשֶׁה֒ 4:בְּלֶכְתְּךָ֙ 5:לָשׁ֣וּב 6:מִצְרַ֔יְמָה 7:רְאֵ֗ה 8:כָּל־ 9:הַמֹּֽפְתִים֙ 10:אֲשֶׁר־ 11:שַׂ֣מְתִּי 12:בְיָדֶ֔ךָ 13:וַעֲשִׂיתָ֖ם 14:לִפְנֵ֣י 15:פַרְעֹ֑ה 16:וַאֲנִי֙ 17:אֲחַזֵּ֣ק 18:אֶת־ 19:לִבּ֔וֹ 20:וְלֹ֥א 21:יְשַׁלַּ֖ח 22:אֶת־ 23:הָעָֽם׃
+EN: The LORD instructed Moses, “When you#0 go#0 back to Egypt, see that#0 you#1 perform before Pharaoh all the#0 wonders that#1 I#0 have put within your power. But I#1 will#0 harden his heart so that#2 he will#1 not let the#1 people go#1.
+g 0 = instructed
+g 1 = The LORD
+s 2 = BSB uses Moses as the direct object of “instructed” without a separate preposition.
+g 3 = Moses
+g 4 = When you go
+g 5 = back
+g 6 = to Egypt
+g 7 = see that
+g 8 = all
+g 9 = the#0 wonders
+g 10 = that#1
+g 11 = I#0 have put
+g 12 = within your power
+g 13 = you#1 perform
+g 14 = before
+g 15 = Pharaoh
+g 16 = But I
+g 17 = will#0 harden
+s 18 22 = The object markers have no English counterpart.
+g 19 = his heart
+g 20 = so that + not
+g 21 = he will + let + go#1
+g 23 = the#1 people
+
+@ 4:22
+HE: וְאָמַרְתָּ֖ אֶל־פַּרְעֹ֑ה כֹּ֚ה אָמַ֣ר יְהוָ֔ה בְּנִ֥י בְכֹרִ֖י יִשְׂרָאֵֽל׃
+TOK: 0:וְאָמַרְתָּ֖ 1:אֶל־ 2:פַּרְעֹ֑ה 3:כֹּ֚ה 4:אָמַ֣ר 5:יְהוָ֔ה 6:בְּנִ֥י 7:בְכֹרִ֖י 8:יִשְׂרָאֵֽל׃
+EN: Then tell Pharaoh that this is#0 what the LORD says: ‘Israel is#1 My firstborn son,
+g 0 = Then tell
+s 1 = BSB uses Pharaoh as the direct object of “tell” without a separate preposition.
+g 2 = Pharaoh
+g 3 = this is what
+g 4 = says
+g 5 = the LORD
+g 6 = My + son
+g 7 = firstborn
+g 8 = Israel
+t that = English supplies the link from “tell Pharaoh” into the quotation formula.
+t is#1 = English supplies a copula before “my firstborn son.”
+
+@ 4:23
+HE: וָאֹמַ֣ר אֵלֶ֗יךָ שַׁלַּ֤ח אֶת־בְּנִי֙ וְיַֽעַבְדֵ֔נִי וַתְּמָאֵ֖ן לְשַׁלְּח֑וֹ הִנֵּה֙ אָנֹכִ֣י הֹרֵ֔ג אֶת־בִּנְךָ֖ בְּכֹרֶֽךָ׃
+TOK: 0:וָאֹמַ֣ר 1:אֵלֶ֗יךָ 2:שַׁלַּ֤ח 3:אֶת־ 4:בְּנִי֙ 5:וְיַֽעַבְדֵ֔נִי 6:וַתְּמָאֵ֖ן 7:לְשַׁלְּח֑וֹ 8:הִנֵּה֙ 9:אָנֹכִ֣י 10:הֹרֵ֔ג 11:אֶת־ 12:בִּנְךָ֖ 13:בְּכֹרֶֽךָ׃
+EN: and I#0 told you#0 to#0 let#0 My son#0 go#0 so that he may worship Me. But since you#1 have refused to#1 let#1 him go#1, behold, I#1 will kill your firstborn son#1!’”
+g 0 = and I told
+g 1 = you#0
+g 2 = to#0 let + go#0
+s 3 11 = The object markers have no English counterpart.
+g 4 = My son
+g 5 = so that he may worship Me
+g 6 = But + you#1 have refused
+g 7 = to#1 let him go
+g 8 = behold
+g 9 = I#1
+g 10 = will kill
+g 12 = your + son#1
+g 13 = firstborn
+t since = English supplies a causal connective for the refusal.
+
+@ 4:24
+HE: וַיְהִ֥י בַדֶּ֖רֶךְ בַּמָּל֑וֹן וַיִּפְגְּשֵׁ֣הוּ יְהוָ֔ה וַיְבַקֵּ֖שׁ הֲמִיתֽוֹ׃
+TOK: 0:וַיְהִ֥י 1:בַדֶּ֖רֶךְ 2:בַּמָּל֑וֹן 3:וַיִּפְגְּשֵׁ֣הוּ 4:יְהוָ֔ה 5:וַיְבַקֵּ֖שׁ 6:הֲמִיתֽוֹ׃
+EN: Now at a lodging place along the#0 way, the#1 LORD met Moses and was about to kill him.
+g 0 = Now
+g 1 = along the way
+g 2 = at a lodging place
+g 3 = met
+g 4 = the#1 LORD
+g 5 = and was about
+g 6 = to kill him
+t Moses = BSB names the referent of the verb suffix; its footnote gives the Hebrew pronoun “him.”
+
+@ 4:25
+HE: וַתִּקַּ֨ח צִפֹּרָ֜ה צֹ֗ר וַתִּכְרֹת֙ אֶת־עָרְלַ֣ת בְּנָ֔הּ וַתַּגַּ֖ע לְרַגְלָ֑יו וַתֹּ֕אמֶר כִּ֧י חֲתַן־דָּמִ֛ים אַתָּ֖ה לִֽי׃
+TOK: 0:וַתִּקַּ֨ח 1:צִפֹּרָ֜ה 2:צֹ֗ר 3:וַתִּכְרֹת֙ 4:אֶת־ 5:עָרְלַ֣ת 6:בְּנָ֔הּ 7:וַתַּגַּ֖ע 8:לְרַגְלָ֑יו 9:וַתֹּ֕אמֶר 10:כִּ֧י 11:חֲתַן־ 12:דָּמִ֛ים 13:אַתָּ֖ה 14:לִֽי׃
+EN: But Zipporah took a#0 flint knife, cut off her son’s foreskin, and touched it to#0 Moses’ feet. “Surely you are a#1 bridegroom of blood to#1 me,” she said.
+g 0 = But + took
+g 1 = Zipporah
+g 2 = a#0 flint
+g 3 = cut off
+s 4 = The object marker has no English counterpart.
+g 5 = foreskin
+g 6 = her son’s
+g 7 = and touched
+g 8 = to#0 + feet
+g 9 = she said
+g 10 = Surely
+g 11 = a#1 bridegroom
+g 12 = of blood
+g 13 = you
+g 14 = to#1 me
+t are = English supplies the copula in the verbless clause.
+t knife = BSB specifies the implement from the Hebrew “flint.”
+t it = English supplies the object of “touched,” which has no Hebrew suffix.
+t Moses’ = BSB supplies the name for the possessive suffix, as its footnote confirms.
+
+@ 4:26
+HE: וַיִּ֖רֶף מִמֶּ֑נּוּ אָ֚ז אָֽמְרָ֔ה חֲתַ֥ן דָּמִ֖ים לַמּוּלֹֽת׃
+TOK: 0:וַיִּ֖רֶף 1:מִמֶּ֑נּוּ 2:אָ֚ז 3:אָֽמְרָ֔ה 4:חֲתַ֥ן 5:דָּמִ֖ים 6:לַמּוּלֹֽת׃
+EN: So the#0 LORD let him alone. (When she#0 said, “bridegroom of blood,” she#1 was referring to the#1 circumcision.)
+g 0 = So + let + alone
+g 1 = him
+g 2 = When
+g 3 = she#0 said
+g 4 = bridegroom
+g 5 = of blood
+g 6 = to the circumcision
+t the#0 LORD = BSB names the subject given only by the Hebrew verb ending.
+t she#1 was referring = BSB supplies a subject and verbal frame for “with regard to circumcision.”
+
+@ 4:27
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶֽל־אַהֲרֹ֔ן לֵ֛ךְ לִקְרַ֥את מֹשֶׁ֖ה הַמִּדְבָּ֑רָה וַיֵּ֗לֶךְ וַֽיִּפְגְּשֵׁ֛הוּ בְּהַ֥ר הָאֱלֹהִ֖ים וַיִּשַּׁק־לֽוֹ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶֽל־ 3:אַהֲרֹ֔ן 4:לֵ֛ךְ 5:לִקְרַ֥את 6:מֹשֶׁ֖ה 7:הַמִּדְבָּ֑רָה 8:וַיֵּ֗לֶךְ 9:וַֽיִּפְגְּשֵׁ֛הוּ 10:בְּהַ֥ר 11:הָאֱלֹהִ֖ים 12:וַיִּשַּׁק־ 13:לֽוֹ׃
+EN: Meanwhile, the#0 LORD had said to Aaron, “Go and#0 meet Moses#0 in the#1 wilderness.” So he went and#1 met Moses#1 at the#2 mountain of God and#2 kissed him.
+g 0 = Meanwhile + had said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Aaron
+g 4 = Go
+g 5 = and#0 meet
+g 6 = Moses#0
+g 7 = in the wilderness
+g 8 = So he went
+g 9 = and#1 met
+g 10 = at the mountain
+g 11 = of God
+g 12 = and#2 kissed
+g 13 = him
+t Moses#1 = BSB gives the proper name for the object suffix of “met him.”
+
+@ 4:28
+HE: וַיַּגֵּ֤ד מֹשֶׁה֙ לְאַֽהֲרֹ֔ן אֵ֛ת כָּל־דִּבְרֵ֥י יְהוָ֖ה אֲשֶׁ֣ר שְׁלָח֑וֹ וְאֵ֥ת כָּל־הָאֹתֹ֖ת אֲשֶׁ֥ר צִוָּֽהוּ׃
+TOK: 0:וַיַּגֵּ֤ד 1:מֹשֶׁה֙ 2:לְאַֽהֲרֹ֔ן 3:אֵ֛ת 4:כָּל־ 5:דִּבְרֵ֥י 6:יְהוָ֖ה 7:אֲשֶׁ֣ר 8:שְׁלָח֑וֹ 9:וְאֵ֥ת 10:כָּל־ 11:הָאֹתֹ֖ת 12:אֲשֶׁ֥ר 13:צִוָּֽהוּ׃
+EN: And Moses told Aaron everything the#0 LORD had#0 sent him#0 to#0 say, and all the#1 signs He had#1 commanded him#1 to#1 perform.
+g 0 = And + told
+g 1 = Moses
+g 2 = Aaron
+s 3 = The object marker has no English counterpart.
+g 4 = everything
+g 5 = to#0 say // BSB renders “words” as the purpose of sending.
+g 6 = the#0 LORD
+s 7 12 = English leaves the two relative words implicit.
+g 8 = had#0 sent him
+g 9 = and
+g 10 = all
+g 11 = the#1 signs
+g 13 = He had commanded him
+t to#1 perform = BSB supplies the action that the command about the signs implies.
+
+@ 4:29
+HE: וַיֵּ֥לֶךְ מֹשֶׁ֖ה וְאַהֲרֹ֑ן וַיַּ֣אַסְפ֔וּ אֶת־כָּל־זִקְנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיֵּ֥לֶךְ 1:מֹשֶׁ֖ה 2:וְאַהֲרֹ֑ן 3:וַיַּ֣אַסְפ֔וּ 4:אֶת־ 5:כָּל־ 6:זִקְנֵ֖י 7:בְּנֵ֥י 8:יִשְׂרָאֵֽל׃
+EN: Then Moses and#0 Aaron went and#1 assembled all the#0 elders of the#1 Israelites,
+g 0 = Then + went
+g 1 = Moses
+g 2 = and#0 Aaron
+g 3 = and#1 assembled
+s 4 = The object marker has no English counterpart.
+g 5 = all
+g 6 = the#0 elders
+g 7 8 = of the Israelites
+
+@ 4:30
+HE: וַיְדַבֵּ֣ר אַהֲרֹ֔ן אֵ֚ת כָּל־הַדְּבָרִ֔ים אֲשֶׁר־דִּבֶּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֑ה וַיַּ֥עַשׂ הָאֹתֹ֖ת לְעֵינֵ֥י הָעָֽם׃
+TOK: 0:וַיְדַבֵּ֣ר 1:אַהֲרֹ֔ן 2:אֵ֚ת 3:כָּל־ 4:הַדְּבָרִ֔ים 5:אֲשֶׁר־ 6:דִּבֶּ֥ר 7:יְהוָ֖ה 8:אֶל־ 9:מֹשֶׁ֑ה 10:וַיַּ֥עַשׂ 11:הָאֹתֹ֖ת 12:לְעֵינֵ֥י 13:הָעָֽם׃
+EN: and Aaron relayed everything the#0 LORD had said to Moses#0.  And Moses#1 performed the#1 signs before the#2 people,
+g 0 = and + relayed
+g 1 = Aaron
+s 2 = The object marker has no English counterpart.
+g 3 4 = everything // BSB renders “all the words” as “everything.”
+s 5 = English leaves the relative implicit in “everything the LORD had said.”
+g 6 = had said
+g 7 = the#0 LORD
+g 8 = to
+g 9 = Moses#0
+g 10 = And + performed
+g 11 = the#1 signs
+g 12 = before
+g 13 = the#2 people
+t Moses#1 = BSB names the subject given only by the Hebrew verb ending.
+
+@ 4:31
+HE: וַֽיַּאֲמֵ֖ן הָעָ֑ם וַֽיִּשְׁמְע֡וּ כִּֽי־פָקַ֨ד יְהוָ֜ה אֶת־בְּנֵ֣י יִשְׂרָאֵ֗ל וְכִ֤י רָאָה֙ אֶת־עָנְיָ֔ם וַֽיִּקְּד֖וּ וַיִּֽשְׁתַּחֲוּֽוּ׃
+TOK: 0:וַֽיַּאֲמֵ֖ן 1:הָעָ֑ם 2:וַֽיִּשְׁמְע֡וּ 3:כִּֽי־ 4:פָקַ֨ד 5:יְהוָ֜ה 6:אֶת־ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֗ל 9:וְכִ֤י 10:רָאָה֙ 11:אֶת־ 12:עָנְיָ֔ם 13:וַֽיִּקְּד֖וּ 14:וַיִּֽשְׁתַּחֲוּֽוּ׃
+EN: and#0 they#0 believed. And when they#1 heard that the#0 LORD had#0 attended to the#1 Israelites and#1 had#1 seen their affliction, they#2 bowed down and#2 worshiped.
+g 0 = and#0 + believed
+g 1 = they#0
+g 2 = And when they heard
+g 3 = that
+g 4 = had#0 attended to
+g 5 = the#0 LORD
+s 6 11 = The object markers have no English counterpart.
+g 7 8 = the#1 Israelites
+g 9 = and#1
+g 10 = had#1 seen
+g 12 = their affliction
+g 13 = they#2 bowed down
+g 14 = and#2 worshiped

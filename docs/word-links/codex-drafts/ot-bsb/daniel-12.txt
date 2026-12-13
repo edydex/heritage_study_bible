@@ -1,0 +1,269 @@
+# Old Testament BSB review: Daniel 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וּבָעֵ֣ת הַהִיא֩ יַעֲמֹ֨ד מִֽיכָאֵ֜ל הַשַּׂ֣ר הַגָּד֗וֹל הָעֹמֵד֮ עַל־בְּנֵ֣י עַמֶּךָ֒ וְהָיְתָה֙ עֵ֣ת צָרָ֔ה אֲשֶׁ֤ר לֹֽא־נִהְיְתָה֙ מִֽהְי֣וֹת גּ֔וֹי עַ֖ד הָעֵ֣ת הַהִ֑יא וּבָעֵ֤ת הַהִיא֙ יִמָּלֵ֣ט עַמְּךָ֔ כָּל־הַנִּמְצָ֖א כָּת֥וּב בַּסֵּֽפֶר׃
+TOK: 0:וּבָעֵ֣ת 1:הַהִיא֩ 2:יַעֲמֹ֨ד 3:מִֽיכָאֵ֜ל 4:הַשַּׂ֣ר 5:הַגָּד֗וֹל 6:הָעֹמֵד֮ 7:עַל־ 8:בְּנֵ֣י 9:עַמֶּךָ֒ 10:וְהָיְתָה֙ 11:עֵ֣ת 12:צָרָ֔ה 13:אֲשֶׁ֤ר 14:לֹֽא־ 15:נִהְיְתָה֙ 16:מִֽהְי֣וֹת 17:גּ֔וֹי 18:עַ֖ד 19:הָעֵ֣ת 20:הַהִ֑יא 21:וּבָעֵ֤ת 22:הַהִיא֙ 23:יִמָּלֵ֣ט 24:עַמְּךָ֔ 25:כָּל־ 26:הַנִּמְצָ֖א 27:כָּת֥וּב 28:בַּסֵּֽפֶר׃
+EN: “At that#0 time#0 Michael, the#0 great prince who stands watch over your#0 people#0, will#0 rise up. There will#1 be#0 a time#1 of#0 distress, the#1 likes of#1 which will#2 not have occurred from the#2 beginning of#2 nations until that#1 time#2. But at that#2 time#3 your#1 people#1—everyone whose name is found written in the#3 book—will#3 be#1 delivered.
+g 0 = At + time#0
+g 1 = that#0
+g 3 = Michael
+g 7 = over
+g 10 = There will be
+g 11 = a time
+g 12 = of#0 distress
+g 16 = from the beginning
+g 17 = of#2 nations
+g 18 = until
+g 19 = time#2
+g 20 = that#1
+g 21 = But at + time#3
+g 22 = that#2
+g 23 = will#3 be delivered
+g 24 = your#1 people
+g 25 = everyone
+g 26 = is found
+g 27 = written
+g 28 = in the book
+g 2 = will#0 rise up
+g 4 = the#0 + prince
+g 5 = great
+g 6 = who stands watch
+g 8 9 = your#0 people
+g 13 = of#1 which
+g 14 = not
+g 15 = will#2 + have occurred
+t the#1 likes = supplied English comparison for the relative clause
+t whose name = supplied specification of what is written
+
+@ 12:2
+HE: וְרַבִּ֕ים מִיְּשֵׁנֵ֥י אַדְמַת־עָפָ֖ר יָקִ֑יצוּ אֵ֚לֶּה לְחַיֵּ֣י עוֹלָ֔ם וְאֵ֥לֶּה לַחֲרָפ֖וֹת לְדִרְא֥וֹן עוֹלָֽם׃
+TOK: 0:וְרַבִּ֕ים 1:מִיְּשֵׁנֵ֥י 2:אַדְמַת־ 3:עָפָ֖ר 4:יָקִ֑יצוּ 5:אֵ֚לֶּה 6:לְחַיֵּ֣י 7:עוֹלָ֔ם 8:וְאֵ֥לֶּה 9:לַחֲרָפ֖וֹת 10:לְדִרְא֥וֹן 11:עוֹלָֽם׃
+EN: And many who sleep in the#0 dust of the#1 earth will awake, some to#0 everlasting#0 life, but others to#1 shame and everlasting#1 contempt.
+g 0 = And many
+g 1 = who sleep
+g 2 = of the earth
+g 3 = in the dust
+g 4 = will awake
+g 5 = some
+g 6 = to#0 + life
+g 7 = everlasting#0
+g 8 = but others
+g 9 = to#1 shame
+g 10 = contempt
+g 11 = everlasting#1
+t and = supplied coordination of shame and contempt
+
+@ 12:3
+HE: וְהַ֨מַּשְׂכִּלִ֔ים יַזְהִ֖רוּ כְּזֹ֣הַר הָרָקִ֑יעַ וּמַצְדִּיקֵי֙ הָֽרַבִּ֔ים כַּכּוֹכָבִ֖ים לְעוֹלָ֥ם וָעֶֽד׃
+TOK: 0:וְהַ֨מַּשְׂכִּלִ֔ים 1:יַזְהִ֖רוּ 2:כְּזֹ֣הַר 3:הָרָקִ֑יעַ 4:וּמַצְדִּיקֵי֙ 5:הָֽרַבִּ֔ים 6:כַּכּוֹכָבִ֖ים 7:לְעוֹלָ֥ם 8:וָעֶֽד׃
+EN: Then the#0 wise will#0 shine#0 like#0 the#1 brightness of the#2 heavens, and#0 those who lead many to righteousness will#1 shine#1 like#1 the#3 stars forever and#1 ever.
+g 0 = Then the wise
+g 1 = will#0 shine
+g 2 = like#0 the brightness
+g 3 = of the heavens
+g 6 = like#1 the stars
+g 7 = forever
+g 8 = and#1 ever
+g 4 = and#0 those who lead + to righteousness
+g 5 = many
+t will#1 shine = English repeats the predicate supplied from the first comparison
+
+@ 12:4
+HE: וְאַתָּ֣ה דָֽנִיֵּ֗אל סְתֹ֧ם הַדְּבָרִ֛ים וַחֲתֹ֥ם הַסֵּ֖פֶר עַד־עֵ֣ת קֵ֑ץ יְשֹׁטְט֥וּ רַבִּ֖ים וְתִרְבֶּ֥ה הַדָּֽעַת׃
+TOK: 0:וְאַתָּ֣ה 1:דָֽנִיֵּ֗אל 2:סְתֹ֧ם 3:הַדְּבָרִ֛ים 4:וַחֲתֹ֥ם 5:הַסֵּ֖פֶר 6:עַד־ 7:עֵ֣ת 8:קֵ֑ץ 9:יְשֹׁטְט֥וּ 10:רַבִּ֖ים 11:וְתִרְבֶּ֥ה 12:הַדָּֽעַת׃
+EN: But you, Daniel, shut up these words and#0 seal the#0 book until the#1 time of the#2 end. Many will#0 roam to and#1 fro, and#2 knowledge will#1 increase.”
+g 0 = But you
+g 1 = Daniel
+g 2 = shut up
+g 3 = these words
+g 4 = and#0 seal
+g 5 = the#0 book
+g 6 = until
+g 7 = the#1 time
+g 8 = of the end
+g 9 = will#0 roam to and fro
+g 10 = Many
+g 11 = and#2 + will#1 increase
+g 12 = knowledge
+
+@ 12:5
+HE: וְרָאִ֙יתִי֙ אֲנִ֣י דָנִיֵּ֔אל וְהִנֵּ֛ה שְׁנַ֥יִם אֲחֵרִ֖ים עֹמְדִ֑ים אֶחָ֥ד הֵ֙נָּה֙ לִשְׂפַ֣ת הַיְאֹ֔ר וְאֶחָ֥ד הֵ֖נָּה לִשְׂפַ֥ת הַיְאֹֽר׃
+TOK: 0:וְרָאִ֙יתִי֙ 1:אֲנִ֣י 2:דָנִיֵּ֔אל 3:וְהִנֵּ֛ה 4:שְׁנַ֥יִם 5:אֲחֵרִ֖ים 6:עֹמְדִ֑ים 7:אֶחָ֥ד 8:הֵ֙נָּה֙ 9:לִשְׂפַ֣ת 10:הַיְאֹ֔ר 11:וְאֶחָ֥ד 12:הֵ֖נָּה 13:לִשְׂפַ֥ת 14:הַיְאֹֽר׃
+EN: Then I, Daniel, looked and#0 saw two others standing there, one#0 on#0 this bank#0 of the#0 river and#1 one#1 on#1 the#1 opposite bank#1.
+g 2 = Daniel
+g 3 = and#0 saw
+g 4 = two
+g 5 = others
+g 6 = standing
+g 7 = one#0
+g 10 = of the river
+g 11 = and#1 one
+g 12 = on#1 the opposite
+g 13 = bank#1
+g 0 = Then + looked
+g 1 = I
+g 8 = this
+g 9 = on#0 + bank#0
+s 14 = repeated river implicit in the second bank
+t there = supplied location of those standing
+
+@ 12:6
+HE: וַיֹּ֗אמֶר לָאִישׁ֙ לְב֣וּשׁ הַבַּדִּ֔ים אֲשֶׁ֥ר מִמַּ֖עַל לְמֵימֵ֣י הַיְאֹ֑ר עַד־מָתַ֖י קֵ֥ץ הַפְּלָאֽוֹת׃
+TOK: 0:וַיֹּ֗אמֶר 1:לָאִישׁ֙ 2:לְב֣וּשׁ 3:הַבַּדִּ֔ים 4:אֲשֶׁ֥ר 5:מִמַּ֖עַל 6:לְמֵימֵ֣י 7:הַיְאֹ֑ר 8:עַד־ 9:מָתַ֖י 10:קֵ֥ץ 11:הַפְּלָאֽוֹת׃
+EN: One of#0 them said to the#0 man dressed in linen, who was above the#1 waters of#1 the#2 river, “How long until the#3 fulfillment of#2 these wonders?”
+g 1 = to the man
+g 4 = who
+g 6 = the#1 waters
+g 7 = of#1 the river
+g 10 = the#3 fulfillment
+g 11 = of#2 these wonders
+g 0 = said
+g 2 = dressed in
+g 3 = linen
+g 5 = above
+g 8 = until
+g 9 = How long
+t One of them = supplied speaker from context
+t was = supplied copula
+
+@ 12:7
+HE: וָאֶשְׁמַ֞ע אֶת־הָאִ֣ישׁ׀ לְב֣וּשׁ הַבַּדִּ֗ים אֲשֶׁ֣ר מִמַּעַל֮ לְמֵימֵ֣י הַיְאֹר֒ וַיָּ֨רֶם יְמִינ֤וֹ וּשְׂמֹאלוֹ֙ אֶל־הַשָּׁמַ֔יִם וַיִּשָּׁבַ֖ע בְּחֵ֣י הָעוֹלָ֑ם כִּי֩ לְמוֹעֵ֨ד מֽוֹעֲדִ֜ים וָחֵ֗צִי וּכְכַלּ֛וֹת נַפֵּ֥ץ יַד־עַם־קֹ֖דֶשׁ תִּכְלֶ֥ינָה כָל־אֵֽלֶּה׃
+TOK: 0:וָאֶשְׁמַ֞ע 1:אֶת־ 2:הָאִ֣ישׁ׀ 3:לְב֣וּשׁ 4:הַבַּדִּ֗ים 5:אֲשֶׁ֣ר 6:מִמַּעַל֮ 7:לְמֵימֵ֣י 8:הַיְאֹר֒ 9:וַיָּ֨רֶם 10:יְמִינ֤וֹ 11:וּשְׂמֹאלוֹ֙ 12:אֶל־ 13:הַשָּׁמַ֔יִם 14:וַיִּשָּׁבַ֖ע 15:בְּחֵ֣י 16:הָעוֹלָ֑ם 17:כִּי֩ 18:לְמוֹעֵ֨ד 19:מֽוֹעֲדִ֜ים 20:וָחֵ֗צִי 21:וּכְכַלּ֛וֹת 22:נַפֵּ֥ץ 23:יַד־ 24:עַם־ 25:קֹ֖דֶשׁ 26:תִּכְלֶ֥ינָה 27:כָל־ 28:אֵֽלֶּה׃
+EN: And the#0 man dressed in linen, who#0 was above the#1 waters of#0 the#2 river, raised his#0 right hand#0 and#0 his#1 left hand#1 toward heaven, and#1 I heard him swear by Him who#1 lives forever, saying, “It will#0 be#0 for a#0 time#0, and#2 times, and#3 half a#1 time#1. When the#3 power of#1 the#4 holy people has finally been shattered, all these things will#1 be#1 completed.”
+g 0 = and#1 I heard
+g 2 = And the man
+g 5 = who#0
+g 7 = the#1 waters
+g 8 = of#0 the river
+g 9 = raised
+g 10 = his#0 right hand
+g 11 = and#0 his left hand
+g 12 = toward
+g 13 = heaven
+g 14 = swear
+g 15 = by Him who lives
+g 16 = forever
+g 17 = saying
+g 19 = times
+g 20 = and#3 half a time
+g 22 = shattered
+g 26 = will#1 be completed
+g 27 = all
+g 28 = these things
+g 3 = dressed in
+g 4 = linen
+g 6 = above
+g 18 = for + a#0 time
+g 21 = When + finally
+g 23 = the#3 power
+g 24 = of#1 + the#4 + people
+g 25 = holy
+s 1 = unrendered direct-object marker
+t him = supplied English resumptive object
+t was = supplied copula
+t It will be = supplied existential clause
+t and#2 = supplied first list conjunction
+t has = supplied English perfect auxiliary
+t been = supplied English passive auxiliary
+
+@ 12:8
+HE: וַאֲנִ֥י שָׁמַ֖עְתִּי וְלֹ֣א אָבִ֑ין וָאֹ֣מְרָ֔ה אֲדֹנִ֕י מָ֥ה אַחֲרִ֖ית אֵֽלֶּה׃
+TOK: 0:וַאֲנִ֥י 1:שָׁמַ֖עְתִּי 2:וְלֹ֣א 3:אָבִ֑ין 4:וָאֹ֣מְרָ֔ה 5:אֲדֹנִ֕י 6:מָ֥ה 7:אַחֲרִ֖ית 8:אֵֽלֶּה׃
+EN: I#0 heard, but I#1 did not understand. So I#2 asked, “My lord, what will be the outcome of these things?”
+g 0 = I#0
+g 1 = heard
+g 4 = So I asked
+g 5 = My lord
+g 6 = what
+g 8 = of these things
+g 2 = but + not
+g 3 = I#1 + understand
+g 7 = the outcome
+t did = supplied negative auxiliary
+t will be = supplied copula of the question
+
+@ 12:9
+HE: וַיֹּ֖אמֶר לֵ֣ךְ דָּנִיֵּ֑אל כִּֽי־סְתֻמִ֧ים וַחֲתֻמִ֛ים הַדְּבָרִ֖ים עַד־עֵ֥ת קֵֽץ׃
+TOK: 0:וַיֹּ֖אמֶר 1:לֵ֣ךְ 2:דָּנִיֵּ֑אל 3:כִּֽי־ 4:סְתֻמִ֧ים 5:וַחֲתֻמִ֛ים 6:הַדְּבָרִ֖ים 7:עַד־ 8:עֵ֥ת 9:קֵֽץ׃
+EN: “Go on your way, Daniel,” he replied, “for the#0 words are closed up and sealed until the#1 time of the#2 end.
+g 0 = he replied
+g 1 = Go on your way
+g 2 = Daniel
+g 3 = for
+g 4 = closed up
+g 5 = and sealed
+g 6 = the#0 words
+g 7 = until
+g 8 = the#1 time
+g 9 = of the end
+t are = supplied copula
+
+@ 12:10
+HE: יִ֠תְבָּֽרֲרוּ וְיִֽתְלַבְּנ֤וּ וְיִצָּֽרְפוּ֙ רַבִּ֔ים וְהִרְשִׁ֣יעוּ רְשָׁעִ֔ים וְלֹ֥א יָבִ֖ינוּ כָּל־רְשָׁעִ֑ים וְהַמַּשְׂכִּלִ֖ים יָבִֽינוּ׃
+TOK: 0:יִ֠תְבָּֽרֲרוּ 1:וְיִֽתְלַבְּנ֤וּ 2:וְיִצָּֽרְפוּ֙ 3:רַבִּ֔ים 4:וְהִרְשִׁ֣יעוּ 5:רְשָׁעִ֔ים 6:וְלֹ֥א 7:יָבִ֖ינוּ 8:כָּל־ 9:רְשָׁעִ֑ים 10:וְהַמַּשְׂכִּלִ֖ים 11:יָבִֽינוּ׃
+EN: Many will#0 be purified, made spotless, and refined, but#0 the#0 wicked#0 will#1 continue to act wickedly. None of the#1 wicked#1 will#2 understand#0, but#1 the#2 wise will#3 understand#1.
+g 0 = will#0 be purified
+g 1 = made spotless
+g 2 = and refined
+g 3 = Many
+g 5 = the#0 wicked
+g 7 = will#2 understand
+g 9 = of the wicked
+g 10 = but#1 the wise
+g 11 = will#3 understand
+g 4 = but#0 + will#1 + act wickedly
+g 6 8 = None
+t continue to = supplied aspect of the wicked acting wickedly
+
+@ 12:11
+HE: וּמֵעֵת֙ הוּסַ֣ר הַתָּמִ֔יד וְלָתֵ֖ת שִׁקּ֣וּץ שֹׁמֵ֑ם יָמִ֕ים אֶ֖לֶף מָאתַ֥יִם וְתִשְׁעִֽים׃
+TOK: 0:וּמֵעֵת֙ 1:הוּסַ֣ר 2:הַתָּמִ֔יד 3:וְלָתֵ֖ת 4:שִׁקּ֣וּץ 5:שֹׁמֵ֑ם 6:יָמִ֕ים 7:אֶ֖לֶף 8:מָאתַ֥יִם 9:וְתִשְׁעִֽים׃
+EN: And from the#0 time the#1 daily sacrifice is abolished and the#2 abomination of desolation set up, there will be 1,290 days.
+g 0 = And from the time
+g 1 = is abolished
+g 3 = and + set up
+g 4 = the#2 abomination
+g 5 = of desolation
+g 6 = days
+g 2 = the#1 daily
+g 7 8 9 = 1,290
+t sacrifice = supplied identification of the daily ritual
+t there will be = supplied existential clause
+
+@ 12:12
+HE: אַשְׁרֵ֥י הַֽמְחַכֶּ֖ה וְיַגִּ֑יעַ לְיָמִ֕ים אֶ֕לֶף שְׁלֹ֥שׁ מֵא֖וֹת שְׁלֹשִׁ֥ים וַחֲמִשָּֽׁה׃
+TOK: 0:אַשְׁרֵ֥י 1:הַֽמְחַכֶּ֖ה 2:וְיַגִּ֑יעַ 3:לְיָמִ֕ים 4:אֶ֕לֶף 5:שְׁלֹ֥שׁ 6:מֵא֖וֹת 7:שְׁלֹשִׁ֥ים 8:וַחֲמִשָּֽׁה׃
+EN: Blessed is he who waits and reaches the#0 end of the#1 1,335 days.
+g 0 = Blessed
+g 1 = he who waits
+g 2 = and reaches
+g 3 = the#1 + days
+g 4 5 6 7 8 = 1,335
+t the#0 end of = supplied phrasing of reaching the specified number of days
+t is = English copula
+
+@ 12:13
+HE: וְאַתָּ֖ה לֵ֣ךְ לַקֵּ֑ץ וְתָנ֛וּחַ וְתַעֲמֹ֥ד לְגֹרָלְךָ֖ לְקֵ֥ץ הַיָּמִֽין׃
+TOK: 0:וְאַתָּ֖ה 1:לֵ֣ךְ 2:לַקֵּ֑ץ 3:וְתָנ֛וּחַ 4:וְתַעֲמֹ֥ד 5:לְגֹרָלְךָ֖ 6:לְקֵ֥ץ 7:הַיָּמִֽין׃
+EN: But as for you, go on your#0 way until the#0 end#0. You will#0 rest, and will#1 arise to your#1 inheritance at the#1 end#1 of the#2 days.”
+g 0 = But as for you
+g 1 = go on your way
+g 2 = until the end
+g 3 = You will rest
+g 5 = to your inheritance
+g 6 = at the end
+g 7 = of the days
+g 4 = and will arise

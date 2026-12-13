@@ -1,0 +1,493 @@
+# Old Testament BSB review: 1 Kings 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: וַיֹּאמֶר֩ אֵלִיָּ֨הוּ הַתִּשְׁבִּ֜י מִתֹּשָׁבֵ֣י גִלְעָד֮ אֶל־אַחְאָב֒ חַי־יְהוָ֞ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ אֲשֶׁ֣ר עָמַ֣דְתִּי לְפָנָ֔יו אִם־יִהְיֶ֛ה הַשָּׁנִ֥ים הָאֵ֖לֶּה טַ֣ל וּמָטָ֑ר כִּ֖י אִם־לְפִ֥י דְבָרִֽי׃
+TOK: 0:וַיֹּאמֶר֩ 1:אֵלִיָּ֨הוּ 2:הַתִּשְׁבִּ֜י 3:מִתֹּשָׁבֵ֣י 4:גִלְעָד֮ 5:אֶל־ 6:אַחְאָב֒ 7:חַי־ 8:יְהוָ֞ה 9:אֱלֹהֵ֤י 10:יִשְׂרָאֵל֙ 11:אֲשֶׁ֣ר 12:עָמַ֣דְתִּי 13:לְפָנָ֔יו 14:אִם־ 15:יִהְיֶ֛ה 16:הַשָּׁנִ֥ים 17:הָאֵ֖לֶּה 18:טַ֣ל 19:וּמָטָ֑ר 20:כִּ֖י 21:אִם־ 22:לְפִ֥י 23:דְבָרִֽי׃
+EN: Now Elijah the#0 Tishbite, who was among the#1 settlers of#0 Gilead, said to Ahab, “As surely as the#2 LORD lives—the#3 God of#1 Israel before whom I stand—there will be neither dew nor rain in these years except at my word!”
+g 2 = the#0 Tishbite
+g 4 = of#0 Gilead
+g 5 = to
+g 6 = Ahab
+g 9 = the#3 God
+g 10 = of#1 Israel
+g 12 = I stand
+g 14 = neither
+g 15 = there will be
+g 18 = dew
+g 19 = nor rain
+g 22 = at
+g 23 = my word
+g 0 = Now + said
+g 1 = Elijah
+g 3 = among the settlers
+g 7 = As surely as + lives
+g 8 = the#2 LORD
+g 11 = whom
+g 13 = before
+g 16 = in + years
+g 17 = these
+g 20 21 = except
+t who = BSB supplies a relative for the place of origin.
+t was = BSB supplies its copula.
+
+@ 17:2
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלָ֥יו לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלָ֥יו 4:לֵאמֹֽר׃
+EN: Then a revelation from the LORD came to Elijah:
+g 0 = Then + came
+g 1 = a revelation
+g 2 = from the LORD
+g 3 = to
+s 4 = The speech formula is implicit before the quotation.
+t Elijah = BSB names the addressee from the suffix's context.
+
+@ 17:3
+HE: לֵ֣ךְ מִזֶּ֔ה וּפָנִ֥יתָ לְּךָ֖ קֵ֑דְמָה וְנִסְתַּרְתָּ֙ בְּנַ֣חַל כְּרִ֔ית אֲשֶׁ֖ר עַל־פְּנֵ֥י הַיַּרְדֵּֽן׃
+TOK: 0:לֵ֣ךְ 1:מִזֶּ֔ה 2:וּפָנִ֥יתָ 3:לְּךָ֖ 4:קֵ֑דְמָה 5:וְנִסְתַּרְתָּ֙ 6:בְּנַ֣חַל 7:כְּרִ֔ית 8:אֲשֶׁ֖ר 9:עַל־ 10:פְּנֵ֥י 11:הַיַּרְדֵּֽן׃
+EN: “Leave here, turn eastward, and hide yourself by the#0 Brook of#0 Cherith, east of#1 the#1 Jordan.
+g 0 = Leave
+g 1 = here
+g 2 = turn
+g 4 = eastward
+g 5 = and hide yourself
+g 6 = by the Brook
+g 7 = of#0 Cherith
+g 11 = the#1 Jordan
+g 9 10 = east of
+s 3 = The reflexive dative is implicit with turn.
+s 8 = The relative particle is implicit in the place phrase.
+
+@ 17:4
+HE: וְהָיָ֖ה מֵהַנַּ֣חַל תִּשְׁתֶּ֑ה וְאֶת־הָעֹרְבִ֣ים צִוִּ֔יתִי לְכַלְכֶּלְךָ֖ שָֽׁם׃
+TOK: 0:וְהָיָ֖ה 1:מֵהַנַּ֣חַל 2:תִּשְׁתֶּ֑ה 3:וְאֶת־ 4:הָעֹרְבִ֣ים 5:צִוִּ֔יתִי 6:לְכַלְכֶּלְךָ֖ 7:שָֽׁם׃
+EN: And you#0 are to#0 drink from the#0 brook, and I have commanded the#1 ravens to#1 feed you#1 there.”
+g 0 = And
+g 1 = from the brook
+g 2 = you#0 are to drink
+g 4 = the#1 ravens
+g 6 = to#1 feed you
+g 7 = there
+g 3 = and
+g 5 = I have commanded
+
+@ 17:5
+HE: וַיֵּ֥לֶךְ וַיַּ֖עַשׂ כִּדְבַ֣ר יְהוָ֑ה וַיֵּ֗לֶךְ וַיֵּ֙שֶׁב֙ בְּנַ֣חַל כְּרִ֔ית אֲשֶׁ֖ר עַל־פְּנֵ֥י הַיַּרְדֵּֽן׃
+TOK: 0:וַיֵּ֥לֶךְ 1:וַיַּ֖עַשׂ 2:כִּדְבַ֣ר 3:יְהוָ֑ה 4:וַיֵּ֗לֶךְ 5:וַיֵּ֙שֶׁב֙ 6:בְּנַ֣חַל 7:כְּרִ֔ית 8:אֲשֶׁ֖ר 9:עַל־ 10:פְּנֵ֥י 11:הַיַּרְדֵּֽן׃
+EN: So Elijah did what the#0 LORD had told him, and#0 he went and#1 lived by the#1 Brook of#0 Cherith, east of#1 the#2 Jordan.
+g 0 = and#0 he went
+g 1 = So + did
+g 5 = and#1 lived
+g 6 = by the Brook
+g 7 = of#0 Cherith
+g 11 = the#2 Jordan
+g 2 = what + had told
+g 3 = the#0 LORD
+g 9 10 = east of
+s 4 = BSB states the motion once.
+s 8 = The relative particle is implicit in the place phrase.
+t Elijah = BSB names the subject from context.
+t him = BSB supplies the addressee of the LORD's command.
+
+@ 17:6
+HE: וְהָעֹרְבִ֗ים מְבִיאִ֨ים ל֜וֹ לֶ֤חֶם וּבָשָׂר֙ בַּבֹּ֔קֶר וְלֶ֥חֶם וּבָשָׂ֖ר בָּעָ֑רֶב וּמִן־הַנַּ֖חַל יִשְׁתֶּֽה׃
+TOK: 0:וְהָעֹרְבִ֗ים 1:מְבִיאִ֨ים 2:ל֜וֹ 3:לֶ֤חֶם 4:וּבָשָׂר֙ 5:בַּבֹּ֔קֶר 6:וְלֶ֥חֶם 7:וּבָשָׂ֖ר 8:בָּעָ֑רֶב 9:וּמִן־ 10:הַנַּ֖חַל 11:יִשְׁתֶּֽה׃
+EN: The ravens would#0 bring him bread and#0 meat in the#0 morning and#1 evening, and#2 he would#1 drink from the#1 brook.
+g 0 = The ravens
+g 1 = would#0 bring
+g 2 = him
+g 3 = bread
+g 4 = and#0 meat
+g 5 = in the morning
+g 8 = evening
+g 10 = the#1 brook
+g 6 = and#1
+s 7 = BSB states the second occurrence of meat once.
+g 9 = and#2 + from
+g 11 = he would + drink
+
+@ 17:7
+HE: וַיְהִ֛י מִקֵּ֥ץ יָמִ֖ים וַיִּיבַ֣שׁ הַנָּ֑חַל כִּ֛י לֹֽא־הָיָ֥ה גֶ֖שֶׁם בָּאָֽרֶץ׃
+TOK: 0:וַיְהִ֛י 1:מִקֵּ֥ץ 2:יָמִ֖ים 3:וַיִּיבַ֣שׁ 4:הַנָּ֑חַל 5:כִּ֛י 6:לֹֽא־ 7:הָיָ֥ה 8:גֶ֖שֶׁם 9:בָּאָֽרֶץ׃
+EN: Some time later, however, the#0 brook dried up because there had been no rain in the#1 land.
+g 4 = the#0 brook
+g 5 = because
+g 6 = no
+g 7 = there had been
+g 8 = rain
+g 9 = in the land
+g 0 = however
+g 1 2 = Some time later
+g 3 = dried up
+
+@ 17:8
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלָ֥יו לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלָ֥יו 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to Elijah:
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to
+s 4 = The speech formula is implicit before the quotation.
+t Elijah = BSB names the addressee from the suffix's context.
+
+@ 17:9
+HE: ק֣וּם לֵ֤ךְ צָרְפַ֙תָה֙ אֲשֶׁ֣ר לְצִיד֔וֹן וְיָשַׁבְתָּ֖ שָׁ֑ם הִנֵּ֨ה צִוִּ֥יתִי שָׁ֛ם אִשָּׁ֥ה אַלְמָנָ֖ה לְכַלְכְּלֶֽךָ׃
+TOK: 0:ק֣וּם 1:לֵ֤ךְ 2:צָרְפַ֙תָה֙ 3:אֲשֶׁ֣ר 4:לְצִיד֔וֹן 5:וְיָשַׁבְתָּ֖ 6:שָׁ֑ם 7:הִנֵּ֨ה 8:צִוִּ֥יתִי 9:שָׁ֛ם 10:אִשָּׁ֥ה 11:אַלְמָנָ֖ה 12:לְכַלְכְּלֶֽךָ׃
+EN: “Get up and#0 go to#0 Zarephath of Sidon, and#1 stay there#0. Behold, I have commanded a widow there#1 to#1 provide for you.”
+g 0 = Get up
+g 1 = go
+g 2 = to#0 Zarephath
+g 4 = of Sidon
+g 5 = and#1 stay
+g 6 = there#0
+g 7 = Behold
+g 8 = I have commanded
+g 9 = there#1
+g 10 11 = a widow
+g 12 = to#1 provide for you
+s 3 = The relative particle is implicit in the place phrase.
+t and#0 = BSB coordinates the two unjoined commands.
+
+@ 17:10
+HE: וַיָּ֣קָם׀ וַיֵּ֣לֶךְ צָרְפַ֗תָה וַיָּבֹא֙ אֶל־פֶּ֣תַח הָעִ֔יר וְהִנֵּֽה־שָׁ֛ם אִשָּׁ֥ה אַלְמָנָ֖ה מְקֹשֶׁ֣שֶׁת עֵצִ֑ים וַיִּקְרָ֤א אֵלֶ֙יהָ֙ וַיֹּאמַ֔ר קְחִי־נָ֨א לִ֧י מְעַט־מַ֛יִם בַּכְּלִ֖י וְאֶשְׁתֶּֽה׃
+TOK: 0:וַיָּ֣קָם׀ 1:וַיֵּ֣לֶךְ 2:צָרְפַ֗תָה 3:וַיָּבֹא֙ 4:אֶל־ 5:פֶּ֣תַח 6:הָעִ֔יר 7:וְהִנֵּֽה־ 8:שָׁ֛ם 9:אִשָּׁ֥ה 10:אַלְמָנָ֖ה 11:מְקֹשֶׁ֣שֶׁת 12:עֵצִ֑ים 13:וַיִּקְרָ֤א 14:אֵלֶ֙יהָ֙ 15:וַיֹּאמַ֔ר 16:קְחִי־ 17:נָ֨א 18:לִ֧י 19:מְעַט־ 20:מַ֛יִם 21:בַּכְּלִ֖י 22:וְאֶשְׁתֶּֽה׃
+EN: So Elijah#0 got up and#0 went to#0 Zarephath. When he arrived at the city gate, there was a#0 widow gathering sticks. Elijah#1 called to#1 her and#1 said, “Please bring me a#1 little water in a#2 cup, so that I may drink.”
+g 1 = and#0 went
+g 2 = to#0 Zarephath
+g 3 = When he arrived
+g 4 = at
+g 5 = gate
+g 6 = the city
+g 11 = gathering
+g 12 = sticks
+g 14 = to#1 her
+g 15 = and#1 said
+g 16 = bring
+g 17 = Please
+g 18 = me
+g 19 = a#1 little
+g 20 = water
+g 21 = in a cup
+g 22 = so that I may drink
+g 0 = So + got up
+g 7 = was
+g 8 = there
+g 9 10 = a#0 widow
+g 13 = called
+t Elijah#0 = BSB names the subject of the motion from context.
+t Elijah#1 = BSB names the subject of the call from context.
+
+@ 17:11
+HE: וַתֵּ֖לֶךְ לָקַ֑חַת וַיִּקְרָ֤א אֵלֶ֙יהָ֙ וַיֹּאמַ֔ר לִֽקְחִי־נָ֥א לִ֛י פַּת־לֶ֖חֶם בְּיָדֵֽךְ׃
+TOK: 0:וַתֵּ֖לֶךְ 1:לָקַ֑חַת 2:וַיִּקְרָ֤א 3:אֵלֶ֙יהָ֙ 4:וַיֹּאמַ֔ר 5:לִֽקְחִי־ 6:נָ֥א 7:לִ֛י 8:פַּת־ 9:לֶ֖חֶם 10:בְּיָדֵֽךְ׃
+EN: And as she was going to#0 get it, he called to#1 her and said, “Please bring me a piece of bread.”
+g 0 = And as she was going
+g 1 = to#0 get
+g 2 = he called
+g 3 = to#1 her
+g 4 = and said
+g 5 = bring
+g 6 = Please
+g 7 = me
+g 8 = a piece
+g 9 = of bread
+s 10 = The hand expression is implicit in bring.
+t it = BSB supplies the object of get.
+
+@ 17:12
+HE: וַתֹּ֗אמֶר חַי־יְהוָ֤ה אֱלֹהֶ֙יךָ֙ אִם־יֶשׁ־לִ֣י מָע֔וֹג כִּ֣י אִם־מְלֹ֤א כַף־קֶ֙מַח֙ בַּכַּ֔ד וּמְעַט־שֶׁ֖מֶן בַּצַּפָּ֑חַת וְהִנְנִ֨י מְקֹשֶׁ֜שֶׁת שְׁנַ֣יִם עֵצִ֗ים וּבָ֙אתִי֙ וַעֲשִׂיתִ֙יהוּ֙ לִ֣י וְלִבְנִ֔י וַאֲכַלְנֻ֖הוּ וָמָֽתְנוּ׃
+TOK: 0:וַתֹּ֗אמֶר 1:חַי־ 2:יְהוָ֤ה 3:אֱלֹהֶ֙יךָ֙ 4:אִם־ 5:יֶשׁ־ 6:לִ֣י 7:מָע֔וֹג 8:כִּ֣י 9:אִם־ 10:מְלֹ֤א 11:כַף־ 12:קֶ֙מַח֙ 13:בַּכַּ֔ד 14:וּמְעַט־ 15:שֶׁ֖מֶן 16:בַּצַּפָּ֑חַת 17:וְהִנְנִ֨י 18:מְקֹשֶׁ֜שֶׁת 19:שְׁנַ֣יִם 20:עֵצִ֗ים 21:וּבָ֙אתִי֙ 22:וַעֲשִׂיתִ֙יהוּ֙ 23:לִ֣י 24:וְלִבְנִ֔י 25:וַאֲכַלְנֻ֖הוּ 26:וָמָֽתְנוּ׃
+EN: But she replied, “As surely as the LORD your God lives, I#0 have no bread—only a#0 handful of#0 flour in#0 a#1 jar and#0 a#2 little oil in#1 a#3 jug. Look, I#1 am gathering a#4 couple of#1 sticks to take home and#1 prepare a#5 meal for myself and#2 my son, so that we may eat it and#3 die.”
+g 0 = But she replied
+g 3 = your God
+g 4 = no
+g 5 = have
+g 6 = I#0
+g 7 = bread
+g 12 = of#0 flour
+g 13 = in#0 a jar
+g 14 = and#0 a little
+g 15 = oil
+g 16 = in#1 a jug
+g 19 = a#4 couple of
+g 20 = sticks
+g 21 = to take home
+g 22 = and#1 prepare
+g 23 = for myself
+g 24 = and#2 my son
+g 25 = so that we may eat it
+g 26 = and#3 die
+g 1 = As surely as + lives
+g 2 = the LORD
+g 8 9 = only
+g 10 11 = a#0 handful
+g 17 = Look, I
+g 18 = am gathering
+t a#5 meal = BSB spells out what she will prepare.
+
+@ 17:13
+HE: וַיֹּ֨אמֶר אֵלֶ֤יהָ אֵלִיָּ֙הוּ֙ אַל־תִּ֣ירְאִ֔י בֹּ֖אִי עֲשִׂ֣י כִדְבָרֵ֑ךְ אַ֣ךְ עֲשִׂי־לִֽי־מִ֠שָּׁם עֻגָ֨ה קְטַנָּ֤ה בָרִאשֹׁנָה֙ וְהוֹצֵ֣אתְ לִ֔י וְלָ֣ךְ וְלִבְנֵ֔ךְ תַּעֲשִׂ֖י בָּאַחֲרֹנָֽה׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֵלֶ֤יהָ 2:אֵלִיָּ֙הוּ֙ 3:אַל־ 4:תִּ֣ירְאִ֔י 5:בֹּ֖אִי 6:עֲשִׂ֣י 7:כִדְבָרֵ֑ךְ 8:אַ֣ךְ 9:עֲשִׂי־ 10:לִֽי־ 11:מִ֠שָּׁם 12:עֻגָ֨ה 13:קְטַנָּ֤ה 14:בָרִאשֹׁנָה֙ 15:וְהוֹצֵ֣אתְ 16:לִ֔י 17:וְלָ֣ךְ 18:וְלִבְנֵ֔ךְ 19:תַּעֲשִׂ֖י 20:בָּאַחֲרֹנָֽה׃
+EN: “Do not be afraid,” Elijah said#0 to#0 her. “Go and#0 do as you#0 have#0 said#1. But first make#0 me#0 a small cake of bread from what you#1 have#1, and#1 bring it out to#1 me#1. Afterward, make#1 some for yourself and#2 your son,
+g 0 = said#0
+g 1 = to#0 her
+g 2 = Elijah
+g 3 = Do not
+g 4 = be afraid
+g 5 = Go
+g 7 = as you have said
+g 8 = But
+g 9 = make#0
+g 10 = me#0
+g 11 = from what you have
+g 14 = first
+g 15 = and#1 bring it out
+g 16 = to#1 me
+g 17 = for yourself
+g 18 = and#2 your son
+g 19 = make#1
+g 20 = Afterward
+g 6 = do
+g 12 = a + cake of bread
+g 13 = small
+t and#0 = BSB coordinates the two unjoined commands.
+t some = BSB supplies the object of make.
+
+@ 17:14
+HE: כִּ֣י כֹה֩ אָמַ֨ר יְהוָ֜ה אֱלֹהֵ֣י יִשְׂרָאֵ֗ל כַּ֤ד הַקֶּ֙מַח֙ לֹ֣א תִכְלָ֔ה וְצַפַּ֥חַת הַשֶּׁ֖מֶן לֹ֣א תֶחְסָ֑ר עַ֠ד י֧וֹם תתן־יְהוָ֛ה גֶּ֖שֶׁם עַל־פְּנֵ֥י הָאֲדָמָֽה׃
+TOK: 0:כִּ֣י 1:כֹה֩ 2:אָמַ֨ר 3:יְהוָ֜ה 4:אֱלֹהֵ֣י 5:יִשְׂרָאֵ֗ל 6:כַּ֤ד 7:הַקֶּ֙מַח֙ 8:לֹ֣א 9:תִכְלָ֔ה 10:וְצַפַּ֥חַת 11:הַשֶּׁ֖מֶן 12:לֹ֣א 13:תֶחְסָ֑ר 14:עַ֠ד 15:י֧וֹם 16:תתן־ 17:יְהוָ֛ה 18:גֶּ֖שֶׁם 19:עַל־ 20:פְּנֵ֥י 21:הָאֲדָמָֽה׃
+EN: for this is what the#0 LORD#0, the#1 God of#0 Israel, says: ‘The jar of#1 flour will#0 not#0 be exhausted and the#2 jug of#2 oil will#1 not#1 run dry until the#3 day the#4 LORD#1 sends rain upon the#5 face of#3 the#6 earth.’”
+g 0 = for
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = the#1 God
+g 5 = of#0 Israel
+g 6 = The jar
+g 7 = of#1 flour
+g 10 = and the jug
+g 11 = of#2 oil
+g 14 = until
+g 15 = the#3 day
+g 16 = sends
+g 17 = the#4 LORD
+g 18 = rain
+g 19 = upon
+g 20 = the#5 face
+g 21 = of#3 the earth
+g 8 = not#0
+g 9 = will#0 + be exhausted
+g 12 = not#1
+g 13 = will#1 + run dry
+
+@ 17:15
+HE: וַתֵּ֥לֶךְ וַתַּעֲשֶׂ֖ה כִּדְבַ֣ר אֵלִיָּ֑הוּ וַתֹּ֧אכַל הוא־והיא וּבֵיתָ֖הּ יָמִֽים׃
+TOK: 0:וַתֵּ֥לֶךְ 1:וַתַּעֲשֶׂ֖ה 2:כִּדְבַ֣ר 3:אֵלִיָּ֑הוּ 4:וַתֹּ֧אכַל 5:הוא־ 6:והיא 7:וּבֵיתָ֖הּ 8:יָמִֽים׃
+EN: So she went and#0 did according to the#0 word of Elijah#0, and#1 there was food every day for Elijah#1 and#2 the#1 woman and#3 her household.
+g 0 = So she went
+g 1 = and#0 did
+g 2 = according to the word
+g 3 = of Elijah
+g 7 = and#3 her household
+g 8 = every day
+g 4 = and#1 there was food + for
+g 5 = Elijah#1 // BSB names the referent of the masculine independent pronoun.
+g 6 = and#2 the woman // BSB names the referent of the feminine pronoun.
+
+@ 17:16
+HE: כַּ֤ד הַקֶּ֙מַח֙ לֹ֣א כָלָ֔תָה וְצַפַּ֥חַת הַשֶּׁ֖מֶן לֹ֣א חָסֵ֑ר כִּדְבַ֤ר יְהוָ֔ה אֲשֶׁ֥ר דִּבֶּ֖ר בְּיַ֥ד אֵלִיָּֽהוּ׃
+TOK: 0:כַּ֤ד 1:הַקֶּ֙מַח֙ 2:לֹ֣א 3:כָלָ֔תָה 4:וְצַפַּ֥חַת 5:הַשֶּׁ֖מֶן 6:לֹ֣א 7:חָסֵ֑ר 8:כִּדְבַ֤ר 9:יְהוָ֔ה 10:אֲשֶׁ֥ר 11:דִּבֶּ֖ר 12:בְּיַ֥ד 13:אֵלִיָּֽהוּ׃
+EN: The jar of#0 flour was not#0 exhausted and the#0 jug of#1 oil did not#1 run dry, according to the#1 word that the#2 LORD had spoken through Elijah.
+g 0 = The jar
+g 1 = of#0 flour
+g 4 = and the jug
+g 5 = of#1 oil
+g 8 = according to the word
+g 9 = the#2 LORD
+g 10 = that
+g 11 = had spoken
+g 12 = through
+g 13 = Elijah
+g 2 = not#0
+g 3 = was + exhausted
+g 6 = not#1
+g 7 = did + run dry
+
+@ 17:17
+HE: וַיְהִ֗י אַחַר֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה חָלָ֕ה בֶּן־הָאִשָּׁ֖ה בַּעֲלַ֣ת הַבָּ֑יִת וַיְהִ֤י חָלְיוֹ֙ חָזָ֣ק מְאֹ֔ד עַ֛ד אֲשֶׁ֥ר לֹא־נֽוֹתְרָה־בּ֖וֹ נְשָׁמָֽה׃
+TOK: 0:וַיְהִ֗י 1:אַחַר֙ 2:הַדְּבָרִ֣ים 3:הָאֵ֔לֶּה 4:חָלָ֕ה 5:בֶּן־ 6:הָאִשָּׁ֖ה 7:בַּעֲלַ֣ת 8:הַבָּ֑יִת 9:וַיְהִ֤י 10:חָלְיוֹ֙ 11:חָזָ֣ק 12:מְאֹ֔ד 13:עַ֛ד 14:אֲשֶׁ֥ר 15:לֹא־ 16:נֽוֹתְרָה־ 17:בּ֖וֹ 18:נְשָׁמָֽה׃
+EN: Later, the#0 son of the#1 woman who owned the#2 house became ill, and#0 his sickness grew worse#0 and#1 worse#1, until no breath remained in him.
+g 4 = became ill
+g 5 = the#0 son
+g 6 = of the woman
+g 7 = who owned
+g 8 = the#2 house
+g 10 = his sickness
+g 13 = until
+g 15 = no
+g 16 = remained
+g 17 = in him
+g 18 = breath
+s 0 = BSB leaves the opening narrative expression implicit.
+g 1 2 3 = Later
+g 9 = and#0 + grew
+g 11 12 = worse#0 and worse
+s 14 = The relative particle is implicit after until.
+
+@ 17:18
+HE: וַתֹּ֙אמֶר֙ אֶל־אֵ֣לִיָּ֔הוּ מַה־לִּ֥י וָלָ֖ךְ אִ֣ישׁ הָאֱלֹהִ֑ים בָּ֧אתָ אֵלַ֛י לְהַזְכִּ֥יר אֶת־עֲוֺנִ֖י וּלְהָמִ֥ית אֶת־בְּנִֽי׃
+TOK: 0:וַתֹּ֙אמֶר֙ 1:אֶל־ 2:אֵ֣לִיָּ֔הוּ 3:מַה־ 4:לִּ֥י 5:וָלָ֖ךְ 6:אִ֣ישׁ 7:הָאֱלֹהִ֑ים 8:בָּ֧אתָ 9:אֵלַ֛י 10:לְהַזְכִּ֥יר 11:אֶת־ 12:עֲוֺנִ֖י 13:וּלְהָמִ֥ית 14:אֶת־ 15:בְּנִֽי׃
+EN: “O man of#0 God,” said the#0 woman to#0 Elijah, “what have you#0 done to#1 me#0? Have you#1 come to#2 remind me#1 of#1 my#0 iniquity and cause the#1 death of#2 my#1 son?”
+g 0 = said
+g 1 = to#0
+g 2 = Elijah
+g 6 = O man
+g 7 = of#0 God
+g 8 = Have you come
+g 10 = to#2 remind me
+g 12 = of#1 my iniquity
+g 13 = and cause the death
+g 15 = of#2 my son
+g 3 4 5 = what have you done to me // BSB recasts the Hebrew relational question as a question about action.
+s 9 = The destination is implicit in the question directed to Elijah.
+s 11 14 = Direct-object markers.
+t the#0 woman = BSB names the subject from context.
+
+@ 17:19
+HE: וַיֹּ֥אמֶר אֵלֶ֖יהָ תְּנִֽי־לִ֣י אֶת־בְּנֵ֑ךְ וַיִּקָּחֵ֣הוּ מֵחֵיקָ֗הּ וַֽיַּעֲלֵ֙הוּ֙ אֶל־הָעֲלִיָּ֗ה אֲשֶׁר־הוּא֙ יֹשֵׁ֣ב שָׁ֔ם וַיַּשְׁכִּבֵ֖הוּ עַל־מִטָּתֽוֹ׃
+TOK: 0:וַיֹּ֥אמֶר 1:אֵלֶ֖יהָ 2:תְּנִֽי־ 3:לִ֣י 4:אֶת־ 5:בְּנֵ֑ךְ 6:וַיִּקָּחֵ֣הוּ 7:מֵחֵיקָ֗הּ 8:וַֽיַּעֲלֵ֙הוּ֙ 9:אֶל־ 10:הָעֲלִיָּ֗ה 11:אֲשֶׁר־ 12:הוּא֙ 13:יֹשֵׁ֣ב 14:שָׁ֔ם 15:וַיַּשְׁכִּבֵ֖הוּ 16:עַל־ 17:מִטָּתֽוֹ׃
+EN: But Elijah said to#0 her#0, “Give me your son.”  So he#0 took him#0 from her#1 arms, carried him#1 to#1 the upper room where he#1 was staying, and laid him#2 on his own bed.
+g 1 = to#0 her
+g 2 = Give
+g 3 = me
+g 5 = your son
+g 6 = So he took him
+g 7 = from her arms
+g 8 = carried him
+g 9 = to#1
+g 10 = the upper room
+g 11 = where
+g 12 = he#1
+g 13 = was staying
+g 15 = and laid him
+g 16 = on
+g 0 = But + said
+g 17 = his + bed
+s 4 = Direct-object marker.
+s 14 = The place adverb is implicit with where.
+t Elijah = BSB names the subject from context.
+t own = BSB adds emphasis to the possessive.
+
+@ 17:20
+HE: וַיִּקְרָ֥א אֶל־יְהוָ֖ה וַיֹּאמַ֑ר יְהוָ֣ה אֱלֹהָ֔י הֲ֠גַם עַל־הָאַלְמָנָ֞ה אֲשֶׁר־אֲנִ֨י מִתְגּוֹרֵ֥ר עִמָּ֛הּ הֲרֵע֖וֹתָ לְהָמִ֥ית אֶת־בְּנָֽהּ׃
+TOK: 0:וַיִּקְרָ֥א 1:אֶל־ 2:יְהוָ֖ה 3:וַיֹּאמַ֑ר 4:יְהוָ֣ה 5:אֱלֹהָ֔י 6:הֲ֠גַם 7:עַל־ 8:הָאַלְמָנָ֞ה 9:אֲשֶׁר־ 10:אֲנִ֨י 11:מִתְגּוֹרֵ֥ר 12:עִמָּ֛הּ 13:הֲרֵע֖וֹתָ 14:לְהָמִ֥ית 15:אֶת־ 16:בְּנָֽהּ׃
+EN: Then he cried out to#0 the LORD#0, “O LORD#1 my God, have You also brought tragedy on this widow who has opened her#0 home to#1 me, by causing her#1 son to#2 die?”
+g 0 = Then he cried out
+g 1 = to#0
+g 2 = the LORD
+g 4 = O LORD
+g 5 = my God
+g 7 = on
+g 8 = this widow
+g 6 = also
+g 9 = who
+g 10 11 12 = has opened her home to me // BSB states the hospitality from the widow's perspective.
+g 13 = have You + brought tragedy
+g 14 = by causing + to#2 die
+g 16 = her#1 son
+s 3 = BSB states the calling and speaking once.
+s 15 = Direct-object marker.
+
+@ 17:21
+HE: וַיִּתְמֹדֵ֤ד עַל־הַיֶּ֙לֶד֙ שָׁלֹ֣שׁ פְּעָמִ֔ים וַיִּקְרָ֥א אֶל־יְהוָ֖ה וַיֹּאמַ֑ר יְהוָ֣ה אֱלֹהָ֔י תָּ֥שָׁב נָ֛א נֶֽפֶשׁ־הַיֶּ֥לֶד הַזֶּ֖ה עַל־קִרְבּֽוֹ׃
+TOK: 0:וַיִּתְמֹדֵ֤ד 1:עַל־ 2:הַיֶּ֙לֶד֙ 3:שָׁלֹ֣שׁ 4:פְּעָמִ֔ים 5:וַיִּקְרָ֥א 6:אֶל־ 7:יְהוָ֖ה 8:וַיֹּאמַ֑ר 9:יְהוָ֣ה 10:אֱלֹהָ֔י 11:תָּ֥שָׁב 12:נָ֛א 13:נֶֽפֶשׁ־ 14:הַיֶּ֥לֶד 15:הַזֶּ֖ה 16:עַל־ 17:קִרְבּֽוֹ׃
+EN: Then he stretched himself out#0 over the#0 child three times and cried out#1 to#0 the#1 LORD#0, “O LORD#1 my God, please let this boy’s life return to#1 him!”
+g 0 = Then he stretched himself out
+g 1 = over
+g 2 = the#0 child
+g 3 = three
+g 4 = times
+g 5 = and cried out
+g 6 = to#0
+g 7 = the#1 LORD
+g 9 = O LORD
+g 10 = my God
+g 12 = please
+g 13 = life
+g 14 = boy’s
+g 16 = to#1
+g 17 = him
+g 11 = let + return
+g 15 = this
+s 8 = The speech verb is implicit after cried out.
+
+@ 17:22
+HE: וַיִּשְׁמַ֥ע יְהוָ֖ה בְּק֣וֹל אֵלִיָּ֑הוּ וַתָּ֧שָׁב נֶֽפֶשׁ־הַיֶּ֛לֶד עַל־קִרְבּ֖וֹ וַיֶּֽחִי׃
+TOK: 0:וַיִּשְׁמַ֥ע 1:יְהוָ֖ה 2:בְּק֣וֹל 3:אֵלִיָּ֑הוּ 4:וַתָּ֧שָׁב 5:נֶֽפֶשׁ־ 6:הַיֶּ֛לֶד 7:עַל־ 8:קִרְבּ֖וֹ 9:וַיֶּֽחִי׃
+EN: And the#0 LORD listened to#0 the#1 voice of Elijah, and#0 the#2 child’s life returned to#1 him, and#1 he lived.
+g 1 = the#0 LORD
+g 3 = of Elijah
+g 4 = and#0 + returned
+g 5 = life
+g 6 = the#2 child’s
+g 7 = to#1
+g 8 = him
+g 9 = and#1 he lived
+g 0 = And + listened to
+g 2 = the#1 voice
+
+@ 17:23
+HE: וַיִּקַּ֨ח אֵלִיָּ֜הוּ אֶת־הַיֶּ֗לֶד וַיֹּרִדֵ֤הוּ מִן־הָעֲלִיָּה֙ הַבַּ֔יְתָה וַֽיִּתְּנֵ֖הוּ לְאִמּ֑וֹ וַיֹּ֙אמֶר֙ אֵ֣לִיָּ֔הוּ רְאִי חַ֖י בְּנֵֽךְ׃
+TOK: 0:וַיִּקַּ֨ח 1:אֵלִיָּ֜הוּ 2:אֶת־ 3:הַיֶּ֗לֶד 4:וַיֹּרִדֵ֤הוּ 5:מִן־ 6:הָעֲלִיָּה֙ 7:הַבַּ֔יְתָה 8:וַֽיִּתְּנֵ֖הוּ 9:לְאִמּ֑וֹ 10:וַיֹּ֙אמֶר֙ 11:אֵ֣לִיָּ֔הוּ 12:רְאִי 13:חַ֖י 14:בְּנֵֽךְ׃
+EN: Then Elijah#0 took the#0 child, brought him#0 down from the#1 upper room into the#2 house, and gave him#1 to his mother. “Look, your son is alive,” Elijah#1 declared.
+g 0 = Then + took
+g 1 = Elijah#0
+g 3 = the#0 child
+g 4 = brought him down
+g 5 = from
+g 6 = the#1 upper room
+g 7 = into the house
+g 8 = and gave him
+g 9 = to his mother
+g 10 = declared
+g 11 = Elijah#1
+g 12 = Look
+g 13 = alive
+g 14 = your son
+s 2 = Direct-object marker.
+t is = BSB supplies the copula.
+
+@ 17:24
+HE: וַתֹּ֤אמֶר הָֽאִשָּׁה֙ אֶל־אֵ֣לִיָּ֔הוּ עַתָּה֙ זֶ֣ה יָדַ֔עְתִּי כִּ֛י אִ֥ישׁ אֱלֹהִ֖ים אָ֑תָּה וּדְבַר־יְהוָ֥ה בְּפִ֖יךָ אֱמֶֽת׃
+TOK: 0:וַתֹּ֤אמֶר 1:הָֽאִשָּׁה֙ 2:אֶל־ 3:אֵ֣לִיָּ֔הוּ 4:עַתָּה֙ 5:זֶ֣ה 6:יָדַ֔עְתִּי 7:כִּ֛י 8:אִ֥ישׁ 9:אֱלֹהִ֖ים 10:אָ֑תָּה 11:וּדְבַר־ 12:יְהוָ֥ה 13:בְּפִ֖יךָ 14:אֱמֶֽת׃
+EN: Then the#0 woman said to Elijah, “Now I know that#0 you are a man of#0 God and that#1 the#1 word of#1 the#2 LORD from your mouth is truth.”
+g 0 = Then + said
+g 1 = the#0 woman
+g 2 = to
+g 3 = Elijah
+g 6 = I know
+g 7 = that#0
+g 8 = a man
+g 9 = of#0 God
+g 10 = you
+g 12 = of#1 the LORD
+g 13 = from your mouth
+g 14 = truth
+g 4 5 = Now
+g 11 = and + the#1 word
+t that#1 = BSB supplies the repeated complementizer.
+t are = BSB supplies the first copula.
+t is = BSB supplies the second copula.

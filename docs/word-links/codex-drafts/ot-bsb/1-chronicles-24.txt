@@ -1,0 +1,432 @@
+# Old Testament BSB review: 1 Chronicles 24
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 24:1
+HE: וְלִבְנֵ֥י אַהֲרֹ֖ן מַחְלְקוֹתָ֑ם בְּנֵ֣י אַהֲרֹ֔ן נָדָב֙ וַאֲבִיה֔וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃
+TOK: 0:וְלִבְנֵ֥י 1:אַהֲרֹ֖ן 2:מַחְלְקוֹתָ֑ם 3:בְּנֵ֣י 4:אַהֲרֹ֔ן 5:נָדָב֙ 6:וַאֲבִיה֔וּא 7:אֶלְעָזָ֖ר 8:וְאִיתָמָֽר׃
+EN: These were#0 the#0 divisions of#0 the#1 descendants of#1 Aaron#0. The sons of#2 Aaron#1 were#1 Nadab, Abihu, Eleazar, and Ithamar.
+g 0 = of#0 the descendants
+g 1 = of#1 Aaron
+g 2 = the#0 divisions
+g 3 = The sons
+g 4 = of#2 Aaron
+g 5 = Nadab
+g 6 = Abihu
+g 7 = Eleazar
+g 8 = and Ithamar
+t These were = BSB supplies an introduction to the divisions
+t were#1 = BSB supplies a copula for the name list
+
+@ 24:2
+HE: וַיָּ֨מָת נָדָ֤ב וַאֲבִיהוּא֙ לִפְנֵ֣י אֲבִיהֶ֔ם וּבָנִ֖ים לֹא־הָי֣וּ לָהֶ֑ם וַֽיְכַהֲנ֔וּ אֶלְעָזָ֖ר וְאִיתָמָֽר׃
+TOK: 0:וַיָּ֨מָת 1:נָדָ֤ב 2:וַאֲבִיהוּא֙ 3:לִפְנֵ֣י 4:אֲבִיהֶ֔ם 5:וּבָנִ֖ים 6:לֹא־ 7:הָי֣וּ 8:לָהֶ֑ם 9:וַֽיְכַהֲנ֔וּ 10:אֶלְעָזָ֖ר 11:וְאִיתָמָֽר׃
+EN: But Nadab and#0 Abihu died before their father did, and#1 they had no sons; so Eleazar and#2 Ithamar served as priests.
+g 2 = and#0 Abihu
+g 3 = before
+g 6 = no
+g 11 = and#2 Ithamar
+g 0 = But + died
+g 1 = Nadab
+g 4 = their father
+g 5 = and#1 + sons
+g 7 8 = they had
+g 9 = so + served as priests
+g 10 = Eleazar
+t did = English substitutes for the implied death of their father
+
+@ 24:3
+HE: וַיֶּֽחָלְקֵ֣ם דָּוִ֔יד וְצָדוֹק֙ מִן־בְּנֵ֣י אֶלְעָזָ֔ר וַאֲחִימֶ֖לֶךְ מִן־בְּנֵ֣י אִיתָמָ֑ר לִפְקֻדָּתָ֖ם בַּעֲבֹדָתָֽם׃
+TOK: 0:וַיֶּֽחָלְקֵ֣ם 1:דָּוִ֔יד 2:וְצָדוֹק֙ 3:מִן־ 4:בְּנֵ֣י 5:אֶלְעָזָ֔ר 6:וַאֲחִימֶ֖לֶךְ 7:מִן־ 8:בְּנֵ֣י 9:אִיתָמָ֑ר 10:לִפְקֻדָּתָ֖ם 11:בַּעֲבֹדָתָֽם׃
+EN: With the#0 help of#0 Eleazar’s descendant#0 Zadok and Ithamar’s descendant#1 Ahimelech, David divided them according to the#1 offices of#1 their service.
+g 0 = divided them
+g 1 = David
+g 2 = Zadok
+g 6 = and + Ahimelech
+g 9 = Ithamar’s
+g 10 = according to the offices
+g 11 = of#1 their service
+g 3 4 = descendant#0
+g 5 = Eleazar’s
+g 7 8 = descendant#1
+t With the help of = BSB presents the two coordinated names as David's assistants
+
+@ 24:4
+HE: וַיִּמָּצְא֣וּ בְֽנֵי־אֶלְעָזָ֡ר רַבִּ֞ים לְרָאשֵׁ֧י הַגְּבָרִ֛ים מִן־בְּנֵ֥י אִיתָמָ֖ר וַֽיַּחְלְק֑וּם לִבְנֵ֨י אֶלְעָזָ֜ר רָאשִׁ֤ים לְבֵית־אָבוֹת֙ שִׁשָּׁ֣ה עָשָׂ֔ר וְלִבְנֵ֧י אִיתָמָ֛ר לְבֵ֥ית אֲבוֹתָ֖ם שְׁמוֹנָֽה׃
+TOK: 0:וַיִּמָּצְא֣וּ 1:בְֽנֵי־ 2:אֶלְעָזָ֡ר 3:רַבִּ֞ים 4:לְרָאשֵׁ֧י 5:הַגְּבָרִ֛ים 6:מִן־ 7:בְּנֵ֥י 8:אִיתָמָ֖ר 9:וַֽיַּחְלְק֑וּם 10:לִבְנֵ֨י 11:אֶלְעָזָ֜ר 12:רָאשִׁ֤ים 13:לְבֵית־ 14:אָבוֹת֙ 15:שִׁשָּׁ֣ה 16:עָשָׂ֔ר 17:וְלִבְנֵ֧י 18:אִיתָמָ֛ר 19:לְבֵ֥ית 20:אֲבוֹתָ֖ם 21:שְׁמוֹנָֽה׃
+EN: Since more leaders were#0 found among Eleazar’s descendants#0 than those of#0 Ithamar#0, they were#1 divided accordingly. There were#2 sixteen heads of#1 families from#0 the#0 descendants#1 of#2 Eleazar and eight from#1 the#1 descendants#2 of#3 Ithamar#1.
+g 0 = were#0 found
+g 6 = than
+g 8 = of#0 Ithamar
+g 10 = from#0 the descendants
+g 11 = of#2 Eleazar
+g 12 = heads
+g 15 16 = sixteen
+g 18 = of#3 Ithamar
+g 1 = among + descendants#0
+g 2 = Eleazar’s
+g 3 = more
+g 4 5 = leaders
+g 7 = those // Hebrew repeats descendants; English substitutes those
+g 9 = they were divided
+g 13 14 = of#1 families
+g 17 = and + from#1 the descendants
+s 19 20 = family labels repeated after Ithamar are implicit in BSB
+g 21 = eight
+t Since = BSB subordinates the first clause
+t accordingly = BSB connects the division with the headcount
+t There were = BSB supplies an existential introduction
+
+@ 24:5
+HE: וַיַּחְלְק֥וּם בְּגוֹרָל֖וֹת אֵ֣לֶּה עִם־אֵ֑לֶּה כִּי־הָי֤וּ שָֽׂרֵי־קֹ֙דֶשׁ֙ וְשָׂרֵ֣י הָאֱלֹהִ֔ים מִבְּנֵ֥י אֶלְעָזָ֖ר וּבִבְנֵ֥י אִיתָמָֽר׃
+TOK: 0:וַיַּחְלְק֥וּם 1:בְּגוֹרָל֖וֹת 2:אֵ֣לֶּה 3:עִם־ 4:אֵ֑לֶּה 5:כִּי־ 6:הָי֤וּ 7:שָֽׂרֵי־ 8:קֹ֙דֶשׁ֙ 9:וְשָׂרֵ֣י 10:הָאֱלֹהִ֔ים 11:מִבְּנֵ֥י 12:אֶלְעָזָ֖ר 13:וּבִבְנֵ֥י 14:אִיתָמָֽר׃
+EN: Thus they were#0 divided by lot, for there were#1 officers#0 of#0 the sanctuary and#0 officers#1 of#1 God among both Eleazar’s and#1 Ithamar’s descendants.
+g 1 = by lot
+g 5 = for
+g 6 = there were
+g 7 = officers#0
+g 8 = of#0 the sanctuary
+g 9 = and#0 officers
+g 10 = of#1 God
+g 13 = and#1
+g 14 = Ithamar’s
+g 0 = Thus they were divided
+g 11 = among + descendants
+g 12 = Eleazar’s
+s 2 3 4 = reciprocal expression this group with this group is compressed into the passive division
+t both = BSB makes the scope of the paired families explicit
+
+@ 24:6
+HE: וַֽיִּכְתְּבֵ֡ם שְֽׁמַֽעְיָה֩ בֶן־נְתַנְאֵ֨ל הַסּוֹפֵ֜ר מִן־הַלֵּוִ֗י לִפְנֵ֨י הַמֶּ֤לֶךְ וְהַשָּׂרִים֙ וְצָד֣וֹק הַכֹּהֵ֗ן וַאֲחִימֶ֙לֶךְ֙ בֶּן־אֶבְיָתָ֔ר וְרָאשֵׁי֙ הָֽאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם בֵּֽית־אָ֣ב אֶחָ֗ד אָחֻז֙ לְאֶלְעָזָ֔ר וְאָחֻ֥ז׀ אָחֻ֖ז לְאִיתָמָֽר׃
+TOK: 0:וַֽיִּכְתְּבֵ֡ם 1:שְֽׁמַֽעְיָה֩ 2:בֶן־ 3:נְתַנְאֵ֨ל 4:הַסּוֹפֵ֜ר 5:מִן־ 6:הַלֵּוִ֗י 7:לִפְנֵ֨י 8:הַמֶּ֤לֶךְ 9:וְהַשָּׂרִים֙ 10:וְצָד֣וֹק 11:הַכֹּהֵ֗ן 12:וַאֲחִימֶ֙לֶךְ֙ 13:בֶּן־ 14:אֶבְיָתָ֔ר 15:וְרָאשֵׁי֙ 16:הָֽאָב֔וֹת 17:לַכֹּהֲנִ֖ים 18:וְלַלְוִיִּ֑ם 19:בֵּֽית־ 20:אָ֣ב 21:אֶחָ֗ד 22:אָחֻז֙ 23:לְאֶלְעָזָ֔ר 24:וְאָחֻ֥ז׀ 25:אָחֻ֖ז 26:לְאִיתָמָֽר׃
+EN: The scribe, Shemaiah son#0 of#0 Nethanel, a Levite, recorded their names in the#0 presence of#1 the#1 king and#0 of#2 the#2 officers: Zadok the#3 priest, Ahimelech son#1 of#3 Abiathar, and#1 the#4 heads of#4 families of#5 the#5 priests and#2 the#6 Levites—one#0 family being taken from#0 Eleazar, and#3 then one#1 from#1 Ithamar.
+g 1 = Shemaiah
+g 2 = son#0
+g 3 = of#0 Nethanel
+g 4 = The scribe
+g 7 = in the presence
+g 8 = of#1 the king
+g 9 = and#0 of the officers
+g 10 = Zadok
+g 11 = the#3 priest
+g 12 = Ahimelech
+g 13 = son#1
+g 14 = of#3 Abiathar
+g 15 = and#1 the heads
+g 16 = of#4 families
+g 17 = of#5 the priests
+g 18 = and#2 the Levites
+g 21 = one#0
+g 22 = being taken
+g 23 = from#0 Eleazar
+g 26 = from#1 Ithamar
+g 0 = recorded + their
+g 5 6 = a Levite // member of the Levites
+g 19 20 = family
+g 24 25 = and#3 then one // debated doubled word; BSB describes taking in turn
+t names = BSB supplies a noun for the recorded persons or groups
+
+@ 24:7
+HE: וַיֵּצֵ֞א הַגּוֹרָ֤ל הָרִאשׁוֹן֙ לִיה֣וֹיָרִ֔יב לִֽידַעְיָ֖ה הַשֵּׁנִֽי׃
+TOK: 0:וַיֵּצֵ֞א 1:הַגּוֹרָ֤ל 2:הָרִאשׁוֹן֙ 3:לִיה֣וֹיָרִ֔יב 4:לִֽידַעְיָ֖ה 5:הַשֵּׁנִֽי׃
+EN: The first lot fell to#0 Jehoiarib,   the second to#1 Jedaiah,
+g 0 = fell
+g 1 = lot
+g 2 = The first
+g 3 = to#0 Jehoiarib
+g 4 = to#1 Jedaiah
+g 5 = the second
+
+@ 24:8
+HE: לְחָרִם֙ הַשְּׁלִישִׁ֔י לִשְׂעֹרִ֖ים הָרְבִעִֽי׃
+TOK: 0:לְחָרִם֙ 1:הַשְּׁלִישִׁ֔י 2:לִשְׂעֹרִ֖ים 3:הָרְבִעִֽי׃
+EN: the#0 third to#0 Harim,   the#1 fourth to#1 Seorim,
+g 0 = to#0 Harim
+g 1 = the#0 third
+g 2 = to#1 Seorim
+g 3 = the#1 fourth
+
+@ 24:9
+HE: לְמַלְכִּיָּה֙ הַחֲמִישִׁ֔י לְמִיָּמִ֖ן הַשִּׁשִּֽׁי׃
+TOK: 0:לְמַלְכִּיָּה֙ 1:הַחֲמִישִׁ֔י 2:לְמִיָּמִ֖ן 3:הַשִּׁשִּֽׁי׃
+EN: the#0 fifth to#0 Malchijah,   the#1 sixth to#1 Mijamin,
+g 0 = to#0 Malchijah
+g 1 = the#0 fifth
+g 2 = to#1 Mijamin
+g 3 = the#1 sixth
+
+@ 24:10
+HE: לְהַקּוֹץ֙ הַשְּׁבִעִ֔י לַאֲבִיָּ֖ה הַשְּׁמִינִֽי׃
+TOK: 0:לְהַקּוֹץ֙ 1:הַשְּׁבִעִ֔י 2:לַאֲבִיָּ֖ה 3:הַשְּׁמִינִֽי׃
+EN: the#0 seventh to#0 Hakkoz,   the#1 eighth to#1 Abijah,
+g 0 = to#0 Hakkoz
+g 1 = the#0 seventh
+g 2 = to#1 Abijah
+g 3 = the#1 eighth
+
+@ 24:11
+HE: לְיֵשׁ֙וּעַ֙ הַתְּשִׁעִ֔י לִשְׁכַנְיָ֖הוּ הָעֲשִׂרִֽי׃
+TOK: 0:לְיֵשׁ֙וּעַ֙ 1:הַתְּשִׁעִ֔י 2:לִשְׁכַנְיָ֖הוּ 3:הָעֲשִׂרִֽי׃
+EN: the#0 ninth to#0 Jeshua,   the#1 tenth to#1 Shecaniah,
+g 0 = to#0 Jeshua
+g 1 = the#0 ninth
+g 2 = to#1 Shecaniah
+g 3 = the#1 tenth
+
+@ 24:12
+HE: לְאֶלְיָשִׁיב֙ עַשְׁתֵּ֣י עָשָׂ֔ר לְיָקִ֖ים שְׁנֵ֥ים עָשָֽׂר׃
+TOK: 0:לְאֶלְיָשִׁיב֙ 1:עַשְׁתֵּ֣י 2:עָשָׂ֔ר 3:לְיָקִ֖ים 4:שְׁנֵ֥ים 5:עָשָֽׂר׃
+EN: the#0 eleventh to#0 Eliashib,   the#1 twelfth to#1 Jakim,
+g 0 = to#0 Eliashib
+g 1 2 = the#0 eleventh
+g 3 = to#1 Jakim
+g 4 5 = the#1 twelfth
+
+@ 24:13
+HE: לְחֻפָּה֙ שְׁלֹשָׁ֣ה עָשָׂ֔ר לְיֶֽשֶׁבְאָ֖ב אַרְבָּעָ֥ה עָשָֽׂר׃
+TOK: 0:לְחֻפָּה֙ 1:שְׁלֹשָׁ֣ה 2:עָשָׂ֔ר 3:לְיֶֽשֶׁבְאָ֖ב 4:אַרְבָּעָ֥ה 5:עָשָֽׂר׃
+EN: the#0 thirteenth to#0 Huppah,   the#1 fourteenth to#1 Jeshebeab,
+g 0 = to#0 Huppah
+g 1 2 = the#0 thirteenth
+g 3 = to#1 Jeshebeab
+g 4 5 = the#1 fourteenth
+
+@ 24:14
+HE: לְבִלְגָּה֙ חֲמִשָּׁ֣ה עָשָׂ֔ר לְאִמֵּ֖ר שִׁשָּׁ֥ה עָשָֽׂר׃
+TOK: 0:לְבִלְגָּה֙ 1:חֲמִשָּׁ֣ה 2:עָשָׂ֔ר 3:לְאִמֵּ֖ר 4:שִׁשָּׁ֥ה 5:עָשָֽׂר׃
+EN: the#0 fifteenth to#0 Bilgah,   the#1 sixteenth to#1 Immer,
+g 0 = to#0 Bilgah
+g 1 2 = the#0 fifteenth
+g 3 = to#1 Immer
+g 4 5 = the#1 sixteenth
+
+@ 24:15
+HE: לְחֵזִיר֙ שִׁבְעָ֣ה עָשָׂ֔ר לְהַפִּצֵּ֖ץ שְׁמוֹנָ֥ה עָשָֽׂר׃
+TOK: 0:לְחֵזִיר֙ 1:שִׁבְעָ֣ה 2:עָשָׂ֔ר 3:לְהַפִּצֵּ֖ץ 4:שְׁמוֹנָ֥ה 5:עָשָֽׂר׃
+EN: the#0 seventeenth to#0 Hezir,   the#1 eighteenth to#1 Happizzez,
+g 0 = to#0 Hezir
+g 1 2 = the#0 seventeenth
+g 3 = to#1 Happizzez
+g 4 5 = the#1 eighteenth
+
+@ 24:16
+HE: לִֽפְתַחְיָה֙ תִּשְׁעָ֣ה עָשָׂ֔ר לִֽיחֶזְקֵ֖אל הָעֶשְׂרִֽים׃
+TOK: 0:לִֽפְתַחְיָה֙ 1:תִּשְׁעָ֣ה 2:עָשָׂ֔ר 3:לִֽיחֶזְקֵ֖אל 4:הָעֶשְׂרִֽים׃
+EN: the#0 nineteenth to#0 Pethahiah,   the#1 twentieth to#1 Jehezkel,
+g 0 = to#0 Pethahiah
+g 1 2 = the#0 nineteenth
+g 3 = to#1 Jehezkel
+g 4 = the#1 twentieth
+
+@ 24:17
+HE: לְיָכִין֙ אֶחָ֣ד וְעֶשְׂרִ֔ים לְגָמ֖וּל שְׁנַ֥יִם וְעֶשְׂרִֽים׃
+TOK: 0:לְיָכִין֙ 1:אֶחָ֣ד 2:וְעֶשְׂרִ֔ים 3:לְגָמ֖וּל 4:שְׁנַ֥יִם 5:וְעֶשְׂרִֽים׃
+EN: the#0 twenty#0-first to#0 Jachin,   the#1 twenty#1-second to#1 Gamul,
+g 0 = to#0 Jachin
+g 3 = to#1 Gamul
+g 1 2 = the#0 twenty-first
+g 4 5 = the#1 twenty-second
+
+@ 24:18
+HE: לִדְלָיָ֙הוּ֙ שְׁלֹשָׁ֣ה וְעֶשְׂרִ֔ים לְמַֽעַזְיָ֖הוּ אַרְבָּעָ֥ה וְעֶשְׂרִֽים׃
+TOK: 0:לִדְלָיָ֙הוּ֙ 1:שְׁלֹשָׁ֣ה 2:וְעֶשְׂרִ֔ים 3:לְמַֽעַזְיָ֖הוּ 4:אַרְבָּעָ֥ה 5:וְעֶשְׂרִֽים׃
+EN: the#0 twenty#0-third to#0 Delaiah,   and the#1 twenty#1-fourth to#1 Maaziah.
+g 0 = to#0 Delaiah
+g 3 = to#1 Maaziah
+g 1 2 = the#0 twenty-third
+g 4 5 = the#1 twenty-fourth
+t and = BSB ends the list with a conjunction
+
+@ 24:19
+HE: אֵ֣לֶּה פְקֻדָּתָ֞ם לַעֲבֹדָתָ֗ם לָב֤וֹא לְבֵית־יְהוָה֙ כְּמִשְׁפָּטָ֔ם בְּיַ֖ד אַהֲרֹ֣ן אֲבִיהֶ֑ם כַּאֲשֶׁ֣ר צִוָּ֔הוּ יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:אֵ֣לֶּה 1:פְקֻדָּתָ֞ם 2:לַעֲבֹדָתָ֗ם 3:לָב֤וֹא 4:לְבֵית־ 5:יְהוָה֙ 6:כְּמִשְׁפָּטָ֔ם 7:בְּיַ֖ד 8:אַהֲרֹ֣ן 9:אֲבִיהֶ֑ם 10:כַּאֲשֶׁ֣ר 11:צִוָּ֔הוּ 12:יְהוָ֖ה 13:אֱלֹהֵ֥י 14:יִשְׂרָאֵֽל׃
+EN: This was their#0 appointed order for#0 service when they entered the#0 house of#0 the#1 LORD#0, according to the#2 regulations prescribed for#1 them by their#1 forefather Aaron, as the#3 LORD#1, the#4 God of#1 Israel, had commanded him.
+g 0 = This
+g 1 = their#0 appointed order
+g 2 = for#0 service
+g 3 = when they entered
+g 4 = the#0 house
+g 5 = of#0 the LORD
+g 6 = according to the regulations
+g 8 = Aaron
+g 10 = as
+g 11 = had commanded him
+g 12 = the#3 LORD
+g 13 = the#4 God
+g 14 = of#1 Israel
+g 7 = by
+g 9 = their forefather
+t prescribed for them = BSB makes the agency relation into a passive clause
+t was = supplied copula before the appointment
+
+@ 24:20
+HE: וְלִבְנֵ֥י לֵוִ֖י הַנּוֹתָרִ֑ים לִבְנֵ֤י עַמְרָם֙ שֽׁוּבָאֵ֔ל לִבְנֵ֥י שׁוּבָאֵ֖ל יֶחְדְּיָֽהוּ׃
+TOK: 0:וְלִבְנֵ֥י 1:לֵוִ֖י 2:הַנּוֹתָרִ֑ים 3:לִבְנֵ֤י 4:עַמְרָם֙ 5:שֽׁוּבָאֵ֔ל 6:לִבְנֵ֥י 7:שׁוּבָאֵ֖ל 8:יֶחְדְּיָֽהוּ׃
+EN: Now these were the#0 remaining descendants of#0 Levi:  From the#1 sons#0 of#1 Amram: Shubael#0;   from the#2 sons#1 of#2 Shubael#1: Jehdeiah.
+g 1 = of#0 Levi
+g 3 = From the sons
+g 4 = of#1 Amram
+g 5 = Shubael#0
+g 6 = from the sons
+g 7 = of#2 Shubael
+g 8 = Jehdeiah
+g 0 = Now + descendants
+g 2 = the#0 remaining
+t these were = BSB supplies a subject and copula for the list introduction
+
+@ 24:21
+HE: לִרְחַבְיָ֑הוּ לִבְנֵ֣י רְחַבְיָ֔הוּ הָרֹ֖אשׁ יִשִּׁיָּֽה׃
+TOK: 0:לִרְחַבְיָ֑הוּ 1:לִבְנֵ֣י 2:רְחַבְיָ֔הוּ 3:הָרֹ֖אשׁ 4:יִשִּׁיָּֽה׃
+EN: As for Rehabiah, from his sons: The first was Isshiah.
+g 0 = As for Rehabiah
+g 3 = The first
+g 4 = Isshiah
+g 1 = from + sons
+s 2 = BSB replaces the repeated name Rehabiah with a possessive
+t his = BSB substitutes a possessive for the repeated name
+t was = BSB supplies a copula with the ordinal
+
+@ 24:22
+HE: לַיִּצְהָרִ֣י שְׁלֹמ֔וֹת לִבְנֵ֥י שְׁלֹמ֖וֹת יָֽחַת׃
+TOK: 0:לַיִּצְהָרִ֣י 1:שְׁלֹמ֔וֹת 2:לִבְנֵ֥י 3:שְׁלֹמ֖וֹת 4:יָֽחַת׃
+EN: From the#0 Izharites: Shelomoth#0;   from the#1 sons of Shelomoth#1: Jahath.
+g 0 = From the Izharites
+g 1 = Shelomoth#0
+g 2 = from the sons
+g 3 = of Shelomoth
+g 4 = Jahath
+
+@ 24:23
+HE: וּבְנָ֖י יְרִיָּ֑הוּ אֲמַרְיָ֙הוּ֙ הַשֵּׁנִ֔י יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י יְקַמְעָ֖ם הָרְבִיעִֽי׃
+TOK: 0:וּבְנָ֖י 1:יְרִיָּ֑הוּ 2:אֲמַרְיָ֙הוּ֙ 3:הַשֵּׁנִ֔י 4:יַחֲזִיאֵל֙ 5:הַשְּׁלִישִׁ֔י 6:יְקַמְעָ֖ם 7:הָרְבִיעִֽי׃
+EN: From the#0 sons of Hebron: Jeriah was the#1 first, Amariah the#2 second, Jahaziel the#3 third, and Jekameam the#4 fourth.
+g 2 = Amariah
+g 3 = the#2 second
+g 4 = Jahaziel
+g 5 = the#3 third
+g 6 = Jekameam
+g 7 = the#4 fourth
+s 0 1 = variant place 1chr-24-23: the BSB expands the opening, including the neighbouring anchor
+t From the sons of Hebron: Jeriah was the first = variant place 1chr-24-23: BSB adds Hebron as in 23:19 and supplies the first rank
+t and = BSB supplies the closing list conjunction
+
+@ 24:24
+HE: בְּנֵ֤י עֻזִּיאֵל֙ מִיכָ֔ה לִבְנֵ֥י מִיכָ֖ה שמור׃
+TOK: 0:בְּנֵ֤י 1:עֻזִּיאֵל֙ 2:מִיכָ֔ה 3:לִבְנֵ֥י 4:מִיכָ֖ה 5:שמור׃
+EN: From the#0 sons#0 of#0 Uzziel: Micah#0;   from the#1 sons#1 of#1 Micah#1: Shamir.
+g 0 = the#0 sons
+g 1 = of#0 Uzziel
+g 2 = Micah#0
+g 3 = from the sons of
+g 4 = Micah#1
+g 5 = Shamir // written Shamor, read Shamir
+t From = BSB gives a preposition to the bare opening construct
+
+@ 24:25
+HE: אֲחִ֤י מִיכָה֙ יִשִּׁיָּ֔ה לִבְנֵ֥י יִשִּׁיָּ֖ה זְכַרְיָֽהוּ׃
+TOK: 0:אֲחִ֤י 1:מִיכָה֙ 2:יִשִּׁיָּ֔ה 3:לִבְנֵ֥י 4:יִשִּׁיָּ֖ה 5:זְכַרְיָֽהוּ׃
+EN: The brother of#0 Micah: Isshiah#0;   from the sons of#1 Isshiah#1: Zechariah.
+g 0 = The brother
+g 1 = of#0 Micah
+g 2 = Isshiah#0
+g 3 = from the sons
+g 4 = of#1 Isshiah
+g 5 = Zechariah
+
+@ 24:26
+HE: בְּנֵ֤י מְרָרִי֙ מַחְלִ֣י וּמוּשִׁ֔י בְּנֵ֖י יַעֲזִיָּ֥הֽוּ בְנֽוֹ׃
+TOK: 0:בְּנֵ֤י 1:מְרָרִי֙ 2:מַחְלִ֣י 3:וּמוּשִׁ֔י 4:בְּנֵ֖י 5:יַעֲזִיָּ֥הֽוּ 6:בְנֽוֹ׃
+EN: The#0 sons of#0 Merari: Mahli and Mushi.   The#1 son of#1 Jaaziah: Beno.
+g 0 = The#0 sons
+g 1 = of#0 Merari
+g 2 = Mahli
+g 3 = and Mushi
+g 4 = The#1 son
+g 5 = of#1 Jaaziah
+g 6 = Beno
+
+@ 24:27
+HE: בְּנֵ֖י מְרָרִ֑י לְיַֽעֲזִיָּ֣הֽוּ בְנ֔וֹ וְשֹׁ֥הַם וְזַכּ֖וּר וְעִבְרִֽי׃
+TOK: 0:בְּנֵ֖י 1:מְרָרִ֑י 2:לְיַֽעֲזִיָּ֣הֽוּ 3:בְנ֔וֹ 4:וְשֹׁ֥הַם 5:וְזַכּ֖וּר 6:וְעִבְרִֽי׃
+EN: The descendants of Merari from Jaaziah: Beno, Shoham, Zaccur, and Ibri.
+g 0 = The descendants
+g 1 = of Merari
+g 2 = from Jaaziah
+g 3 = Beno
+g 4 = Shoham
+g 5 = Zaccur
+g 6 = and Ibri
+
+@ 24:28
+HE: לְמַחְלִי֙ אֶלְעָזָ֔ר וְלֹא־הָ֥יָה ל֖וֹ בָּנִֽים׃
+TOK: 0:לְמַחְלִי֙ 1:אֶלְעָזָ֔ר 2:וְלֹא־ 3:הָ֥יָה 4:ל֖וֹ 5:בָּנִֽים׃
+EN: From Mahli: Eleazar, who had no sons.
+g 0 = From Mahli
+g 1 = Eleazar
+g 2 = no
+g 5 = sons
+g 3 4 = who had
+
+@ 24:29
+HE: לְקִ֖ישׁ בְּנֵי־קִ֥ישׁ יְרַחְמְאֵֽל׃
+TOK: 0:לְקִ֖ישׁ 1:בְּנֵי־ 2:קִ֥ישׁ 3:יְרַחְמְאֵֽל׃
+EN: From Kish#0: Jerahmeel the son of Kish#1.
+g 0 = From Kish
+g 1 = the son
+g 2 = of Kish
+g 3 = Jerahmeel
+
+@ 24:30
+HE: וּבְנֵ֣י מוּשִׁ֔י מַחְלִ֥י וְעֵ֖דֶר וִירִימ֑וֹת אֵ֛לֶּה בְּנֵ֥י הַלְוִיִּ֖ם לְבֵ֥ית אֲבֹתֵיהֶֽם׃
+TOK: 0:וּבְנֵ֣י 1:מוּשִׁ֔י 2:מַחְלִ֥י 3:וְעֵ֖דֶר 4:וִירִימ֑וֹת 5:אֵ֛לֶּה 6:בְּנֵ֥י 7:הַלְוִיִּ֖ם 8:לְבֵ֥ית 9:אֲבֹתֵיהֶֽם׃
+EN: And the#0 sons#0 of#0 Mushi: Mahli, Eder, and Jerimoth.   These were the#1 sons#1 of#1 the#2 Levites, according to their families.
+g 0 = And the sons
+g 1 = of#0 Mushi
+g 2 = Mahli
+g 3 = Eder
+g 4 = and Jerimoth
+g 5 = These
+g 6 = the#1 sons
+g 7 = of#1 the Levites
+g 8 9 = according to their families
+t were = copula before the family description
+
+@ 24:31
+HE: וַיַּפִּילוּ֩ גַם־הֵ֨ם גּוֹרָל֜וֹת לְעֻמַּ֣ת׀ אֲחֵיהֶ֣ם בְּנֵֽי־אַהֲרֹ֗ן לִפְנֵ֨י דָוִ֤יד הַמֶּ֙לֶךְ֙ וְצָד֣וֹק וַאֲחִימֶ֔לֶךְ וְרָאשֵׁי֙ הָֽאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם אָב֣וֹת הָרֹ֔אשׁ לְעֻמַּ֖ת אָחִ֥יו הַקָּטָֽן׃
+TOK: 0:וַיַּפִּילוּ֩ 1:גַם־ 2:הֵ֨ם 3:גּוֹרָל֜וֹת 4:לְעֻמַּ֣ת׀ 5:אֲחֵיהֶ֣ם 6:בְּנֵֽי־ 7:אַהֲרֹ֗ן 8:לִפְנֵ֨י 9:דָוִ֤יד 10:הַמֶּ֙לֶךְ֙ 11:וְצָד֣וֹק 12:וַאֲחִימֶ֔לֶךְ 13:וְרָאשֵׁי֙ 14:הָֽאָב֔וֹת 15:לַכֹּהֲנִ֖ים 16:וְלַלְוִיִּ֑ם 17:אָב֣וֹת 18:הָרֹ֔אשׁ 19:לְעֻמַּ֖ת 20:אָחִ֥יו 21:הַקָּטָֽן׃
+EN: As their#0 brothers#0 the#0 descendants of#0 Aaron did, they also cast lots in the#1 presence of#1 King David and#0 of#2 Zadok, Ahimelech, and#1 the#2 heads#0 of#3 the#3 families of#4 the#4 priests and#2 Levites—the#5 family heads#1 and#3 their#1 younger brothers#1 alike.
+g 0 = cast
+g 1 = also
+g 2 = they
+g 3 = lots
+g 4 = As
+g 5 = their#0 brothers
+g 6 = the#0 descendants
+g 8 = in the presence
+g 9 = David
+g 10 = of#1 King
+g 11 = and#0 of Zadok
+g 12 = Ahimelech
+g 13 = and#1 the heads
+g 14 = of#3 the families
+g 15 = of#4 the priests
+g 16 = and#2 Levites
+g 19 = alike
+g 7 = of#0 Aaron
+g 17 = the#5 family
+g 18 = heads#1
+g 20 = their#1 + brothers#1
+g 21 = younger
+t did = BSB substitutes for the unexpressed casting verb in the comparison
+t and#3 = BSB coordinates the people on either side of the comparison

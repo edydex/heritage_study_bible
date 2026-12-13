@@ -1,0 +1,706 @@
+# Old Testament BSB review: 1 Chronicles 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: אָדָ֥ם שֵׁ֖ת אֱנֽוֹשׁ׃
+TOK: 0:אָדָ֥ם 1:שֵׁ֖ת 2:אֱנֽוֹשׁ׃
+EN: Adam, Seth, Enosh,
+g 0 = Adam
+g 1 = Seth
+g 2 = Enosh
+
+@ 1:2
+HE: קֵינָ֥ן מַהֲלַלְאֵ֖ל יָֽרֶד׃
+TOK: 0:קֵינָ֥ן 1:מַהֲלַלְאֵ֖ל 2:יָֽרֶד׃
+EN: Kenan, Mahalalel, Jared,
+g 0 = Kenan
+g 1 = Mahalalel
+g 2 = Jared
+
+@ 1:3
+HE: חֲנ֥וֹךְ מְתוּשֶׁ֖לַח לָֽמֶךְ׃
+TOK: 0:חֲנ֥וֹךְ 1:מְתוּשֶׁ֖לַח 2:לָֽמֶךְ׃
+EN: Enoch, Methuselah, Lamech.
+g 0 = Enoch
+g 1 = Methuselah
+g 2 = Lamech
+
+@ 1:4
+HE: נֹ֥חַ שֵׁ֖ם חָ֥ם וָיָֽפֶת׃
+TOK: 0:נֹ֥חַ 1:שֵׁ֖ם 2:חָ֥ם 3:וָיָֽפֶת׃
+EN: The sons of Noah:  Shem, Ham, and Japheth.
+g 1 = Shem
+g 2 = Ham
+g 3 = and Japheth
+s 0 = The adjoining name is unlinked at 1chr-1-4.
+t The sons of Noah = BSB follows the Greek addition at 1chr-1-4.
+
+@ 1:5
+HE: בְּנֵ֣י יֶ֔פֶת גֹּ֣מֶר וּמָג֔וֹג וּמָדַ֖י וְיָוָ֣ן וְתֻבָ֑ל וּמֶ֖שֶׁךְ וְתִירָֽס׃
+TOK: 0:בְּנֵ֣י 1:יֶ֔פֶת 2:גֹּ֣מֶר 3:וּמָג֔וֹג 4:וּמָדַ֖י 5:וְיָוָ֣ן 6:וְתֻבָ֑ל 7:וּמֶ֖שֶׁךְ 8:וְתִירָֽס׃
+EN: The sons of Japheth:   Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras.
+g 0 = The sons
+g 1 = of Japheth
+g 2 = Gomer
+g 3 = Magog
+g 4 = Madai
+g 5 = Javan
+g 6 = Tubal
+g 7 = Meshech
+g 8 = and Tiras
+
+@ 1:6
+HE: וּבְנֵ֖י גֹּ֑מֶר אַשְׁכֲּנַ֥ז וְדִיפַ֖ת וְתוֹגַרְמָֽה׃
+TOK: 0:וּבְנֵ֖י 1:גֹּ֑מֶר 2:אַשְׁכֲּנַ֥ז 3:וְדִיפַ֖ת 4:וְתוֹגַרְמָֽה׃
+EN: The sons of Gomer: Ashkenaz, Riphath, and Togarmah.
+g 0 = The sons
+g 1 = of Gomer
+g 2 = Ashkenaz
+g 4 = and Togarmah
+s 3 = Installed Diphath differs at 1chr-1-6.
+t Riphath = BSB follows the alternate name at 1chr-1-6.
+
+@ 1:7
+HE: וּבְנֵ֥י יָוָ֖ן אֱלִישָׁ֣ה וְתַרְשִׁ֑ישָׁה כִּתִּ֖ים וְרוֹדָנִֽים׃
+TOK: 0:וּבְנֵ֥י 1:יָוָ֖ן 2:אֱלִישָׁ֣ה 3:וְתַרְשִׁ֑ישָׁה 4:כִּתִּ֖ים 5:וְרוֹדָנִֽים׃
+EN: And the#0 sons of Javan: Elishah, Tarshish, the#1 Kittites, and the#2 Rodanites.
+g 0 = And the sons
+g 1 = of Javan
+g 2 = Elishah
+g 3 = Tarshish
+g 4 = the#1 Kittites
+g 5 = and the Rodanites
+
+@ 1:8
+HE: בְּנֵ֖י חָ֑ם כּ֥וּשׁ וּמִצְרַ֖יִם פּ֥וּט וּכְנָֽעַן׃
+TOK: 0:בְּנֵ֖י 1:חָ֑ם 2:כּ֥וּשׁ 3:וּמִצְרַ֖יִם 4:פּ֥וּט 5:וּכְנָֽעַן׃
+EN: The sons of Ham:   Cush, Mizraim, Put, and Canaan.
+g 0 = The sons
+g 1 = of Ham
+g 2 = Cush
+g 3 = Mizraim
+g 4 = Put
+g 5 = and Canaan
+
+@ 1:9
+HE: וּבְנֵ֣י כ֔וּשׁ סְבָא֙ וַחֲוִילָ֔ה וְסַבְתָּ֥א וְרַעְמָ֖א וְסַבְתְּכָ֑א וּבְנֵ֥י רַעְמָ֖א שְׁבָ֥א וּדְדָֽן׃
+TOK: 0:וּבְנֵ֣י 1:כ֔וּשׁ 2:סְבָא֙ 3:וַחֲוִילָ֔ה 4:וְסַבְתָּ֥א 5:וְרַעְמָ֖א 6:וְסַבְתְּכָ֑א 7:וּבְנֵ֥י 8:רַעְמָ֖א 9:שְׁבָ֥א 10:וּדְדָֽן׃
+EN: The#0 sons#0 of#0 Cush: Seba, Havilah, Sabta, Raamah#0, and#0 Sabteca.   The#1 sons#1 of#1 Raamah#1: Sheba and#1 Dedan.
+g 0 = The#0 sons
+g 1 = of#0 Cush
+g 2 = Seba
+g 3 = Havilah
+g 4 = Sabta
+g 5 = Raamah#0
+g 6 = and#0 Sabteca
+g 7 = The#1 sons
+g 8 = of#1 Raamah
+g 9 = Sheba
+g 10 = and#1 Dedan
+
+@ 1:10
+HE: וְכ֖וּשׁ יָלַ֣ד אֶת־נִמְר֑וֹד ה֣וּא הֵחֵ֔ל לִהְי֥וֹת גִּבּ֖וֹר בָּאָֽרֶץ׃
+TOK: 0:וְכ֖וּשׁ 1:יָלַ֣ד 2:אֶת־ 3:נִמְר֑וֹד 4:ה֣וּא 5:הֵחֵ֔ל 6:לִהְי֥וֹת 7:גִּבּ֖וֹר 8:בָּאָֽרֶץ׃
+EN: Cush was the#0 father of Nimrod, who began to be a mighty one on the#1 earth.
+g 0 = Cush
+g 1 = was the father of
+g 3 = Nimrod
+g 4 = who
+g 5 = began
+g 6 = to be
+g 7 = a mighty one
+g 8 = on the earth
+s 2 = Direct-object marker.
+
+@ 1:11
+HE: וּמִצְרַ֡יִם יָלַ֞ד אֶת־לודיים וְאֶת־עֲנָמִ֛ים וְאֶת־לְהָבִ֖ים וְאֶת־נַפְתֻּחִֽים׃
+TOK: 0:וּמִצְרַ֡יִם 1:יָלַ֞ד 2:אֶת־ 3:לודיים 4:וְאֶת־ 5:עֲנָמִ֛ים 6:וְאֶת־ 7:לְהָבִ֖ים 8:וְאֶת־ 9:נַפְתֻּחִֽים׃
+EN: Mizraim was the#0 father of the#1 Ludites, the#2 Anamites, the#3 Lehabites, the#4 Naphtuhites,
+g 0 = Mizraim
+g 1 = was the father of
+g 3 = the#1 Ludites
+g 5 = the#2 Anamites
+g 7 = the#3 Lehabites
+g 9 = the#4 Naphtuhites
+s 2 4 6 8 = Direct-object markers; BSB lists the names with commas.
+
+@ 1:12
+HE: וְֽאֶת־פַּתְרֻסִ֞ים וְאֶת־כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־כַּפְתֹּרִֽים׃
+TOK: 0:וְֽאֶת־ 1:פַּתְרֻסִ֞ים 2:וְאֶת־ 3:כַּסְלֻחִ֗ים 4:אֲשֶׁ֨ר 5:יָצְא֥וּ 6:מִשָּׁ֛ם 7:פְּלִשְׁתִּ֖ים 8:וְאֶת־ 9:כַּפְתֹּרִֽים׃
+EN: the#0 Pathrusites, the#1 Casluhites (from whom the#2 Philistines came), and the#3 Caphtorites.
+g 1 = the#0 Pathrusites
+g 3 = the#1 Casluhites
+g 5 = came
+g 7 = the#2 Philistines
+g 8 = and
+g 9 = the#3 Caphtorites
+g 4 = whom
+g 6 = from
+s 0 2 = Direct-object markers; BSB lists the names with commas.
+
+@ 1:13
+HE: וּכְנַ֗עַן יָלַ֛ד אֶת־צִיד֥וֹן בְּכֹר֖וֹ וְאֶת־חֵֽת׃
+TOK: 0:וּכְנַ֗עַן 1:יָלַ֛ד 2:אֶת־ 3:צִיד֥וֹן 4:בְּכֹר֖וֹ 5:וְאֶת־ 6:חֵֽת׃
+EN: And Canaan was the#0 father of#0 Sidon his firstborn, and of#1 the#1 Hittites,
+g 0 = And Canaan
+g 1 = was the father of
+g 3 = Sidon
+g 4 = his firstborn
+g 5 = and
+g 6 = of#1 the Hittites
+s 2 = Direct-object marker.
+
+@ 1:14
+HE: וְאֶת־הַיְבוּסִי֙ וְאֶת־הָ֣אֱמֹרִ֔י וְאֵ֖ת הַגִּרְגָּשִֽׁי׃
+TOK: 0:וְאֶת־ 1:הַיְבוּסִי֙ 2:וְאֶת־ 3:הָ֣אֱמֹרִ֔י 4:וְאֵ֖ת 5:הַגִּרְגָּשִֽׁי׃
+EN: the#0 Jebusites, the#1 Amorites, the#2 Girgashites,
+g 1 = the#0 Jebusites
+g 3 = the#1 Amorites
+g 5 = the#2 Girgashites
+s 0 2 4 = Direct-object markers; BSB lists the names with commas.
+
+@ 1:15
+HE: וְאֶת־הַחִוִּ֥י וְאֶת־הַֽעַרְקִ֖י וְאֶת־הַסִּינִֽי׃
+TOK: 0:וְאֶת־ 1:הַחִוִּ֥י 2:וְאֶת־ 3:הַֽעַרְקִ֖י 4:וְאֶת־ 5:הַסִּינִֽי׃
+EN: the#0 Hivites, the#1 Arkites, the#2 Sinites,
+g 1 = the#0 Hivites
+g 3 = the#1 Arkites
+g 5 = the#2 Sinites
+s 0 2 4 = Direct-object markers; BSB lists the names with commas.
+
+@ 1:16
+HE: וְאֶת־הָאַרְוָדִ֥י וְאֶת־הַצְּמָרִ֖י וְאֶת־הַֽחֲמָתִֽי׃
+TOK: 0:וְאֶת־ 1:הָאַרְוָדִ֥י 2:וְאֶת־ 3:הַצְּמָרִ֖י 4:וְאֶת־ 5:הַֽחֲמָתִֽי׃
+EN: the#0 Arvadites, the#1 Zemarites, and the#2 Hamathites.
+g 1 = the#0 Arvadites
+g 3 = the#1 Zemarites
+g 4 = and
+g 5 = the#2 Hamathites
+s 0 2 = Direct-object markers; BSB lists the names with commas.
+
+@ 1:17
+HE: בְּנֵ֣י שֵׁ֔ם עֵילָ֣ם וְאַשּׁ֔וּר וְאַרְפַּכְשַׁ֖ד וְל֣וּד וַאֲרָ֑ם וְע֥וּץ וְח֖וּל וְגֶ֥תֶר וָמֶֽשֶׁךְ׃
+TOK: 0:בְּנֵ֣י 1:שֵׁ֔ם 2:עֵילָ֣ם 3:וְאַשּׁ֔וּר 4:וְאַרְפַּכְשַׁ֖ד 5:וְל֣וּד 6:וַאֲרָ֑ם 7:וְע֥וּץ 8:וְח֖וּל 9:וְגֶ֥תֶר 10:וָמֶֽשֶׁךְ׃
+EN: The#0 sons#0 of#0 Shem:   Elam, Asshur, Arphaxad, Lud, and#0 Aram#0.   The#1 sons#1 of#1 Aram#1: Uz, Hul, Gether, and#1 Meshech.
+g 0 = The#0 sons
+g 1 = of#0 Shem
+g 2 = Elam
+g 3 = Asshur
+g 4 = Arphaxad
+g 5 = Lud
+g 7 = Uz
+g 8 = Hul
+g 9 = Gether
+g 10 = and#1 Meshech
+s 6 = The preceding name is the protected neighbour at 1chr-1-17.
+t and#0 Aram.   The sons of Aram = BSB follows the expanded genealogy at 1chr-1-17.
+
+@ 1:18
+HE: וְאַרְפַּכְשַׁ֖ד יָלַ֣ד אֶת־שָׁ֑לַח וְשֶׁ֖לַח יָלַ֥ד אֶת־עֵֽבֶר׃
+TOK: 0:וְאַרְפַּכְשַׁ֖ד 1:יָלַ֣ד 2:אֶת־ 3:שָׁ֑לַח 4:וְשֶׁ֖לַח 5:יָלַ֥ד 6:אֶת־ 7:עֵֽבֶר׃
+EN: Arphaxad was#0 the#0 father#0 of#0 Shelah#0, and Shelah#1 was#1 the#1 father#1 of#1 Eber.
+g 0 = Arphaxad
+g 1 = was#0 the father of
+g 3 = Shelah#0
+g 4 = and Shelah
+g 5 = was#1 the father of
+g 7 = Eber
+s 2 6 = Direct-object markers.
+
+@ 1:19
+HE: וּלְעֵ֥בֶר יֻלַּ֖ד שְׁנֵ֣י בָנִ֑ים שֵׁ֣ם הָאֶחָ֞ד פֶּ֗לֶג כִּ֤י בְיָמָיו֙ נִפְלְגָ֣ה הָאָ֔רֶץ וְשֵׁ֥ם אָחִ֖יו יָקְטָֽן׃
+TOK: 0:וּלְעֵ֥בֶר 1:יֻלַּ֖ד 2:שְׁנֵ֣י 3:בָנִ֑ים 4:שֵׁ֣ם 5:הָאֶחָ֞ד 6:פֶּ֗לֶג 7:כִּ֤י 8:בְיָמָיו֙ 9:נִפְלְגָ֣ה 10:הָאָ֔רֶץ 11:וְשֵׁ֥ם 12:אָחִ֖יו 13:יָקְטָֽן׃
+EN: Two sons were born to Eber: One was#0 named#0 Peleg, because in his#0 days the earth was#1 divided, and his#1 brother was#2 named#1 Joktan.
+g 0 = to Eber
+g 1 = were born
+g 2 = Two
+g 3 = sons
+g 4 = named#0
+g 5 = One
+g 6 = Peleg
+g 7 = because
+g 8 = in his days
+g 9 = was#1 divided
+g 10 = the earth
+g 11 = and + named#1
+g 12 = his#1 brother
+g 13 = Joktan
+t was#0 = BSB supplies the auxiliary in Peleg's naming.
+t was#2 = BSB supplies the auxiliary in Joktan's naming.
+
+@ 1:20
+HE: וְיָקְטָ֣ן יָלַ֔ד אֶת־אַלְמוֹדָ֖ד וְאֶת־שָׁ֑לֶף וְאֶת־חֲצַרְמָ֖וֶת וְאֶת־יָֽרַח׃
+TOK: 0:וְיָקְטָ֣ן 1:יָלַ֔ד 2:אֶת־ 3:אַלְמוֹדָ֖ד 4:וְאֶת־ 5:שָׁ֑לֶף 6:וְאֶת־ 7:חֲצַרְמָ֖וֶת 8:וְאֶת־ 9:יָֽרַח׃
+EN: And Joktan was the father of Almodad, Sheleph, Hazarmaveth, Jerah,
+g 0 = And Joktan
+g 1 = was the father of
+g 3 = Almodad
+g 5 = Sheleph
+g 7 = Hazarmaveth
+g 9 = Jerah
+s 2 4 6 8 = Direct-object markers; BSB lists the names with commas.
+
+@ 1:21
+HE: וְאֶת־הֲדוֹרָ֥ם וְאֶת־אוּזָ֖ל וְאֶת־דִּקְלָֽה׃
+TOK: 0:וְאֶת־ 1:הֲדוֹרָ֥ם 2:וְאֶת־ 3:אוּזָ֖ל 4:וְאֶת־ 5:דִּקְלָֽה׃
+EN: Hadoram, Uzal, Diklah,
+g 1 = Hadoram
+g 3 = Uzal
+g 5 = Diklah
+s 0 2 4 = Direct-object markers; BSB lists the names with commas.
+
+@ 1:22
+HE: וְאֶת־עֵיבָ֥ל וְאֶת־אֲבִימָאֵ֖ל וְאֶת־שְׁבָֽא׃
+TOK: 0:וְאֶת־ 1:עֵיבָ֥ל 2:וְאֶת־ 3:אֲבִימָאֵ֖ל 4:וְאֶת־ 5:שְׁבָֽא׃
+EN: Obal, Abimael, Sheba,
+g 3 = Abimael
+g 5 = Sheba
+s 0 2 4 = Direct-object markers; BSB lists the names with commas.
+s 1 = Installed Ebal differs from the printed alternate attributed to Greek and Syriac.
+t Obal = BSB prints the alternate name and cites Greek and Syriac.
+
+@ 1:23
+HE: וְאֶת־אוֹפִ֥יר וְאֶת־חֲוִילָ֖ה וְאֶת־יוֹבָ֑ב כָּל־אֵ֖לֶּה בְּנֵ֥י יָקְטָֽן׃
+TOK: 0:וְאֶת־ 1:אוֹפִ֥יר 2:וְאֶת־ 3:חֲוִילָ֖ה 4:וְאֶת־ 5:יוֹבָ֑ב 6:כָּל־ 7:אֵ֖לֶּה 8:בְּנֵ֥י 9:יָקְטָֽן׃
+EN: Ophir, Havilah, and Jobab. All these were sons of Joktan.
+g 1 = Ophir
+g 3 = Havilah
+g 4 = and
+g 5 = Jobab
+g 6 = All
+g 7 = these
+g 8 = sons
+g 9 = of Joktan
+s 0 2 = Direct-object markers; BSB lists the names with commas.
+t were = BSB supplies the copula.
+
+@ 1:24
+HE: שֵׁ֥ם׀ אַרְפַּכְשַׁ֖ד שָֽׁלַח׃
+TOK: 0:שֵׁ֥ם׀ 1:אַרְפַּכְשַׁ֖ד 2:שָֽׁלַח׃
+EN: So from Shem came Arphaxad, Shelah,
+g 0 = Shem
+g 1 = Arphaxad
+g 2 = Shelah
+t So from = BSB introduces the bare list as a family sequence.
+t came = BSB supplies a verb for the list of names.
+
+@ 1:25
+HE: עֵ֥בֶר פֶּ֖לֶג רְעֽוּ׃
+TOK: 0:עֵ֥בֶר 1:פֶּ֖לֶג 2:רְעֽוּ׃
+EN: Eber, Peleg, Reu,
+g 0 = Eber
+g 1 = Peleg
+g 2 = Reu
+
+@ 1:26
+HE: שְׂר֥וּג נָח֖וֹר תָּֽרַח׃
+TOK: 0:שְׂר֥וּג 1:נָח֖וֹר 2:תָּֽרַח׃
+EN: Serug, Nahor, Terah,
+g 0 = Serug
+g 1 = Nahor
+g 2 = Terah
+
+@ 1:27
+HE: אַבְרָ֖ם ה֥וּא אַבְרָהָֽם׃
+TOK: 0:אַבְרָ֖ם 1:ה֥וּא 2:אַבְרָהָֽם׃
+EN: and Abram (that is, Abraham).
+g 2 = Abraham
+g 0 = Abram
+g 1 = that
+t and = BSB closes the genealogy with a conjunction.
+t is = BSB supplies the copula.
+
+@ 1:28
+HE: בְּנֵי֙ אַבְרָהָ֔ם יִצְחָ֖ק וְיִשְׁמָעֵֽאל׃
+TOK: 0:בְּנֵי֙ 1:אַבְרָהָ֔ם 2:יִצְחָ֖ק 3:וְיִשְׁמָעֵֽאל׃
+EN: The sons of Abraham were Isaac and Ishmael.
+g 0 = The sons
+g 1 = of Abraham
+g 2 = Isaac
+g 3 = and Ishmael
+t were = BSB supplies the copula.
+
+@ 1:29
+HE: אֵ֖לֶּה תֹּלְדוֹתָ֑ם בְּכ֤וֹר יִשְׁמָעֵאל֙ נְבָי֔וֹת וְקֵדָ֥ר וְאַדְבְּאֵ֖ל וּמִבְשָֽׂם׃
+TOK: 0:אֵ֖לֶּה 1:תֹּלְדוֹתָ֑ם 2:בְּכ֤וֹר 3:יִשְׁמָעֵאל֙ 4:נְבָי֔וֹת 5:וְקֵדָ֥ר 6:וְאַדְבְּאֵ֖ל 7:וּמִבְשָֽׂם׃
+EN: These are their genealogies:
+g 0 = These
+g 1 = their genealogies
+s 2 3 4 5 6 7 = BSB prints this part of the genealogy at the start of 1:30.
+t are = BSB supplies the copula.
+
+@ 1:30
+HE: מִשְׁמָ֣ע וְדוּמָ֔ה מַשָּׂ֖א חֲדַ֥ד וְתֵימָֽא׃
+TOK: 0:מִשְׁמָ֣ע 1:וְדוּמָ֔ה 2:מַשָּׂ֖א 3:חֲדַ֥ד 4:וְתֵימָֽא׃
+EN: Nebaioth the firstborn of Ishmael, then Kedar, Adbeel, Mibsam, Mishma, Dumah, Massa, Hadad, Tema,
+g 0 = Mishma
+g 1 = Dumah
+g 2 = Massa
+g 3 = Hadad
+g 4 = Tema
+t Nebaioth the firstborn of Ishmael, then Kedar, Adbeel, Mibsam = The wording corresponds to the end of the installed Hebrew 1:29.
+
+@ 1:31
+HE: יְט֥וּר נָפִ֖ישׁ וָקֵ֑דְמָה אֵ֥לֶּה הֵ֖ם בְּנֵ֥י יִשְׁמָעֵֽאל׃
+TOK: 0:יְט֥וּר 1:נָפִ֖ישׁ 2:וָקֵ֑דְמָה 3:אֵ֥לֶּה 4:הֵ֖ם 5:בְּנֵ֥י 6:יִשְׁמָעֵֽאל׃
+EN: Jetur, Naphish, and Kedemah. These were the sons of Ishmael.
+g 0 = Jetur
+g 1 = Naphish
+g 2 = and Kedemah
+g 5 = the sons
+g 6 = of Ishmael
+g 3 = These
+s 4 = BSB omits the resumptive pronoun.
+t were = BSB supplies the copula.
+
+@ 1:32
+HE: וּבְנֵ֨י קְטוּרָ֜ה פִּילֶ֣גֶשׁ אַבְרָהָ֗ם יָלְדָ֞ה אֶת־זִמְרָ֧ן וְיָקְשָׁ֛ן וּמְדָ֥ן וּמִדְיָ֖ן וְיִשְׁבָּ֣ק וְשׁ֑וּחַ וּבְנֵ֥י יָקְשָׁ֖ן שְׁבָ֥א וּדְדָֽן׃
+TOK: 0:וּבְנֵ֨י 1:קְטוּרָ֜ה 2:פִּילֶ֣גֶשׁ 3:אַבְרָהָ֗ם 4:יָלְדָ֞ה 5:אֶת־ 6:זִמְרָ֧ן 7:וְיָקְשָׁ֛ן 8:וּמְדָ֥ן 9:וּמִדְיָ֖ן 10:וְיִשְׁבָּ֣ק 11:וְשׁ֑וּחַ 12:וּבְנֵ֥י 13:יָקְשָׁ֖ן 14:שְׁבָ֥א 15:וּדְדָֽן׃
+EN: The#0 sons#0 born to Keturah, Abraham’s concubine:   Zimran, Jokshan#0, Medan, Midian, Ishbak, and#0 Shuah.   The#1 sons#1 of Jokshan#1:   Sheba and#1 Dedan.
+g 0 = The#0 sons
+g 2 = concubine
+g 3 = Abraham’s
+g 6 = Zimran
+g 7 = Jokshan#0
+g 8 = Medan
+g 9 = Midian
+g 10 = Ishbak
+g 11 = and#0 Shuah
+g 12 = The#1 sons
+g 13 = of Jokshan
+g 14 = Sheba
+g 15 = and#1 Dedan
+g 1 = Keturah
+g 4 = born to
+s 5 = Direct-object marker.
+
+@ 1:33
+HE: וּבְנֵ֣י מִדְיָ֗ן עֵיפָ֤ה וָעֵ֙פֶר֙ וַחֲנ֔וֹךְ וַאֲבִידָ֖ע וְאֶלְדָּעָ֑ה כָּל־אֵ֖לֶּה בְּנֵ֥י קְטוּרָֽה׃
+TOK: 0:וּבְנֵ֣י 1:מִדְיָ֗ן 2:עֵיפָ֤ה 3:וָעֵ֙פֶר֙ 4:וַחֲנ֔וֹךְ 5:וַאֲבִידָ֖ע 6:וְאֶלְדָּעָ֑ה 7:כָּל־ 8:אֵ֖לֶּה 9:בְּנֵ֥י 10:קְטוּרָֽה׃
+EN: The sons#0 of#0 Midian:   Ephah, Epher, Hanoch, Abida, and Eldaah.   All of#1 these were Keturah’s sons#1.
+g 0 = The sons
+g 1 = of#0 Midian
+g 2 = Ephah
+g 3 = Epher
+g 4 = Hanoch
+g 5 = Abida
+g 6 = and Eldaah
+g 7 = All
+g 8 = of#1 these
+g 9 = sons#1
+g 10 = Keturah’s
+t were = BSB supplies the copula.
+
+@ 1:34
+HE: וַיּ֥וֹלֶד אַבְרָהָ֖ם אֶת־יִצְחָ֑ק בְּנֵ֣י יִצְחָ֔ק עֵשָׂ֖ו וְיִשְׂרָאֵֽל׃
+TOK: 0:וַיּ֥וֹלֶד 1:אַבְרָהָ֖ם 2:אֶת־ 3:יִצְחָ֑ק 4:בְּנֵ֣י 5:יִצְחָ֔ק 6:עֵשָׂ֖ו 7:וְיִשְׂרָאֵֽל׃
+EN: Abraham was the father of#0 Isaac#0. The sons of#1 Isaac#1:   Esau and Israel.
+g 0 = was the father of
+g 1 = Abraham
+g 3 = Isaac#0
+g 4 = The sons
+g 5 = of#1 Isaac
+g 6 = Esau
+g 7 = and Israel
+s 2 = Direct-object marker.
+
+@ 1:35
+HE: בְּנֵ֖י עֵשָׂ֑ו אֱלִיפַ֛ז רְעוּאֵ֥ל וִיע֖וּשׁ וְיַעְלָ֥ם וְקֹֽרַח׃
+TOK: 0:בְּנֵ֖י 1:עֵשָׂ֑ו 2:אֱלִיפַ֛ז 3:רְעוּאֵ֥ל 4:וִיע֖וּשׁ 5:וְיַעְלָ֥ם 6:וְקֹֽרַח׃
+EN: The sons of Esau:   Eliphaz, Reuel, Jeush, Jalam, and Korah.
+g 0 = The sons
+g 1 = of Esau
+g 2 = Eliphaz
+g 3 = Reuel
+g 4 = Jeush
+g 5 = Jalam
+g 6 = and Korah
+
+@ 1:36
+HE: בְּנֵ֖י אֱלִיפָ֑ז תֵּימָ֤ן וְאוֹמָר֙ צְפִ֣י וְגַעְתָּ֔ם קְנַ֖ז וְתִמְנָ֥ע וַעֲמָלֵֽק׃
+TOK: 0:בְּנֵ֖י 1:אֱלִיפָ֑ז 2:תֵּימָ֤ן 3:וְאוֹמָר֙ 4:צְפִ֣י 5:וְגַעְתָּ֔ם 6:קְנַ֖ז 7:וְתִמְנָ֥ע 8:וַעֲמָלֵֽק׃
+EN: The sons of Eliphaz: Teman, Omar, Zepho, Gatam, and#0 Kenaz; and#1 by Timna, Amalek.
+g 0 = The sons
+g 1 = of Eliphaz
+g 2 = Teman
+g 3 = Omar
+g 5 = Gatam
+s 4 = The installed Zephi differs from the printed alternate Zepho.
+g 6 = Kenaz
+s 7 8 = The two names participate in the alternate relationship at 1chr-1-36.
+t Zepho = BSB prints the form supported by Hebrew manuscripts, Greek manuscripts and Syriac.
+t and#0 = BSB closes the first part of the list with a conjunction.
+t and#1 by Timna, Amalek = BSB follows the Greek family relationship at 1chr-1-36.
+
+@ 1:37
+HE: בְּנֵ֖י רְעוּאֵ֑ל נַ֥חַת זֶ֖רַח שַׁמָּ֥ה וּמִזָּֽה׃
+TOK: 0:בְּנֵ֖י 1:רְעוּאֵ֑ל 2:נַ֥חַת 3:זֶ֖רַח 4:שַׁמָּ֥ה 5:וּמִזָּֽה׃
+EN: The sons of Reuel: Nahath, Zerah, Shammah, and Mizzah.
+g 0 = The sons
+g 1 = of Reuel
+g 2 = Nahath
+g 3 = Zerah
+g 4 = Shammah
+g 5 = and Mizzah
+
+@ 1:38
+HE: וּבְנֵ֣י שֵׂעִ֔יר לוֹטָ֥ן וְשׁוֹבָ֖ל וְצִבְע֣וֹן וַֽעֲנָ֑ה וְדִישֹׁ֥ן וְאֵ֖צֶר וְדִישָֽׁן׃
+TOK: 0:וּבְנֵ֣י 1:שֵׂעִ֔יר 2:לוֹטָ֥ן 3:וְשׁוֹבָ֖ל 4:וְצִבְע֣וֹן 5:וַֽעֲנָ֑ה 6:וְדִישֹׁ֥ן 7:וְאֵ֖צֶר 8:וְדִישָֽׁן׃
+EN: The sons of Seir:   Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan.
+g 0 = The sons
+g 1 = of Seir
+g 2 = Lotan
+g 3 = Shobal
+g 4 = Zibeon
+g 5 = Anah
+g 6 = Dishon
+g 7 = Ezer
+g 8 = and Dishan
+
+@ 1:39
+HE: וּבְנֵ֥י לוֹטָ֖ן חֹרִ֣י וְהוֹמָ֑ם וַאֲח֥וֹת לוֹטָ֖ן תִּמְנָֽע׃
+TOK: 0:וּבְנֵ֥י 1:לוֹטָ֖ן 2:חֹרִ֣י 3:וְהוֹמָ֑ם 4:וַאֲח֥וֹת 5:לוֹטָ֖ן 6:תִּמְנָֽע׃
+EN: The sons of Lotan: Hori and Homam. Timna was Lotan’s sister.
+g 0 = The sons
+g 1 = of Lotan
+g 2 = Hori
+g 3 = and Homam
+g 4 = sister
+g 5 = Lotan’s
+g 6 = Timna
+t was = BSB supplies the copula.
+
+@ 1:40
+HE: בְּנֵ֣י שׁוֹבָ֔ל עַלְיָ֧ן וּמָנַ֛חַת וְעֵיבָ֖ל שְׁפִ֣י וְאוֹנָ֑ם וּבְנֵ֥י צִבְע֖וֹן אַיָּ֥ה וַעֲנָֽה׃
+TOK: 0:בְּנֵ֣י 1:שׁוֹבָ֔ל 2:עַלְיָ֧ן 3:וּמָנַ֛חַת 4:וְעֵיבָ֖ל 5:שְׁפִ֣י 6:וְאוֹנָ֑ם 7:וּבְנֵ֥י 8:צִבְע֖וֹן 9:אַיָּ֥ה 10:וַעֲנָֽה׃
+EN: The#0 sons#0 of#0 Shobal: Alvan, Manahath, Ebal, Shepho, and#0 Onam.   The#1 sons#1 of#1 Zibeon: Aiah and#1 Anah.
+g 0 = The#0 sons
+g 1 = of#0 Shobal
+g 3 = Manahath
+g 4 = Ebal
+g 6 = and#0 Onam
+g 7 = The#1 sons
+g 8 = of#1 Zibeon
+g 9 = Aiah
+g 10 = and#1 Anah
+s 2 = Installed Alian differs from the printed alternate attributed to Greek.
+s 5 = Installed Shephi differs from the printed alternate attributed to Greek.
+t Alvan = BSB prints the alternate name and cites Greek.
+t Shepho = BSB prints the alternate name and cites Greek.
+
+@ 1:41
+HE: בְּנֵ֥י עֲנָ֖ה דִּישׁ֑וֹן וּבְנֵ֣י דִישׁ֔וֹן חַמְרָ֥ן וְאֶשְׁבָּ֖ן וְיִתְרָ֥ן וּכְרָֽן׃
+TOK: 0:בְּנֵ֥י 1:עֲנָ֖ה 2:דִּישׁ֑וֹן 3:וּבְנֵ֣י 4:דִישׁ֔וֹן 5:חַמְרָ֥ן 6:וְאֶשְׁבָּ֖ן 7:וְיִתְרָ֥ן 8:וּכְרָֽן׃
+EN: The#0 son of#0 Anah: Dishon#0.   The#1 sons of#1 Dishon#1: Hemdan, Eshban, Ithran, and Cheran.
+g 0 = The#0 son
+g 1 = of#0 Anah
+g 2 = Dishon#0
+g 3 = The#1 sons
+g 4 = of#1 Dishon
+g 6 = Eshban
+g 7 = Ithran
+g 8 = and Cheran
+s 5 = Installed Hamran differs at 1chr-1-41.
+t Hemdan = BSB follows the alternate name at 1chr-1-41.
+
+@ 1:42
+HE: בְּֽנֵי־אֵ֔צֶר בִּלְהָ֥ן וְזַעֲוָ֖ן יַעֲקָ֑ן בְּנֵ֥י דִישׁ֖וֹן ע֥וּץ וַאֲרָֽן׃
+TOK: 0:בְּֽנֵי־ 1:אֵ֔צֶר 2:בִּלְהָ֥ן 3:וְזַעֲוָ֖ן 4:יַעֲקָ֑ן 5:בְּנֵ֥י 6:דִישׁ֖וֹן 7:ע֥וּץ 8:וַאֲרָֽן׃
+EN: The#0 sons#0 of#0 Ezer: Bilhan, Zaavan, and#0 Akan.   The#1 sons#1 of#1 Dishan: Uz and#1 Aran.
+g 0 = The#0 sons
+g 1 = of#0 Ezer
+g 2 = Bilhan
+g 3 = Zaavan
+g 5 = The#1 sons
+g 6 = of#1 Dishan
+g 7 = Uz
+g 8 = and#1 Aran
+s 4 = Installed Jaakan differs from the printed alternate attributed to Greek.
+t and#0 = BSB supplies the conjunction closing the list.
+t Akan = BSB prints the alternate name and cites Greek.
+
+@ 1:43
+HE: וְאֵ֣לֶּה הַמְּלָכִ֗ים אֲשֶׁ֤ר מָלְכוּ֙ בְּאֶ֣רֶץ אֱד֔וֹם לִפְנֵ֥י מְלָךְ־מֶ֖לֶךְ לִבְנֵ֣י יִשְׂרָאֵ֑ל בֶּ֚לַע בֶּן־בְּע֔וֹר וְשֵׁ֥ם עִיר֖וֹ דִּנְהָֽבָה׃
+TOK: 0:וְאֵ֣לֶּה 1:הַמְּלָכִ֗ים 2:אֲשֶׁ֤ר 3:מָלְכוּ֙ 4:בְּאֶ֣רֶץ 5:אֱד֔וֹם 6:לִפְנֵ֥י 7:מְלָךְ־ 8:מֶ֖לֶךְ 9:לִבְנֵ֣י 10:יִשְׂרָאֵ֑ל 11:בֶּ֚לַע 12:בֶּן־ 13:בְּע֔וֹר 14:וְשֵׁ֥ם 15:עִיר֖וֹ 16:דִּנְהָֽבָה׃
+EN: These are the#0 kings who reigned#0 in the#1 land of#0 Edom before any king reigned#1 over the#2 Israelites:  Bela son of#1 Beor. His city was named Dinhabah.
+g 0 = These
+g 1 = the#0 kings
+g 2 = who
+g 3 = reigned#0
+g 4 = in the land
+g 5 = of#0 Edom
+g 6 = before
+g 7 = reigned#1
+g 11 = Bela
+g 12 = son
+g 13 = of#1 Beor
+g 14 = named
+g 15 = His city
+g 16 = Dinhabah
+g 8 = king
+g 9 10 = over the Israelites
+t any = BSB supplies the indefinite quantifier.
+t are = BSB supplies the first copula.
+t was = BSB supplies the second copula.
+
+@ 1:44
+HE: וַיָּ֖מָת בָּ֑לַע וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו יוֹבָ֥ב בֶּן־זֶ֖רַח מִבָּצְרָֽה׃
+TOK: 0:וַיָּ֖מָת 1:בָּ֑לַע 2:וַיִּמְלֹ֣ךְ 3:תַּחְתָּ֔יו 4:יוֹבָ֥ב 5:בֶּן־ 6:זֶ֖רַח 7:מִבָּצְרָֽה׃
+EN: When Bela died, Jobab son of Zerah from Bozrah reigned in his place.
+g 0 = When + died
+g 1 = Bela
+g 2 = reigned
+g 3 = in his place
+g 4 = Jobab
+g 5 = son
+g 6 = of Zerah
+g 7 = from Bozrah
+
+@ 1:45
+HE: וַיָּ֖מָת יוֹבָ֑ב וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו חוּשָׁ֖ם מֵאֶ֥רֶץ הַתֵּימָנִֽי׃
+TOK: 0:וַיָּ֖מָת 1:יוֹבָ֑ב 2:וַיִּמְלֹ֣ךְ 3:תַּחְתָּ֔יו 4:חוּשָׁ֖ם 5:מֵאֶ֥רֶץ 6:הַתֵּימָנִֽי׃
+EN: When Jobab died, Husham from the#0 land of the#1 Temanites reigned in his place.
+g 0 = When + died
+g 1 = Jobab
+g 2 = reigned
+g 3 = in his place
+g 4 = Husham
+g 5 = from the land
+g 6 = of the Temanites
+
+@ 1:46
+HE: וַיָּ֖מָת חוּשָׁ֑ם וַיִּמְלֹ֨ךְ תַּחְתָּ֜יו הֲדַ֣ד בֶּן־בְּדַ֗ד הַמַּכֶּ֤ה אֶת־מִדְיָן֙ בִּשְׂדֵ֣ה מוֹאָ֔ב וְשֵׁ֥ם עִיר֖וֹ עיות׃
+TOK: 0:וַיָּ֖מָת 1:חוּשָׁ֑ם 2:וַיִּמְלֹ֨ךְ 3:תַּחְתָּ֜יו 4:הֲדַ֣ד 5:בֶּן־ 6:בְּדַ֗ד 7:הַמַּכֶּ֤ה 8:אֶת־ 9:מִדְיָן֙ 10:בִּשְׂדֵ֣ה 11:מוֹאָ֔ב 12:וְשֵׁ֥ם 13:עִיר֖וֹ 14:עיות׃
+EN: When Husham died, Hadad son of#0 Bedad, who defeated Midian in#0 the#0 country of#1 Moab, reigned in#1 his#0 place. And the#1 name of#2 his#1 city was Avith.
+g 0 = When + died
+g 1 = Husham
+g 2 = reigned
+g 3 = in#1 his place
+g 4 = Hadad
+g 5 = son
+g 6 = of#0 Bedad
+g 7 = who defeated
+g 9 = Midian
+g 10 = in#0 the country
+g 11 = of#1 Moab
+g 12 = And the name
+g 13 = of#2 his city
+g 14 = Avith
+s 8 = Direct-object marker.
+t was = BSB supplies the copula.
+
+@ 1:47
+HE: וַיָּ֖מָת הֲדָ֑ד וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו שַׂמְלָ֖ה מִמַּשְׂרֵקָֽה׃
+TOK: 0:וַיָּ֖מָת 1:הֲדָ֑ד 2:וַיִּמְלֹ֣ךְ 3:תַּחְתָּ֔יו 4:שַׂמְלָ֖ה 5:מִמַּשְׂרֵקָֽה׃
+EN: When Hadad died, Samlah from Masrekah reigned in his place.
+g 0 = When + died
+g 1 = Hadad
+g 2 = reigned
+g 3 = in his place
+g 4 = Samlah
+g 5 = from Masrekah
+
+@ 1:48
+HE: וַיָּ֖מָת שַׂמְלָ֑ה וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו שָׁא֖וּל מֵרְחֹב֥וֹת הַנָּהָֽר׃
+TOK: 0:וַיָּ֖מָת 1:שַׂמְלָ֑ה 2:וַיִּמְלֹ֣ךְ 3:תַּחְתָּ֔יו 4:שָׁא֖וּל 5:מֵרְחֹב֥וֹת 6:הַנָּהָֽר׃
+EN: When Samlah died, Shaul from Rehoboth on the Euphrates reigned in his place.
+g 0 = When + died
+g 1 = Samlah
+g 2 = reigned
+g 3 = in his place
+g 4 = Shaul
+g 5 = from Rehoboth
+g 6 = on
+t the Euphrates = BSB identifies the river by name.
+
+@ 1:49
+HE: וַיָּ֖מָת שָׁא֑וּל וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו בַּ֥עַל חָנָ֖ן בֶּן־עַכְבּֽוֹר׃
+TOK: 0:וַיָּ֖מָת 1:שָׁא֑וּל 2:וַיִּמְלֹ֣ךְ 3:תַּחְתָּ֔יו 4:בַּ֥עַל 5:חָנָ֖ן 6:בֶּן־ 7:עַכְבּֽוֹר׃
+EN: When Shaul died, Baal-hanan son of Achbor reigned in his place.
+g 0 = When + died
+g 1 = Shaul
+g 2 = reigned
+g 3 = in his place
+g 4 5 = Baal-hanan
+g 6 = son
+g 7 = of Achbor
+
+@ 1:50
+HE: וַיָּ֙מָת֙ בַּ֣עַל חָנָ֔ן וַיִּמְלֹ֤ךְ תַּחְתָּיו֙ הֲדַ֔ד וְשֵׁ֥ם עִיר֖וֹ פָּ֑עִי וְשֵׁ֨ם אִשְׁתּ֤וֹ מְהֵיטַבְאֵל֙ בַּת־מַטְרֵ֔ד בַּ֖ת מֵ֥י זָהָֽב׃
+TOK: 0:וַיָּ֙מָת֙ 1:בַּ֣עַל 2:חָנָ֔ן 3:וַיִּמְלֹ֤ךְ 4:תַּחְתָּיו֙ 5:הֲדַ֔ד 6:וְשֵׁ֥ם 7:עִיר֖וֹ 8:פָּ֑עִי 9:וְשֵׁ֨ם 10:אִשְׁתּ֤וֹ 11:מְהֵיטַבְאֵל֙ 12:בַּת־ 13:מַטְרֵ֔ד 14:בַּ֖ת 15:מֵ֥י 16:זָהָֽב׃
+EN: When Baal-hanan died, Hadad reigned in his#0 place. His city was#0 named Pau, and his#1 wife’s name was#1 Mehetabel daughter#0 of#0 Matred, the daughter#1 of#1 Me-zahab.
+g 0 = When + died
+g 1 2 = Baal-hanan
+g 3 = reigned
+g 4 = in his place
+g 5 = Hadad
+g 6 = named
+g 7 = His city
+g 9 = and + name
+g 10 = his#1 wife’s
+g 11 = Mehetabel
+g 12 = daughter#0
+g 13 = of#0 Matred
+g 14 = the daughter
+g 15 16 = of#1 Me-zahab
+s 8 = Installed Pai differs from the printed alternate Pau.
+t Pau = BSB follows the alternate name supported by several Hebrew manuscripts and ancient versions.
+t was#0 = BSB supplies the first copula.
+t was#1 = BSB supplies the second copula.
+
+@ 1:51
+HE: וַיָּ֖מָת הֲדָ֑ד וַיִּהְיוּ֙ אַלּוּפֵ֣י אֱד֔וֹם אַלּ֥וּף תִּמְנָ֛ע אַלּ֥וּף עליה אַלּ֥וּף יְתֵֽת׃
+TOK: 0:וַיָּ֖מָת 1:הֲדָ֑ד 2:וַיִּהְיוּ֙ 3:אַלּוּפֵ֣י 4:אֱד֔וֹם 5:אַלּ֥וּף 6:תִּמְנָ֛ע 7:אַלּ֥וּף 8:עליה 9:אַלּ֥וּף 10:יְתֵֽת׃
+EN: Then Hadad died.   Now the chiefs of Edom were Timna, Alvah, Jetheth,
+g 0 = Then + died
+g 1 = Hadad
+g 4 = of Edom
+g 6 = Timna
+g 8 = Alvah
+g 10 = Jetheth
+g 2 = Now + were
+g 3 = the chiefs
+s 5 7 9 = BSB states the repeated title once in the introduction to the list.
+
+@ 1:52
+HE: אַלּ֧וּף אָהֳלִיבָמָ֛ה אַלּ֥וּף אֵלָ֖ה אַלּ֥וּף פִּינֹֽן׃
+TOK: 0:אַלּ֧וּף 1:אָהֳלִיבָמָ֛ה 2:אַלּ֥וּף 3:אֵלָ֖ה 4:אַלּ֥וּף 5:פִּינֹֽן׃
+EN: Oholibamah, Elah, Pinon,
+g 1 = Oholibamah
+g 3 = Elah
+g 5 = Pinon
+s 0 2 4 = BSB states the repeated title once in the introduction to the list.
+
+@ 1:53
+HE: אַלּ֥וּף קְנַ֛ז אַלּ֥וּף תֵּימָ֖ן אַלּ֣וּף מִבְצָֽר׃
+TOK: 0:אַלּ֥וּף 1:קְנַ֛ז 2:אַלּ֥וּף 3:תֵּימָ֖ן 4:אַלּ֣וּף 5:מִבְצָֽר׃
+EN: Kenaz, Teman, Mibzar,
+g 1 = Kenaz
+g 3 = Teman
+g 5 = Mibzar
+s 0 2 4 = BSB states the repeated title once in the introduction to the list.
+
+@ 1:54
+HE: אַלּ֥וּף מַגְדִּיאֵ֖ל אַלּ֣וּף עִירָ֑ם אֵ֖לֶּה אַלּוּפֵ֥י אֱדֽוֹם׃
+TOK: 0:אַלּ֥וּף 1:מַגְדִּיאֵ֖ל 2:אַלּ֣וּף 3:עִירָ֑ם 4:אֵ֖לֶּה 5:אַלּוּפֵ֥י 6:אֱדֽוֹם׃
+EN: Magdiel, and Iram. These were the chiefs of Edom.
+g 1 = Magdiel
+g 4 = These
+g 5 = the chiefs
+g 6 = of Edom
+g 3 = Iram
+s 0 2 = BSB states the repeated title once in the introduction to the list.
+t and = BSB closes the list with a conjunction.
+t were = BSB supplies the copula.

@@ -1,0 +1,503 @@
+# Old Testament BSB review: 2 Samuel 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וַיֹּ֨סֶף ע֥וֹד דָּוִ֛ד אֶת־כָּל־בָּח֥וּר בְּיִשְׂרָאֵ֖ל שְׁלֹשִׁ֥ים אָֽלֶף׃
+TOK: 0:וַיֹּ֨סֶף 1:ע֥וֹד 2:דָּוִ֛ד 3:אֶת־ 4:כָּל־ 5:בָּח֥וּר 6:בְּיִשְׂרָאֵ֖ל 7:שְׁלֹשִׁ֥ים 8:אָֽלֶף׃
+EN: David again assembled the chosen men of Israel, thirty thousand in all.
+g 0 = assembled
+g 1 = again
+g 2 = David
+g 4 = in all
+g 6 = of Israel
+g 7 = thirty
+g 8 = thousand
+g 5 = the chosen men
+s 3 = The direct-object marker has no separate English word.
+
+@ 6:2
+HE: וַיָּ֣קָם׀ וַיֵּ֣לֶךְ דָּוִ֗ד וְכָל־הָעָם֙ אֲשֶׁ֣ר אִתּ֔וֹ מִֽבַּעֲלֵ֖י יְהוּדָ֑ה לְהַעֲל֣וֹת מִשָּׁ֗ם אֵ֚ת אֲר֣וֹן הָאֱלֹהִ֔ים אֲשֶׁר־נִקְרָ֣א שֵׁ֗ם שֵׁ֣ם יְהוָ֧ה צְבָא֛וֹת יֹשֵׁ֥ב הַכְּרֻבִ֖ים עָלָֽיו׃
+TOK: 0:וַיָּ֣קָם׀ 1:וַיֵּ֣לֶךְ 2:דָּוִ֗ד 3:וְכָל־ 4:הָעָם֙ 5:אֲשֶׁ֣ר 6:אִתּ֔וֹ 7:מִֽבַּעֲלֵ֖י 8:יְהוּדָ֑ה 9:לְהַעֲל֣וֹת 10:מִשָּׁ֗ם 11:אֵ֚ת 12:אֲר֣וֹן 13:הָאֱלֹהִ֔ים 14:אֲשֶׁר־ 15:נִקְרָ֣א 16:שֵׁ֗ם 17:שֵׁ֣ם 18:יְהוָ֧ה 19:צְבָא֛וֹת 20:יֹשֵׁ֥ב 21:הַכְּרֻבִ֖ים 22:עָלָֽיו׃
+EN: And he and all his troops set out for Baale of#0 Judah to bring up from there the#0 ark of#1 God, which is#0 called by the#1 Name— the#2 name of#2 the#3 LORD of#3 Hosts, who is#1 enthroned between the#4 cherubim that are on it.
+g 3 = and all
+g 9 = to bring up
+g 10 = from there
+g 12 = the#0 ark
+g 13 = of#1 God
+g 14 = which
+g 15 = is#0 called
+g 16 = by the Name
+g 17 = the#2 name
+g 18 = of#2 the LORD
+g 19 = of#3 Hosts
+g 20 = who is enthroned
+g 21 = between the cherubim
+g 0 1 = And + set out
+g 2 = he
+g 4 = troops
+g 6 = his
+g 8 = of#0 Judah
+g 22 = on it
+s 5 = English gives the troops' relationship to David through the possessive phrase.
+s 7 = BSB departs from the installed place construction at 2sam-6-2.
+s 11 = The direct-object marker has no separate English word.
+t for Baale = BSB gives a destination in the place reading associated with 4QSamᵃ (2sam-6-2).
+t that are = English supplies a relative copula about the cherubim.
+
+@ 6:3
+HE: וַיַּרְכִּ֜בוּ אֶת־אֲר֤וֹן הָֽאֱלֹהִים֙ אֶל־עֲגָלָ֣ה חֲדָשָׁ֔ה וַיִּשָּׂאֻ֔הוּ מִבֵּ֥ית אֲבִינָדָ֖ב אֲשֶׁ֣ר בַּגִּבְעָ֑ה וְעֻזָּ֣א וְאַחְי֗וֹ בְּנֵי֙ אֲבִ֣ינָדָ֔ב נֹהֲגִ֖ים אֶת־הָעֲגָלָ֥ה חֲדָשָֽׁה׃
+TOK: 0:וַיַּרְכִּ֜בוּ 1:אֶת־ 2:אֲר֤וֹן 3:הָֽאֱלֹהִים֙ 4:אֶל־ 5:עֲגָלָ֣ה 6:חֲדָשָׁ֔ה 7:וַיִּשָּׂאֻ֔הוּ 8:מִבֵּ֥ית 9:אֲבִינָדָ֖ב 10:אֲשֶׁ֣ר 11:בַּגִּבְעָ֑ה 12:וְעֻזָּ֣א 13:וְאַחְי֗וֹ 14:בְּנֵי֙ 15:אֲבִ֣ינָדָ֔ב 16:נֹהֲגִ֖ים 17:אֶת־ 18:הָעֲגָלָ֥ה 19:חֲדָשָֽׁה׃
+EN: They set the#0 ark of#0 God on#0 a new#0 cart#0 and#0 brought it from the#1 house of#1 Abinadab#0, which was on#1 the#2 hill. Uzzah and#1 Ahio, the#3 sons of#2 Abinadab#1, were guiding the#4 new#1 cart#1,
+g 0 = They set
+g 2 = the#0 ark
+g 3 = of#0 God
+g 4 = on#0
+g 5 = cart#0
+g 6 = a new
+g 7 = and#0 brought it
+g 8 = from the house
+g 9 = of#1 Abinadab
+g 10 = which
+g 11 = on#1 the hill
+g 12 = Uzzah
+g 13 = and#1 Ahio
+g 14 = the#3 sons
+g 15 = of#2 Abinadab
+g 16 = were guiding
+g 18 = the#4 + cart#1
+g 19 = new#1
+s 1 17 = These direct-object markers have no separate English words.
+t was = English supplies the copula introducing the house's location.
+
+@ 6:4
+HE: וַיִּשָּׂאֻ֗הוּ מִבֵּ֤ית אֲבִֽינָדָב֙ אֲשֶׁ֣ר בַּגִּבְעָ֔ה עִ֖ם אֲר֣וֹן הָאֱלֹהִ֑ים וְאַחְי֕וֹ הֹלֵ֖ךְ לִפְנֵ֥י הָאָרֽוֹן׃
+TOK: 0:וַיִּשָּׂאֻ֗הוּ 1:מִבֵּ֤ית 2:אֲבִֽינָדָב֙ 3:אֲשֶׁ֣ר 4:בַּגִּבְעָ֔ה 5:עִ֖ם 6:אֲר֣וֹן 7:הָאֱלֹהִ֑ים 8:וְאַחְי֕וֹ 9:הֹלֵ֖ךְ 10:לִפְנֵ֥י 11:הָאָרֽוֹן׃
+EN: bringing with it the#0 ark#0 of#0 God. And Ahio was walking in front of#1 the#1 ark#1.
+g 5 = with it
+g 6 = the#0 ark
+g 7 = of#0 God
+g 8 = And Ahio
+g 9 = was walking
+g 10 = in front
+g 11 = of#1 the ark
+s 0 1 2 3 4 = BSB follows the shorter reading of 4QSamᵃ and some Septuagint manuscripts at 2sam-6-4.
+t bringing = BSB supplies the connecting participle after following the shorter reading at 2sam-6-4.
+
+@ 6:5
+HE: וְדָוִ֣ד׀ וְכָל־בֵּ֣ית יִשְׂרָאֵ֗ל מְשַֽׂחֲקִים֙ לִפְנֵ֣י יְהוָ֔ה בְּכֹ֖ל עֲצֵ֣י בְרוֹשִׁ֑ים וּבְכִנֹּר֤וֹת וּבִנְבָלִים֙ וּבְתֻפִּ֔ים וּבִמְנַֽעַנְעִ֖ים וּֽבְצֶלְצֶלִֽים׃
+TOK: 0:וְדָוִ֣ד׀ 1:וְכָל־ 2:בֵּ֣ית 3:יִשְׂרָאֵ֗ל 4:מְשַֽׂחֲקִים֙ 5:לִפְנֵ֣י 6:יְהוָ֔ה 7:בְּכֹ֖ל 8:עֲצֵ֣י 9:בְרוֹשִׁ֑ים 10:וּבְכִנֹּר֤וֹת 11:וּבִנְבָלִים֙ 12:וּבְתֻפִּ֔ים 13:וּבִמְנַֽעַנְעִ֖ים 14:וּֽבְצֶלְצֶלִֽים׃
+EN: David and#0 all#0 the#0 house of#0 Israel were celebrating before the#1 LORD with all#1 kinds of#1 wood instruments#0, harps, stringed instruments#1, tambourines, sistrums, and#1 cymbals.
+g 0 = David
+g 1 = and#0 all
+g 2 = the#0 house
+g 3 = of#0 Israel
+g 4 = were celebrating
+g 5 = before
+g 6 = the#1 LORD
+g 10 = harps
+g 11 = stringed instruments
+g 12 = tambourines
+g 13 = sistrums
+g 14 = and#1 cymbals
+g 7 = with + all#1
+g 8 = of#1 wood
+s 9 = English does not specify cypress or fir among the instruments.
+t kinds = English supplies a class noun in the list introduction.
+t instruments#0 = English specifies what the wood is used for.
+
+@ 6:6
+HE: וַיָּבֹ֖אוּ עַד־גֹּ֣רֶן נָכ֑וֹן וַיִּשְׁלַ֨ח עֻזָּ֜א אֶל־אֲר֤וֹן הָֽאֱלֹהִים֙ וַיֹּ֣אחֶז בּ֔וֹ כִּ֥י שָׁמְט֖וּ הַבָּקָֽר׃
+TOK: 0:וַיָּבֹ֖אוּ 1:עַד־ 2:גֹּ֣רֶן 3:נָכ֑וֹן 4:וַיִּשְׁלַ֨ח 5:עֻזָּ֜א 6:אֶל־ 7:אֲר֤וֹן 8:הָֽאֱלֹהִים֙ 9:וַיֹּ֣אחֶז 10:בּ֔וֹ 11:כִּ֥י 12:שָׁמְט֖וּ 13:הַבָּקָֽר׃
+EN: When they came to the#0 threshing floor of#0 Nacon, Uzzah reached out and took hold of#1 the#1 ark of#2 God, because the#2 oxen had stumbled.
+g 0 = When they came
+g 1 = to
+g 2 = the#0 threshing floor
+g 3 = of#0 Nacon
+g 4 = reached out
+g 5 = Uzzah
+g 7 = the#1 ark
+g 8 = of#2 God
+g 9 = and took hold
+g 10 = of#1
+g 11 = because
+g 12 = had stumbled
+g 13 = the#2 oxen
+s 6 = English gives the ark as the object of taking hold without repeating the direction of reaching.
+
+@ 6:7
+HE: וַיִּֽחַר־אַ֤ף יְהוָה֙ בְּעֻזָּ֔ה וַיַּכֵּ֥הוּ שָׁ֛ם הָאֱלֹהִ֖ים עַל־הַשַּׁ֑ל וַיָּ֣מָת שָׁ֔ם עִ֖ם אֲר֥וֹן הָאֱלֹהִֽים׃
+TOK: 0:וַיִּֽחַר־ 1:אַ֤ף 2:יְהוָה֙ 3:בְּעֻזָּ֔ה 4:וַיַּכֵּ֥הוּ 5:שָׁ֛ם 6:הָאֱלֹהִ֖ים 7:עַל־ 8:הַשַּׁ֑ל 9:וַיָּ֣מָת 10:שָׁ֔ם 11:עִ֖ם 12:אֲר֥וֹן 13:הָאֱלֹהִֽים׃
+EN: And the#0 anger of#0 the#1 LORD burned against Uzzah, and#0 God#0 struck him down on the#2 spot for his irreverence, and#1 he died there beside the#3 ark of#1 God#1.
+g 0 = And + burned
+g 1 = the#0 anger
+g 2 = of#0 the LORD
+g 3 = against Uzzah
+g 4 = and#0 + struck him down
+g 5 = on the spot
+g 6 = God#0
+g 7 = for
+g 9 = and#1 he died
+g 10 = there
+g 11 = beside
+g 12 = the#3 ark
+g 13 = of#1 God
+g 8 = irreverence
+t his = English supplies the possessor in the explanation of Uzzah's action.
+
+@ 6:8
+HE: וַיִּ֣חַר לְדָוִ֔ד עַל֩ אֲשֶׁ֨ר פָּרַ֧ץ יְהוָ֛ה פֶּ֖רֶץ בְּעֻזָּ֑ה וַיִּקְרָ֞א לַמָּק֤וֹם הַהוּא֙ פֶּ֣רֶץ עֻזָּ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיִּ֣חַר 1:לְדָוִ֔ד 2:עַל֩ 3:אֲשֶׁ֨ר 4:פָּרַ֧ץ 5:יְהוָ֛ה 6:פֶּ֖רֶץ 7:בְּעֻזָּ֑ה 8:וַיִּקְרָ֞א 9:לַמָּק֤וֹם 10:הַהוּא֙ 11:פֶּ֣רֶץ 12:עֻזָּ֔ה 13:עַ֖ד 14:הַיּ֥וֹם 15:הַזֶּֽה׃
+EN: Then David became angry because the LORD had burst forth against Uzzah; so he named that place Perez-uzzah, as it is called to this day.
+g 0 = Then + became angry
+g 1 = David
+g 5 = the LORD
+g 7 = against Uzzah
+g 8 = so he named
+g 9 = place
+g 10 = that
+g 11 12 = Perez-uzzah
+g 14 = day
+g 15 = this
+g 2 3 = because
+g 4 6 = had burst forth
+g 13 = to
+t as it is called = English restates the continuing name in a relative phrase.
+
+@ 6:9
+HE: וַיִּרָ֥א דָוִ֛ד אֶת־יְהוָ֖ה בַּיּ֣וֹם הַה֑וּא וַיֹּ֕אמֶר אֵ֛יךְ יָב֥וֹא אֵלַ֖י אֲר֥וֹן יְהוָֽה׃
+TOK: 0:וַיִּרָ֥א 1:דָוִ֛ד 2:אֶת־ 3:יְהוָ֖ה 4:בַּיּ֣וֹם 5:הַה֑וּא 6:וַיֹּ֕אמֶר 7:אֵ֛יךְ 8:יָב֥וֹא 9:אֵלַ֖י 10:אֲר֥וֹן 11:יְהוָֽה׃
+EN: That day David feared the#0 LORD#0 and asked, “How can the#1 ark of the#2 LORD#1 ever come to me?”
+g 0 = feared
+g 1 = David
+g 3 = the#0 LORD
+g 4 = day
+g 5 = That
+g 6 = and asked
+g 7 = How
+g 9 = to me
+g 11 = of the LORD
+g 8 = can + come
+g 10 = the#1 ark
+s 2 = The direct-object marker has no separate English word.
+t ever = English supplies an emphatic time word in the question.
+
+@ 6:10
+HE: וְלֹֽא־אָבָ֣ה דָוִ֗ד לְהָסִ֥יר אֵלָ֛יו אֶת־אֲר֥וֹן יְהוָ֖ה עַל־עִ֣יר דָּוִ֑ד וַיַּטֵּ֣הוּ דָוִ֔ד בֵּ֥ית עֹבֵֽד־אֱד֖וֹם הַגִּתִּֽי׃
+TOK: 0:וְלֹֽא־ 1:אָבָ֣ה 2:דָוִ֗ד 3:לְהָסִ֥יר 4:אֵלָ֛יו 5:אֶת־ 6:אֲר֥וֹן 7:יְהוָ֖ה 8:עַל־ 9:עִ֣יר 10:דָּוִ֑ד 11:וַיַּטֵּ֣הוּ 12:דָוִ֔ד 13:בֵּ֥ית 14:עֹבֵֽד־ 15:אֱד֖וֹם 16:הַגִּתִּֽי׃
+EN: So he#0 was unwilling to#0 move the#0 ark of#0 the#1 LORD to#1 the#2 City of#1 David; instead, he#1 took it aside to#2 the#3 house of#2 Obed-edom the#4 Gittite.
+g 0 1 = So + was unwilling
+g 2 = he#0
+g 3 = to#0 move
+g 6 = the#0 ark
+g 7 = of#0 the LORD
+g 8 = to#1
+g 9 = the#2 City
+g 10 = of#1 David
+g 14 15 = of#2 Obed-edom
+g 16 = the#4 Gittite
+g 11 = instead, + took it aside + to#2
+g 12 = he#1
+g 13 = the#3 house
+s 4 = The proposed movement toward David is implicit in the named destination.
+s 5 = The direct-object marker has no separate English word.
+
+@ 6:11
+HE: וַיֵּשֶׁב֩ אֲר֨וֹן יְהוָ֜ה בֵּ֣ית עֹבֵ֥ד אֱדֹ֛ם הַגִּתִּ֖י שְׁלֹשָׁ֣ה חֳדָשִׁ֑ים וַיְבָ֧רֶךְ יְהוָ֛ה אֶת־עֹבֵ֥ד אֱדֹ֖ם וְאֶת־כָּל־בֵּיתֽוֹ׃
+TOK: 0:וַיֵּשֶׁב֩ 1:אֲר֨וֹן 2:יְהוָ֜ה 3:בֵּ֣ית 4:עֹבֵ֥ד 5:אֱדֹ֛ם 6:הַגִּתִּ֖י 7:שְׁלֹשָׁ֣ה 8:חֳדָשִׁ֑ים 9:וַיְבָ֧רֶךְ 10:יְהוָ֛ה 11:אֶת־ 12:עֹבֵ֥ד 13:אֱדֹ֖ם 14:וְאֶת־ 15:כָּל־ 16:בֵּיתֽוֹ׃
+EN: Thus the#0 ark of#0 the#1 LORD#0 remained in the#2 house of#1 Obed-edom the#3 Gittite for three months, and#0 the#4 LORD#1 blessed him and#1 all his household.
+g 2 = of#0 the LORD
+g 4 5 = of#1 Obed-edom
+g 6 = the#3 Gittite
+g 7 = for three
+g 8 = months
+g 9 = and#0 + blessed
+g 10 = the#4 LORD
+g 12 13 = him
+g 14 = and#1
+g 15 = all
+g 16 = his household
+g 0 = Thus + remained in
+g 1 = the#0 ark
+g 3 = the#2 house
+s 11 = The direct-object marker has no separate English word.
+
+@ 6:12
+HE: וַיֻּגַּ֗ד לַמֶּ֣לֶךְ דָּוִד֮ לֵאמֹר֒ בֵּרַ֣ךְ יְהוָ֗ה אֶת־בֵּ֨ית עֹבֵ֤ד אֱדֹם֙ וְאֶת־כָּל־אֲשֶׁר־ל֔וֹ בַּעֲב֖וּר אֲר֣וֹן הָאֱלֹהִ֑ים וַיֵּ֣לֶךְ דָּוִ֗ד וַיַּעַל֩ אֶת־אֲר֨וֹן הָאֱלֹהִ֜ים מִבֵּ֨ית עֹבֵ֥ד אֱדֹ֛ם עִ֥יר דָּוִ֖ד בְּשִׂמְחָֽה׃
+TOK: 0:וַיֻּגַּ֗ד 1:לַמֶּ֣לֶךְ 2:דָּוִד֮ 3:לֵאמֹר֒ 4:בֵּרַ֣ךְ 5:יְהוָ֗ה 6:אֶת־ 7:בֵּ֨ית 8:עֹבֵ֤ד 9:אֱדֹם֙ 10:וְאֶת־ 11:כָּל־ 12:אֲשֶׁר־ 13:ל֔וֹ 14:בַּעֲב֖וּר 15:אֲר֣וֹן 16:הָאֱלֹהִ֑ים 17:וַיֵּ֣לֶךְ 18:דָּוִ֗ד 19:וַיַּעַל֩ 20:אֶת־ 21:אֲר֨וֹן 22:הָאֱלֹהִ֜ים 23:מִבֵּ֨ית 24:עֹבֵ֥ד 25:אֱדֹ֛ם 26:עִ֥יר 27:דָּוִ֖ד 28:בְּשִׂמְחָֽה׃
+EN: Now it was reported to#0 King David#0, “The LORD has blessed the#0 house#0 of#0 Obed#0-edom#0 and#0 all that belongs to#1 him, because of#1 the#1 ark#0 of#2 God#0.”  So David#1 went and#1 had the#2 ark#1 of#3 God#1 brought up from the#3 house#1 of#4 Obed#1-edom#1 into the#4 City of#5 David#2 with rejoicing.
+g 0 = Now it was reported
+g 1 = to#0 King
+g 2 = David#0
+g 4 = has blessed
+g 5 = The LORD
+g 7 = the#0 house
+g 8 9 = of#0 Obed-edom
+g 10 = and#0
+g 11 = all
+g 12 = that
+g 14 = because of
+g 15 = the#1 ark
+g 16 = of#2 God
+g 17 = So + went
+g 18 = David#1
+g 22 = of#3 God
+g 23 = from the house
+g 24 25 = of#4 Obed-edom
+g 27 = of#5 David
+g 28 = with rejoicing
+g 13 = to#1 him
+g 19 = and#1 had + brought up + into
+g 21 = the#2 ark
+g 26 = the#4 City
+s 3 = English introduces the report directly after it was reported.
+s 6 20 = These direct-object markers have no separate English words.
+t belongs = English supplies the finite verb of the possession clause.
+
+@ 6:13
+HE: וַיְהִ֗י כִּ֧י צָעֲד֛וּ נֹשְׂאֵ֥י אֲרוֹן־יְהוָ֖ה שִׁשָּׁ֣ה צְעָדִ֑ים וַיִּזְבַּ֥ח שׁ֖וֹר וּמְרִֽיא׃
+TOK: 0:וַיְהִ֗י 1:כִּ֧י 2:צָעֲד֛וּ 3:נֹשְׂאֵ֥י 4:אֲרוֹן־ 5:יְהוָ֖ה 6:שִׁשָּׁ֣ה 7:צְעָדִ֑ים 8:וַיִּזְבַּ֥ח 9:שׁ֖וֹר 10:וּמְרִֽיא׃
+EN: When those carrying the#0 ark of the#1 LORD had advanced six paces, he sacrificed an ox and a fattened calf.
+g 1 = When
+g 2 = had advanced
+g 3 = those carrying
+g 4 = the#0 ark
+g 5 = of the LORD
+g 6 = six
+g 7 = paces
+g 8 = he sacrificed
+g 9 = an ox
+g 10 = and a fattened calf
+s 0 = English omits the opening narrative formula before the timing clause.
+
+@ 6:14
+HE: וְדָוִ֛ד מְכַרְכֵּ֥ר בְּכָל־עֹ֖ז לִפְנֵ֣י יְהוָ֑ה וְדָוִ֕ד חָג֖וּר אֵפ֥וֹד בָּֽד׃
+TOK: 0:וְדָוִ֛ד 1:מְכַרְכֵּ֥ר 2:בְּכָל־ 3:עֹ֖ז 4:לִפְנֵ֣י 5:יְהוָ֑ה 6:וְדָוִ֕ד 7:חָג֖וּר 8:אֵפ֥וֹד 9:בָּֽד׃
+EN: And David, wearing a linen ephod, danced with all his might before the LORD,
+g 0 = And David
+g 1 = danced
+g 2 = with all
+g 4 = before
+g 5 = the LORD
+g 7 = wearing
+g 3 = might
+g 8 = a + ephod
+g 9 = linen
+s 6 = The second mention of David is implicit in the description of what he wore.
+t his = English supplies the possessor before might.
+
+@ 6:15
+HE: וְדָוִד֙ וְכָל־בֵּ֣ית יִשְׂרָאֵ֔ל מַעֲלִ֖ים אֶת־אֲר֣וֹן יְהוָ֑ה בִּתְרוּעָ֖ה וּבְק֥וֹל שׁוֹפָֽר׃
+TOK: 0:וְדָוִד֙ 1:וְכָל־ 2:בֵּ֣ית 3:יִשְׂרָאֵ֔ל 4:מַעֲלִ֖ים 5:אֶת־ 6:אֲר֣וֹן 7:יְהוָ֑ה 8:בִּתְרוּעָ֖ה 9:וּבְק֥וֹל 10:שׁוֹפָֽר׃
+EN: while he and#0 all the#0 house of#0 Israel brought up the#1 ark of#1 the#2 LORD with shouting and#1 the#3 sounding of#2 the#4 ram’s horn.
+g 0 = while he
+g 1 = and#0 all
+g 2 = the#0 house
+g 3 = of#0 Israel
+g 4 = brought up
+g 6 = the#1 ark
+g 7 = of#1 the LORD
+g 8 = with shouting
+g 9 = and#1 the sounding
+g 10 = of#2 the ram’s horn
+s 5 = The direct-object marker has no separate English word.
+
+@ 6:16
+HE: וְהָיָה֙ אֲר֣וֹן יְהוָ֔ה בָּ֖א עִ֣יר דָּוִ֑ד וּמִיכַ֨ל בַּת־שָׁא֜וּל נִשְׁקְפָ֣ה׀ בְּעַ֣ד הַחַלּ֗וֹן וַתֵּ֨רֶא אֶת־הַמֶּ֤לֶךְ דָּוִד֙ מְפַזֵּ֤ז וּמְכַרְכֵּר֙ לִפְנֵ֣י יְהוָ֔ה וַתִּ֥בֶז ל֖וֹ בְּלִבָּֽהּ׃
+TOK: 0:וְהָיָה֙ 1:אֲר֣וֹן 2:יְהוָ֔ה 3:בָּ֖א 4:עִ֣יר 5:דָּוִ֑ד 6:וּמִיכַ֨ל 7:בַּת־ 8:שָׁא֜וּל 9:נִשְׁקְפָ֣ה׀ 10:בְּעַ֣ד 11:הַחַלּ֗וֹן 12:וַתֵּ֨רֶא 13:אֶת־ 14:הַמֶּ֤לֶךְ 15:דָּוִד֙ 16:מְפַזֵּ֤ז 17:וּמְכַרְכֵּר֙ 18:לִפְנֵ֣י 19:יְהוָ֔ה 20:וַתִּ֥בֶז 21:ל֖וֹ 22:בְּלִבָּֽהּ׃
+EN: As the#0 ark of#0 the#1 LORD#0 was entering the#2 City of#1 David#0, Saul’s daughter Michal looked down from a window and#0 saw King David#1 leaping and#1 dancing before the#3 LORD#1, and#2 she despised him in her heart.
+g 2 = of#0 the LORD
+g 3 = was entering
+g 4 = the#2 City
+g 5 = of#1 David
+g 6 = Michal
+g 7 = daughter
+g 8 = Saul’s
+g 9 = looked down
+g 10 = from
+g 11 = a window
+g 12 = and#0 saw
+g 14 = King
+g 15 = David#1
+g 16 = leaping
+g 17 = and#1 dancing
+g 18 = before
+g 19 = the#3 LORD
+g 20 = and#2 she despised
+g 21 = him
+g 22 = in her heart
+g 0 = As
+g 1 = the#0 ark
+s 13 = The direct-object marker has no separate English word.
+
+@ 6:17
+HE: וַיָּבִ֜אוּ אֶת־אֲר֣וֹן יְהוָ֗ה וַיַּצִּ֤גוּ אֹתוֹ֙ בִּמְקוֹמ֔וֹ בְּת֣וֹךְ הָאֹ֔הֶל אֲשֶׁ֥ר נָטָה־ל֖וֹ דָּוִ֑ד וַיַּ֨עַל דָּוִ֥ד עֹל֛וֹת לִפְנֵ֥י יְהוָ֖ה וּשְׁלָמִֽים׃
+TOK: 0:וַיָּבִ֜אוּ 1:אֶת־ 2:אֲר֣וֹן 3:יְהוָ֗ה 4:וַיַּצִּ֤גוּ 5:אֹתוֹ֙ 6:בִּמְקוֹמ֔וֹ 7:בְּת֣וֹךְ 8:הָאֹ֔הֶל 9:אֲשֶׁ֥ר 10:נָטָה־ 11:ל֖וֹ 12:דָּוִ֑ד 13:וַיַּ֨עַל 14:דָּוִ֥ד 15:עֹל֛וֹת 16:לִפְנֵ֥י 17:יְהוָ֖ה 18:וּשְׁלָמִֽים׃
+EN: So they brought the#0 ark of the#1 LORD#0 and#0 set it#0 in its place inside the#2 tent that David#0 had pitched for it#1. Then David#1 offered burnt offerings#0 and#1 peace offerings#1 before the#3 LORD#1.
+g 0 = So they brought
+g 2 = the#0 ark
+g 3 = of the LORD
+g 4 = and#0 set
+g 5 = it#0
+g 6 = in its place
+g 7 = inside
+g 8 = the#2 tent
+g 9 = that
+g 10 = had pitched
+g 11 = for it
+g 12 = David#0
+g 13 = Then + offered
+g 14 = David#1
+g 15 = burnt offerings
+g 16 = before
+g 17 = the#3 LORD
+g 18 = and#1 peace offerings
+s 1 = The direct-object marker has no separate English word.
+
+@ 6:18
+HE: וַיְכַ֣ל דָּוִ֔ד מֵהַעֲל֥וֹת הָעוֹלָ֖ה וְהַשְּׁלָמִ֑ים וַיְבָ֣רֶךְ אֶת־הָעָ֔ם בְּשֵׁ֖ם יְהוָ֥ה צְבָאֽוֹת׃
+TOK: 0:וַיְכַ֣ל 1:דָּוִ֔ד 2:מֵהַעֲל֥וֹת 3:הָעוֹלָ֖ה 4:וְהַשְּׁלָמִ֑ים 5:וַיְבָ֣רֶךְ 6:אֶת־ 7:הָעָ֔ם 8:בְּשֵׁ֖ם 9:יְהוָ֥ה 10:צְבָאֽוֹת׃
+EN: When David had finished sacrificing the#0 burnt offerings#0 and peace offerings#1, he blessed the#1 people in the#2 name of#0 the#3 LORD of#1 Hosts.
+g 0 = When + had finished
+g 1 = David
+g 2 = sacrificing
+g 3 = the#0 burnt offerings
+g 4 = and peace offerings
+g 5 = he blessed
+g 7 = the#1 people
+g 8 = in the name
+g 9 = of#0 the LORD
+g 10 = of#1 Hosts
+s 6 = The direct-object marker has no separate English word.
+
+@ 6:19
+HE: וַיְחַלֵּ֨ק לְכָל־הָעָ֜ם לְכָל־הֲמ֣וֹן יִשְׂרָאֵל֮ לְמֵאִ֣ישׁ וְעַד־אִשָּׁה֒ לְאִ֗ישׁ חַלַּ֥ת לֶ֙חֶם֙ אַחַ֔ת וְאֶשְׁפָּ֣ר אֶחָ֔ד וַאֲשִׁישָׁ֖ה אֶחָ֑ת וַיֵּ֥לֶךְ כָּל־הָעָ֖ם אִ֥ישׁ לְבֵיתֽוֹ׃
+TOK: 0:וַיְחַלֵּ֨ק 1:לְכָל־ 2:הָעָ֜ם 3:לְכָל־ 4:הֲמ֣וֹן 5:יִשְׂרָאֵל֮ 6:לְמֵאִ֣ישׁ 7:וְעַד־ 8:אִשָּׁה֒ 9:לְאִ֗ישׁ 10:חַלַּ֥ת 11:לֶ֙חֶם֙ 12:אַחַ֔ת 13:וְאֶשְׁפָּ֣ר 14:אֶחָ֔ד 15:וַאֲשִׁישָׁ֖ה 16:אֶחָ֑ת 17:וַיֵּ֥לֶךְ 18:כָּל־ 19:הָעָ֖ם 20:אִ֥ישׁ 21:לְבֵיתֽוֹ׃
+EN: Then he distributed to every man and#0 woman among the#0 multitude of#0 Israel a#0 loaf of#1 bread, a#1 date cake#0, and#1 a#2 raisin cake#1. And all the#1 people departed, each for his own home.
+g 0 = Then he distributed
+g 1 = to every
+g 3 = among
+g 4 = the#0 multitude
+g 5 = of#0 Israel
+g 6 = man
+g 7 = and#0
+g 8 = woman
+g 10 = loaf
+g 11 = of#1 bread
+g 12 = a#0
+g 13 = date cake
+g 14 = a#1
+g 15 = and#1 + raisin cake
+g 16 = a#2
+g 17 = And + departed
+g 18 = all
+g 19 = the#1 people
+g 20 = each
+g 21 = for his + home
+s 2 = The recipients are expressed by the more specific every man and woman.
+s 9 = English expresses the distributive sense once with every.
+t own = English emphasizes the possessive.
+
+@ 6:20
+HE: וַיָּ֥שָׁב דָּוִ֖ד לְבָרֵ֣ךְ אֶת־בֵּית֑וֹ וַתֵּצֵ֞א מִיכַ֤ל בַּת־שָׁאוּל֙ לִקְרַ֣את דָּוִ֔ד וַתֹּ֗אמֶר מַה־נִּכְבַּ֨ד הַיּ֜וֹם מֶ֣לֶךְ יִשְׂרָאֵ֗ל אֲשֶׁ֨ר נִגְלָ֤ה הַיּוֹם֙ לְעֵינֵי֙ אַמְה֣וֹת עֲבָדָ֔יו כְּהִגָּל֥וֹת נִגְל֖וֹת אַחַ֥ד הָרֵקִֽים׃
+TOK: 0:וַיָּ֥שָׁב 1:דָּוִ֖ד 2:לְבָרֵ֣ךְ 3:אֶת־ 4:בֵּית֑וֹ 5:וַתֵּצֵ֞א 6:מִיכַ֤ל 7:בַּת־ 8:שָׁאוּל֙ 9:לִקְרַ֣את 10:דָּוִ֔ד 11:וַתֹּ֗אמֶר 12:מַה־ 13:נִּכְבַּ֨ד 14:הַיּ֜וֹם 15:מֶ֣לֶךְ 16:יִשְׂרָאֵ֗ל 17:אֲשֶׁ֨ר 18:נִגְלָ֤ה 19:הַיּוֹם֙ 20:לְעֵינֵי֙ 21:אַמְה֣וֹת 22:עֲבָדָ֔יו 23:כְּהִגָּל֥וֹת 24:נִגְל֖וֹת 25:אַחַ֥ד 26:הָרֵקִֽים׃
+EN: As soon as David returned home to#0 bless his#0 own household, Saul’s daughter Michal came out to#1 meet him. “How the#0 king of#0 Israel has#0 distinguished himself#0 today#0!” she said. “He has#1 uncovered himself#1 today#1 in the#1 sight of#1 the#2 maidservants of#2 his#1 subjects, like a vulgar person would do.”
+g 5 = came out
+g 6 = Michal
+g 7 = daughter
+g 8 = Saul’s
+g 11 = she said
+g 12 = How
+g 13 = has#0 distinguished himself
+g 14 = today#0
+g 15 = the#0 king
+g 16 = of#0 Israel
+g 19 = today#1
+g 20 = in the sight
+g 21 = of#1 the maidservants
+g 22 = of#2 his subjects
+g 26 = vulgar person
+g 0 = As soon as + returned
+g 1 = David
+g 2 = to#0 bless
+g 4 = his#0 + household
+g 9 = to#1 meet
+g 10 = him // English uses a pronoun for the person named by the Hebrew.
+g 18 = He + has#1 uncovered himself
+g 23 24 = like + would do
+g 25 = a
+s 3 = The direct-object marker has no separate English word.
+s 17 = English starts an independent sentence where Hebrew has a relative clause.
+t home = English supplies the destination of the return.
+t own = English emphasizes the first possessive.
+
+@ 6:21
+HE: וַיֹּ֣אמֶר דָּוִד֮ אֶל־מִיכַל֒ לִפְנֵ֣י יְהוָ֗ה אֲשֶׁ֨ר בָּֽחַר־בִּ֤י מֵֽאָבִיךְ֙ וּמִכָּל־בֵּית֔וֹ לְצַוֺּ֨ת אֹתִ֥י נָגִ֛יד עַל־עַ֥ם יְהוָ֖ה עַל־יִשְׂרָאֵ֑ל וְשִׂחַקְתִּ֖י לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִד֮ 2:אֶל־ 3:מִיכַל֒ 4:לִפְנֵ֣י 5:יְהוָ֗ה 6:אֲשֶׁ֨ר 7:בָּֽחַר־ 8:בִּ֤י 9:מֵֽאָבִיךְ֙ 10:וּמִכָּל־ 11:בֵּית֔וֹ 12:לְצַוֺּ֨ת 13:אֹתִ֥י 14:נָגִ֛יד 15:עַל־ 16:עַ֥ם 17:יְהוָ֖ה 18:עַל־ 19:יִשְׂרָאֵ֑ל 20:וְשִׂחַקְתִּ֖י 21:לִפְנֵ֥י 22:יְהוָֽה׃
+EN: But David said to Michal, “I#0 was dancing before#0 the#0 LORD#0, who chose me#0 over#0 your father and all his house when He appointed me#1 ruler over#1 the#1 LORD’s people Israel. I#1 will celebrate before#1 the#2 LORD#1,
+g 0 = But + said
+g 1 = David
+g 2 = to
+g 3 = Michal
+g 5 = the#0 LORD
+g 6 = who
+g 7 = chose
+g 8 = me#0
+g 9 = over#0 your father
+g 10 = and all
+g 11 = his house
+g 12 = when He appointed
+g 13 = me#1
+g 14 = ruler
+g 15 = over#1
+g 16 = people
+g 17 = the#1 LORD’s
+g 19 = Israel
+g 21 = before#1
+g 22 = the#2 LORD
+g 4 = before#0
+g 20 = I#0 + dancing + I#1 will celebrate // English states the celebration twice, including the earlier elliptical clause.
+s 18 = The repeated preposition to Israel is implicit in apposition to the LORD's people.
+t was = English supplies the past auxiliary for the repeated action.
+
+@ 6:22
+HE: וּנְקַלֹּ֤תִי עוֹד֙ מִזֹּ֔את וְהָיִ֥יתִי שָׁפָ֖ל בְּעֵינָ֑י וְעִם־הָֽאֲמָהוֹת֙ אֲשֶׁ֣ר אָמַ֔רְתְּ עִמָּ֖ם אִכָּבֵֽדָה׃
+TOK: 0:וּנְקַלֹּ֤תִי 1:עוֹד֙ 2:מִזֹּ֔את 3:וְהָיִ֥יתִי 4:שָׁפָ֖ל 5:בְּעֵינָ֑י 6:וְעִם־ 7:הָֽאֲמָהוֹת֙ 8:אֲשֶׁ֣ר 9:אָמַ֔רְתְּ 10:עִמָּ֖ם 11:אִכָּבֵֽדָה׃
+EN: and#0 I#0 will#0 humiliate and#1 humble myself even more than this. Yet I#1 will#1 be honored by the maidservants of whom you have spoken.”
+g 0 = and#0 I will humiliate
+g 1 = even more
+g 2 = than this
+g 3 = and#1
+g 4 = humble
+g 5 = myself
+g 6 = by
+g 7 = the maidservants
+g 8 = of whom
+g 9 = you have spoken
+g 11 = Yet I will be honored
+s 10 = English gives the relation to the maidservants once.
+
+@ 6:23
+HE: וּלְמִיכַל֙ בַּת־שָׁא֔וּל לֹֽא־הָ֥יָה לָ֖הּ יָ֑לֶד עַ֖ד י֥וֹם מוֹתָֽהּ׃
+TOK: 0:וּלְמִיכַל֙ 1:בַּת־ 2:שָׁא֔וּל 3:לֹֽא־ 4:הָ֥יָה 5:לָ֖הּ 6:יָ֑לֶד 7:עַ֖ד 8:י֥וֹם 9:מוֹתָֽהּ׃
+EN: And Michal the#0 daughter of#0 Saul had no children to the#1 day of#1 her death.
+g 0 = And Michal
+g 1 = the#0 daughter
+g 2 = of#0 Saul
+g 3 = no
+g 6 = children
+g 7 = to
+g 8 = the#1 day
+g 9 = of#1 her death
+g 4 5 = had // English expresses the Hebrew existential possessive construction with have.

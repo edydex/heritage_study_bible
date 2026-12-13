@@ -771,6 +771,13 @@ export interface Event {
     | number
     | boolean
     | null;
+  organizers?:
+    | {
+        person: number | Person;
+        role: 'organizer' | 'signups';
+        id?: string | null;
+      }[]
+    | null;
   defaultReminderMinutes?: number | null;
   /**
    * An external website for registration or more information. Use a complete https:// address, or leave blank. The church event details page is created automatically.
@@ -1055,6 +1062,7 @@ export interface Song {
    */
   lyrics?: string | null;
   authors?: string[] | null;
+  tags?: string[] | null;
   russianChordSheet?: string | null;
   chordSheet?: string | null;
   description?: string | null;
@@ -1063,7 +1071,6 @@ export interface Song {
    * The primary language when adding this song to a service. You can change it per service.
    */
   defaultSongLanguage: 'ru' | 'en';
-  tags?: ('solo' | 'choir' | 'communal')[] | null;
   key?: string | null;
   tempo?: number | null;
   choirScores?: (number | Media)[] | null;
@@ -2618,12 +2625,12 @@ export interface SongsSelect<T extends boolean = true> {
   russianLyrics?: T;
   lyrics?: T;
   authors?: T;
+  tags?: T;
   russianChordSheet?: T;
   chordSheet?: T;
   description?: T;
   alternateTitles?: T;
   defaultSongLanguage?: T;
-  tags?: T;
   key?: T;
   tempo?: T;
   choirScores?: T;
@@ -3050,6 +3057,13 @@ export interface EventsSelect<T extends boolean = true> {
   zeffyUrl?: T;
   zeffyCampaignId?: T;
   zeffyCashRateIds?: T;
+  organizers?:
+    | T
+    | {
+        person?: T;
+        role?: T;
+        id?: T;
+      };
   defaultReminderMinutes?: T;
   url?: T;
   rsvpEnabled?: T;

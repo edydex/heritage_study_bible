@@ -1,0 +1,696 @@
+# Old Testament BSB review: Judges 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: וַיְהִי֙ בַּיָּמִ֣ים הָהֵ֔ם וּמֶ֖לֶךְ אֵ֣ין בְּיִשְׂרָאֵ֑ל וַיְהִ֣י׀ אִ֣ישׁ לֵוִ֗י גָּ֚ר בְּיַרְכְּתֵ֣י הַר־אֶפְרַ֔יִם וַיִּֽקַּֽח־לוֹ֙ אִשָּׁ֣ה פִילֶ֔גֶשׁ מִבֵּ֥ית לֶ֖חֶם יְהוּדָֽה׃
+TOK: 0:וַיְהִי֙ 1:בַּיָּמִ֣ים 2:הָהֵ֔ם 3:וּמֶ֖לֶךְ 4:אֵ֣ין 5:בְּיִשְׂרָאֵ֑ל 6:וַיְהִ֣י׀ 7:אִ֣ישׁ 8:לֵוִ֗י 9:גָּ֚ר 10:בְּיַרְכְּתֵ֣י 11:הַר־ 12:אֶפְרַ֔יִם 13:וַיִּֽקַּֽח־ 14:לוֹ֙ 15:אִשָּׁ֣ה 16:פִילֶ֔גֶשׁ 17:מִבֵּ֥ית 18:לֶ֖חֶם 19:יְהוּדָֽה׃
+EN: Now in#0 those days, when there was no king in#1 Israel, a#0 Levite who lived in#2 the remote hill country of Ephraim took for himself a#1 concubine from Bethlehem in#3 Judah.
+g 0 = Now
+g 1 = in#0 + days
+g 2 = those
+g 3 = king
+g 4 = when there was no
+g 5 = in#1 Israel
+g 9 = who lived
+g 10 = in#2 the remote
+g 11 = hill country
+g 12 = of Ephraim
+g 13 = took
+g 14 = for himself
+g 15 16 = a#1 concubine
+g 17 18 = from Bethlehem
+g 19 = in#3 Judah
+g 7 8 = a#0 Levite
+s 6 = BSB introduces the man directly without a separate existential frame.
+
+@ 19:2
+HE: וַתִּזְנֶ֤ה עָלָיו֙ פִּֽילַגְשׁ֔וֹ וַתֵּ֤לֶךְ מֵֽאִתּוֹ֙ אֶל־בֵּ֣ית אָבִ֔יהָ אֶל־בֵּ֥ית לֶ֖חֶם יְהוּדָ֑ה וַתְּהִי־שָׁ֕ם יָמִ֖ים אַרְבָּעָ֥ה חֳדָשִֽׁים׃
+TOK: 0:וַתִּזְנֶ֤ה 1:עָלָיו֙ 2:פִּֽילַגְשׁ֔וֹ 3:וַתֵּ֤לֶךְ 4:מֵֽאִתּוֹ֙ 5:אֶל־ 6:בֵּ֣ית 7:אָבִ֔יהָ 8:אֶל־ 9:בֵּ֥ית 10:לֶ֖חֶם 11:יְהוּדָ֑ה 12:וַתְּהִי־ 13:שָׁ֕ם 14:יָמִ֖ים 15:אַרְבָּעָ֥ה 16:חֳדָשִֽׁים׃
+EN: But she#0 was unfaithful to#0 him#0 and left him#1 to#1 return to#2 her father’s house in#0 Bethlehem in#1 Judah.  After she#1 had been there four months,
+g 0 = But + was unfaithful
+g 1 = to#0 him
+g 2 = she#0
+g 3 = and left
+g 4 = him#1
+g 6 = house
+g 7 = her father’s
+g 8 = in#0
+g 9 10 = Bethlehem
+g 11 = in#1 Judah
+g 12 = After she had been
+g 13 = there
+g 15 = four
+g 16 = months
+g 5 = to#2
+s 14 = BSB states the counted months without the introductory unit “days.”
+t to#1 return = BSB supplies the return purpose after leaving.
+
+@ 19:3
+HE: וַיָּ֨קָם אִישָׁ֜הּ וַיֵּ֣לֶךְ אַחֲרֶ֗יהָ לְדַבֵּ֤ר עַל־לִבָּהּ֙ להשיבו וְנַעֲר֥וֹ עִמּ֖וֹ וְצֶ֣מֶד חֲמֹרִ֑ים וַתְּבִיאֵ֙הוּ֙ בֵּ֣ית אָבִ֔יהָ וַיִּרְאֵ֙הוּ֙ אֲבִ֣י הַֽנַּעֲרָ֔ה וַיִּשְׂמַ֖ח לִקְרָאתֽוֹ׃
+TOK: 0:וַיָּ֨קָם 1:אִישָׁ֜הּ 2:וַיֵּ֣לֶךְ 3:אַחֲרֶ֗יהָ 4:לְדַבֵּ֤ר 5:עַל־ 6:לִבָּהּ֙ 7:להשיבו 8:וְנַעֲר֥וֹ 9:עִמּ֖וֹ 10:וְצֶ֣מֶד 11:חֲמֹרִ֑ים 12:וַתְּבִיאֵ֙הוּ֙ 13:בֵּ֣ית 14:אָבִ֔יהָ 15:וַיִּרְאֵ֙הוּ֙ 16:אֲבִ֣י 17:הַֽנַּעֲרָ֔ה 18:וַיִּשְׂמַ֖ח 19:לִקְרָאתֽוֹ׃
+EN: her#0 husband got up and#0 went after her#1 to#0 speak kindly to#1 her#2 and#1 bring her#3 back, taking his servant and#2 a pair of donkeys. So the girl brought him#0 into her#4 father’s house, and#3 when her#5 father saw him#1, he gladly welcomed him#2.
+g 0 = got up
+g 1 = her#0 husband
+g 2 = and#0 went
+g 3 = after her
+g 4 = to#0 speak
+g 10 = and#2 a pair
+g 11 = of donkeys
+g 12 = So + brought him
+g 16 = father
+g 18 = he gladly
+g 19 = welcomed him
+g 5 = to#1
+g 6 = kindly + her#2
+g 7 = and#1 bring her back // Written להשיבו; the feminine object follows qere לַהֲשִׁיבָ֔הּ.
+g 8 = his servant
+g 9 = taking
+g 13 = into + house
+g 14 = her#4 father’s
+g 15 = and#3 when + saw him
+g 17 = her#5
+t the girl = BSB names the subject implicit in the verb ending.
+
+@ 19:4
+HE: וַיֶּחֱזַק־בּ֤וֹ חֹֽתְנוֹ֙ אֲבִ֣י הַֽנַּעֲרָ֔ה וַיֵּ֥שֶׁב אִתּ֖וֹ שְׁלֹ֣שֶׁת יָמִ֑ים וַיֹּאכְלוּ֙ וַיִּשְׁתּ֔וּ וַיָּלִ֖ינוּ שָֽׁם׃
+TOK: 0:וַיֶּחֱזַק־ 1:בּ֤וֹ 2:חֹֽתְנוֹ֙ 3:אֲבִ֣י 4:הַֽנַּעֲרָ֔ה 5:וַיֵּ֥שֶׁב 6:אִתּ֖וֹ 7:שְׁלֹ֣שֶׁת 8:יָמִ֑ים 9:וַיֹּאכְלוּ֙ 10:וַיִּשְׁתּ֔וּ 11:וַיָּלִ֖ינוּ 12:שָֽׁם׃
+EN: His father#0-in-law, the girl’s father#1, persuaded him#0 to stay, so he remained with him#1 three days, eating, drinking, and lodging there.
+g 2 = His father-in-law
+g 3 = father#1
+g 4 = the girl’s
+g 5 = so he remained
+g 6 = with him
+g 7 = three
+g 8 = days
+g 9 = eating
+g 10 = drinking
+g 11 = and lodging
+g 12 = there
+g 0 = persuaded + to stay
+g 1 = him#0
+
+@ 19:5
+HE: וַֽיְהִי֙ בַּיּ֣וֹם הָרְבִיעִ֔י וַיַּשְׁכִּ֥ימוּ בַבֹּ֖קֶר וַיָּ֣קָם לָלֶ֑כֶת וַיֹּאמֶר֩ אֲבִ֨י הַֽנַּעֲרָ֜ה אֶל־חֲתָנ֗וֹ סְעָ֧ד לִבְּךָ֛ פַּת־לֶ֖חֶם וְאַחַ֥ר תֵּלֵֽכוּ׃
+TOK: 0:וַֽיְהִי֙ 1:בַּיּ֣וֹם 2:הָרְבִיעִ֔י 3:וַיַּשְׁכִּ֥ימוּ 4:בַבֹּ֖קֶר 5:וַיָּ֣קָם 6:לָלֶ֑כֶת 7:וַיֹּאמֶר֩ 8:אֲבִ֨י 9:הַֽנַּעֲרָ֜ה 10:אֶל־ 11:חֲתָנ֗וֹ 12:סְעָ֧ד 13:לִבְּךָ֛ 14:פַּת־ 15:לֶ֖חֶם 16:וְאַחַ֥ר 17:תֵּלֵֽכוּ׃
+EN: On the#0 fourth day, they got up early in#0 the#1 morning and#0 prepared to#0 depart, but the#2 girl’s father said to#1 his son-in#1-law, “Refresh your heart with a morsel of bread, and#1 then you can go.”
+g 3 = they got up early
+g 4 = in#0 the morning
+g 5 = and#0 prepared
+g 6 = to#0 depart
+g 7 = but + said
+g 8 = father
+g 9 = the#2 girl’s
+g 10 = to#1
+g 11 = his son-in-law
+g 12 = Refresh
+g 13 = your heart
+g 14 = with a morsel
+g 15 = of bread
+g 16 = and#1 then
+g 17 = you can go
+g 1 = On + the#0 + day
+g 2 = fourth
+s 0 = BSB starts the time clause without the introductory verb.
+
+@ 19:6
+HE: וַיֵּשְׁב֗וּ וַיֹּאכְל֧וּ שְׁנֵיהֶ֛ם יַחְדָּ֖ו וַיִּשְׁתּ֑וּ וַיֹּ֜אמֶר אֲבִ֤י הַֽנַּעֲרָה֙ אֶל־הָאִ֔ישׁ הֽוֹאֶל־נָ֥א וְלִ֖ין וְיִטַ֥ב לִבֶּֽךָ׃
+TOK: 0:וַיֵּשְׁב֗וּ 1:וַיֹּאכְל֧וּ 2:שְׁנֵיהֶ֛ם 3:יַחְדָּ֖ו 4:וַיִּשְׁתּ֑וּ 5:וַיֹּ֜אמֶר 6:אֲבִ֤י 7:הַֽנַּעֲרָה֙ 8:אֶל־ 9:הָאִ֔ישׁ 10:הֽוֹאֶל־ 11:נָ֥א 12:וְלִ֖ין 13:וְיִטַ֥ב 14:לִבֶּֽךָ׃
+EN: So they sat down and#0 the#0 two of them ate and#1 drank together. Then the#1 girl’s father said to#0 the#2 man, “Please agree to#1 stay overnight and#2 let your heart be merry.”
+g 0 = So they sat down
+g 3 = together
+g 4 = and#1 drank
+g 5 = Then + said
+g 6 = father
+g 7 = the#1 girl’s
+g 8 = to#0
+g 9 = the#2 man
+g 10 = agree
+g 11 = Please
+g 12 = to#1 stay overnight
+g 1 = and#0 + ate
+g 2 = the#0 two of them
+g 13 = and#2 let + be merry
+g 14 = your heart
+
+@ 19:7
+HE: וַיָּ֥קָם הָאִ֖ישׁ לָלֶ֑כֶת וַיִּפְצַר־בּוֹ֙ חֹתְנ֔וֹ וַיָּ֖שָׁב וַיָּ֥לֶן שָֽׁם׃
+TOK: 0:וַיָּ֥קָם 1:הָאִ֖ישׁ 2:לָלֶ֑כֶת 3:וַיִּפְצַר־ 4:בּוֹ֙ 5:חֹתְנ֔וֹ 6:וַיָּ֖שָׁב 7:וַיָּ֥לֶן 8:שָֽׁם׃
+EN: The man got up to depart, but his father-in-law persuaded him, so he stayed there that night.
+g 0 = got up
+g 1 = The man
+g 2 = to depart
+g 3 = but + persuaded
+g 4 = him
+g 5 = his father-in-law
+g 7 = he stayed + that night
+g 8 = there
+g 6 = so
+
+@ 19:8
+HE: וַיַּשְׁכֵּ֨ם בַּבֹּ֜קֶר בַּיּ֣וֹם הַחֲמִישִׁי֮ לָלֶכֶת֒ וַיֹּ֣אמֶר׀ אֲבִ֣י הַֽנַּעֲרָ֗ה סְעָד־נָא֙ לְבָ֣בְךָ֔ וְהִֽתְמַהְמְה֖וּ עַד־נְט֣וֹת הַיּ֑וֹם וַיֹּאכְל֖וּ שְׁנֵיהֶֽם׃
+TOK: 0:וַיַּשְׁכֵּ֨ם 1:בַּבֹּ֜קֶר 2:בַּיּ֣וֹם 3:הַחֲמִישִׁי֮ 4:לָלֶכֶת֒ 5:וַיֹּ֣אמֶר׀ 6:אֲבִ֣י 7:הַֽנַּעֲרָ֗ה 8:סְעָד־ 9:נָא֙ 10:לְבָ֣בְךָ֔ 11:וְהִֽתְמַהְמְה֖וּ 12:עַד־ 13:נְט֣וֹת 14:הַיּ֑וֹם 15:וַיֹּאכְל֖וּ 16:שְׁנֵיהֶֽם׃
+EN: On the#0 fifth day, he got up early in the#1 morning to depart, but the#2 girl’s father said, “Please refresh your heart.” So they waited until late afternoon and the#3 two of them ate.
+g 0 = he got up early
+g 1 = in the morning
+g 4 = to depart
+g 5 = but + said
+g 6 = father
+g 7 = the#2 girl’s
+g 8 = refresh
+g 9 = Please
+g 10 = your heart
+g 11 = So they waited
+g 12 = until
+g 2 = On + the#0 + day
+g 3 = fifth
+g 13 14 = late afternoon
+g 15 = and + ate
+g 16 = the#3 two of them
+
+@ 19:9
+HE: וַיָּ֤קָם הָאִישׁ֙ לָלֶ֔כֶת ה֥וּא וּפִילַגְשׁ֖וֹ וְנַעֲר֑וֹ וַיֹּ֣אמֶר ל֣וֹ חֹתְנ֣וֹ אֲבִ֣י הַֽנַּעֲרָ֡ה הִנֵּ֣ה נָא֩ רָפָ֨ה הַיּ֜וֹם לַעֲרֹ֗ב לִֽינוּ־נָ֞א הִנֵּ֨ה חֲנ֤וֹת הַיּוֹם֙ לִ֥ין פֹּה֙ וְיִיטַ֣ב לְבָבֶ֔ךָ וְהִשְׁכַּמְתֶּ֤ם מָחָר֙ לְדַרְכְּכֶ֔ם וְהָלַכְתָּ֖ לְאֹהָלֶֽךָ׃
+TOK: 0:וַיָּ֤קָם 1:הָאִישׁ֙ 2:לָלֶ֔כֶת 3:ה֥וּא 4:וּפִילַגְשׁ֖וֹ 5:וְנַעֲר֑וֹ 6:וַיֹּ֣אמֶר 7:ל֣וֹ 8:חֹתְנ֣וֹ 9:אֲבִ֣י 10:הַֽנַּעֲרָ֡ה 11:הִנֵּ֣ה 12:נָא֩ 13:רָפָ֨ה 14:הַיּ֜וֹם 15:לַעֲרֹ֗ב 16:לִֽינוּ־ 17:נָ֞א 18:הִנֵּ֨ה 19:חֲנ֤וֹת 20:הַיּוֹם֙ 21:לִ֥ין 22:פֹּה֙ 23:וְיִיטַ֣ב 24:לְבָבֶ֔ךָ 25:וְהִשְׁכַּמְתֶּ֤ם 26:מָחָר֙ 27:לְדַרְכְּכֶ֔ם 28:וְהָלַכְתָּ֖ 29:לְאֹהָלֶֽךָ׃
+EN: When the#0 man got up#0 to#0 depart with his#0 concubine and his#1 servant, his#2 father#0-in-law, the#1 girl’s father#1, said to#1 him, “Look, the#2 day#0 is#0 drawing to#2 a close. Please spend the#3 night#0. See, the#4 day#1 is#1 almost over. Spend the#5 night#1 here, that your#0 heart may be merry. Then you can get up#1 early tomorrow for your#1 journey home.”
+g 0 = When + got up
+g 1 = the#0 man
+g 2 = to#0 depart
+g 5 = and his servant
+g 6 = said
+g 7 = to#1 him
+g 8 = his#2 father-in-law
+g 9 = father#1
+g 10 = the#1 girl’s
+g 11 = Look
+g 13 = is#0 drawing
+g 14 = the#2 day
+g 15 = to#2 a close
+g 18 = See
+g 20 = the#4 day
+g 21 = Spend the night
+g 22 = here
+g 25 = Then you can get up early
+g 26 = tomorrow
+g 27 = for your journey
+g 3 = with
+g 4 = his#0 concubine
+g 16 = spend + the#3 + night#0
+g 17 = Please
+g 19 = is#1 almost over
+g 23 = that + may be merry
+g 24 = your#0 heart
+g 29 = home
+s 12 = BSB gives the request marker once with the following imperative.
+s 28 = BSB describes the early departure without repeating the motion verb.
+
+@ 19:10
+HE: וְלֹֽא־אָבָ֤ה הָאִישׁ֙ לָל֔וּן וַיָּ֣קָם וַיֵּ֗לֶךְ וַיָּבֹא֙ עַד־נֹ֣כַח יְב֔וּס הִ֖יא יְרוּשָׁלִָ֑ם וְעִמּ֗וֹ צֶ֤מֶד חֲמוֹרִים֙ חֲבוּשִׁ֔ים וּפִילַגְשׁ֖וֹ עִמּֽוֹ׃
+TOK: 0:וְלֹֽא־ 1:אָבָ֤ה 2:הָאִישׁ֙ 3:לָל֔וּן 4:וַיָּ֣קָם 5:וַיֵּ֗לֶךְ 6:וַיָּבֹא֙ 7:עַד־ 8:נֹ֣כַח 9:יְב֔וּס 10:הִ֖יא 11:יְרוּשָׁלִָ֑ם 12:וְעִמּ֗וֹ 13:צֶ֤מֶד 14:חֲמוֹרִים֙ 15:חֲבוּשִׁ֔ים 16:וּפִילַגְשׁ֖וֹ 17:עִמּֽוֹ׃
+EN: But the#0 man was unwilling to spend the#1 night. He got up and#0 departed, and#1 arrived opposite Jebus (that is, Jerusalem), with his#0 two saddled donkeys and#2 his#1 concubine.
+g 2 = the#0 man
+g 3 = to spend the night
+g 4 = He got up
+g 5 = and#0 departed
+g 6 = and#1 arrived
+g 8 = opposite
+g 9 = Jebus
+g 11 = Jerusalem
+g 12 = with
+g 14 = donkeys
+g 15 = saddled
+g 16 = and#2 his concubine
+g 0 1 = But + was unwilling
+g 10 = that is
+g 13 = two
+s 7 = BSB states the destination relationship with “opposite.”
+s 17 = BSB expresses the accompaniment once for the two objects.
+t his#0 = BSB supplies the possessive before “two.”
+
+@ 19:11
+HE: הֵ֣ם עִם־יְב֔וּס וְהַיּ֖וֹם רַ֣ד מְאֹ֑ד וַיֹּ֨אמֶר הַנַּ֜עַר אֶל־אֲדֹנָ֗יו לְכָה־נָּ֛א וְנָס֛וּרָה אֶל־עִֽיר־הַיְבוּסִ֥י הַזֹּ֖את וְנָלִ֥ין בָּֽהּ׃
+TOK: 0:הֵ֣ם 1:עִם־ 2:יְב֔וּס 3:וְהַיּ֖וֹם 4:רַ֣ד 5:מְאֹ֑ד 6:וַיֹּ֨אמֶר 7:הַנַּ֜עַר 8:אֶל־ 9:אֲדֹנָ֗יו 10:לְכָה־ 11:נָּ֛א 12:וְנָס֛וּרָה 13:אֶל־ 14:עִֽיר־ 15:הַיְבוּסִ֥י 16:הַזֹּ֖את 17:וְנָלִ֥ין 18:בָּֽהּ׃
+EN: When they were near Jebus and#0 the#0 day was almost gone, the#1 servant said to his master, “Please, let us stop at this Jebusite city and#1 spend the#2 night here.”
+g 2 = Jebus
+g 3 = and#0 the day
+g 6 = said
+g 7 = the#1 servant
+g 8 = to
+g 9 = his master
+g 11 = Please
+g 12 = let us stop
+g 13 = at
+g 14 = city
+g 15 = Jebusite
+g 16 = this
+g 17 = and#1 spend the night
+g 18 = here
+g 0 = they
+g 1 = near
+g 4 = was + gone
+g 5 = almost
+s 10 = BSB combines the two invitations in “let us stop.”
+t When = BSB supplies the time conjunction in the first clause.
+t were = BSB supplies the copula in the location clause.
+
+@ 19:12
+HE: וַיֹּ֤אמֶר אֵלָיו֙ אֲדֹנָ֔יו לֹ֤א נָסוּר֙ אֶל־עִ֣יר נָכְרִ֔י אֲשֶׁ֛ר לֹֽא־מִבְּנֵ֥י יִשְׂרָאֵ֖ל הֵ֑נָּה וְעָבַ֖רְנוּ עַד־גִּבְעָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלָיו֙ 2:אֲדֹנָ֔יו 3:לֹ֤א 4:נָסוּר֙ 5:אֶל־ 6:עִ֣יר 7:נָכְרִ֔י 8:אֲשֶׁ֛ר 9:לֹֽא־ 10:מִבְּנֵ֥י 11:יִשְׂרָאֵ֖ל 12:הֵ֑נָּה 13:וְעָבַ֖רְנוּ 14:עַד־ 15:גִּבְעָֽה׃
+EN: But his master replied, “We#0 will#0 not turn aside to#0 the city of foreigners, where there are no Israelites. We#1 will#1 go on to#1 Gibeah.”
+g 0 = But + replied
+g 2 = his master
+g 5 = to#0
+g 6 = the city
+g 7 = of foreigners
+g 8 = where
+g 13 = We#1 will go on
+g 14 = to#1
+g 15 = Gibeah
+g 3 = not
+g 4 = We#0 will + turn aside
+g 9 = no
+g 10 11 = Israelites
+g 12 = there are
+s 1 = BSB leaves the recipient of the reply implicit.
+
+@ 19:13
+HE: וַיֹּ֣אמֶר לְנַעֲר֔וֹ לְךָ֥ וְנִקְרְבָ֖ה בְּאַחַ֣ד הַמְּקֹמ֑וֹת וְלַ֥נּוּ בַגִּבְעָ֖ה א֥וֹ בָרָמָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:לְנַעֲר֔וֹ 2:לְךָ֥ 3:וְנִקְרְבָ֖ה 4:בְּאַחַ֣ד 5:הַמְּקֹמ֑וֹת 6:וְלַ֥נּוּ 7:בַגִּבְעָ֖ה 8:א֥וֹ 9:בָרָמָֽה׃
+EN: He continued, “Come, let us try to#0 reach one of these towns to#1 spend the night in Gibeah or Ramah.”
+g 0 = He continued
+g 2 = Come
+g 6 = to#1 spend the night
+g 7 = in Gibeah
+g 8 = or
+g 9 = Ramah
+g 3 = let us try to reach
+g 4 = one of
+g 5 = towns
+s 1 = BSB leaves the speech recipient implicit.
+t these = BSB supplies a demonstrative.
+
+@ 19:14
+HE: וַיַּעַבְר֖וּ וַיֵּלֵ֑כוּ וַתָּבֹ֤א לָהֶם֙ הַשֶּׁ֔מֶשׁ אֵ֥צֶל הַגִּבְעָ֖ה אֲשֶׁ֥ר לְבִנְיָמִֽן׃
+TOK: 0:וַיַּעַבְר֖וּ 1:וַיֵּלֵ֑כוּ 2:וַתָּבֹ֤א 3:לָהֶם֙ 4:הַשֶּׁ֔מֶשׁ 5:אֵ֥צֶל 6:הַגִּבְעָ֖ה 7:אֲשֶׁ֥ר 8:לְבִנְיָמִֽן׃
+EN: So they#0 continued on their journey, and the sun set as they#1 neared Gibeah in Benjamin.
+g 2 = and + set
+g 4 = the sun
+g 5 = as they neared
+g 6 = Gibeah
+g 8 = in Benjamin
+g 0 = So they continued
+g 1 = on their journey
+s 3 = BSB leaves the affected person implicit in the sunset clause.
+s 7 = BSB recasts the city's relative clause as a location phrase.
+
+@ 19:15
+HE: וַיָּסֻ֣רוּ שָׁ֔ם לָב֖וֹא לָל֣וּן בַּגִּבְעָ֑ה וַיָּבֹ֗א וַיֵּ֙שֶׁב֙ בִּרְח֣וֹב הָעִ֔יר וְאֵ֥ין אִ֛ישׁ מְאַסֵּֽף־אוֹתָ֥ם הַבַּ֖יְתָה לָלֽוּן׃
+TOK: 0:וַיָּסֻ֣רוּ 1:שָׁ֔ם 2:לָב֖וֹא 3:לָל֣וּן 4:בַּגִּבְעָ֑ה 5:וַיָּבֹ֗א 6:וַיֵּ֙שֶׁב֙ 7:בִּרְח֣וֹב 8:הָעִ֔יר 9:וְאֵ֥ין 10:אִ֛ישׁ 11:מְאַסֵּֽף־ 12:אוֹתָ֥ם 13:הַבַּ֖יְתָה 14:לָלֽוּן׃
+EN: They stopped to go in#0 and#0 lodge in#1 Gibeah. The Levite went in#2 and#1 sat down in#3 the#0 city square, but no one would take them into his home for the#1 night.
+g 0 = They stopped
+g 2 = to go in
+g 3 = and#0 lodge
+g 4 = in#1 Gibeah
+g 6 = and#1 sat down
+g 7 = in#3 + square
+g 8 = the#0 city
+g 9 = but no
+g 10 = one
+g 11 = would take
+g 12 = them
+g 14 = for the night
+g 5 = went in
+g 13 = into + home
+s 1 = BSB identifies the destination once in the following location phrase.
+t The Levite = BSB names the subject implicit in the entering verb.
+t his = BSB supplies the possessive before “home.”
+
+@ 19:16
+HE: וְהִנֵּ֣ה׀ אִ֣ישׁ זָקֵ֗ן בָּ֣א מִֽן־מַעֲשֵׂ֤הוּ מִן־הַשָּׂדֶה֙ בָּעֶ֔רֶב וְהָאִישׁ֙ מֵהַ֣ר אֶפְרַ֔יִם וְהוּא־גָ֖ר בַּגִּבְעָ֑ה וְאַנְשֵׁ֥י הַמָּק֖וֹם בְּנֵ֥י יְמִינִֽי׃
+TOK: 0:וְהִנֵּ֣ה׀ 1:אִ֣ישׁ 2:זָקֵ֗ן 3:בָּ֣א 4:מִֽן־ 5:מַעֲשֵׂ֤הוּ 6:מִן־ 7:הַשָּׂדֶה֙ 8:בָּעֶ֔רֶב 9:וְהָאִישׁ֙ 10:מֵהַ֣ר 11:אֶפְרַ֔יִם 12:וְהוּא־ 13:גָ֖ר 14:בַּגִּבְעָ֑ה 15:וְאַנְשֵׁ֥י 16:הַמָּק֖וֹם 17:בְּנֵ֥י 18:יְמִינִֽי׃
+EN: That evening an old man from#0 the#0 hill country of#0 Ephraim, who was residing in#0 Gibeah (the#1 men of#1 that place were Benjamites), came in#1 from#1 his work in#2 the#2 field.
+g 3 = came in
+g 4 = from#1
+g 5 = his work
+g 8 = That evening
+g 10 = from#0 the hill country
+g 11 = of#0 Ephraim
+g 14 = in#0 Gibeah
+g 15 = the#1 men
+g 16 = of#1 that place
+g 1 = an + man
+g 2 = old
+g 6 = in#2
+g 7 = the#2 field
+g 12 = who
+g 13 = was residing
+g 17 18 = Benjamites
+s 0 = BSB leaves the presentative implicit.
+s 9 = BSB gives the man as the subject of one reordered sentence.
+t were = BSB supplies the copula in the parenthesis.
+
+@ 19:17
+HE: וַיִּשָּׂ֣א עֵינָ֗יו וַיַּ֛רְא אֶת־הָאִ֥ישׁ הָאֹרֵ֖חַ בִּרְחֹ֣ב הָעִ֑יר וַיֹּ֨אמֶר הָאִ֧ישׁ הַזָּקֵ֛ן אָ֥נָה תֵלֵ֖ךְ וּמֵאַ֥יִן תָּבֽוֹא׃
+TOK: 0:וַיִּשָּׂ֣א 1:עֵינָ֗יו 2:וַיַּ֛רְא 3:אֶת־ 4:הָאִ֥ישׁ 5:הָאֹרֵ֖חַ 6:בִּרְחֹ֣ב 7:הָעִ֑יר 8:וַיֹּ֨אמֶר 9:הָאִ֧ישׁ 10:הַזָּקֵ֛ן 11:אָ֥נָה 12:תֵלֵ֖ךְ 13:וּמֵאַ֥יִן 14:תָּבֽוֹא׃
+EN: When he looked up and#0 saw the#0 traveler in the#1 city square, the#2 old man asked, “Where are you#0 going, and#1 where have you#1 come from?”
+g 0 = When he looked up
+g 2 = and#0 saw
+g 4 5 = the#0 traveler
+g 6 = in + square
+g 7 = the#1 city
+g 8 = asked
+g 9 = man
+g 10 = the#2 old
+g 11 = Where
+g 12 = are you going
+g 13 = and#1 where + from
+g 14 = have you come
+s 1 = BSB renders raising one's eyes as “looked up.”
+s 3 = The object marker has no English counterpart.
+
+@ 19:18
+HE: וַיֹּ֣אמֶר אֵלָ֗יו עֹבְרִ֨ים אֲנַ֜חְנוּ מִבֵּֽית־לֶ֣חֶם יְהוּדָה֮ עַד־יַרְכְּתֵ֣י הַר־אֶפְרַיִם֒ מִשָּׁ֣ם אָנֹ֔כִי וָאֵלֵ֕ךְ עַד־בֵּ֥ית לֶ֖חֶם יְהוּדָ֑ה וְאֶת־בֵּ֤ית יְהוָה֙ אֲנִ֣י הֹלֵ֔ךְ וְאֵ֣ין אִ֔ישׁ מְאַסֵּ֥ף אוֹתִ֖י הַבָּֽיְתָה׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלָ֗יו 2:עֹבְרִ֨ים 3:אֲנַ֜חְנוּ 4:מִבֵּֽית־ 5:לֶ֣חֶם 6:יְהוּדָה֮ 7:עַד־ 8:יַרְכְּתֵ֣י 9:הַר־ 10:אֶפְרַיִם֒ 11:מִשָּׁ֣ם 12:אָנֹ֔כִי 13:וָאֵלֵ֕ךְ 14:עַד־ 15:בֵּ֥ית 16:לֶ֖חֶם 17:יְהוּדָ֑ה 18:וְאֶת־ 19:בֵּ֤ית 20:יְהוָה֙ 21:אֲנִ֣י 22:הֹלֵ֔ךְ 23:וְאֵ֣ין 24:אִ֔ישׁ 25:מְאַסֵּ֥ף 26:אוֹתִ֖י 27:הַבָּֽיְתָה׃
+EN: The Levite replied, “We are traveling from#0 Bethlehem#0 in#0 Judah#0 to#0 the#0 remote hill country of#0 Ephraim, where I#0 am#0 from#1. I#1 went to#1 Bethlehem#1 in#1 Judah#1, and now I#2 am#1 going to#2 the#1 house of#1 the#2 LORD; but no one has taken me into his home,
+g 0 = replied
+g 4 5 = from#0 Bethlehem
+g 6 = in#0 Judah
+g 7 = to#0
+g 8 = the#0 remote
+g 9 = hill country
+g 10 = of#0 Ephraim
+g 13 = I#1 went
+g 14 = to#1
+g 15 16 = Bethlehem#1
+g 17 = in#1 Judah
+g 20 = of#1 the LORD
+g 23 = but no
+g 24 = one
+g 25 = has taken
+g 26 = me
+g 2 = are + traveling
+g 3 = We
+g 11 = where + from#1
+g 12 = I#0
+g 19 = the#1 house
+g 21 = I#2
+g 22 = am#1 going + to#2
+g 27 = into + home
+s 1 = BSB leaves the recipient of the answer implicit.
+s 18 = BSB treats the marked phrase as the destination of going.
+t The Levite = BSB names the subject implicit in the verb ending.
+t am#0 = BSB supplies the copula before the origin expression.
+t and now = BSB supplies the transition into the following clause.
+t his = BSB supplies the possessive before “home.”
+
+@ 19:19
+HE: וְגַם־תֶּ֤בֶן גַּם־מִסְפּוֹא֙ יֵ֣שׁ לַחֲמוֹרֵ֔ינוּ וְ֠גַם לֶ֣חֶם וָיַ֤יִן יֶשׁ־לִי֙ וְלַֽאֲמָתֶ֔ךָ וְלַנַּ֖עַר עִם־עֲבָדֶ֑יךָ אֵ֥ין מַחְס֖וֹר כָּל־דָּבָֽר׃
+TOK: 0:וְגַם־ 1:תֶּ֤בֶן 2:גַּם־ 3:מִסְפּוֹא֙ 4:יֵ֣שׁ 5:לַחֲמוֹרֵ֔ינוּ 6:וְ֠גַם 7:לֶ֣חֶם 8:וָיַ֤יִן 9:יֶשׁ־ 10:לִי֙ 11:וְלַֽאֲמָתֶ֔ךָ 12:וְלַנַּ֖עַר 13:עִם־ 14:עֲבָדֶ֑יךָ 15:אֵ֥ין 16:מַחְס֖וֹר 17:כָּל־ 18:דָּבָֽר׃
+EN: even though there is#0 both straw and#0 feed for#0 our donkeys, and#1 bread and#2 wine for#1 me#0 and#3 the maidservant and#4 young man with me#1. There is#1 nothing that we, your servants, lack.”
+g 1 = straw
+g 2 = and#0
+g 3 = feed
+g 5 = for#0 our donkeys
+g 6 = and#1
+g 7 = bread
+g 8 = and#2 wine
+g 10 = for#1 me
+g 11 = and#3 the maidservant
+g 12 = and#4 young man
+g 16 = lack
+g 0 = even though + both
+g 4 = there is
+g 13 = with
+g 14 = me#1 + your servants
+g 15 = There is + nothing
+s 9 = BSB states the existential frame once for straw, feed, bread and wine.
+s 17 18 = BSB gives the negative quantity in “nothing.”
+t that we = BSB supplies the relative marker and the subject naming the travelers.
+
+@ 19:20
+HE: וַיֹּ֨אמֶר הָאִ֤ישׁ הַזָּקֵן֙ שָׁל֣וֹם לָ֔ךְ רַ֥ק כָּל־מַחְסוֹרְךָ֖ עָלָ֑י רַ֥ק בָּרְח֖וֹב אַל־תָּלַֽן׃
+TOK: 0:וַיֹּ֨אמֶר 1:הָאִ֤ישׁ 2:הַזָּקֵן֙ 3:שָׁל֣וֹם 4:לָ֔ךְ 5:רַ֥ק 6:כָּל־ 7:מַחְסוֹרְךָ֖ 8:עָלָ֑י 9:רַ֥ק 10:בָּרְח֖וֹב 11:אַל־ 12:תָּלַֽן׃
+EN: “Peace to you#0,” said the#0 old man. “Let me supply everything you#1 need. Only do not spend the#1 night in the#2 square.”
+g 0 = said
+g 1 = man
+g 2 = the#0 old
+g 3 = Peace
+g 4 = to you
+g 6 = everything
+g 10 = in the square
+g 11 = do not
+g 12 = spend the night
+g 7 = you#1 need
+g 8 = me
+g 9 = Only
+s 5 = BSB leaves the first restrictive particle implicit in its invitation.
+t Let = BSB supplies the wish auxiliary in the nominal offer.
+t supply = BSB supplies the verb in the offer.
+
+@ 19:21
+HE: וַיְבִיאֵ֣הוּ לְבֵית֔וֹ וַיָּ֖בָול לַחֲמוֹרִ֑ים וַֽיִּרְחֲצוּ֙ רַגְלֵיהֶ֔ם וַיֹּאכְל֖וּ וַיִּשְׁתּֽוּ׃
+TOK: 0:וַיְבִיאֵ֣הוּ 1:לְבֵית֔וֹ 2:וַיָּ֖בָול 3:לַחֲמוֹרִ֑ים 4:וַֽיִּרְחֲצוּ֙ 5:רַגְלֵיהֶ֔ם 6:וַיֹּאכְל֖וּ 7:וַיִּשְׁתּֽוּ׃
+EN: So he brought him to his#0 house and#0 fed his#1 donkeys. And they washed their feet and#1 ate and#2 drank.
+g 0 = So he brought him
+g 1 = to his house
+g 2 = and#0 fed
+g 4 = And they washed
+g 5 = their feet
+g 6 = and#1 ate
+g 7 = and#2 drank
+g 3 = donkeys
+t his#1 = BSB supplies the possessive before the animals.
+
+@ 19:22
+HE: הֵמָּה֮ מֵיטִיבִ֣ים אֶת־לִבָּם֒ וְהִנֵּה֩ אַנְשֵׁ֨י הָעִ֜יר אַנְשֵׁ֣י בְנֵֽי־בְלִיַּ֗עַל נָסַ֙בּוּ֙ אֶת־הַבַּ֔יִת מִֽתְדַּפְּקִ֖ים עַל־הַדָּ֑לֶת וַיֹּאמְר֗וּ אֶל־הָ֠אִישׁ בַּ֣עַל הַבַּ֤יִת הַזָּקֵן֙ לֵאמֹ֔ר הוֹצֵ֗א אֶת־הָאִ֛ישׁ אֲשֶׁר־בָּ֥א אֶל־בֵּיתְךָ֖ וְנֵדָעֶֽנּוּ׃
+TOK: 0:הֵמָּה֮ 1:מֵיטִיבִ֣ים 2:אֶת־ 3:לִבָּם֒ 4:וְהִנֵּה֩ 5:אַנְשֵׁ֨י 6:הָעִ֜יר 7:אַנְשֵׁ֣י 8:בְנֵֽי־ 9:בְלִיַּ֗עַל 10:נָסַ֙בּוּ֙ 11:אֶת־ 12:הַבַּ֔יִת 13:מִֽתְדַּפְּקִ֖ים 14:עַל־ 15:הַדָּ֑לֶת 16:וַיֹּאמְר֗וּ 17:אֶל־ 18:הָ֠אִישׁ 19:בַּ֣עַל 20:הַבַּ֤יִת 21:הַזָּקֵן֙ 22:לֵאמֹ֔ר 23:הוֹצֵ֗א 24:אֶת־ 25:הָאִ֛ישׁ 26:אֲשֶׁר־ 27:בָּ֥א 28:אֶל־ 29:בֵּיתְךָ֖ 30:וְנֵדָעֶֽנּוּ׃
+EN: While they#0 were enjoying themselves, suddenly the#0 wicked men of the#1 city surrounded the#2 house#0. Pounding on the#3 door, they#1 said to#0 the#4 old man#0 who#0 owned the#5 house#1, “Bring out the#6 man#1 who#1 came to#1 your house#2, so we can have relations with him!”
+g 1 = were enjoying
+g 3 = themselves
+g 4 = suddenly
+g 6 = of the city
+g 10 = surrounded
+g 12 = the#2 house
+g 13 = Pounding
+g 14 = on
+g 15 = the#3 door
+g 16 = they#1 said
+g 17 = to#0
+g 18 = man#0
+g 19 = who#0 owned
+g 20 = the#5 house
+g 21 = the#4 old
+g 23 = Bring out
+g 25 = the#6 man
+g 26 = who#1
+g 27 = came
+g 28 = to#1
+g 29 = your house
+g 30 = so we can have relations with him
+g 0 = they#0
+g 5 = the#0 + men
+g 8 9 = wicked
+s 2 11 24 = The object markers have no English counterparts.
+s 7 = BSB writes “men” once before its description.
+s 22 = BSB introduces the quotation without repeating the speech formula.
+t While = BSB supplies the temporal conjunction.
+
+@ 19:23
+HE: וַיֵּצֵ֣א אֲלֵיהֶ֗ם הָאִישׁ֙ בַּ֣עַל הַבַּ֔יִת וַיֹּ֣אמֶר אֲלֵהֶ֔ם אַל־אַחַ֖י אַל־תָּרֵ֣עוּ נָ֑א אַ֠חֲרֵי אֲשֶׁר־בָּ֞א הָאִ֤ישׁ הַזֶּה֙ אַל־בֵּיתִ֔י אַֽל־תַּעֲשׂ֖וּ אֶת־הַנְּבָלָ֥ה הַזֹּֽאת׃
+TOK: 0:וַיֵּצֵ֣א 1:אֲלֵיהֶ֗ם 2:הָאִישׁ֙ 3:בַּ֣עַל 4:הַבַּ֔יִת 5:וַיֹּ֣אמֶר 6:אֲלֵהֶ֔ם 7:אַל־ 8:אַחַ֖י 9:אַל־ 10:תָּרֵ֣עוּ 11:נָ֑א 12:אַ֠חֲרֵי 13:אֲשֶׁר־ 14:בָּ֞א 15:הָאִ֤ישׁ 16:הַזֶּה֙ 17:אַל־ 18:בֵּיתִ֔י 19:אַֽל־ 20:תַּעֲשׂ֖וּ 21:אֶת־ 22:הַנְּבָלָ֥ה 23:הַזֹּֽאת׃
+EN: The owner of the house#0 went out and said to them, “No, my#0 brothers, do#0 not#0 do#1 this#0 wicked thing! After all, this#1 man is a guest in my#1 house#1. Do not#1 commit this#2 outrage.
+g 0 = went out
+g 2 3 = The owner
+g 4 = of the house
+g 5 = and said
+g 6 = to them
+g 7 = No
+g 8 = my#0 brothers
+g 9 = do#0 not
+g 10 = do#1 this wicked thing
+g 12 = After all
+g 15 = man
+g 16 = this#1
+g 19 = Do not
+g 20 = commit
+g 22 = outrage
+g 23 = this#2
+g 14 = is a guest
+g 17 = in
+g 18 = my#1 house
+s 1 = BSB leaves the first movement recipient implicit.
+s 11 = BSB conveys the appeal through the negative imperative.
+s 13 = BSB gives the causal setting without restating a connective.
+s 21 = The object marker has no English counterpart.
+
+@ 19:24
+HE: הִנֵּה֩ בִתִּ֨י הַבְּתוּלָ֜ה וּפִֽילַגְשֵׁ֗הוּ אוֹצִֽיאָה־נָּ֤א אוֹתָם֙ וְעַנּ֣וּ אוֹתָ֔ם וַעֲשׂ֣וּ לָהֶ֔ם הַטּ֖וֹב בְּעֵינֵיכֶ֑ם וְלָאִ֤ישׁ הַזֶּה֙ לֹ֣א תַעֲשׂ֔וּ דְּבַ֖ר הַנְּבָלָ֥ה הַזֹּֽאת׃
+TOK: 0:הִנֵּה֩ 1:בִתִּ֨י 2:הַבְּתוּלָ֜ה 3:וּפִֽילַגְשֵׁ֗הוּ 4:אוֹצִֽיאָה־ 5:נָּ֤א 6:אוֹתָם֙ 7:וְעַנּ֣וּ 8:אוֹתָ֔ם 9:וַעֲשׂ֣וּ 10:לָהֶ֔ם 11:הַטּ֖וֹב 12:בְּעֵינֵיכֶ֑ם 13:וְלָאִ֤ישׁ 14:הַזֶּה֙ 15:לֹ֣א 16:תַעֲשׂ֔וּ 17:דְּבַ֖ר 18:הַנְּבָלָ֥ה 19:הַזֹּֽאת׃
+EN: Look, let me bring out my virgin daughter and#0 the man’s concubine, and#1 you#0 can use them#0 and#2 do#0 with them#1 as you#1 wish. But do#1 not do#2 such a vile thing to this man.”
+g 0 = Look
+g 1 = my + daughter
+g 2 = virgin
+g 7 = and#1 you can use
+g 8 = them#0
+g 9 = and#2 do
+g 10 = with them
+g 13 = to + man
+g 14 = this
+g 15 = But do not
+g 16 = do#2
+g 17 = thing
+g 18 = a vile
+g 19 = such
+g 3 = and#0 + concubine
+g 4 = let me bring out
+g 11 = as + wish
+g 12 = you#1
+s 5 = BSB expresses the request in “let me.”
+s 6 = BSB gives both explicit objects instead of restating the pronoun.
+t the man’s = BSB names the referent of the possessive suffix.
+
+@ 19:25
+HE: וְלֹֽא־אָב֤וּ הָאֲנָשִׁים֙ לִשְׁמֹ֣עַֽ ל֔וֹ וַיַּחֲזֵ֤ק הָאִישׁ֙ בְּפִ֣ילַגְשׁ֔וֹ וַיֹּצֵ֥א אֲלֵיהֶ֖ם הַח֑וּץ וַיֵּדְע֣וּ א֠וֹתָהּ וַיִּֽתְעַלְּלוּ־בָ֤הּ כָּל־הַלַּ֙יְלָה֙ עַד־הַבֹּ֔קֶר וַֽיְשַׁלְּח֖וּהָ בעלות הַשָּֽׁחַר׃
+TOK: 0:וְלֹֽא־ 1:אָב֤וּ 2:הָאֲנָשִׁים֙ 3:לִשְׁמֹ֣עַֽ 4:ל֔וֹ 5:וַיַּחֲזֵ֤ק 6:הָאִישׁ֙ 7:בְּפִ֣ילַגְשׁ֔וֹ 8:וַיֹּצֵ֥א 9:אֲלֵיהֶ֖ם 10:הַח֑וּץ 11:וַיֵּדְע֣וּ 12:א֠וֹתָהּ 13:וַיִּֽתְעַלְּלוּ־ 14:בָ֤הּ 15:כָּל־ 16:הַלַּ֙יְלָה֙ 17:עַד־ 18:הַבֹּ֔קֶר 19:וַֽיְשַׁלְּח֖וּהָ 20:בעלות 21:הַשָּֽׁחַר׃
+EN: But the#0 men would not listen to#0 him. So the#1 Levite took his concubine and#0 sent her#0 outside to#1 them, and#1 they#0 raped her#1 and#2 abused her#2 throughout the#2 night, and#3 at dawn they#1 let her#3 go.
+g 7 = his concubine
+g 8 = and#0 sent her
+g 9 = to#1 them
+g 10 = outside
+g 11 = and#1 they raped
+g 12 = her#1
+g 13 = and#2 abused
+g 14 = her#2
+g 15 = throughout
+g 16 = the#2 night
+g 0 = But + not
+g 1 = would
+g 2 = the#0 men
+g 3 = listen
+g 4 = to#0 him
+g 5 = So + took
+g 19 = and#3 + they#1 let her go
+g 20 21 = at dawn // Written בעלות; qere כַּעֲל֥וֹת, with the time noun at the next token.
+s 17 18 = BSB states the endpoint in the following dawn expression.
+g 6 = the#1 Levite // BSB names the referent of the explicit “man.”
+
+@ 19:26
+HE: וַתָּבֹ֥א הָאִשָּׁ֖ה לִפְנ֣וֹת הַבֹּ֑קֶר וַתִּפֹּ֞ל פֶּ֧תַח בֵּית־הָאִ֛ישׁ אֲשֶׁר־אֲדוֹנֶ֥יהָ שָּׁ֖ם עַד־הָאֽוֹר׃
+TOK: 0:וַתָּבֹ֥א 1:הָאִשָּׁ֖ה 2:לִפְנ֣וֹת 3:הַבֹּ֑קֶר 4:וַתִּפֹּ֞ל 5:פֶּ֧תַח 6:בֵּית־ 7:הָאִ֛ישׁ 8:אֲשֶׁר־ 9:אֲדוֹנֶ֥יהָ 10:שָּׁ֖ם 11:עַד־ 12:הָאֽוֹר׃
+EN: Early that morning, the#0 woman went back to the#1 house where her master was#0 staying, collapsed at the#2 doorway, and lay there until it was#1 light.
+g 1 = the#0 woman
+g 5 = at the doorway
+g 8 = where
+g 12 = light
+g 0 = went back to
+g 2 3 = Early that morning
+g 4 = collapsed
+g 6 = the#1 house
+g 9 = her master
+g 11 = until
+s 7 = BSB leaves “the man” implicit after naming the location.
+s 10 = BSB states the location once in the preceding relative.
+t was#0 staying = BSB supplies the location predicate.
+t and lay there = BSB supplies the continued condition at the doorway.
+t it was = BSB supplies a subject and copula in the time clause.
+
+@ 19:27
+HE: וַיָּ֨קָם אֲדֹנֶ֜יהָ בַּבֹּ֗קֶר וַיִּפְתַּח֙ דַּלְת֣וֹת הַבַּ֔יִת וַיֵּצֵ֖א לָלֶ֣כֶת לְדַרְכּ֑וֹ וְהִנֵּ֧ה הָאִשָּׁ֣ה פִֽילַגְשׁ֗וֹ נֹפֶ֙לֶת֙ פֶּ֣תַח הַבַּ֔יִת וְיָדֶ֖יהָ עַל־הַסַּֽף׃
+TOK: 0:וַיָּ֨קָם 1:אֲדֹנֶ֜יהָ 2:בַּבֹּ֗קֶר 3:וַיִּפְתַּח֙ 4:דַּלְת֣וֹת 5:הַבַּ֔יִת 6:וַיֵּצֵ֖א 7:לָלֶ֣כֶת 8:לְדַרְכּ֑וֹ 9:וְהִנֵּ֧ה 10:הָאִשָּׁ֣ה 11:פִֽילַגְשׁ֗וֹ 12:נֹפֶ֙לֶת֙ 13:פֶּ֣תַח 14:הַבַּ֔יִת 15:וְיָדֶ֖יהָ 16:עַל־ 17:הַסַּֽף׃
+EN: In the#0 morning, when her#0 master got up and opened the#1 doors of#0 the#2 house#0 to go out on#0 his#0 journey, there was his#1 concubine, collapsed in the#3 doorway of#1 the#4 house#1, with her#1 hands on#1 the#5 threshold.
+g 0 = when + got up
+g 1 = her#0 master
+g 2 = In the morning
+g 3 = and opened
+g 4 = the#1 doors
+g 5 = of#0 the house
+g 8 = on#0 his journey
+g 9 = there was
+g 10 11 = his#1 concubine
+g 12 = collapsed
+g 13 = in the doorway
+g 14 = of#1 the house
+g 15 = with her hands
+g 16 = on#1
+g 17 = the#5 threshold
+g 6 = go out
+g 7 = to
+
+@ 19:28
+HE: וַיֹּ֧אמֶר אֵלֶ֛יהָ ק֥וּמִי וְנֵלֵ֖כָה וְאֵ֣ין עֹנֶ֑ה וַיִּקָּחֶ֙הָ֙ עַֽל־הַחֲמ֔וֹר וַיָּ֣קָם הָאִ֔ישׁ וַיֵּ֖לֶךְ לִמְקֹמֽוֹ׃
+TOK: 0:וַיֹּ֧אמֶר 1:אֵלֶ֛יהָ 2:ק֥וּמִי 3:וְנֵלֵ֖כָה 4:וְאֵ֣ין 5:עֹנֶ֑ה 6:וַיִּקָּחֶ֙הָ֙ 7:עַֽל־ 8:הַחֲמ֔וֹר 9:וַיָּ֣קָם 10:הָאִ֔ישׁ 11:וַיֵּ֖לֶךְ 12:לִמְקֹמֽוֹ׃
+EN: “Get up,” he told her#0. “Let us go.” But there was no response. So the man put her#1 on his donkey and set out for home.
+g 2 = Get up
+g 3 = Let us go
+g 4 = But there was no
+g 5 = response
+g 6 = put her
+g 7 = on
+g 12 = for home
+g 0 = he told
+g 1 = her#0
+g 8 = donkey
+g 9 = and
+g 10 = the man
+g 11 = set out
+t So = BSB supplies the transition into the removal.
+t his = BSB supplies the possessive before “donkey.”
+
+@ 19:29
+HE: וַיָּבֹ֣א אֶל־בֵּית֗וֹ וַיִּקַּ֤ח אֶת־הַֽמַּאֲכֶ֙לֶת֙ וַיַּחֲזֵ֣ק בְּפִֽילַגְשׁ֔וֹ וַֽיְנַתְּחֶ֙הָ֙ לַעֲצָמֶ֔יהָ לִשְׁנֵ֥ים עָשָׂ֖ר נְתָחִ֑ים וַֽיְשַׁלְּחֶ֔הָ בְּכֹ֖ל גְּב֥וּל יִשְׂרָאֵֽל׃
+TOK: 0:וַיָּבֹ֣א 1:אֶל־ 2:בֵּית֗וֹ 3:וַיִּקַּ֤ח 4:אֶת־ 5:הַֽמַּאֲכֶ֙לֶת֙ 6:וַיַּחֲזֵ֣ק 7:בְּפִֽילַגְשׁ֔וֹ 8:וַֽיְנַתְּחֶ֙הָ֙ 9:לַעֲצָמֶ֔יהָ 10:לִשְׁנֵ֥ים 11:עָשָׂ֖ר 12:נְתָחִ֑ים 13:וַֽיְשַׁלְּחֶ֔הָ 14:בְּכֹ֖ל 15:גְּב֥וּל 16:יִשְׂרָאֵֽל׃
+EN: When he#0 reached his#0 house, he#1 picked up a knife, took hold of#0 his#1 concubine, cut her#0 limb#0 by limb#1 into twelve pieces, and sent her#1 throughout the territory of#1 Israel.
+g 0 = When he reached
+g 2 = his#0 house
+g 3 = he#1 picked up
+g 5 = a knife
+g 8 = cut her
+g 9 = limb#0 by limb
+g 10 11 = into twelve
+g 12 = pieces
+g 13 = and sent her
+g 14 = throughout
+g 15 = the territory
+g 16 = of#1 Israel
+g 6 = took hold of
+g 7 = his#1 concubine
+s 1 = BSB uses “reached” with a direct object.
+s 4 = The object marker has no English counterpart.
+
+@ 19:30
+HE: וְהָיָ֣ה כָל־הָרֹאֶ֗ה וְאָמַר֙ לֹֽא־נִהְיְתָ֤ה וְלֹֽא־נִרְאֲתָה֙ כָּזֹ֔את לְמִיּ֞וֹם עֲל֤וֹת בְּנֵֽי־יִשְׂרָאֵל֙ מֵאֶ֣רֶץ מִצְרַ֔יִם עַ֖ד הַיּ֣וֹם הַזֶּ֑ה שִֽׂימוּ־לָכֶ֥ם עָלֶ֖יהָ עֻ֥צוּ וְדַבֵּֽרוּ׃
+TOK: 0:וְהָיָ֣ה 1:כָל־ 2:הָרֹאֶ֗ה 3:וְאָמַר֙ 4:לֹֽא־ 5:נִהְיְתָ֤ה 6:וְלֹֽא־ 7:נִרְאֲתָה֙ 8:כָּזֹ֔את 9:לְמִיּ֞וֹם 10:עֲל֤וֹת 11:בְּנֵֽי־ 12:יִשְׂרָאֵל֙ 13:מֵאֶ֣רֶץ 14:מִצְרַ֔יִם 15:עַ֖ד 16:הַיּ֣וֹם 17:הַזֶּ֑ה 18:שִֽׂימוּ־ 19:לָכֶ֥ם 20:עָלֶ֖יהָ 21:עֻ֥צוּ 22:וְדַבֵּֽרוּ׃
+EN: And everyone who saw it#0 said, “Nothing like this#0 has been seen or done from the#0 day#0 the#1 Israelites came out of#0 the#2 land of#1 Egypt until this#1 day#1. Think it#1 over, take counsel, and speak up!”
+g 0 = And
+g 1 = everyone
+g 2 = who saw
+g 4 = Nothing
+g 7 = has been seen
+g 8 = like this
+g 9 = from the day
+g 14 = of#1 Egypt
+g 15 = until
+g 16 = day#1
+g 17 = this#1
+g 21 = take counsel
+g 22 = and speak up
+g 3 = said
+g 5 = done
+g 6 = or
+g 10 = came out of
+g 11 12 = the#1 Israelites
+g 13 = the#2 land
+g 18 = Think
+g 20 = it#1 over
+s 19 = BSB leaves the reflexive dative implicit.
+t it#0 = BSB supplies the object of seeing.

@@ -1,0 +1,401 @@
+# Old Testament BSB review: Jeremiah 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: וַיִּשְׁמַ֤ע פַּשְׁחוּר֙ בֶּן־אִמֵּ֣ר הַכֹּהֵ֔ן וְהֽוּא־פָקִ֥יד נָגִ֖יד בְּבֵ֣ית יְהוָ֑ה אֶֽת־יִרְמְיָ֔הוּ נִבָּ֖א אֶת־הַדְּבָרִ֥ים הָאֵֽלֶּה׃
+TOK: 0:וַיִּשְׁמַ֤ע 1:פַּשְׁחוּר֙ 2:בֶּן־ 3:אִמֵּ֣ר 4:הַכֹּהֵ֔ן 5:וְהֽוּא־ 6:פָקִ֥יד 7:נָגִ֖יד 8:בְּבֵ֣ית 9:יְהוָ֑ה 10:אֶֽת־ 11:יִרְמְיָ֔הוּ 12:נִבָּ֖א 13:אֶת־ 14:הַדְּבָרִ֥ים 15:הָאֵֽלֶּה׃
+EN: When Pashhur the#0 priest, the#1 son of#0 Immer and the#2 chief official in the#3 house of#1 the#4 LORD, heard Jeremiah prophesying these things,
+g 2 = the#1 son
+g 3 = of#0 Immer
+g 4 = the#0 priest
+g 8 = in the house
+g 9 = of#1 the LORD
+g 11 = Jeremiah
+g 12 = prophesying
+g 14 = things
+g 15 = these
+g 0 = When + heard
+g 1 = Pashhur
+g 5 = and
+g 6 = the#2 + official
+g 7 = chief
+s 10 = direct-object marker before Jeremiah
+s 13 = direct-object marker before these things
+
+@ 20:2
+HE: וַיַּכֶּ֣ה פַשְׁח֔וּר אֵ֖ת יִרְמְיָ֣הוּ הַנָּבִ֑יא וַיִּתֵּ֨ן אֹת֜וֹ עַל־הַמַּהְפֶּ֗כֶת אֲשֶׁ֨ר בְּשַׁ֤עַר בִּנְיָמִן֙ הָֽעֶלְי֔וֹן אֲשֶׁ֖ר בְּבֵ֥ית יְהוָֽה׃
+TOK: 0:וַיַּכֶּ֣ה 1:פַשְׁח֔וּר 2:אֵ֖ת 3:יִרְמְיָ֣הוּ 4:הַנָּבִ֑יא 5:וַיִּתֵּ֨ן 6:אֹת֜וֹ 7:עַל־ 8:הַמַּהְפֶּ֗כֶת 9:אֲשֶׁ֨ר 10:בְּשַׁ֤עַר 11:בִּנְיָמִן֙ 12:הָֽעֶלְי֔וֹן 13:אֲשֶׁ֖ר 14:בְּבֵ֥ית 15:יְהוָֽה׃
+EN: he had Jeremiah the#0 prophet beaten and put in the#1 stocks at the#2 Upper Gate of#0 Benjamin, which was by the#3 house of#1 the#4 LORD.
+g 1 = he
+g 4 = the#0 prophet
+g 5 = and put
+g 7 = in
+g 8 = the#1 stocks
+g 11 = of#0 Benjamin
+g 13 = which
+g 14 = by the house
+g 15 = of#1 the LORD
+g 0 = had + beaten
+g 3 = Jeremiah
+g 10 = at the + Gate
+g 12 = Upper
+s 2 = direct-object marker before Jeremiah
+s 6 = object him is implicit as Jeremiah stays the shared English object
+s 9 = relative marker implicit with the location of the stocks
+t was = copula supplied in the description locating the gate
+
+@ 20:3
+HE: וַֽיְהִי֙ מִֽמָּחֳרָ֔ת וַיֹּצֵ֥א פַשְׁח֛וּר אֶֽת־יִרְמְיָ֖הוּ מִן־הַמַּהְפָּ֑כֶת וַיֹּ֨אמֶר אֵלָ֜יו יִרְמְיָ֗הוּ לֹ֤א פַשְׁחוּר֙ קָרָ֤א יְהוָה֙ שְׁמֶ֔ךָ כִּ֖י אִם־מָג֥וֹר מִסָּבִֽיב׃
+TOK: 0:וַֽיְהִי֙ 1:מִֽמָּחֳרָ֔ת 2:וַיֹּצֵ֥א 3:פַשְׁח֛וּר 4:אֶֽת־ 5:יִרְמְיָ֖הוּ 6:מִן־ 7:הַמַּהְפָּ֑כֶת 8:וַיֹּ֨אמֶר 9:אֵלָ֜יו 10:יִרְמְיָ֗הוּ 11:לֹ֤א 12:פַשְׁחוּר֙ 13:קָרָ֤א 14:יְהוָה֙ 15:שְׁמֶ֔ךָ 16:כִּ֖י 17:אִם־ 18:מָג֥וֹר 19:מִסָּבִֽיב׃
+EN: The#0 next day, when Pashhur#0 released Jeremiah#0 from the stocks, Jeremiah#1 said to him, “The#1 LORD does not call you Pashhur#1, but Magor-missabib.
+g 1 = The#0 next day
+g 2 = when + released
+g 3 = Pashhur#0
+g 5 = Jeremiah#0
+g 6 = from
+g 7 = the stocks
+g 8 = said
+g 9 = to him
+g 10 = Jeremiah#1
+g 14 = The#1 LORD
+g 18 19 = Magor-missabib
+g 11 = not
+g 12 = Pashhur#1
+g 13 = does + call
+g 15 = you
+g 16 17 = but
+s 0 = introductory it happened is implicit with the next day
+s 4 = direct-object marker before Jeremiah
+
+@ 20:4
+HE: כִּ֣י כֹ֣ה אָמַ֣ר יְהוָ֡ה הִנְנִי֩ נֹתֶנְךָ֨ לְמָג֜וֹר לְךָ֣ וּלְכָל־אֹהֲבֶ֗יךָ וְנָֽפְל֛וּ בְּחֶ֥רֶב אֹיְבֵיהֶ֖ם וְעֵינֶ֣יךָ רֹא֑וֹת וְאֶת־כָּל־יְהוּדָ֗ה אֶתֵּן֙ בְּיַ֣ד מֶֽלֶךְ־בָּבֶ֔ל וְהִגְלָ֥ם בָּבֶ֖לָה וְהִכָּ֥ם בֶּחָֽרֶב׃
+TOK: 0:כִּ֣י 1:כֹ֣ה 2:אָמַ֣ר 3:יְהוָ֡ה 4:הִנְנִי֩ 5:נֹתֶנְךָ֨ 6:לְמָג֜וֹר 7:לְךָ֣ 8:וּלְכָל־ 9:אֹהֲבֶ֗יךָ 10:וְנָֽפְל֛וּ 11:בְּחֶ֥רֶב 12:אֹיְבֵיהֶ֖ם 13:וְעֵינֶ֣יךָ 14:רֹא֑וֹת 15:וְאֶת־ 16:כָּל־ 17:יְהוּדָ֗ה 18:אֶתֵּן֙ 19:בְּיַ֣ד 20:מֶֽלֶךְ־ 21:בָּבֶ֔ל 22:וְהִגְלָ֥ם 23:בָּבֶ֖לָה 24:וְהִכָּ֥ם 25:בֶּחָֽרֶב׃
+EN: For this is what the#0 LORD says: ‘I#0 will#0 make you a terror to#0 yourself and#0 to#1 all your#0 friends. They will#1 fall by the#1 sword#0 of#0 their enemies before your#1 very eyes. And I#1 will#2 hand Judah over to#2 the#2 king of#1 Babylon#0, and#1 he will#3 carry them#0 away to#3 Babylon#1 and#2 put them#1 to#4 the#3 sword#1.
+g 0 = For
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 6 = a terror
+g 7 = to#0 yourself
+g 8 = and#0 to all
+g 9 = your#0 friends
+g 10 = They will fall
+g 11 = by the sword
+g 12 = of#0 their enemies
+g 20 = the#2 king
+g 21 = of#1 Babylon
+g 22 = and#1 he will carry them away
+g 23 = to#3 Babylon
+g 24 = and#2 put them
+g 25 = to#4 the sword
+g 4 = I#0
+g 5 = will#0 make you
+g 13 14 = before your very eyes
+g 15 = And
+g 17 = Judah
+g 18 = I#1 will hand + over
+g 19 = to#2
+s 16 = all is implicit in the reference to Judah as a whole
+
+@ 20:5
+HE: וְנָתַתִּ֗י אֶת־כָּל־חֹ֙סֶן֙ הָעִ֣יר הַזֹּ֔את וְאֶת־כָּל־יְגִיעָ֖הּ וְאֶת־כָּל־יְקָרָ֑הּ וְאֵ֨ת כָּל־אוֹצְר֜וֹת מַלְכֵ֣י יְהוּדָ֗ה אֶתֵּן֙ בְּיַ֣ד אֹֽיְבֵיהֶ֔ם וּבְזָזוּם֙ וּלְקָח֔וּם וֶהֱבִיא֖וּם בָּבֶֽלָה׃
+TOK: 0:וְנָתַתִּ֗י 1:אֶת־ 2:כָּל־ 3:חֹ֙סֶן֙ 4:הָעִ֣יר 5:הַזֹּ֔את 6:וְאֶת־ 7:כָּל־ 8:יְגִיעָ֖הּ 9:וְאֶת־ 10:כָּל־ 11:יְקָרָ֑הּ 12:וְאֵ֨ת 13:כָּל־ 14:אוֹצְר֜וֹת 15:מַלְכֵ֣י 16:יְהוּדָ֗ה 17:אֶתֵּן֙ 18:בְּיַ֣ד 19:אֹֽיְבֵיהֶ֔ם 20:וּבְזָזוּם֙ 21:וּלְקָח֔וּם 22:וֶהֱבִיא֖וּם 23:בָּבֶֽלָה׃
+EN: I will#0 give away all#0 the#0 wealth of#0 this city—all#1 its products and#0 valuables, and#1 all#2 the#1 treasures of#1 the#2 kings of#2 Judah—to#0 their enemies. They will#1 plunder them#0, seize them#1, and#2 carry them#2 off to#1 Babylon.
+g 0 = I will give away
+g 2 = all#0
+g 3 = the#0 wealth
+g 7 = all#1
+g 8 = its products
+g 12 = and#1
+g 13 = all#2
+g 14 = the#1 treasures
+g 15 = of#1 the kings
+g 16 = of#2 Judah
+g 18 = to#0
+g 19 = their enemies
+g 20 = They will plunder them
+g 21 = seize them
+g 22 = and#2 carry them off
+g 23 = to#1 Babylon
+g 4 = of#0 + city
+g 5 = this
+g 9 = and#0
+g 11 = valuables
+s 1 = direct-object marker before the wealth
+s 6 = repeated conjunction and object marker are implicit in the apposition before products
+s 10 = all is shared from the products to the valuables
+s 17 = repeated giving verb is implicit after the initial give away
+
+@ 20:6
+HE: וְאַתָּ֣ה פַשְׁח֗וּר וְכֹל֙ יֹשְׁבֵ֣י בֵיתֶ֔ךָ תֵּלְכ֖וּ בַּשֶּׁ֑בִי וּבָבֶ֣ל תָּב֗וֹא וְשָׁ֤ם תָּמוּת֙ וְשָׁ֣ם תִּקָּבֵ֔ר אַתָּה֙ וְכָל־אֹ֣הֲבֶ֔יךָ אֲשֶׁר־נִבֵּ֥אתָ לָהֶ֖ם בַּשָּֽׁקֶר׃
+TOK: 0:וְאַתָּ֣ה 1:פַשְׁח֗וּר 2:וְכֹל֙ 3:יֹשְׁבֵ֣י 4:בֵיתֶ֔ךָ 5:תֵּלְכ֖וּ 6:בַּשֶּׁ֑בִי 7:וּבָבֶ֣ל 8:תָּב֗וֹא 9:וְשָׁ֤ם 10:תָּמוּת֙ 11:וְשָׁ֣ם 12:תִּקָּבֵ֔ר 13:אַתָּה֙ 14:וְכָל־ 15:אֹ֣הֲבֶ֔יךָ 16:אֲשֶׁר־ 17:נִבֵּ֥אתָ 18:לָהֶ֖ם 19:בַּשָּֽׁקֶר׃
+EN: And you#0, Pashhur, and#0 all#0 who live in your#0 house, will#0 go#0 into captivity. You will#1 go#1 to#0 Babylon, and#1 there you#1 will#2 die and#2 be buried—you#2 and#3 all#1 your#1 friends to#1 whom you#3 have prophesied these lies.’”
+g 0 = And you
+g 1 = Pashhur
+g 2 = and#0 all
+g 3 = who live
+g 4 = in your house
+g 5 = will#0 go
+g 6 = into captivity
+g 7 = to#0 Babylon
+g 8 = You will go
+g 9 = and#1 there
+g 10 = you#1 will die
+g 11 = and#2
+g 12 = be buried
+g 13 = you#2
+g 14 = and#3 all
+g 15 = your#1 friends
+g 17 = you#3 have prophesied
+g 19 = lies
+g 16 = whom
+g 18 = to#1
+t these = demonstrative supplied with lies
+
+@ 20:7
+HE: פִּתִּיתַ֤נִי יְהוָה֙ וָֽאֶפָּ֔ת חֲזַקְתַּ֖נִי וַתּוּכָ֑ל הָיִ֤יתִי לִשְׂחוֹק֙ כָּל־הַיּ֔וֹם כֻּלֹּ֖ה לֹעֵ֥ג לִֽי׃
+TOK: 0:פִּתִּיתַ֤נִי 1:יְהוָה֙ 2:וָֽאֶפָּ֔ת 3:חֲזַקְתַּ֖נִי 4:וַתּוּכָ֑ל 5:הָיִ֤יתִי 6:לִשְׂחוֹק֙ 7:כָּל־ 8:הַיּ֔וֹם 9:כֻּלֹּ֖ה 10:לֹעֵ֥ג 11:לִֽי׃
+EN: You#0 have#0 deceived#0 me#0, O LORD, and#0 I#0 was deceived#1. You#1 have#1 overcome me#1 and#1 prevailed. I#1 am a laughingstock all day long; everyone mocks me#2.
+g 0 = You#0 have deceived me
+g 2 = and#0 I was deceived
+g 3 = You#1 have overcome me
+g 4 = and#1 prevailed
+g 5 = I#1 am
+g 6 = a laughingstock
+g 7 = all
+g 8 = day long
+g 9 = everyone
+g 10 = mocks
+g 11 = me#2
+g 1 = LORD
+t O = English vocative before the LORD
+
+@ 20:8
+HE: כִּֽי־מִדֵּ֤י אֲדַבֵּר֙ אֶזְעָ֔ק חָמָ֥ס וָשֹׁ֖ד אֶקְרָ֑א כִּֽי־הָיָ֨ה דְבַר־יְהוָ֥ה לִ֛י לְחֶרְפָּ֥ה וּלְקֶ֖לֶס כָּל־הַיּֽוֹם׃
+TOK: 0:כִּֽי־ 1:מִדֵּ֤י 2:אֲדַבֵּר֙ 3:אֶזְעָ֔ק 4:חָמָ֥ס 5:וָשֹׁ֖ד 6:אֶקְרָ֑א 7:כִּֽי־ 8:הָיָ֨ה 9:דְבַר־ 10:יְהוָ֥ה 11:לִ֛י 12:לְחֶרְפָּ֥ה 13:וּלְקֶ֖לֶס 14:כָּל־ 15:הַיּֽוֹם׃
+EN: For#0 whenever I#0 speak, I#1 cry out; I#2 proclaim violence and#0 destruction. For#1 the#0 word of the#1 LORD has become to me a reproach and#1 derision all day long.
+g 0 = For#0
+g 1 = whenever
+g 2 = I#0 speak
+g 3 = I#1 cry out
+g 4 = violence
+g 5 = and#0 destruction
+g 6 = I#2 proclaim
+g 7 = For#1
+g 8 = has become
+g 9 = the#0 word
+g 10 = of the LORD
+g 11 = to me
+g 12 = a reproach
+g 13 = and#1 derision
+g 14 = all
+g 15 = day long
+
+@ 20:9
+HE: וְאָמַרְתִּ֣י לֹֽא־אֶזְכְּרֶ֗נּוּ וְלֹֽא־אֲדַבֵּ֥ר עוֹד֙ בִּשְׁמ֔וֹ וְהָיָ֤ה בְלִבִּי֙ כְּאֵ֣שׁ בֹּעֶ֔רֶת עָצֻ֖ר בְּעַצְמֹתָ֑י וְנִלְאֵ֥יתִי כַּֽלְכֵ֖ל וְלֹ֥א אוּכָֽל׃
+TOK: 0:וְאָמַרְתִּ֣י 1:לֹֽא־ 2:אֶזְכְּרֶ֗נּוּ 3:וְלֹֽא־ 4:אֲדַבֵּ֥ר 5:עוֹד֙ 6:בִּשְׁמ֔וֹ 7:וְהָיָ֤ה 8:בְלִבִּי֙ 9:כְּאֵ֣שׁ 10:בֹּעֶ֔רֶת 11:עָצֻ֖ר 12:בְּעַצְמֹתָ֑י 13:וְנִלְאֵ֥יתִי 14:כַּֽלְכֵ֖ל 15:וְלֹ֥א 16:אוּכָֽל׃
+EN: If I#0 say, “I#1 will not mention Him or speak any more in#0 His#0 name,” His#1 message becomes a fire burning in#1 my#0 heart, shut up in#2 my#1 bones, and#0 I#2 become weary of holding it in#3, and#1 I#3 cannot prevail.
+g 5 = any more
+g 6 = in#0 His name
+g 7 = becomes
+g 8 = in#1 my heart
+g 9 = a fire
+g 10 = burning
+g 11 = shut up
+g 12 = in#2 my bones
+g 13 = and#0 I become weary
+g 14 = of holding it in
+g 15 = and#1 I cannot
+g 16 = prevail
+g 0 = I#0 say
+g 1 = not
+g 2 = I#1 will + mention Him
+g 3 = or
+g 4 = speak
+t If = English opening of the conditional statement
+t His#1 message = subject supplied for the fire image from the preceding word of the LORD
+
+@ 20:10
+HE: כִּ֣י שָׁמַ֜עְתִּי דִּבַּ֣ת רַבִּים֮ מָג֣וֹר מִסָּבִיב֒ הַגִּ֙ידוּ֙ וְנַגִּידֶ֔נּוּ כֹּ֚ל אֱנ֣וֹשׁ שְׁלוֹמִ֔י שֹׁמְרֵ֖י צַלְעִ֑י אוּלַ֤י יְפֻתֶּה֙ וְנ֣וּכְלָה ל֔וֹ וְנִקְחָ֥ה נִקְמָתֵ֖נוּ מִמֶּֽנּוּ׃
+TOK: 0:כִּ֣י 1:שָׁמַ֜עְתִּי 2:דִּבַּ֣ת 3:רַבִּים֮ 4:מָג֣וֹר 5:מִסָּבִיב֒ 6:הַגִּ֙ידוּ֙ 7:וְנַגִּידֶ֔נּוּ 8:כֹּ֚ל 9:אֱנ֣וֹשׁ 10:שְׁלוֹמִ֔י 11:שֹׁמְרֵ֖י 12:צַלְעִ֑י 13:אוּלַ֤י 14:יְפֻתֶּה֙ 15:וְנ֣וּכְלָה 16:ל֔וֹ 17:וְנִקְחָ֥ה 18:נִקְמָתֵ֖נוּ 19:מִמֶּֽנּוּ׃
+EN: For I have heard the whispering of many: “Terror is on every side! Report him#0; let us report him#1!” All my#0 trusted friends watch for my#1 fall: “Perhaps he will be deceived so that we may prevail against him#2 and take our vengeance upon him#3.”
+g 0 = For
+g 1 = I have heard
+g 2 = the whispering
+g 3 = of many
+g 4 = Terror
+g 7 = let us report him
+g 8 = All
+g 11 = watch for
+g 12 = my#1 fall
+g 13 = Perhaps
+g 14 = he will be deceived
+g 15 = so that we may prevail
+g 16 = against him
+g 17 = and take
+g 18 = our vengeance
+g 19 = upon him
+g 5 = on every side
+g 6 = Report
+g 9 10 = my#0 trusted friends
+t is = copula supplied in the first report
+t him#0 = object supplied in the first command and explicit in the second
+
+@ 20:11
+HE: וַֽיהוָ֤ה אוֹתִי֙ כְּגִבּ֣וֹר עָרִ֔יץ עַל־כֵּ֛ן רֹדְפַ֥י יִכָּשְׁל֖וּ וְלֹ֣א יֻכָ֑לוּ בֹּ֤שׁוּ מְאֹד֙ כִּֽי־לֹ֣א הִשְׂכִּ֔ילוּ כְּלִמַּ֥ת עוֹלָ֖ם לֹ֥א תִשָּׁכֵֽחַ׃
+TOK: 0:וַֽיהוָ֤ה 1:אוֹתִי֙ 2:כְּגִבּ֣וֹר 3:עָרִ֔יץ 4:עַל־ 5:כֵּ֛ן 6:רֹדְפַ֥י 7:יִכָּשְׁל֖וּ 8:וְלֹ֣א 9:יֻכָ֑לוּ 10:בֹּ֤שׁוּ 11:מְאֹד֙ 12:כִּֽי־ 13:לֹ֣א 14:הִשְׂכִּ֔ילוּ 15:כְּלִמַּ֥ת 16:עוֹלָ֖ם 17:לֹ֥א 18:תִשָּׁכֵֽחַ׃
+EN: But the LORD is with#0 me like a fearsome warrior. Therefore, my persecutors will#0 stumble and will#1 not#0 prevail. Since they#0 have not#1 succeeded, they#1 will#2 be#0 utterly put to shame, with#1 an everlasting disgrace that will#3 never be#1 forgotten.
+g 0 = But the LORD
+g 6 = my persecutors
+g 7 = will#0 stumble
+g 12 = Since
+g 1 = with#0 me
+g 2 = like a + warrior
+g 3 = fearsome
+g 4 5 = Therefore
+g 8 = and + not#0
+g 9 = will#1 + prevail
+g 10 = they#1 will be + put to shame
+g 11 = utterly
+g 13 = not#1
+g 14 = they#0 have + succeeded
+g 15 = with#1 an + disgrace
+g 16 = everlasting
+g 17 = never
+g 18 = will#3 + be#1 forgotten
+t is = copula supplied in the clause with the LORD
+t that = relative connective supplied with the disgrace that will remain
+
+@ 20:12
+HE: וַיהוָ֤ה צְבָאוֹת֙ בֹּחֵ֣ן צַדִּ֔יק רֹאֶ֥ה כְלָי֖וֹת וָלֵ֑ב אֶרְאֶ֤ה נִקְמָֽתְךָ֙ מֵהֶ֔ם כִּ֥י אֵלֶ֖יךָ גִּלִּ֥יתִי אֶת־רִיבִֽי׃
+TOK: 0:וַיהוָ֤ה 1:צְבָאוֹת֙ 2:בֹּחֵ֣ן 3:צַדִּ֔יק 4:רֹאֶ֥ה 5:כְלָי֖וֹת 6:וָלֵ֑ב 7:אֶרְאֶ֤ה 8:נִקְמָֽתְךָ֙ 9:מֵהֶ֔ם 10:כִּ֥י 11:אֵלֶ֖יךָ 12:גִּלִּ֥יתִי 13:אֶת־ 14:רִיבִֽי׃
+EN: O LORD of Hosts, who#0 examines the#0 righteous, who#1 sees the#1 heart and mind, let me see Your vengeance upon them, for to You I have committed my cause.
+g 1 = of Hosts
+g 2 = who#0 examines
+g 3 = the#0 righteous
+g 4 = who#1 sees
+g 7 = let me see
+g 8 = Your vengeance
+g 9 = upon them
+g 10 = for
+g 11 = to You
+g 12 = I have committed
+g 14 = my cause
+g 0 = LORD
+g 5 = mind
+g 6 = the#1 heart + and
+s 13 = direct-object marker before the cause
+t O = English vocative before the LORD
+
+@ 20:13
+HE: שִׁ֚ירוּ לַֽיהוָ֔ה הַֽלְל֖וּ אֶת־יְהוָ֑ה כִּ֥י הִצִּ֛יל אֶת־נֶ֥פֶשׁ אֶבְי֖וֹן מִיַּ֥ד מְרֵעִֽים׃
+TOK: 0:שִׁ֚ירוּ 1:לַֽיהוָ֔ה 2:הַֽלְל֖וּ 3:אֶת־ 4:יְהוָ֑ה 5:כִּ֥י 6:הִצִּ֛יל 7:אֶת־ 8:נֶ֥פֶשׁ 9:אֶבְי֖וֹן 10:מִיַּ֥ד 11:מְרֵעִֽים׃
+EN: Sing to the#0 LORD#0! Praise the#1 LORD#1! For He rescues the#2 life of#0 the#3 needy from the#4 hands of#1 evildoers.
+g 0 = Sing
+g 1 = to the LORD
+g 2 = Praise
+g 4 = the#1 LORD
+g 5 = For
+g 6 = He rescues
+g 8 = the#2 life
+g 9 = of#0 the needy
+g 10 = from the hands
+g 11 = of#1 evildoers
+s 3 = direct-object marker before the LORD
+s 7 = direct-object marker before life
+
+@ 20:14
+HE: אָר֣וּר הַיּ֔וֹם אֲשֶׁ֥ר יֻלַּ֖דְתִּי בּ֑וֹ י֛וֹם אֲשֶׁר־יְלָדַ֥תְנִי אִמִּ֖י אַל־יְהִ֥י בָרֽוּךְ׃
+TOK: 0:אָר֣וּר 1:הַיּ֔וֹם 2:אֲשֶׁ֥ר 3:יֻלַּ֖דְתִּי 4:בּ֑וֹ 5:י֛וֹם 6:אֲשֶׁר־ 7:יְלָדַ֥תְנִי 8:אִמִּ֖י 9:אַל־ 10:יְהִ֥י 11:בָרֽוּךְ׃
+EN: Cursed be#0 the#0 day#0 I was born! May the#1 day#1 my mother bore me never be#1 blessed.
+g 0 = Cursed be
+g 1 = the#0 day
+g 3 = I was born
+g 7 = bore me
+g 8 = my mother
+g 5 = the#1 day
+g 9 = May + never
+g 10 = be#1
+g 11 = blessed
+s 2 = relative marker implicit after the first day
+s 4 = Hebrew in it is carried by the English relative clause
+s 6 = relative marker implicit after the second day
+
+@ 20:15
+HE: אָר֣וּר הָאִ֗ישׁ אֲשֶׁ֨ר בִּשַּׂ֤ר אֶת־אָבִי֙ לֵאמֹ֔ר יֻֽלַּד־לְךָ֖ בֵּ֣ן זָכָ֑ר שַׂמֵּ֖חַ שִׂמֳּחָֽהוּ׃
+TOK: 0:אָר֣וּר 1:הָאִ֗ישׁ 2:אֲשֶׁ֨ר 3:בִּשַּׂ֤ר 4:אֶת־ 5:אָבִי֙ 6:לֵאמֹ֔ר 7:יֻֽלַּד־ 8:לְךָ֖ 9:בֵּ֣ן 10:זָכָ֑ר 11:שַׂמֵּ֖חַ 12:שִׂמֳּחָֽהוּ׃
+EN: Cursed be the#0 man who brought my father the#1 news, saying, “A son is born to you,” bringing him great joy.
+g 0 = Cursed be
+g 1 = the#0 man
+g 2 = who
+g 6 = saying
+g 7 = is born
+g 8 = to you
+g 11 12 = bringing him great joy
+g 3 = brought + the#1 news
+g 5 = my father
+g 9 10 = A son
+s 4 = object marker before the father
+
+@ 20:16
+HE: וְהָיָה֙ הָאִ֣ישׁ הַה֔וּא כֶּֽעָרִ֛ים אֲשֶׁר־הָפַ֥ךְ יְהוָ֖ה וְלֹ֣א נִחָ֑ם וְשָׁמַ֤ע זְעָקָה֙ בַּבֹּ֔קֶר וּתְרוּעָ֖ה בְּעֵ֥ת צָהֳרָֽיִם׃
+TOK: 0:וְהָיָה֙ 1:הָאִ֣ישׁ 2:הַה֔וּא 3:כֶּֽעָרִ֛ים 4:אֲשֶׁר־ 5:הָפַ֥ךְ 6:יְהוָ֖ה 7:וְלֹ֣א 8:נִחָ֑ם 9:וְשָׁמַ֤ע 10:זְעָקָה֙ 11:בַּבֹּ֔קֶר 12:וּתְרוּעָ֖ה 13:בְּעֵ֥ת 14:צָהֳרָֽיִם׃
+EN: May#0 that#0 man be like the#0 cities that#1 the#1 LORD overthrew without compassion. May#1 he hear an outcry in the#2 morning and a battle cry at noon,
+g 3 = like the cities
+g 4 = that#1
+g 5 = overthrew
+g 6 = the#1 LORD
+g 7 = without
+g 8 = compassion
+g 9 = May#1 he hear
+g 10 = an outcry
+g 11 = in the morning
+g 12 = and a battle cry
+g 13 14 = at noon
+g 0 = May#0 + be
+g 1 = man
+g 2 = that#0
+
+@ 20:17
+HE: אֲשֶׁ֥ר לֹא־מוֹתְתַ֖נִי מֵרָ֑חֶם וַתְּהִי־לִ֤י אִמִּי֙ קִבְרִ֔י וְרַחְמָ֖הֿ הֲרַ֥ת עוֹלָֽם׃
+TOK: 0:אֲשֶׁ֥ר 1:לֹא־ 2:מוֹתְתַ֖נִי 3:מֵרָ֑חֶם 4:וַתְּהִי־ 5:לִ֤י 6:אִמִּי֙ 7:קִבְרִ֔י 8:וְרַחְמָ֖הֿ 9:הֲרַ֥ת 10:עוֹלָֽם׃
+EN: because he did not kill me in the womb#0 so that my#0 mother might have been my#1 grave, and her womb#1 forever enlarged.
+g 0 = because
+g 1 = he did not
+g 2 = kill me
+g 3 = in the womb
+g 4 = so that + might have been
+g 6 = my#0 mother
+g 7 = my#1 grave
+g 8 = and her womb
+g 9 = enlarged
+g 10 = forever
+s 5 = Hebrew for me is implicit in the possessive my grave
+
+@ 20:18
+HE: לָ֤מָּה זֶּה֙ מֵרֶ֣חֶם יָצָ֔אתִי לִרְא֥וֹת עָמָ֖ל וְיָג֑וֹן וַיִּכְל֥וּ בְּבֹ֖שֶׁת יָמָֽי׃
+TOK: 0:לָ֤מָּה 1:זֶּה֙ 2:מֵרֶ֣חֶם 3:יָצָ֔אתִי 4:לִרְא֥וֹת 5:עָמָ֖ל 6:וְיָג֑וֹן 7:וַיִּכְל֥וּ 8:בְּבֹ֖שֶׁת 9:יָמָֽי׃
+EN: Why did I come out of the womb to#0 see only trouble and#0 sorrow, and#1 to#1 end my days in shame?
+g 0 = Why
+g 2 = of the womb
+g 3 = did I come out
+g 4 = to#0 see
+g 6 = and#0 sorrow
+g 7 = and#1 to end
+g 8 = in shame
+g 9 = my days
+g 5 = trouble
+s 1 = emphatic demonstrative implicit after the interrogative
+t only = English restrictive focus before trouble

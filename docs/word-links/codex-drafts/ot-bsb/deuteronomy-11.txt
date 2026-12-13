@@ -1,0 +1,680 @@
+# Old Testament BSB review: Deuteronomy 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וְאָ֣הַבְתָּ֔ אֵ֖ת יְהוָ֣ה אֱלֹהֶ֑יךָ וְשָׁמַרְתָּ֣ מִשְׁמַרְתּ֗וֹ וְחֻקֹּתָ֧יו וּמִשְׁפָּטָ֛יו וּמִצְוֺתָ֖יו כָּל־הַיָּמִֽים׃
+TOK: 0:וְאָ֣הַבְתָּ֔ 1:אֵ֖ת 2:יְהוָ֣ה 3:אֱלֹהֶ֑יךָ 4:וְשָׁמַרְתָּ֣ 5:מִשְׁמַרְתּ֗וֹ 6:וְחֻקֹּתָ֧יו 7:וּמִשְׁפָּטָ֛יו 8:וּמִצְוֺתָ֖יו 9:כָּל־ 10:הַיָּמִֽים׃
+EN: You shall therefore love the LORD your God and#0 always keep His#0 charge, His#1 statutes, His#2 ordinances, and#1 His#3 commandments.
+g 0 = You shall therefore love
+g 2 = the LORD
+g 3 = your God
+g 4 = and#0 + keep
+g 5 = His#0 charge
+g 6 = His#1 statutes
+g 7 = His#2 ordinances
+g 8 = and#1 His commandments
+g 9 10 = always
+s 1 = The object marker has no English counterpart.
+
+@ 11:2
+HE: וִֽידַעְתֶּם֮ הַיּוֹם֒ כִּ֣י׀ לֹ֣א אֶת־בְּנֵיכֶ֗ם אֲשֶׁ֤ר לֹֽא־יָדְעוּ֙ וַאֲשֶׁ֣ר לֹא־רָא֔וּ אֶת־מוּסַ֖ר יְהוָ֣ה אֱלֹהֵיכֶ֑ם אֶת־גָּדְל֕וֹ אֶת־יָדוֹ֙ הַחֲזָקָ֔ה וּזְרֹע֖וֹ הַנְּטוּיָֽה׃
+TOK: 0:וִֽידַעְתֶּם֮ 1:הַיּוֹם֒ 2:כִּ֣י׀ 3:לֹ֣א 4:אֶת־ 5:בְּנֵיכֶ֗ם 6:אֲשֶׁ֤ר 7:לֹֽא־ 8:יָדְעוּ֙ 9:וַאֲשֶׁ֣ר 10:לֹא־ 11:רָא֔וּ 12:אֶת־ 13:מוּסַ֖ר 14:יְהוָ֣ה 15:אֱלֹהֵיכֶ֑ם 16:אֶת־ 17:גָּדְל֕וֹ 18:אֶת־ 19:יָדוֹ֙ 20:הַחֲזָקָ֔ה 21:וּזְרֹע֖וֹ 22:הַנְּטוּיָֽה׃
+EN: Know this day that it is not your#0 children who have known and#0 seen the#0 discipline of the#1 LORD your#1 God: His#0 greatness, His#1 mighty hand, and#1 His#2 outstretched arm;
+g 0 = Know
+g 1 = this day
+g 2 = that
+g 3 = not
+g 5 = your#0 children
+g 6 = who
+g 8 = have known
+g 9 = and#0
+g 11 = seen
+g 13 = the#0 discipline
+g 14 = of the LORD
+g 15 = your#1 God
+g 17 = His#0 greatness
+g 19 = His#1 + hand
+g 20 = mighty
+g 21 = and#1 His + arm
+g 22 = outstretched
+s 4 = The H854 accompaniment preposition is implicit in the contrast with the children.
+s 7 10 = BSB gives the contrast one negative at the start of the sentence.
+s 12 16 18 = The object markers have no English counterpart.
+t it is = English supplies a cleft to emphasize the contrast.
+
+@ 11:3
+HE: וְאֶת־אֹֽתֹתָיו֙ וְאֶֽת־מַעֲשָׂ֔יו אֲשֶׁ֥ר עָשָׂ֖ה בְּת֣וֹךְ מִצְרָ֑יִם לְפַרְעֹ֥ה מֶֽלֶךְ־מִצְרַ֖יִם וּלְכָל־אַרְצֽוֹ׃
+TOK: 0:וְאֶת־ 1:אֹֽתֹתָיו֙ 2:וְאֶֽת־ 3:מַעֲשָׂ֔יו 4:אֲשֶׁ֥ר 5:עָשָׂ֖ה 6:בְּת֣וֹךְ 7:מִצְרָ֑יִם 8:לְפַרְעֹ֥ה 9:מֶֽלֶךְ־ 10:מִצְרַ֖יִם 11:וּלְכָל־ 12:אַרְצֽוֹ׃
+EN: the signs and#0 works He did in Egypt#0 to Pharaoh king of Egypt#1 and#1 all his land;
+g 1 = the signs
+g 2 = and#0
+g 3 = works
+g 5 = He did
+g 6 = in
+g 7 = Egypt#0
+g 8 = to Pharaoh
+g 9 = king
+g 10 = of Egypt
+g 11 = and#1 all
+g 12 = his land
+s 0 = English continues the list without repeating the marker and conjunction.
+s 4 = The English relative clause leaves that unspoken.
+
+@ 11:4
+HE: וַאֲשֶׁ֣ר עָשָׂה֩ לְחֵ֨יל מִצְרַ֜יִם לְסוּסָ֣יו וּלְרִכְבּ֗וֹ אֲשֶׁ֨ר הֵצִ֜יף אֶת־מֵ֤י יַם־סוּף֙ עַל־פְּנֵיהֶ֔ם בְּרָדְפָ֖ם אַחֲרֵיכֶ֑ם וַיְאַבְּדֵ֣ם יְהוָ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַאֲשֶׁ֣ר 1:עָשָׂה֩ 2:לְחֵ֨יל 3:מִצְרַ֜יִם 4:לְסוּסָ֣יו 5:וּלְרִכְבּ֗וֹ 6:אֲשֶׁ֨ר 7:הֵצִ֜יף 8:אֶת־ 9:מֵ֤י 10:יַם־ 11:סוּף֙ 12:עַל־ 13:פְּנֵיהֶ֔ם 14:בְּרָדְפָ֖ם 15:אַחֲרֵיכֶ֑ם 16:וַיְאַבְּדֵ֣ם 17:יְהוָ֔ה 18:עַ֖ד 19:הַיּ֥וֹם 20:הַזֶּֽה׃
+EN: what He#0 did to#0 the#0 Egyptian army and#0 horses and#1 chariots when He#1 made the#1 waters of the#2 Red Sea engulf them#0 as they pursued you, and#2 how He#2 destroyed them#1 completely, even to#1 this day;
+g 0 = what
+g 1 = He#0 did
+g 2 = to#0 + army
+g 3 = the#0 Egyptian
+g 4 = horses
+g 5 = and#1 chariots
+g 6 = when
+g 7 = He#1 made + engulf
+g 9 = the#1 waters
+g 10 = of + Sea
+g 11 = the#2 Red
+g 13 = them#0
+g 14 = as they pursued
+g 15 = you
+g 16 = and#2 + destroyed them completely
+g 17 = He#2
+g 18 = even to
+g 19 = day
+g 20 = this
+s 8 = The object marker has no English counterpart.
+s 12 = English engulf takes its object directly.
+t and#0 = English coordinates the first two elements of the army phrase.
+t how = English explicitly introduces the manner clause.
+
+@ 11:5
+HE: וַאֲשֶׁ֥ר עָשָׂ֛ה לָכֶ֖ם בַּמִּדְבָּ֑ר עַד־בֹּאֲכֶ֖ם עַד־הַמָּק֥וֹם הַזֶּֽה׃
+TOK: 0:וַאֲשֶׁ֥ר 1:עָשָׂ֛ה 2:לָכֶ֖ם 3:בַּמִּדְבָּ֑ר 4:עַד־ 5:בֹּאֲכֶ֖ם 6:עַד־ 7:הַמָּק֥וֹם 8:הַזֶּֽה׃
+EN: what He did for you#0 in the wilderness until you#1 reached this place;
+g 0 = what
+g 1 = He did
+g 2 = for you
+g 3 = in the wilderness
+g 4 = until
+g 5 = you#1 reached
+g 7 = place
+g 8 = this
+s 6 = English reached takes its destination directly.
+
+@ 11:6
+HE: וַאֲשֶׁ֨ר עָשָׂ֜ה לְדָתָ֣ן וְלַאֲבִירָ֗ם בְּנֵ֣י אֱלִיאָב֮ בֶּן־רְאוּבֵן֒ אֲשֶׁ֨ר פָּצְתָ֤ה הָאָ֙רֶץ֙ אֶת־פִּ֔יהָ וַתִּבְלָעֵ֥ם וְאֶת־בָּתֵּיהֶ֖ם וְאֶת־אָהֳלֵיהֶ֑ם וְאֵ֤ת כָּל־הַיְקוּם֙ אֲשֶׁ֣ר בְּרַגְלֵיהֶ֔ם בְּקֶ֖רֶב כָּל־יִשְׂרָאֵֽל׃
+TOK: 0:וַאֲשֶׁ֨ר 1:עָשָׂ֜ה 2:לְדָתָ֣ן 3:וְלַאֲבִירָ֗ם 4:בְּנֵ֣י 5:אֱלִיאָב֮ 6:בֶּן־ 7:רְאוּבֵן֒ 8:אֲשֶׁ֨ר 9:פָּצְתָ֤ה 10:הָאָ֙רֶץ֙ 11:אֶת־ 12:פִּ֔יהָ 13:וַתִּבְלָעֵ֥ם 14:וְאֶת־ 15:בָּתֵּיהֶ֖ם 16:וְאֶת־ 17:אָהֳלֵיהֶ֑ם 18:וְאֵ֤ת 19:כָּל־ 20:הַיְקוּם֙ 21:אֲשֶׁ֣ר 22:בְּרַגְלֵיהֶ֔ם 23:בְּקֶ֖רֶב 24:כָּל־ 25:יִשְׂרָאֵֽל׃
+EN: and#0 what He did in the#0 midst of#0 all the#1 Israelites to#0 Dathan and#1 Abiram, the#2 sons of#1 Eliab the#3 Reubenite, when the#4 earth opened its mouth and#2 swallowed them#0, their#0 households, their#1 tents, and#3 every living thing that belonged to#1 them#1.
+g 0 = and#0 what
+g 1 = He did
+g 2 = to#0 Dathan
+g 3 = and#1 Abiram
+g 4 = the#2 sons
+g 5 = of#1 Eliab
+g 6 7 = the#3 Reubenite
+g 8 = when
+g 9 = opened
+g 10 = the#4 earth
+g 12 = its mouth
+g 13 = and#2 swallowed them
+g 15 = their#0 households
+g 17 = their#1 tents
+g 18 = and#3
+g 19 = every
+g 20 = living thing
+g 21 = that
+g 22 = belonged to them // BSB takes the Hebrew at their feet as an expression of the group's belongings.
+g 23 = in the midst of
+g 24 = all
+g 25 = the#1 Israelites
+s 11 = The object marker has no English counterpart.
+s 14 16 = English uses a comma without repeating the conjunction or object marker.
+
+@ 11:7
+HE: כִּ֤י עֵֽינֵיכֶם֙ הָֽרֹאֹ֔ת אֶת־כָּל־מַעֲשֵׂ֥ה יְהוָ֖ה הַגָּדֹ֑ל אֲשֶׁ֖ר עָשָֽׂה׃
+TOK: 0:כִּ֤י 1:עֵֽינֵיכֶם֙ 2:הָֽרֹאֹ֔ת 3:אֶת־ 4:כָּל־ 5:מַעֲשֵׂ֥ה 6:יְהוָ֖ה 7:הַגָּדֹ֑ל 8:אֲשֶׁ֖ר 9:עָשָֽׂה׃
+EN: For it is your own eyes that#0 have seen every great work that#1 the LORD has done.
+g 0 = For
+g 1 = your + eyes
+g 2 = have seen
+g 4 = every
+g 5 = work
+g 6 = the LORD
+g 7 = great
+g 8 = that#1
+g 9 = has done
+s 3 = The object marker has no English counterpart.
+t it is = English supplies the cleft to emphasize the eyewitnesses.
+t own = English adds possessive emphasis.
+t that#0 = English supplies a relative marker in the cleft.
+
+@ 11:8
+HE: וּשְׁמַרְתֶּם֙ אֶת־כָּל־הַמִּצְוָ֔ה אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּ֑וֹם לְמַ֣עַן תֶּחֶזְק֗וּ וּבָאתֶם֙ וִֽירִשְׁתֶּ֣ם אֶת־הָאָ֔רֶץ אֲשֶׁ֥ר אַתֶּ֛ם עֹבְרִ֥ים שָׁ֖מָּה לְרִשְׁתָּֽהּ׃
+TOK: 0:וּשְׁמַרְתֶּם֙ 1:אֶת־ 2:כָּל־ 3:הַמִּצְוָ֔ה 4:אֲשֶׁ֛ר 5:אָנֹכִ֥י 6:מְצַוְּךָ֖ 7:הַיּ֑וֹם 8:לְמַ֣עַן 9:תֶּחֶזְק֗וּ 10:וּבָאתֶם֙ 11:וִֽירִשְׁתֶּ֣ם 12:אֶת־ 13:הָאָ֔רֶץ 14:אֲשֶׁ֥ר 15:אַתֶּ֛ם 16:עֹבְרִ֥ים 17:שָׁ֖מָּה 18:לְרִשְׁתָּֽהּ׃
+EN: You shall therefore keep every commandment I am giving you#0 today, so that#0 you#1 may have the#0 strength to#0 go in and possess#0 the#1 land that#1 you#2 are crossing the#2 Jordan to#1 possess#1,
+g 0 = You shall therefore keep
+g 2 = every
+g 3 = commandment
+g 5 = I
+g 6 = am giving you
+g 7 = today
+g 8 = so that
+g 9 = you#1 may have the strength
+g 10 = to#0 go in
+g 11 = and possess
+g 13 = the#1 land
+g 14 = that#1
+g 15 = you#2
+g 16 = are crossing
+g 18 = to#1 possess
+s 1 12 = The object markers have no English counterpart.
+s 4 = The English relative clause leaves that unspoken.
+s 17 = English specifies the river without separately repeating the direction there.
+t the#2 Jordan = English names the river crossed.
+
+@ 11:9
+HE: וּלְמַ֨עַן תַּאֲרִ֤יכוּ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁר֩ נִשְׁבַּ֨ע יְהוָ֧ה לַאֲבֹתֵיכֶ֛ם לָתֵ֥ת לָהֶ֖ם וּלְזַרְעָ֑ם אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃
+TOK: 0:וּלְמַ֨עַן 1:תַּאֲרִ֤יכוּ 2:יָמִים֙ 3:עַל־ 4:הָ֣אֲדָמָ֔ה 5:אֲשֶׁר֩ 6:נִשְׁבַּ֨ע 7:יְהוָ֧ה 8:לַאֲבֹתֵיכֶ֛ם 9:לָתֵ֥ת 10:לָהֶ֖ם 11:וּלְזַרְעָ֑ם 12:אֶ֛רֶץ 13:זָבַ֥ת 14:חָלָ֖ב 15:וּדְבָֽשׁ׃
+EN: and#0 so that#0 you may live long in the#0 land#0 that#1 the#1 LORD swore to#0 your fathers to#1 give them and#1 their descendants, a land#1 flowing with milk and#2 honey.
+g 0 = and#0 so that
+g 1 2 = you may live long
+g 3 = in
+g 4 = the#0 land
+g 5 = that#1
+g 6 = swore
+g 7 = the#1 LORD
+g 8 = to#0 your fathers
+g 9 = to#1 give
+g 10 = them
+g 11 = and#1 their descendants
+g 12 = a land
+g 13 = flowing
+g 14 = with milk
+g 15 = and#2 honey
+
+@ 11:10
+HE: כִּ֣י הָאָ֗רֶץ אֲשֶׁ֨ר אַתָּ֤ה בָא־שָׁ֙מָּה֙ לְרִשְׁתָּ֔הּ לֹ֣א כְאֶ֤רֶץ מִצְרַ֙יִם֙ הִ֔וא אֲשֶׁ֥ר יְצָאתֶ֖ם מִשָּׁ֑ם אֲשֶׁ֤ר תִּזְרַע֙ אֶֽת־זַרְעֲךָ֔ וְהִשְׁקִ֥יתָ בְרַגְלְךָ֖ כְּגַ֥ן הַיָּרָֽק׃
+TOK: 0:כִּ֣י 1:הָאָ֗רֶץ 2:אֲשֶׁ֨ר 3:אַתָּ֤ה 4:בָא־ 5:שָׁ֙מָּה֙ 6:לְרִשְׁתָּ֔הּ 7:לֹ֣א 8:כְאֶ֤רֶץ 9:מִצְרַ֙יִם֙ 10:הִ֔וא 11:אֲשֶׁ֥ר 12:יְצָאתֶ֖ם 13:מִשָּׁ֑ם 14:אֲשֶׁ֤ר 15:תִּזְרַע֙ 16:אֶֽת־ 17:זַרְעֲךָ֔ 18:וְהִשְׁקִ֥יתָ 19:בְרַגְלְךָ֖ 20:כְּגַ֥ן 21:הַיָּרָֽק׃
+EN: For the#0 land#0 that you#0 are entering to possess is not like#0 the#1 land#1 of Egypt, from which you#1 have come, where you#2 sowed your seed and irrigated on foot, like#1 a vegetable garden.
+g 0 = For
+g 1 = the#0 land
+g 2 = that
+g 3 = you#0
+g 4 = are entering
+g 6 = to possess
+g 7 = not
+g 8 = like#0 the land
+g 9 = of Egypt
+g 10 = is // The English copula alone renders the independent Hebrew pronoun.
+g 11 = which
+g 12 = you#1 have come
+g 13 = from
+g 14 = where
+g 15 = you#2 sowed
+g 17 = your seed
+g 18 = and irrigated
+g 19 = on foot
+g 20 = like#1 a + garden
+g 21 = vegetable
+s 5 = English enter conveys the direction without repeating there.
+s 16 = The object marker has no English counterpart.
+
+@ 11:11
+HE: וְהָאָ֗רֶץ אֲשֶׁ֨ר אַתֶּ֜ם עֹבְרִ֥ים שָׁ֙מָּה֙ לְרִשְׁתָּ֔הּ אֶ֥רֶץ הָרִ֖ים וּבְקָעֹ֑ת לִמְטַ֥ר הַשָּׁמַ֖יִם תִּשְׁתֶּה־מָּֽיִם׃
+TOK: 0:וְהָאָ֗רֶץ 1:אֲשֶׁ֨ר 2:אַתֶּ֜ם 3:עֹבְרִ֥ים 4:שָׁ֙מָּה֙ 5:לְרִשְׁתָּ֔הּ 6:אֶ֥רֶץ 7:הָרִ֖ים 8:וּבְקָעֹ֑ת 9:לִמְטַ֥ר 10:הַשָּׁמַ֖יִם 11:תִּשְׁתֶּה־ 12:מָּֽיִם׃
+EN: But the#0 land#0 that#0 you are crossing the#1 Jordan to possess is a land#1 of mountains and valleys that#1 drinks in the#2 rain from heaven.
+g 0 = But the land
+g 1 = that#0
+g 2 = you
+g 3 = are crossing
+g 5 = to possess
+g 6 = a land
+g 7 = of mountains
+g 8 = and valleys
+g 9 = the#2 rain
+g 10 = from heaven
+g 11 = drinks in
+s 4 = English names the river and leaves the resumptive direction implicit.
+s 12 = BSB gives the water as rain without repeating the generic water noun.
+t the#1 Jordan = English names the river crossed.
+t is = Supplied copula in the description of the land.
+t that#1 = English supplies a relative marker for the description of the rain.
+
+@ 11:12
+HE: אֶ֕רֶץ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ דֹּרֵ֣שׁ אֹתָ֑הּ תָּמִ֗יד עֵינֵ֨י יְהוָ֤ה אֱלֹהֶ֙יךָ֙ בָּ֔הּ מֵֽרֵשִׁית֙ הַשָּׁנָ֔ה וְעַ֖ד אַחֲרִ֥ית שָׁנָֽה׃
+TOK: 0:אֶ֕רֶץ 1:אֲשֶׁר־ 2:יְהוָ֥ה 3:אֱלֹהֶ֖יךָ 4:דֹּרֵ֣שׁ 5:אֹתָ֑הּ 6:תָּמִ֗יד 7:עֵינֵ֨י 8:יְהוָ֤ה 9:אֱלֹהֶ֙יךָ֙ 10:בָּ֔הּ 11:מֵֽרֵשִׁית֙ 12:הַשָּׁנָ֔ה 13:וְעַ֖ד 14:אַחֲרִ֥ית 15:שָׁנָֽה׃
+EN: It is a land for which the#0 LORD#0 your#0 God#0 cares; the#1 eyes of#0 the#2 LORD#1 your#1 God#1 are always on it, from the#3 beginning to the#4 end of#1 the#5 year.
+g 0 = a land
+g 1 = which
+g 2 = the#0 LORD
+g 3 = your#0 God
+g 4 = cares + for
+g 6 = always
+g 7 = the#1 eyes
+g 8 = of#0 the LORD
+g 9 = your#1 God
+g 10 = on it
+g 11 = from the beginning
+g 12 = of#1 the year
+g 13 = to
+g 14 = the#4 end
+s 5 = English gives the same object in the relative clause without repeating the pronoun.
+s 15 = BSB gives the year once for both endpoints.
+t It is = Supplied subject and copula in the description of the land.
+t are = Supplied copula in the statement about the LORD's eyes.
+
+@ 11:13
+HE: וְהָיָ֗ה אִם־שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לְאַהֲבָ֞ה אֶת־יְהוָ֤ה אֱלֹֽהֵיכֶם֙ וּלְעָבְד֔וֹ בְּכָל־לְבַבְכֶ֖ם וּבְכָל־נַפְשְׁכֶֽם׃
+TOK: 0:וְהָיָ֗ה 1:אִם־ 2:שָׁמֹ֤עַ 3:תִּשְׁמְעוּ֙ 4:אֶל־ 5:מִצְוֺתַ֔י 6:אֲשֶׁ֧ר 7:אָנֹכִ֛י 8:מְצַוֶּ֥ה 9:אֶתְכֶ֖ם 10:הַיּ֑וֹם 11:לְאַהֲבָ֞ה 12:אֶת־ 13:יְהוָ֤ה 14:אֱלֹֽהֵיכֶם֙ 15:וּלְעָבְד֔וֹ 16:בְּכָל־ 17:לְבַבְכֶ֖ם 18:וּבְכָל־ 19:נַפְשְׁכֶֽם׃
+EN: So if you#0 carefully obey the#0 commandments I am giving you#1 today, to#0 love the#1 LORD your#0 God and#0 to#1 serve Him with#0 all#0 your#1 heart and#1 with#1 all#1 your#2 soul,
+g 0 = So
+g 1 = if
+g 2 3 = you#0 carefully obey
+g 5 = the#0 commandments
+g 7 = I
+g 8 = am giving
+g 9 = you#1
+g 10 = today
+g 11 = to#0 love
+g 13 = the#1 LORD
+g 14 = your#0 God
+g 15 = and#0 to serve Him
+g 16 = with#0 all
+g 17 = your#1 heart
+g 18 = and#1 with all
+g 19 = your#2 soul
+s 4 = English obey takes the commandments directly without repeating the preposition.
+s 6 = The English relative clause leaves that unspoken.
+s 12 = The object marker has no English counterpart.
+
+@ 11:14
+HE: וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִֽירֹשְׁךָ֖ וְיִצְהָרֶֽךָ׃
+TOK: 0:וְנָתַתִּ֧י 1:מְטַֽר־ 2:אַרְצְכֶ֛ם 3:בְּעִתּ֖וֹ 4:יוֹרֶ֣ה 5:וּמַלְק֑וֹשׁ 6:וְאָסַפְתָּ֣ 7:דְגָנֶ֔ךָ 8:וְתִֽירֹשְׁךָ֖ 9:וְיִצְהָרֶֽךָ׃
+EN: then I will provide rain for your#0 land in season, the autumn and#0 spring rains, that you may gather your#1 grain, new wine, and#1 oil.
+g 0 = then I will provide
+g 1 = rain
+g 2 = for your land
+g 3 = in season
+g 4 = the autumn + rains
+g 5 = and#0 spring
+g 6 = that you may gather
+g 7 = your#1 grain
+g 8 = new wine
+g 9 = and#1 oil
+
+@ 11:15
+HE: וְנָתַתִּ֛י עֵ֥שֶׂב בְּשָׂדְךָ֖ לִבְהֶמְתֶּ֑ךָ וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃
+TOK: 0:וְנָתַתִּ֛י 1:עֵ֥שֶׂב 2:בְּשָׂדְךָ֖ 3:לִבְהֶמְתֶּ֑ךָ 4:וְאָכַלְתָּ֖ 5:וְשָׂבָֽעְתָּ׃
+EN: And I will#0 provide grass in the fields for your livestock, and#0 you will#1 eat and#1 be satisfied.
+g 0 = And I will provide
+g 1 = grass
+g 2 = in the fields
+g 3 = for your livestock
+g 4 = and#0 you will eat
+g 5 = and#1 be satisfied
+
+@ 11:16
+HE: הִשָּֽׁמְר֣וּ לָכֶ֔ם פֶּ֥ן יִפְתֶּ֖ה לְבַבְכֶ֑ם וְסַרְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃
+TOK: 0:הִשָּֽׁמְר֣וּ 1:לָכֶ֔ם 2:פֶּ֥ן 3:יִפְתֶּ֖ה 4:לְבַבְכֶ֑ם 5:וְסַרְתֶּ֗ם 6:וַעֲבַדְתֶּם֙ 7:אֱלֹהִ֣ים 8:אֲחֵרִ֔ים 9:וְהִשְׁתַּחֲוִיתֶ֖ם 10:לָהֶֽם׃
+EN: But be careful that you are not enticed to#0 turn aside to#1 worship and bow down to#2 other gods,
+g 0 = be careful
+g 2 = that + not
+g 3 = you are + enticed
+g 5 = to#0 turn aside
+g 6 = to#1 worship
+g 7 = gods
+g 8 = other
+g 9 = and bow down
+g 10 = to#2
+s 1 = English leaves the reflexive beneficiary implicit.
+s 4 = BSB makes the person the target of enticement without separately naming the heart.
+t But = English marks the transition before the warning.
+
+@ 11:17
+HE: וְחָרָ֨ה אַף־יְהוָ֜ה בָּכֶ֗ם וְעָצַ֤ר אֶת־הַשָּׁמַ֙יִם֙ וְלֹֽא־יִהְיֶ֣ה מָטָ֔ר וְהָ֣אֲדָמָ֔ה לֹ֥א תִתֵּ֖ן אֶת־יְבוּלָ֑הּ וַאֲבַדְתֶּ֣ם מְהֵרָ֗ה מֵעַל֙ הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁ֥ר יְהוָ֖ה נֹתֵ֥ן לָכֶֽם׃
+TOK: 0:וְחָרָ֨ה 1:אַף־ 2:יְהוָ֜ה 3:בָּכֶ֗ם 4:וְעָצַ֤ר 5:אֶת־ 6:הַשָּׁמַ֙יִם֙ 7:וְלֹֽא־ 8:יִהְיֶ֣ה 9:מָטָ֔ר 10:וְהָ֣אֲדָמָ֔ה 11:לֹ֥א 12:תִתֵּ֖ן 13:אֶת־ 14:יְבוּלָ֑הּ 15:וַאֲבַדְתֶּ֣ם 16:מְהֵרָ֗ה 17:מֵעַל֙ 18:הָאָ֣רֶץ 19:הַטֹּבָ֔ה 20:אֲשֶׁ֥ר 21:יְהוָ֖ה 22:נֹתֵ֥ן 23:לָכֶֽם׃
+EN: or the#0 anger of the#1 LORD#0 will#0 be#0 kindled against you#0. He will#1 shut the#2 heavens so that#0 there will#2 be#1 no rain, nor will#3 the#3 land#0 yield its produce, and you#1 will#4 soon perish from the#4 good land#1 that#1 the#5 LORD#1 is giving you#2.
+g 0 = or + will#0 be kindled
+g 1 = the#0 anger
+g 2 = of the LORD
+g 3 = against you
+g 4 = He will shut
+g 6 = the#2 heavens
+g 7 = so that + no
+g 8 = there will be
+g 9 = rain
+g 10 = the#3 land
+g 11 = nor
+g 12 = will#3 + yield
+g 14 = its produce
+g 15 = and you will + perish
+g 16 = soon
+g 17 = from
+g 18 = land#1
+g 19 = the#4 good
+g 20 = that#1
+g 21 = the#5 LORD
+g 22 = is giving
+g 23 = you#2
+s 5 13 = The object marker has no English counterpart.
+
+@ 11:18
+HE: וְשַׂמְתֶּם֙ אֶת־דְּבָרַ֣י אֵ֔לֶּה עַל־לְבַבְכֶ֖ם וְעַֽל־נַפְשְׁכֶ֑ם וּקְשַׁרְתֶּ֨ם אֹתָ֤ם לְאוֹת֙ עַל־יֶדְכֶ֔ם וְהָי֥וּ לְטוֹטָפֹ֖ת בֵּ֥ין עֵינֵיכֶֽם׃
+TOK: 0:וְשַׂמְתֶּם֙ 1:אֶת־ 2:דְּבָרַ֣י 3:אֵ֔לֶּה 4:עַל־ 5:לְבַבְכֶ֖ם 6:וְעַֽל־ 7:נַפְשְׁכֶ֑ם 8:וּקְשַׁרְתֶּ֨ם 9:אֹתָ֤ם 10:לְאוֹת֙ 11:עַל־ 12:יֶדְכֶ֔ם 13:וְהָי֥וּ 14:לְטוֹטָפֹ֖ת 15:בֵּ֥ין 16:עֵינֵיכֶֽם׃
+EN: Fix these words of mine in your#0 hearts and#0 minds; tie them#0 as reminders on#0 your#1 hands and#1 bind them#1 on#1 your#2 foreheads.
+g 0 = Fix
+g 2 = words of mine
+g 3 = these
+g 4 = in
+g 5 = your#0 hearts
+g 6 = and#0
+g 7 = minds
+g 8 = tie + bind // BSB repeats the tying action in its description of the second location.
+g 9 = them#0 + them#1
+g 10 = as reminders
+g 11 = on#0
+g 12 = your#1 hands
+g 13 = and#1
+g 15 = on#1
+g 16 = your#2 foreheads
+s 1 = The object marker has no English counterpart.
+s 14 = BSB describes where to bind the words without naming frontlets.
+
+@ 11:19
+HE: וְלִמַּדְתֶּ֥ם אֹתָ֛ם אֶת־בְּנֵיכֶ֖ם לְדַבֵּ֣ר בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשָׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃
+TOK: 0:וְלִמַּדְתֶּ֥ם 1:אֹתָ֛ם 2:אֶת־ 3:בְּנֵיכֶ֖ם 4:לְדַבֵּ֣ר 5:בָּ֑ם 6:בְּשִׁבְתְּךָ֤ 7:בְּבֵיתֶ֙ךָ֙ 8:וּבְלֶכְתְּךָ֣ 9:בַדֶּ֔רֶךְ 10:וּֽבְשָׁכְבְּךָ֖ 11:וּבְקוּמֶֽךָ׃
+EN: Teach them#0 to your children, speaking about them#1 when#0 you#0 sit at home and#0 when#1 you#1 walk along the road, when#2 you#2 lie down and#1 when#3 you#3 get up.
+g 0 = Teach
+g 1 = them#0
+g 3 = to your children
+g 4 = speaking
+g 5 = about them
+g 6 = when#0 you sit
+g 7 = at home
+g 8 = and#0 when you walk
+g 9 = along the road
+g 10 = when#2 you lie down
+g 11 = and#1 when you get up
+s 2 = The object marker has no English counterpart.
+
+@ 11:20
+HE: וּכְתַבְתָּ֛ם עַל־מְזוּז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃
+TOK: 0:וּכְתַבְתָּ֛ם 1:עַל־ 2:מְזוּז֥וֹת 3:בֵּיתֶ֖ךָ 4:וּבִשְׁעָרֶֽיךָ׃
+EN: Write them on#0 the doorposts of your#0 houses and on#1 your#1 gates,
+g 0 = Write them
+g 1 = on#0
+g 2 = the doorposts
+g 3 = of your houses
+g 4 = and on your gates
+
+@ 11:21
+HE: לְמַ֨עַן יִרְבּ֤וּ יְמֵיכֶם֙ וִימֵ֣י בְנֵיכֶ֔ם עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֨ר נִשְׁבַּ֧ע יְהוָ֛ה לַאֲבֹתֵיכֶ֖ם לָתֵ֣ת לָהֶ֑ם כִּימֵ֥י הַשָּׁמַ֖יִם עַל־הָאָֽרֶץ׃
+TOK: 0:לְמַ֨עַן 1:יִרְבּ֤וּ 2:יְמֵיכֶם֙ 3:וִימֵ֣י 4:בְנֵיכֶ֔ם 5:עַ֚ל 6:הָֽאֲדָמָ֔ה 7:אֲשֶׁ֨ר 8:נִשְׁבַּ֧ע 9:יְהוָ֛ה 10:לַאֲבֹתֵיכֶ֖ם 11:לָתֵ֣ת 12:לָהֶ֑ם 13:כִּימֵ֥י 14:הַשָּׁמַ֖יִם 15:עַל־ 16:הָאָֽרֶץ׃
+EN: so that#0 as#0 long as#1 the#0 heavens are above the#1 earth, your#0 days and those of your#1 children may be multiplied in the#2 land that#1 the#3 LORD swore to give your#2 fathers.
+g 0 = so that
+g 1 = may be multiplied
+g 2 = your#0 days
+g 3 = and those
+g 4 = of your children
+g 5 = in
+g 6 = the#2 land
+g 7 = that#1
+g 8 = swore
+g 9 = the#3 LORD
+g 10 = your#2 fathers
+g 11 = to give
+g 13 = as#0 long as
+g 14 = the#0 heavens
+g 15 = above
+g 16 = the#1 earth
+s 12 = BSB names the recipients of the land without repeating the pronoun.
+t are = Supplied copula in the heavens' location clause.
+
+@ 11:22
+HE: כִּי֩ אִם־שָׁמֹ֨ר תִּשְׁמְר֜וּן אֶת־כָּל־הַמִּצְוָ֣ה הַזֹּ֗את אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם לַעֲשֹׂתָ֑הּ לְאַהֲבָ֞ה אֶת־יְהוָ֧ה אֱלֹהֵיכֶ֛ם לָלֶ֥כֶת בְּכָל־דְּרָכָ֖יו וּלְדָבְקָה־בֽוֹ׃
+TOK: 0:כִּי֩ 1:אִם־ 2:שָׁמֹ֨ר 3:תִּשְׁמְר֜וּן 4:אֶת־ 5:כָּל־ 6:הַמִּצְוָ֣ה 7:הַזֹּ֗את 8:אֲשֶׁ֧ר 9:אָנֹכִ֛י 10:מְצַוֶּ֥ה 11:אֶתְכֶ֖ם 12:לַעֲשֹׂתָ֑הּ 13:לְאַהֲבָ֞ה 14:אֶת־ 15:יְהוָ֧ה 16:אֱלֹהֵיכֶ֛ם 17:לָלֶ֥כֶת 18:בְּכָל־ 19:דְּרָכָ֖יו 20:וּלְדָבְקָה־ 21:בֽוֹ׃
+EN: For if you#0 carefully keep all#0 these commandments I am giving you#1 to#0 follow—to#1 love the LORD your God, to#2 walk in all#1 His ways, and to#3 hold fast to#4 Him—
+g 0 = For
+g 1 = if
+g 2 3 = you#0 carefully keep
+g 5 = all#0
+g 6 = commandments
+g 7 = these
+g 9 = I
+g 10 = am giving
+g 11 = you#1
+g 12 = to#0 follow
+g 13 = to#1 love
+g 15 = the LORD
+g 16 = your God
+g 17 = to#2 walk
+g 18 = in all
+g 19 = His ways
+g 20 = and to hold fast
+g 21 = to#4 Him
+s 4 14 = The object markers have no English counterpart.
+s 8 = The English relative clause leaves that unspoken.
+
+@ 11:23
+HE: וְהוֹרִ֧ישׁ יְהוָ֛ה אֶת־כָּל־הַגּוֹיִ֥ם הָאֵ֖לֶּה מִלִּפְנֵיכֶ֑ם וִֽירִשְׁתֶּ֣ם גּוֹיִ֔ם גְּדֹלִ֥ים וַעֲצֻמִ֖ים מִכֶּֽם׃
+TOK: 0:וְהוֹרִ֧ישׁ 1:יְהוָ֛ה 2:אֶת־ 3:כָּל־ 4:הַגּוֹיִ֥ם 5:הָאֵ֖לֶּה 6:מִלִּפְנֵיכֶ֑ם 7:וִֽירִשְׁתֶּ֣ם 8:גּוֹיִ֔ם 9:גְּדֹלִ֥ים 10:וַעֲצֻמִ֖ים 11:מִכֶּֽם׃
+EN: then the LORD will#0 drive out all these nations#0 before you#0, and#0 you#1 will#1 dispossess nations#1 greater and#1 stronger than you#2.
+g 0 = then + will#0 drive out
+g 1 = the LORD
+g 3 = all
+g 4 = nations#0
+g 5 = these
+g 6 = before you
+g 7 = and#0 you will dispossess
+g 8 = nations#1
+g 9 = greater
+g 10 = and#1 stronger
+g 11 = than you
+s 2 = The object marker has no English counterpart.
+
+@ 11:24
+HE: כָּל־הַמָּק֗וֹם אֲשֶׁ֨ר תִּדְרֹ֧ךְ כַּֽף־רַגְלְכֶ֛ם בּ֖וֹ לָכֶ֣ם יִהְיֶ֑ה מִן־הַמִּדְבָּ֨ר וְהַלְּבָנ֜וֹן מִן־הַנָּהָ֣ר נְהַר־פְּרָ֗ת וְעַד֙ הַיָּ֣ם הָֽאַחֲר֔וֹן יִהְיֶ֖ה גְּבֻלְכֶֽם׃
+TOK: 0:כָּל־ 1:הַמָּק֗וֹם 2:אֲשֶׁ֨ר 3:תִּדְרֹ֧ךְ 4:כַּֽף־ 5:רַגְלְכֶ֛ם 6:בּ֖וֹ 7:לָכֶ֣ם 8:יִהְיֶ֑ה 9:מִן־ 10:הַמִּדְבָּ֨ר 11:וְהַלְּבָנ֜וֹן 12:מִן־ 13:הַנָּהָ֣ר 14:נְהַר־ 15:פְּרָ֗ת 16:וְעַד֙ 17:הַיָּ֣ם 18:הָֽאַחֲר֔וֹן 19:יִהְיֶ֖ה 20:גְּבֻלְכֶֽם׃
+EN: Every place where the#0 sole of your foot treads will#0 be yours. Your territory will#1 extend from#0 the#1 wilderness to#0 Lebanon, and from#1 the#2 Euphrates River to#1 the#3 Western Sea.
+g 0 = Every
+g 1 = place
+g 2 6 = where
+g 3 = treads
+g 4 = the#0 sole
+g 5 = of your foot
+g 7 = yours
+g 8 = will#0 be
+g 9 = from#0
+g 10 = the#1 wilderness
+g 11 = to#0 Lebanon
+g 12 = from#1
+g 13 14 = River
+g 15 = the#2 Euphrates
+g 16 = and + to#1
+g 17 = Sea
+g 18 = the#3 Western
+g 19 = will#1 extend
+g 20 = Your territory
+
+@ 11:25
+HE: לֹא־יִתְיַצֵּ֥ב אִ֖ישׁ בִּפְנֵיכֶ֑ם פַּחְדְּכֶ֨ם וּמֽוֹרַאֲכֶ֜ם יִתֵּ֣ן׀ יְהוָ֣ה אֱלֹֽהֵיכֶ֗ם עַל־פְּנֵ֤י כָל־הָאָ֙רֶץ֙ אֲשֶׁ֣ר תִּדְרְכוּ־בָ֔הּ כַּאֲשֶׁ֖ר דִּבֶּ֥ר לָכֶֽם׃
+TOK: 0:לֹא־ 1:יִתְיַצֵּ֥ב 2:אִ֖ישׁ 3:בִּפְנֵיכֶ֑ם 4:פַּחְדְּכֶ֨ם 5:וּמֽוֹרַאֲכֶ֜ם 6:יִתֵּ֣ן׀ 7:יְהוָ֣ה 8:אֱלֹֽהֵיכֶ֗ם 9:עַל־ 10:פְּנֵ֤י 11:כָל־ 12:הָאָ֙רֶץ֙ 13:אֲשֶׁ֣ר 14:תִּדְרְכוּ־ 15:בָ֔הּ 16:כַּאֲשֶׁ֖ר 17:דִּבֶּ֥ר 18:לָכֶֽם׃
+EN: No man will#0 be able to stand against you#0; the#0 LORD your God will#1 put the#1 fear and dread of you#1 upon all the#2 land, wherever you#2 set foot, as He has promised you#3.
+g 0 = No
+g 1 = will#0 be able to stand
+g 2 = man
+g 3 = against you
+g 4 = the#1 fear + of you
+g 5 = and dread
+g 6 = will#1 put
+g 7 = the#0 LORD
+g 8 = your God
+g 9 = upon
+g 11 = all
+g 12 = the#2 land
+g 13 15 = wherever
+g 14 = you#2 set foot
+g 16 = as
+g 17 = He has promised
+g 18 = you#3
+s 10 = BSB renders the surface relation with the preposition upon.
+
+@ 11:26
+HE: רְאֵ֗ה אָנֹכִ֛י נֹתֵ֥ן לִפְנֵיכֶ֖ם הַיּ֑וֹם בְּרָכָ֖ה וּקְלָלָֽה׃
+TOK: 0:רְאֵ֗ה 1:אָנֹכִ֛י 2:נֹתֵ֥ן 3:לִפְנֵיכֶ֖ם 4:הַיּ֑וֹם 5:בְּרָכָ֖ה 6:וּקְלָלָֽה׃
+EN: See, today I am setting before you a#0 blessing and a#1 curse—
+g 0 = See
+g 1 = I
+g 2 = am setting
+g 3 = before you
+g 4 = today
+g 5 = a#0 blessing
+g 6 = and a curse
+
+@ 11:27
+HE: אֶֽת־הַבְּרָכָ֑ה אֲשֶׁ֣ר תִּשְׁמְע֗וּ אֶל־מִצְוֺת֙ יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּֽוֹם׃
+TOK: 0:אֶֽת־ 1:הַבְּרָכָ֑ה 2:אֲשֶׁ֣ר 3:תִּשְׁמְע֗וּ 4:אֶל־ 5:מִצְוֺת֙ 6:יְהוָ֣ה 7:אֱלֹֽהֵיכֶ֔ם 8:אֲשֶׁ֧ר 9:אָנֹכִ֛י 10:מְצַוֶּ֥ה 11:אֶתְכֶ֖ם 12:הַיּֽוֹם׃
+EN: a blessing if you#0 obey the#0 commandments of the#1 LORD your God that I am giving you#1 today,
+g 1 = a blessing
+g 2 = if
+g 3 = you#0 obey
+g 5 = the#0 commandments
+g 6 = of the LORD
+g 7 = your God
+g 8 = that
+g 9 = I
+g 10 = am giving
+g 11 = you#1
+g 12 = today
+s 0 = The object marker has no English counterpart.
+s 4 = English obey takes the commandments directly without repeating the preposition.
+
+@ 11:28
+HE: וְהַקְּלָלָ֗ה אִם־לֹ֤א תִשְׁמְעוּ֙ אֶל־מִצְוֺת֙ יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם וְסַרְתֶּ֣ם מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם לָלֶ֗כֶת אַחֲרֵ֛י אֱלֹהִ֥ים אֲחֵרִ֖ים אֲשֶׁ֥ר לֹֽא־יְדַעְתֶּֽם׃
+TOK: 0:וְהַקְּלָלָ֗ה 1:אִם־ 2:לֹ֤א 3:תִשְׁמְעוּ֙ 4:אֶל־ 5:מִצְוֺת֙ 6:יְהוָ֣ה 7:אֱלֹֽהֵיכֶ֔ם 8:וְסַרְתֶּ֣ם 9:מִן־ 10:הַדֶּ֔רֶךְ 11:אֲשֶׁ֧ר 12:אָנֹכִ֛י 13:מְצַוֶּ֥ה 14:אֶתְכֶ֖ם 15:הַיּ֑וֹם 16:לָלֶ֗כֶת 17:אַחֲרֵ֛י 18:אֱלֹהִ֥ים 19:אֲחֵרִ֖ים 20:אֲשֶׁ֥ר 21:לֹֽא־ 22:יְדַעְתֶּֽם׃
+EN: but a curse if you#0 disobey the#0 commandments of the#1 LORD your God and turn aside from the#2 path I command you#1 today by following other gods, which you#2 have not known.
+g 0 = but a curse
+g 1 = if
+g 2 3 = you#0 disobey
+g 5 = the#0 commandments
+g 6 = of the LORD
+g 7 = your God
+g 8 = and turn aside
+g 9 = from
+g 10 = the#2 path
+g 12 = I
+g 13 = command
+g 14 = you#1
+g 15 = today
+g 16 17 = by following
+g 18 = gods
+g 19 = other
+g 20 = which
+g 21 = not
+g 22 = you#2 have + known
+s 4 = The direction is implicit when BSB uses transitive disobey.
+s 11 = The English relative clause leaves that unspoken.
+
+@ 11:29
+HE: וְהָיָ֗ה כִּ֤י יְבִֽיאֲךָ֙ יְהוָ֣ה אֱלֹהֶ֔יךָ אֶל־הָאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּ֑הּ וְנָתַתָּ֤ה אֶת־הַבְּרָכָה֙ עַל־הַ֣ר גְּרִזִ֔ים וְאֶת־הַקְּלָלָ֖ה עַל־הַ֥ר עֵיבָֽל׃
+TOK: 0:וְהָיָ֗ה 1:כִּ֤י 2:יְבִֽיאֲךָ֙ 3:יְהוָ֣ה 4:אֱלֹהֶ֔יךָ 5:אֶל־ 6:הָאָ֕רֶץ 7:אֲשֶׁר־ 8:אַתָּ֥ה 9:בָא־ 10:שָׁ֖מָּה 11:לְרִשְׁתָּ֑הּ 12:וְנָתַתָּ֤ה 13:אֶת־ 14:הַבְּרָכָה֙ 15:עַל־ 16:הַ֣ר 17:גְּרִזִ֔ים 18:וְאֶת־ 19:הַקְּלָלָ֖ה 20:עַל־ 21:הַ֥ר 22:עֵיבָֽל׃
+EN: When the#0 LORD your God brings you#0 into the#1 land you#1 are#0 entering to#0 possess, you#2 are#1 to#1 proclaim the#2 blessing on#0 Mount#0 Gerizim and the#3 curse on#1 Mount#1 Ebal.
+g 1 = When
+g 2 = brings you
+g 3 = the#0 LORD
+g 4 = your God
+g 5 = into
+g 6 = the#1 land
+g 8 = you#1
+g 9 = are#0 entering
+g 11 = to#0 possess
+g 12 = you#2 are to proclaim
+g 14 = the#2 blessing
+g 15 = on#0
+g 16 = Mount#0
+g 17 = Gerizim
+g 18 = and
+g 19 = the#3 curse
+g 20 = on#1
+g 21 = Mount#1
+g 22 = Ebal
+s 0 = The narrative formula is implicit before the temporal clause.
+s 7 = The English relative clause leaves that unspoken.
+s 10 = The destination is implicit after English entering.
+s 13 = The object marker has no English counterpart.
+
+@ 11:30
+HE: הֲלֹא־הֵ֜מָּה בְּעֵ֣בֶר הַיַּרְדֵּ֗ן אַֽחֲרֵי֙ דֶּ֚רֶךְ מְב֣וֹא הַשֶּׁ֔מֶשׁ בְּאֶ֙רֶץ֙ הַֽכְּנַעֲנִ֔י הַיֹּשֵׁ֖ב בָּעֲרָבָ֑ה מ֚וּל הַגִּלְגָּ֔ל אֵ֖צֶל אֵלוֹנֵ֥י מֹרֶֽה׃
+TOK: 0:הֲלֹא־ 1:הֵ֜מָּה 2:בְּעֵ֣בֶר 3:הַיַּרְדֵּ֗ן 4:אַֽחֲרֵי֙ 5:דֶּ֚רֶךְ 6:מְב֣וֹא 7:הַשֶּׁ֔מֶשׁ 8:בְּאֶ֙רֶץ֙ 9:הַֽכְּנַעֲנִ֔י 10:הַיֹּשֵׁ֖ב 11:בָּעֲרָבָ֑ה 12:מ֚וּל 13:הַגִּלְגָּ֔ל 14:אֵ֖צֶל 15:אֵלוֹנֵ֥י 16:מֹרֶֽה׃
+EN: Are not these mountains across the#0 Jordan, west of#0 the#1 road toward the#2 sunset, in#0 the#3 land of#1 the#4 Canaanites who live in#1 the#5 Arabah opposite Gilgal near the#6 Oak of#2 Moreh?
+g 0 = Are not
+g 1 = these mountains
+g 2 = across
+g 3 = the#0 Jordan
+g 4 = west
+g 5 = of#0 the road
+g 6 = toward
+g 7 = the#2 sunset
+g 8 = in#0 the land
+g 9 = of#1 the Canaanites
+g 10 = who live
+g 11 = in#1 the Arabah
+g 12 = opposite
+g 13 = Gilgal
+g 14 = near
+g 16 = of#2 Moreh
+s 15 = variant place deut-11-30a: BSB prints the singular oak of the Samaritan Pentateuch and Septuagint.
+t the#6 Oak = variant place deut-11-30a: BSB follows the singular oak attested in the Samaritan Pentateuch and Septuagint.
+
+@ 11:31
+HE: כִּ֤י אַתֶּם֙ עֹבְרִ֣ים אֶת־הַיַּרְדֵּ֔ן לָבֹא֙ לָרֶ֣שֶׁת אֶת־הָאָ֔רֶץ אֲשֶׁר־יְהוָ֥ה אֱלֹהֵיכֶ֖ם נֹתֵ֣ן לָכֶ֑ם וִֽירִשְׁתֶּ֥ם אֹתָ֖הּ וִֽישַׁבְתֶּם־בָּֽהּ׃
+TOK: 0:כִּ֤י 1:אַתֶּם֙ 2:עֹבְרִ֣ים 3:אֶת־ 4:הַיַּרְדֵּ֔ן 5:לָבֹא֙ 6:לָרֶ֣שֶׁת 7:אֶת־ 8:הָאָ֔רֶץ 9:אֲשֶׁר־ 10:יְהוָ֥ה 11:אֱלֹהֵיכֶ֖ם 12:נֹתֵ֣ן 13:לָכֶ֑ם 14:וִֽירִשְׁתֶּ֥ם 15:אֹתָ֖הּ 16:וִֽישַׁבְתֶּם־ 17:בָּֽהּ׃
+EN: For you#0 are about to#0 cross the#0 Jordan to#1 enter and#0 possess the#1 land that the#2 LORD your God is giving you#1. When you#2 take possession of it#0 and#1 settle in it#1,
+g 0 = For
+g 1 = you#0
+g 2 = are about to cross
+g 4 = the#0 Jordan
+g 5 = to#1 enter
+g 6 = possess
+g 8 = the#1 land
+g 9 = that
+g 10 = the#2 LORD
+g 11 = your God
+g 12 = is giving
+g 13 = you#1
+g 14 = When you take possession
+g 15 = of it
+g 16 = and#1 settle
+g 17 = in it
+s 3 7 = The object marker has no English counterpart.
+t and#0 = English coordinates the two purpose verbs.
+
+@ 11:32
+HE: וּשְׁמַרְתֶּ֣ם לַעֲשׂ֔וֹת אֵ֥ת כָּל־הַֽחֻקִּ֖ים וְאֶת־הַמִּשְׁפָּטִ֑ים אֲשֶׁ֧ר אָנֹכִ֛י נֹתֵ֥ן לִפְנֵיכֶ֖ם הַיּֽוֹם׃
+TOK: 0:וּשְׁמַרְתֶּ֣ם 1:לַעֲשׂ֔וֹת 2:אֵ֥ת 3:כָּל־ 4:הַֽחֻקִּ֖ים 5:וְאֶת־ 6:הַמִּשְׁפָּטִ֑ים 7:אֲשֶׁ֧ר 8:אָנֹכִ֛י 9:נֹתֵ֥ן 10:לִפְנֵיכֶ֖ם 11:הַיּֽוֹם׃
+EN: be careful to follow all the statutes and ordinances that I am setting before you today.
+g 0 = be careful
+g 1 = to follow
+g 3 = all
+g 4 = the statutes
+g 5 = and
+g 6 = ordinances
+g 7 = that
+g 8 = I
+g 9 = am setting
+g 10 = before you
+g 11 = today
+s 2 = The object marker has no English counterpart.

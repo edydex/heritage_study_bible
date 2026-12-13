@@ -1,0 +1,706 @@
+# Old Testament BSB review: 1 Chronicles 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וְאֵ֗לֶּה הַבָּאִ֤ים אֶל־דָּוִיד֙ לְצִ֣יקְלַ֔ג ע֣וֹד עָצ֔וּר מִפְּנֵ֖י שָׁא֣וּל בֶּן־קִ֑ישׁ וְהֵ֙מָּה֙ בַּגִּבּוֹרִ֔ים עֹזְרֵ֖י הַמִּלְחָמָֽה׃
+TOK: 0:וְאֵ֗לֶּה 1:הַבָּאִ֤ים 2:אֶל־ 3:דָּוִיד֙ 4:לְצִ֣יקְלַ֔ג 5:ע֣וֹד 6:עָצ֔וּר 7:מִפְּנֵ֖י 8:שָׁא֣וּל 9:בֶּן־ 10:קִ֑ישׁ 11:וְהֵ֙מָּה֙ 12:בַּגִּבּוֹרִ֔ים 13:עֹזְרֵ֖י 14:הַמִּלְחָמָֽה׃
+EN: Now these were#0 the#0 men#0 who#0 came to David at Ziklag, while he was still banished from the#1 presence of#0 Saul son of#1 Kish (they were#1 among the#2 mighty men#1 who#1 helped him in battle;
+g 2 = to
+g 3 = David
+g 4 = at Ziklag
+g 7 = from the presence
+g 8 = of#0 Saul
+g 9 = son
+g 10 = of#1 Kish
+g 11 = they
+g 14 = in battle
+g 0 = Now these
+g 1 = the#0 men who came // English uses a noun and relative clause to express the articular participle.
+g 5 = still
+g 6 = while he was + banished
+g 12 = among the mighty men
+g 13 = who#1 helped
+t were#0 = Supplied copula in the introduction.
+t were#1 = Supplied copula before “among.”
+t him = The helping participle has no object suffix; the context identifies David as the person helped.
+
+@ 12:2
+HE: נֹ֣שְׁקֵי קֶ֗שֶׁת מַיְמִינִ֤ים וּמַשְׂמִאלִים֙ בָּֽאֲבָנִ֔ים וּבַחִצִּ֖ים בַּקָּ֑שֶׁת מֵאֲחֵ֥י שָׁא֖וּל מִבִּנְיָמִֽן׃
+TOK: 0:נֹ֣שְׁקֵי 1:קֶ֗שֶׁת 2:מַיְמִינִ֤ים 3:וּמַשְׂמִאלִים֙ 4:בָּֽאֲבָנִ֔ים 5:וּבַחִצִּ֖ים 6:בַּקָּ֑שֶׁת 7:מֵאֲחֵ֥י 8:שָׁא֖וּל 9:מִבִּנְיָמִֽן׃
+EN: they#0 were#0 archers using both the right and#0 left hands to sling stones and#1 shoot arrows; and#2 they#1 were#1 Saul’s kinsmen from Benjamin):
+g 4 = stones
+g 5 = and#1 + arrows
+g 7 = kinsmen
+g 8 = Saul’s
+g 9 = from Benjamin
+g 0 1 = archers // The governing participle and its bow complement jointly express the profession.
+g 2 3 = using both the right and left hands // BSB makes explicit the hands implied by the two denominative participles.
+s 6 = The bow used with the arrows has no separate phrase; English already names archery.
+t they#0 were = The descriptive noun “archers” is presented as a new English clause.
+t to sling = The Hebrew gives the stones without a separate verb of slinging.
+t shoot = The Hebrew states arrows and their bow, without a separate verb of shooting.
+t and#2 they were = BSB introduces a clause before the Hebrew partitive description.
+
+@ 12:3
+HE: הָרֹ֨אשׁ אֲחִיעֶ֜זֶר וְיוֹאָ֗שׁ בְּנֵי֙ הַשְּׁמָעָ֣ה הַגִּבְעָתִ֔י ויזואל וָפֶ֖לֶט בְּנֵ֣י עַזְמָ֑וֶת וּבְרָכָ֕ה וְיֵה֖וּא הָעֲנְּתֹתִֽי׃
+TOK: 0:הָרֹ֨אשׁ 1:אֲחִיעֶ֜זֶר 2:וְיוֹאָ֗שׁ 3:בְּנֵי֙ 4:הַשְּׁמָעָ֣ה 5:הַגִּבְעָתִ֔י 6:ויזואל 7:וָפֶ֖לֶט 8:בְּנֵ֣י 9:עַזְמָ֑וֶת 10:וּבְרָכָ֕ה 11:וְיֵה֖וּא 12:הָעֲנְּתֹתִֽי׃
+EN: Ahiezer their chief and#0 Joash, who were the#0 sons#0 of#0 Shemaah the#1 Gibeathite;   Jeziel and#1 Pelet, the#2 sons#1 of#1 Azmaveth;   Beracah;   Jehu the#3 Anathothite;
+g 1 = Ahiezer
+g 2 = and#0 Joash
+g 3 = the#0 sons
+g 4 = of#0 Shemaah
+g 5 = the#1 Gibeathite
+g 7 = and#1 Pelet
+g 8 = the#2 sons
+g 9 = of#1 Azmaveth
+g 10 = Beracah
+g 11 = Jehu
+g 12 = the#3 Anathothite
+g 0 = chief
+g 6 = Jeziel // The read spelling וִיזִיאֵל accounts for the English name.
+t their = English supplies possession with the articular title.
+t who were = Supplied relative and copula for the appositional sons phrase.
+
+@ 12:4
+HE: וְיִֽשְׁמַֽעְיָ֧ה הַגִּבְעוֹנִ֛י גִּבּ֥וֹר בַּשְּׁלֹשִׁ֖ים וְעַל־הַשְּׁלֹשִֽׁים׃ וְיִרְמְיָ֤ה וְיַחֲזִיאֵל֙ וְי֣וֹחָנָ֔ן וְיוֹזָבָ֖ד הַגְּדֵרָתִֽי׃
+TOK: 0:וְיִֽשְׁמַֽעְיָ֧ה 1:הַגִּבְעוֹנִ֛י 2:גִּבּ֥וֹר 3:בַּשְּׁלֹשִׁ֖ים 4:וְעַל־ 5:הַשְּׁלֹשִֽׁים׃ 6:וְיִרְמְיָ֤ה 7:וְיַחֲזִיאֵל֙ 8:וְי֣וֹחָנָ֔ן 9:וְיוֹזָבָ֖ד 10:הַגְּדֵרָתִֽי׃
+EN: Ishmaiah the#0 Gibeonite, a#0 mighty man among the#1 Thirty#0 and#0 a#1 leader over the#2 Thirty#1;   Jeremiah, Jahaziel, Johanan, and#1 Jozabad the#3 Gederathite;
+g 0 = Ishmaiah
+g 1 = the#0 Gibeonite
+g 2 = a#0 mighty man
+g 3 = among the Thirty
+g 5 = the#2 Thirty
+g 6 = Jeremiah
+g 7 = Jahaziel
+g 8 = Johanan
+g 9 = and#1 Jozabad
+g 10 = the#3 Gederathite
+g 4 = and#0 + over
+t a#1 leader = The Hebrew states that Ishmaiah was “over” the Thirty without a title noun here.
+
+@ 12:5
+HE: אֶלְעוּזַ֤י וִירִימוֹת֙ וּבְעַלְיָ֣ה וּשְׁמַרְיָ֔הוּ וּשְׁפַטְיָ֖הוּ החריפי׃
+TOK: 0:אֶלְעוּזַ֤י 1:וִירִימוֹת֙ 2:וּבְעַלְיָ֣ה 3:וּשְׁמַרְיָ֔הוּ 4:וּשְׁפַטְיָ֖הוּ 5:החריפי׃
+EN: Eluzai, Jerimoth, Bealiah, Shemariah, and Shephatiah the Haruphite;
+g 0 = Eluzai
+g 1 = Jerimoth
+g 2 = Bealiah
+g 3 = Shemariah
+g 4 = and Shephatiah
+g 5 = the Haruphite // BSB follows qere הַחֲרוּפִי in the clan name.
+
+@ 12:6
+HE: אֶלְקָנָ֡ה וְ֠יִשִׁיָּהוּ וַעֲזַרְאֵ֧ל וְיוֹעֶ֛זֶר וְיָשָׁבְעָ֖ם הַקָּרְחִֽים׃
+TOK: 0:אֶלְקָנָ֡ה 1:וְ֠יִשִׁיָּהוּ 2:וַעֲזַרְאֵ֧ל 3:וְיוֹעֶ֛זֶר 4:וְיָשָׁבְעָ֖ם 5:הַקָּרְחִֽים׃
+EN: Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, who were Korahites;
+g 0 = Elkanah
+g 1 = Isshiah
+g 2 = Azarel
+g 3 = Joezer
+g 4 = and Jashobeam
+g 5 = Korahites
+t who were = Supplied relative and copula for the descriptive name “Korahites.”
+
+@ 12:7
+HE: וְיוֹעֵאלָ֧ה וּזְבַדְיָ֛ה בְּנֵ֥י יְרֹחָ֖ם מִן־הַגְּדֽוֹר׃
+TOK: 0:וְיוֹעֵאלָ֧ה 1:וּזְבַדְיָ֛ה 2:בְּנֵ֥י 3:יְרֹחָ֖ם 4:מִן־ 5:הַגְּדֽוֹר׃
+EN: and#0 Joelah and#1 Zebadiah, the sons of Jeroham from Gedor.
+g 0 = and#0 Joelah
+g 1 = and#1 Zebadiah
+g 2 = the sons
+g 3 = of Jeroham
+g 4 = from
+g 5 = Gedor
+
+@ 12:8
+HE: וּמִן־הַגָּדִ֡י נִבְדְּל֣וּ אֶל־דָּוִיד֩ לַמְצַ֨ד מִדְבָּ֜רָה גִּבֹּרֵ֣י הַחַ֗יִל אַנְשֵׁ֤י צָבָא֙ לַמִּלְחָמָ֔ה עֹרְכֵ֥י צִנָּ֖ה וָרֹ֑מַח וּפְנֵ֤י אַרְיֵה֙ פְּנֵיהֶ֔ם וְכִצְבָאיִ֥ם עַל־הֶהָרִ֖ים לְמַהֵֽר׃
+TOK: 0:וּמִן־ 1:הַגָּדִ֡י 2:נִבְדְּל֣וּ 3:אֶל־ 4:דָּוִיד֩ 5:לַמְצַ֨ד 6:מִדְבָּ֜רָה 7:גִּבֹּרֵ֣י 8:הַחַ֗יִל 9:אַנְשֵׁ֤י 10:צָבָא֙ 11:לַמִּלְחָמָ֔ה 12:עֹרְכֵ֥י 13:צִנָּ֖ה 14:וָרֹ֑מַח 15:וּפְנֵ֤י 16:אַרְיֵה֙ 17:פְּנֵיהֶ֔ם 18:וְכִצְבָאיִ֥ם 19:עַל־ 20:הֶהָרִ֖ים 21:לְמַהֵֽר׃
+EN: Some Gadites defected to David at his stronghold in the#0 desert. They were#0 mighty men of#0 valor, trained for battle, experts with the#1 shield and#0 spear, whose faces#0 were#1 like the#2 faces#1 of#1 lions and#1 who were#2 as#0 swift as#1 gazelles on the#3 mountains:
+g 0 = Some
+g 1 = Gadites
+g 2 = defected
+g 3 = to
+g 4 = David
+g 8 = of#0 valor
+g 11 = for battle
+g 14 = and#0 spear
+g 16 = of#1 lions
+g 17 = whose faces
+g 19 = on
+g 20 = the#3 mountains
+g 5 = at + stronghold
+g 6 = in the desert
+g 7 = mighty men
+g 9 10 = trained // English recasts “men of the army” as a description of their readiness.
+g 12 = experts with
+g 13 = the#1 shield
+g 15 = the#2 faces + and#1
+g 18 = as#0 + as#1 gazelles
+g 21 = who were + swift
+t his = Possession of the stronghold is inferred from context.
+t They were = BSB supplies a subject and copula to begin the series of descriptors.
+t were#1 like = The Hebrew aligns their faces with lion faces in a verbless expression; BSB spells out the simile.
+
+@ 12:9
+HE: עֵ֖זֶר הָרֹ֑אשׁ עֹבַדְיָה֙ הַשֵּׁנִ֔י אֱלִיאָ֖ב הַשְּׁלִשִֽׁי׃
+TOK: 0:עֵ֖זֶר 1:הָרֹ֑אשׁ 2:עֹבַדְיָה֙ 3:הַשֵּׁנִ֔י 4:אֱלִיאָ֖ב 5:הַשְּׁלִשִֽׁי׃
+EN: Ezer the#0 chief, Obadiah the#1 second in command, Eliab the#2 third,
+g 0 = Ezer
+g 1 = the#0 chief
+g 2 = Obadiah
+g 3 = the#1 second
+g 4 = Eliab
+g 5 = the#2 third
+t in command = English supplies what the title “second” is second in.
+
+@ 12:10
+HE: מִשְׁמַנָּה֙ הָרְבִיעִ֔י יִרְמְיָ֖ה הַחֲמִשִֽׁי׃
+TOK: 0:מִשְׁמַנָּה֙ 1:הָרְבִיעִ֔י 2:יִרְמְיָ֖ה 3:הַחֲמִשִֽׁי׃
+EN: Mishmannah the#0 fourth, Jeremiah the#1 fifth,
+g 0 = Mishmannah
+g 1 = the#0 fourth
+g 2 = Jeremiah
+g 3 = the#1 fifth
+
+@ 12:11
+HE: עַתַּי֙ הַשִּׁשִּׁ֔י אֱלִיאֵ֖ל הַשְּׁבִעִֽי׃
+TOK: 0:עַתַּי֙ 1:הַשִּׁשִּׁ֔י 2:אֱלִיאֵ֖ל 3:הַשְּׁבִעִֽי׃
+EN: Attai the#0 sixth, Eliel the#1 seventh,
+g 0 = Attai
+g 1 = the#0 sixth
+g 2 = Eliel
+g 3 = the#1 seventh
+
+@ 12:12
+HE: יֽוֹחָנָן֙ הַשְּׁמִינִ֔י אֶלְזָבָ֖ד הַתְּשִׁיעִֽי׃
+TOK: 0:יֽוֹחָנָן֙ 1:הַשְּׁמִינִ֔י 2:אֶלְזָבָ֖ד 3:הַתְּשִׁיעִֽי׃
+EN: Johanan the#0 eighth, Elzabad the#1 ninth,
+g 0 = Johanan
+g 1 = the#0 eighth
+g 2 = Elzabad
+g 3 = the#1 ninth
+
+@ 12:13
+HE: יִרְמְיָ֙הוּ֙ הָעֲשִׂירִ֔י מַכְבַּנַּ֖י עַשְׁתֵּ֥י עָשָֽׂר׃
+TOK: 0:יִרְמְיָ֙הוּ֙ 1:הָעֲשִׂירִ֔י 2:מַכְבַּנַּ֖י 3:עַשְׁתֵּ֥י 4:עָשָֽׂר׃
+EN: Jeremiah the#0 tenth, and Machbanai the#1 eleventh.
+g 0 = Jeremiah
+g 1 = the#0 tenth
+g 3 4 = the#1 eleventh
+g 2 = Machbanai
+t and = The list's last name starts without a Hebrew conjunction.
+
+@ 12:14
+HE: אֵ֥לֶּה מִבְּנֵי־גָ֖ד רָאשֵׁ֣י הַצָּבָ֑א אֶחָ֤ד לְמֵאָה֙ הַקָּטָ֔ן וְהַגָּד֖וֹל לְאָֽלֶף׃
+TOK: 0:אֵ֥לֶּה 1:מִבְּנֵי־ 2:גָ֖ד 3:רָאשֵׁ֣י 4:הַצָּבָ֑א 5:אֶחָ֤ד 6:לְמֵאָה֙ 7:הַקָּטָ֔ן 8:וְהַגָּד֖וֹל 9:לְאָֽלֶף׃
+EN: These Gadites were army commanders, the#0 least of whom was a#0 match for#0 a#1 hundred, and the#1 greatest for#1 a#2 thousand.
+g 0 = These
+g 3 = commanders
+g 4 = army
+g 7 = the#0 least
+g 8 = and the greatest
+g 9 = for#1 a thousand
+g 1 2 = Gadites // “From the sons of Gad” is expressed as an ethnonym.
+g 5 = a#0 match // The one man is set in relation to a hundred.
+g 6 = for#0 a hundred
+t were = Supplied copula before the title.
+t of whom = English expands the scope of “the least” into a relative phrase.
+t was = Supplied copula of the comparison.
+
+@ 12:15
+HE: אֵ֣לֶּה הֵ֗ם אֲשֶׁ֨ר עָבְר֤וּ אֶת־הַיַּרְדֵּן֙ בַּחֹ֣דֶשׁ הָרִאשׁ֔וֹן וְה֥וּא מְמַלֵּ֖א עַל־כָּל־גדיתיו וַיַּבְרִ֙יחוּ֙ אֶת־כָּל־הָ֣עֲמָקִ֔ים לַמִּזְרָ֖ח וְלַֽמַּעֲרָֽב׃
+TOK: 0:אֵ֣לֶּה 1:הֵ֗ם 2:אֲשֶׁ֨ר 3:עָבְר֤וּ 4:אֶת־ 5:הַיַּרְדֵּן֙ 6:בַּחֹ֣דֶשׁ 7:הָרִאשׁ֔וֹן 8:וְה֥וּא 9:מְמַלֵּ֖א 10:עַל־ 11:כָּל־ 12:גדיתיו 13:וַיַּבְרִ֙יחוּ֙ 14:אֶת־ 15:כָּל־ 16:הָ֣עֲמָקִ֔ים 17:לַמִּזְרָ֖ח 18:וְלַֽמַּעֲרָֽב׃
+EN: These are the#0 ones who crossed the#1 Jordan in#0 the#2 first month when it was overflowing all#0 its banks, and#0 they put to#0 flight all#1 those in#1 the#3 valleys, both to#1 the#4 east and#1 to#2 the#5 west.
+g 0 = These
+g 3 = crossed
+g 5 = the#1 Jordan
+g 6 = in#0 + month
+g 7 = the#2 first
+g 11 = all#0
+g 12 = its banks
+g 13 = and#0 they put to flight
+g 15 = all#1
+g 16 = in#1 the valleys
+g 17 = to#1 the east
+g 18 = and#1 to the west
+g 1 = the#0 ones
+g 2 = who
+g 8 = when it // The conjunction introduces a circumstantial clause with an independent pronoun.
+g 9 = was overflowing
+s 4 = Direct-object marker for the Jordan.
+s 10 = The preposition in the Hebrew overflow expression has no independent English word.
+s 14 = Direct-object marker for the people of the valleys.
+t are = Supplied copula before the English identifying expression.
+t those = The Hebrew names the valleys, while BSB states the people whom the movement affected.
+t both = English adds “both” before the paired directions.
+
+@ 12:16
+HE: וַיָּבֹ֗אוּ מִן־בְּנֵ֤י בִנְיָמִן֙ וִֽיהוּדָ֔ה עַד־לַמְצָ֖ד לְדָוִֽיד׃
+TOK: 0:וַיָּבֹ֗אוּ 1:מִן־ 2:בְּנֵ֤י 3:בִנְיָמִן֙ 4:וִֽיהוּדָ֔ה 5:עַד־ 6:לַמְצָ֖ד 7:לְדָוִֽיד׃
+EN: Other Benjamites and some men from Judah also came to David in his stronghold.
+g 0 = also came
+g 7 = to David
+g 1 = some // The partitive preposition scopes across the coordinated tribal names.
+g 2 3 = Benjamites
+g 4 = and + from Judah
+g 6 = in + stronghold
+s 5 = The additional endpoint marker belongs to the stronghold phrase and has no separate rendering.
+t Other = English adds “Other” to distinguish this group from the previous arrivals.
+t men = English spells out a member of the second tribal group as a “man.”
+t his = The stronghold's possessive is inferred from David.
+
+@ 12:17
+HE: וַיֵּצֵ֣א דָוִיד֮ לִפְנֵיהֶם֒ וַיַּ֙עַן֙ וַיֹּ֣אמֶר לָהֶ֔ם אִם־לְשָׁל֞וֹם בָּאתֶ֤ם אֵלַי֙ לְעָזְרֵ֔נִי יִֽהְיֶה־לִּ֧י עֲלֵיכֶ֛ם לֵבָ֖ב לְיָ֑חַד וְאִֽם־לְרַמּוֹתַ֣נִי לְצָרַ֗י בְּלֹ֤א חָמָס֙ בְּכַפַּ֔י יֵ֛רֶא אֱלֹהֵ֥י אֲבוֹתֵ֖ינוּ וְיוֹכַֽח׃
+TOK: 0:וַיֵּצֵ֣א 1:דָוִיד֮ 2:לִפְנֵיהֶם֒ 3:וַיַּ֙עַן֙ 4:וַיֹּ֣אמֶר 5:לָהֶ֔ם 6:אִם־ 7:לְשָׁל֞וֹם 8:בָּאתֶ֤ם 9:אֵלַי֙ 10:לְעָזְרֵ֔נִי 11:יִֽהְיֶה־ 12:לִּ֧י 13:עֲלֵיכֶ֛ם 14:לֵבָ֖ב 15:לְיָ֑חַד 16:וְאִֽם־ 17:לְרַמּוֹתַ֣נִי 18:לְצָרַ֗י 19:בְּלֹ֤א 20:חָמָס֙ 21:בְּכַפַּ֔י 22:יֵ֛רֶא 23:אֱלֹהֵ֥י 24:אֲבוֹתֵ֖ינוּ 25:וְיוֹכַֽח׃
+EN: And David went out to#0 meet them, saying, “If you#0 have#0 come#0 to#1 me#0 in peace to#2 help me#1, my#0 heart will be united with you#1; but if you#2 have#1 come#1 to#3 betray me#2 to#4 my#1 enemies when my#2 hands are free of#0 violence, may the God of#1 our fathers see it and judge you#3.”
+g 2 = to#0 meet them
+g 6 = If
+g 7 = in peace
+g 9 = to#1 me
+g 10 = to#2 help me
+g 11 = will be
+g 12 = my#0
+g 13 = with you
+g 14 = heart
+g 15 = united
+g 16 = but if
+g 18 = to#4 my enemies
+g 22 = may + see
+g 23 = the God
+g 24 = of#1 our fathers
+g 0 = And + went out
+g 1 = David
+g 3 4 = saying // “Answered and said” is collapsed to one speech introduction.
+g 8 = you#0 have come + you#2 have come // BSB repeats the same motion clause under both conditions.
+g 17 = to#3 betray me
+g 19 = free of
+g 20 = violence
+g 21 = my#2 hands
+g 25 = and judge
+s 5 = The addressee of the speech has no independent English expression.
+t when = English uses a temporal clause to introduce the idiom “without violence in my hands.”
+t are = Supplied copula in the free-of-violence clause.
+t it = English supplies what God is to see.
+t you#3 = Context supplies the people judged by the final verb.
+
+@ 12:18
+HE: וְר֣וּחַ לָבְשָׁ֗ה אֶת־עֲמָשַׂי֮ רֹ֣אשׁ השלושים לְךָ֤ דָוִיד֙ וְעִמְּךָ֣ בֶן־יִשַׁ֔י שָׁל֨וֹם׀ שָׁל֜וֹם לְךָ֗ וְשָׁלוֹם֙ לְעֹ֣זְרֶ֔ךָ כִּ֥י עֲזָרְךָ֖ אֱלֹהֶ֑יךָ וַיְקַבְּלֵ֣ם דָּוִ֔יד וַֽיִּתְּנֵ֖ם בְּרָאשֵׁ֥י הַגְּדֽוּד׃
+TOK: 0:וְר֣וּחַ 1:לָבְשָׁ֗ה 2:אֶת־ 3:עֲמָשַׂי֮ 4:רֹ֣אשׁ 5:השלושים 6:לְךָ֤ 7:דָוִיד֙ 8:וְעִמְּךָ֣ 9:בֶן־ 10:יִשַׁ֔י 11:שָׁל֨וֹם׀ 12:שָׁל֜וֹם 13:לְךָ֗ 14:וְשָׁלוֹם֙ 15:לְעֹ֣זְרֶ֔ךָ 16:כִּ֥י 17:עֲזָרְךָ֖ 18:אֱלֹהֶ֑יךָ 19:וַיְקַבְּלֵ֣ם 20:דָּוִ֔יד 21:וַֽיִּתְּנֵ֖ם 22:בְּרָאשֵׁ֥י 23:הַגְּדֽוּד׃
+EN: Then the#0 Spirit came upon Amasai, the#1 chief of#0 the#2 Thirty, and#0 he said:  “We#0 are#0 yours, O#0 David#0! We#1 are#1 with you#0, O#1 son of#1 Jesse! Peace, peace#0 to#0 you#1, and#1 peace#1 to#1 your#0 helpers, for your#1 God helps you#2.”   So David#1 received them#0 and#2 made them#1 leaders of#2 his troops.
+g 0 = Then the Spirit
+g 1 = came upon
+g 3 = Amasai
+g 4 = the#1 chief
+g 7 = O#0 David
+g 9 = O#1 son
+g 10 = of#1 Jesse
+g 11 = Peace
+g 12 = peace#0
+g 13 = to#0 you
+g 14 = and#1 peace
+g 15 = to#1 your helpers
+g 16 = for
+g 17 = helps you
+g 18 = your#1 God
+g 19 = So + received them
+g 20 = David#1
+g 21 = and#2 made them
+g 22 = leaders
+g 5 = of#0 the Thirty // BSB follows written השלושים; the qere gives the “officers” form.
+g 6 = yours
+g 8 = with you
+g 23 = of#2 + troops
+s 2 = Direct-object marker for Amasai.
+t and#0 he said = BSB introduces the speech explicitly, with no corresponding verb before the words addressed to David.
+t We#0 are = The Hebrew opens the first address with “yours,” which English turns into a clause.
+t We#1 are = The Hebrew's parallel “with you” is likewise expressed as a clause.
+t his = The troop noun is articular without a possessive suffix.
+
+@ 12:19
+HE: וּמִֽמְּנַשֶּׁ֞ה נָפְל֣וּ עַל־דָּוִ֗יד בְּבֹא֨וֹ עִם־פְּלִשְׁתִּ֧ים עַל־שָׁא֛וּל לַמִּלְחָמָ֖ה וְלֹ֣א עֲזָרֻ֑ם כִּ֣י בְעֵצָ֗ה שִׁלְּחֻ֜הוּ סַרְנֵ֤י פְלִשְׁתִּים֙ לֵאמֹ֔ר בְּרָאשֵׁ֕ינוּ יִפּ֖וֹל אֶל־אֲדֹנָ֥יו שָׁאֽוּל׃
+TOK: 0:וּמִֽמְּנַשֶּׁ֞ה 1:נָפְל֣וּ 2:עַל־ 3:דָּוִ֗יד 4:בְּבֹא֨וֹ 5:עִם־ 6:פְּלִשְׁתִּ֧ים 7:עַל־ 8:שָׁא֛וּל 9:לַמִּלְחָמָ֖ה 10:וְלֹ֣א 11:עֲזָרֻ֑ם 12:כִּ֣י 13:בְעֵצָ֗ה 14:שִׁלְּחֻ֜הוּ 15:סַרְנֵ֤י 16:פְלִשְׁתִּים֙ 17:לֵאמֹ֔ר 18:בְּרָאשֵׁ֕ינוּ 19:יִפּ֖וֹל 20:אֶל־ 21:אֲדֹנָ֥יו 22:שָׁאֽוּל׃
+EN: Some from Manasseh defected to#0 David#0 when he#0 went with the#0 Philistines#0 to#1 fight against Saul#0. (They did not help the#1 Philistines#1 because the#2 Philistine rulers consulted and sent David#1 away, saying, “It will cost us our heads if he#1 defects to#2 his master Saul#1.”)
+g 4 = when he went
+g 5 = with
+g 6 = the#0 Philistines
+g 12 = because
+g 13 = consulted
+g 15 = rulers
+g 16 = the#2 Philistine
+g 17 = saying
+g 18 = It will cost us our heads
+g 20 = to#2
+g 21 = his master
+g 22 = Saul#1
+g 0 = Some from Manasseh
+g 1 = defected
+g 2 = to#0
+g 3 = David#0
+g 7 = against
+g 8 = Saul#0
+g 9 = to#1 fight
+g 10 = not
+g 11 = They did + help the Philistines // The common noun states the referent of the object suffix.
+g 14 = and sent + away
+g 19 = he#1 defects
+t David#1 = BSB supplies the proper name for the object suffix of “sent.”
+t if = English introduces the latter part of the warning as a conditional clause.
+
+@ 12:20
+HE: בְּלֶכְתּ֣וֹ אֶל־צִֽיקְלַ֗ג נָפְל֣וּ עָלָ֣יו׀ מִֽמְּנַשֶּׁ֡ה עַ֠דְנַח וְיוֹזָבָ֤ד וִידִֽיעֲאֵל֙ וּמִיכָאֵ֣ל וְיוֹזָבָ֔ד וֶאֱלִיה֖וּא וְצִלְּתָ֑י רָאשֵׁ֥י הָאֲלָפִ֖ים אֲשֶׁ֥ר לִמְנַשֶּֽׁה׃
+TOK: 0:בְּלֶכְתּ֣וֹ 1:אֶל־ 2:צִֽיקְלַ֗ג 3:נָפְל֣וּ 4:עָלָ֣יו׀ 5:מִֽמְּנַשֶּׁ֡ה 6:עַ֠דְנַח 7:וְיוֹזָבָ֤ד 8:וִידִֽיעֲאֵל֙ 9:וּמִיכָאֵ֣ל 10:וְיוֹזָבָ֔ד 11:וֶאֱלִיה֖וּא 12:וְצִלְּתָ֑י 13:רָאשֵׁ֥י 14:הָאֲלָפִ֖ים 15:אֲשֶׁ֥ר 16:לִמְנַשֶּֽׁה׃
+EN: When David went to#0 Ziklag, these men of#0 Manasseh#0 defected to#1 him:  Adnah, Jozabad#0, Jediael, Michael, Jozabad#1, Elihu, and Zillethai, chiefs of#1 thousands in Manasseh#1.
+g 1 = to#0
+g 2 = Ziklag
+g 3 = defected
+g 4 = to#1 him
+g 6 = Adnah
+g 7 = Jozabad#0
+g 8 = Jediael
+g 9 = Michael
+g 10 = Jozabad#1
+g 11 = Elihu
+g 12 = and Zillethai
+g 13 = chiefs
+g 14 = of#1 thousands
+g 16 = in Manasseh
+g 0 = When + went
+g 5 = of#0 Manasseh
+s 15 = The source relative “that belong to Manasseh” is compressed to “in Manasseh.”
+t David = The proper name states the referent of the motion verb's subject suffix.
+t these men = English supplies the subject as a phrase; Hebrew gives the plural verb and the partitive reference to Manasseh.
+
+@ 12:21
+HE: וְהֵ֗מָּה עָזְר֤וּ עִם־דָּוִיד֙ עַֽל־הַגְּד֔וּד כִּֽי־גִבּ֥וֹרֵי חַ֖יִל כֻּלָּ֑ם וַיִּהְי֥וּ שָׂרִ֖ים בַּצָּבָֽא׃
+TOK: 0:וְהֵ֗מָּה 1:עָזְר֤וּ 2:עִם־ 3:דָּוִיד֙ 4:עַֽל־ 5:הַגְּד֔וּד 6:כִּֽי־ 7:גִבּ֥וֹרֵי 8:חַ֖יִל 9:כֻּלָּ֑ם 10:וַיִּהְי֥וּ 11:שָׂרִ֖ים 12:בַּצָּבָֽא׃
+EN: They helped David against the#0 raiders, for they were all mighty men of valor and commanders in the#1 army.
+g 0 = They
+g 1 = helped
+g 3 = David
+g 4 = against
+g 5 = the#0 raiders
+g 6 = for
+g 7 = mighty men
+g 8 = of valor
+g 12 = in the army
+g 9 = they + all // The written suffix supplies the personal subject of the description.
+g 10 = were + and // English shares the copula between the descriptions and places it before the first.
+g 11 = commanders
+s 2 = Hebrew uses “with David” with the help verb; the English takes David as a direct object.
+
+@ 12:22
+HE: כִּ֚י לְעֶת־י֣וֹם בְּי֔וֹם יָבֹ֥אוּ עַל־דָּוִ֖יד לְעָזְר֑וֹ עַד־לְמַחֲנֶ֥ה גָד֖וֹל כְּמַחֲנֵ֥ה אֱלֹהִֽים׃
+TOK: 0:כִּ֚י 1:לְעֶת־ 2:י֣וֹם 3:בְּי֔וֹם 4:יָבֹ֥אוּ 5:עַל־ 6:דָּוִ֖יד 7:לְעָזְר֑וֹ 8:עַד־ 9:לְמַחֲנֶ֥ה 10:גָד֖וֹל 11:כְּמַחֲנֵ֥ה 12:אֱלֹהִֽים׃
+EN: For at that time men came to#0 David day#0 after day#1 to#1 help him, until he had a great army#0, like the army#1 of God.
+g 0 = For
+g 1 = at + time
+g 2 = day#0
+g 3 = after day
+g 4 = men came
+g 5 = to#0
+g 6 = David
+g 7 = to#1 help him
+g 8 = until
+g 9 = army#0
+g 11 = like the army
+g 12 = of God
+g 10 = a great
+t that = Supplied demonstrative in the time expression.
+t he had = The Hebrew result is a prepositional phrase, “until a large camp,” which the BSB renders as a clause.
+
+@ 12:23
+HE: וְ֠אֵלֶּה מִסְפְּרֵ֞י רָאשֵׁ֤י הֶֽחָלוּץ֙ לַצָּבָ֔א בָּ֥אוּ עַל־דָּוִ֖יד חֶבְר֑וֹנָה לְהָסֵ֞ב מַלְכ֥וּת שָׁא֛וּל אֵלָ֖יו כְּפִ֥י יְהוָֽה׃
+TOK: 0:וְ֠אֵלֶּה 1:מִסְפְּרֵ֞י 2:רָאשֵׁ֤י 3:הֶֽחָלוּץ֙ 4:לַצָּבָ֔א 5:בָּ֥אוּ 6:עַל־ 7:דָּוִ֖יד 8:חֶבְר֑וֹנָה 9:לְהָסֵ֞ב 10:מַלְכ֥וּת 11:שָׁא֛וּל 12:אֵלָ֖יו 13:כְּפִ֥י 14:יְהוָֽה׃
+EN: Now these are the#0 numbers of#0 men armed for battle who came to#0 David at Hebron to#1 turn Saul’s kingdom over to#2 him, in accordance with the#1 word of#1 the#2 LORD:
+g 0 = Now these
+g 1 = the#0 numbers
+g 2 = of#0 men
+g 3 = armed
+g 4 = for battle
+g 5 = who came
+g 6 = to#0
+g 7 = David
+g 8 = at Hebron
+g 10 = kingdom
+g 12 = to#2 him
+g 9 = to#1 turn + over
+g 11 = Saul’s
+g 13 = in accordance with the word
+g 14 = of#1 the LORD
+t are = Supplied copula in the heading.
+
+@ 12:24
+HE: בְּנֵ֣י יְהוּדָ֔ה נֹשְׂאֵ֥י צִנָּ֖ה וָרֹ֑מַח שֵׁ֧שֶׁת אֲלָפִ֛ים וּשְׁמוֹנֶ֥ה מֵא֖וֹת חֲלוּצֵ֥י צָבָֽא׃
+TOK: 0:בְּנֵ֣י 1:יְהוּדָ֔ה 2:נֹשְׂאֵ֥י 3:צִנָּ֖ה 4:וָרֹ֑מַח 5:שֵׁ֧שֶׁת 6:אֲלָפִ֛ים 7:וּשְׁמוֹנֶ֥ה 8:מֵא֖וֹת 9:חֲלוּצֵ֥י 10:צָבָֽא׃
+EN: From Judah: 6,800 armed troops bearing shields and spears.
+g 2 = bearing
+g 3 = shields
+g 4 = and spears
+g 9 = armed
+g 10 = troops
+g 0 1 = From Judah // English describes the sons of Judah by their common origin.
+g 5 6 7 8 = 6,800 // Both the thousands and the hundreds are part of the printed total.
+
+@ 12:25
+HE: מִן־בְּנֵ֣י שִׁמְע֗וֹן גִּבּ֤וֹרֵי חַ֙יִל֙ לַצָּבָ֔א שִׁבְעַ֥ת אֲלָפִ֖ים וּמֵאָֽה׃
+TOK: 0:מִן־ 1:בְּנֵ֣י 2:שִׁמְע֗וֹן 3:גִּבּ֤וֹרֵי 4:חַ֙יִל֙ 5:לַצָּבָ֔א 6:שִׁבְעַ֥ת 7:אֲלָפִ֖ים 8:וּמֵאָֽה׃
+EN: From Simeon: 7,100 mighty men of valor, ready for battle.
+g 0 = From
+g 3 = mighty men
+g 4 = of valor
+g 5 = ready for battle
+g 1 2 = Simeon
+g 6 7 8 = 7,100
+
+@ 12:26
+HE: מִן־בְּנֵי֙ הַלֵּוִ֔י אַרְבַּ֥עַת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:מִן־ 1:בְּנֵי֙ 2:הַלֵּוִ֔י 3:אַרְבַּ֥עַת 4:אֲלָפִ֖ים 5:וְשֵׁ֥שׁ 6:מֵאֽוֹת׃
+EN: From Levi: 4,600,
+g 0 = From
+g 1 2 = Levi
+g 3 4 5 6 = 4,600
+
+@ 12:27
+HE: וִיהוֹיָדָ֖ע הַנָּגִ֣יד לְאַהֲרֹ֑ן וְעִמּ֕וֹ שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁבַ֥ע מֵאֽוֹת׃
+TOK: 0:וִיהוֹיָדָ֖ע 1:הַנָּגִ֣יד 2:לְאַהֲרֹ֑ן 3:וְעִמּ֕וֹ 4:שְׁלֹ֥שֶׁת 5:אֲלָפִ֖ים 6:וּשְׁבַ֥ע 7:מֵאֽוֹת׃
+EN: including Jehoiada, leader of#0 the house of#1 Aaron, with 3,700 men,
+g 0 = including Jehoiada
+g 1 = leader
+g 3 = with
+g 2 = of#0 + Aaron
+g 4 5 6 7 = 3,700
+t the house of = The English expands the named group to Aaron's house; Hebrew simply names Aaron.
+t men = English adds the count's unit.
+
+@ 12:28
+HE: וְצָד֥וֹק נַ֖עַר גִּבּ֣וֹר חָ֑יִל וּבֵית־אָבִ֥יו שָׂרִ֖ים עֶשְׂרִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:וְצָד֥וֹק 1:נַ֖עַר 2:גִּבּ֣וֹר 3:חָ֑יִל 4:וּבֵית־ 5:אָבִ֥יו 6:שָׂרִ֖ים 7:עֶשְׂרִ֥ים 8:וּשְׁנָֽיִם׃
+EN: and Zadok, a mighty young man of valor, with 22 commanders from his own family.
+g 0 = and Zadok
+g 1 = young man
+g 2 = a mighty
+g 3 = of valor
+g 6 = commanders
+g 4 5 = with + from his own family // English gives the combined household phrase a different position and makes the officers a complement.
+g 7 8 = 22
+
+@ 12:29
+HE: וּמִן־בְּנֵ֧י בִנְיָמִ֛ן אֲחֵ֥י שָׁא֖וּל שְׁלֹ֣שֶׁת אֲלָפִ֑ים וְעַד־הֵ֙נָּה֙ מַרְבִּיתָ֔ם שֹׁמְרִ֕ים מִשְׁמֶ֖רֶת בֵּ֥ית שָׁאֽוּל׃
+TOK: 0:וּמִן־ 1:בְּנֵ֧י 2:בִנְיָמִ֛ן 3:אֲחֵ֥י 4:שָׁא֖וּל 5:שְׁלֹ֣שֶׁת 6:אֲלָפִ֑ים 7:וְעַד־ 8:הֵ֙נָּה֙ 9:מַרְבִּיתָ֔ם 10:שֹׁמְרִ֕ים 11:מִשְׁמֶ֖רֶת 12:בֵּ֥ית 13:שָׁאֽוּל׃
+EN: From Benjamin, the#0 kinsmen of#0 Saul#0: 3,000, most of#1 whom had remained loyal to#0 the#1 house of#2 Saul#1 up to#1 that time.
+g 0 = From
+g 3 = the#0 kinsmen
+g 4 = of#0 Saul
+g 5 6 = 3,000
+g 7 = up to
+g 8 = that time
+g 9 = most of whom
+g 12 = the#1 house
+g 13 = of#2 Saul
+g 1 2 = Benjamin
+g 10 11 = had remained loyal to // The verb and related noun form the expression for keeping charge.
+
+@ 12:30
+HE: וּמִן־בְּנֵ֣י אֶפְרַ֔יִם עֶשְׂרִ֥ים אֶ֖לֶף וּשְׁמוֹנֶ֣ה מֵא֑וֹת גִּבּ֣וֹרֵי חַ֔יִל אַנְשֵׁ֥י שֵׁמ֖וֹת לְבֵ֥ית אֲבוֹתָֽם׃
+TOK: 0:וּמִן־ 1:בְּנֵ֣י 2:אֶפְרַ֔יִם 3:עֶשְׂרִ֥ים 4:אֶ֖לֶף 5:וּשְׁמוֹנֶ֣ה 6:מֵא֑וֹת 7:גִּבּ֣וֹרֵי 8:חַ֔יִל 9:אַנְשֵׁ֥י 10:שֵׁמ֖וֹת 11:לְבֵ֥ית 12:אֲבוֹתָֽם׃
+EN: From Ephraim: 20,800 mighty men of valor, famous among their own clans.
+g 0 = From
+g 7 = mighty men
+g 8 = of valor
+g 1 2 = Ephraim
+g 3 4 5 6 = 20,800
+g 9 10 = famous // The construct “men of names” is rendered as a description of the men.
+g 11 12 = among their own clans
+
+@ 12:31
+HE: וּמֵחֲצִי֙ מַטֵּ֣ה מְנַשֶּׁ֔ה שְׁמוֹנָ֥ה עָשָׂ֖ר אָ֑לֶף אֲשֶׁ֤ר נִקְּבוּ֙ בְּשֵׁמ֔וֹת לָב֖וֹא לְהַמְלִ֥יךְ אֶת־דָּוִֽיד׃
+TOK: 0:וּמֵחֲצִי֙ 1:מַטֵּ֣ה 2:מְנַשֶּׁ֔ה 3:שְׁמוֹנָ֥ה 4:עָשָׂ֖ר 5:אָ֑לֶף 6:אֲשֶׁ֤ר 7:נִקְּבוּ֙ 8:בְּשֵׁמ֔וֹת 9:לָב֖וֹא 10:לְהַמְלִ֥יךְ 11:אֶת־ 12:דָּוִֽיד׃
+EN: From the half-tribe of Manasseh: 18,000 designated by name to come and make David king.
+g 2 = of Manasseh
+g 7 = designated
+g 8 = by name
+g 9 = to come
+g 0 1 = From the half-tribe
+g 3 4 5 = 18,000
+g 10 = and make + king
+g 12 = David
+s 6 = The relative becomes an unintroduced English participial clause.
+s 11 = Direct-object marker for David.
+
+@ 12:32
+HE: וּמִבְּנֵ֣י יִשָּׂשכָ֗ר יוֹדְעֵ֤י בִינָה֙ לַֽעִתִּ֔ים לָדַ֖עַת מַה־יַּעֲשֶׂ֣ה יִשְׂרָאֵ֑ל רָאשֵׁיהֶ֣ם מָאתַ֔יִם וְכָל־אֲחֵיהֶ֖ם עַל־פִּיהֶֽם׃
+TOK: 0:וּמִבְּנֵ֣י 1:יִשָּׂשכָ֗ר 2:יוֹדְעֵ֤י 3:בִינָה֙ 4:לַֽעִתִּ֔ים 5:לָדַ֖עַת 6:מַה־ 7:יַּעֲשֶׂ֣ה 8:יִשְׂרָאֵ֑ל 9:רָאשֵׁיהֶ֣ם 10:מָאתַ֔יִם 11:וְכָל־ 12:אֲחֵיהֶ֖ם 13:עַל־ 14:פִּיהֶֽם׃
+EN: From Issachar, men who understood the times and knew what Israel should do: 200 chiefs with all their#0 kinsmen at their#1 command.
+g 4 = the times
+g 5 = and knew
+g 6 = what
+g 7 = should do
+g 8 = Israel
+g 10 = 200
+g 11 = with all
+g 12 = their#0 kinsmen
+g 13 = at
+g 14 = their#1 command
+g 0 1 = From Issachar
+g 2 3 = men who understood // The construct participle and the noun “understanding” form the whole description.
+g 9 = chiefs
+
+@ 12:33
+HE: מִזְּבֻל֞וּן יוֹצְאֵ֣י צָבָ֗א עֹרְכֵ֧י מִלְחָמָ֛ה בְּכָל־כְּלֵ֥י מִלְחָמָ֖ה חֲמִשִּׁ֣ים אָ֑לֶף וְלַעֲדֹ֖ר בְּלֹא־לֵ֥ב וָלֵֽב׃
+TOK: 0:מִזְּבֻל֞וּן 1:יוֹצְאֵ֣י 2:צָבָ֗א 3:עֹרְכֵ֧י 4:מִלְחָמָ֛ה 5:בְּכָל־ 6:כְּלֵ֥י 7:מִלְחָמָ֖ה 8:חֲמִשִּׁ֣ים 9:אָ֑לֶף 10:וְלַעֲדֹ֖ר 11:בְּלֹא־ 12:לֵ֥ב 13:וָלֵֽב׃
+EN: From Zebulun: 50,000 fit for#0 service, trained for#1 battle with#0 all kinds of#0 weapons of#1 war, who with#1 one purpose were devoted to David.
+g 0 = From Zebulun
+g 3 = trained
+g 4 = for#1 battle
+g 6 = of#0 weapons
+g 7 = of#1 war
+g 8 9 = 50,000
+g 1 2 = fit for service
+g 5 = with#0 all
+g 10 = who + were devoted // The source infinitive provides the supporting action; its recipient is the variant addition.
+g 11 12 13 = with#1 one purpose // BSB renders “without a heart and a heart” positively.
+t kinds = BSB supplies the head for “all kinds” in the weapons phrase.
+t to David = Variant 1chr-12-33: the LXX explicitly supplies the recipient, which the Hebrew leaves implicit.
+
+@ 12:34
+HE: וּמִנַּפְתָּלִ֖י שָׂרִ֣ים אָ֑לֶף וְעִמָּהֶם֙ בְּצִנָּ֣ה וַחֲנִ֔ית שְׁלֹשִׁ֥ים וְשִׁבְעָ֖ה אָֽלֶף׃
+TOK: 0:וּמִנַּפְתָּלִ֖י 1:שָׂרִ֣ים 2:אָ֑לֶף 3:וְעִמָּהֶם֙ 4:בְּצִנָּ֣ה 5:וַחֲנִ֔ית 6:שְׁלֹשִׁ֥ים 7:וְשִׁבְעָ֖ה 8:אָֽלֶף׃
+EN: From Naphtali: 1,000#0 commanders, accompanied by 37,000#1 men with shield and spear.
+g 0 = From Naphtali
+g 5 = and spear
+g 1 = commanders
+g 2 = 1,000
+g 3 = accompanied by
+g 4 = with shield
+g 6 7 8 = 37,000
+t men = English supplies the noun after the count.
+
+@ 12:35
+HE: וּמִן־הַדָּנִי֙ עֹרְכֵ֣י מִלְחָמָ֔ה עֶשְׂרִֽים־וּשְׁמוֹנָ֥ה אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:וּמִן־ 1:הַדָּנִי֙ 2:עֹרְכֵ֣י 3:מִלְחָמָ֔ה 4:עֶשְׂרִֽים־ 5:וּשְׁמוֹנָ֥ה 6:אֶ֖לֶף 7:וְשֵׁ֥שׁ 8:מֵאֽוֹת׃
+EN: From Dan: 28,600 prepared for battle.
+g 0 = From
+g 1 = Dan
+g 2 = prepared
+g 3 = for battle
+g 4 5 6 7 8 = 28,600
+
+@ 12:36
+HE: וּמֵאָשֵׁ֗ר יוֹצְאֵ֥י צָבָ֛א לַעֲרֹ֥ךְ מִלְחָמָ֖ה אַרְבָּעִ֥ים אָֽלֶף׃
+TOK: 0:וּמֵאָשֵׁ֗ר 1:יוֹצְאֵ֥י 2:צָבָ֛א 3:לַעֲרֹ֥ךְ 4:מִלְחָמָ֖ה 5:אַרְבָּעִ֥ים 6:אָֽלֶף׃
+EN: From Asher: 40,000 fit for#0 service, prepared for#1 battle.
+g 0 = From Asher
+g 3 = prepared
+g 4 = for#1 battle
+g 5 6 = 40,000
+g 1 2 = fit for service
+
+@ 12:37
+HE: וּמֵעֵ֣בֶר לַ֠יַּרְדֵּן מִן־הָראוּבֵנִ֨י וְהַגָּדִ֜י וַחֲצִ֣י׀ שֵׁ֣בֶט מְנַשֶּׁ֗ה בְּכֹל֙ כְּלֵי֙ צְבָ֣א מִלְחָמָ֔ה מֵאָ֥ה וְעֶשְׂרִ֖ים אָֽלֶף׃
+TOK: 0:וּמֵעֵ֣בֶר 1:לַ֠יַּרְדֵּן 2:מִן־ 3:הָראוּבֵנִ֨י 4:וְהַגָּדִ֜י 5:וַחֲצִ֣י׀ 6:שֵׁ֣בֶט 7:מְנַשֶּׁ֗ה 8:בְּכֹל֙ 9:כְּלֵי֙ 10:צְבָ֣א 11:מִלְחָמָ֔ה 12:מֵאָ֥ה 13:וְעֶשְׂרִ֖ים 14:אָֽלֶף׃
+EN: And from#0 east of#0 the#0 Jordan, from#1 Reuben, Gad, and the#1 half-tribe of#1 Manasseh there: 120,000 armed with every kind of#2 weapon of#3 war.
+g 0 = And from east
+g 1 = of#0 the Jordan
+g 2 = from#1
+g 3 = Reuben
+g 4 = Gad
+g 7 = of#1 Manasseh
+g 8 = with every
+g 9 = of#2 weapon
+g 11 = of#3 war
+g 5 6 = and the half-tribe
+g 12 13 14 = 120,000
+s 10 = The construct's military-service word is compressed into the English “weapon of war” phrase.
+t there = English identifies the previously stated region of these Manassites.
+t armed = The Hebrew gives the instrumental phrase without naming the act of arming.
+t kind = BSB supplies the head of the quantifier “every” in the weapons phrase.
+
+@ 12:38
+HE: כָּל־אֵ֜לֶּה אַנְשֵׁ֣י מִלְחָמָה֮ עֹדְרֵ֣י מַעֲרָכָה֒ בְּלֵבָ֤ב שָׁלֵם֙ בָּ֣אוּ חֶבְר֔וֹנָה לְהַמְלִ֥יךְ אֶת־דָּוִ֖יד עַל־כָּל־יִשְׂרָאֵ֑ל וְ֠גַם כָּל־שֵׁרִ֧ית יִשְׂרָאֵ֛ל לֵ֥ב אֶחָ֖ד לְהַמְלִ֥יךְ אֶת־דָּוִֽיד׃
+TOK: 0:כָּל־ 1:אֵ֜לֶּה 2:אַנְשֵׁ֣י 3:מִלְחָמָה֮ 4:עֹדְרֵ֣י 5:מַעֲרָכָה֒ 6:בְּלֵבָ֤ב 7:שָׁלֵם֙ 8:בָּ֣אוּ 9:חֶבְר֔וֹנָה 10:לְהַמְלִ֥יךְ 11:אֶת־ 12:דָּוִ֖יד 13:עַל־ 14:כָּל־ 15:יִשְׂרָאֵ֑ל 16:וְ֠גַם 17:כָּל־ 18:שֵׁרִ֧ית 19:יִשְׂרָאֵ֛ל 20:לֵ֥ב 21:אֶחָ֖ד 22:לְהַמְלִ֥יךְ 23:אֶת־ 24:דָּוִֽיד׃
+EN: All these men of#0 war, arrayed for battle, came to#0 Hebron fully determined to#1 make#0 David#0 king#0 over all#0 Israel. And all#1 the#0 rest of#1 the#1 Israelites were of#2 one mind to#2 make#1 David#1 king#1.
+g 0 = All
+g 1 = these
+g 2 = men
+g 3 = of#0 war
+g 4 = arrayed
+g 5 = for battle
+g 13 = over
+g 14 = all#0
+g 15 = Israel
+g 16 = And
+g 17 = all#1
+g 18 = the#0 rest
+g 19 = of#1 the Israelites
+g 6 7 = fully determined // The idiom “with a whole heart” expresses their resolve.
+g 8 = came to
+g 9 = Hebron
+g 10 = to#1 make + king#0
+g 12 = David#0
+g 20 = of#2 + mind
+g 21 = one
+g 22 = to#2 make + king#1
+g 24 = David#1
+s 11 = Direct-object marker before the first mention of David.
+s 23 = Direct-object marker before the second mention of David.
+t were = Supplied copula of the one-mind expression.
+
+@ 12:39
+HE: וַיִּהְיוּ־שָׁ֤ם עִם־דָּוִיד֙ יָמִ֣ים שְׁלוֹשָׁ֔ה אֹכְלִ֖ים וְשׁוֹתִ֑ים כִּֽי־הֵכִ֥ינוּ לָהֶ֖ם אֲחֵיהֶֽם׃
+TOK: 0:וַיִּהְיוּ־ 1:שָׁ֤ם 2:עִם־ 3:דָּוִיד֙ 4:יָמִ֣ים 5:שְׁלוֹשָׁ֔ה 6:אֹכְלִ֖ים 7:וְשׁוֹתִ֑ים 8:כִּֽי־ 9:הֵכִ֥ינוּ 10:לָהֶ֖ם 11:אֲחֵיהֶֽם׃
+EN: They spent three days there eating and drinking with David, for#0 their relatives had provided for#1 them.
+g 0 = They spent
+g 1 = there
+g 2 = with
+g 3 = David
+g 4 = days
+g 5 = three
+g 6 = eating
+g 7 = and drinking
+g 8 = for#0
+g 9 = had provided
+g 10 = for#1 them
+g 11 = their relatives
+
+@ 12:40
+HE: וְגַ֣ם הַקְּרֽוֹבִים־אֲ֠לֵיהֶם עַד־יִשָׂשכָ֨ר וּזְבֻל֜וּן וְנַפְתָּלִ֗י מְבִיאִ֣ים לֶ֡חֶם בַּחֲמוֹרִ֣ים וּבַגְּמַלִּ֣ים וּבַפְּרָדִ֣ים׀ וּֽבַבָּקָ֡ר מַאֲכָ֡ל קֶ֠מַח דְּבֵלִ֨ים וְצִמּוּקִ֧ים וְיַֽיִן־וְשֶׁ֛מֶן וּבָקָ֥ר וְצֹ֖אן לָרֹ֑ב כִּ֥י שִׂמְחָ֖ה בְּיִשְׂרָאֵֽל׃
+TOK: 0:וְגַ֣ם 1:הַקְּרֽוֹבִים־ 2:אֲ֠לֵיהֶם 3:עַד־ 4:יִשָׂשכָ֨ר 5:וּזְבֻל֜וּן 6:וְנַפְתָּלִ֗י 7:מְבִיאִ֣ים 8:לֶ֡חֶם 9:בַּחֲמוֹרִ֣ים 10:וּבַגְּמַלִּ֣ים 11:וּבַפְּרָדִ֣ים׀ 12:וּֽבַבָּקָ֡ר 13:מַאֲכָ֡ל 14:קֶ֠מַח 15:דְּבֵלִ֨ים 16:וְצִמּוּקִ֧ים 17:וְיַֽיִן־ 18:וְשֶׁ֛מֶן 19:וּבָקָ֥ר 20:וְצֹ֖אן 21:לָרֹ֑ב 22:כִּ֥י 23:שִׂמְחָ֖ה 24:בְּיִשְׂרָאֵֽל׃
+EN: And their neighbors from as#0 far away as#1 Issachar, Zebulun, and#0 Naphtali came bringing food on donkeys, camels, mules, and#1 oxen#0—abundant supplies of flour, fig cakes#0 and#2 raisin cakes#1, wine and#3 oil, oxen#1 and#4 sheep. Indeed, there was joy in Israel.
+g 4 = Issachar
+g 5 = Zebulun
+g 6 = and#0 Naphtali
+g 7 = came bringing
+g 8 = food
+g 9 = on donkeys
+g 10 = camels
+g 11 = mules
+g 12 = and#1 oxen
+g 14 = of flour
+g 15 = fig cakes
+g 22 = Indeed
+g 24 = in Israel
+g 0 = And
+g 1 = neighbors
+g 2 = their
+g 3 = from as far away as
+g 13 = supplies
+g 16 = and#2 raisin cakes
+g 17 = wine
+g 18 = and#3 oil
+g 19 = oxen#1
+g 20 = and#4 sheep
+g 21 = abundant
+g 23 = joy
+t there was = Supplied English existential phrase.

@@ -1,0 +1,716 @@
+# Old Testament BSB review: Numbers 33
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 33:1
+HE: אֵ֜לֶּה מַסְעֵ֣י בְנֵֽי־יִשְׂרָאֵ֗ל אֲשֶׁ֥ר יָצְא֛וּ מֵאֶ֥רֶץ מִצְרַ֖יִם לְצִבְאֹתָ֑ם בְּיַד־מֹשֶׁ֖ה וְאַהֲרֹֽן׃
+TOK: 0:אֵ֜לֶּה 1:מַסְעֵ֣י 2:בְנֵֽי־ 3:יִשְׂרָאֵ֗ל 4:אֲשֶׁ֥ר 5:יָצְא֛וּ 6:מֵאֶ֥רֶץ 7:מִצְרַ֖יִם 8:לְצִבְאֹתָ֑ם 9:בְּיַד־ 10:מֹשֶׁ֖ה 11:וְאַהֲרֹֽן׃
+EN: These are the#0 journeys of#0 the#1 Israelites when they came out of#1 the#2 land of#2 Egypt by their divisions under the#3 leadership of#3 Moses and Aaron.
+g 0 = These
+g 1 = the#0 journeys
+g 2 3 = of#0 the Israelites
+g 4 = when
+g 5 = they came out
+g 6 = of#1 the land
+g 7 = of#2 Egypt
+g 8 = by their divisions
+g 9 = under the leadership
+g 10 = of#3 Moses
+g 11 = and Aaron
+t are = Supplied copula identifying the journeys.
+
+@ 33:2
+HE: וַיִּכְתֹּ֨ב מֹשֶׁ֜ה אֶת־מוֹצָאֵיהֶ֛ם לְמַסְעֵיהֶ֖ם עַל־פִּ֣י יְהוָ֑ה וְאֵ֥לֶּה מַסְעֵיהֶ֖ם לְמוֹצָאֵיהֶֽם׃
+TOK: 0:וַיִּכְתֹּ֨ב 1:מֹשֶׁ֜ה 2:אֶת־ 3:מוֹצָאֵיהֶ֛ם 4:לְמַסְעֵיהֶ֖ם 5:עַל־ 6:פִּ֣י 7:יְהוָ֑ה 8:וְאֵ֥לֶּה 9:מַסְעֵיהֶ֖ם 10:לְמוֹצָאֵיהֶֽם׃
+EN: At the#0 LORD’s command, Moses recorded the#1 stages#0 of their#0 journey. These are the#2 stages#1 listed by their#1 starting points:
+g 0 = recorded
+g 1 = Moses
+g 3 = the#1 stages
+g 4 = of their journey
+g 5 = At
+g 6 = command
+g 7 = the#0 LORD’s
+g 8 = These
+g 9 = the#2 stages
+g 10 = by their starting points
+s 2 = The object marker has no English counterpart.
+t listed = Supplied participle describing the order in which the stages are presented.
+t are = Supplied copula introducing the stages.
+
+@ 33:3
+HE: וַיִּסְע֤וּ מֵֽרַעְמְסֵס֙ בַּחֹ֣דֶשׁ הָֽרִאשׁ֔וֹן בַּחֲמִשָּׁ֥ה עָשָׂ֛ר י֖וֹם לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן מִֽמָּחֳרַ֣ת הַפֶּ֗סַח יָצְא֤וּ בְנֵֽי־יִשְׂרָאֵל֙ בְּיָ֣ד רָמָ֔ה לְעֵינֵ֖י כָּל־מִצְרָֽיִם׃
+TOK: 0:וַיִּסְע֤וּ 1:מֵֽרַעְמְסֵס֙ 2:בַּחֹ֣דֶשׁ 3:הָֽרִאשׁ֔וֹן 4:בַּחֲמִשָּׁ֥ה 5:עָשָׂ֛ר 6:י֖וֹם 7:לַחֹ֣דֶשׁ 8:הָרִאשׁ֑וֹן 9:מִֽמָּחֳרַ֣ת 10:הַפֶּ֗סַח 11:יָצְא֤וּ 12:בְנֵֽי־ 13:יִשְׂרָאֵל֙ 14:בְּיָ֣ד 15:רָמָ֔ה 16:לְעֵינֵ֖י 17:כָּל־ 18:מִצְרָֽיִם׃
+EN: On the#0 fifteenth day#0 of#0 the#1 first month, on the#2 day#1 after the#3 Passover, the#4 Israelites set out#0 from Rameses. They marched out#1 defiantly in full view of#1 all the#5 Egyptians,
+g 0 = set out
+g 1 = from Rameses
+g 2 = month
+g 3 = the#1 first
+g 4 5 = On the fifteenth
+g 6 = day#0
+g 7 = of#0
+g 9 = on the day after
+g 10 = the#3 Passover
+g 11 = marched out
+g 12 13 = They
+g 14 15 = defiantly
+g 16 = in full view
+g 17 = of#1 all
+g 18 = the#5 Egyptians
+s 8 = Repeated “first” in the month specification is expressed once.
+t the#4 Israelites = Supplied proper name for the implicit subject of “set out”.
+
+@ 33:4
+HE: וּמִצְרַ֣יִם מְקַבְּרִ֗ים אֵת֩ אֲשֶׁ֨ר הִכָּ֧ה יְהוָ֛ה בָּהֶ֖ם כָּל־בְּכ֑וֹר וּבֵאלֹ֣הֵיהֶ֔ם עָשָׂ֥ה יְהוָ֖ה שְׁפָטִֽים׃
+TOK: 0:וּמִצְרַ֣יִם 1:מְקַבְּרִ֗ים 2:אֵת֩ 3:אֲשֶׁ֨ר 4:הִכָּ֧ה 5:יְהוָ֛ה 6:בָּהֶ֖ם 7:כָּל־ 8:בְּכ֑וֹר 9:וּבֵאלֹ֣הֵיהֶ֔ם 10:עָשָׂ֥ה 11:יְהוָ֖ה 12:שְׁפָטִֽים׃
+EN: who were burying all their#0 firstborn, whom the#0 LORD#0 had#0 struck down among them; for the#1 LORD#1 had#1 executed judgment against their#1 gods.
+g 0 = who
+g 1 = were burying
+g 3 = whom
+g 4 = had#0 struck down
+g 5 = the#0 LORD
+g 6 = among them
+g 7 = all
+g 8 = firstborn
+g 9 = for + against their gods
+g 10 = had#1 executed
+g 11 = the#1 LORD
+g 12 = judgment
+s 2 = The object marker has no English counterpart.
+t their#0 = Supplied possessive identifying the Egyptian firstborn.
+
+@ 33:5
+HE: וַיִּסְע֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל מֵרַעְמְסֵ֑ס וַֽיַּחֲנ֖וּ בְּסֻכֹּֽת׃
+TOK: 0:וַיִּסְע֥וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֖ל 3:מֵרַעְמְסֵ֑ס 4:וַֽיַּחֲנ֖וּ 5:בְּסֻכֹּֽת׃
+EN: The Israelites set out from Rameses and camped at Succoth.
+g 0 = set out
+g 1 2 = The Israelites
+g 3 = from Rameses
+g 4 = and camped
+g 5 = at Succoth
+
+@ 33:6
+HE: וַיִּסְע֖וּ מִסֻּכֹּ֑ת וַיַּחֲנ֣וּ בְאֵתָ֔ם אֲשֶׁ֖ר בִּקְצֵ֥ה הַמִּדְבָּֽר׃
+TOK: 0:וַיִּסְע֖וּ 1:מִסֻּכֹּ֑ת 2:וַיַּחֲנ֣וּ 3:בְאֵתָ֔ם 4:אֲשֶׁ֖ר 5:בִּקְצֵ֥ה 6:הַמִּדְבָּֽר׃
+EN: They set out from Succoth and camped at Etham, on the#0 edge of the#1 wilderness.
+g 0 = They set out
+g 1 = from Succoth
+g 2 = and camped
+g 3 = at Etham
+g 5 = on the edge
+g 6 = of the wilderness
+s 4 = The relative is implicit in the description of Etham's location.
+
+@ 33:7
+HE: וַיִּסְעוּ֙ מֵֽאֵתָ֔ם וַיָּ֙שָׁב֙ עַל־פִּ֣י הַחִירֹ֔ת אֲשֶׁ֥ר עַל־פְּנֵ֖י בַּ֣עַל צְפ֑וֹן וַֽיַּחֲנ֖וּ לִפְנֵ֥י מִגְדֹּֽל׃
+TOK: 0:וַיִּסְעוּ֙ 1:מֵֽאֵתָ֔ם 2:וַיָּ֙שָׁב֙ 3:עַל־ 4:פִּ֣י 5:הַחִירֹ֔ת 6:אֲשֶׁ֥ר 7:עַל־ 8:פְּנֵ֖י 9:בַּ֣עַל 10:צְפ֑וֹן 11:וַֽיַּחֲנ֖וּ 12:לִפְנֵ֥י 13:מִגְדֹּֽל׃
+EN: They set out from Etham and#0 turned back to Pi-hahiroth, opposite Baal-zephon, and#1 they camped near Migdol.
+g 0 = They set out
+g 1 = from Etham
+g 2 = and#0 turned back
+g 3 = to
+g 4 5 = Pi-hahiroth
+g 7 8 = opposite
+g 9 10 = Baal-zephon
+g 11 = and#1 they camped
+g 12 = near
+g 13 = Migdol
+s 6 = The relative is implicit in the description of the place.
+
+@ 33:8
+HE: וַיִּסְעוּ֙ מִפְּנֵ֣י הַֽחִירֹ֔ת וַיַּֽעַבְר֥וּ בְתוֹךְ־הַיָּ֖ם הַמִּדְבָּ֑רָה וַיֵּ֨לְכ֜וּ דֶּ֣רֶךְ שְׁלֹ֤שֶׁת יָמִים֙ בְּמִדְבַּ֣ר אֵתָ֔ם וַֽיַּחֲנ֖וּ בְּמָרָֽה׃
+TOK: 0:וַיִּסְעוּ֙ 1:מִפְּנֵ֣י 2:הַֽחִירֹ֔ת 3:וַיַּֽעַבְר֥וּ 4:בְתוֹךְ־ 5:הַיָּ֖ם 6:הַמִּדְבָּ֑רָה 7:וַיֵּ֨לְכ֜וּ 8:דֶּ֣רֶךְ 9:שְׁלֹ֤שֶׁת 10:יָמִים֙ 11:בְּמִדְבַּ֣ר 12:אֵתָ֔ם 13:וַֽיַּחֲנ֖וּ 14:בְּמָרָֽה׃
+EN: They set out from Pi-hahiroth and#0 crossed through the#0 sea, into#0 the#1 wilderness, and#1 they journeyed three days into#1 the#2 Wilderness of Etham and#2 camped at Marah.
+g 0 = They set out
+g 3 = and#0 crossed
+g 4 = through
+g 5 = the#0 sea
+g 6 = into#0 the wilderness
+g 7 = and#1 they journeyed
+g 9 = three
+g 10 = days
+g 11 12 = into#1 the Wilderness of Etham
+g 13 = and#2 camped
+g 14 = at Marah
+s 1 = Variant place num-33-8: the installed Hebrew reads “from before”.
+s 2 = The Hebrew Hahiroth is part of a single BSB name, which uses the alternate form for its first element.
+s 8 = The noun for journey is implicit in “journeyed”.
+t from Pi-hahiroth = Variant place num-33-8: the BSB follows the form with Pi attested in SP and the other witnesses named in the BSB footnote.
+
+@ 33:9
+HE: וַיִּסְעוּ֙ מִמָּרָ֔ה וַיָּבֹ֖אוּ אֵילִ֑מָה וּ֠בְאֵילִם שְׁתֵּ֣ים עֶשְׂרֵ֞ה עֵינֹ֥ת מַ֛יִם וְשִׁבְעִ֥ים תְּמָרִ֖ים וַיַּחֲנוּ־שָֽׁם׃
+TOK: 0:וַיִּסְעוּ֙ 1:מִמָּרָ֔ה 2:וַיָּבֹ֖אוּ 3:אֵילִ֑מָה 4:וּ֠בְאֵילִם 5:שְׁתֵּ֣ים 6:עֶשְׂרֵ֞ה 7:עֵינֹ֥ת 8:מַ֛יִם 9:וְשִׁבְעִ֥ים 10:תְּמָרִ֖ים 11:וַיַּחֲנוּ־ 12:שָֽׁם׃
+EN: They set out from Marah and#0 came to Elim, where there#0 were twelve springs and#1 seventy palm trees, and#2 they camped there#1.
+g 0 = They set out
+g 1 = from Marah
+g 2 = and#0 came
+g 3 = to Elim
+g 4 = where there
+g 5 6 = twelve
+g 7 8 = springs
+g 9 = and#1 seventy
+g 10 = palm trees
+g 11 = and#2 they camped
+g 12 = there#1
+t were = Supplied copula introducing the springs and palms.
+
+@ 33:10
+HE: וַיִּסְע֖וּ מֵאֵילִ֑ם וַֽיַּחֲנ֖וּ עַל־יַם־סֽוּף׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵאֵילִ֑ם 2:וַֽיַּחֲנ֖וּ 3:עַל־ 4:יַם־ 5:סֽוּף׃
+EN: They set out from Elim and camped by the Red Sea.
+g 0 = They set out
+g 1 = from Elim
+g 2 = and camped
+g 3 = by
+g 4 5 = the Red Sea
+
+@ 33:11
+HE: וַיִּסְע֖וּ מִיַּם־ס֑וּף וַֽיַּחֲנ֖וּ בְּמִדְבַּר־סִֽין׃
+TOK: 0:וַיִּסְע֖וּ 1:מִיַּם־ 2:ס֑וּף 3:וַֽיַּחֲנ֖וּ 4:בְּמִדְבַּר־ 5:סִֽין׃
+EN: They set out from the#0 Red Sea and camped in the#1 Desert of Sin.
+g 0 = They set out
+g 1 2 = from the Red Sea
+g 3 = and camped
+g 4 5 = in the Desert of Sin
+
+@ 33:12
+HE: וַיִּסְע֖וּ מִמִּדְבַּר־סִ֑ין וַֽיַּחֲנ֖וּ בְּדָפְקָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מִמִּדְבַּר־ 2:סִ֑ין 3:וַֽיַּחֲנ֖וּ 4:בְּדָפְקָֽה׃
+EN: They set out from the Desert of Sin and camped at Dophkah.
+g 0 = They set out
+g 1 2 = from the Desert of Sin
+g 3 = and camped
+g 4 = at Dophkah
+
+@ 33:13
+HE: וַיִּסְע֖וּ מִדָּפְקָ֑ה וַֽיַּחֲנ֖וּ בְּאָלֽוּשׁ׃
+TOK: 0:וַיִּסְע֖וּ 1:מִדָּפְקָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּאָלֽוּשׁ׃
+EN: They set out from Dophkah and camped at Alush.
+g 0 = They set out
+g 1 = from Dophkah
+g 2 = and camped
+g 3 = at Alush
+
+@ 33:14
+HE: וַיִּסְע֖וּ מֵאָל֑וּשׁ וַֽיַחֲנוּ֙ בִּרְפִידִ֔ם וְלֹא־הָ֨יָה שָׁ֥ם מַ֛יִם לָעָ֖ם לִשְׁתּֽוֹת׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵאָל֑וּשׁ 2:וַֽיַחֲנוּ֙ 3:בִּרְפִידִ֔ם 4:וְלֹא־ 5:הָ֨יָה 6:שָׁ֥ם 7:מַ֛יִם 8:לָעָ֖ם 9:לִשְׁתּֽוֹת׃
+EN: They set out from Alush and camped at Rephidim, where there was no water for the people to drink.
+g 0 = They set out
+g 1 = from Alush
+g 2 = and camped
+g 3 = at Rephidim
+g 4 = no
+g 5 = was
+g 6 = where there
+g 7 = water
+g 8 = for the people
+g 9 = to drink
+
+@ 33:15
+HE: וַיִּסְע֖וּ מֵרְפִידִ֑ם וַֽיַּחֲנ֖וּ בְּמִדְבַּ֥ר סִינָֽי׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵרְפִידִ֑ם 2:וַֽיַּחֲנ֖וּ 3:בְּמִדְבַּ֥ר 4:סִינָֽי׃
+EN: They set out from Rephidim and camped in the Wilderness of Sinai.
+g 0 = They set out
+g 1 = from Rephidim
+g 2 = and camped
+g 3 4 = in the Wilderness of Sinai
+
+@ 33:16
+HE: וַיִּסְע֖וּ מִמִּדְבַּ֣ר סִינָ֑י וַֽיַּחֲנ֖וּ בְּקִבְרֹ֥ת הַֽתַּאֲוָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מִמִּדְבַּ֣ר 2:סִינָ֑י 3:וַֽיַּחֲנ֖וּ 4:בְּקִבְרֹ֥ת 5:הַֽתַּאֲוָֽה׃
+EN: They set out from the Wilderness of Sinai and camped at Kibroth-hattaavah.
+g 0 = They set out
+g 1 2 = from the Wilderness of Sinai
+g 3 = and camped
+g 4 5 = at Kibroth-hattaavah
+
+@ 33:17
+HE: וַיִּסְע֖וּ מִקִּבְרֹ֣ת הַֽתַּאֲוָ֑ה וַֽיַּחֲנ֖וּ בַּחֲצֵרֹֽת׃
+TOK: 0:וַיִּסְע֖וּ 1:מִקִּבְרֹ֣ת 2:הַֽתַּאֲוָ֑ה 3:וַֽיַּחֲנ֖וּ 4:בַּחֲצֵרֹֽת׃
+EN: They set out from Kibroth-hattaavah and camped at Hazeroth.
+g 0 = They set out
+g 1 2 = from Kibroth-hattaavah
+g 3 = and camped
+g 4 = at Hazeroth
+
+@ 33:18
+HE: וַיִּסְע֖וּ מֵחֲצֵרֹ֑ת וַֽיַּחֲנ֖וּ בְּרִתְמָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵחֲצֵרֹ֑ת 2:וַֽיַּחֲנ֖וּ 3:בְּרִתְמָֽה׃
+EN: They set out from Hazeroth and camped at Rithmah.
+g 0 = They set out
+g 1 = from Hazeroth
+g 2 = and camped
+g 3 = at Rithmah
+
+@ 33:19
+HE: וַיִּסְע֖וּ מֵרִתְמָ֑ה וַֽיַּחֲנ֖וּ בְּרִמֹּ֥ן פָּֽרֶץ׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵרִתְמָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּרִמֹּ֥ן 4:פָּֽרֶץ׃
+EN: They set out from Rithmah and camped at Rimmon-perez.
+g 0 = They set out
+g 1 = from Rithmah
+g 2 = and camped
+g 3 4 = at Rimmon-perez
+
+@ 33:20
+HE: וַיִּסְע֖וּ מֵרִמֹּ֣ן פָּ֑רֶץ וַֽיַּחֲנ֖וּ בְּלִבְנָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵרִמֹּ֣ן 2:פָּ֑רֶץ 3:וַֽיַּחֲנ֖וּ 4:בְּלִבְנָֽה׃
+EN: They set out from Rimmon-perez and camped at Libnah.
+g 0 = They set out
+g 1 2 = from Rimmon-perez
+g 3 = and camped
+g 4 = at Libnah
+
+@ 33:21
+HE: וַיִּסְע֖וּ מִלִּבְנָ֑ה וַֽיַּחֲנ֖וּ בְּרִסָּֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מִלִּבְנָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּרִסָּֽה׃
+EN: They set out from Libnah and camped at Rissah.
+g 0 = They set out
+g 1 = from Libnah
+g 2 = and camped
+g 3 = at Rissah
+
+@ 33:22
+HE: וַיִּסְע֖וּ מֵרִסָּ֑ה וַֽיַּחֲנ֖וּ בִּקְהֵלָֽתָה׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵרִסָּ֑ה 2:וַֽיַּחֲנ֖וּ 3:בִּקְהֵלָֽתָה׃
+EN: They set out from Rissah and camped at Kehelathah.
+g 0 = They set out
+g 1 = from Rissah
+g 2 = and camped
+g 3 = at Kehelathah
+
+@ 33:23
+HE: וַיִּסְע֖וּ מִקְּהֵלָ֑תָה וַֽיַּחֲנ֖וּ בְּהַר־שָֽׁפֶר׃
+TOK: 0:וַיִּסְע֖וּ 1:מִקְּהֵלָ֑תָה 2:וַֽיַּחֲנ֖וּ 3:בְּהַר־ 4:שָֽׁפֶר׃
+EN: They set out from Kehelathah and camped at Mount Shepher.
+g 0 = They set out
+g 1 = from Kehelathah
+g 2 = and camped
+g 3 4 = at Mount Shepher
+
+@ 33:24
+HE: וַיִּסְע֖וּ מֵֽהַר־שָׁ֑פֶר וַֽיַּחֲנ֖וּ בַּחֲרָדָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵֽהַר־ 2:שָׁ֑פֶר 3:וַֽיַּחֲנ֖וּ 4:בַּחֲרָדָֽה׃
+EN: They set out from Mount Shepher and camped at Haradah.
+g 0 = They set out
+g 1 2 = from Mount Shepher
+g 3 = and camped
+g 4 = at Haradah
+
+@ 33:25
+HE: וַיִּסְע֖וּ מֵחֲרָדָ֑ה וַֽיַּחֲנ֖וּ בְּמַקְהֵלֹֽת׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵחֲרָדָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּמַקְהֵלֹֽת׃
+EN: They set out from Haradah and camped at Makheloth.
+g 0 = They set out
+g 1 = from Haradah
+g 2 = and camped
+g 3 = at Makheloth
+
+@ 33:26
+HE: וַיִּסְע֖וּ מִמַּקְהֵלֹ֑ת וַֽיַּחֲנ֖וּ בְּתָֽחַת׃
+TOK: 0:וַיִּסְע֖וּ 1:מִמַּקְהֵלֹ֑ת 2:וַֽיַּחֲנ֖וּ 3:בְּתָֽחַת׃
+EN: They set out from Makheloth and camped at Tahath.
+g 0 = They set out
+g 1 = from Makheloth
+g 2 = and camped
+g 3 = at Tahath
+
+@ 33:27
+HE: וַיִּסְע֖וּ מִתָּ֑חַת וַֽיַּחֲנ֖וּ בְּתָֽרַח׃
+TOK: 0:וַיִּסְע֖וּ 1:מִתָּ֑חַת 2:וַֽיַּחֲנ֖וּ 3:בְּתָֽרַח׃
+EN: They set out from Tahath and camped at Terah.
+g 0 = They set out
+g 1 = from Tahath
+g 2 = and camped
+g 3 = at Terah
+
+@ 33:28
+HE: וַיִּסְע֖וּ מִתָּ֑רַח וַֽיַּחֲנ֖וּ בְּמִתְקָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מִתָּ֑רַח 2:וַֽיַּחֲנ֖וּ 3:בְּמִתְקָֽה׃
+EN: They set out from Terah and camped at Mithkah.
+g 0 = They set out
+g 1 = from Terah
+g 2 = and camped
+g 3 = at Mithkah
+
+@ 33:29
+HE: וַיִּסְע֖וּ מִמִּתְקָ֑ה וַֽיַּחֲנ֖וּ בְּחַשְׁמֹנָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מִמִּתְקָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּחַשְׁמֹנָֽה׃
+EN: They set out from Mithkah and camped at Hashmonah.
+g 0 = They set out
+g 1 = from Mithkah
+g 2 = and camped
+g 3 = at Hashmonah
+
+@ 33:30
+HE: וַיִּסְע֖וּ מֵֽחַשְׁמֹנָ֑ה וַֽיַּחֲנ֖וּ בְּמֹסֵרֽוֹת׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵֽחַשְׁמֹנָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּמֹסֵרֽוֹת׃
+EN: They set out from Hashmonah and camped at Moseroth.
+g 0 = They set out
+g 1 = from Hashmonah
+g 2 = and camped
+g 3 = at Moseroth
+
+@ 33:31
+HE: וַיִּסְע֖וּ מִמֹּסֵר֑וֹת וַֽיַּחֲנ֖וּ בִּבְנֵ֥י יַעֲקָֽן׃
+TOK: 0:וַיִּסְע֖וּ 1:מִמֹּסֵר֑וֹת 2:וַֽיַּחֲנ֖וּ 3:בִּבְנֵ֥י 4:יַעֲקָֽן׃
+EN: They set out from Moseroth and camped at Bene-jaakan.
+g 0 = They set out
+g 1 = from Moseroth
+g 2 = and camped
+g 3 4 = at Bene-jaakan
+
+@ 33:32
+HE: וַיִּסְע֖וּ מִבְּנֵ֣י יַעֲקָ֑ן וַֽיַּחֲנ֖וּ בְּחֹ֥ר הַגִּדְגָּֽד׃
+TOK: 0:וַיִּסְע֖וּ 1:מִבְּנֵ֣י 2:יַעֲקָ֑ן 3:וַֽיַּחֲנ֖וּ 4:בְּחֹ֥ר 5:הַגִּדְגָּֽד׃
+EN: They set out from Bene-jaakan and camped at Hor-haggidgad.
+g 0 = They set out
+g 1 2 = from Bene-jaakan
+g 3 = and camped
+g 4 5 = at Hor-haggidgad
+
+@ 33:33
+HE: וַיִּסְע֖וּ מֵחֹ֣ר הַגִּדְגָּ֑ד וַֽיַּחֲנ֖וּ בְּיָטְבָֽתָה׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵחֹ֣ר 2:הַגִּדְגָּ֑ד 3:וַֽיַּחֲנ֖וּ 4:בְּיָטְבָֽתָה׃
+EN: They set out from Hor-haggidgad and camped at Jotbathah.
+g 0 = They set out
+g 1 2 = from Hor-haggidgad
+g 3 = and camped
+g 4 = at Jotbathah
+
+@ 33:34
+HE: וַיִּסְע֖וּ מִיָּטְבָ֑תָה וַֽיַּחֲנ֖וּ בְּעַבְרֹנָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מִיָּטְבָ֑תָה 2:וַֽיַּחֲנ֖וּ 3:בְּעַבְרֹנָֽה׃
+EN: They set out from Jotbathah and camped at Abronah.
+g 0 = They set out
+g 1 = from Jotbathah
+g 2 = and camped
+g 3 = at Abronah
+
+@ 33:35
+HE: וַיִּסְע֖וּ מֵֽעַבְרֹנָ֑ה וַֽיַּחֲנ֖וּ בְּעֶצְי֥וֹן גָּֽבֶר׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵֽעַבְרֹנָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּעֶצְי֥וֹן 4:גָּֽבֶר׃
+EN: They set out from Abronah and camped at Ezion-geber.
+g 0 = They set out
+g 1 = from Abronah
+g 2 = and camped
+g 3 4 = at Ezion-geber
+
+@ 33:36
+HE: וַיִּסְע֖וּ מֵעֶצְי֣וֹן גָּ֑בֶר וַיַּחֲנ֥וּ בְמִדְבַּר־צִ֖ן הִ֥וא קָדֵֽשׁ׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵעֶצְי֣וֹן 2:גָּ֑בֶר 3:וַיַּחֲנ֥וּ 4:בְמִדְבַּר־ 5:צִ֖ן 6:הִ֥וא 7:קָדֵֽשׁ׃
+EN: They set out from Ezion-geber and camped at Kadesh in the Wilderness of Zin.
+g 0 = They set out
+g 1 2 = from Ezion-geber
+g 3 = and camped
+g 4 5 = in the Wilderness of Zin
+g 7 = at Kadesh
+s 6 = The copular pronoun is implicit in the appositional location “at Kadesh”.
+
+@ 33:37
+HE: וַיִּסְע֖וּ מִקָּדֵ֑שׁ וַֽיַּחֲנוּ֙ בְּהֹ֣ר הָהָ֔ר בִּקְצֵ֖ה אֶ֥רֶץ אֱדֽוֹם׃
+TOK: 0:וַיִּסְע֖וּ 1:מִקָּדֵ֑שׁ 2:וַֽיַּחֲנוּ֙ 3:בְּהֹ֣ר 4:הָהָ֔ר 5:בִּקְצֵ֖ה 6:אֶ֥רֶץ 7:אֱדֽוֹם׃
+EN: They set out from Kadesh and camped at Mount Hor, on the#0 outskirts of#0 the#1 land of#1 Edom.
+g 0 = They set out
+g 1 = from Kadesh
+g 2 = and camped
+g 3 4 = at Mount Hor
+g 5 = on the outskirts
+g 6 = of#0 the land
+g 7 = of#1 Edom
+
+@ 33:38
+HE: וַיַּעַל֩ אַהֲרֹ֨ן הַכֹּהֵ֜ן אֶל־הֹ֥ר הָהָ֛ר עַל־פִּ֥י יְהוָ֖ה וַיָּ֣מָת שָׁ֑ם בִּשְׁנַ֣ת הָֽאַרְבָּעִ֗ים לְצֵ֤את בְּנֵֽי־יִשְׂרָאֵל֙ מֵאֶ֣רֶץ מִצְרַ֔יִם בַּחֹ֥דֶשׁ הַחֲמִישִׁ֖י בְּאֶחָ֥ד לַחֹֽדֶשׁ׃
+TOK: 0:וַיַּעַל֩ 1:אַהֲרֹ֨ן 2:הַכֹּהֵ֜ן 3:אֶל־ 4:הֹ֥ר 5:הָהָ֛ר 6:עַל־ 7:פִּ֥י 8:יְהוָ֖ה 9:וַיָּ֣מָת 10:שָׁ֑ם 11:בִּשְׁנַ֣ת 12:הָֽאַרְבָּעִ֗ים 13:לְצֵ֤את 14:בְּנֵֽי־ 15:יִשְׂרָאֵל֙ 16:מֵאֶ֣רֶץ 17:מִצְרַ֔יִם 18:בַּחֹ֥דֶשׁ 19:הַחֲמִישִׁ֖י 20:בְּאֶחָ֥ד 21:לַחֹֽדֶשׁ׃
+EN: At the#0 LORD’s command, Aaron the#1 priest climbed Mount Hor and died there on the#2 first day of#0 the#3 fifth month, in the#4 fortieth year after the#5 Israelites had come out of#1 the#6 land of#2 Egypt.
+g 0 = climbed
+g 1 = Aaron
+g 2 = the#1 priest
+g 4 5 = Mount Hor
+g 6 = At
+g 7 = command
+g 8 = the#0 LORD’s
+g 9 = and died
+g 10 = there
+g 11 = in + year
+g 12 = the#4 fortieth
+g 13 = after + had come out
+g 14 15 = the#5 Israelites
+g 16 = of#1 the land
+g 17 = of#2 Egypt
+g 18 = month
+g 19 = the#3 fifth
+g 20 = on the first
+g 21 = of#0
+s 3 = The direction is implicit in the transitive “climbed”.
+t day = Supplied unit after “first”.
+
+@ 33:39
+HE: וְאַהֲרֹ֔ן בֶּן־שָׁלֹ֧שׁ וְעֶשְׂרִ֛ים וּמְאַ֖ת שָׁנָ֑ה בְּמֹת֖וֹ בְּהֹ֥ר הָהָֽר׃
+TOK: 0:וְאַהֲרֹ֔ן 1:בֶּן־ 2:שָׁלֹ֧שׁ 3:וְעֶשְׂרִ֛ים 4:וּמְאַ֖ת 5:שָׁנָ֑ה 6:בְּמֹת֖וֹ 7:בְּהֹ֥ר 8:הָהָֽר׃
+EN: Aaron was 123 years old when he died on Mount Hor.
+g 0 = Aaron
+g 1 = old
+g 2 3 4 = 123
+g 5 = years
+g 6 = when he died
+g 7 8 = on Mount Hor
+t was = Supplied copula in the age statement.
+
+@ 33:40
+HE: וַיִּשְׁמַ֗ע הַֽכְּנַעֲנִי֙ מֶ֣לֶךְ עֲרָ֔ד וְהֽוּא־יֹשֵׁ֥ב בַּנֶּ֖גֶב בְּאֶ֣רֶץ כְּנָ֑עַן בְּבֹ֖א בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּשְׁמַ֗ע 1:הַֽכְּנַעֲנִי֙ 2:מֶ֣לֶךְ 3:עֲרָ֔ד 4:וְהֽוּא־ 5:יֹשֵׁ֥ב 6:בַּנֶּ֖גֶב 7:בְּאֶ֣רֶץ 8:כְּנָ֑עַן 9:בְּבֹ֖א 10:בְּנֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: Now the#0 Canaanite king of#0 Arad, who lived in#0 the#1 Negev in#1 the#2 land of#1 Canaan, heard that the#3 Israelites were coming.
+g 0 = Now + heard
+g 1 = the#0 Canaanite
+g 2 = king
+g 3 = of#0 Arad
+g 4 = who
+g 5 = lived
+g 6 = in#0 the Negev
+g 7 = in#1 the land
+g 8 = of#1 Canaan
+g 9 = that + were coming
+g 10 11 = the#3 Israelites
+
+@ 33:41
+HE: וַיִּסְע֖וּ מֵהֹ֣ר הָהָ֑ר וַֽיַּחֲנ֖וּ בְּצַלְמֹנָֽה׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵהֹ֣ר 2:הָהָ֑ר 3:וַֽיַּחֲנ֖וּ 4:בְּצַלְמֹנָֽה׃
+EN: And the Israelites set out from Mount Hor and camped at Zalmonah.
+g 0 = And + set out
+g 1 2 = from Mount Hor
+g 3 = and camped
+g 4 = at Zalmonah
+t the Israelites = Supplied proper name for the implicit subject of “set out”.
+
+@ 33:42
+HE: וַיִּסְע֖וּ מִצַּלְמֹנָ֑ה וַֽיַּחֲנ֖וּ בְּפוּנֹֽן׃
+TOK: 0:וַיִּסְע֖וּ 1:מִצַּלְמֹנָ֑ה 2:וַֽיַּחֲנ֖וּ 3:בְּפוּנֹֽן׃
+EN: They set out from Zalmonah and camped at Punon.
+g 0 = They set out
+g 1 = from Zalmonah
+g 2 = and camped
+g 3 = at Punon
+
+@ 33:43
+HE: וַיִּסְע֖וּ מִפּוּנֹ֑ן וַֽיַּחֲנ֖וּ בְּאֹבֹֽת׃
+TOK: 0:וַיִּסְע֖וּ 1:מִפּוּנֹ֑ן 2:וַֽיַּחֲנ֖וּ 3:בְּאֹבֹֽת׃
+EN: They set out from Punon and camped at Oboth.
+g 0 = They set out
+g 1 = from Punon
+g 2 = and camped
+g 3 = at Oboth
+
+@ 33:44
+HE: וַיִּסְע֖וּ מֵאֹבֹ֑ת וַֽיַּחֲנ֛וּ בְּעִיֵּ֥י הָעֲבָרִ֖ים בִּגְב֥וּל מוֹאָֽב׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵאֹבֹ֑ת 2:וַֽיַּחֲנ֛וּ 3:בְּעִיֵּ֥י 4:הָעֲבָרִ֖ים 5:בִּגְב֥וּל 6:מוֹאָֽב׃
+EN: They set out from Oboth and camped at Iye-abarim on the border of Moab.
+g 0 = They set out
+g 1 = from Oboth
+g 2 = and camped
+g 3 4 = at Iye-abarim
+g 5 = on the border
+g 6 = of Moab
+
+@ 33:45
+HE: וַיִּסְע֖וּ מֵעִיִּ֑ים וַֽיַּחֲנ֖וּ בְּדִיבֹ֥ן גָּֽד׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵעִיִּ֑ים 2:וַֽיַּחֲנ֖וּ 3:בְּדִיבֹ֥ן 4:גָּֽד׃
+EN: They set out from Iyim and camped at Dibon-gad.
+g 0 = They set out
+g 1 = from Iyim
+g 2 = and camped
+g 3 4 = at Dibon-gad
+
+@ 33:46
+HE: וַיִּסְע֖וּ מִדִּיבֹ֣ן גָּ֑ד וַֽיַּחֲנ֖וּ בְּעַלְמֹ֥ן דִּבְלָתָֽיְמָה׃
+TOK: 0:וַיִּסְע֖וּ 1:מִדִּיבֹ֣ן 2:גָּ֑ד 3:וַֽיַּחֲנ֖וּ 4:בְּעַלְמֹ֥ן 5:דִּבְלָתָֽיְמָה׃
+EN: They set out from Dibon-gad and camped at Almon-diblathaim.
+g 0 = They set out
+g 1 2 = from Dibon-gad
+g 3 = and camped
+g 4 5 = at Almon-diblathaim
+
+@ 33:47
+HE: וַיִּסְע֖וּ מֵעַלְמֹ֣ן דִּבְלָתָ֑יְמָה וַֽיַּחֲנ֛וּ בְּהָרֵ֥י הָעֲבָרִ֖ים לִפְנֵ֥י נְבֽוֹ׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵעַלְמֹ֣ן 2:דִּבְלָתָ֑יְמָה 3:וַֽיַּחֲנ֛וּ 4:בְּהָרֵ֥י 5:הָעֲבָרִ֖ים 6:לִפְנֵ֥י 7:נְבֽוֹ׃
+EN: They set out from Almon-diblathaim and camped in the mountains of Abarim facing Nebo.
+g 0 = They set out
+g 1 2 = from Almon-diblathaim
+g 3 = and camped
+g 4 5 = in the mountains of Abarim
+g 6 = facing
+g 7 = Nebo
+
+@ 33:48
+HE: וַיִּסְע֖וּ מֵהָרֵ֣י הָעֲבָרִ֑ים וַֽיַּחֲנוּ֙ בְּעַֽרְבֹ֣ת מוֹאָ֔ב עַ֖ל יַרְדֵּ֥ן יְרֵחֽוֹ׃
+TOK: 0:וַיִּסְע֖וּ 1:מֵהָרֵ֣י 2:הָעֲבָרִ֑ים 3:וַֽיַּחֲנוּ֙ 4:בְּעַֽרְבֹ֣ת 5:מוֹאָ֔ב 6:עַ֖ל 7:יַרְדֵּ֥ן 8:יְרֵחֽוֹ׃
+EN: They set out from#0 the#0 mountains of#0 Abarim and camped on the#1 plains of#1 Moab by the#2 Jordan across from#1 Jericho.
+g 0 = They set out
+g 1 2 = from#0 the mountains of Abarim
+g 3 = and camped
+g 4 5 = on the plains of Moab
+g 6 = by
+g 7 = the#2 Jordan
+g 8 = Jericho
+t across from = Supplied spatial description of the location by the Jordan.
+
+@ 33:49
+HE: וַיַּחֲנ֤וּ עַל־הַיַּרְדֵּן֙ מִבֵּ֣ית הַיְשִׁמֹ֔ת עַ֖ד אָבֵ֣ל הַשִּׁטִּ֑ים בְּעַֽרְבֹ֖ת מוֹאָֽב׃
+TOK: 0:וַיַּחֲנ֤וּ 1:עַל־ 2:הַיַּרְדֵּן֙ 3:מִבֵּ֣ית 4:הַיְשִׁמֹ֔ת 5:עַ֖ד 6:אָבֵ֣ל 7:הַשִּׁטִּ֑ים 8:בְּעַֽרְבֹ֖ת 9:מוֹאָֽב׃
+EN: And there on the#0 plains of Moab they camped by the#1 Jordan, from Beth-jeshimoth to Abel-shittim.
+g 0 = And + they camped
+g 1 = by
+g 2 = the#1 Jordan
+g 3 4 = from Beth-jeshimoth
+g 5 = to
+g 6 7 = Abel-shittim
+g 8 9 = on the plains of Moab
+t there = Supplied adverb referring to the preceding location.
+
+@ 33:50
+HE: וַיְדַבֵּ֧ר יְהוָ֛ה אֶל־מֹשֶׁ֖ה בְּעַֽרְבֹ֣ת מוֹאָ֑ב עַל־יַרְדֵּ֥ן יְרֵח֖וֹ לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֧ר 1:יְהוָ֛ה 2:אֶל־ 3:מֹשֶׁ֖ה 4:בְּעַֽרְבֹ֣ת 5:מוֹאָ֑ב 6:עַל־ 7:יַרְדֵּ֥ן 8:יְרֵח֖וֹ 9:לֵאמֹֽר׃
+EN: On the#0 plains of Moab by the#1 Jordan across from Jericho, the#2 LORD said to Moses,
+g 0 = said
+g 1 = the#2 LORD
+g 2 = to
+g 3 = Moses
+g 4 5 = On the plains of Moab
+g 6 = by
+g 7 = the#1 Jordan
+g 8 = Jericho
+s 9 = The speech formula is implicit in the opening of the quotation.
+t across from = Supplied spatial description of the location by the Jordan.
+
+@ 33:51
+HE: דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם כִּ֥י אַתֶּ֛ם עֹבְרִ֥ים אֶת־הַיַּרְדֵּ֖ן אֶל־אֶ֥רֶץ כְּנָֽעַן׃
+TOK: 0:דַּבֵּר֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְאָמַרְתָּ֖ 5:אֲלֵהֶ֑ם 6:כִּ֥י 7:אַתֶּ֛ם 8:עֹבְרִ֥ים 9:אֶת־ 10:הַיַּרְדֵּ֖ן 11:אֶל־ 12:אֶ֥רֶץ 13:כְּנָֽעַן׃
+EN: “Speak to the#0 Israelites and tell them: When you cross the#1 Jordan into the#2 land of Canaan,
+g 0 = Speak
+g 1 = to
+g 2 3 = the#0 Israelites
+g 4 = and tell
+g 5 = them
+g 6 = When
+g 7 = you
+g 8 = cross
+g 10 = the#1 Jordan
+g 11 = into
+g 12 = the#2 land
+g 13 = of Canaan
+s 9 = The object marker has no English counterpart.
+
+@ 33:52
+HE: וְה֨וֹרַשְׁתֶּ֜ם אֶת־כָּל־יֹשְׁבֵ֤י הָאָ֙רֶץ֙ מִפְּנֵיכֶ֔ם וְאִ֨בַּדְתֶּ֔ם אֵ֖ת כָּל־מַשְׂכִּיֹּתָ֑ם וְאֵ֨ת כָּל־צַלְמֵ֤י מַסֵּֽכֹתָם֙ תְּאַבֵּ֔דוּ וְאֵ֥ת כָּל־בָּמֹתָ֖ם תַּשְׁמִֽידוּ׃
+TOK: 0:וְה֨וֹרַשְׁתֶּ֜ם 1:אֶת־ 2:כָּל־ 3:יֹשְׁבֵ֤י 4:הָאָ֙רֶץ֙ 5:מִפְּנֵיכֶ֔ם 6:וְאִ֨בַּדְתֶּ֔ם 7:אֵ֖ת 8:כָּל־ 9:מַשְׂכִּיֹּתָ֑ם 10:וְאֵ֨ת 11:כָּל־ 12:צַלְמֵ֤י 13:מַסֵּֽכֹתָם֙ 14:תְּאַבֵּ֔דוּ 15:וְאֵ֥ת 16:כָּל־ 17:בָּמֹתָ֖ם 18:תַּשְׁמִֽידוּ׃
+EN: you#0 must drive out before you#1 all#0 the#0 inhabitants of the#1 land, destroy all#1 their#0 carved images and#0 cast idols, and#1 demolish all#2 their#1 high places.
+g 0 = you#0 must drive out
+g 2 = all#0
+g 3 = the#0 inhabitants
+g 4 = of the land
+g 5 = before you
+g 6 = destroy
+g 8 = all#1
+g 9 = their#0 carved images
+g 10 = and#0
+g 12 = idols
+g 13 = cast
+g 15 = and#1
+g 16 = all#2
+g 17 = their#1 high places
+g 18 = demolish
+s 1 7 = The object markers have no English counterpart.
+s 11 = The second “all” is expressed once for both types of images.
+s 14 = The repeated “destroy” is expressed once.
+
+@ 33:53
+HE: וְהוֹרַשְׁתֶּ֥ם אֶת־הָאָ֖רֶץ וִֽישַׁבְתֶּם־בָּ֑הּ כִּ֥י לָכֶ֛ם נָתַ֥תִּי אֶת־הָאָ֖רֶץ לָרֶ֥שֶׁת אֹתָֽהּ׃
+TOK: 0:וְהוֹרַשְׁתֶּ֥ם 1:אֶת־ 2:הָאָ֖רֶץ 3:וִֽישַׁבְתֶּם־ 4:בָּ֑הּ 5:כִּ֥י 6:לָכֶ֛ם 7:נָתַ֥תִּי 8:אֶת־ 9:הָאָ֖רֶץ 10:לָרֶ֥שֶׁת 11:אֹתָֽהּ׃
+EN: You are to#0 take possession of the#0 land#0 and settle in it, for I have given you the#1 land#1 to#1 possess.
+g 0 = You are to take possession of
+g 2 = the#0 land
+g 3 = and settle
+g 4 = in it
+g 5 = for
+g 6 = you
+g 7 = I have given
+g 9 = the#1 land
+g 10 = to#1 possess
+s 1 8 = The object markers have no English counterpart.
+s 11 = The pronominal object is implicit in “the land to possess”.
+
+@ 33:54
+HE: וְהִתְנַחַלְתֶּם֩ אֶת־הָאָ֨רֶץ בְּגוֹרָ֜ל לְמִשְׁפְּחֹֽתֵיכֶ֗ם לָרַ֞ב תַּרְבּ֤וּ אֶת־נַחֲלָתוֹ֙ וְלַמְעַט֙ תַּמְעִ֣יט אֶת־נַחֲלָת֔וֹ אֶל֩ אֲשֶׁר־יֵ֨צֵא ל֥וֹ שָׁ֛מָּה הַגּוֹרָ֖ל ל֣וֹ יִהְיֶ֑ה לְמַטּ֥וֹת אֲבֹתֵיכֶ֖ם תִּתְנֶחָֽלוּ׃
+TOK: 0:וְהִתְנַחַלְתֶּם֩ 1:אֶת־ 2:הָאָ֨רֶץ 3:בְּגוֹרָ֜ל 4:לְמִשְׁפְּחֹֽתֵיכֶ֗ם 5:לָרַ֞ב 6:תַּרְבּ֤וּ 7:אֶת־ 8:נַחֲלָתוֹ֙ 9:וְלַמְעַט֙ 10:תַּמְעִ֣יט 11:אֶת־ 12:נַחֲלָת֔וֹ 13:אֶל֩ 14:אֲשֶׁר־ 15:יֵ֨צֵא 16:ל֥וֹ 17:שָׁ֛מָּה 18:הַגּוֹרָ֖ל 19:ל֣וֹ 20:יִהְיֶ֑ה 21:לְמַטּ֥וֹת 22:אֲבֹתֵיכֶ֖ם 23:תִּתְנֶחָֽלוּ׃
+EN: And you are to#0 divide the#0 land by#0 lot#0 according#0 to#1 your#0 clans. Give a#0 larger#0 inheritance#0 to#2 a#1 larger#1 clan and a#2 smaller#0 inheritance#1 to#3 a#3 smaller#1 one#0. Whatever falls to#4 each one#1 by#1 lot#1 will#0 be his. You will#1 receive an inheritance#2 according#1 to#5 the#1 tribes of your#1 fathers.
+g 0 = And you are to divide
+g 2 = the#0 land
+g 3 = by#0 lot
+g 4 = according#0 to your clans
+g 5 = to#2 a larger clan
+g 6 = Give a larger
+g 8 = inheritance#0
+g 9 = and + to#3 a smaller one
+g 10 = a#2 smaller
+g 12 = inheritance#1
+g 13 = to#4
+g 14 = Whatever
+g 15 = falls
+g 16 = each one
+g 18 = by#1 lot
+g 19 = his
+g 20 = will#0 be
+g 21 = according#1 to the tribes
+g 22 = of your fathers
+g 23 = You will receive an inheritance
+s 1 7 11 = The object markers have no English counterpart.
+s 17 = The place referred to by “there” is implicit in the allotted inheritance.
+
+@ 33:55
+HE: וְאִם־לֹ֨א תוֹרִ֜ישׁוּ אֶת־יֹשְׁבֵ֣י הָאָרֶץ֮ מִפְּנֵיכֶם֒ וְהָיָה֙ אֲשֶׁ֣ר תּוֹתִ֣ירוּ מֵהֶ֔ם לְשִׂכִּים֙ בְּעֵ֣ינֵיכֶ֔ם וְלִצְנִינִ֖ם בְּצִדֵּיכֶ֑ם וְצָרֲר֣וּ אֶתְכֶ֔ם עַל־הָאָ֕רֶץ אֲשֶׁ֥ר אַתֶּ֖ם יֹשְׁבִ֥ים בָּֽהּ׃
+TOK: 0:וְאִם־ 1:לֹ֨א 2:תוֹרִ֜ישׁוּ 3:אֶת־ 4:יֹשְׁבֵ֣י 5:הָאָרֶץ֮ 6:מִפְּנֵיכֶם֒ 7:וְהָיָה֙ 8:אֲשֶׁ֣ר 9:תּוֹתִ֣ירוּ 10:מֵהֶ֔ם 11:לְשִׂכִּים֙ 12:בְּעֵ֣ינֵיכֶ֔ם 13:וְלִצְנִינִ֖ם 14:בְּצִדֵּיכֶ֑ם 15:וְצָרֲר֣וּ 16:אֶתְכֶ֔ם 17:עַל־ 18:הָאָ֕רֶץ 19:אֲשֶׁ֥ר 20:אַתֶּ֖ם 21:יֹשְׁבִ֥ים 22:בָּֽהּ׃
+EN: But if you#0 do not drive out the#0 inhabitants of the#1 land#0 before you#1, those you#2 allow to remain will#0 become barbs in#0 your#0 eyes and thorns in#1 your#1 sides; they will#1 harass you#3 in#2 the#2 land#1 where you#4 settle.
+g 0 = But if
+g 1 = not
+g 2 = you#0 do + drive out
+g 4 = the#0 inhabitants
+g 5 = of the land
+g 6 = before you
+g 7 = will#0 become
+g 8 = those
+g 9 = you#2 allow to remain
+g 11 = barbs
+g 12 = in#0 your eyes
+g 13 = and thorns
+g 14 = in#1 your sides
+g 15 = they will harass
+g 16 = you#3
+g 17 = in#2
+g 18 = the#2 land
+g 19 = where
+g 20 = you#4
+g 21 = settle
+s 3 = The object marker has no English counterpart.
+s 10 = “Of them” is implicit in “those you allow to remain”.
+s 22 = The location is implicit in “where you settle”.
+
+@ 33:56
+HE: וְהָיָ֗ה כַּאֲשֶׁ֥ר דִּמִּ֛יתִי לַעֲשׂ֥וֹת לָהֶ֖ם אֶֽעֱשֶׂ֥ה לָכֶֽם׃
+TOK: 0:וְהָיָ֗ה 1:כַּאֲשֶׁ֥ר 2:דִּמִּ֛יתִי 3:לַעֲשׂ֥וֹת 4:לָהֶ֖ם 5:אֶֽעֱשֶׂ֥ה 6:לָכֶֽם׃
+EN: And then I#0 will do#0 to#0 you what I#1 had planned to#1 do#1 to#2 them.”
+g 0 = And then
+g 1 = what
+g 2 = I#1 had planned
+g 3 = to#1 do
+g 4 = to#2 them
+g 5 = I#0 will do
+g 6 = to#0 you

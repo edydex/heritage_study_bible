@@ -1,0 +1,581 @@
+# Old Testament BSB review: Isaiah 44
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 44:1
+HE: וְעַתָּ֥ה שְׁמַ֖ע יַעֲקֹ֣ב עַבְדִּ֑י וְיִשְׂרָאֵ֖ל בָּחַ֥רְתִּי בֽוֹ׃
+TOK: 0:וְעַתָּ֥ה 1:שְׁמַ֖ע 2:יַעֲקֹ֣ב 3:עַבְדִּ֑י 4:וְיִשְׂרָאֵ֖ל 5:בָּחַ֥רְתִּי 6:בֽוֹ׃
+EN: But now listen, O Jacob My servant, Israel, whom I have chosen.
+g 0 = But now
+g 1 = listen
+g 3 = My servant
+g 4 = Israel
+g 2 = Jacob
+g 5 = I have chosen
+g 6 = whom
+t O = English marks the address to Jacob
+
+@ 44:2
+HE: כֹּה־אָמַ֨ר יְהוָ֥ה עֹשֶׂ֛ךָ וְיֹצֶרְךָ֥ מִבֶּ֖טֶן יַעְזְרֶ֑ךָּ אַל־תִּירָא֙ עַבְדִּ֣י יַֽעֲקֹ֔ב וִישֻׁר֖וּן בָּחַ֥רְתִּי בֽוֹ׃
+TOK: 0:כֹּה־ 1:אָמַ֨ר 2:יְהוָ֥ה 3:עֹשֶׂ֛ךָ 4:וְיֹצֶרְךָ֥ 5:מִבֶּ֖טֶן 6:יַעְזְרֶ֑ךָּ 7:אַל־ 8:תִּירָא֙ 9:עַבְדִּ֣י 10:יַֽעֲקֹ֔ב 11:וִישֻׁר֖וּן 12:בָּחַ֥רְתִּי 13:בֽוֹ׃
+EN: This is the#0 word of the#1 LORD, your Maker, who#0 formed you#0 from the#2 womb and who#1 will help you#1: “Do not be afraid, O Jacob My servant, Jeshurun, whom I have chosen.
+g 0 = This
+g 2 = of the LORD
+g 3 = your Maker
+g 4 = who#0 formed you
+g 5 = from the womb
+g 6 = who#1 will help you
+g 7 = Do not
+g 8 = be afraid
+g 9 = My servant
+g 11 = Jeshurun
+g 1 = the#0 word
+g 10 = Jacob
+g 12 = I have chosen
+g 13 = whom
+t and = English joins the descriptions of forming and helping
+t is = English supplies the copula introducing the LORD's word
+t O = English marks direct address to Jacob
+
+@ 44:3
+HE: כִּ֤י אֶצָּק־מַ֙יִם֙ עַל־צָמֵ֔א וְנֹזְלִ֖ים עַל־יַבָּשָׁ֑ה אֶצֹּ֤ק רוּחִי֙ עַל־זַרְעֶ֔ךָ וּבִרְכָתִ֖י עַל־צֶאֱצָאֶֽיךָ׃
+TOK: 0:כִּ֤י 1:אֶצָּק־ 2:מַ֙יִם֙ 3:עַל־ 4:צָמֵ֔א 5:וְנֹזְלִ֖ים 6:עַל־ 7:יַבָּשָׁ֑ה 8:אֶצֹּ֤ק 9:רוּחִי֙ 10:עַל־ 11:זַרְעֶ֔ךָ 12:וּבִרְכָתִ֖י 13:עַל־ 14:צֶאֱצָאֶֽיךָ׃
+EN: For I#0 will#0 pour#0 water on#0 the#0 thirsty land, and#0 currents on#1 the#1 dry ground. I#1 will#1 pour#1 out My#0 Spirit on#2 your#0 descendants, and#1 My#1 blessing on#3 your#1 offspring.
+g 0 = For
+g 1 = I#0 will pour
+g 2 = water
+g 3 = on#0
+g 5 = and#0 currents
+g 6 = on#1
+g 8 = I#1 will pour out
+g 9 = My#0 Spirit
+g 10 = on#2
+g 11 = your#0 descendants
+g 12 = and#1 My blessing
+g 13 = on#3
+g 14 = your#1 offspring
+g 4 = the#0 thirsty
+g 7 = the#1 dry
+t land = English supplies the noun described as thirsty
+t ground = English supplies the noun described as dry
+
+@ 44:4
+HE: וְצָמְח֖וּ בְּבֵ֣ין חָצִ֑יר כַּעֲרָבִ֖ים עַל־יִבְלֵי־מָֽיִם׃
+TOK: 0:וְצָמְח֖וּ 1:בְּבֵ֣ין 2:חָצִ֑יר 3:כַּעֲרָבִ֖ים 4:עַל־ 5:יִבְלֵי־ 6:מָֽיִם׃
+EN: They will sprout among the grass like willows by flowing streams.
+g 0 = They will sprout
+g 1 = among
+g 2 = the grass
+g 3 = like willows
+g 4 = by
+g 5 = flowing
+g 6 = streams
+
+@ 44:5
+HE: זֶ֤ה יֹאמַר֙ לַֽיהוָ֣ה אָ֔נִי וְזֶ֖ה יִקְרָ֣א בְשֵֽׁם־יַעֲקֹ֑ב וְזֶ֗ה יִכְתֹּ֤ב יָדוֹ֙ לַֽיהוָ֔ה וּבְשֵׁ֥ם יִשְׂרָאֵ֖ל יְכַנֶּֽה׃
+TOK: 0:זֶ֤ה 1:יֹאמַר֙ 2:לַֽיהוָ֣ה 3:אָ֔נִי 4:וְזֶ֖ה 5:יִקְרָ֣א 6:בְשֵֽׁם־ 7:יַעֲקֹ֑ב 8:וְזֶ֗ה 9:יִכְתֹּ֤ב 10:יָדוֹ֙ 11:לַֽיהוָ֔ה 12:וּבְשֵׁ֥ם 13:יִשְׂרָאֵ֖ל 14:יְכַנֶּֽה׃
+EN: One will#0 say, ‘I belong to the#0 LORD,’ another#0 will#1 call himself by the#1 name#0 of#0 Jacob, and#0 still another#1 will#2 write on his hand, ‘The LORD’s,’ and#1 will#3 take the#2 name#1 of#1 Israel.”
+g 0 = One
+g 1 = will#0 say
+g 2 = to the LORD
+g 3 = I belong
+g 4 = another#0
+g 5 = will#1 call himself
+g 6 = by the name
+g 7 = of#0 Jacob
+g 9 = will#2 write
+g 10 = on his hand
+g 11 = The LORD’s
+g 13 = of#1 Israel
+g 8 = and#0 + another#1
+g 12 = and#1 + the#2 name
+g 14 = will#3 take
+t still = English emphasizes the third person in the series
+
+@ 44:6
+HE: כֹּֽה־אָמַ֨ר יְהוָ֧ה מֶֽלֶךְ־יִשְׂרָאֵ֛ל וְגֹאֲל֖וֹ יְהוָ֣ה צְבָא֑וֹת אֲנִ֤י רִאשׁוֹן֙ וַאֲנִ֣י אַחֲר֔וֹן וּמִבַּלְעָדַ֖י אֵ֥ין אֱלֹהִֽים׃
+TOK: 0:כֹּֽה־ 1:אָמַ֨ר 2:יְהוָ֧ה 3:מֶֽלֶךְ־ 4:יִשְׂרָאֵ֛ל 5:וְגֹאֲל֖וֹ 6:יְהוָ֣ה 7:צְבָא֑וֹת 8:אֲנִ֤י 9:רִאשׁוֹן֙ 10:וַאֲנִ֣י 11:אַחֲר֔וֹן 12:וּמִבַּלְעָדַ֖י 13:אֵ֥ין 14:אֱלֹהִֽים׃
+EN: Thus says the#0 LORD#0, the#1 King and#0 Redeemer of#0 Israel, the#2 LORD#1 of#1 Hosts:   “I#0 am#0 the#3 first and#1 I#1 am#1 the#4 last, and#2 there is no God but Me.
+g 0 = Thus
+g 1 = says
+g 2 = the#0 LORD
+g 3 = the#1 King
+g 4 = of#0 Israel
+g 5 = and#0 Redeemer
+g 6 = the#2 LORD
+g 7 = of#1 Hosts
+g 8 = I#0
+g 9 = the#3 first
+g 10 = and#1 I
+g 11 = the#4 last
+g 12 = but Me
+g 13 = and#2 there is no
+g 14 = God
+t am#0 = English supplies the identifying copula before “the first”
+t am#1 = English supplies the identifying copula before “the last”
+
+@ 44:7
+HE: וּמִֽי־כָמ֣וֹנִי יִקְרָ֗א וְיַגִּידֶ֤הָ וְיַעְרְכֶ֙הָ֙ לִ֔י מִשּׂוּמִ֖י עַם־עוֹלָ֑ם וְאֹתִיּ֛וֹת וַאֲשֶׁ֥ר תָּבֹ֖אנָה יַגִּ֥ידוּ לָֽמוֹ׃
+TOK: 0:וּמִֽי־ 1:כָמ֣וֹנִי 2:יִקְרָ֗א 3:וְיַגִּידֶ֤הָ 4:וְיַעְרְכֶ֙הָ֙ 5:לִ֔י 6:מִשּׂוּמִ֖י 7:עַם־ 8:עוֹלָ֑ם 9:וְאֹתִיּ֛וֹת 10:וַאֲשֶׁ֥ר 11:תָּבֹ֖אנָה 12:יַגִּ֥ידוּ 13:לָֽמוֹ׃
+EN: Who then is#0 like Me#0? Let#0 him#0 say so! Let#1 him#1 declare his case before Me#1, since I established an ancient people. Let#2 him#2 foretell the things to#0 come, and what is#1 to#1 take place.
+g 0 = Who then
+g 1 = like Me
+g 3 = Let#1 him declare
+g 4 = case
+g 5 = before Me
+g 6 = since I established
+g 7 = people
+g 8 = an ancient
+g 9 = the things to come
+g 10 = and what
+g 11 = is#1 to take place
+g 12 = Let#2 him foretell
+g 2 = Let#0 him say
+s 13 = the recipient “to them” is unexpressed in the English command to foretell
+t is#0 = English supplies the copula in the comparison question
+t his = English supplies the person's ownership of the case
+t so = English supplies a reference to what the man is challenged to say
+
+@ 44:8
+HE: אַֽל־תִּפְחֲדוּ֙ וְאַל־תִּרְה֔וּ הֲלֹ֥א מֵאָ֛ז הִשְׁמַעְתִּ֥יךָ וְהִגַּ֖דְתִּי וְאַתֶּ֣ם עֵדָ֑י הֲיֵ֤שׁ אֱל֙וֹהַּ֙ מִבַּלְעָדַ֔י וְאֵ֥ין צ֖וּר בַּל־יָדָֽעְתִּי׃
+TOK: 0:אַֽל־ 1:תִּפְחֲדוּ֙ 2:וְאַל־ 3:תִּרְה֔וּ 4:הֲלֹ֥א 5:מֵאָ֛ז 6:הִשְׁמַעְתִּ֥יךָ 7:וְהִגַּ֖דְתִּי 8:וְאַתֶּ֣ם 9:עֵדָ֑י 10:הֲיֵ֤שׁ 11:אֱל֙וֹהַּ֙ 12:מִבַּלְעָדַ֔י 13:וְאֵ֥ין 14:צ֖וּר 15:בַּל־ 16:יָדָֽעְתִּי׃
+EN: Do not#0 tremble or fear. Have I#0 not#1 told you and declared it long ago? You are My witnesses! Is there any God but Me? There is no other Rock; I#1 know not#2 one.”
+g 0 = Do not
+g 1 = tremble
+g 2 = or
+g 3 = fear
+g 5 = long ago
+g 7 = and declared it
+g 8 = You
+g 9 = My witnesses
+g 10 = Is there
+g 11 = any God
+g 12 = but Me
+g 13 = There is no
+g 16 = I#1 know
+g 4 = not#1
+g 6 = Have I + told you
+g 14 = Rock
+g 15 = not#2
+t are = English supplies the copula identifying the witnesses
+t other = English makes the exclusion of the LORD from the negative universal explicit
+t one = English supplies the object of knowing from the previous reference to a Rock
+
+@ 44:9
+HE: יֹֽצְרֵי־פֶ֤סֶל כֻּלָּם֙ תֹּ֔הוּ וַחֲמוּדֵיהֶ֖ם בַּל־יוֹעִ֑ילוּ וְעֵדֵיהֶ֣ם הֵׄ֗מָּׄהׄ בַּל־יִרְא֛וּ וּבַל־יֵדְע֖וּ לְמַ֥עַן יֵבֹֽשׁוּ׃
+TOK: 0:יֹֽצְרֵי־ 1:פֶ֤סֶל 2:כֻּלָּם֙ 3:תֹּ֔הוּ 4:וַחֲמוּדֵיהֶ֖ם 5:בַּל־ 6:יוֹעִ֑ילוּ 7:וְעֵדֵיהֶ֣ם 8:הֵׄ֗מָּׄהׄ 9:בַּל־ 10:יִרְא֛וּ 11:וּבַל־ 12:יֵדְע֖וּ 13:לְמַ֥עַן 14:יֵבֹֽשׁוּ׃
+EN: All makers of idols are#0 nothing, and the things they#0 treasure are#1 worthless. Their witnesses fail to#0 see or comprehend, so they#1 are#2 put to#1 shame.
+g 0 = makers
+g 1 = of idols
+g 2 = All
+g 4 = and the things they treasure
+g 5 6 = are#1 worthless
+g 7 = Their witnesses
+g 9 = fail to
+g 10 = see
+g 13 = so
+g 14 = they#1 are put to shame
+g 3 = nothing
+s 8 = the emphatic independent pronoun “they” is implicit in the identifying clause about witnesses
+g 11 = or
+g 12 = comprehend
+t are#0 = English supplies the copula in the description of the idol makers
+
+@ 44:10
+HE: מִֽי־יָצַ֥ר אֵ֖ל וּפֶ֣סֶל נָסָ֑ךְ לְבִלְתִּ֖י הוֹעִֽיל׃
+TOK: 0:מִֽי־ 1:יָצַ֥ר 2:אֵ֖ל 3:וּפֶ֣סֶל 4:נָסָ֑ךְ 5:לְבִלְתִּ֖י 6:הוֹעִֽיל׃
+EN: Who fashions a god or casts an idol which profits him nothing?
+g 0 = Who
+g 1 = fashions
+g 2 = a god
+g 5 = nothing
+g 3 = or + an idol
+g 4 = casts
+g 6 = which profits
+t him = English identifies the unstated beneficiary of profit
+
+@ 44:11
+HE: הֵ֤ן כָּל־חֲבֵרָיו֙ יֵבֹ֔שׁוּ וְחָרָשִׁ֥ים הֵ֖מָּה מֵֽאָדָ֑ם יִֽתְקַבְּצ֤וּ כֻלָּם֙ יַֽעֲמֹ֔דוּ יִפְחֲד֖וּ יֵבֹ֥שׁוּ יָֽחַד׃
+TOK: 0:הֵ֤ן 1:כָּל־ 2:חֲבֵרָיו֙ 3:יֵבֹ֔שׁוּ 4:וְחָרָשִׁ֥ים 5:הֵ֖מָּה 6:מֵֽאָדָ֑ם 7:יִֽתְקַבְּצ֤וּ 8:כֻלָּם֙ 9:יַֽעֲמֹ֔דוּ 10:יִפְחֲד֖וּ 11:יֵבֹ֥שׁוּ 12:יָֽחַד׃
+EN: Behold, all#0 his companions will#0 be#0 put to#0 shame#0, for the craftsmen themselves are only human. Let them all#1 assemble and#0 take their stand; they will#1 all#2 be#1 brought to#1 terror and#1 shame#1.
+g 0 = Behold
+g 1 = all#0
+g 2 = his companions
+g 3 = will#0 be put to shame
+g 4 = for the craftsmen
+g 5 = themselves
+g 6 = only human
+g 7 = Let + assemble
+g 8 = them all
+g 9 = and#0 take their stand
+g 11 = and#1 shame
+g 10 = they will + be#1 brought to terror
+g 12 = all#2
+t are = English supplies a copula in the description of the craftsmen as human
+
+@ 44:12
+HE: חָרַ֤שׁ בַּרְזֶל֙ מַֽעֲצָ֔ד וּפָעַל֙ בַּפֶּחָ֔ם וּבַמַּקָּב֖וֹת יִצְּרֵ֑הוּ וַיִּפְעָלֵ֙הוּ֙ בִּזְר֣וֹעַ כֹּח֔וֹ גַּם־רָעֵב֙ וְאֵ֣ין כֹּ֔חַ לֹא־שָׁ֥תָה מַ֖יִם וַיִּיעָֽף׃
+TOK: 0:חָרַ֤שׁ 1:בַּרְזֶל֙ 2:מַֽעֲצָ֔ד 3:וּפָעַל֙ 4:בַּפֶּחָ֔ם 5:וּבַמַּקָּב֖וֹת 6:יִצְּרֵ֑הוּ 7:וַיִּפְעָלֵ֙הוּ֙ 8:בִּזְר֣וֹעַ 9:כֹּח֔וֹ 10:גַּם־ 11:רָעֵב֙ 12:וְאֵ֣ין 13:כֹּ֔חַ 14:לֹא־ 15:שָׁ֥תָה 16:מַ֖יִם 17:וַיִּיעָֽף׃
+EN: The blacksmith takes a tool and#0 labors over the coals; he#0 fashions an idol with#0 hammers and#1 forges it with#1 his#0 strong arms. Yet he#1 grows#0 hungry and#2 loses his#1 strength; he#2 fails to drink water and#3 grows#1 faint.
+g 3 = and#0 labors
+g 4 = over the coals
+g 5 = with#0 hammers
+g 8 = with#1 + arms
+g 9 = his#0 strong
+g 10 = Yet
+g 11 = he#1 grows hungry
+g 16 = water
+g 17 = and#3 grows faint
+g 0 1 = The blacksmith
+g 2 = a tool
+g 6 = he#0 fashions an idol
+g 7 = and#1 forges it
+g 12 = and#2 loses
+g 13 = strength
+g 14 = fails
+g 15 = he#2 + to drink
+t takes = English supplies an action for the juxtaposed tool noun
+t his#1 = English supplies the possessor of unmarked strength
+
+@ 44:13
+HE: חָרַ֣שׁ עֵצִים֮ נָ֣טָה קָו֒ יְתָאֲרֵ֣הוּ בַשֶּׂ֔רֶד יַעֲשֵׂ֙הוּ֙ בַּמַּקְצֻע֔וֹת וּבַמְּחוּגָ֖ה יְתָאֳרֵ֑הוּ וַֽיַּעֲשֵׂ֙הוּ֙ כְּתַבְנִ֣ית אִ֔ישׁ כְּתִפְאֶ֥רֶת אָדָ֖ם לָשֶׁ֥בֶת בָּֽיִת׃
+TOK: 0:חָרַ֣שׁ 1:עֵצִים֮ 2:נָ֣טָה 3:קָו֒ 4:יְתָאֲרֵ֣הוּ 5:בַשֶּׂ֔רֶד 6:יַעֲשֵׂ֙הוּ֙ 7:בַּמַּקְצֻע֔וֹת 8:וּבַמְּחוּגָ֖ה 9:יְתָאֳרֵ֑הוּ 10:וַֽיַּעֲשֵׂ֙הוּ֙ 11:כְּתַבְנִ֣ית 12:אִ֔ישׁ 13:כְּתִפְאֶ֥רֶת 14:אָדָ֖ם 15:לָשֶׁ֥בֶת 16:בָּֽיִת׃
+EN: The woodworker extends a#0 measuring line; he#0 marks it#0 out with#0 a#1 stylus; he#1 shapes it#1 with#1 chisels and outlines it#2 with#2 a#2 compass. He fashions it#3 in#0 the likeness of man#0, like man#1 in#1 all his glory, that it#4 may dwell in#2 a#3 shrine.
+g 2 = extends
+g 3 = a#0 measuring line
+g 4 = he#0 marks it out
+g 5 = with#0 a stylus
+g 10 = He fashions it
+g 11 = in#0 the likeness
+g 12 = of man
+g 15 = that it may dwell
+g 16 = in#2 a shrine
+g 0 1 = The woodworker
+g 6 = he#1 shapes it
+g 7 = with#1 chisels
+g 8 = and + with#2 a compass
+g 9 = outlines it
+g 13 = in#1 + glory
+g 14 = like man + his
+t all = English intensifies the description of the glory
+
+@ 44:14
+HE: לִכְרָת־ל֣וֹ אֲרָזִ֔ים וַיִּקַּ֤ח תִּרְזָה֙ וְאַלּ֔וֹן וַיְאַמֶּץ־ל֖וֹ בַּעֲצֵי־יָ֑עַר נָטַ֥ע אֹ֖רֶן וְגֶ֥שֶׁם יְגַדֵּֽל׃
+TOK: 0:לִכְרָת־ 1:ל֣וֹ 2:אֲרָזִ֔ים 3:וַיִּקַּ֤ח 4:תִּרְזָה֙ 5:וְאַלּ֔וֹן 6:וַיְאַמֶּץ־ 7:ל֖וֹ 8:בַּעֲצֵי־ 9:יָ֑עַר 10:נָטַ֥ע 11:אֹ֖רֶן 12:וְגֶ֥שֶׁם 13:יְגַדֵּֽל׃
+EN: He#0 cuts down cedars or#0 retrieves a#0 cypress or#1 oak. He#1 lets it#0 grow#0 strong among the#0 trees of the#1 forest. He#2 plants a#1 laurel, and the#2 rain makes it#1 grow#1.
+g 0 = He#0 cuts down
+g 2 = cedars
+g 3 = or#0 retrieves
+g 4 = a#0 cypress
+g 5 = or#1 oak
+g 6 = He#1 lets it grow strong
+g 8 = among the trees
+g 9 = of the forest
+g 10 = He#2 plants
+g 11 = a#1 laurel
+g 12 = and the rain
+g 13 = makes it grow
+s 1 = the reflexive dative “for himself” is implicit in the choice to cut the cedars
+s 7 = the second “for himself” is implicit in the purpose of tending the tree
+
+@ 44:15
+HE: וְהָיָ֤ה לְאָדָם֙ לְבָעֵ֔ר וַיִּקַּ֤ח מֵהֶם֙ וַיָּ֔חָם אַף־יַשִּׂ֖יק וְאָ֣פָה לָ֑חֶם אַף־יִפְעַל־אֵל֙ וַיִּשְׁתָּ֔חוּ עָשָׂ֥הוּ פֶ֖סֶל וַיִּסְגָּד־לָֽמוֹ׃
+TOK: 0:וְהָיָ֤ה 1:לְאָדָם֙ 2:לְבָעֵ֔ר 3:וַיִּקַּ֤ח 4:מֵהֶם֙ 5:וַיָּ֔חָם 6:אַף־ 7:יַשִּׂ֖יק 8:וְאָ֣פָה 9:לָ֑חֶם 10:אַף־ 11:יִפְעַל־ 12:אֵל֙ 13:וַיִּשְׁתָּ֔חוּ 14:עָשָׂ֥הוּ 15:פֶ֖סֶל 16:וַיִּסְגָּד־ 17:לָֽמוֹ׃
+EN: It serves as fuel for man. He takes some of it#0 to#0 warm himself, and#0 he#0 kindles a#0 fire and#1 bakes his bread; he#1 even fashions it#1 into a#1 god and#2 worships it#2; he#2 makes an idol and#3 bows down to#1 it#3.
+g 0 = It serves
+g 1 = for man
+g 2 = as fuel
+g 3 = He takes
+g 4 = some of it
+g 5 = to#0 warm himself
+g 6 = and#0
+g 8 = and#1 bakes
+g 12 = into a god
+g 14 = he#2 makes
+g 15 = an idol
+g 16 = and#3 bows down
+g 17 = to#1 it
+g 7 = he#0 kindles
+g 9 = bread
+g 10 = even
+g 11 = he#1 + fashions
+g 13 = and#2 worships
+t a#0 fire = English supplies the thing kindled
+t his = English supplies the owner of the bread
+t it#1 = English supplies the object of fashioning from the wood
+t it#2 = English supplies the object of worship from the god just made
+
+@ 44:16
+HE: חֶצְיוֹ֙ שָׂרַ֣ף בְּמוֹ־אֵ֔שׁ עַל־חֶצְיוֹ֙ בָּשָׂ֣ר יֹאכֵ֔ל יִצְלֶ֥ה צָלִ֖י וְיִשְׂבָּ֑ע אַף־יָחֹם֙ וְיֹאמַ֣ר הֶאָ֔ח חַמּוֹתִ֖י רָאִ֥יתִי אֽוּר׃
+TOK: 0:חֶצְיוֹ֙ 1:שָׂרַ֣ף 2:בְּמוֹ־ 3:אֵ֔שׁ 4:עַל־ 5:חֶצְיוֹ֙ 6:בָּשָׂ֣ר 7:יֹאכֵ֔ל 8:יִצְלֶ֥ה 9:צָלִ֖י 10:וְיִשְׂבָּ֑ע 11:אַף־ 12:יָחֹם֙ 13:וְיֹאמַ֣ר 14:הֶאָ֔ח 15:חַמּוֹתִ֖י 16:רָאִ֥יתִי 17:אֽוּר׃
+EN: He#0 burns half#0 of it in the#0 fire#0, and#0 he#0 roasts meat on that half#1. He#1 eats the#1 roast and#1 is satisfied. Indeed, he#1 warms himself and#2 says, “Ah! I#0 am warm; I#1 see the#2 fire#1.”
+g 1 = He#0 burns
+g 3 = the#0 fire
+g 4 = on
+g 5 = that half
+g 6 = meat
+g 7 = He#1 eats
+g 8 = and#0 he roasts
+g 9 = the#1 roast
+g 10 = and#1 is satisfied
+g 11 = Indeed
+g 12 = he#1 warms himself
+g 13 = and#2 says
+g 14 = Ah
+g 15 = I#0 am warm
+g 16 = I#1 see
+g 17 = the#2 fire
+g 0 = half#0 of it
+g 2 = in
+
+@ 44:17
+HE: וּשְׁאֵ֣רִית֔וֹ לְאֵ֥ל עָשָׂ֖ה לְפִסְל֑וֹ יסגוד־ל֤וֹ וְיִשְׁתַּ֙חוּ֙ וְיִתְפַּלֵּ֣ל אֵלָ֔יו וְיֹאמַר֙ הַצִּילֵ֔נִי כִּ֥י אֵלִ֖י אָֽתָּה׃
+TOK: 0:וּשְׁאֵ֣רִית֔וֹ 1:לְאֵ֥ל 2:עָשָׂ֖ה 3:לְפִסְל֑וֹ 4:יסגוד־ 5:ל֤וֹ 6:וְיִשְׁתַּ֙חוּ֙ 7:וְיִתְפַּלֵּ֣ל 8:אֵלָ֔יו 9:וְיֹאמַר֙ 10:הַצִּילֵ֔נִי 11:כִּ֥י 12:אֵלִ֖י 13:אָֽתָּה׃
+EN: From the rest he#0 makes a god#0, his graven image. He bows down to#0 it#0 and#0 worships; he#1 prays to#1 it#1 and#1 says, “Save me, for you are my god#1.”
+g 0 = From the rest
+g 1 = a god
+g 2 = he#0 makes
+g 3 = his graven image
+g 6 = and#0 worships
+g 7 = he#1 prays
+g 8 = to#1 it
+g 9 = and#1 says
+g 10 = Save me
+g 11 = for
+g 12 = my god
+g 13 = you
+g 4 = He bows down
+g 5 = to#0 it
+t are = English supplies the copula in the artisan's identification of the idol
+
+@ 44:18
+HE: לֹ֥א יָדְע֖וּ וְלֹ֣א יָבִ֑ינוּ כִּ֣י טַ֤ח מֵֽרְאוֹת֙ עֵֽינֵיהֶ֔ם מֵהַשְׂכִּ֖יל לִבֹּתָֽם׃
+TOK: 0:לֹ֥א 1:יָדְע֖וּ 2:וְלֹ֣א 3:יָבִ֑ינוּ 4:כִּ֣י 5:טַ֤ח 6:מֵֽרְאוֹת֙ 7:עֵֽינֵיהֶ֔ם 8:מֵהַשְׂכִּ֖יל 9:לִבֹּתָֽם׃
+EN: They do not comprehend or discern, for He has shut their#0 eyes so#0 they#0 cannot#0 see and closed their#1 minds so#1 they#1 cannot#1 understand.
+g 2 = or
+g 3 = discern
+g 4 = for
+g 6 = so#0 they cannot see
+g 7 = their#0 eyes
+g 8 = so#1 they cannot understand
+g 0 = not
+g 1 = They do + comprehend
+g 5 = He has shut + closed
+g 9 = their#1 minds
+t and = English coordinates the stated closings of eyes and minds
+
+@ 44:19
+HE: וְלֹא־יָשִׁ֣יב אֶל־לִבּ֗וֹ וְלֹ֨א דַ֥עַת וְלֹֽא־תְבוּנָה֮ לֵאמֹר֒ חֶצְי֞וֹ שָׂרַ֣פְתִּי בְמוֹ־אֵ֗שׁ וְ֠אַף אָפִ֤יתִי עַל־גֶּחָלָיו֙ לֶ֔חֶם אֶצְלֶ֥ה בָשָׂ֖ר וְאֹכֵ֑ל וְיִתְרוֹ֙ לְתוֹעֵבָ֣ה אֶעֱשֶׂ֔ה לְב֥וּל עֵ֖ץ אֶסְגּֽוֹד׃
+TOK: 0:וְלֹא־ 1:יָשִׁ֣יב 2:אֶל־ 3:לִבּ֗וֹ 4:וְלֹ֨א 5:דַ֥עַת 6:וְלֹֽא־ 7:תְבוּנָה֮ 8:לֵאמֹר֒ 9:חֶצְי֞וֹ 10:שָׂרַ֣פְתִּי 11:בְמוֹ־ 12:אֵ֗שׁ 13:וְ֠אַף 14:אָפִ֤יתִי 15:עַל־ 16:גֶּחָלָיו֙ 17:לֶ֔חֶם 18:אֶצְלֶ֥ה 19:בָשָׂ֖ר 20:וְאֹכֵ֑ל 21:וְיִתְרוֹ֙ 22:לְתוֹעֵבָ֣ה 23:אֶעֱשֶׂ֔ה 24:לְב֥וּל 25:עֵ֖ץ 26:אֶסְגּֽוֹד׃
+EN: And no#0 one#0 considers in#0 his heart, no#1 one#1 has the#0 knowledge or insight to#0 say, “I#0 burned half of#0 it#0 in#1 the#1 fire, and#0 I#1 baked bread on its coals; I#2 roasted meat and#1 I#3 ate. Shall#0 I#4 make something detestable with the#2 rest of#1 it#1? Shall#1 I#5 bow down to#1 a block of#2 wood?”
+g 0 = And no one
+g 1 = considers
+g 2 = in#0
+g 3 = his heart
+g 8 = to#0 say
+g 10 = I#0 burned
+g 12 = the#1 fire
+g 15 = on
+g 16 = its coals
+g 17 = bread
+g 18 = I#2 roasted
+g 19 = meat
+g 20 = and#1 I ate
+g 21 = with the rest of it
+g 22 = something detestable
+g 23 = Shall#0 I make
+g 24 = to#1 a block
+g 25 = of#2 wood
+g 26 = Shall#1 I bow down
+g 4 = no#1 one has
+g 5 = the#0 knowledge
+g 6 = or
+g 7 = insight
+g 9 = half of it
+g 11 = in#1
+g 13 = and#0
+g 14 = I#1 baked
+
+@ 44:20
+HE: רֹעֶ֣ה אֵ֔פֶר לֵ֥ב הוּתַ֖ל הִטָּ֑הוּ וְלֹֽא־יַצִּ֤יל אֶת־נַפְשׁוֹ֙ וְלֹ֣א יֹאמַ֔ר הֲל֥וֹא שֶׁ֖קֶר בִּימִינִֽי׃
+TOK: 0:רֹעֶ֣ה 1:אֵ֔פֶר 2:לֵ֥ב 3:הוּתַ֖ל 4:הִטָּ֑הוּ 5:וְלֹֽא־ 6:יַצִּ֤יל 7:אֶת־ 8:נַפְשׁוֹ֙ 9:וְלֹ֣א 10:יֹאמַ֔ר 11:הֲל֥וֹא 12:שֶׁ֖קֶר 13:בִּימִינִֽי׃
+EN: He feeds on ashes. His deluded heart has led him astray, and he cannot deliver himself or say, “Is not this thing in my right hand a lie?”
+g 0 = He feeds on
+g 1 = ashes
+g 2 = heart
+g 4 = has led him astray
+g 8 = himself
+g 9 = or
+g 10 = say
+g 11 = Is not
+g 12 = a lie
+g 3 = deluded
+g 5 = and + cannot
+g 6 = he + deliver
+s 7 = the marker before the reflexive object is unspoken
+g 13 = in my right hand
+t His = English supplies the owner of the unmarked heart noun
+t this thing = English names the object in the rhetorical question
+
+@ 44:21
+HE: זְכָר־אֵ֣לֶּה יַעֲקֹ֔ב וְיִשְׂרָאֵ֖ל כִּ֣י עַבְדִּי־אָ֑תָּה יְצַרְתִּ֤יךָ עֶֽבֶד־לִי֙ אַ֔תָּה יִשְׂרָאֵ֖ל לֹ֥א תִנָּשֵֽׁנִי׃
+TOK: 0:זְכָר־ 1:אֵ֣לֶּה 2:יַעֲקֹ֔ב 3:וְיִשְׂרָאֵ֖ל 4:כִּ֣י 5:עַבְדִּי־ 6:אָ֑תָּה 7:יְצַרְתִּ֤יךָ 8:עֶֽבֶד־ 9:לִי֙ 10:אַ֔תָּה 11:יִשְׂרָאֵ֖ל 12:לֹ֥א 13:תִנָּשֵֽׁנִי׃
+EN: Remember these things, O#0 Jacob, for you#0 are#0 My#0 servant#0, O#1 Israel#0. I#0 have made you#1, and you#2 are#1 My#1 servant#1; O#2 Israel#1, I#1 will never forget you#3.
+g 0 = Remember
+g 1 = these things
+g 4 = for
+g 5 = My#0 servant
+g 6 = you#0
+g 7 = I#0 have made you
+g 2 = Jacob
+g 3 = Israel#0
+g 8 = servant#1
+g 9 = My#1
+g 10 = you#2
+g 11 = Israel#1
+g 12 = never
+g 13 = I#1 will + forget you
+t O#0 = English marks direct address to Jacob
+t O#1 = English marks direct address to the first mention of Israel
+t O#2 = English marks direct address to the second mention of Israel
+t and = English introduces the second statement of service with a conjunction
+t are#0 = English supplies the copula in the first identifying clause
+t are#1 = English supplies the copula in the second identifying clause
+
+@ 44:22
+HE: מָחִ֤יתִי כָעָב֙ פְּשָׁעֶ֔יךָ וְכֶעָנָ֖ן חַטֹּאותֶ֑יךָ שׁוּבָ֥ה אֵלַ֖י כִּ֥י גְאַלְתִּֽיךָ׃
+TOK: 0:מָחִ֤יתִי 1:כָעָב֙ 2:פְּשָׁעֶ֔יךָ 3:וְכֶעָנָ֖ן 4:חַטֹּאותֶ֑יךָ 5:שׁוּבָ֥ה 6:אֵלַ֖י 7:כִּ֥י 8:גְאַלְתִּֽיךָ׃
+EN: I#0 have#0 blotted out your#0 transgressions like#0 a#0 cloud, and your#1 sins like#1 a#1 mist. Return to Me, for I#1 have#1 redeemed you.
+g 0 = I#0 have blotted out
+g 1 = like#0 a cloud
+g 2 = your#0 transgressions
+g 3 = and + like#1 a mist
+g 4 = your#1 sins
+g 5 = Return
+g 6 = to Me
+g 7 = for
+g 8 = I#1 have redeemed you
+
+@ 44:23
+HE: רָנּ֨וּ שָׁמַ֜יִם כִּֽי־עָשָׂ֣ה יְהוָ֗ה הָרִ֙יעוּ֙ תַּחְתִּיּ֣וֹת אָ֔רֶץ פִּצְח֤וּ הָרִים֙ רִנָּ֔ה יַ֖עַר וְכָל־עֵ֣ץ בּ֑וֹ כִּֽי־גָאַ֤ל יְהוָה֙ יַֽעֲקֹ֔ב וּבְיִשְׂרָאֵ֖ל יִתְפָּאָֽר׃
+TOK: 0:רָנּ֨וּ 1:שָׁמַ֜יִם 2:כִּֽי־ 3:עָשָׂ֣ה 4:יְהוָ֗ה 5:הָרִ֙יעוּ֙ 6:תַּחְתִּיּ֣וֹת 7:אָ֔רֶץ 8:פִּצְח֤וּ 9:הָרִים֙ 10:רִנָּ֔ה 11:יַ֖עַר 12:וְכָל־ 13:עֵ֣ץ 14:בּ֑וֹ 15:כִּֽי־ 16:גָאַ֤ל 17:יְהוָה֙ 18:יַֽעֲקֹ֔ב 19:וּבְיִשְׂרָאֵ֖ל 20:יִתְפָּאָֽר׃
+EN: Sing for#0 joy, O#0 heavens, for#1 the#0 LORD#0 has#0 done this; shout aloud, O#1 depths of the#1 earth. Break forth in#0 song, O#2 mountains, you forests and#0 all your trees. For the#2 LORD#1 has#1 redeemed Jacob, and#1 revealed His glory in#1 Israel.
+g 0 = Sing for joy
+g 2 = for#1
+g 4 = the#0 LORD
+g 5 = shout aloud
+g 7 = of the earth
+g 8 = Break forth
+g 10 = in#0 song
+g 13 = trees
+g 15 = For
+g 16 = has#1 redeemed
+g 17 = the#2 LORD
+g 18 = Jacob
+g 19 = in#1 Israel
+g 20 = and#1 revealed His glory
+g 1 = heavens
+g 3 = has#0 done
+g 6 = depths
+g 9 = mountains
+g 11 = forests
+g 12 = and#0 all
+g 14 = your
+t O#0 = English marks the address to the heavens
+t O#1 = English marks the address to the depths
+t O#2 = English marks the address to the mountains
+t this = English supplies the object of God's action from the preceding passage
+t you = English adds direct address before “forests”
+
+@ 44:24
+HE: כֹּֽה־אָמַ֤ר יְהוָה֙ גֹּאֲלֶ֔ךָ וְיֹצֶרְךָ֖ מִבָּ֑טֶן אָנֹכִ֤י יְהוָה֙ עֹ֣שֶׂה כֹּ֔ל נֹטֶ֤ה שָׁמַ֙יִם֙ לְבַדִּ֔י רֹקַ֥ע הָאָ֖רֶץ מי אתי׃
+TOK: 0:כֹּֽה־ 1:אָמַ֤ר 2:יְהוָה֙ 3:גֹּאֲלֶ֔ךָ 4:וְיֹצֶרְךָ֖ 5:מִבָּ֑טֶן 6:אָנֹכִ֤י 7:יְהוָה֙ 8:עֹ֣שֶׂה 9:כֹּ֔ל 10:נֹטֶ֤ה 11:שָׁמַ֙יִם֙ 12:לְבַדִּ֔י 13:רֹקַ֥ע 14:הָאָ֖רֶץ 15:מי 16:אתי׃
+EN: Thus says the#0 LORD#0, your Redeemer who#0 formed you from the#1 womb:   “I am the#2 LORD#1, who#1 has made all things, who#2 alone stretched out#0 the#3 heavens, who#3 by Myself spread out#1 the#4 earth,
+g 0 = Thus
+g 1 = says
+g 2 = the#0 LORD
+g 3 = your Redeemer
+g 4 = who#0 formed you
+g 5 = from the womb
+g 6 = I
+g 8 = who#1 has made
+g 9 = all things
+g 11 = the#3 heavens
+g 14 = the#4 earth
+g 7 = the#2 LORD
+g 10 = who#2 + stretched out
+g 12 = alone
+g 13 = who#3 + spread out
+g 15 16 = by Myself
+t am = English supplies the copula identifying the speaker as the LORD
+
+@ 44:25
+HE: מֵפֵר֙ אֹת֣וֹת בַּדִּ֔ים וְקֹסְמִ֖ים יְהוֹלֵ֑ל מֵשִׁ֧יב חֲכָמִ֛ים אָח֖וֹר וְדַעְתָּ֥ם יְשַׂכֵּֽל׃
+TOK: 0:מֵפֵר֙ 1:אֹת֣וֹת 2:בַּדִּ֔ים 3:וְקֹסְמִ֖ים 4:יְהוֹלֵ֑ל 5:מֵשִׁ֧יב 6:חֲכָמִ֛ים 7:אָח֖וֹר 8:וְדַעְתָּ֥ם 9:יְשַׂכֵּֽל׃
+EN: who#0 foils the#0 signs of#0 false prophets and#0 makes fools of#1 diviners, who#1 confounds the#1 wise and#1 turns their knowledge into nonsense,
+g 0 = who#0 foils
+g 1 = the#0 signs
+g 2 = of#0 false prophets
+g 6 = the#1 wise
+g 3 = and#0 + diviners
+g 4 = makes fools + of#1
+g 5 7 = who#1 confounds
+g 8 = and#1 + their knowledge
+g 9 = turns + into nonsense
+
+@ 44:26
+HE: מֵקִים֙ דְּבַ֣ר עַבְדּ֔וֹ וַעֲצַ֥ת מַלְאָכָ֖יו יַשְׁלִ֑ים הָאֹמֵ֨ר לִירוּשָׁלִַ֜ם תּוּשָׁ֗ב וּלְעָרֵ֤י יְהוּדָה֙ תִּבָּנֶ֔ינָה וְחָרְבוֹתֶ֖יהָ אֲקוֹמֵֽם׃
+TOK: 0:מֵקִים֙ 1:דְּבַ֣ר 2:עַבְדּ֔וֹ 3:וַעֲצַ֥ת 4:מַלְאָכָ֖יו 5:יַשְׁלִ֑ים 6:הָאֹמֵ֨ר 7:לִירוּשָׁלִַ֜ם 8:תּוּשָׁ֗ב 9:וּלְעָרֵ֤י 10:יְהוּדָה֙ 11:תִּבָּנֶ֔ינָה 12:וְחָרְבוֹתֶ֖יהָ 13:אֲקוֹמֵֽם׃
+EN: who#0 confirms the#0 message of#0 His#0 servant and#0 fulfills the#1 counsel of#1 His#1 messengers, who#1 says of#2 Jerusalem, ‘She will#0 be#0 inhabited,’ and#1 of#3 the#2 cities of#4 Judah, ‘They will#1 be#1 rebuilt, and#2 I will#2 restore their ruins,’
+g 0 = who#0 confirms
+g 1 = the#0 message
+g 2 = of#0 His servant
+g 4 = of#1 His messengers
+g 6 = who#1 says
+g 7 = of#2 Jerusalem
+g 8 = She will be inhabited
+g 9 = and#1 of the cities
+g 10 = of#4 Judah
+g 11 = They will be rebuilt
+g 3 = and#0 + the#1 counsel
+g 5 = fulfills
+g 12 = and#2 + their ruins
+g 13 = I + will#2 + restore
+
+@ 44:27
+HE: הָאֹמֵ֥ר לַצּוּלָ֖ה חֳרָ֑בִי וְנַהֲרֹתַ֖יִךְ אוֹבִֽישׁ׃
+TOK: 0:הָאֹמֵ֥ר 1:לַצּוּלָ֖ה 2:חֳרָ֑בִי 3:וְנַהֲרֹתַ֖יִךְ 4:אוֹבִֽישׁ׃
+EN: who says to the#0 depths of the#1 sea, ‘Be dry#0, and I will dry#1 up your currents,’
+g 0 = who says
+g 2 = Be dry
+g 1 = to the depths
+g 3 = and + your currents
+g 4 = I will dry up
+t of the sea = English specifies what the depths are of
+
+@ 44:28
+HE: הָאֹמֵ֤ר לְכ֙וֹרֶשׁ֙ רֹעִ֔י וְכָל־חֶפְצִ֖י יַשְׁלִ֑ם וְלֵאמֹ֤ר לִירוּשָׁלִַ֙ם֙ תִּבָּנֶ֔ה וְהֵיכָ֖ל תִּוָּסֵֽד׃
+TOK: 0:הָאֹמֵ֤ר 1:לְכ֙וֹרֶשׁ֙ 2:רֹעִ֔י 3:וְכָל־ 4:חֶפְצִ֖י 5:יַשְׁלִ֑ם 6:וְלֵאמֹ֤ר 7:לִירוּשָׁלִַ֙ם֙ 8:תִּבָּנֶ֔ה 9:וְהֵיכָ֖ל 10:תִּוָּסֵֽד׃
+EN: who#0 says#0 of#0 Cyrus, ‘My shepherd will#0 fulfill all that I desire,’ who#1 says#1 of#1 Jerusalem, ‘She will#1 be#0 rebuilt,’ and of#2 the temple, ‘Let its foundation be#1 laid.’”
+g 0 = who#0 says
+g 1 = of#0 Cyrus
+g 2 = My shepherd
+g 3 = all
+g 4 = that I desire
+g 5 = will#0 fulfill
+g 6 = who#1 says
+g 7 = of#1 Jerusalem
+g 8 = She will be rebuilt
+g 9 = and of the temple
+g 10 = Let its foundation be laid

@@ -1,0 +1,551 @@
+# Old Testament BSB review: Isaiah 40
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 40:1
+HE: נַחֲמ֥וּ נַחֲמ֖וּ עַמִּ֑י יֹאמַ֖ר אֱלֹהֵיכֶֽם׃
+TOK: 0:נַחֲמ֥וּ 1:נַחֲמ֖וּ 2:עַמִּ֑י 3:יֹאמַ֖ר 4:אֱלֹהֵיכֶֽם׃
+EN: “Comfort, comfort My people,” says your God.
+g 0 = Comfort
+g 1 = comfort
+g 2 = My people
+g 3 = says
+g 4 = your God
+
+@ 40:2
+HE: דַּבְּר֞וּ עַל־לֵ֤ב יְרֽוּשָׁלִַ֙ם֙ וְקִרְא֣וּ אֵלֶ֔יהָ כִּ֤י מָֽלְאָה֙ צְבָאָ֔הּ כִּ֥י נִרְצָ֖ה עֲוֺנָ֑הּ כִּ֤י לָקְחָה֙ מִיַּ֣ד יְהוָ֔ה כִּפְלַ֖יִם בְּכָל־חַטֹּאתֶֽיהָ׃
+TOK: 0:דַּבְּר֞וּ 1:עַל־ 2:לֵ֤ב 3:יְרֽוּשָׁלִַ֙ם֙ 4:וְקִרְא֣וּ 5:אֵלֶ֔יהָ 6:כִּ֤י 7:מָֽלְאָה֙ 8:צְבָאָ֔הּ 9:כִּ֥י 10:נִרְצָ֖ה 11:עֲוֺנָ֑הּ 12:כִּ֤י 13:לָקְחָה֙ 14:מִיַּ֣ד 15:יְהוָ֔ה 16:כִּפְלַ֖יִם 17:בְּכָל־ 18:חַטֹּאתֶֽיהָ׃
+EN: “Speak tenderly to#0 Jerusalem, and proclaim to#1 her#0 that her#1 forced labor has#0 been#0 completed; her#2 iniquity has#1 been#1 pardoned. For she has#2 received from the#0 hand of the#1 LORD double for all her#3 sins.”
+g 3 = Jerusalem
+g 4 = and proclaim
+g 5 = to#1 her
+g 6 = that
+g 7 = has#0 been completed
+g 8 = her#1 forced labor
+g 10 = has#1 been pardoned
+g 11 = her#2 iniquity
+g 13 = she has received
+g 14 = from the hand
+g 15 = of the LORD
+g 16 = double
+g 17 = for all
+g 18 = her#3 sins
+g 0 = Speak + to#0
+g 1 2 = tenderly
+s 9 = the second “that” is implicit when the BSB begins a separate sentence about iniquity
+g 12 = For
+
+@ 40:3
+HE: ק֣וֹל קוֹרֵ֔א בַּמִּדְבָּ֕ר פַּנּ֖וּ דֶּ֣רֶךְ יְהוָ֑ה יַשְּׁרוּ֙ בָּעֲרָבָ֔ה מְסִלָּ֖ה לֵאלֹהֵֽינוּ׃
+TOK: 0:ק֣וֹל 1:קוֹרֵ֔א 2:בַּמִּדְבָּ֕ר 3:פַּנּ֖וּ 4:דֶּ֣רֶךְ 5:יְהוָ֑ה 6:יַשְּׁרוּ֙ 7:בָּעֲרָבָ֔ה 8:מְסִלָּ֖ה 9:לֵאלֹהֵֽינוּ׃
+EN: A voice of one calling:  “Prepare the#0 way for#0 the#1 LORD in#0 the#2 wilderness; make a straight highway for#1 our God in#1 the#3 desert.
+g 0 = A voice
+g 1 = of one calling
+g 2 = in#0 the wilderness
+g 3 = Prepare
+g 4 = the#0 way
+g 5 = for#0 the LORD
+g 6 = make a straight
+g 7 = in#1 the desert
+g 8 = highway
+g 9 = for#1 our God
+
+@ 40:4
+HE: כָּל־גֶּיא֙ יִנָּשֵׂ֔א וְכָל־הַ֥ר וְגִבְעָ֖ה יִשְׁפָּ֑לוּ וְהָיָ֤ה הֶֽעָקֹב֙ לְמִישׁ֔וֹר וְהָרְכָסִ֖ים לְבִקְעָֽה׃
+TOK: 0:כָּל־ 1:גֶּיא֙ 2:יִנָּשֵׂ֔א 3:וְכָל־ 4:הַ֥ר 5:וְגִבְעָ֖ה 6:יִשְׁפָּ֑לוּ 7:וְהָיָ֤ה 8:הֶֽעָקֹב֙ 9:לְמִישׁ֔וֹר 10:וְהָרְכָסִ֖ים 11:לְבִקְעָֽה׃
+EN: Every valley shall be lifted up, and#0 every mountain and#1 hill made low; the#0 uneven ground will become smooth, and#2 the#1 rugged land a plain.
+g 0 = Every
+g 1 = valley
+g 2 = shall be lifted up
+g 3 = and#0 every
+g 4 = mountain
+g 5 = and#1 hill
+g 6 = made low
+g 7 = will become
+g 8 = the#0 uneven
+g 9 = smooth
+g 11 = a plain
+g 10 = and#2 the rugged
+t ground = English supplies the noun described as uneven
+t land = English supplies the noun described as rugged
+
+@ 40:5
+HE: וְנִגְלָ֖ה כְּב֣וֹד יְהוָ֑ה וְרָא֤וּ כָל־בָּשָׂר֙ יַחְדָּ֔ו כִּ֛י פִּ֥י יְהוָ֖ה דִּבֵּֽר׃
+TOK: 0:וְנִגְלָ֖ה 1:כְּב֣וֹד 2:יְהוָ֑ה 3:וְרָא֤וּ 4:כָל־ 5:בָּשָׂר֙ 6:יַחְדָּ֔ו 7:כִּ֛י 8:פִּ֥י 9:יְהוָ֖ה 10:דִּבֵּֽר׃
+EN: And the#0 glory of#0 the#1 LORD#0 will#0 be revealed, and all humanity together will#1 see it. For the#2 mouth of#1 the#3 LORD#1 has spoken.”
+g 0 = And + will#0 be revealed
+g 1 = the#0 glory
+g 2 = of#0 the LORD
+g 4 = all
+g 5 = humanity
+g 6 = together
+g 7 = For
+g 8 = the#2 mouth
+g 9 = of#1 the LORD
+g 10 = has spoken
+g 3 = and + will#1 see
+t it = English supplies what humanity will see from the preceding mention of glory
+
+@ 40:6
+HE: ק֚וֹל אֹמֵ֣ר קְרָ֔א וְאָמַ֖ר מָ֣ה אֶקְרָ֑א כָּל־הַבָּשָׂ֣ר חָצִ֔יר וְכָל־חַסְדּ֖וֹ כְּצִ֥יץ הַשָּׂדֶֽה׃
+TOK: 0:ק֚וֹל 1:אֹמֵ֣ר 2:קְרָ֔א 3:וְאָמַ֖ר 4:מָ֣ה 5:אֶקְרָ֑א 6:כָּל־ 7:הַבָּשָׂ֣ר 8:חָצִ֔יר 9:וְכָל־ 10:חַסְדּ֖וֹ 11:כְּצִ֥יץ 12:הַשָּׂדֶֽה׃
+EN: A voice says, “Cry out#0!” And I#0 asked, “What should I#1 cry out#1?” “All flesh is like#0 grass, and all its glory like#1 the#0 flowers of the#1 field.
+g 0 = A voice
+g 1 = says
+g 2 = Cry out
+g 4 = What
+g 5 = should I cry out
+g 6 = All
+g 7 = flesh
+g 9 = and all
+g 10 = its glory
+g 11 = like#1 the flowers
+g 12 = of the field
+s 3 = the Hebrew reading is third-person “he said” while the BSB prints a first-person reply
+g 8 = grass
+t And I asked = the BSB follows the first-person speech of 1QIsaᵃ ואומרה and Swete καὶ εἶπα
+t is like = English supplies the copula and a comparison marker between flesh and grass
+
+@ 40:7
+HE: יָבֵ֤שׁ חָצִיר֙ נָ֣בֵֽל צִ֔יץ כִּ֛י ר֥וּחַ יְהוָ֖ה נָ֣שְׁבָה בּ֑וֹ אָכֵ֥ן חָצִ֖יר הָעָֽם׃
+TOK: 0:יָבֵ֤שׁ 1:חָצִיר֙ 2:נָ֣בֵֽל 3:צִ֔יץ 4:כִּ֛י 5:ר֥וּחַ 6:יְהוָ֖ה 7:נָ֣שְׁבָה 8:בּ֑וֹ 9:אָכֵ֥ן 10:חָצִ֖יר 11:הָעָֽם׃
+EN: The grass#0 withers and the#0 flowers fall when the#1 breath of the#2 LORD blows on them; indeed, the#3 people are grass#1.
+g 0 = withers
+g 1 = The grass
+g 2 = fall
+g 3 = the#0 flowers
+g 4 = when
+g 5 = the#1 breath
+g 6 = of the LORD
+g 7 = blows
+g 8 = on them
+g 9 = indeed
+g 10 = grass#1
+g 11 = the#3 people
+t and = English joins the adjacent Hebrew clauses about grass and flowers
+t are = English supplies the copula in the description of people as grass
+
+@ 40:8
+HE: יָבֵ֥שׁ חָצִ֖יר נָ֣בֵֽל צִ֑יץ וּדְבַר־אֱלֹהֵ֖ינוּ יָק֥וּם לְעוֹלָֽם׃
+TOK: 0:יָבֵ֥שׁ 1:חָצִ֖יר 2:נָ֣בֵֽל 3:צִ֑יץ 4:וּדְבַר־ 5:אֱלֹהֵ֖ינוּ 6:יָק֥וּם 7:לְעוֹלָֽם׃
+EN: The grass withers and the#0 flowers fall, but the#1 word of our God stands forever.”
+g 0 = withers
+g 1 = The grass
+g 2 = fall
+g 3 = the#0 flowers
+g 4 = but the word
+g 5 = of our God
+g 6 = stands
+g 7 = forever
+t and = English joins the adjacent Hebrew clauses about grass and flowers
+
+@ 40:9
+HE: עַ֣ל הַר־גָּבֹ֤הַ עֲלִי־לָךְ֙ מְבַשֶּׂ֣רֶת צִיּ֔וֹן הָרִ֤ימִי בַכֹּ֙חַ֙ קוֹלֵ֔ךְ מְבַשֶּׂ֖רֶת יְרוּשָׁלִָ֑ם הָרִ֙ימִי֙ אַל־תִּירָ֔אִי אִמְרִי֙ לְעָרֵ֣י יְהוּדָ֔ה הִנֵּ֖ה אֱלֹהֵיכֶֽם׃
+TOK: 0:עַ֣ל 1:הַר־ 2:גָּבֹ֤הַ 3:עֲלִי־ 4:לָךְ֙ 5:מְבַשֶּׂ֣רֶת 6:צִיּ֔וֹן 7:הָרִ֤ימִי 8:בַכֹּ֙חַ֙ 9:קוֹלֵ֔ךְ 10:מְבַשֶּׂ֖רֶת 11:יְרוּשָׁלִָ֑ם 12:הָרִ֙ימִי֙ 13:אַל־ 14:תִּירָ֔אִי 15:אִמְרִי֙ 16:לְעָרֵ֣י 17:יְהוּדָ֔ה 18:הִנֵּ֖ה 19:אֱלֹהֵיכֶֽם׃
+EN: Go up#0 on a high mountain, O#0 Zion, herald#0 of#0 good#0 news#0. Raise your#0 voice loudly, O#1 Jerusalem, herald#1 of#1 good#1 news#1. Lift it up#1, do not be afraid! Say to the cities of#2 Judah, “Here is your#1 God!”
+g 0 = on
+g 1 = mountain
+g 2 = a high
+g 3 = Go up
+g 5 = herald#0 of good news
+g 7 = Raise
+g 10 = herald#1 of good news
+g 12 = Lift + up#1
+g 13 = do not
+g 14 = be afraid
+g 15 = Say
+g 16 = to the cities
+g 17 = of#2 Judah
+g 18 = Here
+g 19 = your#1 God
+s 4 = the reflexive dative is implicit in the addressed instruction
+g 6 = Zion
+g 8 = loudly
+g 9 = your#0 voice
+g 11 = Jerusalem
+t O#0 = English marks the direct address to Zion
+t O#1 = English marks the direct address to Jerusalem
+t it = English supplies the voice as the object of the repeated verb of raising
+t is = English supplies the copula in the presentation of God
+
+@ 40:10
+HE: הִנֵּ֨ה אֲדֹנָ֤י יְהוִה֙ בְּחָזָ֣ק יָב֔וֹא וּזְרֹע֖וֹ מֹ֣שְׁלָה ל֑וֹ הִנֵּ֤ה שְׂכָרוֹ֙ אִתּ֔וֹ וּפְעֻלָּת֖וֹ לְפָנָֽיו׃
+TOK: 0:הִנֵּ֨ה 1:אֲדֹנָ֤י 2:יְהוִה֙ 3:בְּחָזָ֣ק 4:יָב֔וֹא 5:וּזְרֹע֖וֹ 6:מֹ֣שְׁלָה 7:ל֑וֹ 8:הִנֵּ֤ה 9:שְׂכָרוֹ֙ 10:אִתּ֔וֹ 11:וּפְעֻלָּת֖וֹ 12:לְפָנָֽיו׃
+EN: Behold, the Lord GOD comes with#0 might, and#0 His#0 arm establishes His#1 rule. His#2 reward is with#1 Him#0, and#1 His#3 recompense accompanies Him#1.
+g 0 = Behold
+g 1 = the Lord
+g 2 = GOD
+g 3 = with#0 might
+g 4 = comes
+g 5 = and#0 His arm
+g 9 = His#2 reward
+g 11 = and#1 His recompense
+g 12 = accompanies Him
+g 6 = establishes + rule
+g 7 = His#1
+s 8 = the second Hebrew “behold” is unstated before the reward clause
+g 10 = with#1 Him
+t is = English supplies a copula for the location of the reward
+
+@ 40:11
+HE: כְּרֹעֶה֙ עֶדְר֣וֹ יִרְעֶ֔ה בִּזְרֹעוֹ֙ יְקַבֵּ֣ץ טְלָאִ֔ים וּבְחֵיק֖וֹ יִשָּׂ֑א עָל֖וֹת יְנַהֵֽל׃
+TOK: 0:כְּרֹעֶה֙ 1:עֶדְר֣וֹ 2:יִרְעֶ֔ה 3:בִּזְרֹעוֹ֙ 4:יְקַבֵּ֣ץ 5:טְלָאִ֔ים 6:וּבְחֵיק֖וֹ 7:יִשָּׂ֑א 8:עָל֖וֹת 9:יְנַהֵֽל׃
+EN: He#0 tends His#0 flock like a shepherd; He#1 gathers the#0 lambs in His#1 arms and carries them close to His#2 heart. He#2 gently leads the#1 nursing ewes.
+g 1 = His#0 flock
+g 3 = in His arms
+g 4 = He#1 gathers
+g 5 = the#0 lambs
+g 8 = the#1 nursing
+g 9 = He#2 gently leads
+g 0 = like a shepherd
+g 2 = He#0 tends
+g 6 = and + close to His heart
+g 7 = carries
+t them = English supplies the previously named lambs as the carried objects
+t ewes = English names the female sheep identified by the nursing adjective
+
+@ 40:12
+HE: מִֽי־מָדַ֨ד בְּשָׁעֳל֜וֹ מַ֗יִם וְשָׁמַ֙יִם֙ בַּזֶּ֣רֶת תִּכֵּ֔ן וְכָ֥ל בַּשָּׁלִ֖שׁ עֲפַ֣ר הָאָ֑רֶץ וְשָׁקַ֤ל בַּפֶּ֙לֶס֙ הָרִ֔ים וּגְבָע֖וֹת בְּמֹאזְנָֽיִם׃
+TOK: 0:מִֽי־ 1:מָדַ֨ד 2:בְּשָׁעֳל֜וֹ 3:מַ֗יִם 4:וְשָׁמַ֙יִם֙ 5:בַּזֶּ֣רֶת 6:תִּכֵּ֔ן 7:וְכָ֥ל 8:בַּשָּׁלִ֖שׁ 9:עֲפַ֣ר 10:הָאָ֑רֶץ 11:וְשָׁקַ֤ל 12:בַּפֶּ֙לֶס֙ 13:הָרִ֔ים 14:וּגְבָע֖וֹת 15:בְּמֹאזְנָֽיִם׃
+EN: Who#0 has#0 measured the#0 waters in#0 the#1 hollow of#0 his#0 hand#0, or#0 marked off the#2 heavens with#0 the#3 span of#1 his#1 hand#1? Who#1 has#1 held the#4 dust of#2 the#5 earth in#1 a#0 basket, or#1 weighed the#6 mountains on a#1 scale and the#7 hills with#1 a#2 balance?
+g 1 = has#0 measured
+g 2 = in#0 the hollow of his hand
+g 3 = the#0 waters
+g 8 = in#1 a basket
+g 9 = the#4 dust
+g 10 = of#2 the earth
+g 11 = or#1 weighed
+g 12 = on a scale
+g 13 = the#6 mountains
+g 14 = and the hills
+g 15 = with#1 a balance
+g 0 = Who#0 + Who#1
+g 4 = or#0 + the#2 heavens
+g 5 = with#0 the span
+g 6 = marked off
+g 7 = has#1 held
+t of#1 his hand = English specifies the instrument of the span and supplies its possession
+
+@ 40:13
+HE: מִֽי־תִכֵּ֥ן אֶת־ר֖וּחַ יְהוָ֑ה וְאִ֥ישׁ עֲצָת֖וֹ יוֹדִיעֶֽנּוּ׃
+TOK: 0:מִֽי־ 1:תִכֵּ֥ן 2:אֶת־ 3:ר֖וּחַ 4:יְהוָ֑ה 5:וְאִ֥ישׁ 6:עֲצָת֖וֹ 7:יוֹדִיעֶֽנּוּ׃
+EN: Who has directed the#0 Spirit of the#1 LORD, or informed Him as His counselor?
+g 0 = Who
+g 1 = has directed
+g 3 = the#0 Spirit
+g 4 = of the LORD
+g 6 = as His counselor
+s 2 = the direct-object marker before Spirit is unspoken
+g 5 = or
+g 7 = informed Him
+
+@ 40:14
+HE: אֶת־מִ֤י נוֹעָץ֙ וַיְבִינֵ֔הוּ וַֽיְלַמְּדֵ֖הוּ בְּאֹ֣רַח מִשְׁפָּ֑ט וַיְלַמְּדֵ֣הוּ דַ֔עַת וְדֶ֥רֶךְ תְּבוּנ֖וֹת יוֹדִיעֶֽנּוּ׃
+TOK: 0:אֶת־ 1:מִ֤י 2:נוֹעָץ֙ 3:וַיְבִינֵ֔הוּ 4:וַֽיְלַמְּדֵ֖הוּ 5:בְּאֹ֣רַח 6:מִשְׁפָּ֑ט 7:וַיְלַמְּדֵ֣הוּ 8:דַ֔עַת 9:וְדֶ֥רֶךְ 10:תְּבוּנ֖וֹת 11:יוֹדִיעֶֽנּוּ׃
+EN: Whom did He consult to#0 enlighten Him#0, and#0 who taught Him#1 the#0 paths of#0 justice? Who imparted knowledge to#1 Him#2 and#1 showed Him#3 the#1 way of#1 understanding?
+g 2 = did He consult
+g 3 = to#0 enlighten Him
+g 5 = the#0 paths
+g 6 = of#0 justice
+g 10 = of#1 understanding
+s 0 = the H854 preposition “with” is implicit in transitive “consult”
+g 1 = Whom + who + Who
+g 4 = and#0 + taught Him
+g 7 = imparted + to#1 Him
+g 8 = knowledge
+g 9 = and#1 + the#1 way
+g 11 = showed Him
+
+@ 40:15
+HE: הֵ֤ן גּוֹיִם֙ כְּמַ֣ר מִדְּלִ֔י וּכְשַׁ֥חַק מֹאזְנַ֖יִם נֶחְשָׁ֑בוּ הֵ֥ן אִיִּ֖ים כַּדַּ֥ק יִטּֽוֹל׃
+TOK: 0:הֵ֤ן 1:גּוֹיִם֙ 2:כְּמַ֣ר 3:מִדְּלִ֔י 4:וּכְשַׁ֥חַק 5:מֹאזְנַ֖יִם 6:נֶחְשָׁ֑בוּ 7:הֵ֥ן 8:אִיִּ֖ים 9:כַּדַּ֥ק 10:יִטּֽוֹל׃
+EN: Surely the#0 nations are#0 like#0 a#0 drop in a#1 bucket; they are#1 considered a#2 speck of dust#0 on the#1 scales; He lifts up the#2 islands like#1 fine dust#1.
+g 0 = Surely
+g 1 = the#0 nations
+g 2 = like#0 a drop
+g 3 = in a bucket
+g 4 = a#2 speck of dust
+g 5 = on the scales
+g 6 = they are considered
+g 8 = the#2 islands
+g 9 = like#1 fine dust
+g 10 = He lifts up
+s 7 = the repeated Hebrew “behold” is unstated before the last image
+t are#0 = English supplies the copula in the first comparison
+
+@ 40:16
+HE: וּלְבָנ֕וֹן אֵ֥ין דֵּ֖י בָּעֵ֑ר וְחַיָת֔וֹ אֵ֥ין דֵּ֖י עוֹלָֽה׃
+TOK: 0:וּלְבָנ֕וֹן 1:אֵ֥ין 2:דֵּ֖י 3:בָּעֵ֑ר 4:וְחַיָת֔וֹ 5:אֵ֥ין 6:דֵּ֖י 7:עוֹלָֽה׃
+EN: Lebanon is not sufficient for#0 fuel, nor its animals enough for#1 a burnt offering.
+g 0 = Lebanon
+g 1 = not
+g 2 = sufficient
+g 3 = for#0 fuel
+g 6 = enough
+g 7 = for#1 a burnt offering
+g 4 = its animals
+g 5 = nor
+t is = English supplies a copula before “not sufficient”
+
+@ 40:17
+HE: כָּל־הַגּוֹיִ֖ם כְּאַ֣יִן נֶגְדּ֑וֹ מֵאֶ֥פֶס וָתֹ֖הוּ נֶחְשְׁבוּ־לֽוֹ׃
+TOK: 0:כָּל־ 1:הַגּוֹיִ֖ם 2:כְּאַ֣יִן 3:נֶגְדּ֑וֹ 4:מֵאֶ֥פֶס 5:וָתֹ֖הוּ 6:נֶחְשְׁבוּ־ 7:לֽוֹ׃
+EN: All the nations are as#0 nothing before Him; He regards them as#1 nothingness and emptiness.
+g 0 = All
+g 1 = the nations
+g 3 = before Him
+g 4 = as#1 nothingness
+g 5 = and emptiness
+g 2 = as#0 nothing
+g 6 = regards them
+g 7 = He
+t are = English supplies the copula in the comparison with nothing
+
+@ 40:18
+HE: וְאֶל־מִ֖י תְּדַמְּי֣וּן אֵ֑ל וּמַה־דְּמ֖וּת תַּ֥עַרְכוּ לֽוֹ׃
+TOK: 0:וְאֶל־ 1:מִ֖י 2:תְּדַמְּי֣וּן 3:אֵ֑ל 4:וּמַה־ 5:דְּמ֖וּת 6:תַּ֥עַרְכוּ 7:לֽוֹ׃
+EN: To#0 whom will#0 you#0 liken God? To#1 what image will#1 you#1 compare Him?
+g 2 = will#0 you liken
+g 3 = God
+g 4 = To#1 what
+g 5 = image
+g 6 = will#1 you compare
+g 7 = Him
+g 0 = To#0
+g 1 = whom
+
+@ 40:19
+HE: הַפֶּ֙סֶל֙ נָסַ֣ךְ חָרָ֔שׁ וְצֹרֵ֖ף בַּזָּהָ֣ב יְרַקְּעֶ֑נּוּ וּרְתֻק֥וֹת כֶּ֖סֶף צוֹרֵֽף׃
+TOK: 0:הַפֶּ֙סֶל֙ 1:נָסַ֣ךְ 2:חָרָ֔שׁ 3:וְצֹרֵ֖ף 4:בַּזָּהָ֣ב 5:יְרַקְּעֶ֑נּוּ 6:וּרְתֻק֥וֹת 7:כֶּ֖סֶף 8:צוֹרֵֽף׃
+EN: To an idol that a#0 craftsman casts and#0 a#1 metalworker overlays with#0 gold and#1 fits with#1 silver chains?
+g 3 = and#0 a metalworker
+g 4 = with#0 gold
+g 5 = overlays
+g 7 = silver
+g 0 = an idol
+g 1 = that + casts
+g 2 = a#0 craftsman
+g 6 = and#1 + chains
+g 8 = fits with
+t To = English links this possibility to the preceding question about what God is likened to
+
+@ 40:20
+HE: הַֽמְסֻכָּ֣ן תְּרוּמָ֔ה עֵ֥ץ לֹֽא־יִרְקַ֖ב יִבְחָ֑ר חָרָ֤שׁ חָכָם֙ יְבַקֶּשׁ־ל֔וֹ לְהָכִ֥ין פֶּ֖סֶל לֹ֥א יִמּֽוֹט׃
+TOK: 0:הַֽמְסֻכָּ֣ן 1:תְּרוּמָ֔ה 2:עֵ֥ץ 3:לֹֽא־ 4:יִרְקַ֖ב 5:יִבְחָ֑ר 6:חָרָ֤שׁ 7:חָכָם֙ 8:יְבַקֶּשׁ־ 9:ל֔וֹ 10:לְהָכִ֥ין 11:פֶּ֖סֶל 12:לֹ֥א 13:יִמּֽוֹט׃
+EN: To one bereft of an#0 offering who#0 chooses wood that#0 will#0 not#0 rot, who#1 seeks a skilled craftsman to set up an#1 idol that#1 will#1 not#1 topple?
+g 2 = wood
+g 6 = craftsman
+g 7 = a skilled
+g 10 = to set up
+g 11 = an#1 idol
+g 0 = one bereft
+g 1 = of + an#0 offering
+g 3 = not#0
+g 4 = that#0 + will#0 + rot
+g 5 = who#0 chooses
+g 8 = who#1 seeks
+s 9 = “for himself” is implicit in the English seeking
+g 12 = not#1
+g 13 = that#1 + will#1 + topple
+t To = English carries over the preposition for the second possibility in the question
+
+@ 40:21
+HE: הֲל֤וֹא תֵֽדְעוּ֙ הֲל֣וֹא תִשְׁמָ֔עוּ הֲל֛וֹא הֻגַּ֥ד מֵרֹ֖אשׁ לָכֶ֑ם הֲלוֹא֙ הֲבִ֣ינֹתֶ֔ם מוֹסְד֖וֹת הָאָֽרֶץ׃
+TOK: 0:הֲל֤וֹא 1:תֵֽדְעוּ֙ 2:הֲל֣וֹא 3:תִשְׁמָ֔עוּ 4:הֲל֛וֹא 5:הֻגַּ֥ד 6:מֵרֹ֖אשׁ 7:לָכֶ֑ם 8:הֲלוֹא֙ 9:הֲבִ֣ינֹתֶ֔ם 10:מוֹסְד֖וֹת 11:הָאָֽרֶץ׃
+EN: Do you#0 not#0 know? Have#0 you#1 not#1 heard? Has it not#2 been declared to you#2 from the#0 beginning? Have#1 you#3 not#3 understood since the#1 foundation of the#2 earth?
+g 6 = from the beginning
+g 10 = since the foundation
+g 11 = of the earth
+g 0 = not#0
+g 1 = Do + you#0 + know
+g 2 = not#1
+g 3 = Have#0 + you#1 + heard
+g 4 = not#2
+g 5 = Has it + been declared
+g 7 = to you
+g 8 = not#3
+g 9 = Have#1 + you#3 + understood
+
+@ 40:22
+HE: הַיֹּשֵׁב֙ עַל־ח֣וּג הָאָ֔רֶץ וְיֹשְׁבֶ֖יהָ כַּחֲגָבִ֑ים הַנּוֹטֶ֤ה כַדֹּק֙ שָׁמַ֔יִם וַיִּמְתָּחֵ֥ם כָּאֹ֖הֶל לָשָֽׁבֶת׃
+TOK: 0:הַיֹּשֵׁב֙ 1:עַל־ 2:ח֣וּג 3:הָאָ֔רֶץ 4:וְיֹשְׁבֶ֖יהָ 5:כַּחֲגָבִ֑ים 6:הַנּוֹטֶ֤ה 7:כַדֹּק֙ 8:שָׁמַ֔יִם 9:וַיִּמְתָּחֵ֥ם 10:כָּאֹ֖הֶל 11:לָשָֽׁבֶת׃
+EN: He#0 sits enthroned above the#0 circle of the#1 earth; its dwellers are like#0 grasshoppers. He#1 stretches out#0 the#2 heavens like#1 a#0 curtain, and spreads them out#1 like#2 a#1 tent to dwell in.
+g 0 = He#0 sits enthroned
+g 1 = above
+g 2 = the#0 circle
+g 3 = of the earth
+g 4 = its dwellers
+g 6 = He#1 stretches out
+g 7 = like#1 a curtain
+g 8 = the#2 heavens
+g 9 = and spreads them out
+g 10 = like#2 a tent
+g 11 = to dwell in
+g 5 = like#0 grasshoppers
+t are = English supplies the copula in the grasshopper comparison
+
+@ 40:23
+HE: הַנּוֹתֵ֥ן רוֹזְנִ֖ים לְאָ֑יִן שֹׁ֥פְטֵי אֶ֖רֶץ כַּתֹּ֥הוּ עָשָֽׂה׃
+TOK: 0:הַנּוֹתֵ֥ן 1:רוֹזְנִ֖ים 2:לְאָ֑יִן 3:שֹׁ֥פְטֵי 4:אֶ֖רֶץ 5:כַּתֹּ֥הוּ 6:עָשָֽׂה׃
+EN: He brings the#0 princes to nothing and makes the#1 rulers of the#2 earth meaningless.
+g 0 = He brings
+g 1 = the#0 princes
+g 2 = to nothing
+g 3 = the#1 rulers
+g 4 = of the earth
+g 5 = meaningless
+g 6 = makes
+t and = English coordinates the two adjacent descriptions of reducing human rulers
+
+@ 40:24
+HE: אַ֣ף בַּל־נִטָּ֗עוּ אַ֚ף בַּל־זֹרָ֔עוּ אַ֛ף בַּל־שֹׁרֵ֥שׁ בָּאָ֖רֶץ גִּזְעָ֑ם וְגַם־נָשַׁ֤ף בָּהֶם֙ וַיִּבָ֔שׁוּ וּסְעָרָ֖ה כַּקַּ֥שׁ תִּשָּׂאֵֽם׃
+TOK: 0:אַ֣ף 1:בַּל־ 2:נִטָּ֗עוּ 3:אַ֚ף 4:בַּל־ 5:זֹרָ֔עוּ 6:אַ֛ף 7:בַּל־ 8:שֹׁרֵ֥שׁ 9:בָּאָ֖רֶץ 10:גִּזְעָ֑ם 11:וְגַם־ 12:נָשַׁ֤ף 13:בָּהֶם֙ 14:וַיִּבָ֔שׁוּ 15:וּסְעָרָ֖ה 16:כַּקַּ֥שׁ 17:תִּשָּׂאֵֽם׃
+EN: No sooner#0 are#0 they#0 planted, no#0 sooner#1 are#1 they#1 sown, no#1 sooner#2 have their stems taken root in the ground, than He blows on them#0 and#0 they#2 wither, and#1 a whirlwind sweeps them#1 away like stubble.
+g 2 = are#0 they planted
+g 5 = are#1 they sown
+g 9 = in the ground
+g 11 = than
+g 12 = He blows
+g 13 = on them
+g 14 = and#0 they wither
+g 15 = and#1 a whirlwind
+g 16 = like stubble
+g 17 = sweeps them away
+g 0 1 = No sooner
+g 3 4 = no#0 sooner
+g 6 7 = no#1 sooner
+g 8 = have + taken root
+g 10 = their stems
+
+@ 40:25
+HE: וְאֶל־מִ֥י תְדַמְּי֖וּנִי וְאֶשְׁוֶ֑ה יֹאמַ֖ר קָדֽוֹשׁ׃
+TOK: 0:וְאֶל־ 1:מִ֥י 2:תְדַמְּי֖וּנִי 3:וְאֶשְׁוֶ֑ה 4:יֹאמַ֖ר 5:קָדֽוֹשׁ׃
+EN: “To whom will you liken Me, or who is My equal?” asks the Holy One.
+g 0 = To
+g 2 = will you liken Me
+g 4 = asks
+g 5 = the Holy One
+g 1 = whom + who
+g 3 = or + is My equal
+
+@ 40:26
+HE: שְׂאוּ־מָר֨וֹם עֵינֵיכֶ֤ם וּרְאוּ֙ מִי־בָרָ֣א אֵ֔לֶּה הַמּוֹצִ֥יא בְמִסְפָּ֖ר צְבָאָ֑ם לְכֻלָּם֙ בְּשֵׁ֣ם יִקְרָ֔א מֵרֹ֤ב אוֹנִים֙ וְאַמִּ֣יץ כֹּ֔חַ אִ֖ישׁ לֹ֥א נֶעְדָּֽר׃
+TOK: 0:שְׂאוּ־ 1:מָר֨וֹם 2:עֵינֵיכֶ֤ם 3:וּרְאוּ֙ 4:מִי־ 5:בָרָ֣א 6:אֵ֔לֶּה 7:הַמּוֹצִ֥יא 8:בְמִסְפָּ֖ר 9:צְבָאָ֑ם 10:לְכֻלָּם֙ 11:בְּשֵׁ֣ם 12:יִקְרָ֔א 13:מֵרֹ֤ב 14:אוֹנִים֙ 15:וְאַמִּ֣יץ 16:כֹּ֔חַ 17:אִ֖ישׁ 18:לֹ֥א 19:נֶעְדָּֽר׃
+EN: Lift up your eyes on high: Who created all these? He#0 leads forth the starry host by#0 number; He#1 calls each one#0 by#1 name. Because of#0 His great power and mighty strength, not one#1 of#1 them is missing.
+g 0 = Lift up
+g 1 = on high
+g 2 = your eyes
+g 4 = Who
+g 5 = created
+g 7 = He#0 leads forth
+g 8 = by#0 number
+g 9 = the starry host
+g 10 = each one
+g 11 = by#1 name
+g 12 = He#1 calls
+g 14 = power
+g 15 = and mighty
+g 16 = strength
+g 18 = not
+g 19 = is missing
+s 3 = the instruction “and see” is implicit in the direct question that follows
+g 6 = these
+g 13 = Because + of#0 + great
+g 17 = one#1
+t all = English specifies the totality of the things indicated
+t His = English supplies possession of the power
+t of#1 them = English names the set from which no one is missing
+
+@ 40:27
+HE: לָ֤מָּה תֹאמַר֙ יַֽעֲקֹ֔ב וּתְדַבֵּ֖ר יִשְׂרָאֵ֑ל נִסְתְּרָ֤ה דַרְכִּי֙ מֵֽיְהוָ֔ה וּמֵאֱלֹהַ֖י מִשְׁפָּטִ֥י יַעֲבֽוֹר׃
+TOK: 0:לָ֤מָּה 1:תֹאמַר֙ 2:יַֽעֲקֹ֔ב 3:וּתְדַבֵּ֖ר 4:יִשְׂרָאֵ֑ל 5:נִסְתְּרָ֤ה 6:דַרְכִּי֙ 7:מֵֽיְהוָ֔ה 8:וּמֵאֱלֹהַ֖י 9:מִשְׁפָּטִ֥י 10:יַעֲבֽוֹר׃
+EN: Why do#0 you#0 say, O#0 Jacob, and#0 why do#1 you#1 assert, O#1 Israel, “My way is#0 hidden from the LORD, and#1 my#0 claim is#1 ignored by my#1 God”?
+g 1 = do#0 you say
+g 5 = is#0 hidden
+g 6 = My way
+g 7 = from the LORD
+g 8 = and#1 + by my God
+g 9 = my#0 claim
+g 10 = is#1 ignored
+g 0 = Why + why
+g 2 = Jacob
+g 3 = and#0 + do you assert
+g 4 = Israel
+t O#0 = English marks the address to Jacob
+t O#1 = English marks the address to Israel
+
+@ 40:28
+HE: הֲל֨וֹא יָדַ֜עְתָּ אִם־לֹ֣א שָׁמַ֗עְתָּ אֱלֹהֵ֨י עוֹלָ֤ם׀ יְהוָה֙ בּוֹרֵא֙ קְצ֣וֹת הָאָ֔רֶץ לֹ֥א יִיעַ֖ף וְלֹ֣א יִיגָ֑ע אֵ֥ין חֵ֖קֶר לִתְבוּנָתֽוֹ׃
+TOK: 0:הֲל֨וֹא 1:יָדַ֜עְתָּ 2:אִם־ 3:לֹ֣א 4:שָׁמַ֗עְתָּ 5:אֱלֹהֵ֨י 6:עוֹלָ֤ם׀ 7:יְהוָה֙ 8:בּוֹרֵא֙ 9:קְצ֣וֹת 10:הָאָ֔רֶץ 11:לֹ֥א 12:יִיעַ֖ף 13:וְלֹ֣א 14:יִיגָ֑ע 15:אֵ֥ין 16:חֵ֖קֶר 17:לִתְבוּנָתֽוֹ׃
+EN: Do you#0 not#0 know? Have you#1 not#1 heard? The LORD is#0 the#0 everlasting God, the#1 Creator of#0 the#2 ends of#1 the#3 earth. He will not#2 grow tired or weary; His understanding is#1 beyond searching out.
+g 5 = God
+g 6 = the#0 everlasting
+g 7 = The LORD
+g 8 = the#1 Creator
+g 9 = of#0 the ends
+g 10 = of#1 the earth
+g 16 = searching out
+g 17 = His understanding
+g 0 = not#0
+g 1 = Do + you#0 + know
+s 2 = the alternative question particle is implicit in the consecutive English questions
+g 3 = not#1
+g 4 = Have + you#1 + heard
+g 11 = not#2
+g 12 = He will + grow tired
+g 13 = or
+g 14 = weary
+g 15 = beyond
+t is#0 = English supplies the copula in the title “everlasting God”
+t is#1 = English supplies the copula in the description of understanding
+
+@ 40:29
+HE: נֹתֵ֥ן לַיָּעֵ֖ף כֹּ֑חַ וּלְאֵ֥ין אוֹנִ֖ים עָצְמָ֥ה יַרְבֶּֽה׃
+TOK: 0:נֹתֵ֥ן 1:לַיָּעֵ֖ף 2:כֹּ֑חַ 3:וּלְאֵ֥ין 4:אוֹנִ֖ים 5:עָצְמָ֥ה 6:יַרְבֶּֽה׃
+EN: He gives power to the#0 faint and increases the#1 strength of the#2 weak.
+g 0 = He gives
+g 1 = to the faint
+g 2 = power
+g 5 = the#1 strength
+g 3 4 = and + of the weak
+g 6 = increases
+
+@ 40:30
+HE: וְיִֽעֲפ֥וּ נְעָרִ֖ים וְיִגָ֑עוּ וּבַחוּרִ֖ים כָּשׁ֥וֹל יִכָּשֵֽׁלוּ׃
+TOK: 0:וְיִֽעֲפ֥וּ 1:נְעָרִ֖ים 2:וְיִגָ֑עוּ 3:וּבַחוּרִ֖ים 4:כָּשׁ֥וֹל 5:יִכָּשֵֽׁלוּ׃
+EN: Even youths grow tired and#0 weary, and#1 young men stumble and#2 fall.
+g 2 = and#0 weary
+g 3 = and#1 young men
+g 0 = Even + grow tired
+g 1 = youths
+g 4 5 = stumble and fall
+
+@ 40:31
+HE: וְקוֹיֵ֤ יְהוָה֙ יַחֲלִ֣יפוּ כֹ֔חַ יַעֲל֥וּ אֵ֖בֶר כַּנְּשָׁרִ֑ים יָר֙וּצוּ֙ וְלֹ֣א יִיגָ֔עוּ יֵלְכ֖וּ וְלֹ֥א יִיעָֽפוּ׃
+TOK: 0:וְקוֹיֵ֤ 1:יְהוָה֙ 2:יַחֲלִ֣יפוּ 3:כֹ֔חַ 4:יַעֲל֥וּ 5:אֵ֖בֶר 6:כַּנְּשָׁרִ֑ים 7:יָר֙וּצוּ֙ 8:וְלֹ֣א 9:יִיגָ֔עוּ 10:יֵלְכ֖וּ 11:וְלֹ֥א 12:יִיעָֽפוּ׃
+EN: But those who wait upon the LORD will#0 renew their strength; they#0 will#1 mount up with wings like eagles; they#1 will#2 run and#0 not#0 grow weary, they#2 will#3 walk and#1 not#1 faint.
+g 2 = will#0 renew
+g 4 = they#0 will mount up
+g 5 = with wings
+g 6 = like eagles
+g 7 = they#1 will run
+g 8 = and#0 not
+g 9 = grow weary
+g 10 = they#2 will walk
+g 11 = and#1 not
+g 12 = faint
+g 0 = But those who wait upon
+g 1 = the LORD
+g 3 = strength
+t their = English supplies the possessor of the renewed strength

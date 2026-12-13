@@ -1,0 +1,751 @@
+# Old Testament BSB review: Numbers 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַיְהִ֤י הָעָם֙ כְּמִתְאֹ֣נְנִ֔ים רַ֖ע בְּאָזְנֵ֣י יְהוָ֑ה וַיִּשְׁמַ֤ע יְהוָה֙ וַיִּ֣חַר אַפּ֔וֹ וַתִּבְעַר־בָּם֙ אֵ֣שׁ יְהוָ֔ה וַתֹּ֖אכַל בִּקְצֵ֥ה הַֽמַּחֲנֶֽה׃
+TOK: 0:וַיְהִ֤י 1:הָעָם֙ 2:כְּמִתְאֹ֣נְנִ֔ים 3:רַ֖ע 4:בְּאָזְנֵ֣י 5:יְהוָ֑ה 6:וַיִּשְׁמַ֤ע 7:יְהוָה֙ 8:וַיִּ֣חַר 9:אַפּ֔וֹ 10:וַתִּבְעַר־ 11:בָּם֙ 12:אֵ֣שׁ 13:יְהוָ֔ה 14:וַתֹּ֖אכַל 15:בִּקְצֵ֥ה 16:הַֽמַּחֲנֶֽה׃
+EN: Soon the#0 people began to complain about their hardship in the#1 hearing of#0 the#2 LORD#0, and#0 when He heard them#0, His anger was kindled, and#1 fire from the#3 LORD#1 blazed among them#1 and#2 consumed the#4 outskirts of#1 the#5 camp.
+g 0 = Soon
+g 1 = the#0 people
+g 2 = began to complain
+g 3 = about their hardship
+g 4 = in the hearing
+g 5 = of#0 the LORD
+g 6 = and#0 when + heard
+g 7 = He // The previously named LORD is an explicit subject here, rendered as a pronoun.
+g 8 = was kindled
+g 9 = His anger
+g 10 = and#1 + blazed
+g 11 = among them
+g 12 = fire
+g 13 = from the LORD
+g 14 = and#2 consumed
+g 15 = the#4 outskirts
+g 16 = of#1 the camp
+t them#0 = Implied object of “heard.”
+
+@ 11:2
+HE: וַיִּצְעַ֥ק הָעָ֖ם אֶל־מֹשֶׁ֑ה וַיִּתְפַּלֵּ֤ל מֹשֶׁה֙ אֶל־יְהוָ֔ה וַתִּשְׁקַ֖ע הָאֵֽשׁ׃
+TOK: 0:וַיִּצְעַ֥ק 1:הָעָ֖ם 2:אֶל־ 3:מֹשֶׁ֑ה 4:וַיִּתְפַּלֵּ֤ל 5:מֹשֶׁה֙ 6:אֶל־ 7:יְהוָ֔ה 8:וַתִּשְׁקַ֖ע 9:הָאֵֽשׁ׃
+EN: And the#0 people cried out to#0 Moses, and#0 he prayed to#1 the#1 LORD, and#1 the#2 fire died down.
+g 0 = And + cried out
+g 1 = the#0 people
+g 2 = to#0
+g 3 = Moses
+g 4 = and#0 + prayed
+g 5 = he
+g 6 = to#1
+g 7 = the#1 LORD
+g 8 = and#1 + died down
+g 9 = the#2 fire
+
+@ 11:3
+HE: וַיִּקְרָ֛א שֵֽׁם־הַמָּק֥וֹם הַה֖וּא תַּבְעֵרָ֑ה כִּֽי־בָעֲרָ֥ה בָ֖ם אֵ֥שׁ יְהוָֽה׃
+TOK: 0:וַיִּקְרָ֛א 1:שֵֽׁם־ 2:הַמָּק֥וֹם 3:הַה֖וּא 4:תַּבְעֵרָ֑ה 5:כִּֽי־ 6:בָעֲרָ֥ה 7:בָ֖ם 8:אֵ֥שׁ 9:יְהוָֽה׃
+EN: So that place was called Taberah, because the#0 fire of the#1 LORD had burned among them.
+g 0 1 = So + was called // Adjacent “call the name” is collapsed into one passive verb, rule 47.
+g 2 = place
+g 3 = that
+g 4 = Taberah
+g 5 = because
+g 6 = had burned
+g 7 = among them
+g 8 = the#0 fire
+g 9 = of the LORD
+
+@ 11:4
+HE: וְהָֽאסַפְסֻף֙ אֲשֶׁ֣ר בְּקִרְבּ֔וֹ הִתְאַוּ֖וּ תַּאֲוָ֑ה וַיָּשֻׁ֣בוּ וַיִּבְכּ֗וּ גַּ֚ם בְּנֵ֣י יִשְׂרָאֵ֔ל וַיֹּ֣אמְר֔וּ מִ֥י יַאֲכִלֵ֖נוּ בָּשָֽׂר׃
+TOK: 0:וְהָֽאסַפְסֻף֙ 1:אֲשֶׁ֣ר 2:בְּקִרְבּ֔וֹ 3:הִתְאַוּ֖וּ 4:תַּאֲוָ֑ה 5:וַיָּשֻׁ֣בוּ 6:וַיִּבְכּ֗וּ 7:גַּ֚ם 8:בְּנֵ֣י 9:יִשְׂרָאֵ֔ל 10:וַיֹּ֣אמְר֔וּ 11:מִ֥י 12:יַאֲכִלֵ֖נוּ 13:בָּשָֽׂר׃
+EN: Meanwhile, the#0 rabble among them had a strong craving for other food, and#0 again the#1 Israelites wept and#1 said, “Who will feed us meat?
+g 0 = Meanwhile, the rabble
+s 1 = Relative “who” is absorbed into “among them.”
+g 2 = among them
+g 3 4 = had a strong craving
+g 5 = and#0 again
+g 6 = wept
+s 7 = “Also” is implicit as the second group joins the first.
+g 8 9 = the#1 Israelites
+g 10 = and#1 said
+g 11 = Who
+g 12 = will feed us
+g 13 = meat
+t for other food = The object of craving is inferred from what follows.
+
+@ 11:5
+HE: זָכַ֙רְנוּ֙ אֶת־הַדָּגָ֔ה אֲשֶׁר־נֹאכַ֥ל בְּמִצְרַ֖יִם חִנָּ֑ם אֵ֣ת הַקִּשֻּׁאִ֗ים וְאֵת֙ הָֽאֲבַטִּחִ֔ים וְאֶת־הֶחָצִ֥יר וְאֶת־הַבְּצָלִ֖ים וְאֶת־הַשּׁוּמִֽים׃
+TOK: 0:זָכַ֙רְנוּ֙ 1:אֶת־ 2:הַדָּגָ֔ה 3:אֲשֶׁר־ 4:נֹאכַ֥ל 5:בְּמִצְרַ֖יִם 6:חִנָּ֑ם 7:אֵ֣ת 8:הַקִּשֻּׁאִ֗ים 9:וְאֵת֙ 10:הָֽאֲבַטִּחִ֔ים 11:וְאֶת־ 12:הֶחָצִ֥יר 13:וְאֶת־ 14:הַבְּצָלִ֖ים 15:וְאֶת־ 16:הַשּׁוּמִֽים׃
+EN: We remember the#0 fish we ate freely in Egypt, along with the#1 cucumbers, melons, leeks, onions, and garlic.
+g 0 = We remember
+s 1 7 = Direct-object markers have no English word.
+g 2 = the#0 fish
+s 3 = The relative introducing “we ate” is unexpressed.
+g 4 = we ate
+g 5 = in Egypt
+g 6 = freely
+g 8 = along with the cucumbers
+s 9 11 13 = English list punctuation compresses these repeated conjunctions and object markers.
+g 10 = melons
+g 12 = leeks
+g 14 = onions
+g 15 = and
+g 16 = garlic
+
+@ 11:6
+HE: וְעַתָּ֛ה נַפְשֵׁ֥נוּ יְבֵשָׁ֖ה אֵ֣ין כֹּ֑ל בִּלְתִּ֖י אֶל־הַמָּ֥ן עֵינֵֽינוּ׃
+TOK: 0:וְעַתָּ֛ה 1:נַפְשֵׁ֥נוּ 2:יְבֵשָׁ֖ה 3:אֵ֣ין 4:כֹּ֑ל 5:בִּלְתִּ֖י 6:אֶל־ 7:הַמָּ֥ן 8:עֵינֵֽינוּ׃
+EN: But now our appetite is#0 gone; there is#1 nothing to see but this manna!”
+g 0 = But now
+g 1 = our appetite
+g 2 = is#0 gone // The finite “has dried up” is rendered “is gone.”
+g 3 4 = there is nothing
+g 5 = but
+s 6 = The direction towards the manna is implicit in the exception.
+g 7 = this manna
+g 8 = to see
+
+@ 11:7
+HE: וְהַמָּ֕ן כִּזְרַע־גַּ֖ד ה֑וּא וְעֵינ֖וֹ כְּעֵ֥ין הַבְּדֹֽלַח׃
+TOK: 0:וְהַמָּ֕ן 1:כִּזְרַע־ 2:גַּ֖ד 3:ה֑וּא 4:וְעֵינ֖וֹ 5:כְּעֵ֥ין 6:הַבְּדֹֽלַח׃
+EN: Now the manna resembled coriander seed, and its appearance was like that of gum resin.
+g 0 = Now the manna
+g 1 = resembled + seed
+g 2 = coriander
+s 3 = The resumptive pronoun is implicit in the stated subject “the manna.”
+g 4 = and its appearance
+g 5 = like that
+g 6 = of gum resin
+t was = Supplied copula before the comparison.
+
+@ 11:8
+HE: שָׁטוּ֩ הָעָ֨ם וְלָֽקְט֜וּ וְטָחֲנ֣וּ בָרֵחַ֗יִם א֤וֹ דָכוּ֙ בַּמְּדֹכָ֔ה וּבִשְּׁלוּ֙ בַּפָּר֔וּר וְעָשׂ֥וּ אֹת֖וֹ עֻג֑וֹת וְהָיָ֣ה טַעְמ֔וֹ כְּטַ֖עַם לְשַׁ֥ד הַשָּֽׁמֶן׃
+TOK: 0:שָׁטוּ֩ 1:הָעָ֨ם 2:וְלָֽקְט֜וּ 3:וְטָחֲנ֣וּ 4:בָרֵחַ֗יִם 5:א֤וֹ 6:דָכוּ֙ 7:בַּמְּדֹכָ֔ה 8:וּבִשְּׁלוּ֙ 9:בַּפָּר֔וּר 10:וְעָשׂ֥וּ 11:אֹת֖וֹ 12:עֻג֑וֹת 13:וְהָיָ֣ה 14:טַעְמ֔וֹ 15:כְּטַ֖עַם 16:לְשַׁ֥ד 17:הַשָּֽׁמֶן׃
+EN: The people walked around and gathered it#0, ground it#1 on a#0 handmill or#0 crushed it#2 in#0 a#1 mortar, then boiled it#3 in#1 a#2 cooking pot or#1 shaped it#4 into cakes. It tasted like pastry baked with fine oil.
+g 0 = walked around
+g 1 = The people
+g 2 = and gathered
+g 3 = ground
+g 4 = on a handmill
+g 5 = or#0
+g 6 = crushed
+g 7 = in#0 a mortar
+g 8 = then boiled
+g 9 = in#1 a cooking pot
+g 10 = or#1 shaped
+g 11 = it#4
+g 12 = into cakes
+g 13 14 = It tasted // The Hebrew “and its taste was” becomes a verbal predicate.
+g 15 = like
+g 16 = pastry
+g 17 = with fine oil
+t it#0 = Implied object, identified as manna.
+t it#1 = Implied object, identified as manna.
+t it#2 = Implied object, identified as manna.
+t it#3 = Implied object, identified as manna.
+t baked = Method inferred from the pastry comparison.
+
+@ 11:9
+HE: וּבְרֶ֧דֶת הַטַּ֛ל עַל־הַֽמַּחֲנֶ֖ה לָ֑יְלָה יֵרֵ֥ד הַמָּ֖ן עָלָֽיו׃
+TOK: 0:וּבְרֶ֧דֶת 1:הַטַּ֛ל 2:עַל־ 3:הַֽמַּחֲנֶ֖ה 4:לָ֑יְלָה 5:יֵרֵ֥ד 6:הַמָּ֖ן 7:עָלָֽיו׃
+EN: When the#0 dew fell on the#1 camp at night, the#2 manna would fall with it.
+g 0 = When + fell
+g 1 = the#0 dew
+g 2 = on
+g 3 = the#1 camp
+g 4 = at night
+g 5 = would fall
+g 6 = the#2 manna
+g 7 = with it
+
+@ 11:10
+HE: וַיִּשְׁמַ֨ע מֹשֶׁ֜ה אֶת־הָעָ֗ם בֹּכֶה֙ לְמִשְׁפְּחֹתָ֔יו אִ֖ישׁ לְפֶ֣תַח אָהֳל֑וֹ וַיִּֽחַר־אַ֤ף יְהוָה֙ מְאֹ֔ד וּבְעֵינֵ֥י מֹשֶׁ֖ה רָֽע׃
+TOK: 0:וַיִּשְׁמַ֨ע 1:מֹשֶׁ֜ה 2:אֶת־ 3:הָעָ֗ם 4:בֹּכֶה֙ 5:לְמִשְׁפְּחֹתָ֔יו 6:אִ֖ישׁ 7:לְפֶ֣תַח 8:אָהֳל֑וֹ 9:וַיִּֽחַר־ 10:אַ֤ף 11:יְהוָה֙ 12:מְאֹ֔ד 13:וּבְעֵינֵ֥י 14:מֹשֶׁ֖ה 15:רָֽע׃
+EN: Then Moses#0 heard the#0 people of#0 family#0 after family#1 weeping at the#1 entrances to their tents, and#0 the#2 anger of#1 the#3 LORD was#0 kindled greatly, and#1 Moses#1 was#1 also displeased.
+g 0 = Then + heard
+g 1 = Moses#0
+s 2 = Direct-object marker has no English word.
+g 3 = the#0 people
+g 4 = weeping
+g 5 6 = of#0 family after family // The families and each man at his own tent make the distributive phrase.
+g 7 = at the entrances
+g 8 = to their tents
+g 9 = and#0 + was#0 kindled
+g 10 = the#2 anger
+g 11 = of#1 the LORD
+g 12 = greatly
+g 13 = and#1 + also
+g 14 = Moses#1
+g 15 = displeased
+t was#1 = Supplied copula before the adjective.
+
+@ 11:11
+HE: וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶל־יְהוָ֗ה לָמָ֤ה הֲרֵעֹ֙תָ֙ לְעַבְדֶּ֔ךָ וְלָ֛מָּה לֹא־מָצָ֥תִי חֵ֖ן בְּעֵינֶ֑יךָ לָשׂ֗וּם אֶת־מַשָּׂ֛א כָּל־הָעָ֥ם הַזֶּ֖ה עָלָֽי׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֜ה 2:אֶל־ 3:יְהוָ֗ה 4:לָמָ֤ה 5:הֲרֵעֹ֙תָ֙ 6:לְעַבְדֶּ֔ךָ 7:וְלָ֛מָּה 8:לֹא־ 9:מָצָ֥תִי 10:חֵ֖ן 11:בְּעֵינֶ֑יךָ 12:לָשׂ֗וּם 13:אֶת־ 14:מַשָּׂ֛א 15:כָּל־ 16:הָעָ֥ם 17:הַזֶּ֖ה 18:עָלָֽי׃
+EN: So Moses asked the#0 LORD, “Why#0 have#0 You#0 brought this trouble on Your#0 servant? Why#1 have#1 I not found favor in Your#1 sight, that You#1 have#2 laid upon me the#1 burden of all these people?
+g 0 = So + asked
+g 1 = Moses
+s 2 = The Hebrew says “to”; the BSB uses a direct object of “asked.”
+g 3 = the#0 LORD
+g 4 = Why#0
+g 5 = have#0 You brought this trouble
+g 6 = on Your servant
+g 7 = Why#1
+g 8 = not
+g 9 = have#1 I + found
+g 10 = favor
+g 11 = in Your sight
+g 12 = that You have laid
+s 13 = Direct-object marker has no English word.
+g 14 = the#1 burden
+g 15 = of all
+g 16 = people
+g 17 = these
+g 18 = upon me
+
+@ 11:12
+HE: הֶאָנֹכִ֣י הָרִ֗יתִי אֵ֚ת כָּל־הָעָ֣ם הַזֶּ֔ה אִם־אָנֹכִ֖י יְלִדְתִּ֑יהוּ כִּֽי־תֹאמַ֨ר אֵלַ֜י שָׂאֵ֣הוּ בְחֵיקֶ֗ךָ כַּאֲשֶׁ֨ר יִשָּׂ֤א הָאֹמֵן֙ אֶת־הַיֹּנֵ֔ק עַ֚ל הָֽאֲדָמָ֔ה אֲשֶׁ֥ר נִשְׁבַּ֖עְתָּ לַאֲבֹתָֽיו׃
+TOK: 0:הֶאָנֹכִ֣י 1:הָרִ֗יתִי 2:אֵ֚ת 3:כָּל־ 4:הָעָ֣ם 5:הַזֶּ֔ה 6:אִם־ 7:אָנֹכִ֖י 8:יְלִדְתִּ֑יהוּ 9:כִּֽי־ 10:תֹאמַ֨ר 11:אֵלַ֜י 12:שָׂאֵ֣הוּ 13:בְחֵיקֶ֗ךָ 14:כַּאֲשֶׁ֨ר 15:יִשָּׂ֤א 16:הָאֹמֵן֙ 17:אֶת־ 18:הַיֹּנֵ֔ק 19:עַ֚ל 20:הָֽאֲדָמָ֔ה 21:אֲשֶׁ֥ר 22:נִשְׁבַּ֖עְתָּ 23:לַאֲבֹתָֽיו׃
+EN: Did#0 I#0 conceive all these people? Did#1 I#1 give#0 them#0 birth, so that#0 You#0 should tell me, ‘Carry them#1 in your bosom, as a nurse carries an infant,’ to#0 the land that#1 You#1 swore to#1 give#1 their fathers?
+g 0 = Did#0 I
+g 1 = conceive
+s 2 17 = Direct-object markers have no English word.
+g 3 = all
+g 4 = people
+g 5 = these
+g 6 = Did#1
+g 7 = I#1
+g 8 = give#0 them birth
+g 9 = so that
+g 10 = You#0 should tell
+g 11 = me
+g 12 = Carry them
+g 13 = in your bosom
+g 14 = as
+g 15 = carries
+g 16 = a nurse
+g 18 = an infant
+g 19 = to#0
+g 20 = the land
+g 21 = that#1
+g 22 = You#1 swore + give#1
+g 23 = their fathers
+t to#1 = English purpose infinitive “to give” is supplied after “swore.”
+
+@ 11:13
+HE: מֵאַ֤יִן לִי֙ בָּשָׂ֔ר לָתֵ֖ת לְכָל־הָעָ֣ם הַזֶּ֑ה כִּֽי־יִבְכּ֤וּ עָלַי֙ לֵאמֹ֔ר תְּנָה־לָּ֥נוּ בָשָׂ֖ר וְנֹאכֵֽלָה׃
+TOK: 0:מֵאַ֤יִן 1:לִי֙ 2:בָּשָׂ֔ר 3:לָתֵ֖ת 4:לְכָל־ 5:הָעָ֣ם 6:הַזֶּ֑ה 7:כִּֽי־ 8:יִבְכּ֤וּ 9:עָלַי֙ 10:לֵאמֹ֔ר 11:תְּנָה־ 12:לָּ֥נוּ 13:בָשָׂ֖ר 14:וְנֹאכֵֽלָה׃
+EN: Where can I get meat#0 for all these people? For they keep crying out to#0 me, ‘Give us meat#1 to#1 eat!’
+g 0 = Where
+g 1 = can I get // The possessive “to me” becomes the question about obtaining it.
+g 2 = meat#0
+s 3 = The separate “to give” is implicit in “for all these people.”
+g 4 = for all
+g 5 = people
+g 6 = these
+g 7 = For
+g 8 = they keep crying out
+g 9 = to#0 me
+s 10 = “Saying” is implicit in the transition from “crying out” to the quotation.
+g 11 = Give
+g 12 = us
+g 13 = meat#1
+g 14 = to#1 eat
+
+@ 11:14
+HE: לֹֽא־אוּכַ֤ל אָנֹכִי֙ לְבַדִּ֔י לָשֵׂ֖את אֶת־כָּל־הָעָ֣ם הַזֶּ֑ה כִּ֥י כָבֵ֖ד מִמֶּֽנִּי׃
+TOK: 0:לֹֽא־ 1:אוּכַ֤ל 2:אָנֹכִי֙ 3:לְבַדִּ֔י 4:לָשֵׂ֖את 5:אֶת־ 6:כָּל־ 7:הָעָ֣ם 8:הַזֶּ֑ה 9:כִּ֥י 10:כָבֵ֖ד 11:מִמֶּֽנִּי׃
+EN: I cannot carry all these people by myself; it is too burdensome for me.
+g 0 1 = cannot // BSB contracts the separately written negation and modal.
+g 2 = I
+g 3 = by myself
+g 4 = carry
+s 5 = Direct-object marker has no English word.
+g 6 = all
+g 7 = people
+g 8 = these
+s 9 = The causal connector is implicit at the semicolon.
+g 10 = too burdensome
+g 11 = for me
+t it is = Subject and copula supplied before the adjective.
+
+@ 11:15
+HE: וְאִם־כָּ֣כָה׀ אַתְּ־עֹ֣שֶׂה לִּ֗י הָרְגֵ֤נִי נָא֙ הָרֹ֔ג אִם־מָצָ֥אתִי חֵ֖ן בְּעֵינֶ֑יךָ וְאַל־אֶרְאֶ֖ה בְּרָעָתִֽי׃
+TOK: 0:וְאִם־ 1:כָּ֣כָה׀ 2:אַתְּ־ 3:עֹ֣שֶׂה 4:לִּ֗י 5:הָרְגֵ֤נִי 6:נָא֙ 7:הָרֹ֔ג 8:אִם־ 9:מָצָ֥אתִי 10:חֵ֖ן 11:בְּעֵינֶ֑יךָ 12:וְאַל־ 13:אֶרְאֶ֖ה 14:בְּרָעָתִֽי׃
+EN: If this is how You are going to treat me#0, please kill me#1 right now—if I have found favor in Your eyes—and let me#2 not see my own wretchedness.”
+g 0 = If
+g 1 = this is how
+g 2 = You
+g 3 = are going to treat
+g 4 = me#0
+g 5 = kill me
+g 6 = please
+g 7 = right now // The repeated killing root intensifies the imperative.
+g 8 = if
+g 9 = I have found
+g 10 = favor
+g 11 = in Your eyes
+g 12 = and let + not
+g 13 = me#2 + see
+g 14 = my own wretchedness
+
+@ 11:16
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה אֶסְפָה־לִּ֞י שִׁבְעִ֣ים אִישׁ֮ מִזִּקְנֵ֣י יִשְׂרָאֵל֒ אֲשֶׁ֣ר יָדַ֔עְתָּ כִּי־הֵ֛ם זִקְנֵ֥י הָעָ֖ם וְשֹׁטְרָ֑יו וְלָקַחְתָּ֤ אֹתָם֙ אֶל־אֹ֣הֶל מוֹעֵ֔ד וְהִֽתְיַצְּב֥וּ שָׁ֖ם עִמָּֽךְ׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:אֶסְפָה־ 5:לִּ֞י 6:שִׁבְעִ֣ים 7:אִישׁ֮ 8:מִזִּקְנֵ֣י 9:יִשְׂרָאֵל֒ 10:אֲשֶׁ֣ר 11:יָדַ֔עְתָּ 12:כִּי־ 13:הֵ֛ם 14:זִקְנֵ֥י 15:הָעָ֖ם 16:וְשֹׁטְרָ֑יו 17:וְלָקַחְתָּ֤ 18:אֹתָם֙ 19:אֶל־ 20:אֹ֣הֶל 21:מוֹעֵ֔ד 22:וְהִֽתְיַצְּב֥וּ 23:שָׁ֖ם 24:עִמָּֽךְ׃
+EN: Then the#0 LORD said to#0 Moses, “Bring#0 Me seventy of#0 the#1 elders of#1 Israel known to#1 you#0 as leaders and#0 officers of#2 the#2 people. Bring#1 them#0 to#2 the#3 Tent of#3 Meeting and#1 have them#1 stand there with you#1.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Bring#0
+g 5 = Me
+g 6 = seventy
+s 7 = Counting noun “man” is implicit in the number and the class of elders.
+g 8 = of#0 the elders
+g 9 = of#1 Israel
+s 10 = The relative is implicit in “known to you.”
+g 11 = known to you
+g 12 = as
+s 13 = The subject of the relative clause is implicit in “known … as.”
+g 14 = leaders
+g 15 = of#2 the people
+g 16 = and#0 officers
+g 17 = Bring#1
+g 18 = them#0
+g 19 = to#2
+g 20 = the#3 Tent
+g 21 = of#3 Meeting
+g 22 = and#1 have them stand
+g 23 = there
+g 24 = with you
+
+@ 11:17
+HE: וְיָרַדְתִּ֗י וְדִבַּרְתִּ֣י עִמְּךָ֮ שָׁם֒ וְאָצַלְתִּ֗י מִן־הָר֛וּחַ אֲשֶׁ֥ר עָלֶ֖יךָ וְשַׂמְתִּ֣י עֲלֵיהֶ֑ם וְנָשְׂא֤וּ אִתְּךָ֙ בְּמַשָּׂ֣א הָעָ֔ם וְלֹא־תִשָּׂ֥א אַתָּ֖ה לְבַדֶּֽךָ׃
+TOK: 0:וְיָרַדְתִּ֗י 1:וְדִבַּרְתִּ֣י 2:עִמְּךָ֮ 3:שָׁם֒ 4:וְאָצַלְתִּ֗י 5:מִן־ 6:הָר֛וּחַ 7:אֲשֶׁ֥ר 8:עָלֶ֖יךָ 9:וְשַׂמְתִּ֣י 10:עֲלֵיהֶ֑ם 11:וְנָשְׂא֤וּ 12:אִתְּךָ֙ 13:בְּמַשָּׂ֣א 14:הָעָ֔ם 15:וְלֹא־ 16:תִשָּׂ֥א 17:אַתָּ֖ה 18:לְבַדֶּֽךָ׃
+EN: And I#0 will#0 come down and#0 speak with you#0 there, and#1 I#1 will#1 take some of#0 the#0 Spirit#0 that#0 is on#0 you#1 and#2 put that#1 Spirit#1 on#1 them. They will#2 help you#2 bear#0 the#1 burden of#1 the#2 people, so that#2 you#3 do not have to bear#1 it by yourself.
+g 0 = And I will come down
+g 1 = and#0 speak
+g 2 = with you
+g 3 = there
+g 4 = and#1 I will take
+g 5 = some of
+g 6 = the#0 Spirit
+g 7 = that#0
+g 8 = on#0 you
+g 9 = and#2 put
+g 10 = on#1 them
+g 11 = They will + bear#0
+g 12 = help you // H854 “with you” is recast as sharing the work with Moses.
+g 13 = the#1 burden
+g 14 = of#1 the people
+g 15 = so that + do not
+g 16 = have to bear
+g 17 = you#3
+g 18 = by yourself
+t is = Supplied in the relative's prepositional predicate.
+t that#1 Spirit = The previously named Spirit is repeated as the object of “put.”
+t it = The burden is an implied object of the second “bear.”
+
+@ 11:18
+HE: וְאֶל־הָעָ֨ם תֹּאמַ֜ר הִתְקַדְּשׁ֣וּ לְמָחָר֮ וַאֲכַלְתֶּ֣ם בָּשָׂר֒ כִּ֡י בְּכִיתֶם֩ בְּאָזְנֵ֨י יְהוָ֜ה לֵאמֹ֗ר מִ֤י יַאֲכִלֵ֙נוּ֙ בָּשָׂ֔ר כִּי־ט֥וֹב לָ֖נוּ בְּמִצְרָ֑יִם וְנָתַ֨ן יְהוָ֥ה לָכֶ֛ם בָּשָׂ֖ר וַאֲכַלְתֶּֽם׃
+TOK: 0:וְאֶל־ 1:הָעָ֨ם 2:תֹּאמַ֜ר 3:הִתְקַדְּשׁ֣וּ 4:לְמָחָר֮ 5:וַאֲכַלְתֶּ֣ם 6:בָּשָׂר֒ 7:כִּ֡י 8:בְּכִיתֶם֩ 9:בְּאָזְנֵ֨י 10:יְהוָ֜ה 11:לֵאמֹ֗ר 12:מִ֤י 13:יַאֲכִלֵ֙נוּ֙ 14:בָּשָׂ֔ר 15:כִּי־ 16:ט֥וֹב 17:לָ֖נוּ 18:בְּמִצְרָ֑יִם 19:וְנָתַ֨ן 20:יְהוָ֥ה 21:לָכֶ֛ם 22:בָּשָׂ֖ר 23:וַאֲכַלְתֶּֽם׃
+EN: And say to the#0 people: Consecrate yourselves for tomorrow, and#0 you#0 will#0 eat#0 meat#0, because you#1 have cried out in#0 the#1 hearing of the#2 LORD#0, saying: ‘Who will#1 feed us meat#1? For we were better off in#1 Egypt!’ Therefore the#3 LORD#1 will#2 give you#2 meat#2, and#1 you#3 will#3 eat#1.
+g 0 = And + to
+g 1 = the#0 people
+g 2 = say
+g 3 = Consecrate yourselves
+g 4 = for tomorrow
+g 5 = and#0 you will eat
+g 6 = meat#0
+g 7 = because
+g 8 = you#1 have cried out
+g 9 = in#0 the hearing
+g 10 = of the LORD
+g 11 = saying
+g 12 = Who
+g 13 = will#1 feed us
+g 14 = meat#1
+g 15 = For
+g 16 = better off
+g 17 = we
+g 18 = in#1 Egypt
+g 19 = Therefore + will#2 give
+g 20 = the#3 LORD
+g 21 = you#2
+g 22 = meat#2
+g 23 = and#1 you will eat
+t were = Supplied copula before the adjective.
+
+@ 11:19
+HE: לֹ֣א י֥וֹם אֶחָ֛ד תֹּאכְל֖וּן וְלֹ֣א יוֹמָ֑יִם וְלֹ֣א׀ חֲמִשָּׁ֣ה יָמִ֗ים וְלֹא֙ עֲשָׂרָ֣ה יָמִ֔ים וְלֹ֖א עֶשְׂרִ֥ים יֽוֹם׃
+TOK: 0:לֹ֣א 1:י֥וֹם 2:אֶחָ֛ד 3:תֹּאכְל֖וּן 4:וְלֹ֣א 5:יוֹמָ֑יִם 6:וְלֹ֣א׀ 7:חֲמִשָּׁ֣ה 8:יָמִ֗ים 9:וְלֹא֙ 10:עֲשָׂרָ֣ה 11:יָמִ֔ים 12:וְלֹ֖א 13:עֶשְׂרִ֥ים 14:יֽוֹם׃
+EN: You will eat it not for#0 one or#0 two days#0, nor for#1 five or#1 ten or#2 twenty days#1,
+g 0 = not
+g 1 = for#0
+g 2 = one
+g 3 = You will eat
+g 4 = or#0
+g 5 = two days
+g 6 = nor
+g 7 = five
+g 8 = for#1
+g 9 = or#1
+g 10 = ten
+s 11 = The day unit is stated only once for the coordinated quantities.
+g 12 = or#2
+g 13 = twenty
+g 14 = days#1
+t it = The meat is the implied object.
+
+@ 11:20
+HE: עַ֣ד׀ חֹ֣דֶשׁ יָמִ֗ים עַ֤ד אֲשֶׁר־יֵצֵא֙ מֵֽאַפְּכֶ֔ם וְהָיָ֥ה לָכֶ֖ם לְזָרָ֑א יַ֗עַן כִּֽי־מְאַסְתֶּ֤ם אֶת־יְהוָה֙ אֲשֶׁ֣ר בְּקִרְבְּכֶ֔ם וַתִּבְכּ֤וּ לְפָנָיו֙ לֵאמֹ֔ר לָ֥מָּה זֶּ֖ה יָצָ֥אנוּ מִמִּצְרָֽיִם׃
+TOK: 0:עַ֣ד׀ 1:חֹ֣דֶשׁ 2:יָמִ֗ים 3:עַ֤ד 4:אֲשֶׁר־ 5:יֵצֵא֙ 6:מֵֽאַפְּכֶ֔ם 7:וְהָיָ֥ה 8:לָכֶ֖ם 9:לְזָרָ֑א 10:יַ֗עַן 11:כִּֽי־ 12:מְאַסְתֶּ֤ם 13:אֶת־ 14:יְהוָה֙ 15:אֲשֶׁ֣ר 16:בְּקִרְבְּכֶ֔ם 17:וַתִּבְכּ֤וּ 18:לְפָנָיו֙ 19:לֵאמֹ֔ר 20:לָ֥מָּה 21:זֶּ֖ה 22:יָצָ֥אנוּ 23:מִמִּצְרָֽיִם׃
+EN: but for a whole month—until it comes out#0 of your nostrils and#0 makes you#0 nauseous—because you#1 have#0 rejected the LORD, who is among you#2, and#1 have#1 cried out#1 before Him, saying, ‘Why did we ever leave Egypt?’”
+g 0 = but for
+g 1 2 = a whole month // The “month of days” idiom specifies the full period.
+g 3 = until
+s 4 = The relative marker is absorbed by “until.”
+g 5 = it comes out
+g 6 = of your nostrils
+g 7 = and#0 makes
+g 8 = you#0
+g 9 = nauseous
+g 10 11 = because
+g 12 = you#1 have rejected
+s 13 = Direct-object marker has no English word.
+g 14 = the LORD
+g 15 = who
+g 16 = among you
+g 17 = and#1 have cried out
+g 18 = before Him
+g 19 = saying
+g 20 = Why
+g 21 = ever
+g 22 = did we + leave
+g 23 = Egypt
+t is = Supplied copula in the relative.
+
+@ 11:21
+HE: וַיֹּאמֶר֮ מֹשֶׁה֒ שֵׁשׁ־מֵא֥וֹת אֶ֙לֶף֙ רַגְלִ֔י הָעָ֕ם אֲשֶׁ֥ר אָנֹכִ֖י בְּקִרְבּ֑וֹ וְאַתָּ֣ה אָמַ֗רְתָּ בָּשָׂר֙ אֶתֵּ֣ן לָהֶ֔ם וְאָכְל֖וּ חֹ֥דֶשׁ יָמִֽים׃
+TOK: 0:וַיֹּאמֶר֮ 1:מֹשֶׁה֒ 2:שֵׁשׁ־ 3:מֵא֥וֹת 4:אֶ֙לֶף֙ 5:רַגְלִ֔י 6:הָעָ֕ם 7:אֲשֶׁ֥ר 8:אָנֹכִ֖י 9:בְּקִרְבּ֑וֹ 10:וְאַתָּ֣ה 11:אָמַ֗רְתָּ 12:בָּשָׂר֙ 13:אֶתֵּ֣ן 14:לָהֶ֔ם 15:וְאָכְל֖וּ 16:חֹ֥דֶשׁ 17:יָמִֽים׃
+EN: But Moses replied, “Here I#0 am among 600,000 men on foot, yet You say, ‘I#1 will#0 give them meat, and they will#1 eat for a month.’
+g 0 = But + replied
+g 1 = Moses
+g 2 3 4 = 600,000
+g 5 = on foot
+g 6 = men
+s 7 = Relative introducing “among whom I am” is implicit after recasting the sentence.
+g 8 = I#0
+g 9 = among
+g 10 = yet You
+g 11 = say
+g 12 = meat
+g 13 = I#1 will give
+g 14 = them
+g 15 = and they will eat
+g 16 = for a month
+s 17 = “Days” in “a month of days” is condensed to the ordinary duration expression.
+t am = Supplied copula before the preposition.
+t Here = English emphasis supplied in the recast sentence.
+
+@ 11:22
+HE: הֲצֹ֧אן וּבָקָ֛ר יִשָּׁחֵ֥ט לָהֶ֖ם וּמָצָ֣א לָהֶ֑ם אִ֣ם אֶֽת־כָּל־דְּגֵ֥י הַיָּ֛ם יֵאָסֵ֥ף לָהֶ֖ם וּמָצָ֥א לָהֶֽם׃
+TOK: 0:הֲצֹ֧אן 1:וּבָקָ֛ר 2:יִשָּׁחֵ֥ט 3:לָהֶ֖ם 4:וּמָצָ֣א 5:לָהֶ֑ם 6:אִ֣ם 7:אֶֽת־ 8:כָּל־ 9:דְּגֵ֥י 10:הַיָּ֛ם 11:יֵאָסֵ֥ף 12:לָהֶ֖ם 13:וּמָצָ֥א 14:לָהֶֽם׃
+EN: If all#0 our flocks and herds were#0 slaughtered for#0 them#0, would#0 they#0 have#0 enough#0? Or if all#1 the#0 fish in the#1 sea were#1 caught for#1 them#1, would#1 they#1 have#1 enough#1?”
+g 0 = If + flocks
+g 1 = and herds
+g 2 = were#0 slaughtered
+g 3 = for#0 them
+g 4 = would#0 + have#0 enough
+g 5 = they#0
+g 6 = Or if
+s 7 = Direct-object marker has no English word.
+g 8 = all#1
+g 9 = the#0 fish
+g 10 = in the sea
+g 11 = were#1 caught
+g 12 = for#1 them
+g 13 = would#1 + have#1 enough
+g 14 = they#1
+t all#0 our = Total and possessive supplied for the flocks and herds.
+
+@ 11:23
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה הֲיַ֥ד יְהוָ֖ה תִּקְצָ֑ר עַתָּ֥ה תִרְאֶ֛ה הֲיִקְרְךָ֥ דְבָרִ֖י אִם־לֹֽא׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:הֲיַ֥ד 5:יְהוָ֖ה 6:תִּקְצָ֑ר 7:עַתָּ֥ה 8:תִרְאֶ֛ה 9:הֲיִקְרְךָ֥ 10:דְבָרִ֖י 11:אִם־ 12:לֹֽא׃
+EN: The LORD answered Moses, “Is the LORD’s arm too short? Now you will#0 see whether or not My word will#1 come to pass.”
+g 0 = answered
+g 1 = The LORD
+s 2 = “To” is implicit in the direct-object construction “answered Moses.”
+g 3 = Moses
+g 4 = arm
+g 5 = the LORD’s
+g 6 = too short
+g 7 = Now
+g 8 = you will see
+g 9 = whether + will#1 come to pass
+g 10 = My word
+g 11 = or
+g 12 = not
+t Is = The Hebrew verb “will be short” is rendered by an English adjective with a copula.
+
+@ 11:24
+HE: וַיֵּצֵ֣א מֹשֶׁ֔ה וַיְדַבֵּר֙ אֶל־הָעָ֔ם אֵ֖ת דִּבְרֵ֣י יְהוָ֑ה וַיֶּאֱסֹ֞ף שִׁבְעִ֥ים אִישׁ֙ מִזִּקְנֵ֣י הָעָ֔ם וַֽיַּעֲמֵ֥ד אֹתָ֖ם סְבִיבֹ֥ת הָאֹֽהֶל׃
+TOK: 0:וַיֵּצֵ֣א 1:מֹשֶׁ֔ה 2:וַיְדַבֵּר֙ 3:אֶל־ 4:הָעָ֔ם 5:אֵ֖ת 6:דִּבְרֵ֣י 7:יְהוָ֑ה 8:וַיֶּאֱסֹ֞ף 9:שִׁבְעִ֥ים 10:אִישׁ֙ 11:מִזִּקְנֵ֣י 12:הָעָ֔ם 13:וַֽיַּעֲמֵ֥ד 14:אֹתָ֖ם 15:סְבִיבֹ֥ת 16:הָאֹֽהֶל׃
+EN: So Moses went out and#0 relayed to the#0 people#0 the#1 words of#0 the#2 LORD, and#1 he gathered seventy of#1 the#3 elders of#2 the#4 people#1 and#2 had them stand around the#5 tent.
+g 0 = So + went out
+g 1 = Moses
+g 2 = and#0 relayed
+g 3 = to
+g 4 = the#0 people
+s 5 = Direct-object marker has no English word.
+g 6 = the#1 words
+g 7 = of#0 the LORD
+g 8 = and#1 he gathered
+g 9 = seventy
+s 10 = Counting noun “man” is implicit in the number and the class of elders.
+g 11 = of#1 the elders
+g 12 = of#2 the people
+g 13 = and#2 had + stand
+g 14 = them
+g 15 = around
+g 16 = the#5 tent
+
+@ 11:25
+HE: וַיֵּ֨רֶד יְהוָ֥ה׀ בֶּעָנָן֮ וַיְדַבֵּ֣ר אֵלָיו֒ וַיָּ֗אצֶל מִן־הָר֙וּחַ֙ אֲשֶׁ֣ר עָלָ֔יו וַיִּתֵּ֕ן עַל־שִׁבְעִ֥ים אִ֖ישׁ הַזְּקֵנִ֑ים וַיְהִ֗י כְּנ֤וֹחַ עֲלֵיהֶם֙ הָר֔וּחַ וַיִּֽתְנַבְּא֖וּ וְלֹ֥א יָסָֽפוּ׃
+TOK: 0:וַיֵּ֨רֶד 1:יְהוָ֥ה׀ 2:בֶּעָנָן֮ 3:וַיְדַבֵּ֣ר 4:אֵלָיו֒ 5:וַיָּ֗אצֶל 6:מִן־ 7:הָר֙וּחַ֙ 8:אֲשֶׁ֣ר 9:עָלָ֔יו 10:וַיִּתֵּ֕ן 11:עַל־ 12:שִׁבְעִ֥ים 13:אִ֖ישׁ 14:הַזְּקֵנִ֑ים 15:וַיְהִ֗י 16:כְּנ֤וֹחַ 17:עֲלֵיהֶם֙ 18:הָר֔וּחַ 19:וַיִּֽתְנַבְּא֖וּ 20:וְלֹ֥א 21:יָסָֽפוּ׃
+EN: Then the#0 LORD came down in the#1 cloud and#0 spoke to him, and#1 He took some of the#2 Spirit#0 that#0 was on#0 Moses and#2 placed that#1 Spirit#1 on#1 the#3 seventy elders. As the#4 Spirit#2 rested on#2 them, they#0 prophesied—but they#1 never did so again.
+g 0 = Then + came down
+g 1 = the#0 LORD
+g 2 = in the cloud
+g 3 = and#0 spoke
+g 4 = to him
+g 5 = and#1 He took
+g 6 = some of
+g 7 = the#2 Spirit
+g 8 = that#0
+g 9 = on#0
+g 10 = and#2 placed
+g 11 = on#1
+g 12 = seventy
+s 13 = Counting noun “man” is implicit in the number and elders.
+g 14 = the#3 + elders
+s 15 = Introductory “and it happened” is implicit in the temporal clause.
+g 16 = As + rested
+g 17 = on#2 them
+g 18 = the#4 Spirit
+g 19 = they#0 prophesied
+g 20 = but + never
+g 21 = they#1 + did so again
+t was = Supplied copula before the preposition.
+t Moses = Named for a suffix on the preposition, rule 36.
+t that#1 Spirit = The earlier object “Spirit” is repeated as the object of “placed.”
+
+@ 11:26
+HE: וַיִשָּׁאֲר֣וּ שְׁנֵֽי־אֲנָשִׁ֣ים׀ בַּֽמַּחֲנֶ֡ה שֵׁ֣ם הָאֶחָ֣ד׀ אֶלְדָּ֡ד וְשֵׁם֩ הַשֵּׁנִ֨י מֵידָ֜ד וַתָּ֧נַח עֲלֵיהֶ֣ם הָר֗וּחַ וְהֵ֙מָּה֙ בַּכְּתֻבִ֔ים וְלֹ֥א יָצְא֖וּ הָאֹ֑הֱלָה וַיִּֽתְנַבְּא֖וּ בַּֽמַּחֲנֶֽה׃
+TOK: 0:וַיִשָּׁאֲר֣וּ 1:שְׁנֵֽי־ 2:אֲנָשִׁ֣ים׀ 3:בַּֽמַּחֲנֶ֡ה 4:שֵׁ֣ם 5:הָאֶחָ֣ד׀ 6:אֶלְדָּ֡ד 7:וְשֵׁם֩ 8:הַשֵּׁנִ֨י 9:מֵידָ֜ד 10:וַתָּ֧נַח 11:עֲלֵיהֶ֣ם 12:הָר֗וּחַ 13:וְהֵ֙מָּה֙ 14:בַּכְּתֻבִ֔ים 15:וְלֹ֥א 16:יָצְא֖וּ 17:הָאֹ֑הֱלָה 18:וַיִּֽתְנַבְּא֖וּ 19:בַּֽמַּחֲנֶֽה׃
+EN: Two men, however, had#0 remained in#0 the#0 camp#0—one named Eldad and#0 the#1 other Medad—and#1 the#2 Spirit rested on them. They were among those listed, but they#0 had#1 not gone out to the#3 tent, and#2 they#1 prophesied in#1 the#4 camp#1.
+g 0 = however, had remained
+g 1 = Two
+g 2 = men
+g 3 = in#0 the camp
+g 4 = named
+g 5 = one
+g 6 = Eldad
+g 7 = and#0
+g 8 = the#1 other
+g 9 = Medad
+g 10 = and#1 + rested
+g 11 = on them
+g 12 = the#2 Spirit
+g 13 = They
+g 14 = among those listed
+g 15 = but + not
+g 16 = they#0 had + gone out
+g 17 = to the tent
+g 18 = and#2 they prophesied
+g 19 = in#1 the camp
+t were = Supplied copula in the prepositional predicate.
+
+@ 11:27
+HE: וַיָּ֣רָץ הַנַּ֔עַר וַיַּגֵּ֥ד לְמֹשֶׁ֖ה וַיֹּאמַ֑ר אֶלְדָּ֣ד וּמֵידָ֔ד מִֽתְנַבְּאִ֖ים בַּֽמַּחֲנֶֽה׃
+TOK: 0:וַיָּ֣רָץ 1:הַנַּ֔עַר 2:וַיַּגֵּ֥ד 3:לְמֹשֶׁ֖ה 4:וַיֹּאמַ֑ר 5:אֶלְדָּ֣ד 6:וּמֵידָ֔ד 7:מִֽתְנַבְּאִ֖ים 8:בַּֽמַּחֲנֶֽה׃
+EN: A young man ran and#0 reported to Moses, “Eldad and#1 Medad are prophesying in the camp.”
+g 0 = ran
+g 1 = A young man
+g 2 = and#0 reported
+g 3 = to Moses
+s 4 = Quotation formula “and said” is already implicit in “reported.”
+g 5 = Eldad
+g 6 = and#1 Medad
+g 7 = are prophesying
+g 8 = in the camp
+
+@ 11:28
+HE: וַיַּ֜עַן יְהוֹשֻׁ֣עַ בִּן־נ֗וּן מְשָׁרֵ֥ת מֹשֶׁ֛ה מִבְּחֻרָ֖יו וַיֹּאמַ֑ר אֲדֹנִ֥י מֹשֶׁ֖ה כְּלָאֵֽם׃
+TOK: 0:וַיַּ֜עַן 1:יְהוֹשֻׁ֣עַ 2:בִּן־ 3:נ֗וּן 4:מְשָׁרֵ֥ת 5:מֹשֶׁ֛ה 6:מִבְּחֻרָ֖יו 7:וַיֹּאמַ֑ר 8:אֲדֹנִ֥י 9:מֹשֶׁ֖ה 10:כְּלָאֵֽם׃
+EN: Joshua son of Nun, the attendant to Moses#0 since youth, spoke up and said, “Moses#1, my lord, stop them!”
+g 0 = spoke up
+g 1 = Joshua
+g 2 = son
+g 3 = of Nun
+g 4 = the attendant
+g 5 = to Moses
+g 6 = since youth
+g 7 = and said
+g 8 = my lord
+g 9 = Moses#1
+g 10 = stop them
+
+@ 11:29
+HE: וַיֹּ֤אמֶר לוֹ֙ מֹשֶׁ֔ה הַֽמְקַנֵּ֥א אַתָּ֖ה לִ֑י וּמִ֨י יִתֵּ֜ן כָּל־עַ֤ם יְהוָה֙ נְבִיאִ֔ים כִּי־יִתֵּ֧ן יְהוָ֛ה אֶת־רוּח֖וֹ עֲלֵיהֶֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:לוֹ֙ 2:מֹשֶׁ֔ה 3:הַֽמְקַנֵּ֥א 4:אַתָּ֖ה 5:לִ֑י 6:וּמִ֨י 7:יִתֵּ֜ן 8:כָּל־ 9:עַ֤ם 10:יְהוָה֙ 11:נְבִיאִ֔ים 12:כִּי־ 13:יִתֵּ֧ן 14:יְהוָ֛ה 15:אֶת־ 16:רוּח֖וֹ 17:עֲלֵיהֶֽם׃
+EN: But Moses replied, “Are you jealous on#0 my account? I wish that#0 all the#0 LORD’s people were prophets and that#1 the#1 LORD would place His Spirit on#1 them!”
+g 0 = But + replied
+s 1 = “To him” is implicit in “replied.”
+g 2 = Moses
+g 3 = jealous
+g 4 = you
+g 5 = on#0 my account
+g 6 7 = I wish that // The conventional wish idiom literally asks “who will give.”
+g 8 = all
+g 9 = people
+g 10 = the#0 LORD’s
+g 11 = prophets
+g 12 = and that
+g 13 = would place
+g 14 = the#1 LORD
+s 15 = Direct-object marker has no English word.
+g 16 = His Spirit
+g 17 = on#1 them
+t were = Supplied copula before “prophets.”
+t Are = Supplied copula for the participle rendered as an adjective.
+
+@ 11:30
+HE: וַיֵּאָסֵ֥ף מֹשֶׁ֖ה אֶל־הַֽמַּחֲנֶ֑ה ה֖וּא וְזִקְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיֵּאָסֵ֥ף 1:מֹשֶׁ֖ה 2:אֶל־ 3:הַֽמַּחֲנֶ֑ה 4:ה֖וּא 5:וְזִקְנֵ֥י 6:יִשְׂרָאֵֽל׃
+EN: Then Moses returned to the#0 camp, along with the#1 elders of Israel.
+g 0 = Then + returned
+g 1 = Moses
+g 2 = to
+g 3 = the#0 camp
+s 4 = Resumptive “he” is implicit with the stated subject “Moses.”
+g 5 = along with the elders
+g 6 = of Israel
+
+@ 11:31
+HE: וְר֜וּחַ נָסַ֣ע׀ מֵאֵ֣ת יְהוָ֗ה וַיָּ֣גָז שַׂלְוִים֮ מִן־הַיָּם֒ וַיִּטֹּ֨שׁ עַל־הַֽמַּחֲנֶ֜ה כְּדֶ֧רֶךְ י֣וֹם כֹּ֗ה וּכְדֶ֤רֶךְ יוֹם֙ כֹּ֔ה סְבִיב֖וֹת הַֽמַּחֲנֶ֑ה וּכְאַמָּתַ֖יִם עַל־פְּנֵ֥י הָאָֽרֶץ׃
+TOK: 0:וְר֜וּחַ 1:נָסַ֣ע׀ 2:מֵאֵ֣ת 3:יְהוָ֗ה 4:וַיָּ֣גָז 5:שַׂלְוִים֮ 6:מִן־ 7:הַיָּם֒ 8:וַיִּטֹּ֨שׁ 9:עַל־ 10:הַֽמַּחֲנֶ֜ה 11:כְּדֶ֧רֶךְ 12:י֣וֹם 13:כֹּ֗ה 14:וּכְדֶ֤רֶךְ 15:יוֹם֙ 16:כֹּ֔ה 17:סְבִיב֖וֹת 18:הַֽמַּחֲנֶ֑ה 19:וּכְאַמָּתַ֖יִם 20:עַל־ 21:פְּנֵ֥י 22:הָאָֽרֶץ׃
+EN: Now a#0 wind sent by the#0 LORD came up, drove in#0 quail from the#1 sea, and brought them near the#2 camp#0, about two cubits above the#3 surface of the#4 ground, for a#1 day’s journey in#1 every direction around the#5 camp#1.
+g 0 = Now a wind
+g 1 = came up
+g 2 = by // H854 with min marks source, recast as the sender in English.
+g 3 = the#0 LORD
+g 4 = drove in
+g 5 = quail
+g 6 = from
+g 7 = the#1 sea
+g 8 = and brought
+g 9 = near
+g 10 = the#2 camp
+g 11 = for + journey
+g 12 = a#1 day’s
+g 13 16 = in#1 every direction // The two Hebrew orienting expressions are combined.
+s 14 15 = The second “about a day's journey” is stated only once in BSB.
+g 17 = around
+g 18 = the#5 camp
+g 19 = about two cubits
+g 20 = above
+g 21 = the#3 surface
+g 22 = of the ground
+t sent = English makes the LORD's source relation an explicit passive.
+t them = Implied object, referring to the quail.
+
+@ 11:32
+HE: וַיָּ֣קָם הָעָ֡ם כָּל־הַיּוֹם֩ הַה֨וּא וְכָל־הַלַּ֜יְלָה וְכֹ֣ל׀ י֣וֹם הַֽמָּחֳרָ֗ת וַיַּֽאַסְפוּ֙ אֶת־הַשְּׂלָ֔ו הַמַּמְעִ֕יט אָסַ֖ף עֲשָׂרָ֣ה חֳמָרִ֑ים וַיִּשְׁטְח֤וּ לָהֶם֙ שָׁט֔וֹחַ סְבִיב֖וֹת הַֽמַּחֲנֶֽה׃
+TOK: 0:וַיָּ֣קָם 1:הָעָ֡ם 2:כָּל־ 3:הַיּוֹם֩ 4:הַה֨וּא 5:וְכָל־ 6:הַלַּ֜יְלָה 7:וְכֹ֣ל׀ 8:י֣וֹם 9:הַֽמָּחֳרָ֗ת 10:וַיַּֽאַסְפוּ֙ 11:אֶת־ 12:הַשְּׂלָ֔ו 13:הַמַּמְעִ֕יט 14:אָסַ֖ף 15:עֲשָׂרָ֣ה 16:חֳמָרִ֑ים 17:וַיִּשְׁטְח֤וּ 18:לָהֶם֙ 19:שָׁט֔וֹחַ 20:סְבִיב֖וֹת 21:הַֽמַּחֲנֶֽה׃
+EN: All that day#0 and#0 night, and#1 all#0 the#0 next day#1, the#1 people stayed up gathering the#2 quail. No one gathered less than ten homers, and#2 they spread them out all#1 around the#3 camp.
+g 0 = stayed up
+g 1 = the#1 people
+g 2 = All
+g 3 = day#0
+g 4 = that
+g 5 = and#0
+g 6 = night
+g 7 = and#1 all
+g 8 = day#1
+g 9 = the#0 next
+g 10 = gathering
+s 11 = Direct-object marker has no English word.
+g 12 = the#2 quail
+g 13 = No one + less than
+g 14 = gathered
+g 15 = ten
+g 16 = homers
+g 17 = and#2 they spread + out
+s 18 = The spreading is done “for themselves,” implied rather than stated.
+s 19 = The cognate reinforcing infinitive is implicit in “spread … out.”
+g 20 = all#1 around
+g 21 = the#3 camp
+t them = Implied object, referring to the quail.
+
+@ 11:33
+HE: הַבָּשָׂ֗ר עוֹדֶ֙נּוּ֙ בֵּ֣ין שִׁנֵּיהֶ֔ם טֶ֖רֶם יִכָּרֵ֑ת וְאַ֤ף יְהוָה֙ חָרָ֣ה בָעָ֔ם וַיַּ֤ךְ יְהוָה֙ בָּעָ֔ם מַכָּ֖ה רַבָּ֥ה מְאֹֽד׃
+TOK: 0:הַבָּשָׂ֗ר 1:עוֹדֶ֙נּוּ֙ 2:בֵּ֣ין 3:שִׁנֵּיהֶ֔ם 4:טֶ֖רֶם 5:יִכָּרֵ֑ת 6:וְאַ֤ף 7:יְהוָה֙ 8:חָרָ֣ה 9:בָעָ֔ם 10:וַיַּ֤ךְ 11:יְהוָה֙ 12:בָּעָ֔ם 13:מַכָּ֖ה 14:רַבָּ֥ה 15:מְאֹֽד׃
+EN: But while the#0 meat was#0 still between their teeth, before it was#1 chewed, the#1 anger of the#2 LORD#0 burned against the#3 people, and the#4 LORD#1 struck them with a severe plague.
+g 0 = the#0 meat
+g 1 = while + still
+g 2 = between
+g 3 = their teeth
+g 4 = before
+g 5 = it was chewed
+g 6 = the#1 anger
+g 7 = of the LORD
+g 8 = burned
+g 9 = against the people
+g 10 = and + struck
+g 11 = the#4 LORD
+g 12 = them
+g 13 = with a + plague
+g 14 = severe
+s 15 = “Very” is implicit in the intensive “severe.”
+t But = Supplies a contrast at the start of the temporal clause.
+t was#0 = Supplied copula before the prepositional predicate.
+
+@ 11:34
+HE: וַיִּקְרָ֛א אֶת־שֵֽׁם־הַמָּק֥וֹם הַה֖וּא קִבְר֣וֹת הַֽתַּאֲוָ֑ה כִּי־שָׁם֙ קָֽבְר֔וּ אֶת־הָעָ֖ם הַמִּתְאַוִּֽים׃
+TOK: 0:וַיִּקְרָ֛א 1:אֶת־ 2:שֵֽׁם־ 3:הַמָּק֥וֹם 4:הַה֖וּא 5:קִבְר֣וֹת 6:הַֽתַּאֲוָ֑ה 7:כִּי־ 8:שָׁם֙ 9:קָֽבְר֔וּ 10:אֶת־ 11:הָעָ֖ם 12:הַמִּתְאַוִּֽים׃
+EN: So they#0 called that place Kibroth-hattaavah, because there they#1 buried the people who had craved other food.
+g 0 = So they called
+s 1 10 = Direct-object markers have no English word.
+s 2 = “Name” has no separate rendering in “called that place,” rule 47.
+g 3 = place
+g 4 = that
+g 5 6 = Kibroth-hattaavah
+g 7 = because
+g 8 = there
+g 9 = they#1 buried
+g 11 = the people
+g 12 = who had craved
+t other food = The object of craving is inferred from the account.
+
+@ 11:35
+HE: מִקִּבְר֧וֹת הַֽתַּאֲוָ֛ה נָסְע֥וּ הָעָ֖ם חֲצֵר֑וֹת וַיִּהְי֖וּ בַּחֲצֵרֽוֹת׃
+TOK: 0:מִקִּבְר֧וֹת 1:הַֽתַּאֲוָ֛ה 2:נָסְע֥וּ 3:הָעָ֖ם 4:חֲצֵר֑וֹת 5:וַיִּהְי֖וּ 6:בַּחֲצֵרֽוֹת׃
+EN: From Kibroth-hattaavah the people moved on to Hazeroth, where they remained for some time.
+g 0 1 = From Kibroth-hattaavah
+g 2 = moved on to
+g 3 = the people
+g 4 = Hazeroth
+g 5 = they remained
+g 6 = where // English relative pronoun refers back to the same written town name.
+t for some time = English makes the period of staying explicit without a Hebrew duration phrase.

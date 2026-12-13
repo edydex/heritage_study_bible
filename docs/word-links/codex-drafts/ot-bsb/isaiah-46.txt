@@ -1,0 +1,249 @@
+# Old Testament BSB review: Isaiah 46
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 46:1
+HE: כָּרַ֥ע בֵּל֙ קֹרֵ֣ס נְב֔וֹ הָיוּ֙ עֲצַבֵּיהֶ֔ם לַחַיָּ֖ה וְלַבְּהֵמָ֑ה נְשֻׂאֹתֵיכֶ֣ם עֲמוּס֔וֹת מַשָּׂ֖א לַעֲיֵפָֽה׃
+TOK: 0:כָּרַ֥ע 1:בֵּל֙ 2:קֹרֵ֣ס 3:נְב֔וֹ 4:הָיוּ֙ 5:עֲצַבֵּיהֶ֔ם 6:לַחַיָּ֖ה 7:וְלַבְּהֵמָ֑ה 8:נְשֻׂאֹתֵיכֶ֣ם 9:עֲמוּס֔וֹת 10:מַשָּׂ֖א 11:לַעֲיֵפָֽה׃
+EN: Bel crouches; Nebo cowers. Their idols weigh down beasts and cattle. The images you carry are burdensome, a load to the weary animal.
+g 0 = crouches
+g 1 = Bel
+g 2 = cowers
+g 3 = Nebo
+g 5 = Their idols
+g 6 = beasts
+g 7 = and cattle
+g 9 = are burdensome
+g 10 = a load
+g 11 = to the weary
+s 4 = the Hebrew “were for” construction is recast as the idols weighing down the animals
+g 8 = you carry
+t weigh down = English supplies the action of burdening the animals
+t The images = English specifies the things carried from the preceding description
+t animal = English supplies the creature described as weary
+
+@ 46:2
+HE: קָרְס֤וּ כָֽרְעוּ֙ יַחְדָּ֔ו לֹ֥א יָכְל֖וּ מַלֵּ֣ט מַשָּׂ֑א וְנַפְשָׁ֖ם בַּשְּׁבִ֥י הָלָֽכָה׃
+TOK: 0:קָרְס֤וּ 1:כָֽרְעוּ֙ 2:יַחְדָּ֔ו 3:לֹ֥א 4:יָכְל֖וּ 5:מַלֵּ֣ט 6:מַשָּׂ֑א 7:וְנַפְשָׁ֖ם 8:בַּשְּׁבִ֥י 9:הָלָֽכָה׃
+EN: The gods cower; they#0 crouch together, unable to relieve the burden; but they#1 themselves go into captivity.
+g 1 = they#0 crouch
+g 2 = together
+g 3 4 = unable
+g 5 = to relieve
+g 6 = the burden
+g 8 = into captivity
+g 0 = cower
+g 7 = but they + themselves
+g 9 = go
+t The gods = English names the crouching subjects from the previous verse
+
+@ 46:3
+HE: שִׁמְע֤וּ אֵלַי֙ בֵּ֣ית יַעֲקֹ֔ב וְכָל־שְׁאֵרִ֖ית בֵּ֣ית יִשְׂרָאֵ֑ל הַֽעֲמֻסִים֙ מִנִּי־בֶ֔טֶן הַנְּשֻׂאִ֖ים מִנִּי־רָֽחַם׃
+TOK: 0:שִׁמְע֤וּ 1:אֵלַי֙ 2:בֵּ֣ית 3:יַעֲקֹ֔ב 4:וְכָל־ 5:שְׁאֵרִ֖ית 6:בֵּ֣ית 7:יִשְׂרָאֵ֑ל 8:הַֽעֲמֻסִים֙ 9:מִנִּי־ 10:בֶ֔טֶן 11:הַנְּשֻׂאִ֖ים 12:מִנִּי־ 13:רָֽחַם׃
+EN: “Listen to Me, O house#0 of#0 Jacob, all the#0 remnant of#1 the#1 house#1 of#2 Israel, who have been sustained from the#2 womb, carried along since birth.
+g 0 = Listen
+g 1 = to Me
+g 3 = of#0 Jacob
+g 4 = all
+g 5 = the#0 remnant
+g 6 = of#1 the house
+g 7 = of#2 Israel
+g 8 = who have been sustained
+g 9 = from
+g 10 = the#2 womb
+g 11 = carried along
+g 12 = since
+g 13 = birth
+g 2 = house#0
+t O = English marks the address to the house of Jacob
+
+@ 46:4
+HE: וְעַד־זִקְנָה֙ אֲנִ֣י ה֔וּא וְעַד־שֵיבָ֖ה אֲנִ֣י אֶסְבֹּ֑ל אֲנִ֤י עָשִׂ֙יתִי֙ וַאֲנִ֣י אֶשָּׂ֔א וַאֲנִ֥י אֶסְבֹּ֖ל וַאֲמַלֵּֽט׃
+TOK: 0:וְעַד־ 1:זִקְנָה֙ 2:אֲנִ֣י 3:ה֔וּא 4:וְעַד־ 5:שֵיבָ֖ה 6:אֲנִ֣י 7:אֶסְבֹּ֑ל 8:אֲנִ֤י 9:עָשִׂ֙יתִי֙ 10:וַאֲנִ֣י 11:אֶשָּׂ֔א 12:וַאֲנִ֥י 13:אֶסְבֹּ֖ל 14:וַאֲמַלֵּֽט׃
+EN: Even to your old age, I#0 will#0 be the same, and#0 I#1 will#1 bear you#0 up when you#1 turn gray. I#2 have made you#2, and#1 I#3 will#2 carry you#3; I#4 will#3 sustain you#4 and#2 deliver you#5.
+g 0 = Even to
+g 2 = I#0
+g 4 = and#0 + when
+g 5 = you#1 turn gray
+g 6 = I#1
+g 8 = I#2
+g 10 = and#1 I
+g 12 = I#4
+g 1 = old age
+g 3 = the same
+g 7 = will#1 bear + up
+g 9 = have made
+g 11 = will#2 carry
+g 13 = will#3 sustain
+g 14 = and#2 deliver
+t your = English supplies the possessor of the old age
+t will#0 be = English supplies the copula of the identification
+t you#0 = English adds the implicit person carried to the first carrying verb
+t you#2 = English supplies the object of making
+t you#3 = English supplies the object of carrying
+t you#4 = English supplies the object of sustaining
+t you#5 = English supplies the object of delivering
+
+@ 46:5
+HE: לְמִ֥י תְדַמְי֖וּנִי וְתַשְׁו֑וּ וְתַמְשִׁל֖וּנִי וְנִדְמֶֽה׃
+TOK: 0:לְמִ֥י 1:תְדַמְי֖וּנִי 2:וְתַשְׁו֑וּ 3:וְתַמְשִׁל֖וּנִי 4:וְנִדְמֶֽה׃
+EN: To#0 whom#0 will#0 you#0 liken Me#0 or count Me#1 equal? To#1 whom#1 will#1 you#1 compare Me#2, that we should be alike?
+g 4 = that we should be alike
+g 0 = To#0 whom + To#1 whom
+g 1 = will#0 you liken Me + Me#1
+g 2 = or count + equal
+g 3 = will#1 you compare Me
+
+@ 46:6
+HE: הַזָּלִ֤ים זָהָב֙ מִכִּ֔יס וְכֶ֖סֶף בַּקָּנֶ֣ה יִשְׁקֹ֑לוּ יִשְׂכְּר֤וּ צוֹרֵף֙ וְיַעֲשֵׂ֣הוּ אֵ֔ל יִסְגְּד֖וּ אַף־יִֽשְׁתַּחֲוּֽוּ׃
+TOK: 0:הַזָּלִ֤ים 1:זָהָב֙ 2:מִכִּ֔יס 3:וְכֶ֖סֶף 4:בַּקָּנֶ֣ה 5:יִשְׁקֹ֑לוּ 6:יִשְׂכְּר֤וּ 7:צוֹרֵף֙ 8:וְיַעֲשֵׂ֣הוּ 9:אֵ֔ל 10:יִסְגְּד֖וּ 11:אַף־ 12:יִֽשְׁתַּחֲוּֽוּ׃
+EN: They pour out#0 their bags of gold and#0 weigh out#1 silver on scales; they#0 hire a#0 goldsmith to fashion it into a#1 god, so they#1 can bow down and#1 worship.
+g 0 = They pour out
+g 1 = of gold
+g 4 = on scales
+g 6 = they#0 hire
+g 7 = a#0 goldsmith
+g 8 = to fashion it
+g 9 = into a god
+g 10 = so they can bow down
+g 11 = and#1
+g 12 = worship
+g 2 = bags
+g 3 = and#0 + silver
+g 5 = weigh out
+t their = English supplies the owner of the bags
+
+@ 46:7
+HE: יִ֠שָּׂאֻהוּ עַל־כָּתֵ֨ף יִסְבְּלֻ֜הוּ וְיַנִּיחֻ֤הוּ תַחְתָּיו֙ וְיַֽעֲמֹ֔ד מִמְּקוֹמ֖וֹ לֹ֣א יָמִ֑ישׁ אַף־יִצְעַ֤ק אֵלָיו֙ וְלֹ֣א יַעֲנֶ֔ה מִצָּרָת֖וֹ לֹ֥א יוֹשִׁיעֶֽנּוּ׃
+TOK: 0:יִ֠שָּׂאֻהוּ 1:עַל־ 2:כָּתֵ֨ף 3:יִסְבְּלֻ֜הוּ 4:וְיַנִּיחֻ֤הוּ 5:תַחְתָּיו֙ 6:וְיַֽעֲמֹ֔ד 7:מִמְּקוֹמ֖וֹ 8:לֹ֣א 9:יָמִ֑ישׁ 10:אַף־ 11:יִצְעַ֤ק 12:אֵלָיו֙ 13:וְלֹ֣א 14:יַעֲנֶ֔ה 15:מִצָּרָת֖וֹ 16:לֹ֥א 17:יוֹשִׁיעֶֽנּוּ׃
+EN: They#0 lift it#0 to#0 their shoulder and#0 carry it#1 along; they set it#2 in its place, and#1 there it#3 stands, not#0 budging from#0 that spot. They#1 cry out to#1 it#4, but it#5 does not#1 answer; it#6 saves no one from#1 his troubles.
+g 3 = and#0 carry it along
+g 8 = not#0
+g 9 = budging
+g 11 = They#1 cry out
+g 12 = to#1 it
+g 15 = from#1 his troubles
+g 0 = They#0 lift it
+g 1 = to#0
+g 2 = shoulder
+g 4 = they set it
+g 5 = in its place + there
+g 6 = and#1 + it#3 stands
+g 7 = from#0 that spot
+s 10 = the emphatic particle opening the cry is implicit in the English
+g 13 = but + not#1
+g 14 = it#5 does + answer
+g 16 = no
+g 17 = it#6 saves + one
+t their = English supplies the possessive of the shoulder
+
+@ 46:8
+HE: זִכְרוּ־זֹ֖את וְהִתְאֹשָׁ֑שׁוּ הָשִׁ֥יבוּ פוֹשְׁעִ֖ים עַל־לֵֽב׃
+TOK: 0:זִכְרוּ־ 1:זֹ֖את 2:וְהִתְאֹשָׁ֑שׁוּ 3:הָשִׁ֥יבוּ 4:פוֹשְׁעִ֖ים 5:עַל־ 6:לֵֽב׃
+EN: Remember this and be brave; take it to heart, you transgressors!
+g 0 = Remember
+g 1 = this
+g 2 = and be brave
+g 3 = take
+g 4 = you transgressors
+g 6 = heart
+g 5 = to
+t it = English supplies what is to be brought to heart from the previous instruction
+
+@ 46:9
+HE: זִכְר֥וּ רִאשֹׁנ֖וֹת מֵעוֹלָ֑ם כִּ֣י אָנֹכִ֥י אֵל֙ וְאֵ֣ין ע֔וֹד אֱלֹהִ֖ים וְאֶ֥פֶס כָּמֽוֹנִי׃
+TOK: 0:זִכְר֥וּ 1:רִאשֹׁנ֖וֹת 2:מֵעוֹלָ֑ם 3:כִּ֣י 4:אָנֹכִ֥י 5:אֵל֙ 6:וְאֵ֣ין 7:ע֔וֹד 8:אֱלֹהִ֖ים 9:וְאֶ֥פֶס 10:כָּמֽוֹנִי׃
+EN: Remember what happened long ago, for I#0 am#0 God#0, and#0 there#0 is#0 no other; I#1 am#1 God#1, and#1 there#1 is#1 none like Me.
+g 0 = Remember
+g 1 = what happened
+g 2 = long ago
+g 3 = for
+g 5 = God#0
+g 6 = and#0 there is no
+g 7 = other
+g 9 = and#1 + none
+g 10 = like Me
+g 4 = I#0 + I#1
+g 8 = God#1
+t am#0 = English supplies a copula in the first statement of identity
+t am#1 = English supplies a copula in the repeated statement of identity
+t there#1 is = English supplies the second existential construction
+
+@ 46:10
+HE: מַגִּ֤יד מֵֽרֵאשִׁית֙ אַחֲרִ֔ית וּמִקֶּ֖דֶם אֲשֶׁ֣ר לֹא־נַעֲשׂ֑וּ אֹמֵר֙ עֲצָתִ֣י תָק֔וּם וְכָל־חֶפְצִ֖י אֶעֱשֶֽׂה׃
+TOK: 0:מַגִּ֤יד 1:מֵֽרֵאשִׁית֙ 2:אַחֲרִ֔ית 3:וּמִקֶּ֖דֶם 4:אֲשֶׁ֣ר 5:לֹא־ 6:נַעֲשׂ֑וּ 7:אֹמֵר֙ 8:עֲצָתִ֣י 9:תָק֔וּם 10:וְכָל־ 11:חֶפְצִ֖י 12:אֶעֱשֶֽׂה׃
+EN: I#0 declare the#0 end from#0 the#1 beginning, and#0 ancient times from#1 what is still to come. I#1 say, ‘My#0 purpose will#0 stand, and#1 all My#1 good pleasure I#2 will#1 accomplish.’
+g 0 = I#0 declare
+g 1 = from#0 the beginning
+g 2 = the#0 end
+g 4 = what
+g 7 = I#1 say
+g 8 = My#0 purpose
+g 9 = will#0 stand
+g 10 = and#1 all
+g 11 = My#1 good pleasure
+g 12 = I#2 will accomplish
+g 3 = and#0 ancient times
+g 5 = still
+g 6 = is + to come
+t from#1 = the BSB puts a new preposition before future things after reversing the order of this clause's ideas
+
+@ 46:11
+HE: קֹרֵ֤א מִמִּזְרָח֙ עַ֔יִט מֵאֶ֥רֶץ מֶרְחָ֖ק אִ֣ישׁ עצתו אַף־דִּבַּ֙רְתִּי֙ אַף־אֲבִיאֶ֔נָּה יָצַ֖רְתִּי אַף־אֶעֱשֶֽׂנָּה׃
+TOK: 0:קֹרֵ֤א 1:מִמִּזְרָח֙ 2:עַ֔יִט 3:מֵאֶ֥רֶץ 4:מֶרְחָ֖ק 5:אִ֣ישׁ 6:עצתו 7:אַף־ 8:דִּבַּ֙רְתִּי֙ 9:אַף־ 10:אֲבִיאֶ֔נָּה 11:יָצַ֖רְתִּי 12:אַף־ 13:אֶעֱשֶֽׂנָּה׃
+EN: I#0 summon a#0 bird of prey from#0 the east, a#1 man for My purpose from#1 a#2 far-off land. Truly I#1 have#0 spoken, and#0 truly I#2 will#0 bring it#0 to pass. I#3 have#1 planned it#1, and#1 I#4 will#1 surely do it#2.
+g 0 = I#0 summon
+g 1 = from#0 the east
+g 2 = a#0 bird of prey
+g 3 = from#1 + land
+g 4 = a#2 far-off
+g 5 = a#1 man
+g 6 = for My purpose
+g 7 = Truly
+g 8 = I#1 have spoken
+g 9 = and#0 truly
+g 10 = I#2 will bring it to pass
+g 11 = I#3 have planned
+g 12 = and#1 + surely
+g 13 = I#4 + will#1 + do it
+t it#1 = English supplies the object of planning from the context
+
+@ 46:12
+HE: שִׁמְע֥וּ אֵלַ֖י אַבִּ֣ירֵי לֵ֑ב הָרְחוֹקִ֖ים מִצְּדָקָֽה׃
+TOK: 0:שִׁמְע֥וּ 1:אֵלַ֖י 2:אַבִּ֣ירֵי 3:לֵ֑ב 4:הָרְחוֹקִ֖ים 5:מִצְּדָקָֽה׃
+EN: Listen to Me, you stubborn people, far removed from righteousness:
+g 0 = Listen
+g 1 = to Me
+g 4 = far removed
+g 5 = from righteousness
+g 2 3 = stubborn people
+t you = English marks the direct address to the stubborn
+
+@ 46:13
+HE: קֵרַ֤בְתִּי צִדְקָתִי֙ לֹ֣א תִרְחָ֔ק וּתְשׁוּעָתִ֖י לֹ֣א תְאַחֵ֑ר וְנָתַתִּ֤י בְצִיּוֹן֙ תְּשׁוּעָ֔ה לְיִשְׂרָאֵ֖ל תִּפְאַרְתִּֽי׃
+TOK: 0:קֵרַ֤בְתִּי 1:צִדְקָתִי֙ 2:לֹ֣א 3:תִרְחָ֔ק 4:וּתְשׁוּעָתִ֖י 5:לֹ֣א 6:תְאַחֵ֑ר 7:וְנָתַתִּ֤י 8:בְצִיּוֹן֙ 9:תְּשׁוּעָ֔ה 10:לְיִשְׂרָאֵ֖ל 11:תִּפְאַרְתִּֽי׃
+EN: I#0 am bringing My#0 righteousness near; it is not#0 far away, and#0 My#1 salvation#0 will#0 not#1 be delayed. I#1 will#1 grant salvation#1 to Zion and#1 adorn Israel with My#2 splendor.
+g 4 = and#0 My salvation
+g 7 = I#1 will grant
+g 8 = to Zion
+g 9 = salvation#1
+g 10 = Israel
+g 11 = with My splendor
+g 0 = I#0 am bringing + near
+g 1 = My#0 righteousness
+g 2 = not#0
+g 3 = it is + far away
+g 5 = not#1
+g 6 = will#0 + be delayed
+t and#1 adorn = English supplies the parallel action of bestowing splendor on Israel

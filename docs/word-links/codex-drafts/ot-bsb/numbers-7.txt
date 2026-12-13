@@ -1,0 +1,1563 @@
+# Old Testament BSB review: Numbers 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: וַיְהִ֡י בְּיוֹם֩ כַּלּ֨וֹת מֹשֶׁ֜ה לְהָקִ֣ים אֶת־הַמִּשְׁכָּ֗ן וַיִּמְשַׁ֨ח אֹת֜וֹ וַיְקַדֵּ֤שׁ אֹתוֹ֙ וְאֶת־כָּל־כֵּלָ֔יו וְאֶת־הַמִּזְבֵּ֖חַ וְאֶת־כָּל־כֵּלָ֑יו וַיִּמְשָׁחֵ֖ם וַיְקַדֵּ֥שׁ אֹתָֽם׃
+TOK: 0:וַיְהִ֡י 1:בְּיוֹם֩ 2:כַּלּ֨וֹת 3:מֹשֶׁ֜ה 4:לְהָקִ֣ים 5:אֶת־ 6:הַמִּשְׁכָּ֗ן 7:וַיִּמְשַׁ֨ח 8:אֹת֜וֹ 9:וַיְקַדֵּ֤שׁ 10:אֹתוֹ֙ 11:וְאֶת־ 12:כָּל־ 13:כֵּלָ֔יו 14:וְאֶת־ 15:הַמִּזְבֵּ֖חַ 16:וְאֶת־ 17:כָּל־ 18:כֵּלָ֑יו 19:וַיִּמְשָׁחֵ֖ם 20:וַיְקַדֵּ֥שׁ 21:אֹתָֽם׃
+EN: On the#0 day Moses finished setting up the#1 tabernacle, he anointed and#0 consecrated it and#1 all#0 its#0 furnishings, along with the#2 altar and#2 all#1 its#1 utensils.
+g 1 = On the day
+g 2 = finished
+g 3 = Moses
+g 4 = setting up
+g 6 = the#1 tabernacle
+g 7 = he anointed
+g 8 = it
+g 9 = and#0 consecrated
+g 11 = and#1
+g 12 = all#0
+g 13 = its#0 furnishings
+g 14 = along with
+g 15 = the#2 altar
+g 16 = and#2
+g 17 = all#1
+g 18 = its#1 utensils
+s 0 = The opening verb of occurrence is implicit in the date clause.
+s 5 = The object marker has no English counterpart.
+s 10 = The repeated object is expressed once for anointing and consecrating.
+s 19 20 21 = The repeated anointing and consecrating and their object are understood from the single preceding description.
+
+@ 7:2
+HE: וַיַּקְרִ֙יבוּ֙ נְשִׂיאֵ֣י יִשְׂרָאֵ֔ל רָאשֵׁ֖י בֵּ֣ית אֲבֹתָ֑ם הֵ֚ם נְשִׂיאֵ֣י הַמַּטֹּ֔ת הֵ֥ם הָעֹמְדִ֖ים עַל־הַפְּקֻדִֽים׃
+TOK: 0:וַיַּקְרִ֙יבוּ֙ 1:נְשִׂיאֵ֣י 2:יִשְׂרָאֵ֔ל 3:רָאשֵׁ֖י 4:בֵּ֣ית 5:אֲבֹתָ֑ם 6:הֵ֚ם 7:נְשִׂיאֵ֣י 8:הַמַּטֹּ֔ת 9:הֵ֥ם 10:הָעֹמְדִ֖ים 11:עַל־ 12:הַפְּקֻדִֽים׃
+EN: And the#0 leaders#0 of#0 Israel, the#1 heads of#1 their families, presented an offering. These men were the#2 tribal leaders#1 who had supervised the#3 registration.
+g 0 = And + presented an offering
+g 1 = the#0 leaders
+g 2 = of#0 Israel
+g 3 = the#1 heads
+g 4 5 = of#1 their families
+g 6 = These men
+g 7 = leaders#1
+g 8 = the#2 tribal
+g 10 = who had supervised
+g 12 = the#3 registration
+s 9 = The second pronominal identification is implicit in the relative clause.
+s 11 = The qualification “over” is implicit in the transitive verb “supervised”.
+t were = Supplied copula identifying the leaders.
+
+@ 7:3
+HE: וַיָּבִ֨יאוּ אֶת־קָרְבָּנָ֜ם לִפְנֵ֣י יְהוָ֗ה שֵׁשׁ־עֶגְלֹ֥ת צָב֙ וּשְׁנֵ֣י עָשָׂ֣ר בָּקָ֔ר עֲגָלָ֛ה עַל־שְׁנֵ֥י הַנְּשִׂאִ֖ים וְשׁ֣וֹר לְאֶחָ֑ד וַיַּקְרִ֥יבוּ אוֹתָ֖ם לִפְנֵ֥י הַמִּשְׁכָּֽן׃
+TOK: 0:וַיָּבִ֨יאוּ 1:אֶת־ 2:קָרְבָּנָ֜ם 3:לִפְנֵ֣י 4:יְהוָ֗ה 5:שֵׁשׁ־ 6:עֶגְלֹ֥ת 7:צָב֙ 8:וּשְׁנֵ֣י 9:עָשָׂ֣ר 10:בָּקָ֔ר 11:עֲגָלָ֛ה 12:עַל־ 13:שְׁנֵ֥י 14:הַנְּשִׂאִ֖ים 15:וְשׁ֣וֹר 16:לְאֶחָ֑ד 17:וַיַּקְרִ֥יבוּ 18:אוֹתָ֖ם 19:לִפְנֵ֥י 20:הַמִּשְׁכָּֽן׃
+EN: They brought as their offering before#0 the#0 LORD six covered carts and#0 twelve oxen—an ox from#0 each leader and#1 a cart from#1 every two leaders—and#2 presented them before#1 the#1 tabernacle.
+g 0 = They brought
+g 2 = as their offering
+g 3 = before#0
+g 4 = the#0 LORD
+g 5 = six
+g 6 = carts
+g 7 = covered
+g 8 9 = and#0 twelve
+g 10 = oxen
+g 11 = a cart
+g 12 = from#1
+g 13 = every two
+g 14 = leaders
+g 15 = and#1 + an ox
+g 16 = from#0 each
+g 17 = and#2 presented
+g 18 = them
+g 19 = before#1
+g 20 = the#1 tabernacle
+s 1 = The object marker has no English counterpart.
+t leader = Supplied unit after “each”.
+
+@ 7:4
+HE: וַיֹּ֥אמֶר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the beginning of the quotation.
+
+@ 7:5
+HE: קַ֚ח מֵֽאִתָּ֔ם וְהָי֕וּ לַעֲבֹ֕ד אֶת־עֲבֹדַ֖ת אֹ֣הֶל מוֹעֵ֑ד וְנָתַתָּ֤ה אוֹתָם֙ אֶל־הַלְוִיִּ֔ם אִ֖ישׁ כְּפִ֥י עֲבֹדָתֽוֹ׃
+TOK: 0:קַ֚ח 1:מֵֽאִתָּ֔ם 2:וְהָי֕וּ 3:לַעֲבֹ֕ד 4:אֶת־ 5:עֲבֹדַ֖ת 6:אֹ֣הֶל 7:מוֹעֵ֑ד 8:וְנָתַתָּ֤ה 9:אוֹתָם֙ 10:אֶל־ 11:הַלְוִיִּ֔ם 12:אִ֖ישׁ 13:כְּפִ֥י 14:עֲבֹדָתֽוֹ׃
+EN: “Accept these gifts from them#0, that they may be used in the#0 work of#0 the#1 Tent of#1 Meeting. And give them#1 to#0 the#2 Levites, to#1 each man according to#2 his service.”
+g 0 = Accept
+g 1 = from them
+g 2 = that they may be
+g 3 5 = used + in the work
+g 6 7 = of#0 the Tent of Meeting
+g 8 = And give
+g 9 = them#1
+g 10 = to#0
+g 11 = the#2 Levites
+g 12 = to#1 each man
+g 13 = according to
+g 14 = his service
+s 4 = The object marker has no English counterpart.
+t these gifts = Supplied object describing the donated carts and animals.
+
+@ 7:6
+HE: וַיִּקַּ֣ח מֹשֶׁ֔ה אֶת־הָעֲגָלֹ֖ת וְאֶת־הַבָּקָ֑ר וַיִּתֵּ֥ן אוֹתָ֖ם אֶל־הַלְוִיִּֽם׃
+TOK: 0:וַיִּקַּ֣ח 1:מֹשֶׁ֔ה 2:אֶת־ 3:הָעֲגָלֹ֖ת 4:וְאֶת־ 5:הַבָּקָ֑ר 6:וַיִּתֵּ֥ן 7:אוֹתָ֖ם 8:אֶל־ 9:הַלְוִיִּֽם׃
+EN: So Moses took the#0 carts and#0 oxen and#1 gave them to the#1 Levites.
+g 0 = So + took
+g 1 = Moses
+g 3 = the#0 carts
+g 4 = and#0
+g 5 = oxen
+g 6 = and#1 gave
+g 7 = them
+g 8 = to
+g 9 = the#1 Levites
+s 2 = The object marker has no English counterpart.
+
+@ 7:7
+HE: אֵ֣ת׀ שְׁתֵּ֣י הָעֲגָלֹ֗ת וְאֵת֙ אַרְבַּ֣עַת הַבָּקָ֔ר נָתַ֖ן לִבְנֵ֣י גֵרְשׁ֑וֹן כְּפִ֖י עֲבֹדָתָֽם׃
+TOK: 0:אֵ֣ת׀ 1:שְׁתֵּ֣י 2:הָעֲגָלֹ֗ת 3:וְאֵת֙ 4:אַרְבַּ֣עַת 5:הַבָּקָ֔ר 6:נָתַ֖ן 7:לִבְנֵ֣י 8:גֵרְשׁ֑וֹן 9:כְּפִ֖י 10:עֲבֹדָתָֽם׃
+EN: He gave the Gershonites two carts and four oxen, as their service required,
+g 1 = two
+g 2 = carts
+g 3 = and
+g 4 = four
+g 5 = oxen
+g 6 = He gave
+g 7 8 = the Gershonites
+g 9 = as + required
+g 10 = their service
+s 0 = The object marker has no English counterpart.
+
+@ 7:8
+HE: וְאֵ֣ת׀ אַרְבַּ֣ע הָעֲגָלֹ֗ת וְאֵת֙ שְׁמֹנַ֣ת הַבָּקָ֔ר נָתַ֖ן לִבְנֵ֣י מְרָרִ֑י כְּפִי֙ עֲבֹ֣דָתָ֔ם בְּיַד֙ אִֽיתָמָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵֽן׃
+TOK: 0:וְאֵ֣ת׀ 1:אַרְבַּ֣ע 2:הָעֲגָלֹ֗ת 3:וְאֵת֙ 4:שְׁמֹנַ֣ת 5:הַבָּקָ֔ר 6:נָתַ֖ן 7:לִבְנֵ֣י 8:מְרָרִ֑י 9:כְּפִי֙ 10:עֲבֹ֣דָתָ֔ם 11:בְּיַד֙ 12:אִֽיתָמָ֔ר 13:בֶּֽן־ 14:אַהֲרֹ֖ן 15:הַכֹּהֵֽן׃
+EN: and#0 he gave the#0 Merarites four carts and#1 eight oxen, as their service required, all under the#1 direction of#0 Ithamar son of#1 Aaron the#2 priest.
+g 0 = and#0
+g 1 = four
+g 2 = carts
+g 3 = and#1
+g 4 = eight
+g 5 = oxen
+g 6 = he gave
+g 7 8 = the#0 Merarites
+g 9 = as + required
+g 10 = their service
+g 11 = under the direction
+g 12 = of#0 Ithamar
+g 13 = son
+g 14 = of#1 Aaron
+g 15 = the#2 priest
+t all = Supplied distributive applying the direction to the preceding allocations.
+
+@ 7:9
+HE: וְלִבְנֵ֥י קְהָ֖ת לֹ֣א נָתָ֑ן כִּֽי־עֲבֹדַ֤ת הַקֹּ֙דֶשׁ֙ עֲלֵהֶ֔ם בַּכָּתֵ֖ף יִשָּֽׂאוּ׃
+TOK: 0:וְלִבְנֵ֥י 1:קְהָ֖ת 2:לֹ֣א 3:נָתָ֑ן 4:כִּֽי־ 5:עֲבֹדַ֤ת 6:הַקֹּ֙דֶשׁ֙ 7:עֲלֵהֶ֔ם 8:בַּכָּתֵ֖ף 9:יִשָּֽׂאוּ׃
+EN: But he did not give any to#0 the#0 Kohathites, since they#0 were#0 to#1 carry on their shoulders the#1 holy objects for which they#1 were#1 responsible.
+g 0 1 = But + to#0 the Kohathites
+g 2 = not
+g 3 = he did + give
+g 4 = since
+g 5 = for which + responsible
+g 6 = the#1 holy objects
+g 7 = they#1
+g 8 = on + shoulders
+g 9 = they#0 were to carry
+t any = Supplied object of “give”, referring to the carts and oxen.
+t were#1 = Supplied copula before “responsible”.
+t their = Supplied possessive specifying whose shoulders carried the objects.
+
+@ 7:10
+HE: וַיַּקְרִ֣יבוּ הַנְּשִׂאִ֗ים אֵ֚ת חֲנֻכַּ֣ת הַמִּזְבֵּ֔חַ בְּי֖וֹם הִמָּשַׁ֣ח אֹת֑וֹ וַיַּקְרִ֧יבוּ הַנְּשִׂיאִ֛ם אֶת־קָרְבָּנָ֖ם לִפְנֵ֥י הַמִּזְבֵּֽחַ׃
+TOK: 0:וַיַּקְרִ֣יבוּ 1:הַנְּשִׂאִ֗ים 2:אֵ֚ת 3:חֲנֻכַּ֣ת 4:הַמִּזְבֵּ֔חַ 5:בְּי֖וֹם 6:הִמָּשַׁ֣ח 7:אֹת֑וֹ 8:וַיַּקְרִ֧יבוּ 9:הַנְּשִׂיאִ֛ם 10:אֶת־ 11:קָרְבָּנָ֖ם 12:לִפְנֵ֥י 13:הַמִּזְבֵּֽחַ׃
+EN: When the#0 altar#0 was anointed, the#1 leaders approached with their offerings for its dedication and presented them before the#2 altar#1.
+g 0 = approached
+g 1 = the#1 leaders
+g 3 = for + dedication
+g 4 = its
+g 5 = When
+g 6 = was anointed
+g 7 = the#0 altar
+g 8 = and presented
+g 11 = with their offerings
+g 12 = before
+g 13 = the#2 altar
+s 2 10 = The object markers have no English counterpart.
+s 9 = The repeated subject “leaders” is expressed once.
+t them = Supplied direct object of “presented”, referring to the offerings.
+
+@ 7:11
+HE: וַיֹּ֥אמֶר יְהוָ֖ה אֶל־מֹשֶׁ֑ה נָשִׂ֨יא אֶחָ֜ד לַיּ֗וֹם נָשִׂ֤יא אֶחָד֙ לַיּ֔וֹם יַקְרִ֙יבוּ֙ אֶת־קָרְבָּנָ֔ם לַחֲנֻכַּ֖ת הַמִּזְבֵּֽחַ׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֑ה 4:נָשִׂ֨יא 5:אֶחָ֜ד 6:לַיּ֗וֹם 7:נָשִׂ֤יא 8:אֶחָד֙ 9:לַיּ֔וֹם 10:יַקְרִ֙יבוּ֙ 11:אֶת־ 12:קָרְבָּנָ֔ם 13:לַחֲנֻכַּ֖ת 14:הַמִּזְבֵּֽחַ׃
+EN: And the#0 LORD said to#0 Moses, “Each day one leader is to#1 present his offering for the#1 dedication of the#2 altar.”
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = leader
+g 5 = one
+g 6 = Each day
+g 10 = is to present
+g 12 = his offering
+g 13 = for the dedication
+g 14 = of the altar
+s 7 8 9 = Repeated “one leader each day” is expressed once.
+s 11 = The object marker has no English counterpart.
+
+@ 7:12
+HE: וַיְהִ֗י הַמַּקְרִ֛יב בַּיּ֥וֹם הָרִאשׁ֖וֹן אֶת־קָרְבָּנ֑וֹ נַחְשׁ֥וֹן בֶּן־עַמִּינָדָ֖ב לְמַטֵּ֥ה יְהוּדָֽה׃
+TOK: 0:וַיְהִ֗י 1:הַמַּקְרִ֛יב 2:בַּיּ֥וֹם 3:הָרִאשׁ֖וֹן 4:אֶת־ 5:קָרְבָּנ֑וֹ 6:נַחְשׁ֥וֹן 7:בֶּן־ 8:עַמִּינָדָ֖ב 9:לְמַטֵּ֥ה 10:יְהוּדָֽה׃
+EN: On the#0 first day Nahshon son of#0 Amminadab from the#1 tribe of#1 Judah drew near with his offering.
+g 1 = drew near
+g 2 = On + day
+g 3 = the#0 first
+g 5 = with his offering
+g 6 = Nahshon
+g 7 = son
+g 8 = of#0 Amminadab
+g 9 = from the tribe
+g 10 = of#1 Judah
+s 0 = The opening verb of occurrence is implicit in the date clause.
+s 4 = The object marker has no English counterpart.
+
+@ 7:13
+HE: וְקָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:וְקָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:14
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:15
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:16
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:17
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתּוּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתּוּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵֽי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:נַחְשׁ֖וֹן 15:בֶּן־ 16:עַמִּינָדָֽב׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Nahshon son of#2 Amminadab.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Nahshon
+g 15 = son
+g 16 = of#2 Amminadab
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:18
+HE: בַּיּוֹם֙ הַשֵּׁנִ֔י הִקְרִ֖יב נְתַנְאֵ֣ל בֶּן־צוּעָ֑ר נְשִׂ֖יא יִשָּׂשכָֽר׃
+TOK: 0:בַּיּוֹם֙ 1:הַשֵּׁנִ֔י 2:הִקְרִ֖יב 3:נְתַנְאֵ֣ל 4:בֶּן־ 5:צוּעָ֑ר 6:נְשִׂ֖יא 7:יִשָּׂשכָֽר׃
+EN: On the#0 second day Nethanel son of#0 Zuar, the#1 leader of#1 Issachar, drew near.
+g 0 = On + day
+g 1 = the#0 second
+g 2 = drew near
+g 3 = Nethanel
+g 4 = son
+g 5 = of#0 Zuar
+g 6 = the#1 leader
+g 7 = of#1 Issachar
+
+@ 7:19
+HE: הִקְרִ֨ב אֶת־קָרְבָּנ֜וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:הִקְרִ֨ב 1:אֶת־ 2:קָרְבָּנ֜וֹ 3:קַֽעֲרַת־ 4:כֶּ֣סֶף 5:אַחַ֗ת 6:שְׁלֹשִׁ֣ים 7:וּמֵאָה֮ 8:מִשְׁקָלָהּ֒ 9:מִזְרָ֤ק 10:אֶחָד֙ 11:כֶּ֔סֶף 12:שִׁבְעִ֥ים 13:שֶׁ֖קֶל 14:בְּשֶׁ֣קֶל 15:הַקֹּ֑דֶשׁ 16:שְׁנֵיהֶ֣ם׀ 17:מְלֵאִ֗ים 18:סֹ֛לֶת 19:בְּלוּלָ֥ה 20:בַשֶּׁ֖מֶן 21:לְמִנְחָֽה׃
+EN: The offering#0 he presented was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = he presented
+g 2 = The offering
+g 3 = platter
+g 4 = silver#0
+g 5 = one#0
+g 6 7 = a hundred and thirty
+g 8 = weighing#0 + weighing#1
+g 9 = bowl
+g 10 = one#1
+g 11 = silver#1
+g 12 = seventy
+g 13 = shekels#1
+g 14 = according to + shekel
+g 15 = the sanctuary
+g 16 = both
+g 17 = filled with
+g 18 = fine flour
+g 19 = mixed
+g 20 = with#1 oil
+g 21 = for a grain offering
+s 1 = The object marker has no English counterpart.
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:20
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:21
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:22
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:23
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתּוּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתּוּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:נְתַנְאֵ֖ל 15:בֶּן־ 16:צוּעָֽר׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Nethanel son of#2 Zuar.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Nethanel
+g 15 = son
+g 16 = of#2 Zuar
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:24
+HE: בַּיּוֹם֙ הַשְּׁלִישִׁ֔י נָשִׂ֖יא לִבְנֵ֣י זְבוּלֻ֑ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃
+TOK: 0:בַּיּוֹם֙ 1:הַשְּׁלִישִׁ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:זְבוּלֻ֑ן 5:אֱלִיאָ֖ב 6:בֶּן־ 7:חֵלֹֽן׃
+EN: On the#0 third day Eliab son of#0 Helon, the#1 leader of#1 the#2 Zebulunites, drew near.
+g 0 = On + day
+g 1 = the#0 third
+g 2 = the#1 leader
+g 3 4 = of#1 the Zebulunites
+g 5 = Eliab
+g 6 = son
+g 7 = of#0 Helon
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:25
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:26
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:27
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:28
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:29
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:אֱלִיאָ֖ב 15:בֶּן־ 16:חֵלֹֽן׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Eliab son of#2 Helon.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Eliab
+g 15 = son
+g 16 = of#2 Helon
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:30
+HE: בַּיּוֹם֙ הָרְבִיעִ֔י נָשִׂ֖יא לִבְנֵ֣י רְאוּבֵ֑ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃
+TOK: 0:בַּיּוֹם֙ 1:הָרְבִיעִ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:רְאוּבֵ֑ן 5:אֱלִיצ֖וּר 6:בֶּן־ 7:שְׁדֵיאֽוּר׃
+EN: On the#0 fourth day Elizur son of#0 Shedeur, the#1 leader of#1 the#2 Reubenites, drew near.
+g 0 = On + day
+g 1 = the#0 fourth
+g 2 = the#1 leader
+g 3 4 = of#1 the Reubenites
+g 5 = Elizur
+g 6 = son
+g 7 = of#0 Shedeur
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:31
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:32
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:33
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:34
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:35
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵֽי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:אֱלִיצ֖וּר 15:בֶּן־ 16:שְׁדֵיאֽוּר׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Elizur son of#2 Shedeur.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Elizur
+g 15 = son
+g 16 = of#2 Shedeur
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:36
+HE: בַּיּוֹם֙ הַחֲמִישִׁ֔י נָשִׂ֖יא לִבְנֵ֣י שִׁמְע֑וֹן שְׁלֻֽמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי׃
+TOK: 0:בַּיּוֹם֙ 1:הַחֲמִישִׁ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:שִׁמְע֑וֹן 5:שְׁלֻֽמִיאֵ֖ל 6:בֶּן־ 7:צוּרִֽישַׁדָּֽי׃
+EN: On the#0 fifth day Shelumiel son of#0 Zurishaddai, the#1 leader of#1 the#2 Simeonites, drew near.
+g 0 = On + day
+g 1 = the#0 fifth
+g 2 = the#1 leader
+g 3 4 = of#1 the Simeonites
+g 5 = Shelumiel
+g 6 = son
+g 7 = of#0 Zurishaddai
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:37
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:38
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:39
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:40
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:41
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:שְׁלֻמִיאֵ֖ל 15:בֶּן־ 16:צוּרִֽישַׁדָּֽי׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Shelumiel son of#2 Zurishaddai.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Shelumiel
+g 15 = son
+g 16 = of#2 Zurishaddai
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:42
+HE: בַּיּוֹם֙ הַשִּׁשִּׁ֔י נָשִׂ֖יא לִבְנֵ֣י גָ֑ד אֶלְיָסָ֖ף בֶּן־דְּעוּאֵֽל׃
+TOK: 0:בַּיּוֹם֙ 1:הַשִּׁשִּׁ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:גָ֑ד 5:אֶלְיָסָ֖ף 6:בֶּן־ 7:דְּעוּאֵֽל׃
+EN: On the#0 sixth day Eliasaph son of#0 Deuel, the#1 leader of#1 the#2 Gadites, drew near.
+g 0 = On + day
+g 1 = the#0 sixth
+g 2 = the#1 leader
+g 3 4 = of#1 the Gadites
+g 5 = Eliasaph
+g 6 = son
+g 7 = of#0 Deuel
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:43
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:44
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:45
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:46
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:47
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן אֶלְיָסָ֖ף בֶּן־דְּעוּאֵֽל׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:אֶלְיָסָ֖ף 15:בֶּן־ 16:דְּעוּאֵֽל׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Eliasaph son of#2 Deuel.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Eliasaph
+g 15 = son
+g 16 = of#2 Deuel
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:48
+HE: בַּיּוֹם֙ הַשְּׁבִיעִ֔י נָשִׂ֖יא לִבְנֵ֣י אֶפְרָ֑יִם אֱלִֽישָׁמָ֖ע בֶּן־עַמִּיהֽוּד׃
+TOK: 0:בַּיּוֹם֙ 1:הַשְּׁבִיעִ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:אֶפְרָ֑יִם 5:אֱלִֽישָׁמָ֖ע 6:בֶּן־ 7:עַמִּיהֽוּד׃
+EN: On the#0 seventh day Elishama son of#0 Ammihud, the#1 leader of#1 the#2 Ephraimites, drew near.
+g 0 = On + day
+g 1 = the#0 seventh
+g 2 = the#1 leader
+g 3 4 = of#1 the Ephraimites
+g 5 = Elishama
+g 6 = son
+g 7 = of#0 Ammihud
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:49
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:50
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:51
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:52
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:53
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן אֱלִישָׁמָ֖ע בֶּן־עַמִּיהֽוּד׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵֽי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:אֱלִישָׁמָ֖ע 15:בֶּן־ 16:עַמִּיהֽוּד׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Elishama son of#2 Ammihud.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Elishama
+g 15 = son
+g 16 = of#2 Ammihud
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:54
+HE: בַּיּוֹם֙ הַשְּׁמִינִ֔י נָשִׂ֖יא לִבְנֵ֣י מְנַשֶּׁ֑ה גַּמְלִיאֵ֖ל בֶּן־פְּדָה־צֽוּר׃
+TOK: 0:בַּיּוֹם֙ 1:הַשְּׁמִינִ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:מְנַשֶּׁ֑ה 5:גַּמְלִיאֵ֖ל 6:בֶּן־ 7:פְּדָה־ 8:צֽוּר׃
+EN: On the#0 eighth day Gamaliel son of#0 Pedahzur, the#1 leader of#1 the#2 Manassites, drew near.
+g 0 = On + day
+g 1 = the#0 eighth
+g 2 = the#1 leader
+g 3 4 = of#1 the Manassites
+g 5 = Gamaliel
+g 6 = son
+g 7 8 = of#0 Pedahzur
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:55
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:56
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:57
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:58
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:59
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן גַּמְלִיאֵ֖ל בֶּן־פְּדָה צֽוּר׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:גַּמְלִיאֵ֖ל 15:בֶּן־ 16:פְּדָה 17:צֽוּר׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Gamaliel son of#2 Pedahzur.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Gamaliel
+g 15 = son
+g 16 17 = of#2 Pedahzur
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:60
+HE: בַּיּוֹם֙ הַתְּשִׁיעִ֔י נָשִׂ֖יא לִבְנֵ֣י בִנְיָמִ֑ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃
+TOK: 0:בַּיּוֹם֙ 1:הַתְּשִׁיעִ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:בִנְיָמִ֑ן 5:אֲבִידָ֖ן 6:בֶּן־ 7:גִּדְעֹנִֽי׃
+EN: On the#0 ninth day Abidan son of#0 Gideoni, the#1 leader of#1 the#2 Benjamites, drew near.
+g 0 = On + day
+g 1 = the#0 ninth
+g 2 = the#1 leader
+g 3 4 = of#1 the Benjamites
+g 5 = Abidan
+g 6 = son
+g 7 = of#0 Gideoni
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:61
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:62
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:63
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:64
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:65
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:אֲבִידָ֖ן 15:בֶּן־ 16:גִּדְעֹנִֽי׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Abidan son of#2 Gideoni.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Abidan
+g 15 = son
+g 16 = of#2 Gideoni
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:66
+HE: בַּיּוֹם֙ הָעֲשִׂירִ֔י נָשִׂ֖יא לִבְנֵ֣י דָ֑ן אֲחִיעֶ֖זֶר בֶּן־עַמִּישַׁדָּֽי׃
+TOK: 0:בַּיּוֹם֙ 1:הָעֲשִׂירִ֔י 2:נָשִׂ֖יא 3:לִבְנֵ֣י 4:דָ֑ן 5:אֲחִיעֶ֖זֶר 6:בֶּן־ 7:עַמִּישַׁדָּֽי׃
+EN: On the#0 tenth day Ahiezer son of#0 Ammishaddai, the#1 leader of#1 the#2 Danites, drew near.
+g 0 = On + day
+g 1 = the#0 tenth
+g 2 = the#1 leader
+g 3 4 = of#1 the Danites
+g 5 = Ahiezer
+g 6 = son
+g 7 = of#0 Ammishaddai
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:67
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:68
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:69
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:70
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:71
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן אֲחִיעֶ֖זֶר בֶּן־עַמִּישַׁדָּֽי׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵֽי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:אֲחִיעֶ֖זֶר 15:בֶּן־ 16:עַמִּישַׁדָּֽי׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Ahiezer son of#2 Ammishaddai.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Ahiezer
+g 15 = son
+g 16 = of#2 Ammishaddai
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:72
+HE: בְּיוֹם֙ עַשְׁתֵּ֣י עָשָׂ֣ר י֔וֹם נָשִׂ֖יא לִבְנֵ֣י אָשֵׁ֑ר פַּגְעִיאֵ֖ל בָּן־עָכְרָֽן׃
+TOK: 0:בְּיוֹם֙ 1:עַשְׁתֵּ֣י 2:עָשָׂ֣ר 3:י֔וֹם 4:נָשִׂ֖יא 5:לִבְנֵ֣י 6:אָשֵׁ֑ר 7:פַּגְעִיאֵ֖ל 8:בָּן־ 9:עָכְרָֽן׃
+EN: On the#0 eleventh day Pagiel son of#0 Ocran, the#1 leader of#1 the#2 Asherites, drew near.
+g 0 = On + day
+g 1 2 = the#0 eleventh
+g 4 = the#1 leader
+g 5 6 = of#1 the Asherites
+g 7 = Pagiel
+g 8 = son
+g 9 = of#0 Ocran
+s 3 = The repeated day unit is expressed once in the ordinal date.
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:73
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:74
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:75
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:76
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:77
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן פַּגְעִיאֵ֖ל בֶּן־עָכְרָֽן׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵֽי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:פַּגְעִיאֵ֖ל 15:בֶּן־ 16:עָכְרָֽן׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Pagiel son of#2 Ocran.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Pagiel
+g 15 = son
+g 16 = of#2 Ocran
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:78
+HE: בְּיוֹם֙ שְׁנֵ֣ים עָשָׂ֣ר י֔וֹם נָשִׂ֖יא לִבְנֵ֣י נַפְתָּלִ֑י אֲחִירַ֖ע בֶּן־עֵינָֽן׃
+TOK: 0:בְּיוֹם֙ 1:שְׁנֵ֣ים 2:עָשָׂ֣ר 3:י֔וֹם 4:נָשִׂ֖יא 5:לִבְנֵ֣י 6:נַפְתָּלִ֑י 7:אֲחִירַ֖ע 8:בֶּן־ 9:עֵינָֽן׃
+EN: On the#0 twelfth day Ahira son of#0 Enan, the#1 leader of#1 the#2 Naphtalites, drew near.
+g 0 = On + day
+g 1 2 = the#0 twelfth
+g 4 = the#1 leader
+g 5 6 = of#1 the Naphtalites
+g 7 = Ahira
+g 8 = son
+g 9 = of#0 Enan
+s 3 = The repeated day unit is expressed once in the ordinal date.
+t drew near = Supplied verb continuing the presentation formula from the first two days.
+
+@ 7:79
+HE: קָרְבָּנ֞וֹ קַֽעֲרַת־כֶּ֣סֶף אַחַ֗ת שְׁלֹשִׁ֣ים וּמֵאָה֮ מִשְׁקָלָהּ֒ מִזְרָ֤ק אֶחָד֙ כֶּ֔סֶף שִׁבְעִ֥ים שֶׁ֖קֶל בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ שְׁנֵיהֶ֣ם׀ מְלֵאִ֗ים סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן לְמִנְחָֽה׃
+TOK: 0:קָרְבָּנ֞וֹ 1:קַֽעֲרַת־ 2:כֶּ֣סֶף 3:אַחַ֗ת 4:שְׁלֹשִׁ֣ים 5:וּמֵאָה֮ 6:מִשְׁקָלָהּ֒ 7:מִזְרָ֤ק 8:אֶחָד֙ 9:כֶּ֔סֶף 10:שִׁבְעִ֥ים 11:שֶׁ֖קֶל 12:בְּשֶׁ֣קֶל 13:הַקֹּ֑דֶשׁ 14:שְׁנֵיהֶ֣ם׀ 15:מְלֵאִ֗ים 16:סֹ֛לֶת 17:בְּלוּלָ֥ה 18:בַשֶּׁ֖מֶן 19:לְמִנְחָֽה׃
+EN: His offering#0 was one#0 silver#0 platter weighing#0 a#0 hundred and#0 thirty shekels#0, and#1 one#1 silver#1 bowl weighing#1 seventy shekels#1, both according to the sanctuary shekel and#2 filled with#0 fine flour mixed with#1 oil for a#1 grain offering#1;
+g 0 = His offering
+g 1 = platter
+g 2 = silver#0
+g 3 = one#0
+g 4 5 = a hundred and thirty
+g 6 = weighing#0 + weighing#1
+g 7 = bowl
+g 8 = one#1
+g 9 = silver#1
+g 10 = seventy
+g 11 = shekels#1
+g 12 = according to + shekel
+g 13 = the sanctuary
+g 14 = both
+g 15 = filled with
+g 16 = fine flour
+g 17 = mixed
+g 18 = with#1 oil
+g 19 = for a grain offering
+t and#1 = Supplied connective before the silver bowl.
+t and#2 = Supplied connective before the description of the contents.
+t was = Supplied copula introducing the offering.
+t shekels#0 = Supplied unit for the platter weight, specified later in the same formula.
+
+@ 7:80
+HE: כַּ֥ף אַחַ֛ת עֲשָׂרָ֥ה זָהָ֖ב מְלֵאָ֥ה קְטֹֽרֶת׃
+TOK: 0:כַּ֥ף 1:אַחַ֛ת 2:עֲשָׂרָ֥ה 3:זָהָ֖ב 4:מְלֵאָ֥ה 5:קְטֹֽרֶת׃
+EN: one gold dish weighing ten shekels, filled with incense;
+g 0 = dish
+g 1 = one
+g 2 = ten
+g 3 = gold
+g 4 = filled with
+g 5 = incense
+t weighing = Supplied indication that ten specifies the dish weight.
+t shekels = Supplied unit for the dish weight.
+
+@ 7:81
+HE: פַּ֣ר אֶחָ֞ד בֶּן־בָּקָ֗ר אַ֧יִל אֶחָ֛ד כֶּֽבֶשׂ־אֶחָ֥ד בֶּן־שְׁנָת֖וֹ לְעֹלָֽה׃
+TOK: 0:פַּ֣ר 1:אֶחָ֞ד 2:בֶּן־ 3:בָּקָ֗ר 4:אַ֧יִל 5:אֶחָ֛ד 6:כֶּֽבֶשׂ־ 7:אֶחָ֥ד 8:בֶּן־ 9:שְׁנָת֖וֹ 10:לְעֹלָֽה׃
+EN: one#0 young bull, one#1 ram, and one#2 male lamb a#0 year old for a#1 burnt offering;
+g 0 = bull
+g 1 = one#0
+g 2 3 = young
+g 4 = ram
+g 5 = one#1
+g 6 = male lamb
+g 7 = one#2
+g 8 9 = a#0 year old
+g 10 = for a burnt offering
+t and = Supplied connective before the male lamb.
+
+@ 7:82
+HE: שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽאת׃
+TOK: 0:שְׂעִיר־ 1:עִזִּ֥ים 2:אֶחָ֖ד 3:לְחַטָּֽאת׃
+EN: one male goat for a sin offering;
+g 0 1 = male goat
+g 2 = one
+g 3 = for a sin offering
+
+@ 7:83
+HE: וּלְזֶ֣בַח הַשְּׁלָמִים֮ בָּקָ֣ר שְׁנַיִם֒ אֵילִ֤ם חֲמִשָּׁה֙ עַתֻּדִ֣ים חֲמִשָּׁ֔ה כְּבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה חֲמִשָּׁ֑ה זֶ֛ה קָרְבַּ֥ן אֲחִירַ֖ע בֶּן־עֵינָֽן׃
+TOK: 0:וּלְזֶ֣בַח 1:הַשְּׁלָמִים֮ 2:בָּקָ֣ר 3:שְׁנַיִם֒ 4:אֵילִ֤ם 5:חֲמִשָּׁה֙ 6:עַתֻּדִ֣ים 7:חֲמִשָּׁ֔ה 8:כְּבָשִׂ֥ים 9:בְּנֵֽי־ 10:שָׁנָ֖ה 11:חֲמִשָּׁ֑ה 12:זֶ֛ה 13:קָרְבַּ֥ן 14:אֲחִירַ֖ע 15:בֶּן־ 16:עֵינָֽן׃
+EN: and#0 a#0 peace offering#0 of#0 two oxen, five#0 rams, five#1 male#0 goats, and#1 five#2 male#1 lambs a#1 year old. This was the offering#1 of#1 Ahira son of#2 Enan.
+g 0 1 = and#0 a peace offering
+g 2 = of#0 + oxen
+g 3 = two
+g 4 = rams
+g 5 = five#0
+g 6 = male#0 goats
+g 7 = five#1
+g 8 = male#1 lambs
+g 9 10 = a#1 year old
+g 11 = five#2
+g 12 = This
+g 13 = the offering
+g 14 = of#1 Ahira
+g 15 = son
+g 16 = of#2 Enan
+t and#1 = Supplied connective before the male lambs.
+t was = Supplied copula identifying the offering.
+
+@ 7:84
+HE: זֹ֣את׀ חֲנֻכַּ֣ת הַמִּזְבֵּ֗חַ בְּיוֹם֙ הִמָּשַׁ֣ח אֹת֔וֹ מֵאֵ֖ת נְשִׂיאֵ֣י יִשְׂרָאֵ֑ל קַעֲרֹ֨ת כֶּ֜סֶף שְׁתֵּ֣ים עֶשְׂרֵ֗ה מִֽזְרְקֵי־כֶ֙סֶף֙ שְׁנֵ֣ים עָשָׂ֔ר כַּפּ֥וֹת זָהָ֖ב שְׁתֵּ֥ים עֶשְׂרֵֽה׃
+TOK: 0:זֹ֣את׀ 1:חֲנֻכַּ֣ת 2:הַמִּזְבֵּ֗חַ 3:בְּיוֹם֙ 4:הִמָּשַׁ֣ח 5:אֹת֔וֹ 6:מֵאֵ֖ת 7:נְשִׂיאֵ֣י 8:יִשְׂרָאֵ֑ל 9:קַעֲרֹ֨ת 10:כֶּ֜סֶף 11:שְׁתֵּ֣ים 12:עֶשְׂרֵ֗ה 13:מִֽזְרְקֵי־ 14:כֶ֙סֶף֙ 15:שְׁנֵ֣ים 16:עָשָׂ֔ר 17:כַּפּ֥וֹת 18:זָהָ֖ב 19:שְׁתֵּ֥ים 20:עֶשְׂרֵֽה׃
+EN: So these were the#0 offerings from the#1 leaders of#0 Israel for the#2 dedication of#1 the#3 altar when it was anointed: twelve#0 silver#0 platters, twelve#1 silver#1 bowls, and twelve#2 gold dishes.
+g 0 = these
+g 1 = for the dedication
+g 2 = of#1 the altar
+g 3 = when
+g 4 = was anointed
+g 5 = it
+g 6 = from
+g 7 = the#1 leaders
+g 8 = of#0 Israel
+g 9 = platters
+g 10 = silver#0
+g 11 12 = twelve#0
+g 13 = bowls
+g 14 = silver#1
+g 15 16 = twelve#1
+g 17 = dishes
+g 18 = gold
+g 19 20 = twelve#2
+t So = Supplied connector summarizing the gifts.
+t were the offerings = Supplied copula and subject specification introducing the total.
+t and = Supplied concluding connective.
+
+@ 7:85
+HE: שְׁלֹשִׁ֣ים וּמֵאָ֗ה הַקְּעָרָ֤ה הָֽאַחַת֙ כֶּ֔סֶף וְשִׁבְעִ֖ים הַמִּזְרָ֣ק הָאֶחָ֑ד כֹּ֚ל כֶּ֣סֶף הַכֵּלִ֔ים אַלְפַּ֥יִם וְאַרְבַּע־מֵא֖וֹת בְּשֶׁ֥קֶל הַקֹּֽדֶשׁ׃
+TOK: 0:שְׁלֹשִׁ֣ים 1:וּמֵאָ֗ה 2:הַקְּעָרָ֤ה 3:הָֽאַחַת֙ 4:כֶּ֔סֶף 5:וְשִׁבְעִ֖ים 6:הַמִּזְרָ֣ק 7:הָאֶחָ֑ד 8:כֹּ֚ל 9:כֶּ֣סֶף 10:הַכֵּלִ֔ים 11:אַלְפַּ֥יִם 12:וְאַרְבַּע־ 13:מֵא֖וֹת 14:בְּשֶׁ֥קֶל 15:הַקֹּֽדֶשׁ׃
+EN: Each silver#0 platter weighed a hundred#0 and#0 thirty shekels#0, and#1 each silver#1 bowl seventy shekels#1. The total weight of the#0 silver#2 articles was two thousand four hundred#1 shekels#2, according to the#1 sanctuary shekel.
+g 0 1 = a hundred and thirty
+g 2 = platter
+g 3 = Each
+g 4 = silver#0
+g 5 = and#1 + seventy
+g 6 = bowl
+g 7 = each
+g 8 = The total
+g 9 = of the silver
+g 10 = articles
+g 11 12 13 = two thousand four hundred
+g 14 = according to + shekel
+g 15 = the#1 sanctuary
+t weighed = Supplied verb identifying the numeric measure.
+t silver#1 = Supplied material for the bowl, also stated in the preceding verse.
+t shekels#0 = Supplied unit for the platter.
+t shekels#1 = Supplied unit for the bowl.
+t weight = Supplied noun in the total.
+t was = Supplied copula introducing the total.
+t shekels#2 = Supplied unit for the total.
+
+@ 7:86
+HE: כַּפּ֨וֹת זָהָ֤ב שְׁתֵּים־עֶשְׂרֵה֙ מְלֵאֹ֣ת קְטֹ֔רֶת עֲשָׂרָ֧ה עֲשָׂרָ֛ה הַכַּ֖ף בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ כָּל־זְהַ֥ב הַכַּפּ֖וֹת עֶשְׂרִ֥ים וּמֵאָֽה׃
+TOK: 0:כַּפּ֨וֹת 1:זָהָ֤ב 2:שְׁתֵּים־ 3:עֶשְׂרֵה֙ 4:מְלֵאֹ֣ת 5:קְטֹ֔רֶת 6:עֲשָׂרָ֧ה 7:עֲשָׂרָ֛ה 8:הַכַּ֖ף 9:בְּשֶׁ֣קֶל 10:הַקֹּ֑דֶשׁ 11:כָּל־ 12:זְהַ֥ב 13:הַכַּפּ֖וֹת 14:עֶשְׂרִ֥ים 15:וּמֵאָֽה׃
+EN: The#0 twelve gold#0 dishes#0 filled with incense weighed ten shekels#0 each, according to the#0 sanctuary shekel. The#1 total weight of the#1 gold#1 dishes#1 was a hundred and twenty shekels#1.
+g 0 = dishes#0
+g 1 = gold#0
+g 2 3 = The#0 twelve
+g 4 = filled with
+g 5 = incense
+g 6 7 = ten + each
+g 9 = according to + shekel
+g 10 = the#0 sanctuary
+g 11 = The#1 total
+g 12 = of the gold
+g 13 = dishes#1
+g 14 15 = a hundred and twenty
+s 8 = The repeated unit “dish” is implicit in the stated count for each one.
+t weighed = Supplied verb identifying the numeric measure.
+t shekels#0 = Supplied unit for each dish's weight.
+t weight = Supplied noun in the total.
+t was = Supplied copula introducing the total.
+t shekels#1 = Supplied unit for the total.
+
+@ 7:87
+HE: כָּל־הַבָּקָ֨ר לָעֹלָ֜ה שְׁנֵ֧ים עָשָׂ֣ר פָּרִ֗ים אֵילִ֤ם שְׁנֵים־עָשָׂר֙ כְּבָשִׂ֧ים בְּנֵֽי־שָׁנָ֛ה שְׁנֵ֥ים עָשָׂ֖ר וּמִנְחָתָ֑ם וּשְׂעִירֵ֥י עִזִּ֛ים שְׁנֵ֥ים עָשָׂ֖ר לְחַטָּֽאת׃
+TOK: 0:כָּל־ 1:הַבָּקָ֨ר 2:לָעֹלָ֜ה 3:שְׁנֵ֧ים 4:עָשָׂ֣ר 5:פָּרִ֗ים 6:אֵילִ֤ם 7:שְׁנֵים־ 8:עָשָׂר֙ 9:כְּבָשִׂ֧ים 10:בְּנֵֽי־ 11:שָׁנָ֛ה 12:שְׁנֵ֥ים 13:עָשָׂ֖ר 14:וּמִנְחָתָ֑ם 15:וּשְׂעִירֵ֥י 16:עִזִּ֛ים 17:שְׁנֵ֥ים 18:עָשָׂ֖ר 19:לְחַטָּֽאת׃
+EN: All the#0 livestock for#0 the#1 burnt offering#0 totaled twelve#0 bulls, twelve#1 rams, and#0 twelve#2 male#0 lambs a year old—together with their grain offerings—and#1 twelve#3 male#1 goats for#1 the#2 sin offering#1.
+g 0 = All
+g 1 = the#0 livestock
+g 2 = for#0 the burnt offering
+g 3 4 = twelve#0
+g 5 = bulls
+g 6 = rams
+g 7 8 = twelve#1
+g 9 = male#0 lambs
+g 10 11 = a year old
+g 12 13 = twelve#2
+g 14 = together with their grain offerings
+g 15 16 = and#1 + male#1 goats
+g 17 18 = twelve#3
+g 19 = for#1 the sin offering
+t totaled = Supplied verb introducing the count.
+t and#0 = Supplied connective before the lambs.
+
+@ 7:88
+HE: וְכֹ֞ל בְּקַ֣ר׀ זֶ֣בַח הַשְּׁלָמִ֗ים עֶשְׂרִ֣ים וְאַרְבָּעָה֮ פָּרִים֒ אֵילִ֤ם שִׁשִּׁים֙ עַתֻּדִ֣ים שִׁשִּׁ֔ים כְּבָשִׂ֥ים בְּנֵי־שָׁנָ֖ה שִׁשִּׁ֑ים זֹ֚את חֲנֻכַּ֣ת הַמִּזְבֵּ֔חַ אַחֲרֵ֖י הִמָּשַׁ֥ח אֹתֽוֹ׃
+TOK: 0:וְכֹ֞ל 1:בְּקַ֣ר׀ 2:זֶ֣בַח 3:הַשְּׁלָמִ֗ים 4:עֶשְׂרִ֣ים 5:וְאַרְבָּעָה֮ 6:פָּרִים֒ 7:אֵילִ֤ם 8:שִׁשִּׁים֙ 9:עַתֻּדִ֣ים 10:שִׁשִּׁ֔ים 11:כְּבָשִׂ֥ים 12:בְּנֵי־ 13:שָׁנָ֖ה 14:שִׁשִּׁ֑ים 15:זֹ֚את 16:חֲנֻכַּ֣ת 17:הַמִּזְבֵּ֔חַ 18:אַחֲרֵ֖י 19:הִמָּשַׁ֥ח 20:אֹתֽוֹ׃
+EN: All the#0 livestock sacrificed for#0 the#1 peace offering#0 totaled twenty-four bulls, sixty#0 rams, sixty#1 male#0 goats, and sixty#2 male#1 lambs a year old. This was#0 the#2 dedication offering#1 for#1 the#3 altar after it was#1 anointed.
+g 0 = All
+g 1 = the#0 livestock
+g 2 = sacrificed
+g 3 = for#0 the peace offering
+g 4 5 = twenty-four
+g 6 = bulls
+g 7 = rams
+g 8 = sixty#0
+g 9 = male#0 goats
+g 10 = sixty#1
+g 11 = male#1 lambs
+g 12 13 = a year old
+g 14 = sixty#2
+g 15 = This
+g 16 = the#2 dedication offering
+g 17 = for#1 the altar
+g 18 = after
+g 19 = was#1 anointed
+g 20 = it
+t totaled = Supplied verb introducing the count.
+t and = Supplied connective before the lambs.
+t was#0 = Supplied copula identifying the dedication offering.
+
+@ 7:89
+HE: וּבְבֹ֨א מֹשֶׁ֜ה אֶל־אֹ֣הֶל מוֹעֵד֮ לְדַבֵּ֣ר אִתּוֹ֒ וַיִּשְׁמַ֨ע אֶת־הַקּ֜וֹל מִדַּבֵּ֣ר אֵלָ֗יו מֵעַ֤ל הַכַּפֹּ֙רֶת֙ אֲשֶׁר֙ עַל־אֲרֹ֣ן הָעֵדֻ֔ת מִבֵּ֖ין שְׁנֵ֣י הַכְּרֻבִ֑ים וַיְדַבֵּ֖ר אֵלָֽיו׃
+TOK: 0:וּבְבֹ֨א 1:מֹשֶׁ֜ה 2:אֶל־ 3:אֹ֣הֶל 4:מוֹעֵד֮ 5:לְדַבֵּ֣ר 6:אִתּוֹ֒ 7:וַיִּשְׁמַ֨ע 8:אֶת־ 9:הַקּ֜וֹל 10:מִדַּבֵּ֣ר 11:אֵלָ֗יו 12:מֵעַ֤ל 13:הַכַּפֹּ֙רֶת֙ 14:אֲשֶׁר֙ 15:עַל־ 16:אֲרֹ֣ן 17:הָעֵדֻ֔ת 18:מִבֵּ֖ין 19:שְׁנֵ֣י 20:הַכְּרֻבִ֑ים 21:וַיְדַבֵּ֖ר 22:אֵלָֽיו׃
+EN: When Moses entered the#0 Tent of#0 Meeting to#0 speak with the#1 LORD#0, he heard the#2 voice speaking to#1 him#0 from between the#3 two cherubim above the#4 mercy seat on the#5 ark of#1 the#6 Testimony. Thus the#7 LORD#1 spoke to#2 him#1.
+g 0 = When + entered
+g 1 = Moses
+g 3 4 = the#0 Tent of Meeting
+g 5 = to#0 speak
+g 6 = with
+g 7 = he heard
+g 9 = the#2 voice
+g 10 = speaking
+g 11 = to#1 him
+g 12 = above
+g 13 = the#4 mercy seat
+g 15 = on
+g 16 = the#5 ark
+g 17 = of#1 the Testimony
+g 18 = from between
+g 19 = the#3 two
+g 20 = cherubim
+g 21 = Thus + spoke
+g 22 = to#2 him
+s 2 = The direction is implicit in the transitive verb “entered”.
+s 8 = The object marker has no English counterpart.
+s 14 = The relative is implicit in “on the ark”.
+t the#1 LORD = Supplied proper name for the referent of the H854 suffix.
+t the#7 LORD = Supplied subject of “spoke”.

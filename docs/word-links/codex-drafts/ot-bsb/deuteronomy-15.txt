@@ -1,0 +1,484 @@
+# Old Testament BSB review: Deuteronomy 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: מִקֵּ֥ץ שֶֽׁבַע־שָׁנִ֖ים תַּעֲשֶׂ֥ה שְׁמִטָּֽה׃
+TOK: 0:מִקֵּ֥ץ 1:שֶֽׁבַע־ 2:שָׁנִ֖ים 3:תַּעֲשֶׂ֥ה 4:שְׁמִטָּֽה׃
+EN: At the end of every seven years you must cancel debts.
+g 0 = At the end
+g 1 = seven
+g 2 = of + years
+g 3 4 = you must cancel debts
+t every = English makes the recurring period explicit.
+
+@ 15:2
+HE: וְזֶה֮ דְּבַ֣ר הַשְּׁמִטָּה֒ שָׁמ֗וֹט כָּל־בַּ֙עַל֙ מַשֵּׁ֣ה יָד֔וֹ אֲשֶׁ֥ר יַשֶּׁ֖ה בְּרֵעֵ֑הוּ לֹֽא־יִגֹּ֤שׂ אֶת־רֵעֵ֙הוּ֙ וְאֶת־אָחִ֔יו כִּֽי־קָרָ֥א שְׁמִטָּ֖ה לַֽיהוָֽה׃
+TOK: 0:וְזֶה֮ 1:דְּבַ֣ר 2:הַשְּׁמִטָּה֒ 3:שָׁמ֗וֹט 4:כָּל־ 5:בַּ֙עַל֙ 6:מַשֵּׁ֣ה 7:יָד֔וֹ 8:אֲשֶׁ֥ר 9:יַשֶּׁ֖ה 10:בְּרֵעֵ֑הוּ 11:לֹֽא־ 12:יִגֹּ֤שׂ 13:אֶת־ 14:רֵעֵ֙הוּ֙ 15:וְאֶת־ 16:אָחִ֔יו 17:כִּֽי־ 18:קָרָ֥א 19:שְׁמִטָּ֖ה 20:לַֽיהוָֽה׃
+EN: This is#0 the#0 manner of#0 remission: Every creditor shall cancel what he has#0 loaned to#0 his#0 neighbor#0. He is#1 not to#1 collect anything from his#1 neighbor#1 or brother, because the#1 LORD’s time of#1 release has#1 been proclaimed.
+g 0 = This
+g 1 = the#0 manner
+g 2 = of#0 remission
+g 3 = shall cancel
+g 4 = Every
+g 5 6 = creditor
+g 8 = what
+g 9 = he has loaned
+g 10 = to#0 his neighbor
+g 11 = not
+g 12 = He is + to#1 collect + from
+g 14 = his#1 neighbor
+g 15 = or
+g 16 = brother
+g 17 = because
+g 18 = has#1 been proclaimed
+g 19 = time of release
+g 20 = the#1 LORD’s
+s 7 = The creditor expression leaves the underlying reference to his hand implicit.
+s 13 = Direct object marker without separate wording.
+t is#0 = English supplies the copula after This.
+t anything = English supplies the object of collect.
+
+@ 15:3
+HE: אֶת־הַנָּכְרִ֖י תִּגֹּ֑שׂ וַאֲשֶׁ֨ר יִהְיֶ֥ה לְךָ֛ אֶת־אָחִ֖יךָ תַּשְׁמֵ֥ט יָדֶֽךָ׃
+TOK: 0:אֶת־ 1:הַנָּכְרִ֖י 2:תִּגֹּ֑שׂ 3:וַאֲשֶׁ֨ר 4:יִהְיֶ֥ה 5:לְךָ֛ 6:אֶת־ 7:אָחִ֖יךָ 8:תַּשְׁמֵ֥ט 9:יָדֶֽךָ׃
+EN: You may collect something from a foreigner, but you#0 must forgive whatever your brother owes you#1.
+g 1 = a foreigner
+g 2 = You may collect + from
+g 3 = but + whatever
+g 4 = owes
+g 5 = you#1
+g 7 = your brother
+g 8 = you#0 must forgive
+s 0 = The object marker has no English counterpart.
+s 6 = H854 marks the relationship with your brother that English recasts with him as the subject of owes.
+s 9 = The subject you leaves the Hebrew metaphor of your hand unstated.
+t something = English supplies an object for collect.
+
+@ 15:4
+HE: אֶ֕פֶס כִּ֛י לֹ֥א יִֽהְיֶה־בְּךָ֖ אֶבְי֑וֹן כִּֽי־בָרֵ֤ךְ יְבָֽרֶכְךָ֙ יְהוָ֔ה בָּאָ֕רֶץ אֲשֶׁר֙ יְהוָ֣ה אֱלֹהֶ֔יךָ נֹֽתֵן־לְךָ֥ נַחֲלָ֖ה לְרִשְׁתָּֽהּ׃
+TOK: 0:אֶ֕פֶס 1:כִּ֛י 2:לֹ֥א 3:יִֽהְיֶה־ 4:בְּךָ֖ 5:אֶבְי֑וֹן 6:כִּֽי־ 7:בָרֵ֤ךְ 8:יְבָֽרֶכְךָ֙ 9:יְהוָ֔ה 10:בָּאָ֕רֶץ 11:אֲשֶׁר֙ 12:יְהוָ֣ה 13:אֱלֹהֶ֔יךָ 14:נֹֽתֵן־ 15:לְךָ֥ 16:נַחֲלָ֖ה 17:לְרִשְׁתָּֽהּ׃
+EN: There will#0 be no poor among you#0, however, because the#0 LORD#0 will#1 surely bless you#1 in the#1 land that the#2 LORD#1 your God is giving you#2 to possess as an inheritance,
+g 0 1 = however
+g 2 = no
+g 3 = There will be
+g 4 = among you
+g 5 = poor
+g 6 = because
+g 7 8 = will#1 surely bless you
+g 9 = the#0 LORD
+g 10 = in the land
+g 11 = that
+g 12 = the#2 LORD
+g 13 = your God
+g 14 = is giving
+g 15 = you#2
+g 16 = as an inheritance
+g 17 = to possess
+
+@ 15:5
+HE: רַ֚ק אִם־שָׁמ֣וֹעַ תִּשְׁמַ֔ע בְּק֖וֹל יְהוָ֣ה אֱלֹהֶ֑יךָ לִשְׁמֹ֤ר לַעֲשׂוֹת֙ אֶת־כָּל־הַמִּצְוָ֣ה הַזֹּ֔את אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּֽוֹם׃
+TOK: 0:רַ֚ק 1:אִם־ 2:שָׁמ֣וֹעַ 3:תִּשְׁמַ֔ע 4:בְּק֖וֹל 5:יְהוָ֣ה 6:אֱלֹהֶ֑יךָ 7:לִשְׁמֹ֤ר 8:לַעֲשׂוֹת֙ 9:אֶת־ 10:כָּל־ 11:הַמִּצְוָ֣ה 12:הַזֹּ֔את 13:אֲשֶׁ֛ר 14:אָנֹכִ֥י 15:מְצַוְּךָ֖ 16:הַיּֽוֹם׃
+EN: if only you#0 obey the LORD your God and are careful to follow all these commandments I am giving you#1 today.
+g 0 = only
+g 1 = if
+g 2 3 = you#0 obey
+g 5 = the LORD
+g 6 = your God
+g 7 = are careful
+g 8 = to follow
+g 10 = all
+g 11 = commandments
+g 12 = these
+g 14 = I
+g 15 = am giving you
+g 16 = today
+s 4 = The Hebrew reference to the voice is implicit in obey with a personal object.
+s 9 = Direct object marker without separate wording.
+s 13 = English leaves the relative marker after commandments unspoken.
+t and = English explicitly coordinates obedience and careful observance.
+
+@ 15:6
+HE: כִּֽי־יְהוָ֤ה אֱלֹהֶ֙יךָ֙ בֵּֽרַכְךָ֔ כַּאֲשֶׁ֖ר דִּבֶּר־לָ֑ךְ וְהַֽעֲבַטְתָּ֞ גּוֹיִ֣ם רַבִּ֗ים וְאַתָּה֙ לֹ֣א תַעֲבֹ֔ט וּמָֽשַׁלְתָּ֙ בְּגוֹיִ֣ם רַבִּ֔ים וּבְךָ֖ לֹ֥א יִמְשֹֽׁלוּ׃
+TOK: 0:כִּֽי־ 1:יְהוָ֤ה 2:אֱלֹהֶ֙יךָ֙ 3:בֵּֽרַכְךָ֔ 4:כַּאֲשֶׁ֖ר 5:דִּבֶּר־ 6:לָ֑ךְ 7:וְהַֽעֲבַטְתָּ֞ 8:גּוֹיִ֣ם 9:רַבִּ֗ים 10:וְאַתָּה֙ 11:לֹ֣א 12:תַעֲבֹ֔ט 13:וּמָֽשַׁלְתָּ֙ 14:בְּגוֹיִ֣ם 15:רַבִּ֔ים 16:וּבְךָ֖ 17:לֹ֥א 18:יִמְשֹֽׁלוּ׃
+EN: When the LORD your God blesses you#0 as He has promised, you#1 will#0 lend to many#0 nations#0 but#0 borrow from none#0; you#2 will#1 rule over many#1 nations#1 but#1 be ruled by none#1.
+g 0 = When
+g 1 = the LORD
+g 2 = your God
+g 3 = blesses you
+g 4 = as
+g 5 = He has promised
+g 7 = you#1 will lend + to
+g 8 = nations#0
+g 9 = many#0
+g 10 = but#0
+g 11 = none#0
+g 12 = borrow from
+g 13 = you#2 will rule
+g 14 = over + nations#1
+g 15 = many#1
+g 16 = but#1
+g 17 = by none
+g 18 = be ruled
+s 6 = The recipient of the promise is implicit in English.
+
+@ 15:7
+HE: כִּֽי־יִהְיֶה֩ בְךָ֨ אֶבְי֜וֹן מֵאַחַ֤ד אַחֶ֙יךָ֙ בְּאַחַ֣ד שְׁעָרֶ֔יךָ בְּאַ֨רְצְךָ֔ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֣ן לָ֑ךְ לֹ֧א תְאַמֵּ֣ץ אֶת־לְבָבְךָ֗ וְלֹ֤א תִקְפֹּץ֙ אֶת־יָ֣דְךָ֔ מֵאָחִ֖יךָ הָאֶבְיֽוֹן׃
+TOK: 0:כִּֽי־ 1:יִהְיֶה֩ 2:בְךָ֨ 3:אֶבְי֜וֹן 4:מֵאַחַ֤ד 5:אַחֶ֙יךָ֙ 6:בְּאַחַ֣ד 7:שְׁעָרֶ֔יךָ 8:בְּאַ֨רְצְךָ֔ 9:אֲשֶׁר־ 10:יְהוָ֥ה 11:אֱלֹהֶ֖יךָ 12:נֹתֵ֣ן 13:לָ֑ךְ 14:לֹ֧א 15:תְאַמֵּ֣ץ 16:אֶת־ 17:לְבָבְךָ֗ 18:וְלֹ֤א 19:תִקְפֹּץ֙ 20:אֶת־ 21:יָ֣דְךָ֔ 22:מֵאָחִ֖יךָ 23:הָאֶבְיֽוֹן׃
+EN: If there is#0 a poor#0 man among your#0 brothers within any of the#0 gates in the#1 land that the#2 LORD your#1 God is#1 giving you#0, then you#1 are not to harden your#2 heart or shut your#3 hand from your#4 poor#1 brother.
+g 0 = If
+g 1 = there is
+g 2 = among
+g 3 = a poor man
+g 5 = your#0 brothers
+g 6 = within any
+g 7 = of the gates
+g 8 = in the land
+g 9 = that
+g 10 = the#2 LORD
+g 11 = your#1 God
+g 12 = is#1 giving
+g 13 = you#0
+g 14 = not
+g 15 = you are + to harden
+g 17 = your#2 heart
+g 18 = or
+g 19 = shut
+g 21 = your#3 hand
+g 22 = from your + brother
+g 23 = poor#1
+s 4 = English rephrases one of your brothers as the group among whom the poor man lives.
+s 16 20 = Direct object markers without separate wording.
+t then = English marks the result clause explicitly.
+
+@ 15:8
+HE: כִּֽי־פָתֹ֧חַ תִּפְתַּ֛ח אֶת־יָדְךָ֖ ל֑וֹ וְהַעֲבֵט֙ תַּעֲבִיטֶ֔נּוּ דֵּ֚י מַחְסֹר֔וֹ אֲשֶׁ֥ר יֶחְסַ֖ר לֽוֹ׃
+TOK: 0:כִּֽי־ 1:פָתֹ֧חַ 2:תִּפְתַּ֛ח 3:אֶת־ 4:יָדְךָ֖ 5:ל֑וֹ 6:וְהַעֲבֵט֙ 7:תַּעֲבִיטֶ֔נּוּ 8:דֵּ֚י 9:מַחְסֹר֔וֹ 10:אֲשֶׁ֥ר 11:יֶחְסַ֖ר 12:לֽוֹ׃
+EN: Instead, you are to#0 open your hand to#1 him#0 and freely loan him#1 whatever he needs.
+g 0 = Instead
+g 1 2 = you are to open
+g 4 = your hand
+g 5 = to#1 him
+g 6 7 = and freely loan him
+g 8 = whatever
+g 11 = he needs
+s 3 = Direct object marker without separate wording.
+s 9 = The English expression of need is printed once on the finite predicate.
+s 10 12 = English leaves the following relative marker and beneficiary implicit.
+
+@ 15:9
+HE: הִשָּׁ֣מֶר לְךָ֡ פֶּן־יִהְיֶ֣ה דָבָר֩ עִם־לְבָבְךָ֨ בְלִיַּ֜עַל לֵאמֹ֗ר קָֽרְבָ֣ה שְׁנַֽת־הַשֶּׁבַע֮ שְׁנַ֣ת הַשְּׁמִטָּה֒ וְרָעָ֣ה עֵֽינְךָ֗ בְּאָחִ֙יךָ֙ הָֽאֶבְי֔וֹן וְלֹ֥א תִתֵּ֖ן ל֑וֹ וְקָרָ֤א עָלֶ֙יךָ֙ אֶל־יְהוָ֔ה וְהָיָ֥ה בְךָ֖ חֵֽטְא׃
+TOK: 0:הִשָּׁ֣מֶר 1:לְךָ֡ 2:פֶּן־ 3:יִהְיֶ֣ה 4:דָבָר֩ 5:עִם־ 6:לְבָבְךָ֨ 7:בְלִיַּ֜עַל 8:לֵאמֹ֗ר 9:קָֽרְבָ֣ה 10:שְׁנַֽת־ 11:הַשֶּׁבַע֮ 12:שְׁנַ֣ת 13:הַשְּׁמִטָּה֒ 14:וְרָעָ֣ה 15:עֵֽינְךָ֗ 16:בְּאָחִ֙יךָ֙ 17:הָֽאֶבְי֔וֹן 18:וְלֹ֥א 19:תִתֵּ֖ן 20:ל֑וֹ 21:וְקָרָ֤א 22:עָלֶ֙יךָ֙ 23:אֶל־ 24:יְהוָ֔ה 25:וְהָיָ֥ה 26:בְךָ֖ 27:חֵֽטְא׃
+EN: Be careful not to#0 harbor this wicked thought in your#0 heart: “The seventh year#0, the#0 year#1 of#0 release, is near,” so that you#0 look upon your#1 poor brother begrudgingly and#0 give him nothing. He will#0 cry out to#1 the#1 LORD against you#1, and#1 you#2 will#1 be guilty of#1 sin.
+g 0 = Be careful
+g 2 = not
+g 3 = to#0 harbor
+g 4 = thought
+g 5 = in
+g 6 = your#0 heart
+g 7 = wicked
+g 9 = is near
+g 10 = year#0
+g 11 = The seventh
+g 12 = the#0 year
+g 13 = of#0 release
+g 14 = so that + begrudgingly
+g 15 = you#0 look upon
+g 16 = your#1 + brother
+g 17 = poor
+g 18 = and#0 + nothing
+g 19 = give
+g 20 = him
+g 21 = He will cry out
+g 22 = against you
+g 23 = to#1
+g 24 = the#1 LORD
+g 25 = and#1 + will#1 be
+g 26 = you#2
+g 27 = guilty of sin
+s 1 = The reflexive beneficiary of be careful is left implicit.
+s 8 = Punctuation introduces the thought in English without a separate saying word.
+t this = English supplies the demonstrative before wicked thought.
+
+@ 15:10
+HE: נָת֤וֹן תִּתֵּן֙ ל֔וֹ וְלֹא־יֵרַ֥ע לְבָבְךָ֖ בְּתִתְּךָ֣ ל֑וֹ כִּ֞י בִּגְלַ֣ל׀ הַדָּבָ֣ר הַזֶּ֗ה יְבָרֶכְךָ֙ יְהוָ֣ה אֱלֹהֶ֔יךָ בְּכָֽל־מַעֲשֶׂ֔ךָ וּבְכֹ֖ל מִשְׁלַ֥ח יָדֶֽךָ׃
+TOK: 0:נָת֤וֹן 1:תִּתֵּן֙ 2:ל֔וֹ 3:וְלֹא־ 4:יֵרַ֥ע 5:לְבָבְךָ֖ 6:בְּתִתְּךָ֣ 7:ל֑וֹ 8:כִּ֞י 9:בִּגְלַ֣ל׀ 10:הַדָּבָ֣ר 11:הַזֶּ֗ה 12:יְבָרֶכְךָ֙ 13:יְהוָ֣ה 14:אֱלֹהֶ֔יךָ 15:בְּכָֽל־ 16:מַעֲשֶׂ֔ךָ 17:וּבְכֹ֖ל 18:מִשְׁלַ֥ח 19:יָדֶֽךָ׃
+EN: Give generously to#0 him, and#0 do#0 not let your#0 heart be grieved when you#0 do#1 so. And because of this the LORD your#1 God will bless you#1 in#0 all your#2 work and#1 in#1 everything to#1 which you#2 put your#3 hand.
+g 0 1 = Give generously
+g 2 = to#0 him
+g 3 = and#0 do not
+g 4 = let + be grieved
+g 5 = your#0 heart
+g 6 = when you do so
+g 9 = because of
+g 11 = this
+g 12 = will bless you
+g 13 = the LORD
+g 14 = your#1 God
+g 15 = in#0 all
+g 16 = your#2 work
+g 17 = and#1 in everything
+g 18 = to#1 which you put
+g 19 = your#3 hand
+s 7 = Do so leaves the repeated recipient implicit.
+s 8 = The causal relation is printed once in because of.
+s 10 = BSB uses this without repeating thing.
+t And = English supplies the new sentence's opening conjunction.
+
+@ 15:11
+HE: כִּ֛י לֹא־יֶחְדַּ֥ל אֶבְי֖וֹן מִקֶּ֣רֶב הָאָ֑רֶץ עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לֵאמֹ֔ר פָּ֠תֹחַ תִּפְתַּ֨ח אֶת־יָדְךָ֜ לְאָחִ֧יךָ לַעֲנִיֶּ֛ךָ וּלְאֶבְיֹנְךָ֖ בְּאַרְצֶֽךָ׃
+TOK: 0:כִּ֛י 1:לֹא־ 2:יֶחְדַּ֥ל 3:אֶבְי֖וֹן 4:מִקֶּ֣רֶב 5:הָאָ֑רֶץ 6:עַל־ 7:כֵּ֞ן 8:אָנֹכִ֤י 9:מְצַוְּךָ֙ 10:לֵאמֹ֔ר 11:פָּ֠תֹחַ 12:תִּפְתַּ֨ח 13:אֶת־ 14:יָדְךָ֜ 15:לְאָחִ֧יךָ 16:לַעֲנִיֶּ֛ךָ 17:וּלְאֶבְיֹנְךָ֖ 18:בְּאַרְצֶֽךָ׃
+EN: For there will never cease to#0 be poor#0 in#0 the#0 land#0; that is why I am commanding you to#1 open wide your#0 hand to#2 your#1 brother and#0 to#3 the#1 poor#1 and#1 needy in#1 your#2 land#1.
+g 0 = For
+g 1 = never
+g 2 = there will + cease to be
+g 3 = poor#0
+g 4 = in#0
+g 5 = the#0 land
+g 6 7 = that is why
+g 8 = I
+g 9 = am commanding you
+g 11 12 = to#1 open wide
+g 14 = your#0 hand
+g 15 = to#2 your brother
+g 16 = to#3 the poor
+g 17 = and#1 needy
+g 18 = in#1 your land
+s 10 = English uses an infinitive after commanding without a separate speech formula.
+s 13 = The object marker has no English counterpart.
+t and#0 = English supplies a conjunction before the second recipient.
+
+@ 15:12
+HE: כִּֽי־יִמָּכֵ֨ר לְךָ֜ אָחִ֣יךָ הָֽעִבְרִ֗י א֚וֹ הָֽעִבְרִיָּ֔ה וַעֲבָֽדְךָ֖ שֵׁ֣שׁ שָׁנִ֑ים וּבַשָּׁנָה֙ הַשְּׁבִיעִ֔ת תְּשַׁלְּחֶ֥נּוּ חָפְשִׁ֖י מֵעִמָּֽךְ׃
+TOK: 0:כִּֽי־ 1:יִמָּכֵ֨ר 2:לְךָ֜ 3:אָחִ֣יךָ 4:הָֽעִבְרִ֗י 5:א֚וֹ 6:הָֽעִבְרִיָּ֔ה 7:וַעֲבָֽדְךָ֖ 8:שֵׁ֣שׁ 9:שָׁנִ֑ים 10:וּבַשָּׁנָה֙ 11:הַשְּׁבִיעִ֔ת 12:תְּשַׁלְּחֶ֥נּוּ 13:חָפְשִׁ֖י 14:מֵעִמָּֽךְ׃
+EN: If a#0 fellow Hebrew, a#1 man or a#2 woman, is sold to you#0 and serves you#1 six years, then in the seventh year you#2 must set him free.
+g 0 = If
+g 1 = is sold
+g 2 = to you
+g 3 = a#0 fellow
+g 4 = Hebrew + a#1 man
+g 5 = or
+g 6 = a#2 woman
+g 7 = and serves you
+g 8 = six
+g 9 = years
+g 10 = then in + year
+g 11 = the seventh
+g 12 = you#2 must set him
+g 13 = free
+s 14 = The point of departure from the household is implicit in setting the person free.
+
+@ 15:13
+HE: וְכִֽי־תְשַׁלְּחֶ֥נּוּ חָפְשִׁ֖י מֵֽעִמָּ֑ךְ לֹ֥א תְשַׁלְּחֶ֖נּוּ רֵיקָֽם׃
+TOK: 0:וְכִֽי־ 1:תְשַׁלְּחֶ֥נּוּ 2:חָפְשִׁ֖י 3:מֵֽעִמָּ֑ךְ 4:לֹ֥א 5:תְשַׁלְּחֶ֖נּוּ 6:רֵיקָֽם׃
+EN: And when you release him#0, do not send him#1 away empty-handed.
+g 0 = And when
+g 1 2 = you release him
+g 4 = do not
+g 5 = send him away
+g 6 = empty-handed
+s 3 = English leaves the point of departure implicit in release.
+
+@ 15:14
+HE: הַעֲנֵ֤יק תַּעֲנִיק֙ ל֔וֹ מִצֹּ֣אנְךָ֔ וּמִֽגָּרְנְךָ֖ וּמִיִּקְבֶ֑ךָ אֲשֶׁ֧ר בֵּרַכְךָ֛ יְהוָ֥ה אֱלֹהֶ֖יךָ תִּתֶּן־לֽוֹ׃
+TOK: 0:הַעֲנֵ֤יק 1:תַּעֲנִיק֙ 2:ל֔וֹ 3:מִצֹּ֣אנְךָ֔ 4:וּמִֽגָּרְנְךָ֖ 5:וּמִיִּקְבֶ֑ךָ 6:אֲשֶׁ֧ר 7:בֵּרַכְךָ֛ 8:יְהוָ֥ה 9:אֱלֹהֶ֖יךָ 10:תִּתֶּן־ 11:לֽוֹ׃
+EN: You#0 are to#0 furnish him#0 liberally from your#0 flock, your#1 threshing floor, and your#2 winepress. You#1 shall give to#1 him#1 as the LORD your#3 God has blessed you.
+g 0 1 = You#0 are to furnish + liberally
+g 2 = him#0
+g 3 = from your flock
+g 4 = your#1 threshing floor
+g 5 = and your winepress
+g 6 = as
+g 7 = has blessed you
+g 8 = the LORD
+g 9 = your#3 God
+g 10 = You#1 shall give
+g 11 = to#1 him
+
+@ 15:15
+HE: וְזָכַרְתָּ֗ כִּ֣י עֶ֤בֶד הָיִ֙יתָ֙ בְּאֶ֣רֶץ מִצְרַ֔יִם וַֽיִּפְדְּךָ֖ יְהוָ֣ה אֱלֹהֶ֑יךָ עַל־כֵּ֞ן אָנֹכִ֧י מְצַוְּךָ֛ אֶת־הַדָּבָ֥ר הַזֶּ֖ה הַיּֽוֹם׃
+TOK: 0:וְזָכַרְתָּ֗ 1:כִּ֣י 2:עֶ֤בֶד 3:הָיִ֙יתָ֙ 4:בְּאֶ֣רֶץ 5:מִצְרַ֔יִם 6:וַֽיִּפְדְּךָ֖ 7:יְהוָ֣ה 8:אֱלֹהֶ֑יךָ 9:עַל־ 10:כֵּ֞ן 11:אָנֹכִ֧י 12:מְצַוְּךָ֛ 13:אֶת־ 14:הַדָּבָ֥ר 15:הַזֶּ֖ה 16:הַיּֽוֹם׃
+EN: Remember that#0 you#0 were slaves in the#0 land of Egypt, and the#1 LORD your God redeemed you#1; that#1 is why I am giving you#2 this command today.
+g 0 = Remember
+g 1 = that#0
+g 2 = slaves
+g 3 = you#0 were
+g 4 = in the land
+g 5 = of Egypt
+g 6 = and + redeemed you
+g 7 = the#1 LORD
+g 8 = your God
+g 9 10 = that#1 is why
+g 11 = I
+g 12 = am giving you
+g 14 = command
+g 15 = this
+g 16 = today
+s 13 = Direct object marker without separate wording.
+
+@ 15:16
+HE: וְהָיָה֙ כִּֽי־יֹאמַ֣ר אֵלֶ֔יךָ לֹ֥א אֵצֵ֖א מֵעִמָּ֑ךְ כִּ֤י אֲהֵֽבְךָ֙ וְאֶת־בֵּיתֶ֔ךָ כִּי־ט֥וֹב ל֖וֹ עִמָּֽךְ׃
+TOK: 0:וְהָיָה֙ 1:כִּֽי־ 2:יֹאמַ֣ר 3:אֵלֶ֔יךָ 4:לֹ֥א 5:אֵצֵ֖א 6:מֵעִמָּ֑ךְ 7:כִּ֤י 8:אֲהֵֽבְךָ֙ 9:וְאֶת־ 10:בֵּיתֶ֔ךָ 11:כִּי־ 12:ט֥וֹב 13:ל֖וֹ 14:עִמָּֽךְ׃
+EN: But if your#0 servant says to#0 you#0, ‘I do not want to#1 leave you#1,’ because he loves you#2 and#0 your#1 household and#1 is well off with you#3,
+g 0 = But
+g 1 = if
+g 2 = says
+g 3 = to#0 you
+g 4 = not
+g 5 = I do + leave
+g 6 = you#1
+g 7 = because
+g 8 = he loves you
+g 9 = and#0
+g 10 = your#1 household
+g 11 = and#1
+g 12 = well off
+g 14 = with you
+s 13 = The person in the well-being clause is implicit in the English continuation from he loves.
+t your#0 servant = English states the subject of says explicitly.
+t want to = English adds a verb of intention to the first-person refusal.
+t is = English supplies the copula before well off.
+
+@ 15:17
+HE: וְלָקַחְתָּ֣ אֶת־הַמַּרְצֵ֗עַ וְנָתַתָּ֤ה בְאָזְנוֹ֙ וּבַדֶּ֔לֶת וְהָיָ֥ה לְךָ֖ עֶ֣בֶד עוֹלָ֑ם וְאַ֥ף לַאֲמָתְךָ֖ תַּעֲשֶׂה־כֵּֽן׃
+TOK: 0:וְלָקַחְתָּ֣ 1:אֶת־ 2:הַמַּרְצֵ֗עַ 3:וְנָתַתָּ֤ה 4:בְאָזְנוֹ֙ 5:וּבַדֶּ֔לֶת 6:וְהָיָ֥ה 7:לְךָ֖ 8:עֶ֣בֶד 9:עוֹלָ֑ם 10:וְאַ֥ף 11:לַאֲמָתְךָ֖ 12:תַּעֲשֶׂה־ 13:כֵּֽן׃
+EN: then take an awl and#0 pierce it through his ear into the#0 door, and#1 he will become your#0 servant for life. And treat your#1 maidservant the#1 same way.
+g 0 = then take
+g 2 = an awl
+g 3 = and#0 pierce
+g 4 = through his ear
+g 5 = into the door
+g 6 = and#1 he will become
+g 7 = your#0
+g 8 = servant
+g 9 = for life
+g 10 = And
+g 11 = your#1 maidservant
+g 12 = treat
+g 13 = the#1 same way
+s 1 = The object marker has no English counterpart.
+t it = English supplies the awl as the understood object of pierce.
+
+@ 15:18
+HE: לֹא־יִקְשֶׁ֣ה בְעֵינֶ֗ךָ בְּשַׁלֵּֽחֲךָ֨ אֹת֤וֹ חָפְשִׁי֙ מֵֽעִמָּ֔ךְ כִּ֗י מִשְׁנֶה֙ שְׂכַ֣ר שָׂכִ֔יר עֲבָֽדְךָ֖ שֵׁ֣שׁ שָׁנִ֑ים וּבֵֽרַכְךָ֙ יְהוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל אֲשֶׁ֥ר תַּעֲשֶֽׂה׃
+TOK: 0:לֹא־ 1:יִקְשֶׁ֣ה 2:בְעֵינֶ֗ךָ 3:בְּשַׁלֵּֽחֲךָ֨ 4:אֹת֤וֹ 5:חָפְשִׁי֙ 6:מֵֽעִמָּ֔ךְ 7:כִּ֗י 8:מִשְׁנֶה֙ 9:שְׂכַ֣ר 10:שָׂכִ֔יר 11:עֲבָֽדְךָ֖ 12:שֵׁ֣שׁ 13:שָׁנִ֑ים 14:וּבֵֽרַכְךָ֙ 15:יְהוָ֣ה 16:אֱלֹהֶ֔יךָ 17:בְּכֹ֖ל 18:אֲשֶׁ֥ר 19:תַּעֲשֶֽׂה׃
+EN: Do not regard it as a#0 hardship to set your#0 servant free, because his six years of#0 service were worth twice the#0 wages of#1 a#1 hired hand. And the#1 LORD your#1 God will bless you#0 in all you#1 do.
+g 0 = Do not
+g 1 2 = regard it as a hardship
+g 3 = to set
+g 4 = your#0 servant
+g 5 = free
+g 7 = because
+g 8 = worth twice
+g 9 = the#0 wages
+g 10 = of#1 a hired hand
+g 11 = of#0 service
+g 12 = six
+g 13 = years
+g 14 = And + will bless you
+g 15 = the#1 LORD
+g 16 = your#1 God
+g 17 = in all
+g 19 = you#1 do
+s 6 = The point of departure is implicit in set free.
+s 18 = English leaves the relative marker after all unspoken.
+t his = English adds a possessive when it recasts he served you as years of service.
+t were = English supplies a copula before worth twice the wages.
+
+@ 15:19
+HE: כָּֽל־הַבְּכ֡וֹר אֲשֶׁר֩ יִוָּלֵ֨ד בִּבְקָרְךָ֤ וּבְצֹֽאנְךָ֙ הַזָּכָ֔ר תַּקְדִּ֖ישׁ לַיהוָ֣ה אֱלֹהֶ֑יךָ לֹ֤א תַעֲבֹד֙ בִּבְכֹ֣ר שׁוֹרֶ֔ךָ וְלֹ֥א תָגֹ֖ז בְּכ֥וֹר צֹאנֶֽךָ׃
+TOK: 0:כָּֽל־ 1:הַבְּכ֡וֹר 2:אֲשֶׁר֩ 3:יִוָּלֵ֨ד 4:בִּבְקָרְךָ֤ 5:וּבְצֹֽאנְךָ֙ 6:הַזָּכָ֔ר 7:תַּקְדִּ֖ישׁ 8:לַיהוָ֣ה 9:אֱלֹהֶ֑יךָ 10:לֹ֤א 11:תַעֲבֹד֙ 12:בִּבְכֹ֣ר 13:שׁוֹרֶ֔ךָ 14:וְלֹ֥א 15:תָגֹ֖ז 16:בְּכ֥וֹר 17:צֹאנֶֽךָ׃
+EN: You#0 must set apart to#0 the#0 LORD your#0 God every firstborn#0 male produced by your#1 herds and flocks. You#1 are#0 not to#1 put the#1 firstborn#1 of#0 your#2 oxen to#2 work, nor are#1 you to#3 shear the#2 firstborn#2 of#1 your#3 flock.
+g 0 = every
+g 1 = firstborn#0
+g 3 = produced
+g 4 = by your herds
+g 5 = and flocks
+g 6 = male
+g 7 = You#0 must set apart
+g 8 = to#0 the LORD
+g 9 = your#0 God
+g 10 = not
+g 11 = You are + to#1 put + to#2 work
+g 12 = the#1 firstborn
+g 13 = of#0 your oxen
+g 14 = nor
+g 15 = are#1 you to shear
+g 16 = the#2 firstborn
+g 17 = of#1 your flock
+s 2 = English uses a reduced relative clause with the participle produced.
+
+@ 15:20
+HE: לִפְנֵי֩ יְהוָ֨ה אֱלֹהֶ֤יךָ תֹאכֲלֶ֙נּוּ֙ שָׁנָ֣ה בְשָׁנָ֔ה בַּמָּק֖וֹם אֲשֶׁר־יִבְחַ֣ר יְהוָ֑ה אַתָּ֖ה וּבֵיתֶֽךָ׃
+TOK: 0:לִפְנֵי֩ 1:יְהוָ֨ה 2:אֱלֹהֶ֤יךָ 3:תֹאכֲלֶ֙נּוּ֙ 4:שָׁנָ֣ה 5:בְשָׁנָ֔ה 6:בַּמָּק֖וֹם 7:אֲשֶׁר־ 8:יִבְחַ֣ר 9:יְהוָ֑ה 10:אַתָּ֖ה 11:וּבֵיתֶֽךָ׃
+EN: Each year you and your#0 household are to eat it before the#0 LORD#0 your#1 God in the#1 place the#2 LORD#1 will choose.
+g 0 = before
+g 1 = the#0 LORD
+g 2 = your#1 God
+g 3 = are to eat it
+g 4 5 = Each year
+g 6 = in the place
+g 8 = will choose
+g 9 = the#2 LORD
+g 10 = you
+g 11 = and your household
+s 7 = English leaves the relative marker in the chosen-place phrase unspoken.
+
+@ 15:21
+HE: וְכִֽי־יִהְיֶ֨ה ב֜וֹ מ֗וּם פִּסֵּ֙חַ֙ א֣וֹ עִוֵּ֔ר כֹּ֖ל מ֣וּם רָ֑ע לֹ֣א תִזְבָּחֶ֔נּוּ לַיהוָ֖ה אֱלֹהֶֽיךָ׃
+TOK: 0:וְכִֽי־ 1:יִהְיֶ֨ה 2:ב֜וֹ 3:מ֗וּם 4:פִּסֵּ֙חַ֙ 5:א֣וֹ 6:עִוֵּ֔ר 7:כֹּ֖ל 8:מ֣וּם 9:רָ֑ע 10:לֹ֣א 11:תִזְבָּחֶ֔נּוּ 12:לַיהוָ֖ה 13:אֱלֹהֶֽיךָ׃
+EN: But if an animal has#0 a defect, is lame or#0 blind, or#1 has#1 any serious flaw, you must not sacrifice it to the LORD your God.
+g 0 = But if
+g 1 = has#0
+g 2 = an animal
+g 3 = a defect
+g 4 = lame
+g 5 = or#0
+g 6 = blind
+g 7 = any
+g 8 = flaw
+g 9 = serious
+g 10 = not
+g 11 = you must + sacrifice it
+g 12 = to the LORD
+g 13 = your God
+t or#1 has = English supplies a conjunction and repeats the possessive verb for the final item.
+t is = English supplies the copula before lame.
+
+@ 15:22
+HE: בִּשְׁעָרֶ֖יךָ תֹּאכֲלֶ֑נּוּ הַטָּמֵ֤א וְהַטָּהוֹר֙ יַחְדָּ֔ו כַּצְּבִ֖י וְכָאַיָּֽל׃
+TOK: 0:בִּשְׁעָרֶ֖יךָ 1:תֹּאכֲלֶ֑נּוּ 2:הַטָּמֵ֤א 3:וְהַטָּהוֹר֙ 4:יַחְדָּ֔ו 5:כַּצְּבִ֖י 6:וְכָאַיָּֽל׃
+EN: Eat it#0 within your gates; both the ceremonially unclean and clean may eat it#1 as they would a#0 gazelle or a#1 deer.
+g 0 = within your gates
+g 1 = Eat it + may eat it
+g 2 = the ceremonially unclean
+g 3 = and clean
+g 4 = both
+g 5 = as + a#0 gazelle
+g 6 = or a deer
+t they would = English supplies a subject and auxiliary to expand the comparison.
+
+@ 15:23
+HE: רַ֥ק אֶת־דָּמ֖וֹ לֹ֣א תֹאכֵ֑ל עַל־הָאָ֥רֶץ תִּשְׁפְּכֶ֖נּוּ כַּמָּֽיִם׃
+TOK: 0:רַ֥ק 1:אֶת־ 2:דָּמ֖וֹ 3:לֹ֣א 4:תֹאכֵ֑ל 5:עַל־ 6:הָאָ֥רֶץ 7:תִּשְׁפְּכֶ֖נּוּ 8:כַּמָּֽיִם׃
+EN: But you must not eat the#0 blood; pour it on the#1 ground like water.
+g 0 = But
+g 2 = the#0 blood
+g 3 = not
+g 4 = you must + eat
+g 5 = on
+g 6 = the#1 ground
+g 7 = pour it
+g 8 = like water
+s 1 = The object marker has no English counterpart.

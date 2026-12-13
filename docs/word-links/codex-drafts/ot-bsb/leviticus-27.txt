@@ -1,0 +1,649 @@
+# Old Testament BSB review: Leviticus 27
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 27:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 27:2
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם אִ֕ישׁ כִּ֥י יַפְלִ֖א נֶ֑דֶר בְּעֶרְכְּךָ֥ נְפָשֹׁ֖ת לַֽיהוָֽה׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:וְאָמַרְתָּ֣ 5:אֲלֵהֶ֔ם 6:אִ֕ישׁ 7:כִּ֥י 8:יַפְלִ֖א 9:נֶ֑דֶר 10:בְּעֶרְכְּךָ֥ 11:נְפָשֹׁ֖ת 12:לַֽיהוָֽה׃
+EN: “Speak to#0 the#0 Israelites and say to#1 them, ‘When someone makes a special vow to#2 the#1 LORD involving the#2 value of persons,
+g 0 = Speak
+g 1 = to#0
+g 4 = and say
+g 5 = to#1 them
+g 6 = someone
+g 7 = When
+g 10 = involving the value
+g 11 = of persons
+g 12 = to#2 the LORD
+g 2 3 = the#0 Israelites
+g 8 = makes + special
+g 9 = a + vow
+
+@ 27:3
+HE: וְהָיָ֤ה עֶרְכְּךָ֙ הַזָּכָ֔ר מִבֶּן֙ עֶשְׂרִ֣ים שָׁנָ֔ה וְעַ֖ד בֶּן־שִׁשִּׁ֣ים שָׁנָ֑ה וְהָיָ֣ה עֶרְכְּךָ֗ חֲמִשִּׁ֛ים שֶׁ֥קֶל כֶּ֖סֶף בְּשֶׁ֥קֶל הַקֹּֽדֶשׁ׃
+TOK: 0:וְהָיָ֤ה 1:עֶרְכְּךָ֙ 2:הַזָּכָ֔ר 3:מִבֶּן֙ 4:עֶשְׂרִ֣ים 5:שָׁנָ֔ה 6:וְעַ֖ד 7:בֶּן־ 8:שִׁשִּׁ֣ים 9:שָׁנָ֑ה 10:וְהָיָ֣ה 11:עֶרְכְּךָ֗ 12:חֲמִשִּׁ֛ים 13:שֶׁ֥קֶל 14:כֶּ֖סֶף 15:בְּשֶׁ֥קֶל 16:הַקֹּֽדֶשׁ׃
+EN: if the#0 valuation#0 concerns a male from twenty to#0 sixty years of#0 age, then your valuation#1 shall be fifty shekels of#1 silver, according to#1 the#1 sanctuary shekel.
+g 0 = concerns
+g 2 = a male
+g 6 = to#0
+g 8 = sixty
+g 10 = then + shall be
+g 11 = your valuation
+g 12 = fifty
+g 13 = shekels
+g 14 = of#1 silver
+g 1 = the#0 valuation
+g 3 = from
+g 4 = twenty
+g 5 = years
+g 7 = of#0 age
+g 15 = according to + shekel
+g 16 = the#1 sanctuary
+s 9 = BSB gives the repeated unit “years” once.
+t if = BSB puts the valuation in a conditional clause.
+
+@ 27:4
+HE: וְאִם־נְקֵבָ֖ה הִ֑וא וְהָיָ֥ה עֶרְכְּךָ֖ שְׁלֹשִׁ֥ים שָֽׁקֶל׃
+TOK: 0:וְאִם־ 1:נְקֵבָ֖ה 2:הִ֑וא 3:וְהָיָ֥ה 4:עֶרְכְּךָ֖ 5:שְׁלֹשִׁ֥ים 6:שָֽׁקֶל׃
+EN: Or if it is a female, then your valuation shall be thirty shekels.
+g 0 = Or if
+g 1 = a female
+g 2 = it
+g 3 = then + shall be
+g 4 = your valuation
+g 5 = thirty
+g 6 = shekels
+t is = BSB supplies the copula after the independent pronoun.
+
+@ 27:5
+HE: וְאִ֨ם מִבֶּן־חָמֵ֜שׁ שָׁנִ֗ים וְעַד֙ בֶּן־עֶשְׂרִ֣ים שָׁנָ֔ה וְהָיָ֧ה עֶרְכְּךָ֛ הַזָּכָ֖ר עֶשְׂרִ֣ים שְׁקָלִ֑ים וְלַנְּקֵבָ֖ה עֲשֶׂ֥רֶת שְׁקָלִֽים׃
+TOK: 0:וְאִ֨ם 1:מִבֶּן־ 2:חָמֵ֜שׁ 3:שָׁנִ֗ים 4:וְעַד֙ 5:בֶּן־ 6:עֶשְׂרִ֣ים 7:שָׁנָ֔ה 8:וְהָיָ֧ה 9:עֶרְכְּךָ֛ 10:הַזָּכָ֖ר 11:עֶשְׂרִ֣ים 12:שְׁקָלִ֑ים 13:וְלַנְּקֵבָ֖ה 14:עֲשֶׂ֥רֶת 15:שְׁקָלִֽים׃
+EN: And if the#0 person is from five to twenty#0 years of age, then your valuation for#0 the#1 male shall be twenty#1 shekels#0, and for#1 the#2 female ten shekels#1.
+g 0 = And if
+g 4 = to
+g 8 = then + shall be
+g 9 = your valuation
+g 10 = for#0 the male
+g 11 = twenty#1
+g 12 = shekels#0
+g 13 = and for the female
+g 14 = ten
+g 15 = shekels#1
+g 1 = from
+g 2 = five
+g 5 = of age
+g 6 = twenty#0
+g 7 = years
+s 3 = BSB gives the repeated unit once.
+t the#0 person is = BSB supplies the subject and copula for the age category.
+
+@ 27:6
+HE: וְאִ֣ם מִבֶּן־חֹ֗דֶשׁ וְעַד֙ בֶּן־חָמֵ֣שׁ שָׁנִ֔ים וְהָיָ֤ה עֶרְכְּךָ֙ הַזָּכָ֔ר חֲמִשָּׁ֥ה שְׁקָלִ֖ים כָּ֑סֶף וְלַנְּקֵבָ֣ה עֶרְכְּךָ֔ שְׁלֹ֥שֶׁת שְׁקָלִ֖ים כָּֽסֶף׃
+TOK: 0:וְאִ֣ם 1:מִבֶּן־ 2:חֹ֗דֶשׁ 3:וְעַד֙ 4:בֶּן־ 5:חָמֵ֣שׁ 6:שָׁנִ֔ים 7:וְהָיָ֤ה 8:עֶרְכְּךָ֙ 9:הַזָּכָ֔ר 10:חֲמִשָּׁ֥ה 11:שְׁקָלִ֖ים 12:כָּ֑סֶף 13:וְלַנְּקֵבָ֣ה 14:עֶרְכְּךָ֔ 15:שְׁלֹ֥שֶׁת 16:שְׁקָלִ֖ים 17:כָּֽסֶף׃
+EN: Now if the#0 person is from one month to five#0 years of#0 age, then your valuation for#0 the#1 male shall be five#1 shekels#0 of#1 silver#0, and for#1 the#2 female three shekels#1 of#2 silver#1.
+g 0 = Now if
+g 3 = to
+g 5 = five#0
+g 7 = then + shall be
+g 8 = your valuation
+g 9 = for#0 the male
+g 10 = five#1
+g 11 = shekels#0
+g 12 = of#1 silver
+g 13 = and for the female
+g 15 = three
+g 16 = shekels#1
+g 17 = of#2 silver
+g 1 = from
+g 2 = one month
+g 4 = of#0 age
+g 6 = years
+s 14 = BSB leaves the repeated valuation implicit after the earlier one.
+t the#0 person is = BSB supplies the subject and copula for the age category.
+
+@ 27:7
+HE: וְ֠אִם מִבֶּן־שִׁשִּׁ֨ים שָׁנָ֤ה וָמַ֙עְלָה֙ אִם־זָכָ֔ר וְהָיָ֣ה עֶרְכְּךָ֔ חֲמִשָּׁ֥ה עָשָׂ֖ר שָׁ֑קֶל וְלַנְּקֵבָ֖ה עֲשָׂרָ֥ה שְׁקָלִֽים׃
+TOK: 0:וְ֠אִם 1:מִבֶּן־ 2:שִׁשִּׁ֨ים 3:שָׁנָ֤ה 4:וָמַ֙עְלָה֙ 5:אִם־ 6:זָכָ֔ר 7:וְהָיָ֣ה 8:עֶרְכְּךָ֔ 9:חֲמִשָּׁ֥ה 10:עָשָׂ֖ר 11:שָׁ֑קֶל 12:וְלַנְּקֵבָ֖ה 13:עֲשָׂרָ֥ה 14:שְׁקָלִֽים׃
+EN: And if the#0 person is sixty years of age or older, then your valuation shall be fifteen shekels#0 for#0 the#1 male and ten shekels#1 for#1 the#2 female.
+g 0 = And if
+g 2 = sixty
+g 4 = or older
+g 7 = then + shall be
+g 8 = your valuation
+g 9 10 = fifteen
+g 11 = shekels#0
+g 12 = and + for#1 the female
+g 13 = ten
+g 14 = shekels#1
+g 1 = of age
+g 3 = years
+g 6 = for#0 the male
+s 5 = BSB expresses the category using “for the male” without another condition.
+t the#0 person is = BSB supplies the subject and copula for the age category.
+
+@ 27:8
+HE: וְאִם־מָ֥ךְ הוּא֙ מֵֽעֶרְכֶּ֔ךָ וְהֶֽעֱמִידוֹ֙ לִפְנֵ֣י הַכֹּהֵ֔ן וְהֶעֱרִ֥יךְ אֹת֖וֹ הַכֹּהֵ֑ן עַל־פִּ֗י אֲשֶׁ֤ר תַּשִּׂיג֙ יַ֣ד הַנֹּדֵ֔ר יַעֲרִיכֶ֖נּוּ הַכֹּהֵֽן׃
+TOK: 0:וְאִם־ 1:מָ֥ךְ 2:הוּא֙ 3:מֵֽעֶרְכֶּ֔ךָ 4:וְהֶֽעֱמִידוֹ֙ 5:לִפְנֵ֣י 6:הַכֹּהֵ֔ן 7:וְהֶעֱרִ֥יךְ 8:אֹת֖וֹ 9:הַכֹּהֵ֑ן 10:עַל־ 11:פִּ֗י 12:אֲשֶׁ֤ר 13:תַּשִּׂיג֙ 14:יַ֣ד 15:הַנֹּדֵ֔ר 16:יַעֲרִיכֶ֖נּוּ 17:הַכֹּהֵֽן׃
+EN: But if the#0 one#0 making#0 the#1 vow#0 is#0 too poor to#0 pay the#2 valuation, he is#1 to#1 present the#3 person before the#4 priest, who shall set the#5 value according to#2 what the#6 one#1 making#1 the#7 vow#1 can afford.
+g 0 = But if
+g 2 = the#0 one making the vow
+g 5 = before
+g 6 = the#4 priest
+g 12 = what
+g 15 = the#6 one making the vow
+g 1 = too poor
+g 3 = to#0 pay the valuation
+g 4 = he is to present the person // BSB names the object of the verb from its suffix.
+g 7 = shall set the value
+g 9 = who
+g 10 11 = according to
+g 13 14 = can afford
+s 8 = BSB leaves the person being assessed implicit in the valuation clause.
+s 16 17 = BSB expresses the priest's act of valuation in the earlier occurrence.
+t is#0 = BSB supplies the copula before the poverty description.
+
+@ 27:9
+HE: וְאִם־בְּהֵמָ֔ה אֲשֶׁ֨ר יַקְרִ֧יבוּ מִמֶּ֛נָּה קָרְבָּ֖ן לַֽיהוָ֑ה כֹּל֩ אֲשֶׁ֨ר יִתֵּ֥ן מִמֶּ֛נּוּ לַיהוָ֖ה יִֽהְיֶה־קֹּֽדֶשׁ׃
+TOK: 0:וְאִם־ 1:בְּהֵמָ֔ה 2:אֲשֶׁ֨ר 3:יַקְרִ֧יבוּ 4:מִמֶּ֛נָּה 5:קָרְבָּ֖ן 6:לַֽיהוָ֑ה 7:כֹּל֩ 8:אֲשֶׁ֨ר 9:יִתֵּ֥ן 10:מִמֶּ֛נּוּ 11:לַיהוָ֖ה 12:יִֽהְיֶה־ 13:קֹּֽדֶשׁ׃
+EN: If he vows an#0 animal#0 that may be#0 brought as an#1 offering to#0 the#0 LORD#0, any such animal#1 given to#1 the#1 LORD#1 shall be#1 holy.
+g 0 = If
+g 2 = that
+g 3 = may be brought
+g 5 = as an offering
+g 6 = to#0 the LORD
+g 7 = any
+g 10 = such animal
+g 11 = to#1 the LORD
+g 12 = shall be
+g 13 = holy
+g 1 = an#0 animal
+s 4 = The partitive construction is implicit in the passive “may be brought.”
+g 9 = given
+s 8 = BSB uses a participle with the relative relation implicit.
+t he vows = BSB supplies the verb from the context of the conditions.
+
+@ 27:10
+HE: לֹ֣א יַחֲלִיפֶ֗נּוּ וְלֹֽא־יָמִ֥יר אֹת֛וֹ ט֥וֹב בְּרָ֖ע אוֹ־רַ֣ע בְּט֑וֹב וְאִם־הָמֵ֨ר יָמִ֤יר בְּהֵמָה֙ בִּבְהֵמָ֔ה וְהָֽיָה־ה֥וּא וּתְמוּרָת֖וֹ יִֽהְיֶה־קֹּֽדֶשׁ׃
+TOK: 0:לֹ֣א 1:יַחֲלִיפֶ֗נּוּ 2:וְלֹֽא־ 3:יָמִ֥יר 4:אֹת֛וֹ 5:ט֥וֹב 6:בְּרָ֖ע 7:אוֹ־ 8:רַ֣ע 9:בְּט֑וֹב 10:וְאִם־ 11:הָמֵ֨ר 12:יָמִ֤יר 13:בְּהֵמָה֙ 14:בִּבְהֵמָ֔ה 15:וְהָֽיָה־ 16:ה֥וּא 17:וּתְמוּרָת֖וֹ 18:יִֽהְיֶה־ 19:קֹּֽדֶשׁ׃
+EN: He must not replace it#0 or#0 exchange it#1, either good#0 for#0 bad#0 or#1 bad#1 for#1 good#1. But if he does substitute#0 one animal#0 for#2 another, both that animal#1 and its substitute#1 will be holy.
+g 5 = either good
+g 6 = for#0 bad
+g 7 = or#1
+g 8 = bad#1
+g 9 = for#1 good
+g 10 = But if
+g 11 12 = he does substitute
+g 13 = one animal
+g 14 = for#2 another
+g 15 = will be
+g 17 = and its substitute
+g 19 = holy
+g 0 = not
+g 1 = He must + replace it
+g 2 = or#0
+g 3 = exchange
+g 4 = it#1
+g 16 = that animal // BSB names what the independent pronoun refers to.
+s 18 = BSB gives the two copulas as one.
+t both = BSB highlights the parallel subjects.
+
+@ 27:11
+HE: וְאִם֙ כָּל־בְּהֵמָ֣ה טְמֵאָ֔ה אֲ֠שֶׁר לֹא־יַקְרִ֧יבוּ מִמֶּ֛נָּה קָרְבָּ֖ן לַֽיהוָ֑ה וְהֶֽעֱמִ֥יד אֶת־הַבְּהֵמָ֖ה לִפְנֵ֥י הַכֹּהֵֽן׃
+TOK: 0:וְאִם֙ 1:כָּל־ 2:בְּהֵמָ֣ה 3:טְמֵאָ֔ה 4:אֲ֠שֶׁר 5:לֹא־ 6:יַקְרִ֧יבוּ 7:מִמֶּ֛נָּה 8:קָרְבָּ֖ן 9:לַֽיהוָ֑ה 10:וְהֶֽעֱמִ֥יד 11:אֶת־ 12:הַבְּהֵמָ֖ה 13:לִפְנֵ֥י 14:הַכֹּהֵֽן׃
+EN: But if the#0 vow involves any of the#1 unclean animals that may not be#0 brought as an offering to the#2 LORD, the#3 animal must be#1 presented before the#4 priest.
+g 0 = But if
+g 4 = that
+g 8 = as an offering
+g 9 = to the LORD
+g 10 = must be presented
+g 12 = the#3 animal
+g 13 = before
+g 14 = the#4 priest
+g 1 = any
+g 2 = of the + animals
+g 3 = unclean
+g 5 = not
+g 6 = may + be#0 brought
+s 7 = BSB leaves the partitive phrase implicit with the class of unclean animals.
+s 11 = The object marker has no English counterpart.
+t the#0 vow involves = BSB supplies the subject and verb for the condition.
+
+@ 27:12
+HE: וְהֶעֱרִ֤יךְ הַכֹּהֵן֙ אֹתָ֔הּ בֵּ֥ין ט֖וֹב וּבֵ֣ין רָ֑ע כְּעֶרְכְּךָ֥ הַכֹּהֵ֖ן כֵּ֥ן יִהְיֶֽה׃
+TOK: 0:וְהֶעֱרִ֤יךְ 1:הַכֹּהֵן֙ 2:אֹתָ֔הּ 3:בֵּ֥ין 4:ט֖וֹב 5:וּבֵ֣ין 6:רָ֑ע 7:כְּעֶרְכְּךָ֥ 8:הַכֹּהֵ֖ן 9:כֵּ֥ן 10:יִהְיֶֽה׃
+EN: The priest#0 shall set#0 its value, whether high or low; as the#0 priest#1 values it, the#1 price will be set#1.
+g 1 = The priest
+g 7 = as + values it
+g 8 = the#0 priest
+g 10 = will be set
+g 0 = shall set + value
+g 2 = its // The BSB recasts the animal object as a possessive.
+g 3 = whether
+g 4 = high
+g 5 = or
+g 6 = low
+s 9 = BSB leaves the word “thus” implicit in the comparison.
+t the#1 price = BSB supplies the subject of the final clause.
+
+@ 27:13
+HE: וְאִם־גָּאֹ֖ל יִגְאָלֶ֑נָּה וְיָסַ֥ף חֲמִישִׁת֖וֹ עַל־עֶרְכֶּֽךָ׃
+TOK: 0:וְאִם־ 1:גָּאֹ֖ל 2:יִגְאָלֶ֑נָּה 3:וְיָסַ֥ף 4:חֲמִישִׁת֖וֹ 5:עַל־ 6:עֶרְכֶּֽךָ׃
+EN: If, however, the#0 owner decides to#0 redeem the#1 animal, he must add a fifth to#1 its value.
+g 0 = If, however
+g 3 = he must add
+g 4 = a fifth
+g 5 = to#1
+g 6 = its value
+g 1 2 = decides to redeem the animal // BSB expands the verbal suffix into its referent.
+t the#0 owner = BSB names the implicit subject.
+
+@ 27:14
+HE: וְאִ֗ישׁ כִּֽי־יַקְדִּ֨שׁ אֶת־בֵּית֥וֹ קֹ֙דֶשׁ֙ לַֽיהוָ֔ה וְהֶעֱרִיכוֹ֙ הַכֹּהֵ֔ן בֵּ֥ין ט֖וֹב וּבֵ֣ין רָ֑ע כַּאֲשֶׁ֨ר יַעֲרִ֥יךְ אֹת֛וֹ הַכֹּהֵ֖ן כֵּ֥ן יָקֽוּם׃
+TOK: 0:וְאִ֗ישׁ 1:כִּֽי־ 2:יַקְדִּ֨שׁ 3:אֶת־ 4:בֵּית֥וֹ 5:קֹ֙דֶשׁ֙ 6:לַֽיהוָ֔ה 7:וְהֶעֱרִיכוֹ֙ 8:הַכֹּהֵ֔ן 9:בֵּ֥ין 10:ט֖וֹב 11:וּבֵ֣ין 12:רָ֑ע 13:כַּאֲשֶׁ֨ר 14:יַעֲרִ֥יךְ 15:אֹת֛וֹ 16:הַכֹּהֵ֖ן 17:כֵּ֥ן 18:יָקֽוּם׃
+EN: Now if a man consecrates his house as#0 holy to the#0 LORD, then the#1 priest#0 shall value it#0 either as#1 good or bad. The price will stand just as#2 the#2 priest#1 values it#1.
+g 0 = a man
+g 1 = Now if
+g 2 = consecrates
+g 4 = his house
+g 5 = as#0 holy
+g 6 = to the LORD
+g 7 = then + shall value it
+g 8 = the#1 priest
+g 9 = either as
+g 10 = good
+g 11 = or
+g 12 = bad
+g 13 = just as
+g 14 = values
+g 15 = it#1
+g 16 = the#2 priest
+g 18 = will stand
+s 3 = The object marker has no English counterpart.
+s 17 = BSB leaves the comparative “so” implicit.
+t The price = BSB names the implicit subject.
+
+@ 27:15
+HE: וְאִ֨ם־הַמַּקְדִּ֔ישׁ יִגְאַ֖ל אֶת־בֵּית֑וֹ וְ֠יָסַף חֲמִישִׁ֧ית כֶּֽסֶף־עֶרְכְּךָ֛ עָלָ֖יו וְהָ֥יָה לֽוֹ׃
+TOK: 0:וְאִ֨ם־ 1:הַמַּקְדִּ֔ישׁ 2:יִגְאַ֖ל 3:אֶת־ 4:בֵּית֑וֹ 5:וְ֠יָסַף 6:חֲמִישִׁ֧ית 7:כֶּֽסֶף־ 8:עֶרְכְּךָ֛ 9:עָלָ֖יו 10:וְהָ֥יָה 11:לֽוֹ׃
+EN: But if he#0 who consecrated his house redeems it#0, he#1 must add a fifth to#0 the assessed value, and it#1 will belong to#1 him.
+g 0 = But if
+g 1 = he#0 who consecrated
+g 4 = his house
+g 5 = he#1 must add
+g 6 = a fifth
+g 9 = to#0
+g 10 = and it will belong
+g 11 = to#1 him
+g 2 = redeems
+g 7 = value
+g 8 = the assessed
+s 3 = The object marker has no English counterpart.
+t it#0 = BSB supplies an object for the redemption verb; Hebrew gives the house in the consecration phrase.
+
+@ 27:16
+HE: וְאִ֣ם׀ מִשְּׂדֵ֣ה אֲחֻזָּת֗וֹ יַקְדִּ֥ישׁ אִישׁ֙ לַֽיהוָ֔ה וְהָיָ֥ה עֶרְכְּךָ֖ לְפִ֣י זַרְע֑וֹ זֶ֚רַע חֹ֣מֶר שְׂעֹרִ֔ים בַּחֲמִשִּׁ֖ים שֶׁ֥קֶל כָּֽסֶף׃
+TOK: 0:וְאִ֣ם׀ 1:מִשְּׂדֵ֣ה 2:אֲחֻזָּת֗וֹ 3:יַקְדִּ֥ישׁ 4:אִישׁ֙ 5:לַֽיהוָ֔ה 6:וְהָיָ֥ה 7:עֶרְכְּךָ֖ 8:לְפִ֣י 9:זַרְע֑וֹ 10:זֶ֚רַע 11:חֹ֣מֶר 12:שְׂעֹרִ֔ים 13:בַּחֲמִשִּׁ֖ים 14:שֶׁ֥קֶל 15:כָּֽסֶף׃
+EN: If a#0 man consecrates to#0 the#0 LORD a#1 parcel of#0 his land, then your valuation shall be proportional to#1 the#1 seed#0 required for#0 it—fifty shekels of#1 silver for#1 every homer of#2 barley seed#1.
+g 0 = If
+g 1 = a#1 parcel
+g 2 = of#0 his land
+g 3 = consecrates
+g 4 = a#0 man
+g 5 = to#0 the LORD
+g 6 = then + shall be
+g 7 = your valuation
+g 10 = seed#1
+g 11 = for#1 every homer
+g 12 = of#2 barley
+g 14 = shekels
+g 15 = of#1 silver
+g 8 = proportional to
+g 9 = the#1 seed
+g 13 = fifty
+t required for it = BSB explains the amount of seed needed for the parcel.
+
+@ 27:17
+HE: אִם־מִשְּׁנַ֥ת הַיֹּבֵ֖ל יַקְדִּ֣ישׁ שָׂדֵ֑הוּ כְּעֶרְכְּךָ֖ יָקֽוּם׃
+TOK: 0:אִם־ 1:מִשְּׁנַ֥ת 2:הַיֹּבֵ֖ל 3:יַקְדִּ֣ישׁ 4:שָׂדֵ֑הוּ 5:כְּעֶרְכְּךָ֖ 6:יָקֽוּם׃
+EN: If he consecrates his field during the#0 Year of Jubilee, the#1 price will stand according to your valuation.
+g 0 = If
+g 1 = during the Year
+g 2 = of Jubilee
+g 3 = he consecrates
+g 4 = his field
+g 5 = according to your valuation
+g 6 = will stand
+t the#1 price = BSB names the implicit subject.
+
+@ 27:18
+HE: וְאִם־אַחַ֣ר הַיֹּבֵל֮ יַקְדִּ֣ישׁ שָׂדֵהוּ֒ וְחִשַּׁב־ל֨וֹ הַכֹּהֵ֜ן אֶת־הַכֶּ֗סֶף עַל־פִּ֤י הַשָּׁנִים֙ הַנּ֣וֹתָרֹ֔ת עַ֖ד שְׁנַ֣ת הַיֹּבֵ֑ל וְנִגְרַ֖ע מֵֽעֶרְכֶּֽךָ׃
+TOK: 0:וְאִם־ 1:אַחַ֣ר 2:הַיֹּבֵל֮ 3:יַקְדִּ֣ישׁ 4:שָׂדֵהוּ֒ 5:וְחִשַּׁב־ 6:ל֨וֹ 7:הַכֹּהֵ֜ן 8:אֶת־ 9:הַכֶּ֗סֶף 10:עַל־ 11:פִּ֤י 12:הַשָּׁנִים֙ 13:הַנּ֣וֹתָרֹ֔ת 14:עַ֖ד 15:שְׁנַ֣ת 16:הַיֹּבֵ֑ל 17:וְנִגְרַ֖ע 18:מֵֽעֶרְכֶּֽךָ׃
+EN: But if he consecrates his field after the#0 Jubilee#0, the#1 priest is to#0 calculate the#2 price in proportion to#1 the#3 years left until the#4 next Year of Jubilee#1, so that your valuation will be reduced.
+g 0 = But if
+g 1 = after
+g 2 = the#0 Jubilee
+g 3 = he consecrates
+g 4 = his field
+g 5 = is to calculate
+g 7 = the#1 priest
+g 9 = the#2 price
+g 12 = the#3 years
+g 13 = left
+g 14 = until
+g 16 = of Jubilee
+g 17 = so that + will be reduced
+g 10 11 = in proportion to
+g 15 = the#4 + Year
+g 18 = your valuation
+s 6 = The dative is implicit in the calculation instruction.
+s 8 = The object marker has no English counterpart.
+t next = BSB specifies the relevant Jubilee.
+
+@ 27:19
+HE: וְאִם־גָּאֹ֤ל יִגְאַל֙ אֶת־הַשָּׂדֶ֔ה הַמַּקְדִּ֖ישׁ אֹת֑וֹ וְ֠יָסַף חֲמִשִׁ֧ית כֶּֽסֶף־עֶרְכְּךָ֛ עָלָ֖יו וְקָ֥ם לֽוֹ׃
+TOK: 0:וְאִם־ 1:גָּאֹ֤ל 2:יִגְאַל֙ 3:אֶת־ 4:הַשָּׂדֶ֔ה 5:הַמַּקְדִּ֖ישׁ 6:אֹת֑וֹ 7:וְ֠יָסַף 8:חֲמִשִׁ֧ית 9:כֶּֽסֶף־ 10:עֶרְכְּךָ֛ 11:עָלָ֖יו 12:וְקָ֥ם 13:לֽוֹ׃
+EN: And if the#0 one who consecrated the#1 field decides to#0 redeem it#0, he must add a fifth to#1 the#2 assessed value, and it#1 shall belong to#2 him.
+g 0 = And if
+g 4 = the#1 field
+g 5 = the#0 one who consecrated
+g 7 = he must add
+g 8 = a fifth
+g 9 = value
+g 10 = the#2 assessed
+g 11 = to#1
+g 12 = and it shall belong
+g 13 = to#2 him
+g 1 2 = decides to redeem
+g 6 = it#0
+s 3 = The object marker has no English counterpart.
+
+@ 27:20
+HE: וְאִם־לֹ֤א יִגְאַל֙ אֶת־הַשָּׂדֶ֔ה וְאִם־מָכַ֥ר אֶת־הַשָּׂדֶ֖ה לְאִ֣ישׁ אַחֵ֑ר לֹ֥א יִגָּאֵ֖ל עֽוֹד׃
+TOK: 0:וְאִם־ 1:לֹ֤א 2:יִגְאַל֙ 3:אֶת־ 4:הַשָּׂדֶ֔ה 5:וְאִם־ 6:מָכַ֥ר 7:אֶת־ 8:הַשָּׂדֶ֖ה 9:לְאִ֣ישׁ 10:אַחֵ֑ר 11:לֹ֥א 12:יִגָּאֵ֖ל 13:עֽוֹד׃
+EN: If, however, he#0 does not redeem the field, or if he#1 has sold it#0 to another man, it#1 may no longer be redeemed.
+g 0 = If, however
+g 4 = the field
+g 5 = or if
+g 6 = he#1 has sold
+g 8 = it#0
+g 9 = to + man
+g 10 = another
+g 13 = longer
+g 1 = not
+g 2 = he#0 does + redeem
+g 11 = no
+g 12 = it#1 may + be redeemed
+s 3 7 = The object markers have no English counterpart.
+
+@ 27:21
+HE: וְהָיָ֨ה הַשָּׂדֶ֜ה בְּצֵאת֣וֹ בַיֹּבֵ֗ל קֹ֛דֶשׁ לַֽיהוָ֖ה כִּשְׂדֵ֣ה הַחֵ֑רֶם לַכֹּהֵ֖ן תִּהְיֶ֥ה אֲחֻזָּתֽוֹ׃
+TOK: 0:וְהָיָ֨ה 1:הַשָּׂדֶ֜ה 2:בְּצֵאת֣וֹ 3:בַיֹּבֵ֗ל 4:קֹ֛דֶשׁ 5:לַֽיהוָ֖ה 6:כִּשְׂדֵ֣ה 7:הַחֵ֑רֶם 8:לַכֹּהֵ֖ן 9:תִּהְיֶ֥ה 10:אֲחֻזָּתֽוֹ׃
+EN: When the#0 field#0 is released in the#1 Jubilee, it#0 will become holy, like a field#1 devoted to the#2 LORD; it#1 becomes the#3 property of the#4 priests.
+g 0 = it#0 will become
+g 3 = in the Jubilee
+g 4 = holy
+g 5 = to the LORD
+g 6 = like a field
+g 7 = devoted
+g 8 = of the priests
+g 9 = it#1 becomes
+g 10 = the#3 property
+g 1 = the#0 field
+g 2 = When + is released
+
+@ 27:22
+HE: וְאִם֙ אֶת־שְׂדֵ֣ה מִקְנָת֔וֹ אֲשֶׁ֕ר לֹ֖א מִשְּׂדֵ֣ה אֲחֻזָּת֑וֹ יַקְדִּ֖ישׁ לַֽיהוָֽה׃
+TOK: 0:וְאִם֙ 1:אֶת־ 2:שְׂדֵ֣ה 3:מִקְנָת֔וֹ 4:אֲשֶׁ֕ר 5:לֹ֖א 6:מִשְּׂדֵ֣ה 7:אֲחֻזָּת֑וֹ 8:יַקְדִּ֖ישׁ 9:לַֽיהוָֽה׃
+EN: Now if a#0 man consecrates to the LORD a#1 field he has purchased, which is not a#2 part of his own property,
+g 0 = Now if
+g 2 = a#1 field
+g 3 = he has purchased
+g 4 = which
+g 6 = a#2 part
+g 7 = of his own property
+g 8 = consecrates
+g 9 = to the LORD
+g 5 = not
+s 1 = The object marker has no English counterpart.
+t is = BSB supplies the copula in the negative possession clause.
+t a#0 man = BSB names the implicit subject.
+
+@ 27:23
+HE: וְחִשַּׁב־ל֣וֹ הַכֹּהֵ֗ן אֵ֚ת מִכְסַ֣ת הָֽעֶרְכְּךָ֔ עַ֖ד שְׁנַ֣ת הַיֹּבֵ֑ל וְנָתַ֤ן אֶת־הָעֶרְכְּךָ֙ בַּיּ֣וֹם הַה֔וּא קֹ֖דֶשׁ לַיהוָֽה׃
+TOK: 0:וְחִשַּׁב־ 1:ל֣וֹ 2:הַכֹּהֵ֗ן 3:אֵ֚ת 4:מִכְסַ֣ת 5:הָֽעֶרְכְּךָ֔ 6:עַ֖ד 7:שְׁנַ֣ת 8:הַיֹּבֵ֑ל 9:וְנָתַ֤ן 10:אֶת־ 11:הָעֶרְכְּךָ֙ 12:בַּיּ֣וֹם 13:הַה֔וּא 14:קֹ֖דֶשׁ 15:לַיהוָֽה׃
+EN: then the#0 priest shall#0 calculate for him the#1 value#0 up to#0 the#2 Year of Jubilee, and the#3 man shall#1 pay the#4 assessed value#1 on that day as a sacred offering to#1 the#5 LORD.
+g 0 = then + shall#0 calculate
+g 2 = the#0 priest
+g 6 = up to
+g 7 = the#2 Year
+g 8 = of Jubilee
+g 9 = and + shall#1 pay
+g 11 = the#4 assessed value
+g 12 = on + day
+g 13 = that
+g 14 = as a sacred offering
+g 15 = to#1 the LORD
+g 1 = for him
+g 4 5 = the#1 value
+s 3 10 = The object markers have no English counterpart.
+t the#3 man = BSB names the implicit subject.
+
+@ 27:24
+HE: בִּשְׁנַ֤ת הַיּוֹבֵל֙ יָשׁ֣וּב הַשָּׂדֶ֔ה לַאֲשֶׁ֥ר קָנָ֖הוּ מֵאִתּ֑וֹ לַאֲשֶׁר־ל֖וֹ אֲחֻזַּ֥ת הָאָֽרֶץ׃
+TOK: 0:בִּשְׁנַ֤ת 1:הַיּוֹבֵל֙ 2:יָשׁ֣וּב 3:הַשָּׂדֶ֔ה 4:לַאֲשֶׁ֥ר 5:קָנָ֖הוּ 6:מֵאִתּ֑וֹ 7:לַאֲשֶׁר־ 8:ל֖וֹ 9:אֲחֻזַּ֥ת 10:הָאָֽרֶץ׃
+EN: In the#0 Year of#0 Jubilee the#1 field shall return to the#2 one from whom it was bought—the#3 original owner of#1 the#4 land.
+g 0 = In the Year
+g 1 = of#0 Jubilee
+g 2 = shall return
+g 3 = the#1 field
+g 5 = it was bought
+g 10 = of#1 the land
+g 4 = to the one
+g 6 = from whom
+g 7 8 9 = the#3 original owner
+
+@ 27:25
+HE: וְכָל־עֶרְכְּךָ֔ יִהְיֶ֖ה בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ עֶשְׂרִ֥ים גֵּרָ֖ה יִהְיֶ֥ה הַשָּֽׁקֶל׃
+TOK: 0:וְכָל־ 1:עֶרְכְּךָ֔ 2:יִהְיֶ֖ה 3:בְּשֶׁ֣קֶל 4:הַקֹּ֑דֶשׁ 5:עֶשְׂרִ֥ים 6:גֵּרָ֖ה 7:יִהְיֶ֥ה 8:הַשָּֽׁקֶל׃
+EN: Every valuation will be according to#0 the#0 sanctuary shekel#0, twenty gerahs to#1 the#1 shekel#1.
+g 0 = Every
+g 1 = valuation
+g 2 = will be
+g 5 = twenty
+g 6 = gerahs
+g 3 = according to + shekel#0
+g 4 = the#0 sanctuary
+g 8 = to#1 the shekel
+s 7 = BSB phrases the monetary equivalence without repeating the copula.
+
+@ 27:26
+HE: אַךְ־בְּכ֞וֹר אֲשֶׁר־יְבֻכַּ֤ר לַֽיהוָה֙ בִּבְהֵמָ֔ה לֹֽא־יַקְדִּ֥ישׁ אִ֖ישׁ אֹת֑וֹ אִם־שׁ֣וֹר אִם־שֶׂ֔ה לַֽיהוָ֖ה הֽוּא׃
+TOK: 0:אַךְ־ 1:בְּכ֞וֹר 2:אֲשֶׁר־ 3:יְבֻכַּ֤ר 4:לַֽיהוָה֙ 5:בִּבְהֵמָ֔ה 6:לֹֽא־ 7:יַקְדִּ֥ישׁ 8:אִ֖ישׁ 9:אֹת֑וֹ 10:אִם־ 11:שׁ֣וֹר 12:אִם־ 13:שֶׂ֔ה 14:לַֽיהוָ֖ה 15:הֽוּא׃
+EN: But no one may consecrate a#0 firstborn#0 of the#0 livestock, because a#1 firstborn#1 belongs to the#1 LORD. Whether it#0 is#0 an ox or a#2 sheep, it#1 is#1 the#2 LORD’s.
+g 0 = But
+g 1 = a#0 firstborn
+g 2 = because
+g 3 = a#1 firstborn
+g 4 = belongs to the LORD
+g 5 = of the livestock
+g 8 = one
+g 10 = Whether
+g 11 = an ox
+g 12 = or
+g 13 = a#2 sheep
+g 14 = the#2 LORD’s
+g 15 = it#1
+g 6 = no + may
+g 7 = consecrate
+s 9 = BSB gives the firstborn as the noun instead of repeating it as a pronoun.
+t it#0 is = BSB supplies the subject and copula for the species distinction.
+t is#1 = BSB supplies the copula after the independent pronoun.
+
+@ 27:27
+HE: וְאִ֨ם בַּבְּהֵמָ֤ה הַטְּמֵאָה֙ וּפָדָ֣ה בְעֶרְכֶּ֔ךָ וְיָסַ֥ף חֲמִשִׁת֖וֹ עָלָ֑יו וְאִם־לֹ֥א יִגָּאֵ֖ל וְנִמְכַּ֥ר בְּעֶרְכֶּֽךָ׃
+TOK: 0:וְאִ֨ם 1:בַּבְּהֵמָ֤ה 2:הַטְּמֵאָה֙ 3:וּפָדָ֣ה 4:בְעֶרְכֶּ֔ךָ 5:וְיָסַ֥ף 6:חֲמִשִׁת֖וֹ 7:עָלָ֑יו 8:וְאִם־ 9:לֹ֥א 10:יִגָּאֵ֖ל 11:וְנִמְכַּ֥ר 12:בְּעֶרְכֶּֽךָ׃
+EN: But if it#0 is#0 among the unclean animals, then#0 he may redeem it#1 according#0 to#0 your#0 valuation#0 and add a fifth of its value. If it#2 is#1 not redeemed, then#1 it#3 shall be sold according#1 to#1 your#1 valuation#1.
+g 0 = But if
+g 1 = among + animals
+g 2 = the unclean
+g 5 = and add
+g 6 = a fifth
+g 7 = of its value
+g 8 = If
+g 11 = then#1 it shall be sold
+g 12 = according#1 to your valuation
+g 3 = then#0 he may redeem
+g 4 = according#0 to your valuation
+g 9 = not
+g 10 = it#2 is + redeemed
+t it#0 is = BSB supplies the subject and copula for the animal's category.
+t it#1 = BSB supplies the object of the redemption verb.
+
+@ 27:28
+HE: אַךְ־כָּל־חֵ֡רֶם אֲשֶׁ֣ר יַחֲרִם֩ אִ֨ישׁ לַֽיהוָ֜ה מִכָּל־אֲשֶׁר־ל֗וֹ מֵאָדָ֤ם וּבְהֵמָה֙ וּמִשְּׂדֵ֣ה אֲחֻזָּת֔וֹ לֹ֥א יִמָּכֵ֖ר וְלֹ֣א יִגָּאֵ֑ל כָּל־חֵ֕רֶם קֹֽדֶשׁ־קָֽדָשִׁ֥ים ה֖וּא לַיהוָֽה׃
+TOK: 0:אַךְ־ 1:כָּל־ 2:חֵ֡רֶם 3:אֲשֶׁ֣ר 4:יַחֲרִם֩ 5:אִ֨ישׁ 6:לַֽיהוָ֜ה 7:מִכָּל־ 8:אֲשֶׁר־ 9:ל֗וֹ 10:מֵאָדָ֤ם 11:וּבְהֵמָה֙ 12:וּמִשְּׂדֵ֣ה 13:אֲחֻזָּת֔וֹ 14:לֹ֥א 15:יִמָּכֵ֖ר 16:וְלֹ֣א 17:יִגָּאֵ֑ל 18:כָּל־ 19:חֵ֕רֶם 20:קֹֽדֶשׁ־ 21:קָֽדָשִׁ֥ים 22:ה֖וּא 23:לַיהוָֽה׃
+EN: Nothing that a#0 man#0 sets apart to#0 the#0 LORD#0 from all he owns—whether a#1 man#1, an animal, or#0 his inherited land—can be sold or#1 redeemed; everything so devoted is most holy to#1 the#1 LORD#1.
+g 3 = that
+g 5 = a#0 man
+g 6 = to#0 the LORD
+g 10 = whether a man
+g 11 = an animal
+g 15 = can be sold
+g 18 = everything
+g 19 = so devoted
+g 23 = to#1 the LORD
+g 4 = sets apart
+g 7 = from all
+g 8 9 = he owns
+g 12 = or#0 + land
+g 13 = his inherited
+g 2 14 = Nothing
+g 16 = or#1
+g 17 = redeemed
+g 20 21 = most holy
+g 22 = is // BSB renders the independent pronoun as a copula.
+s 0 = The emphasis particle has no separate English expression.
+s 1 = The general quantifier is covered by the English negative indefinite.
+
+@ 27:29
+HE: כָּל־חֵ֗רֶם אֲשֶׁ֧ר יָחֳרַ֛ם מִן־הָאָדָ֖ם לֹ֣א יִפָּדֶ֑ה מ֖וֹת יוּמָֽת׃
+TOK: 0:כָּל־ 1:חֵ֗רֶם 2:אֲשֶׁ֧ר 3:יָחֳרַ֛ם 4:מִן־ 5:הָאָדָ֖ם 6:לֹ֣א 7:יִפָּדֶ֑ה 8:מ֖וֹת 9:יוּמָֽת׃
+EN: No person set apart for destruction may be#0 ransomed; he must surely be#1 put to death.
+g 3 = set apart for destruction
+g 5 = person
+g 8 9 = he must surely be put to death
+g 6 = No + may
+g 7 = be#0 ransomed
+s 0 1 4 = BSB renders the devoted person in the following expression without repeating the description.
+s 2 = BSB leaves the relative marker implicit with the participial phrase.
+
+@ 27:30
+HE: וְכָל־מַעְשַׂ֨ר הָאָ֜רֶץ מִזֶּ֤רַע הָאָ֙רֶץ֙ מִפְּרִ֣י הָעֵ֔ץ לַיהוָ֖ה ה֑וּא קֹ֖דֶשׁ לַֽיהוָֽה׃
+TOK: 0:וְכָל־ 1:מַעְשַׂ֨ר 2:הָאָ֜רֶץ 3:מִזֶּ֤רַע 4:הָאָ֙רֶץ֙ 5:מִפְּרִ֣י 6:הָעֵ֔ץ 7:לַיהוָ֖ה 8:ה֑וּא 9:קֹ֖דֶשׁ 10:לַֽיהוָֽה׃
+EN: Thus any tithe from#0 the#0 land#0, whether from#1 the#1 seed of#0 the#2 land#1 or the#3 fruit of#1 the#4 trees, belongs to#0 the#5 LORD#0; it is holy to#1 the#6 LORD#1.
+g 0 = Thus any
+g 1 = tithe
+g 2 = from#0 the land
+g 3 = from#1 the seed
+g 4 = of#0 the land
+g 5 = or the fruit
+g 6 = of#1 the trees
+g 7 = belongs to the LORD
+g 8 = it
+g 9 = holy
+g 10 = to#1 the LORD
+t whether = BSB supplies the choice of forms for the tithe.
+t is = BSB supplies the second clause's copula.
+
+@ 27:31
+HE: וְאִם־גָּאֹ֥ל יִגְאַ֛ל אִ֖ישׁ מִמַּֽעַשְׂר֑וֹ חֲמִשִׁית֖וֹ יֹסֵ֥ף עָלָֽיו׃
+TOK: 0:וְאִם־ 1:גָּאֹ֥ל 2:יִגְאַ֛ל 3:אִ֖ישׁ 4:מִמַּֽעַשְׂר֑וֹ 5:חֲמִשִׁית֖וֹ 6:יֹסֵ֥ף 7:עָלָֽיו׃
+EN: If a#0 man wishes to#0 redeem part of his tithe, he must add a#1 fifth to#1 its value.
+g 0 = If
+g 1 = wishes
+g 2 = to#0 redeem
+g 3 = a#0 man
+g 4 = part of his tithe
+g 5 = a#1 fifth
+g 6 = he must add
+g 7 = to#1
+t its value = BSB spells out what the fifth is calculated on.
+
+@ 27:32
+HE: וְכָל־מַעְשַׂ֤ר בָּקָר֙ וָצֹ֔אן כֹּ֥ל אֲשֶׁר־יַעֲבֹ֖ר תַּ֣חַת הַשָּׁ֑בֶט הָֽעֲשִׂירִ֕י יִֽהְיֶה־קֹּ֖דֶשׁ לַֽיהוָֽה׃
+TOK: 0:וְכָל־ 1:מַעְשַׂ֤ר 2:בָּקָר֙ 3:וָצֹ֔אן 4:כֹּ֥ל 5:אֲשֶׁר־ 6:יַעֲבֹ֖ר 7:תַּ֣חַת 8:הַשָּׁ֑בֶט 9:הָֽעֲשִׂירִ֕י 10:יִֽהְיֶה־ 11:קֹּ֖דֶשׁ 12:לַֽיהוָֽה׃
+EN: Every tenth animal from the#0 herd or flock that passes under the#1 shepherd’s rod will be holy to the#2 LORD.
+g 0 = Every
+g 3 = or flock
+g 5 = that
+g 6 = passes
+g 7 = under
+g 10 = will be
+g 11 = holy
+g 12 = to the LORD
+g 2 = from the herd
+g 8 = the#1 + rod
+g 9 = tenth
+s 1 = BSB renders the earlier tithe concept with the later “tenth.”
+s 4 = BSB gives only the first occurrence of the quantifier.
+t animal = BSB specifies what is counted.
+t shepherd’s = BSB identifies the owner of the rod from the context.
+
+@ 27:33
+HE: לֹ֧א יְבַקֵּ֛ר בֵּֽין־ט֥וֹב לָרַ֖ע וְלֹ֣א יְמִירֶ֑נּוּ וְאִם־הָמֵ֣ר יְמִירֶ֔נּוּ וְהָֽיָה־ה֧וּא וּתְמוּרָת֛וֹ יִֽהְיֶה־קֹ֖דֶשׁ לֹ֥א יִגָּאֵֽל׃
+TOK: 0:לֹ֧א 1:יְבַקֵּ֛ר 2:בֵּֽין־ 3:ט֥וֹב 4:לָרַ֖ע 5:וְלֹ֣א 6:יְמִירֶ֑נּוּ 7:וְאִם־ 8:הָמֵ֣ר 9:יְמִירֶ֔נּוּ 10:וְהָֽיָה־ 11:ה֧וּא 12:וּתְמוּרָת֛וֹ 13:יִֽהְיֶה־ 14:קֹ֖דֶשׁ 15:לֹ֥א 16:יִגָּאֵֽל׃
+EN: He must not#0 inspect whether it is good or bad, and#0 he#0 shall#0 not#1 make#0 any substitution#0. But if he#1 does make#1 a substitution#1, both the animal and#1 its substitute shall#1 become holy; they cannot be redeemed.’”
+g 7 = But if
+g 8 9 = he#1 does make a substitution
+g 10 = shall#1 become
+g 11 = both the animal
+g 12 = and#1 its substitute
+g 14 = holy
+g 0 = not#0
+g 1 = He must + inspect
+g 2 = whether
+g 3 = good
+g 4 = or bad
+g 5 = and#0 + not#1
+g 6 = he#0 shall + make#0 any substitution
+g 15 16 = they cannot be redeemed
+s 13 = BSB expresses the result copula in its first occurrence.
+t it is = BSB supplies the subject and copula in expressing the distinction.
+
+@ 27:34
+HE: אֵ֣לֶּה הַמִּצְוֺ֗ת אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֖ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל בְּהַ֖ר סִינָֽי׃
+TOK: 0:אֵ֣לֶּה 1:הַמִּצְוֺ֗ת 2:אֲשֶׁ֨ר 3:צִוָּ֧ה 4:יְהוָ֛ה 5:אֶת־ 6:מֹשֶׁ֖ה 7:אֶל־ 8:בְּנֵ֣י 9:יִשְׂרָאֵ֑ל 10:בְּהַ֖ר 11:סִינָֽי׃
+EN: These are the#0 commandments that the#1 LORD gave to Moses for the#2 Israelites on Mount Sinai.
+g 0 = These
+g 1 = the#0 commandments
+g 2 = that
+g 4 = the#1 LORD
+g 7 = for
+g 10 = on Mount
+g 11 = Sinai
+g 3 = gave + to
+g 6 = Moses
+g 8 9 = the#2 Israelites
+s 5 = The object marker has no English counterpart.
+t are = BSB supplies a copula in identifying the commandments.

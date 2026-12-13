@@ -1,0 +1,266 @@
+# Old Testament BSB review: Job 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: וַ֭יַּעַן בִּלְדַּ֥ד הַשֻּׁחִ֗י וַיֹּאמַֽר׃
+TOK: 0:וַ֭יַּעַן 1:בִּלְדַּ֥ד 2:הַשֻּׁחִ֗י 3:וַיֹּאמַֽר׃
+EN: Then Bildad the Shuhite replied:
+g 0 = Then + replied
+g 1 = Bildad
+g 2 = the Shuhite
+s 3 = English introduces the speech once through replied.
+
+@ 18:2
+HE: עַד־אָ֤נָה׀ תְּשִׂימ֣וּן קִנְצֵ֣י לְמִלִּ֑ין תָּ֝בִ֗ינוּ וְאַחַ֥ר נְדַבֵּֽר׃
+TOK: 0:עַד־ 1:אָ֤נָה׀ 2:תְּשִׂימ֣וּן 3:קִנְצֵ֣י 4:לְמִלִּ֑ין 5:תָּ֝בִ֗ינוּ 6:וְאַחַ֥ר 7:נְדַבֵּֽר׃
+EN: “How long until you end these speeches? Show some sense, and then we can talk.
+g 0 = until
+g 1 = How long
+g 5 = Show some sense
+g 6 = and then
+g 7 = we can talk
+g 2 3 = you end
+g 4 = speeches
+t these = English identifies the speeches from the exchange.
+
+@ 18:3
+HE: מַ֭דּוּעַ נֶחְשַׁ֣בְנוּ כַבְּהֵמָ֑ה נִ֝טְמִ֗ינוּ בְּעֵינֵיכֶֽם׃
+TOK: 0:מַ֭דּוּעַ 1:נֶחְשַׁ֣בְנוּ 2:כַבְּהֵמָ֑ה 3:נִ֝טְמִ֗ינוּ 4:בְּעֵינֵיכֶֽם׃
+EN: Why are we regarded as#0 cattle, as#1 stupid in your sight?
+g 0 = Why
+g 1 = are we regarded
+g 2 = as#0 cattle
+g 3 = as#1 stupid
+g 4 = in your sight
+
+@ 18:4
+HE: טֹֽרֵ֥ף נַפְשׁ֗וֹ בְּאַ֫פּ֥וֹ הֲ֭לְמַּעַנְךָ תֵּעָ֣זַב אָ֑רֶץ וְיֶעְתַּק־צ֝֗וּר מִמְּקֹמֽוֹ׃
+TOK: 0:טֹֽרֵ֥ף 1:נַפְשׁ֗וֹ 2:בְּאַ֫פּ֥וֹ 3:הֲ֭לְמַּעַנְךָ 4:תֵּעָ֣זַב 5:אָ֑רֶץ 6:וְיֶעְתַּק־ 7:צ֝֗וּר 8:מִמְּקֹמֽוֹ׃
+EN: You who tear yourself in anger— should the#0 earth be#0 forsaken on your account, or the#1 rocks be#1 moved from their place?
+g 0 = You who tear
+g 1 = yourself
+g 2 = in anger
+g 4 = be#0 forsaken
+g 8 = from their place
+g 3 = should + on your account
+g 5 = the#0 earth
+g 6 = or + be#1 moved
+g 7 = the#1 rocks
+
+@ 18:5
+HE: גַּ֤ם א֣וֹר רְשָׁעִ֣ים יִדְעָ֑ךְ וְלֹֽא־יִ֝גַּ֗הּ שְׁבִ֣יב אִשּֽׁוֹ׃
+TOK: 0:גַּ֤ם 1:א֣וֹר 2:רְשָׁעִ֣ים 3:יִדְעָ֑ךְ 4:וְלֹֽא־ 5:יִ֝גַּ֗הּ 6:שְׁבִ֣יב 7:אִשּֽׁוֹ׃
+EN: Indeed, the#0 lamp of#0 the#1 wicked is extinguished; the#2 flame of#1 his fire does not glow.
+g 0 = Indeed
+g 1 = the#0 lamp
+g 2 = of#0 the wicked
+g 3 = is extinguished
+g 6 = the#2 flame
+g 7 = of#1 his fire
+g 4 5 = does not glow
+
+@ 18:6
+HE: א֖וֹר חָשַׁ֣ךְ בְּאָהֳל֑וֹ וְ֝נֵר֗וֹ עָלָ֥יו יִדְעָֽךְ׃
+TOK: 0:א֖וֹר 1:חָשַׁ֣ךְ 2:בְּאָהֳל֑וֹ 3:וְ֝נֵר֗וֹ 4:עָלָ֥יו 5:יִדְעָֽךְ׃
+EN: The light in his tent grows dark, and the lamp beside him goes out.
+g 0 = The light
+g 1 = grows dark
+g 2 = in his tent
+g 3 = and the lamp
+g 4 = beside him
+g 5 = goes out
+
+@ 18:7
+HE: יֵֽ֭צְרוּ צַעֲדֵ֣י אוֹנ֑וֹ וְֽתַשְׁלִיכֵ֥הוּ עֲצָתֽוֹ׃
+TOK: 0:יֵֽ֭צְרוּ 1:צַעֲדֵ֣י 2:אוֹנ֑וֹ 3:וְֽתַשְׁלִיכֵ֥הוּ 4:עֲצָתֽוֹ׃
+EN: His vigorous stride is shortened, and his own schemes trip him up.
+g 0 = is shortened
+g 1 = stride
+g 2 = His vigorous
+g 3 = and + trip him up
+g 4 = his + schemes
+t own = English emphasizes whose schemes bring about his trouble.
+
+@ 18:8
+HE: כִּֽי־שֻׁלַּ֣ח בְּרֶ֣שֶׁת בְּרַגְלָ֑יו וְעַל־שְׂ֝בָכָ֗ה יִתְהַלָּֽךְ׃
+TOK: 0:כִּֽי־ 1:שֻׁלַּ֣ח 2:בְּרֶ֣שֶׁת 3:בְּרַגְלָ֑יו 4:וְעַל־ 5:שְׂ֝בָכָ֗ה 6:יִתְהַלָּֽךְ׃
+EN: For his own feet lead him into#0 a net, and he wanders into#1 its mesh.
+g 0 = For
+g 1 = lead him
+g 2 = into#0 a net
+g 3 = his own feet
+g 4 = and + into#1
+g 5 = mesh
+g 6 = he wanders
+t its = English relates the mesh explicitly to the net.
+
+@ 18:9
+HE: יֹאחֵ֣ז בְּעָּקֵ֣ב פָּ֑ח יַחֲזֵ֖ק עָלָ֣יו צַמִּֽים׃
+TOK: 0:יֹאחֵ֣ז 1:בְּעָּקֵ֣ב 2:פָּ֑ח 3:יַחֲזֵ֖ק 4:עָלָ֣יו 5:צַמִּֽים׃
+EN: A trap seizes his heel; a snare grips him.
+g 0 = seizes
+g 1 = his heel
+g 2 = A trap
+g 5 = a snare
+g 3 = grips
+g 4 = him
+
+@ 18:10
+HE: טָמ֣וּן בָּאָ֣רֶץ חַבְל֑וֹ וּ֝מַלְכֻּדְתּ֗וֹ עֲלֵ֣י נָתִֽיב׃
+TOK: 0:טָמ֣וּן 1:בָּאָ֣רֶץ 2:חַבְל֑וֹ 3:וּ֝מַלְכֻּדְתּ֗וֹ 4:עֲלֵ֣י 5:נָתִֽיב׃
+EN: A noose is hidden in#0 the ground, and a trap lies in#1 his path.
+g 0 = is hidden
+g 1 = in#0 the ground
+g 2 = A noose
+g 3 = and a trap
+g 4 = in#1
+g 5 = path
+t lies = English supplies a verb for the trap's location.
+t his = English identifies the path with the trapped man.
+
+@ 18:11
+HE: סָ֭בִיב בִּֽעֲתֻ֣הוּ בַלָּה֑וֹת וֶהֱפִיצֻ֥הוּ לְרַגְלָֽיו׃
+TOK: 0:סָ֭בִיב 1:בִּֽעֲתֻ֣הוּ 2:בַלָּה֑וֹת 3:וֶהֱפִיצֻ֥הוּ 4:לְרַגְלָֽיו׃
+EN: Terrors frighten him on every#0 side and harass his every#1 step.
+g 0 = on every side
+g 1 = frighten him
+g 2 = Terrors
+g 3 = and harass
+g 4 = his + step
+t every#1 = English emphasizes the extent of the pursuit.
+
+@ 18:12
+HE: יְהִי־רָעֵ֥ב אֹנ֑וֹ וְ֝אֵ֗יד נָכ֥וֹן לְצַלְעֽוֹ׃
+TOK: 0:יְהִי־ 1:רָעֵ֥ב 2:אֹנ֑וֹ 3:וְ֝אֵ֗יד 4:נָכ֥וֹן 5:לְצַלְעֽוֹ׃
+EN: His strength is#0 depleted, and calamity is#1 ready at his side.
+g 0 = is#0
+g 1 = depleted
+g 2 = His strength
+g 3 = and calamity
+g 4 = ready
+g 5 = at his side
+t is#1 = English supplies a copula before describing the calamity as ready.
+
+@ 18:13
+HE: יֹ֭אכַל בַּדֵּ֣י עוֹר֑וֹ יֹאכַ֥ל בַּ֝דָּ֗יו בְּכ֣וֹר מָֽוֶת׃
+TOK: 0:יֹ֭אכַל 1:בַּדֵּ֣י 2:עוֹר֑וֹ 3:יֹאכַ֥ל 4:בַּ֝דָּ֗יו 5:בְּכ֣וֹר 6:מָֽוֶת׃
+EN: It devours#0 patches of#0 his#0 skin; the firstborn of#1 death devours#1 his#1 limbs.
+g 0 = It devours
+g 1 = patches
+g 2 = of#0 his skin
+g 3 = devours#1
+g 4 = his#1 limbs
+g 5 = the firstborn
+g 6 = of#1 death
+
+@ 18:14
+HE: יִנָּתֵ֣ק מֵ֭אָהֳלוֹ מִבְטַח֑וֹ וְ֝תַצְעִדֵ֗הוּ לְמֶ֣לֶךְ בַּלָּהֽוֹת׃
+TOK: 0:יִנָּתֵ֣ק 1:מֵ֭אָהֳלוֹ 2:מִבְטַח֑וֹ 3:וְ֝תַצְעִדֵ֗הוּ 4:לְמֶ֣לֶךְ 5:בַּלָּהֽוֹת׃
+EN: He is#0 torn from the#0 shelter of#0 his tent and is#1 marched off to the#1 king of#1 terrors.
+g 0 = He is torn
+g 3 = and is marched off
+g 4 = to the king
+g 5 = of#1 terrors
+g 1 = from + of#0 his tent
+g 2 = the#0 shelter
+
+@ 18:15
+HE: תִּשְׁכּ֣וֹן בְּ֭אָהֳלוֹ מִבְּלִי־ל֑וֹ יְזֹרֶ֖ה עַל־נָוֵ֣הוּ גָפְרִֽית׃
+TOK: 0:תִּשְׁכּ֣וֹן 1:בְּ֭אָהֳלוֹ 2:מִבְּלִי־ 3:ל֑וֹ 4:יְזֹרֶ֖ה 5:עַל־ 6:נָוֵ֣הוּ 7:גָפְרִֽית׃
+EN: Fire resides in his#0 tent; burning sulfur rains down on his#1 dwelling.
+g 0 = resides
+g 1 = in his tent
+g 4 = rains down
+g 5 = on
+g 6 = his#1 dwelling
+g 7 = burning sulfur
+s 2 3 = The expression that something is not his is not given directly in the BSB.
+t Fire = English identifies what lives in the tent in light of the following reference to sulfur.
+
+@ 18:16
+HE: מִ֭תַּחַת שָֽׁרָשָׁ֣יו יִבָ֑שׁוּ וּ֝מִמַּ֗עַל יִמַּ֥ל קְצִירֽוֹ׃
+TOK: 0:מִ֭תַּחַת 1:שָֽׁרָשָׁ֣יו 2:יִבָ֑שׁוּ 3:וּ֝מִמַּ֗עַל 4:יִמַּ֥ל 5:קְצִירֽוֹ׃
+EN: The roots beneath him#0 dry up, and the branches above him#1 wither away.
+g 2 = dry up
+g 4 = wither away
+g 0 = beneath
+g 1 = The roots + him#0
+g 3 = and + above
+g 5 = the branches + him#1
+
+@ 18:17
+HE: זִֽכְרוֹ־אָ֭בַד מִנִּי־אָ֑רֶץ וְלֹא־שֵׁ֥ם ל֝֗וֹ עַל־פְּנֵי־חֽוּץ׃
+TOK: 0:זִֽכְרוֹ־ 1:אָ֭בַד 2:מִנִּי־ 3:אָ֑רֶץ 4:וְלֹא־ 5:שֵׁ֥ם 6:ל֝֗וֹ 7:עַל־ 8:פְּנֵי־ 9:חֽוּץ׃
+EN: The memory of him perishes from the#0 earth, and he has no name in the#1 land.
+g 0 = The memory of him
+g 1 = perishes
+g 2 = from
+g 3 = the#0 earth
+g 5 = name
+g 9 = the#1 land
+g 4 = and + no
+g 6 = he has
+g 7 8 = in
+
+@ 18:18
+HE: יֶ֭הְדְּפֻהוּ מֵא֣וֹר אֶל־חֹ֑שֶׁךְ וּֽמִתֵּבֵ֥ל יְנִדֻּֽהוּ׃
+TOK: 0:יֶ֭הְדְּפֻהוּ 1:מֵא֣וֹר 2:אֶל־ 3:חֹ֑שֶׁךְ 4:וּֽמִתֵּבֵ֥ל 5:יְנִדֻּֽהוּ׃
+EN: He is#0 driven from#0 light into darkness and is#1 chased from#1 the inhabited world.
+g 0 = He is driven
+g 1 = from#0 light
+g 2 = into
+g 3 = darkness
+g 4 = and + from#1 the inhabited world
+g 5 = is#1 chased
+
+@ 18:19
+HE: לֹ֘א נִ֤ין ל֣וֹ וְלֹא־נֶ֣כֶד בְּעַמּ֑וֹ וְאֵ֥ין שָׂ֝רִ֗יד בִּמְגוּרָֽיו׃
+TOK: 0:לֹ֘א 1:נִ֤ין 2:ל֣וֹ 3:וְלֹא־ 4:נֶ֣כֶד 5:בְּעַמּ֑וֹ 6:וְאֵ֥ין 7:שָׂ֝רִ֗יד 8:בִּמְגוּרָֽיו׃
+EN: He has no#0 offspring or posterity among his people, no#1 survivor where he once lived.
+g 1 = offspring
+g 5 = among his people
+g 6 = no#1
+g 7 = survivor
+g 8 = where he once lived
+g 0 = no#0
+g 2 = He has
+g 3 = or
+g 4 = posterity
+
+@ 18:20
+HE: עַל־י֭וֹמוֹ נָשַׁ֣מּוּ אַחֲרֹנִ֑ים וְ֝קַדְמֹנִ֗ים אָ֣חֲזוּ שָֽׂעַר׃
+TOK: 0:עַל־ 1:י֭וֹמוֹ 2:נָשַׁ֣מּוּ 3:אַחֲרֹנִ֑ים 4:וְ֝קַדְמֹנִ֗ים 5:אָ֣חֲזוּ 6:שָֽׂעַר׃
+EN: Those in#0 the#0 west are appalled at his fate, while those in#1 the#1 east tremble in#2 horror.
+g 0 = at
+g 1 = his fate
+g 2 = are appalled
+g 3 = Those in the west
+g 4 = while those in the east
+g 5 6 = tremble in horror
+
+@ 18:21
+HE: אַךְ־אֵ֭לֶּה מִשְׁכְּנ֣וֹת עַוָּ֑ל וְ֝זֶ֗ה מְק֣וֹם לֹא־יָדַֽע־אֵֽל׃
+TOK: 0:אַךְ־ 1:אֵ֭לֶּה 2:מִשְׁכְּנ֣וֹת 3:עַוָּ֑ל 4:וְ֝זֶ֗ה 5:מְק֣וֹם 6:לֹא־ 7:יָדַֽע־ 8:אֵֽל׃
+EN: Surely such is the#0 dwelling of#0 the#1 wicked and the#2 place of#1 one who does not know God.”
+g 0 = Surely
+g 1 = such
+g 2 = the#0 dwelling
+g 3 = of#0 the wicked
+g 4 = and
+g 5 = the#2 place
+g 8 = God
+g 6 7 = does not know
+t of#1 one who = English introduces the description of the person with a noun and relative clause.
+t is = English supplies a copula in the description of the dwelling.

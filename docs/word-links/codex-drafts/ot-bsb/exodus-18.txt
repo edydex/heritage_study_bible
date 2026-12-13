@@ -1,0 +1,586 @@
+# Old Testament BSB review: Exodus 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: וַיִּשְׁמַ֞ע יִתְר֨וֹ כֹהֵ֤ן מִדְיָן֙ חֹתֵ֣ן מֹשֶׁ֔ה אֵת֩ כָּל־אֲשֶׁ֨ר עָשָׂ֤ה אֱלֹהִים֙ לְמֹשֶׁ֔ה וּלְיִשְׂרָאֵ֖ל עַמּ֑וֹ כִּֽי־הוֹצִ֧יא יְהוָ֛ה אֶת־יִשְׂרָאֵ֖ל מִמִּצְרָֽיִם׃
+TOK: 0:וַיִּשְׁמַ֞ע 1:יִתְר֨וֹ 2:כֹהֵ֤ן 3:מִדְיָן֙ 4:חֹתֵ֣ן 5:מֹשֶׁ֔ה 6:אֵת֩ 7:כָּל־ 8:אֲשֶׁ֨ר 9:עָשָׂ֤ה 10:אֱלֹהִים֙ 11:לְמֹשֶׁ֔ה 12:וּלְיִשְׂרָאֵ֖ל 13:עַמּ֑וֹ 14:כִּֽי־ 15:הוֹצִ֧יא 16:יְהוָ֛ה 17:אֶת־ 18:יִשְׂרָאֵ֖ל 19:מִמִּצְרָֽיִם׃
+EN: Now Moses#0’ father-in-law Jethro, the#0 priest of#0 Midian, heard about all that God had#0 done for Moses#1 and#0 His people Israel#0, and#1 how the#1 LORD had#1 brought Israel#1 out of#1 Egypt.
+g 0 = Now + heard about
+g 1 = Jethro
+g 2 = the#0 priest
+g 3 = of#0 Midian
+g 4 = father-in-law
+g 5 = Moses#0
+s 6 17 = Untranslated direct-object markers.
+g 7 = all
+g 8 = that
+g 9 = had#0 done
+g 10 = God
+g 11 = for Moses
+g 12 = and#0 + Israel#0
+g 13 = His people
+g 14 = how
+g 15 = had#1 brought + out
+g 16 = the#1 LORD
+g 18 = Israel#1
+g 19 = of#1 Egypt
+t and#1 = The second report begins with כִּי, rendered “how,” and has no Hebrew “and.”
+
+@ 18:2
+HE: וַיִּקַּ֗ח יִתְרוֹ֙ חֹתֵ֣ן מֹשֶׁ֔ה אֶת־צִפֹּרָ֖ה אֵ֣שֶׁת מֹשֶׁ֑ה אַחַ֖ר שִׁלּוּחֶֽיהָ׃
+TOK: 0:וַיִּקַּ֗ח 1:יִתְרוֹ֙ 2:חֹתֵ֣ן 3:מֹשֶׁ֔ה 4:אֶת־ 5:צִפֹּרָ֖ה 6:אֵ֣שֶׁת 7:מֹשֶׁ֑ה 8:אַחַ֖ר 9:שִׁלּוּחֶֽיהָ׃
+EN: After Moses had#0 sent back his#0 wife Zipporah, his#1 father-in-law Jethro had#1 received her,
+g 0 = had#1 received
+g 1 = Jethro
+g 2 = father-in-law
+g 3 = his#1
+s 4 = Untranslated direct-object marker.
+g 5 = Zipporah + her // BSB repeats Zipporah as the object of “received.”
+g 6 = wife
+g 7 = his#0 // The printed name supplies the English possessor.
+g 8 = After
+g 9 = had#0 sent back
+t Moses = BSB supplies the named agent of the Hebrew nominal expression “her dismissal.”
+
+@ 18:3
+HE: וְאֵ֖ת שְׁנֵ֣י בָנֶ֑יהָ אֲשֶׁ֨ר שֵׁ֤ם הָֽאֶחָד֙ גֵּֽרְשֹׁ֔ם כִּ֣י אָמַ֔ר גֵּ֣ר הָיִ֔יתִי בְּאֶ֖רֶץ נָכְרִיָּֽה׃
+TOK: 0:וְאֵ֖ת 1:שְׁנֵ֣י 2:בָנֶ֑יהָ 3:אֲשֶׁ֨ר 4:שֵׁ֤ם 5:הָֽאֶחָד֙ 6:גֵּֽרְשֹׁ֔ם 7:כִּ֣י 8:אָמַ֔ר 9:גֵּ֣ר 10:הָיִ֔יתִי 11:בְּאֶ֖רֶץ 12:נָכְרִיָּֽה׃
+EN: along with her two sons. One son was named Gershom, for Moses had said, “I have been a#0 foreigner in a#1 foreign land.”
+g 0 = along with
+g 1 = two
+g 2 = her + sons
+s 3 = The Hebrew relative pronoun does not appear in the recast English sentence.
+g 4 = named
+g 5 = One
+g 6 = Gershom
+g 7 = for
+g 8 = had said
+g 9 = a#0 foreigner
+g 10 = I have been
+g 11 = in a + land
+g 12 = foreign
+t was = Supplied copula in the naming formula.
+t son = BSB names the understood member after “One.”
+t Moses = BSB supplies the name from the subject of “said.”
+
+@ 18:4
+HE: וְשֵׁ֥ם הָאֶחָ֖ד אֱלִיעֶ֑זֶר כִּֽי־אֱלֹהֵ֤י אָבִי֙ בְּעֶזְרִ֔י וַיַּצִּלֵ֖נִי מֵחֶ֥רֶב פַּרְעֹֽה׃
+TOK: 0:וְשֵׁ֥ם 1:הָאֶחָ֖ד 2:אֱלִיעֶ֑זֶר 3:כִּֽי־ 4:אֱלֹהֵ֤י 5:אָבִי֙ 6:בְּעֶזְרִ֔י 7:וַיַּצִּלֵ֖נִי 8:מֵחֶ֥רֶב 9:פַּרְעֹֽה׃
+EN: The#0 other son was#0 named Eliezer, for Moses had said, “The#1 God of#0 my#0 father was#1 my#1 helper and delivered me from the sword of#1 Pharaoh.”
+g 0 = named
+g 1 = The#0 other
+g 2 = Eliezer
+g 3 = for
+g 4 = The#1 God
+g 5 = of#0 my father
+g 6 = my#1 helper
+g 7 = and delivered me
+g 8 = from the sword
+g 9 = of#1 Pharaoh
+t son = BSB names the understood member after “The other.”
+t was#0 = Supplied copula in the naming formula.
+t was#1 = Supplied copula before the noun “helper.”
+t Moses had said = BSB supplies the full speech formula after “for.”
+
+@ 18:5
+HE: וַיָּבֹ֞א יִתְר֨וֹ חֹתֵ֥ן מֹשֶׁ֛ה וּבָנָ֥יו וְאִשְׁתּ֖וֹ אֶל־מֹשֶׁ֑ה אֶל־הַמִּדְבָּ֗ר אֲשֶׁר־ה֛וּא חֹנֶ֥ה שָׁ֖ם הַ֥ר הָאֱלֹהִֽים׃
+TOK: 0:וַיָּבֹ֞א 1:יִתְר֨וֹ 2:חֹתֵ֥ן 3:מֹשֶׁ֛ה 4:וּבָנָ֥יו 5:וְאִשְׁתּ֖וֹ 6:אֶל־ 7:מֹשֶׁ֑ה 8:אֶל־ 9:הַמִּדְבָּ֗ר 10:אֲשֶׁר־ 11:ה֛וּא 12:חֹנֶ֥ה 13:שָׁ֖ם 14:הַ֥ר 15:הָאֱלֹהִֽים׃
+EN: Moses#0’ father-in#0-law Jethro, along with Moses#1’ wife and sons, came to him in#1 the#0 desert, where he was encamped at the#1 mountain of God.
+g 0 = came
+g 1 = Jethro
+g 2 = father-in-law
+g 3 = Moses#0
+g 4 = along with + sons
+g 5 = wife + and
+g 6 = to
+g 7 = him
+g 8 = in#1
+g 9 = the#0 desert
+g 10 = where
+g 11 = he
+g 12 = was encamped at
+s 13 = The Hebrew location adverb “there” is implicit after “where.”
+g 14 = the#1 mountain
+g 15 = of God
+t Moses#1 = BSB names the referent of the possessive suffixes on “wife” and “sons.”
+
+@ 18:6
+HE: וַיֹּ֙אמֶר֙ אֶל־מֹשֶׁ֔ה אֲנִ֛י חֹתֶנְךָ֥ יִתְר֖וֹ בָּ֣א אֵלֶ֑יךָ וְאִ֨שְׁתְּךָ֔ וּשְׁנֵ֥י בָנֶ֖יהָ עִמָּֽהּ׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:אֶל־ 2:מֹשֶׁ֔ה 3:אֲנִ֛י 4:חֹתֶנְךָ֥ 5:יִתְר֖וֹ 6:בָּ֣א 7:אֵלֶ֑יךָ 8:וְאִ֨שְׁתְּךָ֔ 9:וּשְׁנֵ֥י 10:בָנֶ֖יהָ 11:עִמָּֽהּ׃
+EN: He sent word to#0 Moses, “I, your#0 father-in-law Jethro, am coming to#1 you with your#1 wife and her two sons.”
+g 0 = He sent word
+g 1 = to#0
+g 2 = Moses
+g 3 = I
+g 4 = your#0 father-in-law
+g 5 = Jethro
+g 6 = am coming
+g 7 = to#1 you
+g 8 = with your wife
+g 9 = and + two
+g 10 = her + sons
+s 11 = Hebrew “with her” is implicit in the BSB's order “with your wife and her two sons.”
+
+@ 18:7
+HE: וַיֵּצֵ֨א מֹשֶׁ֜ה לִקְרַ֣את חֹֽתְנ֗וֹ וַיִּשְׁתַּ֙חוּ֙ וַיִּשַּׁק־ל֔וֹ וַיִּשְׁאֲל֥וּ אִישׁ־לְרֵעֵ֖הוּ לְשָׁל֑וֹם וַיָּבֹ֖אוּ הָאֹֽהֱלָה׃
+TOK: 0:וַיֵּצֵ֨א 1:מֹשֶׁ֜ה 2:לִקְרַ֣את 3:חֹֽתְנ֗וֹ 4:וַיִּשְׁתַּ֙חוּ֙ 5:וַיִּשַּׁק־ 6:ל֔וֹ 7:וַיִּשְׁאֲל֥וּ 8:אִישׁ־ 9:לְרֵעֵ֖הוּ 10:לְשָׁל֑וֹם 11:וַיָּבֹ֖אוּ 12:הָאֹֽהֱלָה׃
+EN: So Moses went#0 out to meet his father-in-law and#0 bowed down and#1 kissed him. They greeted each other and#2 went#1 into the tent.
+g 0 = So + went#0 out
+g 1 = Moses
+g 2 = to meet
+g 3 = his father-in-law
+g 4 = and#0 bowed down
+g 5 = and#1 kissed
+g 6 = him
+g 7 10 = They greeted // Hebrew asks about the other's well-being as a greeting.
+g 8 = each
+g 9 = other
+g 11 = and#2 went
+g 12 = into the tent
+
+@ 18:8
+HE: וַיְסַפֵּ֤ר מֹשֶׁה֙ לְחֹ֣תְנ֔וֹ אֵת֩ כָּל־אֲשֶׁ֨ר עָשָׂ֤ה יְהוָה֙ לְפַרְעֹ֣ה וּלְמִצְרַ֔יִם עַ֖ל אוֹדֹ֣ת יִשְׂרָאֵ֑ל אֵ֤ת כָּל־הַתְּלָאָה֙ אֲשֶׁ֣ר מְצָאָ֣תַם בַּדֶּ֔רֶךְ וַיַּצִּלֵ֖ם יְהוָֽה׃
+TOK: 0:וַיְסַפֵּ֤ר 1:מֹשֶׁה֙ 2:לְחֹ֣תְנ֔וֹ 3:אֵת֩ 4:כָּל־ 5:אֲשֶׁ֨ר 6:עָשָׂ֤ה 7:יְהוָה֙ 8:לְפַרְעֹ֣ה 9:וּלְמִצְרַ֔יִם 10:עַ֖ל 11:אוֹדֹ֣ת 12:יִשְׂרָאֵ֑ל 13:אֵ֤ת 14:כָּל־ 15:הַתְּלָאָה֙ 16:אֲשֶׁ֣ר 17:מְצָאָ֣תַם 18:בַּדֶּ֔רֶךְ 19:וַיַּצִּלֵ֖ם 20:יְהוָֽה׃
+EN: Then Moses recounted to#0 his father-in-law all#0 that the#0 LORD#0 had#0 done to#1 Pharaoh and#0 the#1 Egyptians for Israel’s sake, all#1 the#2 hardships they had#1 encountered along the#3 way, and#1 how the#4 LORD#1 had#2 delivered them.
+g 0 = Then + recounted
+g 1 = Moses
+g 2 = to#0 his father-in-law
+s 3 13 = Untranslated direct-object markers.
+g 4 = all#0
+g 5 = that
+g 6 = had#0 done
+g 7 = the#0 LORD
+g 8 = to#1 Pharaoh
+g 9 = and#0 the Egyptians
+g 10 = for
+g 11 = sake
+g 12 = Israel’s
+g 14 = all#1
+g 15 = the#2 hardships
+s 16 = Hebrew relative pronoun implicit in “hardships they had encountered.”
+g 17 = they had encountered
+g 18 = along the way
+g 19 = and#1 + had#2 delivered them
+g 20 = the#4 LORD
+t how = BSB supplies a reporting complementizer after the conjunction.
+
+@ 18:9
+HE: וַיִּ֣חַדְּ יִתְר֔וֹ עַ֚ל כָּל־הַטּוֹבָ֔ה אֲשֶׁר־עָשָׂ֥ה יְהוָ֖ה לְיִשְׂרָאֵ֑ל אֲשֶׁ֥ר הִצִּיל֖וֹ מִיַּ֥ד מִצְרָֽיִם׃
+TOK: 0:וַיִּ֣חַדְּ 1:יִתְר֔וֹ 2:עַ֚ל 3:כָּל־ 4:הַטּוֹבָ֔ה 5:אֲשֶׁר־ 6:עָשָׂ֥ה 7:יְהוָ֖ה 8:לְיִשְׂרָאֵ֑ל 9:אֲשֶׁ֥ר 10:הִצִּיל֖וֹ 11:מִיַּ֥ד 12:מִצְרָֽיִם׃
+EN: And Jethro rejoiced over all the#0 good things the#1 LORD had#0 done for Israel, whom He had#1 rescued from the#2 hand of the#3 Egyptians.
+g 0 = And + rejoiced
+g 1 = Jethro
+g 2 = over
+g 3 = all
+g 4 = the#0 good things
+s 5 = Hebrew relative pronoun implicit in “things the LORD had done.”
+g 6 = had#0 done
+g 7 = the#1 LORD
+g 8 = for Israel
+g 9 = whom
+g 10 = He had rescued
+g 11 = from the hand
+g 12 = of the Egyptians
+
+@ 18:10
+HE: וַיֹּאמֶר֮ יִתְרוֹ֒ בָּר֣וּךְ יְהוָ֔ה אֲשֶׁ֨ר הִצִּ֥יל אֶתְכֶ֛ם מִיַּ֥ד מִצְרַ֖יִם וּמִיַּ֣ד פַּרְעֹ֑ה אֲשֶׁ֤ר הִצִּיל֙ אֶת־הָעָ֔ם מִתַּ֖חַת יַד־מִצְרָֽיִם׃
+TOK: 0:וַיֹּאמֶר֮ 1:יִתְרוֹ֒ 2:בָּר֣וּךְ 3:יְהוָ֔ה 4:אֲשֶׁ֨ר 5:הִצִּ֥יל 6:אֶתְכֶ֛ם 7:מִיַּ֥ד 8:מִצְרַ֖יִם 9:וּמִיַּ֣ד 10:פַּרְעֹ֑ה 11:אֲשֶׁ֤ר 12:הִצִּיל֙ 13:אֶת־ 14:הָעָ֔ם 15:מִתַּ֖חַת 16:יַד־ 17:מִצְרָֽיִם׃
+EN: Jethro declared, “Blessed be the#0 LORD, who#0 has#0 delivered#0 you from#0 the#1 hand#0 of#0 the#2 Egyptians#0 and#0 of#1 Pharaoh, and#1 who#1 has#1 delivered#1 the#3 people from#1 the#4 hand#1 of#2 the#5 Egyptians#1.
+g 0 = declared
+g 1 = Jethro
+g 2 = Blessed be
+g 3 = the#0 LORD
+g 4 = who#0
+g 5 = has#0 delivered
+g 6 = you
+g 7 = from#0 the hand
+g 8 = of#0 the Egyptians
+g 9 = and#0
+g 10 = of#1 Pharaoh
+g 11 = who#1
+g 12 = has#1 delivered
+s 13 = Untranslated direct-object marker.
+g 14 = the#3 people
+g 15 = from#1
+g 16 = the#4 hand
+g 17 = of#2 the Egyptians
+t and#1 = BSB adds a conjunction before the second Hebrew relative pronoun.
+
+@ 18:11
+HE: עַתָּ֣ה יָדַ֔עְתִּי כִּֽי־גָד֥וֹל יְהוָ֖ה מִכָּל־הָאֱלֹהִ֑ים כִּ֣י בַדָּבָ֔ר אֲשֶׁ֥ר זָד֖וּ עֲלֵיהֶֽם׃
+TOK: 0:עַתָּ֣ה 1:יָדַ֔עְתִּי 2:כִּֽי־ 3:גָד֥וֹל 4:יְהוָ֖ה 5:מִכָּל־ 6:הָאֱלֹהִ֑ים 7:כִּ֣י 8:בַדָּבָ֔ר 9:אֲשֶׁ֥ר 10:זָד֖וּ 11:עֲלֵיהֶֽם׃
+EN: Now I know that the LORD is greater than all other gods, for He did this when they treated Israel with arrogance.”
+g 0 = Now
+g 1 = I know
+g 2 = that
+g 3 = greater
+g 4 = the LORD
+g 5 = than all
+g 6 = gods
+g 7 = for
+g 8 = this when // Hebrew “in the matter that” is recast as a time clause.
+s 9 = The relative pronoun has no separate English after “this when.”
+g 10 = they treated + with arrogance
+s 11 = Hebrew “against them” is represented by the supplied proper name “Israel.”
+t is = Supplied copula before the Hebrew adjective.
+t other = BSB makes the comparison set explicit.
+t He did = BSB supplies a clause from the context after “for.”
+t Israel = BSB supplies a proper name in place of the suffix on the Hebrew preposition.
+
+@ 18:12
+HE: וַיִּקַּ֞ח יִתְר֨וֹ חֹתֵ֥ן מֹשֶׁ֛ה עֹלָ֥ה וּזְבָחִ֖ים לֵֽאלֹהִ֑ים וַיָּבֹ֨א אַהֲרֹ֜ן וְכֹ֣ל׀ זִקְנֵ֣י יִשְׂרָאֵ֗ל לֶאֱכָל־לֶ֛חֶם עִם־חֹתֵ֥ן מֹשֶׁ֖ה לִפְנֵ֥י הָאֱלֹהִֽים׃
+TOK: 0:וַיִּקַּ֞ח 1:יִתְר֨וֹ 2:חֹתֵ֥ן 3:מֹשֶׁ֛ה 4:עֹלָ֥ה 5:וּזְבָחִ֖ים 6:לֵֽאלֹהִ֑ים 7:וַיָּבֹ֨א 8:אַהֲרֹ֜ן 9:וְכֹ֣ל׀ 10:זִקְנֵ֣י 11:יִשְׂרָאֵ֗ל 12:לֶאֱכָל־ 13:לֶ֛חֶם 14:עִם־ 15:חֹתֵ֥ן 16:מֹשֶׁ֖ה 17:לִפְנֵ֥י 18:הָאֱלֹהִֽים׃
+EN: Then Moses#0’ father#0-in#0-law#0 Jethro brought a burnt offering and#0 sacrifices to#0 God#0, and#1 Aaron came with#0 all the#0 elders of#0 Israel to#1 eat bread with#1 Moses#1’ father#1-in#1-law#1 in#2 the#1 presence of#1 God#1.
+g 0 = Then + brought
+g 1 = Jethro
+g 2 = father#0-in-law
+g 3 = Moses#0
+g 4 = a burnt offering
+g 5 = and#0 sacrifices
+g 6 = to#0 God
+g 7 = and#1 + came
+g 8 = Aaron
+g 9 = with#0 all
+g 10 = the#0 elders
+g 11 = of#0 Israel
+g 12 = to#1 eat
+g 13 = bread
+g 14 = with#1
+g 15 = father#1-in-law
+g 16 = Moses#1
+g 17 = in#2 the presence
+g 18 = of#1 God
+
+@ 18:13
+HE: וַיְהִי֙ מִֽמָּחֳרָ֔ת וַיֵּ֥שֶׁב מֹשֶׁ֖ה לִשְׁפֹּ֣ט אֶת־הָעָ֑ם וַיַּעֲמֹ֤ד הָעָם֙ עַל־מֹשֶׁ֔ה מִן־הַבֹּ֖קֶר עַד־הָעָֽרֶב׃
+TOK: 0:וַיְהִי֙ 1:מִֽמָּחֳרָ֔ת 2:וַיֵּ֥שֶׁב 3:מֹשֶׁ֖ה 4:לִשְׁפֹּ֣ט 5:אֶת־ 6:הָעָ֑ם 7:וַיַּעֲמֹ֤ד 8:הָעָם֙ 9:עַל־ 10:מֹשֶׁ֔ה 11:מִן־ 12:הַבֹּ֖קֶר 13:עַד־ 14:הָעָֽרֶב׃
+EN: The next day Moses took his seat to judge the people, and they stood around him from morning until evening.
+s 0 = Hebrew “and it happened” is implicit in the English time transition.
+g 1 = The next day
+g 2 = took + seat
+g 3 = Moses
+g 4 = to judge
+s 5 = Untranslated direct-object marker.
+g 6 = the people
+g 7 = and + stood
+g 8 = they // BSB refers to the printed “the people” with a pronoun.
+g 9 = around
+g 10 = him
+g 11 = from
+g 12 = morning
+g 13 = until
+g 14 = evening
+t his = Supplied possessive in the English idiom “took his seat.”
+
+@ 18:14
+HE: וַיַּרְא֙ חֹתֵ֣ן מֹשֶׁ֔ה אֵ֛ת כָּל־אֲשֶׁר־ה֥וּא עֹשֶׂ֖ה לָעָ֑ם וַיֹּ֗אמֶר מָֽה־הַדָּבָ֤ר הַזֶּה֙ אֲשֶׁ֨ר אַתָּ֤ה עֹשֶׂה֙ לָעָ֔ם מַדּ֗וּעַ אַתָּ֤ה יוֹשֵׁב֙ לְבַדֶּ֔ךָ וְכָל־הָעָ֛ם נִצָּ֥ב עָלֶ֖יךָ מִן־בֹּ֥קֶר עַד־עָֽרֶב׃
+TOK: 0:וַיַּרְא֙ 1:חֹתֵ֣ן 2:מֹשֶׁ֔ה 3:אֵ֛ת 4:כָּל־ 5:אֲשֶׁר־ 6:ה֥וּא 7:עֹשֶׂ֖ה 8:לָעָ֑ם 9:וַיֹּ֗אמֶר 10:מָֽה־ 11:הַדָּבָ֤ר 12:הַזֶּה֙ 13:אֲשֶׁ֨ר 14:אַתָּ֤ה 15:עֹשֶׂה֙ 16:לָעָ֔ם 17:מַדּ֗וּעַ 18:אַתָּ֤ה 19:יוֹשֵׁב֙ 20:לְבַדֶּ֔ךָ 21:וְכָל־ 22:הָעָ֛ם 23:נִצָּ֥ב 24:עָלֶ֖יךָ 25:מִן־ 26:בֹּ֥קֶר 27:עַד־ 28:עָֽרֶב׃
+EN: When his father-in-law saw all#0 that#0 Moses was doing#0 for#0 the#0 people#0, he asked, “What is this that#1 you#0 are doing#1 for#1 the#1 people#1? Why do you#1 sit alone as judge, with all#1 the#2 people#2 standing around you#2 from morning till evening?”
+g 0 = When + saw
+g 1 = father-in-law
+g 2 = his
+s 3 = Untranslated direct-object marker.
+g 4 = all#0
+g 5 = that#0
+g 6 = Moses // BSB prints the referent of the independent Hebrew pronoun.
+g 7 = was doing
+g 8 = for#0 the people
+g 9 = he asked
+g 10 = What
+s 11 = The noun “thing” is implicit in the question “What is this?”
+g 12 = this
+g 13 = that#1
+g 14 = you#0
+g 15 = are doing
+g 16 = for#1 the people
+g 17 = Why
+g 18 = you#1
+g 19 = do + sit
+g 20 = alone
+g 21 = with all
+g 22 = the#2 people
+g 23 = standing
+g 24 = around you
+g 25 = from
+g 26 = morning
+g 27 = till
+g 28 = evening
+t is = Supplied copula in the question with the demonstrative.
+t as judge = BSB supplies the role from the previous verse.
+
+@ 18:15
+HE: וַיֹּ֥אמֶר מֹשֶׁ֖ה לְחֹתְנ֑וֹ כִּֽי־יָבֹ֥א אֵלַ֛י הָעָ֖ם לִדְרֹ֥שׁ אֱלֹהִֽים׃
+TOK: 0:וַיֹּ֥אמֶר 1:מֹשֶׁ֖ה 2:לְחֹתְנ֑וֹ 3:כִּֽי־ 4:יָבֹ֥א 5:אֵלַ֛י 6:הָעָ֖ם 7:לִדְרֹ֥שׁ 8:אֱלֹהִֽים׃
+EN: “Because the people come to#0 me to#1 inquire of God,” Moses replied.
+g 0 = replied
+g 1 = Moses
+s 2 = The BSB leaves the addressee “to his father-in-law” implicit in the dialogue.
+g 3 = Because
+g 4 = come
+g 5 = to#0 me
+g 6 = the people
+g 7 = to#1 inquire of
+g 8 = God
+
+@ 18:16
+HE: כִּֽי־יִהְיֶ֨ה לָהֶ֤ם דָּבָר֙ בָּ֣א אֵלַ֔י וְשָׁ֣פַטְתִּ֔י בֵּ֥ין אִ֖ישׁ וּבֵ֣ין רֵעֵ֑הוּ וְהוֹדַעְתִּ֛י אֶת־חֻקֵּ֥י הָאֱלֹהִ֖ים וְאֶת־תּוֹרֹתָֽיו׃
+TOK: 0:כִּֽי־ 1:יִהְיֶ֨ה 2:לָהֶ֤ם 3:דָּבָר֙ 4:בָּ֣א 5:אֵלַ֔י 6:וְשָׁ֣פַטְתִּ֔י 7:בֵּ֥ין 8:אִ֖ישׁ 9:וּבֵ֣ין 10:רֵעֵ֑הוּ 11:וְהוֹדַעְתִּ֛י 12:אֶת־ 13:חֻקֵּ֥י 14:הָאֱלֹהִ֖ים 15:וְאֶת־ 16:תּוֹרֹתָֽיו׃
+EN: “Whenever they have a dispute, it is brought to#0 me to#1 judge between one man and#0 another, and#1 I make known to#2 them the statutes and#2 laws of God.”
+g 0 = Whenever
+g 1 = have
+g 2 = they // The Hebrew possessive expression “to them” becomes the English subject with “have.”
+g 3 = a dispute
+g 4 = it is brought
+g 5 = to#0 me
+g 6 = to#1 judge
+g 7 = between
+g 8 = one man
+g 9 = and#0
+g 10 = another
+g 11 = and#1 I make known
+s 12 = Untranslated direct-object marker, preceding “statutes.”
+g 13 = the statutes
+g 14 = of God
+g 15 = and#2
+g 16 = laws
+t to#2 them = BSB supplies the recipient for the second clause.
+
+@ 18:17
+HE: וַיֹּ֛אמֶר חֹתֵ֥ן מֹשֶׁ֖ה אֵלָ֑יו לֹא־טוֹב֙ הַדָּבָ֔ר אֲשֶׁ֥ר אַתָּ֖ה עֹשֶֽׂה׃
+TOK: 0:וַיֹּ֛אמֶר 1:חֹתֵ֥ן 2:מֹשֶׁ֖ה 3:אֵלָ֑יו 4:לֹא־ 5:טוֹב֙ 6:הַדָּבָ֔ר 7:אֲשֶׁ֥ר 8:אַתָּ֖ה 9:עֹשֶֽׂה׃
+EN: But Moses’ father-in-law said to him, “What you are doing is not good.
+g 0 = But + said
+g 1 = father-in-law
+g 2 = Moses
+g 3 = to him
+g 4 = not
+g 5 = good
+g 6 7 = What
+g 8 = you
+g 9 = are doing
+t is = Supplied copula before the Hebrew adjective.
+
+@ 18:18
+HE: נָבֹ֣ל תִּבֹּ֔ל גַּם־אַתָּ֕ה גַּם־הָעָ֥ם הַזֶּ֖ה אֲשֶׁ֣ר עִמָּ֑ךְ כִּֽי־כָבֵ֤ד מִמְּךָ֙ הַדָּבָ֔ר לֹא־תוּכַ֥ל עֲשֹׂ֖הוּ לְבַדֶּֽךָ׃
+TOK: 0:נָבֹ֣ל 1:תִּבֹּ֔ל 2:גַּם־ 3:אַתָּ֕ה 4:גַּם־ 5:הָעָ֥ם 6:הַזֶּ֖ה 7:אֲשֶׁ֣ר 8:עִמָּ֑ךְ 9:כִּֽי־ 10:כָבֵ֤ד 11:מִמְּךָ֙ 12:הַדָּבָ֔ר 13:לֹא־ 14:תוּכַ֥ל 15:עֲשֹׂ֖הוּ 16:לְבַדֶּֽךָ׃
+EN: Surely you#0 and these people with you#1 will wear yourselves out, because the task is too heavy for you#2. You cannot handle it alone.
+g 0 1 = Surely + will wear yourselves out
+s 2 = The first “both” of the Hebrew paired particle has no separate English.
+g 3 = you#0
+g 4 = and
+g 5 = people
+g 6 = these
+s 7 = Hebrew relative pronoun implicit in “people with you.”
+g 8 = with you
+g 9 = because
+g 10 = too heavy
+g 11 = for you
+g 12 = the task
+g 13 14 = You cannot
+g 15 = handle it
+g 16 = alone
+t is = Supplied copula before the Hebrew adjective.
+
+@ 18:19
+HE: עַתָּ֞ה שְׁמַ֤ע בְּקֹלִי֙ אִיעָ֣צְךָ֔ וִיהִ֥י אֱלֹהִ֖ים עִמָּ֑ךְ הֱיֵ֧ה אַתָּ֣ה לָעָ֗ם מ֚וּל הָֽאֱלֹהִ֔ים וְהֵבֵאתָ֥ אַתָּ֛ה אֶת־הַדְּבָרִ֖ים אֶל־הָאֱלֹהִֽים׃
+TOK: 0:עַתָּ֞ה 1:שְׁמַ֤ע 2:בְּקֹלִי֙ 3:אִיעָ֣צְךָ֔ 4:וִיהִ֥י 5:אֱלֹהִ֖ים 6:עִמָּ֑ךְ 7:הֱיֵ֧ה 8:אַתָּ֣ה 9:לָעָ֗ם 10:מ֚וּל 11:הָֽאֱלֹהִ֔ים 12:וְהֵבֵאתָ֥ 13:אַתָּ֛ה 14:אֶת־ 15:הַדְּבָרִ֖ים 16:אֶל־ 17:הָאֱלֹהִֽים׃
+EN: Now listen to#0 me; I will give you#0 some advice, and#0 may God#0 be#0 with you#1. You must be#1 the people’s representative before God#1 and#1 bring their causes to#1 Him.
+g 0 = Now
+g 1 = listen
+g 2 = to#0 me // BSB renders “to my voice” as “to me.”
+g 3 = I will give you some advice
+g 4 = and#0 may + be#0
+g 5 = God#0
+g 6 = with you
+g 7 = must be
+g 8 = You
+g 9 = the people’s
+g 10 = before
+g 11 = God#1
+g 12 = and#1 bring
+s 13 = Hebrew repeats the subject “you”; BSB shares its initial “You” with “bring.”
+s 14 = Untranslated direct-object marker.
+g 15 = causes
+g 16 = to#1
+g 17 = Him
+t representative = BSB supplies a role for the Hebrew expression “be for the people before God.”
+t their = The Hebrew noun “causes” has no possessive suffix.
+
+@ 18:20
+HE: וְהִזְהַרְתָּ֣ה אֶתְהֶ֔ם אֶת־הַחֻקִּ֖ים וְאֶת־הַתּוֹרֹ֑ת וְהוֹדַעְתָּ֣ לָהֶ֗ם אֶת־הַדֶּ֙רֶךְ֙ יֵ֣לְכוּ בָ֔הּ וְאֶת־הַֽמַּעֲשֶׂ֖ה אֲשֶׁ֥ר יַעֲשֽׂוּן׃
+TOK: 0:וְהִזְהַרְתָּ֣ה 1:אֶתְהֶ֔ם 2:אֶת־ 3:הַחֻקִּ֖ים 4:וְאֶת־ 5:הַתּוֹרֹ֑ת 6:וְהוֹדַעְתָּ֣ 7:לָהֶ֗ם 8:אֶת־ 9:הַדֶּ֙רֶךְ֙ 10:יֵ֣לְכוּ 11:בָ֔הּ 12:וְאֶת־ 13:הַֽמַּעֲשֶׂ֖ה 14:אֲשֶׁ֥ר 15:יַעֲשֽׂוּן׃
+EN: Teach them#0 the#0 statutes and#0 laws, and#1 show them#1 the#1 way to live and#2 the#2 work they must do.
+g 0 = Teach
+g 1 = them#0
+s 2 = Untranslated direct-object marker, preceding “statutes.”
+g 3 = the#0 statutes
+g 4 = and#0
+g 5 = laws
+g 6 = and#1 show
+g 7 = them#1
+s 8 = Untranslated direct-object marker, preceding “way.”
+g 9 = the#1 way
+g 10 = to live
+s 11 = The Hebrew “in it” has no separate English in “way to live.”
+g 12 = and#2
+g 13 = the#2 work
+s 14 = The Hebrew relative pronoun is implicit in “the work they must do.”
+g 15 = they must do
+
+@ 18:21
+HE: וְאַתָּ֣ה תֶחֱזֶ֣ה מִכָּל־הָ֠עָם אַנְשֵׁי־חַ֜יִל יִרְאֵ֧י אֱלֹהִ֛ים אַנְשֵׁ֥י אֱמֶ֖ת שֹׂ֣נְאֵי בָ֑צַע וְשַׂמְתָּ֣ עֲלֵהֶ֗ם שָׂרֵ֤י אֲלָפִים֙ שָׂרֵ֣י מֵא֔וֹת שָׂרֵ֥י חֲמִשִּׁ֖ים וְשָׂרֵ֥י עֲשָׂרֹֽת׃
+TOK: 0:וְאַתָּ֣ה 1:תֶחֱזֶ֣ה 2:מִכָּל־ 3:הָ֠עָם 4:אַנְשֵׁי־ 5:חַ֜יִל 6:יִרְאֵ֧י 7:אֱלֹהִ֛ים 8:אַנְשֵׁ֥י 9:אֱמֶ֖ת 10:שֹׂ֣נְאֵי 11:בָ֑צַע 12:וְשַׂמְתָּ֣ 13:עֲלֵהֶ֗ם 14:שָׂרֵ֤י 15:אֲלָפִים֙ 16:שָׂרֵ֣י 17:מֵא֔וֹת 18:שָׂרֵ֥י 19:חֲמִשִּׁ֖ים 20:וְשָׂרֵ֥י 21:עֲשָׂרֹֽת׃
+EN: Furthermore, select capable men#0 from among the#0 people#0—God-fearing, trustworthy men#1 who are averse to dishonest gain. Appoint them over the#1 people#1 as leaders of#0 thousands, of#1 hundreds, of#2 fifties, and of#3 tens.
+g 0 = Furthermore
+g 1 = select
+g 2 = from among
+g 3 = the#0 people
+g 4 = men#0
+g 5 = capable
+g 6 7 = God-fearing
+g 8 = men#1
+g 9 = trustworthy
+g 10 = who are averse to
+g 11 = dishonest gain
+g 12 = Appoint
+g 13 = over the people // “The people” renders the suffix on “over.”
+g 14 = as leaders
+g 15 = of#0 thousands
+s 16 18 = Hebrew repeats “leaders,” which BSB states once before the list.
+g 17 = of#1 hundreds
+g 19 = of#2 fifties
+g 20 = and
+g 21 = of#3 tens
+t them = BSB supplies the appointees as the English direct object.
+
+@ 18:22
+HE: וְשָׁפְט֣וּ אֶת־הָעָם֮ בְּכָל־עֵת֒ וְהָיָ֞ה כָּל־הַדָּבָ֤ר הַגָּדֹל֙ יָבִ֣יאוּ אֵלֶ֔יךָ וְכָל־הַדָּבָ֥ר הַקָּטֹ֖ן יִשְׁפְּטוּ־הֵ֑ם וְהָקֵל֙ מֵֽעָלֶ֔יךָ וְנָשְׂא֖וּ אִתָּֽךְ׃
+TOK: 0:וְשָׁפְט֣וּ 1:אֶת־ 2:הָעָם֮ 3:בְּכָל־ 4:עֵת֒ 5:וְהָיָ֞ה 6:כָּל־ 7:הַדָּבָ֤ר 8:הַגָּדֹל֙ 9:יָבִ֣יאוּ 10:אֵלֶ֔יךָ 11:וְכָל־ 12:הַדָּבָ֥ר 13:הַקָּטֹ֖ן 14:יִשְׁפְּטוּ־ 15:הֵ֑ם 16:וְהָקֵל֙ 17:מֵֽעָלֶ֔יךָ 18:וְנָשְׂא֖וּ 19:אִתָּֽךְ׃
+EN: Have these men judge#0 the people at all#0 times. Then they#0 can#0 bring you#0 any major issue, but all#1 minor cases they#1 can#1 judge#1 on their own, so that your load may be lightened as they#2 share it with you#1.
+g 0 = Have + judge#0
+s 1 = Untranslated direct-object marker.
+g 2 = the people
+g 3 = at all
+g 4 = times
+g 5 = Then
+g 6 = any
+g 7 = issue
+g 8 = major
+g 9 = they#0 can bring
+g 10 = you#0
+g 11 = but all
+g 12 = cases
+g 13 = minor
+g 14 = can#1 judge
+g 15 = they#1 + on their own
+g 16 = so that + may be lightened
+g 17 = your
+g 18 = as they share
+g 19 = with you
+t these men = BSB supplies a nominal subject for Hebrew “let them judge.”
+t load = BSB supplies a noun in its passive expression “may be lightened.”
+t it = BSB supplies the load as the object of “share.”
+
+@ 18:23
+HE: אִ֣ם אֶת־הַדָּבָ֤ר הַזֶּה֙ תַּעֲשֶׂ֔ה וְצִוְּךָ֣ אֱלֹהִ֔ים וְיָֽכָלְתָּ֖ עֲמֹ֑ד וְגַם֙ כָּל־הָעָ֣ם הַזֶּ֔ה עַל־מְקֹמ֖וֹ יָבֹ֥א בְשָׁלֽוֹם׃
+TOK: 0:אִ֣ם 1:אֶת־ 2:הַדָּבָ֤ר 3:הַזֶּה֙ 4:תַּעֲשֶׂ֔ה 5:וְצִוְּךָ֣ 6:אֱלֹהִ֔ים 7:וְיָֽכָלְתָּ֖ 8:עֲמֹ֑ד 9:וְגַם֙ 10:כָּל־ 11:הָעָ֣ם 12:הַזֶּ֔ה 13:עַל־ 14:מְקֹמ֖וֹ 15:יָבֹ֥א 16:בְשָׁלֽוֹם׃
+EN: If you#0 follow this advice and#0 God so directs you#1, then you#2 will be able to endure, and#1 all these people can go home in peace.”
+g 0 = If
+s 1 = Untranslated direct-object marker.
+g 2 = advice
+g 3 = this
+g 4 = you#0 follow
+g 5 = and#0 + so directs you
+g 6 = God
+g 7 = then you will be able
+g 8 = to endure
+g 9 = and#1
+g 10 = all
+g 11 = people
+g 12 = these
+s 13 = The destination preposition has no separate English before “home.”
+g 14 = home
+g 15 = can go
+g 16 = in peace
+
+@ 18:24
+HE: וַיִּשְׁמַ֥ע מֹשֶׁ֖ה לְק֣וֹל חֹתְנ֑וֹ וַיַּ֕עַשׂ כֹּ֖ל אֲשֶׁ֥ר אָמָֽר׃
+TOK: 0:וַיִּשְׁמַ֥ע 1:מֹשֶׁ֖ה 2:לְק֣וֹל 3:חֹתְנ֑וֹ 4:וַיַּ֕עַשׂ 5:כֹּ֖ל 6:אֲשֶׁ֥ר 7:אָמָֽר׃
+EN: Moses listened to his father-in-law and did everything he said.
+g 0 = listened
+g 1 = Moses
+g 2 = to // “Voice” is implicit in “listened to his father-in-law.”
+g 3 = his father-in-law
+g 4 = and did
+g 5 6 = everything
+g 7 = he said
+
+@ 18:25
+HE: וַיִּבְחַ֨ר מֹשֶׁ֤ה אַנְשֵׁי־חַ֙יִל֙ מִכָּל־יִשְׂרָאֵ֔ל וַיִתֵּ֥ן אֹתָ֛ם רָאשִׁ֖ים עַל־הָעָ֑ם שָׂרֵ֤י אֲלָפִים֙ שָׂרֵ֣י מֵא֔וֹת שָׂרֵ֥י חֲמִשִּׁ֖ים וְשָׂרֵ֥י עֲשָׂרֹֽת׃
+TOK: 0:וַיִּבְחַ֨ר 1:מֹשֶׁ֤ה 2:אַנְשֵׁי־ 3:חַ֙יִל֙ 4:מִכָּל־ 5:יִשְׂרָאֵ֔ל 6:וַיִתֵּ֥ן 7:אֹתָ֛ם 8:רָאשִׁ֖ים 9:עַל־ 10:הָעָ֑ם 11:שָׂרֵ֤י 12:אֲלָפִים֙ 13:שָׂרֵ֣י 14:מֵא֔וֹת 15:שָׂרֵ֥י 16:חֲמִשִּׁ֖ים 17:וְשָׂרֵ֥י 18:עֲשָׂרֹֽת׃
+EN: So Moses chose capable men from all Israel and#0 made them heads over the people as leaders of#0 thousands, of#1 hundreds, of#2 fifties, and#1 of#3 tens.
+g 0 = So + chose
+g 1 = Moses
+g 2 = men
+g 3 = capable
+g 4 = from all
+g 5 = Israel
+g 6 = and#0 made
+g 7 = them
+g 8 = heads
+g 9 = over
+g 10 = the people
+g 11 = as leaders
+g 12 = of#0 thousands
+s 13 15 = Hebrew repeats “leaders,” which BSB states once before the list.
+g 14 = of#1 hundreds
+g 16 = of#2 fifties
+g 17 = and#1
+g 18 = of#3 tens
+
+@ 18:26
+HE: וְשָׁפְט֥וּ אֶת־הָעָ֖ם בְּכָל־עֵ֑ת אֶת־הַדָּבָ֤ר הַקָּשֶׁה֙ יְבִיא֣וּן אֶל־מֹשֶׁ֔ה וְכָל־הַדָּבָ֥ר הַקָּטֹ֖ן יִשְׁפּוּט֥וּ הֵֽם׃
+TOK: 0:וְשָׁפְט֥וּ 1:אֶת־ 2:הָעָ֖ם 3:בְּכָל־ 4:עֵ֑ת 5:אֶת־ 6:הַדָּבָ֤ר 7:הַקָּשֶׁה֙ 8:יְבִיא֣וּן 9:אֶל־ 10:מֹשֶׁ֔ה 11:וְכָל־ 12:הַדָּבָ֥ר 13:הַקָּטֹ֖ן 14:יִשְׁפּוּט֥וּ 15:הֵֽם׃
+EN: And they#0 judged the#0 people at all times; they#1 would#0 bring the#1 difficult cases to Moses, but any minor issue they#2 would#1 judge themselves.
+g 0 = And they judged
+s 1 5 = Untranslated direct-object markers.
+g 2 = the#0 people
+g 3 = at all
+g 4 = times
+g 6 = cases
+g 7 = the#1 difficult
+g 8 = they#1 would bring
+g 9 = to
+g 10 = Moses
+g 11 = but any
+g 12 = issue
+g 13 = minor
+g 14 = would#1 judge
+g 15 = they#2 + themselves
+
+@ 18:27
+HE: וַיְשַׁלַּ֥ח מֹשֶׁ֖ה אֶת־חֹתְנ֑וֹ וַיֵּ֥לֶךְ ל֖וֹ אֶל־אַרְצֽוֹ׃
+TOK: 0:וַיְשַׁלַּ֥ח 1:מֹשֶׁ֖ה 2:אֶת־ 3:חֹתְנ֑וֹ 4:וַיֵּ֥לֶךְ 5:ל֖וֹ 6:אֶל־ 7:אַרְצֽוֹ׃
+EN: Then Moses sent his#0 father-in-law on his#1 way, and Jethro returned to his#2 own land.
+g 0 = Then + sent + on + way
+g 1 = Moses
+s 2 = Untranslated direct-object marker.
+g 3 = his#0 father-in-law
+g 4 = and + returned
+s 5 = The Hebrew has a reflexive “for himself” in the return clause, with no separate English.
+g 6 = to
+g 7 = his#2 own land
+t Jethro = BSB supplies the subject’s name from the ending of “returned.”
+t his#1 = BSB supplies the possessive in “sent … on his way.”

@@ -1,0 +1,292 @@
+# Old Testament BSB review: Ezekiel 35
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 35:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Moreover, the#0 word of the#1 LORD came to me, saying,
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+g 0 = Moreover + came
+g 1 = the#0 word
+
+@ 35:2
+HE: בֶּן־אָדָ֕ם שִׂ֥ים פָּנֶ֖יךָ עַל־הַ֣ר שֵׂעִ֑יר וְהִנָּבֵ֖א עָלָֽיו׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:שִׂ֥ים 3:פָּנֶ֖יךָ 4:עַל־ 5:הַ֣ר 6:שֵׂעִ֑יר 7:וְהִנָּבֵ֖א 8:עָלָֽיו׃
+EN: “Son of man, set your face against#0 Mount Seir and prophesy against#1 it,
+g 0 = Son
+g 1 = of man
+g 2 = set
+g 3 = your face
+g 4 = against#0
+g 5 = Mount
+g 6 = Seir
+g 7 = and prophesy
+g 8 = against#1 it
+
+@ 35:3
+HE: וְאָמַ֣רְתָּ לּ֗וֹ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה הִנְנִ֥י אֵלֶ֖יךָ הַר־שֵׂעִ֑יר וְנָטִ֤יתִי יָדִי֙ עָלֶ֔יךָ וּנְתַתִּ֖יךָ שְׁמָמָ֥ה וּמְשַׁמָּֽה׃
+TOK: 0:וְאָמַ֣רְתָּ 1:לּ֗וֹ 2:כֹּ֤ה 3:אָמַר֙ 4:אֲדֹנָ֣י 5:יְהוִ֔ה 6:הִנְנִ֥י 7:אֵלֶ֖יךָ 8:הַר־ 9:שֵׂעִ֑יר 10:וְנָטִ֤יתִי 11:יָדִי֙ 12:עָלֶ֔יךָ 13:וּנְתַתִּ֖יךָ 14:שְׁמָמָ֥ה 15:וּמְשַׁמָּֽה׃
+EN: and#0 declare that this is what the Lord GOD says:  Behold, I#0 am against#0 you#0, O Mount Seir. I#1 will stretch out My hand against#1 you#1 and#1 make you#2 a desolate waste.
+g 0 = and#0 declare
+g 2 = that this is what
+g 3 = says
+g 4 = the Lord
+g 5 = GOD
+g 9 = Seir
+g 10 = I#1 will stretch out
+g 11 = My hand
+g 12 = against#1 you
+g 15 = waste
+g 6 = Behold + I#0
+g 7 = against#0 you
+g 8 = Mount
+g 13 = and#1 make you
+g 14 = a desolate
+s 1 = addressee implicit from the preceding command
+t am = supplied copula
+t O = English vocative marker
+
+@ 35:4
+HE: עָרֶ֙יךָ֙ חָרְבָּ֣ה אָשִׂ֔ים וְאַתָּ֖ה שְׁמָמָ֣ה תִֽהְיֶ֑ה וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:עָרֶ֙יךָ֙ 1:חָרְבָּ֣ה 2:אָשִׂ֔ים 3:וְאַתָּ֖ה 4:שְׁמָמָ֣ה 5:תִֽהְיֶ֑ה 6:וְיָדַעְתָּ֖ 7:כִּֽי־ 8:אֲנִ֥י 9:יְהוָֽה׃
+EN: I#0 will#0 turn your cities into ruins, and you#0 will#1 become a desolation.   Then you#1 will#2 know that I#1 am the LORD.
+g 1 = ruins
+g 3 = and you
+g 4 = a desolation
+g 5 = will#1 become
+g 6 = Then you will know
+g 7 = that
+g 8 = I#1
+g 9 = the LORD
+g 0 = your cities
+g 2 = I#0 will turn + into
+t am = supplied copula
+
+@ 35:5
+HE: יַ֗עַן הֱי֤וֹת לְךָ֙ אֵיבַ֣ת עוֹלָ֔ם וַתַּגֵּ֥ר אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל עַל־יְדֵי־חָ֑רֶב בְּעֵ֣ת אֵידָ֔ם בְּעֵ֖ת עֲוֺ֥ן קֵֽץ׃
+TOK: 0:יַ֗עַן 1:הֱי֤וֹת 2:לְךָ֙ 3:אֵיבַ֣ת 4:עוֹלָ֔ם 5:וַתַּגֵּ֥ר 6:אֶת־ 7:בְּנֵֽי־ 8:יִשְׂרָאֵ֖ל 9:עַל־ 10:יְדֵי־ 11:חָ֑רֶב 12:בְּעֵ֣ת 13:אֵידָ֔ם 14:בְּעֵ֖ת 15:עֲוֺ֥ן 16:קֵֽץ׃
+EN: Because you harbored an ancient hatred and delivered the#0 Israelites over to the#1 sword in the#2 time of#0 their#0 disaster at the#3 final stage of#1 their#1 punishment,
+g 0 = Because
+g 3 = hatred
+g 4 = an ancient
+g 5 = and delivered
+g 11 = the#1 sword
+g 12 = in the time
+g 13 = of#0 their disaster
+g 1 2 = you harbored
+g 7 8 = the#0 Israelites
+g 9 10 = over to
+g 14 = at + the#3 + stage
+g 15 = of#1 their punishment
+g 16 = final
+s 6 = unrendered direct-object marker
+
+@ 35:6
+HE: לָכֵ֣ן חַי־אָ֗נִי נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה כִּֽי־לְדָ֥ם אֶעֶשְׂךָ֖ וְדָ֣ם יִרְדֲּפֶ֑ךָ אִם־לֹ֥א דָ֛ם שָׂנֵ֖אתָ וְדָ֥ם יִרְדֲּפֶֽךָ׃
+TOK: 0:לָכֵ֣ן 1:חַי־ 2:אָ֗נִי 3:נְאֻם֙ 4:אֲדֹנָ֣י 5:יְהוִ֔ה 6:כִּֽי־ 7:לְדָ֥ם 8:אֶעֶשְׂךָ֖ 9:וְדָ֣ם 10:יִרְדֲּפֶ֑ךָ 11:אִם־ 12:לֹ֥א 13:דָ֛ם 14:שָׂנֵ֖אתָ 15:וְדָ֥ם 16:יִרְדֲּפֶֽךָ׃
+EN: therefore as#0 surely as#1 I#0 live, declares the Lord GOD, I#1 will#0 give you#0 over to bloodshed#0 and it#0 will#1 pursue#0 you#1. Since you#2 did not hate bloodshed#1, it#1 will#2 pursue#1 you#3.
+g 0 = therefore
+g 3 = declares
+g 4 = the Lord
+g 5 = GOD
+g 7 = to bloodshed
+g 8 = I#1 will give you over
+g 9 = and it
+g 10 = will#1 pursue you
+g 11 = Since
+g 13 = bloodshed#1
+g 15 = it#1
+g 16 = will#2 pursue you
+g 1 = as#0 surely as + live
+g 2 = I#0
+g 12 = not
+g 14 = you#2 + hate
+s 6 = introductory clause marker implicit after the oath
+t did = supplied English negative auxiliary
+
+@ 35:7
+HE: וְנָֽתַתִּי֙ אֶת־הַ֣ר שֵׂעִ֔יר לְשִֽׁמְמָ֖ה וּשְׁמָמָ֑ה וְהִכְרַתִּ֥י מִמֶּ֖נּוּ עֹבֵ֥ר וָשָֽׁב׃
+TOK: 0:וְנָֽתַתִּי֙ 1:אֶת־ 2:הַ֣ר 3:שֵׂעִ֔יר 4:לְשִֽׁמְמָ֖ה 5:וּשְׁמָמָ֑ה 6:וְהִכְרַתִּ֥י 7:מִמֶּ֖נּוּ 8:עֹבֵ֥ר 9:וָשָֽׁב׃
+EN: I will#0 make Mount Seir a desolate waste and#0 will#1 cut off from it those who come and#1 go.
+g 0 = I will make
+g 2 = Mount
+g 3 = Seir
+g 4 = a desolate
+g 5 = waste
+g 6 = and#0 will cut off
+g 7 = from it
+g 8 = and#1 go
+g 9 = those who come
+s 1 = unrendered direct-object marker
+
+@ 35:8
+HE: וּמִלֵּאתִ֥י אֶת־הָרָ֖יו חֲלָלָ֑יו גִּבְעוֹתֶ֤יךָ וְגֵאוֹתֶ֙יךָ֙ וְכָל־אֲפִיקֶ֔יךָ חַלְלֵי־חֶ֖רֶב יִפְּל֥וּ בָהֶֽם׃
+TOK: 0:וּמִלֵּאתִ֥י 1:אֶת־ 2:הָרָ֖יו 3:חֲלָלָ֑יו 4:גִּבְעוֹתֶ֤יךָ 5:וְגֵאוֹתֶ֙יךָ֙ 6:וְכָל־ 7:אֲפִיקֶ֔יךָ 8:חַלְלֵי־ 9:חֶ֖רֶב 10:יִפְּל֥וּ 11:בָהֶֽם׃
+EN: I will#0 fill its mountains with the#0 slain; those killed by the#1 sword will#1 fall on your#0 hills, in#0 your#1 valleys, and in#1 all your#2 ravines.
+g 0 = I will fill
+g 2 = its mountains
+g 3 = with the slain
+g 4 = on your hills
+g 5 = in#0 your valleys
+g 6 = and in all
+g 7 = your#2 ravines
+g 8 = those killed
+g 9 = by the sword
+g 10 = will#1 fall
+s 1 = unrendered direct-object marker
+s 11 = resumptive location carried by the three preceding English phrases
+
+@ 35:9
+HE: שִֽׁמְמ֤וֹת עוֹלָם֙ אֶתֶּנְךָ֔ וְעָרֶ֖יךָ לֹ֣א תישבנה וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:שִֽׁמְמ֤וֹת 1:עוֹלָם֙ 2:אֶתֶּנְךָ֔ 3:וְעָרֶ֖יךָ 4:לֹ֣א 5:תישבנה 6:וִֽידַעְתֶּ֖ם 7:כִּֽי־ 8:אֲנִ֥י 9:יְהוָֽה׃
+EN: I#0 will#0 make you#0 a perpetual desolation, and your cities will#1 not be inhabited. Then you#1 will#2 know that I#1 am the LORD.
+g 3 = and your cities
+g 6 = Then you will know
+g 7 = that
+g 8 = I#1
+g 9 = the LORD
+g 0 = a + desolation
+g 1 = perpetual
+g 2 = I#0 will make you
+g 4 = not
+g 5 = will#1 + be inhabited
+t am = supplied copula
+
+@ 35:10
+HE: יַ֣עַן אֲ֠מָרְךָ אֶת־שְׁנֵ֨י הַגּוֹיִ֜ם וְאֶת־שְׁתֵּ֧י הָאֲרָצ֛וֹת לִ֥י תִהְיֶ֖ינָה וִֽירַשְׁנ֑וּהָ וַֽיהוָ֖ה שָׁ֥ם הָיָֽה׃
+TOK: 0:יַ֣עַן 1:אֲ֠מָרְךָ 2:אֶת־ 3:שְׁנֵ֨י 4:הַגּוֹיִ֜ם 5:וְאֶת־ 6:שְׁתֵּ֧י 7:הָאֲרָצ֛וֹת 8:לִ֥י 9:תִהְיֶ֖ינָה 10:וִֽירַשְׁנ֑וּהָ 11:וַֽיהוָ֖ה 12:שָׁ֥ם 13:הָיָֽה׃
+EN: Because you have said, ‘These two nations and#0 countries will#0 be ours, and#1 we will#1 possess them,’ even though the LORD was there,
+g 0 = Because
+g 1 = you have said
+g 4 = nations
+g 5 = and#0
+g 7 = countries
+g 8 = ours
+g 9 = will#0 be
+g 10 = and#1 we will possess them
+g 11 = even though the LORD
+g 12 = there
+g 13 = was
+g 3 = two
+s 2 = unrendered direct-object marker
+s 6 = second numeral implicit in the coordinated English nouns
+t These = supplied demonstrative
+
+@ 35:11
+HE: לָכֵ֣ן חַי־אָ֗נִי נְאֻם֮ אֲדֹנָ֣י יְהוִה֒ וְעָשִׂ֗יתִי כְּאַפְּךָ֙ וּכְקִנְאָ֣תְךָ֔ אֲשֶׁ֣ר עָשִׂ֔יתָה מִשִּׂנְאָתֶ֖יךָ בָּ֑ם וְנוֹדַ֥עְתִּי בָ֖ם כַּאֲשֶׁ֥ר אֶשְׁפְּטֶֽךָ׃
+TOK: 0:לָכֵ֣ן 1:חַי־ 2:אָ֗נִי 3:נְאֻם֮ 4:אֲדֹנָ֣י 5:יְהוִה֒ 6:וְעָשִׂ֗יתִי 7:כְּאַפְּךָ֙ 8:וּכְקִנְאָ֣תְךָ֔ 9:אֲשֶׁ֣ר 10:עָשִׂ֔יתָה 11:מִשִּׂנְאָתֶ֖יךָ 12:בָּ֑ם 13:וְנוֹדַ֥עְתִּי 14:בָ֖ם 15:כַּאֲשֶׁ֥ר 16:אֶשְׁפְּטֶֽךָ׃
+EN: therefore as#0 surely as#1 I#0 live, declares the#0 Lord GOD, I#1 will#0 treat you#0 according to the#1 anger and#0 jealousy you#1 showed in your hatred against them#0, and#1 I#2 will#1 make Myself known among them#1 when I#3 judge you#2.
+g 0 = therefore
+g 3 = declares
+g 4 = the#0 Lord
+g 5 = GOD
+g 6 = I#1 will treat you
+g 7 = according to the anger
+g 8 = and#0 jealousy
+g 10 = you#1 showed
+g 11 = in your hatred
+g 12 = against them
+g 13 = and#1 I will make Myself known
+g 14 = among them
+g 15 = when
+g 16 = I#3 judge you
+g 1 = as#0 surely as + live
+g 2 = I#0
+s 9 = relative implicit in the following English clause
+
+@ 35:12
+HE: וְֽיָדַעְתָּ֮ כִּֽי־אֲנִ֣י יְהוָה֒ שָׁמַ֣עְתִּי׀ אֶת־כָּל־נָאָֽצוֹתֶ֗יךָ אֲשֶׁ֥ר אָמַ֛רְתָּ עַל־הָרֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֣ר׀ שממה לָ֥נוּ נִתְּנ֖וּ לְאָכְלָֽה׃
+TOK: 0:וְֽיָדַעְתָּ֮ 1:כִּֽי־ 2:אֲנִ֣י 3:יְהוָה֒ 4:שָׁמַ֣עְתִּי׀ 5:אֶת־ 6:כָּל־ 7:נָאָֽצוֹתֶ֗יךָ 8:אֲשֶׁ֥ר 9:אָמַ֛רְתָּ 10:עַל־ 11:הָרֵ֥י 12:יִשְׂרָאֵ֖ל 13:לֵאמֹ֣ר׀ 14:שממה 15:לָ֥נוּ 16:נִתְּנ֖וּ 17:לְאָכְלָֽה׃
+EN: Then you#0 will know that I, the#0 LORD, have heard every contemptuous word you#1 uttered against the#1 mountains of Israel when you#2 said, ‘They are#0 desolate; they are#1 given to#0 us to#1 devour!’
+g 0 = Then you will know
+g 1 = that
+g 2 = I
+g 3 = the#0 LORD
+g 4 = have heard
+g 6 = every
+g 7 = contemptuous word
+g 9 = you#1 uttered
+g 10 = against
+g 11 = the#1 mountains
+g 12 = of Israel
+g 15 = to#0 us
+g 16 = they are given
+g 17 = to#1 devour
+g 13 = you#2 said
+g 14 = desolate
+s 5 = unrendered direct-object marker
+s 8 = relative implicit in the English phrase
+t when = supplied connector introducing the quote
+t They = supplied subject
+t are#0 = supplied copula
+
+@ 35:13
+HE: וַתַּגְדִּ֤ילוּ עָלַי֙ בְּפִיכֶ֔ם וְהַעְתַּרְתֶּ֥ם עָלַ֖י דִּבְרֵיכֶ֑ם אֲנִ֖י שָׁמָֽעְתִּי׃
+TOK: 0:וַתַּגְדִּ֤ילוּ 1:עָלַי֙ 2:בְּפִיכֶ֔ם 3:וְהַעְתַּרְתֶּ֥ם 4:עָלַ֖י 5:דִּבְרֵיכֶ֑ם 6:אֲנִ֖י 7:שָׁמָֽעְתִּי׃
+EN: You boasted against#0 Me#0 with your#0 mouth and multiplied your#1 words against#1 Me#1. I heard it Myself!
+g 0 = You boasted
+g 1 = against#0 Me
+g 2 = with your mouth
+g 3 = and multiplied
+g 4 = against#1 Me
+g 5 = your#1 words
+g 6 = I + Myself
+g 7 = heard
+t it = supplied object of hearing
+
+@ 35:14
+HE: כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה כִּשְׂמֹ֙חַ֙ כָּל־הָאָ֔רֶץ שְׁמָמָ֖ה אֶעֱשֶׂה־לָּֽךְ׃
+TOK: 0:כֹּ֥ה 1:אָמַ֖ר 2:אֲדֹנָ֣י 3:יְהוִ֑ה 4:כִּשְׂמֹ֙חַ֙ 5:כָּל־ 6:הָאָ֔רֶץ 7:שְׁמָמָ֖ה 8:אֶעֱשֶׂה־ 9:לָּֽךְ׃
+EN: This is what the#0 Lord GOD says: While the#1 whole earth rejoices, I will make you desolate.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 7 = desolate
+g 8 = I will make
+g 9 = you
+g 4 = While + rejoices
+g 5 = whole
+g 6 = the#1 + earth
+
+@ 35:15
+HE: כְּשִׂמְחָ֨תְךָ֜ לְנַחְלַ֧ת בֵּֽית־יִשְׂרָאֵ֛ל עַ֥ל אֲשֶׁר־שָׁמֵ֖מָה כֵּ֣ן אֶעֱשֶׂה־לָּ֑ךְ שְׁמָמָ֨ה תִֽהְיֶ֤ה הַר־שֵׂעִיר֙ וְכָל־אֱד֣וֹם כֻּלָּ֔הּ וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:כְּשִׂמְחָ֨תְךָ֜ 1:לְנַחְלַ֧ת 2:בֵּֽית־ 3:יִשְׂרָאֵ֛ל 4:עַ֥ל 5:אֲשֶׁר־ 6:שָׁמֵ֖מָה 7:כֵּ֣ן 8:אֶעֱשֶׂה־ 9:לָּ֑ךְ 10:שְׁמָמָ֨ה 11:תִֽהְיֶ֤ה 12:הַר־ 13:שֵׂעִיר֙ 14:וְכָל־ 15:אֱד֣וֹם 16:כֻּלָּ֔הּ 17:וְיָדְע֖וּ 18:כִּֽי־ 19:אֲנִ֥י 20:יְהוָֽה׃
+EN: As you#0 rejoiced when the#0 inheritance of#0 the#1 house of#1 Israel became desolate, so#0 will#0 I#0 do to you#1. You will#1 become a desolation, O Mount Seir, and so#1 will#2 all of#2 Edom. Then they will#3 know that I#1 am the#2 LORD.
+g 0 = As you rejoiced
+g 2 = of#0 the house
+g 3 = of#1 Israel
+g 6 = became desolate
+g 7 = so#0
+g 8 = will#0 I do
+g 9 = to you
+g 10 = a desolation
+g 11 = You will become
+g 13 = Seir
+g 15 = of#2 Edom
+g 17 = Then they will know
+g 18 = that
+g 19 = I#1
+g 20 = the#2 LORD
+g 1 = the#0 inheritance
+g 4 5 = when
+g 12 = Mount
+g 14 = and + all
+s 16 = repeated quantifier implicit in the earlier all
+t so#1 will = supplied English resumption of the previous predicate
+t O = English vocative marker
+t am = supplied copula

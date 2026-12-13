@@ -1,0 +1,327 @@
+# Old Testament BSB review: Ezra 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וַיִּגַּע֙ הַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י וּבְנֵ֥י יִשְׂרָאֵ֖ל בֶּעָרִ֑ים וַיֵּאָסְפ֥וּ הָעָ֛ם כְּאִ֥ישׁ אֶחָ֖ד אֶל־יְרוּשָׁלִָֽם׃
+TOK: 0:וַיִּגַּע֙ 1:הַחֹ֣דֶשׁ 2:הַשְּׁבִיעִ֔י 3:וּבְנֵ֥י 4:יִשְׂרָאֵ֖ל 5:בֶּעָרִ֑ים 6:וַיֵּאָסְפ֥וּ 7:הָעָ֛ם 8:כְּאִ֥ישׁ 9:אֶחָ֖ד 10:אֶל־ 11:יְרוּשָׁלִָֽם׃
+EN: By the#0 seventh month, the#1 Israelites had settled in#0 their towns, and the#2 people assembled as one man in#1 Jerusalem.
+g 1 = month
+g 6 = and + assembled
+g 7 = the#2 people
+g 8 = as + man
+g 9 = one
+g 10 = in#1
+g 11 = Jerusalem
+g 0 = By // The Hebrew clause says the month arrived.
+g 2 = the#0 seventh
+g 3 4 = the#1 Israelites
+g 5 = in#0 + towns
+t had settled = The BSB gives a finite verb for the Israelites' presence in the towns.
+t their = English gives the towns' relation to the Israelites explicitly.
+
+@ 3:2
+HE: וַיָּקָם֩ יֵשׁ֨וּעַ בֶּן־יֽוֹצָדָ֜ק וְאֶחָ֣יו הַכֹּהֲנִ֗ים וּזְרֻבָּבֶ֤ל בֶּן־שְׁאַלְתִּיאֵל֙ וְאֶחָ֔יו וַיִּבְנ֕וּ אֶת־מִזְבַּ֖ח אֱלֹהֵ֣י יִשְׂרָאֵ֑ל לְהַעֲל֤וֹת עָלָיו֙ עֹל֔וֹת כַּכָּת֕וּב בְּתוֹרַ֖ת מֹשֶׁ֥ה אִישׁ־הָאֱלֹהִֽים׃
+TOK: 0:וַיָּקָם֩ 1:יֵשׁ֨וּעַ 2:בֶּן־ 3:יֽוֹצָדָ֜ק 4:וְאֶחָ֣יו 5:הַכֹּהֲנִ֗ים 6:וּזְרֻבָּבֶ֤ל 7:בֶּן־ 8:שְׁאַלְתִּיאֵל֙ 9:וְאֶחָ֔יו 10:וַיִּבְנ֕וּ 11:אֶת־ 12:מִזְבַּ֖ח 13:אֱלֹהֵ֣י 14:יִשְׂרָאֵ֑ל 15:לְהַעֲל֤וֹת 16:עָלָיו֙ 17:עֹל֔וֹת 18:כַּכָּת֕וּב 19:בְּתוֹרַ֖ת 20:מֹשֶׁ֥ה 21:אִישׁ־ 22:הָאֱלֹהִֽים׃
+EN: Then Jeshua son#0 of#0 Jozadak and#0 his#0 fellow priests, along with Zerubbabel son#1 of#1 Shealtiel and#1 his#1 associates, began to#0 build the#0 altar of#2 the#1 God#0 of#3 Israel to#1 sacrifice burnt offerings on it#0, as it#1 is written in the#2 Law of#4 Moses the#3 man of#5 God#1.
+g 2 = son#0
+g 3 = of#0 Jozadak
+g 4 = and#0 his fellow
+g 5 = priests
+g 6 = along with Zerubbabel
+g 7 = son#1
+g 8 = of#1 Shealtiel
+g 9 = and#1 his associates
+g 10 = to#0 build
+g 12 = the#0 altar
+g 13 = of#2 the God
+g 14 = of#3 Israel
+g 15 = to#1 sacrifice
+g 16 = on it
+g 17 = burnt offerings
+g 18 = as it is written
+g 19 = in the Law
+g 20 = of#4 Moses
+g 21 = the#3 man
+g 22 = of#5 God
+g 0 = Then + began
+g 1 = Jeshua
+s 11 = Direct-object marker without independent English wording.
+
+@ 3:3
+HE: וַיָּכִ֤ינוּ הַמִּזְבֵּ֙חַ֙ עַל־מְכ֣וֹנֹתָ֔יו כִּ֚י בְּאֵימָ֣ה עֲלֵיהֶ֔ם מֵעַמֵּ֖י הָאֲרָצ֑וֹת ויעל עָלָ֤יו עֹלוֹת֙ לַֽיהוָ֔ה עֹל֖וֹת לַבֹּ֥קֶר וְלָעָֽרֶב׃
+TOK: 0:וַיָּכִ֤ינוּ 1:הַמִּזְבֵּ֙חַ֙ 2:עַל־ 3:מְכ֣וֹנֹתָ֔יו 4:כִּ֚י 5:בְּאֵימָ֣ה 6:עֲלֵיהֶ֔ם 7:מֵעַמֵּ֖י 8:הָאֲרָצ֑וֹת 9:ויעל 10:עָלָ֤יו 11:עֹלוֹת֙ 12:לַֽיהוָ֔ה 13:עֹל֖וֹת 14:לַבֹּ֥קֶר 15:וְלָעָֽרֶב׃
+EN: They set up the#0 altar on#0 its foundation and#0 sacrificed burnt#0 offerings#0 on#1 it to the#1 LORD—both the#2 morning and#1 evening burnt#1 offerings#1—even though they feared the#3 people of the#4 land.
+g 0 = They set up
+g 1 = the#0 altar
+g 2 = on#0
+g 3 = its foundation
+g 4 = even though
+g 7 = the#3 people
+g 8 = of the land
+g 11 = burnt#0 offerings
+g 12 = to the LORD
+g 13 = burnt#1 offerings
+g 14 = the#2 morning
+g 15 = and#1 evening
+g 5 6 = they feared // Literally fear was upon them.
+g 9 = and#0 sacrificed // Written ויעל; read plural וַיַּעֲלוּ, which suits the BSB's prior subject they.
+g 10 = on#1 it
+t both = English explicitly coordinates the morning and evening offerings.
+
+@ 3:4
+HE: וַֽיַּעֲשׂ֛וּ אֶת־חַ֥ג הַסֻּכּ֖וֹת כַּכָּת֑וּב וְעֹלַ֨ת י֤וֹם בְּיוֹם֙ בְּמִסְפָּ֔ר כְּמִשְׁפַּ֖ט דְּבַר־י֥וֹם בְּיוֹמֽוֹ׃
+TOK: 0:וַֽיַּעֲשׂ֛וּ 1:אֶת־ 2:חַ֥ג 3:הַסֻּכּ֖וֹת 4:כַּכָּת֑וּב 5:וְעֹלַ֨ת 6:י֤וֹם 7:בְּיוֹם֙ 8:בְּמִסְפָּ֔ר 9:כְּמִשְׁפַּ֖ט 10:דְּבַר־ 11:י֥וֹם 12:בְּיוֹמֽוֹ׃
+EN: They also celebrated the#0 Feast of Tabernacles in accordance with what is written, and they offered burnt offerings daily based on the#1 number prescribed for each day.
+g 0 = They also celebrated
+g 2 = the#0 Feast
+g 3 = of Tabernacles
+g 4 = in accordance with what is written
+g 6 7 = daily
+g 8 = based on the number
+g 9 = prescribed
+g 5 = and + burnt offerings
+g 10 11 12 = for each day
+s 1 = Direct-object marker without independent English wording.
+t they offered = English adds a finite verb to the burnt offerings described alongside the feast.
+
+@ 3:5
+HE: וְאַחֲרֵי כֵ֞ן עֹלַ֤ת תָּמִיד֙ וְלֶ֣חֳדָשִׁ֔ים וּלְכָל־מוֹעֲדֵ֥י יְהוָ֖ה הַמְקֻדָּשִׁ֑ים וּלְכֹ֛ל מִתְנַדֵּ֥ב נְדָבָ֖ה לַיהוָֽה׃
+TOK: 0:וְאַחֲרֵי 1:כֵ֞ן 2:עֹלַ֤ת 3:תָּמִיד֙ 4:וְלֶ֣חֳדָשִׁ֔ים 5:וּלְכָל־ 6:מוֹעֲדֵ֥י 7:יְהוָ֖ה 8:הַמְקֻדָּשִׁ֑ים 9:וּלְכֹ֛ל 10:מִתְנַדֵּ֥ב 11:נְדָבָ֖ה 12:לַיהוָֽה׃
+EN: After that, they presented the#0 regular burnt offerings#0 and#0 those for#0 New Moons and#1 for#1 all#0 the#1 appointed sacred feasts of the#2 LORD#0, as#0 well as#1 all#1 the#3 freewill offerings#1 brought to the#4 LORD#1.
+g 0 1 = After that
+g 2 = burnt offerings
+g 4 = and#0 + for#0 New Moons
+g 5 = and#1 for all
+g 7 = of the LORD
+g 9 = as#0 well as all
+g 10 = brought
+g 11 = the#3 freewill offerings
+g 12 = to the LORD
+g 3 = the#0 regular
+g 6 = the#1 appointed + feasts
+g 8 = sacred
+t they presented = The BSB supplies a finite verb from the preceding description of the offerings.
+t those = English explicitly repeats the reference to the offerings.
+
+@ 3:6
+HE: מִיּ֤וֹם אֶחָד֙ לַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י הֵחֵ֕לּוּ לְהַעֲל֥וֹת עֹל֖וֹת לַיהוָ֑ה וְהֵיכַ֥ל יְהוָ֖ה לֹ֥א יֻסָּֽד׃
+TOK: 0:מִיּ֤וֹם 1:אֶחָד֙ 2:לַחֹ֣דֶשׁ 3:הַשְּׁבִיעִ֔י 4:הֵחֵ֕לּוּ 5:לְהַעֲל֥וֹת 6:עֹל֖וֹת 7:לַיהוָ֑ה 8:וְהֵיכַ֥ל 9:יְהוָ֖ה 10:לֹ֥א 11:יֻסָּֽד׃
+EN: On the#0 first day of#0 the#1 seventh month, the#2 Israelites began to#0 offer burnt offerings to#1 the#3 LORD#0, although the#4 foundation of#1 the#5 temple of#2 the#6 LORD#1 had not been laid.
+g 4 = began
+g 5 = to#0 offer
+g 6 = burnt offerings
+g 7 = to#1 the LORD
+g 9 = of#2 the LORD
+g 0 = On + day
+g 1 = the#0 first
+g 2 = of#0 + month
+g 3 = the#1 seventh
+g 8 = although + of#1 the temple
+g 10 11 = the#4 foundation + had not been laid
+t the#2 Israelites = English names the subject inferred from the preceding verses.
+
+@ 3:7
+HE: וַיִּ֨תְּנוּ־כֶ֔סֶף לַחֹצְבִ֖ים וְלֶחָרָשִׁ֑ים וּמַאֲכָ֨ל וּמִשְׁתֶּ֜ה וָשֶׁ֗מֶן לַצִּֽדֹנִים֙ וְלַצֹּרִ֔ים לְהָבִיא֩ עֲצֵ֨י אֲרָזִ֤ים מִן־הַלְּבָנוֹן֙ אֶל־יָ֣ם יָפ֔וֹא כְּרִשְׁי֛וֹן כּ֥וֹרֶשׁ מֶֽלֶךְ־פָּרַ֖ס עֲלֵיהֶֽם׃
+TOK: 0:וַיִּ֨תְּנוּ־ 1:כֶ֔סֶף 2:לַחֹצְבִ֖ים 3:וְלֶחָרָשִׁ֑ים 4:וּמַאֲכָ֨ל 5:וּמִשְׁתֶּ֜ה 6:וָשֶׁ֗מֶן 7:לַצִּֽדֹנִים֙ 8:וְלַצֹּרִ֔ים 9:לְהָבִיא֩ 10:עֲצֵ֨י 11:אֲרָזִ֤ים 12:מִן־ 13:הַלְּבָנוֹן֙ 14:אֶל־ 15:יָ֣ם 16:יָפ֔וֹא 17:כְּרִשְׁי֛וֹן 18:כּ֥וֹרֶשׁ 19:מֶֽלֶךְ־ 20:פָּרַ֖ס 21:עֲלֵיהֶֽם׃
+EN: They gave money to#0 the#0 masons and#0 carpenters, and#1 food and#2 drink and#3 oil to#1 the#1 people of#0 Sidon and#4 Tyre to#2 bring cedar logs from Lebanon to#3 Joppa by#0 sea, as authorized by#1 Cyrus king of#1 Persia.
+g 0 = They gave
+g 1 = money
+g 2 = to#0 the masons
+g 3 = and#0 carpenters
+g 4 = and#1 food
+g 5 = and#2 drink
+g 6 = and#3 oil
+g 7 = to#1 the people of Sidon
+g 8 = and#4 Tyre
+g 9 = to#2 bring
+g 10 = logs
+g 11 = cedar
+g 12 = from
+g 13 = Lebanon
+g 14 = to#3
+g 15 = by#0 sea
+g 16 = Joppa
+g 17 = as authorized
+g 18 = by#1 Cyrus
+g 19 = king
+g 20 = of#1 Persia
+s 21 = The recipients of the authorization are implicit in the previous description of the work.
+
+@ 3:8
+HE: וּבַשָּׁנָ֣ה הַשֵּׁנִ֗ית לְבוֹאָ֞ם אֶל־בֵּ֤ית הָֽאֱלֹהִים֙ לִיר֣וּשָׁלִַ֔ם בַּחֹ֖דֶשׁ הַשֵּׁנִ֑י הֵחֵ֡לּוּ זְרֻבָּבֶ֣ל בֶּן־שְׁ֠אַלְתִּיאֵל וְיֵשׁ֨וּעַ בֶּן־יֽוֹצָדָ֜ק וּשְׁאָ֥ר אֲחֵיהֶ֣ם׀ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֗ם וְכָל־הַבָּאִים֙ מֵהַשְּׁבִ֣י יְרֽוּשָׁלִַ֔ם וַיַּעֲמִ֣ידוּ אֶת־הַלְוִיִּ֗ם מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה לְנַצֵּ֖חַ עַל־מְלֶ֥אכֶת בֵּית־יְהוָֽה׃
+TOK: 0:וּבַשָּׁנָ֣ה 1:הַשֵּׁנִ֗ית 2:לְבוֹאָ֞ם 3:אֶל־ 4:בֵּ֤ית 5:הָֽאֱלֹהִים֙ 6:לִיר֣וּשָׁלִַ֔ם 7:בַּחֹ֖דֶשׁ 8:הַשֵּׁנִ֑י 9:הֵחֵ֡לּוּ 10:זְרֻבָּבֶ֣ל 11:בֶּן־ 12:שְׁ֠אַלְתִּיאֵל 13:וְיֵשׁ֨וּעַ 14:בֶּן־ 15:יֽוֹצָדָ֜ק 16:וּשְׁאָ֥ר 17:אֲחֵיהֶ֣ם׀ 18:הַכֹּהֲנִ֣ים 19:וְהַלְוִיִּ֗ם 20:וְכָל־ 21:הַבָּאִים֙ 22:מֵהַשְּׁבִ֣י 23:יְרֽוּשָׁלִַ֔ם 24:וַיַּעֲמִ֣ידוּ 25:אֶת־ 26:הַלְוִיִּ֗ם 27:מִבֶּ֨ן 28:עֶשְׂרִ֤ים 29:שָׁנָה֙ 30:וָמַ֔עְלָה 31:לְנַצֵּ֖חַ 32:עַל־ 33:מְלֶ֥אכֶת 34:בֵּית־ 35:יְהוָֽה׃
+EN: In the#0 second#0 month of#0 the#1 second#1 year after they had#0 arrived at the#2 house#0 of#1 God in Jerusalem#0, Zerubbabel son#0 of#2 Shealtiel, Jeshua son#1 of#3 Jozadak, and#0 the#3 rest of#4 their associates including the#4 priests, the#5 Levites#0, and#1 all who had#1 returned to#0 Jerusalem#1 from the#6 captivity, began the#7 work. They appointed Levites#1 twenty years of#5 age or older to#1 supervise the#8 construction of#6 the#9 house#1 of#7 the#10 LORD.
+g 2 = after they had arrived
+g 3 = at
+g 4 = the#2 house
+g 5 = of#1 God
+g 6 = in Jerusalem
+g 7 = In + month
+g 8 = the#0 second
+g 9 = began
+g 10 = Zerubbabel
+g 11 = son#0
+g 12 = of#2 Shealtiel
+g 13 = Jeshua
+g 14 = son#1
+g 15 = of#3 Jozadak
+g 16 = and#0 the rest
+g 17 = of#4 their associates
+g 19 = the#5 Levites
+g 20 = and#1 all
+g 22 = from the captivity
+g 24 = They appointed
+g 26 = Levites#1
+g 30 = or older
+g 33 = the#8 construction
+g 34 = of#6 the house
+g 35 = of#7 the LORD
+g 0 = of#0 the + year
+g 1 = second#1
+g 18 = the#4 priests
+g 21 = who had returned to
+g 23 = Jerusalem#1
+g 27 = of#5 age
+g 28 = twenty
+g 29 = years
+g 31 32 = to#1 supervise
+s 25 = Direct-object marker without independent English wording.
+t including = English explicitly introduces the enumeration of their associates.
+t the#7 work = English states the contextually understood object of beginning.
+
+@ 3:9
+HE: וַיַּעֲמֹ֣ד יֵשׁ֡וּעַ בָּנָ֣יו וְ֠אֶחָיו קַדְמִיאֵ֨ל וּבָנָ֤יו בְּנֵֽי־יְהוּדָה֙ כְּאֶחָ֔ד לְנַצֵּ֛חַ עַל־עֹשֵׂ֥ה הַמְּלָאכָ֖ה בְּבֵ֣ית הָאֱלֹהִ֑ים בְּנֵי֙ חֵֽנָדָ֔ד בְּנֵיהֶ֥ם וַאֲחֵיהֶ֖ם הַלְוִיִּֽם׃
+TOK: 0:וַיַּעֲמֹ֣ד 1:יֵשׁ֡וּעַ 2:בָּנָ֣יו 3:וְ֠אֶחָיו 4:קַדְמִיאֵ֨ל 5:וּבָנָ֤יו 6:בְּנֵֽי־ 7:יְהוּדָה֙ 8:כְּאֶחָ֔ד 9:לְנַצֵּ֛חַ 10:עַל־ 11:עֹשֵׂ֥ה 12:הַמְּלָאכָ֖ה 13:בְּבֵ֣ית 14:הָאֱלֹהִ֑ים 15:בְּנֵי֙ 16:חֵֽנָדָ֔ד 17:בְּנֵיהֶ֥ם 18:וַאֲחֵיהֶ֖ם 19:הַלְוִיִּֽם׃
+EN: So Jeshua and#0 his#0 sons#0 and#1 brothers#0, Kadmiel and#2 his#1 sons#1 (descendants of#0 Yehudah), and#3 the#0 sons#2 of#1 Henadad and#4 their sons#3 and#5 brothers#1—all Levites—joined together to supervise those working on the#1 house of#2 God.
+g 3 = and#1 brothers
+g 4 = Kadmiel
+g 5 = and#2 his sons
+g 6 = descendants
+g 7 = of#0 Yehudah
+g 8 = together
+g 13 = on the house
+g 14 = of#2 God
+g 15 = the#0 sons
+g 16 = of#1 Henadad
+g 18 = and#5 brothers
+g 0 = So + joined
+g 1 = Jeshua
+g 2 = his#0 sons
+g 9 10 = to supervise
+g 11 12 = those working
+g 17 = their sons
+g 19 = Levites
+t and#0 = English coordinates Jeshua and his sons where the names are juxtaposed in Hebrew.
+t and#3 = English introduces the sons of Henadad into the list with a coordinator.
+t and#4 = English coordinates the second mention of their sons with the first.
+t all = English explicitly applies the designation Levites to the full list.
+
+@ 3:10
+HE: וְיִסְּד֥וּ הַבֹּנִ֖ים אֶת־הֵיכַ֣ל יְהוָ֑ה וַיַּעֲמִידוּ֩ הַכֹּהֲנִ֨ים מְלֻבָּשִׁ֜ים בַּחֲצֹֽצְר֗וֹת וְהַלְוִיִּ֤ם בְּנֵֽי־אָסָף֙ בַּֽמְצִלְתַּ֔יִם לְהַלֵּל֙ אֶת־יְהוָ֔ה עַל־יְדֵ֖י דָּוִ֥יד מֶֽלֶךְ־יִשְׂרָאֵֽל׃
+TOK: 0:וְיִסְּד֥וּ 1:הַבֹּנִ֖ים 2:אֶת־ 3:הֵיכַ֣ל 4:יְהוָ֑ה 5:וַיַּעֲמִידוּ֩ 6:הַכֹּהֲנִ֨ים 7:מְלֻבָּשִׁ֜ים 8:בַּחֲצֹֽצְר֗וֹת 9:וְהַלְוִיִּ֤ם 10:בְּנֵֽי־ 11:אָסָף֙ 12:בַּֽמְצִלְתַּ֔יִם 13:לְהַלֵּל֙ 14:אֶת־ 15:יְהוָ֔ה 16:עַל־ 17:יְדֵ֖י 18:דָּוִ֥יד 19:מֶֽלֶךְ־ 20:יִשְׂרָאֵֽל׃
+EN: When the#0 builders had#0 laid the#1 foundation of#0 the#2 temple of#1 the#3 LORD#0, the#4 priests in their#0 apparel with#0 trumpets, and the#5 Levites (the#6 sons of#2 Asaph) with#1 cymbals, took their#1 positions to praise the#7 LORD#1, as David king of#3 Israel had#1 prescribed.
+g 3 = of#0 the temple
+g 4 = of#1 the LORD
+g 5 = took their positions
+g 6 = the#4 priests
+g 7 = in their apparel
+g 8 = with#0 trumpets
+g 9 = and the Levites
+g 10 = the#6 sons
+g 11 = of#2 Asaph
+g 12 = with#1 cymbals
+g 13 = to praise
+g 15 = the#7 LORD
+g 18 = David
+g 19 = king
+g 20 = of#3 Israel
+g 0 = When + had#0 laid the foundation
+g 1 = the#0 builders
+g 16 17 = as + had#1 prescribed // Under the direction of David.
+s 2 14 = Direct-object markers without independent English wording.
+
+@ 3:11
+HE: וַֽ֠יַּעֲנוּ בְּהַלֵּ֨ל וּבְהוֹדֹ֤ת לַֽיהוָה֙ כִּ֣י ט֔וֹב כִּֽי־לְעוֹלָ֥ם חַסְדּ֖וֹ עַל־יִשְׂרָאֵ֑ל וְכָל־הָעָ֡ם הֵרִיעוּ֩ תְרוּעָ֨ה גְדוֹלָ֤ה בְהַלֵּל֙ לַֽיהוָ֔ה עַ֖ל הוּסַ֥ד בֵּית־יְהוָֽה׃
+TOK: 0:וַֽ֠יַּעֲנוּ 1:בְּהַלֵּ֨ל 2:וּבְהוֹדֹ֤ת 3:לַֽיהוָה֙ 4:כִּ֣י 5:ט֔וֹב 6:כִּֽי־ 7:לְעוֹלָ֥ם 8:חַסְדּ֖וֹ 9:עַל־ 10:יִשְׂרָאֵ֑ל 11:וְכָל־ 12:הָעָ֡ם 13:הֵרִיעוּ֩ 14:תְרוּעָ֨ה 15:גְדוֹלָ֤ה 16:בְהַלֵּל֙ 17:לַֽיהוָ֔ה 18:עַ֖ל 19:הוּסַ֥ד 20:בֵּית־ 21:יְהוָֽה׃
+EN: And they sang responsively with praise#0 and thanksgiving to#0 the#0 LORD#0:  “For He is good; for His loving devotion to#1 Israel endures forever.”   Then all the#1 people gave a great shout of#0 praise#1 to#2 the#2 LORD#1, because the#3 foundation of#1 the#4 house of#2 the#5 LORD#2 had been laid.
+g 0 = And they sang responsively
+g 1 = with praise
+g 2 = and thanksgiving
+g 3 = to#0 the LORD
+g 4 = For
+g 6 = for
+g 8 = His loving devotion
+g 9 = to#1
+g 10 = Israel
+g 11 = Then all
+g 12 = the#1 people
+g 16 = of#0 praise
+g 17 = to#2 the LORD
+g 20 = of#1 the house
+g 21 = of#2 the LORD
+g 5 = good
+g 7 = forever
+g 13 14 = gave a + shout
+g 15 = great
+g 18 = because
+g 19 = the#3 foundation + had been laid
+t He is = English supplies a subject and a finite copula in the worship refrain.
+t endures = English gives the refrain a finite verb.
+
+@ 3:12
+HE: וְרַבִּ֡ים מֵהַכֹּהֲנִ֣ים וְהַלְוִיִּם֩ וְרָאשֵׁ֨י הָאָב֜וֹת הַזְּקֵנִ֗ים אֲשֶׁ֨ר רָא֜וּ אֶת־הַבַּ֤יִת הָֽרִאשׁוֹן֙ בְּיָסְד֔וֹ זֶ֤ה הַבַּ֙יִת֙ בְּעֵ֣ינֵיהֶ֔ם בֹּכִ֖ים בְּק֣וֹל גָּד֑וֹל וְרַבִּ֛ים בִּתְרוּעָ֥ה בְשִׂמְחָ֖ה לְהָרִ֥ים קֽוֹל׃
+TOK: 0:וְרַבִּ֡ים 1:מֵהַכֹּהֲנִ֣ים 2:וְהַלְוִיִּם֩ 3:וְרָאשֵׁ֨י 4:הָאָב֜וֹת 5:הַזְּקֵנִ֗ים 6:אֲשֶׁ֨ר 7:רָא֜וּ 8:אֶת־ 9:הַבַּ֤יִת 10:הָֽרִאשׁוֹן֙ 11:בְּיָסְד֔וֹ 12:זֶ֤ה 13:הַבַּ֙יִת֙ 14:בְּעֵ֣ינֵיהֶ֔ם 15:בֹּכִ֖ים 16:בְּק֣וֹל 17:גָּד֑וֹל 18:וְרַבִּ֛ים 19:בִּתְרוּעָ֥ה 20:בְשִׂמְחָ֖ה 21:לְהָרִ֥ים 22:קֽוֹל׃
+EN: But many#0 of#0 the#0 older priests, Levites, and family heads who had seen the#1 first temple#0 wept loudly when they saw the#2 foundation of#1 this temple#1. Still, many#1 others shouted joyfully.
+g 0 = But many
+g 2 = Levites
+g 3 = and + heads
+g 4 = family
+g 6 = who
+g 7 = had seen
+g 9 = temple#0
+g 10 = the#1 first
+g 12 = of#1 this
+g 13 = temple#1
+g 15 = wept
+g 18 = Still, many
+g 1 = of#0 + priests
+g 5 = the#0 older
+g 11 = when + the#2 foundation
+g 14 = they saw // English verbalizes the expression in their eyes.
+g 16 17 = loudly
+g 19 21 22 = shouted // The Hebrew gives the shout and describes raising the voice.
+g 20 = joyfully
+s 8 = Direct-object marker without independent English wording.
+t others = English distinguishes the second group from the first group.
+
+@ 3:13
+HE: וְאֵ֣ין הָעָ֗ם מַכִּירִים֙ ק֚וֹל תְּרוּעַ֣ת הַשִּׂמְחָ֔ה לְק֖וֹל בְּכִ֣י הָעָ֑ם כִּ֣י הָעָ֗ם מְרִיעִים֙ תְּרוּעָ֣ה גְדוֹלָ֔ה וְהַקּ֥וֹל נִשְׁמַ֖ע עַד־לְמֵרָחֽוֹק׃
+TOK: 0:וְאֵ֣ין 1:הָעָ֗ם 2:מַכִּירִים֙ 3:ק֚וֹל 4:תְּרוּעַ֣ת 5:הַשִּׂמְחָ֔ה 6:לְק֖וֹל 7:בְּכִ֣י 8:הָעָ֑ם 9:כִּ֣י 10:הָעָ֗ם 11:מְרִיעִים֙ 12:תְּרוּעָ֣ה 13:גְדוֹלָ֔ה 14:וְהַקּ֥וֹל 15:נִשְׁמַ֖ע 16:עַד־ 17:לְמֵרָחֽוֹק׃
+EN: The people#0 could not distinguish the#0 shouts of#0 joy from#0 the#1 sound#0 of#1 weeping, because the#2 people#1 were making so much noise. And the#3 sound#1 was heard from#1 afar.
+g 0 = could not
+g 1 = The people
+g 2 = distinguish
+g 3 4 = the#0 shouts
+g 5 = of#0 joy
+g 6 = from#0 the sound
+g 7 = of#1 weeping
+g 9 = because
+g 14 = And the sound
+g 15 = was heard
+g 16 = from#1
+g 17 = afar
+g 10 = the#2 people
+g 11 12 13 = were making so much noise
+s 8 = The BSB leaves the people doing the weeping implicit.

@@ -1,0 +1,681 @@
+# Old Testament BSB review: Ezekiel 32
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 32:1
+HE: וַֽיְהִי֙ בִּשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה בִּשְׁנֵי־עָשָׂ֥ר חֹ֖דֶשׁ בְּאֶחָ֣ד לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַֽיְהִי֙ 1:בִּשְׁתֵּ֣י 2:עֶשְׂרֵ֣ה 3:שָׁנָ֔ה 4:בִּשְׁנֵי־ 5:עָשָׂ֥ר 6:חֹ֖דֶשׁ 7:בְּאֶחָ֣ד 8:לַחֹ֑דֶשׁ 9:הָיָ֥ה 10:דְבַר־ 11:יְהוָ֖ה 12:אֵלַ֥י 13:לֵאמֹֽר׃
+EN: In the#0 twelfth#0 year, on the#1 first day of#0 the#2 twelfth#1 month, the#3 word of#1 the#4 LORD came to me, saying,
+g 3 = year
+g 6 = month
+g 7 = on the first
+g 9 = came
+g 10 = the#3 word
+g 11 = of#1 the LORD
+g 12 = to me
+g 13 = saying
+g 1 2 = In the twelfth
+g 4 5 = of#0 the twelfth
+s 0 = narrative framework implicit in the opening date
+s 8 = repeated month reference summarized in the ordinal day expression
+t day = supplied unit of the ordinal
+
+@ 32:2
+HE: בֶּן־אָדָ֗ם שָׂ֤א קִינָה֙ עַל־פַּרְעֹ֣ה מֶֽלֶךְ־מִצְרַ֔יִם וְאָמַרְתָּ֣ אֵלָ֔יו כְּפִ֥יר גּוֹיִ֖ם נִדְמֵ֑יתָ וְאַתָּה֙ כַּתַּנִּ֣ים בַּיַּמִּ֔ים וַתָּ֣גַח בְּנַהֲרוֹתֶ֗יךָ וַתִּדְלַח־מַ֙יִם֙ בְּרַגְלֶ֔יךָ וַתִּרְפֹּ֖ס נַהֲרוֹתָֽם׃
+TOK: 0:בֶּן־ 1:אָדָ֗ם 2:שָׂ֤א 3:קִינָה֙ 4:עַל־ 5:פַּרְעֹ֣ה 6:מֶֽלֶךְ־ 7:מִצְרַ֔יִם 8:וְאָמַרְתָּ֣ 9:אֵלָ֔יו 10:כְּפִ֥יר 11:גּוֹיִ֖ם 12:נִדְמֵ֑יתָ 13:וְאַתָּה֙ 14:כַּתַּנִּ֣ים 15:בַּיַּמִּ֔ים 16:וַתָּ֣גַח 17:בְּנַהֲרוֹתֶ֗יךָ 18:וַתִּדְלַח־ 19:מַ֙יִם֙ 20:בְּרַגְלֶ֔יךָ 21:וַתִּרְפֹּ֖ס 22:נַהֲרוֹתָֽם׃
+EN: “Son of#0 man, take up#0 a#0 lament for Pharaoh king of#1 Egypt and#0 say to him:  ‘You#0 are#0 like#0 a#1 lion among the#0 nations; you are#1 like#1 a#2 monster in#0 the#1 seas. You#1 thrash about in#1 your#0 rivers, churning up#1 the#2 waters with your#1 feet and#1 muddying the#3 streams.’
+g 0 = Son
+g 1 = of#0 man
+g 2 = take up
+g 3 = a#0 lament
+g 4 = for
+g 5 = Pharaoh
+g 6 = king
+g 7 = of#1 Egypt
+g 8 = and#0 say
+g 9 = to him
+g 11 = among the nations
+g 13 = you
+g 14 = like#1 a monster
+g 15 = in#0 the seas
+g 16 = You#1 thrash about
+g 17 = in#1 your rivers
+g 18 = churning up
+g 19 = the#2 waters
+g 20 = with your feet
+g 21 = and#1 muddying
+g 22 = the#3 streams
+g 10 = a#1 lion
+g 12 = You#0 are like
+t are#1 = supplied copula
+
+@ 32:3
+HE: כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וּפָרַשְׂתִּ֤י עָלֶ֙יךָ֙ אֶת־רִשְׁתִּ֔י בִּקְהַ֖ל עַמִּ֣ים רַבִּ֑ים וְהֶעֱל֖וּךָ בְּחֶרְמִֽי׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:וּפָרַשְׂתִּ֤י 5:עָלֶ֙יךָ֙ 6:אֶת־ 7:רִשְׁתִּ֔י 8:בִּקְהַ֖ל 9:עַמִּ֣ים 10:רַבִּ֑ים 11:וְהֶעֱל֖וּךָ 12:בְּחֶרְמִֽי׃
+EN: This is what the Lord GOD says:   ‘I will#0 spread My#0 net#0 over you#0 with a company of many peoples, and they will#1 draw you#1 up in My#1 net#1.
+g 0 = This is what
+g 1 = says
+g 2 = the Lord
+g 3 = GOD
+g 4 = I will spread
+g 5 = over you
+g 7 = My#0 net
+g 8 = with a company
+g 11 = and they will draw you up
+g 12 = in My net
+g 9 = of + peoples
+g 10 = many
+s 6 = unrendered direct-object marker
+
+@ 32:4
+HE: וּנְטַשְׁתִּ֣יךָ בָאָ֔רֶץ עַל־פְּנֵ֥י הַשָּׂדֶ֖ה אֲטִילֶ֑ךָ וְהִשְׁכַּנְתִּ֤י עָלֶ֙יךָ֙ כָּל־ע֣וֹף הַשָּׁמַ֔יִם וְהִשְׂבַּעְתִּ֥י מִמְּךָ֖ חַיַּ֥ת כָּל־הָאָֽרֶץ׃
+TOK: 0:וּנְטַשְׁתִּ֣יךָ 1:בָאָ֔רֶץ 2:עַל־ 3:פְּנֵ֥י 4:הַשָּׂדֶ֖ה 5:אֲטִילֶ֑ךָ 6:וְהִשְׁכַּנְתִּ֤י 7:עָלֶ֙יךָ֙ 8:כָּל־ 9:ע֣וֹף 10:הַשָּׁמַ֔יִם 11:וְהִשְׂבַּעְתִּ֥י 12:מִמְּךָ֖ 13:חַיַּ֥ת 14:כָּל־ 15:הָאָֽרֶץ׃
+EN: I#0 will#0 abandon you#0 on the#0 land and#0 hurl you#1 into the#1 open field. I#1 will#1 cause all#0 the#2 birds of#0 the#3 air to#0 settle upon you#2, and#1 all#1 the#4 beasts of#1 the#5 earth to#1 eat their fill of#2 you#3.
+g 2 = into
+g 3 = the#1 open
+g 4 = field
+g 5 = and#0 hurl you
+g 7 = upon you
+g 9 = the#2 birds
+g 10 = of#0 the air
+g 11 = and#1 + to#1 eat their fill
+g 12 = of#2 you
+g 13 = the#4 beasts
+g 14 = all#1
+g 15 = of#1 the earth
+g 0 = I#0 will abandon you
+g 1 = on the land
+g 6 = I#1 will cause + to#0 settle
+g 8 = all#0
+
+@ 32:5
+HE: וְנָתַתִּ֥י אֶת־בְּשָׂרְךָ֖ עַל־הֶֽהָרִ֑ים וּמִלֵּאתִ֥י הַגֵּאָי֖וֹת רָמוּתֶֽךָ׃
+TOK: 0:וְנָתַתִּ֥י 1:אֶת־ 2:בְּשָׂרְךָ֖ 3:עַל־ 4:הֶֽהָרִ֑ים 5:וּמִלֵּאתִ֥י 6:הַגֵּאָי֖וֹת 7:רָמוּתֶֽךָ׃
+EN: I will put your#0 flesh on the#0 mountains and fill the#1 valleys with your#1 remains.
+g 0 = I will put
+g 2 = your#0 flesh
+g 3 = on
+g 4 = the#0 mountains
+g 5 = and fill
+g 6 = the#1 valleys
+g 7 = with your remains
+s 1 = unrendered direct-object marker
+
+@ 32:6
+HE: וְהִשְׁקֵיתִ֨י אֶ֧רֶץ צָפָתְךָ֛ מִדָּמְךָ֖ אֶל־הֶֽהָרִ֑ים וַאֲפִקִ֖ים יִמָּלְא֥וּן מִמֶּֽךָּ׃
+TOK: 0:וְהִשְׁקֵיתִ֨י 1:אֶ֧רֶץ 2:צָפָתְךָ֛ 3:מִדָּמְךָ֖ 4:אֶל־ 5:הֶֽהָרִ֑ים 6:וַאֲפִקִ֖ים 7:יִמָּלְא֥וּן 8:מִמֶּֽךָּ׃
+EN: I will#0 drench the#0 land with the#1 flow of your blood, all the#2 way to the#3 mountains— the#4 ravines will#1 be filled.
+g 0 = I will drench
+g 1 = the#0 land
+g 2 = with the flow
+g 3 = of your blood
+g 4 = all the way to
+g 5 = the#3 mountains
+g 6 = the#4 ravines
+g 7 = will#1 be filled
+s 8 = agent or material from the addressee implicit in be filled
+
+@ 32:7
+HE: וְכִסֵּיתִ֤י בְכַבּֽוֹתְךָ֙ שָׁמַ֔יִם וְהִקְדַּרְתִּ֖י אֶת־כֹּֽכְבֵיהֶ֑ם שֶׁ֚מֶשׁ בֶּעָנָ֣ן אֲכַסֶּ֔נּוּ וְיָרֵ֖חַ לֹא־יָאִ֥יר אוֹרֽוֹ׃
+TOK: 0:וְכִסֵּיתִ֤י 1:בְכַבּֽוֹתְךָ֙ 2:שָׁמַ֔יִם 3:וְהִקְדַּרְתִּ֖י 4:אֶת־ 5:כֹּֽכְבֵיהֶ֑ם 6:שֶׁ֚מֶשׁ 7:בֶּעָנָ֣ן 8:אֲכַסֶּ֔נּוּ 9:וְיָרֵ֖חַ 10:לֹא־ 11:יָאִ֥יר 12:אוֹרֽוֹ׃
+EN: When I#0 extinguish you, I#1 will#0 cover#0 the#0 heavens and#0 darken their stars. I#2 will#1 cover#1 the#1 sun with a cloud, and#1 the#2 moon will#2 not give its light.
+g 0 = I#1 will cover
+g 1 = When I extinguish you
+g 2 = the#0 heavens
+g 3 = and#0 darken
+g 5 = their stars
+g 6 = the#1 sun
+g 7 = with a cloud
+g 8 = I#2 will cover
+g 9 = and#1 the moon
+g 10 = not
+g 11 = will#2 + give
+g 12 = its light
+s 4 = unrendered direct-object marker
+
+@ 32:8
+HE: כָּל־מְא֤וֹרֵי אוֹר֙ בַּשָּׁמַ֔יִם אַקְדִּירֵ֖ם עָלֶ֑יךָ וְנָתַ֤תִּי חֹ֙שֶׁךְ֙ עַֽל־אַרְצְךָ֔ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:כָּל־ 1:מְא֤וֹרֵי 2:אוֹר֙ 3:בַּשָּׁמַ֔יִם 4:אַקְדִּירֵ֖ם 5:עָלֶ֑יךָ 6:וְנָתַ֤תִּי 7:חֹ֙שֶׁךְ֙ 8:עַֽל־ 9:אַרְצְךָ֔ 10:נְאֻ֖ם 11:אֲדֹנָ֥י 12:יְהוִֽה׃
+EN: All the#0 shining lights in the#1 heavens I#0 will#0 darken over you, and I#1 will#1 bring darkness upon your land,’ declares the#2 Lord GOD.
+g 0 = All
+g 3 = in the heavens
+g 4 = I#0 will darken
+g 5 = over you
+g 6 = and I will bring
+g 7 = darkness
+g 8 = upon
+g 9 = your land
+g 10 = declares
+g 11 = the#2 Lord
+g 12 = GOD
+g 1 = the#0 + lights
+g 2 = shining
+
+@ 32:9
+HE: וְהִ֨כְעַסְתִּ֔י לֵ֖ב עַמִּ֣ים רַבִּ֑ים בַּהֲבִיאִ֤י שִׁבְרְךָ֙ בַּגּוֹיִ֔ם עַל־אֲרָצ֖וֹת אֲשֶׁ֥ר לֹֽא־יְדַעְתָּֽם׃
+TOK: 0:וְהִ֨כְעַסְתִּ֔י 1:לֵ֖ב 2:עַמִּ֣ים 3:רַבִּ֑ים 4:בַּהֲבִיאִ֤י 5:שִׁבְרְךָ֙ 6:בַּגּוֹיִ֔ם 7:עַל־ 8:אֲרָצ֖וֹת 9:אֲשֶׁ֥ר 10:לֹֽא־ 11:יְדַעְתָּֽם׃
+EN: ‘I#0 will trouble the#0 hearts of many peoples, when I#1 bring about your destruction among the#1 nations, in countries you do not know.
+g 0 = I#0 will trouble
+g 1 = the#0 hearts
+g 4 = when I bring about
+g 5 = your destruction
+g 6 = among the nations
+g 7 = in
+g 8 = countries
+g 2 = of + peoples
+g 3 = many
+g 10 = not
+g 11 = you do + know
+s 9 = relative implicit after countries
+
+@ 32:10
+HE: וַהֲשִׁמּוֹתִ֨י עָלֶ֜יךָ עַמִּ֣ים רַבִּ֗ים וּמַלְכֵיהֶם֙ יִשְׂעֲר֤וּ עָלֶ֙יךָ֙ שַׂ֔עַר בְּעוֹפְפִ֥י חַרְבִּ֖י עַל־פְּנֵיהֶ֑ם וְחָרְד֤וּ לִרְגָעִים֙ אִ֣ישׁ לְנַפְשׁ֔וֹ בְּי֖וֹם מַפַּלְתֶּֽךָ׃
+TOK: 0:וַהֲשִׁמּוֹתִ֨י 1:עָלֶ֜יךָ 2:עַמִּ֣ים 3:רַבִּ֗ים 4:וּמַלְכֵיהֶם֙ 5:יִשְׂעֲר֤וּ 6:עָלֶ֙יךָ֙ 7:שַׂ֔עַר 8:בְּעוֹפְפִ֥י 9:חַרְבִּ֖י 10:עַל־ 11:פְּנֵיהֶ֑ם 12:וְחָרְד֤וּ 13:לִרְגָעִים֙ 14:אִ֣ישׁ 15:לְנַפְשׁ֔וֹ 16:בְּי֖וֹם 17:מַפַּלְתֶּֽךָ׃
+EN: I#0 will#0 cause many peoples to be appalled over you#0, and their kings will#1 shudder in horror because of#0 you#1 when I#1 brandish My sword before them#0. On the day of#1 your downfall each of#2 them#1 will#2 tremble every moment for his life.’
+g 1 = over you
+g 2 = peoples
+g 4 = and their kings
+g 6 = because of you
+g 8 = when I brandish
+g 9 = My sword
+g 13 = every moment
+g 14 = each of them
+g 15 = for his life
+g 16 = On the day
+g 17 = of#1 your downfall
+g 0 = I#0 will cause + to be appalled
+g 3 = many
+g 5 7 = will#1 shudder in horror
+g 10 11 = before them
+g 12 = will#2 tremble
+
+@ 32:11
+HE: כִּ֛י כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה חֶ֥רֶב מֶֽלֶךְ־בָּבֶ֖ל תְּבוֹאֶֽךָ׃
+TOK: 0:כִּ֛י 1:כֹּ֥ה 2:אָמַ֖ר 3:אֲדֹנָ֣י 4:יְהוִ֑ה 5:חֶ֥רֶב 6:מֶֽלֶךְ־ 7:בָּבֶ֖ל 8:תְּבוֹאֶֽךָ׃
+EN: For this is what the#0 Lord GOD says:   ‘The sword of#0 the#1 king of#1 Babylon will come against you!
+g 0 = For
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = The sword
+g 6 = of#0 the king
+g 7 = of#1 Babylon
+g 8 = will come against you
+
+@ 32:12
+HE: בְּחַרְב֤וֹת גִּבּוֹרִים֙ אַפִּ֣יל הֲמוֹנֶ֔ךָ עָרִיצֵ֥י גוֹיִ֖ם כֻּלָּ֑ם וְשָֽׁדְדוּ֙ אֶת־גְּא֣וֹן מִצְרַ֔יִם וְנִשְׁמַ֖ד כָּל־הֲמוֹנָֽהּ׃
+TOK: 0:בְּחַרְב֤וֹת 1:גִּבּוֹרִים֙ 2:אַפִּ֣יל 3:הֲמוֹנֶ֔ךָ 4:עָרִיצֵ֥י 5:גוֹיִ֖ם 6:כֻּלָּ֑ם 7:וְשָֽׁדְדוּ֙ 8:אֶת־ 9:גְּא֣וֹן 10:מִצְרַ֔יִם 11:וְנִשְׁמַ֖ד 12:כָּל־ 13:הֲמוֹנָֽהּ׃
+EN: I will#0 make your hordes fall by the#0 swords of#0 the#1 mighty, the#2 most ruthless of#1 all#0 nations. They will#1 ravage the#3 pride of#2 Egypt and all#1 her multitudes will#2 be destroyed.
+g 0 = by the swords
+g 1 = of#0 the mighty
+g 4 = the#2 most ruthless
+g 5 = nations
+g 6 = of#1 all
+g 7 = They will ravage
+g 9 = the#3 pride
+g 10 = of#2 Egypt
+g 11 = and + will#2 be destroyed
+g 12 = all#1
+g 13 = her multitudes
+g 2 = I will make + fall
+g 3 = your hordes
+s 8 = unrendered direct-object marker
+
+@ 32:13
+HE: וְהַֽאֲבַדְתִּי֙ אֶת־כָּל־בְּהֶמְתָּ֔הּ מֵעַ֖ל מַ֣יִם רַבִּ֑ים וְלֹ֨א תִדְלָחֵ֤ם רֶֽגֶל־אָדָם֙ ע֔וֹד וּפַרְס֥וֹת בְּהֵמָ֖ה לֹ֥א תִדְלָחֵֽם׃
+TOK: 0:וְהַֽאֲבַדְתִּי֙ 1:אֶת־ 2:כָּל־ 3:בְּהֶמְתָּ֔הּ 4:מֵעַ֖ל 5:מַ֣יִם 6:רַבִּ֑ים 7:וְלֹ֨א 8:תִדְלָחֵ֤ם 9:רֶֽגֶל־ 10:אָדָם֙ 11:ע֔וֹד 12:וּפַרְס֥וֹת 13:בְּהֵמָ֖ה 14:לֹ֥א 15:תִדְלָחֵֽם׃
+EN: I will#0 slaughter all her cattle#0 beside the abundant waters. No human foot will#1 muddy them#0 again, and no cattle#1 hooves will#2 disturb them#1.
+g 0 = I will slaughter
+g 2 = all
+g 3 = her cattle
+g 4 = beside
+g 5 = waters
+g 6 = the abundant
+g 7 = No
+g 8 = will#1 muddy them
+g 9 = foot
+g 10 = human
+g 11 = again
+g 13 = cattle#1
+g 15 = will#2 disturb them
+g 12 = and + hooves
+g 14 = no
+s 1 = unrendered direct-object marker
+
+@ 32:14
+HE: אָ֚ז אַשְׁקִ֣יעַ מֵֽימֵיהֶ֔ם וְנַהֲרוֹתָ֖ם כַּשֶּׁ֣מֶן אוֹלִ֑יךְ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:אָ֚ז 1:אַשְׁקִ֣יעַ 2:מֵֽימֵיהֶ֔ם 3:וְנַהֲרוֹתָ֖ם 4:כַּשֶּׁ֣מֶן 5:אוֹלִ֑יךְ 6:נְאֻ֖ם 7:אֲדֹנָ֥י 8:יְהוִֽה׃
+EN: Then I will#0 let her#0 waters settle and will#1 make her#1 rivers flow like oil,’ declares the Lord GOD.
+g 0 = Then
+g 4 = like oil
+g 6 = declares
+g 7 = the Lord
+g 8 = GOD
+g 1 = I will let + settle
+g 2 = her#0 waters
+g 3 = and + her#1 rivers
+g 5 = will#1 make + flow
+
+@ 32:15
+HE: בְּתִתִּי֩ אֶת־אֶ֨רֶץ מִצְרַ֜יִם שְׁמָמָ֣ה וּנְשַׁמָּ֗ה אֶ֚רֶץ מִמְּלֹאָ֔הּ בְּהַכּוֹתִ֖י אֶת־כָּל־י֣וֹשְׁבֵי בָ֑הּ וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:בְּתִתִּי֩ 1:אֶת־ 2:אֶ֨רֶץ 3:מִצְרַ֜יִם 4:שְׁמָמָ֣ה 5:וּנְשַׁמָּ֗ה 6:אֶ֚רֶץ 7:מִמְּלֹאָ֔הּ 8:בְּהַכּוֹתִ֖י 9:אֶת־ 10:כָּל־ 11:י֣וֹשְׁבֵי 12:בָ֑הּ 13:וְיָדְע֖וּ 14:כִּֽי־ 15:אֲנִ֥י 16:יְהוָֽה׃
+EN: ‘When I#0 make the#0 land of#0 Egypt a desolation and empty it#0 of#1 all#0 that#0 filled it#1, when I#1 strike down all#1 who live there, then they will know that#1 I#2 am the#1 LORD.’
+g 0 = When I make
+g 2 = the#0 land
+g 3 = of#0 Egypt
+g 4 = a desolation
+g 5 = and empty
+g 6 = it#0
+g 7 = of#1 all that filled it
+g 8 = when I strike down
+g 10 = all#1
+g 11 = who live
+g 12 = there
+g 13 = then they will know
+g 14 = that#1
+g 15 = I#2
+g 16 = the#1 LORD
+s 1 9 = unrendered direct-object markers
+t am = supplied copula
+
+@ 32:16
+HE: קִינָ֥ה הִיא֙ וְק֣וֹנְנ֔וּהָ בְּנ֥וֹת הַגּוֹיִ֖ם תְּקוֹנֵ֣נָּה אוֹתָ֑הּ עַל־מִצְרַ֤יִם וְעַל־כָּל־הֲמוֹנָהּ֙ תְּקוֹנֵ֣נָּה אוֹתָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:קִינָ֥ה 1:הִיא֙ 2:וְק֣וֹנְנ֔וּהָ 3:בְּנ֥וֹת 4:הַגּוֹיִ֖ם 5:תְּקוֹנֵ֣נָּה 6:אוֹתָ֑הּ 7:עַל־ 8:מִצְרַ֤יִם 9:וְעַל־ 10:כָּל־ 11:הֲמוֹנָהּ֙ 12:תְּקוֹנֵ֣נָּה 13:אוֹתָ֔הּ 14:נְאֻ֖ם 15:אֲדֹנָ֥י 16:יְהוִֽה׃
+EN: This is the#0 lament they#0 will#0 chant#0 for her#0; the#1 daughters of the#2 nations will#1 chant#1 it#0. Over Egypt and all her#1 multitudes they#1 will#2 chant#2 it#1, declares the#3 Lord GOD.”
+g 1 = This
+g 3 = the#1 daughters
+g 4 = of the nations
+g 7 = Over
+g 8 = Egypt
+g 9 = and
+g 10 = all
+g 11 = her#1 multitudes
+g 14 = declares
+g 15 = the#3 Lord
+g 16 = GOD
+g 0 = the#0 lament
+g 2 = they#0 will chant for her
+g 5 = will#1 chant
+g 6 = it#0
+g 12 = they#1 will chant
+g 13 = it#1
+t is = supplied copula
+
+@ 32:17
+HE: וַֽיְהִי֙ בִּשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה בַּחֲמִשָּׁ֥ה עָשָׂ֖ר לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַֽיְהִי֙ 1:בִּשְׁתֵּ֣י 2:עֶשְׂרֵ֣ה 3:שָׁנָ֔ה 4:בַּחֲמִשָּׁ֥ה 5:עָשָׂ֖ר 6:לַחֹ֑דֶשׁ 7:הָיָ֥ה 8:דְבַר־ 9:יְהוָ֖ה 10:אֵלַ֥י 11:לֵאמֹֽר׃
+EN: In the#0 twelfth year, on the#1 fifteenth day of#0 the#2 month, the#3 word of#1 the#4 LORD came to me, saying,
+g 3 = year
+g 4 5 = on the fifteenth
+g 8 = the#3 word
+g 9 = of#1 the LORD
+g 10 = to me
+g 11 = saying
+g 1 2 = In the twelfth
+g 6 = of#0 the month
+g 7 = came
+s 0 = narrative framework implicit in the opening date
+t day = supplied unit of the ordinal
+
+@ 32:18
+HE: בֶּן־אָדָ֕ם נְהֵ֛ה עַל־הֲמ֥וֹן מִצְרַ֖יִם וְהוֹרִדֵ֑הוּ א֠וֹתָהּ וּבְנ֨וֹת גּוֹיִ֧ם אַדִּרִ֛ם אֶל־אֶ֥רֶץ תַּחְתִּיּ֖וֹת אֶת־י֥וֹרְדֵי בֽוֹר׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:נְהֵ֛ה 3:עַל־ 4:הֲמ֥וֹן 5:מִצְרַ֖יִם 6:וְהוֹרִדֵ֑הוּ 7:א֠וֹתָהּ 8:וּבְנ֨וֹת 9:גּוֹיִ֧ם 10:אַדִּרִ֛ם 11:אֶל־ 12:אֶ֥רֶץ 13:תַּחְתִּיּ֖וֹת 14:אֶת־ 15:י֥וֹרְדֵי 16:בֽוֹר׃
+EN: “Son of#0 man, wail for the#0 multitudes of#1 Egypt, and#0 consign her and#1 the#1 daughters of#2 the#2 mighty nations to#0 the#3 depths of#3 the#4 earth with those who descend to#1 the#5 Pit:
+g 0 = Son
+g 1 = of#0 man
+g 2 = wail
+g 3 = for
+g 4 = the#0 multitudes
+g 5 = of#1 Egypt
+g 6 = and#0 consign
+g 7 = her
+g 8 = and#1 the daughters
+g 11 = to#0
+g 12 = of#3 the earth
+g 13 = the#3 depths
+g 14 = with
+g 15 = those who descend
+g 16 = to#1 the Pit
+g 9 = of#2 the + nations
+g 10 = mighty
+
+@ 32:19
+HE: מִמִּ֖י נָעָ֑מְתָּ רְדָ֥ה וְהָשְׁכְּבָ֖ה אֶת־עֲרֵלִֽים׃
+TOK: 0:מִמִּ֖י 1:נָעָ֑מְתָּ 2:רְדָ֥ה 3:וְהָשְׁכְּבָ֖ה 4:אֶת־ 5:עֲרֵלִֽים׃
+EN: Whom do you surpass in beauty? Go down and be placed with the uncircumcised!
+g 0 = Whom
+g 1 = do you surpass in beauty
+g 2 = Go down
+g 3 = and be placed
+g 4 = with
+g 5 = the uncircumcised
+
+@ 32:20
+HE: בְּת֥וֹךְ חַלְלֵי־חֶ֖רֶב יִפֹּ֑לוּ חֶ֣רֶב נִתָּ֔נָה מָשְׁכ֥וּ אוֹתָ֖הּ וְכָל־הֲמוֹנֶֽיהָ׃
+TOK: 0:בְּת֥וֹךְ 1:חַלְלֵי־ 2:חֶ֖רֶב 3:יִפֹּ֑לוּ 4:חֶ֣רֶב 5:נִתָּ֔נָה 6:מָשְׁכ֥וּ 7:אוֹתָ֖הּ 8:וְכָל־ 9:הֲמוֹנֶֽיהָ׃
+EN: They will fall among those slain by the sword#0. The sword#1 is appointed! Let them drag her#0 away along with all her#1 multitudes.
+g 0 = among
+g 1 = those slain
+g 2 = by the sword
+g 3 = They will fall
+g 4 = The sword
+g 5 = is appointed
+g 8 = along with all
+g 9 = her#1 multitudes
+g 6 = Let + drag + away
+g 7 = her#0
+t them = supplied designation of the agents of dragging
+
+@ 32:21
+HE: יְדַבְּרוּ־ל֞וֹ אֵלֵ֧י גִבּוֹרִ֛ים מִתּ֥וֹךְ שְׁא֖וֹל אֶת־עֹֽזְרָ֑יו יָֽרְד֛וּ שָׁכְב֥וּ הָעֲרֵלִ֖ים חַלְלֵי־חָֽרֶב׃
+TOK: 0:יְדַבְּרוּ־ 1:ל֞וֹ 2:אֵלֵ֧י 3:גִבּוֹרִ֛ים 4:מִתּ֥וֹךְ 5:שְׁא֖וֹל 6:אֶת־ 7:עֹֽזְרָ֑יו 8:יָֽרְד֛וּ 9:שָׁכְב֥וּ 10:הָעֲרֵלִ֖ים 11:חַלְלֵי־ 12:חָֽרֶב׃
+EN: Mighty chiefs will speak from the#0 midst of Sheol about Egypt and#0 her allies: ‘They have come down and#1 lie with#0 the#1 uncircumcised, with#1 those slain by the#2 sword.’
+g 0 = will speak
+g 2 = chiefs
+g 3 = Mighty
+g 4 = from the midst
+g 5 = of Sheol
+g 8 = They have come down
+g 12 = by the sword
+g 1 = about
+g 6 = and#0
+g 7 = her allies
+g 9 = lie
+g 10 = the#1 uncircumcised
+g 11 = those slain
+t Egypt = supplied explicit referent
+t and#1 = supplied coordination between the two actions
+t with#0 = English adds comitative force before the uncircumcised
+t with#1 = English repeats the comitative before the slain
+
+@ 32:22
+HE: שָׁ֤ם אַשּׁוּר֙ וְכָל־קְהָלָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרֹתָ֑יו כֻּלָּ֣ם חֲלָלִ֔ים הַנֹּפְלִ֖ים בֶּחָֽרֶב׃
+TOK: 0:שָׁ֤ם 1:אַשּׁוּר֙ 2:וְכָל־ 3:קְהָלָ֔הּ 4:סְבִֽיבוֹתָ֖יו 5:קִבְרֹתָ֑יו 6:כֻּלָּ֣ם 7:חֲלָלִ֔ים 8:הַנֹּפְלִ֖ים 9:בֶּחָֽרֶב׃
+EN: Assyria is there with her#0 whole company; her#1 graves are#0 all around her#2. All of them are#1 slain, fallen by the sword.
+g 1 = Assyria
+g 2 = with + whole
+g 3 = her#0 + company
+g 5 = her#1 graves
+g 6 = All of them
+g 8 = fallen
+g 9 = by the sword
+g 0 = there
+g 4 = all around her
+g 7 = slain
+t is = supplied copula
+t are#0 = supplied copula
+t are#1 = supplied copula
+
+@ 32:23
+HE: אֲשֶׁ֨ר נִתְּנ֤וּ קִבְרֹתֶ֙יהָ֙ בְּיַרְכְּתֵי־ב֔וֹר וַיְהִ֣י קְהָלָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֤ם חֲלָלִים֙ נֹפְלִ֣ים בַּחֶ֔רֶב אֲשֶׁר־נָתְנ֥וּ חִתִּ֖ית בְּאֶ֥רֶץ חַיִּֽים׃
+TOK: 0:אֲשֶׁ֨ר 1:נִתְּנ֤וּ 2:קִבְרֹתֶ֙יהָ֙ 3:בְּיַרְכְּתֵי־ 4:ב֔וֹר 5:וַיְהִ֣י 6:קְהָלָ֔הּ 7:סְבִיב֖וֹת 8:קְבֻרָתָ֑הּ 9:כֻּלָּ֤ם 10:חֲלָלִים֙ 11:נֹפְלִ֣ים 12:בַּחֶ֔רֶב 13:אֲשֶׁר־ 14:נָתְנ֥וּ 15:חִתִּ֖ית 16:בְּאֶ֥רֶץ 17:חַיִּֽים׃
+EN: Her graves are#0 set in#0 the#0 depths of#0 the#1 Pit, and her#0 company is all around her#1 grave. All of#1 them are#1 slain, fallen by the#2 sword— those who once spread terror in#1 the#3 land of#2 the#4 living.
+g 1 = are#0 set
+g 3 = in#0 the depths
+g 4 = of#0 the Pit
+g 5 = and + is
+g 6 = her#0 company
+g 7 = all around
+g 8 = her#1 grave
+g 11 = fallen
+g 12 = by the sword
+g 13 = those who
+g 14 = once spread
+g 15 = terror
+g 16 = in#1 the land
+g 17 = of#2 the living
+g 2 = Her graves
+g 9 = All of them
+g 10 = slain
+s 0 = source relative rephrased as a new sentence
+t are#1 = supplied copula
+
+@ 32:24
+HE: שָׁ֤ם עֵילָם֙ וְכָל־הֲמוֹנָ֔הּ סְבִיב֖וֹת קְבֻרָתָ֑הּ כֻּלָּ֣ם חֲלָלִים֩ הַנֹּפְלִ֨ים בַּחֶ֜רֶב אֲֽשֶׁר־יָרְד֥וּ עֲרֵלִ֣ים׀ אֶל־אֶ֣רֶץ תַּחְתִּיּ֗וֹת אֲשֶׁ֨ר נָתְנ֤וּ חִתִּיתָם֙ בְּאֶ֣רֶץ חַיִּ֔ים וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר׃
+TOK: 0:שָׁ֤ם 1:עֵילָם֙ 2:וְכָל־ 3:הֲמוֹנָ֔הּ 4:סְבִיב֖וֹת 5:קְבֻרָתָ֑הּ 6:כֻּלָּ֣ם 7:חֲלָלִים֩ 8:הַנֹּפְלִ֨ים 9:בַּחֶ֜רֶב 10:אֲֽשֶׁר־ 11:יָרְד֥וּ 12:עֲרֵלִ֣ים׀ 13:אֶל־ 14:אֶ֣רֶץ 15:תַּחְתִּיּ֗וֹת 16:אֲשֶׁ֨ר 17:נָתְנ֤וּ 18:חִתִּיתָם֙ 19:בְּאֶ֣רֶץ 20:חַיִּ֔ים 21:וַיִּשְׂא֥וּ 22:כְלִמָּתָ֖ם 23:אֶת־ 24:י֥וֹרְדֵי 25:בֽוֹר׃
+EN: Elam is there with#0 all her#0 multitudes around her#1 grave. All of#0 them are slain, fallen by the#0 sword— those#0 who#0 went down uncircumcised to#0 the#1 earth below, who#1 once spread their#0 terror in the#2 land of#1 the#3 living. They bear their#1 disgrace with#1 those#1 who#2 descend to#1 the#4 Pit.
+g 1 = Elam
+g 2 = with#0 all
+g 3 = her#0 multitudes
+g 4 = around
+g 5 = her#1 grave
+g 8 = fallen
+g 9 = by the sword
+g 12 = uncircumcised
+g 13 = to#0
+g 14 = the#1 earth
+g 15 = below
+g 16 = who#1
+g 17 = once spread
+g 18 = their#0 terror
+g 19 = in the land
+g 20 = of#1 the living
+g 21 = They bear
+g 22 = their#1 disgrace
+g 23 = with#1
+g 24 = those#1 who descend
+g 25 = to#1 the Pit
+g 0 = there
+g 6 = All of them
+g 7 = slain
+g 10 = those#0 who
+g 11 = went down
+t is = supplied copula
+t are = supplied copula
+
+@ 32:25
+HE: בְּת֣וֹךְ חֲ֠לָלִים נָתְנ֨וּ מִשְׁכָּ֥ב לָהּ֙ בְּכָל־הֲמוֹנָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרֹתֶ֑הָ כֻּלָּ֣ם עֲרֵלִ֣ים חַלְלֵי־חֶ֡רֶב כִּֽי־נִתַּ֨ן חִתִּיתָ֜ם בְּאֶ֣רֶץ חַיִּ֗ים וַיִּשְׂא֤וּ כְלִמָּתָם֙ אֶת־י֣וֹרְדֵי ב֔וֹר בְּת֥וֹךְ חֲלָלִ֖ים נִתָּֽן׃
+TOK: 0:בְּת֣וֹךְ 1:חֲ֠לָלִים 2:נָתְנ֨וּ 3:מִשְׁכָּ֥ב 4:לָהּ֙ 5:בְּכָל־ 6:הֲמוֹנָ֔הּ 7:סְבִֽיבוֹתָ֖יו 8:קִבְרֹתֶ֑הָ 9:כֻּלָּ֣ם 10:עֲרֵלִ֣ים 11:חַלְלֵי־ 12:חֶ֡רֶב 13:כִּֽי־ 14:נִתַּ֨ן 15:חִתִּיתָ֜ם 16:בְּאֶ֣רֶץ 17:חַיִּ֗ים 18:וַיִּשְׂא֤וּ 19:כְלִמָּתָם֙ 20:אֶת־ 21:י֣וֹרְדֵי 22:ב֔וֹר 23:בְּת֥וֹךְ 24:חֲלָלִ֖ים 25:נִתָּֽן׃
+EN: Among the#0 slain#0 they prepare a resting place for Elam with#0 all#0 her#0 hordes, with#1 her#1 graves all#1 around her#2. All of#0 them are#0 uncircumcised, slain#1 by the#1 sword, although their#0 terror was once spread in the#2 land of#1 the#3 living. They#0 bear their#1 disgrace with#2 those who descend to the#4 Pit. They#1 are#1 placed among the#5 slain#2.
+g 0 = Among
+g 1 = the#0 slain
+g 2 = they prepare
+g 3 = a resting place
+g 5 = with#0 all
+g 6 = her#0 hordes
+g 7 = all#1 around her
+g 11 = slain#1
+g 12 = by the sword
+g 13 = although
+g 14 = was once spread
+g 15 = their#0 terror
+g 16 = in the land
+g 17 = of#1 the living
+g 18 = They#0 bear
+g 19 = their#1 disgrace
+g 20 = with#2
+g 21 = those who descend
+g 22 = to the Pit
+g 23 = among
+g 24 = the#5 slain
+g 25 = They#1 are placed
+g 4 = for
+g 8 = her#1 graves
+g 9 = All of them
+g 10 = uncircumcised
+t Elam = BSB names the referent of the pronoun
+t with#1 = supplied phrase link to the graves
+t are#0 = supplied copula
+
+@ 32:26
+HE: שָׁ֣ם מֶ֤שֶׁךְ תֻּבַל֙ וְכָל־הֲמוֹנָ֔הּ סְבִֽיבוֹתָ֖יו קִבְרוֹתֶ֑יהָ כֻּלָּ֤ם עֲרֵלִים֙ מְחֻ֣לְלֵי חֶ֔רֶב כִּֽי־נָתְנ֥וּ חִתִּיתָ֖ם בְּאֶ֥רֶץ חַיִּֽים׃
+TOK: 0:שָׁ֣ם 1:מֶ֤שֶׁךְ 2:תֻּבַל֙ 3:וְכָל־ 4:הֲמוֹנָ֔הּ 5:סְבִֽיבוֹתָ֖יו 6:קִבְרוֹתֶ֑יהָ 7:כֻּלָּ֤ם 8:עֲרֵלִים֙ 9:מְחֻ֣לְלֵי 10:חֶ֔רֶב 11:כִּֽי־ 12:נָתְנ֥וּ 13:חִתִּיתָ֖ם 14:בְּאֶ֥רֶץ 15:חַיִּֽים׃
+EN: Meshech and Tubal are#0 there with#0 all#0 their#0 multitudes, with#1 their#1 graves all#1 around them#0. All of#0 them#1 are#1 uncircumcised, slain by the#0 sword, because they spread their#2 terror in the#1 land of#1 the#2 living.
+g 1 = Meshech
+g 3 = with#0 all
+g 4 = their#0 multitudes
+g 5 = all#1 around them
+g 9 = slain
+g 10 = by the sword
+g 11 = because
+g 12 = they spread
+g 13 = their#2 terror
+g 14 = in the land
+g 15 = of#1 the living
+g 0 = there
+g 2 = Tubal
+g 6 = their#1 graves
+g 7 = All of them
+g 8 = uncircumcised
+t and = supplied coordination of the two names
+t are#0 = supplied copula
+t are#1 = supplied copula
+t with#1 = supplied phrase link to the graves
+
+@ 32:27
+HE: וְלֹ֤א יִשְׁכְּבוּ֙ אֶת־גִּבּוֹרִ֔ים נֹפְלִ֖ים מֵעֲרֵלִ֑ים אֲשֶׁ֣ר יָרְדֽוּ־שְׁא֣וֹל בִּכְלֵֽי־מִלְחַמְתָּם֩ וַיִּתְּנ֨וּ אֶת־חַרְבוֹתָ֜ם תַּ֣חַת רָאשֵׁיהֶ֗ם וַתְּהִ֤י עֲוֺֽנֹתָם֙ עַל־עַצְמוֹתָ֔ם כִּֽי־חִתִּ֥ית גִּבּוֹרִ֖ים בְּאֶ֥רֶץ חַיִּֽים׃
+TOK: 0:וְלֹ֤א 1:יִשְׁכְּבוּ֙ 2:אֶת־ 3:גִּבּוֹרִ֔ים 4:נֹפְלִ֖ים 5:מֵעֲרֵלִ֑ים 6:אֲשֶׁ֣ר 7:יָרְדֽוּ־ 8:שְׁא֣וֹל 9:בִּכְלֵֽי־ 10:מִלְחַמְתָּם֩ 11:וַיִּתְּנ֨וּ 12:אֶת־ 13:חַרְבוֹתָ֜ם 14:תַּ֣חַת 15:רָאשֵׁיהֶ֗ם 16:וַתְּהִ֤י 17:עֲוֺֽנֹתָם֙ 18:עַל־ 19:עַצְמוֹתָ֔ם 20:כִּֽי־ 21:חִתִּ֥ית 22:גִּבּוֹרִ֖ים 23:בְּאֶ֥רֶץ 24:חַיִּֽים׃
+EN: They do not lie down#0 with#0 the#0 fallen warriors of#0 old, who went down#1 to Sheol with#1 their#0 weapons of#1 war, whose#0 swords were placed under their#1 heads, whose#1 shields rested on their#2 bones, although the#1 terror of#2 the#2 mighty was once in the#3 land of#3 the#4 living.
+g 2 = with#0
+g 3 = warriors
+g 4 = the#0 fallen
+g 6 = who
+g 7 = went down
+g 8 = to Sheol
+g 9 = with#1 their weapons
+g 10 = of#1 war
+g 14 = under
+g 15 = their#1 heads
+g 16 = rested
+g 18 = on
+g 19 = their#2 bones
+g 20 = although
+g 21 = the#1 terror
+g 22 = of#2 the mighty
+g 24 = of#3 the living
+g 0 = not
+g 1 = They do + lie down
+g 11 = were placed
+g 13 = whose#0 swords
+g 23 = in the land
+s 5 = ezek-32-27: BSB prints the Greek expression of long ago
+s 12 = unrendered direct-object marker
+s 17 = rule 43: installed iniquities differs from BSB’s footnoted conjectural shields
+t of#0 old = ezek-32-27: BSB follows the Greek alternative to uncircumcised
+t whose#1 shields = rule 43: BSB prints a proposed alternate Hebrew reading
+t was = supplied copula
+t once = supplied temporal qualifier
+
+@ 32:28
+HE: וְאַתָּ֗ה בְּת֧וֹךְ עֲרֵלִ֛ים תִּשָּׁבַ֥ר וְתִשְׁכַּ֖ב אֶת־חַלְלֵי־חָֽרֶב׃
+TOK: 0:וְאַתָּ֗ה 1:בְּת֧וֹךְ 2:עֲרֵלִ֛ים 3:תִּשָּׁבַ֥ר 4:וְתִשְׁכַּ֖ב 5:אֶת־ 6:חַלְלֵי־ 7:חָֽרֶב׃
+EN: But you too will be shattered and lie down among the#0 uncircumcised, with those slain by the#1 sword.
+g 1 = among
+g 2 = the#0 uncircumcised
+g 3 = will be shattered
+g 4 = and lie down
+g 5 = with
+g 6 = those slain
+g 7 = by the sword
+g 0 = But you
+t too = supplied addition to the list of fates
+
+@ 32:29
+HE: שָׁ֣מָּה אֱד֗וֹם מְלָכֶ֙יהָ֙ וְכָל־נְשִׂיאֶ֔יהָ אֲשֶׁר־נִתְּנ֥וּ בִגְבוּרָתָ֖ם אֶת־חַלְלֵי־חָ֑רֶב הֵ֛מָּה אֶת־עֲרֵלִ֥ים יִשְׁכָּ֖בוּ וְאֶת־יֹ֥רְדֵי בֽוֹר׃
+TOK: 0:שָׁ֣מָּה 1:אֱד֗וֹם 2:מְלָכֶ֙יהָ֙ 3:וְכָל־ 4:נְשִׂיאֶ֔יהָ 5:אֲשֶׁר־ 6:נִתְּנ֥וּ 7:בִגְבוּרָתָ֖ם 8:אֶת־ 9:חַלְלֵי־ 10:חָ֑רֶב 11:הֵ֛מָּה 12:אֶת־ 13:עֲרֵלִ֥ים 14:יִשְׁכָּ֖בוּ 15:וְאֶת־ 16:יֹ֥רְדֵי 17:בֽוֹר׃
+EN: Edom is there, and#0 all her kings and#1 princes, who#0 despite their might are laid among those#0 slain by the#0 sword. They lie down with#0 the#1 uncircumcised, with#1 those#1 who#1 descend to the#2 Pit.
+g 1 = Edom
+g 2 = her kings
+g 5 = who#0
+g 6 = are laid
+g 7 = despite their might
+g 8 = among
+g 9 = those#0 slain
+g 10 = by the sword
+g 11 = They
+g 12 = with#0
+g 13 = the#1 uncircumcised
+g 14 = lie down
+g 15 = with#1
+g 16 = those#1 who descend
+g 17 = to the Pit
+g 0 = there
+g 3 = and#1 + all
+g 4 = princes
+t is = supplied copula
+t and#0 = supplied coordination before kings
+
+@ 32:30
+HE: שָׁ֣מָּה נְסִיכֵ֥י צָפ֛וֹן כֻּלָּ֖ם וְכָל־צִֽדֹנִ֑י אֲשֶׁר־יָרְד֣וּ אֶת־חֲלָלִ֗ים בְּחִתִּיתָ֤ם מִגְבֽוּרָתָם֙ בּוֹשִׁ֔ים וַיִּשְׁכְּב֤וּ עֲרֵלִים֙ אֶת־חַלְלֵי־חֶ֔רֶב וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר׃
+TOK: 0:שָׁ֣מָּה 1:נְסִיכֵ֥י 2:צָפ֛וֹן 3:כֻּלָּ֖ם 4:וְכָל־ 5:צִֽדֹנִ֑י 6:אֲשֶׁר־ 7:יָרְד֣וּ 8:אֶת־ 9:חֲלָלִ֗ים 10:בְּחִתִּיתָ֤ם 11:מִגְבֽוּרָתָם֙ 12:בּוֹשִׁ֔ים 13:וַיִּשְׁכְּב֤וּ 14:עֲרֵלִים֙ 15:אֶת־ 16:חַלְלֵי־ 17:חֶ֔רֶב 18:וַיִּשְׂא֥וּ 19:כְלִמָּתָ֖ם 20:אֶת־ 21:י֥וֹרְדֵי 22:בֽוֹר׃
+EN: All the#0 leaders of#0 the#1 north and#0 all the#2 Sidonians are there; they went down in disgrace with#0 the#3 slain#0, despite the#4 terror of#1 their#0 might. They lie uncircumcised with#1 those#0 slain#1 by the#5 sword and#1 bear their#1 shame with#2 those#1 who descend to the#6 Pit.
+g 1 = the#0 leaders
+g 2 = of#0 the north
+g 3 = All
+g 4 = and#0 all
+g 5 = the#2 Sidonians
+g 6 = they
+g 7 = went down
+g 8 = with#0
+g 9 = the#3 slain
+g 10 = despite the terror
+g 11 = of#1 their might
+g 12 = in disgrace
+g 13 = They lie
+g 14 = uncircumcised
+g 15 = with#1
+g 16 = those#0 slain
+g 17 = by the sword
+g 18 = and#1 bear
+g 19 = their#1 shame
+g 20 = with#2
+g 21 = those#1 who descend
+g 22 = to the Pit
+g 0 = there
+t are = supplied copula
+
+@ 32:31
+HE: אוֹתָם֙ יִרְאֶ֣ה פַרְעֹ֔ה וְנִחַ֖ם עַל־כָּל־המונה חַלְלֵי־חֶ֙רֶב֙ פַּרְעֹ֣ה וְכָל־חֵיל֔וֹ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:אוֹתָם֙ 1:יִרְאֶ֣ה 2:פַרְעֹ֔ה 3:וְנִחַ֖ם 4:עַל־ 5:כָּל־ 6:המונה 7:חַלְלֵי־ 8:חֶ֙רֶב֙ 9:פַּרְעֹ֣ה 10:וְכָל־ 11:חֵיל֔וֹ 12:נְאֻ֖ם 13:אֲדֹנָ֥י 14:יְהוִֽה׃
+EN: Pharaoh#0 will see them and#0 be comforted over all#0 his#0 multitude— Pharaoh#1 and#1 all#1 his#1 army, slain by the#0 sword, declares the#1 Lord GOD.
+g 2 = Pharaoh#0
+g 3 = and#0 be comforted
+g 4 = over
+g 5 = all#0
+g 6 = his#0 multitude
+g 7 = slain
+g 8 = by the sword
+g 9 = Pharaoh#1
+g 10 = and#1 all
+g 11 = his#1 army
+g 12 = declares
+g 13 = the#1 Lord
+g 14 = GOD
+g 0 = them
+g 1 = will see
+
+@ 32:32
+HE: כִּֽי־נָתַ֥תִּי אֶת־חתיתו בְּאֶ֣רֶץ חַיִּ֑ים וְהֻשְׁכַּב֩ בְּת֨וֹךְ עֲרֵלִ֜ים אֶת־חַלְלֵי־חֶ֗רֶב פַּרְעֹה֙ וְכָל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:כִּֽי־ 1:נָתַ֥תִּי 2:אֶת־ 3:חתיתו 4:בְּאֶ֣רֶץ 5:חַיִּ֑ים 6:וְהֻשְׁכַּב֩ 7:בְּת֨וֹךְ 8:עֲרֵלִ֜ים 9:אֶת־ 10:חַלְלֵי־ 11:חֶ֗רֶב 12:פַּרְעֹה֙ 13:וְכָל־ 14:הֲמוֹנֹ֔ה 15:נְאֻ֖ם 16:אֲדֹנָ֥י 17:יְהוִֽה׃
+EN: For I will#0 spread My terror in the#0 land of the#1 living, so that Pharaoh and all his multitude will#1 be laid to rest among the#2 uncircumcised, with those slain by the#3 sword, declares the#4 Lord GOD.”
+g 0 = For
+g 1 = I will spread
+g 3 = My terror
+g 4 = in the land
+g 5 = of the living
+g 7 = among
+g 8 = the#2 uncircumcised
+g 9 = with
+g 10 = those slain
+g 11 = by the sword
+g 13 = and all
+g 14 = his multitude
+g 15 = declares
+g 16 = the#4 Lord
+g 17 = GOD
+g 6 = will#1 be laid to rest
+g 12 = Pharaoh
+s 2 = unrendered direct-object marker
+t so that = supplied English result connective

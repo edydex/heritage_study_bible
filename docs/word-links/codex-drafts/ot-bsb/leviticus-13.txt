@@ -1,0 +1,1227 @@
+# Old Testament BSB review: Leviticus 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: Then the LORD said to Moses and Aaron,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = “Saying” is implicit in the speech introduction.
+
+@ 13:2
+HE: אָדָ֗ם כִּֽי־יִהְיֶ֤ה בְעוֹר־בְּשָׂרוֹ֙ שְׂאֵ֤ת אֽוֹ־סַפַּ֙חַת֙ א֣וֹ בַהֶ֔רֶת וְהָיָ֥ה בְעוֹר־בְּשָׂר֖וֹ לְנֶ֣גַע צָרָ֑עַת וְהוּבָא֙ אֶל־אַהֲרֹ֣ן הַכֹּהֵ֔ן א֛וֹ אֶל־אַחַ֥ד מִבָּנָ֖יו הַכֹּהֲנִֽים׃
+TOK: 0:אָדָ֗ם 1:כִּֽי־ 2:יִהְיֶ֤ה 3:בְעוֹר־ 4:בְּשָׂרוֹ֙ 5:שְׂאֵ֤ת 6:אֽוֹ־ 7:סַפַּ֙חַת֙ 8:א֣וֹ 9:בַהֶ֔רֶת 10:וְהָיָ֥ה 11:בְעוֹר־ 12:בְּשָׂר֖וֹ 13:לְנֶ֣גַע 14:צָרָ֑עַת 15:וְהוּבָא֙ 16:אֶל־ 17:אַהֲרֹ֣ן 18:הַכֹּהֵ֔ן 19:א֛וֹ 20:אֶל־ 21:אַחַ֥ד 22:מִבָּנָ֖יו 23:הַכֹּהֲנִֽים׃
+EN: “When someone has a#0 swelling or#0 rash or#1 bright spot on his#0 skin#0 that could become an infectious skin#1 disease, he must be brought to#0 Aaron the priest#0 or#2 to#1 one of his#1 sons who is a#1 priest#1.
+g 0 = someone
+g 1 = When
+g 2 = has
+g 3 = on + skin#0
+g 4 = his#0
+g 5 = a#0 swelling
+g 6 = or#0
+g 7 = rash
+g 8 = or#1
+g 9 = bright spot
+g 10 = that could become
+g 11 = skin#1
+s 12 = “Of the flesh” is implicit in the reference to the skin.
+g 13 14 = an infectious + disease
+g 15 = he must be brought
+g 16 = to#0
+g 17 = Aaron
+g 18 = the priest
+g 19 = or#2
+g 20 = to#1
+g 21 = one
+g 22 = of his sons
+g 23 = who + a#1 priest
+t is = Supplied copula in the description of Aaron’s sons.
+
+@ 13:3
+HE: וְרָאָ֣ה הַכֹּהֵ֣ן אֶת־הַנֶּ֣גַע בְּעֽוֹר־הַ֠בָּשָׂר וְשֵׂעָ֨ר בַּנֶּ֜גַע הָפַ֣ךְ׀ לָבָ֗ן וּמַרְאֵ֤ה הַנֶּ֙גֶע֙ עָמֹק֙ מֵע֣וֹר בְּשָׂר֔וֹ נֶ֥גַע צָרַ֖עַת ה֑וּא וְרָאָ֥הוּ הַכֹּהֵ֖ן וְטִמֵּ֥א אֹתֽוֹ׃
+TOK: 0:וְרָאָ֣ה 1:הַכֹּהֵ֣ן 2:אֶת־ 3:הַנֶּ֣גַע 4:בְּעֽוֹר־ 5:הַ֠בָּשָׂר 6:וְשֵׂעָ֨ר 7:בַּנֶּ֜גַע 8:הָפַ֣ךְ׀ 9:לָבָ֗ן 10:וּמַרְאֵ֤ה 11:הַנֶּ֙גֶע֙ 12:עָמֹק֙ 13:מֵע֣וֹר 14:בְּשָׂר֔וֹ 15:נֶ֥גַע 16:צָרַ֖עַת 17:ה֑וּא 18:וְרָאָ֥הוּ 19:הַכֹּהֵ֖ן 20:וְטִמֵּ֥א 21:אֹתֽוֹ׃
+EN: The priest#0 is#0 to#0 examine the#0 infection#0 on his skin#0, and#0 if the#1 hair in the#2 infection#1 has turned white and#1 the#3 sore appears to#1 be deeper than the#4 skin#1, it is#1 a skin#2 disease. After the#5 priest#1 examines him#0, he must pronounce him#1 unclean.
+g 0 = is#0 to examine
+g 1 = The priest
+s 2 = Untranslated direct-object marker.
+g 3 = the#0 infection
+g 4 = on + skin#0
+s 5 = The Hebrew first says “skin of the flesh,” expressed as “skin.”
+g 6 = and#0 if the hair
+g 7 = in the infection
+g 8 = has turned
+g 9 = white
+g 10 = and#1 + appears
+g 11 = the#3 sore
+g 12 = to#1 be deeper
+g 13 = than the skin
+s 14 = The Hebrew adds “of his flesh,” implicit in “the skin.”
+g 15 16 = a skin disease
+g 17 = it
+g 18 = After + examines him
+g 19 = the#5 priest
+g 20 = he must pronounce + unclean
+g 21 = him#1
+t is#1 = Supplied copula in the Hebrew disease classification.
+t his = BSB supplies a possessive for the first occurrence of “skin.”
+
+@ 13:4
+HE: וְאִם־בַּהֶרֶת֩ לְבָנָ֨ה הִ֜וא בְּע֣וֹר בְּשָׂר֗וֹ וְעָמֹק֙ אֵין־מַרְאֶ֣הָ מִן־הָע֔וֹר וּשְׂעָרָ֖ה לֹא־הָפַ֣ךְ לָבָ֑ן וְהִסְגִּ֧יר הַכֹּהֵ֛ן אֶת־הַנֶּ֖גַע שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְאִם־ 1:בַּהֶרֶת֩ 2:לְבָנָ֨ה 3:הִ֜וא 4:בְּע֣וֹר 5:בְּשָׂר֗וֹ 6:וְעָמֹק֙ 7:אֵין־ 8:מַרְאֶ֣הָ 9:מִן־ 10:הָע֔וֹר 11:וּשְׂעָרָ֖ה 12:לֹא־ 13:הָפַ֣ךְ 14:לָבָ֑ן 15:וְהִסְגִּ֧יר 16:הַכֹּהֵ֛ן 17:אֶת־ 18:הַנֶּ֖גַע 19:שִׁבְעַ֥ת 20:יָמִֽים׃
+EN: If, however, the#0 spot on his skin#0 is white#0 and#0 does not#0 appear to be deeper than the#1 skin#1, and#1 the#2 hair in it has not#1 turned white#1, the#3 priest shall isolate the#4 infected person for seven days.
+g 0 = If, however
+g 1 = the#0 spot
+g 2 = white#0
+g 3 = is // The Hebrew pronoun contributes the predication, and English has a named subject.
+g 4 = on + skin#0
+g 5 = his
+g 6 = and#0 + to be deeper
+g 7 = not#0
+g 8 = does + appear
+g 9 = than
+g 10 = the#1 skin
+g 11 = and#1 the hair in it
+g 12 = not#1
+g 13 = has + turned
+g 14 = white#1
+g 15 = shall isolate
+g 16 = the#3 priest
+s 17 = Untranslated direct-object marker.
+g 18 = the#4 infected person
+g 19 = for seven
+g 20 = days
+
+@ 13:5
+HE: וְרָאָ֣הוּ הַכֹּהֵן֮ בַּיּ֣וֹם הַשְּׁבִיעִי֒ וְהִנֵּ֤ה הַנֶּ֙גַע֙ עָמַ֣ד בְּעֵינָ֔יו לֹֽא־פָשָׂ֥ה הַנֶּ֖גַע בָּע֑וֹר וְהִסְגִּיר֧וֹ הַכֹּהֵ֛ן שִׁבְעַ֥ת יָמִ֖ים שֵׁנִֽית׃
+TOK: 0:וְרָאָ֣הוּ 1:הַכֹּהֵן֮ 2:בַּיּ֣וֹם 3:הַשְּׁבִיעִי֒ 4:וְהִנֵּ֤ה 5:הַנֶּ֙גַע֙ 6:עָמַ֣ד 7:בְּעֵינָ֔יו 8:לֹֽא־ 9:פָשָׂ֥ה 10:הַנֶּ֖גַע 11:בָּע֑וֹר 12:וְהִסְגִּיר֧וֹ 13:הַכֹּהֵ֛ן 14:שִׁבְעַ֥ת 15:יָמִ֖ים 16:שֵׁנִֽית׃
+EN: On the#0 seventh day the#1 priest#0 is#0 to reexamine him#0, and#0 if he sees that the#2 infection is#1 unchanged and#1 has not spread on the#3 skin, the#4 priest#1 must isolate him#1 for another seven days.
+g 0 = is#0 to reexamine him
+g 1 = the#1 priest
+g 2 = On + day
+g 3 = the#0 seventh
+g 4 = and#0 if
+g 5 = that the infection
+g 6 = is#1 unchanged
+g 7 = he sees
+g 8 = not
+g 9 = has + spread
+s 10 = The second occurrence of “infection” is implicit in the shared English subject.
+g 11 = on the skin
+g 12 = must isolate him
+g 13 = the#4 priest
+g 14 = seven
+g 15 = days
+g 16 = for another
+t and#1 = BSB supplies a connective before the second Hebrew condition.
+
+@ 13:6
+HE: וְרָאָה֩ הַכֹּהֵ֨ן אֹת֜וֹ בַּיּ֣וֹם הַשְּׁבִיעִי֮ שֵׁנִית֒ וְהִנֵּה֙ כֵּהָ֣ה הַנֶּ֔גַע וְלֹא־פָשָׂ֥ה הַנֶּ֖גַע בָּע֑וֹר וְטִהֲר֤וֹ הַכֹּהֵן֙ מִסְפַּ֣חַת הִ֔יא וְכִבֶּ֥ס בְּגָדָ֖יו וְטָהֵֽר׃
+TOK: 0:וְרָאָה֩ 1:הַכֹּהֵ֨ן 2:אֹת֜וֹ 3:בַּיּ֣וֹם 4:הַשְּׁבִיעִי֮ 5:שֵׁנִית֒ 6:וְהִנֵּה֙ 7:כֵּהָ֣ה 8:הַנֶּ֔גַע 9:וְלֹא־ 10:פָשָׂ֥ה 11:הַנֶּ֖גַע 12:בָּע֑וֹר 13:וְטִהֲר֤וֹ 14:הַכֹּהֵן֙ 15:מִסְפַּ֣חַת 16:הִ֔יא 17:וְכִבֶּ֥ס 18:בְּגָדָ֖יו 19:וְטָהֵֽר׃
+EN: The#0 priest#0 will examine him#0 again on#0 the#0 seventh day, and#0 if the#1 sore has#0 faded and#1 has#1 not spread on#1 the#2 skin, the#3 priest#1 shall pronounce him#1 clean#0; it is a rash. The#1 person must wash his clothes and#2 be clean#1.
+g 0 = will examine
+g 1 = The#0 priest
+g 2 = him#0
+g 3 = on#0 + day
+g 4 = the#0 seventh
+g 5 = again
+g 6 = and#0 if
+g 7 = has#0 faded
+g 8 = the#1 sore
+g 9 = and#1 + not
+g 10 = has#1 + spread
+s 11 = The second occurrence of “sore” is implicit in the shared English subject.
+g 12 = on#1 the skin
+g 13 = shall pronounce him clean
+g 14 = the#3 priest
+g 15 = a rash
+g 16 = it
+g 17 = must wash
+g 18 = his clothes
+g 19 = and#2 be clean
+t is = Supplied copula after the written pronoun.
+t The#1 person = BSB supplies a subject for “must wash.”
+
+@ 13:7
+HE: וְאִם־פָּשֹׂ֨ה תִפְשֶׂ֤ה הַמִּסְפַּ֙חַת֙ בָּע֔וֹר אַחֲרֵ֧י הֵרָאֹת֛וֹ אֶל־הַכֹּהֵ֖ן לְטָהֳרָת֑וֹ וְנִרְאָ֥ה שֵׁנִ֖ית אֶל־הַכֹּהֵֽן׃
+TOK: 0:וְאִם־ 1:פָּשֹׂ֨ה 2:תִפְשֶׂ֤ה 3:הַמִּסְפַּ֙חַת֙ 4:בָּע֔וֹר 5:אַחֲרֵ֧י 6:הֵרָאֹת֛וֹ 7:אֶל־ 8:הַכֹּהֵ֖ן 9:לְטָהֳרָת֑וֹ 10:וְנִרְאָ֥ה 11:שֵׁנִ֖ית 12:אֶל־ 13:הַכֹּהֵֽן׃
+EN: But if the#0 rash spreads further on his#0 skin after he#0 has shown himself#0 to#0 the#1 priest#0 for his#1 cleansing, he#1 must present himself#1 again to#1 the#2 priest#1.
+g 0 = But if
+g 1 2 = spreads further
+g 3 = the#0 rash
+g 4 = on + skin
+g 5 = after
+g 6 = he#0 has shown himself
+g 7 = to#0
+g 8 = the#1 priest
+g 9 = for his cleansing
+g 10 = he#1 must present himself
+g 11 = again
+g 12 = to#1
+g 13 = the#2 priest
+t his#0 = There is no possessive suffix on the Hebrew “skin.”
+
+@ 13:8
+HE: וְרָאָה֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה פָּשְׂתָ֥ה הַמִּסְפַּ֖חַת בָּע֑וֹר וְטִמְּא֥וֹ הַכֹּהֵ֖ן צָרַ֥עַת הִֽוא׃
+TOK: 0:וְרָאָה֙ 1:הַכֹּהֵ֔ן 2:וְהִנֵּ֛ה 3:פָּשְׂתָ֥ה 4:הַמִּסְפַּ֖חַת 5:בָּע֑וֹר 6:וְטִמְּא֥וֹ 7:הַכֹּהֵ֖ן 8:צָרַ֥עַת 9:הִֽוא׃
+EN: The priest#0 will reexamine him#0, and if the#0 rash has#0 spread on the#1 skin#0, the#2 priest#1 must pronounce him#1 unclean; he has#1 a skin#1 disease.
+g 0 = will reexamine him
+g 1 = The priest
+g 2 = and if
+g 3 = has#0 spread
+g 4 = the#0 rash
+g 5 = on the skin
+g 6 = must pronounce him unclean
+g 7 = the#2 priest
+g 8 = a skin disease
+s 9 = The Hebrew pronoun is implicit in the English expression “he has a skin disease.”
+t he has = BSB supplies a possessive construction for the Hebrew nominal classification.
+
+@ 13:9
+HE: נֶ֣גַע צָרַ֔עַת כִּ֥י תִהְיֶ֖ה בְּאָדָ֑ם וְהוּבָ֖א אֶל־הַכֹּהֵֽן׃
+TOK: 0:נֶ֣גַע 1:צָרַ֔עַת 2:כִּ֥י 3:תִהְיֶ֖ה 4:בְּאָדָ֑ם 5:וְהוּבָ֖א 6:אֶל־ 7:הַכֹּהֵֽן׃
+EN: When anyone develops a skin disease, he must be brought to the priest.
+g 0 1 = a skin disease
+g 2 = When
+g 3 = develops
+g 4 = anyone
+g 5 = he must be brought
+g 6 = to
+g 7 = the priest
+
+@ 13:10
+HE: וְרָאָ֣ה הַכֹּהֵ֗ן וְהִנֵּ֤ה שְׂאֵת־לְבָנָה֙ בָּע֔וֹר וְהִ֕יא הָפְכָ֖ה שֵׂעָ֣ר לָבָ֑ן וּמִֽחְיַ֛ת בָּשָׂ֥ר חַ֖י בַּשְׂאֵֽת׃
+TOK: 0:וְרָאָ֣ה 1:הַכֹּהֵ֗ן 2:וְהִנֵּ֤ה 3:שְׂאֵת־ 4:לְבָנָה֙ 5:בָּע֔וֹר 6:וְהִ֕יא 7:הָפְכָ֖ה 8:שֵׂעָ֣ר 9:לָבָ֑ן 10:וּמִֽחְיַ֛ת 11:בָּשָׂ֥ר 12:חַ֖י 13:בַּשְׂאֵֽת׃
+EN: The priest will examine him, and#0 if there#0 is#0 a white#0 swelling#0 on the#0 skin that has turned the#1 hair white#1, and#1 there#1 is#1 raw flesh in the#2 swelling#1,
+g 0 = will examine
+g 1 = The priest
+g 2 = and#0 if
+g 3 = a + swelling#0
+g 4 = white#0
+g 5 = on the skin
+g 6 = that
+g 7 = has turned
+g 8 = the#1 hair
+g 9 = white#1
+g 10 11 12 = and#1 + raw flesh
+g 13 = in the swelling
+t him = BSB supplies the object of the first examination.
+t there#0 is = Supplied existential phrase in the first Hebrew condition.
+t there#1 is = Supplied existential phrase in the second Hebrew condition.
+
+@ 13:11
+HE: צָרַ֨עַת נוֹשֶׁ֤נֶת הִוא֙ בְּע֣וֹר בְּשָׂר֔וֹ וְטִמְּא֖וֹ הַכֹּהֵ֑ן לֹ֣א יַסְגִּרֶ֔נּוּ כִּ֥י טָמֵ֖א הֽוּא׃
+TOK: 0:צָרַ֨עַת 1:נוֹשֶׁ֤נֶת 2:הִוא֙ 3:בְּע֣וֹר 4:בְּשָׂר֔וֹ 5:וְטִמְּא֖וֹ 6:הַכֹּהֵ֑ן 7:לֹ֣א 8:יַסְגִּרֶ֔נּוּ 9:כִּ֥י 10:טָמֵ֖א 11:הֽוּא׃
+EN: it is#0 a chronic skin disease and the priest must pronounce him#0 unclean#0. He need not isolate him#1, for he is#1 unclean#1.
+g 0 = a + skin disease
+g 1 = chronic
+g 2 = it
+s 3 4 = “On the skin of his flesh” is implicit in the disease description.
+g 5 = and + must pronounce him unclean
+g 6 = the priest
+g 7 = not
+g 8 = He need + isolate him
+g 9 = for
+g 10 = unclean#1
+g 11 = he
+t is#1 = Supplied copula in the second Hebrew classification.
+t is#0 = Supplied copula in the first Hebrew classification.
+
+@ 13:12
+HE: וְאִם־פָּר֨וֹחַ תִּפְרַ֤ח הַצָּרַ֙עַת֙ בָּע֔וֹר וְכִסְּתָ֣ה הַצָּרַ֗עַת אֵ֚ת כָּל־ע֣וֹר הַנֶּ֔גַע מֵרֹאשׁ֖וֹ וְעַד־רַגְלָ֑יו לְכָל־מַרְאֵ֖ה עֵינֵ֥י הַכֹּהֵֽן׃
+TOK: 0:וְאִם־ 1:פָּר֨וֹחַ 2:תִּפְרַ֤ח 3:הַצָּרַ֙עַת֙ 4:בָּע֔וֹר 5:וְכִסְּתָ֣ה 6:הַצָּרַ֗עַת 7:אֵ֚ת 8:כָּל־ 9:ע֣וֹר 10:הַנֶּ֔גַע 11:מֵרֹאשׁ֖וֹ 12:וְעַד־ 13:רַגְלָ֑יו 14:לְכָל־ 15:מַרְאֵ֖ה 16:עֵינֵ֥י 17:הַכֹּהֵֽן׃
+EN: But if the#0 skin#0 disease breaks out all#0 over his skin#1 so that it covers all#1 the#1 skin#2 of the#2 infected person from head to foot, as#0 far as#1 the#3 priest can see,
+g 0 = But if
+g 1 2 = breaks out + all#0
+g 3 = the#0 skin disease
+g 4 = over + skin#1
+g 5 = so that + covers
+g 6 = it
+s 7 = Untranslated direct-object marker.
+g 8 = all#1
+g 9 = the#1 skin
+g 10 = of the infected person
+g 11 = from head
+g 12 = to
+g 13 = foot
+g 14 15 16 = as#0 far as + can see
+g 17 = the#3 priest
+t his = BSB supplies the possessive before the first “skin.”
+
+@ 13:13
+HE: וְרָאָ֣ה הַכֹּהֵ֗ן וְהִנֵּ֨ה כִסְּתָ֤ה הַצָּרַ֙עַת֙ אֶת־כָּל־בְּשָׂר֔וֹ וְטִהַ֖ר אֶת־הַנָּ֑גַע כֻּלּ֛וֹ הָפַ֥ךְ לָבָ֖ן טָה֥וֹר הֽוּא׃
+TOK: 0:וְרָאָ֣ה 1:הַכֹּהֵ֗ן 2:וְהִנֵּ֨ה 3:כִסְּתָ֤ה 4:הַצָּרַ֙עַת֙ 5:אֶת־ 6:כָּל־ 7:בְּשָׂר֔וֹ 8:וְטִהַ֖ר 9:אֶת־ 10:הַנָּ֑גַע 11:כֻּלּ֛וֹ 12:הָפַ֥ךְ 13:לָבָ֖ן 14:טָה֥וֹר 15:הֽוּא׃
+EN: the#0 priest shall examine him, and if the#1 disease has#0 covered his entire body, he#0 is#0 to pronounce the#2 infected person clean#0. Since it has#1 all turned white, he#1 is#1 clean#1.
+g 0 = shall examine
+g 1 = the#0 priest
+g 2 = and if
+g 3 = has#0 covered
+g 4 = the#1 disease
+s 5 9 = Untranslated direct-object markers.
+g 6 = entire
+g 7 = his + body
+g 8 = he#0 is to pronounce + clean#0
+g 10 = the#2 infected person
+g 11 = it + all
+g 12 = has#1 + turned
+g 13 = white
+g 14 = clean#1
+g 15 = he#1
+t is#1 = Supplied copula in the Hebrew classification.
+t him = BSB supplies the object of the first examination.
+t Since = BSB supplies the causal connective for the last classification.
+
+@ 13:14
+HE: וּבְי֨וֹם הֵרָא֥וֹת בּ֛וֹ בָּשָׂ֥ר חַ֖י יִטְמָֽא׃
+TOK: 0:וּבְי֨וֹם 1:הֵרָא֥וֹת 2:בּ֛וֹ 3:בָּשָׂ֥ר 4:חַ֖י 5:יִטְמָֽא׃
+EN: But whenever raw flesh appears on someone, he will be unclean.
+g 0 = But whenever
+g 1 = appears
+g 2 = on someone
+g 3 = flesh
+g 4 = raw
+g 5 = he will be unclean
+
+@ 13:15
+HE: וְרָאָ֧ה הַכֹּהֵ֛ן אֶת־הַבָּשָׂ֥ר הַחַ֖י וְטִמְּא֑וֹ הַבָּשָׂ֥ר הַחַ֛י טָמֵ֥א ה֖וּא צָרַ֥עַת הֽוּא׃
+TOK: 0:וְרָאָ֧ה 1:הַכֹּהֵ֛ן 2:אֶת־ 3:הַבָּשָׂ֥ר 4:הַחַ֖י 5:וְטִמְּא֑וֹ 6:הַבָּשָׂ֥ר 7:הַחַ֛י 8:טָמֵ֥א 9:ה֖וּא 10:צָרַ֥עַת 11:הֽוּא׃
+EN: When the#0 priest sees the#1 raw#0 flesh#0, he must pronounce him unclean#0. The raw#1 flesh#1 is#0 unclean#1; it is#1 a skin disease.
+g 0 = When + sees
+g 1 = the#0 priest
+s 2 = Untranslated direct-object marker.
+g 3 = flesh#0
+g 4 = the#1 raw
+g 5 = he must pronounce him unclean
+g 6 = flesh#1
+g 7 = The raw
+g 8 = unclean#1
+g 9 = is#0 // The pronoun is represented by the copula in the clause with “raw flesh.”
+g 10 = a skin disease
+g 11 = it
+t is#1 = Supplied copula after the Hebrew pronoun.
+
+@ 13:16
+HE: א֣וֹ כִ֥י יָשׁ֛וּב הַבָּשָׂ֥ר הַחַ֖י וְנֶהְפַּ֣ךְ לְלָבָ֑ן וּבָ֖א אֶל־הַכֹּהֵֽן׃
+TOK: 0:א֣וֹ 1:כִ֥י 2:יָשׁ֛וּב 3:הַבָּשָׂ֥ר 4:הַחַ֖י 5:וְנֶהְפַּ֣ךְ 6:לְלָבָ֑ן 7:וּבָ֖א 8:אֶל־ 9:הַכֹּהֵֽן׃
+EN: But if the#0 raw flesh changes and turns white, he must go to the#1 priest.
+g 0 = But
+g 1 = if
+g 2 = changes
+g 3 = flesh
+g 4 = the#0 raw
+g 5 = and turns
+g 6 = white
+g 7 = he must go
+g 8 = to
+g 9 = the#1 priest
+
+@ 13:17
+HE: וְרָאָ֙הוּ֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה נֶהְפַּ֥ךְ הַנֶּ֖גַע לְלָבָ֑ן וְטִהַ֧ר הַכֹּהֵ֛ן אֶת־הַנֶּ֖גַע טָה֥וֹר הֽוּא׃
+TOK: 0:וְרָאָ֙הוּ֙ 1:הַכֹּהֵ֔ן 2:וְהִנֵּ֛ה 3:נֶהְפַּ֥ךְ 4:הַנֶּ֖גַע 5:לְלָבָ֑ן 6:וְטִהַ֧ר 7:הַכֹּהֵ֛ן 8:אֶת־ 9:הַנֶּ֖גַע 10:טָה֥וֹר 11:הֽוּא׃
+EN: The priest#0 will reexamine him, and if the#0 infection has turned white, the#1 priest#1 is#0 to pronounce the#2 infected person clean#0; then he is#1 clean#1.
+g 0 = will reexamine him
+g 1 = The priest
+g 2 = and if
+g 3 = has turned
+g 4 = the#0 infection
+g 5 = white
+g 6 = is#0 to pronounce + clean#0
+g 7 = the#1 priest
+s 8 = Untranslated direct-object marker.
+g 9 = the#2 infected person
+g 10 = clean#1
+g 11 = he
+t is#1 = Supplied copula in the Hebrew classification.
+t then = BSB supplies a connective for the closing classification.
+
+@ 13:18
+HE: וּבָשָׂ֕ר כִּֽי־יִהְיֶ֥ה בֽוֹ־בְעֹר֖וֹ שְׁחִ֑ין וְנִרְפָּֽא׃
+TOK: 0:וּבָשָׂ֕ר 1:כִּֽי־ 2:יִהְיֶ֥ה 3:בֽוֹ־ 4:בְעֹר֖וֹ 5:שְׁחִ֑ין 6:וְנִרְפָּֽא׃
+EN: When a boil appears on someone’s skin and it heals,
+s 0 = The Hebrew supplies “flesh” as the setting of the boil; BSB states the location once.
+g 1 = When
+g 2 = appears
+s 3 = The first location “in it” is implicit in “on someone’s skin.”
+g 4 = on someone’s skin
+g 5 = a boil
+g 6 = and it heals
+
+@ 13:19
+HE: וְהָיָ֞ה בִּמְק֤וֹם הַשְּׁחִין֙ שְׂאֵ֣ת לְבָנָ֔ה א֥וֹ בַהֶ֖רֶת לְבָנָ֣ה אֲדַמְדָּ֑מֶת וְנִרְאָ֖ה אֶל־הַכֹּהֵֽן׃
+TOK: 0:וְהָיָ֞ה 1:בִּמְק֤וֹם 2:הַשְּׁחִין֙ 3:שְׂאֵ֣ת 4:לְבָנָ֔ה 5:א֥וֹ 6:בַהֶ֖רֶת 7:לְבָנָ֣ה 8:אֲדַמְדָּ֑מֶת 9:וְנִרְאָ֖ה 10:אֶל־ 11:הַכֹּהֵֽן׃
+EN: and a#0 white#0 swelling or a#1 reddish-white#1 spot develops where the#0 boil was, he must present himself to the#1 priest.
+g 0 = and + develops
+g 1 = where
+g 2 = the#0 boil
+g 3 = swelling
+g 4 = a#0 white
+g 5 = or
+g 6 = a#1 + spot
+g 7 8 = reddish-white
+g 9 = he must present himself
+g 10 = to
+g 11 = the#1 priest
+t was = BSB supplies a copula for “in the place of the boil.”
+
+@ 13:20
+HE: וְרָאָ֣ה הַכֹּהֵ֗ן וְהִנֵּ֤ה מַרְאֶ֙הָ֙ שָׁפָ֣ל מִן־הָע֔וֹר וּשְׂעָרָ֖הּ הָפַ֣ךְ לָבָ֑ן וְטִמְּא֧וֹ הַכֹּהֵ֛ן נֶֽגַע־צָרַ֥עַת הִ֖וא בַּשְּׁחִ֥ין פָּרָֽחָה׃
+TOK: 0:וְרָאָ֣ה 1:הַכֹּהֵ֗ן 2:וְהִנֵּ֤ה 3:מַרְאֶ֙הָ֙ 4:שָׁפָ֣ל 5:מִן־ 6:הָע֔וֹר 7:וּשְׂעָרָ֖הּ 8:הָפַ֣ךְ 9:לָבָ֑ן 10:וְטִמְּא֧וֹ 11:הַכֹּהֵ֛ן 12:נֶֽגַע־ 13:צָרַ֥עַת 14:הִ֖וא 15:בַּשְּׁחִ֥ין 16:פָּרָֽחָה׃
+EN: The priest#0 shall#0 examine it#0, and#0 if it#1 appears to be beneath the#0 skin and#1 the#1 hair in#0 it#2 has#0 turned white, the#2 priest#1 shall#1 pronounce him unclean; it#3 is a diseased infection that has#1 broken out in#1 the#3 boil.
+g 0 = shall#0 examine
+g 1 = The priest
+g 2 = and#0 if
+g 3 = it#1 appears
+g 4 5 = to be beneath
+g 6 = the#0 skin
+g 7 = and#1 the hair in it
+g 8 = has#0 turned
+g 9 = white
+g 10 = shall#1 pronounce him unclean
+g 11 = the#2 priest
+g 12 13 = a diseased infection
+g 14 = it#3
+g 15 = in#1 the boil
+g 16 = that has broken out
+t it#0 = BSB supplies the object of “examine.”
+t is = Supplied copula in the Hebrew classification.
+
+@ 13:21
+HE: וְאִ֣ם׀ יִרְאֶ֣נָּה הַכֹּהֵ֗ן וְהִנֵּ֤ה אֵֽין־בָּהּ֙ שֵׂעָ֣ר לָבָ֔ן וּשְׁפָלָ֥ה אֵינֶ֛נָּה מִן־הָע֖וֹר וְהִ֣יא כֵהָ֑ה וְהִסְגִּיר֥וֹ הַכֹּהֵ֖ן שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְאִ֣ם׀ 1:יִרְאֶ֣נָּה 2:הַכֹּהֵ֗ן 3:וְהִנֵּ֤ה 4:אֵֽין־ 5:בָּהּ֙ 6:שֵׂעָ֣ר 7:לָבָ֔ן 8:וּשְׁפָלָ֥ה 9:אֵינֶ֛נָּה 10:מִן־ 11:הָע֖וֹר 12:וְהִ֣יא 13:כֵהָ֑ה 14:וְהִסְגִּיר֥וֹ 15:הַכֹּהֵ֖ן 16:שִׁבְעַ֥ת 17:יָמִֽים׃
+EN: But when the#0 priest#0 examines it#0, if there is#0 no white hair in it#1, and#0 it#2 is#1 not beneath the#1 skin and#1 has faded, the#2 priest#1 shall isolate him for seven days.
+g 0 = But when
+g 1 = examines it
+g 2 = the#0 priest
+g 3 = if
+g 4 = there is no
+g 5 = in it
+g 6 = hair
+g 7 = white
+g 8 10 = and#0 + beneath
+g 9 = it#2 is not
+g 11 = the#1 skin
+g 12 = and#1
+g 13 = has faded
+g 14 = shall isolate him
+g 15 = the#2 priest
+g 16 = for seven
+g 17 = days
+
+@ 13:22
+HE: וְאִם־פָּשֹׂ֥ה תִפְשֶׂ֖ה בָּע֑וֹר וְטִמֵּ֧א הַכֹּהֵ֛ן אֹת֖וֹ נֶ֥גַע הִֽוא׃
+TOK: 0:וְאִם־ 1:פָּשֹׂ֥ה 2:תִפְשֶׂ֖ה 3:בָּע֑וֹר 4:וְטִמֵּ֧א 5:הַכֹּהֵ֛ן 6:אֹת֖וֹ 7:נֶ֥גַע 8:הִֽוא׃
+EN: If it#0 spreads any further on the#0 skin, the#1 priest must pronounce him unclean; it#1 is an infection.
+g 0 = If
+g 1 2 = it#0 spreads any further
+g 3 = on the skin
+g 4 = must pronounce + unclean
+g 5 = the#1 priest
+g 6 = him
+g 7 = an infection
+g 8 = it#1
+t is = Supplied copula in the Hebrew classification.
+
+@ 13:23
+HE: וְאִם־תַּחְתֶּ֜יהָ תַּעֲמֹ֤ד הַבַּהֶ֙רֶת֙ לֹ֣א פָשָׂ֔תָה צָרֶ֥בֶת הַשְּׁחִ֖ין הִ֑וא וְטִהֲר֖וֹ הַכֹּהֵֽן׃
+TOK: 0:וְאִם־ 1:תַּחְתֶּ֜יהָ 2:תַּעֲמֹ֤ד 3:הַבַּהֶ֙רֶת֙ 4:לֹ֣א 5:פָשָׂ֔תָה 6:צָרֶ֥בֶת 7:הַשְּׁחִ֖ין 8:הִ֑וא 9:וְטִהֲר֖וֹ 10:הַכֹּהֵֽן׃
+EN: But if the#0 spot remains unchanged and#0 does not spread, it is only the#1 scar from the#2 boil, and#1 the#3 priest shall pronounce him clean.
+g 0 = But if
+g 1 = unchanged
+g 2 = remains
+g 3 = the#0 spot
+g 4 = not
+g 5 = does + spread
+g 6 = the#1 scar
+g 7 = from the boil
+g 8 = it
+g 9 = and#1 + shall pronounce him clean
+g 10 = the#3 priest
+t is = Supplied copula in the Hebrew classification.
+t and#0 = BSB supplies a connective before the Hebrew negative.
+t only = BSB reinforces the contrast with an infection.
+
+@ 13:24
+HE: א֣וֹ בָשָׂ֔ר כִּֽי־יִהְיֶ֥ה בְעֹר֖וֹ מִכְוַת־אֵ֑שׁ וְֽהָיְתָ֞ה מִֽחְיַ֣ת הַמִּכְוָ֗ה בַּהֶ֛רֶת לְבָנָ֥ה אֲדַמְדֶּ֖מֶת א֥וֹ לְבָנָֽה׃
+TOK: 0:א֣וֹ 1:בָשָׂ֔ר 2:כִּֽי־ 3:יִהְיֶ֥ה 4:בְעֹר֖וֹ 5:מִכְוַת־ 6:אֵ֑שׁ 7:וְֽהָיְתָ֞ה 8:מִֽחְיַ֣ת 9:הַמִּכְוָ֗ה 10:בַּהֶ֛רֶת 11:לְבָנָ֥ה 12:אֲדַמְדֶּ֖מֶת 13:א֥וֹ 14:לְבָנָֽה׃
+EN: When there is a burn#0 on someone’s skin and the#0 raw area of the#1 burn#1 becomes reddish-white#0 or white#1,
+s 0 = The Hebrew “or” is implicit in the transition to the burn case.
+s 1 = “Flesh” is implicit in the introduction to the burn on someone’s skin.
+g 2 = When
+g 3 = there is
+g 4 = on someone’s skin
+g 5 = a burn
+s 6 = Fire is implicit in the BSB noun “burn.”
+g 7 = and + becomes
+g 8 = the#0 raw area
+g 9 = of the burn
+s 10 = The noun “spot” is implicit in the description of the raw area’s color.
+g 11 12 = reddish-white
+g 13 = or
+g 14 = white#1
+
+@ 13:25
+HE: וְרָאָ֣ה אֹתָ֣הּ הַכֹּהֵ֡ן וְהִנֵּ֣ה נֶהְפַּךְ֩ שֵׂעָ֨ר לָבָ֜ן בַּבַּהֶ֗רֶת וּמַרְאֶ֙הָ֙ עָמֹ֣ק מִן־הָע֔וֹר צָרַ֣עַת הִ֔וא בַּמִּכְוָ֖ה פָּרָ֑חָה וְטִמֵּ֤א אֹתוֹ֙ הַכֹּהֵ֔ן נֶ֥גַע צָרַ֖עַת הִֽוא׃
+TOK: 0:וְרָאָ֣ה 1:אֹתָ֣הּ 2:הַכֹּהֵ֡ן 3:וְהִנֵּ֣ה 4:נֶהְפַּךְ֩ 5:שֵׂעָ֨ר 6:לָבָ֜ן 7:בַּבַּהֶ֗רֶת 8:וּמַרְאֶ֙הָ֙ 9:עָמֹ֣ק 10:מִן־ 11:הָע֔וֹר 12:צָרַ֣עַת 13:הִ֔וא 14:בַּמִּכְוָ֖ה 15:פָּרָ֑חָה 16:וְטִמֵּ֤א 17:אֹתוֹ֙ 18:הַכֹּהֵ֔ן 19:נֶ֥גַע 20:צָרַ֖עַת 21:הִֽוא׃
+EN: the#0 priest#0 must#0 examine it#0. If the#1 hair in#0 the#2 spot#0 has#0 turned white and the#3 spot#1 appears to be deeper than the#4 skin, it#1 is#0 a#0 disease that has#1 broken out in#1 the#5 burn. The priest#1 must#1 pronounce him unclean; it#2 is#1 a#1 diseased infection.
+g 0 = must#0 examine
+g 1 = it#0
+g 2 = the#0 priest
+g 3 = If
+g 4 = has#0 turned
+g 5 = the#1 hair
+g 6 = white
+g 7 = in#0 the spot
+g 8 = and the spot appears
+g 9 = to be deeper
+g 10 = than
+g 11 = the#4 skin
+g 12 = a#0 disease
+g 13 = it#1
+g 14 = in#1 the burn
+g 15 = that has broken out
+g 16 = must#1 pronounce + unclean
+g 17 = him
+g 18 = The priest
+g 19 20 = a#1 diseased infection
+g 21 = it#2
+t is#1 = Supplied copula in the second Hebrew classification.
+t is#0 = Supplied copula in the first Hebrew classification.
+
+@ 13:26
+HE: וְאִ֣ם׀ יִרְאֶ֣נָּה הַכֹּהֵ֗ן וְהִנֵּ֤ה אֵֽין־בַּבֶּהֶ֙רֶת֙ שֵׂעָ֣ר לָבָ֔ן וּשְׁפָלָ֥ה אֵינֶ֛נָּה מִן־הָע֖וֹר וְהִ֣וא כֵהָ֑ה וְהִסְגִּיר֥וֹ הַכֹּהֵ֖ן שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְאִ֣ם׀ 1:יִרְאֶ֣נָּה 2:הַכֹּהֵ֗ן 3:וְהִנֵּ֤ה 4:אֵֽין־ 5:בַּבֶּהֶ֙רֶת֙ 6:שֵׂעָ֣ר 7:לָבָ֔ן 8:וּשְׁפָלָ֥ה 9:אֵינֶ֛נָּה 10:מִן־ 11:הָע֖וֹר 12:וְהִ֣וא 13:כֵהָ֑ה 14:וְהִסְגִּיר֥וֹ 15:הַכֹּהֵ֖ן 16:שִׁבְעַ֥ת 17:יָמִֽים׃
+EN: But if the#0 priest#0 examines it#0 and#0 there is#0 no white hair in the#1 spot, and#1 it#1 is#1 not beneath the#2 skin but has faded, the#3 priest#1 shall isolate him for seven days.
+g 0 = But if
+g 1 = examines it
+g 2 = the#0 priest
+g 3 = and#0
+g 4 = there is no
+g 5 = in the spot
+g 6 = hair
+g 7 = white
+g 8 10 = and#1 + beneath
+g 9 = it#1 is not
+g 11 = the#2 skin
+g 12 = but
+g 13 = has faded
+g 14 = shall isolate him
+g 15 = the#3 priest
+g 16 = for seven
+g 17 = days
+
+@ 13:27
+HE: וְרָאָ֥הוּ הַכֹּהֵ֖ן בַּיּ֣וֹם הַשְּׁבִיעִ֑י אִם־פָּשֹׂ֤ה תִפְשֶׂה֙ בָּע֔וֹר וְטִמֵּ֤א הַכֹּהֵן֙ אֹת֔וֹ נֶ֥גַע צָרַ֖עַת הִֽוא׃
+TOK: 0:וְרָאָ֥הוּ 1:הַכֹּהֵ֖ן 2:בַּיּ֣וֹם 3:הַשְּׁבִיעִ֑י 4:אִם־ 5:פָּשֹׂ֤ה 6:תִפְשֶׂה֙ 7:בָּע֔וֹר 8:וְטִמֵּ֤א 9:הַכֹּהֵן֙ 10:אֹת֔וֹ 11:נֶ֥גַע 12:צָרַ֖עַת 13:הִֽוא׃
+EN: On the#0 seventh day the#1 priest#0 is#0 to reexamine him#0, and if it#0 has spread further on the#2 skin, the#3 priest#1 must pronounce him#1 unclean; it#1 is#1 a diseased infection.
+g 0 = is#0 to reexamine him
+g 1 = the#1 priest
+g 2 = On + day
+g 3 = the#0 seventh
+g 4 = if
+g 5 6 = it#0 has spread further
+g 7 = on the skin
+g 8 = must pronounce + unclean
+g 9 = the#3 priest
+g 10 = him#1
+g 11 12 = a diseased infection
+g 13 = it#1
+t is#1 = Supplied copula in the Hebrew classification.
+t and = BSB supplies a connective before the Hebrew condition.
+
+@ 13:28
+HE: וְאִם־תַּחְתֶּיהָ֩ תַעֲמֹ֨ד הַבַּהֶ֜רֶת לֹא־פָשְׂתָ֤ה בָעוֹר֙ וְהִ֣וא כֵהָ֔ה שְׂאֵ֥ת הַמִּכְוָ֖ה הִ֑וא וְטִֽהֲרוֹ֙ הַכֹּהֵ֔ן כִּֽי־צָרֶ֥בֶת הַמִּכְוָ֖ה הִֽוא׃
+TOK: 0:וְאִם־ 1:תַּחְתֶּיהָ֩ 2:תַעֲמֹ֨ד 3:הַבַּהֶ֜רֶת 4:לֹא־ 5:פָשְׂתָ֤ה 6:בָעוֹר֙ 7:וְהִ֣וא 8:כֵהָ֔ה 9:שְׂאֵ֥ת 10:הַמִּכְוָ֖ה 11:הִ֑וא 12:וְטִֽהֲרוֹ֙ 13:הַכֹּהֵ֔ן 14:כִּֽי־ 15:צָרֶ֥בֶת 16:הַמִּכְוָ֖ה 17:הִֽוא׃
+EN: But if the#0 spot is#0 unchanged and#0 has#0 not spread on the#1 skin but has#1 faded, it#0 is#1 a swelling from#0 the#2 burn#0, and#1 the#3 priest is#2 to pronounce him clean; for it#1 is#3 only the#4 scar from#1 the#5 burn#1.
+g 0 = But if
+g 1 = unchanged
+g 2 = is#0
+g 3 = the#0 spot
+g 4 = not
+g 5 = has#0 + spread
+g 6 = on the skin
+g 7 = but
+g 8 = has#1 faded
+g 9 = a swelling
+g 10 = from#0 the burn
+g 11 = it#0
+g 12 = and#1 + is#2 to pronounce him clean
+g 13 = the#3 priest
+g 14 = for
+g 15 = the#4 scar
+g 16 = from#1 the burn
+g 17 = it#1
+t is#1 = Supplied copula in the first Hebrew classification.
+t is#3 = Supplied copula in the second Hebrew classification.
+t and#0 = BSB supplies a connective before the Hebrew negative.
+t only = BSB reinforces the contrast with an infection.
+
+@ 13:29
+HE: וְאִישׁ֙ א֣וֹ אִשָּׁ֔ה כִּֽי־יִהְיֶ֥ה ב֖וֹ נָ֑גַע בְּרֹ֖אשׁ א֥וֹ בְזָקָֽן׃
+TOK: 0:וְאִישׁ֙ 1:א֣וֹ 2:אִשָּׁ֔ה 3:כִּֽי־ 4:יִהְיֶ֥ה 5:ב֖וֹ 6:נָ֑גַע 7:בְּרֹ֖אשׁ 8:א֥וֹ 9:בְזָקָֽן׃
+EN: If a man or#0 woman has an infection on the head or#1 chin,
+g 0 = a man
+g 1 = or#0
+g 2 = woman
+g 3 = If
+g 4 = has
+s 5 = “In him” is implicit in the possessive rendering “has.”
+g 6 = an infection
+g 7 = on the head
+g 8 = or#1
+g 9 = chin
+
+@ 13:30
+HE: וְרָאָ֨ה הַכֹּהֵ֜ן אֶת־הַנֶּ֗גַע וְהִנֵּ֤ה מַרְאֵ֙הוּ֙ עָמֹ֣ק מִן־הָע֔וֹר וּב֛וֹ שֵׂעָ֥ר צָהֹ֖ב דָּ֑ק וְטִמֵּ֨א אֹת֤וֹ הַכֹּהֵן֙ נֶ֣תֶק ה֔וּא צָרַ֧עַת הָרֹ֛אשׁ א֥וֹ הַזָּקָ֖ן הֽוּא׃
+TOK: 0:וְרָאָ֨ה 1:הַכֹּהֵ֜ן 2:אֶת־ 3:הַנֶּ֗גַע 4:וְהִנֵּ֤ה 5:מַרְאֵ֙הוּ֙ 6:עָמֹ֣ק 7:מִן־ 8:הָע֔וֹר 9:וּב֛וֹ 10:שֵׂעָ֥ר 11:צָהֹ֖ב 12:דָּ֑ק 13:וְטִמֵּ֨א 14:אֹת֤וֹ 15:הַכֹּהֵן֙ 16:נֶ֣תֶק 17:ה֔וּא 18:צָרַ֧עַת 19:הָרֹ֛אשׁ 20:א֥וֹ 21:הַזָּקָ֖ן 22:הֽוּא׃
+EN: the#0 priest#0 shall examine the#1 infection, and#0 if it#0 appears to be deeper than the#2 skin and#1 the#3 hair in it#1 is#0 yellow and#2 thin, the#4 priest#1 must pronounce him unclean; it#2 is#1 a scaly outbreak, an infectious disease of the#5 head or chin.
+g 0 = shall examine
+g 1 = the#0 priest
+s 2 = Untranslated direct-object marker.
+g 3 = the#1 infection
+g 4 = and#0 if
+g 5 = it#0 appears
+g 6 = to be deeper
+g 7 = than
+g 8 = the#2 skin
+g 9 = and#1 + in it
+g 10 = the#3 hair
+g 11 = yellow
+g 12 = thin
+g 13 = must pronounce + unclean
+g 14 = him
+g 15 = the#4 priest
+g 16 = a scaly outbreak
+g 17 = it#2
+g 18 = an infectious disease
+g 19 = of the head
+g 20 = or
+g 21 = chin
+s 22 = The second pronoun is implicit in BSB’s appositive classification.
+t is#0 = Supplied copula in the Hebrew hair description.
+t is#1 = Supplied copula in the Hebrew outbreak classification.
+t and#2 = BSB supplies a connective between the two hair descriptions.
+
+@ 13:31
+HE: וְכִֽי־יִרְאֶ֨ה הַכֹּהֵ֜ן אֶת־נֶ֣גַע הַנֶּ֗תֶק וְהִנֵּ֤ה אֵין־מַרְאֵ֙הוּ֙ עָמֹ֣ק מִן־הָע֔וֹר וְשֵׂעָ֥ר שָׁחֹ֖ר אֵ֣ין בּ֑וֹ וְהִסְגִּ֧יר הַכֹּהֵ֛ן אֶת־נֶ֥גַע הַנֶּ֖תֶק שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְכִֽי־ 1:יִרְאֶ֨ה 2:הַכֹּהֵ֜ן 3:אֶת־ 4:נֶ֣גַע 5:הַנֶּ֗תֶק 6:וְהִנֵּ֤ה 7:אֵין־ 8:מַרְאֵ֙הוּ֙ 9:עָמֹ֣ק 10:מִן־ 11:הָע֔וֹר 12:וְשֵׂעָ֥ר 13:שָׁחֹ֖ר 14:אֵ֣ין 15:בּ֑וֹ 16:וְהִסְגִּ֧יר 17:הַכֹּהֵ֛ן 18:אֶת־ 19:נֶ֥גַע 20:הַנֶּ֖תֶק 21:שִׁבְעַ֥ת 22:יָמִֽים׃
+EN: But if the#0 priest#0 examines the#1 scaly infection and#0 it#0 does not appear to be deeper than the#2 skin, and#1 there is no black hair in it#1, the#3 priest#1 shall isolate the#4 infected person for seven days.
+g 0 = But if
+g 1 = examines
+g 2 = the#0 priest
+s 3 18 = Untranslated direct-object markers.
+g 4 = infection
+g 5 = the#1 scaly
+g 6 = and#0
+g 7 = not
+g 8 = it#0 does + appear
+g 9 = to be deeper
+g 10 = than
+g 11 = the#2 skin
+g 12 = and#1 + hair
+g 13 = black
+g 14 = there is no
+g 15 = in it
+g 16 = shall isolate
+g 17 = the#3 priest
+g 19 20 = the#4 infected person
+g 21 = for seven
+g 22 = days
+
+@ 13:32
+HE: וְרָאָ֨ה הַכֹּהֵ֣ן אֶת־הַנֶּגַע֮ בַּיּ֣וֹם הַשְּׁבִיעִי֒ וְהִנֵּה֙ לֹא־פָשָׂ֣ה הַנֶּ֔תֶק וְלֹא־הָ֥יָה ב֖וֹ שֵׂעָ֣ר צָהֹ֑ב וּמַרְאֵ֣ה הַנֶּ֔תֶק אֵ֥ין עָמֹ֖ק מִן־הָעֽוֹר׃
+TOK: 0:וְרָאָ֨ה 1:הַכֹּהֵ֣ן 2:אֶת־ 3:הַנֶּגַע֮ 4:בַּיּ֣וֹם 5:הַשְּׁבִיעִי֒ 6:וְהִנֵּה֙ 7:לֹא־ 8:פָשָׂ֣ה 9:הַנֶּ֔תֶק 10:וְלֹא־ 11:הָ֥יָה 12:ב֖וֹ 13:שֵׂעָ֣ר 14:צָהֹ֑ב 15:וּמַרְאֵ֣ה 16:הַנֶּ֔תֶק 17:אֵ֥ין 18:עָמֹ֖ק 19:מִן־ 20:הָעֽוֹר׃
+EN: On the#0 seventh day the#1 priest is#0 to#0 reexamine the#2 infection, and#0 if the#3 scaly outbreak has not#0 spread and#1 there is#1 no yellow hair in it#0, and#2 it#1 does not#1 appear to#1 be deeper than the#4 skin,
+g 0 = is#0 to reexamine
+g 1 = the#1 priest
+s 2 = Untranslated direct-object marker.
+g 3 = the#2 infection
+g 4 = On + day
+g 5 = the#0 seventh
+g 6 = and#0 if
+g 7 = not#0
+g 8 = has + spread
+g 9 = the#3 scaly outbreak
+g 10 = and#1 + no
+g 11 = there is
+g 12 = in it
+g 13 = hair
+g 14 = yellow
+g 15 = and#2 + does + appear
+g 16 = it#1
+g 17 = not#1
+g 18 = to#1 be deeper
+g 19 = than
+g 20 = the#4 skin
+
+@ 13:33
+HE: וְהִ֨תְגַּלָּ֔ח וְאֶת־הַנֶּ֖תֶק לֹ֣א יְגַלֵּ֑חַ וְהִסְגִּ֨יר הַכֹּהֵ֧ן אֶת־הַנֶּ֛תֶק שִׁבְעַ֥ת יָמִ֖ים שֵׁנִֽית׃
+TOK: 0:וְהִ֨תְגַּלָּ֔ח 1:וְאֶת־ 2:הַנֶּ֖תֶק 3:לֹ֣א 4:יְגַלֵּ֑חַ 5:וְהִסְגִּ֨יר 6:הַכֹּהֵ֧ן 7:אֶת־ 8:הַנֶּ֛תֶק 9:שִׁבְעַ֥ת 10:יָמִ֖ים 11:שֵׁנִֽית׃
+EN: then the#0 person must shave himself except for#0 the#1 scaly area. Then the#2 priest shall isolate him for#1 another seven days.
+g 0 = then + must shave himself
+s 1 = The conjunction is implicit in the English exception.
+g 2 = the#1 scaly area
+g 3 = except for
+s 4 = Hebrew repeats “shave,” implicit in the English exception.
+g 5 = Then + shall isolate
+g 6 = the#2 priest
+s 7 = Untranslated direct-object marker.
+g 8 = him
+g 9 = seven
+g 10 = days
+g 11 = for#1 another
+t the#0 person = BSB supplies the subject of “must shave.”
+
+@ 13:34
+HE: וְרָאָה֩ הַכֹּהֵ֨ן אֶת־הַנֶּ֜תֶק בַּיּ֣וֹם הַשְּׁבִיעִ֗י וְ֠הִנֵּה לֹא־פָשָׂ֤ה הַנֶּ֙תֶק֙ בָּע֔וֹר וּמַרְאֵ֕הוּ אֵינֶ֥נּוּ עָמֹ֖ק מִן־הָע֑וֹר וְטִהַ֤ר אֹתוֹ֙ הַכֹּהֵ֔ן וְכִבֶּ֥ס בְּגָדָ֖יו וְטָהֵֽר׃
+TOK: 0:וְרָאָה֩ 1:הַכֹּהֵ֨ן 2:אֶת־ 3:הַנֶּ֜תֶק 4:בַּיּ֣וֹם 5:הַשְּׁבִיעִ֗י 6:וְ֠הִנֵּה 7:לֹא־ 8:פָשָׂ֤ה 9:הַנֶּ֙תֶק֙ 10:בָּע֔וֹר 11:וּמַרְאֵ֕הוּ 12:אֵינֶ֥נּוּ 13:עָמֹ֖ק 14:מִן־ 15:הָע֑וֹר 16:וְטִהַ֤ר 17:אֹתוֹ֙ 18:הַכֹּהֵ֔ן 19:וְכִבֶּ֥ס 20:בְּגָדָ֖יו 21:וְטָהֵֽר׃
+EN: On the#0 seventh day the#1 priest#0 shall examine the#2 scaly outbreak, and#0 if it has not#0 spread on the#3 skin#0 and#1 does not#1 appear to#0 be#0 deeper than the#4 skin#1, the#5 priest#1 is to#1 pronounce him clean#0. He must wash his clothes, and#2 he will be#1 clean#1.
+g 0 = shall examine
+g 1 = the#1 priest
+s 2 = Untranslated direct-object marker.
+g 3 = the#2 scaly outbreak
+g 4 = On + day
+g 5 = the#0 seventh
+g 6 = and#0 if
+g 7 = not#0
+g 8 = has + spread
+g 9 = it
+g 10 = on the skin
+g 11 = and#1 does + appear to be
+g 12 = not#1
+g 13 = deeper
+g 14 = than
+g 15 = the#4 skin
+g 16 = is to pronounce + clean#0
+g 17 = him
+g 18 = the#5 priest
+g 19 = He must wash
+g 20 = his clothes
+g 21 = and#2 he will be clean
+
+@ 13:35
+HE: וְאִם־פָּשֹׂ֥ה יִפְשֶׂ֛ה הַנֶּ֖תֶק בָּע֑וֹר אַחֲרֵ֖י טָהֳרָתֽוֹ׃
+TOK: 0:וְאִם־ 1:פָּשֹׂ֥ה 2:יִפְשֶׂ֛ה 3:הַנֶּ֖תֶק 4:בָּע֑וֹר 5:אַחֲרֵ֖י 6:טָהֳרָתֽוֹ׃
+EN: If, however, the#0 scaly outbreak spreads further on the#1 skin after his cleansing,
+g 0 = If, however
+g 1 2 = spreads further
+g 3 = the#0 scaly outbreak
+g 4 = on the skin
+g 5 = after
+g 6 = his cleansing
+
+@ 13:36
+HE: וְרָאָ֙הוּ֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה פָּשָׂ֥ה הַנֶּ֖תֶק בָּע֑וֹר לֹֽא־יְבַקֵּ֧ר הַכֹּהֵ֛ן לַשֵּׂעָ֥ר הַצָּהֹ֖ב טָמֵ֥א הֽוּא׃
+TOK: 0:וְרָאָ֙הוּ֙ 1:הַכֹּהֵ֔ן 2:וְהִנֵּ֛ה 3:פָּשָׂ֥ה 4:הַנֶּ֖תֶק 5:בָּע֑וֹר 6:לֹֽא־ 7:יְבַקֵּ֧ר 8:הַכֹּהֵ֛ן 9:לַשֵּׂעָ֥ר 10:הַצָּהֹ֖ב 11:טָמֵ֥א 12:הֽוּא׃
+EN: the#0 priest#0 is#0 to examine him, and if the#1 scaly outbreak has spread on the#2 skin, the#3 priest#1 need not look for yellow hair; the#4 person is#1 unclean.
+g 0 = is#0 to examine him
+g 1 = the#0 priest
+g 2 = and if
+g 3 = has spread
+g 4 = the#1 scaly outbreak
+g 5 = on the skin
+g 6 = not
+g 7 = need + look
+g 8 = the#3 priest
+g 9 = for + hair
+g 10 = yellow
+g 11 = unclean
+g 12 = the#4 person
+t is#1 = Supplied copula in the Hebrew classification.
+
+@ 13:37
+HE: וְאִם־בְּעֵינָיו֩ עָמַ֨ד הַנֶּ֜תֶק וְשֵׂעָ֨ר שָׁחֹ֧ר צָֽמַח־בּ֛וֹ נִרְפָּ֥א הַנֶּ֖תֶק טָה֣וֹר ה֑וּא וְטִהֲר֖וֹ הַכֹּהֵֽן׃
+TOK: 0:וְאִם־ 1:בְּעֵינָיו֩ 2:עָמַ֨ד 3:הַנֶּ֜תֶק 4:וְשֵׂעָ֨ר 5:שָׁחֹ֧ר 6:צָֽמַח־ 7:בּ֛וֹ 8:נִרְפָּ֥א 9:הַנֶּ֖תֶק 10:טָה֣וֹר 11:ה֑וּא 12:וְטִהֲר֖וֹ 13:הַכֹּהֵֽן׃
+EN: If, however, in#0 his sight the#0 scaly outbreak is#0 unchanged and#0 black hair has#0 grown in#1 it#0, then it#1 has#1 healed. He is#1 clean#0, and#1 the#1 priest is#2 to pronounce him clean#1.
+g 0 = If, however
+g 1 = in#0 his sight
+g 2 = is#0 unchanged
+g 3 = the#0 scaly outbreak
+g 4 = and#0 + hair
+g 5 = black
+g 6 = has#0 grown
+g 7 = in#1 it
+g 8 = has#1 healed
+g 9 = it#1
+g 10 = clean#0
+g 11 = He
+g 12 = and#1 + is#2 to pronounce him clean
+g 13 = the#1 priest
+t is#1 = Supplied copula in the Hebrew classification.
+t then = BSB supplies a connective before the Hebrew result.
+
+@ 13:38
+HE: וְאִישׁ֙ אֽוֹ־אִשָּׁ֔ה כִּֽי־יִהְיֶ֥ה בְעוֹר־בְּשָׂרָ֖ם בֶּהָרֹ֑ת בֶּהָרֹ֖ת לְבָנֹֽת׃
+TOK: 0:וְאִישׁ֙ 1:אֽוֹ־ 2:אִשָּׁ֔ה 3:כִּֽי־ 4:יִהְיֶ֥ה 5:בְעוֹר־ 6:בְּשָׂרָ֖ם 7:בֶּהָרֹ֑ת 8:בֶּהָרֹ֖ת 9:לְבָנֹֽת׃
+EN: When a#0 man or a#1 woman has white spots on the skin,
+g 0 = a#0 man
+g 1 = or
+g 2 = a#1 woman
+g 3 = When
+g 4 = has
+g 5 = on the skin
+s 6 = “Of their flesh” is implicit in “on the skin.”
+g 7 = spots
+s 8 = The repeated “spots” is stated once in English.
+g 9 = white
+
+@ 13:39
+HE: וְרָאָ֣ה הַכֹּהֵ֗ן וְהִנֵּ֧ה בְעוֹר־בְּשָׂרָ֛ם בֶּהָרֹ֖ת כֵּה֣וֹת לְבָנֹ֑ת בֹּ֥הַק ה֛וּא פָּרַ֥ח בָּע֖וֹר טָה֥וֹר הֽוּא׃
+TOK: 0:וְרָאָ֣ה 1:הַכֹּהֵ֗ן 2:וְהִנֵּ֧ה 3:בְעוֹר־ 4:בְּשָׂרָ֛ם 5:בֶּהָרֹ֖ת 6:כֵּה֣וֹת 7:לְבָנֹ֑ת 8:בֹּ֥הַק 9:ה֛וּא 10:פָּרַ֥ח 11:בָּע֖וֹר 12:טָה֥וֹר 13:הֽוּא׃
+EN: the#0 priest shall examine them, and if the#1 spots are dull white, it is#0 a harmless rash that has broken out on the#2 skin; the#3 person is#1 clean.
+g 0 = shall examine
+g 1 = the#0 priest
+g 2 = and if
+s 3 4 = The first reference to the location on the skin is implicit until the restatement in BSB.
+g 5 = the#1 spots
+g 6 = dull
+g 7 = white
+g 8 = a harmless rash
+g 9 = it
+g 10 = that has broken out
+g 11 = on the skin
+g 12 = clean
+g 13 = the#3 person
+t are = Supplied copula in the description of the spots.
+t is#1 = Supplied copula in the Hebrew classification.
+t them = BSB supplies the object of “examine.”
+t is#0 = Supplied copula in the name of the rash.
+
+@ 13:40
+HE: וְאִ֕ישׁ כִּ֥י יִמָּרֵ֖ט רֹאשׁ֑וֹ קֵרֵ֥חַ ה֖וּא טָה֥וֹר הֽוּא׃
+TOK: 0:וְאִ֕ישׁ 1:כִּ֥י 2:יִמָּרֵ֖ט 3:רֹאשׁ֑וֹ 4:קֵרֵ֥חַ 5:ה֖וּא 6:טָה֥וֹר 7:הֽוּא׃
+EN: Now if a man loses his hair and is#0 bald, he is#1 still clean.
+g 0 = Now + a man
+g 1 = if
+g 2 = loses + hair
+g 3 = his
+g 4 = bald
+g 5 = is#0
+g 6 = clean
+g 7 = he
+t and = BSB supplies a conjunction between the loss and result.
+t is#1 = Supplied copula in the Hebrew classification.
+t still = BSB emphasizes that the person remains in the same classification.
+
+@ 13:41
+HE: וְאִם֙ מִפְּאַ֣ת פָּנָ֔יו יִמָּרֵ֖ט רֹאשׁ֑וֹ גִּבֵּ֥חַ ה֖וּא טָה֥וֹר הֽוּא׃
+TOK: 0:וְאִם֙ 1:מִפְּאַ֣ת 2:פָּנָ֔יו 3:יִמָּרֵ֖ט 4:רֹאשׁ֑וֹ 5:גִּבֵּ֥חַ 6:ה֖וּא 7:טָה֥וֹר 8:הֽוּא׃
+EN: Or if his#0 hairline recedes and he#0 is#0 bald on his#1 forehead, he#1 is#1 still clean.
+g 0 = Or if
+g 1 2 = his#0 hairline
+g 3 = recedes
+s 4 = “His head” is implicit in the mention of his receding hairline.
+g 5 = bald on his forehead
+g 6 = he#0
+g 7 = clean
+g 8 = he#1
+t is#0 = Supplied copula before the Hebrew description.
+t is#1 = Supplied copula in the Hebrew classification.
+t and = BSB supplies a conjunction between the receding hair and baldness.
+t still = BSB emphasizes that the person remains in the same classification.
+
+@ 13:42
+HE: וְכִֽי־יִהְיֶ֤ה בַקָּרַ֙חַת֙ א֣וֹ בַגַּבַּ֔חַת נֶ֖גַע לָבָ֣ן אֲדַמְדָּ֑ם צָרַ֤עַת פֹּרַ֙חַת֙ הִ֔וא בְּקָרַחְתּ֖וֹ א֥וֹ בְגַבַּחְתּֽוֹ׃
+TOK: 0:וְכִֽי־ 1:יִהְיֶ֤ה 2:בַקָּרַ֙חַת֙ 3:א֣וֹ 4:בַגַּבַּ֔חַת 5:נֶ֖גַע 6:לָבָ֣ן 7:אֲדַמְדָּ֑ם 8:צָרַ֤עַת 9:פֹּרַ֙חַת֙ 10:הִ֔וא 11:בְּקָרַחְתּ֖וֹ 12:א֥וֹ 13:בְגַבַּחְתּֽוֹ׃
+EN: But if there is#0 a reddish-white sore on#0 the bald head or forehead, it#0 is#1 an infectious disease breaking out on#1 it#1.
+g 0 = But if
+g 1 = there is
+g 2 = on#0 the bald head
+g 3 = or
+g 4 = forehead
+g 5 = sore
+g 6 7 = a reddish-white
+g 8 = an infectious disease
+g 9 = breaking out
+g 10 = it#0
+g 11 = on#1 it
+s 12 13 = The bald forehead is repeated in Hebrew and implicit in the BSB “on it.”
+t is#1 = Supplied copula in the Hebrew classification.
+
+@ 13:43
+HE: וְרָאָ֨ה אֹת֜וֹ הַכֹּהֵ֗ן וְהִנֵּ֤ה שְׂאֵת־הַנֶּ֙גַע֙ לְבָנָ֣ה אֲדַמְדֶּ֔מֶת בְּקָרַחְתּ֖וֹ א֣וֹ בְגַבַּחְתּ֑וֹ כְּמַרְאֵ֥ה צָרַ֖עַת ע֥וֹר בָּשָֽׂר׃
+TOK: 0:וְרָאָ֨ה 1:אֹת֜וֹ 2:הַכֹּהֵ֗ן 3:וְהִנֵּ֤ה 4:שְׂאֵת־ 5:הַנֶּ֙גַע֙ 6:לְבָנָ֣ה 7:אֲדַמְדֶּ֔מֶת 8:בְּקָרַחְתּ֖וֹ 9:א֣וֹ 10:בְגַבַּחְתּ֑וֹ 11:כְּמַרְאֵ֥ה 12:צָרַ֖עַת 13:ע֥וֹר 14:בָּשָֽׂר׃
+EN: The priest is#0 to examine him, and if the#0 swelling of the#1 infection on his bald head or forehead is#1 reddish-white like a skin disease,
+g 0 = is#0 to examine
+g 1 = him
+g 2 = The priest
+g 3 = and if
+g 4 = the#0 swelling
+g 5 = of the infection
+g 6 7 = reddish-white
+g 8 = on his bald head
+g 9 = or
+g 10 = forehead
+g 11 = like
+g 12 = disease
+g 13 = a skin
+s 14 = “Of the flesh” is implicit in “skin disease.”
+t is#1 = Supplied copula in the Hebrew color description.
+
+@ 13:44
+HE: אִישׁ־צָר֥וּעַ ה֖וּא טָמֵ֣א ה֑וּא טַמֵּ֧א יְטַמְּאֶ֛נּוּ הַכֹּהֵ֖ן בְּרֹאשׁ֥וֹ נִגְעֽוֹ׃
+TOK: 0:אִישׁ־ 1:צָר֥וּעַ 2:ה֖וּא 3:טָמֵ֣א 4:ה֑וּא 5:טַמֵּ֧א 6:יְטַמְּאֶ֛נּוּ 7:הַכֹּהֵ֖ן 8:בְּרֹאשׁ֥וֹ 9:נִגְעֽוֹ׃
+EN: the#0 man is#0 diseased; he is#1 unclean#0. The priest must pronounce him unclean#1 because of the#1 infection on his head.
+g 0 = the#0 man
+g 1 = diseased
+g 2 = is#0
+g 3 = unclean#0
+g 4 = he
+g 5 6 = must pronounce him unclean
+g 7 = The priest
+g 8 = on his head
+g 9 = because of the infection
+t is#1 = Supplied copula in the Hebrew classification.
+
+@ 13:45
+HE: וְהַצָּר֜וּעַ אֲשֶׁר־בּ֣וֹ הַנֶּ֗גַע בְּגָדָ֞יו יִהְי֤וּ פְרֻמִים֙ וְרֹאשׁוֹ֙ יִהְיֶ֣ה פָר֔וּעַ וְעַל־שָׂפָ֖ם יַעְטֶ֑ה וְטָמֵ֥א׀ טָמֵ֖א יִקְרָֽא׃
+TOK: 0:וְהַצָּר֜וּעַ 1:אֲשֶׁר־ 2:בּ֣וֹ 3:הַנֶּ֗גַע 4:בְּגָדָ֞יו 5:יִהְי֤וּ 6:פְרֻמִים֙ 7:וְרֹאשׁוֹ֙ 8:יִהְיֶ֣ה 9:פָר֔וּעַ 10:וְעַל־ 11:שָׂפָ֖ם 12:יַעְטֶ֑ה 13:וְטָמֵ֥א׀ 14:טָמֵ֖א 15:יִקְרָֽא׃
+EN: A diseased person must#0 wear torn clothes and#0 let his#0 hair hang loose, and#1 he must#1 cover his#1 mouth and#2 cry out, ‘Unclean, unclean!’
+g 0 = A diseased person
+s 1 2 = The relative phrase “in whom” is implicit in the English subject.
+s 3 = The additional mention of the infection is implicit in “diseased.”
+g 4 = clothes
+g 5 = must#0 wear
+g 6 = torn
+g 7 = and#0 + his#0 hair
+g 8 = let
+g 9 = hang loose
+g 10 = and#1
+g 11 = his#1 mouth
+g 12 = he must cover
+g 13 = and#2 + Unclean
+g 14 = unclean
+g 15 = cry out
+
+@ 13:46
+HE: כָּל־יְמֵ֞י אֲשֶׁ֨ר הַנֶּ֥גַע בּ֛וֹ יִטְמָ֖א טָמֵ֣א ה֑וּא בָּדָ֣ד יֵשֵׁ֔ב מִח֥וּץ לַֽמַּחֲנֶ֖ה מוֹשָׁבֽוֹ׃
+TOK: 0:כָּל־ 1:יְמֵ֞י 2:אֲשֶׁ֨ר 3:הַנֶּ֥גַע 4:בּ֛וֹ 5:יִטְמָ֖א 6:טָמֵ֣א 7:ה֑וּא 8:בָּדָ֣ד 9:יֵשֵׁ֔ב 10:מִח֥וּץ 11:לַֽמַּחֲנֶ֖ה 12:מוֹשָׁבֽוֹ׃
+EN: As long as he#0 has the#0 infection, he#1 remains unclean. He must live alone in a place outside the#1 camp.
+g 0 1 = As long as
+s 2 = The relative pronoun is implicit in the time expression.
+g 3 = the#0 infection
+g 4 = he#0 has
+g 5 = remains + unclean
+s 6 = The Hebrew repeats the unclean condition, which BSB states once.
+g 7 = he#1
+g 8 = alone
+g 9 = He must live
+g 10 = outside
+g 11 = the#1 camp
+g 12 = in a place
+
+@ 13:47
+HE: וְהַבֶּ֕גֶד כִּֽי־יִהְיֶ֥ה ב֖וֹ נֶ֣גַע צָרָ֑עַת בְּבֶ֣גֶד צֶ֔מֶר א֖וֹ בְּבֶ֥גֶד פִּשְׁתִּֽים׃
+TOK: 0:וְהַבֶּ֕גֶד 1:כִּֽי־ 2:יִהְיֶ֥ה 3:ב֖וֹ 4:נֶ֣גַע 5:צָרָ֑עַת 6:בְּבֶ֣גֶד 7:צֶ֔מֶר 8:א֖וֹ 9:בְּבֶ֥גֶד 10:פִּשְׁתִּֽים׃
+EN: If any#0 fabric is contaminated with mildew—any#1 wool or linen garment,
+g 0 = any#0 fabric
+g 1 = If
+g 2 = is
+g 3 4 = contaminated
+g 5 = with mildew
+g 6 = garment
+g 7 = any#1 wool
+g 8 = or
+s 9 = The Hebrew repeats “garment,” which the BSB applies to both materials.
+g 10 = linen
+
+@ 13:48
+HE: א֤וֹ בִֽשְׁתִי֙ א֣וֹ בְעֵ֔רֶב לַפִּשְׁתִּ֖ים וְלַצָּ֑מֶר א֣וֹ בְע֔וֹר א֖וֹ בְּכָל־מְלֶ֥אכֶת עֽוֹר׃
+TOK: 0:א֤וֹ 1:בִֽשְׁתִי֙ 2:א֣וֹ 3:בְעֵ֔רֶב 4:לַפִּשְׁתִּ֖ים 5:וְלַצָּ֑מֶר 6:א֣וֹ 7:בְע֔וֹר 8:א֖וֹ 9:בְּכָל־ 10:מְלֶ֥אכֶת 11:עֽוֹר׃
+EN: any#0 weave or#0 knit of#0 linen or#1 wool, or#2 any#1 article of#1 leather—
+s 0 = The opening “or” is implicit in the continuation of the list.
+g 1 = any#0 weave
+g 2 = or#0
+g 3 = knit
+g 4 = of#0 linen
+g 5 = or#1 wool
+s 6 7 = BSB states “leather” once in the final general expression.
+g 8 = or#2
+g 9 = any#1
+g 10 = article
+g 11 = of#1 leather
+
+@ 13:49
+HE: וְהָיָ֨ה הַנֶּ֜גַע יְרַקְרַ֣ק׀ א֣וֹ אֲדַמְדָּ֗ם בַּבֶּגֶד֩ א֨וֹ בָע֜וֹר אֽוֹ־בַשְּׁתִ֤י אוֹ־בָעֵ֙רֶב֙ א֣וֹ בְכָל־כְּלִי־ע֔וֹר נֶ֥גַע צָרַ֖עַת ה֑וּא וְהָרְאָ֖ה אֶת־הַכֹּהֵֽן׃
+TOK: 0:וְהָיָ֨ה 1:הַנֶּ֜גַע 2:יְרַקְרַ֣ק׀ 3:א֣וֹ 4:אֲדַמְדָּ֗ם 5:בַּבֶּגֶד֩ 6:א֨וֹ 7:בָע֜וֹר 8:אֽוֹ־ 9:בַשְּׁתִ֤י 10:אוֹ־ 11:בָעֵ֙רֶב֙ 12:א֣וֹ 13:בְכָל־ 14:כְּלִי־ 15:ע֔וֹר 16:נֶ֥גַע 17:צָרַ֖עַת 18:ה֑וּא 19:וְהָרְאָ֖ה 20:אֶת־ 21:הַכֹּהֵֽן׃
+EN: and#0 if the#0 mark in the#1 fabric, leather#0, weave, knit, or#0 leather#1 article is#0 green or#1 red, then it is#1 contaminated with mildew and#1 must be shown to the#2 priest.
+g 0 = and#0 if + is#0
+g 1 = the#0 mark
+g 2 = green
+g 3 = or#1
+g 4 = red
+g 5 = in the fabric
+s 6 = The earlier “or” is implicit in the English material list.
+g 7 = leather#0
+s 8 10 = The earlier alternatives are implicit in the English comma-separated list.
+g 9 = weave
+g 11 = knit
+g 12 = or#0
+s 13 = The universal term is implicit in the last material category.
+g 14 = article
+g 15 = leather#1
+g 16 = contaminated
+g 17 = with mildew
+g 18 = it
+g 19 = and#1 must be shown to
+s 20 = Untranslated direct-object marker.
+g 21 = the#2 priest
+t is#1 = Supplied copula in the Hebrew classification.
+t then = BSB supplies a connective before the Hebrew classification.
+
+@ 13:50
+HE: וְרָאָ֥ה הַכֹּהֵ֖ן אֶת־הַנָּ֑גַע וְהִסְגִּ֥יר אֶת־הַנֶּ֖גַע שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְרָאָ֥ה 1:הַכֹּהֵ֖ן 2:אֶת־ 3:הַנָּ֑גַע 4:וְהִסְגִּ֥יר 5:אֶת־ 6:הַנֶּ֖גַע 7:שִׁבְעַ֥ת 8:יָמִֽים׃
+EN: And the#0 priest is to examine the#1 mildew and isolate the#2 contaminated fabric for seven days.
+g 0 = And + is to examine
+g 1 = the#0 priest
+s 2 5 = Untranslated direct-object markers.
+g 3 = the#1 mildew
+g 4 = and isolate
+g 6 = the#2 contaminated
+g 7 = for seven
+g 8 = days
+t fabric = BSB names the material associated with the contamination.
+
+@ 13:51
+HE: וְרָאָ֨ה אֶת־הַנֶּ֜גַע בַּיּ֣וֹם הַשְּׁבִיעִ֗י כִּֽי־פָשָׂ֤ה הַנֶּ֙גַע֙ בַּ֠בֶּגֶד אֽוֹ־בַשְּׁתִ֤י אֽוֹ־בָעֵ֙רֶב֙ א֣וֹ בָע֔וֹר לְכֹ֛ל אֲשֶׁר־יֵעָשֶׂ֥ה הָע֖וֹר לִמְלָאכָ֑ה צָרַ֧עַת מַמְאֶ֛רֶת הַנֶּ֖גַע טָמֵ֥א הֽוּא׃
+TOK: 0:וְרָאָ֨ה 1:אֶת־ 2:הַנֶּ֜גַע 3:בַּיּ֣וֹם 4:הַשְּׁבִיעִ֗י 5:כִּֽי־ 6:פָשָׂ֤ה 7:הַנֶּ֙גַע֙ 8:בַּ֠בֶּגֶד 9:אֽוֹ־ 10:בַשְּׁתִ֤י 11:אֽוֹ־ 12:בָעֵ֙רֶב֙ 13:א֣וֹ 14:בָע֔וֹר 15:לְכֹ֛ל 16:אֲשֶׁר־ 17:יֵעָשֶׂ֥ה 18:הָע֖וֹר 19:לִמְלָאכָ֑ה 20:צָרַ֧עַת 21:מַמְאֶ֛רֶת 22:הַנֶּ֖גַע 23:טָמֵ֥א 24:הֽוּא׃
+EN: On the#0 seventh day the#1 priest shall reexamine it#0, and if the#2 mildew#0 has spread in the#3 fabric, weave, knit, or leather, then regardless of how it#1 is#0 used, it#2 is#1 a harmful mildew#1; the#4 article is#2 unclean.
+g 0 = shall reexamine
+s 1 = Untranslated direct-object marker.
+g 2 = it#0
+g 3 = On + day
+g 4 = the#0 seventh
+g 5 = if
+g 6 = has spread
+g 7 = the#2 mildew
+g 8 = in the fabric
+s 9 = The first material alternative is implicit in the English list.
+g 10 = weave
+s 11 = The earlier material alternative is implicit in the English list.
+g 12 = knit
+g 13 = or
+g 14 = leather
+g 15 = regardless of
+g 16 = how
+g 17 = is#0 used
+g 18 = it#1
+s 19 = The noun “work” is implicit in “used.”
+g 20 = mildew#1
+g 21 = a harmful
+g 22 = it#2
+g 23 = unclean
+g 24 = the#4 article
+t is#2 = Supplied copula in the Hebrew classification.
+t the#1 priest = BSB supplies the name of the role from the subject of “reexamine.”
+t and = BSB supplies a conjunction before the Hebrew condition.
+t then = BSB supplies a connective before the Hebrew classification.
+t is#1 = Supplied copula after the Hebrew noun used as a pronoun in the English rearrangement.
+
+@ 13:52
+HE: וְשָׂרַ֨ף אֶת־הַבֶּ֜גֶד א֥וֹ אֶֽת־הַשְּׁתִ֣י׀ א֣וֹ אֶת־הָעֵ֗רֶב בַּצֶּ֙מֶר֙ א֣וֹ בַפִּשְׁתִּ֔ים א֚וֹ אֶת־כָּל־כְּלִ֣י הָע֔וֹר אֲשֶׁר־יִהְיֶ֥ה ב֖וֹ הַנָּ֑גַע כִּֽי־צָרַ֤עַת מַמְאֶ֙רֶת֙ הִ֔וא בָּאֵ֖שׁ תִּשָּׂרֵֽף׃
+TOK: 0:וְשָׂרַ֨ף 1:אֶת־ 2:הַבֶּ֜גֶד 3:א֥וֹ 4:אֶֽת־ 5:הַשְּׁתִ֣י׀ 6:א֣וֹ 7:אֶת־ 8:הָעֵ֗רֶב 9:בַּצֶּ֙מֶר֙ 10:א֣וֹ 11:בַפִּשְׁתִּ֔ים 12:א֚וֹ 13:אֶת־ 14:כָּל־ 15:כְּלִ֣י 16:הָע֔וֹר 17:אֲשֶׁר־ 18:יִהְיֶ֥ה 19:ב֖וֹ 20:הַנָּ֑גַע 21:כִּֽי־ 22:צָרַ֤עַת 23:מַמְאֶ֙רֶת֙ 24:הִ֔וא 25:בָּאֵ֖שׁ 26:תִּשָּׂרֵֽף׃
+EN: He is#0 to burn the#0 fabric, weave, or#0 knit, whether the#1 contaminated item is#1 wool or#1 linen or#2 leather. Since the#2 mildew is#2 harmful, the#3 article must be burned up.
+g 0 = He is to burn
+s 1 4 7 13 = Untranslated direct-object markers.
+g 2 = the#0 fabric
+s 3 = The first material alternative is implicit in the English list.
+g 5 = weave
+g 6 = or#0
+g 8 = knit
+g 9 = wool
+g 10 = or#1
+g 11 = linen
+g 12 = or#2
+s 14 15 = “Any article” is implicit in the list of materials.
+g 16 = leather
+s 17 18 = The Hebrew relative and verb of presence are implicit in “the contaminated item.”
+g 19 20 = the#1 contaminated item
+g 21 = Since
+g 22 = the#2 mildew
+g 23 = harmful
+g 24 = the#3 article
+s 25 = “In the fire” is implicit in the BSB “burned up.”
+g 26 = must be burned up
+t is#1 = Supplied copula introducing the material possibilities.
+t whether = BSB supplies a connective for the material alternatives.
+t is#2 = Supplied copula before “harmful.”
+
+@ 13:53
+HE: וְאִם֮ יִרְאֶ֣ה הַכֹּהֵן֒ וְהִנֵּה֙ לֹא־פָשָׂ֣ה הַנֶּ֔גַע בַּבֶּ֕גֶד א֥וֹ בַשְּׁתִ֖י א֣וֹ בָעֵ֑רֶב א֖וֹ בְּכָל־כְּלִי־עֽוֹר׃
+TOK: 0:וְאִם֮ 1:יִרְאֶ֣ה 2:הַכֹּהֵן֒ 3:וְהִנֵּה֙ 4:לֹא־ 5:פָשָׂ֣ה 6:הַנֶּ֔גַע 7:בַּבֶּ֕גֶד 8:א֥וֹ 9:בַשְּׁתִ֖י 10:א֣וֹ 11:בָעֵ֑רֶב 12:א֖וֹ 13:בְּכָל־ 14:כְּלִי־ 15:עֽוֹר׃
+EN: But when the#0 priest reexamines it, if the#1 mildew has not spread in the#2 fabric, weave, knit, or leather article,
+g 0 = But when
+g 1 = reexamines
+g 2 = the#0 priest
+g 3 = if
+g 4 = not
+g 5 = has + spread
+g 6 = the#1 mildew
+g 7 = in the fabric
+s 8 = This material alternative is implicit in the English list.
+g 9 = weave
+s 10 = This material alternative is implicit in the English list.
+g 11 = knit
+g 12 = or
+s 13 = “Any” is implicit in “leather article.”
+g 14 = article
+g 15 = leather
+t it = BSB supplies the object of “reexamines.”
+
+@ 13:54
+HE: וְצִוָּה֙ הַכֹּהֵ֔ן וְכִ֨בְּס֔וּ אֵ֥ת אֲשֶׁר־בּ֖וֹ הַנָּ֑גַע וְהִסְגִּיר֥וֹ שִׁבְעַת־יָמִ֖ים שֵׁנִֽית׃
+TOK: 0:וְצִוָּה֙ 1:הַכֹּהֵ֔ן 2:וְכִ֨בְּס֔וּ 3:אֵ֥ת 4:אֲשֶׁר־ 5:בּ֖וֹ 6:הַנָּ֑גַע 7:וְהִסְגִּיר֥וֹ 8:שִׁבְעַת־ 9:יָמִ֖ים 10:שֵׁנִֽית׃
+EN: the#0 priest is to#0 order the#1 contaminated article to#1 be washed and isolated for another seven days.
+g 0 = is to order
+g 1 = the#0 priest
+g 2 = to#1 be washed
+s 3 = Untranslated direct-object marker.
+g 4 = the#1 + article
+g 5 6 = contaminated
+g 7 = and isolated
+g 8 = seven
+g 9 = days
+g 10 = for another
+
+@ 13:55
+HE: וְרָאָ֨ה הַכֹּהֵ֜ן אַחֲרֵ֣י׀ הֻכַּבֵּ֣ס אֶת־הַנֶּ֗גַע וְ֠הִנֵּה לֹֽא־הָפַ֨ךְ הַנֶּ֤גַע אֶת־עֵינוֹ֙ וְהַנֶּ֣גַע לֹֽא־פָשָׂ֔ה טָמֵ֣א ה֔וּא בָּאֵ֖שׁ תִּשְׂרְפֶ֑נּוּ פְּחֶ֣תֶת הִ֔וא בְּקָרַחְתּ֖וֹ א֥וֹ בְגַבַּחְתּֽוֹ׃
+TOK: 0:וְרָאָ֨ה 1:הַכֹּהֵ֜ן 2:אַחֲרֵ֣י׀ 3:הֻכַּבֵּ֣ס 4:אֶת־ 5:הַנֶּ֗גַע 6:וְ֠הִנֵּה 7:לֹֽא־ 8:הָפַ֨ךְ 9:הַנֶּ֤גַע 10:אֶת־ 11:עֵינוֹ֙ 12:וְהַנֶּ֣גַע 13:לֹֽא־ 14:פָשָׂ֔ה 15:טָמֵ֣א 16:ה֔וּא 17:בָּאֵ֖שׁ 18:תִּשְׂרְפֶ֑נּוּ 19:פְּחֶ֣תֶת 20:הִ֔וא 21:בְּקָרַחְתּ֖וֹ 22:א֥וֹ 23:בְגַבַּחְתּֽוֹ׃
+EN: After it#0 has#0 been washed, the#0 priest is#0 to reexamine it#1, and if the#1 mildewed article has#1 not#0 changed in appearance, it#2 is#1 unclean. Even though the#2 mildew has#2 not#1 spread, you must burn it#3, whether the#3 rot is#2 on the#4 front or back.
+g 0 = is#0 to reexamine
+g 1 = the#0 priest
+g 2 = After
+g 3 = has#0 been washed
+s 4 10 = Untranslated direct-object markers.
+g 5 = it#0
+g 6 = and if
+g 7 = not#0
+g 8 = has#1 + changed
+g 9 = the#1 mildewed article
+g 11 = in appearance
+g 12 = Even though the mildew
+g 13 = not#1
+g 14 = has#2 + spread
+g 15 = unclean
+g 16 = it#2
+s 17 = “In the fire” is implicit in the English verb “burn.”
+g 18 = you must burn it
+g 19 = the#3 rot
+g 20 = is#2
+g 21 = back
+g 22 = or
+g 23 = on the front
+t is#1 = Supplied copula in the Hebrew classification.
+t it#1 = BSB supplies the object of “reexamine.”
+t whether = BSB supplies the connective between the locations.
+
+@ 13:56
+HE: וְאִם֮ רָאָ֣ה הַכֹּהֵן֒ וְהִנֵּה֙ כֵּהָ֣ה הַנֶּ֔גַע אַחֲרֵ֖י הֻכַּבֵּ֣ס אֹת֑וֹ וְקָרַ֣ע אֹת֗וֹ מִן־הַבֶּ֙גֶד֙ א֣וֹ מִן־הָע֔וֹר א֥וֹ מִן־הַשְּׁתִ֖י א֥וֹ מִן־הָעֵֽרֶב׃
+TOK: 0:וְאִם֮ 1:רָאָ֣ה 2:הַכֹּהֵן֒ 3:וְהִנֵּה֙ 4:כֵּהָ֣ה 5:הַנֶּ֔גַע 6:אַחֲרֵ֖י 7:הֻכַּבֵּ֣ס 8:אֹת֑וֹ 9:וְקָרַ֣ע 10:אֹת֗וֹ 11:מִן־ 12:הַבֶּ֙גֶד֙ 13:א֣וֹ 14:מִן־ 15:הָע֔וֹר 16:א֥וֹ 17:מִן־ 18:הַשְּׁתִ֖י 19:א֥וֹ 20:מִן־ 21:הָעֵֽרֶב׃
+EN: If the#0 priest examines it#0 and the#1 mildew has#0 faded after it#1 has#1 been washed, he must cut the#2 contaminated section out of the#3 fabric, leather, weave, or knit.
+g 0 = If
+g 1 = examines
+g 2 = the#0 priest
+g 3 = and
+g 4 = has#0 faded
+g 5 = the#1 mildew
+g 6 = after
+g 7 = has#1 been washed
+g 8 = it#1
+g 9 = he must cut + out
+g 10 = the#2 contaminated section
+g 11 = of
+g 12 = the#3 fabric
+s 13 14 = This material alternative and repeated source preposition are implicit in the English list.
+g 15 = leather
+s 16 = This material alternative is implicit in the English list.
+s 17 20 = BSB states the source preposition once for the whole series.
+g 18 = weave
+g 19 = or
+g 21 = knit
+t it#0 = BSB supplies the object of the priest’s examination.
+
+@ 13:57
+HE: וְאִם־תֵּרָאֶ֨ה ע֜וֹד בַּ֠בֶּגֶד אֽוֹ־בַשְּׁתִ֤י אֽוֹ־בָעֵ֙רֶב֙ א֣וֹ בְכָל־כְּלִי־ע֔וֹר פֹּרַ֖חַת הִ֑וא בָּאֵ֣שׁ תִּשְׂרְפֶ֔נּוּ אֵ֥ת אֲשֶׁר־בּ֖וֹ הַנָּֽגַע׃
+TOK: 0:וְאִם־ 1:תֵּרָאֶ֨ה 2:ע֜וֹד 3:בַּ֠בֶּגֶד 4:אֽוֹ־ 5:בַשְּׁתִ֤י 6:אֽוֹ־ 7:בָעֵ֙רֶב֙ 8:א֣וֹ 9:בְכָל־ 10:כְּלִי־ 11:ע֔וֹר 12:פֹּרַ֖חַת 13:הִ֑וא 14:בָּאֵ֣שׁ 15:תִּשְׂרְפֶ֔נּוּ 16:אֵ֥ת 17:אֲשֶׁר־ 18:בּ֖וֹ 19:הַנָּֽגַע׃
+EN: But if it#0 reappears in the#0 fabric, weave, or#0 knit, or#1 on any leather article#0, it#1 is spreading. You must burn the#1 contaminated article#1.
+g 0 = But if
+g 1 2 = it#0 reappears
+g 3 = in the fabric
+s 4 = This material alternative is implicit in the English list.
+g 5 = weave
+g 6 = or#0
+g 7 = knit
+g 8 = or#1
+g 9 = on any
+g 10 = article#0
+g 11 = leather
+g 12 = is spreading
+g 13 = it#1
+s 14 = “In the fire” is implicit in the English verb “burn.”
+g 15 = You must burn
+s 16 = Untranslated direct-object marker.
+g 17 = article#1
+g 18 19 = the#1 contaminated
+
+@ 13:58
+HE: וְהַבֶּ֡גֶד אֽוֹ־הַשְּׁתִ֨י אוֹ־הָעֵ֜רֶב אֽוֹ־כָל־כְּלִ֤י הָעוֹר֙ אֲשֶׁ֣ר תְּכַבֵּ֔ס וְסָ֥ר מֵהֶ֖ם הַנָּ֑גַע וְכֻבַּ֥ס שֵׁנִ֖ית וְטָהֵֽר׃
+TOK: 0:וְהַבֶּ֡גֶד 1:אֽוֹ־ 2:הַשְּׁתִ֨י 3:אוֹ־ 4:הָעֵ֜רֶב 5:אֽוֹ־ 6:כָל־ 7:כְּלִ֤י 8:הָעוֹר֙ 9:אֲשֶׁ֣ר 10:תְּכַבֵּ֔ס 11:וְסָ֥ר 12:מֵהֶ֖ם 13:הַנָּ֑גַע 14:וְכֻבַּ֥ס 15:שֵׁנִ֖ית 16:וְטָהֵֽר׃
+EN: If the#0 mildew disappears from the#1 fabric, weave, or#0 knit, or#1 any leather article after washing, then it#0 is to be#0 washed again, and it#1 will be#1 clean.
+g 0 = the#1 fabric
+s 1 = This material alternative is implicit in the English list.
+g 2 = weave
+g 3 = or#0
+g 4 = knit
+g 5 = or#1
+g 6 = any
+g 7 = article
+g 8 = leather
+g 9 = after
+g 10 = washing
+g 11 = If + disappears
+g 12 = from
+g 13 = the#0 mildew
+g 14 = then it is to be washed
+g 15 = again
+g 16 = and it will be clean
+
+@ 13:59
+HE: זֹ֠את תּוֹרַ֨ת נֶֽגַע־צָרַ֜עַת בֶּ֥גֶד הַצֶּ֣מֶר׀ א֣וֹ הַפִּשְׁתִּ֗ים א֤וֹ הַשְּׁתִי֙ א֣וֹ הָעֵ֔רֶב א֖וֹ כָּל־כְּלִי־ע֑וֹר לְטַהֲר֖וֹ א֥וֹ לְטַמְּאֽוֹ׃
+TOK: 0:זֹ֠את 1:תּוֹרַ֨ת 2:נֶֽגַע־ 3:צָרַ֜עַת 4:בֶּ֥גֶד 5:הַצֶּ֣מֶר׀ 6:א֣וֹ 7:הַפִּשְׁתִּ֗ים 8:א֤וֹ 9:הַשְּׁתִי֙ 10:א֣וֹ 11:הָעֵ֔רֶב 12:א֖וֹ 13:כָּל־ 14:כְּלִי־ 15:ע֑וֹר 16:לְטַהֲר֖וֹ 17:א֥וֹ 18:לְטַמְּאֽוֹ׃
+EN: This is the law concerning a mildew contamination in wool or#0 linen fabric, weave, or#1 knit, or#2 any leather article, for pronouncing it clean or#3 unclean.”
+g 0 = This
+g 1 = the law
+g 2 = concerning + contamination
+g 3 = a mildew
+g 4 = fabric
+g 5 = in wool
+g 6 = or#0
+g 7 = linen
+s 8 = This material alternative is implicit in the English list.
+g 9 = weave
+g 10 = or#1
+g 11 = knit
+g 12 = or#2
+g 13 = any
+g 14 = article
+g 15 = leather
+g 16 = for pronouncing it clean
+g 17 = or#3
+g 18 = unclean
+t is = Supplied copula in the Hebrew summary.

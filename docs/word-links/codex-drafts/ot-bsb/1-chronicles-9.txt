@@ -1,0 +1,694 @@
+# Old Testament BSB review: 1 Chronicles 9
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 9:1
+HE: וְכָל־יִשְׂרָאֵל֙ הִתְיַחְשׂ֔וּ וְהִנָּ֣ם כְּתוּבִ֔ים עַל־סֵ֖פֶר מַלְכֵ֣י יִשְׂרָאֵ֑ל וִיהוּדָ֛ה הָגְל֥וּ לְבָבֶ֖ל בְּמַעֲלָֽם׃
+TOK: 0:וְכָל־ 1:יִשְׂרָאֵל֙ 2:הִתְיַחְשׂ֔וּ 3:וְהִנָּ֣ם 4:כְּתוּבִ֔ים 5:עַל־ 6:סֵ֖פֶר 7:מַלְכֵ֣י 8:יִשְׂרָאֵ֑ל 9:וִיהוּדָ֛ה 10:הָגְל֥וּ 11:לְבָבֶ֖ל 12:בְּמַעֲלָֽם׃
+EN: So all Israel#0 was#0 recorded in#0 the#0 genealogies written in#1 the#1 Book of#0 the#2 Kings of#1 Israel#1. But Judah was#1 exiled to Babylon because of#2 their unfaithfulness.
+g 0 = So all
+g 1 = Israel#0
+g 2 = was#0 recorded in the genealogies
+g 4 = written
+g 5 = in#1
+g 6 = the#1 Book
+g 7 = of#0 the Kings
+g 8 = of#1 Israel
+g 9 = But Judah
+g 10 = was#1 exiled
+g 11 = to Babylon
+g 12 = because of their unfaithfulness
+s 3 = English conveys the assertion through the participial clause and leaves the emphasis unexpressed.
+
+@ 9:2
+HE: וְהַיּוֹשְׁבִים֙ הָרִ֣אשֹׁנִ֔ים אֲשֶׁ֥ר בַּאֲחֻזָּתָ֖ם בְּעָרֵיהֶ֑ם יִשְׂרָאֵל֙ הַכֹּ֣הֲנִ֔ים הַלְוִיִּ֖ם וְהַנְּתִינִֽים׃
+TOK: 0:וְהַיּוֹשְׁבִים֙ 1:הָרִ֣אשֹׁנִ֔ים 2:אֲשֶׁ֥ר 3:בַּאֲחֻזָּתָ֖ם 4:בְּעָרֵיהֶ֑ם 5:יִשְׂרָאֵל֙ 6:הַכֹּ֣הֲנִ֔ים 7:הַלְוִיִּ֖ם 8:וְהַנְּתִינִֽים׃
+EN: Now the first to resettle their#0 own property in their#1 cities were Israelites, priests, Levites, and temple servants.
+g 0 = Now + to resettle
+g 1 = the first
+g 3 = their#0 own property
+g 4 = in their cities
+g 5 = Israelites
+g 6 = priests
+g 7 = Levites
+g 8 = and temple servants
+s 2 = The Hebrew relative particle has no separately printed English word in the infinitival construction.
+t were = English supplies the copula before the list.
+
+@ 9:3
+HE: וּבִירוּשָׁלִַ֙ם֙ יָשְׁב֔וּ מִן־בְּנֵ֥י יְהוּדָ֖ה וּמִן־בְּנֵ֣י בִנְיָמִ֑ן וּמִן־בְּנֵ֥י אֶפְרַ֖יִם וּמְנַשֶּֽׁה׃
+TOK: 0:וּבִירוּשָׁלִַ֙ם֙ 1:יָשְׁב֔וּ 2:מִן־ 3:בְּנֵ֥י 4:יְהוּדָ֖ה 5:וּמִן־ 6:בְּנֵ֣י 7:בִנְיָמִ֑ן 8:וּמִן־ 9:בְּנֵ֥י 10:אֶפְרַ֖יִם 11:וּמְנַשֶּֽׁה׃
+EN: These were some of#0 the descendants of#1 Judah, Benjamin, Ephraim, and Manasseh who lived in Jerusalem:
+g 0 = in Jerusalem
+g 1 = lived
+g 2 = some of
+g 3 = the descendants
+g 4 = of#1 Judah
+g 7 = Benjamin
+g 10 = Ephraim
+g 11 = and Manasseh
+s 5 6 8 9 = English prints the repeated descent phrase only once for the four tribes.
+t These were = English supplies the opening demonstrative and copula to introduce the list.
+t who = English supplies the relative marker.
+
+@ 9:4
+HE: עוּתַ֨י בֶּן־עַמִּיה֤וּד בֶּן־עָמְרִי֙ בֶּן־אִמְרִ֣י בֶן־בנימן־בְּנֵי־פֶ֖רֶץ בֶּן־יְהוּדָֽה׃
+TOK: 0:עוּתַ֨י 1:בֶּן־ 2:עַמִּיה֤וּד 3:בֶּן־ 4:עָמְרִי֙ 5:בֶּן־ 6:אִמְרִ֣י 7:בֶן־ 8:בנימן־ 9:בְּנֵי־ 10:פֶ֖רֶץ 11:בֶּן־ 12:יְהוּדָֽה׃
+EN: Uthai son#0 of#0 Ammihud, the#0 son#1 of#1 Omri, the#1 son#2 of#2 Imri, the#2 son#3 of#3 Bani, a descendant of#4 Perez son#4 of#5 Judah.
+g 0 = Uthai
+g 1 = son#0
+g 2 = of#0 Ammihud
+g 3 = the#0 son
+g 4 = of#1 Omri
+g 5 = the#1 son
+g 6 = of#2 Imri
+g 7 = the#2 son
+g 8 = of#3 Bani + of#4
+g 9 = a descendant
+g 10 = Perez
+g 11 = son#4
+g 12 = of#5 Judah
+
+@ 9:5
+HE: וּמִן־הַשִּׁ֣ילוֹנִ֔י עֲשָׂיָ֥ה הַבְּכ֖וֹר וּבָנָֽיו׃
+TOK: 0:וּמִן־ 1:הַשִּׁ֣ילוֹנִ֔י 2:עֲשָׂיָ֥ה 3:הַבְּכ֖וֹר 4:וּבָנָֽיו׃
+EN: From the#0 Shilonites:   Asaiah the#1 firstborn and his sons.
+g 0 = From
+g 1 = the#0 Shilonites
+g 2 = Asaiah
+g 3 = the#1 firstborn
+g 4 = and his sons
+
+@ 9:6
+HE: וּמִן־בְּנֵי־זֶ֖רַח יְעוּאֵ֑ל וַאֲחֵיהֶ֖ם שֵׁשׁ־מֵא֥וֹת וְתִשְׁעִֽים׃
+TOK: 0:וּמִן־ 1:בְּנֵי־ 2:זֶ֖רַח 3:יְעוּאֵ֑ל 4:וַאֲחֵיהֶ֖ם 5:שֵׁשׁ־ 6:מֵא֥וֹת 7:וְתִשְׁעִֽים׃
+EN: From the Zerahites:   Jeuel and 690 relatives.
+g 0 = From
+g 1 2 = the Zerahites
+g 3 = Jeuel
+g 4 = and + relatives
+g 5 6 7 = 690
+
+@ 9:7
+HE: וּמִן־בְּנֵ֖י בִּנְיָמִ֑ן סַלּוּא֙ בֶּן־מְשֻׁלָּ֔ם בֶּן־הוֹדַוְיָ֖ה בֶּן־הַסְּנֻאָֽה׃
+TOK: 0:וּמִן־ 1:בְּנֵ֖י 2:בִּנְיָמִ֑ן 3:סַלּוּא֙ 4:בֶּן־ 5:מְשֻׁלָּ֔ם 6:בֶּן־ 7:הוֹדַוְיָ֖ה 8:בֶּן־ 9:הַסְּנֻאָֽה׃
+EN: From the#0 Benjamites:   Sallu son#0 of#0 Meshullam, the#1 son#1 of#1 Hodaviah, the#2 son#2 of#2 Hassenuah;
+g 0 = From
+g 3 = Sallu
+g 4 = son#0
+g 5 = of#0 Meshullam
+g 6 = the#1 son
+g 7 = of#1 Hodaviah
+g 8 = the#2 son
+g 9 = of#2 Hassenuah
+g 1 2 = the#0 Benjamites
+
+@ 9:8
+HE: וְיִבְנְיָה֙ בֶּן־יְרֹחָ֔ם וְאֵלָ֥ה בֶן־עֻזִּ֖י בֶּן־מִכְרִ֑י וּמְשֻׁלָּם֙ בֶּן־שְׁפַטְיָ֔ה בֶּן־רְעוּאֵ֖ל בֶּן־יִבְנִיָּֽה׃
+TOK: 0:וְיִבְנְיָה֙ 1:בֶּן־ 2:יְרֹחָ֔ם 3:וְאֵלָ֥ה 4:בֶן־ 5:עֻזִּ֖י 6:בֶּן־ 7:מִכְרִ֑י 8:וּמְשֻׁלָּם֙ 9:בֶּן־ 10:שְׁפַטְיָ֔ה 11:בֶּן־ 12:רְעוּאֵ֖ל 13:בֶּן־ 14:יִבְנִיָּֽה׃
+EN: Ibneiah son#0 of#0 Jeroham;   Elah son#1 of#1 Uzzi, the#0 son#2 of#2 Michri;   Meshullam son#3 of#3 Shephatiah, the#1 son#4 of#4 Reuel, the#2 son#5 of#5 Ibnijah;
+g 0 = Ibneiah
+g 1 = son#0
+g 2 = of#0 Jeroham
+g 3 = Elah
+g 4 = son#1
+g 5 = of#1 Uzzi
+g 6 = the#0 son
+g 7 = of#2 Michri
+g 8 = Meshullam
+g 9 = son#3
+g 10 = of#3 Shephatiah
+g 11 = the#1 son
+g 12 = of#4 Reuel
+g 13 = the#2 son
+g 14 = of#5 Ibnijah
+
+@ 9:9
+HE: וַאֲחֵיהֶם֙ לְתֹ֣לְדוֹתָ֔ם תְּשַׁ֥ע מֵא֖וֹת וַחֲמִשִּׁ֣ים וְשִׁשָּׁ֑ה כָּל־אֵ֣לֶּה אֲנָשִׁ֔ים רָאשֵׁ֥י אָב֖וֹת לְבֵ֥ית אֲבֹתֵיהֶֽם׃
+TOK: 0:וַאֲחֵיהֶם֙ 1:לְתֹ֣לְדוֹתָ֔ם 2:תְּשַׁ֥ע 3:מֵא֖וֹת 4:וַחֲמִשִּׁ֣ים 5:וְשִׁשָּׁ֑ה 6:כָּל־ 7:אֵ֣לֶּה 8:אֲנָשִׁ֔ים 9:רָאשֵׁ֥י 10:אָב֖וֹת 11:לְבֵ֥ית 12:אֲבֹתֵיהֶֽם׃
+EN: and 956 of#0 their#0 relatives according to their#1 genealogy. All these men were heads of#1 their#2 families.
+g 0 = and + of#0 their relatives
+g 1 = according to their genealogy
+g 6 = All
+g 7 = these
+g 8 = men
+g 9 = heads
+g 2 3 4 5 = 956
+g 10 11 12 = of#1 their families
+t were = English supplies the copula in the summary.
+
+@ 9:10
+HE: וּמִן־הַֽכֹּהֲנִ֑ים יְדַֽעְיָ֥ה וִיהוֹיָרִ֖יב וְיָכִֽין׃
+TOK: 0:וּמִן־ 1:הַֽכֹּהֲנִ֑ים 2:יְדַֽעְיָ֥ה 3:וִיהוֹיָרִ֖יב 4:וְיָכִֽין׃
+EN: From the priests:   Jedaiah, Jehoiarib, and Jachin;
+g 0 = From
+g 1 = the priests
+g 2 = Jedaiah
+g 3 = Jehoiarib
+g 4 = and Jachin
+
+@ 9:11
+HE: וַעֲזַרְיָ֨ה בֶן־חִלְקִיָּ֜ה בֶּן־מְשֻׁלָּ֣ם בֶּן־צָד֗וֹק בֶּן־מְרָיוֹת֙ בֶּן־אֲחִיט֔וּב נְגִ֖יד בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:וַעֲזַרְיָ֨ה 1:בֶן־ 2:חִלְקִיָּ֜ה 3:בֶּן־ 4:מְשֻׁלָּ֣ם 5:בֶּן־ 6:צָד֗וֹק 7:בֶּן־ 8:מְרָיוֹת֙ 9:בֶּן־ 10:אֲחִיט֔וּב 11:נְגִ֖יד 12:בֵּ֥ית 13:הָאֱלֹהִֽים׃
+EN: Azariah son#0 of#0 Hilkiah, the#0 son#1 of#1 Meshullam, the#1 son#2 of#2 Zadok, the#2 son#3 of#3 Meraioth, the#3 son#4 of#4 Ahitub, the#4 chief official of#5 God’s temple;
+g 0 = Azariah
+g 1 = son#0
+g 2 = of#0 Hilkiah
+g 3 = the#0 son
+g 4 = of#1 Meshullam
+g 5 = the#1 son
+g 6 = of#2 Zadok
+g 7 = the#2 son
+g 8 = of#3 Meraioth
+g 9 = the#3 son
+g 10 = of#4 Ahitub
+g 11 = the#4 chief official
+g 12 = temple
+g 13 = of#5 God’s
+
+@ 9:12
+HE: וַעֲדָיָה֙ בֶּן־יְרֹחָ֔ם בֶּן־פַּשְׁח֖וּר בֶּן־מַלְכִּיָּ֑ה וּמַעְשַׂ֨י בֶּן־עֲדִיאֵ֧ל בֶּן־יַחְזֵ֛רָה בֶּן־מְשֻׁלָּ֥ם בֶּן־מְשִׁלֵּמִ֖ית בֶּן־אִמֵּֽר׃
+TOK: 0:וַעֲדָיָה֙ 1:בֶּן־ 2:יְרֹחָ֔ם 3:בֶּן־ 4:פַּשְׁח֖וּר 5:בֶּן־ 6:מַלְכִּיָּ֑ה 7:וּמַעְשַׂ֨י 8:בֶּן־ 9:עֲדִיאֵ֧ל 10:בֶּן־ 11:יַחְזֵ֛רָה 12:בֶּן־ 13:מְשֻׁלָּ֥ם 14:בֶּן־ 15:מְשִׁלֵּמִ֖ית 16:בֶּן־ 17:אִמֵּֽר׃
+EN: Adaiah son#0 of#0 Jeroham, the#0 son#1 of#1 Pashhur, the#1 son#2 of#2 Malchijah;   Maasai son#3 of#3 Adiel, the#2 son#4 of#4 Jahzerah, the#3 son#5 of#5 Meshullam, the#4 son#6 of#6 Meshillemith, the#5 son#7 of#7 Immer;
+g 0 = Adaiah
+g 1 = son#0
+g 2 = of#0 Jeroham
+g 3 = the#0 son
+g 4 = of#1 Pashhur
+g 5 = the#1 son
+g 6 = of#2 Malchijah
+g 7 = Maasai
+g 8 = son#3
+g 9 = of#3 Adiel
+g 10 = the#2 son
+g 11 = of#4 Jahzerah
+g 12 = the#3 son
+g 13 = of#5 Meshullam
+g 14 = the#4 son
+g 15 = of#6 Meshillemith
+g 16 = the#5 son
+g 17 = of#7 Immer
+
+@ 9:13
+HE: וַאֲחֵיהֶ֗ם רָאשִׁים֙ לְבֵ֣ית אֲבוֹתָ֔ם אֶ֕לֶף וּשְׁבַ֥ע מֵא֖וֹת וְשִׁשִּׁ֑ים גִּבּ֣וֹרֵי חֵ֔יל מְלֶ֖אכֶת עֲבוֹדַ֥ת בֵּית־הָאֱלֹהִֽים׃
+TOK: 0:וַאֲחֵיהֶ֗ם 1:רָאשִׁים֙ 2:לְבֵ֣ית 3:אֲבוֹתָ֔ם 4:אֶ֕לֶף 5:וּשְׁבַ֥ע 6:מֵא֖וֹת 7:וְשִׁשִּׁ֑ים 8:גִּבּ֣וֹרֵי 9:חֵ֔יל 10:מְלֶ֖אכֶת 11:עֲבוֹדַ֥ת 12:בֵּית־ 13:הָאֱלֹהִֽים׃
+EN: and 1,760 of#0 their#0 relatives, the#0 heads of#1 their#1 families, able men for the#1 work of#2 the#2 service of#3 the#3 house of#4 God.
+g 1 = the#0 heads
+g 10 = for the work
+g 11 = of#2 the service
+g 12 = of#3 the house
+g 13 = of#4 God
+g 0 = and + of#0 their relatives
+g 2 3 = of#1 their families
+g 4 5 6 7 = 1,760
+g 8 9 = able men
+
+@ 9:14
+HE: וּמִֽן־הַלְוִיִּ֑ם שְׁמַֽעְיָ֧ה בֶן־חַשּׁ֛וּב בֶּן־עַזְרִיקָ֥ם בֶּן־חֲשַׁבְיָ֖ה מִן־בְּנֵ֥י מְרָרִֽי׃
+TOK: 0:וּמִֽן־ 1:הַלְוִיִּ֑ם 2:שְׁמַֽעְיָ֧ה 3:בֶן־ 4:חַשּׁ֛וּב 5:בֶּן־ 6:עַזְרִיקָ֥ם 7:בֶּן־ 8:חֲשַׁבְיָ֖ה 9:מִן־ 10:בְּנֵ֥י 11:מְרָרִֽי׃
+EN: From the#0 Levites:   Shemaiah son#0 of#0 Hasshub, the#1 son#1 of#1 Azrikam, the#2 son#2 of#2 Hashabiah, a descendant of#3 Merari;
+g 0 = From
+g 1 = the#0 Levites
+g 2 = Shemaiah
+g 3 = son#0
+g 4 = of#0 Hasshub
+g 5 = the#1 son
+g 6 = of#1 Azrikam
+g 7 = the#2 son
+g 8 = of#2 Hashabiah
+g 11 = of#3 Merari
+g 9 10 = a descendant
+
+@ 9:15
+HE: וּבַקְבַּקַּ֥ר חֶ֖רֶשׁ וְגָלָ֑ל וּמַתַּנְיָה֙ בֶּן־מִיכָ֔א בֶּן־זִכְרִ֖י בֶּן־אָסָֽף׃
+TOK: 0:וּבַקְבַּקַּ֥ר 1:חֶ֖רֶשׁ 2:וְגָלָ֑ל 3:וּמַתַּנְיָה֙ 4:בֶּן־ 5:מִיכָ֔א 6:בֶּן־ 7:זִכְרִ֖י 8:בֶּן־ 9:אָסָֽף׃
+EN: Bakbakkar, Heresh, Galal, and Mattaniah son#0 of#0 Mica, the#0 son#1 of#1 Zichri, the#1 son#2 of#2 Asaph;
+g 0 = Bakbakkar
+g 1 = Heresh
+g 2 = Galal
+g 3 = and Mattaniah
+g 4 = son#0
+g 5 = of#0 Mica
+g 6 = the#0 son
+g 7 = of#1 Zichri
+g 8 = the#1 son
+g 9 = of#2 Asaph
+
+@ 9:16
+HE: וְעֹבַדְיָה֙ בֶּֽן־שְׁמַֽעְיָ֔ה בֶּן־גָּלָ֖ל בֶּן־יְדוּת֑וּן וּבֶרֶכְיָ֤ה בֶן־אָסָא֙ בֶּן־אֶלְקָנָ֔ה הַיּוֹשֵׁ֖ב בְּחַצְרֵ֥י נְטוֹפָתִֽי׃
+TOK: 0:וְעֹבַדְיָה֙ 1:בֶּֽן־ 2:שְׁמַֽעְיָ֔ה 3:בֶּן־ 4:גָּלָ֖ל 5:בֶּן־ 6:יְדוּת֑וּן 7:וּבֶרֶכְיָ֤ה 8:בֶן־ 9:אָסָא֙ 10:בֶּן־ 11:אֶלְקָנָ֔ה 12:הַיּוֹשֵׁ֖ב 13:בְּחַצְרֵ֥י 14:נְטוֹפָתִֽי׃
+EN: Obadiah son#0 of#0 Shemaiah, the#0 son#1 of#1 Galal, the#1 son#2 of#2 Jeduthun;   and Berechiah son#3 of#3 Asa, the#2 son#4 of#4 Elkanah, who lived in the#3 villages of#5 the#4 Netophathites.
+g 0 = Obadiah
+g 1 = son#0
+g 2 = of#0 Shemaiah
+g 3 = the#0 son
+g 4 = of#1 Galal
+g 5 = the#1 son
+g 6 = of#2 Jeduthun
+g 7 = and Berechiah
+g 8 = son#3
+g 9 = of#3 Asa
+g 10 = the#2 son
+g 11 = of#4 Elkanah
+g 12 = who lived
+g 13 = in the villages
+g 14 = of#5 the Netophathites
+
+@ 9:17
+HE: וְהַשֹּׁעֲרִים֙ שַׁלּ֣וּם וְעַקּ֔וּב וְטַלְמֹ֖ן וַאֲחִימָ֑ן וַאֲחִיהֶ֥ם שַׁלּ֖וּם הָרֹֽאשׁ׃
+TOK: 0:וְהַשֹּׁעֲרִים֙ 1:שַׁלּ֣וּם 2:וְעַקּ֔וּב 3:וְטַלְמֹ֖ן 4:וַאֲחִימָ֑ן 5:וַאֲחִיהֶ֥ם 6:שַׁלּ֖וּם 7:הָרֹֽאשׁ׃
+EN: These were the gatekeepers:   Shallum, Akkub, Talmon, Ahiman, and their relatives.
+g 0 = the gatekeepers
+g 1 = Shallum
+g 2 = Akkub
+g 3 = Talmon
+g 4 = Ahiman
+g 5 = and their relatives
+s 6 7 = BSB prints the second Shallum and his leadership title at the start of the next verse.
+t These were = English supplies a demonstrative and copula to introduce the list.
+
+@ 9:18
+HE: וְֽעַד־הֵ֔נָּה בְּשַׁ֥עַר הַמֶּ֖לֶךְ מִזְרָ֑חָה הֵ֚מָּה הַשֹּׁ֣עֲרִ֔ים לְמַחֲנ֖וֹת בְּנֵ֥י לֵוִֽי׃
+TOK: 0:וְֽעַד־ 1:הֵ֔נָּה 2:בְּשַׁ֥עַר 3:הַמֶּ֖לֶךְ 4:מִזְרָ֑חָה 5:הֵ֚מָּה 6:הַשֹּׁ֣עֲרִ֔ים 7:לְמַחֲנ֖וֹת 8:בְּנֵ֥י 9:לֵוִֽי׃
+EN: Shallum was#0 their chief; he was#1 previously stationed at the#0 King’s Gate on the#1 east side. These were the#2 gatekeepers from the#3 camp of the#4 Levites.
+g 4 = on the east side
+g 5 = These
+g 6 = the#2 gatekeepers
+g 7 = from the camp
+g 0 1 = previously
+g 2 = at + Gate
+g 3 = the#0 King’s
+g 8 9 = of the Levites
+t Shallum was their chief = BSB renders the closing Hebrew clause from the preceding verse.
+t he was = English supplies the subject pronoun and copula for the second clause.
+t stationed = English supplies the stationing verb from context.
+t were = English supplies the copula for the identification.
+
+@ 9:19
+HE: וְשַׁלּ֣וּם בֶּן־ק֠וֹרֵא בֶּן־אֶבְיָסָ֨ף בֶּן־קֹ֜רַח וְֽאֶחָ֧יו לְבֵית־אָבִ֣יו הַקָּרְחִ֗ים עַ֚ל מְלֶ֣אכֶת הָעֲבוֹדָ֔ה שֹׁמְרֵ֥י הַסִּפִּ֖ים לָאֹ֑הֶל וַאֲבֹֽתֵיהֶם֙ עַל־מַחֲנֵ֣ה יְהוָ֔ה שֹׁמְרֵ֖י הַמָּבֽוֹא׃
+TOK: 0:וְשַׁלּ֣וּם 1:בֶּן־ 2:ק֠וֹרֵא 3:בֶּן־ 4:אֶבְיָסָ֨ף 5:בֶּן־ 6:קֹ֜רַח 7:וְֽאֶחָ֧יו 8:לְבֵית־ 9:אָבִ֣יו 10:הַקָּרְחִ֗ים 11:עַ֚ל 12:מְלֶ֣אכֶת 13:הָעֲבוֹדָ֔ה 14:שֹׁמְרֵ֥י 15:הַסִּפִּ֖ים 16:לָאֹ֑הֶל 17:וַאֲבֹֽתֵיהֶם֙ 18:עַל־ 19:מַחֲנֵ֣ה 20:יְהוָ֔ה 21:שֹׁמְרֵ֖י 22:הַמָּבֽוֹא׃
+EN: Shallum son#0 of#0 Kore, the#0 son#1 of#1 Ebiasaph, the#1 son#2 of#2 Korah, and his relatives from the#2 Korahites were assigned#0 to#0 guard#0 the#3 thresholds of#3 the#4 Tent, just as their fathers had been assigned#1 to#1 guard#1 the#5 entrance to#2 the#6 dwelling of#4 the#7 LORD.
+g 0 = Shallum
+g 1 = son#0
+g 2 = of#0 Kore
+g 3 = the#0 son
+g 4 = of#1 Ebiasaph
+g 5 = the#1 son
+g 6 = of#2 Korah
+g 10 = from the Korahites
+g 15 = the#3 thresholds
+g 16 = of#3 the Tent
+g 17 = just as their fathers
+g 19 = to#2 the dwelling
+g 20 = of#4 the LORD
+g 21 = guard#1
+g 22 = the#5 entrance
+g 7 8 9 = and his relatives
+g 11 12 13 = were assigned to
+g 14 = guard#0
+g 18 = had been assigned to
+
+@ 9:20
+HE: וּפִֽינְחָ֣ס בֶּן־אֶלְעָזָ֗ר נָגִ֨יד הָיָ֧ה עֲלֵיהֶ֛ם לְפָנִ֖ים יְהוָ֥ה׀ עִמּֽוֹ׃
+TOK: 0:וּפִֽינְחָ֣ס 1:בֶּן־ 2:אֶלְעָזָ֗ר 3:נָגִ֨יד 4:הָיָ֧ה 5:עֲלֵיהֶ֛ם 6:לְפָנִ֖ים 7:יְהוָ֥ה׀ 8:עִמּֽוֹ׃
+EN: In earlier times Phinehas son of#0 Eleazar had been in charge of#1 the#0 gatekeepers, and the#1 LORD was with him.
+g 0 = Phinehas
+g 1 = son
+g 2 = of#0 Eleazar
+g 3 = in charge
+g 4 = had been
+g 5 = of#1 the gatekeepers
+g 6 = In earlier times
+g 7 = and the LORD
+g 8 = was with him
+
+@ 9:21
+HE: זְכַרְיָה֙ בֶּ֣ן מְשֶֽׁלֶמְיָ֔ה שֹׁעֵ֥ר פֶּ֖תַח לְאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:זְכַרְיָה֙ 1:בֶּ֣ן 2:מְשֶֽׁלֶמְיָ֔ה 3:שֹׁעֵ֥ר 4:פֶּ֖תַח 5:לְאֹ֥הֶל 6:מוֹעֵֽד׃
+EN: Zechariah son of#0 Meshelemiah was the#0 gatekeeper at the#1 entrance to the#2 Tent of#1 Meeting.
+g 0 = Zechariah
+g 1 = son
+g 2 = of#0 Meshelemiah
+g 3 = the#0 gatekeeper
+g 4 = at the entrance
+g 5 = to the Tent
+g 6 = of#1 Meeting
+t was = English supplies the copula before the office.
+
+@ 9:22
+HE: כֻּלָּ֤ם הַבְּרוּרִים֙ לְשֹׁעֲרִ֣ים בַּסִּפִּ֔ים מָאתַ֖יִם וּשְׁנֵ֣ים עָשָׂ֑ר הֵ֤מָּה בְחַצְרֵיהֶם֙ הִתְיַחְשָׂ֔ם הֵ֣מָּה יִסַּ֥ד דָּוִ֛יד וּשְׁמוּאֵ֥ל הָרֹאֶ֖ה בֶּאֱמוּנָתָֽם׃
+TOK: 0:כֻּלָּ֤ם 1:הַבְּרוּרִים֙ 2:לְשֹׁעֲרִ֣ים 3:בַּסִּפִּ֔ים 4:מָאתַ֖יִם 5:וּשְׁנֵ֣ים 6:עָשָׂ֑ר 7:הֵ֤מָּה 8:בְחַצְרֵיהֶם֙ 9:הִתְיַחְשָׂ֔ם 10:הֵ֣מָּה 11:יִסַּ֥ד 12:דָּוִ֛יד 13:וּשְׁמוּאֵ֥ל 14:הָרֹאֶ֖ה 15:בֶּאֱמוּנָתָֽם׃
+EN: The number of#0 those chosen to#0 be gatekeepers at the#0 thresholds was 212. They were registered by genealogy in their#0 villages. David and Samuel the#1 seer had appointed them to#1 their#1 positions of#1 trust.
+g 0 = The number
+g 1 = of#0 those chosen
+g 2 = to#0 be gatekeepers
+g 3 = at the thresholds
+g 7 = They
+g 8 = in their villages
+g 9 = were registered by genealogy
+g 10 = them
+g 11 = had appointed
+g 12 = David
+g 13 = and Samuel
+g 14 = the#1 seer
+g 15 = to#1 their positions of trust
+g 4 5 6 = 212
+t was = English supplies the copula before the total.
+
+@ 9:23
+HE: וְהֵ֨ם וּבְנֵיהֶ֜ם עַל־הַשְּׁעָרִ֧ים לְבֵית־יְהוָ֛ה לְבֵ֥ית הָאֹ֖הֶל לְמִשְׁמָרֽוֹת׃
+TOK: 0:וְהֵ֨ם 1:וּבְנֵיהֶ֜ם 2:עַל־ 3:הַשְּׁעָרִ֧ים 4:לְבֵית־ 5:יְהוָ֛ה 6:לְבֵ֥ית 7:הָאֹ֖הֶל 8:לְמִשְׁמָרֽוֹת׃
+EN: So they and their descendants were assigned to guard the#0 gates of#0 the#1 house#0 of#1 the#2 LORD—the#3 house#1 called the#4 Tent.
+g 0 = So they
+g 1 = and their descendants
+g 2 = were assigned to
+g 3 = the#0 gates
+g 4 = of#0 the house
+g 5 = of#1 the LORD
+g 6 = the#3 house
+g 7 = called the Tent
+g 8 = guard
+
+@ 9:24
+HE: לְאַרְבַּ֣ע רוּח֔וֹת יִהְי֖וּ הַשֹּׁעֲרִ֑ים מִזְרָ֥ח יָ֖מָּה צָפ֥וֹנָה וָנֶֽגְבָּה׃
+TOK: 0:לְאַרְבַּ֣ע 1:רוּח֔וֹת 2:יִהְי֖וּ 3:הַשֹּׁעֲרִ֑ים 4:מִזְרָ֥ח 5:יָ֖מָּה 6:צָפ֥וֹנָה 7:וָנֶֽגְבָּה׃
+EN: The gatekeepers were stationed on the four sides: east, west, north, and south.
+g 0 = on the four
+g 1 = sides
+g 2 = were stationed
+g 3 = The gatekeepers
+g 4 = east
+g 5 = west
+g 6 = north
+g 7 = and south
+
+@ 9:25
+HE: וַאֲחֵיהֶ֨ם בְּחַצְרֵיהֶ֜ם לָב֨וֹא לְשִׁבְעַ֧ת הַיָּמִ֛ים מֵעֵ֥ת אֶל־עֵ֖ת עִם־אֵֽלֶּה׃
+TOK: 0:וַאֲחֵיהֶ֨ם 1:בְּחַצְרֵיהֶ֜ם 2:לָב֨וֹא 3:לְשִׁבְעַ֧ת 4:הַיָּמִ֛ים 5:מֵעֵ֥ת 6:אֶל־ 7:עֵ֖ת 8:עִם־ 9:אֵֽלֶּה׃
+EN: Their relatives came from their villages at fixed times to serve with them for seven-day periods.
+g 0 = Their relatives
+g 1 = from their villages
+g 2 = came
+g 8 = to serve with
+g 9 = them
+g 3 4 = for seven-day periods
+g 5 6 7 = at fixed times
+
+@ 9:26
+HE: כִּ֣י בֶאֱמוּנָ֞ה הֵ֗מָּה אַרְבַּ֙עַת֙ גִּבֹּרֵ֣י הַשֹּׁעֲרִ֔ים הֵ֖ם הַלְוִיִּ֑ם וְהָיוּ֙ עַל־הַלְּשָׁכ֔וֹת וְעַ֥ל הָאֹצְר֖וֹת בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:כִּ֣י 1:בֶאֱמוּנָ֞ה 2:הֵ֗מָּה 3:אַרְבַּ֙עַת֙ 4:גִּבֹּרֵ֣י 5:הַשֹּׁעֲרִ֔ים 6:הֵ֖ם 7:הַלְוִיִּ֑ם 8:וְהָיוּ֙ 9:עַל־ 10:הַלְּשָׁכ֔וֹת 11:וְעַ֥ל 12:הָאֹצְר֖וֹת 13:בֵּ֥ית 14:הָאֱלֹהִֽים׃
+EN: But the#0 four chief gatekeepers, who were#0 Levites, were#1 entrusted with the#1 rooms and the#2 treasuries of#0 the#3 house of#1 God.
+g 0 = But
+g 3 = the#0 four
+g 4 = chief
+g 5 = gatekeepers
+g 7 = were#0 Levites
+g 8 = were#1
+g 10 = the#1 rooms
+g 11 = and
+g 12 = the#2 treasuries
+g 13 = of#0 the house
+g 14 = of#1 God
+g 1 9 = entrusted with
+s 2 = English places the referent in the explicit subject phrase.
+g 6 = who
+
+@ 9:27
+HE: וּסְבִיב֥וֹת בֵּית־הָאֱלֹהִ֖ים יָלִ֑ינוּ כִּֽי־עֲלֵיהֶ֣ם מִשְׁמֶ֔רֶת וְהֵ֥ם עַל־הַמַּפְתֵּ֖חַ וְלַבֹּ֥קֶר לַבֹּֽקֶר׃
+TOK: 0:וּסְבִיב֥וֹת 1:בֵּית־ 2:הָאֱלֹהִ֖ים 3:יָלִ֑ינוּ 4:כִּֽי־ 5:עֲלֵיהֶ֣ם 6:מִשְׁמֶ֔רֶת 7:וְהֵ֥ם 8:עַל־ 9:הַמַּפְתֵּ֖חַ 10:וְלַבֹּ֥קֶר 11:לַבֹּֽקֶר׃
+EN: They would spend the#0 night stationed around the#1 house of God, because they were responsible for guarding it#0 and opening it#1 every morning.
+g 0 = stationed around
+g 1 = the#1 house
+g 2 = of God
+g 3 = They would spend the night
+g 4 = because
+g 5 = they
+g 6 = responsible for guarding it
+g 10 11 = every morning
+g 7 8 9 = and opening it
+t were = English supplies the copula before the predicate phrase.
+
+@ 9:28
+HE: וּמֵהֶ֖ם עַל־כְּלֵ֣י הָעֲבוֹדָ֑ה כִּֽי־בְמִסְפָּ֣ר יְבִיא֔וּם וּבְמִסְפָּ֖ר יוֹצִיאֽוּם׃
+TOK: 0:וּמֵהֶ֖ם 1:עַל־ 2:כְּלֵ֣י 3:הָעֲבוֹדָ֑ה 4:כִּֽי־ 5:בְמִסְפָּ֣ר 6:יְבִיא֔וּם 7:וּבְמִסְפָּ֖ר 8:יוֹצִיאֽוּם׃
+EN: Some of#0 them#0 were#0 in#0 charge of#1 the articles used in#1 worship, to count them#1 whenever they were#1 brought in#2 or taken out.
+g 0 = Some of them
+g 1 = were#0 in charge of
+g 2 = the articles
+g 3 = used in worship
+g 4 = to
+g 6 = whenever they were brought in
+g 8 = taken out
+g 5 7 = count them
+t or = English recasts the two Hebrew clauses as alternatives.
+
+@ 9:29
+HE: וּמֵהֶ֗ם מְמֻנִּים֙ עַל־הַכֵּלִ֔ים וְעַ֖ל כָּל־כְּלֵ֣י הַקֹּ֑דֶשׁ וְעַל־הַסֹּ֙לֶת֙ וְהַיַּ֣יִן וְהַשֶּׁ֔מֶן וְהַלְּבוֹנָ֖ה וְהַבְּשָׂמִֽים׃
+TOK: 0:וּמֵהֶ֗ם 1:מְמֻנִּים֙ 2:עַל־ 3:הַכֵּלִ֔ים 4:וְעַ֖ל 5:כָּל־ 6:כְּלֵ֣י 7:הַקֹּ֑דֶשׁ 8:וְעַל־ 9:הַסֹּ֙לֶת֙ 10:וְהַיַּ֣יִן 11:וְהַשֶּׁ֔מֶן 12:וְהַלְּבוֹנָ֖ה 13:וְהַבְּשָׂמִֽים׃
+EN: Others were put in charge of#0 the#0 furnishings and#0 other articles of#1 the#1 sanctuary, as#0 well as#1 the#2 fine flour, wine, oil, frankincense, and#1 spices.
+g 2 = in charge of
+g 3 = the#0 furnishings
+g 4 = and#0
+g 5 = other
+g 6 = articles
+g 7 = of#1 the sanctuary
+g 10 = wine
+g 11 = oil
+g 12 = frankincense
+g 13 = and#1 spices
+g 0 = Others
+g 1 = were put
+g 8 = as well as
+g 9 = the#2 fine flour
+
+@ 9:30
+HE: וּמִן־בְּנֵי֙ הַכֹּ֣הֲנִ֔ים רֹקְחֵ֥י הַמִּרְקַ֖חַת לַבְּשָׂמִֽים׃
+TOK: 0:וּמִן־ 1:בְּנֵי֙ 2:הַכֹּ֣הֲנִ֔ים 3:רֹקְחֵ֥י 4:הַמִּרְקַ֖חַת 5:לַבְּשָׂמִֽים׃
+EN: And some of#0 the#0 sons of#1 the#1 priests mixed the#2 spices.
+g 0 = And some
+g 1 = of#0 the sons
+g 2 = of#1 the priests
+g 5 = the#2 spices
+g 3 4 = mixed
+
+@ 9:31
+HE: וּמַתִּתְיָה֙ מִן־הַלְוִיִּ֔ם ה֥וּא הַבְּכ֖וֹר לְשַׁלֻּ֣ם הַקָּרְחִ֑י בֶּאֱמוּנָ֕ה עַ֖ל מַעֲשֵׂ֥ה הַחֲבִתִּֽים׃
+TOK: 0:וּמַתִּתְיָה֙ 1:מִן־ 2:הַלְוִיִּ֔ם 3:ה֥וּא 4:הַבְּכ֖וֹר 5:לְשַׁלֻּ֣ם 6:הַקָּרְחִ֑י 7:בֶּאֱמוּנָ֕ה 8:עַ֖ל 9:מַעֲשֵׂ֥ה 10:הַחֲבִתִּֽים׃
+EN: A Levite named Mattithiah, the#0 firstborn son of Shallum the#1 Korahite, was entrusted with baking the#2 bread.
+g 0 = named Mattithiah
+g 4 = the#0 firstborn son
+g 5 = of Shallum
+g 6 = the#1 Korahite
+g 7 = entrusted
+g 8 = with
+g 9 = baking
+g 10 = the#2 bread
+g 1 2 = A Levite
+s 3 = English identifies the individual with the explicit name and omits the resumptive pronoun.
+t was = English supplies the copula before the entrusted task.
+
+@ 9:32
+HE: וּמִן־בְּנֵ֧י הַקְּהָתִ֛י מִן־אֲחֵיהֶ֖ם עַל־לֶ֣חֶם הַֽמַּעֲרָ֑כֶת לְהָכִ֖ין שַׁבַּ֥ת שַׁבָּֽת׃
+TOK: 0:וּמִן־ 1:בְּנֵ֧י 2:הַקְּהָתִ֛י 3:מִן־ 4:אֲחֵיהֶ֖ם 5:עַל־ 6:לֶ֣חֶם 7:הַֽמַּעֲרָ֑כֶת 8:לְהָכִ֖ין 9:שַׁבַּ֥ת 10:שַׁבָּֽת׃
+EN: Some of#0 their Kohathite brothers were responsible for preparing the#0 rows of#1 the#1 showbread every Sabbath.
+g 5 = were responsible for
+g 6 = of#1 the showbread
+g 7 = the#0 rows
+g 8 = preparing
+g 9 10 = every Sabbath
+g 0 1 2 = Some of + Kohathite
+g 3 4 = their + brothers
+
+@ 9:33
+HE: וְאֵ֣לֶּה הַ֠מְשֹׁרְרִים רָאשֵׁ֨י אָב֧וֹת לַלְוִיִּ֛ם בַּלְּשָׁכֹ֖ת פטירים כִּֽי־יוֹמָ֥ם וָלַ֛יְלָה עֲלֵיהֶ֖ם בַּמְּלָאכָֽה׃
+TOK: 0:וְאֵ֣לֶּה 1:הַ֠מְשֹׁרְרִים 2:רָאשֵׁ֨י 3:אָב֧וֹת 4:לַלְוִיִּ֛ם 5:בַּלְּשָׁכֹ֖ת 6:פטירים 7:כִּֽי־ 8:יוֹמָ֥ם 9:וָלַ֛יְלָה 10:עֲלֵיהֶ֖ם 11:בַּמְּלָאכָֽה׃
+EN: Those who were#0 musicians, the#0 heads of Levite families, stayed in the#1 temple chambers and#0 were#1 exempt from other duties because they were#2 on duty day and#1 night.
+g 0 = Those who were
+g 1 = musicians
+g 2 = the#0 heads
+g 3 = families
+g 4 = of Levite
+g 5 = stayed in the temple chambers
+g 8 = day
+g 9 = and#1 night
+g 11 = on duty
+g 6 = and#0 were exempt from other duties
+g 7 = because
+g 10 = they were
+
+@ 9:34
+HE: אֵלֶּה֩ רָאשֵׁ֨י הָאָב֧וֹת לַלְוִיִּ֛ם לְתֹלְדוֹתָ֖ם רָאשִׁ֑ים אֵ֖לֶּה יָשְׁב֥וּ בִירוּשָׁלִָֽם׃
+TOK: 0:אֵלֶּה֩ 1:רָאשֵׁ֨י 2:הָאָב֧וֹת 3:לַלְוִיִּ֛ם 4:לְתֹלְדוֹתָ֖ם 5:רָאשִׁ֑ים 6:אֵ֖לֶּה 7:יָשְׁב֥וּ 8:בִירוּשָׁלִָֽם׃
+EN: All these were heads of Levite families, chiefs according to their genealogies, and they lived in Jerusalem.
+g 0 = All these
+g 1 = heads
+g 2 = families
+g 3 = of Levite
+g 4 = according to their genealogies
+g 5 = chiefs
+g 7 = and they lived
+g 8 = in Jerusalem
+s 6 = English uses a pronoun in the residence clause in place of the second demonstrative.
+t were = English supplies the copula before the office.
+
+@ 9:35
+HE: וּבְגִבְע֛וֹן יָשְׁב֥וּ אֲבִֽי־גִבְע֖וֹן יעואל וְשֵׁ֥ם אִשְׁתּ֖וֹ מַעֲכָֽה׃
+TOK: 0:וּבְגִבְע֛וֹן 1:יָשְׁב֥וּ 2:אֲבִֽי־ 3:גִבְע֖וֹן 4:יעואל 5:וְשֵׁ֥ם 6:אִשְׁתּ֖וֹ 7:מַעֲכָֽה׃
+EN: Jeiel the father of Gibeon#0 lived in Gibeon#1. His wife’s name was Maacah.
+g 1 = lived
+g 2 = the father
+g 4 = Jeiel
+g 5 = name
+g 6 = His wife’s
+g 7 = Maacah
+g 0 = in Gibeon
+g 3 = of Gibeon
+t was = English supplies the copula before the name of Jeiel’s wife.
+
+@ 9:36
+HE: וּבְנ֥וֹ הַבְּכ֖וֹר עַבְדּ֑וֹן וְצ֣וּר וְקִ֔ישׁ וּבַ֥עַל וְנֵ֖ר וְנָדָֽב׃
+TOK: 0:וּבְנ֥וֹ 1:הַבְּכ֖וֹר 2:עַבְדּ֑וֹן 3:וְצ֣וּר 4:וְקִ֔ישׁ 5:וּבַ֥עַל 6:וְנֵ֖ר 7:וְנָדָֽב׃
+EN: Abdon was his firstborn son, then Zur, Kish, Baal, Ner, Nadab,
+g 0 = his + son
+g 1 = firstborn
+g 2 = Abdon
+g 3 = then Zur
+g 4 = Kish
+g 5 = Baal
+g 6 = Ner
+g 7 = Nadab
+t was = English supplies the copula before the birth-order description.
+
+@ 9:37
+HE: וּגְד֣וֹר וְאַחְי֔וֹ וּזְכַרְיָ֖ה וּמִקְלֽוֹת׃
+TOK: 0:וּגְד֣וֹר 1:וְאַחְי֔וֹ 2:וּזְכַרְיָ֖ה 3:וּמִקְלֽוֹת׃
+EN: Gedor, Ahio, Zechariah, and Mikloth.
+g 0 = Gedor
+g 1 = Ahio
+g 2 = Zechariah
+g 3 = and Mikloth
+
+@ 9:38
+HE: וּמִקְל֖וֹת הוֹלִ֣יד אֶת־שִׁמְאָ֑ם וְאַף־הֵ֗ם נֶ֧גֶד אֲחֵיהֶ֛ם יָשְׁב֥וּ בִירֽוּשָׁלִַ֖ם עִם־אֲחֵיהֶֽם׃
+TOK: 0:וּמִקְל֖וֹת 1:הוֹלִ֣יד 2:אֶת־ 3:שִׁמְאָ֑ם 4:וְאַף־ 5:הֵ֗ם 6:נֶ֧גֶד 7:אֲחֵיהֶ֛ם 8:יָשְׁב֥וּ 9:בִירֽוּשָׁלִַ֖ם 10:עִם־ 11:אֲחֵיהֶֽם׃
+EN: Mikloth was the father of Shimeam. They too lived alongside their relatives in Jerusalem.
+g 0 = Mikloth
+g 1 = was the father of
+g 3 = Shimeam
+g 4 = too
+g 5 = They
+g 6 = alongside
+g 7 = their relatives
+g 8 = lived
+g 9 = in Jerusalem
+s 2 = The direct-object marker has no separate English word.
+s 10 11 = English prints the association with their relatives only once.
+
+@ 9:39
+HE: וְנֵר֙ הוֹלִ֣יד אֶת־קִ֔ישׁ וְקִ֖ישׁ הוֹלִ֣יד אֶת־שָׁא֑וּל וְשָׁא֗וּל הוֹלִ֤יד אֶת־יְהֽוֹנָתָן֙ וְאֶת־מַלְכִּי־שׁ֔וּעַ וְאֶת־אֲבִינָדָ֖ב וְאֶת־אֶשְׁבָּֽעַל׃
+TOK: 0:וְנֵר֙ 1:הוֹלִ֣יד 2:אֶת־ 3:קִ֔ישׁ 4:וְקִ֖ישׁ 5:הוֹלִ֣יד 6:אֶת־ 7:שָׁא֑וּל 8:וְשָׁא֗וּל 9:הוֹלִ֤יד 10:אֶת־ 11:יְהֽוֹנָתָן֙ 12:וְאֶת־ 13:מַלְכִּי־ 14:שׁ֔וּעַ 15:וְאֶת־ 16:אֲבִינָדָ֖ב 17:וְאֶת־ 18:אֶשְׁבָּֽעַל׃
+EN: Ner was#0 the#0 father#0 of#0 Kish#0, Kish#1 was#1 the#1 father#1 of#1 Saul#0, and#0 Saul#1 was#2 the#2 father#2 of#2 Jonathan, Malchishua, Abinadab, and#1 Esh-baal.
+g 0 = Ner
+g 1 = was#0 the father of
+g 3 = Kish#0
+g 4 = Kish#1
+g 5 = was#1 the father of
+g 7 = Saul#0
+g 8 = and#0 Saul
+g 9 = was#2 the father of
+g 11 = Jonathan
+g 13 14 = Malchishua
+g 16 = Abinadab
+g 18 = and#1 Esh-baal
+s 2 6 10 12 15 17 = The Hebrew object and list markers have no separate English words.
+
+@ 9:40
+HE: וּבֶן־יְהוֹנָתָ֖ן מְרִ֣יב בָּ֑עַל וּמְרִי־בַ֖עַל הוֹלִ֥יד אֶת־מִיכָֽה׃
+TOK: 0:וּבֶן־ 1:יְהוֹנָתָ֖ן 2:מְרִ֣יב 3:בָּ֑עַל 4:וּמְרִי־ 5:בַ֖עַל 6:הוֹלִ֥יד 7:אֶת־ 8:מִיכָֽה׃
+EN: The son of#0 Jonathan:   Merib-baal, who was the father of#1 Micah.
+g 0 = The son
+g 1 = of#0 Jonathan
+g 2 3 = Merib-baal
+g 4 5 = who
+g 6 = was the father of
+g 8 = Micah
+s 7 = The direct-object marker has no separate English word.
+
+@ 9:41
+HE: וּבְנֵ֖י מִיכָ֑ה פִּית֥וֹן וָמֶ֖לֶךְ וְתַחְרֵֽעַ׃
+TOK: 0:וּבְנֵ֖י 1:מִיכָ֑ה 2:פִּית֥וֹן 3:וָמֶ֖לֶךְ 4:וְתַחְרֵֽעַ׃
+EN: The sons of Micah:   Pithon, Melech, Tahrea, and Ahaz.
+g 0 = The sons
+g 1 = of Micah
+g 2 = Pithon
+g 3 = Melech
+s 4 = The Tahrea anchor is the registered adjacent gap at 1chr-9-41.
+t Tahrea = The printed name corresponds to the skipped adjacent anchor at 1chr-9-41.
+t and Ahaz = BSB follows Vulgate and Syriac here and compares the Septuagint and 1 Chronicles 8:35.
+
+@ 9:42
+HE: וְאָחָז֙ הוֹלִ֣יד אֶת־יַעְרָ֔ה וְיַעְרָ֗ה הוֹלִ֛יד אֶת־עָלֶ֥מֶת וְאֶת־עַזְמָ֖וֶת וְאֶת־זִמְרִ֑י וְזִמְרִ֖י הוֹלִ֥יד אֶת־מוֹצָֽא׃
+TOK: 0:וְאָחָז֙ 1:הוֹלִ֣יד 2:אֶת־ 3:יַעְרָ֔ה 4:וְיַעְרָ֗ה 5:הוֹלִ֛יד 6:אֶת־ 7:עָלֶ֥מֶת 8:וְאֶת־ 9:עַזְמָ֖וֶת 10:וְאֶת־ 11:זִמְרִ֑י 12:וְזִמְרִ֖י 13:הוֹלִ֥יד 14:אֶת־ 15:מוֹצָֽא׃
+EN: Ahaz was#0 the#0 father#0 of#0 Jarah#0; Jarah#1 was#1 the#1 father#1 of#1 Alemeth, Azmaveth, and#0 Zimri#0; and#1 Zimri#1 was#2 the#2 father#2 of#2 Moza.
+g 0 = Ahaz
+g 1 = was#0 the father of
+g 3 = Jarah#0
+g 4 = Jarah#1
+g 5 = was#1 the father of
+g 7 = Alemeth
+g 9 = Azmaveth
+g 10 = and#0
+g 11 = Zimri#0
+g 12 = and#1 Zimri
+g 13 = was#2 the father of
+g 15 = Moza
+s 2 6 8 14 = The Hebrew object and list markers have no separate English words.
+
+@ 9:43
+HE: וּמוֹצָ֖א הוֹלִ֣יד אֶת־בִּנְעָ֑א וּרְפָיָ֥ה בְנ֛וֹ אֶלְעָשָׂ֥ה בְנ֖וֹ אָצֵ֥ל בְּנֽוֹ׃
+TOK: 0:וּמוֹצָ֖א 1:הוֹלִ֣יד 2:אֶת־ 3:בִּנְעָ֑א 4:וּרְפָיָ֥ה 5:בְנ֛וֹ 6:אֶלְעָשָׂ֥ה 7:בְנ֖וֹ 8:אָצֵ֥ל 9:בְּנֽוֹ׃
+EN: Moza was#0 the father of Binea. Rephaiah was#1 his#0 son#0, Elasah his#1 son#1, and Azel his#2 son#2.
+g 0 = Moza
+g 1 = was#0 the father of
+g 3 = Binea
+g 4 = Rephaiah
+g 5 = his#0 son
+g 6 = Elasah
+g 7 = his#1 son
+g 8 = and Azel
+g 9 = his#2 son
+s 2 = The direct-object marker has no separate English word.
+t was#1 = English supplies the copula before Rephaiah’s descent phrase.
+
+@ 9:44
+HE: וּלְאָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֗ם עַזְרִיקָ֥ם׀ בֹּ֙כְרוּ֙ וְיִשְׁמָעֵ֣אל וּשְׁעַרְיָ֔ה וְעֹבַדְיָ֖ה וְחָנָ֑ן אֵ֖לֶּה בְּנֵ֥י אָצַֽל׃
+TOK: 0:וּלְאָצֵל֮ 1:שִׁשָּׁ֣ה 2:בָנִים֒ 3:וְאֵ֣לֶּה 4:שְׁמוֹתָ֗ם 5:עַזְרִיקָ֥ם׀ 6:בֹּ֙כְרוּ֙ 7:וְיִשְׁמָעֵ֣אל 8:וּשְׁעַרְיָ֔ה 9:וְעֹבַדְיָ֖ה 10:וְחָנָ֑ן 11:אֵ֖לֶּה 12:בְּנֵ֥י 13:אָצַֽל׃
+EN: And Azel#0 had six sons#0, and#0 these were#0 their names:   Azrikam, Bocheru, Ishmael, Sheariah, Obadiah, and#1 Hanan. These were#1 the sons#1 of Azel#1.
+g 0 = And Azel
+g 2 = sons#0
+g 3 = and#0 these
+g 4 = their names
+g 5 = Azrikam
+g 6 = Bocheru
+g 7 = Ishmael
+g 8 = Sheariah
+g 9 = Obadiah
+g 10 = and#1 Hanan
+g 11 = These
+g 12 = the sons
+g 13 = of Azel
+g 1 = six
+t had = English supplies the possession verb in the family introduction.
+t were#0 = English supplies the copula introducing the list of names.
+t were#1 = English supplies the copula in the recap.

@@ -1,0 +1,507 @@
+# Old Testament BSB review: Numbers 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 6:2
+HE: דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם אִ֣ישׁ אֽוֹ־אִשָּׁ֗ה כִּ֤י יַפְלִא֙ לִנְדֹּר֙ נֶ֣דֶר נָזִ֔יר לְהַזִּ֖יר לַֽיהוָֽה׃
+TOK: 0:דַּבֵּר֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְאָמַרְתָּ֖ 5:אֲלֵהֶ֑ם 6:אִ֣ישׁ 7:אֽוֹ־ 8:אִשָּׁ֗ה 9:כִּ֤י 10:יַפְלִא֙ 11:לִנְדֹּר֙ 12:נֶ֣דֶר 13:נָזִ֔יר 14:לְהַזִּ֖יר 15:לַֽיהוָֽה׃
+EN: “Speak to#0 the#0 Israelites and tell them that if a#0 man or woman makes a#1 special vow#0, the#1 vow#1 of a#2 Nazirite, to#1 separate himself to#2 the#2 LORD,
+g 0 = Speak
+g 1 = to#0
+g 2 3 = the#0 Israelites
+g 4 = and tell
+g 5 = them
+g 6 = a#0 man
+g 7 = or
+g 8 = woman
+g 9 = if
+g 10 = special
+g 11 = makes a + vow#0
+g 12 = the#1 vow
+g 13 = of a Nazirite
+g 14 = to#1 separate himself
+g 15 = to#2 the LORD
+t that = Supplied conjunction introducing the instruction.
+
+@ 6:3
+HE: מִיַּ֤יִן וְשֵׁכָר֙ יַזִּ֔יר חֹ֥מֶץ יַ֛יִן וְחֹ֥מֶץ שֵׁכָ֖ר לֹ֣א יִשְׁתֶּ֑ה וְכָל־מִשְׁרַ֤ת עֲנָבִים֙ לֹ֣א יִשְׁתֶּ֔ה וַעֲנָבִ֛ים לַחִ֥ים וִיבֵשִׁ֖ים לֹ֥א יֹאכֵֽל׃
+TOK: 0:מִיַּ֤יִן 1:וְשֵׁכָר֙ 2:יַזִּ֔יר 3:חֹ֥מֶץ 4:יַ֛יִן 5:וְחֹ֥מֶץ 6:שֵׁכָ֖ר 7:לֹ֣א 8:יִשְׁתֶּ֑ה 9:וְכָל־ 10:מִשְׁרַ֤ת 11:עֲנָבִים֙ 12:לֹ֣א 13:יִשְׁתֶּ֔ה 14:וַעֲנָבִ֛ים 15:לַחִ֥ים 16:וִיבֵשִׁ֖ים 17:לֹ֥א 18:יֹאכֵֽל׃
+EN: he#0 is to abstain from#0 wine#0 and#0 strong#0 drink#0. He must#0 not#0 drink#1 vinegar made from#1 wine#1 or#0 strong#1 drink#2, and#1 he#1 must#1 not#1 drink#3 any grape juice or#1 eat fresh grapes or#2 raisins.
+g 0 = from#0 wine
+g 1 = and#0 strong drink
+g 2 = he#0 is to abstain
+g 3 = vinegar
+g 4 = made from wine
+g 5 = or#0
+g 6 = strong#1 drink
+g 7 = not#0
+g 8 = He must + drink#1
+g 9 = and#1 + any
+g 10 = juice
+g 11 = grape
+g 12 = not#1
+g 13 = he must + drink#3
+g 14 = or#1 + grapes
+g 15 = fresh
+g 16 = or#2 raisins
+g 18 = eat
+s 17 = The last prohibition is expressed by the preceding negative governing both coordinated verbs.
+
+@ 6:4
+HE: כֹּ֖ל יְמֵ֣י נִזְר֑וֹ מִכֹּל֩ אֲשֶׁ֨ר יֵעָשֶׂ֜ה מִגֶּ֣פֶן הַיַּ֗יִן מֵחַרְצַנִּ֛ים וְעַד־זָ֖ג לֹ֥א יֹאכֵֽל׃
+TOK: 0:כֹּ֖ל 1:יְמֵ֣י 2:נִזְר֑וֹ 3:מִכֹּל֩ 4:אֲשֶׁ֨ר 5:יֵעָשֶׂ֜ה 6:מִגֶּ֣פֶן 7:הַיַּ֗יִן 8:מֵחַרְצַנִּ֛ים 9:וְעַד־ 10:זָ֖ג 11:לֹ֥א 12:יֹאכֵֽל׃
+EN: All the#0 days of his separation, he is not#0 to eat anything that comes from the#1 grapevine, not#1 even the#2 seeds or skins.
+g 0 = All
+g 1 = the#0 days
+g 2 = of his separation
+g 3 = anything
+g 4 = that
+g 5 = comes
+g 6 7 = from the grapevine
+g 8 = the#2 seeds
+g 9 = or
+g 10 = skins
+g 11 = not#0 + not#1
+g 12 = he is + to eat
+t even = Supplied emphasis on the prohibition.
+
+@ 6:5
+HE: כָּל־יְמֵי֙ נֶ֣דֶר נִזְר֔וֹ תַּ֖עַר לֹא־יַעֲבֹ֣ר עַל־רֹאשׁ֑וֹ עַד־מְלֹ֨את הַיָּמִ֜ם אֲשֶׁר־יַזִּ֤יר לַיהוָה֙ קָדֹ֣שׁ יִהְיֶ֔ה גַּדֵּ֥ל פֶּ֖רַע שְׂעַ֥ר רֹאשֽׁוֹ׃
+TOK: 0:כָּל־ 1:יְמֵי֙ 2:נֶ֣דֶר 3:נִזְר֔וֹ 4:תַּ֖עַר 5:לֹא־ 6:יַעֲבֹ֣ר 7:עַל־ 8:רֹאשׁ֑וֹ 9:עַד־ 10:מְלֹ֨את 11:הַיָּמִ֜ם 12:אֲשֶׁר־ 13:יַזִּ֤יר 14:לַיהוָה֙ 15:קָדֹ֣שׁ 16:יִהְיֶ֔ה 17:גַּדֵּ֥ל 18:פֶּ֖רַע 19:שְׂעַ֥ר 20:רֹאשֽׁוֹ׃
+EN: For the#0 entire period of#0 his#0 vow of#1 separation#0, no razor shall pass over his#1 head#0. He must#0 be holy until the#1 time of#2 his#2 separation#1 to the#2 LORD is complete; he must#1 let the#3 hair of#3 his#3 head#1 grow long.
+g 0 = entire
+g 1 = For the + period
+g 2 = of#0 + vow
+g 3 = his#0 + of#1 separation
+g 4 = razor
+g 5 = no
+g 6 = shall pass
+g 7 = over
+g 8 = his#1 head
+g 9 = until
+g 10 = is complete
+g 11 = the#1 time
+g 12 = of#2
+g 13 = his#2 separation
+g 14 = to the LORD
+g 15 = holy
+g 16 = He must be
+g 17 = he must let + grow
+g 18 = long
+g 19 = the#3 hair
+g 20 = of#3 his head
+
+@ 6:6
+HE: כָּל־יְמֵ֥י הַזִּיר֖וֹ לַיהוָ֑ה עַל־נֶ֥פֶשׁ מֵ֖ת לֹ֥א יָבֹֽא׃
+TOK: 0:כָּל־ 1:יְמֵ֥י 2:הַזִּיר֖וֹ 3:לַיהוָ֑ה 4:עַל־ 5:נֶ֥פֶשׁ 6:מֵ֖ת 7:לֹ֥א 8:יָבֹֽא׃
+EN: Throughout the#0 days of his separation to the#1 LORD, he must not go near a dead body.
+g 0 = Throughout
+g 1 = the#0 days
+g 2 = of his separation
+g 3 = to the LORD
+g 4 = near
+g 5 = body
+g 6 = a dead
+g 7 = not
+g 8 = he must + go
+
+@ 6:7
+HE: לְאָבִ֣יו וּלְאִמּ֗וֹ לְאָחִיו֙ וּלְאַ֣חֹת֔וֹ לֹא־יִטַּמָּ֥א לָהֶ֖ם בְּמֹתָ֑ם כִּ֛י נֵ֥זֶר אֱלֹהָ֖יו עַל־רֹאשֽׁוֹ׃
+TOK: 0:לְאָבִ֣יו 1:וּלְאִמּ֗וֹ 2:לְאָחִיו֙ 3:וּלְאַ֣חֹת֔וֹ 4:לֹא־ 5:יִטַּמָּ֥א 6:לָהֶ֖ם 7:בְּמֹתָ֑ם 8:כִּ֛י 9:נֵ֥זֶר 10:אֱלֹהָ֖יו 11:עַל־ 12:רֹאשֽׁוֹ׃
+EN: Even if his#0 father or#0 mother or#1 brother or#2 sister should die, he is#0 not to#0 defile himself, because the crown of consecration to#1 his#1 God is#1 upon his#2 head.
+g 0 = his#0 father
+g 1 = or#0 mother
+g 2 = or#1 brother
+g 3 = or#2 sister
+g 4 = not
+g 5 = he is + to#0 defile himself
+g 7 = Even if + should die
+g 8 = because
+g 9 = the crown of consecration
+g 10 = to#1 his God
+g 11 = upon
+g 12 = his#2 head
+s 6 = The reference to contamination through them is implicit after the full list of relatives who may die.
+t is#1 = Supplied copula in the statement of the crown's position.
+
+@ 6:8
+HE: כֹּ֖ל יְמֵ֣י נִזְר֑וֹ קָדֹ֥שׁ ה֖וּא לַֽיהוָֽה׃
+TOK: 0:כֹּ֖ל 1:יְמֵ֣י 2:נִזְר֑וֹ 3:קָדֹ֥שׁ 4:ה֖וּא 5:לַֽיהוָֽה׃
+EN: Throughout the#0 time of his separation, he is holy to the#1 LORD.
+g 0 = Throughout
+g 1 = the#0 time
+g 2 = of his separation
+g 3 = holy
+g 4 = he
+g 5 = to the LORD
+t is = Supplied copula describing the Nazirite.
+
+@ 6:9
+HE: וְכִֽי־יָמ֨וּת מֵ֤ת עָלָיו֙ בְּפֶ֣תַע פִּתְאֹ֔ם וְטִמֵּ֖א רֹ֣אשׁ נִזְר֑וֹ וְגִלַּ֤ח רֹאשׁוֹ֙ בְּי֣וֹם טָהֳרָת֔וֹ בַּיּ֥וֹם הַשְּׁבִיעִ֖י יְגַלְּחֶֽנּוּ׃
+TOK: 0:וְכִֽי־ 1:יָמ֨וּת 2:מֵ֤ת 3:עָלָיו֙ 4:בְּפֶ֣תַע 5:פִּתְאֹ֔ם 6:וְטִמֵּ֖א 7:רֹ֣אשׁ 8:נִזְר֑וֹ 9:וְגִלַּ֤ח 10:רֹאשׁוֹ֙ 11:בְּי֣וֹם 12:טָהֳרָת֔וֹ 13:בַּיּ֥וֹם 14:הַשְּׁבִיעִ֖י 15:יְגַלְּחֶֽנּוּ׃
+EN: If someone suddenly dies in his#0 presence and defiles his#1 consecrated head#0 of#0 hair, he must shave his#2 head#1 on the#0 day#0 of#1 his#3 cleansing—the#1 seventh day#1.
+g 0 = If
+g 1 = dies
+g 2 = someone
+g 3 = in his presence
+g 4 5 = suddenly
+g 6 = and defiles
+g 7 = head#0
+g 8 = his#1 consecrated
+g 9 = he must shave
+g 10 = his#2 head
+g 11 = on the day
+g 12 = of#1 his cleansing
+g 13 = day#1
+g 14 = the#1 seventh
+s 15 = The reiterated shaving verb is expressed once.
+t of#0 hair = Supplied description specifying what is consecrated on his head.
+
+@ 6:10
+HE: וּבַיּ֣וֹם הַשְּׁמִינִ֗י יָבִא֙ שְׁתֵּ֣י תֹרִ֔ים א֥וֹ שְׁנֵ֖י בְּנֵ֣י יוֹנָ֑ה אֶל־הַכֹּהֵ֔ן אֶל־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וּבַיּ֣וֹם 1:הַשְּׁמִינִ֗י 2:יָבִא֙ 3:שְׁתֵּ֣י 4:תֹרִ֔ים 5:א֥וֹ 6:שְׁנֵ֖י 7:בְּנֵ֣י 8:יוֹנָ֑ה 9:אֶל־ 10:הַכֹּהֵ֔ן 11:אֶל־ 12:פֶּ֖תַח 13:אֹ֥הֶל 14:מוֹעֵֽד׃
+EN: On the#0 eighth day he must bring two#0 turtledoves or two#1 young pigeons to#0 the#1 priest at the#2 entrance to#1 the#3 Tent of Meeting.
+g 0 = On + day
+g 1 = the#0 eighth
+g 2 = he must bring
+g 3 = two#0
+g 4 = turtledoves
+g 5 = or
+g 6 = two#1
+g 7 8 = young pigeons
+g 9 = to#0
+g 10 = the#1 priest
+g 11 = at
+g 12 = the#2 entrance
+g 13 14 = to#1 the Tent of Meeting
+
+@ 6:11
+HE: וְעָשָׂ֣ה הַכֹּהֵ֗ן אֶחָ֤ד לְחַטָּאת֙ וְאֶחָ֣ד לְעֹלָ֔ה וְכִפֶּ֣ר עָלָ֔יו מֵאֲשֶׁ֥ר חָטָ֖א עַל־הַנָּ֑פֶשׁ וְקִדַּ֥שׁ אֶת־רֹאשׁ֖וֹ בַּיּ֥וֹם הַהֽוּא׃
+TOK: 0:וְעָשָׂ֣ה 1:הַכֹּהֵ֗ן 2:אֶחָ֤ד 3:לְחַטָּאת֙ 4:וְאֶחָ֣ד 5:לְעֹלָ֔ה 6:וְכִפֶּ֣ר 7:עָלָ֔יו 8:מֵאֲשֶׁ֥ר 9:חָטָ֖א 10:עַל־ 11:הַנָּ֑פֶשׁ 12:וְקִדַּ֥שׁ 13:אֶת־ 14:רֹאשׁ֖וֹ 15:בַּיּ֥וֹם 16:הַהֽוּא׃
+EN: And the#0 priest is to#0 offer one as#0 a#0 sin offering#0 and the#1 other as#1 a#1 burnt offering#1 to#1 make atonement for him, because he#0 has sinned by being in the#2 presence of the#3 dead body. On that day he#1 must consecrate his head again.
+g 0 = And + is to offer
+g 1 = the#0 priest
+g 2 = one
+g 3 = as#0 a sin offering
+g 4 = and the other
+g 5 = as#1 a burnt offering
+g 6 = to#1 make atonement
+g 7 = for him
+g 8 = because
+g 9 = he#0 has sinned
+g 10 = by being in the presence
+g 11 = of the dead body
+g 12 = he#1 must consecrate
+g 14 = his head
+g 15 = On + day
+g 16 = that
+s 13 = The object marker has no English counterpart.
+t again = Supplied indication that the consecration is renewed.
+
+@ 6:12
+HE: וְהִזִּ֤יר לַֽיהוָה֙ אֶת־יְמֵ֣י נִזְר֔וֹ וְהֵבִ֛יא כֶּ֥בֶשׂ בֶּן־שְׁנָת֖וֹ לְאָשָׁ֑ם וְהַיָּמִ֤ים הָרִאשֹׁנִים֙ יִפְּל֔וּ כִּ֥י טָמֵ֖א נִזְרֽוֹ׃
+TOK: 0:וְהִזִּ֤יר 1:לַֽיהוָה֙ 2:אֶת־ 3:יְמֵ֣י 4:נִזְר֔וֹ 5:וְהֵבִ֛יא 6:כֶּ֥בֶשׂ 7:בֶּן־ 8:שְׁנָת֖וֹ 9:לְאָשָׁ֑ם 10:וְהַיָּמִ֤ים 11:הָרִאשֹׁנִים֙ 12:יִפְּל֔וּ 13:כִּ֥י 14:טָמֵ֖א 15:נִזְרֽוֹ׃
+EN: He must rededicate his#0 time of separation#0 to the#0 LORD and bring a#0 year-old male lamb as a#1 guilt offering. But the#1 preceding days shall not be counted, because his#1 separation#1 was defiled.
+g 0 = He must rededicate
+g 1 = to the LORD
+g 3 = time
+g 4 = his#0 + of separation
+g 5 = and bring
+g 6 = male lamb
+g 7 8 = a#0 year-old
+g 9 = as a guilt offering
+g 10 = But + days
+g 11 = the#1 preceding
+g 12 = shall not be counted
+g 13 = because
+g 14 = was defiled
+g 15 = his#1 separation
+s 2 = The object marker has no English counterpart.
+
+@ 6:13
+HE: וְזֹ֥את תּוֹרַ֖ת הַנָּזִ֑יר בְּי֗וֹם מְלֹאת֙ יְמֵ֣י נִזְר֔וֹ יָבִ֣יא אֹת֔וֹ אֶל־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְזֹ֥את 1:תּוֹרַ֖ת 2:הַנָּזִ֑יר 3:בְּי֗וֹם 4:מְלֹאת֙ 5:יְמֵ֣י 6:נִזְר֔וֹ 7:יָבִ֣יא 8:אֹת֔וֹ 9:אֶל־ 10:פֶּ֖תַח 11:אֹ֥הֶל 12:מוֹעֵֽד׃
+EN: Now this is#0 the#0 law of#0 the#1 Nazirite when his time of#1 separation is#1 complete: He must be brought to#0 the#2 entrance to#1 the#3 Tent of#2 Meeting,
+g 0 = Now this
+g 1 = the#0 law
+g 2 = of#0 the Nazirite
+g 3 = when
+g 4 = is#1 complete
+g 5 = his time
+g 6 = of#1 separation
+g 7 = must be brought
+g 8 = He
+g 9 = to#0
+g 10 = the#2 entrance
+g 11 12 = to#1 the Tent of Meeting
+t is#0 = Supplied copula introducing the law.
+
+@ 6:14
+HE: וְהִקְרִ֣יב אֶת־קָרְבָּנ֣וֹ לַיהוָ֡ה כֶּבֶשׂ֩ בֶּן־שְׁנָת֨וֹ תָמִ֤ים אֶחָד֙ לְעֹלָ֔ה וְכַבְשָׂ֨ה אַחַ֧ת בַּת־שְׁנָתָ֛הּ תְּמִימָ֖ה לְחַטָּ֑את וְאַֽיִל־אֶחָ֥ד תָּמִ֖ים לִשְׁלָמִֽים׃
+TOK: 0:וְהִקְרִ֣יב 1:אֶת־ 2:קָרְבָּנ֣וֹ 3:לַיהוָ֡ה 4:כֶּבֶשׂ֩ 5:בֶּן־ 6:שְׁנָת֨וֹ 7:תָמִ֤ים 8:אֶחָד֙ 9:לְעֹלָ֔ה 10:וְכַבְשָׂ֨ה 11:אַחַ֧ת 12:בַּת־ 13:שְׁנָתָ֛הּ 14:תְּמִימָ֖ה 15:לְחַטָּ֑את 16:וְאַֽיִל־ 17:אֶחָ֥ד 18:תָּמִ֖ים 19:לִשְׁלָמִֽים׃
+EN: and#0 he is to#0 present an#0 offering#0 to#1 the LORD of an#1 unblemished#0 year#0-old#0 male lamb#0 as#0 a#0 burnt offering#1, an#2 unblemished#1 year#1-old#1 female lamb#1 as#1 a#1 sin offering#2, and#1 an#3 unblemished#2 ram as#2 a#2 peace offering#3—
+g 0 = and#0 he is to present
+g 2 = an#0 offering
+g 3 = to#1 the LORD
+g 4 = of + male lamb
+g 5 6 = year#0-old
+g 7 = unblemished#0
+g 8 = an#1
+g 9 = as#0 a burnt offering
+g 10 = female lamb
+g 11 = an#2
+g 12 13 = year#1-old
+g 14 = unblemished#1
+g 15 = as#1 a sin offering
+g 16 = and#1 + ram
+g 17 = an#3
+g 18 = unblemished#2
+g 19 = as#2 a peace offering
+s 1 = The object marker has no English counterpart.
+
+@ 6:15
+HE: וְסַ֣ל מַצּ֗וֹת סֹ֤לֶת חַלֹּת֙ בְּלוּלֹ֣ת בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י מַצּ֖וֹת מְשֻׁחִ֣ים בַּשָּׁ֑מֶן וּמִנְחָתָ֖ם וְנִסְכֵּיהֶֽם׃
+TOK: 0:וְסַ֣ל 1:מַצּ֗וֹת 2:סֹ֤לֶת 3:חַלֹּת֙ 4:בְּלוּלֹ֣ת 5:בַּשֶּׁ֔מֶן 6:וּרְקִיקֵ֥י 7:מַצּ֖וֹת 8:מְשֻׁחִ֣ים 9:בַּשָּׁ֑מֶן 10:וּמִנְחָתָ֖ם 11:וְנִסְכֵּיהֶֽם׃
+EN: together with#0 their grain offerings#0 and#0 drink offerings#1—and#1 a basket of unleavened#0 cakes made from fine flour mixed with#1 oil#0 and#2 unleavened#1 wafers coated with#2 oil#1.
+g 0 = and#1 a basket
+g 1 = of unleavened
+g 2 = from fine flour
+g 3 = cakes
+g 4 = mixed
+g 5 = with#1 oil
+g 6 = and#2 + wafers
+g 7 = unleavened#1
+g 8 = coated
+g 9 = with#2 oil
+g 10 = together with their grain offerings
+g 11 = and#0 drink offerings
+t made = Supplied participle describing the composition of the cakes.
+
+@ 6:16
+HE: וְהִקְרִ֥יב הַכֹּהֵ֖ן לִפְנֵ֣י יְהוָ֑ה וְעָשָׂ֥ה אֶת־חַטָּאת֖וֹ וְאֶת־עֹלָתֽוֹ׃
+TOK: 0:וְהִקְרִ֥יב 1:הַכֹּהֵ֖ן 2:לִפְנֵ֣י 3:יְהוָ֑ה 4:וְעָשָׂ֥ה 5:אֶת־ 6:חַטָּאת֖וֹ 7:וְאֶת־ 8:עֹלָתֽוֹ׃
+EN: The priest is to present all these before the#0 LORD and#0 make the#1 sin offering#0 and#1 the#2 burnt offering#1.
+g 0 = is to present
+g 1 = The priest
+g 2 = before
+g 3 = the#0 LORD
+g 4 = and#0 make
+g 6 = the#1 sin offering
+g 7 = and#1
+g 8 = the#2 burnt offering
+s 5 = The object marker has no English counterpart.
+t all these = Supplied object referring to the offerings just listed.
+
+@ 6:17
+HE: וְאֶת־הָאַ֜יִל יַעֲשֶׂ֨ה זֶ֤בַח שְׁלָמִים֙ לַֽיהוָ֔ה עַ֖ל סַ֣ל הַמַּצּ֑וֹת וְעָשָׂה֙ הַכֹּהֵ֔ן אֶת־מִנְחָת֖וֹ וְאֶת־נִסְכּֽוֹ׃
+TOK: 0:וְאֶת־ 1:הָאַ֜יִל 2:יַעֲשֶׂ֨ה 3:זֶ֤בַח 4:שְׁלָמִים֙ 5:לַֽיהוָ֔ה 6:עַ֖ל 7:סַ֣ל 8:הַמַּצּ֑וֹת 9:וְעָשָׂה֙ 10:הַכֹּהֵ֔ן 11:אֶת־ 12:מִנְחָת֖וֹ 13:וְאֶת־ 14:נִסְכּֽוֹ׃
+EN: He shall also offer#0 the#0 ram as a peace offering#0 to#0 the#1 LORD, along with the#2 basket of unleavened bread. And the#3 priest is to#1 offer#1 the#4 accompanying grain offering#1 and drink offering#2.
+g 0 = also
+g 1 = the#0 ram
+g 2 = He shall + offer#0
+g 3 4 = as a peace offering
+g 5 = to#0 the LORD
+g 6 = along with
+g 7 = the#2 basket
+g 8 = of unleavened bread
+g 9 = And + is to offer
+g 10 = the#3 priest
+g 12 = the#4 + grain offering
+g 13 = and
+g 14 = drink offering
+s 11 = The object marker has no English counterpart.
+t accompanying = Supplied description indicating the place of the grain offering in the sacrifice.
+
+@ 6:18
+HE: וְגִלַּ֣ח הַנָּזִ֗יר פֶּ֛תַח אֹ֥הֶל מוֹעֵ֖ד אֶת־רֹ֣אשׁ נִזְר֑וֹ וְלָקַ֗ח אֶת־שְׂעַר֙ רֹ֣אשׁ נִזְר֔וֹ וְנָתַן֙ עַל־הָאֵ֔שׁ אֲשֶׁר־תַּ֖חַת זֶ֥בַח הַשְּׁלָמִֽים׃
+TOK: 0:וְגִלַּ֣ח 1:הַנָּזִ֗יר 2:פֶּ֛תַח 3:אֹ֥הֶל 4:מוֹעֵ֖ד 5:אֶת־ 6:רֹ֣אשׁ 7:נִזְר֑וֹ 8:וְלָקַ֗ח 9:אֶת־ 10:שְׂעַר֙ 11:רֹ֣אשׁ 12:נִזְר֔וֹ 13:וְנָתַן֙ 14:עַל־ 15:הָאֵ֔שׁ 16:אֲשֶׁר־ 17:תַּ֖חַת 18:זֶ֥בַח 19:הַשְּׁלָמִֽים׃
+EN: Then at the#0 entrance to#0 the#1 Tent of Meeting, the#2 Nazirite is to#1 shave his consecrated head, take the#3 hair, and put it on the#4 fire under the#5 peace offering.
+g 0 = Then + is to shave
+g 1 = the#2 Nazirite
+g 2 = at the entrance
+g 3 4 = to#0 the Tent of Meeting
+g 6 = head
+g 7 = his consecrated
+g 8 = take
+g 10 = the#3 hair
+g 13 = and put
+g 14 = on
+g 15 = the#4 fire
+g 17 = under
+g 18 19 = the#5 peace offering
+s 5 9 = The object markers have no English counterpart.
+s 11 12 = Repeated “of his consecrated head” is implicit in the source of the hair.
+s 16 = The relative is implicit in “under the peace offering”.
+t it = Supplied object of “put”, referring to the hair.
+
+@ 6:19
+HE: וְלָקַ֨ח הַכֹּהֵ֜ן אֶת־הַזְּרֹ֣עַ בְּשֵׁלָה֮ מִן־הָאַיִל֒ וְֽחַלַּ֨ת מַצָּ֤ה אַחַת֙ מִן־הַסַּ֔ל וּרְקִ֥יק מַצָּ֖ה אֶחָ֑ד וְנָתַן֙ עַל־כַּפֵּ֣י הַנָּזִ֔יר אַחַ֖ר הִֽתְגַּלְּח֥וֹ אֶת־נִזְרֽוֹ׃
+TOK: 0:וְלָקַ֨ח 1:הַכֹּהֵ֜ן 2:אֶת־ 3:הַזְּרֹ֣עַ 4:בְּשֵׁלָה֮ 5:מִן־ 6:הָאַיִל֒ 7:וְֽחַלַּ֨ת 8:מַצָּ֤ה 9:אַחַת֙ 10:מִן־ 11:הַסַּ֔ל 12:וּרְקִ֥יק 13:מַצָּ֖ה 14:אֶחָ֑ד 15:וְנָתַן֙ 16:עַל־ 17:כַּפֵּ֣י 18:הַנָּזִ֔יר 19:אַחַ֖ר 20:הִֽתְגַּלְּח֥וֹ 21:אֶת־ 22:נִזְרֽוֹ׃
+EN: And the#0 priest is to take the#1 boiled shoulder from#0 the#2 ram, one#0 unleavened#0 cake from#1 the#3 basket, and#0 one#1 unleavened#1 wafer, and#1 put them into the#4 hands of#0 the#5 Nazirite who has just shaved the#6 hair of#1 his consecration.
+g 0 = And + is to take
+g 1 = the#0 priest
+g 3 = the#1 + shoulder
+g 4 = boiled
+g 5 = from#0
+g 6 = the#2 ram
+g 7 = cake
+g 8 = unleavened#0
+g 9 = one#0
+g 10 = from#1
+g 11 = the#3 basket
+g 12 = and#0 + wafer
+g 13 = unleavened#1
+g 14 = one#1
+g 15 = and#1 put
+g 16 = into
+g 17 = the#4 hands
+g 18 = of#0 the Nazirite
+g 19 = who + just
+g 20 = has + shaved
+g 22 = the#6 hair of his consecration
+s 2 21 = The object markers have no English counterpart.
+t them = Supplied object of “put”, referring to the shoulder, cake and wafer.
+
+@ 6:20
+HE: וְהֵנִיף֩ אוֹתָ֨ם הַכֹּהֵ֥ן׀ תְּנוּפָה֮ לִפְנֵ֣י יְהוָה֒ קֹ֤דֶשׁ הוּא֙ לַכֹּהֵ֔ן עַ֚ל חֲזֵ֣ה הַתְּנוּפָ֔ה וְעַ֖ל שׁ֣וֹק הַתְּרוּמָ֑ה וְאַחַ֛ר יִשְׁתֶּ֥ה הַנָּזִ֖יר יָֽיִן׃
+TOK: 0:וְהֵנִיף֩ 1:אוֹתָ֨ם 2:הַכֹּהֵ֥ן׀ 3:תְּנוּפָה֮ 4:לִפְנֵ֣י 5:יְהוָה֒ 6:קֹ֤דֶשׁ 7:הוּא֙ 8:לַכֹּהֵ֔ן 9:עַ֚ל 10:חֲזֵ֣ה 11:הַתְּנוּפָ֔ה 12:וְעַ֖ל 13:שׁ֣וֹק 14:הַתְּרוּמָ֑ה 15:וְאַחַ֛ר 16:יִשְׁתֶּ֥ה 17:הַנָּזִ֖יר 18:יָֽיִן׃
+EN: The priest#0 shall then wave#0 them as a#0 wave#1 offering#0 before the#0 LORD. This is a#1 holy portion for the#1 priest#1, in addition to the#2 breast of the#3 wave#2 offering#1 and the#4 thigh that#0 was presented. After that#1, the#5 Nazirite may drink wine.
+g 0 = shall then wave
+g 1 = them
+g 2 = The priest
+g 3 = as a wave offering
+g 4 = before
+g 5 = the#0 LORD
+g 6 = a#1 holy
+g 7 = This
+g 8 = for the priest
+g 9 = in addition to
+g 10 = the#2 breast
+g 11 = of the wave offering
+g 12 = and
+g 13 = the#4 thigh
+g 14 = presented
+g 15 = After that
+g 16 = may drink
+g 17 = the#5 Nazirite
+g 18 = wine
+t portion = Supplied noun specifying what is holy.
+t is = Supplied copula connecting the pronoun and the classification.
+t that#0 was = Supplied relative and auxiliary in the description of the thigh.
+
+@ 6:21
+HE: זֹ֣את תּוֹרַ֣ת הַנָּזִיר֮ אֲשֶׁ֣ר יִדֹּר֒ קָרְבָּנ֤וֹ לַֽיהוָה֙ עַל־נִזְר֔וֹ מִלְּבַ֖ד אֲשֶׁר־תַּשִּׂ֣יג יָד֑וֹ כְּפִ֤י נִדְרוֹ֙ אֲשֶׁ֣ר יִדֹּ֔ר כֵּ֣ן יַעֲשֶׂ֔ה עַ֖ל תּוֹרַ֥ת נִזְרֽוֹ׃
+TOK: 0:זֹ֣את 1:תּוֹרַ֣ת 2:הַנָּזִיר֮ 3:אֲשֶׁ֣ר 4:יִדֹּר֒ 5:קָרְבָּנ֤וֹ 6:לַֽיהוָה֙ 7:עַל־ 8:נִזְר֔וֹ 9:מִלְּבַ֖ד 10:אֲשֶׁר־ 11:תַּשִּׂ֣יג 12:יָד֑וֹ 13:כְּפִ֤י 14:נִדְרוֹ֙ 15:אֲשֶׁ֣ר 16:יִדֹּ֔ר 17:כֵּ֣ן 18:יַעֲשֶׂ֔ה 19:עַ֖ל 20:תּוֹרַ֥ת 21:נִזְרֽוֹ׃
+EN: This is the#0 law#0 of#0 the#1 Nazirite who vows his#0 offering to#0 the#2 LORD for his#1 separation#0, in addition to#1 whatever#0 else he#0 can afford; he#1 must fulfill whatever#1 vow he#2 makes, according to#2 the#3 law#1 of#1 his#2 separation#1.”
+g 0 = This
+g 1 = the#0 law
+g 2 = of#0 the Nazirite
+g 3 = who
+g 4 = vows
+g 5 = his#0 offering
+g 6 = to#0 the LORD
+g 7 = for
+g 8 = his#1 separation
+g 9 = in addition to
+g 10 = whatever#0 else
+g 11 12 = he#0 can afford
+g 14 = vow
+g 15 = whatever#1
+g 16 = he#2 makes
+g 18 = he#1 must fulfill
+g 19 = according to
+g 20 = the#3 law
+g 21 = of#1 his separation
+s 13 = The measure of the commitment is implicit in “whatever vow he makes”.
+s 17 = The correspondence expressed by “so” is implicit in fulfilling the vow.
+t is = Supplied copula introducing the law.
+
+@ 6:22
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 6:23
+HE: דַּבֵּ֤ר אֶֽל־אַהֲרֹן֙ וְאֶל־בָּנָ֣יו לֵאמֹ֔ר כֹּ֥ה תְבָרֲכ֖וּ אֶת־בְּנֵ֣י יִשְׂרָאֵ֑ל אָמ֖וֹר לָהֶֽם׃
+TOK: 0:דַּבֵּ֤ר 1:אֶֽל־ 2:אַהֲרֹן֙ 3:וְאֶל־ 4:בָּנָ֣יו 5:לֵאמֹ֔ר 6:כֹּ֥ה 7:תְבָרֲכ֖וּ 8:אֶת־ 9:בְּנֵ֣י 10:יִשְׂרָאֵ֑ל 11:אָמ֖וֹר 12:לָהֶֽם׃
+EN: “Tell Aaron and his sons: This is how you are to#0 bless the Israelites. Say to#1 them:
+g 0 = Tell
+g 2 = Aaron
+g 3 = and
+g 4 = his sons
+g 6 = This is how
+g 7 = you are to bless
+g 9 10 = the Israelites
+g 11 = Say
+g 12 = to#1 them
+s 1 = The direction is implicit in the transitive verb “tell”.
+s 5 = The speech formula is implicit in the opening of the quotation.
+s 8 = The object marker has no English counterpart.
+
+@ 6:24
+HE: יְבָרֶכְךָ֥ יְהוָ֖ה וְיִשְׁמְרֶֽךָ׃
+TOK: 0:יְבָרֶכְךָ֥ 1:יְהוָ֖ה 2:וְיִשְׁמְרֶֽךָ׃
+EN: ‘May the LORD bless you#0 and keep you#1;
+g 0 = May + bless you
+g 1 = the LORD
+g 2 = and keep you
+
+@ 6:25
+HE: יָאֵ֨ר יְהוָ֧ה׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃
+TOK: 0:יָאֵ֨ר 1:יְהוָ֧ה׀ 2:פָּנָ֛יו 3:אֵלֶ֖יךָ 4:וִֽיחֻנֶּֽךָּ׃
+EN: may the LORD cause His face to#0 shine upon you#0 and be gracious to#1 you#1;
+g 0 = may + cause + to#0 shine
+g 1 = the LORD
+g 2 = His face
+g 3 = upon you
+g 4 = and be gracious to you
+
+@ 6:26
+HE: יִשָּׂ֨א יְהוָ֤ה׀ פָּנָיו֙ אֵלֶ֔יךָ וְיָשֵׂ֥ם לְךָ֖ שָׁלֽוֹם׃
+TOK: 0:יִשָּׂ֨א 1:יְהוָ֤ה׀ 2:פָּנָיו֙ 3:אֵלֶ֔יךָ 4:וְיָשֵׂ֥ם 5:לְךָ֖ 6:שָׁלֽוֹם׃
+EN: may the LORD lift up His countenance toward you#0 and give you#1 peace.’
+g 0 = may + lift up
+g 1 = the LORD
+g 2 = His countenance
+g 3 = toward you
+g 4 = and give
+g 5 = you#1
+g 6 = peace
+
+@ 6:27
+HE: וְשָׂמ֥וּ אֶת־שְׁמִ֖י עַל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַאֲנִ֖י אֲבָרֲכֵֽם׃
+TOK: 0:וְשָׂמ֥וּ 1:אֶת־ 2:שְׁמִ֖י 3:עַל־ 4:בְּנֵ֣י 5:יִשְׂרָאֵ֑ל 6:וַאֲנִ֖י 7:אֲבָרֲכֵֽם׃
+EN: So they shall put My name on the Israelites, and I will bless them.”
+g 0 = So they shall put
+g 2 = My name
+g 3 = on
+g 4 5 = the Israelites
+g 6 = and I
+g 7 = will bless them
+s 1 = The object marker has no English counterpart.

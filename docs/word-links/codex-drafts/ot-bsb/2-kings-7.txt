@@ -1,0 +1,550 @@
+# Old Testament BSB review: 2 Kings 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: וַיֹּ֣אמֶר אֱלִישָׁ֔ע שִׁמְע֖וּ דְּבַר־יְהוָ֑ה כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה כָּעֵ֤ת׀ מָחָר֙ סְאָֽה־סֹ֣לֶת בְּשֶׁ֗קֶל וְסָאתַ֧יִם שְׂעֹרִ֛ים בְּשֶׁ֖קֶל בְּשַׁ֥עַר שֹׁמְרֽוֹן׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֱלִישָׁ֔ע 2:שִׁמְע֖וּ 3:דְּבַר־ 4:יְהוָ֑ה 5:כֹּ֣ה׀ 6:אָמַ֣ר 7:יְהוָ֗ה 8:כָּעֵ֤ת׀ 9:מָחָר֙ 10:סְאָֽה־ 11:סֹ֣לֶת 12:בְּשֶׁ֗קֶל 13:וְסָאתַ֧יִם 14:שְׂעֹרִ֛ים 15:בְּשֶׁ֖קֶל 16:בְּשַׁ֥עַר 17:שֹׁמְרֽוֹן׃
+EN: Then Elisha said, “Hear the#0 word of#0 the#1 LORD#0! This is what the#2 LORD#1 says: ‘About this time tomorrow at the#3 gate of#1 Samaria, a#0 seah of#2 fine flour will#0 sell#0 for#0 a#1 shekel#0, and two seahs of#3 barley will#1 sell#1 for#1 a#2 shekel#1.’”
+g 0 = Then + said
+g 1 = Elisha
+g 2 = Hear
+g 3 = the#0 word
+g 4 = of#0 the LORD
+g 5 = This is what
+g 6 = says
+g 7 = the#2 LORD
+g 8 = About this time
+g 9 = tomorrow
+g 10 = a#0 seah
+g 11 = of#2 fine flour
+g 12 = for#0 a shekel
+g 13 = and two seahs
+g 14 = of#3 barley
+g 16 = at the gate
+g 17 = of#1 Samaria
+g 15 = for#1 a shekel
+t will#0 sell = BSB supplies the sale verb in the first price.
+t will#1 sell = BSB supplies the sale verb in the second price.
+
+@ 7:2
+HE: וַיַּ֣עַן הַשָּׁלִ֡ישׁ אֲשֶׁר־לַמֶּלֶךְ֩ נִשְׁעָ֨ן עַל־יָד֜וֹ אֶת־אִ֣ישׁ הָאֱלֹהִים֮ וַיֹּאמַר֒ הִנֵּ֣ה יְהוָ֗ה עֹשֶׂ֤ה אֲרֻבּוֹת֙ בַּשָּׁמַ֔יִם הֲיִהְיֶ֖ה הַדָּבָ֣ר הַזֶּ֑ה וַיֹּ֗אמֶר הִנְּכָ֤ה רֹאֶה֙ בְּעֵינֶ֔יךָ וּמִשָּׁ֖ם לֹ֥א תֹאכֵֽל׃
+TOK: 0:וַיַּ֣עַן 1:הַשָּׁלִ֡ישׁ 2:אֲשֶׁר־ 3:לַמֶּלֶךְ֩ 4:נִשְׁעָ֨ן 5:עַל־ 6:יָד֜וֹ 7:אֶת־ 8:אִ֣ישׁ 9:הָאֱלֹהִים֮ 10:וַיֹּאמַר֒ 11:הִנֵּ֣ה 12:יְהוָ֗ה 13:עֹשֶׂ֤ה 14:אֲרֻבּוֹת֙ 15:בַּשָּׁמַ֔יִם 16:הֲיִהְיֶ֖ה 17:הַדָּבָ֣ר 18:הַזֶּ֑ה 19:וַיֹּ֗אמֶר 20:הִנְּכָ֤ה 21:רֹאֶה֙ 22:בְּעֵינֶ֔יךָ 23:וּמִשָּׁ֖ם 24:לֹ֥א 25:תֹאכֵֽל׃
+EN: But the#0 officer on whose arm the#1 king leaned answered the#2 man of#0 God, “Look, even if the#3 LORD were to make windows in heaven, could this really happen?”  “You will#0 see it#0 with your own eyes,” replied Elisha, “but you will#1 not eat any of#1 it#1.”
+g 0 = But + answered
+g 1 = the#0 officer
+g 3 = the#1 king
+g 4 = leaned
+g 5 = on
+g 8 = the#2 man
+g 9 = of#0 God
+g 11 = Look
+g 13 = were to make
+g 14 = windows
+g 15 = in heaven
+g 19 = replied
+g 23 = any of it
+g 2 = whose
+g 6 = arm
+g 12 = the#3 LORD
+g 16 = could + happen
+g 17 18 = this
+g 20 = You
+g 21 = will#0 see
+g 22 = with your + eyes
+g 24 = not
+g 25 = you will + eat
+s 7 = Direct-object marker.
+s 10 = BSB states the two speech verbs once.
+t even if = BSB supplies the conditional connection.
+t really = BSB supplies the emphasis in the question.
+t own = BSB adds emphasis to the possessive.
+t but = BSB supplies the adversative link.
+t it#0 = BSB supplies the object of see.
+t Elisha = BSB names the speaker from context.
+
+@ 7:3
+HE: וְאַרְבָּעָ֧ה אֲנָשִׁ֛ים הָי֥וּ מְצֹרָעִ֖ים פֶּ֣תַח הַשָּׁ֑עַר וַיֹּֽאמְרוּ֙ אִ֣ישׁ אֶל־רֵעֵ֔הוּ מָ֗ה אֲנַ֛חְנוּ יֹשְׁבִ֥ים פֹּ֖ה עַד־מָֽתְנוּ׃
+TOK: 0:וְאַרְבָּעָ֧ה 1:אֲנָשִׁ֛ים 2:הָי֥וּ 3:מְצֹרָעִ֖ים 4:פֶּ֣תַח 5:הַשָּׁ֑עַר 6:וַיֹּֽאמְרוּ֙ 7:אִ֣ישׁ 8:אֶל־ 9:רֵעֵ֔הוּ 10:מָ֗ה 11:אֲנַ֛חְנוּ 12:יֹשְׁבִ֥ים 13:פֹּ֖ה 14:עַד־ 15:מָֽתְנוּ׃
+EN: Now there were four men with leprosy at the#0 entrance of the#1 city gate, and they said to one another, “Why just sit here until we die?
+g 1 = men
+g 3 = with leprosy
+g 4 = at the entrance
+g 5 = of the city gate
+g 6 = and they said
+g 7 = one
+g 8 = to
+g 9 = another
+g 10 = Why
+g 13 = here
+g 14 = until
+g 15 = we die
+g 0 = Now + four
+g 2 = there were
+g 12 = sit
+s 11 = The first-person subject is implicit in the English question.
+t just = BSB supplies the emphasis.
+
+@ 7:4
+HE: אִם־אָמַרְנוּ֩ נָב֨וֹא הָעִ֜יר וְהָרָעָ֤ב בָּעִיר֙ וָמַ֣תְנוּ שָׁ֔ם וְאִם־יָשַׁ֥בְנוּ פֹ֖ה וָמָ֑תְנוּ וְעַתָּ֗ה לְכוּ֙ וְנִפְּלָה֙ אֶל־מַחֲנֵ֣ה אֲרָ֔ם אִם־יְחַיֻּ֣נוּ נִֽחְיֶ֔ה וְאִם־יְמִיתֻ֖נוּ וָמָֽתְנוּ׃
+TOK: 0:אִם־ 1:אָמַרְנוּ֩ 2:נָב֨וֹא 3:הָעִ֜יר 4:וְהָרָעָ֤ב 5:בָּעִיר֙ 6:וָמַ֣תְנוּ 7:שָׁ֔ם 8:וְאִם־ 9:יָשַׁ֥בְנוּ 10:פֹ֖ה 11:וָמָ֑תְנוּ 12:וְעַתָּ֗ה 13:לְכוּ֙ 14:וְנִפְּלָה֙ 15:אֶל־ 16:מַחֲנֵ֣ה 17:אֲרָ֔ם 18:אִם־ 19:יְחַיֻּ֣נוּ 20:נִֽחְיֶ֔ה 21:וְאִם־ 22:יְמִיתֻ֖נוּ 23:וָמָֽתְנוּ׃
+EN: If#0 we#0 say, ‘Let us#0 go#0 into the#0 city#0,’ we#1 will#0 die#0 there from the#1 famine in the#2 city#1; but if#0 we#2 sit here, we#3 will#1 also die#1. So come now, let#0 us#1 go#1 over to the#3 camp of the#4 Arameans. If#1 they#0 let#1 us#2 live#0, we#4 will#2 live#1; if#1 they#1 kill us#3, we#5 will#3 die#2.”
+g 0 = If#0
+g 1 = we#0 say
+g 2 = Let us go into
+g 3 = the#0 city
+g 4 = from the famine
+g 5 = in the city
+g 6 = we#1 will die
+g 7 = there
+g 8 = but if
+g 9 = we#2 sit
+g 10 = here
+g 14 = let#0 us go over
+g 15 = to
+g 16 = the#3 camp
+g 17 = of the Arameans
+g 18 = If#1
+g 21 = if#1
+g 22 = they#1 kill us
+g 23 = we#5 will die
+g 11 = we#3 will + die#1
+g 12 = So + now
+g 13 = come
+g 19 = they#0 let us live
+g 20 = we#4 will live
+t also = BSB makes the repeated consequence explicit.
+
+@ 7:5
+HE: וַיָּק֣וּמוּ בַנֶּ֔שֶׁף לָב֖וֹא אֶל־מַחֲנֵ֣ה אֲרָ֑ם וַיָּבֹ֗אוּ עַד־קְצֵה֙ מַחֲנֵ֣ה אֲרָ֔ם וְהִנֵּ֥ה אֵֽין־שָׁ֖ם אִֽישׁ׃
+TOK: 0:וַיָּק֣וּמוּ 1:בַנֶּ֔שֶׁף 2:לָב֖וֹא 3:אֶל־ 4:מַחֲנֵ֣ה 5:אֲרָ֑ם 6:וַיָּבֹ֗אוּ 7:עַד־ 8:קְצֵה֙ 9:מַחֲנֵ֣ה 10:אֲרָ֔ם 11:וְהִנֵּ֥ה 12:אֵֽין־ 13:שָׁ֖ם 14:אִֽישׁ׃
+EN: So they#0 arose at twilight and went to#0 the#0 camp#0 of#0 the#1 Arameans. But when they#1 came to#1 the#2 outskirts of#1 the#3 camp#1, there was not a man to#2 be found.
+g 0 = So they arose
+g 1 = at twilight
+g 3 = to#0
+g 4 = the#0 camp
+g 5 = of#0 the Arameans
+g 7 = to#1
+g 8 = the#2 outskirts
+g 9 = of#1 the camp
+g 12 = there was not
+g 14 = a man
+g 2 = and went
+g 6 = when they came
+g 11 = But
+s 10 = BSB leaves the second reference to the Arameans implicit.
+s 13 = The place is implicit in there was not.
+t to#2 be found = BSB supplies the existential complement.
+
+@ 7:6
+HE: וַאדֹנָ֞י הִשְׁמִ֣יעַ׀ אֶת־מַחֲנֵ֣ה אֲרָ֗ם ק֥וֹל רֶ֙כֶב֙ ק֣וֹל ס֔וּס ק֖וֹל חַ֣יִל גָּד֑וֹל וַיֹּאמְר֞וּ אִ֣ישׁ אֶל־אָחִ֗יו הִנֵּ֣ה שָֽׂכַר־עָלֵינוּ֩ מֶ֨לֶךְ יִשְׂרָאֵ֜ל אֶת־מַלְכֵ֧י הַחִתִּ֛ים וְאֶת־מַלְכֵ֥י מִצְרַ֖יִם לָב֥וֹא עָלֵֽינוּ׃
+TOK: 0:וַאדֹנָ֞י 1:הִשְׁמִ֣יעַ׀ 2:אֶת־ 3:מַחֲנֵ֣ה 4:אֲרָ֗ם 5:ק֥וֹל 6:רֶ֙כֶב֙ 7:ק֣וֹל 8:ס֔וּס 9:ק֖וֹל 10:חַ֣יִל 11:גָּד֑וֹל 12:וַיֹּאמְר֞וּ 13:אִ֣ישׁ 14:אֶל־ 15:אָחִ֗יו 16:הִנֵּ֣ה 17:שָֽׂכַר־ 18:עָלֵינוּ֩ 19:מֶ֨לֶךְ 20:יִשְׂרָאֵ֜ל 21:אֶת־ 22:מַלְכֵ֧י 23:הַחִתִּ֛ים 24:וְאֶת־ 25:מַלְכֵ֥י 26:מִצְרַ֖יִם 27:לָב֥וֹא 28:עָלֵֽינוּ׃
+EN: For the#0 Lord had caused the#1 Arameans to#0 hear the#2 sound of#0 chariots, horses, and#0 a great army, so that they said to#1 one another, “Look, the#3 king of#1 Israel must have hired the#4 kings of#2 the#5 Hittites and#1 Egyptians to#2 attack us.”
+g 0 = For the Lord
+g 5 = the#2 sound
+g 6 = of#0 chariots
+g 8 = horses
+g 12 = so that they said
+g 13 = one
+g 14 = to#1
+g 15 = another
+g 16 = Look
+g 17 = must have hired
+g 19 = the#3 king
+g 20 = of#1 Israel
+g 22 = the#4 kings
+g 23 = of#2 the Hittites
+g 24 = and#1
+g 26 = Egyptians
+g 27 = to#2 attack
+g 28 = us
+g 1 = had caused + to#0 hear
+g 3 4 = the#1 Arameans
+g 10 = a + army
+g 11 = great
+s 2 21 = Direct-object markers.
+s 7 9 = BSB states the three occurrences of sound once.
+s 18 = The target of the hiring is implicit in the later attack clause.
+t and#0 = BSB coordinates the unjoined final member.
+s 25 = BSB states the second kings noun once.
+
+@ 7:7
+HE: וַיָּקוּמוּ֮ וַיָּנ֣וּסוּ בַנֶּשֶׁף֒ וַיַּעַזְב֣וּ אֶת־אָהֳלֵיהֶ֗ם וְאֶת־סֽוּסֵיהֶם֙ וְאֶת־חֲמֹ֣רֵיהֶ֔ם הַֽמַּחֲנֶ֖ה כַּאֲשֶׁר־הִ֑יא וַיָּנֻ֖סוּ אֶל־נַפְשָֽׁם׃
+TOK: 0:וַיָּקוּמוּ֮ 1:וַיָּנ֣וּסוּ 2:בַנֶּשֶׁף֒ 3:וַיַּעַזְב֣וּ 4:אֶת־ 5:אָהֳלֵיהֶ֗ם 6:וְאֶת־ 7:סֽוּסֵיהֶם֙ 8:וְאֶת־ 9:חֲמֹ֣רֵיהֶ֔ם 10:הַֽמַּחֲנֶ֖ה 11:כַּאֲשֶׁר־ 12:הִ֑יא 13:וַיָּנֻ֖סוּ 14:אֶל־ 15:נַפְשָֽׁם׃
+EN: Thus the Arameans had#0 arisen and#0 fled at twilight, abandoning their#0 tents and#1 horses and#2 donkeys. The camp was intact, and#3 they had#1 run for their#1 lives.
+g 0 = Thus + had#0 arisen
+g 1 = and#0 fled
+g 2 = at twilight
+g 3 = abandoning
+g 5 = their#0 tents
+g 6 = and#1
+g 7 = horses
+g 8 = and#2
+g 9 = donkeys
+g 13 = and#3 they had run
+g 14 = for
+g 15 = their#1 lives
+g 10 = The camp
+g 11 12 = intact
+s 4 = Direct-object marker.
+t was = BSB supplies the copula.
+t the Arameans = BSB names the subject from context.
+
+@ 7:8
+HE: וַיָּבֹאוּ֩ הַֽמְצֹרָעִ֨ים הָאֵ֜לֶּה עַד־קְצֵ֣ה הַֽמַּחֲנֶ֗ה וַיָּבֹ֜אוּ אֶל־אֹ֤הֶל אֶחָד֙ וַיֹּאכְל֣וּ וַיִּשְׁתּ֔וּ וַיִּשְׂא֣וּ מִשָּׁ֗ם כֶּ֤סֶף וְזָהָב֙ וּבְגָדִ֔ים וַיֵּלְכ֖וּ וַיַּטְמִ֑נוּ וַיָּשֻׁ֗בוּ וַיָּבֹ֙אוּ֙ אֶל־אֹ֣הֶל אַחֵ֔ר וַיִּשְׂא֣וּ מִשָּׁ֔ם וַיֵּלְכ֖וּ וַיַּטְמִֽנוּ׃
+TOK: 0:וַיָּבֹאוּ֩ 1:הַֽמְצֹרָעִ֨ים 2:הָאֵ֜לֶּה 3:עַד־ 4:קְצֵ֣ה 5:הַֽמַּחֲנֶ֗ה 6:וַיָּבֹ֜אוּ 7:אֶל־ 8:אֹ֤הֶל 9:אֶחָד֙ 10:וַיֹּאכְל֣וּ 11:וַיִּשְׁתּ֔וּ 12:וַיִּשְׂא֣וּ 13:מִשָּׁ֗ם 14:כֶּ֤סֶף 15:וְזָהָב֙ 16:וּבְגָדִ֔ים 17:וַיֵּלְכ֖וּ 18:וַיַּטְמִ֑נוּ 19:וַיָּשֻׁ֗בוּ 20:וַיָּבֹ֙אוּ֙ 21:אֶל־ 22:אֹ֣הֶל 23:אַחֵ֔ר 24:וַיִּשְׂא֣וּ 25:מִשָּׁ֔ם 26:וַיֵּלְכ֖וּ 27:וַיַּטְמִֽנוּ׃
+EN: When the#0 lepers reached the#1 edge of the#2 camp, they#0 went#0 into a tent#0 to eat and#0 drink. Then they#1 carried#0 off#0 the#3 silver, gold, and#1 clothing, and#2 went#1 and#3 hid#0 them#0. On returning, they#2 entered another tent#1, carried#1 off#1 some items from there, and#4 hid#1 them#1.
+g 0 = When + reached
+g 4 = the#1 edge
+g 5 = of the camp
+g 6 = they#0 went
+g 7 = into
+g 8 = tent#0
+g 9 = a
+g 10 = to eat
+g 11 = and#0 drink
+g 12 = Then they carried off
+g 14 = the#3 silver
+g 15 = gold
+g 16 = and#1 clothing
+g 17 = and#2 went
+g 18 = and#3 hid
+g 19 = On returning
+g 20 = they#2 entered
+g 22 = tent#1
+g 23 = another
+g 24 = carried#1 off
+g 25 = from there
+g 1 = the#0 lepers
+s 2 = The demonstrative is conveyed by the definite reference.
+s 3 = The outer boundary is expressed by reached.
+s 13 = The first point of removal is implicit in the tent context.
+s 21 = Entered takes the tent as its direct object.
+s 26 = The second departure is implicit before hid.
+g 27 = and#4 hid
+t them#0 = BSB supplies the first object of hid.
+t some items = BSB supplies the object of carried off.
+t them#1 = BSB supplies the second object of hid.
+
+@ 7:9
+HE: וַיֹּאמְרוּ֩ אִ֨ישׁ אֶל־רֵעֵ֜הוּ לֹֽא־כֵ֣ן׀ אֲנַ֣חְנוּ עֹשִׂ֗ים הַיּ֤וֹם הַזֶּה֙ יוֹם־בְּשֹׂרָ֣ה ה֔וּא וַאֲנַ֣חְנוּ מַחְשִׁ֗ים וְחִכִּ֛ינוּ עַד־א֥וֹר הַבֹּ֖קֶר וּמְצָאָ֣נוּ עָו֑וֹן וְעַתָּה֙ לְכ֣וּ וְנָבֹ֔אָה וְנַגִּ֖ידָה בֵּ֥ית הַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּאמְרוּ֩ 1:אִ֨ישׁ 2:אֶל־ 3:רֵעֵ֜הוּ 4:לֹֽא־ 5:כֵ֣ן׀ 6:אֲנַ֣חְנוּ 7:עֹשִׂ֗ים 8:הַיּ֤וֹם 9:הַזֶּה֙ 10:יוֹם־ 11:בְּשֹׂרָ֣ה 12:ה֔וּא 13:וַאֲנַ֣חְנוּ 14:מַחְשִׁ֗ים 15:וְחִכִּ֛ינוּ 16:עַד־ 17:א֥וֹר 18:הַבֹּ֖קֶר 19:וּמְצָאָ֣נוּ 20:עָו֑וֹן 21:וְעַתָּה֙ 22:לְכ֣וּ 23:וְנָבֹ֔אָה 24:וְנַגִּ֖ידָה 25:בֵּ֥ית 26:הַמֶּֽלֶךְ׃
+EN: Finally, they said to one another, “We are#0 not doing what is#0 right. Today is#1 a day of good news. If we are#1 silent and#0 wait until morning light, our sin will overtake us#0. Now, therefore, let us#1 go and#1 tell the king’s household.”
+g 0 = Finally, they said
+g 1 = one
+g 2 = to
+g 3 = another
+g 4 = not
+g 5 = what + right
+g 6 = We
+g 10 = a day
+g 11 = of good news
+g 14 = are#1 silent
+g 15 = and#0 wait
+g 16 = until
+g 17 = light
+g 18 = morning
+g 19 = will overtake us
+g 21 = Now, therefore
+g 23 = let us go
+g 24 = and#1 tell
+g 25 = household
+g 26 = the king’s
+g 7 = are#0 + doing
+g 8 9 = Today
+g 13 = we
+g 20 = sin
+s 12 = The resumptive pronoun is implicit in the nominal clause.
+s 22 = The exhortation is conveyed in the following motion phrase.
+t If = BSB supplies the conditional conjunction.
+t our = BSB supplies the possessor of sin.
+t is#0 = BSB supplies the copula in the rightness clause.
+t is#1 = BSB supplies the copula in the date clause.
+
+@ 7:10
+HE: וַיָּבֹ֗אוּ וַֽיִּקְרְאוּ֮ אֶל־שֹׁעֵ֣ר הָעִיר֒ וַיַּגִּ֤ידוּ לָהֶם֙ לֵאמֹ֔ר בָּ֚אנוּ אֶל־מַחֲנֵ֣ה אֲרָ֔ם וְהִנֵּ֥ה אֵֽין־שָׁ֛ם אִ֖ישׁ וְק֣וֹל אָדָ֑ם כִּ֣י אִם־הַסּ֤וּס אָסוּר֙ וְהַחֲמ֣וֹר אָס֔וּר וְאֹהָלִ֖ים כַּאֲשֶׁר־הֵֽמָּה׃
+TOK: 0:וַיָּבֹ֗אוּ 1:וַֽיִּקְרְאוּ֮ 2:אֶל־ 3:שֹׁעֵ֣ר 4:הָעִיר֒ 5:וַיַּגִּ֤ידוּ 6:לָהֶם֙ 7:לֵאמֹ֔ר 8:בָּ֚אנוּ 9:אֶל־ 10:מַחֲנֵ֣ה 11:אֲרָ֔ם 12:וְהִנֵּ֥ה 13:אֵֽין־ 14:שָׁ֛ם 15:אִ֖ישׁ 16:וְק֣וֹל 17:אָדָ֑ם 18:כִּ֣י 19:אִם־ 20:הַסּ֤וּס 21:אָסוּר֙ 22:וְהַחֲמ֣וֹר 23:אָס֔וּר 24:וְאֹהָלִ֖ים 25:כַּאֲשֶׁר־ 26:הֵֽמָּה׃
+EN: So they went#0 and#0 called out to#0 the#0 gatekeepers of the#1 city, saying, “We went#1 to#1 the#2 Aramean camp and#1 no one was there—not a trace—only tethered horses and#2 donkeys, and#3 the#3 tents were intact.”
+g 0 = So they went
+g 1 = and#0 called out
+g 2 = to#0
+g 3 = the#0 gatekeepers
+g 4 = of the city
+g 5 = saying
+g 8 = We went
+g 9 = to#1
+g 10 = camp
+g 11 = the#2 Aramean
+g 14 = there
+g 15 = one
+g 20 = horses
+g 21 = tethered
+g 22 = and#2 donkeys
+g 24 = and#3 the tents
+g 12 = and#1
+g 13 = no + was
+g 16 17 = not a trace
+g 18 19 = only
+g 25 26 = intact
+s 6 = The recipient is implicit after the call.
+s 7 = BSB states the speech formula once.
+s 23 = BSB states the second tethered participle once.
+t were = BSB supplies the copula for the tents.
+
+@ 7:11
+HE: וַיִּקְרָ֖א הַשֹּֽׁעֲרִ֑ים וַיַּגִּ֕ידוּ בֵּ֥ית הַמֶּ֖לֶךְ פְּנִֽימָה׃
+TOK: 0:וַיִּקְרָ֖א 1:הַשֹּֽׁעֲרִ֑ים 2:וַיַּגִּ֕ידוּ 3:בֵּ֥ית 4:הַמֶּ֖לֶךְ 5:פְּנִֽימָה׃
+EN: The gatekeepers shouted the#0 news, and it was reported to the#1 king’s household.
+g 1 = The gatekeepers
+g 2 = and it was reported
+g 0 = shouted
+g 3 = to + household
+g 4 = the#1 king’s
+s 5 = The movement inward is implicit in reporting to the household.
+t the#0 news = BSB supplies the thing shouted.
+
+@ 7:12
+HE: וַיָּ֨קָם הַמֶּ֜לֶךְ לַ֗יְלָה וַיֹּ֙אמֶר֙ אֶל־עֲבָדָ֔יו אַגִּֽידָה־נָּ֣א לָכֶ֔ם אֵ֛ת אֲשֶׁר־עָ֥שׂוּ לָ֖נוּ אֲרָ֑ם יָדְע֞וּ כִּי־רְעֵבִ֣ים אֲנַ֗חְנוּ וַיֵּצְא֤וּ מִן־הַֽמַּחֲנֶה֙ לְהֵחָבֵ֤ה בהשדה לֵאמֹ֔ר כִּֽי־יֵצְא֤וּ מִן־הָעִיר֙ וְנִתְפְּשֵׂ֣ם חַיִּ֔ים וְאֶל־הָעִ֖יר נָבֹֽא׃
+TOK: 0:וַיָּ֨קָם 1:הַמֶּ֜לֶךְ 2:לַ֗יְלָה 3:וַיֹּ֙אמֶר֙ 4:אֶל־ 5:עֲבָדָ֔יו 6:אַגִּֽידָה־ 7:נָּ֣א 8:לָכֶ֔ם 9:אֵ֛ת 10:אֲשֶׁר־ 11:עָ֥שׂוּ 12:לָ֖נוּ 13:אֲרָ֑ם 14:יָדְע֞וּ 15:כִּי־ 16:רְעֵבִ֣ים 17:אֲנַ֗חְנוּ 18:וַיֵּצְא֤וּ 19:מִן־ 20:הַֽמַּחֲנֶה֙ 21:לְהֵחָבֵ֤ה 22:בהשדה 23:לֵאמֹ֔ר 24:כִּֽי־ 25:יֵצְא֤וּ 26:מִן־ 27:הָעִיר֙ 28:וְנִתְפְּשֵׂ֣ם 29:חַיִּ֔ים 30:וְאֶל־ 31:הָעִ֖יר 32:נָבֹֽא׃
+EN: So the#0 king got up in#0 the#1 night and#0 said to#0 his servants, “Let me tell you what the#2 Arameans have#0 done to#1 us. They know we#0 are starving, so they#0 have#1 left the#3 camp to#2 hide in#1 the#4 field, thinking, ‘When they#1 come out of the#5 city#0, we#1 will take them alive and#1 enter the#6 city#1.’”
+g 0 = So + got up
+g 1 = the#0 king
+g 2 = in#0 the night
+g 3 = and#0 said
+g 4 = to#0
+g 5 = his servants
+g 6 = Let me tell
+g 8 = you
+g 10 = what
+g 11 = have#0 done
+g 12 = to#1 us
+g 13 = the#2 Arameans
+g 14 = They know
+g 16 = are starving
+g 17 = we#0
+g 20 = the#3 camp
+g 21 = to#2 hide
+g 22 = in#1 the field
+g 23 = thinking
+g 24 = When
+g 25 = they#1 come out
+g 26 = of
+g 27 = the#5 city
+g 28 = we#1 will take them
+g 29 = alive
+g 31 = the#6 city
+g 18 = so they have left
+s 7 = BSB leaves the appeal particle implicit.
+g 30 = and#1
+g 32 = enter
+s 9 = Direct-object marker.
+s 15 = BSB leaves the complementizer implicit.
+s 19 = The source preposition is conveyed by left.
+
+@ 7:13
+HE: וַיַּעַן֩ אֶחָ֨ד מֵעֲבָדָ֜יו וַיֹּ֗אמֶר וְיִקְחוּ־נָ֞א חֲמִשָּׁ֣ה מִן־הַסּוּסִים֮ הַֽנִּשְׁאָרִים֮ אֲשֶׁ֣ר נִשְׁאֲרוּ־בָהּ֒ הִנָּ֗ם כְּכָל־ההמון יִשְׂרָאֵל֙ אֲשֶׁ֣ר נִשְׁאֲרוּ־בָ֔הּ הִנָּ֕ם כְּכָל־הֲמ֥וֹן יִשְׂרָאֵ֖ל אֲשֶׁר־תָּ֑מּוּ וְנִשְׁלְחָ֖ה וְנִרְאֶֽה׃
+TOK: 0:וַיַּעַן֩ 1:אֶחָ֨ד 2:מֵעֲבָדָ֜יו 3:וַיֹּ֗אמֶר 4:וְיִקְחוּ־ 5:נָ֞א 6:חֲמִשָּׁ֣ה 7:מִן־ 8:הַסּוּסִים֮ 9:הַֽנִּשְׁאָרִים֮ 10:אֲשֶׁ֣ר 11:נִשְׁאֲרוּ־ 12:בָהּ֒ 13:הִנָּ֗ם 14:כְּכָל־ 15:ההמון 16:יִשְׂרָאֵל֙ 17:אֲשֶׁ֣ר 18:נִשְׁאֲרוּ־ 19:בָ֔הּ 20:הִנָּ֕ם 21:כְּכָל־ 22:הֲמ֥וֹן 23:יִשְׂרָאֵ֖ל 24:אֲשֶׁר־ 25:תָּ֑מּוּ 26:וְנִשְׁלְחָ֖ה 27:וְנִרְאֶֽה׃
+EN: But one of#0 his servants replied, “Please, have scouts take five of#1 the#0 horses that#0 remain in the#1 city. Their plight will be no worse than all#0 the#2 Israelites#0 who are#0 left here#0. You can see that#1 all#1 the#3 Israelites#1 here#1 are#1 doomed. So let us send them and find out.”
+g 0 = But + replied
+g 1 = one
+g 2 = of#0 his servants
+g 4 = have + take
+g 5 = Please
+g 6 = five
+g 7 = of#1
+g 8 = the#0 horses
+g 10 = that#0
+g 12 = in the city
+g 15 16 = the#2 Israelites
+g 17 = who
+g 18 = are#0 left
+g 19 = here#0
+g 20 = You can see
+g 25 = are#1 doomed
+g 27 = and find out
+g 9 = remain
+s 11 = BSB states the repeated remaining verb once.
+g 13 = Their
+g 14 = no worse than all
+g 21 = all#1
+g 22 23 = the#3 Israelites
+s 24 = The relative particle is implicit in the clause about their fate.
+g 26 = So let us send
+s 3 = BSB states the two speech verbs once.
+t plight = BSB supplies the subject noun in the comparison.
+t will be = BSB supplies the future copula.
+t that#1 = BSB supplies the complementizer.
+t here#1 = BSB repeats the earlier location.
+t them = BSB supplies the object of send.
+t scouts = BSB names the subject of take from context.
+
+@ 7:14
+HE: וַיִּקְח֕וּ שְׁנֵ֖י רֶ֣כֶב סוּסִ֑ים וַיִּשְׁלַ֨ח הַמֶּ֜לֶךְ אַחֲרֵ֧י מַחֲנֵֽה־אֲרָ֛ם לֵאמֹ֖ר לְכ֥וּ וּרְאֽוּ׃
+TOK: 0:וַיִּקְח֕וּ 1:שְׁנֵ֖י 2:רֶ֣כֶב 3:סוּסִ֑ים 4:וַיִּשְׁלַ֨ח 5:הַמֶּ֜לֶךְ 6:אַחֲרֵ֧י 7:מַחֲנֵֽה־ 8:אֲרָ֛ם 9:לֵאמֹ֖ר 10:לְכ֥וּ 11:וּרְאֽוּ׃
+EN: Then the#0 scouts took two chariots with horses, and#0 the#1 king sent them after the#2 Aramean army, saying, “Go and#1 see.”
+g 0 = Then + took
+g 1 = two
+g 2 = chariots
+g 3 = with horses
+g 5 = the#1 king
+g 6 = after
+g 7 = army
+g 8 = the#2 Aramean
+g 9 = saying
+g 10 = Go
+g 11 = and#1 see
+g 4 = and#0 + sent
+t them = BSB supplies the object of sent.
+t the#0 scouts = BSB names the subject of took from context.
+
+@ 7:15
+HE: וַיֵּלְכ֣וּ אַחֲרֵיהֶם֮ עַד־הַיַּרְדֵּן֒ וְהִנֵּ֣ה כָל־הַדֶּ֗רֶךְ מְלֵאָ֤ה בְגָדִים֙ וְכֵלִ֔ים אֲשֶׁר־הִשְׁלִ֥יכוּ אֲרָ֖ם בהחפזם וַיָּשֻׁ֙בוּ֙ הַמַּלְאָכִ֔ים וַיַּגִּ֖דוּ לַמֶּֽלֶךְ׃
+TOK: 0:וַיֵּלְכ֣וּ 1:אַחֲרֵיהֶם֮ 2:עַד־ 3:הַיַּרְדֵּן֒ 4:וְהִנֵּ֣ה 5:כָל־ 6:הַדֶּ֗רֶךְ 7:מְלֵאָ֤ה 8:בְגָדִים֙ 9:וְכֵלִ֔ים 10:אֲשֶׁר־ 11:הִשְׁלִ֥יכוּ 12:אֲרָ֖ם 13:בהחפזם 14:וַיָּשֻׁ֙בוּ֙ 15:הַמַּלְאָכִ֔ים 16:וַיַּגִּ֖דוּ 17:לַמֶּֽלֶךְ׃
+EN: And they tracked them as#0 far as#1 the#0 Jordan, and#0 indeed, the#1 whole way was littered with the#2 clothing and#1 equipment the#3 Arameans had thrown off in haste. So the#4 scouts returned and#2 told the#5 king.
+g 4 = and#0 indeed
+g 5 = the#1 whole
+g 6 = way
+g 8 = the#2 clothing
+g 9 = and#1 equipment
+g 11 = had thrown off
+g 12 = the#3 Arameans
+g 13 = in haste
+g 14 = So + returned
+g 15 = the#4 scouts
+g 16 = and#2 told
+g 17 = the#5 king
+g 0 1 = And they tracked them
+g 2 = as far as
+g 3 = the#0 Jordan
+g 7 = littered with
+s 10 = The relative particle is implicit in the English clause.
+t was = BSB supplies the copula.
+
+@ 7:16
+HE: וַיֵּצֵ֣א הָעָ֔ם וַיָּבֹ֕זּוּ אֵ֖ת מַחֲנֵ֣ה אֲרָ֑ם וַיְהִ֨י סְאָה־סֹ֜לֶת בְּשֶׁ֗קֶל וְסָאתַ֧יִם שְׂעֹרִ֛ים בְּשֶׁ֖קֶל כִּדְבַ֥ר יְהוָֽה׃
+TOK: 0:וַיֵּצֵ֣א 1:הָעָ֔ם 2:וַיָּבֹ֕זּוּ 3:אֵ֖ת 4:מַחֲנֵ֣ה 5:אֲרָ֑ם 6:וַיְהִ֨י 7:סְאָה־ 8:סֹ֜לֶת 9:בְּשֶׁ֗קֶל 10:וְסָאתַ֧יִם 11:שְׂעֹרִ֛ים 12:בְּשֶׁ֖קֶל 13:כִּדְבַ֥ר 14:יְהוָֽה׃
+EN: Then the#0 people went out and#0 plundered the#1 camp of#0 the#2 Arameans. It was then that a#0 seah of#1 fine flour sold#0 for#0 a#1 shekel#0, and#1 two seahs of#2 barley sold#1 for#1 a#2 shekel#1, according to the#3 word of#3 the#4 LORD.
+g 0 = Then + went out
+g 1 = the#0 people
+g 2 = and#0 plundered
+g 4 = the#1 camp
+g 5 = of#0 the Arameans
+g 6 = It was then that
+g 7 = a#0 seah
+g 8 = of#1 fine flour
+g 9 = for#0 a shekel
+g 10 = and#1 two seahs
+g 11 = of#2 barley
+g 12 = for#1 a shekel
+g 13 = according to the word
+g 14 = of#3 the LORD
+s 3 = Direct-object marker.
+t sold#0 = BSB supplies the sale verb in the first price.
+t sold#1 = BSB supplies the sale verb in the second price.
+
+@ 7:17
+HE: וְהַמֶּלֶךְ֩ הִפְקִ֨יד אֶת־הַשָּׁלִ֜ישׁ אֲשֶׁר־נִשְׁעָ֤ן עַל־יָדוֹ֙ עַל־הַשַּׁ֔עַר וַיִּרְמְסֻ֧הוּ הָעָ֛ם בַּשַּׁ֖עַר וַיָּמֹ֑ת כַּאֲשֶׁ֤ר דִּבֶּר֙ אִ֣ישׁ הָאֱלֹהִ֔ים אֲשֶׁ֣ר דִּבֶּ֔ר בְּרֶ֥דֶת הַמֶּ֖לֶךְ אֵלָֽיו׃
+TOK: 0:וְהַמֶּלֶךְ֩ 1:הִפְקִ֨יד 2:אֶת־ 3:הַשָּׁלִ֜ישׁ 4:אֲשֶׁר־ 5:נִשְׁעָ֤ן 6:עַל־ 7:יָדוֹ֙ 8:עַל־ 9:הַשַּׁ֔עַר 10:וַיִּרְמְסֻ֧הוּ 11:הָעָ֛ם 12:בַּשַּׁ֖עַר 13:וַיָּמֹ֑ת 14:כַּאֲשֶׁ֤ר 15:דִּבֶּר֙ 16:אִ֣ישׁ 17:הָאֱלֹהִ֔ים 18:אֲשֶׁ֣ר 19:דִּבֶּ֔ר 20:בְּרֶ֥דֶת 21:הַמֶּ֖לֶךְ 22:אֵלָֽיו׃
+EN: Now the#0 king#0 had#0 appointed the#1 officer on whose arm he#0 leaned to#0 be in#0 charge of#0 the#2 gate, but the#3 people trampled him#0 in#1 the#4 gateway, and he#1 died, just as the#5 man of#1 God had#1 foretold when the#6 king#1 had#2 come to#1 him#1.
+g 0 = Now the king
+g 1 = had#0 appointed
+g 3 = the#1 officer
+g 4 = whose
+g 5 = he#0 leaned
+g 6 = on
+g 7 = arm
+g 8 = to#0 be in charge of
+g 9 = the#2 gate
+g 10 = but + trampled him
+g 11 = the#3 people
+g 12 = in#1 the gateway
+g 13 = and he died
+g 14 = just as
+g 16 = the#5 man
+g 17 = of#1 God
+g 22 = to#1 him
+g 15 = had#1 foretold
+g 20 = when + had#2 come
+g 21 = the#6 king
+s 2 = Direct-object marker.
+s 18 19 = BSB states the second reference to the man's speech once.
+
+@ 7:18
+HE: וַיְהִ֗י כְּדַבֵּר֙ אִ֣ישׁ הָאֱלֹהִ֔ים אֶל־הַמֶּ֖לֶךְ לֵאמֹ֑ר סָאתַ֨יִם שְׂעֹרִ֜ים בְּשֶׁ֗קֶל וּֽסְאָה־סֹ֙לֶת֙ בְּשֶׁ֔קֶל יִהְיֶה֙ כָּעֵ֣ת מָחָ֔ר בְּשַׁ֖עַר שֹׁמְרֽוֹן׃
+TOK: 0:וַיְהִ֗י 1:כְּדַבֵּר֙ 2:אִ֣ישׁ 3:הָאֱלֹהִ֔ים 4:אֶל־ 5:הַמֶּ֖לֶךְ 6:לֵאמֹ֑ר 7:סָאתַ֨יִם 8:שְׂעֹרִ֜ים 9:בְּשֶׁ֗קֶל 10:וּֽסְאָה־ 11:סֹ֙לֶת֙ 12:בְּשֶׁ֔קֶל 13:יִהְיֶה֙ 14:כָּעֵ֣ת 15:מָחָ֔ר 16:בְּשַׁ֖עַר 17:שֹׁמְרֽוֹן׃
+EN: It happened just as the#0 man of#0 God had told the#1 king: “About this time tomorrow at the#2 gate of#1 Samaria, two seahs of#2 barley will#0 sell#0 for#0 a#0 shekel#0, and a#1 seah of#3 fine flour will#1 sell#1 for#1 a#2 shekel#1.”
+g 0 = It happened
+g 3 = of#0 God
+g 5 = the#1 king
+g 7 = two seahs
+g 8 = of#2 barley
+g 10 = and a seah
+g 11 = of#3 fine flour
+g 12 = for#1 a shekel
+g 14 = About this time
+g 15 = tomorrow
+g 16 = at the gate
+g 17 = of#1 Samaria
+g 1 = just as + had told
+g 2 = the#0 man
+g 9 = for#0 a shekel
+g 13 = will#0 sell + will#1 sell
+s 4 = The recipient marker is implicit in told the king.
+s 6 = The speech formula is implicit before the quotation.
+
+@ 7:19
+HE: וַיַּ֨עַן הַשָּׁלִ֜ישׁ אֶת־אִ֣ישׁ הָאֱלֹהִים֮ וַיֹּאמַר֒ וְהִנֵּ֣ה יְהוָ֗ה עֹשֶׂ֤ה אֲרֻבּוֹת֙ בַּשָּׁמַ֔יִם הֲיִהְיֶ֖ה כַּדָּבָ֣ר הַזֶּ֑ה וַיֹּ֗אמֶר הִנְּךָ֤ רֹאֶה֙ בְּעֵינֶ֔יךָ וּמִשָּׁ֖ם לֹ֥א תֹאכֵֽל׃
+TOK: 0:וַיַּ֨עַן 1:הַשָּׁלִ֜ישׁ 2:אֶת־ 3:אִ֣ישׁ 4:הָאֱלֹהִים֮ 5:וַיֹּאמַר֒ 6:וְהִנֵּ֣ה 7:יְהוָ֗ה 8:עֹשֶׂ֤ה 9:אֲרֻבּוֹת֙ 10:בַּשָּׁמַ֔יִם 11:הֲיִהְיֶ֖ה 12:כַּדָּבָ֣ר 13:הַזֶּ֑ה 14:וַיֹּ֗אמֶר 15:הִנְּךָ֤ 16:רֹאֶה֙ 17:בְּעֵינֶ֔יךָ 18:וּמִשָּׁ֖ם 19:לֹ֥א 20:תֹאכֵֽל׃
+EN: And the#0 officer had#0 answered the#1 man of#0 God, “Look, even if the#2 LORD were to make windows in heaven, could this really happen?”  So Elisha had#1 replied, “You will#0 see it#0 with your own eyes, but you will#1 not eat any of#1 it#1!”
+g 0 = And + had#0 answered
+g 1 = the#0 officer
+g 3 = the#1 man
+g 4 = of#0 God
+g 6 = Look
+g 8 = were to make
+g 9 = windows
+g 10 = in heaven
+g 18 = any of it
+g 7 = the#2 LORD
+g 11 = could + happen
+g 12 13 = this
+g 14 = So + had#1 replied
+g 15 = You
+g 16 = will#0 see
+g 17 = with your + eyes
+g 19 = not
+g 20 = you will + eat
+s 2 = Direct-object marker.
+s 5 = BSB states the two speech verbs once.
+t Elisha = BSB names the speaker from context.
+t even if = BSB supplies the conditional connection.
+t really = BSB supplies the emphasis in the question.
+t own = BSB adds emphasis to the possessive.
+t but = BSB supplies the adversative link.
+t it#0 = BSB supplies the object of see.
+
+@ 7:20
+HE: וַיְהִי־ל֖וֹ כֵּ֑ן וַיִּרְמְס֨וּ אֹת֥וֹ הָעָ֛ם בַּשַּׁ֖עַר וַיָּמֹֽת׃
+TOK: 0:וַיְהִי־ 1:ל֖וֹ 2:כֵּ֑ן 3:וַיִּרְמְס֨וּ 4:אֹת֥וֹ 5:הָעָ֛ם 6:בַּשַּׁ֖עַר 7:וַיָּמֹֽת׃
+EN: And that is just what happened to him#0. The people trampled him#1 in the gateway, and he died.
+g 1 = to him
+g 3 = trampled
+g 4 = him#1
+g 5 = The people
+g 6 = in the gateway
+g 7 = and he died
+g 0 = And + happened
+g 2 = that + just
+t is = BSB supplies the copula.
+t what = BSB supplies the connector to the event.

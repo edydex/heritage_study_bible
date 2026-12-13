@@ -1,0 +1,422 @@
+# Old Testament BSB review: 1 Chronicles 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: וַיְהִי֙ אַחֲרֵי־כֵ֔ן וַיָּ֕מָת נָחָ֖שׁ מֶ֣לֶךְ בְּנֵי־עַמּ֑וֹן וַיִּמְלֹ֥ךְ בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיְהִי֙ 1:אַחֲרֵי־ 2:כֵ֔ן 3:וַיָּ֕מָת 4:נָחָ֖שׁ 5:מֶ֣לֶךְ 6:בְּנֵי־ 7:עַמּ֑וֹן 8:וַיִּמְלֹ֥ךְ 9:בְּנ֖וֹ 10:תַּחְתָּֽיו׃
+EN: Some time later, Nahash king of the Ammonites died and was succeeded by his son.
+g 3 = died
+g 4 = Nahash
+g 5 = king
+g 8 = and was succeeded by
+g 9 = his son
+g 1 2 = Some time later
+g 6 7 = of the Ammonites
+s 0 = The event-introducing verb is implicit in the time phrase.
+s 10 = The English was succeeded by expresses reigning in his place.
+
+@ 19:2
+HE: וַיֹּ֨אמֶר דָּוִ֜יד אֶֽעֱשֶׂה־חֶ֣סֶד׀ עִם־חָנ֣וּן בֶּן־נָחָ֗שׁ כִּֽי־עָשָׂ֨ה אָבִ֤יו עִמִּי֙ חֶ֔סֶד וַיִּשְׁלַ֥ח דָּוִ֛יד מַלְאָכִ֖ים לְנַחֲמ֣וֹ עַל־אָבִ֑יו וַיָּבֹאוּ֩ עַבְדֵ֨י דָוִ֜יד אֶל־אֶ֧רֶץ בְּנֵי־עַמּ֛וֹן אֶל־חָנ֖וּן לְנַחֲמֽוֹ׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜יד 2:אֶֽעֱשֶׂה־ 3:חֶ֣סֶד׀ 4:עִם־ 5:חָנ֣וּן 6:בֶּן־ 7:נָחָ֗שׁ 8:כִּֽי־ 9:עָשָׂ֨ה 10:אָבִ֤יו 11:עִמִּי֙ 12:חֶ֔סֶד 13:וַיִּשְׁלַ֥ח 14:דָּוִ֛יד 15:מַלְאָכִ֖ים 16:לְנַחֲמ֣וֹ 17:עַל־ 18:אָבִ֑יו 19:וַיָּבֹאוּ֩ 20:עַבְדֵ֨י 21:דָוִ֜יד 22:אֶל־ 23:אֶ֧רֶץ 24:בְּנֵי־ 25:עַמּ֛וֹן 26:אֶל־ 27:חָנ֖וּן 28:לְנַחֲמֽוֹ׃
+EN: And David#0 said, “I will show kindness#0 to#0 Hanun#0 son of#0 Nahash, because his#0 father#0 showed kindness#1 to#1 me.”  So David#1 sent messengers to#2 console#0 Hanun#1 concerning his#1 father#1. But when David’s servants arrived in the#0 land of#1 the#1 Ammonites to#3 console#1 him,
+g 0 = And + said
+g 1 = David#0
+g 2 = I will show
+g 3 = kindness#0
+g 4 = to#0
+g 5 = Hanun#0
+g 6 = son
+g 7 = of#0 Nahash
+g 8 = because
+g 9 = showed
+g 10 = his#0 father
+g 11 = to#1 me
+g 12 = kindness#1
+g 13 = So + sent
+g 14 = David#1
+g 15 = messengers
+g 16 = to#2 console
+g 17 = concerning
+g 18 = his#1 father
+g 20 = servants
+g 22 = in
+g 23 = the#0 land
+g 28 = to#3 console him
+g 19 = But when + arrived
+g 21 = David’s
+g 24 25 = of#1 the Ammonites
+s 26 27 = The BSB leaves the repeated destination to Hanun implicit in the following purpose clause.
+t Hanun#1 = English supplies the name behind the object suffix of console.
+
+@ 19:3
+HE: וַיֹּאמְרוּ֩ שָׂרֵ֨י בְנֵי־עַמּ֜וֹן לְחָנ֗וּן הַֽמְכַבֵּ֨ד דָּוִ֤יד אֶת־אָבִ֙יךָ֙ בְּעֵינֶ֔יךָ כִּֽי־שָׁלַ֥ח לְךָ֖ מְנַחֲמִ֑ים הֲלֹ֡א בַּ֠עֲבוּר לַחְקֹ֨ר וְלַהֲפֹ֤ךְ וּלְרַגֵּל֙ הָאָ֔רֶץ בָּ֥אוּ עֲבָדָ֖יו אֵלֶֽיךָ׃
+TOK: 0:וַיֹּאמְרוּ֩ 1:שָׂרֵ֨י 2:בְנֵי־ 3:עַמּ֜וֹן 4:לְחָנ֗וּן 5:הַֽמְכַבֵּ֨ד 6:דָּוִ֤יד 7:אֶת־ 8:אָבִ֙יךָ֙ 9:בְּעֵינֶ֔יךָ 10:כִּֽי־ 11:שָׁלַ֥ח 12:לְךָ֖ 13:מְנַחֲמִ֑ים 14:הֲלֹ֡א 15:בַּ֠עֲבוּר 16:לַחְקֹ֨ר 17:וְלַהֲפֹ֤ךְ 18:וּלְרַגֵּל֙ 19:הָאָ֔רֶץ 20:בָּ֥אוּ 21:עֲבָדָ֖יו 22:אֵלֶֽיךָ׃
+EN: the#0 princes of the#1 Ammonites said to#0 Hanun, “Just because David has sent you#0 comforters, do you#1 really believe he is showing respect for your father? Have not his servants come to#1 you#2 to#2 explore the#2 land, spy it#0 out, and overthrow it#1?”
+g 0 = said
+g 1 = the#0 princes
+g 4 = to#0 Hanun
+g 8 = for your father
+g 9 = do you really believe
+g 10 = Just because
+g 12 = you#0
+g 13 = comforters
+g 14 = Have not
+g 15 16 = to#2 explore
+g 19 = the#2 land
+g 20 = come
+g 21 = his servants
+g 22 = to#1 you
+g 2 3 = of the Ammonites
+g 5 = he is showing respect
+g 6 = David
+g 11 = has sent
+g 17 = and overthrow
+g 18 = spy + out
+s 7 = Direct-object marker without separate English wording.
+t it#0 = English repeats the land as the object of spying.
+t it#1 = English repeats the land as the object of overthrowing.
+
+@ 19:4
+HE: וַיִּקַּ֨ח חָנ֜וּן אֶת־עַבְדֵ֤י דָוִיד֙ וַֽיְגַלְּחֵ֔ם וַיִּכְרֹ֧ת אֶת־מַדְוֵיהֶ֛ם בַּחֵ֖צִי עַד־הַמִּפְשָׂעָ֑ה וַֽיְשַׁלְּחֵֽם׃
+TOK: 0:וַיִּקַּ֨ח 1:חָנ֜וּן 2:אֶת־ 3:עַבְדֵ֤י 4:דָוִיד֙ 5:וַֽיְגַלְּחֵ֔ם 6:וַיִּכְרֹ֧ת 7:אֶת־ 8:מַדְוֵיהֶ֛ם 9:בַּחֵ֖צִי 10:עַד־ 11:הַמִּפְשָׂעָ֑ה 12:וַֽיְשַׁלְּחֵֽם׃
+EN: So Hanun took David’s servants, shaved their#0 beards, cut off their#1 garments at the hips, and sent them away.
+g 0 = So + took
+g 1 = Hanun
+g 3 = servants
+g 4 = David’s
+g 6 = cut off
+g 8 = their#1 garments
+g 9 10 = at
+g 11 = the hips
+g 12 = and sent them away
+g 5 = shaved their
+s 2 7 = Direct-object markers without separate English wording.
+t beards = English names the body part affected by shaving.
+
+@ 19:5
+HE: וַיֵּלְכוּ֩ וַיַּגִּ֨ידוּ לְדָוִ֤יד עַל־הָֽאֲנָשִׁים֙ וַיִּשְׁלַ֣ח לִקְרָאתָ֔ם כִּי־הָי֥וּ הָאֲנָשִׁ֖ים נִכְלָמִ֣ים מְאֹ֑ד וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ שְׁב֣וּ בִֽירֵח֔וֹ עַ֛ד אֲשֶׁר־יְצַמַּ֥ח זְקַנְכֶ֖ם וְשַׁבְתֶּֽם׃
+TOK: 0:וַיֵּלְכוּ֩ 1:וַיַּגִּ֨ידוּ 2:לְדָוִ֤יד 3:עַל־ 4:הָֽאֲנָשִׁים֙ 5:וַיִּשְׁלַ֣ח 6:לִקְרָאתָ֔ם 7:כִּי־ 8:הָי֥וּ 9:הָאֲנָשִׁ֖ים 10:נִכְלָמִ֣ים 11:מְאֹ֑ד 12:וַיֹּ֤אמֶר 13:הַמֶּ֙לֶךְ֙ 14:שְׁב֣וּ 15:בִֽירֵח֔וֹ 16:עַ֛ד 17:אֲשֶׁר־ 18:יְצַמַּ֥ח 19:זְקַנְכֶ֖ם 20:וְשַׁבְתֶּֽם׃
+EN: When someone came and#0 told#0 David about his men#0, he sent messengers to meet them#0, since the men#1 had been thoroughly humiliated. The king told#1 them#1, “Stay in Jericho until your beards have grown back, and#1 then return.”
+g 0 = When + came
+g 1 = and#0 told
+g 2 = David
+g 3 = about
+g 5 = he sent
+g 7 = since
+g 8 = had been
+g 9 = the men
+g 10 = humiliated
+g 11 = thoroughly
+g 13 = The king
+g 14 = Stay
+g 15 = in Jericho
+g 18 = have grown back
+g 19 = your beards
+g 20 = and#1 + return
+g 4 = men#0
+g 6 = to meet them
+g 12 = told#1
+g 16 17 = until
+t someone = English supplies an indefinite subject for the report.
+t his = English supplies David as the possessor of the men.
+t messengers = English supplies those sent to meet the men.
+t them#1 = English supplies the addressees of told from the preceding sentence.
+t then = English makes the sequence of returning explicit.
+
+@ 19:6
+HE: וַיִּרְאוּ֙ בְּנֵ֣י עַמּ֔וֹן כִּ֥י הִֽתְבָּאֲשׁ֖וּ עִם־דָּוִ֑יד וַיִּשְׁלַ֣ח חָ֠נוּן וּבְנֵ֨י עַמּ֜וֹן אֶ֣לֶף כִּכַּר־כֶּ֗סֶף לִשְׂכֹּ֣ר לָ֠הֶם מִן־אֲרַ֨ם נַהֲרַ֜יִם וּמִן־אֲרַ֤ם מַעֲכָה֙ וּמִצּוֹבָ֔ה רֶ֖כֶב וּפָרָשִֽׁים׃
+TOK: 0:וַיִּרְאוּ֙ 1:בְּנֵ֣י 2:עַמּ֔וֹן 3:כִּ֥י 4:הִֽתְבָּאֲשׁ֖וּ 5:עִם־ 6:דָּוִ֑יד 7:וַיִּשְׁלַ֣ח 8:חָ֠נוּן 9:וּבְנֵ֨י 10:עַמּ֜וֹן 11:אֶ֣לֶף 12:כִּכַּר־ 13:כֶּ֗סֶף 14:לִשְׂכֹּ֣ר 15:לָ֠הֶם 16:מִן־ 17:אֲרַ֨ם 18:נַהֲרַ֜יִם 19:וּמִן־ 20:אֲרַ֤ם 21:מַעֲכָה֙ 22:וּמִצּוֹבָ֔ה 23:רֶ֖כֶב 24:וּפָרָשִֽׁים׃
+EN: When the#0 Ammonites#0 realized that they had become a#0 stench to#0 David, Hanun and#0 the#1 Ammonites#1 sent a#1 thousand talents of silver to#1 hire for themselves chariots and#1 horsemen from Aram#0-naharaim, Aram#1-maacah, and#2 Zobah.
+g 4 = they had become a stench
+g 5 = to#0
+g 6 = David
+g 7 = sent
+g 8 = Hanun
+g 11 = a#1 thousand
+g 12 = talents
+g 13 = of silver
+g 14 = to#1 hire
+g 15 = for themselves
+g 16 = from
+g 17 18 = Aram#0-naharaim
+g 22 = and#2 Zobah
+g 23 = chariots
+g 24 = and#1 horsemen
+g 0 = When + realized
+g 1 2 = the#0 Ammonites
+g 3 = that
+g 9 10 = and#0 the Ammonites
+g 20 21 = Aram#1-maacah
+s 19 = The BSB uses the initial from once for all three sources.
+
+@ 19:7
+HE: וַיִּשְׂכְּר֣וּ לָהֶ֡ם שְׁנַיִם֩ וּשְׁלֹשִׁ֨ים אֶ֜לֶף רֶ֗כֶב וְאֶת־מֶ֤לֶךְ מַעֲכָה֙ וְאֶת־עַמּ֔וֹ וַיָּבֹ֕אוּ וַֽיַּחֲנ֖וּ לִפְנֵ֣י מֵידְבָ֑א וּבְנֵ֣י עַמּ֗וֹן נֶאֶסְפוּ֙ מֵעָ֣רֵיהֶ֔ם וַיָּבֹ֖אוּ לַמִּלְחָמָֽה׃
+TOK: 0:וַיִּשְׂכְּר֣וּ 1:לָהֶ֡ם 2:שְׁנַיִם֩ 3:וּשְׁלֹשִׁ֨ים 4:אֶ֜לֶף 5:רֶ֗כֶב 6:וְאֶת־ 7:מֶ֤לֶךְ 8:מַעֲכָה֙ 9:וְאֶת־ 10:עַמּ֔וֹ 11:וַיָּבֹ֕אוּ 12:וַֽיַּחֲנ֖וּ 13:לִפְנֵ֣י 14:מֵידְבָ֑א 15:וּבְנֵ֣י 16:עַמּ֗וֹן 17:נֶאֶסְפוּ֙ 18:מֵעָ֣רֵיהֶ֔ם 19:וַיָּבֹ֖אוּ 20:לַמִּלְחָמָֽה׃
+EN: So they hired for#0 themselves thirty-two thousand chariots, as#0 well as#1 the#0 king of Maacah with his troops, who came#0 and#0 camped near Medeba while the#1 Ammonites came#1 from their cities and#1 marched out for#1 battle.
+g 0 = So they hired
+g 1 = for#0 themselves
+g 4 = thousand
+g 5 = chariots
+g 6 = as#0 well as
+g 7 = the#0 king
+g 8 = of Maacah
+g 11 = who came
+g 12 = and#0 camped
+g 13 = near
+g 14 = Medeba
+g 20 = for#1 battle
+g 2 3 = thirty-two
+g 9 = with
+g 10 = his troops
+g 15 16 = while the Ammonites
+g 17 = came#1
+g 18 = from their cities
+g 19 = and#1 marched out
+
+@ 19:8
+HE: וַיִּשְׁמַ֖ע דָּוִ֑יד וַיִּשְׁלַח֙ אֶת־יוֹאָ֔ב וְאֵ֥ת כָּל־צָבָ֖א הַגִּבּוֹרִֽים׃
+TOK: 0:וַיִּשְׁמַ֖ע 1:דָּוִ֑יד 2:וַיִּשְׁלַח֙ 3:אֶת־ 4:יוֹאָ֔ב 5:וְאֵ֥ת 6:כָּל־ 7:צָבָ֖א 8:הַגִּבּוֹרִֽים׃
+EN: On hearing this, David sent Joab and the entire army of mighty men.
+g 1 = David
+g 2 = sent
+g 4 = Joab
+g 5 = and
+g 6 = the entire
+g 7 = army
+g 8 = of mighty men
+g 0 = On hearing
+s 3 = Direct-object marker without separate English wording.
+t this = English supplies the report as the object of hearing.
+
+@ 19:9
+HE: וַיֵּצְאוּ֙ בְּנֵ֣י עַמּ֔וֹן וַיַּֽעַרְכ֥וּ מִלְחָמָ֖ה פֶּ֣תַח הָעִ֑יר וְהַמְּלָכִ֣ים אֲשֶׁר־בָּ֔אוּ לְבַדָּ֖ם בַּשָּׂדֶֽה׃
+TOK: 0:וַיֵּצְאוּ֙ 1:בְּנֵ֣י 2:עַמּ֔וֹן 3:וַיַּֽעַרְכ֥וּ 4:מִלְחָמָ֖ה 5:פֶּ֣תַח 6:הָעִ֑יר 7:וְהַמְּלָכִ֣ים 8:אֲשֶׁר־ 9:בָּ֔אוּ 10:לְבַדָּ֖ם 11:בַּשָּׂדֶֽה׃
+EN: The Ammonites marched out and arrayed themselves#0 for battle at the#0 entrance to the#1 city, while the#2 kings who had come stayed by themselves#1 in the#3 open country.
+g 0 = marched out
+g 3 = and arrayed themselves
+g 4 = for battle
+g 5 = at the entrance
+g 6 = to the city
+g 7 = while the kings
+g 8 = who
+g 9 = had come
+g 11 = in the open country
+g 1 2 = The Ammonites
+g 10 = by themselves
+t stayed = English supplies a verb for the kings' position.
+
+@ 19:10
+HE: וַיַּ֣רְא יוֹאָ֗ב כִּֽי־הָיְתָ֧ה פְנֵי־הַמִּלְחָמָ֛ה אֵלָ֖יו פָּנִ֣ים וְאָח֑וֹר וַיִּבְחַ֗ר מִכָּל־בָּחוּר֙ בְּיִשְׂרָאֵ֔ל וַֽיַּעֲרֹ֖ךְ לִקְרַ֥את אֲרָֽם׃
+TOK: 0:וַיַּ֣רְא 1:יוֹאָ֗ב 2:כִּֽי־ 3:הָיְתָ֧ה 4:פְנֵי־ 5:הַמִּלְחָמָ֛ה 6:אֵלָ֖יו 7:פָּנִ֣ים 8:וְאָח֑וֹר 9:וַיִּבְחַ֗ר 10:מִכָּל־ 11:בָּחוּר֙ 12:בְּיִשְׂרָאֵ֔ל 13:וַֽיַּעֲרֹ֖ךְ 14:לִקְרַ֥את 15:אֲרָֽם׃
+EN: When Joab saw the#0 battle lines before him#0 and#0 behind him#1, he selected some of#0 the#1 best men of#1 Israel and#1 arrayed them against the#2 Arameans.
+g 0 = When + saw
+g 1 = Joab
+g 9 = he selected
+g 10 = some of
+g 13 = and#1 arrayed them
+g 14 = against
+g 15 = the#2 Arameans
+g 4 = lines
+g 5 = the#0 battle
+g 6 = him#0 + him#1 // The BSB repeats the single personal referent in the descriptions of both fronts.
+g 7 = before
+g 8 = and#0 behind
+g 11 = the#1 best men
+g 12 = of#1 Israel
+s 2 3 = The BSB turns the content clause into the direct object of saw.
+
+@ 19:11
+HE: וְאֵת֙ יֶ֣תֶר הָעָ֔ם נָתַ֕ן בְּיַ֖ד אַבְשַׁ֣י אָחִ֑יו וַיַּ֣עַרְכ֔וּ לִקְרַ֖את בְּנֵ֥י עַמּֽוֹן׃
+TOK: 0:וְאֵת֙ 1:יֶ֣תֶר 2:הָעָ֔ם 3:נָתַ֕ן 4:בְּיַ֖ד 5:אַבְשַׁ֣י 6:אָחִ֑יו 7:וַיַּ֣עַרְכ֔וּ 8:לִקְרַ֖את 9:בְּנֵ֥י 10:עַמּֽוֹן׃
+EN: And he placed the#0 rest of#0 the#1 forces under the#2 command of#1 his brother Abishai, who arrayed them against the#3 Ammonites.
+g 0 = And
+g 1 = the#0 rest
+g 3 = he placed
+g 4 = under the command
+g 5 = Abishai
+g 6 = of#1 his brother
+g 7 = who arrayed them
+g 8 = against
+g 2 = of#0 the forces
+g 9 10 = the#3 Ammonites
+
+@ 19:12
+HE: וַיֹּ֗אמֶר אִם־תֶּחֱזַ֤ק מִמֶּ֙נִּי֙ אֲרָ֔ם וְהָיִ֥יתָ לִּ֖י לִתְשׁוּעָ֑ה וְאִם־בְּנֵ֥י עַמּ֛וֹן יֶֽחֶזְק֥וּ מִמְּךָ֖ וְהוֹשַׁעְתִּֽיךָ׃
+TOK: 0:וַיֹּ֗אמֶר 1:אִם־ 2:תֶּחֱזַ֤ק 3:מִמֶּ֙נִּי֙ 4:אֲרָ֔ם 5:וְהָיִ֥יתָ 6:לִּ֖י 7:לִתְשׁוּעָ֑ה 8:וְאִם־ 9:בְּנֵ֥י 10:עַמּ֛וֹן 11:יֶֽחֶזְק֥וּ 12:מִמְּךָ֖ 13:וְהוֹשַׁעְתִּֽיךָ׃
+EN: “If the#0 Arameans are#0 too#0 strong#0 for#0 me,” said Joab, “then#0 you#0 will#0 come#0 to#0 my rescue#0. And if the#1 Ammonites are#1 too#1 strong#1 for#1 you#1, then#1 I will#1 come#1 to#1 your rescue#1.
+g 1 = If
+g 2 = are#0 too strong
+g 3 = for#0 me
+g 4 = the#0 Arameans
+g 5 = then#0 you will come
+g 6 = my
+g 7 = to#0 + rescue#0
+g 8 = And if
+g 11 = are#1 too strong
+g 12 = for#1 you
+g 13 = then#1 I will come to your rescue
+g 0 = said
+g 9 10 = the#1 Ammonites
+t Joab = English supplies the speaker's name from the scene.
+
+@ 19:13
+HE: חֲזַ֤ק וְנִֽתְחַזְּקָה֙ בְּעַד־עַמֵּ֔נוּ וּבְעַ֖ד עָרֵ֣י אֱלֹהֵ֑ינוּ וַֽיהוָ֔ה הַטּ֥וֹב בְּעֵינָ֖יו יַעֲשֶֽׂה׃
+TOK: 0:חֲזַ֤ק 1:וְנִֽתְחַזְּקָה֙ 2:בְּעַד־ 3:עַמֵּ֔נוּ 4:וּבְעַ֖ד 5:עָרֵ֣י 6:אֱלֹהֵ֑ינוּ 7:וַֽיהוָ֔ה 8:הַטּ֥וֹב 9:בְּעֵינָ֖יו 10:יַעֲשֶֽׂה׃
+EN: Be strong and#0 let us fight bravely for#0 our#0 people and#1 for#1 the#0 cities of our#1 God. May the#1 LORD do what is good in His sight.”
+g 0 = Be strong
+g 1 = and#0 let us fight bravely
+g 2 = for#0
+g 3 = our#0 people
+g 4 = and#1 for
+g 5 = the#0 cities
+g 6 = of our God
+g 9 = in His sight
+g 7 = the#1 LORD
+g 8 = what is good
+g 10 = May + do
+
+@ 19:14
+HE: וַיִּגַּ֨שׁ יוֹאָ֜ב וְהָעָ֧ם אֲשֶׁר־עִמּ֛וֹ לִפְנֵ֥י אֲרָ֖ם לַמִּלְחָמָ֑ה וַיָּנ֖וּסוּ מִפָּנָֽיו׃
+TOK: 0:וַיִּגַּ֨שׁ 1:יוֹאָ֜ב 2:וְהָעָ֧ם 3:אֲשֶׁר־ 4:עִמּ֛וֹ 5:לִפְנֵ֥י 6:אֲרָ֖ם 7:לַמִּלְחָמָ֑ה 8:וַיָּנ֖וּסוּ 9:מִפָּנָֽיו׃
+EN: So Joab and his troops advanced to fight the Arameans, who fled before him.
+g 6 = the Arameans
+g 7 = to fight
+g 8 = who fled
+g 0 = So + advanced
+g 1 = Joab
+g 2 = and + troops
+g 4 = his
+g 9 = before him
+s 3 = The relative particle is implicit when the BSB uses the possessive.
+s 5 = The initial spatial relation is implicit in the English to fight the Arameans.
+
+@ 19:15
+HE: וּבְנֵ֨י עַמּ֤וֹן רָאוּ֙ כִּי־נָ֣ס אֲרָ֔ם וַיָּנ֣וּסוּ גַם־הֵ֗ם מִפְּנֵי֙ אַבְשַׁ֣י אָחִ֔יו וַיָּבֹ֖אוּ הָעִ֑ירָה וַיָּבֹ֥א יוֹאָ֖ב יְרוּשָׁלִָֽם׃
+TOK: 0:וּבְנֵ֨י 1:עַמּ֤וֹן 2:רָאוּ֙ 3:כִּי־ 4:נָ֣ס 5:אֲרָ֔ם 6:וַיָּנ֣וּסוּ 7:גַם־ 8:הֵ֗ם 9:מִפְּנֵי֙ 10:אַבְשַׁ֣י 11:אָחִ֔יו 12:וַיָּבֹ֖אוּ 13:הָעִ֑ירָה 14:וַיָּבֹ֥א 15:יוֹאָ֖ב 16:יְרוּשָׁלִָֽם׃
+EN: When the#0 Ammonites saw that the#1 Arameans had fled#0, they#0 too fled#1 before Joab’s brother Abishai, and they#1 entered the#2 city. So Joab went back to Jerusalem.
+g 2 = saw
+g 3 = that
+g 4 = had fled
+g 5 = the#1 Arameans
+g 6 = fled#1
+g 7 = too
+g 8 = they#0
+g 9 = before
+g 10 = Abishai
+g 12 = and they entered
+g 13 = the#2 city
+g 15 = Joab
+g 0 1 = When the Ammonites
+g 11 = brother
+g 14 = So + went back to
+g 16 = Jerusalem
+t Joab’s = English supplies the name behind Abishai's kinship suffix.
+
+@ 19:16
+HE: וַיַּ֣רְא אֲרָ֗ם כִּ֣י נִגְּפוּ֮ לִפְנֵ֣י יִשְׂרָאֵל֒ וַֽיִּשְׁלְחוּ֙ מַלְאָכִ֔ים וַיּוֹצִ֣יאוּ אֶת־אֲרָ֔ם אֲשֶׁ֖ר מֵעֵ֣בֶר הַנָּהָ֑ר וְשׁוֹפַ֛ךְ שַׂר־צְבָ֥א הֲדַדְעֶ֖זֶר לִפְנֵיהֶֽם׃
+TOK: 0:וַיַּ֣רְא 1:אֲרָ֗ם 2:כִּ֣י 3:נִגְּפוּ֮ 4:לִפְנֵ֣י 5:יִשְׂרָאֵל֒ 6:וַֽיִּשְׁלְחוּ֙ 7:מַלְאָכִ֔ים 8:וַיּוֹצִ֣יאוּ 9:אֶת־ 10:אֲרָ֔ם 11:אֲשֶׁ֖ר 12:מֵעֵ֣בֶר 13:הַנָּהָ֑ר 14:וְשׁוֹפַ֛ךְ 15:שַׂר־ 16:צְבָ֥א 17:הֲדַדְעֶ֖זֶר 18:לִפְנֵיהֶֽם׃
+EN: When the#0 Arameans#0 saw that they#0 had been defeated by Israel, they#1 sent messengers to bring more Arameans#1 from beyond the#1 Euphrates, with Shophach the#2 commander of Hadadezer’s army leading them.
+g 0 = When + saw
+g 1 = the#0 Arameans
+g 2 = that
+g 3 = they#0 had been defeated
+g 4 = by
+g 5 = Israel
+g 6 = they#1 sent
+g 7 = messengers
+g 8 = to bring
+g 10 = Arameans#1
+g 12 = from beyond
+g 14 = with Shophach
+g 15 = the#2 commander
+g 16 = army
+g 17 = of Hadadezer’s
+g 18 = leading them
+g 13 = the#1 Euphrates // The BSB identifies the geographic term the River with the Euphrates.
+s 9 = Direct-object marker without separate English wording.
+s 11 = The BSB leaves the location's relative particle implicit after Arameans.
+t more = English distinguishes the reinforcements from the earlier Arameans.
+
+@ 19:17
+HE: וַיֻּגַּ֣ד לְדָוִ֗יד וַיֶּאֱסֹ֤ף אֶת־כָּל־יִשְׂרָאֵל֙ וַיַּעֲבֹ֣ר הַיַּרְדֵּ֔ן וַיָּבֹ֣א אֲלֵהֶ֔ם וַֽיַּעֲרֹ֖ךְ אֲלֵהֶ֑ם וַיַּעֲרֹ֨ךְ דָּוִ֜יד לִקְרַ֤את אֲרָם֙ מִלְחָמָ֔ה וַיִּֽלָּחֲמ֖וּ עִמּֽוֹ׃
+TOK: 0:וַיֻּגַּ֣ד 1:לְדָוִ֗יד 2:וַיֶּאֱסֹ֤ף 3:אֶת־ 4:כָּל־ 5:יִשְׂרָאֵל֙ 6:וַיַּעֲבֹ֣ר 7:הַיַּרְדֵּ֔ן 8:וַיָּבֹ֣א 9:אֲלֵהֶ֔ם 10:וַֽיַּעֲרֹ֖ךְ 11:אֲלֵהֶ֑ם 12:וַיַּעֲרֹ֨ךְ 13:דָּוִ֜יד 14:לִקְרַ֤את 15:אֲרָם֙ 16:מִלְחָמָ֔ה 17:וַיִּֽלָּחֲמ֖וּ 18:עִמּֽוֹ׃
+EN: When#0 this was reported to#0 David#0, he gathered all Israel, crossed the#0 Jordan, advanced toward the#1 Arameans, and arrayed for battle#0 against#0 them#0. When#1 David#1 lined up to#1 engage them#1 in battle#1, they fought against#1 him.
+g 1 = to#0 David
+g 2 = he gathered
+g 4 = all
+g 5 = Israel
+g 6 = crossed
+g 7 = the#0 Jordan
+g 8 = advanced
+g 9 = toward
+g 10 = and arrayed for battle
+g 11 = against#0 them
+g 12 = When#1 + lined up
+g 13 = David#1
+g 14 = to#1 engage
+g 16 = in battle
+g 17 = they fought
+g 18 = against#1 him
+g 0 = When#0 + was reported
+g 15 = them#1
+s 3 = Direct-object marker without separate English wording.
+t this = English supplies the reported situation as the subject of the passive verb.
+t the#1 Arameans = English names the referent of the first approach's prepositional suffix.
+
+@ 19:18
+HE: וַיָּ֣נָס אֲרָם֮ מִלִּפְנֵ֣י יִשְׂרָאֵל֒ וַיַּהֲרֹ֨ג דָּוִ֜יד מֵאֲרָ֗ם שִׁבְעַ֤ת אֲלָפִים֙ רֶ֔כֶב וְאַרְבָּעִ֥ים אֶ֖לֶף אִ֣ישׁ רַגְלִ֑י וְאֵ֛ת שׁוֹפַ֥ךְ שַֽׂר־הַצָּבָ֖א הֵמִֽית׃
+TOK: 0:וַיָּ֣נָס 1:אֲרָם֮ 2:מִלִּפְנֵ֣י 3:יִשְׂרָאֵל֒ 4:וַיַּהֲרֹ֨ג 5:דָּוִ֜יד 6:מֵאֲרָ֗ם 7:שִׁבְעַ֤ת 8:אֲלָפִים֙ 9:רֶ֔כֶב 10:וְאַרְבָּעִ֥ים 11:אֶ֖לֶף 12:אִ֣ישׁ 13:רַגְלִ֑י 14:וְאֵ֛ת 15:שׁוֹפַ֥ךְ 16:שַֽׂר־ 17:הַצָּבָ֖א 18:הֵמִֽית׃
+EN: But the#0 Arameans fled before Israel, and#0 David killed#0 seven thousand#0 of#0 their#0 charioteers and#1 forty thousand#1 foot soldiers. He also killed#1 Shophach the#1 commander of#1 their#1 army.
+g 0 = But + fled
+g 1 = the#0 Arameans
+g 2 = before
+g 3 = Israel
+g 4 = and#0 + killed#0
+g 5 = David
+g 7 = seven
+g 8 = thousand#0
+g 10 = and#1 forty
+g 11 = thousand#1
+g 15 = Shophach
+g 16 = the#1 commander
+g 6 = of#0 their
+g 9 = charioteers
+g 12 13 = foot soldiers
+g 14 = also
+g 17 = of#1 + army
+g 18 = He + killed#1
+t their#1 = English identifies the army's owners from the preceding context.
+
+@ 19:19
+HE: וַיִּרְא֞וּ עַבְדֵ֣י הֲדַדְעֶ֗זֶר כִּ֤י נִגְּפוּ֙ לִפְנֵ֣י יִשְׂרָאֵ֔ל וַיַּשְׁלִ֥ימוּ עִם־דָּוִ֖יד וַיַּֽעַבְדֻ֑הוּ וְלֹא־אָבָ֣ה אֲרָ֔ם לְהוֹשִׁ֥יעַ אֶת־בְּנֵי־עַמּ֖וֹן עֽוֹד׃
+TOK: 0:וַיִּרְא֞וּ 1:עַבְדֵ֣י 2:הֲדַדְעֶ֗זֶר 3:כִּ֤י 4:נִגְּפוּ֙ 5:לִפְנֵ֣י 6:יִשְׂרָאֵ֔ל 7:וַיַּשְׁלִ֥ימוּ 8:עִם־ 9:דָּוִ֖יד 10:וַיַּֽעַבְדֻ֑הוּ 11:וְלֹא־ 12:אָבָ֣ה 13:אֲרָ֔ם 14:לְהוֹשִׁ֥יעַ 15:אֶת־ 16:בְּנֵי־ 17:עַמּ֖וֹן 18:עֽוֹד׃
+EN: When Hadadezer’s subjects saw that they#0 had been defeated by Israel, they#1 made peace with David and became subject to#0 him. So the#0 Arameans were unwilling to#1 help the#1 Ammonites anymore.
+g 0 = When + saw
+g 1 = subjects
+g 2 = Hadadezer’s
+g 3 = that
+g 4 = they#0 had been defeated
+g 5 = by
+g 6 = Israel
+g 7 = they#1 made peace
+g 8 = with
+g 9 = David
+g 10 = and became subject to him
+g 13 = the#0 Arameans
+g 14 = to#1 help
+g 18 = anymore
+g 11 12 = So + were unwilling
+g 16 17 = the#1 Ammonites
+s 15 = Direct-object marker without separate English wording.

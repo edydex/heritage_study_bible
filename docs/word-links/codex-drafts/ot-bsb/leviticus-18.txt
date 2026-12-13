@@ -1,0 +1,513 @@
+# Old Testament BSB review: Leviticus 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 18:2
+HE: דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:דַּבֵּר֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְאָמַרְתָּ֖ 5:אֲלֵהֶ֑ם 6:אֲנִ֖י 7:יְהוָ֥ה 8:אֱלֹהֵיכֶֽם׃
+EN: “Speak to the#0 Israelites and tell them: I am the#1 LORD your God.
+g 0 = Speak
+g 1 = to
+g 2 3 = the#0 Israelites
+g 4 = and tell
+g 5 = them
+g 6 = I
+g 7 = the#1 LORD
+g 8 = your God
+t am = Supplied copula in the LORD's self-identification.
+
+@ 18:3
+HE: כְּמַעֲשֵׂ֧ה אֶֽרֶץ־מִצְרַ֛יִם אֲשֶׁ֥ר יְשַׁבְתֶּם־בָּ֖הּ לֹ֣א תַעֲשׂ֑וּ וּכְמַעֲשֵׂ֣ה אֶֽרֶץ־כְּנַ֡עַן אֲשֶׁ֣ר אֲנִי֩ מֵבִ֨יא אֶתְכֶ֥ם שָׁ֙מָּה֙ לֹ֣א תַעֲשׂ֔וּ וּבְחֻקֹּתֵיהֶ֖ם לֹ֥א תֵלֵֽכוּ׃
+TOK: 0:כְּמַעֲשֵׂ֧ה 1:אֶֽרֶץ־ 2:מִצְרַ֛יִם 3:אֲשֶׁ֥ר 4:יְשַׁבְתֶּם־ 5:בָּ֖הּ 6:לֹ֣א 7:תַעֲשׂ֑וּ 8:וּכְמַעֲשֵׂ֣ה 9:אֶֽרֶץ־ 10:כְּנַ֡עַן 11:אֲשֶׁ֣ר 12:אֲנִי֩ 13:מֵבִ֨יא 14:אֶתְכֶ֥ם 15:שָׁ֙מָּה֙ 16:לֹ֣א 17:תַעֲשׂ֔וּ 18:וּבְחֻקֹּתֵיהֶ֖ם 19:לֹ֥א 20:תֵלֵֽכוּ׃
+EN: You#0 must#0 not#0 follow#0 the#0 practices#0 of#0 the#1 land#0 of#1 Egypt, where you#0 used to live, and you#1 must#1 not#1 follow#1 the#2 practices#1 of#2 the#3 land#1 of#3 Canaan, into which I am bringing you#2. You#1 must#2 not#2 walk in their customs.
+g 0 = the#0 practices
+g 1 = of#0 the land
+g 2 = of#1 Egypt
+g 3 5 = where
+g 4 = you#0 used to live
+g 6 = not#0
+g 7 = You#0 must + follow#0
+g 8 = and + the#2 practices
+g 9 = of#2 the land
+g 10 = of#3 Canaan
+g 11 = which
+g 12 = I
+g 13 = am bringing
+g 14 = you#2
+g 15 = into
+g 16 = not#1
+g 17 = you#1 must + follow#1
+g 18 = in their customs
+g 19 = not#2
+g 20 = You#1 must + walk
+
+@ 18:4
+HE: אֶת־מִשְׁפָּטַ֧י תַּעֲשׂ֛וּ וְאֶת־חֻקֹּתַ֥י תִּשְׁמְר֖וּ לָלֶ֣כֶת בָּהֶ֑ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:אֶת־ 1:מִשְׁפָּטַ֧י 2:תַּעֲשׂ֛וּ 3:וְאֶת־ 4:חֻקֹּתַ֥י 5:תִּשְׁמְר֖וּ 6:לָלֶ֣כֶת 7:בָּהֶ֑ם 8:אֲנִ֖י 9:יְהוָ֥ה 10:אֱלֹהֵיכֶֽם׃
+EN: You are to practice My#0 judgments and keep My#1 statutes by walking in them. I am the LORD your God.
+g 1 = My#0 judgments
+g 2 = You are to practice
+g 3 = and
+g 4 = My#1 statutes
+g 5 = keep
+g 6 = by walking
+g 7 = in them
+g 8 = I
+g 9 = the LORD
+g 10 = your God
+s 0 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 18:5
+HE: וּשְׁמַרְתֶּ֤ם אֶת־חֻקֹּתַי֙ וְאֶת־מִשְׁפָּטַ֔י אֲשֶׁ֨ר יַעֲשֶׂ֥ה אֹתָ֛ם הָאָדָ֖ם וָחַ֣י בָּהֶ֑ם אֲנִ֖י יְהוָֽה׃
+TOK: 0:וּשְׁמַרְתֶּ֤ם 1:אֶת־ 2:חֻקֹּתַי֙ 3:וְאֶת־ 4:מִשְׁפָּטַ֔י 5:אֲשֶׁ֨ר 6:יַעֲשֶׂ֥ה 7:אֹתָ֛ם 8:הָאָדָ֖ם 9:וָחַ֣י 10:בָּהֶ֑ם 11:אֲנִ֖י 12:יְהוָֽה׃
+EN: Keep My#0 statutes and My#1 judgments, for the#0 man who does these things will live by them. I am the#1 LORD.
+g 0 = Keep
+g 2 = My#0 statutes
+g 3 = and
+g 4 = My#1 judgments
+g 5 = who
+g 6 = does
+g 7 = these things
+g 8 = the#0 man
+g 9 = will live
+g 10 = by them
+g 11 = I
+g 12 = the#1 LORD
+s 1 = The object marker has no English counterpart.
+t for = English makes the explanatory relation explicit.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 18:6
+HE: אִ֥ישׁ אִישׁ֙ אֶל־כָּל־שְׁאֵ֣ר בְּשָׂר֔וֹ לֹ֥א תִקְרְב֖וּ לְגַלּ֣וֹת עֶרְוָ֑ה אֲנִ֖י יְהוָֽה׃
+TOK: 0:אִ֥ישׁ 1:אִישׁ֙ 2:אֶל־ 3:כָּל־ 4:שְׁאֵ֣ר 5:בְּשָׂר֔וֹ 6:לֹ֥א 7:תִקְרְב֖וּ 8:לְגַלּ֣וֹת 9:עֶרְוָ֑ה 10:אֲנִ֖י 11:יְהוָֽה׃
+EN: None of you are to#0 approach any close relative to#1 have sexual relations. I am the LORD.
+g 0 1 6 = None of
+g 3 = any
+g 4 5 = close relative
+g 7 = you are to approach
+g 8 9 = to#1 have sexual relations
+g 10 = I
+g 11 = the LORD
+s 2 = The destination preposition is implicit after English approach.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 18:7
+HE: עֶרְוַ֥ת אָבִ֛יךָ וְעֶרְוַ֥ת אִמְּךָ֖ לֹ֣א תְגַלֵּ֑ה אִמְּךָ֣ הִ֔וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃
+TOK: 0:עֶרְוַ֥ת 1:אָבִ֛יךָ 2:וְעֶרְוַ֥ת 3:אִמְּךָ֖ 4:לֹ֣א 5:תְגַלֵּ֑ה 6:אִמְּךָ֣ 7:הִ֔וא 8:לֹ֥א 9:תְגַלֶּ֖ה 10:עֶרְוָתָֽהּ׃
+EN: You must#0 not#0 expose the nakedness of your#0 father by having sexual#0 relations#0 with#0 your#1 mother#0. She is your#2 mother#1; you must#1 not#1 have sexual#1 relations#1 with#1 her.
+g 0 = the nakedness
+g 1 = of your father
+g 2 5 = You must + expose + by having sexual relations with // BSB recasts the joined uncovering expressions as means and result.
+g 3 = your#1 mother
+g 4 = not#0
+g 6 = your#2 mother
+g 7 = She
+g 8 = not#1
+g 9 10 = you must + have sexual relations with her
+t is = Supplied copula where the independent pronoun renders She.
+
+@ 18:8
+HE: עֶרְוַ֥ת אֵֽשֶׁת־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה עֶרְוַ֥ת אָבִ֖יךָ הִֽוא׃
+TOK: 0:עֶרְוַ֥ת 1:אֵֽשֶׁת־ 2:אָבִ֖יךָ 3:לֹ֣א 4:תְגַלֵּ֑ה 5:עֶרְוַ֥ת 6:אָבִ֖יךָ 7:הִֽוא׃
+EN: You must not have sexual relations with your#0 father’s wife; it would dishonor your#1 father.
+g 0 4 = You must + have sexual relations with
+g 1 = wife
+g 2 = your#0 father’s
+g 3 = not
+g 5 = would dishonor
+g 6 = your#1 father
+g 7 = it
+
+@ 18:9
+HE: עֶרְוַ֨ת אֲחֽוֹתְךָ֤ בַת־אָבִ֙יךָ֙ א֣וֹ בַת־אִמֶּ֔ךָ מוֹלֶ֣דֶת בַּ֔יִת א֖וֹ מוֹלֶ֣דֶת ח֑וּץ לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽן׃
+TOK: 0:עֶרְוַ֨ת 1:אֲחֽוֹתְךָ֤ 2:בַת־ 3:אָבִ֙יךָ֙ 4:א֣וֹ 5:בַת־ 6:אִמֶּ֔ךָ 7:מוֹלֶ֣דֶת 8:בַּ֔יִת 9:א֖וֹ 10:מוֹלֶ֣דֶת 11:ח֑וּץ 12:לֹ֥א 13:תְגַלֶּ֖ה 14:עֶרְוָתָֽן׃
+EN: You must not have sexual relations with your#0 sister, either your#1 father’s daughter#0 or#0 your#2 mother’s daughter#1, whether she was born in the same home or#1 elsewhere.
+g 0 13 = You must + have sexual relations with
+g 1 = your#0 sister
+g 2 = daughter#0
+g 3 = your#1 father’s
+g 4 = or#0
+g 5 = daughter#1
+g 6 = your#2 mother’s
+g 7 = born
+g 8 = in the + home
+g 9 = or#1
+g 11 = elsewhere
+g 12 = not
+s 10 = BSB gives the birth word once for both locations.
+s 14 = BSB gives the nakedness idiom once.
+t either = English introduces the first pair of alternatives explicitly.
+t whether she was = English supplies the subject and auxiliary around the birth noun.
+t same = English identifies the home as the one implied by context.
+
+@ 18:10
+HE: עֶרְוַ֤ת בַּת־בִּנְךָ֙ א֣וֹ בַֽת־בִּתְּךָ֔ לֹ֥א תְגַלֶּ֖ה עֶרְוָתָ֑ן כִּ֥י עֶרְוָתְךָ֖ הֵֽנָּה׃
+TOK: 0:עֶרְוַ֤ת 1:בַּת־ 2:בִּנְךָ֙ 3:א֣וֹ 4:בַֽת־ 5:בִּתְּךָ֔ 6:לֹ֥א 7:תְגַלֶּ֖ה 8:עֶרְוָתָ֑ן 9:כִּ֥י 10:עֶרְוָתְךָ֖ 11:הֵֽנָּה׃
+EN: You must not have sexual relations with your#0 son’s daughter#0 or your#1 daughter’s daughter#1, for that would shame your#2 family.
+g 0 7 = You must + have sexual relations with
+g 1 = daughter#0
+g 2 = your#0 son’s
+g 3 = or
+g 4 = daughter#1
+g 5 = your#1 daughter’s
+g 6 = not
+g 9 = for
+g 10 = would shame your family // BSB expresses the stipulated family dishonor of one's own nakedness.
+g 11 = that
+s 8 = BSB gives the nakedness idiom once.
+
+@ 18:11
+HE: עֶרְוַ֨ת בַּת־אֵ֤שֶׁת אָבִ֙יךָ֙ מוֹלֶ֣דֶת אָבִ֔יךָ אֲחוֹתְךָ֖ הִ֑וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃
+TOK: 0:עֶרְוַ֨ת 1:בַּת־ 2:אֵ֤שֶׁת 3:אָבִ֙יךָ֙ 4:מוֹלֶ֣דֶת 5:אָבִ֔יךָ 6:אֲחוֹתְךָ֖ 7:הִ֑וא 8:לֹ֥א 9:תְגַלֶּ֖ה 10:עֶרְוָתָֽהּ׃
+EN: You must not have sexual relations with the daughter of your#0 father’s wife, born to your#1 father; she is your#2 sister.
+g 0 9 = You must + have sexual relations with
+g 1 = the daughter
+g 2 = of + wife
+g 3 = your#0 father’s
+g 4 = born
+g 5 = to your father
+g 6 = your#2 sister
+g 7 = she
+g 8 = not
+s 10 = BSB gives the nakedness idiom once.
+t is = Supplied copula where the independent pronoun renders she.
+
+@ 18:12
+HE: עֶרְוַ֥ת אֲחוֹת־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה שְׁאֵ֥ר אָבִ֖יךָ הִֽוא׃
+TOK: 0:עֶרְוַ֥ת 1:אֲחוֹת־ 2:אָבִ֖יךָ 3:לֹ֣א 4:תְגַלֵּ֑ה 5:שְׁאֵ֥ר 6:אָבִ֖יךָ 7:הִֽוא׃
+EN: You must not have sexual relations with your#0 father’s#0 sister; she is your#1 father’s#1 close relative.
+g 0 4 = You must + have sexual relations with
+g 1 = sister
+g 2 = your#0 father’s
+g 3 = not
+g 5 = close relative
+g 6 = your#1 father’s
+g 7 = she
+t is = Supplied copula where the independent pronoun renders she.
+
+@ 18:13
+HE: עֶרְוַ֥ת אֲחֽוֹת־אִמְּךָ֖ לֹ֣א תְגַלֵּ֑ה כִּֽי־שְׁאֵ֥ר אִמְּךָ֖ הִֽוא׃
+TOK: 0:עֶרְוַ֥ת 1:אֲחֽוֹת־ 2:אִמְּךָ֖ 3:לֹ֣א 4:תְגַלֵּ֑ה 5:כִּֽי־ 6:שְׁאֵ֥ר 7:אִמְּךָ֖ 8:הִֽוא׃
+EN: You must not have sexual relations with your#0 mother’s#0 sister, for she is your#1 mother’s#1 close relative.
+g 0 4 = You must + have sexual relations with
+g 1 = sister
+g 2 = your#0 mother’s
+g 3 = not
+g 5 = for
+g 6 = close relative
+g 7 = your#1 mother’s
+g 8 = she
+t is = Supplied copula where the independent pronoun renders she.
+
+@ 18:14
+HE: עֶרְוַ֥ת אֲחִֽי־אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה אֶל־אִשְׁתּוֹ֙ לֹ֣א תִקְרָ֔ב דֹּדָֽתְךָ֖ הִֽוא׃
+TOK: 0:עֶרְוַ֥ת 1:אֲחִֽי־ 2:אָבִ֖יךָ 3:לֹ֣א 4:תְגַלֵּ֑ה 5:אֶל־ 6:אִשְׁתּוֹ֙ 7:לֹ֣א 8:תִקְרָ֔ב 9:דֹּדָֽתְךָ֖ 10:הִֽוא׃
+EN: You must not dishonor your#0 father’s brother by approaching his wife to have sexual relations with her; she is your#1 aunt.
+g 0 4 = You must + dishonor // BSB renders the uncovering idiom as dishonor in the first clause.
+g 1 = brother
+g 2 = your#0 father’s
+g 3 = not
+g 6 = his wife
+g 8 = by approaching
+g 9 = your#1 aunt
+g 10 = she
+s 5 = English approach takes its object directly.
+s 7 = BSB gives a single negation scope over the two actions.
+t to have sexual relations with her = English spells out the aim of the prohibited approach.
+t is = Supplied copula where the independent pronoun renders she.
+
+@ 18:15
+HE: עֶרְוַ֥ת כַּלָּֽתְךָ֖ לֹ֣א תְגַלֵּ֑ה אֵ֤שֶׁת בִּנְךָ֙ הִ֔וא לֹ֥א תְגַלֶּ֖ה עֶרְוָתָֽהּ׃
+TOK: 0:עֶרְוַ֥ת 1:כַּלָּֽתְךָ֖ 2:לֹ֣א 3:תְגַלֵּ֑ה 4:אֵ֤שֶׁת 5:בִּנְךָ֙ 6:הִ֔וא 7:לֹ֥א 8:תְגַלֶּ֖ה 9:עֶרְוָתָֽהּ׃
+EN: You must not#0 have#0 sexual#0 relations#0 with#0 your#0 daughter-in-law. She is your#1 son’s wife; you are not#1 to have#1 sexual#1 relations#1 with#1 her.
+g 0 3 = You must + have#0 sexual relations with
+g 1 = your#0 daughter-in-law
+g 2 = not#0
+g 4 = wife
+g 5 = your#1 son’s
+g 6 = She
+g 7 = not#1
+g 8 9 = you are + to have sexual relations with her
+t is = Supplied copula where the independent pronoun renders She.
+
+@ 18:16
+HE: עֶרְוַ֥ת אֵֽשֶׁת־אָחִ֖יךָ לֹ֣א תְגַלֵּ֑ה עֶרְוַ֥ת אָחִ֖יךָ הִֽוא׃
+TOK: 0:עֶרְוַ֥ת 1:אֵֽשֶׁת־ 2:אָחִ֖יךָ 3:לֹ֣א 4:תְגַלֵּ֑ה 5:עֶרְוַ֥ת 6:אָחִ֖יךָ 7:הִֽוא׃
+EN: You must not have sexual relations with your#0 brother’s wife; that would shame your#1 brother.
+g 0 4 = You must + have sexual relations with
+g 1 = wife
+g 2 = your#0 brother’s
+g 3 = not
+g 5 = would shame
+g 6 = your#1 brother
+g 7 = that
+
+@ 18:17
+HE: עֶרְוַ֥ת אִשָּׁ֛ה וּבִתָּ֖הּ לֹ֣א תְגַלֵּ֑ה אֶֽת־בַּת־בְּנָ֞הּ וְאֶת־בַּת־בִּתָּ֗הּ לֹ֤א תִקַּח֙ לְגַלּ֣וֹת עֶרְוָתָ֔הּ שַׁאֲרָ֥ה הֵ֖נָּה זִמָּ֥ה הִֽוא
+TOK: 0:עֶרְוַ֥ת 1:אִשָּׁ֛ה 2:וּבִתָּ֖הּ 3:לֹ֣א 4:תְגַלֵּ֑ה 5:אֶֽת־ 6:בַּת־ 7:בְּנָ֞הּ 8:וְאֶת־ 9:בַּת־ 10:בִּתָּ֗הּ 11:לֹ֤א 12:תִקַּח֙ 13:לְגַלּ֣וֹת 14:עֶרְוָתָ֔הּ 15:שַׁאֲרָ֥ה 16:הֵ֖נָּה 17:זִמָּ֥ה 18:הִֽוא
+EN: You#0 must not#0 have#0 sexual#0 relations#0 with#0 both a woman and#0 her#0 daughter#0. You#1 are#0 not#1 to marry her#1 son’s daughter#1 or her#2 daughter’s daughter#2 and#1 have#1 sexual#1 relations#1 with#1 her#3. They are#1 close relatives; it is depraved.
+g 0 4 = You#0 must + have#0 sexual relations with
+g 1 = a woman
+g 2 = and#0 her daughter
+g 3 = not#0
+g 6 = daughter#1
+g 7 = her#1 son’s
+g 8 = or
+g 9 = daughter#2
+g 10 = her#2 daughter’s
+g 11 = not#1
+g 12 = You#1 are + to marry
+g 13 14 = and#1 have sexual relations with her
+g 15 = close relatives
+g 16 = They
+g 17 = depraved
+g 18 = it
+s 5 = The object marker has no English counterpart.
+t both = English marks the paired scope explicitly.
+t are#1 = Supplied copula where the independent pronoun renders They.
+t is = Supplied copula where the independent pronoun renders it.
+
+@ 18:18
+HE: וְאִשָּׁ֥ה אֶל־אֲחֹתָ֖הּ לֹ֣א תִקָּ֑ח לִצְרֹ֗ר לְגַלּ֧וֹת עֶרְוָתָ֛הּ עָלֶ֖יהָ בְּחַיֶּֽיהָ׃
+TOK: 0:וְאִשָּׁ֥ה 1:אֶל־ 2:אֲחֹתָ֖הּ 3:לֹ֣א 4:תִקָּ֑ח 5:לִצְרֹ֗ר 6:לְגַלּ֧וֹת 7:עֶרְוָתָ֛הּ 8:עָלֶ֖יהָ 9:בְּחַיֶּֽיהָ׃
+EN: You must not take your#0 wife’s sister as a rival wife#0 and have sexual relations with her while your#1 wife#1 is still alive.
+g 0 = wife’s
+g 2 = sister
+g 3 = not
+g 4 = You must + take
+g 5 = as a rival wife
+g 6 7 = and have sexual relations with her
+g 9 = while + wife#1 + still alive
+s 1 = BSB expresses the relationship as a possessive with sister.
+s 8 = The relationship to the first wife is implicit in taking a rival.
+t your#0 = English supplies a possessive on the first wife.
+t your#1 = English supplies a possessive on the named referent of the feminine suffix.
+t is = Supplied copula in the temporal clause.
+
+@ 18:19
+HE: וְאֶל־אִשָּׁ֖ה בְּנִדַּ֣ת טֻמְאָתָ֑הּ לֹ֣א תִקְרַ֔ב לְגַלּ֖וֹת עֶרְוָתָֽהּ׃
+TOK: 0:וְאֶל־ 1:אִשָּׁ֖ה 2:בְּנִדַּ֣ת 3:טֻמְאָתָ֑הּ 4:לֹ֣א 5:תִקְרַ֔ב 6:לְגַלּ֖וֹת 7:עֶרְוָתָֽהּ׃
+EN: You must not approach a woman to have sexual relations with her#0 during her#1 menstrual period.
+g 1 = a woman
+g 2 = during + menstrual period
+g 3 = her#1 // BSB expresses the suffix and absorbs the uncleanness into the designation of the period.
+g 4 = not
+g 5 = You must + approach
+g 6 7 = to have sexual relations with her
+s 0 = The destination preposition is implicit after English approach.
+
+@ 18:20
+HE: וְאֶל־אֵ֙שֶׁת֙ עֲמִֽיתְךָ֔ לֹא־תִתֵּ֥ן שְׁכָבְתְּךָ֖ לְזָ֑רַע לְטָמְאָה־בָֽהּ׃
+TOK: 0:וְאֶל־ 1:אֵ֙שֶׁת֙ 2:עֲמִֽיתְךָ֔ 3:לֹא־ 4:תִתֵּ֥ן 5:שְׁכָבְתְּךָ֖ 6:לְזָ֑רַע 7:לְטָמְאָה־ 8:בָֽהּ׃
+EN: You must not lie carnally with#0 your neighbor’s wife and thus defile yourself with#1 her.
+g 0 = with#0
+g 1 = wife
+g 2 = your neighbor’s
+g 3 = not
+g 4 = You must + lie
+g 5 6 = carnally
+g 7 = and thus defile yourself
+g 8 = with#1 her
+
+@ 18:21
+HE: וּמִֽזַּרְעֲךָ֥ לֹא־תִתֵּ֖ן לְהַעֲבִ֣יר לַמֹּ֑לֶךְ וְלֹ֧א תְחַלֵּ֛ל אֶת־שֵׁ֥ם אֱלֹהֶ֖יךָ אֲנִ֥י יְהוָֽה׃
+TOK: 0:וּמִֽזַּרְעֲךָ֥ 1:לֹא־ 2:תִתֵּ֖ן 3:לְהַעֲבִ֣יר 4:לַמֹּ֑לֶךְ 5:וְלֹ֧א 6:תְחַלֵּ֛ל 7:אֶת־ 8:שֵׁ֥ם 9:אֱלֹהֶ֖יךָ 10:אֲנִ֥י 11:יְהוָֽה׃
+EN: You must#0 not#0 give any of#0 your#0 children to#0 be sacrificed to#1 Molech, for you must#1 not#1 profane the#0 name of#1 your#1 God. I am the#1 LORD.
+g 0 = any of your children
+g 1 = not#0
+g 2 = You must + give
+g 3 = to#0 be sacrificed
+g 4 = to#1 Molech
+g 5 = for + not#1
+g 6 = you must + profane
+g 8 = the#0 name
+g 9 = of#1 your God
+g 10 = I
+g 11 = the#1 LORD
+s 7 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 18:22
+HE: וְאֶ֨ת־זָכָ֔ר לֹ֥א תִשְׁכַּ֖ב מִשְׁכְּבֵ֣י אִשָּׁ֑ה תּוֹעֵבָ֖ה הִֽוא׃
+TOK: 0:וְאֶ֨ת־ 1:זָכָ֔ר 2:לֹ֥א 3:תִשְׁכַּ֖ב 4:מִשְׁכְּבֵ֣י 5:אִשָּׁ֑ה 6:תּוֹעֵבָ֖ה 7:הִֽוא׃
+EN: You must not lie with#0 a#0 man as with#1 a#1 woman; that is an abomination.
+g 0 = with#0
+g 1 = a#0 man
+g 2 = not
+g 3 = You must + lie
+g 4 = as with
+g 5 = a#1 woman
+g 6 = an abomination
+g 7 = that
+t is = Supplied copula where the independent pronoun renders that.
+
+@ 18:23
+HE: וּבְכָל־בְּהֵמָ֛ה לֹא־תִתֵּ֥ן שְׁכָבְתְּךָ֖ לְטָמְאָה־בָ֑הּ וְאִשָּׁ֗ה לֹֽא־תַעֲמֹ֞ד לִפְנֵ֧י בְהֵמָ֛ה לְרִבְעָ֖הּ תֶּ֥בֶל הֽוּא׃
+TOK: 0:וּבְכָל־ 1:בְּהֵמָ֛ה 2:לֹא־ 3:תִתֵּ֥ן 4:שְׁכָבְתְּךָ֖ 5:לְטָמְאָה־ 6:בָ֑הּ 7:וְאִשָּׁ֗ה 8:לֹֽא־ 9:תַעֲמֹ֞ד 10:לִפְנֵ֧י 11:בְהֵמָ֛ה 12:לְרִבְעָ֖הּ 13:תֶּ֥בֶל 14:הֽוּא׃
+EN: You must#0 not#0 lie carnally with#0 any animal#0, thus defiling yourself with#1 it#0; a#0 woman must#1 not#1 stand before an animal#1 to mate with#2 it#1; that is a#1 perversion.
+g 0 = with#0 any
+g 1 = animal#0
+g 2 = not#0
+g 3 = You must + lie
+g 4 = carnally
+g 5 = thus defiling yourself
+g 6 = with#1 it
+g 7 = a#0 woman
+g 8 = not#1
+g 9 = must#1 + stand
+g 10 = before
+g 11 = an animal
+g 12 = to mate with it
+g 13 = a#1 perversion
+g 14 = that
+t is = Supplied copula where the independent pronoun renders that.
+
+@ 18:24
+HE: אַל־תִּֽטַּמְּא֖וּ בְּכָל־אֵ֑לֶּה כִּ֤י בְכָל־אֵ֙לֶּה֙ נִטְמְא֣וּ הַגּוֹיִ֔ם אֲשֶׁר־אֲנִ֥י מְשַׁלֵּ֖חַ מִפְּנֵיכֶֽם׃
+TOK: 0:אַל־ 1:תִּֽטַּמְּא֖וּ 2:בְּכָל־ 3:אֵ֑לֶּה 4:כִּ֤י 5:בְכָל־ 6:אֵ֙לֶּה֙ 7:נִטְמְא֣וּ 8:הַגּוֹיִ֔ם 9:אֲשֶׁר־ 10:אֲנִ֥י 11:מְשַׁלֵּ֖חַ 12:מִפְּנֵיכֶֽם׃
+EN: Do not defile yourselves by#0 any of these#0 practices, for by#1 all these#1 things the nations I am driving out before you have defiled themselves.
+g 0 = Do not
+g 1 = defile yourselves
+g 2 = by#0 any of
+g 3 = these#0 practices // The common noun makes the referent of these explicit.
+g 4 = for
+g 5 = by#1 all
+g 6 = these#1 things
+g 7 = have defiled themselves
+g 8 = the nations
+g 10 = I
+g 11 = am driving out
+g 12 = before you
+s 9 = The English relative clause leaves that unspoken.
+
+@ 18:25
+HE: וַתִּטְמָ֣א הָאָ֔רֶץ וָאֶפְקֹ֥ד עֲוֺנָ֖הּ עָלֶ֑יהָ וַתָּקִ֥א הָאָ֖רֶץ אֶת־יֹשְׁבֶֽיהָ׃
+TOK: 0:וַתִּטְמָ֣א 1:הָאָ֔רֶץ 2:וָאֶפְקֹ֥ד 3:עֲוֺנָ֖הּ 4:עָלֶ֑יהָ 5:וַתָּקִ֥א 6:הָאָ֖רֶץ 7:אֶת־ 8:יֹשְׁבֶֽיהָ׃
+EN: Even the#0 land#0 has become defiled, so I am punishing it for its#0 sin, and the#1 land#1 will vomit out its#1 inhabitants.
+g 0 = Even + has become defiled
+g 1 = the#0 land
+g 2 = so I am punishing
+g 3 = for its sin
+g 4 = it
+g 5 = and + will vomit out
+g 6 = the#1 land
+g 8 = its#1 inhabitants
+s 7 = The object marker has no English counterpart.
+
+@ 18:26
+HE: וּשְׁמַרְתֶּ֣ם אַתֶּ֗ם אֶת־חֻקֹּתַי֙ וְאֶת־מִשְׁפָּטַ֔י וְלֹ֣א תַעֲשׂ֔וּ מִכֹּ֥ל הַתּוֹעֵבֹ֖ת הָאֵ֑לֶּה הָֽאֶזְרָ֔ח וְהַגֵּ֖ר הַגָּ֥ר בְּתוֹכְכֶֽם׃
+TOK: 0:וּשְׁמַרְתֶּ֣ם 1:אַתֶּ֗ם 2:אֶת־ 3:חֻקֹּתַי֙ 4:וְאֶת־ 5:מִשְׁפָּטַ֔י 6:וְלֹ֣א 7:תַעֲשׂ֔וּ 8:מִכֹּ֥ל 9:הַתּוֹעֵבֹ֖ת 10:הָאֵ֑לֶּה 11:הָֽאֶזְרָ֔ח 12:וְהַגֵּ֖ר 13:הַגָּ֥ר 14:בְּתוֹכְכֶֽם׃
+EN: But you#0 are to keep My statutes and#0 ordinances, and#1 you#1 must not commit any of these abominations—neither your native-born nor the foreigner who lives among you#2.
+g 0 = But + are to keep
+g 1 = you#0
+g 3 = My statutes
+g 4 = and#0
+g 5 = ordinances
+g 6 = and#1 + not
+g 7 = you#1 must + commit
+g 8 = any of
+g 9 = abominations
+g 10 = these
+g 11 = native-born
+g 12 = nor the foreigner
+g 13 = who lives
+g 14 = among you
+s 2 = The object marker has no English counterpart.
+t neither your = English supplies the negative coordination and possessive before the native-born.
+
+@ 18:27
+HE: כִּ֚י אֶת־כָּל־הַתּוֹעֵבֹ֣ת הָאֵ֔ל עָשׂ֥וּ אַנְשֵֽׁי־הָאָ֖רֶץ אֲשֶׁ֣ר לִפְנֵיכֶ֑ם וַתִּטְמָ֖א הָאָֽרֶץ׃
+TOK: 0:כִּ֚י 1:אֶת־ 2:כָּל־ 3:הַתּוֹעֵבֹ֣ת 4:הָאֵ֔ל 5:עָשׂ֥וּ 6:אַנְשֵֽׁי־ 7:הָאָ֖רֶץ 8:אֲשֶׁ֣ר 9:לִפְנֵיכֶ֑ם 10:וַתִּטְמָ֖א 11:הָאָֽרֶץ׃
+EN: For the#0 men who were in the#1 land#0 before you committed all these abominations, and the#2 land#1 has become defiled.
+g 0 = For
+g 2 = all
+g 3 = abominations
+g 4 = these
+g 5 = committed
+g 6 = the#0 men
+g 7 = in the land
+g 8 = who
+g 9 = before you
+g 10 = and + has become defiled
+g 11 = the#2 land
+s 1 = The object marker has no English counterpart.
+t were = Supplied copula in the relative clause.
+
+@ 18:28
+HE: וְלֹֽא־תָקִ֤יא הָאָ֙רֶץ֙ אֶתְכֶ֔ם בְּטַֽמַּאֲכֶ֖ם אֹתָ֑הּ כַּאֲשֶׁ֥ר קָאָ֛ה אֶת־הַגּ֖וֹי אֲשֶׁ֥ר לִפְנֵיכֶֽם׃
+TOK: 0:וְלֹֽא־ 1:תָקִ֤יא 2:הָאָ֙רֶץ֙ 3:אֶתְכֶ֔ם 4:בְּטַֽמַּאֲכֶ֖ם 5:אֹתָ֑הּ 6:כַּאֲשֶׁ֥ר 7:קָאָ֛ה 8:אֶת־ 9:הַגּ֖וֹי 10:אֲשֶׁ֥ר 11:לִפְנֵיכֶֽם׃
+EN: So if you#0 defile the#0 land, it#0 will vomit you#1 out#0 as it#1 spewed out#1 the#1 nations before you#2.
+g 0 = So // BSB recasts the negative consequence as an affirmative consequence of a condition.
+g 1 = will vomit + out#0
+g 2 = it#0
+g 3 = you#1
+g 4 = you#0 defile
+g 5 = the#0 land // BSB names the referent of the feminine object pronoun.
+g 6 = as
+g 7 = it#1 spewed out
+g 9 = the#1 nations
+g 11 = before you
+s 8 = The object marker has no English counterpart.
+s 10 = BSB gives the relative location as a phrase modifying the nations.
+t if = English makes the recast condition explicit.
+
+@ 18:29
+HE: כִּ֚י כָּל־אֲשֶׁ֣ר יַעֲשֶׂ֔ה מִכֹּ֥ל הַתּוֹעֵב֖וֹת הָאֵ֑לֶּה וְנִכְרְת֛וּ הַנְּפָשׁ֥וֹת הָעֹשֹׂ֖ת מִקֶּ֥רֶב עַמָּֽם׃
+TOK: 0:כִּ֚י 1:כָּל־ 2:אֲשֶׁ֣ר 3:יַעֲשֶׂ֔ה 4:מִכֹּ֥ל 5:הַתּוֹעֵב֖וֹת 6:הָאֵ֑לֶּה 7:וְנִכְרְת֛וּ 8:הַנְּפָשׁ֥וֹת 9:הָעֹשֹׂ֖ת 10:מִקֶּ֥רֶב 11:עַמָּֽם׃
+EN: Therefore anyone who commits any of these abominations must be cut off from among his people.
+g 0 = Therefore
+g 1 = anyone
+g 2 = who
+g 3 = commits
+g 4 = any of
+g 5 = abominations
+g 6 = these
+g 7 = must be cut off
+g 10 = from among
+g 11 = his people
+s 8 9 = BSB states the person doing the prohibited actions once as the shared subject.
+
+@ 18:30
+HE: וּשְׁמַרְתֶּ֣ם אֶת־מִשְׁמַרְתִּ֗י לְבִלְתִּ֨י עֲשׂ֜וֹת מֵחֻקּ֤וֹת הַתּֽוֹעֵבֹת֙ אֲשֶׁ֣ר נַעֲשׂ֣וּ לִפְנֵיכֶ֔ם וְלֹ֥א תִֽטַּמְּא֖וּ בָּהֶ֑ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וּשְׁמַרְתֶּ֣ם 1:אֶת־ 2:מִשְׁמַרְתִּ֗י 3:לְבִלְתִּ֨י 4:עֲשׂ֜וֹת 5:מֵחֻקּ֤וֹת 6:הַתּֽוֹעֵבֹת֙ 7:אֲשֶׁ֣ר 8:נַעֲשׂ֣וּ 9:לִפְנֵיכֶ֔ם 10:וְלֹ֥א 11:תִֽטַּמְּא֖וּ 12:בָּהֶ֑ם 13:אֲנִ֖י 14:יְהוָ֥ה 15:אֱלֹהֵיכֶֽם׃
+EN: You must keep My charge not#0 to practice any of the#0 abominable customs that#0 were practiced before you#0, so that#1 you#1 do not#1 defile yourselves by them. I am the#1 LORD your God.”
+g 0 = You must keep
+g 2 = My charge
+g 3 = not#0
+g 4 = to practice
+g 5 = of + customs
+g 6 = the#0 abominable
+g 7 = that#0
+g 8 = were practiced
+g 9 = before you
+g 10 = so that + not#1
+g 11 = you#1 do + defile yourselves
+g 12 = by them
+g 13 = I
+g 14 = the#1 LORD
+g 15 = your God
+s 1 = The object marker has no English counterpart.
+t any = English supplies a partitive quantifier for the customs.
+t am = Supplied copula in the LORD's self-identification.

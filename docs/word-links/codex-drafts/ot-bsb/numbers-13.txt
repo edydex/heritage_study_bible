@@ -1,0 +1,575 @@
+# Old Testament BSB review: Numbers 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = Reporting infinitive “saying” is implicit after “said.”
+
+@ 13:2
+HE: שְׁלַח־לְךָ֣ אֲנָשִׁ֗ים וְיָתֻ֙רוּ֙ אֶת־אֶ֣רֶץ כְּנַ֔עַן אֲשֶׁר־אֲנִ֥י נֹתֵ֖ן לִבְנֵ֣י יִשְׂרָאֵ֑ל אִ֣ישׁ אֶחָד֩ אִ֨ישׁ אֶחָ֜ד לְמַטֵּ֤ה אֲבֹתָיו֙ תִּשְׁלָ֔חוּ כֹּ֖ל נָשִׂ֥יא בָהֶֽם׃
+TOK: 0:שְׁלַח־ 1:לְךָ֣ 2:אֲנָשִׁ֗ים 3:וְיָתֻ֙רוּ֙ 4:אֶת־ 5:אֶ֣רֶץ 6:כְּנַ֔עַן 7:אֲשֶׁר־ 8:אֲנִ֥י 9:נֹתֵ֖ן 10:לִבְנֵ֣י 11:יִשְׂרָאֵ֑ל 12:אִ֣ישׁ 13:אֶחָד֩ 14:אִ֨ישׁ 15:אֶחָ֜ד 16:לְמַטֵּ֤ה 17:אֲבֹתָיו֙ 18:תִּשְׁלָ֔חוּ 19:כֹּ֖ל 20:נָשִׂ֥יא 21:בָהֶֽם׃
+EN: “Send out#0 for yourself men to#0 spy out#1 the#0 land of#0 Canaan, which I am giving to#1 the#1 Israelites. From each of#1 their fathers’ tribes send one man who is a leader among them.”
+g 0 = Send out
+g 1 = for yourself
+g 2 = men
+g 3 = to#0 spy out
+s 4 = Direct-object marker has no English word.
+g 5 = the#0 land
+g 6 = of#0 Canaan
+g 7 = which
+g 8 = I
+g 9 = am giving
+g 10 11 = to#1 the Israelites
+g 12 13 14 15 = each + one man // The doubled formula distributes one man to each tribe.
+g 16 = From + tribes
+g 17 = of#1 their fathers
+g 18 = send
+s 19 = The second distributive “each” is implicit in the leadership requirement.
+g 20 = a leader
+g 21 = among them
+t who is = English supplies the relative and copula before “a leader.”
+
+@ 13:3
+HE: וַיִּשְׁלַ֨ח אֹתָ֥ם מֹשֶׁ֛ה מִמִּדְבַּ֥ר פָּארָ֖ן עַל־פִּ֣י יְהוָ֑ה כֻּלָּ֣ם אֲנָשִׁ֔ים רָאשֵׁ֥י בְנֵֽי־יִשְׂרָאֵ֖ל הֵֽמָּה׃
+TOK: 0:וַיִּשְׁלַ֨ח 1:אֹתָ֥ם 2:מֹשֶׁ֛ה 3:מִמִּדְבַּ֥ר 4:פָּארָ֖ן 5:עַל־ 6:פִּ֣י 7:יְהוָ֑ה 8:כֻּלָּ֣ם 9:אֲנָשִׁ֔ים 10:רָאשֵׁ֥י 11:בְנֵֽי־ 12:יִשְׂרָאֵ֖ל 13:הֵֽמָּה׃
+EN: So at the#0 consent of#0 the#1 LORD, Moses sent them out from the#2 Wilderness of#1 Paran. All the#3 men were leaders of#2 the#4 Israelites,
+g 0 = So + sent + out
+g 1 = them
+g 2 = Moses
+g 3 = from the Wilderness
+g 4 = of#1 Paran
+g 5 = at
+g 6 = the#0 consent
+g 7 = of#0 the LORD
+g 8 = All
+g 9 = the#3 men
+g 10 = leaders
+g 11 12 = of#2 the Israelites
+g 13 = were
+
+@ 13:4
+HE: וְאֵ֖לֶּה שְׁמוֹתָ֑ם לְמַטֵּ֣ה רְאוּבֵ֔ן שַׁמּ֖וּעַ בֶּן־זַכּֽוּר׃
+TOK: 0:וְאֵ֖לֶּה 1:שְׁמוֹתָ֑ם 2:לְמַטֵּ֣ה 3:רְאוּבֵ֔ן 4:שַׁמּ֖וּעַ 5:בֶּן־ 6:זַכּֽוּר׃
+EN: and these were their names:  From the tribe of#0 Reuben, Shammua son of#1 Zaccur;
+g 0 = and these
+g 1 = their names
+g 2 = From the tribe
+g 3 = of#0 Reuben
+g 4 = Shammua
+g 5 = son
+g 6 = of#1 Zaccur
+t were = Supplied copula before “their names.”
+
+@ 13:5
+HE: לְמַטֵּ֣ה שִׁמְע֔וֹן שָׁפָ֖ט בֶּן־חוֹרִֽי׃
+TOK: 0:לְמַטֵּ֣ה 1:שִׁמְע֔וֹן 2:שָׁפָ֖ט 3:בֶּן־ 4:חוֹרִֽי׃
+EN: from the tribe of#0 Simeon, Shaphat son of#1 Hori;
+g 0 = from the tribe
+g 1 = of#0 Simeon
+g 2 = Shaphat
+g 3 = son
+g 4 = of#1 Hori
+
+@ 13:6
+HE: לְמַטֵּ֣ה יְהוּדָ֔ה כָּלֵ֖ב בֶּן־יְפֻנֶּֽה׃
+TOK: 0:לְמַטֵּ֣ה 1:יְהוּדָ֔ה 2:כָּלֵ֖ב 3:בֶּן־ 4:יְפֻנֶּֽה׃
+EN: from the tribe of#0 Judah, Caleb son of#1 Jephunneh;
+g 0 = from the tribe
+g 1 = of#0 Judah
+g 2 = Caleb
+g 3 = son
+g 4 = of#1 Jephunneh
+
+@ 13:7
+HE: לְמַטֵּ֣ה יִשָּׂשכָ֔ר יִגְאָ֖ל בֶּן־יוֹסֵֽף׃
+TOK: 0:לְמַטֵּ֣ה 1:יִשָּׂשכָ֔ר 2:יִגְאָ֖ל 3:בֶּן־ 4:יוֹסֵֽף׃
+EN: from the tribe of#0 Issachar, Igal son of#1 Joseph;
+g 0 = from the tribe
+g 1 = of#0 Issachar
+g 2 = Igal
+g 3 = son
+g 4 = of#1 Joseph
+
+@ 13:8
+HE: לְמַטֵּ֥ה אֶפְרָ֖יִם הוֹשֵׁ֥עַ בִּן־נֽוּן׃
+TOK: 0:לְמַטֵּ֥ה 1:אֶפְרָ֖יִם 2:הוֹשֵׁ֥עַ 3:בִּן־ 4:נֽוּן׃
+EN: from the tribe of#0 Ephraim, Hoshea son of#1 Nun;
+g 0 = from the tribe
+g 1 = of#0 Ephraim
+g 2 = Hoshea
+g 3 = son
+g 4 = of#1 Nun
+
+@ 13:9
+HE: לְמַטֵּ֣ה בִנְיָמִ֔ן פַּלְטִ֖י בֶּן־רָפֽוּא׃
+TOK: 0:לְמַטֵּ֣ה 1:בִנְיָמִ֔ן 2:פַּלְטִ֖י 3:בֶּן־ 4:רָפֽוּא׃
+EN: from the tribe of#0 Benjamin, Palti son of#1 Raphu;
+g 0 = from the tribe
+g 1 = of#0 Benjamin
+g 2 = Palti
+g 3 = son
+g 4 = of#1 Raphu
+
+@ 13:10
+HE: לְמַטֵּ֣ה זְבוּלֻ֔ן גַּדִּיאֵ֖ל בֶּן־סוֹדִֽי׃
+TOK: 0:לְמַטֵּ֣ה 1:זְבוּלֻ֔ן 2:גַּדִּיאֵ֖ל 3:בֶּן־ 4:סוֹדִֽי׃
+EN: from the tribe of#0 Zebulun, Gaddiel son of#1 Sodi;
+g 0 = from the tribe
+g 1 = of#0 Zebulun
+g 2 = Gaddiel
+g 3 = son
+g 4 = of#1 Sodi
+
+@ 13:11
+HE: לְמַטֵּ֥ה יוֹסֵ֖ף לְמַטֵּ֣ה מְנַשֶּׁ֑ה גַּדִּ֖י בֶּן־סוּסִֽי׃
+TOK: 0:לְמַטֵּ֥ה 1:יוֹסֵ֖ף 2:לְמַטֵּ֣ה 3:מְנַשֶּׁ֑ה 4:גַּדִּ֖י 5:בֶּן־ 6:סוּסִֽי׃
+EN: from the tribe#0 of#0 Manasseh (a tribe#1 of#1 Joseph), Gaddi son of#2 Susi;
+g 0 = a tribe
+g 1 = of#1 Joseph
+g 2 = from the tribe
+g 3 = of#0 Manasseh
+g 4 = Gaddi
+g 5 = son
+g 6 = of#2 Susi
+
+@ 13:12
+HE: לְמַטֵּ֣ה דָ֔ן עַמִּיאֵ֖ל בֶּן־גְּמַלִּֽי׃
+TOK: 0:לְמַטֵּ֣ה 1:דָ֔ן 2:עַמִּיאֵ֖ל 3:בֶּן־ 4:גְּמַלִּֽי׃
+EN: from the tribe of#0 Dan, Ammiel son of#1 Gemalli;
+g 0 = from the tribe
+g 1 = of#0 Dan
+g 2 = Ammiel
+g 3 = son
+g 4 = of#1 Gemalli
+
+@ 13:13
+HE: לְמַטֵּ֣ה אָשֵׁ֔ר סְת֖וּר בֶּן־מִיכָאֵֽל׃
+TOK: 0:לְמַטֵּ֣ה 1:אָשֵׁ֔ר 2:סְת֖וּר 3:בֶּן־ 4:מִיכָאֵֽל׃
+EN: from the tribe of#0 Asher, Sethur son of#1 Michael;
+g 0 = from the tribe
+g 1 = of#0 Asher
+g 2 = Sethur
+g 3 = son
+g 4 = of#1 Michael
+
+@ 13:14
+HE: לְמַטֵּ֣ה נַפְתָּלִ֔י נַחְבִּ֖י בֶּן־וָפְסִֽי׃
+TOK: 0:לְמַטֵּ֣ה 1:נַפְתָּלִ֔י 2:נַחְבִּ֖י 3:בֶּן־ 4:וָפְסִֽי׃
+EN: from the tribe of#0 Naphtali, Nahbi son of#1 Vophsi;
+g 0 = from the tribe
+g 1 = of#0 Naphtali
+g 2 = Nahbi
+g 3 = son
+g 4 = of#1 Vophsi
+
+@ 13:15
+HE: לְמַטֵּ֣ה גָ֔ד גְּאוּאֵ֖ל בֶּן־מָכִֽי׃
+TOK: 0:לְמַטֵּ֣ה 1:גָ֔ד 2:גְּאוּאֵ֖ל 3:בֶּן־ 4:מָכִֽי׃
+EN: and from the tribe of#0 Gad, Geuel son of#1 Machi.
+g 0 = from the tribe
+g 1 = of#0 Gad
+g 2 = Geuel
+g 3 = son
+g 4 = of#1 Machi
+t and = English closes the roster with a conjunction absent in Hebrew.
+
+@ 13:16
+HE: אֵ֚לֶּה שְׁמ֣וֹת הָֽאֲנָשִׁ֔ים אֲשֶׁר־שָׁלַ֥ח מֹשֶׁ֖ה לָת֣וּר אֶת־הָאָ֑רֶץ וַיִּקְרָ֥א מֹשֶׁ֛ה לְהוֹשֵׁ֥עַ בִּן־נ֖וּן יְהוֹשֻֽׁעַ׃
+TOK: 0:אֵ֚לֶּה 1:שְׁמ֣וֹת 2:הָֽאֲנָשִׁ֔ים 3:אֲשֶׁר־ 4:שָׁלַ֥ח 5:מֹשֶׁ֖ה 6:לָת֣וּר 7:אֶת־ 8:הָאָ֑רֶץ 9:וַיִּקְרָ֥א 10:מֹשֶׁ֛ה 11:לְהוֹשֵׁ֥עַ 12:בִּן־ 13:נ֖וּן 14:יְהוֹשֻֽׁעַ׃
+EN: These were the#0 names of#0 the#1 men Moses#0 sent to#0 spy out the#2 land; and Moses#1 gave to#1 Hoshea son of#1 Nun the#3 name Joshua.
+g 0 = These
+g 1 = the#0 names
+g 2 = of#0 the men
+s 3 = The relative introducing “Moses sent” is unexpressed.
+g 4 = sent
+g 5 = Moses#0
+g 6 = to#0 spy out
+s 7 = Direct-object marker has no English word.
+g 8 = the#2 land
+g 9 = and + gave + the#3 name
+g 10 = Moses#1
+g 11 = to#1 Hoshea
+g 12 = son
+g 13 = of#1 Nun
+g 14 = Joshua
+t were = Supplied copula before “the names.”
+
+@ 13:17
+HE: וַיִּשְׁלַ֤ח אֹתָם֙ מֹשֶׁ֔ה לָת֖וּר אֶת־אֶ֣רֶץ כְּנָ֑עַן וַיֹּ֣אמֶר אֲלֵהֶ֗ם עֲל֥וּ זֶה֙ בַּנֶּ֔גֶב וַעֲלִיתֶ֖ם אֶת־הָהָֽר׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:אֹתָם֙ 2:מֹשֶׁ֔ה 3:לָת֖וּר 4:אֶת־ 5:אֶ֣רֶץ 6:כְּנָ֑עַן 7:וַיֹּ֣אמֶר 8:אֲלֵהֶ֗ם 9:עֲל֥וּ 10:זֶה֙ 11:בַּנֶּ֔גֶב 12:וַעֲלִיתֶ֖ם 13:אֶת־ 14:הָהָֽר׃
+EN: When Moses sent them#0 to spy out the#0 land of Canaan, he told them#1, “Go up through the#1 Negev and into the#2 hill country.
+g 0 = When + sent
+g 1 = them#0
+g 2 = Moses
+g 3 = to spy out
+s 4 13 = Direct-object markers have no English word.
+g 5 = the#0 land
+g 6 = of Canaan
+g 7 = he told
+g 8 = them#1
+g 9 = Go up
+s 10 = “This way” is implicit in the named route.
+g 11 = through the Negev
+g 12 = and into
+g 14 = the#2 hill country
+
+@ 13:18
+HE: וּרְאִיתֶ֥ם אֶת־הָאָ֖רֶץ מַה־הִ֑וא וְאֶת־הָעָם֙ הַיֹּשֵׁ֣ב עָלֶ֔יהָ הֶחָזָ֥ק הוּא֙ הֲרָפֶ֔ה הַמְעַ֥ט ה֖וּא אִם־רָֽב׃
+TOK: 0:וּרְאִיתֶ֥ם 1:אֶת־ 2:הָאָ֖רֶץ 3:מַה־ 4:הִ֑וא 5:וְאֶת־ 6:הָעָם֙ 7:הַיֹּשֵׁ֣ב 8:עָלֶ֔יהָ 9:הֶחָזָ֥ק 10:הוּא֙ 11:הֲרָפֶ֔ה 12:הַמְעַ֥ט 13:ה֖וּא 14:אִם־ 15:רָֽב׃
+EN: See what the land is like and whether its people are strong or#0 weak, few or#1 many.
+g 0 = See
+s 1 = Direct-object marker has no English word.
+g 2 = the land
+g 3 = what + like
+g 4 = is
+g 5 = and
+g 6 = people
+s 7 = “Inhabiting” is implicit where the BSB says “its people.”
+g 8 = its // The land is the referent of the pronoun suffix “on it.”
+g 9 = whether + strong
+g 10 = are
+g 11 = or#0 weak
+g 12 = few
+s 13 = Repeated resumptive pronoun, with the earlier copula serving both pairs of adjectives.
+g 14 = or#1
+g 15 = many
+
+@ 13:19
+HE: וּמָ֣ה הָאָ֗רֶץ אֲשֶׁר־הוּא֙ יֹשֵׁ֣ב בָּ֔הּ הֲטוֹבָ֥ה הִ֖וא אִם־רָעָ֑ה וּמָ֣ה הֶֽעָרִ֗ים אֲשֶׁר־הוּא֙ יוֹשֵׁ֣ב בָּהֵ֔נָּה הַבְּמַֽחֲנִ֖ים אִ֥ם בְּמִבְצָרִֽים׃
+TOK: 0:וּמָ֣ה 1:הָאָ֗רֶץ 2:אֲשֶׁר־ 3:הוּא֙ 4:יֹשֵׁ֣ב 5:בָּ֔הּ 6:הֲטוֹבָ֥ה 7:הִ֖וא 8:אִם־ 9:רָעָ֑ה 10:וּמָ֣ה 11:הֶֽעָרִ֗ים 12:אֲשֶׁר־ 13:הוּא֙ 14:יוֹשֵׁ֣ב 15:בָּהֵ֔נָּה 16:הַבְּמַֽחֲנִ֖ים 17:אִ֥ם 18:בְּמִבְצָרִֽים׃
+EN: Is the#0 land where#0 they#0 live good or#0 bad? Are the#1 cities where#1 they#1 dwell open camps or#1 fortifications?
+s 0 = The opening “and what” is implicit in the English question.
+g 1 = the#0 land
+g 2 = where#0
+g 3 = they#0
+g 4 = live
+s 5 = “In it” is implicit in the relative construction “where they live.”
+g 6 = good
+g 7 = Is
+g 8 = or#0
+g 9 = bad
+s 10 = The opening “and what” is implicit in the second English question.
+g 11 = the#1 cities
+g 12 = where#1
+g 13 = they#1
+g 14 = dwell
+s 15 = “In them” is implicit in the relative construction “where they dwell.”
+g 16 = open camps
+g 17 = or#1
+g 18 = fortifications
+t Are = Supplied copula linking the subject to the two alternatives.
+
+@ 13:20
+HE: וּמָ֣ה הָ֠אָרֶץ הַשְּׁמֵנָ֨ה הִ֜וא אִם־רָזָ֗ה הֲיֵֽשׁ־בָּ֥הּ עֵץ֙ אִם־אַ֔יִן וְהִ֨תְחַזַּקְתֶּ֔ם וּלְקַחְתֶּ֖ם מִפְּרִ֣י הָאָ֑רֶץ וְהַ֨יָּמִ֔ים יְמֵ֖י בִּכּוּרֵ֥י עֲנָבִֽים׃
+TOK: 0:וּמָ֣ה 1:הָ֠אָרֶץ 2:הַשְּׁמֵנָ֨ה 3:הִ֜וא 4:אִם־ 5:רָזָ֗ה 6:הֲיֵֽשׁ־ 7:בָּ֥הּ 8:עֵץ֙ 9:אִם־ 10:אַ֔יִן 11:וְהִ֨תְחַזַּקְתֶּ֔ם 12:וּלְקַחְתֶּ֖ם 13:מִפְּרִ֣י 14:הָאָ֑רֶץ 15:וְהַ֨יָּמִ֔ים 16:יְמֵ֖י 17:בִּכּוּרֵ֥י 18:עֲנָבִֽים׃
+EN: Is the#0 soil fertile or#0 unproductive? Are there trees in it or#1 not? Be courageous, and bring back some of#0 the#1 fruit of#1 the#2 land.” (It was the#3 season for the#4 first ripe grapes.)
+s 0 = The opening “and what” is implicit in the English question.
+g 1 = the#0 soil
+g 2 = fertile
+g 3 = Is
+g 4 = or#0
+g 5 = unproductive
+g 6 = Are there
+g 7 = in it
+g 8 = trees
+g 9 = or#1
+g 10 = not
+g 11 = Be courageous
+g 12 = and bring back
+g 13 = some of the fruit
+g 14 = of#1 the land
+g 15 16 = the#3 season
+g 17 = for the first ripe
+g 18 = grapes
+t It was = Subject and copula supplied in the statement of the season.
+
+@ 13:21
+HE: וַֽיַּעֲל֖וּ וַיָּתֻ֣רוּ אֶת־הָאָ֑רֶץ מִמִּדְבַּר־צִ֥ן עַד־רְחֹ֖ב לְבֹ֥א חֲמָֽת׃
+TOK: 0:וַֽיַּעֲל֖וּ 1:וַיָּתֻ֣רוּ 2:אֶת־ 3:הָאָ֑רֶץ 4:מִמִּדְבַּר־ 5:צִ֥ן 6:עַד־ 7:רְחֹ֖ב 8:לְבֹ֥א 9:חֲמָֽת׃
+EN: So they went up and spied out the#0 land from the#1 Wilderness of Zin as#0 far as#1 Rehob, toward Lebo-hamath.
+g 0 = So they went up
+g 1 = and spied out
+s 2 = Direct-object marker has no English word.
+g 3 = the#0 land
+g 4 = from the Wilderness
+g 5 = of Zin
+g 6 = as far as
+g 7 = Rehob
+g 8 9 = toward Lebo-hamath
+
+@ 13:22
+HE: וַיַּעֲל֣וּ בַנֶּגֶב֮ וַיָּבֹ֣א עַד־חֶבְרוֹן֒ וְשָׁ֤ם אֲחִימַן֙ שֵׁשַׁ֣י וְתַלְמַ֔י יְלִידֵ֖י הָעֲנָ֑ק וְחֶבְר֗וֹן שֶׁ֤בַע שָׁנִים֙ נִבְנְתָ֔ה לִפְנֵ֖י צֹ֥עַן מִצְרָֽיִם׃
+TOK: 0:וַיַּעֲל֣וּ 1:בַנֶּגֶב֮ 2:וַיָּבֹ֣א 3:עַד־ 4:חֶבְרוֹן֒ 5:וְשָׁ֤ם 6:אֲחִימַן֙ 7:שֵׁשַׁ֣י 8:וְתַלְמַ֔י 9:יְלִידֵ֖י 10:הָעֲנָ֑ק 11:וְחֶבְר֗וֹן 12:שֶׁ֤בַע 13:שָׁנִים֙ 14:נִבְנְתָ֔ה 15:לִפְנֵ֖י 16:צֹ֥עַן 17:מִצְרָֽיִם׃
+EN: They went up through the#0 Negev and#0 came to Hebron, where Ahiman, Sheshai, and#1 Talmai, the#1 descendants of Anak, dwelled. It had been built seven years before Zoan in Egypt.
+g 0 = They went up
+g 1 = through the Negev
+g 2 = and#0 came
+g 3 = to
+g 4 = Hebron
+g 5 = where
+g 6 = Ahiman
+g 7 = Sheshai
+g 8 = and#1 Talmai
+g 9 = the#1 descendants
+g 10 = of Anak
+g 11 = It // The explicit “Hebron” is resumed by BSB's pronoun.
+g 12 = seven
+g 13 = years
+g 14 = had been built
+g 15 = before
+g 16 = Zoan
+g 17 = in Egypt
+t dwelled = English verbalizes the source's “there [were]” nominal clause.
+
+@ 13:23
+HE: וַיָּבֹ֜אוּ עַד־נַ֣חַל אֶשְׁכֹּ֗ל וַיִּכְרְת֨וּ מִשָּׁ֤ם זְמוֹרָה֙ וְאֶשְׁכּ֤וֹל עֲנָבִים֙ אֶחָ֔ד וַיִּשָּׂאֻ֥הוּ בַמּ֖וֹט בִּשְׁנָ֑יִם וּמִן־הָרִמֹּנִ֖ים וּמִן־הַתְּאֵנִֽים׃
+TOK: 0:וַיָּבֹ֜אוּ 1:עַד־ 2:נַ֣חַל 3:אֶשְׁכֹּ֗ל 4:וַיִּכְרְת֨וּ 5:מִשָּׁ֤ם 6:זְמוֹרָה֙ 7:וְאֶשְׁכּ֤וֹל 8:עֲנָבִים֙ 9:אֶחָ֔ד 10:וַיִּשָּׂאֻ֥הוּ 11:בַמּ֖וֹט 12:בִּשְׁנָ֑יִם 13:וּמִן־ 14:הָרִמֹּנִ֖ים 15:וּמִן־ 16:הַתְּאֵנִֽים׃
+EN: When they#0 came to the Valley of#0 Eshcol, they#1 cut down a#0 branch with a#1 single cluster of#1 grapes, which they#2 carried on a#2 pole between two men. They also took some pomegranates and figs.
+g 0 = When they came
+g 1 = to
+g 2 = the Valley
+g 3 = of#0 Eshcol
+g 4 = they#1 cut down
+s 5 = “From there” is implied by the place stated in the preceding clause.
+g 6 = a#0 branch
+g 7 = with a + cluster
+g 8 = of#1 grapes
+g 9 = single
+g 10 = which they carried
+g 11 = on a pole
+g 12 = between two men
+g 13 = also + some
+g 14 = pomegranates
+g 15 = and
+g 16 = figs
+t They = The elliptical “and from the pomegranates” has no written subject.
+t took = English supplies a verb in the elliptical second clause.
+
+@ 13:24
+HE: לַמָּק֣וֹם הַה֔וּא קָרָ֖א נַ֣חַל אֶשְׁכּ֑וֹל עַ֚ל אֹד֣וֹת הָֽאֶשְׁכּ֔וֹל אֲשֶׁר־כָּרְת֥וּ מִשָּׁ֖ם בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:לַמָּק֣וֹם 1:הַה֔וּא 2:קָרָ֖א 3:נַ֣חַל 4:אֶשְׁכּ֑וֹל 5:עַ֚ל 6:אֹד֣וֹת 7:הָֽאֶשְׁכּ֔וֹל 8:אֲשֶׁר־ 9:כָּרְת֥וּ 10:מִשָּׁ֖ם 11:בְּנֵ֥י 12:יִשְׂרָאֵֽל׃
+EN: Because of#0 the#0 cluster of#1 grapes the#1 Israelites cut there, that place was called the#2 Valley of#2 Eshcol.
+g 0 = place
+g 1 = that
+g 2 = was called
+g 3 = the#2 Valley
+g 4 = of#2 Eshcol
+g 5 6 = Because of
+g 7 = the#0 cluster
+s 8 = The relative introducing “the Israelites cut” is unexpressed.
+g 9 = cut
+g 10 = there
+g 11 12 = the#1 Israelites
+t of#1 grapes = The kind of cluster is supplied from the preceding account.
+
+@ 13:25
+HE: וַיָּשֻׁ֖בוּ מִתּ֣וּר הָאָ֑רֶץ מִקֵּ֖ץ אַרְבָּעִ֥ים יֽוֹם׃
+TOK: 0:וַיָּשֻׁ֖בוּ 1:מִתּ֣וּר 2:הָאָ֑רֶץ 3:מִקֵּ֖ץ 4:אַרְבָּעִ֥ים 5:יֽוֹם׃
+EN: After forty days the#0 men returned from spying out the#1 land,
+g 0 = returned
+g 1 = from spying out
+g 2 = the#1 land
+g 3 = After
+g 4 = forty
+g 5 = days
+t the#0 men = The returning men are identified only by the verb ending in Hebrew.
+
+@ 13:26
+HE: וַיֵּלְכ֡וּ וַיָּבֹאוּ֩ אֶל־מֹשֶׁ֨ה וְאֶֽל־אַהֲרֹ֜ן וְאֶל־כָּל־עֲדַ֧ת בְּנֵֽי־יִשְׂרָאֵ֛ל אֶל־מִדְבַּ֥ר פָּארָ֖ן קָדֵ֑שָׁה וַיָּשִׁ֨יבוּ אוֹתָ֤ם דָּבָר֙ וְאֶת־כָּל־הָ֣עֵדָ֔ה וַיַּרְא֖וּם אֶת־פְּרִ֥י הָאָֽרֶץ׃
+TOK: 0:וַיֵּלְכ֡וּ 1:וַיָּבֹאוּ֩ 2:אֶל־ 3:מֹשֶׁ֨ה 4:וְאֶֽל־ 5:אַהֲרֹ֜ן 6:וְאֶל־ 7:כָּל־ 8:עֲדַ֧ת 9:בְּנֵֽי־ 10:יִשְׂרָאֵ֛ל 11:אֶל־ 12:מִדְבַּ֥ר 13:פָּארָ֖ן 14:קָדֵ֑שָׁה 15:וַיָּשִׁ֨יבוּ 16:אוֹתָ֤ם 17:דָּבָר֙ 18:וְאֶת־ 19:כָּל־ 20:הָ֣עֵדָ֔ה 21:וַיַּרְא֖וּם 22:אֶת־ 23:פְּרִ֥י 24:הָאָֽרֶץ׃
+EN: and#0 they went back#0 to Moses, Aaron, and#1 the#0 whole#0 congregation#0 of#0 Israel in the#1 Wilderness of#1 Paran at Kadesh. They brought back#1 a report for the#2 whole#1 congregation#1 and#2 showed them the#3 fruit of#2 the#4 land.
+g 0 1 = and#0 they went back // Motion and arrival are rendered together.
+g 2 = to
+g 3 = Moses
+s 4 = The list condenses the conjunction and repeated “to” before Aaron.
+g 5 = Aaron
+g 6 = and#1
+g 7 = the#0 whole
+g 8 = congregation#0
+g 9 10 = of#0 Israel
+g 11 = in
+g 12 = the#1 Wilderness
+g 13 = of#1 Paran
+g 14 = at Kadesh
+g 15 = They brought back
+s 16 = The first addressees are implicit in the report; English states the whole congregation as beneficiary.
+g 17 = a report
+g 18 = for
+g 19 = the#2 whole
+g 20 = congregation#1
+g 21 = and#2 showed them
+s 22 = Direct-object marker has no English word.
+g 23 = the#3 fruit
+g 24 = of#2 the land
+
+@ 13:27
+HE: וַיְסַפְּרוּ־לוֹ֙ וַיֹּ֣אמְר֔וּ בָּ֕אנוּ אֶל־הָאָ֖רֶץ אֲשֶׁ֣ר שְׁלַחְתָּ֑נוּ וְ֠גַם זָבַ֨ת חָלָ֥ב וּדְבַ֛שׁ הִ֖וא וְזֶה־פִּרְיָֽהּ׃
+TOK: 0:וַיְסַפְּרוּ־ 1:לוֹ֙ 2:וַיֹּ֣אמְר֔וּ 3:בָּ֕אנוּ 4:אֶל־ 5:הָאָ֖רֶץ 6:אֲשֶׁ֣ר 7:שְׁלַחְתָּ֑נוּ 8:וְ֠גַם 9:זָבַ֨ת 10:חָלָ֥ב 11:וּדְבַ֛שׁ 12:הִ֖וא 13:וְזֶה־ 14:פִּרְיָֽהּ׃
+EN: And they gave this account to#0 Moses: “We went into the land to#1 which you sent us, and#0 indeed, it is#0 flowing with milk and#1 honey. Here is#1 some of its fruit!
+g 0 = And they gave this account
+g 1 = to#0
+s 2 = Citation formula is implicit after “gave this account.”
+g 3 = We went
+g 4 = into
+g 5 = the land
+g 6 = which
+g 7 = to#1 + you sent us
+g 8 = and#0 indeed
+g 9 = is#0 flowing
+g 10 = with milk
+g 11 = and#1 honey
+g 12 = it
+g 13 = Here
+g 14 = its fruit
+t is#1 = Supplied copula after the demonstrative.
+t Moses = The BSB names Moses where the Hebrew uses a prepositional suffix.
+t some of = Added quantity for the fruit.
+
+@ 13:28
+HE: אֶ֚פֶס כִּֽי־עַ֣ז הָעָ֔ם הַיֹּשֵׁ֖ב בָּאָ֑רֶץ וְהֶֽעָרִ֗ים בְּצֻר֤וֹת גְּדֹלֹת֙ מְאֹ֔ד וְגַם־יְלִדֵ֥י הָֽעֲנָ֖ק רָאִ֥ינוּ שָֽׁם׃
+TOK: 0:אֶ֚פֶס 1:כִּֽי־ 2:עַ֣ז 3:הָעָ֔ם 4:הַיֹּשֵׁ֖ב 5:בָּאָ֑רֶץ 6:וְהֶֽעָרִ֗ים 7:בְּצֻר֤וֹת 8:גְּדֹלֹת֙ 9:מְאֹ֔ד 10:וְגַם־ 11:יְלִדֵ֥י 12:הָֽעֲנָ֖ק 13:רָאִ֥ינוּ 14:שָֽׁם׃
+EN: Nevertheless, the#0 people living in the#1 land are#0 strong, and#0 the#2 cities are#1 large and#1 fortified. We even saw the#3 descendants of Anak there.
+g 0 1 = Nevertheless
+g 2 = strong
+g 3 = the#0 people
+g 4 = living
+g 5 = in the land
+g 6 = and#0 the cities
+g 7 = fortified
+g 8 = large
+s 9 = “Very” is not stated separately in “large.”
+g 10 = even
+g 11 = the#3 descendants
+g 12 = of Anak
+g 13 = We + saw
+g 14 = there
+t are#0 = Supplied copula before “strong.”
+t are#1 = Supplied copula before “large and fortified.”
+t and#1 = English coordinates the adjacent Hebrew adjectives.
+
+@ 13:29
+HE: עֲמָלֵ֥ק יוֹשֵׁ֖ב בְּאֶ֣רֶץ הַנֶּ֑גֶב וְ֠הַֽחִתִּי וְהַיְבוּסִ֤י וְהָֽאֱמֹרִי֙ יוֹשֵׁ֣ב בָּהָ֔ר וְהַֽכְּנַעֲנִי֙ יֹשֵׁ֣ב עַל־הַיָּ֔ם וְעַ֖ל יַ֥ד הַיַּרְדֵּֽן׃
+TOK: 0:עֲמָלֵ֥ק 1:יוֹשֵׁ֖ב 2:בְּאֶ֣רֶץ 3:הַנֶּ֑גֶב 4:וְ֠הַֽחִתִּי 5:וְהַיְבוּסִ֤י 6:וְהָֽאֱמֹרִי֙ 7:יוֹשֵׁ֣ב 8:בָּהָ֔ר 9:וְהַֽכְּנַעֲנִי֙ 10:יֹשֵׁ֣ב 11:עַל־ 12:הַיָּ֔ם 13:וְעַ֖ל 14:יַ֥ד 15:הַיַּרְדֵּֽן׃
+EN: The Amalekites live#0 in#0 the#0 land of the#1 Negev; the#2 Hittites, Jebusites, and#0 Amorites live#1 in#1 the#3 hill country; and#1 the#4 Canaanites live#2 by the#5 sea and#2 along the#6 Jordan.”
+g 0 = The Amalekites
+g 1 = live#0
+g 2 = in#0 the land
+g 3 = of the Negev
+g 4 = the#2 Hittites
+g 5 = Jebusites
+g 6 = and#0 Amorites
+g 7 = live#1
+g 8 = in#1 the hill country
+g 9 = and#1 the Canaanites
+g 10 = live#2
+g 11 = by
+g 12 = the#5 sea
+g 13 14 = and#2 along
+g 15 = the#6 Jordan
+
+@ 13:30
+HE: וַיַּ֧הַס כָּלֵ֛ב אֶת־הָעָ֖ם אֶל־מֹשֶׁ֑ה וַיֹּ֗אמֶר עָלֹ֤ה נַעֲלֶה֙ וְיָרַ֣שְׁנוּ אֹתָ֔הּ כִּֽי־יָכ֥וֹל נוּכַ֖ל לָֽהּ׃
+TOK: 0:וַיַּ֧הַס 1:כָּלֵ֛ב 2:אֶת־ 3:הָעָ֖ם 4:אֶל־ 5:מֹשֶׁ֑ה 6:וַיֹּ֗אמֶר 7:עָלֹ֤ה 8:נַעֲלֶה֙ 9:וְיָרַ֣שְׁנוּ 10:אֹתָ֔הּ 11:כִּֽי־ 12:יָכ֥וֹל 13:נוּכַ֖ל 14:לָֽהּ׃
+EN: Then Caleb quieted the#0 people before Moses and#0 said, “We must go up and#1 take possession of the#1 land, for we can certainly conquer it!”
+g 0 = Then + quieted
+g 1 = Caleb
+s 2 = Direct-object marker has no English word.
+g 3 = the#0 people
+g 4 = before
+g 5 = Moses
+g 6 = and#0 said
+g 7 8 = We must go up
+g 9 = and#1 take possession of
+g 10 = the#1 land
+g 11 = for
+g 12 13 = we can certainly
+g 14 = it
+t conquer = English supplies the action inferred from taking possession in the preceding clause.
+
+@ 13:31
+HE: וְהָ֨אֲנָשִׁ֜ים אֲשֶׁר־עָל֤וּ עִמּוֹ֙ אָֽמְר֔וּ לֹ֥א נוּכַ֖ל לַעֲל֣וֹת אֶל־הָעָ֑ם כִּֽי־חָזָ֥ק ה֖וּא מִמֶּֽנּוּ׃
+TOK: 0:וְהָ֨אֲנָשִׁ֜ים 1:אֲשֶׁר־ 2:עָל֤וּ 3:עִמּוֹ֙ 4:אָֽמְר֔וּ 5:לֹ֥א 6:נוּכַ֖ל 7:לַעֲל֣וֹת 8:אֶל־ 9:הָעָ֑ם 10:כִּֽי־ 11:חָזָ֥ק 12:ה֖וּא 13:מִמֶּֽנּוּ׃
+EN: But the#0 men who had gone up#0 with him replied, “We cannot go up#1 against the#1 people, for they are#0 stronger than we are#1!”
+g 0 = But the men
+g 1 = who
+g 2 = had gone up
+g 3 = with him
+g 4 = replied
+g 5 6 = We cannot
+g 7 = go up
+g 8 = against
+g 9 = the#1 people
+g 10 = for
+g 11 = stronger
+g 12 = they
+g 13 = than we
+t are#0 = Copula supplied before “stronger” with the explicit “they.”
+t are#1 = Copula supplied in the comparison.
+
+@ 13:32
+HE: וַיּוֹצִ֜יאוּ דִּבַּ֤ת הָאָ֙רֶץ֙ אֲשֶׁ֣ר תָּר֣וּ אֹתָ֔הּ אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר הָאָ֡רֶץ אֲשֶׁר֩ עָבַ֨רְנוּ בָ֜הּ לָת֣וּר אֹתָ֗הּ אֶ֣רֶץ אֹכֶ֤לֶת יוֹשְׁבֶ֙יהָ֙ הִ֔וא וְכָל־הָעָ֛ם אֲשֶׁר־רָאִ֥ינוּ בְתוֹכָ֖הּ אַנְשֵׁ֥י מִדּֽוֹת׃
+TOK: 0:וַיּוֹצִ֜יאוּ 1:דִּבַּ֤ת 2:הָאָ֙רֶץ֙ 3:אֲשֶׁ֣ר 4:תָּר֣וּ 5:אֹתָ֔הּ 6:אֶל־ 7:בְּנֵ֥י 8:יִשְׂרָאֵ֖ל 9:לֵאמֹ֑ר 10:הָאָ֡רֶץ 11:אֲשֶׁר֩ 12:עָבַ֨רְנוּ 13:בָ֜הּ 14:לָת֣וּר 15:אֹתָ֗הּ 16:אֶ֣רֶץ 17:אֹכֶ֤לֶת 18:יוֹשְׁבֶ֙יהָ֙ 19:הִ֔וא 20:וְכָל־ 21:הָעָ֛ם 22:אֲשֶׁר־ 23:רָאִ֥ינוּ 24:בְתוֹכָ֖הּ 25:אַנְשֵׁ֥י 26:מִדּֽוֹת׃
+EN: So they#0 gave the#0 Israelites a bad report about the#1 land#0 that they#1 had spied out: “The land#1 we#0 explored devours its inhabitants, and all the#2 people we#1 saw there are great in stature.
+g 0 = So they gave
+g 1 = a bad report
+g 2 = about the land
+g 3 = that
+g 4 = they#1 had spied out
+s 5 15 = Pronominal objects are implicit in the corresponding English relative clauses.
+s 6 = BSB uses an indirect object without a separate preposition.
+g 7 8 = the#0 Israelites
+s 9 = Quotation formula is implicit after “gave … a bad report.”
+g 10 = The land
+s 11 22 = Relative introducers are implicit in English.
+g 12 = we#0
+s 13 = Reference back to crossing in the land is implicit in the recast exploration phrase.
+g 14 = explored
+s 16 = The second “land” is condensed to the first.
+g 17 = devours
+g 18 = its inhabitants
+s 19 = The resumptive “it” is implicit in the repeated subject.
+g 20 = and all
+g 21 = the#2 people
+g 23 = we#1 saw
+g 24 = there
+g 25 26 = great in stature
+t are = Supplied copula before the stature description.
+
+@ 13:33
+HE: וְשָׁ֣ם רָאִ֗ינוּ אֶת־הַנְּפִילִ֛ים בְּנֵ֥י עֲנָ֖ק מִן־הַנְּפִלִ֑ים וַנְּהִ֤י בְעֵינֵ֙ינוּ֙ כַּֽחֲגָבִ֔ים וְכֵ֥ן הָיִ֖ינוּ בְּעֵינֵיהֶֽם׃
+TOK: 0:וְשָׁ֣ם 1:רָאִ֗ינוּ 2:אֶת־ 3:הַנְּפִילִ֛ים 4:בְּנֵ֥י 5:עֲנָ֖ק 6:מִן־ 7:הַנְּפִלִ֑ים 8:וַנְּהִ֤י 9:בְעֵינֵ֙ינוּ֙ 10:כַּֽחֲגָבִ֔ים 11:וְכֵ֥ן 12:הָיִ֖ינוּ 13:בְּעֵינֵיהֶֽם׃
+EN: We#0 even saw the#0 Nephilim#0 there—the#1 descendants of Anak that come from the#2 Nephilim#1! We#1 seemed#0 like grasshoppers in our own sight, and we must have seemed#1 the#3 same to them!”
+g 0 = even + there
+g 1 = We#0 + saw
+s 2 = Direct-object marker has no English word.
+g 3 = the#0 Nephilim
+g 4 = the#1 descendants
+g 5 = of Anak
+g 6 = from
+g 7 = the#2 Nephilim
+g 8 = We#1 seemed
+g 9 = in our own sight
+g 10 = like grasshoppers
+g 11 = and + the#3 same
+g 12 = we + have seemed
+g 13 = to them
+t that come = English supplies a relative clause to express the ancestry relation.
+t must = English supplies the modal inference in the comparison.

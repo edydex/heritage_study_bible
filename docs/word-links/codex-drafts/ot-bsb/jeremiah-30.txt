@@ -1,0 +1,488 @@
+# Old Testament BSB review: Jeremiah 30
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 30:1
+HE: הַדָּבָר֙ אֲשֶׁ֣ר הָיָ֣ה אֶֽל־יִרְמְיָ֔הוּ מֵאֵ֥ת יְהוָ֖ה לֵאמֹֽר׃
+TOK: 0:הַדָּבָר֙ 1:אֲשֶׁ֣ר 2:הָיָ֣ה 3:אֶֽל־ 4:יִרְמְיָ֔הוּ 5:מֵאֵ֥ת 6:יְהוָ֖ה 7:לֵאמֹֽר׃
+EN: This is the#0 word that came to Jeremiah from the#1 LORD:
+g 1 = that
+g 2 = came
+g 3 = to
+g 4 = Jeremiah
+g 5 = from
+g 6 = the#1 LORD
+g 0 = the#0 word
+t This is = BSB uses a demonstrative and finite verb in the title sentence. Hebrew opens with the definite noun.
+s 7 = BSB uses the punctuation before the divine speech for the reporting term.
+
+@ 30:2
+HE: כֹּֽה־אָמַ֧ר יְהוָ֛ה אֱלֹהֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר כְּתָב־לְךָ֗ אֵ֧ת כָּל־הַדְּבָרִ֛ים אֲשֶׁר־דִּבַּ֥רְתִּי אֵלֶ֖יךָ אֶל־סֵֽפֶר׃
+TOK: 0:כֹּֽה־ 1:אָמַ֧ר 2:יְהוָ֛ה 3:אֱלֹהֵ֥י 4:יִשְׂרָאֵ֖ל 5:לֵאמֹ֑ר 6:כְּתָב־ 7:לְךָ֗ 8:אֵ֧ת 9:כָּל־ 10:הַדְּבָרִ֛ים 11:אֲשֶׁר־ 12:דִּבַּ֥רְתִּי 13:אֵלֶ֖יךָ 14:אֶל־ 15:סֵֽפֶר׃
+EN: “This is what the#0 LORD, the#1 God of Israel, says: ‘Write in a book all the#2 words that I have spoken to you.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = the#1 God
+g 4 = of Israel
+g 6 = Write
+g 9 = all
+g 10 = the#2 words
+g 11 = that
+g 12 = I have spoken
+g 13 = to you
+g 14 = in
+g 15 = a book
+s 5 = Punctuation introduces the speech already signaled by says.
+s 7 = The beneficiary of writing is implicit. Hebrew includes “for yourself.”
+s 8 = Hebrew marks the words as a direct object. English puts them in the object phrase.
+
+@ 30:3
+HE: כִּ֠י הִנֵּ֨ה יָמִ֤ים בָּאִים֙ נְאֻם־יְהוָ֔ה וְ֠שַׁבְתִּי אֶת־שְׁב֨וּת עַמִּ֧י יִשְׂרָאֵ֛ל וִֽיהוּדָ֖ה אָמַ֣ר יְהוָ֑ה וַהֲשִׁבֹתִ֗ים אֶל־הָאָ֛רֶץ אֲשֶׁר־נָתַ֥תִּי לַאֲבוֹתָ֖ם וִֽירֵשֽׁוּהָ׃
+TOK: 0:כִּ֠י 1:הִנֵּ֨ה 2:יָמִ֤ים 3:בָּאִים֙ 4:נְאֻם־ 5:יְהוָ֔ה 6:וְ֠שַׁבְתִּי 7:אֶת־ 8:שְׁב֨וּת 9:עַמִּ֧י 10:יִשְׂרָאֵ֛ל 11:וִֽיהוּדָ֖ה 12:אָמַ֣ר 13:יְהוָ֑ה 14:וַהֲשִׁבֹתִ֗ים 15:אֶל־ 16:הָאָ֛רֶץ 17:אֲשֶׁר־ 18:נָתַ֥תִּי 19:לַאֲבוֹתָ֖ם 20:וִֽירֵשֽׁוּהָ׃
+EN: For behold, the#0 days are coming, declares#0 the#1 LORD#0, when I#0 will#0 restore#0 from captivity My people Israel and#0 Judah, declares#1 the#2 LORD#1. I#1 will#1 restore#1 them to#0 the#3 land that I#2 gave to#1 their fathers, and#1 they will#2 possess it.’”
+g 0 = For
+g 1 = behold
+g 2 = the#0 days
+g 3 = are coming
+g 4 = declares#0
+g 5 = the#1 LORD
+g 8 = from captivity
+g 9 = My people
+g 10 = Israel
+g 11 = and#0 Judah
+g 12 = declares#1
+g 13 = the#2 LORD
+g 14 = I#1 will restore them
+g 15 = to#0
+g 16 = the#3 land
+g 17 = that
+g 18 = I#2 gave
+g 19 = to#1 their fathers
+g 20 = and#1 they will possess it
+g 6 = I#0 will restore
+t when = BSB makes the following action a temporal subordinate clause. The Hebrew continues with a coordinated verb.
+s 7 = The Hebrew marks the captivity of the people as direct object. BSB says that it restores the people from that condition.
+
+@ 30:4
+HE: וְאֵ֣לֶּה הַדְּבָרִ֗ים אֲשֶׁ֨ר דִּבֶּ֧ר יְהוָ֛ה אֶל־יִשְׂרָאֵ֖ל וְאֶל־יְהוּדָֽה׃
+TOK: 0:וְאֵ֣לֶּה 1:הַדְּבָרִ֗ים 2:אֲשֶׁ֨ר 3:דִּבֶּ֧ר 4:יְהוָ֛ה 5:אֶל־ 6:יִשְׂרָאֵ֖ל 7:וְאֶל־ 8:יְהוּדָֽה׃
+EN: These are the#0 words that the#1 LORD spoke concerning Israel and Judah.
+g 0 = These
+g 1 = the#0 words
+g 2 = that
+g 3 = spoke
+g 4 = the#1 LORD
+g 5 = concerning
+g 6 = Israel
+g 7 = and
+g 8 = Judah
+t are = The translation supplies a verb for the source's nominal identification of the words that follow.
+
+@ 30:5
+HE: כִּי־כֹה֙ אָמַ֣ר יְהוָ֔ה ק֥וֹל חֲרָדָ֖ה שָׁמָ֑עְנוּ פַּ֖חַד וְאֵ֥ין שָׁלֽוֹם׃
+TOK: 0:כִּי־ 1:כֹה֙ 2:אָמַ֣ר 3:יְהוָ֔ה 4:ק֥וֹל 5:חֲרָדָ֖ה 6:שָׁמָ֑עְנוּ 7:פַּ֖חַד 8:וְאֵ֥ין 9:שָׁלֽוֹם׃
+EN: Yes, this is#0 what the LORD says:  “A cry#0 of#0 panic is#1 heard— a cry#1 of#1 terror, not of#2 peace.
+g 0 = Yes
+g 1 = this is what
+g 2 = says
+g 3 = the LORD
+g 4 = A cry
+g 5 = of#0 panic
+g 6 = is#1 heard
+g 7 = of#1 terror
+g 8 = not
+g 9 = of#2 peace
+t a cry = BSB restates the first “cry” as part of the contrasting description. Hebrew has no second acoustical noun.
+
+@ 30:6
+HE: שַׁאֲלוּ־נָ֣א וּרְא֔וּ אִם־יֹלֵ֖ד זָכָ֑ר מַדּוּעַ֩ רָאִ֨יתִי כָל־גֶּ֜בֶר יָדָ֤יו עַל־חֲלָצָיו֙ כַּיּ֣וֹלֵדָ֔ה וְנֶהֶפְכ֥וּ כָל־פָּנִ֖ים לְיֵרָקֽוֹן׃
+TOK: 0:שַׁאֲלוּ־ 1:נָ֣א 2:וּרְא֔וּ 3:אִם־ 4:יֹלֵ֖ד 5:זָכָ֑ר 6:מַדּוּעַ֩ 7:רָאִ֨יתִי 8:כָל־ 9:גֶּ֜בֶר 10:יָדָ֤יו 11:עַל־ 12:חֲלָצָיו֙ 13:כַּיּ֣וֹלֵדָ֔ה 14:וְנֶהֶפְכ֥וּ 15:כָל־ 16:פָּנִ֖ים 17:לְיֵרָקֽוֹן׃
+EN: Ask now, and#0 see#0: Can a#0 male give birth? Why then do I see#1 every#0 man with his#0 hands on his#1 stomach like a#1 woman in labor and#1 every#1 face turned pale?
+g 0 = Ask
+g 1 = now
+g 2 = and#0 see
+g 3 = Can
+g 4 = give birth
+g 5 = a#0 male
+g 7 = do I see
+g 8 = every#0
+g 9 = man
+g 11 = on
+g 12 = his#1 stomach
+g 13 = like a woman in labor
+g 14 = and#1 + turned
+g 15 = every#1
+g 16 = face
+g 17 = pale
+g 6 = Why then
+g 10 = his#0 hands
+t with = English adds a marker for the posture accompanying the sight. Hebrew begins the posture description with the possessed noun hands.
+
+@ 30:7
+HE: ה֗וֹי כִּ֥י גָד֛וֹל הַיּ֥וֹם הַה֖וּא מֵאַ֣יִן כָּמֹ֑הוּ וְעֵֽת־צָרָ֥ה הִיא֙ לְיַֽעֲקֹ֔ב וּמִמֶּ֖נָּה יִוָּשֵֽׁעַ׃
+TOK: 0:ה֗וֹי 1:כִּ֥י 2:גָד֛וֹל 3:הַיּ֥וֹם 4:הַה֖וּא 5:מֵאַ֣יִן 6:כָּמֹ֑הוּ 7:וְעֵֽת־ 8:צָרָ֥ה 9:הִיא֙ 10:לְיַֽעֲקֹ֔ב 11:וּמִמֶּ֖נָּה 12:יִוָּשֵֽׁעַ׃
+EN: How awful that day will#0 be#0! None will#1 be#1 like it#0! It is the time of#0 Jacob’s distress, but he will#2 be#2 saved out of#1 it#1.
+g 4 = that
+g 5 = None will be
+g 6 = like it
+g 7 = the time
+g 8 = distress
+g 10 = of#0 Jacob’s
+g 0 = How
+s 1 = Hebrew introduces the exclamation with its own conjunction. English gives the exclamation directly.
+g 2 = awful + will#0 be
+g 3 = day
+g 9 = It
+t is = BSB supplies the copula to the pronoun of the distress clause.
+g 11 = but + out of it
+g 12 = he will be saved
+
+@ 30:8
+HE: וְהָיָה֩ בַיּ֨וֹם הַה֜וּא נְאֻ֣ם׀ יְהוָ֣ה צְבָא֗וֹת אֶשְׁבֹּ֤ר עֻלּוֹ֙ מֵעַ֣ל צַוָּארֶ֔ךָ וּמוֹסְרוֹתֶ֖יךָ אֲנַתֵּ֑ק וְלֹא־יַעַבְדוּ־ב֥וֹ ע֖וֹד זָרִֽים׃
+TOK: 0:וְהָיָה֩ 1:בַיּ֨וֹם 2:הַה֜וּא 3:נְאֻ֣ם׀ 4:יְהוָ֣ה 5:צְבָא֗וֹת 6:אֶשְׁבֹּ֤ר 7:עֻלּוֹ֙ 8:מֵעַ֣ל 9:צַוָּארֶ֔ךָ 10:וּמוֹסְרוֹתֶ֖יךָ 11:אֲנַתֵּ֑ק 12:וְלֹא־ 13:יַעַבְדוּ־ 14:ב֥וֹ 15:ע֖וֹד 16:זָרִֽים׃
+EN: On that day, declares the#0 LORD of Hosts, I will#0 break the#1 yoke off#0 their#0 necks and#0 tear off#1 their#1 bonds, and#1 no longer will#1 strangers enslave them.
+g 1 = On + day
+g 2 = that
+g 3 = declares
+g 4 = the#0 LORD
+g 5 = of Hosts
+g 6 = I will break
+g 7 = the#1 yoke
+g 8 = off#0
+g 9 = their#0 necks
+g 12 = and#1 no
+g 14 = them
+g 15 = longer
+s 0 = BSB begins with the time phrase. Hebrew additionally introduces what will happen.
+g 10 = and#0 + their#1 bonds
+g 11 = tear off
+g 13 = will#1 + enslave
+g 16 = strangers
+
+@ 30:9
+HE: וְעָ֣בְד֔וּ אֵ֖ת יְהוָ֣ה אֱלֹֽהֵיהֶ֑ם וְאֵת֙ דָּוִ֣ד מַלְכָּ֔ם אֲשֶׁ֥ר אָקִ֖ים לָהֶֽם׃
+TOK: 0:וְעָ֣בְד֔וּ 1:אֵ֖ת 2:יְהוָ֣ה 3:אֱלֹֽהֵיהֶ֑ם 4:וְאֵת֙ 5:דָּוִ֣ד 6:מַלְכָּ֔ם 7:אֲשֶׁ֥ר 8:אָקִ֖ים 9:לָהֶֽם׃
+EN: Instead, they will#0 serve the LORD their#0 God and David their#1 king, whom I will#1 raise up for them.
+g 0 = Instead, they will serve
+g 2 = the LORD
+g 3 = their#0 God
+g 4 = and
+g 5 = David
+g 6 = their#1 king
+g 7 = whom
+g 8 = I will raise up
+g 9 = for them
+s 1 = Hebrew marks the LORD as a definite direct object. BSB puts that phrase after serve.
+
+@ 30:10
+HE: וְאַתָּ֡ה אַל־תִּירָא֩ עַבְדִּ֨י יַעֲקֹ֤ב נְאֻם־יְהֹוָה֙ וְאַל־תֵּחַ֣ת יִשְׂרָאֵ֔ל כִּ֠י הִנְנִ֤י מוֹשִֽׁיעֲךָ֙ מֵֽרָח֔וֹק וְאֶֽת־זַרְעֲךָ֖ מֵאֶ֣רֶץ שִׁבְיָ֑ם וְשָׁ֧ב יַעֲקֹ֛ב וְשָׁקַ֥ט וְשַׁאֲנַ֖ן וְאֵ֥ין מַחֲרִֽיד׃
+TOK: 0:וְאַתָּ֡ה 1:אַל־ 2:תִּירָא֩ 3:עַבְדִּ֨י 4:יַעֲקֹ֤ב 5:נְאֻם־ 6:יְהֹוָה֙ 7:וְאַל־ 8:תֵּחַ֣ת 9:יִשְׂרָאֵ֔ל 10:כִּ֠י 11:הִנְנִ֤י 12:מוֹשִֽׁיעֲךָ֙ 13:מֵֽרָח֔וֹק 14:וְאֶֽת־ 15:זַרְעֲךָ֖ 16:מֵאֶ֣רֶץ 17:שִׁבְיָ֑ם 18:וְשָׁ֧ב 19:יַעֲקֹ֛ב 20:וְשָׁקַ֥ט 21:וְשַׁאֲנַ֖ן 22:וְאֵ֥ין 23:מַחֲרִֽיד׃
+EN: As for you#0, O#0 Jacob#0 My servant, do#0 not#0 be#0 afraid#0, declares the#0 LORD, and#0 do#1 not#1 be#1 dismayed, O#1 Israel. For I will#0 surely save you#1 out of#0 a distant place, your descendants from the#1 land of#1 their captivity! Jacob#1 will#1 return to#0 quiet and#1 ease, with no one to#1 make him afraid#1.
+g 0 = As for you
+g 1 = do#0 not
+g 2 = be#0 afraid
+g 3 = My servant
+g 4 = O#0 Jacob
+g 5 = declares
+g 6 = the#0 LORD
+g 7 = and#0 do not
+g 8 = be#1 dismayed
+g 9 = O#1 Israel
+g 10 = For
+g 11 12 = I will surely save you
+g 13 = out of a distant place
+g 15 = your descendants
+g 16 = from the land
+g 17 = of#1 their captivity
+g 18 = will#1 return
+g 19 = Jacob#1
+g 20 = to#0 quiet
+g 21 = and#1 ease
+g 22 = with no one
+g 23 = to#1 make him afraid
+s 14 = Hebrew introduces the descendants with an object marker and a conjunction. BSB adds the second object of rescue with punctuation.
+
+@ 30:11
+HE: כִּֽי־אִתְּךָ֥ אֲנִ֛י נְאֻם־יְהוָ֖ה לְהֽוֹשִׁיעֶ֑ךָ כִּי֩ אֶעֱשֶׂ֨ה כָלָ֜ה בְּכָֽל־הַגּוֹיִ֣ם׀ אֲשֶׁ֧ר הֲפִצוֹתִ֣יךָ שָּׁ֗ם אַ֤ךְ אֹֽתְךָ֙ לֹֽא־אֶעֱשֶׂ֣ה כָלָ֔ה וְיִסַּרְתִּ֙יךָ֙ לַמִּשְׁפָּ֔ט וְנַקֵּ֖ה לֹ֥א אֲנַקֶּֽךָּ׃
+TOK: 0:כִּֽי־ 1:אִתְּךָ֥ 2:אֲנִ֛י 3:נְאֻם־ 4:יְהוָ֖ה 5:לְהֽוֹשִׁיעֶ֑ךָ 6:כִּי֩ 7:אֶעֱשֶׂ֨ה 8:כָלָ֜ה 9:בְּכָֽל־ 10:הַגּוֹיִ֣ם׀ 11:אֲשֶׁ֧ר 12:הֲפִצוֹתִ֣יךָ 13:שָּׁ֗ם 14:אַ֤ךְ 15:אֹֽתְךָ֙ 16:לֹֽא־ 17:אֶעֱשֶׂ֣ה 18:כָלָ֔ה 19:וְיִסַּרְתִּ֙יךָ֙ 20:לַמִּשְׁפָּ֔ט 21:וְנַקֵּ֖ה 22:לֹ֥א 23:אֲנַקֶּֽךָּ׃
+EN: For I#0 am with you#0 to#0 save you#1, declares the#0 LORD. Though I#1 will#0 completely#0 destroy#0 all the#1 nations to#1 which I#2 have scattered you#2, I#3 will#1 not completely#1 destroy#1 you#3. Yet I#4 will#2 discipline you#4 justly, and will#3 by no means leave you#5 unpunished.”
+g 0 = For
+g 1 = with you
+g 2 = I#0
+g 3 = declares
+g 4 = the#0 LORD
+g 5 = to#0 save you
+g 6 = Though
+g 9 = all
+g 10 = the#1 nations
+g 12 = I#2 have scattered you
+g 19 = Yet I will discipline you
+g 20 = justly
+t am = BSB supplies a copula for the Hebrew declaration of presence.
+g 7 = I#1 will + destroy#0
+g 8 = completely#0
+g 11 = which
+g 13 = to#1
+s 14 = The Hebrew restricts the preceding destruction statement before explaining Israel's fate. BSB carries the contrast into the adjacent clauses without a word here.
+g 15 = you#3
+g 16 = not
+g 17 = I#3 will + destroy#1
+g 18 = completely#1
+g 21 = and + by + means
+g 22 = no
+g 23 = will#3 + leave you unpunished
+
+@ 30:12
+HE: כִּ֣י כֹ֥ה אָמַ֛ר יְהוָ֖ה אָנ֣וּשׁ לְשִׁבְרֵ֑ךְ נַחְלָ֖ה מַכָּתֵֽךְ׃
+TOK: 0:כִּ֣י 1:כֹ֥ה 2:אָמַ֛ר 3:יְהוָ֖ה 4:אָנ֣וּשׁ 5:לְשִׁבְרֵ֑ךְ 6:נַחְלָ֖ה 7:מַכָּתֵֽךְ׃
+EN: For this is#0 what the LORD says:  “Your injury is#1 incurable; your wound is#2 grievous.
+g 0 = For
+g 1 = this is what
+g 2 = says
+g 3 = the LORD
+g 4 = incurable
+g 5 = Your injury
+g 6 = grievous
+g 7 = your wound
+t is#1 = BSB adds a copula to the expression about the injury.
+t is#2 = BSB adds a copula to the expression about the wound.
+
+@ 30:13
+HE: אֵֽין־דָּ֥ן דִּינֵ֖ךְ לְמָז֑וֹר רְפֻא֥וֹת תְּעָלָ֖ה אֵ֥ין לָֽךְ׃
+TOK: 0:אֵֽין־ 1:דָּ֥ן 2:דִּינֵ֖ךְ 3:לְמָז֑וֹר 4:רְפֻא֥וֹת 5:תְּעָלָ֖ה 6:אֵ֥ין 7:לָֽךְ׃
+EN: There is no#0 one to plead your#0 cause, no#1 remedy for#0 your#1 sores, no#2 recovery for#1 you.
+g 4 = remedy
+g 5 = recovery
+g 6 = no#2
+g 7 = for#1 you
+g 0 = There is no
+g 1 = one to plead
+g 2 = your#0 cause
+g 3 = for#0 + sores
+t your#1 = The English supplies the patient as possessor of the sores, implicit in the source phrase.
+t no#1 = BSB supplies a second negative in setting out the successive descriptions of the medical and legal problem.
+
+@ 30:14
+HE: כָּל־מְאַהֲבַ֣יִךְ שְׁכֵח֔וּךְ אוֹתָ֖ךְ לֹ֣א יִדְרֹ֑שׁוּ כִּי֩ מַכַּ֨ת אוֹיֵ֤ב הִכִּיתִיךְ֙ מוּסַ֣ר אַכְזָרִ֔י עַ֚ל רֹ֣ב עֲוֺנֵ֔ךְ עָצְמ֖וּ חַטֹּאתָֽיִךְ׃
+TOK: 0:כָּל־ 1:מְאַהֲבַ֣יִךְ 2:שְׁכֵח֔וּךְ 3:אוֹתָ֖ךְ 4:לֹ֣א 5:יִדְרֹ֑שׁוּ 6:כִּי֩ 7:מַכַּ֨ת 8:אוֹיֵ֤ב 9:הִכִּיתִיךְ֙ 10:מוּסַ֣ר 11:אַכְזָרִ֔י 12:עַ֚ל 13:רֹ֣ב 14:עֲוֺנֵ֔ךְ 15:עָצְמ֖וּ 16:חַטֹּאתָֽיִךְ׃
+EN: All your#0 lovers have#0 forgotten you#0; they no longer seek you#1, for I have#1 struck you#2 as an enemy would, with the discipline of#0 someone cruel, because of#1 your#1 great iniquity and your#2 numerous sins.
+g 0 = All
+g 1 = your#0 lovers
+g 2 = have#0 forgotten
+g 3 = you#0
+g 6 = for
+g 9 = I have struck you
+g 10 = with the discipline
+g 11 = of#0 someone cruel
+g 12 = because of
+g 13 = great
+g 14 = your#1 + iniquity
+g 4 = no longer
+g 5 = they + seek you
+g 7 = as + would
+g 8 = an enemy
+g 15 = numerous
+g 16 = your#2 + sins
+t and = BSB explicitly coordinates the two reasons for judgment. The final source clause begins with a quantity verb.
+
+@ 30:15
+HE: מַה־תִּזְעַק֙ עַל־שִׁבְרֵ֔ךְ אָנ֖וּשׁ מַכְאֹבֵ֑ךְ עַ֣ל׀ רֹ֣ב עֲוֺנֵ֗ךְ עָֽצְמוּ֙ חַטֹּאתַ֔יִךְ עָשִׂ֥יתִי אֵ֖לֶּה לָֽךְ׃
+TOK: 0:מַה־ 1:תִּזְעַק֙ 2:עַל־ 3:שִׁבְרֵ֔ךְ 4:אָנ֖וּשׁ 5:מַכְאֹבֵ֑ךְ 6:עַ֣ל׀ 7:רֹ֣ב 8:עֲוֺנֵ֗ךְ 9:עָֽצְמוּ֙ 10:חַטֹּאתַ֔יִךְ 11:עָשִׂ֥יתִי 12:אֵ֖לֶּה 13:לָֽךְ׃
+EN: Why do you#0 cry out over your#0 wound? Your pain has no cure! Because of your#1 great iniquity and your#2 numerous sins I have done these things to you#1.
+g 0 = Why
+g 1 = do you cry out
+g 2 = over
+g 3 = your#0 wound
+g 4 = has no cure
+g 5 = Your pain
+g 6 = Because of
+g 7 = great
+g 8 = your#1 + iniquity
+g 11 = I have done
+g 12 = these things
+g 13 = to you
+g 9 = numerous
+g 10 = your#2 + sins
+t and = BSB explicitly coordinates the two reasons. Hebrew begins the second with a quantity verb.
+
+@ 30:16
+HE: לָכֵ֞ן כָּל־אֹכְלַ֙יִךְ֙ יֵאָכֵ֔לוּ וְכָל־צָרַ֥יִךְ כֻּלָּ֖ם בַּשְּׁבִ֣י יֵלֵ֑כוּ וְהָי֤וּ שֹׁאסַ֙יִךְ֙ לִמְשִׁסָּ֔ה וְכָל־בֹּזְזַ֖יִךְ אֶתֵּ֥ן לָבַֽז׃
+TOK: 0:לָכֵ֞ן 1:כָּל־ 2:אֹכְלַ֙יִךְ֙ 3:יֵאָכֵ֔לוּ 4:וְכָל־ 5:צָרַ֥יִךְ 6:כֻּלָּ֖ם 7:בַּשְּׁבִ֣י 8:יֵלֵ֑כוּ 9:וְהָי֤וּ 10:שֹׁאסַ֙יִךְ֙ 11:לִמְשִׁסָּ֔ה 12:וְכָל־ 13:בֹּזְזַ֖יִךְ 14:אֶתֵּ֥ן 15:לָבַֽז׃
+EN: Nevertheless, all#0 who#0 devour you#0 will#0 be#0 devoured, and#0 all#1 your adversaries—every one of them— will#1 go off into exile. Those who#1 plundered#0 you#1 will#2 be#1 plundered#1, and#1 all#2 who#2 raided#0 you#2 will#3 be#2 raided#1.
+g 0 = Nevertheless
+g 1 = all#0
+g 2 = who#0 devour you
+g 3 = will#0 be devoured
+g 4 = and#0 all
+g 5 = your adversaries
+g 6 = every one of them
+g 7 = into exile
+g 8 = will#1 go off
+g 10 = Those who plundered you
+g 12 = and#1 all
+g 13 = who#2 raided you
+g 9 = will#2 be
+g 11 = plundered#1
+g 14 = will#3 be
+g 15 = raided#1
+
+@ 30:17
+HE: כִּי֩ אַעֲלֶ֨ה אֲרֻכָ֥ה לָ֛ךְ וּמִמַּכּוֹתַ֥יִךְ אֶרְפָּאֵ֖ךְ נְאֻם־יְהוָ֑ה כִּ֤י נִדָּחָה֙ קָ֣רְאוּ לָ֔ךְ צִיּ֣וֹן הִ֔יא דֹּרֵ֖שׁ אֵ֥ין לָֽהּ׃
+TOK: 0:כִּי֩ 1:אַעֲלֶ֨ה 2:אֲרֻכָ֥ה 3:לָ֛ךְ 4:וּמִמַּכּוֹתַ֥יִךְ 5:אֶרְפָּאֵ֖ךְ 6:נְאֻם־ 7:יְהוָ֑ה 8:כִּ֤י 9:נִדָּחָה֙ 10:קָ֣רְאוּ 11:לָ֔ךְ 12:צִיּ֣וֹן 13:הִ֔יא 14:דֹּרֵ֖שׁ 15:אֵ֥ין 16:לָֽהּ׃
+EN: But I will restore your#0 health and heal your#1 wounds, declares the LORD, because they call you an outcast, Zion, for whom no one cares.”
+g 0 = But
+g 1 = I will restore
+g 6 = declares
+g 7 = the LORD
+g 8 = because
+g 9 = an outcast
+g 10 = they call
+g 11 = you
+g 12 = Zion
+g 14 = cares
+g 15 = no one
+g 2 = health
+g 3 = your#0
+g 4 = and + your#1 wounds
+g 5 = heal
+s 13 = The Hebrew identifies Zion with “she” in naming her. English addresses her directly by name alone.
+g 16 = for whom
+
+@ 30:18
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה הִנְנִי־שָׁב֙ שְׁבוּת֙ אָהֳלֵ֣י יַֽעֲק֔וֹב וּמִשְׁכְּנֹתָ֖יו אֲרַחֵ֑ם וְנִבְנְתָ֥ה עִיר֙ עַל־תִּלָּ֔הּ וְאַרְמ֖וֹן עַל־מִשְׁפָּט֥וֹ יֵשֵֽׁב׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:הִנְנִי־ 4:שָׁב֙ 5:שְׁבוּת֙ 6:אָהֳלֵ֣י 7:יַֽעֲק֔וֹב 8:וּמִשְׁכְּנֹתָ֖יו 9:אֲרַחֵ֑ם 10:וְנִבְנְתָ֥ה 11:עִיר֙ 12:עַל־ 13:תִּלָּ֔הּ 14:וְאַרְמ֖וֹן 15:עַל־ 16:מִשְׁפָּט֥וֹ 17:יֵשֵֽׁב׃
+EN: This is what the#0 LORD says:  “I will#0 restore the#1 fortunes of Jacob’s tents and#0 have compassion on#0 his dwellings. And the#2 city will#1 be rebuilt on#1 her own ruins, and#1 the#3 palace will#2 stand in its rightful place.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 5 = the#1 fortunes of
+g 6 = tents
+g 7 = Jacob’s
+g 10 = And + will#1 be rebuilt
+g 11 = the#2 city
+g 12 = on#1
+g 13 = her own ruins
+g 14 = and#1 the palace
+g 15 = in
+g 16 = its rightful place
+g 17 = will#2 stand
+g 3 = I
+g 4 = will#0 restore
+g 8 = and#0 + his dwellings
+g 9 = have compassion on
+
+@ 30:19
+HE: וְיָצָ֥א מֵהֶ֛ם תּוֹדָ֖ה וְק֣וֹל מְשַׂחֲקִ֑ים וְהִרְבִּתִים֙ וְלֹ֣א יִמְעָ֔טוּ וְהִכְבַּדְתִּ֖ים וְלֹ֥א יִצְעָֽרוּ׃
+TOK: 0:וְיָצָ֥א 1:מֵהֶ֛ם 2:תּוֹדָ֖ה 3:וְק֣וֹל 4:מְשַׂחֲקִ֑ים 5:וְהִרְבִּתִים֙ 6:וְלֹ֣א 7:יִמְעָ֔טוּ 8:וְהִכְבַּדְתִּ֖ים 9:וְלֹ֥א 10:יִצְעָֽרוּ׃
+EN: Thanksgiving will#0 proceed from them#0, a sound of celebration. I#0 will#1 multiply them#1, and#0 they#0 will#2 not#0 be#0 decreased; I#1 will#3 honor them#2, and#1 they#1 will#4 not#1 be#1 belittled.
+g 0 = will#0 proceed
+g 1 = from them
+g 2 = Thanksgiving
+g 3 = a sound
+g 4 = of celebration
+g 5 = I#0 will multiply them
+g 8 = I#1 will honor them
+g 6 = and#0 + not#0
+g 7 = they#0 will + be#0 decreased
+g 9 = and#1 + not#1
+g 10 = they#1 will + be#1 belittled
+
+@ 30:20
+HE: וְהָי֤וּ בָנָיו֙ כְּקֶ֔דֶם וַעֲדָת֖וֹ לְפָנַ֣י תִּכּ֑וֹן וּפָ֣קַדְתִּ֔י עַ֖ל כָּל־לֹחֲצָֽיו׃
+TOK: 0:וְהָי֤וּ 1:בָנָיו֙ 2:כְּקֶ֔דֶם 3:וַעֲדָת֖וֹ 4:לְפָנַ֣י 5:תִּכּ֑וֹן 6:וּפָ֣קַדְתִּ֔י 7:עַ֖ל 8:כָּל־ 9:לֹחֲצָֽיו׃
+EN: Their children will#0 be#0 as in days of old, and#0 their#0 congregation will#1 be#1 established before Me; and#1 I will#2 punish all their#1 oppressors.
+g 0 = will#0 be
+g 1 = Their children
+g 2 = as in days of old
+g 3 = and#0 their congregation
+g 4 = before Me
+g 5 = will#1 be established
+g 6 = and#1 I will punish
+g 8 = all
+g 9 = their#1 oppressors
+s 7 = BSB uses a transitive verb and its direct object for the Hebrew expression of attending to the oppressors in judgment.
+
+@ 30:21
+HE: וְהָיָ֨ה אַדִּיר֜וֹ מִמֶּ֗נּוּ וּמֹֽשְׁלוֹ֙ מִקִּרְבּ֣וֹ יֵצֵ֔א וְהִקְרַבְתִּ֖יו וְנִגַּ֣שׁ אֵלָ֑י כִּי֩ מִ֨י הוּא־זֶ֜ה עָרַ֧ב אֶת־לִבּ֛וֹ לָגֶ֥שֶׁת אֵלַ֖י נְאֻם־יְהוָֽה׃
+TOK: 0:וְהָיָ֨ה 1:אַדִּיר֜וֹ 2:מִמֶּ֗נּוּ 3:וּמֹֽשְׁלוֹ֙ 4:מִקִּרְבּ֣וֹ 5:יֵצֵ֔א 6:וְהִקְרַבְתִּ֖יו 7:וְנִגַּ֣שׁ 8:אֵלָ֑י 9:כִּי֩ 10:מִ֨י 11:הוּא־ 12:זֶ֜ה 13:עָרַ֧ב 14:אֶת־ 15:לִבּ֛וֹ 16:לָגֶ֥שֶׁת 17:אֵלַ֖י 18:נְאֻם־ 19:יְהוָֽה׃
+EN: Their leader will#0 be one of their#0 own#0, and#0 their#1 ruler will#1 arise from their#2 midst. And I will#2 bring him near, and#1 he will#3 approach#0 Me#0, for who would dare on his own#1 to approach#1 Me#1?” declares the LORD.
+g 0 = will#0 be
+g 1 = Their leader
+g 2 = one of their own
+g 3 = and#0 their ruler
+g 4 = from their midst
+g 5 = will#1 arise
+g 6 = And I will bring him near
+g 7 = and#1 he will approach
+g 8 = Me#0
+g 9 = for
+g 10 = who
+g 13 = would dare
+g 15 = on his own
+g 16 = to approach
+g 17 = Me#1
+g 18 = declares
+g 19 = the LORD
+s 11 = BSB's single interrogative subject who absorbs the independent pronoun.
+s 12 = BSB's single interrogative pronoun who absorbs the following Hebrew demonstrative.
+s 14 = Hebrew marks one's heart as a definite object in the literal expression about pledging one's heart. BSB uses the phrase “would dare on his own.”
+
+@ 30:22
+HE: וִהְיִ֥יתֶם לִ֖י לְעָ֑ם וְאָ֣נֹכִ֔י אֶהְיֶ֥ה לָכֶ֖ם לֵאלֹהִֽים׃
+TOK: 0:וִהְיִ֥יתֶם 1:לִ֖י 2:לְעָ֑ם 3:וְאָ֣נֹכִ֔י 4:אֶהְיֶ֥ה 5:לָכֶ֖ם 6:לֵאלֹהִֽים׃
+EN: “And you will#0 be#0 My people, and I will#1 be#1 your God.”
+g 0 = And you will be
+g 1 = My
+g 2 = people
+g 3 = and I
+g 4 = will#1 be
+g 5 = your
+g 6 = God
+
+@ 30:23
+HE: הִנֵּ֣ה׀ סַעֲרַ֣ת יְהוָ֗ה חֵמָה֙ יָֽצְאָ֔ה סַ֖עַר מִתְגּוֹרֵ֑ר עַ֛ל רֹ֥אשׁ רְשָׁעִ֖ים יָחֽוּל׃
+TOK: 0:הִנֵּ֣ה׀ 1:סַעֲרַ֣ת 2:יְהוָ֗ה 3:חֵמָה֙ 4:יָֽצְאָ֔ה 5:סַ֖עַר 6:מִתְגּוֹרֵ֑ר 7:עַ֛ל 8:רֹ֥אשׁ 9:רְשָׁעִ֖ים 10:יָחֽוּל׃
+EN: Behold, the#0 storm of#0 the#1 LORD has gone out with fury, a whirlwind swirling down upon the#2 heads of#1 the#3 wicked.
+g 0 = Behold
+g 1 = the#0 storm
+g 2 = of#0 the LORD
+g 3 = with fury
+g 4 = has gone out
+g 5 = a whirlwind
+g 7 = upon
+g 8 = the#2 heads
+g 9 = of#1 the wicked
+g 6 = swirling
+g 10 = down
+
+@ 30:24
+HE: לֹ֣א יָשׁ֗וּב חֲרוֹן֙ אַף־יְהוָ֔ה עַד־עֲשֹׂת֥וֹ וְעַד־הֲקִימ֖וֹ מְזִמּ֣וֹת לִבּ֑וֹ בְּאַחֲרִ֥ית הַיָּמִ֖ים תִּתְבּ֥וֹנְנוּ בָֽהּ׃
+TOK: 0:לֹ֣א 1:יָשׁ֗וּב 2:חֲרוֹן֙ 3:אַף־ 4:יְהוָ֔ה 5:עַד־ 6:עֲשֹׂת֥וֹ 7:וְעַד־ 8:הֲקִימ֖וֹ 9:מְזִמּ֣וֹת 10:לִבּ֑וֹ 11:בְּאַחֲרִ֥ית 12:הַיָּמִ֖ים 13:תִּתְבּ֥וֹנְנוּ 14:בָֽהּ׃
+EN: The fierce anger of#0 the#0 LORD will#0 not turn back until He has fully accomplished the#1 purposes of#1 His heart. In the#2 days to come you will#1 understand this.
+g 4 = of#0 the LORD
+g 5 = until
+g 9 = the#1 purposes
+g 10 = of#1 His heart
+g 13 = you will understand
+g 14 = this
+g 0 = not
+g 1 = will#0 + turn back
+g 2 = The fierce
+g 3 = anger
+g 6 = He has + accomplished
+s 7 = Hebrew repeats until with the associated verb in the next phrase. English expresses one time relation.
+g 8 = fully
+g 11 = In + to come
+g 12 = the#2 days

@@ -1,0 +1,407 @@
+# Old Testament BSB review: Job 30
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 30:1
+HE: וְעַתָּ֤ה׀ שָֽׂחֲק֣וּ עָלַי֮ צְעִירִ֥ים מִמֶּ֗נִּי לְיָ֫מִ֥ים אֲשֶׁר־מָאַ֥סְתִּי אֲבוֹתָ֑ם לָ֝שִׁ֗ית עִם־כַּלְבֵ֥י צֹאנִֽי׃
+TOK: 0:וְעַתָּ֤ה׀ 1:שָֽׂחֲק֣וּ 2:עָלַי֮ 3:צְעִירִ֥ים 4:מִמֶּ֗נִּי 5:לְיָ֫מִ֥ים 6:אֲשֶׁר־ 7:מָאַ֥סְתִּי 8:אֲבוֹתָ֑ם 9:לָ֝שִׁ֗ית 10:עִם־ 11:כַּלְבֵ֥י 12:צֹאנִֽי׃
+EN: “But now they mock me, men younger than I#0 am, whose fathers I#1 would have refused to entrust with my sheep dogs.
+g 0 = But now
+g 3 = men younger
+g 4 = than I am
+g 6 = whose
+g 7 = I#1 would have refused
+g 8 = fathers
+g 10 = with
+g 11 = dogs
+g 12 = my sheep
+g 1 = they mock
+g 2 = me
+s 5 = “in days” supplies the measure of age that “younger” already expresses
+g 9 = to entrust
+
+@ 30:2
+HE: גַּם־כֹּ֣חַ יְ֭דֵיהֶם לָ֣מָּה לִּ֑י עָ֝לֵ֗ימוֹ אָ֣בַד כָּֽלַח׃
+TOK: 0:גַּם־ 1:כֹּ֣חַ 2:יְ֭דֵיהֶם 3:לָ֣מָּה 4:לִּ֑י 5:עָ֝לֵ֗ימוֹ 6:אָ֣בַד 7:כָּֽלַח׃
+EN: What use to me was the strength of their#0 hands, since their#1 vigor had left them?
+g 1 = the strength
+g 2 = of their hands
+g 3 = What use
+g 4 = to me
+s 0 = the Hebrew emphasis on the strength of their hands is implicit in the English question
+g 5 = their#1 + them
+g 6 = had left
+g 7 = vigor
+t was = English supplies a copula to formulate the question about use
+t since = English makes the loss of vigor the reason for the preceding question
+
+@ 30:3
+HE: בְּחֶ֥סֶר וּבְכָפָ֗ן גַּ֫לְמ֥וּד הַֽעֹרְקִ֥ים צִיָּ֑ה אֶ֝֗מֶשׁ שׁוֹאָ֥ה וּמְשֹׁאָֽה׃
+TOK: 0:בְּחֶ֥סֶר 1:וּבְכָפָ֗ן 2:גַּ֫לְמ֥וּד 3:הַֽעֹרְקִ֥ים 4:צִיָּ֑ה 5:אֶ֝֗מֶשׁ 6:שׁוֹאָ֥ה 7:וּמְשֹׁאָֽה׃
+EN: Gaunt from poverty and#0 hunger, they gnawed the#0 dry land, and#1 the#1 desolate wasteland by night.
+g 0 = from poverty
+g 1 = and#0 hunger
+g 2 = Gaunt
+g 3 = they gnawed
+g 4 = the#0 dry land
+g 5 = by night
+g 6 = the#1 desolate
+g 7 = and#1 + wasteland
+
+@ 30:4
+HE: הַקֹּטְפִ֣ים מַלּ֣וּחַ עֲלֵי־שִׂ֑יחַ וְשֹׁ֖רֶשׁ רְתָמִ֣ים לַחְמָֽם׃
+TOK: 0:הַקֹּטְפִ֣ים 1:מַלּ֣וּחַ 2:עֲלֵי־ 3:שִׂ֑יחַ 4:וְשֹׁ֖רֶשׁ 5:רְתָמִ֣ים 6:לַחְמָֽם׃
+EN: They plucked mallow among the#0 shrubs, and the#1 roots of the#2 broom tree were their food.
+g 0 = They plucked
+g 1 = mallow
+g 2 = among
+g 3 = the#0 shrubs
+g 4 = and the roots
+g 5 = of the broom tree
+g 6 = their food
+t were = English supplies a copula between the roots and their use as food
+
+@ 30:5
+HE: מִן־גֵּ֥ו יְגֹרָ֑שׁוּ יָרִ֥יעוּ עָ֝לֵ֗ימוֹ כַּגַּנָּֽב׃
+TOK: 0:מִן־ 1:גֵּ֥ו 2:יְגֹרָ֑שׁוּ 3:יָרִ֥יעוּ 4:עָ֝לֵ֗ימוֹ 5:כַּגַּנָּֽב׃
+EN: They were banished from among men, shouted down like thieves,
+g 0 = from
+g 1 = among men
+g 2 = They were banished
+g 5 = like thieves
+g 3 4 = shouted down
+
+@ 30:6
+HE: בַּעֲר֣וּץ נְחָלִ֣ים לִשְׁכֹּ֑ן חֹרֵ֖י עָפָ֣ר וְכֵפִֽים׃
+TOK: 0:בַּעֲר֣וּץ 1:נְחָלִ֣ים 2:לִשְׁכֹּ֑ן 3:חֹרֵ֖י 4:עָפָ֣ר 5:וְכֵפִֽים׃
+EN: so that they lived on the#0 slopes of the#1 wadis, among the#2 rocks and in#0 holes in#1 the#3 ground.
+g 0 = on the slopes
+g 1 = of the wadis
+g 2 = so that they lived
+g 4 = in#1 the ground
+g 3 = in#0 holes
+g 5 = among the rocks + and
+
+@ 30:7
+HE: בֵּין־שִׂיחִ֥ים יִנְהָ֑קוּ תַּ֖חַת חָר֣וּל יְסֻפָּֽחוּ׃
+TOK: 0:בֵּין־ 1:שִׂיחִ֥ים 2:יִנְהָ֑קוּ 3:תַּ֖חַת 4:חָר֣וּל 5:יְסֻפָּֽחוּ׃
+EN: They cried out among the#0 shrubs and huddled beneath the#1 nettles.
+g 0 = among
+g 1 = the#0 shrubs
+g 2 = They cried out
+g 3 = beneath
+g 4 = the#1 nettles
+g 5 = huddled
+t and = English joins the adjacent clauses with a conjunction absent in the Hebrew
+
+@ 30:8
+HE: בְּֽנֵי־נָ֭בָל גַּם־בְּנֵ֣י בְלִי־שֵׁ֑ם נִ֝כְּא֗וּ מִן־הָאָֽרֶץ׃
+TOK: 0:בְּֽנֵי־ 1:נָ֭בָל 2:גַּם־ 3:בְּנֵ֣י 4:בְלִי־ 5:שֵׁ֑ם 6:נִ֝כְּא֗וּ 7:מִן־ 8:הָאָֽרֶץ׃
+EN: A senseless and nameless brood, they were driven off the land.
+g 2 = and
+g 4 5 = nameless
+g 6 = they were driven
+g 7 = off
+g 8 = the land
+g 0 = A + brood
+g 1 = senseless
+s 3 = “sons” repeats the brood expression in Hebrew and is shared in the English
+
+@ 30:9
+HE: וְ֭עַתָּה נְגִינָתָ֣ם הָיִ֑יתִי וָאֱהִ֖י לָהֶ֣ם לְמִלָּֽה׃
+TOK: 0:וְ֭עַתָּה 1:נְגִינָתָ֣ם 2:הָיִ֑יתִי 3:וָאֱהִ֖י 4:לָהֶ֣ם 5:לְמִלָּֽה׃
+EN: And now they mock me in song; I have become a byword among them.
+g 0 = And now
+g 1 2 = they mock me in song
+g 3 = I have become
+g 4 = among them
+g 5 = a byword
+
+@ 30:10
+HE: תִּֽ֭עֲבוּנִי רָ֣חֲקוּ מֶ֑נִּי וּ֝מִפָּנַ֗י לֹא־חָ֥שְׂכוּ רֹֽק׃
+TOK: 0:תִּֽ֭עֲבוּנִי 1:רָ֣חֲקוּ 2:מֶ֑נִּי 3:וּ֝מִפָּנַ֗י 4:לֹא־ 5:חָ֥שְׂכוּ 6:רֹֽק׃
+EN: They abhor me#0 and keep far from me#1; they do not hesitate to spit in my face.
+g 0 = They abhor me
+g 2 = from me
+g 3 = in my face
+g 6 = to spit
+g 1 = keep far
+g 4 = not
+g 5 = they do + hesitate
+t and = English supplies the conjunction between the first two verbs
+
+@ 30:11
+HE: כִּֽי־יתרו פִ֭תַּח וַיְעַנֵּ֑נִי וְ֝רֶ֗סֶן מִפָּנַ֥י שִׁלֵּֽחוּ׃
+TOK: 0:כִּֽי־ 1:יתרו 2:פִ֭תַּח 3:וַיְעַנֵּ֑נִי 4:וְ֝רֶ֗סֶן 5:מִפָּנַ֥י 6:שִׁלֵּֽחוּ׃
+EN: Because God has unstrung my#0 bow and afflicted me, they have cast off restraint in my#1 presence.
+g 0 = Because
+g 1 = my#0 bow
+g 3 = and afflicted me
+g 4 = restraint
+g 5 = in my presence
+g 6 = they have cast off
+g 2 = has unstrung
+t God = English names the pronoun carried by the singular verbs from their context
+
+@ 30:12
+HE: עַל־יָמִין֮ פִּרְחַ֢ח יָ֫ק֥וּמוּ רַגְלַ֥י שִׁלֵּ֑חוּ וַיָּסֹ֥לּוּ עָ֝לַ֗י אָרְח֥וֹת אֵידָֽם׃
+TOK: 0:עַל־ 1:יָמִין֮ 2:פִּרְחַ֢ח 3:יָ֫ק֥וּמוּ 4:רַגְלַ֥י 5:שִׁלֵּ֑חוּ 6:וַיָּסֹ֥לּוּ 7:עָ֝לַ֗י 8:אָרְח֥וֹת 9:אֵידָֽם׃
+EN: The rabble arises at my#0 right; they lay snares for my#1 feet and build siege ramps against me.
+g 0 = at
+g 2 = The rabble
+g 3 = arises
+g 6 = and build
+g 7 = against me
+g 1 = right
+g 4 = my#1 feet
+g 5 = they lay + for
+g 8 9 = siege ramps
+t my#0 = English identifies whose right side the verse describes
+t snares = English supplies the instrument of the action directed at the speaker's feet
+
+@ 30:13
+HE: נָתְס֗וּ נְֽתִיבָ֫תִ֥י לְהַוָּתִ֥י יֹעִ֑ילוּ לֹ֖א עֹזֵ֣ר לָֽמוֹ׃
+TOK: 0:נָתְס֗וּ 1:נְֽתִיבָ֫תִ֥י 2:לְהַוָּתִ֥י 3:יֹעִ֑ילוּ 4:לֹ֖א 5:עֹזֵ֣ר 6:לָֽמוֹ׃
+EN: They tear up my#0 path; they profit from my#1 destruction, with no one to restrain them.
+g 0 = They tear up
+g 1 = my#0 path
+g 2 = from my destruction
+g 3 = they profit
+g 5 = to restrain
+g 6 = them
+g 4 = no
+t with = English introduces the last negative clause as part of the circumstance
+t one = English makes explicit the unnamed potential restrainer
+
+@ 30:14
+HE: כְּפֶ֣רֶץ רָחָ֣ב יֶאֱתָ֑יוּ תַּ֥חַת שֹׁ֝אָ֗ה הִתְגַּלְגָּֽלוּ׃
+TOK: 0:כְּפֶ֣רֶץ 1:רָחָ֣ב 2:יֶאֱתָ֑יוּ 3:תַּ֥חַת 4:שֹׁ֝אָ֗ה 5:הִתְגַּלְגָּֽלוּ׃
+EN: They advance as through#0 a wide breach; through#1 the ruins they keep rolling in.
+g 0 = as + breach
+g 3 = through#1
+g 4 = the ruins
+g 5 = they keep rolling in
+g 1 = a wide
+g 2 = They advance + through#0
+
+@ 30:15
+HE: הָהְפַּ֥ךְ עָלַ֗י בַּלָּ֫ה֥וֹת תִּרְדֹּ֣ף כָּ֭רוּחַ נְדִבָתִ֑י וּ֝כְעָ֗ב עָבְרָ֥ה יְשֻׁעָתִֽי׃
+TOK: 0:הָהְפַּ֥ךְ 1:עָלַ֗י 2:בַּלָּ֫ה֥וֹת 3:תִּרְדֹּ֣ף 4:כָּ֭רוּחַ 5:נְדִבָתִ֑י 6:וּ֝כְעָ֗ב 7:עָבְרָ֥ה 8:יְשֻׁעָתִֽי׃
+EN: Terrors are turned loose against me; they drive away my#0 dignity as by the wind, and my#1 prosperity has passed like a cloud.
+g 0 = are turned loose
+g 1 = against me
+g 2 = Terrors
+g 3 = they drive away
+g 4 = as by the wind
+g 5 = my#0 dignity
+g 6 = and + like a cloud
+g 7 = has passed
+g 8 = my#1 prosperity
+
+@ 30:16
+HE: וְעַתָּ֗ה עָ֭לַי תִּשְׁתַּפֵּ֣ךְ נַפְשִׁ֑י יֹ֭אחֲז֣וּנִי יְמֵי־עֹֽנִי׃
+TOK: 0:וְעַתָּ֗ה 1:עָ֭לַי 2:תִּשְׁתַּפֵּ֣ךְ 3:נַפְשִׁ֑י 4:יֹ֭אחֲז֣וּנִי 5:יְמֵי־ 6:עֹֽנִי׃
+EN: And now my soul is poured out within me#0; days of affliction grip me#1.
+g 0 = And now
+g 1 = within me
+g 2 = is poured out
+g 3 = my soul
+g 4 = grip me
+g 5 = days
+g 6 = of affliction
+
+@ 30:17
+HE: לַ֗יְלָה עֲ֭צָמַי נִקַּ֣ר מֵעָלָ֑י וְ֝עֹרְקַ֗י לֹ֣א יִשְׁכָּבֽוּן׃
+TOK: 0:לַ֗יְלָה 1:עֲ֭צָמַי 2:נִקַּ֣ר 3:מֵעָלָ֑י 4:וְ֝עֹרְקַ֗י 5:לֹ֣א 6:יִשְׁכָּבֽוּן׃
+EN: Night pierces my#0 bones, and my#1 gnawing pains never rest.
+g 0 = Night
+g 1 = my#0 bones
+g 2 = pierces
+g 4 = and my gnawing pains
+g 5 = never
+g 6 = rest
+s 3 = the Hebrew situates the piercing “from upon me,” a relation expressed by the pierced “my bones” in the BSB's recast clause
+
+@ 30:18
+HE: בְּרָב־כֹּ֭חַ יִתְחַפֵּ֣שׂ לְבוּשִׁ֑י כְּפִ֖י כֻתָּנְתִּ֣י יַֽאַזְרֵֽנִי׃
+TOK: 0:בְּרָב־ 1:כֹּ֭חַ 2:יִתְחַפֵּ֣שׂ 3:לְבוּשִׁ֑י 4:כְּפִ֖י 5:כֻתָּנְתִּ֣י 6:יַֽאַזְרֵֽנִי׃
+EN: With great force He#0 grasps my#0 garment; He#1 seizes me by the collar of my#1 tunic.
+g 0 = With great
+g 1 = force
+g 3 = my#0 garment
+g 4 = by the collar
+g 5 = of my tunic
+g 6 = He#1 seizes me
+s 2 = the installed verb has the sense “be disfigured” or “disguise oneself,” while the BSB uses the Greek grasping action
+t He#0 grasps = follows registered Swete ἐπελάβετό, which is also the witness named by the BSB
+
+@ 30:19
+HE: הֹרָ֥נִי לַחֹ֑מֶר וָ֝אֶתְמַשֵּׁ֗ל כֶּעָפָ֥ר וָאֵֽפֶר׃
+TOK: 0:הֹרָ֥נִי 1:לַחֹ֑מֶר 2:וָ֝אֶתְמַשֵּׁ֗ל 3:כֶּעָפָ֥ר 4:וָאֵֽפֶר׃
+EN: He throws me into the mud, and#0 I have become like dust and#1 ashes.
+g 0 = He throws me
+g 1 = into the mud
+g 2 = and#0 I have become
+g 3 = like dust
+g 4 = and#1 ashes
+
+@ 30:20
+HE: אֲשַׁוַּ֣ע אֵ֭לֶיךָ וְלֹ֣א תַעֲנֵ֑נִי עָ֝מַ֗דְתִּי וַתִּתְבֹּ֥נֶן בִּֽי׃
+TOK: 0:אֲשַׁוַּ֣ע 1:אֵ֭לֶיךָ 2:וְלֹ֣א 3:תַעֲנֵ֑נִי 4:עָ֝מַ֗דְתִּי 5:וַתִּתְבֹּ֥נֶן 6:בִּֽי׃
+EN: I#0 cry out to You#0 for help, but You#1 do not answer; when I#1 stand up, You#2 merely look at me.
+g 4 = when I stand up
+g 6 = at me
+g 0 = I#0 cry out + for help
+g 1 = to You
+g 2 = but + not
+g 3 = You#1 do + answer
+g 5 = You#2 + look
+t merely = English gives the look an explicit restrictive emphasis after the unanswered cry
+
+@ 30:21
+HE: תֵּהָפֵ֣ךְ לְאַכְזָ֣ר לִ֑י בְּעֹ֖צֶם יָדְךָ֣ תִשְׂטְמֵֽנִי׃
+TOK: 0:תֵּהָפֵ֣ךְ 1:לְאַכְזָ֣ר 2:לִ֑י 3:בְּעֹ֖צֶם 4:יָדְךָ֣ 5:תִשְׂטְמֵֽנִי׃
+EN: You#0 have ruthlessly turned on me#0; You#1 oppose me#1 with Your strong hand.
+g 2 = on me
+g 3 = with + strong
+g 4 = Your + hand
+g 5 = You#1 oppose me
+g 0 = You#0 have + turned
+g 1 = ruthlessly
+
+@ 30:22
+HE: תִּשָּׂאֵ֣נִי אֶל־ר֖וּחַ תַּרְכִּיבֵ֑נִי וּ֝תְמֹגְגֵ֗נִי תשוה׃
+TOK: 0:תִּשָּׂאֵ֣נִי 1:אֶל־ 2:ר֖וּחַ 3:תַּרְכִּיבֵ֑נִי 4:וּ֝תְמֹגְגֵ֗נִי 5:תשוה׃
+EN: You#0 snatch me#0 up into the#0 wind and drive me#1 before it; You#1 toss me#2 about in the#1 storm.
+g 0 = You#0 snatch me up
+g 1 = into
+g 2 = the#0 wind
+g 3 = drive me
+g 4 = and + You#1 toss me about
+s 5 = the written verb and the qere noun for resourcefulness do not transparently give “storm,” and the basis of that English reading needs review
+t before it = English supplies the relative position of the person being driven by the wind
+t in the storm = the BSB prints a storm where the installed written and read forms give no certain matching noun
+
+@ 30:23
+HE: כִּֽי־יָ֭דַעְתִּי מָ֣וֶת תְּשִׁיבֵ֑נִי וּבֵ֖ית מוֹעֵ֣ד לְכָל־חָֽי׃
+TOK: 0:כִּֽי־ 1:יָ֭דַעְתִּי 2:מָ֣וֶת 3:תְּשִׁיבֵ֑נִי 4:וּבֵ֖ית 5:מוֹעֵ֣ד 6:לְכָל־ 7:חָֽי׃
+EN: Yes, I know that You will bring me down to#0 death, to#1 the#0 place appointed for all the#1 living.
+g 0 = Yes
+g 1 = I know that
+g 2 = death
+g 4 = to#1 the place
+g 5 = appointed
+g 6 = for all
+g 7 = the#1 living
+g 3 = You will bring me down + to#0
+
+@ 30:24
+HE: אַ֣ךְ לֹא־בְ֭עִי יִשְׁלַח־יָ֑ד אִם־בְּ֝פִיד֗וֹ לָהֶ֥ן שֽׁוּעַ׃
+TOK: 0:אַ֣ךְ 1:לֹא־ 2:בְ֭עִי 3:יִשְׁלַח־ 4:יָ֑ד 5:אִם־ 6:בְּ֝פִיד֗וֹ 7:לָהֶ֥ן 8:שֽׁוּעַ׃
+EN: Yet no one stretches out his#0 hand to a ruined man when he cries for help in his#1 distress.
+g 0 = Yet
+g 1 = no one
+g 3 = stretches out
+g 5 = when
+g 6 = in his distress
+g 8 = he cries for help
+g 2 = to a ruined man
+g 4 = hand
+s 7 = the particle can be understood with the emphatic cry, which the BSB renders without an additional connective
+t his#0 = English supplies ownership of the hand from the person who stretches it out
+
+@ 30:25
+HE: אִם־לֹ֣א בָ֭כִיתִי לִקְשֵׁה־י֑וֹם עָֽגְמָ֥ה נַ֝פְשִׁ֗י לָאֶבְיֽוֹן׃
+TOK: 0:אִם־ 1:לֹ֣א 2:בָ֭כִיתִי 3:לִקְשֵׁה־ 4:י֑וֹם 5:עָֽגְמָ֥ה 6:נַ֝פְשִׁ֗י 7:לָאֶבְיֽוֹן׃
+EN: Have I not#0 wept for#0 those in trouble? Has my soul not#1 grieved for#1 the needy?
+g 7 = for#1 the needy
+s 0 = the conditional oath particle conveys the rhetorical question implicitly
+g 1 = not#0
+g 2 = Have I + wept
+g 3 4 = for#0 those in trouble
+g 5 = Has + grieved
+g 6 = my soul
+t not#1 = English repeats the negative question with the second verb
+
+@ 30:26
+HE: כִּ֤י ט֣וֹב קִ֭וִּיתִי וַיָּ֣בֹא רָ֑ע וַֽאֲיַחֲלָ֥ה לְ֝א֗וֹר וַיָּ֥בֹא אֹֽפֶל׃
+TOK: 0:כִּ֤י 1:ט֣וֹב 2:קִ֭וִּיתִי 3:וַיָּ֣בֹא 4:רָ֑ע 5:וַֽאֲיַחֲלָ֥ה 6:לְ֝א֗וֹר 7:וַיָּ֥בֹא 8:אֹֽפֶל׃
+EN: But when#0 I#0 hoped for#0 good, evil came; when#1 I#1 looked for#1 light, darkness fell.
+g 0 = But when
+g 1 = good
+g 2 = I#0 hoped for
+g 3 = came
+g 4 = evil
+g 5 = when#1 I looked
+g 6 = for#1 light
+g 7 = fell
+g 8 = darkness
+
+@ 30:27
+HE: מֵעַ֖י רֻתְּח֥וּ וְלֹא־דָ֗מּוּ קִדְּמֻ֥נִי יְמֵי־עֹֽנִי׃
+TOK: 0:מֵעַ֖י 1:רֻתְּח֥וּ 2:וְלֹא־ 3:דָ֗מּוּ 4:קִדְּמֻ֥נִי 5:יְמֵי־ 6:עֹֽנִי׃
+EN: I am churning within and cannot rest; days of affliction confront me.
+g 0 = within
+g 1 = I am churning
+g 2 = and cannot
+g 3 = rest
+g 4 = confront me
+g 5 = days
+g 6 = of affliction
+
+@ 30:28
+HE: קֹדֵ֣ר הִ֭לַּכְתִּי בְּלֹ֣א חַמָּ֑ה קַ֖מְתִּי בַקָּהָ֣ל אֲשַׁוֵּֽעַ׃
+TOK: 0:קֹדֵ֣ר 1:הִ֭לַּכְתִּי 2:בְּלֹ֣א 3:חַמָּ֑ה 4:קַ֖מְתִּי 5:בַקָּהָ֣ל 6:אֲשַׁוֵּֽעַ׃
+EN: I#0 go about blackened, but not by the#0 sun. I#1 stand up in the#1 assembly and cry for help.
+g 0 = blackened
+g 1 = I#0 go about
+g 4 = I#1 stand up
+g 5 = in the assembly
+g 2 = but not by
+g 3 = the#0 sun
+g 6 = cry for help
+t and = English joins the crying to the immediately preceding clause
+
+@ 30:29
+HE: אָ֭ח הָיִ֣יתִי לְתַנִּ֑ים וְ֝רֵ֗עַ לִבְנ֥וֹת יַעֲנָֽה׃
+TOK: 0:אָ֭ח 1:הָיִ֣יתִי 2:לְתַנִּ֑ים 3:וְ֝רֵ֗עַ 4:לִבְנ֥וֹת 5:יַעֲנָֽה׃
+EN: I have become a#0 brother of#0 jackals, a#1 companion of#1 ostriches.
+g 0 = a#0 brother
+g 1 = I have become
+g 2 = of#0 jackals
+g 3 = a#1 companion
+g 4 5 = of#1 ostriches
+
+@ 30:30
+HE: ע֭וֹרִי שָׁחַ֣ר מֵעָלָ֑י וְעַצְמִי־חָ֝֗רָה מִנִּי־חֹֽרֶב׃
+TOK: 0:ע֭וֹרִי 1:שָׁחַ֣ר 2:מֵעָלָ֑י 3:וְעַצְמִי־ 4:חָ֝֗רָה 5:מִנִּי־ 6:חֹֽרֶב׃
+EN: My skin grows black and#0 peels, and#1 my bones burn with fever.
+g 0 = My skin
+g 1 = grows black
+g 3 = and#1 my bones
+g 4 = burn
+g 2 = and#0 peels
+g 5 = with
+g 6 = fever
+
+@ 30:31
+HE: וַיְהִ֣י לְ֭אֵבֶל כִּנֹּרִ֑י וְ֝עֻגָבִ֗י לְק֣וֹל בֹּכִֽים׃
+TOK: 0:וַיְהִ֣י 1:לְ֭אֵבֶל 2:כִּנֹּרִ֑י 3:וְ֝עֻגָבִ֗י 4:לְק֣וֹל 5:בֹּכִֽים׃
+EN: My harp is tuned to#0 mourning and my flute to#1 the sound of weeping.
+g 0 = is tuned
+g 1 = to#0 mourning
+g 2 = My harp
+g 3 = and my flute
+g 4 = to#1 the sound
+g 5 = of weeping

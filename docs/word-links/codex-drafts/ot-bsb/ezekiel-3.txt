@@ -1,0 +1,556 @@
+# Old Testament BSB review: Ezekiel 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֕ם אֵ֥ת אֲשֶׁר־תִּמְצָ֖א אֱכ֑וֹל אֱכוֹל֙ אֶת־הַמְּגִלָּ֣ה הַזֹּ֔את וְלֵ֥ךְ דַּבֵּ֖ר אֶל־בֵּ֥ית יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:בֶּן־ 3:אָדָ֕ם 4:אֵ֥ת 5:אֲשֶׁר־ 6:תִּמְצָ֖א 7:אֱכ֑וֹל 8:אֱכוֹל֙ 9:אֶת־ 10:הַמְּגִלָּ֣ה 11:הַזֹּ֔את 12:וְלֵ֥ךְ 13:דַּבֵּ֖ר 14:אֶל־ 15:בֵּ֥ית 16:יִשְׂרָאֵֽל׃
+EN: “Son of#0 man,” He said to#0 me, “eat what you find here. Eat this scroll, then go and speak to#1 the house of#1 Israel.”
+g 0 = He said
+g 1 = to#0 me
+g 2 = Son
+g 3 = of#0 man
+g 5 = what
+g 7 = eat
+g 8 = Eat
+g 10 = scroll
+g 11 = this
+g 12 = then go
+g 14 = to#1
+g 15 = the house
+g 16 = of#1 Israel
+g 6 = you find
+g 13 = speak
+s 4 9 = unrendered direct-object markers
+t here = supplied location
+t and = supplied coordination before the speaking imperative
+
+@ 3:2
+HE: וָאֶפְתַּ֖ח אֶת־פִּ֑י וַיַּ֣אֲכִלֵ֔נִי אֵ֖ת הַמְּגִלָּ֥ה הַזֹּֽאת׃
+TOK: 0:וָאֶפְתַּ֖ח 1:אֶת־ 2:פִּ֑י 3:וַיַּ֣אֲכִלֵ֔נִי 4:אֵ֖ת 5:הַמְּגִלָּ֥ה 6:הַזֹּֽאת׃
+EN: So I opened my mouth, and He fed me the scroll.
+g 0 = So I opened
+g 2 = my mouth
+g 5 = the scroll
+g 3 = and He fed me
+s 1 4 = unrendered direct-object markers
+s 6 = demonstrative conveyed by the definite scroll reference
+
+@ 3:3
+HE: וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ בִּטְנְךָ֤ תַֽאֲכֵל֙ וּמֵעֶ֣יךָ תְמַלֵּ֔א אֵ֚ת הַמְּגִלָּ֣ה הַזֹּ֔את אֲשֶׁ֥ר אֲנִ֖י נֹתֵ֣ן אֵלֶ֑יךָ וָאֹ֣כְלָ֔ה וַתְּהִ֥י בְּפִ֖י כִּדְבַ֥שׁ לְמָתֽוֹק׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֗י 2:בֶּן־ 3:אָדָם֙ 4:בִּטְנְךָ֤ 5:תַֽאֲכֵל֙ 6:וּמֵעֶ֣יךָ 7:תְמַלֵּ֔א 8:אֵ֚ת 9:הַמְּגִלָּ֣ה 10:הַזֹּ֔את 11:אֲשֶׁ֥ר 12:אֲנִ֖י 13:נֹתֵ֣ן 14:אֵלֶ֑יךָ 15:וָאֹ֣כְלָ֔ה 16:וַתְּהִ֥י 17:בְּפִ֖י 18:כִּדְבַ֥שׁ 19:לְמָתֽוֹק׃
+EN: “Son of man,” He said to me, “eat and#0 fill your stomach with this scroll I#0 am giving you.”  So I#1 ate, and#1 it was as#0 sweet as#1 honey in my mouth.
+g 0 = He said
+g 1 = to me
+g 2 = Son
+g 3 = of man
+g 5 = eat
+g 9 = scroll
+g 12 = I#0
+g 15 = So I ate
+g 16 = and#1 it was
+g 17 = in my mouth
+g 18 = as#1 honey
+g 19 = as#0 sweet
+g 4 = your stomach
+g 6 = and#0
+g 7 = fill
+g 8 = with
+g 10 = this
+g 13 = am giving
+g 14 = you
+s 11 = implicit relative after scroll
+
+@ 3:4
+HE: וַיֹּ֖אמֶר אֵלָ֑י בֶּן־אָדָ֗ם לֶךְ־בֹּא֙ אֶל־בֵּ֣ית יִשְׂרָאֵ֔ל וְדִבַּרְתָּ֥ בִדְבָרַ֖י אֲלֵיהֶֽם׃
+TOK: 0:וַיֹּ֖אמֶר 1:אֵלָ֑י 2:בֶּן־ 3:אָדָ֗ם 4:לֶךְ־ 5:בֹּא֙ 6:אֶל־ 7:בֵּ֣ית 8:יִשְׂרָאֵ֔ל 9:וְדִבַּרְתָּ֥ 10:בִדְבָרַ֖י 11:אֲלֵיהֶֽם׃
+EN: Then He said to#0 me, “Son of#0 man, go now to#1 the house of#1 Israel and speak My words to#2 them.
+g 0 = Then He said
+g 1 = to#0 me
+g 2 = Son
+g 3 = of#0 man
+g 6 = to#1
+g 7 = the house
+g 8 = of#1 Israel
+g 9 = and speak
+g 10 = My words
+g 11 = to#2 them
+g 4 5 = go
+t now = supplied temporal emphasis
+
+@ 3:5
+HE: כִּ֡י לֹא֩ אֶל־עַ֨ם עִמְקֵ֥י שָׂפָ֛ה וְכִבְדֵ֥י לָשׁ֖וֹן אַתָּ֣ה שָׁל֑וּחַ אֶל־בֵּ֖ית יִשְׂרָאֵֽל׃
+TOK: 0:כִּ֡י 1:לֹא֩ 2:אֶל־ 3:עַ֨ם 4:עִמְקֵ֥י 5:שָׂפָ֛ה 6:וְכִבְדֵ֥י 7:לָשׁ֖וֹן 8:אַתָּ֣ה 9:שָׁל֑וּחַ 10:אֶל־ 11:בֵּ֖ית 12:יִשְׂרָאֵֽל׃
+EN: For you are not being sent to#0 a people of#0 unfamiliar speech or difficult language, but to#1 the house of#1 Israel—
+g 0 = For
+g 2 = to#0
+g 3 = a people
+g 4 = of#0 unfamiliar
+g 5 = speech
+g 6 = or difficult
+g 7 = language
+g 8 = you
+g 11 = the house
+g 12 = of#1 Israel
+g 1 = not
+g 9 = are + being sent
+g 10 = to#1
+t but = supplied contrast before renewed destination
+
+@ 3:6
+HE: לֹ֣א׀ אֶל־עַמִּ֣ים רַבִּ֗ים עִמְקֵ֤י שָׂפָה֙ וְכִבְדֵ֣י לָשׁ֔וֹן אֲשֶׁ֥ר לֹֽא־תִשְׁמַ֖ע דִּבְרֵיהֶ֑ם אִם־לֹ֤א אֲלֵיהֶם֙ שְׁלַחְתִּ֔יךָ הֵ֖מָּה יִשְׁמְע֥וּ אֵלֶֽיךָ׃
+TOK: 0:לֹ֣א׀ 1:אֶל־ 2:עַמִּ֣ים 3:רַבִּ֗ים 4:עִמְקֵ֤י 5:שָׂפָה֙ 6:וְכִבְדֵ֣י 7:לָשׁ֔וֹן 8:אֲשֶׁ֥ר 9:לֹֽא־ 10:תִשְׁמַ֖ע 11:דִּבְרֵיהֶ֑ם 12:אִם־ 13:לֹ֤א 14:אֲלֵיהֶם֙ 15:שְׁלַחְתִּ֔יךָ 16:הֵ֖מָּה 17:יִשְׁמְע֥וּ 18:אֵלֶֽיךָ׃
+EN: not to#0 the many peoples of unfamiliar speech and difficult language whose words you#0 cannot understand. Surely if I had sent you#1 to#1 them, they would have listened to#2 you#2.
+g 0 = not
+g 1 = to#0
+g 2 = peoples
+g 3 = the many
+g 4 = of unfamiliar
+g 5 = speech
+g 6 = and difficult
+g 7 = language
+g 8 = whose
+g 11 = words
+g 14 = to#1 them
+g 16 = they
+g 17 = would have listened
+g 18 = to#2 you
+g 9 = cannot
+g 10 = you#0 + understand
+g 12 13 = Surely if
+g 15 = I had sent you
+
+@ 3:7
+HE: וּבֵ֣ית יִשְׂרָאֵ֗ל לֹ֤א יֹאבוּ֙ לִשְׁמֹ֣עַ אֵלֶ֔יךָ כִּֽי־אֵינָ֥ם אֹבִ֖ים לִשְׁמֹ֣עַ אֵלָ֑י כִּ֚י כָּל־בֵּ֣ית יִשְׂרָאֵ֔ל חִזְקֵי־מֵ֥צַח וּקְשֵׁי־לֵ֖ב הֵֽמָּה׃
+TOK: 0:וּבֵ֣ית 1:יִשְׂרָאֵ֗ל 2:לֹ֤א 3:יֹאבוּ֙ 4:לִשְׁמֹ֣עַ 5:אֵלֶ֔יךָ 6:כִּֽי־ 7:אֵינָ֥ם 8:אֹבִ֖ים 9:לִשְׁמֹ֣עַ 10:אֵלָ֑י 11:כִּ֚י 12:כָּל־ 13:בֵּ֣ית 14:יִשְׂרָאֵ֔ל 15:חִזְקֵי־ 16:מֵ֥צַח 17:וּקְשֵׁי־ 18:לֵ֖ב 19:הֵֽמָּה׃
+EN: But the#0 house#0 of#0 Israel#0 will be unwilling#0 to#0 listen#0 to#1 you, since they are unwilling#1 to#2 listen#1 to#3 Me. For the#1 whole house#1 of#1 Israel#1 is hard#0-headed and hard#1-hearted.
+g 0 = But the house
+g 1 = of#0 Israel
+g 2 3 = will be unwilling
+g 4 = to#0 listen
+g 5 = to#1 you
+g 6 = since
+g 7 8 = they are unwilling
+g 9 = to#2 listen
+g 10 = to#3 Me
+g 11 = For
+g 12 = the#1 whole
+g 13 = house#1
+g 14 = of#1 Israel
+g 15 16 = hard#0-headed
+g 17 18 = and hard-hearted
+s 19 = final pronoun implicit in the recast predicate
+t is = supplied copula
+
+@ 3:8
+HE: הִנֵּ֨ה נָתַ֧תִּי אֶת־פָּנֶ֛יךָ חֲזָקִ֖ים לְעֻמַּ֣ת פְּנֵיהֶ֑ם וְאֶֽת־מִצְחֲךָ֥ חָזָ֖ק לְעֻמַּ֥ת מִצְחָֽם׃
+TOK: 0:הִנֵּ֨ה 1:נָתַ֧תִּי 2:אֶת־ 3:פָּנֶ֛יךָ 4:חֲזָקִ֖ים 5:לְעֻמַּ֣ת 6:פְּנֵיהֶ֑ם 7:וְאֶֽת־ 8:מִצְחֲךָ֥ 9:חָזָ֖ק 10:לְעֻמַּ֥ת 11:מִצְחָֽם׃
+EN: Behold, I will make your#0 face as#0 hard#0 as#1 their#0 faces, and your#1 forehead as#2 hard#1 as#3 their#1 foreheads.
+g 0 = Behold
+g 1 = I will make
+g 3 = your#0 face
+g 4 = as#0 hard
+g 5 = as#1
+g 6 = their#0 faces
+g 7 = and
+g 8 = your#1 forehead
+g 9 = as#2 hard
+g 10 = as#3
+g 11 = their#1 foreheads
+s 2 = unrendered direct-object marker
+
+@ 3:9
+HE: כְּשָׁמִ֛יר חָזָ֥ק מִצֹּ֖ר נָתַ֣תִּי מִצְחֶ֑ךָ לֹֽא־תִירָ֤א אוֹתָם֙ וְלֹא־תֵחַ֣ת מִפְּנֵיהֶ֔ם כִּ֛י בֵּֽית־מְרִ֖י הֵֽמָּה׃
+TOK: 0:כְּשָׁמִ֛יר 1:חָזָ֥ק 2:מִצֹּ֖ר 3:נָתַ֣תִּי 4:מִצְחֶ֑ךָ 5:לֹֽא־ 6:תִירָ֤א 7:אוֹתָם֙ 8:וְלֹא־ 9:תֵחַ֣ת 10:מִפְּנֵיהֶ֔ם 11:כִּ֛י 12:בֵּֽית־ 13:מְרִ֖י 14:הֵֽמָּה׃
+EN: I will make your forehead like a#0 diamond, harder than flint. Do not be afraid of them or dismayed at their presence, even though they are a#1 rebellious house.”
+g 0 = like a diamond
+g 1 = harder
+g 2 = than flint
+g 3 = I will make
+g 4 = your forehead
+g 7 = of them
+g 8 = or
+g 9 = dismayed
+g 10 = at their presence
+g 11 = even though
+g 12 = house
+g 13 = a#1 rebellious
+g 14 = they
+g 5 = not
+g 6 = Do + be afraid
+t are = supplied copula
+
+@ 3:10
+HE: וַיֹּ֖אמֶר אֵלָ֑י בֶּן־אָדָ֕ם אֶת־כָּל־דְּבָרַי֙ אֲשֶׁ֣ר אֲדַבֵּ֣ר אֵלֶ֔יךָ קַ֥ח בִּֽלְבָבְךָ֖ וּבְאָזְנֶ֥יךָ שְׁמָֽע׃
+TOK: 0:וַיֹּ֖אמֶר 1:אֵלָ֑י 2:בֶּן־ 3:אָדָ֕ם 4:אֶת־ 5:כָּל־ 6:דְּבָרַי֙ 7:אֲשֶׁ֣ר 8:אֲדַבֵּ֣ר 9:אֵלֶ֔יךָ 10:קַ֥ח 11:בִּֽלְבָבְךָ֖ 12:וּבְאָזְנֶ֥יךָ 13:שְׁמָֽע׃
+EN: “Son of man,” He added, “listen carefully to#0 all the words I speak to#1 you, and take them to#2 heart.
+g 0 = He added
+g 2 = Son
+g 3 = of man
+g 6 = the words
+g 8 = I speak
+g 9 = to#1 you
+g 11 = to#2 heart
+g 5 = all
+g 10 = take
+g 12 13 = listen carefully to
+s 1 = recipient implicit in the statement addressed to the prophet
+s 4 = unrendered direct-object marker
+s 7 = implicit relative after words
+t and = supplied coordination before the second instruction
+t them = English restates the words as the object of taking
+
+@ 3:11
+HE: וְלֵ֨ךְ בֹּ֤א אֶל־הַגּוֹלָה֙ אֶל־בְּנֵ֣י עַמֶּ֔ךָ וְדִבַּרְתָּ֤ אֲלֵיהֶם֙ וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהֹוִ֑ה אִֽם־יִשְׁמְע֖וּ וְאִם־יֶחְדָּֽלוּ׃
+TOK: 0:וְלֵ֨ךְ 1:בֹּ֤א 2:אֶל־ 3:הַגּוֹלָה֙ 4:אֶל־ 5:בְּנֵ֣י 6:עַמֶּ֔ךָ 7:וְדִבַּרְתָּ֤ 8:אֲלֵיהֶם֙ 9:וְאָמַרְתָּ֣ 10:אֲלֵיהֶ֔ם 11:כֹּ֥ה 12:אָמַ֖ר 13:אֲדֹנָ֣י 14:יְהֹוִ֑ה 15:אִֽם־ 16:יִשְׁמְע֖וּ 17:וְאִם־ 18:יֶחְדָּֽלוּ׃
+EN: Go to#0 your people, the#0 exiles; speak to#1 them#0 and tell them#1, ‘This is what the#1 Lord GOD says,’ whether they listen#0 or refuse to#2 listen#1.”
+g 3 = the#0 exiles
+g 7 = speak
+g 9 = and tell
+g 10 = them#1
+g 11 = This is what
+g 12 = says
+g 13 = the#1 Lord
+g 14 = GOD
+g 15 = whether
+g 16 = they listen
+g 17 = or
+g 0 1 = Go
+g 4 = to#0
+g 5 6 = your people
+g 8 = to#1 them
+g 18 = refuse
+s 2 = the second Hebrew destination preposition is implicit in apposition
+t to#2 listen = repeated verb supplied after refuse
+
+@ 3:12
+HE: וַתִּשָּׂאֵ֣נִי ר֔וּחַ וָאֶשְׁמַ֣ע אַחֲרַ֔י ק֖וֹל רַ֣עַשׁ גָּד֑וֹל בָּר֥וּךְ כְּבוֹד־יְהוָ֖ה מִמְּקוֹמֽוֹ׃
+TOK: 0:וַתִּשָּׂאֵ֣נִי 1:ר֔וּחַ 2:וָאֶשְׁמַ֣ע 3:אַחֲרַ֔י 4:ק֖וֹל 5:רַ֣עַשׁ 6:גָּד֑וֹל 7:בָּר֥וּךְ 8:כְּבוֹד־ 9:יְהוָ֖ה 10:מִמְּקוֹמֽוֹ׃
+EN: Then the#0 Spirit lifted me#0 up, and I heard a great rumbling sound behind me#1: ‘Blessed be the#1 glory of the#2 LORD in His dwelling place!’
+g 0 = Then + lifted me up
+g 1 = the#0 Spirit
+g 2 = and I heard
+g 3 = behind me
+g 4 = sound
+g 5 = rumbling
+g 6 = a great
+g 8 = the#1 glory
+g 9 = of the LORD
+g 10 = in His dwelling place
+g 7 = Blessed
+t be = supplied optative copula
+
+@ 3:13
+HE: וְק֣וֹל׀ כַּנְפֵ֣י הַחַיּ֗וֹת מַשִּׁיקוֹת֙ אִשָּׁ֣ה אֶל־אֲחוֹתָ֔הּ וְק֥וֹל הָאוֹפַנִּ֖ים לְעֻמָּתָ֑ם וְק֖וֹל רַ֥עַשׁ גָּדֽוֹל׃
+TOK: 0:וְק֣וֹל׀ 1:כַּנְפֵ֣י 2:הַחַיּ֗וֹת 3:מַשִּׁיקוֹת֙ 4:אִשָּׁ֣ה 5:אֶל־ 6:אֲחוֹתָ֔הּ 7:וְק֥וֹל 8:הָאוֹפַנִּ֖ים 9:לְעֻמָּתָ֑ם 10:וְק֖וֹל 11:רַ֥עַשׁ 12:גָּדֽוֹל׃
+EN: It was the#0 sound#0 of#0 the#1 wings of#1 the#2 living creatures brushing against one another and the#3 sound#1 of#2 the#4 wheels beside them, a great rumbling sound#2.
+g 0 = the#0 sound
+g 1 = of#0 the wings
+g 2 = of#1 the living creatures
+g 3 = brushing
+g 7 = and the sound
+g 8 = of#2 the wheels
+g 9 = beside them
+g 10 = sound#2
+g 11 = rumbling
+g 12 = a great
+g 4 5 6 = against one another
+t It was = supplied introductory clause
+
+@ 3:14
+HE: וְר֥וּחַ נְשָׂאַ֖תְנִי וַתִּקָּחֵ֑נִי וָאֵלֵ֥ךְ מַר֙ בַּחֲמַ֣ת רוּחִ֔י וְיַד־יְהוָ֥ה עָלַ֖י חָזָֽקָה׃
+TOK: 0:וְר֥וּחַ 1:נְשָׂאַ֖תְנִי 2:וַתִּקָּחֵ֑נִי 3:וָאֵלֵ֥ךְ 4:מַר֙ 5:בַּחֲמַ֣ת 6:רוּחִ֔י 7:וְיַד־ 8:יְהוָ֥ה 9:עָלַ֖י 10:חָזָֽקָה׃
+EN: So the#0 Spirit lifted me#0 up and#0 took me#1 away, and#1 I went in#0 bitterness and#2 in#1 the#1 anger of#0 my spirit, with the#2 strong hand of#1 the#3 LORD upon me#2.
+g 0 = So the Spirit
+g 1 = lifted me up
+g 2 = and#0 took me away
+g 3 = and#1 I went
+g 4 = in#0 bitterness
+g 6 = of#0 my spirit
+g 8 = of#1 the LORD
+g 9 = upon me
+g 5 = and#2 in the anger
+g 7 = with the + hand
+g 10 = strong
+
+@ 3:15
+HE: וָאָב֨וֹא אֶל־הַגּוֹלָ֜ה תֵּ֣ל אָ֠בִיב הַיֹּשְׁבִ֤ים אֶֽל־נְהַר־כְּבָר֙ ואשר הֵ֖מָּה יוֹשְׁבִ֣ים שָׁ֑ם וָאֵשֵׁ֥ב שָׁ֛ם שִׁבְעַ֥ת יָמִ֖ים מַשְׁמִ֥ים בְּתוֹכָֽם׃
+TOK: 0:וָאָב֨וֹא 1:אֶל־ 2:הַגּוֹלָ֜ה 3:תֵּ֣ל 4:אָ֠בִיב 5:הַיֹּשְׁבִ֤ים 6:אֶֽל־ 7:נְהַר־ 8:כְּבָר֙ 9:ואשר 10:הֵ֖מָּה 11:יוֹשְׁבִ֣ים 12:שָׁ֑ם 13:וָאֵשֵׁ֥ב 14:שָׁ֛ם 15:שִׁבְעַ֥ת 16:יָמִ֖ים 17:מַשְׁמִ֥ים 18:בְּתוֹכָֽם׃
+EN: I#0 came to the#0 exiles at Tel-abib who dwelt by the#1 River Kebar. And for seven days I#1 sat#0 where they sat#1 and remained there among them, overwhelmed.
+g 0 = I#0 came
+g 1 = to
+g 2 = the#0 exiles
+g 3 4 = at Tel-abib
+g 5 = who dwelt
+g 6 = by
+g 7 = the#1 River
+g 8 = Kebar
+g 10 = they
+g 11 = sat#1
+g 14 = there
+g 16 = days
+g 17 = overwhelmed
+g 18 = among them
+g 9 = where
+s 12 = resumptive location implicit after where
+g 13 = I#1 sat + and remained
+g 15 = for seven
+t And = supplied continuation in the reordered final clauses
+
+@ 3:16
+HE: וַיְהִ֕י מִקְצֵ֖ה שִׁבְעַ֣ת יָמִ֑ים וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֕י 1:מִקְצֵ֖ה 2:שִׁבְעַ֣ת 3:יָמִ֑ים 4:וַיְהִ֥י 5:דְבַר־ 6:יְהוָ֖ה 7:אֵלַ֥י 8:לֵאמֹֽר׃
+EN: At the#0 end of#0 seven days the#1 word of#1 the#2 LORD came to me, saying,
+g 1 = At the end
+g 2 = of#0 seven
+g 3 = days
+g 5 = the#1 word
+g 6 = of#1 the LORD
+g 7 = to me
+g 8 = saying
+g 4 = came
+s 0 = Hebrew narrative introduction implicit in the English date clause
+
+@ 3:17
+HE: בֶּן־אָדָ֕ם צֹפֶ֥ה נְתַתִּ֖יךָ לְבֵ֣ית יִשְׂרָאֵ֑ל וְשָׁמַעְתָּ֤ מִפִּי֙ דָּבָ֔ר וְהִזְהַרְתָּ֥ אוֹתָ֖ם מִמֶּֽנִּי׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:צֹפֶ֥ה 3:נְתַתִּ֖יךָ 4:לְבֵ֣ית 5:יִשְׂרָאֵ֑ל 6:וְשָׁמַעְתָּ֤ 7:מִפִּי֙ 8:דָּבָ֔ר 9:וְהִזְהַרְתָּ֥ 10:אוֹתָ֖ם 11:מִמֶּֽנִּי׃
+EN: “Son of#0 man, I have made you#0 a#0 watchman for the house of#1 Israel. Whenever you#1 hear a#1 word from#0 My mouth, give them a#2 warning from#1 Me.
+g 0 = Son
+g 1 = of#0 man
+g 4 = for the house
+g 5 = of#1 Israel
+g 6 = Whenever you hear
+g 8 = a#1 word
+g 2 = a#0 watchman
+g 3 = I have made you
+g 7 = from#0 My mouth
+g 9 = give + a#2 warning
+g 10 = them
+g 11 = from#1 Me
+
+@ 3:18
+HE: בְּאָמְרִ֤י לָֽרָשָׁע֙ מ֣וֹת תָּמ֔וּת וְלֹ֣א הִזְהַרְתּ֗וֹ וְלֹ֥א דִבַּ֛רְתָּ לְהַזְהִ֥יר רָשָׁ֛ע מִדַּרְכּ֥וֹ הָרְשָׁעָ֖ה לְחַיֹּת֑וֹ ה֤וּא רָשָׁע֙ בַּעֲוֺנ֣וֹ יָמ֔וּת וְדָמ֖וֹ מִיָּדְךָ֥ אֲבַקֵּֽשׁ׃
+TOK: 0:בְּאָמְרִ֤י 1:לָֽרָשָׁע֙ 2:מ֣וֹת 3:תָּמ֔וּת 4:וְלֹ֣א 5:הִזְהַרְתּ֗וֹ 6:וְלֹ֥א 7:דִבַּ֛רְתָּ 8:לְהַזְהִ֥יר 9:רָשָׁ֛ע 10:מִדַּרְכּ֥וֹ 11:הָרְשָׁעָ֖ה 12:לְחַיֹּת֑וֹ 13:ה֤וּא 14:רָשָׁע֙ 15:בַּעֲוֺנ֣וֹ 16:יָמ֔וּת 17:וְדָמ֖וֹ 18:מִיָּדְךָ֥ 19:אֲבַקֵּֽשׁ׃
+EN: If I#0 say to#0 the wicked#0 man#0, ‘You will#0 surely die#0,’ but you#0 do not warn#0 him#0 or speak out to#1 warn#1 him#1 from his#0 wicked#1 way to#2 save his#1 life, that wicked#2 man#1 will#1 die#1 in his#2 iniquity, and I#1 will#2 hold you#1 responsible for his#3 blood.
+g 0 = If I say
+g 1 = to#0 the wicked man
+g 2 3 = You will surely die
+g 6 = or
+g 7 = speak out
+g 8 = to#1 warn
+g 10 = from his + way
+g 11 = wicked#1
+g 12 = to#2 save his life
+g 13 = that
+g 14 = wicked#2 man
+g 15 = in his iniquity
+g 16 = will#1 die
+g 4 = but + not
+g 5 = you#0 do + warn#0 him
+g 9 = him#1
+g 17 = and + his#3 blood
+g 18 19 = I#1 will hold you responsible for
+
+@ 3:19
+HE: וְאַתָּה֙ כִּֽי־הִזְהַ֣רְתָּ רָשָׁ֔ע וְלֹא־שָׁב֙ מֵֽרִשְׁע֔וֹ וּמִדַּרְכּ֖וֹ הָרְשָׁעָ֑ה ה֚וּא בַּעֲוֺנ֣וֹ יָמ֔וּת וְאַתָּ֖ה אֶֽת־נַפְשְׁךָ֥ הִצַּֽלְתָּ׃
+TOK: 0:וְאַתָּה֙ 1:כִּֽי־ 2:הִזְהַ֣רְתָּ 3:רָשָׁ֔ע 4:וְלֹא־ 5:שָׁב֙ 6:מֵֽרִשְׁע֔וֹ 7:וּמִדַּרְכּ֖וֹ 8:הָרְשָׁעָ֑ה 9:ה֚וּא 10:בַּעֲוֺנ֣וֹ 11:יָמ֔וּת 12:וְאַתָּ֖ה 13:אֶֽת־ 14:נַפְשְׁךָ֥ 15:הִצַּֽלְתָּ׃
+EN: But if you#0 warn a wicked#0 man and#0 he#0 does not turn from his#0 wickedness and#1 his#1 wicked#1 way, he#1 will#0 die in his#2 iniquity, but you#1 will#1 have saved yourself.
+g 2 = warn
+g 3 = a wicked man
+g 6 = from his wickedness
+g 7 = and#1 his + way
+g 8 = wicked#1
+g 9 = he#1
+g 10 = in his iniquity
+g 11 = will#0 die
+g 12 = but you
+g 14 = yourself
+g 15 = will#1 have saved
+g 0 = But + you#0
+g 1 = if
+g 4 = and#0 + not
+g 5 = he#0 does + turn
+s 13 = unrendered direct-object marker
+
+@ 3:20
+HE: וּבְשׁ֨וּב צַדִּ֤יק מִצִּדְקוֹ֙ וְעָ֣שָׂה עָ֔וֶל וְנָתַתִּ֥י מִכְשׁ֛וֹל לְפָנָ֖יו ה֣וּא יָמ֑וּת כִּ֣י לֹ֤א הִזְהַרְתּוֹ֙ בְּחַטָּאת֣וֹ יָמ֔וּת וְלֹ֣א תִזָכַ֗רְןָ צִדְקֹתָו֙ אֲשֶׁ֣ר עָשָׂ֔ה וְדָמ֖וֹ מִיָּדְךָ֥ אֲבַקֵּֽשׁ׃
+TOK: 0:וּבְשׁ֨וּב 1:צַדִּ֤יק 2:מִצִּדְקוֹ֙ 3:וְעָ֣שָׂה 4:עָ֔וֶל 5:וְנָתַתִּ֥י 6:מִכְשׁ֛וֹל 7:לְפָנָ֖יו 8:ה֣וּא 9:יָמ֑וּת 10:כִּ֣י 11:לֹ֤א 12:הִזְהַרְתּוֹ֙ 13:בְּחַטָּאת֣וֹ 14:יָמ֔וּת 15:וְלֹ֣א 16:תִזָכַ֗רְןָ 17:צִדְקֹתָו֙ 18:אֲשֶׁ֣ר 19:עָשָׂ֔ה 20:וְדָמ֖וֹ 21:מִיָּדְךָ֥ 22:אֲבַקֵּֽשׁ׃
+EN: Now if a#0 righteous#0 man turns from his#0 righteousness and#0 commits iniquity, and#1 I#0 put a#1 stumbling block before him#0, he#0 will#0 die#0. If you#0 did#0 not#0 warn him#1, he#1 will#1 die#1 in his#1 sin, and#2 the righteous#1 acts he#2 did#1 will#2 not#1 be remembered. And I#1 will#3 hold you#1 responsible for his#2 blood.
+g 2 = from his righteousness
+g 3 = and#0 commits
+g 4 = iniquity
+g 5 = and#1 I put
+g 6 = a#1 stumbling block
+g 7 = before him
+g 8 = he#0
+g 9 = will#0 die
+g 10 = If
+g 13 = in his sin
+g 14 = he#1 will die
+g 17 = the righteous acts
+g 19 = he#2 did
+g 20 = And + his#2 blood
+g 0 = Now if + turns
+g 1 = a#0 righteous man
+g 11 = not#0
+g 12 = you#0 did + warn him
+g 15 = and#2 + not#1
+g 16 = will#2 + be remembered
+g 21 22 = I#1 will hold you responsible for
+s 18 = relative implicit after acts
+
+@ 3:21
+HE: וְאַתָּ֞ה כִּ֧י הִזְהַרְתּ֣וֹ צַדִּ֗יק לְבִלְתִּ֥י חֲטֹ֛א צַדִּ֖יק וְה֣וּא לֹא־חָטָ֑א חָי֤וֹ יִֽחְיֶה֙ כִּ֣י נִזְהָ֔ר וְאַתָּ֖ה אֶֽת־נַפְשְׁךָ֥ הִצַּֽלְתָּ׃
+TOK: 0:וְאַתָּ֞ה 1:כִּ֧י 2:הִזְהַרְתּ֣וֹ 3:צַדִּ֗יק 4:לְבִלְתִּ֥י 5:חֲטֹ֛א 6:צַדִּ֖יק 7:וְה֣וּא 8:לֹא־ 9:חָטָ֑א 10:חָי֤וֹ 11:יִֽחְיֶה֙ 12:כִּ֣י 13:נִזְהָ֔ר 14:וְאַתָּ֖ה 15:אֶֽת־ 16:נַפְשְׁךָ֥ 17:הִצַּֽלְתָּ׃
+EN: But if you#0 warn the righteous man not#0 to sin#0, and#0 he#0 does not#1 sin#1, he#1 will#0 indeed live because he#2 heeded your warning, and#1 you#1 will#1 have saved yourself.”
+g 2 = warn
+g 3 = the righteous man
+g 4 = not#0
+g 5 = to sin
+g 7 = and#0 he
+g 10 11 = he#1 will indeed live
+g 12 = because
+g 14 = and#1 you
+g 16 = yourself
+g 17 = will#1 have saved
+g 0 = But + you#0
+g 1 = if
+g 8 = not#1
+g 9 = does + sin#1
+g 13 = he#2 heeded + warning
+s 6 = second reference to the righteous man implicit within the warning
+s 15 = unrendered direct-object marker
+t your = supplied possessor of warning
+
+@ 3:22
+HE: וַתְּהִ֥י עָלַ֛י שָׁ֖ם יַד־יְהוָ֑ה וַיֹּ֣אמֶר אֵלַ֗י ק֥וּם צֵא֙ אֶל־הַבִּקְעָ֔ה וְשָׁ֖ם אֲדַבֵּ֥ר אוֹתָֽךְ׃
+TOK: 0:וַתְּהִ֥י 1:עָלַ֛י 2:שָׁ֖ם 3:יַד־ 4:יְהוָ֑ה 5:וַיֹּ֣אמֶר 6:אֵלַ֗י 7:ק֥וּם 8:צֵא֙ 9:אֶל־ 10:הַבִּקְעָ֔ה 11:וְשָׁ֖ם 12:אֲדַבֵּ֥ר 13:אוֹתָֽךְ׃
+EN: And there#0 the#0 hand of the#1 LORD was upon me#0, and#0 He said to#0 me#1, “Get up, go out to#1 the#2 plain, and#1 there#1 I will speak with you.”
+g 1 = upon me
+g 3 = the#0 hand
+g 4 = of the LORD
+g 5 = and#0 He said
+g 6 = to#0 me
+g 7 = Get up
+g 8 = go out
+g 9 = to#1
+g 10 = the#2 plain
+g 11 = and#1 there
+g 12 = I will speak
+g 13 = with you
+g 0 = And + was
+g 2 = there#0
+
+@ 3:23
+HE: וָאָקוּם֮ וָאֵצֵ֣א אֶל־הַבִּקְעָה֒ וְהִנֵּה־שָׁ֤ם כְּבוֹד־יְהוָה֙ עֹמֵ֔ד כַּכָּב֕וֹד אֲשֶׁ֥ר רָאִ֖יתִי עַל־נְהַר־כְּבָ֑ר וָאֶפֹּ֖ל עַל־פָּנָֽי׃
+TOK: 0:וָאָקוּם֮ 1:וָאֵצֵ֣א 2:אֶל־ 3:הַבִּקְעָה֒ 4:וְהִנֵּה־ 5:שָׁ֤ם 6:כְּבוֹד־ 7:יְהוָה֙ 8:עֹמֵ֔ד 9:כַּכָּב֕וֹד 10:אֲשֶׁ֥ר 11:רָאִ֖יתִי 12:עַל־ 13:נְהַר־ 14:כְּבָ֑ר 15:וָאֶפֹּ֖ל 16:עַל־ 17:פָּנָֽי׃
+EN: So I#0 got up and#0 went out to the#0 plain, and#1 behold, the#1 glory#0 of the#2 LORD was present there, like the#3 glory#1 I#1 had seen by the#4 River Kebar, and#2 I#2 fell facedown.
+g 0 = So I got up
+g 1 = and#0 went out
+g 2 = to
+g 3 = the#0 plain
+g 4 = and#1 behold
+g 5 = there
+g 6 = the#1 glory
+g 7 = of the LORD
+g 8 = was present
+g 9 = like the glory
+g 11 = I#1 had seen
+g 12 = by
+g 13 = the#4 River
+g 14 = Kebar
+g 15 = and#2 I fell
+g 16 17 = facedown
+s 10 = relative implicit after glory
+
+@ 3:24
+HE: וַתָּבֹא־בִ֣י ר֔וּחַ וַתַּעֲמִדֵ֖נִי עַל־רַגְלָ֑י וַיְדַבֵּ֤ר אֹתִי֙ וַיֹּ֣אמֶר אֵלַ֔י בֹּ֥א הִסָּגֵ֖ר בְּת֥וֹךְ בֵּיתֶֽךָ׃
+TOK: 0:וַתָּבֹא־ 1:בִ֣י 2:ר֔וּחַ 3:וַתַּעֲמִדֵ֖נִי 4:עַל־ 5:רַגְלָ֑י 6:וַיְדַבֵּ֤ר 7:אֹתִי֙ 8:וַיֹּ֣אמֶר 9:אֵלַ֔י 10:בֹּ֥א 11:הִסָּגֵ֖ר 12:בְּת֥וֹךְ 13:בֵּיתֶֽךָ׃
+EN: Then the Spirit entered me#0 and#0 set me#1 on my feet. He spoke with me#2 and#1 said, “Go, shut yourself inside your house.
+g 0 = Then + entered
+g 1 = me#0
+g 2 = the Spirit
+g 3 = and#0 set me
+g 4 = on
+g 5 = my feet
+g 6 = He spoke
+g 7 = with me
+g 8 = and#1 said
+g 10 = Go
+g 11 = shut yourself
+g 12 = inside
+g 13 = your house
+s 9 = recipient repeated in Hebrew and implicit in the English second speech verb
+
+@ 3:25
+HE: וְאַתָּ֣ה בֶן־אָדָ֗ם הִנֵּ֨ה נָתְנ֤וּ עָלֶ֙יךָ֙ עֲבוֹתִ֔ים וַאֲסָר֖וּךָ בָּהֶ֑ם וְלֹ֥א תֵצֵ֖א בְּתוֹכָֽם׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֗ם 3:הִנֵּ֨ה 4:נָתְנ֤וּ 5:עָלֶ֙יךָ֙ 6:עֲבוֹתִ֔ים 7:וַאֲסָר֖וּךָ 8:בָּהֶ֑ם 9:וְלֹ֥א 10:תֵצֵ֖א 11:בְּתוֹכָֽם׃
+EN: And you#0, son of man, they will#0 tie with ropes, and you#1 will#1 be bound so that you#2 cannot go out among the people.
+g 0 = And you
+g 1 = son
+g 2 = of man
+g 7 = and you will be bound
+g 4 5 = they will tie
+g 6 = ropes
+g 8 = with
+g 9 = cannot
+g 10 = you#2 + go out
+g 11 = among
+s 3 = presentative implicit in the address
+t so that = BSB turns simple coordination into result
+t the people = BSB identifies the group in the Hebrew location
+
+@ 3:26
+HE: וּלְשֽׁוֹנְךָ֙ אַדְבִּ֣יק אֶל־חִכֶּ֔ךָ וְנֶֽאֱלַ֔מְתָּ וְלֹא־תִֽהְיֶ֥ה לָהֶ֖ם לְאִ֣ישׁ מוֹכִ֑יחַ כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃
+TOK: 0:וּלְשֽׁוֹנְךָ֙ 1:אַדְבִּ֣יק 2:אֶל־ 3:חִכֶּ֔ךָ 4:וְנֶֽאֱלַ֔מְתָּ 5:וְלֹא־ 6:תִֽהְיֶ֥ה 7:לָהֶ֖ם 8:לְאִ֣ישׁ 9:מוֹכִ֑יחַ 10:כִּ֛י 11:בֵּ֥ית 12:מְרִ֖י 13:הֵֽמָּה׃
+EN: I will#0 make your#0 tongue stick to#0 the roof of your#1 mouth, and#0 you will#1 be silent and#1 unable to#1 rebuke them, though they are a rebellious house.
+g 2 = to#0
+g 3 = the roof of your mouth
+g 4 = and#0 you will be silent
+g 10 = though
+g 11 = house
+g 12 = a rebellious
+g 13 = they
+g 0 = your#0 tongue
+g 1 = I will make + stick
+g 5 6 = and#1 unable
+g 7 = them
+g 9 = to#1 rebuke
+s 8 = the man who rebukes is implied in the English infinitive
+t are = supplied copula
+
+@ 3:27
+HE: וּֽבְדַבְּרִ֤י אֽוֹתְךָ֙ אֶפְתַּ֣ח אֶת־פִּ֔יךָ וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהֹוִ֑ה הַשֹּׁמֵ֤עַ׀ יִשְׁמָע֙ וְהֶחָדֵ֣ל׀ יֶחְדָּ֔ל כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃
+TOK: 0:וּֽבְדַבְּרִ֤י 1:אֽוֹתְךָ֙ 2:אֶפְתַּ֣ח 3:אֶת־ 4:פִּ֔יךָ 5:וְאָמַרְתָּ֣ 6:אֲלֵיהֶ֔ם 7:כֹּ֥ה 8:אָמַ֖ר 9:אֲדֹנָ֣י 10:יְהֹוִ֑ה 11:הַשֹּׁמֵ֤עַ׀ 12:יִשְׁמָע֙ 13:וְהֶחָדֵ֣ל׀ 14:יֶחְדָּ֔ל 15:כִּ֛י 16:בֵּ֥ית 17:מְרִ֖י 18:הֵֽמָּה׃
+EN: But when I#0 speak with you#0, I#1 will open your mouth, and#0 you#1 are#0 to tell them, ‘This is what the Lord GOD says.’ Whoever listens, let#0 him#0 listen; and#1 whoever refuses, let#1 him#1 refuse, for they are#1 a rebellious house.
+g 0 = But when I speak
+g 1 = with you
+g 2 = I#1 will open
+g 4 = your mouth
+g 5 = and#0 you are to tell
+g 6 = them
+g 7 = This is what
+g 8 = says
+g 9 = the Lord
+g 10 = GOD
+g 15 = for
+g 16 = house
+g 17 = a rebellious
+g 18 = they
+g 11 = Whoever listens
+g 12 = let#0 him listen
+g 13 = and#1 whoever refuses
+g 14 = let#1 him refuse
+s 3 = unrendered direct-object marker
+t are#1 = supplied copula

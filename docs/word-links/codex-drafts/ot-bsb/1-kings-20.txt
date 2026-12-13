@@ -1,0 +1,976 @@
+# Old Testament BSB review: 1 Kings 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: וּבֶן־הֲדַ֣ד מֶֽלֶךְ־אֲרָ֗ם קָבַץ֙ אֶת־כָּל־חֵיל֔וֹ וּשְׁלֹשִׁ֨ים וּשְׁנַ֥יִם מֶ֛לֶךְ אִתּ֖וֹ וְס֣וּס וָרָ֑כֶב וַיַּ֗עַל וַיָּ֙צַר֙ עַל־שֹׁ֣מְר֔וֹן וַיִלָּ֖חֶם בָּֽהּ׃
+TOK: 0:וּבֶן־ 1:הֲדַ֣ד 2:מֶֽלֶךְ־ 3:אֲרָ֗ם 4:קָבַץ֙ 5:אֶת־ 6:כָּל־ 7:חֵיל֔וֹ 8:וּשְׁלֹשִׁ֨ים 9:וּשְׁנַ֥יִם 10:מֶ֛לֶךְ 11:אִתּ֖וֹ 12:וְס֣וּס 13:וָרָ֑כֶב 14:וַיַּ֗עַל 15:וַיָּ֙צַר֙ 16:עַל־ 17:שֹׁ֣מְר֔וֹן 18:וַיִלָּ֖חֶם 19:בָּֽהּ׃
+EN: Now Ben-hadad king of Aram assembled his entire army. Accompanied by thirty-two kings with their horses and#0 chariots, he marched up, besieged Samaria, and#1 waged war against it.
+g 0 1 = Now Ben-hadad
+g 2 = king
+g 3 = of Aram
+g 4 = assembled
+g 6 = entire
+g 7 = his + army
+g 10 = kings
+g 11 = Accompanied by
+g 13 = and#0 chariots
+g 14 = he marched up
+g 15 = besieged
+g 17 = Samaria
+g 18 = and#1 waged war
+g 19 = against it
+g 8 9 = thirty-two
+g 12 = with + horses
+s 5 = Direct-object marker.
+s 16 = The adversative preposition is implicit in besieged.
+t their = BSB supplies the possessor of the horses and chariots.
+
+@ 20:2
+HE: וַיִּשְׁלַ֧ח מַלְאָכִ֛ים אֶל־אַחְאָ֥ב מֶֽלֶךְ־יִשְׂרָאֵ֖ל הָעִֽירָה׃
+TOK: 0:וַיִּשְׁלַ֧ח 1:מַלְאָכִ֛ים 2:אֶל־ 3:אַחְאָ֥ב 4:מֶֽלֶךְ־ 5:יִשְׂרָאֵ֖ל 6:הָעִֽירָה׃
+EN: Then he sent messengers into the city to Ahab king of Israel,
+g 1 = messengers
+g 2 = to
+g 3 = Ahab
+g 4 = king
+g 5 = of Israel
+g 0 = Then he sent
+g 6 = into the city
+
+@ 20:3
+HE: וַיֹּ֣אמֶר ל֗וֹ כֹּ֚ה אָמַ֣ר בֶּן־הֲדַ֔ד כַּסְפְּךָ֥ וּֽזְהָבְךָ֖ לִֽי־ה֑וּא וְנָשֶׁ֧יךָ וּבָנֶ֛יךָ הַטּוֹבִ֖ים לִי־הֵֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:ל֗וֹ 2:כֹּ֚ה 3:אָמַ֣ר 4:בֶּן־ 5:הֲדַ֔ד 6:כַּסְפְּךָ֥ 7:וּֽזְהָבְךָ֖ 8:לִֽי־ 9:ה֑וּא 10:וְנָשֶׁ֧יךָ 11:וּבָנֶ֛יךָ 12:הַטּוֹבִ֖ים 13:לִי־ 14:הֵֽם׃
+EN: saying, “This is what Ben-hadad says: ‘Your silver and#0 gold are#0 mine#0, and#1 your best wives and#2 children are#1 mine#1!’”
+g 0 = saying
+g 2 = This is what
+g 3 = says
+g 4 5 = Ben-hadad
+g 6 = Your silver
+g 7 = and#0 gold
+g 8 = mine#0
+g 11 = and#2 children
+g 13 = mine#1
+g 10 = and#1 your + wives
+g 12 = best
+s 1 = BSB leaves the recipient of the embassy implicit.
+s 9 14 = The resumptive pronouns have no equivalent in the possessive clauses.
+t are#0 = BSB supplies the first copula.
+t are#1 = BSB supplies the second copula.
+
+@ 20:4
+HE: וַיַּ֤עַן מֶֽלֶךְ־יִשְׂרָאֵל֙ וַיֹּ֔אמֶר כִּדְבָרְךָ֖ אֲדֹנִ֣י הַמֶּ֑לֶךְ לְךָ֥ אֲנִ֖י וְכָל־אֲשֶׁר־לִֽי׃
+TOK: 0:וַיַּ֤עַן 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵל֙ 3:וַיֹּ֔אמֶר 4:כִּדְבָרְךָ֖ 5:אֲדֹנִ֣י 6:הַמֶּ֑לֶךְ 7:לְךָ֥ 8:אֲנִ֖י 9:וְכָל־ 10:אֲשֶׁר־ 11:לִֽי׃
+EN: And the#0 king#0 of Israel replied, “Just as you say, my lord the#1 king#1: I#0 am yours, along with all that I#1 have.”
+g 0 = And + replied
+g 1 = the#0 king
+g 2 = of Israel
+g 4 = Just as you say
+g 5 = my lord
+g 6 = the#1 king
+g 9 = along with all
+g 10 = that
+g 11 = I#1 have
+g 7 = yours
+g 8 = I#0
+s 3 = The two Hebrew speech verbs are stated once in English.
+t am = BSB supplies the copula.
+
+@ 20:5
+HE: וַיָּשֻׁ֙בוּ֙ הַמַּלְאָכִ֔ים וַיֹּ֣אמְר֔וּ כֹּֽה־אָמַ֥ר בֶּן־הֲדַ֖ד לֵאמֹ֑ר כִּֽי־שָׁלַ֤חְתִּי אֵלֶ֙יךָ֙ לֵאמֹ֔ר כַּסְפְּךָ֧ וּזְהָבְךָ֛ וְנָשֶׁ֥יךָ וּבָנֶ֖יךָ לִ֥י תִתֵּֽן׃
+TOK: 0:וַיָּשֻׁ֙בוּ֙ 1:הַמַּלְאָכִ֔ים 2:וַיֹּ֣אמְר֔וּ 3:כֹּֽה־ 4:אָמַ֥ר 5:בֶּן־ 6:הֲדַ֖ד 7:לֵאמֹ֑ר 8:כִּֽי־ 9:שָׁלַ֤חְתִּי 10:אֵלֶ֙יךָ֙ 11:לֵאמֹ֔ר 12:כַּסְפְּךָ֧ 13:וּזְהָבְךָ֛ 14:וְנָשֶׁ֥יךָ 15:וּבָנֶ֖יךָ 16:לִ֥י 17:תִתֵּֽן׃
+EN: The messengers came back and#0 said, “This is what Ben-hadad says: ‘I have sent to#0 you to#1 demand your#0 silver, your#1 gold, your#2 wives, and#1 your#3 children.
+g 0 = came back
+g 1 = The messengers
+g 2 = and#0 said
+g 3 = This is what
+g 4 = says
+g 9 = I have sent
+g 10 = to#0 you
+g 12 = your#0 silver
+g 13 = your#1 gold
+g 14 = your#2 wives
+g 15 = and#1 your children
+g 5 6 = Ben-hadad
+s 7 = The first speech formula is implicit in the quotation structure.
+s 8 = The opening discourse particle is implicit.
+s 11 = BSB uses the demand verb for the speech context.
+s 16 = The intended recipient of giving is implied by the demand.
+g 17 = to#1 demand // BSB states the converse of the commanded act of giving.
+
+@ 20:6
+HE: כִּ֣י׀ אִם־כָּעֵ֣ת מָחָ֗ר אֶשְׁלַ֤ח אֶת־עֲבָדַי֙ אֵלֶ֔יךָ וְחִפְּשׂוּ֙ אֶת־בֵּ֣יתְךָ֔ וְאֵ֖ת בָּתֵּ֣י עֲבָדֶ֑יךָ וְהָיָה֙ כָּל־מַחְמַ֣ד עֵינֶ֔יךָ יָשִׂ֥ימוּ בְיָדָ֖ם וְלָקָֽחוּ׃
+TOK: 0:כִּ֣י׀ 1:אִם־ 2:כָּעֵ֣ת 3:מָחָ֗ר 4:אֶשְׁלַ֤ח 5:אֶת־ 6:עֲבָדַי֙ 7:אֵלֶ֔יךָ 8:וְחִפְּשׂוּ֙ 9:אֶת־ 10:בֵּ֣יתְךָ֔ 11:וְאֵ֖ת 12:בָּתֵּ֣י 13:עֲבָדֶ֑יךָ 14:וְהָיָה֙ 15:כָּל־ 16:מַחְמַ֣ד 17:עֵינֶ֔יךָ 18:יָשִׂ֥ימוּ 19:בְיָדָ֖ם 20:וְלָקָֽחוּ׃
+EN: But about this time tomorrow I will#0 send my servants#0 to#0 search your#0 palace and#0 the houses of your#1 servants#1. They will#1 seize and#1 carry away all that is precious to#1 you.’”
+g 3 = tomorrow
+g 4 = I will send
+g 6 = my servants
+g 8 = to#0 search
+g 10 = your#0 palace
+g 11 = and#0
+g 12 = the houses
+g 13 = of your servants
+g 16 = precious
+g 17 = to#1 you
+g 20 = and#1 carry away
+g 0 1 = But
+g 2 = about this time
+s 5 9 = Direct-object markers.
+s 7 = The second-person destination is implicit in the order to search the palace.
+s 14 = BSB leaves the clause framing implicit.
+g 15 = all
+g 18 19 = They will seize
+t that is = BSB supplies the relative and copula.
+
+@ 20:7
+HE: וַיִּקְרָ֤א מֶֽלֶךְ־יִשְׂרָאֵל֙ לְכָל־זִקְנֵ֣י הָאָ֔רֶץ וַיֹּ֙אמֶר֙ דְּעֽוּ־נָ֣א וּרְא֔וּ כִּ֥י רָעָ֖ה זֶ֣ה מְבַקֵּ֑שׁ כִּֽי־שָׁלַ֨ח אֵלַ֜י לְנָשַׁ֤י וּלְבָנַי֙ וּלְכַסְפִּ֣י וְלִזְהָבִ֔י וְלֹ֥א מָנַ֖עְתִּי מִמֶּֽנּוּ׃
+TOK: 0:וַיִּקְרָ֤א 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵל֙ 3:לְכָל־ 4:זִקְנֵ֣י 5:הָאָ֔רֶץ 6:וַיֹּ֙אמֶר֙ 7:דְּעֽוּ־ 8:נָ֣א 9:וּרְא֔וּ 10:כִּ֥י 11:רָעָ֖ה 12:זֶ֣ה 13:מְבַקֵּ֑שׁ 14:כִּֽי־ 15:שָׁלַ֨ח 16:אֵלַ֜י 17:לְנָשַׁ֤י 18:וּלְבָנַי֙ 19:וּלְכַסְפִּ֣י 20:וְלִזְהָבִ֔י 21:וְלֹ֥א 22:מָנַ֖עְתִּי 23:מִמֶּֽנּוּ׃
+EN: Then the#0 king of#0 Israel summoned all the#1 elders of#1 the#2 land and#0 said, “Please take note and#1 see that this man is looking for#0 trouble, for#1 when he demanded my#0 wives, my#1 children, my#2 silver, and#2 my#3 gold, I did not deny him.”
+g 0 = Then + summoned
+g 1 = the#0 king
+g 2 = of#0 Israel
+g 3 = all
+g 4 = the#1 elders
+g 5 = of#1 the land
+g 6 = and#0 said
+g 7 = take note
+g 8 = Please
+g 9 = and#1 see
+g 10 = that
+g 11 = trouble
+g 12 = this man
+g 13 = is looking for
+g 14 = for#1
+g 17 = my#0 wives
+g 18 = my#1 children
+g 19 = my#2 silver
+g 20 = and#2 my gold
+g 23 = him
+g 15 = when he demanded
+g 21 = not
+g 22 = I did + deny
+s 16 = BSB leaves the addressee of the demand implicit.
+
+@ 20:8
+HE: וַיֹּאמְר֥וּ אֵלָ֛יו כָּל־הַזְּקֵנִ֖ים וְכָל־הָעָ֑ם אַל־תִּשְׁמַ֖ע וְל֥וֹא תֹאבֶֽה׃
+TOK: 0:וַיֹּאמְר֥וּ 1:אֵלָ֛יו 2:כָּל־ 3:הַזְּקֵנִ֖ים 4:וְכָל־ 5:הָעָ֑ם 6:אַל־ 7:תִּשְׁמַ֖ע 8:וְל֥וֹא 9:תֹאבֶֽה׃
+EN: And the#0 elders and the#1 people all said, “Do not listen to#0 him or consent to#1 his terms.”
+g 2 = all
+g 4 = and
+g 5 = the#1 people
+g 6 = Do not
+g 8 = or
+g 0 = And + said
+g 3 = the#0 elders
+g 7 = listen to
+g 9 = consent to
+g 1 = him
+t his terms = BSB supplies the object of consent.
+
+@ 20:9
+HE: וַיֹּ֜אמֶר לְמַלְאֲכֵ֣י בֶן־הֲדַ֗ד אִמְר֞וּ לַֽאדֹנִ֤י הַמֶּ֙לֶךְ֙ כֹּל֩ אֲשֶׁר־שָׁלַ֨חְתָּ אֶל־עַבְדְּךָ֤ בָרִֽאשֹׁנָה֙ אֶעֱשֶׂ֔ה וְהַדָּבָ֣ר הַזֶּ֔ה לֹ֥א אוּכַ֖ל לַעֲשׂ֑וֹת וַיֵּֽלְכוּ֙ הַמַּלְאָכִ֔ים וַיְשִׁבֻ֖הוּ דָּבָֽר׃
+TOK: 0:וַיֹּ֜אמֶר 1:לְמַלְאֲכֵ֣י 2:בֶן־ 3:הֲדַ֗ד 4:אִמְר֞וּ 5:לַֽאדֹנִ֤י 6:הַמֶּ֙לֶךְ֙ 7:כֹּל֩ 8:אֲשֶׁר־ 9:שָׁלַ֨חְתָּ 10:אֶל־ 11:עַבְדְּךָ֤ 12:בָרִֽאשֹׁנָה֙ 13:אֶעֱשֶׂ֔ה 14:וְהַדָּבָ֣ר 15:הַזֶּ֔ה 16:לֹ֥א 17:אוּכַ֖ל 18:לַעֲשׂ֑וֹת 19:וַיֵּֽלְכוּ֙ 20:הַמַּלְאָכִ֔ים 21:וַיְשִׁבֻ֖הוּ 22:דָּבָֽר׃
+EN: So#0 Ahab answered the#0 messengers#0 of#0 Ben#0-hadad#0, “Tell my lord the#1 king, ‘All that you demanded of#1 your servant the#2 first time I#0 will do#0, but this thing I#1 cannot do#1.’”  So#1 the#3 messengers#1 departed and relayed the#4 message to Ben#1-hadad#1.
+g 0 = So#0 + answered
+g 1 = the#0 messengers
+g 2 3 = of#0 Ben-hadad
+g 4 = Tell
+g 5 = my lord
+g 6 = the#1 king
+g 7 = All
+g 8 = that
+g 9 = you demanded
+g 10 = of#1
+g 11 = your servant
+g 12 = the#2 first time
+g 13 = I#0 will do
+g 14 = but + thing
+g 15 = this
+g 19 = So#1 + departed
+g 20 = the#3 messengers
+g 16 17 = I#1 cannot
+g 18 = do#1
+g 21 = and relayed + to
+g 22 = the#4 message
+t Ahab = BSB names the speaker from context.
+t Ben#1-hadad = BSB names the recipient from the verbal suffix.
+
+@ 20:10
+HE: וַיִּשְׁלַ֤ח אֵלָיו֙ בֶּן־הֲדַ֔ד וַיֹּ֕אמֶר כֹּֽה־יַעֲשׂ֥וּן לִ֛י אֱלֹהִ֖ים וְכֹ֣ה יוֹסִ֑פוּ אִם־יִשְׂפֹּק֙ עֲפַ֣ר שֹׁמְר֔וֹן לִשְׁעָלִ֕ים לְכָל־הָעָ֖ם אֲשֶׁ֥ר בְּרַגְלָֽי׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:אֵלָיו֙ 2:בֶּן־ 3:הֲדַ֔ד 4:וַיֹּ֕אמֶר 5:כֹּֽה־ 6:יַעֲשׂ֥וּן 7:לִ֛י 8:אֱלֹהִ֖ים 9:וְכֹ֣ה 10:יוֹסִ֑פוּ 11:אִם־ 12:יִשְׂפֹּק֙ 13:עֲפַ֣ר 14:שֹׁמְר֔וֹן 15:לִשְׁעָלִ֕ים 16:לְכָל־ 17:הָעָ֖ם 18:אֲשֶׁ֥ר 19:בְּרַגְלָֽי׃
+EN: Then Ben-hadad sent another message to#0 Ahab: “May the gods deal with me, and ever so severely, if enough dust remains of#0 Samaria for each of#1 my men to#1 have a handful.”
+g 0 = Then + sent
+g 7 = with me
+g 11 = if
+g 13 = dust
+g 14 = of#0 Samaria
+g 15 = a handful
+g 16 = for each
+g 1 = to#0
+g 2 3 = Ben-hadad
+s 4 = The following quotation makes the speech verb implicit.
+g 5 6 = May + deal
+g 8 = the gods
+g 9 10 = and ever so severely
+g 12 = enough + remains
+g 17 = of#1 + men
+s 18 = The relative is implicit in the group of followers.
+g 19 = my
+t another message = BSB supplies the object of sent from context.
+t Ahab = BSB names the recipient from the prepositional suffix.
+t to#1 have = BSB makes the possession explicit.
+
+@ 20:11
+HE: וַיַּ֤עַן מֶֽלֶךְ־יִשְׂרָאֵל֙ וַיֹּ֣אמֶר דַּבְּר֔וּ אַל־יִתְהַלֵּ֥ל חֹגֵ֖ר כִּמְפַתֵּֽחַ׃
+TOK: 0:וַיַּ֤עַן 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵל֙ 3:וַיֹּ֣אמֶר 4:דַּבְּר֔וּ 5:אַל־ 6:יִתְהַלֵּ֥ל 7:חֹגֵ֖ר 8:כִּמְפַתֵּֽחַ׃
+EN: And the king of Israel replied, “Tell him: ‘The one#0 putting on his armor should not boast like one#1 taking it off.’”
+g 0 = And + replied
+g 1 = the king
+g 2 = of Israel
+g 5 = should not
+g 6 = boast
+g 7 = The one putting on
+g 4 = Tell
+g 8 = like one taking + off
+s 3 = BSB states the two reply verbs once.
+t him = BSB supplies the recipient of tell.
+t his armor = BSB supplies the object of putting on.
+t it = BSB supplies the object of removing.
+
+@ 20:12
+HE: וַיְהִ֗י כִּשְׁמֹ֙עַ֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה וְה֥וּא שֹׁתֶ֛ה ה֥וּא וְהַמְּלָכִ֖ים בַּסֻּכּ֑וֹת וַיֹּ֤אמֶר אֶל־עֲבָדָיו֙ שִׂ֔ימוּ וַיָּשִׂ֖ימוּ עַל־הָעִֽיר׃
+TOK: 0:וַיְהִ֗י 1:כִּשְׁמֹ֙עַ֙ 2:אֶת־ 3:הַדָּבָ֣ר 4:הַזֶּ֔ה 5:וְה֥וּא 6:שֹׁתֶ֛ה 7:ה֥וּא 8:וְהַמְּלָכִ֖ים 9:בַּסֻּכּ֑וֹת 10:וַיֹּ֤אמֶר 11:אֶל־ 12:עֲבָדָיו֙ 13:שִׂ֔ימוּ 14:וַיָּשִׂ֖ימוּ 15:עַל־ 16:הָעִֽיר׃
+EN: Ben-hadad received this message while he#0 and#0 the#0 kings were drinking in their tents, and#1 he#1 said to his servants, “Take your positions.” So they stationed themselves against the#1 city.
+g 3 = message
+g 4 = this
+g 6 = were drinking
+g 8 = and#0 the kings
+g 9 = in their tents
+g 11 = to
+g 12 = his servants
+g 13 = Take your positions
+g 14 = So they stationed themselves
+g 15 = against
+g 16 = the#1 city
+g 1 = received
+g 5 = while he
+g 10 = and#1 he said
+s 0 = The opening narrative framing is implicit in the sentence.
+s 2 = Direct-object marker.
+s 7 = The repeated he is implicit in the joined English subject.
+t Ben-hadad = BSB names the subject of received from context.
+
+@ 20:13
+HE: וְהִנֵּ֣ה׀ נָבִ֣יא אֶחָ֗ד נִגַּשׁ֮ אֶל־אַחְאָ֣ב מֶֽלֶךְ־יִשְׂרָאֵל֒ וַיֹּ֗אמֶר כֹּ֚ה אָמַ֣ר יְהוָ֔ה הְֽרָאִ֔יתָ אֵ֛ת כָּל־הֶהָמ֥וֹן הַגָּד֖וֹל הַזֶּ֑ה הִנְנִ֨י נֹתְנ֤וֹ בְיָֽדְךָ֙ הַיּ֔וֹם וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְהִנֵּ֣ה׀ 1:נָבִ֣יא 2:אֶחָ֗ד 3:נִגַּשׁ֮ 4:אֶל־ 5:אַחְאָ֣ב 6:מֶֽלֶךְ־ 7:יִשְׂרָאֵל֒ 8:וַיֹּ֗אמֶר 9:כֹּ֚ה 10:אָמַ֣ר 11:יְהוָ֔ה 12:הְֽרָאִ֔יתָ 13:אֵ֛ת 14:כָּל־ 15:הֶהָמ֥וֹן 16:הַגָּד֖וֹל 17:הַזֶּ֑ה 18:הִנְנִ֨י 19:נֹתְנ֤וֹ 20:בְיָֽדְךָ֙ 21:הַיּ֔וֹם 22:וְיָדַעְתָּ֖ 23:כִּֽי־ 24:אֲנִ֥י 25:יְהוָֽה׃
+EN: Meanwhile a prophet approached Ahab king of Israel and#0 declared, “This is what the#0 LORD#0 says: ‘Do you#0 see this#0 entire great army? Behold, I#0 will#0 deliver it into your hand this#1 very day, and#1 you#1 will#1 know that I#1 am the#1 LORD#1.’”
+g 0 = Meanwhile
+g 1 = prophet
+g 2 = a
+g 3 = approached
+g 5 = Ahab
+g 6 = king
+g 7 = of Israel
+g 8 = and#0 declared
+g 9 = This is what
+g 10 = says
+g 11 = the#0 LORD
+g 12 = Do you see
+g 14 = entire
+g 15 = army
+g 16 = great
+g 17 = this#0
+g 20 = into your hand
+g 21 = this#1 very day
+g 22 = and#1 you will know
+g 23 = that
+g 24 = I#1
+g 25 = the#1 LORD
+g 18 = Behold, I
+g 19 = will#0 deliver it
+s 4 = Approached takes the king as its direct object.
+s 13 = Direct-object marker.
+t am = BSB supplies the copula.
+
+@ 20:14
+HE: וַיֹּ֤אמֶר אַחְאָב֙ בְּמִ֔י וַיֹּ֙אמֶר֙ כֹּֽה־אָמַ֣ר יְהוָ֔ה בְּנַעֲרֵ֖י שָׂרֵ֣י הַמְּדִינ֑וֹת וַיֹּ֛אמֶר מִֽי־יֶאְסֹ֥ר הַמִּלְחָמָ֖ה וַיֹּ֥אמֶר אָֽתָּה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אַחְאָב֙ 2:בְּמִ֔י 3:וַיֹּ֙אמֶר֙ 4:כֹּֽה־ 5:אָמַ֣ר 6:יְהוָ֔ה 7:בְּנַעֲרֵ֖י 8:שָׂרֵ֣י 9:הַמְּדִינ֑וֹת 10:וַיֹּ֛אמֶר 11:מִֽי־ 12:יֶאְסֹ֥ר 13:הַמִּלְחָמָ֖ה 14:וַיֹּ֥אמֶר 15:אָֽתָּה׃
+EN: “By#0 whom?” Ahab#0 asked#0.  And the#0 prophet#0 replied, “This is what the#1 LORD says: ‘By#1 the#2 young officers of the#3 district governors.’”  “Who will#0 start the#4 battle?” asked#1 Ahab#1.  “You will#1,” answered the#5 prophet#1.
+g 0 = asked#0
+g 1 = Ahab#0
+g 2 = By#0 whom
+g 4 = This is what
+g 5 = says
+g 6 = the#1 LORD
+g 7 = By#1 the young officers
+g 10 = asked#1
+g 11 = Who
+g 12 = will#0 start
+g 13 = the#4 battle
+g 3 = And + replied
+g 8 = of + governors
+g 9 = the#3 district
+g 14 = answered
+g 15 = You
+t the#0 prophet = BSB names the speaker from context.
+t Ahab#1 = BSB names the speaker from context.
+t will#1 = BSB supplies the auxiliary of the elliptical answer.
+t the#5 prophet = BSB names the speaker from context.
+
+@ 20:15
+HE: וַיִּפְקֹ֗ד אֶֽת־נַעֲרֵי֙ שָׂרֵ֣י הַמְּדִינ֔וֹת וַיִּהְי֕וּ מָאתַ֖יִם שְׁנַ֣יִם וּשְׁלֹשִׁ֑ים וְאַחֲרֵיהֶ֗ם פָּקַ֧ד אֶת־כָּל־הָעָ֛ם כָּל־בְּנֵ֥י יִשְׂרָאֵ֖ל שִׁבְעַ֥ת אֲלָפִֽים׃
+TOK: 0:וַיִּפְקֹ֗ד 1:אֶֽת־ 2:נַעֲרֵי֙ 3:שָׂרֵ֣י 4:הַמְּדִינ֔וֹת 5:וַיִּהְי֕וּ 6:מָאתַ֖יִם 7:שְׁנַ֣יִם 8:וּשְׁלֹשִׁ֑ים 9:וְאַחֲרֵיהֶ֗ם 10:פָּקַ֧ד 11:אֶת־ 12:כָּל־ 13:הָעָ֛ם 14:כָּל־ 15:בְּנֵ֥י 16:יִשְׂרָאֵ֖ל 17:שִׁבְעַ֥ת 18:אֲלָפִֽים׃
+EN: So Ahab assembled#0 the#0 young officers of#0 the#1 district governors, and there were 232 men. And after them, he assembled#1 the#2 rest of#1 the#3 Israelite troops, 7,000 in all.
+g 2 = the#0 young officers
+g 5 = and there were
+g 9 = And after them
+g 10 = he assembled
+g 12 = the#2 rest of
+g 13 = troops
+g 14 = in all
+g 17 18 = 7,000
+g 0 = So + assembled#0
+g 3 = of#0 + governors
+g 4 = the#1 district
+g 6 7 8 = 232
+g 15 16 = the#3 Israelite
+s 1 11 = Direct-object markers.
+t Ahab = BSB names the subject from context.
+t men = BSB supplies the unit of the first count.
+
+@ 20:16
+HE: וַיֵּצְא֖וּ בַּֽצָּהֳרָ֑יִם וּבֶן־הֲדַד֩ שֹׁתֶ֨ה שִׁכּ֜וֹר בַּסֻּכּ֗וֹת ה֧וּא וְהַמְּלָכִ֛ים שְׁלֹשִֽׁים־וּשְׁנַ֥יִם מֶ֖לֶךְ עֹזֵ֥ר אֹתֽוֹ׃
+TOK: 0:וַיֵּצְא֖וּ 1:בַּֽצָּהֳרָ֑יִם 2:וּבֶן־ 3:הֲדַד֩ 4:שֹׁתֶ֨ה 5:שִׁכּ֜וֹר 6:בַּסֻּכּ֗וֹת 7:ה֧וּא 8:וְהַמְּלָכִ֛ים 9:שְׁלֹשִֽׁים־ 10:וּשְׁנַ֥יִם 11:מֶ֖לֶךְ 12:עֹזֵ֥ר 13:אֹתֽוֹ׃
+EN: They marched out at noon while Ben-hadad and the 32 kings allied with him were in their tents getting drunk.
+g 0 = They marched out
+g 1 = at noon
+g 5 = drunk
+g 12 = allied
+g 13 = with him
+g 2 3 = while Ben-hadad
+g 4 = were + getting
+g 6 = in their tents
+g 8 = and the
+g 9 10 = 32
+g 11 = kings
+s 7 = The resumed subject pronoun is implicit in the English clause.
+
+@ 20:17
+HE: וַיֵּצְא֗וּ נַעֲרֵ֛י שָׂרֵ֥י הַמְּדִינ֖וֹת בָּרִֽאשֹׁנָ֑ה וַיִּשְׁלַ֣ח בֶּן־הֲדַ֗ד וַיַּגִּ֤ידוּ לוֹ֙ לֵאמֹ֔ר אֲנָשִׁ֕ים יָצְא֖וּ מִשֹּׁמְרֽוֹן׃
+TOK: 0:וַיֵּצְא֗וּ 1:נַעֲרֵ֛י 2:שָׂרֵ֥י 3:הַמְּדִינ֖וֹת 4:בָּרִֽאשֹׁנָ֑ה 5:וַיִּשְׁלַ֣ח 6:בֶּן־ 7:הֲדַ֗ד 8:וַיַּגִּ֤ידוּ 9:לוֹ֙ 10:לֵאמֹ֔ר 11:אֲנָשִׁ֕ים 12:יָצְא֖וּ 13:מִשֹּׁמְרֽוֹן׃
+EN: And the#0 young officers of#0 the#1 district governors marched out#0 first.  Now Ben-hadad had sent out#1 scouts, who reported to him, “Men are marching out#2 of#1 Samaria.”
+g 1 = the#0 young officers
+g 8 = who reported
+g 9 = to him
+g 11 = Men
+g 12 = are marching out
+g 13 = of#1 Samaria
+g 0 = And + marched out
+g 2 = of#0 + governors
+g 3 = the#1 district
+g 4 = first
+g 5 = Now + had sent out
+g 6 7 = Ben-hadad
+s 10 = The speech formula is implicit in the report.
+t scouts = BSB specifies who went out.
+
+@ 20:18
+HE: וַיֹּ֛אמֶר אִם־לְשָׁל֥וֹם יָצָ֖אוּ תִּפְשׂ֣וּם חַיִּ֑ים וְאִ֧ם לְמִלְחָמָ֛ה יָצָ֖אוּ חַיִּ֥ים תִּפְשֽׂוּם׃
+TOK: 0:וַיֹּ֛אמֶר 1:אִם־ 2:לְשָׁל֥וֹם 3:יָצָ֖אוּ 4:תִּפְשׂ֣וּם 5:חַיִּ֑ים 6:וְאִ֧ם 7:לְמִלְחָמָ֛ה 8:יָצָ֖אוּ 9:חַיִּ֥ים 10:תִּפְשֽׂוּם׃
+EN: “If they#0 have#0 marched#0 out#0 in peace,” he said, “take#0 them#0 alive#0. Even if they#1 have#1 marched#1 out#1 for war, take#1 them#1 alive#1.”
+g 0 = he said
+g 1 = If
+g 2 = in peace
+g 3 = they#0 have marched out
+g 4 = take#0 them
+g 5 = alive#0
+g 7 = for war
+g 8 = they#1 have marched out
+g 9 = alive#1
+g 10 = take#1 them
+g 6 = Even if
+
+@ 20:19
+HE: וְאֵ֙לֶּה֙ יָצְא֣וּ מִן־הָעִ֔יר נַעֲרֵ֖י שָׂרֵ֣י הַמְּדִינ֑וֹת וְהַחַ֖יִל אֲשֶׁ֥ר אַחֲרֵיהֶֽם׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:יָצְא֣וּ 2:מִן־ 3:הָעִ֔יר 4:נַעֲרֵ֖י 5:שָׂרֵ֣י 6:הַמְּדִינ֑וֹת 7:וְהַחַ֖יִל 8:אֲשֶׁ֥ר 9:אַחֲרֵיהֶֽם׃
+EN: Meanwhile, these young officers of#0 the#0 district governors marched out of#1 the#1 city, with the#2 army behind them,
+g 0 = Meanwhile, these
+g 1 = marched out
+g 2 = of#1
+g 3 = the#1 city
+g 4 = young officers
+g 7 = with the army
+g 9 = behind them
+g 5 = of#0 + governors
+g 6 = the#0 district
+s 8 = The relative particle is implicit in the phrase behind them.
+
+@ 20:20
+HE: וַיַּכּוּ֙ אִ֣ישׁ אִישׁ֔וֹ וַיָּנֻ֣סוּ אֲרָ֔ם וַֽיִּרְדְּפֵ֖ם יִשְׂרָאֵ֑ל וַיִּמָּלֵ֗ט בֶּן־הֲדַד֙ מֶ֣לֶךְ אֲרָ֔ם עַל־ס֖וּס וּפָרָשִֽׁים׃
+TOK: 0:וַיַּכּוּ֙ 1:אִ֣ישׁ 2:אִישׁ֔וֹ 3:וַיָּנֻ֣סוּ 4:אֲרָ֔ם 5:וַֽיִּרְדְּפֵ֖ם 6:יִשְׂרָאֵ֑ל 7:וַיִּמָּלֵ֗ט 8:בֶּן־ 9:הֲדַד֙ 10:מֶ֣לֶךְ 11:אֲרָ֔ם 12:עַל־ 13:ס֖וּס 14:וּפָרָשִֽׁים׃
+EN: and each one struck down his opponent. So the#0 Arameans fled, with#0 the#1 Israelites in pursuit. But Ben-hadad king of Aram escaped on horseback with#1 the#2 cavalry.
+g 2 = his opponent
+g 3 = So + fled
+g 4 = the#0 Arameans
+g 7 = But + escaped
+g 10 = king
+g 11 = of Aram
+g 12 = on
+g 13 = horseback
+g 14 = with#1 the cavalry
+g 0 = and + struck down
+g 1 = each one
+g 5 = with#0 + in pursuit
+g 6 = the#1 Israelites
+g 8 9 = Ben-hadad
+
+@ 20:21
+HE: וַיֵּצֵא֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל וַיַּ֥ךְ אֶת־הַסּ֖וּס וְאֶת־הָרָ֑כֶב וְהִכָּ֥ה בַאֲרָ֖ם מַכָּ֥ה גְדוֹלָֽה׃
+TOK: 0:וַיֵּצֵא֙ 1:מֶ֣לֶךְ 2:יִשְׂרָאֵ֔ל 3:וַיַּ֥ךְ 4:אֶת־ 5:הַסּ֖וּס 6:וְאֶת־ 7:הָרָ֑כֶב 8:וְהִכָּ֥ה 9:בַאֲרָ֖ם 10:מַכָּ֥ה 11:גְדוֹלָֽה׃
+EN: Then the#0 king of Israel marched out and#0 attacked the#1 horses and#1 chariots, inflicting a great slaughter on the#2 Arameans.
+g 0 = Then + marched out
+g 1 = the#0 king
+g 2 = of Israel
+g 3 = and#0 attacked
+g 5 = the#1 horses
+g 6 = and#1
+g 7 = chariots
+g 8 = inflicting
+g 9 = on the Arameans
+g 10 = slaughter
+g 11 = a great
+s 4 = Direct-object marker.
+
+@ 20:22
+HE: וַיִּגַּ֤שׁ הַנָּבִיא֙ אֶל־מֶ֣לֶךְ יִשְׂרָאֵ֔ל וַיֹּ֤אמֶר לוֹ֙ לֵ֣ךְ הִתְחַזַּ֔ק וְדַ֥ע וּרְאֵ֖ה אֵ֣ת אֲשֶֽׁר־תַּעֲשֶׂ֑ה כִּ֚י לִתְשׁוּבַ֣ת הַשָּׁנָ֔ה מֶ֥לֶךְ אֲרָ֖ם עֹלֶ֥ה עָלֶֽיךָ׃
+TOK: 0:וַיִּגַּ֤שׁ 1:הַנָּבִיא֙ 2:אֶל־ 3:מֶ֣לֶךְ 4:יִשְׂרָאֵ֔ל 5:וַיֹּ֤אמֶר 6:לוֹ֙ 7:לֵ֣ךְ 8:הִתְחַזַּ֔ק 9:וְדַ֥ע 10:וּרְאֵ֖ה 11:אֵ֣ת 12:אֲשֶֽׁר־ 13:תַּעֲשֶׂ֑ה 14:כִּ֚י 15:לִתְשׁוּבַ֣ת 16:הַשָּׁנָ֔ה 17:מֶ֥לֶךְ 18:אֲרָ֖ם 19:עֹלֶ֥ה 20:עָלֶֽיךָ׃
+EN: Afterward, the#0 prophet approached the#1 king#0 of#0 Israel and#0 said, “Go and#1 strengthen your position, and#2 take note what you#0 must do, for in the#2 spring the#3 king#1 of#1 Aram will come up against you#1.”
+g 3 = the#1 king
+g 4 = of#0 Israel
+g 5 = and#0 said
+g 7 = Go
+g 12 = what
+g 13 = you#0 must do
+g 14 = for
+g 17 = the#3 king
+g 18 = of#1 Aram
+g 19 = will come up
+g 20 = against you
+g 0 = Afterward + approached
+g 1 = the#0 prophet
+g 8 = strengthen
+g 9 10 = and#2 take note
+g 15 16 = in the spring
+s 2 = Approached takes a direct object in English.
+s 6 = The addressee of said is implicit.
+s 11 = Direct-object marker.
+t and#1 = BSB coordinates the two unjoined commands.
+t your position = BSB supplies the object of strengthen.
+
+@ 20:23
+HE: וְעַבְדֵ֨י מֶֽלֶךְ־אֲרָ֜ם אָמְר֣וּ אֵלָ֗יו אֱלֹהֵ֤י הָרִים֙ אֱלֹ֣הֵיהֶ֔ם עַל־כֵּ֖ן חָזְק֣וּ מִמֶּ֑נּוּ וְאוּלָ֗ם נִלָּחֵ֤ם אִתָּם֙ בַּמִּישׁ֔וֹר אִם־לֹ֥א נֶחֱזַ֖ק מֵהֶֽם׃
+TOK: 0:וְעַבְדֵ֨י 1:מֶֽלֶךְ־ 2:אֲרָ֜ם 3:אָמְר֣וּ 4:אֵלָ֗יו 5:אֱלֹהֵ֤י 6:הָרִים֙ 7:אֱלֹ֣הֵיהֶ֔ם 8:עַל־ 9:כֵּ֖ן 10:חָזְק֣וּ 11:מִמֶּ֑נּוּ 12:וְאוּלָ֗ם 13:נִלָּחֵ֤ם 14:אִתָּם֙ 15:בַּמִּישׁ֔וֹר 16:אִם־ 17:לֹ֥א 18:נֶחֱזַ֖ק 19:מֵהֶֽם׃
+EN: Meanwhile, the#0 servants of#0 the#1 king of#1 Aram said to him, “Their gods#0 are gods#1 of#2 the#2 hills. That is why they prevailed over us. Instead, we#0 should fight them on the#3 plains; surely then we#1 will prevail.
+g 0 = Meanwhile, the servants
+g 1 = of#0 the king
+g 2 = of#1 Aram
+g 3 = said
+g 4 = to him
+g 5 = gods#1
+g 6 = of#2 the hills
+g 7 = Their gods
+g 10 = they prevailed
+g 11 = over us
+g 12 = Instead
+g 13 = we#0 should fight
+g 14 = them
+g 15 = on the plains
+g 18 = we#1 will prevail
+g 8 9 = That is why
+g 16 17 = surely then
+s 19 = The comparison is implicit in prevail.
+t are = BSB supplies the copula.
+
+@ 20:24
+HE: וְאֶת־הַדָּבָ֥ר הַזֶּ֖ה עֲשֵׂ֑ה הָסֵ֤ר הַמְּלָכִים֙ אִ֣ישׁ מִמְּקֹמ֔וֹ וְשִׂ֥ים פַּח֖וֹת תַּחְתֵּיהֶֽם׃
+TOK: 0:וְאֶת־ 1:הַדָּבָ֥ר 2:הַזֶּ֖ה 3:עֲשֵׂ֑ה 4:הָסֵ֤ר 5:הַמְּלָכִים֙ 6:אִ֣ישׁ 7:מִמְּקֹמ֔וֹ 8:וְשִׂ֥ים 9:פַּח֖וֹת 10:תַּחְתֵּיהֶֽם׃
+EN: So do this: Dismiss all the kings from their positions and replace them with other officers.
+g 0 = So
+g 2 = this
+g 3 = do
+g 4 = Dismiss
+g 5 = the kings
+g 6 = all
+g 7 = from their positions
+g 8 10 = and replace them
+g 9 = with other officers
+s 1 = The noun is implicit in the command do this.
+
+@ 20:25
+HE: וְאַתָּ֣ה תִֽמְנֶה־לְךָ֣׀ חַ֡יִל כַּחַיִל֩ הַנֹּפֵ֨ל מֵאוֹתָ֜ךְ וְס֣וּס כַּסּ֣וּס׀ וְרֶ֣כֶב כָּרֶ֗כֶב וְנִֽלָּחֲמָ֤ה אוֹתָם֙ בַּמִּישׁ֔וֹר אִם־לֹ֥א נֶחֱזַ֖ק מֵהֶ֑ם וַיִּשְׁמַ֥ע לְקֹלָ֖ם וַיַּ֥עַשׂ כֵּֽן׃
+TOK: 0:וְאַתָּ֣ה 1:תִֽמְנֶה־ 2:לְךָ֣׀ 3:חַ֡יִל 4:כַּחַיִל֩ 5:הַנֹּפֵ֨ל 6:מֵאוֹתָ֜ךְ 7:וְס֣וּס 8:כַּסּ֣וּס׀ 9:וְרֶ֣כֶב 10:כָּרֶ֗כֶב 11:וְנִֽלָּחֲמָ֤ה 12:אוֹתָם֙ 13:בַּמִּישׁ֔וֹר 14:אִם־ 15:לֹ֥א 16:נֶחֱזַ֖ק 17:מֵהֶ֑ם 18:וַיִּשְׁמַ֥ע 19:לְקֹלָ֖ם 20:וַיַּ֥עַשׂ 21:כֵּֽן׃
+EN: And#0 you#0 must raise an army like the#0 one you#1 have lost—horse#0 for#0 horse#1 and#0 chariot#0 for#1 chariot#1—so we#0 can fight the#1 Israelites on the#2 plain, where we#1 will surely prevail.”  And#1 the#3 king approved their plan and#1 acted accordingly.
+g 0 = And#0 you
+g 1 = must raise
+g 3 = an army
+g 4 = like the one
+g 7 = horse#0
+g 8 = for#0 horse
+g 9 = and#0 chariot
+g 10 = for#1 chariot
+g 11 = so we can fight
+g 12 = the#1 Israelites
+g 13 = on the plain
+g 18 = And#1 + approved
+g 19 = their plan
+g 20 = and#1 acted
+g 21 = accordingly
+g 5 6 = you#1 have lost
+g 14 15 = where + surely
+g 16 = we#1 will + prevail
+s 2 = The beneficiary is implicit in you must raise.
+s 17 = The comparison is implicit in prevail.
+t the#3 king = BSB names the subject from context.
+
+@ 20:26
+HE: וַֽיְהִי֙ לִתְשׁוּבַ֣ת הַשָּׁנָ֔ה וַיִּפְקֹ֥ד בֶּן־הֲדַ֖ד אֶת־אֲרָ֑ם וַיַּ֣עַל אֲפֵ֔קָה לַמִּלְחָמָ֖ה עִם־יִשְׂרָאֵֽל׃
+TOK: 0:וַֽיְהִי֙ 1:לִתְשׁוּבַ֣ת 2:הַשָּׁנָ֔ה 3:וַיִּפְקֹ֥ד 4:בֶּן־ 5:הֲדַ֖ד 6:אֶת־ 7:אֲרָ֑ם 8:וַיַּ֣עַל 9:אֲפֵ֔קָה 10:לַמִּלְחָמָ֖ה 11:עִם־ 12:יִשְׂרָאֵֽל׃
+EN: In the#0 spring, Ben-hadad mobilized the#1 Arameans and went up to#0 Aphek to#1 fight against Israel.
+g 3 = mobilized
+g 7 = the#1 Arameans
+g 8 = and went up
+g 9 = to#0 Aphek
+g 10 = to#1 fight
+g 11 = against
+g 12 = Israel
+g 1 2 = In the spring
+g 4 5 = Ben-hadad
+s 0 = The framing narrative expression is implicit in the time phrase.
+s 6 = Direct-object marker.
+
+@ 20:27
+HE: וּבְנֵ֣י יִשְׂרָאֵ֗ל הָתְפָּקְדוּ֙ וְכָלְכְּל֔וּ וַיֵּלְכ֖וּ לִקְרָאתָ֑ם וַיַּחֲנ֨וּ בְנֵֽי־יִשְׂרָאֵ֜ל נֶגְדָּ֗ם כִּשְׁנֵי֙ חֲשִׂפֵ֣י עִזִּ֔ים וַאֲרָ֖ם מִלְא֥וּ אֶת־הָאָֽרֶץ׃
+TOK: 0:וּבְנֵ֣י 1:יִשְׂרָאֵ֗ל 2:הָתְפָּקְדוּ֙ 3:וְכָלְכְּל֔וּ 4:וַיֵּלְכ֖וּ 5:לִקְרָאתָ֑ם 6:וַיַּחֲנ֨וּ 7:בְנֵֽי־ 8:יִשְׂרָאֵ֜ל 9:נֶגְדָּ֗ם 10:כִּשְׁנֵי֙ 11:חֲשִׂפֵ֣י 12:עִזִּ֔ים 13:וַאֲרָ֖ם 14:מִלְא֥וּ 15:אֶת־ 16:הָאָֽרֶץ׃
+EN: The#0 Israelites#0 also mobilized, gathered supplies, and marched out to meet them#0.  The#1 Israelites#1 camped before them#1 like two small flocks of goats, while the#0 Arameans covered the#1 countryside.
+g 3 = gathered supplies
+g 4 = and marched out
+g 5 = to meet them
+g 6 = camped
+g 9 = before them
+g 10 = like two
+g 11 = small flocks
+g 12 = of goats
+g 13 = while the Arameans
+g 14 = covered
+g 16 = the#1 countryside
+g 0 1 = The#0 Israelites + also
+g 2 = mobilized
+g 7 8 = The#1 Israelites
+s 15 = Direct-object marker.
+
+@ 20:28
+HE: וַיִּגַּ֞שׁ אִ֣ישׁ הָאֱלֹהִ֗ים וַיֹּאמֶר֮ אֶל־מֶ֣לֶךְ יִשְׂרָאֵל֒ וַיֹּ֜אמֶר כֹּֽה־אָמַ֣ר יְהוָ֗ה יַ֠עַן אֲשֶׁ֨ר אָמְר֤וּ אֲרָם֙ אֱלֹהֵ֤י הָרִים֙ יְהוָ֔ה וְלֹֽא־אֱלֹהֵ֥י עֲמָקִ֖ים ה֑וּא וְ֠נָתַתִּי אֶת־כָּל־הֶהָמ֨וֹן הַגָּד֤וֹל הַזֶּה֙ בְּיָדֶ֔ךָ וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וַיִּגַּ֞שׁ 1:אִ֣ישׁ 2:הָאֱלֹהִ֗ים 3:וַיֹּאמֶר֮ 4:אֶל־ 5:מֶ֣לֶךְ 6:יִשְׂרָאֵל֒ 7:וַיֹּ֜אמֶר 8:כֹּֽה־ 9:אָמַ֣ר 10:יְהוָ֗ה 11:יַ֠עַן 12:אֲשֶׁ֨ר 13:אָמְר֤וּ 14:אֲרָם֙ 15:אֱלֹהֵ֤י 16:הָרִים֙ 17:יְהוָ֔ה 18:וְלֹֽא־ 19:אֱלֹהֵ֥י 20:עֲמָקִ֖ים 21:ה֑וּא 22:וְ֠נָתַתִּי 23:אֶת־ 24:כָּל־ 25:הֶהָמ֨וֹן 26:הַגָּד֤וֹל 27:הַזֶּה֙ 28:בְּיָדֶ֔ךָ 29:וִֽידַעְתֶּ֖ם 30:כִּֽי־ 31:אֲנִ֥י 32:יְהוָֽה׃
+EN: Then#0 the#0 man of#0 God approached the#1 king of#1 Israel and#0 said, “This is#0 what the#2 LORD#0 says: ‘Because the#3 Arameans think the#4 LORD#1 is#1 a god of#2 the#5 hills and#1 not of#3 the#6 valleys, I#0 will#0 deliver all this great army into your hand. Then#1 you will#1 know that I#1 am the#7 LORD#2.’”
+g 0 = Then#0 + approached
+g 1 = the#0 man
+g 2 = of#0 God
+g 3 = and#0 said
+g 5 = the#1 king
+g 6 = of#1 Israel
+g 8 = This is what
+g 9 = says
+g 10 = the#2 LORD
+g 14 = the#3 Arameans
+g 15 = a god
+g 16 = of#2 the hills
+g 17 = the#4 LORD
+g 18 = and#1 not
+g 20 = of#3 the valleys
+g 22 = I#0 will deliver
+g 24 = all
+g 25 = army
+g 26 = great
+g 27 = this
+g 28 = into your hand
+g 29 = Then#1 you will know
+g 30 = that
+g 31 = I#1
+g 32 = the#7 LORD
+g 11 12 = Because
+g 13 = think
+s 4 = The addressee marker is implicit in the clause joined after approached.
+s 7 = The speech verb is already conveyed by said and the quote.
+s 19 = BSB leaves the repeated god implicit.
+s 21 = BSB leaves the resumptive pronoun implicit.
+s 23 = Direct-object marker.
+t is#1 = BSB supplies the copula in the reported claim.
+t am = BSB supplies the copula in the identification.
+
+@ 20:29
+HE: וַֽיַּחֲנ֧וּ אֵ֦לֶּה נֹֽכַח־אֵ֖לֶּה שִׁבְעַ֣ת יָמִ֑ים וַיְהִ֣י׀ בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַתִּקְרַב֙ הַמִּלְחָמָ֔ה וַיַּכּ֨וּ בְנֵֽי־יִשְׂרָאֵ֧ל אֶת־אֲרָ֛ם מֵאָה־אֶ֥לֶף רַגְלִ֖י בְּי֥וֹם אֶחָֽד׃
+TOK: 0:וַֽיַּחֲנ֧וּ 1:אֵ֦לֶּה 2:נֹֽכַח־ 3:אֵ֖לֶּה 4:שִׁבְעַ֣ת 5:יָמִ֑ים 6:וַיְהִ֣י׀ 7:בַּיּ֣וֹם 8:הַשְּׁבִיעִ֗י 9:וַתִּקְרַב֙ 10:הַמִּלְחָמָ֔ה 11:וַיַּכּ֨וּ 12:בְנֵֽי־ 13:יִשְׂרָאֵ֧ל 14:אֶת־ 15:אֲרָ֛ם 16:מֵאָה־ 17:אֶ֥לֶף 18:רַגְלִ֖י 19:בְּי֥וֹם 20:אֶחָֽד׃
+EN: For seven days the#0 armies camped opposite each other, and#0 on the#1 seventh day#0 the#2 battle ensued, and#1 the#3 Israelites struck down the#4 Arameans—a hundred thousand foot soldiers in one day#1.
+g 0 = camped
+g 4 = For seven
+g 5 = days
+g 6 = and#0
+g 7 = on + day#0
+g 8 = the#1 seventh
+g 9 = ensued
+g 10 = the#2 battle
+g 11 = and#1 + struck down
+g 15 = the#4 Arameans
+g 18 = foot soldiers
+g 19 = in + day#1
+g 20 = one
+g 1 2 3 = opposite each other
+g 12 13 = the#3 Israelites
+g 16 17 = a hundred thousand
+s 14 = Direct-object marker.
+t the#0 armies = BSB names the parties from context.
+
+@ 20:30
+HE: וַיָּנֻ֨סוּ הַנּוֹתָרִ֥ים׀ אֲפֵקָה֮ אֶל־הָעִיר֒ וַתִּפֹּל֙ הַחוֹמָ֔ה עַל־עֶשְׂרִ֨ים וְשִׁבְעָ֥ה אֶ֛לֶף אִ֖ישׁ הַנּוֹתָרִ֑ים וּבֶן־הֲדַ֣ד נָ֔ס וַיָּבֹ֥א אֶל־הָעִ֖יר חֶ֥דֶר בְּחָֽדֶר׃
+TOK: 0:וַיָּנֻ֨סוּ 1:הַנּוֹתָרִ֥ים׀ 2:אֲפֵקָה֮ 3:אֶל־ 4:הָעִיר֒ 5:וַתִּפֹּל֙ 6:הַחוֹמָ֔ה 7:עַל־ 8:עֶשְׂרִ֨ים 9:וְשִׁבְעָ֥ה 10:אֶ֛לֶף 11:אִ֖ישׁ 12:הַנּוֹתָרִ֑ים 13:וּבֶן־ 14:הֲדַ֣ד 15:נָ֔ס 16:וַיָּבֹ֥א 17:אֶל־ 18:הָעִ֖יר 19:חֶ֥דֶר 20:בְּחָֽדֶר׃
+EN: The rest of#0 them fled#0 into the#0 city#0 of#1 Aphek, where the#1 wall fell on twenty-seven thousand of#2 the#2 remaining men. Ben-hadad also fled#1 to the#3 city#1 and hid in an inner room.
+g 0 = fled#0
+g 1 = The rest of them
+g 2 = of#1 Aphek
+g 3 = into
+g 4 = the#0 city
+g 7 = on
+g 11 = men
+g 12 = of#2 the remaining
+g 13 14 = Ben-hadad
+g 15 = also fled
+g 5 = where + fell
+g 6 = the#1 wall
+g 8 9 10 = twenty-seven thousand
+g 16 = and hid
+g 17 = to
+g 18 = the#3 city
+g 19 20 = in an inner room
+
+@ 20:31
+HE: וַיֹּאמְר֣וּ אֵלָיו֮ עֲבָדָיו֒ הִנֵּֽה־נָ֣א שָׁמַ֔עְנוּ כִּ֗י מַלְכֵי֙ בֵּ֣ית יִשְׂרָאֵ֔ל כִּֽי־מַלְכֵ֥י חֶ֖סֶד הֵ֑ם נָשִׂ֣ימָה נָּא֩ שַׂקִּ֨ים בְּמָתְנֵ֜ינוּ וַחֲבָלִ֣ים בְּרֹאשֵׁ֗נוּ וְנֵצֵא֙ אֶל־מֶ֣לֶךְ יִשְׂרָאֵ֔ל אוּלַ֖י יְחַיֶּ֥ה אֶת־נַפְשֶֽׁךָ׃
+TOK: 0:וַיֹּאמְר֣וּ 1:אֵלָיו֮ 2:עֲבָדָיו֒ 3:הִנֵּֽה־ 4:נָ֣א 5:שָׁמַ֔עְנוּ 6:כִּ֗י 7:מַלְכֵי֙ 8:בֵּ֣ית 9:יִשְׂרָאֵ֔ל 10:כִּֽי־ 11:מַלְכֵ֥י 12:חֶ֖סֶד 13:הֵ֑ם 14:נָשִׂ֣ימָה 15:נָּא֩ 16:שַׂקִּ֨ים 17:בְּמָתְנֵ֜ינוּ 18:וַחֲבָלִ֣ים 19:בְּרֹאשֵׁ֗נוּ 20:וְנֵצֵא֙ 21:אֶל־ 22:מֶ֣לֶךְ 23:יִשְׂרָאֵ֔ל 24:אוּלַ֖י 25:יְחַיֶּ֥ה 26:אֶת־ 27:נַפְשֶֽׁךָ׃
+EN: Then the#0 servants of#0 Ben-hadad said to#0 him, “Look now, we have heard that the#1 kings of#1 the#2 house of#2 Israel#0 are merciful. Let us go out to#1 the#3 king of#3 Israel#1 with sackcloth around#0 our#0 waists and ropes around#1 our#1 heads. Perhaps he will spare your life.”
+g 0 = Then + said
+g 1 = to#0 him
+g 3 = Look
+g 4 = now
+g 5 = we have heard
+g 6 = that
+g 7 = the#1 kings
+g 8 = of#1 the house
+g 9 = of#2 Israel
+g 14 = with
+g 16 = sackcloth
+g 17 = around#0 our waists
+g 18 = and ropes
+g 19 = around#1 our heads
+g 20 = Let us go out
+g 21 = to#1
+g 22 = the#3 king
+g 23 = of#3 Israel
+g 24 = Perhaps
+g 25 = he will spare
+g 27 = your life
+g 2 = the#0 servants
+g 11 12 = merciful
+s 10 = The repeated conjunction is implicit.
+s 13 = The pronoun is implicit in the recast predicate.
+s 15 = The appeal particle is implicit in the suggestion.
+s 26 = Direct-object marker.
+t of#0 Ben-hadad = BSB names the referent of the possessive suffix.
+t are = BSB supplies the copula.
+
+@ 20:32
+HE: וַיַּחְגְּרוּ֩ שַׂקִּ֨ים בְּמָתְנֵיהֶ֜ם וַחֲבָלִ֣ים בְּרָאשֵׁיהֶ֗ם וַיָּבֹ֙אוּ֙ אֶל־מֶ֣לֶךְ יִשְׂרָאֵ֔ל וַיֹּ֣אמְר֔וּ עַבְדְּךָ֧ בֶן־הֲדַ֛ד אָמַ֖ר תְּחִֽי־נָ֣א נַפְשִׁ֑י וַיֹּ֛אמֶר הַעוֹדֶ֥נּוּ חַ֖י אָחִ֥י הֽוּא׃
+TOK: 0:וַיַּחְגְּרוּ֩ 1:שַׂקִּ֨ים 2:בְּמָתְנֵיהֶ֜ם 3:וַחֲבָלִ֣ים 4:בְּרָאשֵׁיהֶ֗ם 5:וַיָּבֹ֙אוּ֙ 6:אֶל־ 7:מֶ֣לֶךְ 8:יִשְׂרָאֵ֔ל 9:וַיֹּ֣אמְר֔וּ 10:עַבְדְּךָ֧ 11:בֶן־ 12:הֲדַ֛ד 13:אָמַ֖ר 14:תְּחִֽי־ 15:נָ֣א 16:נַפְשִׁ֑י 17:וַיֹּ֛אמֶר 18:הַעוֹדֶ֥נּוּ 19:חַ֖י 20:אָחִ֥י 21:הֽוּא׃
+EN: So with sackcloth around#0 their#0 waists and#0 ropes around#1 their#1 heads, they went to the#0 king#0 of Israel and#1 said, “Your servant Ben-hadad says, ‘Please spare my#0 life.’”  And the#1 king#1 answered, “Is he still alive? He is my#1 brother.”
+g 0 = So with
+g 1 = sackcloth
+g 2 = around#0 their waists
+g 3 = and#0 ropes
+g 4 = around#1 their heads
+g 5 = they went
+g 6 = to
+g 7 = the#0 king
+g 8 = of Israel
+g 9 = and#1 said
+g 10 = Your servant
+g 11 12 = Ben-hadad
+g 13 = says
+g 14 = spare
+g 15 = Please
+g 16 = my#0 life
+g 17 = And + answered
+g 19 = alive
+g 20 = my#1 brother
+g 21 = He
+g 18 = he still
+t the#1 king = BSB names the speaker from context.
+t Is = BSB supplies the question's copula.
+t is = BSB supplies the declaration's copula.
+
+@ 20:33
+HE: וְהָאֲנָשִׁים֩ יְנַחֲשׁ֨וּ וַֽיְמַהֲר֜וּ וַיַּחְלְט֣וּ הֲמִמֶּ֗נּוּ וַיֹּֽאמְרוּ֙ אָחִ֣יךָ בֶן־הֲדַ֔ד וַיֹּ֖אמֶר בֹּ֣אוּ קָחֻ֑הוּ וַיֵּצֵ֤א אֵלָיו֙ בֶּן־הֲדַ֔ד וַֽיַּעֲלֵ֖הוּ עַל־הַמֶּרְכָּבָֽה׃
+TOK: 0:וְהָאֲנָשִׁים֩ 1:יְנַחֲשׁ֨וּ 2:וַֽיְמַהֲר֜וּ 3:וַיַּחְלְט֣וּ 4:הֲמִמֶּ֗נּוּ 5:וַיֹּֽאמְרוּ֙ 6:אָחִ֣יךָ 7:בֶן־ 8:הֲדַ֔ד 9:וַיֹּ֖אמֶר 10:בֹּ֣אוּ 11:קָחֻ֑הוּ 12:וַיֵּצֵ֤א 13:אֵלָיו֙ 14:בֶּן־ 15:הֲדַ֔ד 16:וַֽיַּעֲלֵ֖הוּ 17:עַל־ 18:הַמֶּרְכָּבָֽה׃
+EN: Now the#0 men were looking for a sign of hope, and#0 they quickly grasped at this word and#1 replied, “Yes, your brother Ben#0-hadad#0.”  “Go and#2 get him#0!” said the#1 king.  Then Ben#1-hadad#1 came out, and#3 Ahab had him#1 come up into his chariot.
+g 0 = Now the men
+g 1 = were looking for a sign of hope
+g 3 = grasped
+g 5 = and#1 replied
+g 7 8 = Ben#0-hadad
+g 9 = said
+g 10 = Go
+g 12 = Then + came out
+g 14 15 = Ben#1-hadad
+g 17 = into
+g 2 = and#0 + quickly
+g 4 = at this word // BSB renders the reference to the speaker as a reference to his words.
+g 6 = your brother
+g 11 = get him
+g 16 = and#3 + had him come up
+g 18 = chariot
+s 13 = The destination is implicit in came out.
+t they = BSB supplies the subject pronoun in the finite recast.
+t Yes = BSB supplies the confirmation.
+t and#2 = BSB coordinates the two unjoined commands.
+t Ahab = BSB names the subject of the causative motion verb.
+t his = BSB supplies the possessor of the chariot.
+t the#1 king = BSB names the speaker from context.
+
+@ 20:34
+HE: וַיֹּ֣אמֶר אֵלָ֡יו הֶעָרִ֣ים אֲשֶׁר־לָֽקַח־אָבִי֩ מֵאֵ֨ת אָבִ֜יךָ אָשִׁ֗יב וְ֠חוּצוֹת תָּשִׂ֨ים לְךָ֤ בְדַמֶּ֙שֶׂק֙ כַּאֲשֶׁר־שָׂ֤ם אָבִי֙ בְּשֹׁ֣מְר֔וֹן וַאֲנִ֖י בַּבְּרִ֣ית אֲשַׁלְּחֶ֑ךָּ וַיִּכְרָת־ל֥וֹ בְרִ֖ית וַֽיְשַׁלְּחֵֽהוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלָ֡יו 2:הֶעָרִ֣ים 3:אֲשֶׁר־ 4:לָֽקַח־ 5:אָבִי֩ 6:מֵאֵ֨ת 7:אָבִ֜יךָ 8:אָשִׁ֗יב 9:וְ֠חוּצוֹת 10:תָּשִׂ֨ים 11:לְךָ֤ 12:בְדַמֶּ֙שֶׂק֙ 13:כַּאֲשֶׁר־ 14:שָׂ֤ם 15:אָבִי֙ 16:בְּשֹׁ֣מְר֔וֹן 17:וַאֲנִ֖י 18:בַּבְּרִ֣ית 19:אֲשַׁלְּחֶ֑ךָּ 20:וַיִּכְרָת־ 21:ל֥וֹ 22:בְרִ֖ית 23:וַֽיְשַׁלְּחֵֽהוּ׃
+EN: Ben-hadad said to him#0, “I#0 will restore the cities my#0 father#0 took from your#0 father#1; you#0 may set up your#1 own marketplaces in#0 Damascus, as my#1 father#2 did in#1 Samaria.”  “By this treaty#0 I#1 release you#1,” Ahab replied. So he made a treaty#1 with him#1 and sent him#2 away.
+g 1 = to him
+g 2 = the cities
+g 4 = took
+g 5 = my#0 father
+g 6 = from
+g 7 = your#0 father
+g 8 = I#0 will restore
+g 9 = marketplaces
+g 10 = you#0 may set up
+g 11 = your#1 own
+g 12 = in#0 Damascus
+g 13 = as
+g 14 = did
+g 15 = my#1 father
+g 16 = in#1 Samaria
+g 17 = I#1
+g 18 = By this treaty
+g 19 = release you
+g 20 = So he made
+g 21 = with him
+g 22 = a treaty
+g 23 = and sent him away
+g 0 = said
+s 3 = The relative particle is implicit before my father.
+t Ben-hadad = BSB names the first speaker from context.
+t Ahab replied = BSB supplies the identification and speech verb for the second speaker.
+
+@ 20:35
+HE: וְאִ֨ישׁ אֶחָ֜ד מִבְּנֵ֣י הַנְּבִיאִ֗ים אָמַ֧ר אֶל־רֵעֵ֛הוּ בִּדְבַ֥ר יְהוָ֖ה הַכֵּ֣ינִי נָ֑א וַיְמָאֵ֥ן הָאִ֖ישׁ לְהַכֹּתֽוֹ׃
+TOK: 0:וְאִ֨ישׁ 1:אֶחָ֜ד 2:מִבְּנֵ֣י 3:הַנְּבִיאִ֗ים 4:אָמַ֧ר 5:אֶל־ 6:רֵעֵ֛הוּ 7:בִּדְבַ֥ר 8:יְהוָ֖ה 9:הַכֵּ֣ינִי 10:נָ֑א 11:וַיְמָאֵ֥ן 12:הָאִ֖ישׁ 13:לְהַכֹּתֽוֹ׃
+EN: Meanwhile, by the#0 word of#0 the#1 LORD, one of#1 the#2 sons of#2 the#3 prophets said to#0 his companion, “Strike me, please!”  But the#4 man refused to#1 strike him.
+g 2 = of#1 the sons
+g 3 = of#2 the prophets
+g 4 = said
+g 5 = to#0
+g 6 = his companion
+g 8 = of#0 the LORD
+g 9 = Strike me
+g 10 = please
+g 11 = But + refused
+g 13 = to#1 strike him
+g 0 1 = Meanwhile + one
+g 7 = by the word
+g 12 = the#4 man
+
+@ 20:36
+HE: וַיֹּ֣אמֶר ל֗וֹ יַ֚עַן אֲשֶׁ֤ר לֹֽא־שָׁמַ֙עְתָּ֙ בְּק֣וֹל יְהוָ֔ה הִנְּךָ֤ הוֹלֵךְ֙ מֵֽאִתִּ֔י וְהִכְּךָ֖ הָאַרְיֵ֑ה וַיֵּ֙לֶךְ֙ מֵֽאֶצְל֔וֹ וַיִּמְצָאֵ֥הוּ הָאַרְיֵ֖ה וַיַּכֵּֽהוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:ל֗וֹ 2:יַ֚עַן 3:אֲשֶׁ֤ר 4:לֹֽא־ 5:שָׁמַ֙עְתָּ֙ 6:בְּק֣וֹל 7:יְהוָ֔ה 8:הִנְּךָ֤ 9:הוֹלֵךְ֙ 10:מֵֽאִתִּ֔י 11:וְהִכְּךָ֖ 12:הָאַרְיֵ֑ה 13:וַיֵּ֙לֶךְ֙ 14:מֵֽאֶצְל֔וֹ 15:וַיִּמְצָאֵ֥הוּ 16:הָאַרְיֵ֖ה 17:וַיַּכֵּֽהוּ׃
+EN: Then the#0 prophet said to him#0, “Because you#0 have not obeyed the#1 voice of the#2 LORD, as#0 soon as#1 you#1 depart from me a#0 lion#0 will kill you#2.”  And when he left, a#1 lion#1 found him#1 and killed him#2.
+g 0 = Then + said
+g 1 = to him
+g 6 = the#1 voice
+g 7 = of the LORD
+g 8 = as#0 soon as
+g 9 = you#1 depart
+g 10 = from me
+g 11 = will kill you
+g 12 = a#0 lion
+g 13 = And when he left
+g 15 = found him
+g 16 = a#1 lion
+g 17 = and killed him
+g 2 3 = Because
+g 4 = not
+g 5 = you#0 have + obeyed
+s 14 = The starting point is implicit in left.
+t the#0 prophet = BSB names the speaker from context.
+
+@ 20:37
+HE: וַיִּמְצָא֙ אִ֣ישׁ אַחֵ֔ר וַיֹּ֖אמֶר הַכֵּ֣ינִי נָ֑א וַיַּכֵּ֥הוּ הָאִ֖ישׁ הַכֵּ֥ה וּפָצֹֽעַ׃
+TOK: 0:וַיִּמְצָא֙ 1:אִ֣ישׁ 2:אַחֵ֔ר 3:וַיֹּ֖אמֶר 4:הַכֵּ֣ינִי 5:נָ֑א 6:וַיַּכֵּ֥הוּ 7:הָאִ֖ישׁ 8:הַכֵּ֥ה 9:וּפָצֹֽעַ׃
+EN: Then the#0 prophet found another man#0 and#0 said, “Strike me, please!”  So the#1 man#1 struck him#0 and#1 wounded him#1,
+g 1 = man#0
+g 2 = another
+g 3 = and#0 said
+g 4 = Strike me
+g 5 = please
+g 6 = So + struck him
+g 7 = the#1 man
+g 0 = Then + found
+s 8 = BSB states the repeated striking verb once.
+g 9 = and#1 wounded him
+t the#0 prophet = BSB names the subject of found from context.
+
+@ 20:38
+HE: וַיֵּ֙לֶךְ֙ הַנָּבִ֔יא וַיַּעֲמֹ֥ד לַמֶּ֖לֶךְ עַל־הַדָּ֑רֶךְ וַיִּתְחַפֵּ֥שׂ בָּאֲפֵ֖ר עַל־עֵינָֽיו׃
+TOK: 0:וַיֵּ֙לֶךְ֙ 1:הַנָּבִ֔יא 2:וַיַּעֲמֹ֥ד 3:לַמֶּ֖לֶךְ 4:עַל־ 5:הַדָּ֑רֶךְ 6:וַיִּתְחַפֵּ֥שׂ 7:בָּאֲפֵ֖ר 8:עַל־ 9:עֵינָֽיו׃
+EN: and#0 the#0 prophet went and#1 waited on the#1 road for the#2 king, disguising himself with a bandage over his eyes.
+g 0 = and#0 + went
+g 1 = the#0 prophet
+g 2 = and#1 waited
+g 3 = for the king
+g 5 = the#1 road
+g 6 = disguising himself
+g 7 = with a bandage
+g 8 = over
+g 9 = his eyes
+g 4 = on
+
+@ 20:39
+HE: וַיְהִ֤י הַמֶּ֙לֶךְ֙ עֹבֵ֔ר וְה֖וּא צָעַ֣ק אֶל־הַמֶּ֑לֶךְ וַיֹּ֜אמֶר עַבְדְּךָ֣׀ יָצָ֣א בְקֶֽרֶב־הַמִּלְחָמָ֗ה וְהִנֵּֽה־אִ֨ישׁ סָ֜ר וַיָּבֵ֧א אֵלַ֣י אִ֗ישׁ וַיֹּ֙אמֶר֙ שְׁמֹר֙ אֶת־הָאִ֣ישׁ הַזֶּ֔ה אִם־הִפָּקֵד֙ יִפָּקֵ֔ד וְהָיְתָ֤ה נַפְשְׁךָ֙ תַּ֣חַת נַפְשׁ֔וֹ א֥וֹ כִכַּר־כֶּ֖סֶף תִּשְׁקֽוֹל׃
+TOK: 0:וַיְהִ֤י 1:הַמֶּ֙לֶךְ֙ 2:עֹבֵ֔ר 3:וְה֖וּא 4:צָעַ֣ק 5:אֶל־ 6:הַמֶּ֑לֶךְ 7:וַיֹּ֜אמֶר 8:עַבְדְּךָ֣׀ 9:יָצָ֣א 10:בְקֶֽרֶב־ 11:הַמִּלְחָמָ֗ה 12:וְהִנֵּֽה־ 13:אִ֨ישׁ 14:סָ֜ר 15:וַיָּבֵ֧א 16:אֵלַ֣י 17:אִ֗ישׁ 18:וַיֹּ֙אמֶר֙ 19:שְׁמֹר֙ 20:אֶת־ 21:הָאִ֣ישׁ 22:הַזֶּ֔ה 23:אִם־ 24:הִפָּקֵד֙ 25:יִפָּקֵ֔ד 26:וְהָיְתָ֤ה 27:נַפְשְׁךָ֙ 28:תַּ֣חַת 29:נַפְשׁ֔וֹ 30:א֥וֹ 31:כִכַּר־ 32:כֶּ֖סֶף 33:תִּשְׁקֽוֹל׃
+EN: As the#0 king#0 passed by, he#0 cried out#0 to the#1 king#1: “Your servant had marched out#1 into the#2 middle of#0 the#3 battle, when suddenly a#0 man#0 came over with a#1 captive and told me, ‘Guard this man#1! If he#1 goes missing for#0 any reason, your life#0 will#0 be exchanged for#1 his life#1, or you will#1 weigh out#2 a#2 talent of#1 silver.’
+g 3 = he#0
+g 4 = cried out
+g 5 = to
+g 6 = the#1 king
+g 8 = Your servant
+g 9 = had marched out
+g 10 = into the middle
+g 11 = of#0 the battle
+g 12 = when suddenly
+g 13 = a#0 man
+g 14 = came over
+g 16 = me
+g 17 = a#1 captive
+g 18 = and told
+g 19 = Guard
+g 21 = man#1
+g 22 = this
+g 23 = If
+g 26 = will#0 be exchanged
+g 27 = your life
+g 28 = for#1
+g 29 = his life
+g 30 = or
+g 31 = a#2 talent
+g 32 = of#1 silver
+g 33 = you will weigh out
+g 1 = the#0 king
+g 2 = passed by
+g 15 = with
+g 24 25 = he#1 goes missing for any reason
+g 0 = As
+s 7 = The second speech verb is implicit after cried out.
+s 20 = Direct-object marker.
+
+@ 20:40
+HE: וַיְהִ֣י עַבְדְּךָ֗ עֹשֵׂ֥ה הֵ֛נָּה וָהֵ֖נָּה וְה֣וּא אֵינֶ֑נּוּ וַיֹּ֨אמֶר אֵלָ֧יו מֶֽלֶךְ־יִשְׂרָאֵ֛ל כֵּ֥ן מִשְׁפָּטֶ֖ךָ אַתָּ֥ה חָרָֽצְתָּ׃
+TOK: 0:וַיְהִ֣י 1:עַבְדְּךָ֗ 2:עֹשֵׂ֥ה 3:הֵ֛נָּה 4:וָהֵ֖נָּה 5:וְה֣וּא 6:אֵינֶ֑נּוּ 7:וַיֹּ֨אמֶר 8:אֵלָ֧יו 9:מֶֽלֶךְ־ 10:יִשְׂרָאֵ֛ל 11:כֵּ֥ן 12:מִשְׁפָּטֶ֖ךָ 13:אַתָּ֥ה 14:חָרָֽצְתָּ׃
+EN: But while your#0 servant was busy here and there, the#0 man disappeared.”  And the#1 king of Israel said to him, “So shall your#1 judgment be; you have pronounced it on yourself.”
+g 2 = busy
+g 3 = here
+g 4 = and there
+g 5 = the#0 man
+g 6 = disappeared
+g 7 = And + said
+g 8 = to him
+g 9 = the#1 king
+g 10 = of Israel
+g 11 = So
+g 12 = your#1 judgment
+g 0 = But while + was
+g 1 = your#0 servant
+g 13 = you
+g 14 = have pronounced it
+t on yourself = BSB expresses the application of the verdict to its speaker.
+t shall = BSB supplies the future auxiliary.
+t be = BSB supplies the copula.
+
+@ 20:41
+HE: וַיְמַהֵ֕ר וַיָּ֙סַר֙ אֶת־הָ֣אֲפֵ֔ר מעל עֵינָ֑יו וַיַּכֵּ֤ר אֹתוֹ֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל כִּ֥י מֵֽהַנְּבִאִ֖ים הֽוּא׃
+TOK: 0:וַיְמַהֵ֕ר 1:וַיָּ֙סַר֙ 2:אֶת־ 3:הָ֣אֲפֵ֔ר 4:מעל 5:עֵינָ֑יו 6:וַיַּכֵּ֤ר 7:אֹתוֹ֙ 8:מֶ֣לֶךְ 9:יִשְׂרָאֵ֔ל 10:כִּ֥י 11:מֵֽהַנְּבִאִ֖ים 12:הֽוּא׃
+EN: Then the#0 prophet quickly removed the#1 bandage from his eyes, and the#2 king of#0 Israel recognized him as one of#1 the#3 prophets.
+g 0 = Then + quickly
+g 1 = removed
+g 3 = the#1 bandage
+g 4 = from
+g 5 = his eyes
+g 6 = and + recognized
+g 7 = him
+g 8 = the#2 king
+g 9 = of#0 Israel
+g 10 = as
+g 11 = one of the prophets
+s 2 = Direct-object marker.
+s 12 = The independent pronoun is implicit in recognized him as one.
+t the#0 prophet = BSB names the subject from context.
+
+@ 20:42
+HE: וַיֹּ֣אמֶר אֵלָ֗יו כֹּ֚ה אָמַ֣ר יְהוָ֔ה יַ֛עַן שִׁלַּ֥חְתָּ אֶת־אִישׁ־חֶרְמִ֖י מִיָּ֑ד וְהָיְתָ֤ה נַפְשְׁךָ֙ תַּ֣חַת נַפְשׁ֔וֹ וְעַמְּךָ֖ תַּ֥חַת עַמּֽוֹ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלָ֗יו 2:כֹּ֚ה 3:אָמַ֣ר 4:יְהוָ֔ה 5:יַ֛עַן 6:שִׁלַּ֥חְתָּ 7:אֶת־ 8:אִישׁ־ 9:חֶרְמִ֖י 10:מִיָּ֑ד 11:וְהָיְתָ֤ה 12:נַפְשְׁךָ֙ 13:תַּ֣חַת 14:נַפְשׁ֔וֹ 15:וְעַמְּךָ֖ 16:תַּ֥חַת 17:עַמּֽוֹ׃
+EN: And the#0 prophet said to#0 the#1 king, “This is what the#2 LORD says: ‘Because you have let slip from your#0 hand the#3 man I had devoted to#1 destruction, your#1 life#0 will be exchanged for#0 his#0 life#1, and your#2 people#0 for#1 his#1 people#1.’”
+g 0 = And + said
+g 2 = This is what
+g 3 = says
+g 4 = the#2 LORD
+g 5 = Because
+g 6 = you have let slip
+g 8 = the#3 man
+g 9 = I had devoted to destruction
+g 10 = from your hand
+g 11 = will be exchanged
+g 12 = your#1 life
+g 13 = for#0
+g 14 = his#0 life
+g 15 = and your people
+g 16 = for#1
+g 17 = his#1 people
+g 1 = to#0
+s 7 = Direct-object marker.
+t the#0 prophet = BSB names the speaker from context.
+t the#1 king = BSB names the addressee from the prepositional suffix.
+
+@ 20:43
+HE: וַיֵּ֧לֶךְ מֶֽלֶךְ־יִשְׂרָאֵ֛ל עַל־בֵּית֖וֹ סַ֣ר וְזָעֵ֑ף וַיָּבֹ֖א שֹׁמְרֽוֹנָה׃
+TOK: 0:וַיֵּ֧לֶךְ 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵ֛ל 3:עַל־ 4:בֵּית֖וֹ 5:סַ֣ר 6:וְזָעֵ֑ף 7:וַיָּבֹ֖א 8:שֹׁמְרֽוֹנָה׃
+EN: Sullen and angry, the king of Israel went home to Samaria.
+g 0 = went
+g 1 = the king
+g 2 = of Israel
+g 5 = Sullen
+g 6 = and angry
+g 3 4 = home
+g 7 = to
+g 8 = Samaria

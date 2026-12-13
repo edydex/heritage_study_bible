@@ -1,0 +1,488 @@
+# Old Testament BSB review: 2 Kings 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: בֶּן־שְׁמֹנֶ֤ה שָׁנָה֙ יֹאשִׁיָּ֣הוּ בְמָלְכ֔וֹ וּשְׁלֹשִׁ֤ים וְאַחַת֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ יְדִידָ֥ה בַת־עֲדָ֖יָה מִבָּצְקַֽת׃
+TOK: 0:בֶּן־ 1:שְׁמֹנֶ֤ה 2:שָׁנָה֙ 3:יֹאשִׁיָּ֣הוּ 4:בְמָלְכ֔וֹ 5:וּשְׁלֹשִׁ֤ים 6:וְאַחַת֙ 7:שָׁנָ֔ה 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָ֑ם 10:וְשֵׁ֣ם 11:אִמּ֔וֹ 12:יְדִידָ֥ה 13:בַת־ 14:עֲדָ֖יָה 15:מִבָּצְקַֽת׃
+EN: Josiah was#0 eight years#0 old when he#0 became king, and he#1 reigned in Jerusalem thirty-one years#1. His mother’s name was#1 Jedidah daughter of Adaiah; she was#2 from Bozkath.
+g 3 = Josiah
+g 4 = when he became king
+g 7 = years#1
+g 9 = in Jerusalem
+g 10 = name
+g 11 = His mother’s
+g 12 = Jedidah
+g 13 = daughter
+g 14 = of Adaiah
+g 1 = eight
+g 2 = years#0
+g 5 6 = and + thirty-one
+g 8 = he#1 reigned
+g 15 = from Bozkath
+s 0 = The Hebrew's age expression son of has no separate English wording.
+t old = English completes the age expression.
+t was#0 = English supplies a copula before the age.
+t was#1 = English supplies a copula identifying his mother.
+t was#2 = English supplies a copula before the place of origin.
+t she = English adds a subject for the final place-of-origin clause.
+
+@ 22:2
+HE: וַיַּ֥עַשׂ הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה וַיֵּ֗לֶךְ בְּכָל־דֶּ֙רֶךְ֙ דָּוִ֣ד אָבִ֔יו וְלֹא־סָ֖ר יָמִ֥ין וּשְׂמֹֽאול׃
+TOK: 0:וַיַּ֥עַשׂ 1:הַיָּשָׁ֖ר 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:וַיֵּ֗לֶךְ 5:בְּכָל־ 6:דֶּ֙רֶךְ֙ 7:דָּוִ֣ד 8:אָבִ֔יו 9:וְלֹא־ 10:סָ֖ר 11:יָמִ֥ין 12:וּשְׂמֹֽאול׃
+EN: And he#0 did#0 what was right#0 in#0 the#0 eyes of#0 the#1 LORD and walked in#1 all the#2 ways of#1 his father David; he#1 did#1 not turn aside to#0 the#3 right#1 or to#1 the#4 left.
+g 0 = And he did
+g 1 = right#0
+g 2 = in#0 the eyes
+g 3 = of#0 the LORD
+g 4 = and walked
+g 5 = in#1 all
+g 6 = the#2 ways
+g 7 = David
+g 8 = of#1 his father
+g 11 = to#0 the right
+g 12 = or to the left
+g 9 = not
+g 10 = he#1 did + turn aside
+t what was = English makes the substantive use of right explicit with a clause.
+
+@ 22:3
+HE: וַיְהִ֗י בִּשְׁמֹנֶ֤ה עֶשְׂרֵה֙ שָׁנָ֔ה לַמֶּ֖לֶךְ יֹאשִׁיָּ֑הוּ שָׁלַ֣ח הַ֠מֶּלֶךְ אֶת־שָׁפָ֨ן בֶּן־אֲצַלְיָ֤הוּ בֶן־מְשֻׁלָּם֙ הַסֹּפֵ֔ר בֵּ֥ית יְהוָ֖ה לֵאמֹֽר׃
+TOK: 0:וַיְהִ֗י 1:בִּשְׁמֹנֶ֤ה 2:עֶשְׂרֵה֙ 3:שָׁנָ֔ה 4:לַמֶּ֖לֶךְ 5:יֹאשִׁיָּ֑הוּ 6:שָׁלַ֣ח 7:הַ֠מֶּלֶךְ 8:אֶת־ 9:שָׁפָ֨ן 10:בֶּן־ 11:אֲצַלְיָ֤הוּ 12:בֶן־ 13:מְשֻׁלָּם֙ 14:הַסֹּפֵ֔ר 15:בֵּ֥ית 16:יְהוָ֖ה 17:לֵאמֹֽר׃
+EN: Now in the#0 eighteenth year of#0 his reign, King Josiah sent the#1 scribe, Shaphan son#0 of#1 Azaliah, the#2 son#1 of#2 Meshullam, to the#3 house of#3 the#4 LORD, saying,
+g 0 = Now
+g 1 2 = in the eighteenth
+g 3 = year
+g 4 = of#0 his reign
+g 5 = Josiah
+g 7 = King
+g 9 = Shaphan
+g 10 = son#0
+g 11 = of#1 Azaliah
+g 12 = the#2 son
+g 13 = of#2 Meshullam
+g 14 = the#1 scribe
+g 16 = of#3 the LORD
+g 17 = saying
+g 6 = sent + to
+g 15 = the#3 house
+s 8 = Direct-object marker without separate English wording.
+
+@ 22:4
+HE: עֲלֵ֗ה אֶל־חִלְקִיָּ֙הוּ֙ הַכֹּהֵ֣ן הַגָּד֔וֹל וְיַתֵּ֣ם אֶת־הַכֶּ֔סֶף הַמּוּבָ֖א בֵּ֣ית יְהוָ֑ה אֲשֶׁ֥ר אָסְפ֛וּ שֹׁמְרֵ֥י הַסַּ֖ף מֵאֵ֥ת הָעָֽם׃
+TOK: 0:עֲלֵ֗ה 1:אֶל־ 2:חִלְקִיָּ֙הוּ֙ 3:הַכֹּהֵ֣ן 4:הַגָּד֔וֹל 5:וְיַתֵּ֣ם 6:אֶת־ 7:הַכֶּ֔סֶף 8:הַמּוּבָ֖א 9:בֵּ֣ית 10:יְהוָ֑ה 11:אֲשֶׁ֥ר 12:אָסְפ֛וּ 13:שֹׁמְרֵ֥י 14:הַסַּ֖ף 15:מֵאֵ֥ת 16:הָעָֽם׃
+EN: “Go up to Hilkiah the#0 high priest and have#0 him count the#1 money that has been brought into the#2 house of the#3 LORD, which the#4 doorkeepers have#1 collected from the#5 people.
+g 0 = Go up
+g 1 = to
+g 2 = Hilkiah
+g 5 = and have him count
+g 7 = the#1 money
+g 10 = of the LORD
+g 11 = which
+g 12 = have#1 collected
+g 13 14 = the#4 doorkeepers
+g 3 = the#0 + priest
+g 4 = high
+g 8 = that has been brought into
+g 9 = the#2 house
+g 15 = from
+g 16 = the#5 people
+s 6 = Direct-object marker without separate English wording.
+
+@ 22:5
+HE: ויתנה עַל־יַד֙ עֹשֵׂ֣י הַמְּלָאכָ֔ה הַמֻּפְקָדִ֖ים בבית יְהוָ֑ה וְיִתְּנ֣וּ אֹת֗וֹ לְעֹשֵׂ֤י הַמְּלָאכָה֙ אֲשֶׁר֙ בְּבֵ֣ית יְהוָ֔ה לְחַזֵּ֖ק בֶּ֥דֶק הַבָּֽיִת׃
+TOK: 0:ויתנה 1:עַל־ 2:יַד֙ 3:עֹשֵׂ֣י 4:הַמְּלָאכָ֔ה 5:הַמֻּפְקָדִ֖ים 6:בבית 7:יְהוָ֑ה 8:וְיִתְּנ֣וּ 9:אֹת֗וֹ 10:לְעֹשֵׂ֤י 11:הַמְּלָאכָה֙ 12:אֲשֶׁר֙ 13:בְּבֵ֣ית 14:יְהוָ֔ה 15:לְחַזֵּ֖ק 16:בֶּ֥דֶק 17:הַבָּֽיִת׃
+EN: And let them deliver it#0 into the#0 hands of#0 the#1 supervisors of#1 those doing the#2 work on the#3 house#0 of#2 the#4 LORD#0, who in turn are to#0 give it#1 to#1 the#5 workmen repairing the#6 damages to#2 the#7 house#1 of#3 the#8 LORD#1—
+g 1 = into
+g 2 = the#0 hands
+g 3 = of#1 those doing
+g 4 = the#2 work
+g 5 = of#0 the supervisors
+g 7 = of#2 the LORD
+g 8 = who in turn are to give
+g 9 = it#1
+g 13 = to#2 the house
+g 14 = of#3 the LORD
+g 15 = repairing
+g 16 = the#6 damages
+g 0 = And let them deliver it // Written ויתנה; read וְיִתְּנֻהוּ, with the masculine object suffix rendered it.
+g 6 = on the house // Written בבית; qere בֵּית omits the locative prefix.
+g 10 11 = to#1 the workmen
+s 12 = The location relative is condensed into the description of the repair work.
+s 17 = The second house is implicit in the single description of the workmen's repair site.
+
+@ 22:6
+HE: לֶחָ֣רָשִׁ֔ים וְלַבֹּנִ֖ים וְלַגֹּֽדְרִ֑ים וְלִקְנ֤וֹת עֵצִים֙ וְאַבְנֵ֣י מַחְצֵ֔ב לְחַזֵּ֖ק אֶת־הַבָּֽיִת׃
+TOK: 0:לֶחָ֣רָשִׁ֔ים 1:וְלַבֹּנִ֖ים 2:וְלַגֹּֽדְרִ֑ים 3:וְלִקְנ֤וֹת 4:עֵצִים֙ 5:וְאַבְנֵ֣י 6:מַחְצֵ֔ב 7:לְחַזֵּ֖ק 8:אֶת־ 9:הַבָּֽיִת׃
+EN: to#0 the#0 carpenters, builders, and#0 masons—to#1 buy timber and#1 dressed stone to#2 repair the#1 temple.
+g 0 = to#0 the carpenters
+g 1 = builders
+g 2 = and#0 masons
+g 3 = to#1 buy
+g 4 = timber
+g 5 = and#1 + stone
+g 6 = dressed
+g 7 = to#2 repair
+g 9 = the#1 temple
+s 8 = Direct-object marker without separate English wording.
+
+@ 22:7
+HE: אַ֚ךְ לֹא־יֵחָשֵׁ֣ב אִתָּ֔ם הַכֶּ֖סֶף הַנִּתָּ֣ן עַל־יָדָ֑ם כִּ֥י בֶאֱמוּנָ֖ה הֵ֥ם עֹשִֽׂים׃
+TOK: 0:אַ֚ךְ 1:לֹא־ 2:יֵחָשֵׁ֣ב 3:אִתָּ֔ם 4:הַכֶּ֖סֶף 5:הַנִּתָּ֣ן 6:עַל־ 7:יָדָ֑ם 8:כִּ֥י 9:בֶאֱמוּנָ֖ה 10:הֵ֥ם 11:עֹשִֽׂים׃
+EN: But they#0 need not account for the money put into their hands, since they#1 work with integrity.”
+g 0 = But
+g 5 = put
+g 6 = into
+g 7 = their hands
+g 8 = since
+g 9 = with integrity
+g 10 = they#1
+g 11 = work
+g 1 = not
+g 2 = need + account for
+g 3 = they#0 // The Hebrew comitative with them identifies the people whom the BSB makes the subject.
+g 4 = the money
+
+@ 22:8
+HE: וַ֠יֹּאמֶר חִלְקִיָּ֜הוּ הַכֹּהֵ֤ן הַגָּדוֹל֙ עַל־שָׁפָ֣ן הַסֹּפֵ֔ר סֵ֧פֶר הַתּוֹרָ֛ה מָצָ֖אתִי בְּבֵ֣ית יְהוָ֑ה וַיִּתֵּ֨ן חִלְקִיָּ֧ה אֶת־הַסֵּ֛פֶר אֶל־שָׁפָ֖ן וַיִּקְרָאֵֽהוּ׃
+TOK: 0:וַ֠יֹּאמֶר 1:חִלְקִיָּ֜הוּ 2:הַכֹּהֵ֤ן 3:הַגָּדוֹל֙ 4:עַל־ 5:שָׁפָ֣ן 6:הַסֹּפֵ֔ר 7:סֵ֧פֶר 8:הַתּוֹרָ֛ה 9:מָצָ֖אתִי 10:בְּבֵ֣ית 11:יְהוָ֑ה 12:וַיִּתֵּ֨ן 13:חִלְקִיָּ֧ה 14:אֶת־ 15:הַסֵּ֛פֶר 16:אֶל־ 17:שָׁפָ֖ן 18:וַיִּקְרָאֵֽהוּ׃
+EN: Then Hilkiah the#0 high priest said to#0 Shaphan#0 the#1 scribe, “I have found the#2 Book of#0 the#3 Law in the#4 house of#1 the#5 LORD!” And he gave it#0 to#1 Shaphan#1, who read it#1.
+g 1 = Hilkiah
+g 2 = priest
+g 3 = the#0 high
+g 5 = Shaphan#0
+g 6 = the#1 scribe
+g 7 = the#2 Book
+g 8 = of#0 the Law
+g 9 = I have found
+g 10 = in the house
+g 11 = of#1 the LORD
+g 12 = And + gave
+g 13 = he
+g 15 = it#0
+g 16 = to#1
+g 17 = Shaphan#1
+g 18 = who read it
+g 0 = Then + said
+g 4 = to#0
+s 14 = Direct-object marker without separate English wording.
+
+@ 22:9
+HE: וַיָּבֹ֞א שָׁפָ֤ן הַסֹּפֵר֙ אֶל־הַמֶּ֔לֶךְ וַיָּ֥שֶׁב אֶת־הַמֶּ֖לֶךְ דָּבָ֑ר וַיֹּ֗אמֶר הִתִּ֤יכוּ עֲבָדֶ֙יךָ֙ אֶת־הַכֶּ֙סֶף֙ הַנִּמְצָ֣א בַבַּ֔יִת וַֽיִּתְּנֻ֗הוּ עַל־יַד֙ עֹשֵׂ֣י הַמְּלָאכָ֔ה הַמֻּפְקָדִ֖ים בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַיָּבֹ֞א 1:שָׁפָ֤ן 2:הַסֹּפֵר֙ 3:אֶל־ 4:הַמֶּ֔לֶךְ 5:וַיָּ֥שֶׁב 6:אֶת־ 7:הַמֶּ֖לֶךְ 8:דָּבָ֑ר 9:וַיֹּ֗אמֶר 10:הִתִּ֤יכוּ 11:עֲבָדֶ֙יךָ֙ 12:אֶת־ 13:הַכֶּ֙סֶף֙ 14:הַנִּמְצָ֣א 15:בַבַּ֔יִת 16:וַֽיִּתְּנֻ֗הוּ 17:עַל־ 18:יַד֙ 19:עֹשֵׂ֣י 20:הַמְּלָאכָ֔ה 21:הַמֻּפְקָדִ֖ים 22:בֵּ֥ית 23:יְהוָֽה׃
+EN: And Shaphan the#0 scribe went to the#1 king and#0 reported, “Your servants have#0 paid out the#2 money that was found in the#3 temple and#1 have#1 put it into the#4 hands of#0 the#5 workers and#2 supervisors of#1 the#6 house of#2 the#7 LORD.”
+g 0 = And + went
+g 1 = Shaphan
+g 2 = the#0 scribe
+g 3 = to
+g 4 = the#1 king
+g 5 = and#0 reported
+g 10 = have#0 paid out
+g 11 = Your servants
+g 13 = the#2 money
+g 14 = that was found
+g 15 = in the temple
+g 18 = the#4 hands
+g 19 = of#0 the workers
+g 21 = and#2 supervisors
+g 22 = of#1 the house
+g 23 = of#2 the LORD
+g 16 = and#1 have put it
+g 17 = into
+s 6 12 = Direct-object markers without separate English wording.
+s 7 = The BSB does not repeat the king as the recipient of the report.
+s 8 = Reported expresses bringing back a word without a separate object noun.
+s 9 = The second speech verb is implicit in the punctuation opening the report.
+s 20 = The BSB leaves the workers' activity implicit in their title.
+
+@ 22:10
+HE: וַיַּגֵּ֞ד שָׁפָ֤ן הַסֹּפֵר֙ לַמֶּ֣לֶךְ לֵאמֹ֔ר סֵ֚פֶר נָ֣תַן לִ֔י חִלְקִיָּ֖ה הַכֹּהֵ֑ן וַיִּקְרָאֵ֥הוּ שָׁפָ֖ן לִפְנֵ֥י הַמֶּֽלֶךְ׃
+TOK: 0:וַיַּגֵּ֞ד 1:שָׁפָ֤ן 2:הַסֹּפֵר֙ 3:לַמֶּ֣לֶךְ 4:לֵאמֹ֔ר 5:סֵ֚פֶר 6:נָ֣תַן 7:לִ֔י 8:חִלְקִיָּ֖ה 9:הַכֹּהֵ֑ן 10:וַיִּקְרָאֵ֥הוּ 11:שָׁפָ֖ן 12:לִפְנֵ֥י 13:הַמֶּֽלֶךְ׃
+EN: Moreover, Shaphan#0 the#0 scribe told the#1 king#0, “Hilkiah the#2 priest has given me a book.” And Shaphan#1 read it in the#3 presence of the#4 king#1.
+g 2 = the#0 scribe
+g 3 = the#1 king
+g 5 = a book
+g 6 = has given
+g 7 = me
+g 8 = Hilkiah
+g 9 = the#2 priest
+g 10 = And + read it
+g 11 = Shaphan#1
+g 12 = in the presence
+g 13 = of the king
+g 0 = Moreover, + told
+g 1 = Shaphan#0
+s 4 = The ordinary speech formula is implicit before the quoted report.
+
+@ 22:11
+HE: וַֽיְהִי֙ כִּשְׁמֹ֣עַ הַמֶּ֔לֶךְ אֶת־דִּבְרֵ֖י סֵ֣פֶר הַתּוֹרָ֑ה וַיִּקְרַ֖ע אֶת־בְּגָדָֽיו׃
+TOK: 0:וַֽיְהִי֙ 1:כִּשְׁמֹ֣עַ 2:הַמֶּ֔לֶךְ 3:אֶת־ 4:דִּבְרֵ֖י 5:סֵ֣פֶר 6:הַתּוֹרָ֑ה 7:וַיִּקְרַ֖ע 8:אֶת־ 9:בְּגָדָֽיו׃
+EN: When the#0 king heard the#1 words of#0 the#2 Book of#1 the#3 Law, he tore his clothes
+g 4 = the#1 words
+g 5 = of#0 the Book
+g 6 = of#1 the Law
+g 7 = he tore
+g 9 = his clothes
+g 1 = When + heard
+g 2 = the#0 king
+s 0 = The event-introducing construction has no separate BSB wording before when.
+s 3 8 = Direct-object markers without separate English wording.
+
+@ 22:12
+HE: וַיְצַ֣ו הַמֶּ֡לֶךְ אֶת־חִלְקִיָּ֣ה הַכֹּהֵ֡ן וְאֶת־אֲחִיקָ֣ם בֶּן־שָׁ֠פָן וְאֶת־עַכְבּ֨וֹר בֶּן־מִיכָיָ֜ה וְאֵ֣ת׀ שָׁפָ֣ן הַסֹּפֵ֗ר וְאֵ֛ת עֲשָׂיָ֥ה עֶֽבֶד־הַמֶּ֖לֶךְ לֵאמֹֽר׃
+TOK: 0:וַיְצַ֣ו 1:הַמֶּ֡לֶךְ 2:אֶת־ 3:חִלְקִיָּ֣ה 4:הַכֹּהֵ֡ן 5:וְאֶת־ 6:אֲחִיקָ֣ם 7:בֶּן־ 8:שָׁ֠פָן 9:וְאֶת־ 10:עַכְבּ֨וֹר 11:בֶּן־ 12:מִיכָיָ֜ה 13:וְאֵ֣ת׀ 14:שָׁפָ֣ן 15:הַסֹּפֵ֗ר 16:וְאֵ֛ת 17:עֲשָׂיָ֥ה 18:עֶֽבֶד־ 19:הַמֶּ֖לֶךְ 20:לֵאמֹֽר׃
+EN: and#0 commanded Hilkiah the#0 priest, Ahikam son#0 of#0 Shaphan#0, Achbor son#1 of#1 Micaiah, Shaphan#1 the#1 scribe, and#1 Asaiah the#2 servant of#2 the#3 king:
+g 0 = and#0 commanded
+g 3 = Hilkiah
+g 4 = the#0 priest
+g 6 = Ahikam
+g 7 = son#0
+g 8 = of#0 Shaphan
+g 10 = Achbor
+g 11 = son#1
+g 12 = of#1 Micaiah
+g 14 = Shaphan#1
+g 15 = the#1 scribe
+g 16 = and#1
+g 17 = Asaiah
+g 18 = the#2 servant
+g 19 = of#2 the king
+s 1 = The king is the continuing subject from the preceding verse.
+s 2 5 9 13 = The direct-object markers and list conjunctions are implicit in the comma-separated names.
+s 20 = The speech formula is implicit before the quotation.
+
+@ 22:13
+HE: לְכוּ֩ דִרְשׁ֨וּ אֶת־יְהוָ֜ה בַּעֲדִ֣י וּבְעַד־הָעָ֗ם וּבְעַד֙ כָּל־יְהוּדָ֔ה עַל־דִּבְרֵ֛י הַסֵּ֥פֶר הַנִּמְצָ֖א הַזֶּ֑ה כִּֽי־גְדוֹלָ֞ה חֲמַ֣ת יְהוָ֗ה אֲשֶׁר־הִיא֙ נִצְּתָ֣ה בָ֔נוּ עַל֩ אֲשֶׁ֨ר לֹֽא־שָׁמְע֜וּ אֲבֹתֵ֗ינוּ עַל־דִּבְרֵי֙ הַסֵּ֣פֶר הַזֶּ֔ה לַעֲשׂ֖וֹת כְּכָל־הַכָּת֥וּב עָלֵֽינוּ׃
+TOK: 0:לְכוּ֩ 1:דִרְשׁ֨וּ 2:אֶת־ 3:יְהוָ֜ה 4:בַּעֲדִ֣י 5:וּבְעַד־ 6:הָעָ֗ם 7:וּבְעַד֙ 8:כָּל־ 9:יְהוּדָ֔ה 10:עַל־ 11:דִּבְרֵ֛י 12:הַסֵּ֥פֶר 13:הַנִּמְצָ֖א 14:הַזֶּ֑ה 15:כִּֽי־ 16:גְדוֹלָ֞ה 17:חֲמַ֣ת 18:יְהוָ֗ה 19:אֲשֶׁר־ 20:הִיא֙ 21:נִצְּתָ֣ה 22:בָ֔נוּ 23:עַל֩ 24:אֲשֶׁ֨ר 25:לֹֽא־ 26:שָׁמְע֜וּ 27:אֲבֹתֵ֗ינוּ 28:עַל־ 29:דִּבְרֵי֙ 30:הַסֵּ֣פֶר 31:הַזֶּ֔ה 32:לַעֲשׂ֖וֹת 33:כְּכָל־ 34:הַכָּת֥וּב 35:עָלֵֽינוּ׃
+EN: “Go and#0 inquire of#0 the#0 LORD#0 for#0 me, for#1 the#1 people, and#1 for#2 all#0 Judah concerning the#2 words#0 in this#0 book#0 that#0 has been found. For great is#0 the#3 wrath of#1 the#4 LORD#1 that#1 burns against us#0 because our fathers have not obeyed the#5 words#1 of#2 this#1 book#1 by doing all#1 that#2 is#1 written about us#1.”
+g 0 = Go
+g 4 = for#0 me
+g 5 = for#1
+g 6 = the#1 people
+g 7 = and#1 for
+g 8 = all#0
+g 9 = Judah
+g 10 = concerning
+g 11 = the#2 words
+g 13 = that#0 has been found
+g 15 = For
+g 16 = great
+g 17 = the#3 wrath
+g 18 = of#1 the LORD
+g 19 = that#1
+g 21 = burns
+g 22 = against us
+g 27 = our fathers
+g 29 = the#5 words
+g 32 = by doing
+g 33 = all#1
+g 34 = that#2 is written
+g 35 = about us
+g 1 = inquire of
+g 3 = the#0 LORD
+g 12 = in + book#0
+g 14 = this#0
+g 23 24 = because
+g 25 = not
+g 26 = have + obeyed
+g 30 = of#2 + book#1
+g 31 = this#1
+s 2 = Direct-object marker without separate English wording.
+s 20 = The relative clause does not repeat the subject of burns.
+s 28 = The English obeyed takes the words as its direct object.
+t and#0 = English coordinates the adjacent commands go and inquire.
+t is#0 = English supplies a copula in the declaration of wrath.
+
+@ 22:14
+HE: וַיֵּ֣לֶךְ חִלְקִיָּ֣הוּ הַ֠כֹּהֵן וַאֲחִיקָ֨ם וְעַכְבּ֜וֹר וְשָׁפָ֣ן וַעֲשָׂיָ֗ה אֶל־חֻלְדָּ֨ה הַנְּבִיאָ֜ה אֵ֣שֶׁת׀ שַׁלֻּ֣ם בֶּן־תִּקְוָ֗ה בֶּן־חַרְחַס֙ שֹׁמֵ֣ר הַבְּגָדִ֔ים וְהִ֛יא יֹשֶׁ֥בֶת בִּירוּשָׁלִַ֖ם בַּמִּשְׁנֶ֑ה וַֽיְדַבְּר֖וּ אֵלֶֽיהָ׃
+TOK: 0:וַיֵּ֣לֶךְ 1:חִלְקִיָּ֣הוּ 2:הַ֠כֹּהֵן 3:וַאֲחִיקָ֨ם 4:וְעַכְבּ֜וֹר 5:וְשָׁפָ֣ן 6:וַעֲשָׂיָ֗ה 7:אֶל־ 8:חֻלְדָּ֨ה 9:הַנְּבִיאָ֜ה 10:אֵ֣שֶׁת׀ 11:שַׁלֻּ֣ם 12:בֶּן־ 13:תִּקְוָ֗ה 14:בֶּן־ 15:חַרְחַס֙ 16:שֹׁמֵ֣ר 17:הַבְּגָדִ֔ים 18:וְהִ֛יא 19:יֹשֶׁ֥בֶת 20:בִּירוּשָׁלִַ֖ם 21:בַּמִּשְׁנֶ֑ה 22:וַֽיְדַבְּר֖וּ 23:אֵלֶֽיהָ׃
+EN: So Hilkiah the#0 priest, Ahikam, Achbor, Shaphan, and#0 Asaiah went and#1 spoke to Huldah the#1 prophetess, the#2 wife of#0 Shallum son#0 of#1 Tikvah, the#3 son#1 of#2 Harhas, the#4 keeper of#3 the#5 wardrobe. She lived in#0 Jerusalem, in#1 the#6 Second District.
+g 2 = the#0 priest
+g 3 = Ahikam
+g 4 = Achbor
+g 5 = Shaphan
+g 6 = and#0 Asaiah
+g 7 = to
+g 8 = Huldah
+g 9 = the#1 prophetess
+g 10 = the#2 wife
+g 11 = of#0 Shallum
+g 12 = son#0
+g 13 = of#1 Tikvah
+g 14 = the#3 son
+g 15 = of#2 Harhas
+g 16 = the#4 keeper
+g 17 = of#3 the wardrobe
+g 18 = She
+g 19 = lived
+g 20 = in#0 Jerusalem
+g 21 = in#1 the Second District
+g 22 = and#1 spoke
+g 0 = So + went
+g 1 = Hilkiah
+s 23 = The BSB names Huldah once for both going to her and speaking to her.
+
+@ 22:15
+HE: וַתֹּ֣אמֶר אֲלֵיהֶ֔ם כֹּֽה־אָמַ֥ר יְהוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל אִמְר֣וּ לָאִ֔ישׁ אֲשֶׁר־שָׁלַ֥ח אֶתְכֶ֖ם אֵלָֽי׃
+TOK: 0:וַתֹּ֣אמֶר 1:אֲלֵיהֶ֔ם 2:כֹּֽה־ 3:אָמַ֥ר 4:יְהוָ֖ה 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֑ל 7:אִמְר֣וּ 8:לָאִ֔ישׁ 9:אֲשֶׁר־ 10:שָׁלַ֥ח 11:אֶתְכֶ֖ם 12:אֵלָֽי׃
+EN: And Huldah said to them, “This is what the#0 LORD, the#1 God of Israel, says: ‘Tell the#2 man who sent you
+g 0 = And + said
+g 1 = to them
+g 2 = This is what
+g 3 = says
+g 4 = the#0 LORD
+g 5 = the#1 God
+g 6 = of Israel
+g 7 = Tell
+g 8 = the#2 man
+g 9 = who
+g 10 = sent
+g 11 = you
+s 12 = The BSB leaves to me implicit after sent you.
+t Huldah = English supplies the speaker's name from the preceding episode.
+
+@ 22:16
+HE: כֹּ֚ה אָמַ֣ר יְהוָ֔ה הִנְנִ֨י מֵבִ֥יא רָעָ֛ה אֶל־הַמָּק֥וֹם הַזֶּ֖ה וְעַל־יֹֽשְׁבָ֑יו אֵ֚ת כָּל־דִּבְרֵ֣י הַסֵּ֔פֶר אֲשֶׁ֥ר קָרָ֖א מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:כֹּ֚ה 1:אָמַ֣ר 2:יְהוָ֔ה 3:הִנְנִ֨י 4:מֵבִ֥יא 5:רָעָ֛ה 6:אֶל־ 7:הַמָּק֥וֹם 8:הַזֶּ֖ה 9:וְעַל־ 10:יֹֽשְׁבָ֑יו 11:אֵ֚ת 12:כָּל־ 13:דִּבְרֵ֣י 14:הַסֵּ֔פֶר 15:אֲשֶׁ֥ר 16:קָרָ֖א 17:מֶ֥לֶךְ 18:יְהוּדָֽה׃
+EN: that#0 this#0 is what the#0 LORD says: I am about to#0 bring calamity on#0 this#1 place and on#1 its people, according to#1 all the#1 words of#0 the#2 book that#1 the#3 king of#1 Judah has read,
+g 1 = says
+g 2 = the#0 LORD
+g 5 = calamity
+g 6 = on#0
+g 7 = place
+g 8 = this#1
+g 9 = and on
+g 10 = its people
+g 12 = according to all
+g 13 = the#1 words
+g 14 = of#0 the book
+g 15 = that#1
+g 16 = has read
+g 17 = the#3 king
+g 18 = of#1 Judah
+g 0 = this#0 is what
+g 3 = I
+g 4 = am about to bring
+s 11 = The object marker has no separate English word introducing the explanation.
+t that#0 = English subordinates the first clause to Tell the man in the preceding verse.
+
+@ 22:17
+HE: תַּ֣חַת׀ אֲשֶׁ֣ר עֲזָב֗וּנִי וַֽיְקַטְּרוּ֙ לֵאלֹהִ֣ים אֲחֵרִ֔ים לְמַ֙עַן֙ הַכְעִיסֵ֔נִי בְּכֹ֖ל מַעֲשֵׂ֣ה יְדֵיהֶ֑ם וְנִצְּתָ֧ה חֲמָתִ֛י בַּמָּק֥וֹם הַזֶּ֖ה וְלֹ֥א תִכְבֶּֽה׃
+TOK: 0:תַּ֣חַת׀ 1:אֲשֶׁ֣ר 2:עֲזָב֗וּנִי 3:וַֽיְקַטְּרוּ֙ 4:לֵאלֹהִ֣ים 5:אֲחֵרִ֔ים 6:לְמַ֙עַן֙ 7:הַכְעִיסֵ֔נִי 8:בְּכֹ֖ל 9:מַעֲשֵׂ֣ה 10:יְדֵיהֶ֑ם 11:וְנִצְּתָ֧ה 12:חֲמָתִ֛י 13:בַּמָּק֥וֹם 14:הַזֶּ֖ה 15:וְלֹ֥א 16:תִכְבֶּֽה׃
+EN: because they#0 have forsaken Me#0 and#0 burned incense to#0 other gods, that they#1 might provoke Me#1 to#1 anger with all the works of their hands. My wrath will#0 be#0 kindled against this place and#1 will#1 not be#1 quenched.’
+g 2 = they#0 have forsaken Me
+g 3 = and#0 burned incense
+g 4 = to#0 + gods
+g 5 = other
+g 6 = that
+g 7 = they#1 might provoke Me to anger
+g 8 = with all
+g 9 = the works
+g 10 = of their hands
+g 11 = will#0 be kindled
+g 12 = My wrath
+g 0 1 = because
+g 13 = against + place
+g 14 = this
+g 15 = and#1 + not
+g 16 = will#1 + be#1 quenched
+
+@ 22:18
+HE: וְאֶל־מֶ֣לֶךְ יְהוּדָ֗ה הַשֹּׁלֵ֤חַ אֶתְכֶם֙ לִדְרֹ֣שׁ אֶת־יְהוָ֔ה כֹּ֥ה תֹאמְר֖וּ אֵלָ֑יו כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הַדְּבָרִ֖ים אֲשֶׁ֥ר שָׁמָֽעְתָּ׃
+TOK: 0:וְאֶל־ 1:מֶ֣לֶךְ 2:יְהוּדָ֗ה 3:הַשֹּׁלֵ֤חַ 4:אֶתְכֶם֙ 5:לִדְרֹ֣שׁ 6:אֶת־ 7:יְהוָ֔ה 8:כֹּ֥ה 9:תֹאמְר֖וּ 10:אֵלָ֑יו 11:כֹּֽה־ 12:אָמַ֤ר 13:יְהוָה֙ 14:אֱלֹהֵ֣י 15:יִשְׂרָאֵ֔ל 16:הַדְּבָרִ֖ים 17:אֲשֶׁ֥ר 18:שָׁמָֽעְתָּ׃
+EN: But as for#0 the#0 king of#0 Judah, who sent you#0 to inquire of#1 the#1 LORD#0, tell him that#0 this is what the#2 LORD#1, the#3 God of#2 Israel, says: ‘As for#1 the#4 words that#1 you#1 heard,
+g 0 = But as for
+g 1 = the#0 king
+g 2 = of#0 Judah
+g 3 = who sent
+g 4 = you#0
+g 12 = says
+g 13 = the#2 LORD
+g 14 = the#3 God
+g 15 = of#2 Israel
+g 16 = As for the words
+g 17 = that#1
+g 18 = you#1 heard
+g 5 = to inquire of
+g 7 = the#1 LORD
+g 8 = that#0
+g 9 = tell
+g 10 = him
+g 11 = this is what
+s 6 = Direct-object marker without separate English wording.
+
+@ 22:19
+HE: יַ֠עַן רַךְ־לְבָ֨בְךָ֜ וַתִּכָּנַ֣ע׀ מִפְּנֵ֣י יְהוָ֗ה בְּֽשָׁמְעֲךָ֡ אֲשֶׁ֣ר דִּבַּרְתִּי֩ עַל־הַמָּק֨וֹם הַזֶּ֜ה וְעַל־יֹשְׁבָ֗יו לִהְי֤וֹת לְשַׁמָּה֙ וְלִקְלָלָ֔ה וַתִּקְרַע֙ אֶת־בְּגָדֶ֔יךָ וַתִּבְכֶּ֖ה לְפָנָ֑י וְגַ֧ם אָנֹכִ֛י שָׁמַ֖עְתִּי נְאֻם־יְהוָֽה׃
+TOK: 0:יַ֠עַן 1:רַךְ־ 2:לְבָ֨בְךָ֜ 3:וַתִּכָּנַ֣ע׀ 4:מִפְּנֵ֣י 5:יְהוָ֗ה 6:בְּֽשָׁמְעֲךָ֡ 7:אֲשֶׁ֣ר 8:דִּבַּרְתִּי֩ 9:עַל־ 10:הַמָּק֨וֹם 11:הַזֶּ֜ה 12:וְעַל־ 13:יֹשְׁבָ֗יו 14:לִהְי֤וֹת 15:לְשַׁמָּה֙ 16:וְלִקְלָלָ֔ה 17:וַתִּקְרַע֙ 18:אֶת־ 19:בְּגָדֶ֔יךָ 20:וַתִּבְכֶּ֖ה 21:לְפָנָ֑י 22:וְגַ֧ם 23:אָנֹכִ֛י 24:שָׁמַ֖עְתִּי 25:נְאֻם־ 26:יְהוָֽה׃
+EN: because#0 your#0 heart was tender and#0 you#0 humbled yourself before#0 the#0 LORD#0 when you#1 heard#0 what I#0 spoke against#0 this place and#1 against#1 its people, that they would become a#0 desolation and#2 a#1 curse, and#3 because#1 you#2 have#0 torn your#1 clothes and#4 wept before#1 Me, I#1 have#1 heard#1 you#3,’ declares the#1 LORD#1.
+g 0 = because#0
+g 2 = your#0 heart
+g 3 = and#0 you humbled yourself
+g 4 = before#0
+g 5 = the#0 LORD
+g 6 = when you heard
+g 7 = what
+g 8 = I#0 spoke
+g 9 = against#0
+g 10 = place
+g 11 = this
+g 12 = and#1 against
+g 13 = its people
+g 14 = that they would become
+g 15 = a#0 desolation
+g 16 = and#2 a curse
+g 19 = your#1 clothes
+g 20 = and#4 wept
+g 21 = before#1 Me
+g 23 = I#1
+g 24 = have#1 heard
+g 25 = declares
+g 26 = the#1 LORD
+g 1 = tender
+g 17 = and#3 + you#2 have torn
+s 18 = Direct-object marker without separate English wording.
+s 22 = The BSB leaves the reciprocal emphasis also implicit in the response.
+t was = English supplies a copula before tender.
+t because#1 = English repeats the conditional explanation before tearing the clothes.
+t you#3 = English supplies the one heard as the verb's explicit object.
+
+@ 22:20
+HE: לָכֵן֩ הִנְנִ֨י אֹֽסִפְךָ֜ עַל־אֲבֹתֶ֗יךָ וְנֶאֱסַפְתָּ֣ אֶל־קִבְרֹתֶיךָ֮ בְּשָׁלוֹם֒ וְלֹא־תִרְאֶ֣ינָה עֵינֶ֔יךָ בְּכֹל֙ הָֽרָעָ֔ה אֲשֶׁר־אֲנִ֥י מֵבִ֖יא עַל־הַמָּק֣וֹם הַזֶּ֑ה וַיָּשִׁ֥יבוּ אֶת־הַמֶּ֖לֶךְ דָּבָֽר׃
+TOK: 0:לָכֵן֩ 1:הִנְנִ֨י 2:אֹֽסִפְךָ֜ 3:עַל־ 4:אֲבֹתֶ֗יךָ 5:וְנֶאֱסַפְתָּ֣ 6:אֶל־ 7:קִבְרֹתֶיךָ֮ 8:בְּשָׁלוֹם֒ 9:וְלֹא־ 10:תִרְאֶ֣ינָה 11:עֵינֶ֔יךָ 12:בְּכֹל֙ 13:הָֽרָעָ֔ה 14:אֲשֶׁר־ 15:אֲנִ֥י 16:מֵבִ֖יא 17:עַל־ 18:הַמָּק֣וֹם 19:הַזֶּ֑ה 20:וַיָּשִׁ֥יבוּ 21:אֶת־ 22:הַמֶּ֖לֶךְ 23:דָּבָֽר׃
+EN: ‘Therefore I#0 will#0 indeed gather you#0 to#0 your#0 fathers, and you#1 will#1 be gathered to#1 your#1 grave in peace. Your eyes will#2 not see all the#0 calamity that I#1 will#3 bring on this place.’”  So they brought her answer back to#2 the#1 king.
+g 0 = Therefore
+g 4 = your#0 fathers
+g 5 = and you will be gathered
+g 6 = to#1
+g 7 = your#1 grave
+g 8 = in peace
+g 11 = Your eyes
+g 12 = all
+g 13 = the#0 calamity
+g 14 = that
+g 15 = I#1
+g 16 = will#3 bring
+g 17 = on
+g 18 = place
+g 19 = this
+g 23 = answer
+g 1 = I#0 + indeed
+g 2 = will#0 + gather you
+g 3 = to#0
+g 9 = not
+g 10 = will#2 + see
+g 20 = So they brought + back to
+g 22 = the#1 king
+s 21 = The object marker has no separate English word before the recipient.
+t her = English identifies whose answer was brought back.

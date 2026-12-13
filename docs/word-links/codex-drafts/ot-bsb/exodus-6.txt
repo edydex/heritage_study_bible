@@ -1,0 +1,570 @@
+# Old Testament BSB review: Exodus 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה עַתָּ֣ה תִרְאֶ֔ה אֲשֶׁ֥ר אֶֽעֱשֶׂ֖ה לְפַרְעֹ֑ה כִּ֣י בְיָ֤ד חֲזָקָה֙ יְשַׁלְּחֵ֔ם וּבְיָ֣ד חֲזָקָ֔ה יְגָרְשֵׁ֖ם מֵאַרְצֽוֹ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:עַתָּ֣ה 5:תִרְאֶ֔ה 6:אֲשֶׁ֥ר 7:אֶֽעֱשֶׂ֖ה 8:לְפַרְעֹ֑ה 9:כִּ֣י 10:בְיָ֤ד 11:חֲזָקָה֙ 12:יְשַׁלְּחֵ֔ם 13:וּבְיָ֣ד 14:חֲזָקָ֔ה 15:יְגָרְשֵׁ֖ם 16:מֵאַרְצֽוֹ׃
+EN: But the#0 LORD said to#0 Moses, “Now you will#0 see what I will#1 do to#1 Pharaoh, for because#0 of#0 My#0 mighty hand#0 he#0 will#2 let the#1 people go; because#1 of#1 My#1 strong hand#1 he#1 will#3 drive them out of#2 his land.”
+g 0 = But + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Now
+g 5 = you will see
+g 6 = what
+g 7 = I will do
+g 8 = to#1 Pharaoh
+g 9 = for
+g 10 = because#0 of + hand#0
+g 11 = mighty
+g 12 = he#0 will let the people go // The object suffix refers to the people.
+g 13 = because#1 of + hand#1
+g 14 = strong
+g 15 = he#1 will drive them out
+g 16 = of#2 his land
+t My#0 = The Hebrew says “a mighty hand” without a possessive.
+t My#1 = The Hebrew says “a strong hand” without a possessive.
+
+@ 6:2
+HE: וַיְדַבֵּ֥ר אֱלֹהִ֖ים אֶל־מֹשֶׁ֑ה וַיֹּ֥אמֶר אֵלָ֖יו אֲנִ֥י יְהוָֽה׃
+TOK: 0:וַיְדַבֵּ֥ר 1:אֱלֹהִ֖ים 2:אֶל־ 3:מֹשֶׁ֑ה 4:וַיֹּ֥אמֶר 5:אֵלָ֖יו 6:אֲנִ֥י 7:יְהוָֽה׃
+EN: God also told Moses, “I am the LORD.
+g 0 = also told
+g 1 = God
+s 2 = The addressee preposition has no separate English in “told Moses.”
+g 3 = Moses
+s 4 5 = The second speech formula “and said to him” is implicit in “told.”
+g 6 = I
+g 7 = the LORD
+t am = Supplied copula in the Hebrew pronoun and name clause.
+
+@ 6:3
+HE: וָאֵרָ֗א אֶל־אַבְרָהָ֛ם אֶל־יִצְחָ֥ק וְאֶֽל־יַעֲקֹ֖ב בְּאֵ֣ל שַׁדָּ֑י וּשְׁמִ֣י יְהוָ֔ה לֹ֥א נוֹדַ֖עְתִּי לָהֶֽם׃
+TOK: 0:וָאֵרָ֗א 1:אֶל־ 2:אַבְרָהָ֛ם 3:אֶל־ 4:יִצְחָ֥ק 5:וְאֶֽל־ 6:יַעֲקֹ֖ב 7:בְּאֵ֣ל 8:שַׁדָּ֑י 9:וּשְׁמִ֣י 10:יְהוָ֔ה 11:לֹ֥א 12:נוֹדַ֖עְתִּי 13:לָהֶֽם׃
+EN: I#0 appeared to#0 Abraham, to#1 Isaac, and to#2 Jacob as God Almighty, but by My name the LORD I#1 did not make Myself known to#3 them.
+g 0 = I#0 appeared
+g 1 = to#0
+g 2 = Abraham
+g 3 = to#1
+g 4 = Isaac
+g 5 = and to
+g 6 = Jacob
+g 7 = as God
+g 8 = Almighty
+g 9 = but by My name
+g 10 = the LORD
+g 11 = not
+g 12 = I#1 did + make Myself known
+g 13 = to#3 them
+
+@ 6:4
+HE: וְגַ֨ם הֲקִמֹ֤תִי אֶת־בְּרִיתִי֙ אִתָּ֔ם לָתֵ֥ת לָהֶ֖ם אֶת־אֶ֣רֶץ כְּנָ֑עַן אֵ֛ת אֶ֥רֶץ מְגֻרֵיהֶ֖ם אֲשֶׁר־גָּ֥רוּ בָֽהּ׃
+TOK: 0:וְגַ֨ם 1:הֲקִמֹ֤תִי 2:אֶת־ 3:בְּרִיתִי֙ 4:אִתָּ֔ם 5:לָתֵ֥ת 6:לָהֶ֖ם 7:אֶת־ 8:אֶ֣רֶץ 9:כְּנָ֑עַן 10:אֵ֛ת 11:אֶ֥רֶץ 12:מְגֻרֵיהֶ֖ם 13:אֲשֶׁר־ 14:גָּ֥רוּ 15:בָֽהּ׃
+EN: I also established My covenant with them#0 to give them#1 the#0 land#0 of Canaan, the#1 land#1 where they lived as foreigners.
+g 0 = also
+g 1 = I + established
+s 2 7 10 = Untranslated direct-object markers.
+g 3 = My covenant
+g 4 = with them
+g 5 = to give
+g 6 = them#1
+g 8 = the#0 land
+g 9 = of Canaan
+g 11 = the#1 land
+s 12 = “Their sojournings” is implicit in the BSB’s “where they lived as foreigners.”
+g 13 = where
+g 14 = they lived as foreigners
+s 15 = The Hebrew resumes the location with “in it.” English already has “where.”
+
+@ 6:5
+HE: וְגַ֣ם׀ אֲנִ֣י שָׁמַ֗עְתִּי אֶֽת־נַאֲקַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֥ר מִצְרַ֖יִם מַעֲבִדִ֣ים אֹתָ֑ם וָאֶזְכֹּ֖ר אֶת־בְּרִיתִֽי׃
+TOK: 0:וְגַ֣ם׀ 1:אֲנִ֣י 2:שָׁמַ֗עְתִּי 3:אֶֽת־ 4:נַאֲקַת֙ 5:בְּנֵ֣י 6:יִשְׂרָאֵ֔ל 7:אֲשֶׁ֥ר 8:מִצְרַ֖יִם 9:מַעֲבִדִ֣ים 10:אֹתָ֑ם 11:וָאֶזְכֹּ֖ר 12:אֶת־ 13:בְּרִיתִֽי׃
+EN: Furthermore, I#0 have#0 heard the#0 groaning of the#1 Israelites, whom the#2 Egyptians are enslaving, and I#1 have#1 remembered My covenant.
+g 0 = Furthermore
+g 1 = I#0
+g 2 = have#0 heard
+s 3 12 = Untranslated direct-object markers.
+g 4 = the#0 groaning
+g 5 6 = of the Israelites
+g 7 = whom
+g 8 = the#2 Egyptians
+g 9 = are enslaving
+s 10 = The object suffix resumes “whom,” which BSB states once.
+g 11 = and I have remembered
+g 13 = My covenant
+
+@ 6:6
+HE: לָכֵ֞ן אֱמֹ֥ר לִבְנֵֽי־יִשְׂרָאֵל֘ אֲנִ֣י יְהוָה֒ וְהוֹצֵאתִ֣י אֶתְכֶ֗ם מִתַּ֙חַת֙ סִבְלֹ֣ת מִצְרַ֔יִם וְהִצַּלְתִּ֥י אֶתְכֶ֖ם מֵעֲבֹדָתָ֑ם וְגָאַלְתִּ֤י אֶתְכֶם֙ בִּזְר֣וֹעַ נְטוּיָ֔ה וּבִשְׁפָטִ֖ים גְּדֹלִֽים׃
+TOK: 0:לָכֵ֞ן 1:אֱמֹ֥ר 2:לִבְנֵֽי־ 3:יִשְׂרָאֵל֘ 4:אֲנִ֣י 5:יְהוָה֒ 6:וְהוֹצֵאתִ֣י 7:אֶתְכֶ֗ם 8:מִתַּ֙חַת֙ 9:סִבְלֹ֣ת 10:מִצְרַ֔יִם 11:וְהִצַּלְתִּ֥י 12:אֶתְכֶ֖ם 13:מֵעֲבֹדָתָ֑ם 14:וְגָאַלְתִּ֤י 15:אֶתְכֶם֙ 16:בִּזְר֣וֹעַ 17:נְטוּיָ֔ה 18:וּבִשְׁפָטִ֖ים 19:גְּדֹלִֽים׃
+EN: Therefore tell the#0 Israelites: ‘I#0 am the#1 LORD, and#0 I#1 will#0 bring you#0 out from#0 under the#2 yoke of#0 the#3 Egyptians and#1 deliver you#1 from#1 their bondage. I#2 will#1 redeem you#2 with#0 an outstretched arm and#2 with#1 mighty acts of#1 judgment.
+g 0 = Therefore
+g 1 = tell
+g 2 3 = the#0 Israelites
+g 4 = I#0
+g 5 = the#1 LORD
+g 6 = and#0 I will bring + out
+g 7 = you#0
+g 8 = from#0 under
+g 9 = the#2 yoke
+g 10 = of#0 the Egyptians
+g 11 = and#1 deliver
+g 12 = you#1
+g 13 = from#1 their bondage
+g 14 = I#2 will redeem
+g 15 = you#2
+g 16 = with#0 + arm
+g 17 = an outstretched
+g 18 = and#2 with + acts of judgment
+g 19 = mighty
+t am = Supplied copula in the Hebrew pronoun and name clause.
+
+@ 6:7
+HE: וְלָקַחְתִּ֨י אֶתְכֶ֥ם לִי֙ לְעָ֔ם וְהָיִ֥יתִי לָכֶ֖ם לֵֽאלֹהִ֑ים וִֽידַעְתֶּ֗ם כִּ֣י אֲנִ֤י יְהוָה֙ אֱלֹ֣הֵיכֶ֔ם הַמּוֹצִ֣יא אֶתְכֶ֔ם מִתַּ֖חַת סִבְל֥וֹת מִצְרָֽיִם׃
+TOK: 0:וְלָקַחְתִּ֨י 1:אֶתְכֶ֥ם 2:לִי֙ 3:לְעָ֔ם 4:וְהָיִ֥יתִי 5:לָכֶ֖ם 6:לֵֽאלֹהִ֑ים 7:וִֽידַעְתֶּ֗ם 8:כִּ֣י 9:אֲנִ֤י 10:יְהוָה֙ 11:אֱלֹ֣הֵיכֶ֔ם 12:הַמּוֹצִ֣יא 13:אֶתְכֶ֔ם 14:מִתַּ֖חַת 15:סִבְל֥וֹת 16:מִצְרָֽיִם׃
+EN: I#0 will#0 take you#0 as My own people, and I#1 will#1 be your#0 God#0. Then you#1 will#2 know that I#2 am the#0 LORD your#1 God#1, who brought you#2 out from under the#1 yoke of the#2 Egyptians.
+g 0 = I#0 will take
+g 1 = you#0
+g 2 = My own
+g 3 = as + people
+g 4 = and I will be
+g 5 = your#0
+g 6 = God#0
+g 7 = Then you will know
+g 8 = that
+g 9 = I#2
+g 10 = the#0 LORD
+g 11 = your#1 God
+g 12 = who brought + out
+g 13 = you#2
+g 14 = from under
+g 15 = the#1 yoke
+g 16 = of the Egyptians
+t am = Supplied copula in the Hebrew pronoun and name clause.
+
+@ 6:8
+HE: וְהֵבֵאתִ֤י אֶתְכֶם֙ אֶל־הָאָ֔רֶץ אֲשֶׁ֤ר נָשָׂ֙אתִי֙ אֶת־יָדִ֔י לָתֵ֣ת אֹתָ֔הּ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹ֑ב וְנָתַתִּ֨י אֹתָ֥הּ לָכֶ֛ם מוֹרָשָׁ֖ה אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְהֵבֵאתִ֤י 1:אֶתְכֶם֙ 2:אֶל־ 3:הָאָ֔רֶץ 4:אֲשֶׁ֤ר 5:נָשָׂ֙אתִי֙ 6:אֶת־ 7:יָדִ֔י 8:לָתֵ֣ת 9:אֹתָ֔הּ 10:לְאַבְרָהָ֥ם 11:לְיִצְחָ֖ק 12:וּֽלְיַעֲקֹ֑ב 13:וְנָתַתִּ֨י 14:אֹתָ֥הּ 15:לָכֶ֛ם 16:מוֹרָשָׁ֖ה 17:אֲנִ֥י 18:יְהוָֽה׃
+EN: And I#0 will#0 bring you#0 into the#0 land that I#1 swore to#0 give#0 to#1 Abraham, Isaac, and Jacob. I#2 will#1 give#1 it to#2 you#1 as a possession. I#3 am the#1 LORD!’”
+g 0 = And I will bring
+g 1 = you#0
+g 2 = into
+g 3 = the#0 land
+g 4 = that
+g 5 7 = I#1 swore // BSB renders the oath gesture “I raised my hand” as “I swore.”
+s 6 = Untranslated direct-object marker.
+g 8 = to#0 give
+s 9 = The Hebrew suffix “it” resumes the land after “give,” and BSB leaves it implicit.
+g 10 = to#1 Abraham
+g 11 = Isaac
+g 12 = and Jacob
+g 13 = I#2 will give
+g 14 = it
+g 15 = to#2 you
+g 16 = as a possession
+g 17 = I#3
+g 18 = the#1 LORD
+t am = Supplied copula in the Hebrew pronoun and name clause.
+
+@ 6:9
+HE: וַיְדַבֵּ֥ר מֹשֶׁ֛ה כֵּ֖ן אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֤א שָֽׁמְעוּ֙ אֶל־מֹשֶׁ֔ה מִקֹּ֣צֶר ר֔וּחַ וּמֵעֲבֹדָ֖ה קָשָֽׁה׃
+TOK: 0:וַיְדַבֵּ֥ר 1:מֹשֶׁ֛ה 2:כֵּ֖ן 3:אֶל־ 4:בְּנֵ֣י 5:יִשְׂרָאֵ֑ל 6:וְלֹ֤א 7:שָֽׁמְעוּ֙ 8:אֶל־ 9:מֹשֶׁ֔ה 10:מִקֹּ֣צֶר 11:ר֔וּחַ 12:וּמֵעֲבֹדָ֖ה 13:קָשָֽׁה׃
+EN: Moses relayed this message to#0 the Israelites, but on account of their broken spirit and cruel bondage, they did not listen to#1 him.
+g 0 = relayed
+g 1 = Moses
+g 2 = this
+g 3 = to#0
+g 4 5 = the Israelites
+g 6 = but + not
+g 7 = they did + listen
+g 8 = to#1
+g 9 = him
+g 10 = on account of + broken
+g 11 = spirit
+g 12 = and + bondage
+g 13 = cruel
+t message = The Hebrew has an adverb “thus,” rendered “this,” without a noun.
+t their = Possessive supplied by the BSB with “broken spirit.”
+
+@ 6:10
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: So the LORD said to Moses,
+g 0 = So + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The Hebrew adds “saying,” implicit in the English speech introduction.
+
+@ 6:11
+HE: בֹּ֣א דַבֵּ֔ר אֶל־פַּרְעֹ֖ה מֶ֣לֶךְ מִצְרָ֑יִם וִֽישַׁלַּ֥ח אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל מֵאַרְצֽוֹ׃
+TOK: 0:בֹּ֣א 1:דַבֵּ֔ר 2:אֶל־ 3:פַּרְעֹ֖ה 4:מֶ֣לֶךְ 5:מִצְרָ֑יִם 6:וִֽישַׁלַּ֥ח 7:אֶת־ 8:בְּנֵֽי־ 9:יִשְׂרָאֵ֖ל 10:מֵאַרְצֽוֹ׃
+EN: “Go and tell Pharaoh king of#0 Egypt to let the Israelites go out of#1 his land.”
+g 0 = Go
+g 1 = tell
+s 2 = The Hebrew preposition “to” has no separate counterpart in “tell Pharaoh.”
+g 3 = Pharaoh
+g 4 = king
+g 5 = of#0 Egypt
+g 6 = to let + go out
+s 7 = Untranslated direct-object marker.
+g 8 9 = the Israelites
+g 10 = of#1 his land
+t and = English joins the two adjacent imperatives with a conjunction.
+
+@ 6:12
+HE: וַיְדַבֵּ֣ר מֹשֶׁ֔ה לִפְנֵ֥י יְהוָ֖ה לֵאמֹ֑ר הֵ֤ן בְּנֵֽי־יִשְׂרָאֵל֙ לֹֽא־שָׁמְע֣וּ אֵלַ֔י וְאֵיךְ֙ יִשְׁמָעֵ֣נִי פַרְעֹ֔ה וַאֲנִ֖י עֲרַ֥ל שְׂפָתָֽיִם׃
+TOK: 0:וַיְדַבֵּ֣ר 1:מֹשֶׁ֔ה 2:לִפְנֵ֥י 3:יְהוָ֖ה 4:לֵאמֹ֑ר 5:הֵ֤ן 6:בְּנֵֽי־ 7:יִשְׂרָאֵל֙ 8:לֹֽא־ 9:שָׁמְע֣וּ 10:אֵלַ֔י 11:וְאֵיךְ֙ 12:יִשְׁמָעֵ֣נִי 13:פַרְעֹ֔ה 14:וַאֲנִ֖י 15:עֲרַ֥ל 16:שְׂפָתָֽיִם׃
+EN: But in#0 the#0 LORD’s presence Moses replied, “If the#1 Israelites will not listen#0 to#0 me#0, then why would Pharaoh listen#1 to#1 me#1, since I am unskilled in#1 speech?”
+g 0 = But + replied
+g 1 = Moses
+g 2 = in#0 + presence
+g 3 = the#0 LORD’s
+s 4 = “Saying” is implicit in “replied.”
+g 5 = If
+g 6 7 = the#1 Israelites
+g 8 = not
+g 9 = will + listen#0
+g 10 = to#0 me
+g 11 = then why
+g 12 = would + listen#1 to me // “To” is required by “listen”; “me” is the verb’s object suffix.
+g 13 = Pharaoh
+g 14 = since I
+g 15 = unskilled
+g 16 = in#1 speech
+t am = Supplied copula in the Hebrew expression “uncircumcised of lips.”
+
+@ 6:13
+HE: וַיְדַבֵּ֣ר יְהוָה֮ אֶל־מֹשֶׁ֣ה וְאֶֽל־אַהֲרֹן֒ וַיְצַוֵּם֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאֶל־פַּרְעֹ֖ה מֶ֣לֶךְ מִצְרָ֑יִם לְהוֹצִ֥יא אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָה֮ 2:אֶל־ 3:מֹשֶׁ֣ה 4:וְאֶֽל־ 5:אַהֲרֹן֒ 6:וַיְצַוֵּם֙ 7:אֶל־ 8:בְּנֵ֣י 9:יִשְׂרָאֵ֔ל 10:וְאֶל־ 11:פַּרְעֹ֖ה 12:מֶ֣לֶךְ 13:מִצְרָ֑יִם 14:לְהוֹצִ֥יא 15:אֶת־ 16:בְּנֵֽי־ 17:יִשְׂרָאֵ֖ל 18:מֵאֶ֥רֶץ 19:מִצְרָֽיִם׃
+EN: Then the#0 LORD spoke to#0 Moses and#0 Aaron and#1 gave them a charge concerning both the#1 Israelites#0 and#2 Pharaoh king of#0 Egypt#0, to#1 bring the#2 Israelites#1 out of#1 the#3 land of#2 Egypt#1.
+g 0 = Then + spoke
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = and#0
+g 5 = Aaron
+g 6 = and#1 gave them a charge
+g 7 = concerning
+g 8 9 = the#1 Israelites
+g 10 = and#2
+g 11 = Pharaoh
+g 12 = king
+g 13 = of#0 Egypt
+g 14 = to#1 bring + out
+s 15 = Untranslated direct-object marker.
+g 16 17 = the#2 Israelites
+g 18 = of#1 the land
+g 19 = of#2 Egypt
+t both = English supplies a quantifier for the two coordinated addressees.
+
+@ 6:14
+HE: אֵ֖לֶּה רָאשֵׁ֣י בֵית־אֲבֹתָ֑ם בְּנֵ֨י רְאוּבֵ֜ן בְּכֹ֣ר יִשְׂרָאֵ֗ל חֲנ֤וֹךְ וּפַלּוּא֙ חֶצְר֣וֹן וְכַרְמִ֔י אֵ֖לֶּה מִשְׁפְּחֹ֥ת רְאוּבֵֽן׃
+TOK: 0:אֵ֖לֶּה 1:רָאשֵׁ֣י 2:בֵית־ 3:אֲבֹתָ֑ם 4:בְּנֵ֨י 5:רְאוּבֵ֜ן 6:בְּכֹ֣ר 7:יִשְׂרָאֵ֗ל 8:חֲנ֤וֹךְ 9:וּפַלּוּא֙ 10:חֶצְר֣וֹן 11:וְכַרְמִ֔י 12:אֵ֖לֶּה 13:מִשְׁפְּחֹ֥ת 14:רְאוּבֵֽן׃
+EN: These#0 were#0 the#0 heads of#0 their fathers’ houses:  The sons of#1 Reuben#0, the#1 firstborn of#2 Israel, were#1 Hanoch and#0 Pallu, Hezron and#1 Carmi. These#1 were#2 the#2 clans of#3 Reuben#1.
+g 0 = These#0
+g 1 = the#0 heads
+g 2 = houses
+g 3 = of#0 their fathers
+g 4 = The sons
+g 5 = of#1 Reuben
+g 6 = the#1 firstborn
+g 7 = of#2 Israel
+g 8 = Hanoch
+g 9 = and#0 Pallu
+g 10 = Hezron
+g 11 = and#1 Carmi
+g 12 = These#1
+g 13 = the#2 clans
+g 14 = of#3 Reuben
+t were#0 = Supplied copula after “These.”
+t were#1 = Supplied copula introducing the sons’ names.
+t were#2 = Supplied copula before “the clans.”
+
+@ 6:15
+HE: וּבְנֵ֣י שִׁמְע֗וֹן יְמוּאֵ֨ל וְיָמִ֤ין וְאֹ֙הַד֙ וְיָכִ֣ין וְצֹ֔חַר וְשָׁא֖וּל בֶּן־הַֽכְּנַעֲנִ֑ית אֵ֖לֶּה מִשְׁפְּחֹ֥ת שִׁמְעֽוֹן׃
+TOK: 0:וּבְנֵ֣י 1:שִׁמְע֗וֹן 2:יְמוּאֵ֨ל 3:וְיָמִ֤ין 4:וְאֹ֙הַד֙ 5:וְיָכִ֣ין 6:וְצֹ֔חַר 7:וְשָׁא֖וּל 8:בֶּן־ 9:הַֽכְּנַעֲנִ֑ית 10:אֵ֖לֶּה 11:מִשְׁפְּחֹ֥ת 12:שִׁמְעֽוֹן׃
+EN: The sons of#0 Simeon#0 were#0 Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul, the#0 son of#1 a Canaanite woman. These were#1 the#1 clans of#2 Simeon#1.
+g 0 = The sons
+g 1 = of#0 Simeon
+g 2 = Jemuel
+g 3 = Jamin
+g 4 = Ohad
+g 5 = Jachin
+g 6 = Zohar
+g 7 = and Shaul
+g 8 = the#0 son
+g 9 = of#1 a Canaanite woman
+g 10 = These
+g 11 = the#1 clans
+g 12 = of#2 Simeon
+t were#0 = Supplied copula introducing the sons’ names.
+t were#1 = Supplied copula before “the clans.”
+
+@ 6:16
+HE: וְאֵ֨לֶּה שְׁמ֤וֹת בְּנֵֽי־לֵוִי֙ לְתֹ֣לְדֹתָ֔ם גֵּרְשׁ֕וֹן וּקְהָ֖ת וּמְרָרִ֑י וּשְׁנֵי֙ חַיֵּ֣י לֵוִ֔י שֶׁ֧בַע וּשְׁלֹשִׁ֛ים וּמְאַ֖ת שָׁנָֽה׃
+TOK: 0:וְאֵ֨לֶּה 1:שְׁמ֤וֹת 2:בְּנֵֽי־ 3:לֵוִי֙ 4:לְתֹ֣לְדֹתָ֔ם 5:גֵּרְשׁ֕וֹן 6:וּקְהָ֖ת 7:וּמְרָרִ֑י 8:וּשְׁנֵי֙ 9:חַיֵּ֣י 10:לֵוִ֔י 11:שֶׁ֧בַע 12:וּשְׁלֹשִׁ֛ים 13:וּמְאַ֖ת 14:שָׁנָֽה׃
+EN: These were the#0 names of#0 the#1 sons of#1 Levi#0 according to their records: Gershon, Kohath, and Merari. Levi#1 lived 137 years.
+g 0 = These
+g 1 = the#0 names
+g 2 = of#0 the sons
+g 3 = of#1 Levi
+g 4 = according to their records
+g 5 = Gershon
+g 6 = Kohath
+g 7 = and Merari
+g 8 = years
+g 9 = lived
+g 10 = Levi#1
+g 11 12 13 = 137
+s 14 = The repeated Hebrew unit “year” is expressed once in English.
+t were = Supplied copula before “the names.”
+
+@ 6:17
+HE: בְּנֵ֥י גֵרְשׁ֛וֹן לִבְנִ֥י וְשִׁמְעִ֖י לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:בְּנֵ֥י 1:גֵרְשׁ֛וֹן 2:לִבְנִ֥י 3:וְשִׁמְעִ֖י 4:לְמִשְׁפְּחֹתָֽם׃
+EN: The sons of Gershon were Libni and Shimei, by their clans.
+g 0 = The sons
+g 1 = of Gershon
+g 2 = Libni
+g 3 = and Shimei
+g 4 = by their clans
+t were = Supplied copula introducing the sons’ names.
+
+@ 6:18
+HE: וּבְנֵ֣י קְהָ֔ת עַמְרָ֣ם וְיִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵ֑ל וּשְׁנֵי֙ חַיֵּ֣י קְהָ֔ת שָׁלֹ֧שׁ וּשְׁלֹשִׁ֛ים וּמְאַ֖ת שָׁנָֽה׃
+TOK: 0:וּבְנֵ֣י 1:קְהָ֔ת 2:עַמְרָ֣ם 3:וְיִצְהָ֔ר 4:וְחֶבְר֖וֹן 5:וְעֻזִּיאֵ֑ל 6:וּשְׁנֵי֙ 7:חַיֵּ֣י 8:קְהָ֔ת 9:שָׁלֹ֧שׁ 10:וּשְׁלֹשִׁ֛ים 11:וּמְאַ֖ת 12:שָׁנָֽה׃
+EN: The sons of Kohath#0 were Amram, Izhar, Hebron, and Uzziel. Kohath#1 lived 133 years.
+g 0 = The sons
+g 1 = of Kohath
+g 2 = Amram
+g 3 = Izhar
+g 4 = Hebron
+g 5 = and Uzziel
+g 6 = years
+g 7 = lived
+g 8 = Kohath#1
+g 9 10 11 = 133
+s 12 = The repeated Hebrew unit “year” is expressed once in English.
+t were = Supplied copula introducing the sons’ names.
+
+@ 6:19
+HE: וּבְנֵ֥י מְרָרִ֖י מַחְלִ֣י וּמוּשִׁ֑י אֵ֛לֶּה מִשְׁפְּחֹ֥ת הַלֵּוִ֖י לְתֹלְדֹתָֽם׃
+TOK: 0:וּבְנֵ֥י 1:מְרָרִ֖י 2:מַחְלִ֣י 3:וּמוּשִׁ֑י 4:אֵ֛לֶּה 5:מִשְׁפְּחֹ֥ת 6:הַלֵּוִ֖י 7:לְתֹלְדֹתָֽם׃
+EN: The sons of#0 Merari were#0 Mahli and Mushi.   These were#1 the#0 clans of#1 the#1 Levites according to their records.
+g 0 = The sons
+g 1 = of#0 Merari
+g 2 = Mahli
+g 3 = and Mushi
+g 4 = These
+g 5 = the#0 clans
+g 6 = of#1 the Levites
+g 7 = according to their records
+t were#0 = Supplied copula introducing the sons’ names.
+t were#1 = Supplied copula before “the clans.”
+
+@ 6:20
+HE: וַיִּקַּ֨ח עַמְרָ֜ם אֶת־יוֹכֶ֤בֶד דֹּֽדָתוֹ֙ ל֣וֹ לְאִשָּׁ֔ה וַתֵּ֣לֶד ל֔וֹ אֶֽת־אַהֲרֹ֖ן וְאֶת־מֹשֶׁ֑ה וּשְׁנֵי֙ חַיֵּ֣י עַמְרָ֔ם שֶׁ֧בַע וּשְׁלֹשִׁ֛ים וּמְאַ֖ת שָׁנָֽה׃
+TOK: 0:וַיִּקַּ֨ח 1:עַמְרָ֜ם 2:אֶת־ 3:יוֹכֶ֤בֶד 4:דֹּֽדָתוֹ֙ 5:ל֣וֹ 6:לְאִשָּׁ֔ה 7:וַתֵּ֣לֶד 8:ל֔וֹ 9:אֶֽת־ 10:אַהֲרֹ֖ן 11:וְאֶת־ 12:מֹשֶׁ֑ה 13:וּשְׁנֵי֙ 14:חַיֵּ֣י 15:עַמְרָ֔ם 16:שֶׁ֧בַע 17:וּשְׁלֹשִׁ֛ים 18:וּמְאַ֖ת 19:שָׁנָֽה׃
+EN: And Amram#0 married his father’s sister Jochebed, and#0 she bore him Aaron and#1 Moses. Amram#1 lived 137 years.
+g 0 6 = And + married // Hebrew “took … as a wife,” rendered by one verb in BSB.
+g 1 = Amram#0
+s 2 9 = Untranslated direct-object markers.
+g 3 = Jochebed
+g 4 = his father’s sister
+s 5 = The marriage idiom uses “for himself,” implicit in the BSB.
+g 7 = and#0 she bore
+g 8 = him
+g 10 = Aaron
+g 11 = and#1
+g 12 = Moses
+g 13 = years
+g 14 = lived
+g 15 = Amram#1
+g 16 17 18 = 137
+s 19 = The repeated Hebrew unit “year” is expressed once in English.
+
+@ 6:21
+HE: וּבְנֵ֖י יִצְהָ֑ר קֹ֥רַח וָנֶ֖פֶג וְזִכְרִֽי׃
+TOK: 0:וּבְנֵ֖י 1:יִצְהָ֑ר 2:קֹ֥רַח 3:וָנֶ֖פֶג 4:וְזִכְרִֽי׃
+EN: The sons of Izhar were Korah, Nepheg, and Zichri.
+g 0 = The sons
+g 1 = of Izhar
+g 2 = Korah
+g 3 = Nepheg
+g 4 = and Zichri
+t were = Supplied copula introducing the sons’ names.
+
+@ 6:22
+HE: וּבְנֵ֖י עֻזִּיאֵ֑ל מִֽישָׁאֵ֥ל וְאֶלְצָפָ֖ן וְסִתְרִֽי׃
+TOK: 0:וּבְנֵ֖י 1:עֻזִּיאֵ֑ל 2:מִֽישָׁאֵ֥ל 3:וְאֶלְצָפָ֖ן 4:וְסִתְרִֽי׃
+EN: The sons of Uzziel were Mishael, Elzaphan, and Sithri.
+g 0 = The sons
+g 1 = of Uzziel
+g 2 = Mishael
+g 3 = Elzaphan
+g 4 = and Sithri
+t were = Supplied copula introducing the sons’ names.
+
+@ 6:23
+HE: וַיִּקַּ֨ח אַהֲרֹ֜ן אֶת־אֱלִישֶׁ֧בַע בַּת־עַמִּינָדָ֛ב אֲח֥וֹת נַחְשׁ֖וֹן ל֣וֹ לְאִשָּׁ֑ה וַתֵּ֣לֶד ל֗וֹ אֶת־נָדָב֙ וְאֶת־אֲבִיה֔וּא אֶת־אֶלְעָזָ֖ר וְאֶת־אִֽיתָמָֽר׃
+TOK: 0:וַיִּקַּ֨ח 1:אַהֲרֹ֜ן 2:אֶת־ 3:אֱלִישֶׁ֧בַע 4:בַּת־ 5:עַמִּינָדָ֛ב 6:אֲח֥וֹת 7:נַחְשׁ֖וֹן 8:ל֣וֹ 9:לְאִשָּׁ֑ה 10:וַתֵּ֣לֶד 11:ל֗וֹ 12:אֶת־ 13:נָדָב֙ 14:וְאֶת־ 15:אֲבִיה֔וּא 16:אֶת־ 17:אֶלְעָזָ֖ר 18:וְאֶת־ 19:אִֽיתָמָֽר׃
+EN: And Aaron married Elisheba, the daughter of#0 Amminadab and#0 sister of#1 Nahshon, and#1 she bore him Nadab and#2 Abihu, Eleazar and#3 Ithamar.
+g 0 9 = And + married // Hebrew “took … as a wife,” rendered by one verb in BSB.
+g 1 = Aaron
+s 2 12 16 = Untranslated direct-object markers.
+g 3 = Elisheba
+g 4 = the daughter
+g 5 = of#0 Amminadab
+g 6 = sister
+g 7 = of#1 Nahshon
+s 8 = The marriage idiom uses “for himself,” implicit in the BSB.
+g 10 = and#1 she bore
+g 11 = him
+g 13 = Nadab
+g 14 = and#2
+g 15 = Abihu
+g 17 = Eleazar
+g 18 = and#3
+g 19 = Ithamar
+t and#0 = Supplied connective between two Hebrew descriptions of Elisheba.
+
+@ 6:24
+HE: וּבְנֵ֣י קֹ֔רַח אַסִּ֥יר וְאֶלְקָנָ֖ה וַאֲבִיאָסָ֑ף אֵ֖לֶּה מִשְׁפְּחֹ֥ת הַקָּרְחִֽי׃
+TOK: 0:וּבְנֵ֣י 1:קֹ֔רַח 2:אַסִּ֥יר 3:וְאֶלְקָנָ֖ה 4:וַאֲבִיאָסָ֑ף 5:אֵ֖לֶּה 6:מִשְׁפְּחֹ֥ת 7:הַקָּרְחִֽי׃
+EN: The sons of#0 Korah were#0 Assir, Elkanah, and Abiasaph. These were#1 the#0 clans of#1 the#1 Korahites.
+g 0 = The sons
+g 1 = of#0 Korah
+g 2 = Assir
+g 3 = Elkanah
+g 4 = and Abiasaph
+g 5 = These
+g 6 = the#0 clans
+g 7 = of#1 the Korahites
+t were#0 = Supplied copula introducing the sons’ names.
+t were#1 = Supplied copula before “the clans.”
+
+@ 6:25
+HE: וְאֶלְעָזָ֨ר בֶּֽן־אַהֲרֹ֜ן לָקַֽח־ל֨וֹ מִבְּנ֤וֹת פּֽוּטִיאֵל֙ ל֣וֹ לְאִשָּׁ֔ה וַתֵּ֥לֶד ל֖וֹ אֶת־פִּֽינְחָ֑ס אֵ֗לֶּה רָאשֵׁ֛י אֲב֥וֹת הַלְוִיִּ֖ם לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:וְאֶלְעָזָ֨ר 1:בֶּֽן־ 2:אַהֲרֹ֜ן 3:לָקַֽח־ 4:ל֨וֹ 5:מִבְּנ֤וֹת 6:פּֽוּטִיאֵל֙ 7:ל֣וֹ 8:לְאִשָּׁ֔ה 9:וַתֵּ֥לֶד 10:ל֖וֹ 11:אֶת־ 12:פִּֽינְחָ֑ס 13:אֵ֗לֶּה 14:רָאשֵׁ֛י 15:אֲב֥וֹת 16:הַלְוִיִּ֖ם 17:לְמִשְׁפְּחֹתָֽם׃
+EN: Aaron’s son Eleazar married one of#0 the#0 daughters of#1 Putiel, and she bore him Phinehas.   These were the#1 heads of#2 the#2 Levite families by their clans.
+g 0 = Eleazar
+g 1 = son
+g 2 = Aaron’s
+g 3 8 = married // Hebrew “took … as a wife,” rendered by one verb in BSB.
+s 4 7 = The Hebrew uses “for himself” twice in the marriage idiom, both implicit in English.
+g 5 = of#0 the daughters
+g 6 = of#1 Putiel
+g 9 = and she bore
+g 10 = him
+s 11 = Untranslated direct-object marker.
+g 12 = Phinehas
+g 13 = These
+g 14 = the#1 heads
+g 15 = of#2 + families
+g 16 = the#2 Levite
+g 17 = by their clans
+t one = English supplies a singular member of the Hebrew partitive “from Putiel’s daughters.”
+t were = Supplied copula before “the heads.”
+
+@ 6:26
+HE: ה֥וּא אַהֲרֹ֖ן וּמֹשֶׁ֑ה אֲשֶׁ֨ר אָמַ֤ר יְהוָה֙ לָהֶ֔ם הוֹצִ֜יאוּ אֶת־בְּנֵ֧י יִשְׂרָאֵ֛ל מֵאֶ֥רֶץ מִצְרַ֖יִם עַל־צִבְאֹתָֽם׃
+TOK: 0:ה֥וּא 1:אַהֲרֹ֖ן 2:וּמֹשֶׁ֑ה 3:אֲשֶׁ֨ר 4:אָמַ֤ר 5:יְהוָה֙ 6:לָהֶ֔ם 7:הוֹצִ֜יאוּ 8:אֶת־ 9:בְּנֵ֧י 10:יִשְׂרָאֵ֛ל 11:מֵאֶ֥רֶץ 12:מִצְרַ֖יִם 13:עַל־ 14:צִבְאֹתָֽם׃
+EN: It was this Aaron and Moses to whom the#0 LORD said, “Bring the#1 Israelites out of#0 the#2 land of#1 Egypt by their divisions.”
+g 0 = this
+g 1 = Aaron
+g 2 = and Moses
+g 3 = whom
+g 4 = said
+g 5 = the#0 LORD
+g 6 = to
+g 7 = Bring + out
+s 8 = Untranslated direct-object marker.
+g 9 10 = the#1 Israelites
+g 11 = of#0 the land
+g 12 = of#1 Egypt
+g 13 = by
+g 14 = their divisions
+t It was = Supplied introduction to the identifying pronoun that BSB renders “this.”
+
+@ 6:27
+HE: הֵ֗ם הַֽמְדַבְּרִים֙ אֶל־פַּרְעֹ֣ה מֶֽלֶך־מִצְרַ֔יִם לְהוֹצִ֥יא אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל מִמִּצְרָ֑יִם ה֥וּא מֹשֶׁ֖ה וְאַהֲרֹֽן׃
+TOK: 0:הֵ֗ם 1:הַֽמְדַבְּרִים֙ 2:אֶל־ 3:פַּרְעֹ֣ה 4:מֶֽלֶך־ 5:מִצְרַ֔יִם 6:לְהוֹצִ֥יא 7:אֶת־ 8:בְּנֵֽי־ 9:יִשְׂרָאֵ֖ל 10:מִמִּצְרָ֑יִם 11:ה֥וּא 12:מֹשֶׁ֖ה 13:וְאַהֲרֹֽן׃
+EN: Moses and Aaron were the#0 ones who spoke to#0 Pharaoh king of#0 Egypt#0 in order to#1 bring the#1 Israelites out of#1 Egypt#1.
+g 0 = were
+g 1 = the ones who spoke
+g 2 = to#0
+g 3 = Pharaoh
+g 4 = king
+g 5 = of#0 Egypt
+g 6 = in order to bring + out
+s 7 = Untranslated direct-object marker.
+g 8 9 = the#1 Israelites
+g 10 = of#1 Egypt
+s 11 = The Hebrew repeats its identification with “this,” which BSB leaves implicit after placing Moses and Aaron first.
+g 12 = Moses
+g 13 = and Aaron
+
+@ 6:28
+HE: וַיְהִ֗י בְּי֨וֹם דִּבֶּ֧ר יְהוָ֛ה אֶל־מֹשֶׁ֖ה בְּאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיְהִ֗י 1:בְּי֨וֹם 2:דִּבֶּ֧ר 3:יְהוָ֛ה 4:אֶל־ 5:מֹשֶׁ֖ה 6:בְּאֶ֥רֶץ 7:מִצְרָֽיִם׃
+EN: Now on the#0 day that the#1 LORD spoke to Moses in Egypt,
+g 0 = Now
+g 1 = on the day that
+g 2 = spoke
+g 3 = the#1 LORD
+g 4 = to
+g 5 = Moses
+g 6 7 = in Egypt
+
+@ 6:29
+HE: וַיְדַבֵּ֧ר יְהוָ֛ה אֶל־מֹשֶׁ֥ה לֵּאמֹ֖ר אֲנִ֣י יְהוָ֑ה דַּבֵּ֗ר אֶל־פַּרְעֹה֙ מֶ֣לֶךְ מִצְרַ֔יִם אֵ֛ת כָּל־אֲשֶׁ֥ר אֲנִ֖י דֹּבֵ֥ר אֵלֶֽיךָ׃
+TOK: 0:וַיְדַבֵּ֧ר 1:יְהוָ֛ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹ֖ר 5:אֲנִ֣י 6:יְהוָ֑ה 7:דַּבֵּ֗ר 8:אֶל־ 9:פַּרְעֹה֙ 10:מֶ֣לֶךְ 11:מִצְרַ֔יִם 12:אֵ֛ת 13:כָּל־ 14:אֲשֶׁ֥ר 15:אֲנִ֖י 16:דֹּבֵ֥ר 17:אֵלֶֽיךָ׃
+EN: He said to#0 him, “I#0 am the LORD; tell Pharaoh king of Egypt everything I#1 say to#1 you.”
+g 0 = said
+g 1 = He
+g 2 = to#0
+g 3 = him
+s 4 = “Saying” is implicit in “said.”
+g 5 = I#0
+g 6 = the LORD
+g 7 = tell
+s 8 = The Hebrew preposition “to” has no separate counterpart in “tell Pharaoh.”
+g 9 = Pharaoh
+g 10 = king
+g 11 = of Egypt
+s 12 = Untranslated direct-object marker.
+g 13 14 = everything
+g 15 = I#1
+g 16 = say
+g 17 = to#1 you
+t am = Supplied copula in the Hebrew pronoun and name clause.
+
+@ 6:30
+HE: וַיֹּ֥אמֶר מֹשֶׁ֖ה לִפְנֵ֣י יְהוָ֑ה הֵ֤ן אֲנִי֙ עֲרַ֣ל שְׂפָתַ֔יִם וְאֵ֕יךְ יִשְׁמַ֥ע אֵלַ֖י פַּרְעֹֽה׃
+TOK: 0:וַיֹּ֥אמֶר 1:מֹשֶׁ֖ה 2:לִפְנֵ֣י 3:יְהוָ֑ה 4:הֵ֤ן 5:אֲנִי֙ 6:עֲרַ֣ל 7:שְׂפָתַ֔יִם 8:וְאֵ֕יךְ 9:יִשְׁמַ֥ע 10:אֵלַ֖י 11:פַּרְעֹֽה׃
+EN: But in#0 the LORD’s presence Moses replied, “Since I am unskilled in#1 speech, why would Pharaoh listen to me?”
+g 0 = But + replied
+g 1 = Moses
+g 2 = in#0 + presence
+g 3 = the LORD’s
+g 4 = Since
+g 5 = I
+g 6 = unskilled
+g 7 = in#1 speech
+g 8 = why
+g 9 = would + listen
+g 10 = to me
+g 11 = Pharaoh
+t am = Supplied copula in the Hebrew expression “uncircumcised of lips.”

@@ -1,0 +1,431 @@
+# Old Testament BSB review: Numbers 34
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 34:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 34:2
+HE: צַ֞ו אֶת־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם כִּֽי־אַתֶּ֥ם בָּאִ֖ים אֶל־הָאָ֣רֶץ כְּנָ֑עַן זֹ֣את הָאָ֗רֶץ אֲשֶׁ֨ר תִּפֹּ֤ל לָכֶם֙ בְּֽנַחֲלָ֔ה אֶ֥רֶץ כְּנַ֖עַן לִגְבֻלֹתֶֽיהָ׃
+TOK: 0:צַ֞ו 1:אֶת־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:וְאָמַרְתָּ֣ 5:אֲלֵהֶ֔ם 6:כִּֽי־ 7:אַתֶּ֥ם 8:בָּאִ֖ים 9:אֶל־ 10:הָאָ֣רֶץ 11:כְּנָ֑עַן 12:זֹ֣את 13:הָאָ֗רֶץ 14:אֲשֶׁ֨ר 15:תִּפֹּ֤ל 16:לָכֶם֙ 17:בְּֽנַחֲלָ֔ה 18:אֶ֥רֶץ 19:כְּנַ֖עַן 20:לִגְבֻלֹתֶֽיהָ׃
+EN: “Command the#0 Israelites and say to#0 them: When you#0 enter the#1 land of Canaan, it will be allotted to#1 you#1 as an inheritance with these boundaries:
+g 0 = Command
+g 2 3 = the#0 Israelites
+g 4 = and say
+g 5 = to#0 them
+g 6 = When
+g 7 = you#0
+g 8 = enter
+g 10 = the#1 land
+g 11 = of Canaan
+g 12 13 = it
+g 15 = will be allotted
+g 16 = to#1 you
+g 17 = as an inheritance
+g 20 = with these boundaries
+s 1 = The object marker has no English counterpart.
+s 9 = The direction is implicit in the transitive verb “enter”.
+s 14 = The relative is implicit in the statement giving the land.
+s 18 19 = Repeated “land of Canaan” is expressed once.
+
+@ 34:3
+HE: וְהָיָ֨ה לָכֶ֧ם פְּאַת־נֶ֛גֶב מִמִּדְבַּר־צִ֖ן עַל־יְדֵ֣י אֱד֑וֹם וְהָיָ֤ה לָכֶם֙ גְּב֣וּל נֶ֔גֶב מִקְצֵ֥ה יָם־הַמֶּ֖לַח קֵֽדְמָה׃
+TOK: 0:וְהָיָ֨ה 1:לָכֶ֧ם 2:פְּאַת־ 3:נֶ֛גֶב 4:מִמִּדְבַּר־ 5:צִ֖ן 6:עַל־ 7:יְדֵ֣י 8:אֱד֑וֹם 9:וְהָיָ֤ה 10:לָכֶם֙ 11:גְּב֣וּל 12:נֶ֔גֶב 13:מִקְצֵ֥ה 14:יָם־ 15:הַמֶּ֖לַח 16:קֵֽדְמָה׃
+EN: Your southern#0 border#0 will#0 extend from#0 the#0 Wilderness of#0 Zin along the#1 border#1 of#1 Edom. On the#2 east, your southern#1 border#2 will#1 run from#1 the#3 end of#2 the#4 Salt Sea,
+g 0 = will#0 extend
+g 1 = Your
+g 2 = border#0
+g 3 = southern#0
+g 4 5 = from#0 the Wilderness of Zin
+g 6 = along
+g 7 = the#1 border
+g 8 = of#1 Edom
+g 9 = will#1 run
+g 10 = your
+g 11 = border#2
+g 12 = southern#1
+g 13 = from#1 the end
+g 14 15 = of#2 the Salt Sea
+g 16 = On the east
+
+@ 34:4
+HE: וְנָסַ֣ב לָכֶם֩ הַגְּב֨וּל מִנֶּ֜גֶב לְמַעֲלֵ֤ה עַקְרַבִּים֙ וְעָ֣בַר צִ֔נָה והיה תּֽוֹצְאֹתָ֔יו מִנֶּ֖גֶב לְקָדֵ֣שׁ בַּרְנֵ֑עַ וְיָצָ֥א חֲצַר־אַדָּ֖ר וְעָבַ֥ר עַצְמֹֽנָה׃
+TOK: 0:וְנָסַ֣ב 1:לָכֶם֩ 2:הַגְּב֨וּל 3:מִנֶּ֜גֶב 4:לְמַעֲלֵ֤ה 5:עַקְרַבִּים֙ 6:וְעָ֣בַר 7:צִ֔נָה 8:והיה 9:תּֽוֹצְאֹתָ֔יו 10:מִנֶּ֖גֶב 11:לְקָדֵ֣שׁ 12:בַּרְנֵ֑עַ 13:וְיָצָ֥א 14:חֲצַר־ 15:אַדָּ֖ר 16:וְעָבַ֥ר 17:עַצְמֹֽנָה׃
+EN: cross south#0 of#0 the Ascent of#1 Akrabbim, continue to#0 Zin, and#0 go#0 south#1 of#2 Kadesh-barnea. Then it will go#1 on to#1 Hazar-addar and#1 proceed to#2 Azmon,
+g 0 = cross
+g 3 = south#0
+g 4 5 = of the Ascent of Akrabbim
+g 6 = continue
+g 7 = to#0 Zin
+g 8 = and#0 go // Displayed ketiv והיה, with plural qere וְהָיוּ֙; the BSB describes where the boundary goes.
+g 10 = south#1
+g 11 12 = of#2 Kadesh-barnea
+g 13 = Then it will go on
+g 14 15 = to#1 Hazar-addar
+g 16 = and#1 proceed
+g 17 = to#2 Azmon
+s 1 2 = The border and its possessors are implicit in the continuing directions.
+s 9 = “Its extremities” is implicit in the verbal description of the border's route.
+
+@ 34:5
+HE: וְנָסַ֧ב הַגְּב֛וּל מֵעַצְמ֖וֹן נַ֣חְלָה מִצְרָ֑יִם וְהָי֥וּ תוֹצְאֹתָ֖יו הַיָּֽמָּה׃
+TOK: 0:וְנָסַ֧ב 1:הַגְּב֛וּל 2:מֵעַצְמ֖וֹן 3:נַ֣חְלָה 4:מִצְרָ֑יִם 5:וְהָי֥וּ 6:תוֹצְאֹתָ֖יו 7:הַיָּֽמָּה׃
+EN: where it will turn from Azmon, join the#0 Brook of Egypt, and end at the#1 Sea.
+g 0 = will turn
+g 1 = it
+g 2 = from Azmon
+g 3 4 = the#0 Brook of Egypt
+g 5 = and
+g 6 = end
+g 7 = at the Sea
+t where = Supplied relative joining this verse to the route through Azmon.
+t join = Supplied verb expressing the continued route to the brook.
+
+@ 34:6
+HE: וּגְב֣וּל יָ֔ם וְהָיָ֥ה לָכֶ֛ם הַיָּ֥ם הַגָּד֖וֹל וּגְב֑וּל זֶֽה־יִהְיֶ֥ה לָכֶ֖ם גְּב֥וּל יָֽם׃
+TOK: 0:וּגְב֣וּל 1:יָ֔ם 2:וְהָיָ֥ה 3:לָכֶ֛ם 4:הַיָּ֥ם 5:הַגָּד֖וֹל 6:וּגְב֑וּל 7:זֶֽה־ 8:יִהְיֶ֥ה 9:לָכֶ֖ם 10:גְּב֥וּל 11:יָֽם׃
+EN: Your western border will#0 be#0 the#0 coastline of the#1 Great Sea; this will#1 be#1 your boundary on the#2 west.
+g 0 = border
+g 1 = western
+g 2 = will#0 be
+g 3 = Your
+g 4 5 = of the Great Sea
+g 6 = the#0 coastline
+g 7 = this
+g 8 = will#1 be
+g 9 = your
+g 10 = boundary
+g 11 = on the west
+
+@ 34:7
+HE: וְזֶֽה־יִהְיֶ֥ה לָכֶ֖ם גְּב֣וּל צָפ֑וֹן מִן־הַיָּם֙ הַגָּדֹ֔ל תְּתָא֥וּ לָכֶ֖ם הֹ֥ר הָהָֽר׃
+TOK: 0:וְזֶֽה־ 1:יִהְיֶ֥ה 2:לָכֶ֖ם 3:גְּב֣וּל 4:צָפ֑וֹן 5:מִן־ 6:הַיָּם֙ 7:הַגָּדֹ֔ל 8:תְּתָא֥וּ 9:לָכֶ֖ם 10:הֹ֥ר 11:הָהָֽר׃
+EN: Your northern border will run from the Great Sea directly to Mount Hor,
+g 1 = will run
+g 2 = Your
+g 3 = border
+g 4 = northern
+g 5 = from
+g 6 7 = the Great Sea
+g 8 = directly
+g 10 11 = to Mount Hor
+s 0 = The opening demonstrative and connective are implicit in the description of the border.
+s 9 = The repeated “for you” is implicit in “Your northern border”.
+
+@ 34:8
+HE: מֵהֹ֣ר הָהָ֔ר תְּתָא֖וּ לְבֹ֣א חֲמָ֑ת וְהָי֛וּ תּוֹצְאֹ֥ת הַגְּבֻ֖ל צְדָֽדָה׃
+TOK: 0:מֵהֹ֣ר 1:הָהָ֔ר 2:תְּתָא֖וּ 3:לְבֹ֣א 4:חֲמָ֑ת 5:וְהָי֛וּ 6:תּוֹצְאֹ֥ת 7:הַגְּבֻ֖ל 8:צְדָֽדָה׃
+EN: and from Mount Hor to#0 Lebo-hamath, then extend to#1 Zedad,
+g 0 1 = from Mount Hor
+g 3 4 = to#0 Lebo-hamath
+g 5 = then
+g 6 = extend
+g 8 = to#1 Zedad
+s 2 = Repeated marking of the route is implicit in the description “from … to …”.
+s 7 = The reference to the border is implicit in the continuing itinerary.
+t and = Supplied connective joining the route to the previous verse.
+
+@ 34:9
+HE: וְיָצָ֤א הַגְּבֻל֙ זִפְרֹ֔נָה וְהָי֥וּ תוֹצְאֹתָ֖יו חֲצַ֣ר עֵינָ֑ן זֶֽה־יִהְיֶ֥ה לָכֶ֖ם גְּב֥וּל צָפֽוֹן׃
+TOK: 0:וְיָצָ֤א 1:הַגְּבֻל֙ 2:זִפְרֹ֔נָה 3:וְהָי֥וּ 4:תוֹצְאֹתָ֖יו 5:חֲצַ֣ר 6:עֵינָ֑ן 7:זֶֽה־ 8:יִהְיֶ֥ה 9:לָכֶ֖ם 10:גְּב֥וּל 11:צָפֽוֹן׃
+EN: continue to Ziphron, and end at Hazar-enan. This will be your boundary on the north.
+g 0 = continue
+g 2 = to Ziphron
+g 3 = and
+g 4 = end
+g 5 6 = at Hazar-enan
+g 7 = This
+g 8 = will be
+g 9 = your
+g 10 = boundary
+g 11 = on the north
+s 1 = The border is implicit as the subject of “continue”.
+
+@ 34:10
+HE: וְהִתְאַוִּיתֶ֥ם לָכֶ֖ם לִגְב֣וּל קֵ֑דְמָה מֵחֲצַ֥ר עֵינָ֖ן שְׁפָֽמָה׃
+TOK: 0:וְהִתְאַוִּיתֶ֥ם 1:לָכֶ֖ם 2:לִגְב֣וּל 3:קֵ֑דְמָה 4:מֵחֲצַ֥ר 5:עֵינָ֖ן 6:שְׁפָֽמָה׃
+EN: And your eastern border will run straight from Hazar-enan to Shepham,
+g 0 = And + will run straight
+g 1 = your
+g 2 = border
+g 3 = eastern
+g 4 5 = from Hazar-enan
+g 6 = to Shepham
+
+@ 34:11
+HE: וְיָרַ֨ד הַגְּבֻ֧ל מִשְּׁפָ֛ם הָרִבְלָ֖ה מִקֶּ֣דֶם לָעָ֑יִן וְיָרַ֣ד הַגְּב֔וּל וּמָחָ֛ה עַל־כֶּ֥תֶף יָם־כִּנֶּ֖רֶת קֵֽדְמָה׃
+TOK: 0:וְיָרַ֨ד 1:הַגְּבֻ֧ל 2:מִשְּׁפָ֛ם 3:הָרִבְלָ֖ה 4:מִקֶּ֣דֶם 5:לָעָ֑יִן 6:וְיָרַ֣ד 7:הַגְּב֔וּל 8:וּמָחָ֛ה 9:עַל־ 10:כֶּ֥תֶף 11:יָם־ 12:כִּנֶּ֖רֶת 13:קֵֽדְמָה׃
+EN: then go down from Shepham to Riblah on the#0 east#0 side of#0 Ain and continue along the#1 slopes east#1 of#1 the#2 Sea of#2 Chinnereth.
+g 0 = then go down
+g 2 = from Shepham
+g 3 = to Riblah
+g 4 = on the east side
+g 5 = of#0 Ain
+g 6 = and
+g 8 = continue
+g 9 = along
+g 10 = the#1 slopes
+g 11 12 = of the Sea of Chinnereth
+g 13 = east#1
+s 1 7 = The two occurrences of “the border” are implicit in the continuing route.
+
+@ 34:12
+HE: וְיָרַ֤ד הַגְּבוּל֙ הַיַּרְדֵּ֔נָה וְהָי֥וּ תוֹצְאֹתָ֖יו יָ֣ם הַמֶּ֑לַח זֹאת֩ תִּהְיֶ֨ה לָכֶ֥ם הָאָ֛רֶץ לִגְבֻלֹתֶ֖יהָ סָבִֽיב׃
+TOK: 0:וְיָרַ֤ד 1:הַגְּבוּל֙ 2:הַיַּרְדֵּ֔נָה 3:וְהָי֥וּ 4:תוֹצְאֹתָ֖יו 5:יָ֣ם 6:הַמֶּ֑לַח 7:זֹאת֩ 8:תִּהְיֶ֨ה 9:לָכֶ֥ם 10:הָאָ֛רֶץ 11:לִגְבֻלֹתֶ֖יהָ 12:סָבִֽיב׃
+EN: Then the#0 border will#0 go down along the#1 Jordan and end at the#2 Salt Sea.   This will#1 be your land, defined by its borders on all sides.”
+g 0 = Then + will#0 go down
+g 1 = the#0 border
+g 2 = along the Jordan
+g 3 = and
+g 4 = end
+g 5 6 = at the Salt Sea
+g 7 = This
+g 8 = will#1 be
+g 9 = your
+g 10 = land
+g 11 = by its borders
+g 12 = on all sides
+t defined = Supplied participle describing the function of the borders.
+
+@ 34:13
+HE: וַיְצַ֣ו מֹשֶׁ֔ה אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר זֹ֣את הָאָ֗רֶץ אֲשֶׁ֨ר תִּתְנַחֲל֤וּ אֹתָהּ֙ בְּגוֹרָ֔ל אֲשֶׁר֙ צִוָּ֣ה יְהוָ֔ה לָתֵ֛ת לְתִשְׁעַ֥ת הַמַּטּ֖וֹת וַחֲצִ֥י הַמַּטֶּֽה׃
+TOK: 0:וַיְצַ֣ו 1:מֹשֶׁ֔ה 2:אֶת־ 3:בְּנֵ֥י 4:יִשְׂרָאֵ֖ל 5:לֵאמֹ֑ר 6:זֹ֣את 7:הָאָ֗רֶץ 8:אֲשֶׁ֨ר 9:תִּתְנַחֲל֤וּ 10:אֹתָהּ֙ 11:בְּגוֹרָ֔ל 12:אֲשֶׁר֙ 13:צִוָּ֣ה 14:יְהוָ֔ה 15:לָתֵ֛ת 16:לְתִשְׁעַ֥ת 17:הַמַּטּ֖וֹת 18:וַחֲצִ֥י 19:הַמַּטֶּֽה׃
+EN: So Moses commanded#0 the#0 Israelites, “Apportion this land by lot as an inheritance. The LORD has commanded#1 that it be given to the#1 nine and a half tribes.
+g 0 = So + commanded#0
+g 1 = Moses
+g 3 4 = the#0 Israelites
+g 6 = this
+g 7 = land
+g 9 = Apportion + as an inheritance
+g 11 = by lot
+g 12 = that
+g 13 = has commanded
+g 14 = The LORD
+g 15 = it be given
+g 16 = to the nine
+g 17 = tribes
+g 18 = and a half
+s 2 = The object marker has no English counterpart.
+s 5 = The speech formula is implicit in the opening of the quotation.
+s 8 = The relative is implicit in the recast command to apportion the land.
+s 10 = The pronoun is implicit in the explicit object “this land”.
+s 19 = The second “tribe” is implicit in “nine and a half tribes”.
+
+@ 34:14
+HE: כִּ֣י לָקְח֞וּ מַטֵּ֨ה בְנֵ֤י הָראוּבֵנִי֙ לְבֵ֣ית אֲבֹתָ֔ם וּמַטֵּ֥ה בְנֵֽי־הַגָּדִ֖י לְבֵ֣ית אֲבֹתָ֑ם וַחֲצִי֙ מַטֵּ֣ה מְנַשֶּׁ֔ה לָקְח֖וּ נַחֲלָתָֽם׃
+TOK: 0:כִּ֣י 1:לָקְח֞וּ 2:מַטֵּ֨ה 3:בְנֵ֤י 4:הָראוּבֵנִי֙ 5:לְבֵ֣ית 6:אֲבֹתָ֔ם 7:וּמַטֵּ֥ה 8:בְנֵֽי־ 9:הַגָּדִ֖י 10:לְבֵ֣ית 11:אֲבֹתָ֑ם 12:וַחֲצִי֙ 13:מַטֵּ֣ה 14:מְנַשֶּׁ֔ה 15:לָקְח֖וּ 16:נַחֲלָתָֽם׃
+EN: For the#0 tribes of#0 the#1 Reubenites and Gadites, along with the#2 half-tribe of#1 Manasseh, have already received their inheritance.
+g 0 = For
+g 1 = have already received
+g 2 = the#0 tribes
+g 3 4 = of#0 the Reubenites
+g 7 = and
+g 8 9 = Gadites
+g 12 13 = along with the half-tribe
+g 14 = of#1 Manasseh
+g 16 = their inheritance
+s 5 6 10 11 = The familial descriptions are implicit in the named tribes.
+s 15 = The repeated receiving verb is expressed once in the BSB.
+
+@ 34:15
+HE: שְׁנֵ֥י הַמַּטּ֖וֹת וַחֲצִ֣י הַמַּטֶּ֑ה לָקְח֣וּ נַחֲלָתָ֗ם מֵעֵ֛בֶר לְיַרְדֵּ֥ן יְרֵח֖וֹ קֵ֥דְמָה מִזְרָֽחָה׃
+TOK: 0:שְׁנֵ֥י 1:הַמַּטּ֖וֹת 2:וַחֲצִ֣י 3:הַמַּטֶּ֑ה 4:לָקְח֣וּ 5:נַחֲלָתָ֗ם 6:מֵעֵ֛בֶר 7:לְיַרְדֵּ֥ן 8:יְרֵח֖וֹ 9:קֵ֥דְמָה 10:מִזְרָֽחָה׃
+EN: These two and a half tribes have received their inheritance across the#0 Jordan from Jericho, toward the#1 sunrise.”
+g 0 = two
+g 1 = tribes
+g 2 = and a half
+g 4 = have received
+g 5 = their inheritance
+g 6 = across + from
+g 7 = the#0 Jordan
+g 8 = Jericho
+g 9 10 = toward the sunrise
+s 3 = The second “tribe” is implicit in “two and a half tribes”.
+t These = Supplied demonstrative referring to the tribes just named.
+
+@ 34:16
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 34:17
+HE: אֵ֚לֶּה שְׁמ֣וֹת הָֽאֲנָשִׁ֔ים אֲשֶׁר־יִנְחֲל֥וּ לָכֶ֖ם אֶת־הָאָ֑רֶץ אֶלְעָזָר֙ הַכֹּהֵ֔ן וִיהוֹשֻׁ֖עַ בִּן־נֽוּן׃
+TOK: 0:אֵ֚לֶּה 1:שְׁמ֣וֹת 2:הָֽאֲנָשִׁ֔ים 3:אֲשֶׁר־ 4:יִנְחֲל֥וּ 5:לָכֶ֖ם 6:אֶת־ 7:הָאָ֑רֶץ 8:אֶלְעָזָר֙ 9:הַכֹּהֵ֔ן 10:וִיהוֹשֻׁ֖עַ 11:בִּן־ 12:נֽוּן׃
+EN: “These are#0 the#0 names of#0 the#1 men who are#1 to assign the#2 land as an inheritance for you: Eleazar the#3 priest and Joshua son of#1 Nun.
+g 0 = These
+g 1 = the#0 names
+g 2 = of#0 the men
+g 3 = who
+g 4 = are#1 to assign + as an inheritance
+g 5 = for you
+g 7 = the#2 land
+g 8 = Eleazar
+g 9 = the#3 priest
+g 10 = and Joshua
+g 11 = son
+g 12 = of#1 Nun
+s 6 = The object marker has no English counterpart.
+t are#0 = Supplied copula introducing the names.
+
+@ 34:18
+HE: וְנָשִׂ֥יא אֶחָ֛ד נָשִׂ֥יא אֶחָ֖ד מִמַּטֶּ֑ה תִּקְח֖וּ לִנְחֹ֥ל אֶת־הָאָֽרֶץ׃
+TOK: 0:וְנָשִׂ֥יא 1:אֶחָ֛ד 2:נָשִׂ֥יא 3:אֶחָ֖ד 4:מִמַּטֶּ֑ה 5:תִּקְח֖וּ 6:לִנְחֹ֥ל 7:אֶת־ 8:הָאָֽרֶץ׃
+EN: Appoint one leader from each tribe to distribute the land.
+g 0 1 2 3 = one leader + each
+g 4 = from + tribe
+g 5 = Appoint
+g 6 = to distribute
+g 8 = the land
+s 7 = The object marker has no English counterpart.
+
+@ 34:19
+HE: וְאֵ֖לֶּה שְׁמ֣וֹת הָאֲנָשִׁ֑ים לְמַטֵּ֣ה יְהוּדָ֔ה כָּלֵ֖ב בֶּן־יְפֻנֶּֽה׃
+TOK: 0:וְאֵ֖לֶּה 1:שְׁמ֣וֹת 2:הָאֲנָשִׁ֑ים 3:לְמַטֵּ֣ה 4:יְהוּדָ֔ה 5:כָּלֵ֖ב 6:בֶּן־ 7:יְפֻנֶּֽה׃
+EN: These are their names:  Caleb son of#0 Jephunneh from the tribe of#1 Judah;
+g 0 = These
+g 1 = names
+g 2 = their
+g 3 = from the tribe
+g 4 = of#1 Judah
+g 5 = Caleb
+g 6 = son
+g 7 = of#0 Jephunneh
+t are = Supplied copula introducing the names.
+
+@ 34:20
+HE: וּלְמַטֵּה֙ בְּנֵ֣י שִׁמְע֔וֹן שְׁמוּאֵ֖ל בֶּן־עַמִּיהֽוּד׃
+TOK: 0:וּלְמַטֵּה֙ 1:בְּנֵ֣י 2:שִׁמְע֔וֹן 3:שְׁמוּאֵ֖ל 4:בֶּן־ 5:עַמִּיהֽוּד׃
+EN: Shemuel son of#0 Ammihud from the tribe of#1 Simeon;
+g 0 = from the tribe
+g 1 2 = of#1 Simeon
+g 3 = Shemuel
+g 4 = son
+g 5 = of#0 Ammihud
+
+@ 34:21
+HE: לְמַטֵּ֣ה בִנְיָמִ֔ן אֱלִידָ֖ד בֶּן־כִּסְלֽוֹן׃
+TOK: 0:לְמַטֵּ֣ה 1:בִנְיָמִ֔ן 2:אֱלִידָ֖ד 3:בֶּן־ 4:כִּסְלֽוֹן׃
+EN: Elidad son of#0 Chislon from the tribe of#1 Benjamin;
+g 0 = from the tribe
+g 1 = of#1 Benjamin
+g 2 = Elidad
+g 3 = son
+g 4 = of#0 Chislon
+
+@ 34:22
+HE: וּלְמַטֵּ֥ה בְנֵי־דָ֖ן נָשִׂ֑יא בֻּקִּ֖י בֶּן־יָגְלִֽי׃
+TOK: 0:וּלְמַטֵּ֥ה 1:בְנֵי־ 2:דָ֖ן 3:נָשִׂ֑יא 4:בֻּקִּ֖י 5:בֶּן־ 6:יָגְלִֽי׃
+EN: Bukki son of#0 Jogli, a leader from the tribe of#1 Dan;
+g 0 = from the tribe
+g 1 2 = of#1 Dan
+g 3 = a leader
+g 4 = Bukki
+g 5 = son
+g 6 = of#0 Jogli
+
+@ 34:23
+HE: לִבְנֵ֣י יוֹסֵ֔ף לְמַטֵּ֥ה בְנֵֽי־מְנַשֶּׁ֖ה נָשִׂ֑יא חַנִּיאֵ֖ל בֶּן־אֵפֹֽד׃
+TOK: 0:לִבְנֵ֣י 1:יוֹסֵ֔ף 2:לְמַטֵּ֥ה 3:בְנֵֽי־ 4:מְנַשֶּׁ֖ה 5:נָשִׂ֑יא 6:חַנִּיאֵ֖ל 7:בֶּן־ 8:אֵפֹֽד׃
+EN: Hanniel son#0 of#0 Ephod, a leader from the tribe of#1 Manasseh son#1 of#2 Joseph;
+g 0 = son#1
+g 1 = of#2 Joseph
+g 2 = from the tribe
+g 3 4 = of#1 Manasseh
+g 5 = a leader
+g 6 = Hanniel
+g 7 = son#0
+g 8 = of#0 Ephod
+
+@ 34:24
+HE: וּלְמַטֵּ֥ה בְנֵֽי־אֶפְרַ֖יִם נָשִׂ֑יא קְמוּאֵ֖ל בֶּן־שִׁפְטָֽן׃
+TOK: 0:וּלְמַטֵּ֥ה 1:בְנֵֽי־ 2:אֶפְרַ֖יִם 3:נָשִׂ֑יא 4:קְמוּאֵ֖ל 5:בֶּן־ 6:שִׁפְטָֽן׃
+EN: Kemuel son of#0 Shiphtan, a leader from the tribe of#1 Ephraim;
+g 0 = from the tribe
+g 1 2 = of#1 Ephraim
+g 3 = a leader
+g 4 = Kemuel
+g 5 = son
+g 6 = of#0 Shiphtan
+
+@ 34:25
+HE: וּלְמַטֵּ֥ה בְנֵֽי־זְבוּלֻ֖ן נָשִׂ֑יא אֱלִיצָפָ֖ן בֶּן־פַּרְנָֽךְ׃
+TOK: 0:וּלְמַטֵּ֥ה 1:בְנֵֽי־ 2:זְבוּלֻ֖ן 3:נָשִׂ֑יא 4:אֱלִיצָפָ֖ן 5:בֶּן־ 6:פַּרְנָֽךְ׃
+EN: Eli-zaphan son of#0 Parnach, a leader from the tribe of#1 Zebulun;
+g 0 = from the tribe
+g 1 2 = of#1 Zebulun
+g 3 = a leader
+g 4 = Eli-zaphan
+g 5 = son
+g 6 = of#0 Parnach
+
+@ 34:26
+HE: וּלְמַטֵּ֥ה בְנֵֽי־יִשָׂשכָ֖ר נָשִׂ֑יא פַּלְטִיאֵ֖ל בֶּן־עַזָּֽן׃
+TOK: 0:וּלְמַטֵּ֥ה 1:בְנֵֽי־ 2:יִשָׂשכָ֖ר 3:נָשִׂ֑יא 4:פַּלְטִיאֵ֖ל 5:בֶּן־ 6:עַזָּֽן׃
+EN: Paltiel son of#0 Azzan, a leader from the tribe of#1 Issachar;
+g 0 = from the tribe
+g 1 2 = of#1 Issachar
+g 3 = a leader
+g 4 = Paltiel
+g 5 = son
+g 6 = of#0 Azzan
+
+@ 34:27
+HE: וּלְמַטֵּ֥ה בְנֵי־אָשֵׁ֖ר נָשִׂ֑יא אֲחִיה֖וּד בֶּן־שְׁלֹמִֽי׃
+TOK: 0:וּלְמַטֵּ֥ה 1:בְנֵי־ 2:אָשֵׁ֖ר 3:נָשִׂ֑יא 4:אֲחִיה֖וּד 5:בֶּן־ 6:שְׁלֹמִֽי׃
+EN: Ahihud son of#0 Shelomi, a leader from the tribe of#1 Asher;
+g 0 = from the tribe
+g 1 2 = of#1 Asher
+g 3 = a leader
+g 4 = Ahihud
+g 5 = son
+g 6 = of#0 Shelomi
+
+@ 34:28
+HE: וּלְמַטֵּ֥ה בְנֵֽי־נַפְתָּלִ֖י נָשִׂ֑יא פְּדַהְאֵ֖ל בֶּן־עַמִּיהֽוּד׃
+TOK: 0:וּלְמַטֵּ֥ה 1:בְנֵֽי־ 2:נַפְתָּלִ֖י 3:נָשִׂ֑יא 4:פְּדַהְאֵ֖ל 5:בֶּן־ 6:עַמִּיהֽוּד׃
+EN: and Pedahel son of#0 Ammihud, a leader from the tribe of#1 Naphtali.”
+g 0 = and + from the tribe
+g 1 2 = of#1 Naphtali
+g 3 = a leader
+g 4 = Pedahel
+g 5 = son
+g 6 = of#0 Ammihud
+
+@ 34:29
+HE: אֵ֕לֶּה אֲשֶׁ֖ר צִוָּ֣ה יְהוָ֑ה לְנַחֵ֥ל אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל בְּאֶ֥רֶץ כְּנָֽעַן׃
+TOK: 0:אֵ֕לֶּה 1:אֲשֶׁ֖ר 2:צִוָּ֣ה 3:יְהוָ֑ה 4:לְנַחֵ֥ל 5:אֶת־ 6:בְּנֵֽי־ 7:יִשְׂרָאֵ֖ל 8:בְּאֶ֥רֶץ 9:כְּנָֽעַן׃
+EN: These are the#0 ones whom the#1 LORD commanded to#0 apportion the#2 inheritance to#1 the#3 Israelites in the#4 land of Canaan.
+g 0 = These
+g 1 = whom
+g 2 = commanded
+g 3 = the#1 LORD
+g 4 = to#0 apportion the inheritance
+g 6 7 = to#1 the Israelites
+g 8 = in the land
+g 9 = of Canaan
+s 5 = The object marker has no English counterpart.
+t are = Supplied copula identifying the men.
+t the#0 ones = Supplied noun phrase introducing the relative.

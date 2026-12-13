@@ -1,0 +1,600 @@
+# Old Testament BSB review: 2 Chronicles 28
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 28:1
+HE: בֶּן־עֶשְׂרִ֤ים שָׁנָה֙ אָחָ֣ז בְּמָלְכ֔וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְלֹא־עָשָׂ֧ה הַיָּשָׁ֛ר בְּעֵינֵ֥י יְהוָ֖ה כְּדָוִ֥יד אָבִֽיו׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֤ים 2:שָׁנָה֙ 3:אָחָ֣ז 4:בְּמָלְכ֔וֹ 5:וְשֵׁשׁ־ 6:עֶשְׂרֵ֣ה 7:שָׁנָ֔ה 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָ֑ם 10:וְלֹא־ 11:עָשָׂ֧ה 12:הַיָּשָׁ֛ר 13:בְּעֵינֵ֥י 14:יְהוָ֖ה 15:כְּדָוִ֥יד 16:אָבִֽיו׃
+EN: Ahaz was#0 twenty years#0 old when he#0 became king, and he#1 reigned in#0 Jerusalem sixteen years#1. And unlike David his father, he#2 did not do what was#1 right in#1 the#0 eyes of the#1 LORD.
+g 3 = Ahaz
+g 4 = when he became king
+g 7 = years#1
+g 9 = in#0 Jerusalem
+g 12 = right
+g 13 = in#1 the eyes
+g 14 = of the LORD
+g 16 = his father
+g 0 = old
+g 1 = twenty
+g 2 = years#0
+g 5 6 = and + sixteen
+g 8 = he#1 reigned
+g 10 = And + not
+g 11 = he#2 did + do
+g 15 = unlike David
+t was#0 = supplied copula before the age
+t what was = BSB uses a relative clause for the substantival adjective
+
+@ 28:2
+HE: וַיֵּ֕לֶךְ בְּדַרְכֵ֖י מַלְכֵ֣י יִשְׂרָאֵ֑ל וְגַ֧ם מַסֵּכ֛וֹת עָשָׂ֖ה לַבְּעָלִֽים׃
+TOK: 0:וַיֵּ֕לֶךְ 1:בְּדַרְכֵ֖י 2:מַלְכֵ֣י 3:יִשְׂרָאֵ֑ל 4:וְגַ֧ם 5:מַסֵּכ֛וֹת 6:עָשָׂ֖ה 7:לַבְּעָלִֽים׃
+EN: Instead, he walked in the#0 ways of#0 the#1 kings of#1 Israel and even made cast images of#2 the#2 Baals.
+g 0 = Instead, he walked
+g 1 = in the ways
+g 2 = of#0 the kings
+g 3 = of#1 Israel
+g 4 = and even
+g 5 = cast images
+g 6 = made
+g 7 = of#2 the Baals
+
+@ 28:3
+HE: וְה֥וּא הִקְטִ֖יר בְּגֵ֣יא בֶן־הִנֹּ֑ם וַיַּבְעֵ֤ר אֶת־בָּנָיו֙ בָּאֵ֔שׁ כְּתֹֽעֲבוֹת֙ הַגּוֹיִ֔ם אֲשֶׁר֙ הֹרִ֣ישׁ יְהוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְה֥וּא 1:הִקְטִ֖יר 2:בְּגֵ֣יא 3:בֶן־ 4:הִנֹּ֑ם 5:וַיַּבְעֵ֤ר 6:אֶת־ 7:בָּנָיו֙ 8:בָּאֵ֔שׁ 9:כְּתֹֽעֲבוֹת֙ 10:הַגּוֹיִ֔ם 11:אֲשֶׁר֙ 12:הֹרִ֣ישׁ 13:יְהוָ֔ה 14:מִפְּנֵ֖י 15:בְּנֵ֥י 16:יִשְׂרָאֵֽל׃
+EN: Moreover, Ahaz burned incense in#0 the#0 Valley of#0 Hinnom and sacrificed his sons in#1 the#1 fire, according to the#2 abominations of#1 the#3 nations that the#4 LORD had driven out before the#5 Israelites.
+g 0 = Moreover, Ahaz
+g 1 = burned incense
+g 2 = in#0 the Valley
+g 5 = and sacrificed
+g 7 = his sons
+g 8 = in#1 the fire
+g 9 = according to the abominations
+g 10 = of#1 the nations
+g 11 = that
+g 12 = had driven out
+g 13 = the#4 LORD
+g 14 = before
+g 3 4 = of#0 Hinnom // Hebrew Ben-hinnom is shortened to Hinnom in BSB
+g 15 16 = the#5 Israelites
+s 6 = object marker without a separate English word
+
+@ 28:4
+HE: וַיְזַבֵּ֧חַ וַיְקַטֵּ֛ר בַּבָּמ֖וֹת וְעַל־הַגְּבָע֑וֹת וְתַ֖חַת כָּל־עֵ֥ץ רַעֲנָֽן׃
+TOK: 0:וַיְזַבֵּ֧חַ 1:וַיְקַטֵּ֛ר 2:בַּבָּמ֖וֹת 3:וְעַל־ 4:הַגְּבָע֑וֹת 5:וְתַ֖חַת 6:כָּל־ 7:עֵ֥ץ 8:רַעֲנָֽן׃
+EN: And he sacrificed and#0 burned incense on#0 the#0 high places, on#1 the#1 hills, and#1 under every green tree.
+g 0 = And he sacrificed
+g 1 = and#0 burned incense
+g 2 = on#0 the high places
+g 3 = on#1
+g 4 = the#1 hills
+g 5 = and#1 under
+g 6 = every
+g 7 = tree
+g 8 = green
+
+@ 28:5
+HE: וַֽיִּתְּנֵ֜הוּ יְהוָ֣ה אֱלֹהָיו֮ בְּיַ֣ד מֶ֣לֶךְ אֲרָם֒ וַיַּ֨כּוּ־ב֔וֹ וַיִּשְׁבּ֤וּ מִמֶּ֙נּוּ֙ שִׁבְיָ֣ה גְדוֹלָ֔ה וַיָּבִ֖יאוּ דַּרְמָ֑שֶׂק וְ֠גַם בְּיַד־מֶ֤לֶךְ יִשְׂרָאֵל֙ נִתָּ֔ן וַיַּךְ־בּ֖וֹ מַכָּ֥ה גְדוֹלָֽה׃
+TOK: 0:וַֽיִּתְּנֵ֜הוּ 1:יְהוָ֣ה 2:אֱלֹהָיו֮ 3:בְּיַ֣ד 4:מֶ֣לֶךְ 5:אֲרָם֒ 6:וַיַּ֨כּוּ־ 7:ב֔וֹ 8:וַיִּשְׁבּ֤וּ 9:מִמֶּ֙נּוּ֙ 10:שִׁבְיָ֣ה 11:גְדוֹלָ֔ה 12:וַיָּבִ֖יאוּ 13:דַּרְמָ֑שֶׂק 14:וְ֠גַם 15:בְּיַד־ 16:מֶ֤לֶךְ 17:יִשְׂרָאֵל֙ 18:נִתָּ֔ן 19:וַיַּךְ־ 20:בּ֖וֹ 21:מַכָּ֥ה 22:גְדוֹלָֽה׃
+EN: So the#0 LORD his God delivered#0 Ahaz#0 into#0 the#1 hand#0 of#0 the#2 king#0 of#1 Aram, who#0 attacked him#0 and took many captives to Damascus.  Ahaz#1 was also delivered#1 into#1 the#3 hand#1 of#2 the#4 king#1 of#3 Israel, who#1 struck him#1 with great force.
+g 1 = the#0 LORD
+g 2 = his God
+g 3 = into#0 the hand
+g 4 = of#0 the king
+g 5 = of#1 Aram
+g 6 = who#0 attacked
+g 7 = him#0
+g 8 = and took
+g 10 = captives
+g 11 = many
+g 15 = into#1 the hand
+g 16 = of#2 the king
+g 17 = of#3 Israel
+g 19 = who#1 struck
+g 20 = him#1
+g 0 = So + delivered#0
+g 12 = to
+g 13 = Damascus
+g 14 = also
+g 18 = was + delivered#1
+g 21 = with + force
+g 22 = great
+s 9 = the person from whom they took captives is implicit
+t Ahaz#0 = BSB names the referent of the first verbal object suffix
+t Ahaz#1 = BSB names the implied subject of the passive
+
+@ 28:6
+HE: וַיַּהֲרֹג֩ פֶּ֨קַח בֶּן־רְמַלְיָ֜הוּ בִּֽיהוּדָ֗ה מֵאָ֨ה וְעֶשְׂרִ֥ים אֶ֛לֶף בְּי֥וֹם אֶחָ֖ד הַכֹּ֣ל בְּנֵי־חָ֑יִל בְּעָזְבָ֕ם אֶת־יְהוָ֖ה אֱלֹהֵ֥י אֲבוֹתָֽם׃
+TOK: 0:וַיַּהֲרֹג֩ 1:פֶּ֨קַח 2:בֶּן־ 3:רְמַלְיָ֜הוּ 4:בִּֽיהוּדָ֗ה 5:מֵאָ֨ה 6:וְעֶשְׂרִ֥ים 7:אֶ֛לֶף 8:בְּי֥וֹם 9:אֶחָ֖ד 10:הַכֹּ֣ל 11:בְּנֵי־ 12:חָ֑יִל 13:בְּעָזְבָ֕ם 14:אֶת־ 15:יְהוָ֖ה 16:אֱלֹהֵ֥י 17:אֲבוֹתָֽם׃
+EN: For in#0 one day Pekah son of#0 Remaliah killed 120,000 valiant men in#1 Judah. This happened because they had forsaken the#0 LORD, the#1 God of#1 their fathers.
+g 0 = killed
+g 1 = Pekah
+g 2 = son
+g 3 = of#0 Remaliah
+g 4 = in#1 Judah
+g 8 = in#0 + day
+g 11 = men
+g 12 = valiant
+g 13 = because they had forsaken
+g 15 = the#0 LORD
+g 16 = the#1 God
+g 17 = of#1 their fathers
+g 5 6 7 = 120,000
+g 9 = one
+s 10 = masculine all the men is implicit in the total and description
+s 14 = object marker without a separate English word
+t For = BSB introduces the explanation with a conjunction
+t This happened = BSB supplies a sentence introducing the cause
+
+@ 28:7
+HE: וַֽיַּהֲרֹ֞ג זִכְרִ֣י׀ גִּבּ֣וֹר אֶפְרַ֗יִם אֶת־מַעֲשֵׂיָ֙הוּ֙ בֶּן־הַמֶּ֔לֶךְ וְאֶת־עַזְרִיקָ֖ם נְגִ֣יד הַבָּ֑יִת וְאֶת־אֶלְקָנָ֖ה מִשְׁנֵ֥ה הַמֶּֽלֶךְ׃
+TOK: 0:וַֽיַּהֲרֹ֞ג 1:זִכְרִ֣י׀ 2:גִּבּ֣וֹר 3:אֶפְרַ֗יִם 4:אֶת־ 5:מַעֲשֵׂיָ֙הוּ֙ 6:בֶּן־ 7:הַמֶּ֔לֶךְ 8:וְאֶת־ 9:עַזְרִיקָ֖ם 10:נְגִ֣יד 11:הַבָּ֑יִת 12:וְאֶת־ 13:אֶלְקָנָ֖ה 14:מִשְׁנֵ֥ה 15:הַמֶּֽלֶךְ׃
+EN: Zichri, a mighty man of#0 Ephraim, killed Maaseiah the#0 son of#1 the#1 king#0, Azrikam the#2 governor of#2 the#3 palace, and Elkanah the#4 second to the#5 king#1.
+g 0 = killed
+g 1 = Zichri
+g 2 = a mighty man
+g 3 = of#0 Ephraim
+g 5 = Maaseiah
+g 6 = the#0 son
+g 7 = of#1 the king
+g 9 = Azrikam
+g 10 = the#2 governor
+g 11 = of#2 the palace
+g 12 = and
+g 13 = Elkanah
+g 14 = the#4 second
+g 15 = to the king
+s 4 8 = object markers without separate English words
+
+@ 28:8
+HE: וַיִּשְׁבּוּ֩ בְנֵֽי־יִשְׂרָאֵ֨ל מֵֽאֲחֵיהֶ֜ם מָאתַ֣יִם אֶ֗לֶף נָשִׁים֙ בָּנִ֣ים וּבָנ֔וֹת וְגַם־שָׁלָ֥ל רָ֖ב בָּזְז֣וּ מֵהֶ֑ם וַיָּבִ֥יאוּ אֶת־הַשָּׁלָ֖ל לְשֹׁמְרֽוֹן׃
+TOK: 0:וַיִּשְׁבּוּ֩ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֨ל 3:מֵֽאֲחֵיהֶ֜ם 4:מָאתַ֣יִם 5:אֶ֗לֶף 6:נָשִׁים֙ 7:בָּנִ֣ים 8:וּבָנ֔וֹת 9:וְגַם־ 10:שָׁלָ֥ל 11:רָ֖ב 12:בָּזְז֣וּ 13:מֵהֶ֑ם 14:וַיָּבִ֥יאוּ 15:אֶת־ 16:הַשָּׁלָ֖ל 17:לְשֹׁמְרֽוֹן׃
+EN: Then the Israelites took 200,000 captives from their kinsmen—women, sons, and#0 daughters. They also carried off a great deal of plunder and#1 brought it to Samaria.
+g 3 = from their kinsmen
+g 6 = women
+g 7 = sons
+g 8 = and#0 daughters
+g 10 = plunder
+g 11 = a great deal of
+g 12 = carried off
+g 14 = and#1 brought
+g 16 = it
+g 17 = to Samaria
+g 0 = Then + took + captives
+g 1 2 = the Israelites
+g 4 5 = 200,000
+g 9 = also
+s 13 = the persons from whom they took plunder are implicit in the preceding sentence
+s 15 = object marker without a separate English word
+t They = BSB supplies the subject before the second finite clause
+
+@ 28:9
+HE: וְ֠שָׁם הָיָ֨ה נָבִ֥יא לַֽיהוָה֮ עֹדֵ֣ד שְׁמוֹ֒ וַיֵּצֵ֗א לִפְנֵ֤י הַצָּבָא֙ הַבָּ֣א לְשֹׁמְר֔וֹן וַיֹּ֣אמֶר לָהֶ֗ם הִ֠נֵּה בַּחֲמַ֨ת יְהוָ֧ה אֱלֹהֵֽי־אֲבוֹתֵיכֶ֛ם עַל־יְהוּדָ֖ה נְתָנָ֣ם בְּיֶדְכֶ֑ם וַתַּֽהַרְגוּ־בָ֣ם בְזַ֔עַף עַ֥ד לַשָּׁמַ֖יִם הִגִּֽיעַ׃
+TOK: 0:וְ֠שָׁם 1:הָיָ֨ה 2:נָבִ֥יא 3:לַֽיהוָה֮ 4:עֹדֵ֣ד 5:שְׁמוֹ֒ 6:וַיֵּצֵ֗א 7:לִפְנֵ֤י 8:הַצָּבָא֙ 9:הַבָּ֣א 10:לְשֹׁמְר֔וֹן 11:וַיֹּ֣אמֶר 12:לָהֶ֗ם 13:הִ֠נֵּה 14:בַּחֲמַ֨ת 15:יְהוָ֧ה 16:אֱלֹהֵֽי־ 17:אֲבוֹתֵיכֶ֛ם 18:עַל־ 19:יְהוּדָ֖ה 20:נְתָנָ֣ם 21:בְּיֶדְכֶ֑ם 22:וַתַּֽהַרְגוּ־ 23:בָ֣ם 24:בְזַ֔עַף 25:עַ֥ד 26:לַשָּׁמַ֖יִם 27:הִגִּֽיעַ׃
+EN: But#0 a#0 prophet of#0 the#0 LORD#0 named Oded was there, and he#0 went out to#0 meet the#1 army that#0 returned to#1 Samaria. “Look,” he#1 said to#2 them#0, “because of#1 His wrath against Judah, the#2 LORD#1, the#3 God of#2 your#0 fathers, has delivered them#1 into your#1 hand. But#1 you have slaughtered them#2 in a#1 rage that#1 reaches up to#3 heaven.
+g 0 = But#0 + there
+g 1 = was
+g 2 = a#0 prophet
+g 3 = of#0 the LORD
+g 4 = Oded
+g 5 = named
+g 6 = and he went out
+g 7 = to#0 meet
+g 8 = the#1 army
+g 9 = that#0 returned
+g 10 = to#1 Samaria
+g 11 = he#1 said
+g 12 = to#2 them
+g 13 = Look
+g 15 = the#2 LORD
+g 16 = the#3 God
+g 17 = of#2 your fathers
+g 18 = against
+g 19 = Judah
+g 20 = has delivered them
+g 21 = into your hand
+g 22 = But#1 you have slaughtered
+g 23 = them#2
+g 24 = in a rage
+g 26 = to#3 heaven
+g 27 = reaches up
+g 14 = because of + wrath
+s 25 = extent marker implicit in the English up to expression
+t His = BSB supplies a possessive because the divine name is the subject of delivered
+t that#1 = BSB expresses the extent phrase with a relative clause
+
+@ 28:10
+HE: וְ֠עַתָּה בְּנֵֽי־יְהוּדָ֤ה וִֽירוּשָׁלִַ֙ם֙ אַתֶּ֣ם אֹמְרִ֔ים לִכְבֹּ֛שׁ לַעֲבָדִ֥ים וְלִשְׁפָח֖וֹת לָכֶ֑ם הֲלֹ֤א רַק־אַתֶּם֙ עִמָּכֶ֣ם אֲשָׁמ֔וֹת לַיהוָ֖ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וְ֠עַתָּה 1:בְּנֵֽי־ 2:יְהוּדָ֤ה 3:וִֽירוּשָׁלִַ֙ם֙ 4:אַתֶּ֣ם 5:אֹמְרִ֔ים 6:לִכְבֹּ֛שׁ 7:לַעֲבָדִ֥ים 8:וְלִשְׁפָח֖וֹת 9:לָכֶ֑ם 10:הֲלֹ֤א 11:רַק־ 12:אַתֶּם֙ 13:עִמָּכֶ֣ם 14:אֲשָׁמ֔וֹת 15:לַיהוָ֖ה 16:אֱלֹהֵיכֶֽם׃
+EN: And now you#0 intend to#0 reduce to#1 slavery the#0 men and#0 women of Judah and#1 Jerusalem. But are you#1 not also guilty before the#1 LORD your God?
+g 0 = And now
+g 2 = of Judah
+g 3 = and#1 Jerusalem
+g 4 = you#0
+g 5 = intend
+g 10 = not
+g 11 = also
+g 12 = But + you#1
+g 14 = guilty
+g 15 = before the LORD
+g 16 = your God
+g 6 = to#0 reduce
+g 7 8 = to#1 slavery + the#0 men and women
+s 1 = Hebrew children of Judah is expanded as the people of the place
+s 9 = the beneficiary of the enslavement is implicit in the description
+s 13 = the expression with you becomes a predication of guilt in English
+t are = supplied copula before guilty
+
+@ 28:11
+HE: וְעַתָּ֣ה שְׁמָע֔וּנִי וְהָשִׁ֙יבוּ֙ הַשִּׁבְיָ֔ה אֲשֶׁ֥ר שְׁבִיתֶ֖ם מֵאֲחֵיכֶ֑ם כִּ֛י חֲר֥וֹן אַף־יְהוָ֖ה עֲלֵיכֶֽם׃
+TOK: 0:וְעַתָּ֣ה 1:שְׁמָע֔וּנִי 2:וְהָשִׁ֙יבוּ֙ 3:הַשִּׁבְיָ֔ה 4:אֲשֶׁ֥ר 5:שְׁבִיתֶ֖ם 6:מֵאֲחֵיכֶ֑ם 7:כִּ֛י 8:חֲר֥וֹן 9:אַף־ 10:יְהוָ֖ה 11:עֲלֵיכֶֽם׃
+EN: Now therefore, listen to me and return the#0 captives you#0 took from your kinsmen, for the#1 fierce anger of the#2 LORD is upon you#1.”
+g 0 = Now therefore
+g 1 = listen to me
+g 2 = and return
+g 3 = the#0 captives
+g 5 = you#0 took
+g 6 = from your kinsmen
+g 7 = for
+g 10 = of the LORD
+g 8 9 = the#1 fierce anger
+g 11 = upon you
+s 4 = relative marker implicit in BSB's relative clause
+t is = supplied copula before the location
+
+@ 28:12
+HE: וַיָּקֻ֨מוּ אֲנָשִׁ֜ים מֵרָאשֵׁ֣י בְנֵֽי־אֶפְרַ֗יִם עֲזַרְיָ֤הוּ בֶן־יְהֽוֹחָנָן֙ בֶּרֶכְיָ֣הוּ בֶן־מְשִׁלֵּמ֔וֹת וִֽיחִזְקִיָּ֙הוּ֙ בֶּן־שַׁלֻּ֔ם וַעֲמָשָׂ֖א בֶּן־חַדְלָ֑י עַל־הַבָּאִ֖ים מִן־הַצָּבָֽא׃
+TOK: 0:וַיָּקֻ֨מוּ 1:אֲנָשִׁ֜ים 2:מֵרָאשֵׁ֣י 3:בְנֵֽי־ 4:אֶפְרַ֗יִם 5:עֲזַרְיָ֤הוּ 6:בֶן־ 7:יְהֽוֹחָנָן֙ 8:בֶּרֶכְיָ֣הוּ 9:בֶן־ 10:מְשִׁלֵּמ֔וֹת 11:וִֽיחִזְקִיָּ֙הוּ֙ 12:בֶּן־ 13:שַׁלֻּ֔ם 14:וַעֲמָשָׂ֖א 15:בֶּן־ 16:חַדְלָ֑י 17:עַל־ 18:הַבָּאִ֖ים 19:מִן־ 20:הַצָּבָֽא׃
+EN: Then some of#0 the#0 leaders of#1 the#1 Ephraimites—Azariah son#0 of#2 Jehohanan, Berechiah son#1 of#3 Meshillemoth, Jehizkiah son#2 of#4 Shallum, and Amasa son#3 of#5 Hadlai—stood in opposition to those arriving from the#2 war.
+g 2 = of#0 the leaders
+g 5 = Azariah
+g 6 = son#0
+g 7 = of#2 Jehohanan
+g 8 = Berechiah
+g 9 = son#1
+g 10 = of#3 Meshillemoth
+g 11 = Jehizkiah
+g 12 = son#2
+g 13 = of#4 Shallum
+g 14 = and Amasa
+g 15 = son#3
+g 16 = of#5 Hadlai
+g 17 = in opposition to
+g 18 = those arriving
+g 19 = from
+g 20 = the#2 war
+g 0 = Then + stood
+g 1 = some
+g 3 4 = of#1 the Ephraimites
+
+@ 28:13
+HE: וַיֹּאמְר֣וּ לָהֶ֗ם לֹא־תָבִ֤יאוּ אֶת־הַשִּׁבְיָה֙ הֵ֔נָּה כִּי֩ לְאַשְׁמַ֨ת יְהוָ֤ה עָלֵ֙ינוּ֙ אַתֶּ֣ם אֹמְרִ֔ים לְהֹסִ֥יף עַל־חַטֹּאתֵ֖ינוּ וְעַל־אַשְׁמָתֵ֑ינוּ כִּֽי־רַבָּ֤ה אַשְׁמָה֙ לָ֔נוּ וַחֲר֥וֹן אָ֖ף עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּאמְר֣וּ 1:לָהֶ֗ם 2:לֹא־ 3:תָבִ֤יאוּ 4:אֶת־ 5:הַשִּׁבְיָה֙ 6:הֵ֔נָּה 7:כִּי֩ 8:לְאַשְׁמַ֨ת 9:יְהוָ֤ה 10:עָלֵ֙ינוּ֙ 11:אַתֶּ֣ם 12:אֹמְרִ֔ים 13:לְהֹסִ֥יף 14:עַל־ 15:חַטֹּאתֵ֖ינוּ 16:וְעַל־ 17:אַשְׁמָתֵ֑ינוּ 18:כִּֽי־ 19:רַבָּ֤ה 20:אַשְׁמָה֙ 21:לָ֔נוּ 22:וַחֲר֥וֹן 23:אָ֖ף 24:עַל־ 25:יִשְׂרָאֵֽל׃
+EN: “You must not bring#0 the#0 captives here,” they said, “for you are proposing to#0 bring#1 guilt#0 upon#0 us from the#1 LORD and#0 to#1 add to#2 our#0 sins and#1 our#1 guilt#1. For our#2 guilt#2 is#0 great, and#2 fierce anger is#1 upon#1 Israel.”
+g 0 = they said
+g 2 = You must not
+g 3 = bring#0
+g 5 = the#0 captives
+g 6 = here
+g 7 = for
+g 9 = from the LORD
+g 10 = upon#0 us
+g 13 = and#0 to add
+g 14 = to#2
+g 15 = our#0 sins
+g 16 = and#1
+g 17 = our#1 guilt
+g 18 = For
+g 19 = great
+g 20 = guilt#2
+g 21 = our#2
+g 25 = Israel
+g 8 = guilt#0
+g 11 = you
+g 12 = are proposing
+g 22 23 = and#2 fierce anger
+g 24 = upon#1
+s 1 = recipients of the warning are implicit after said
+s 4 = object marker without a separate English word
+t to#0 bring = BSB supplies the verb behind the guilt's result clause
+t is#0 = supplied copula before great
+t is#1 = supplied copula before the location
+
+@ 28:14
+HE: וַיַּעֲזֹ֣ב הֶֽחָל֗וּץ אֶת־הַשִּׁבְיָה֙ וְאֶת־הַבִּזָּ֔ה לִפְנֵ֥י הַשָּׂרִ֖ים וְכָל־הַקָּהָֽל׃
+TOK: 0:וַיַּעֲזֹ֣ב 1:הֶֽחָל֗וּץ 2:אֶת־ 3:הַשִּׁבְיָה֙ 4:וְאֶת־ 5:הַבִּזָּ֔ה 6:לִפְנֵ֥י 7:הַשָּׂרִ֖ים 8:וְכָל־ 9:הַקָּהָֽל׃
+EN: So the#0 armed men left the#1 captives and#0 the#2 plunder before the#3 leaders and#1 all the#4 assembly.
+g 3 = the#1 captives
+g 4 = and#0
+g 5 = the#2 plunder
+g 6 = before
+g 7 = the#3 leaders
+g 8 = and#1 all
+g 9 = the#4 assembly
+g 0 = So + left
+g 1 = the#0 armed men
+s 2 = object marker without a separate English word
+
+@ 28:15
+HE: וַיָּקֻ֣מוּ הָאֲנָשִׁים֩ אֲשֶׁר־נִקְּב֨וּ בְשֵׁמ֜וֹת וַיַּחֲזִ֣יקוּ בַשִּׁבְיָ֗ה וְכָֽל־מַעֲרֻמֵּיהֶם֮ הִלְבִּ֣ישׁוּ מִן־הַשָּׁלָל֒ וַיַּלְבִּשׁ֣וּם וַ֠יַּנְעִלוּם וַיַּאֲכִל֨וּם וַיַּשְׁק֜וּם וַיְסֻכ֗וּם וַיְנַהֲל֤וּם בַּחֲמֹרִים֙ לְכָל־כּוֹשֵׁ֔ל וַיְבִיא֛וּם יְרֵח֥וֹ עִיר־הַתְּמָרִ֖ים אֵ֣צֶל אֲחֵיהֶ֑ם וַיָּשׁ֖וּבוּ שֹׁמְרֽוֹן׃
+TOK: 0:וַיָּקֻ֣מוּ 1:הָאֲנָשִׁים֩ 2:אֲשֶׁר־ 3:נִקְּב֨וּ 4:בְשֵׁמ֜וֹת 5:וַיַּחֲזִ֣יקוּ 6:בַשִּׁבְיָ֗ה 7:וְכָֽל־ 8:מַעֲרֻמֵּיהֶם֮ 9:הִלְבִּ֣ישׁוּ 10:מִן־ 11:הַשָּׁלָל֒ 12:וַיַּלְבִּשׁ֣וּם 13:וַ֠יַּנְעִלוּם 14:וַיַּאֲכִל֨וּם 15:וַיַּשְׁק֜וּם 16:וַיְסֻכ֗וּם 17:וַיְנַהֲל֤וּם 18:בַּחֲמֹרִים֙ 19:לְכָל־ 20:כּוֹשֵׁ֔ל 21:וַיְבִיא֛וּם 22:יְרֵח֥וֹ 23:עִיר־ 24:הַתְּמָרִ֖ים 25:אֵ֣צֶל 26:אֲחֵיהֶ֑ם 27:וַיָּשׁ֖וּבוּ 28:שֹׁמְרֽוֹן׃
+EN: Then#0 the#0 men who were designated by name arose, took charge of#0 the#1 captives, and#0 provided from the#2 plunder clothing for the#3 naked. They clothed them#0, gave them#1 sandals and#1 food and#2 drink, anointed their#0 wounds, and#3 put all the#4 feeble on donkeys. So they#0 brought them#2 to#0 Jericho, the#5 City of#1 Palms, to#1 their#1 brothers. Then#1 they#1 returned to#2 Samaria.
+g 0 = Then#0 + arose
+g 1 = the#0 men
+g 2 = who
+g 3 = were designated
+g 4 = by name
+g 5 = took charge
+g 6 = of#0 the captives
+g 8 = for the naked
+g 11 = the#2 plunder
+g 12 = They clothed them
+g 13 = gave them sandals
+g 14 = and#1 food
+g 15 = and#2 drink
+g 16 = anointed
+g 18 = on donkeys
+g 19 = all
+g 20 = the#4 feeble
+g 23 = the#5 City
+g 24 = of#1 Palms
+g 25 = to#1
+g 26 = their#1 brothers
+g 7 = and#0
+g 9 = provided + clothing
+g 10 = from
+g 17 = and#3 put
+g 21 = So they brought them to
+g 22 = Jericho
+g 27 = Then#1 they returned to
+g 28 = Samaria
+t their#0 wounds = BSB names the object of anointing based on the wounded people
+
+@ 28:16
+HE: בָּעֵ֣ת הַהִ֗יא שָׁלַ֞ח הַמֶּ֧לֶךְ אָחָ֛ז עַל־מַלְכֵ֥י אַשּׁ֖וּר לַעְזֹ֥ר לֽוֹ׃
+TOK: 0:בָּעֵ֣ת 1:הַהִ֗יא 2:שָׁלַ֞ח 3:הַמֶּ֧לֶךְ 4:אָחָ֛ז 5:עַל־ 6:מַלְכֵ֥י 7:אַשּׁ֖וּר 8:לַעְזֹ֥ר 9:לֽוֹ׃
+EN: At that time King Ahaz sent for help from the king of Assyria.
+g 0 = At + time
+g 1 = that
+g 2 = sent
+g 3 = King
+g 4 = Ahaz
+g 5 = from
+g 7 = of Assyria
+g 8 = for help
+s 6 = variant place 2chr-28-16: written kings is plural
+s 9 = Hebrew identifies the beneficiary of the requested help as Ahaz
+t the king = variant place 2chr-28-16: BSB follows the Greek, Syriac and Vulgate singular
+
+@ 28:17
+HE: וְע֥וֹד אֲדוֹמִ֖ים בָּ֑אוּ וַיַּכּ֥וּ בִיהוּדָ֖ה וַיִּשְׁבּוּ־שֶֽׁבִי׃
+TOK: 0:וְע֥וֹד 1:אֲדוֹמִ֖ים 2:בָּ֑אוּ 3:וַיַּכּ֥וּ 4:בִיהוּדָ֖ה 5:וַיִּשְׁבּוּ־ 6:שֶֽׁבִי׃
+EN: The Edomites had again come and#0 attacked Judah and#1 carried away captives.
+g 1 = The Edomites
+g 3 = and#0 attacked
+g 4 = Judah
+g 5 = and#1 carried away
+g 6 = captives
+g 0 = again
+g 2 = had + come
+
+@ 28:18
+HE: וּפְלִשְׁתִּ֣ים פָּשְׁט֗וּ בְּעָרֵ֨י הַשְּׁפֵלָ֣ה וְהַנֶּגֶב֮ לִֽיהוּדָה֒ וַֽ֠יִּלְכְּדוּ אֶת־בֵּֽית־שֶׁ֨מֶשׁ וְאֶת־אַיָּל֜וֹן וְאֶת־הַגְּדֵר֗וֹת וְאֶת־שׂוֹכ֤וֹ וּבְנוֹתֶ֙יהָ֙ וְאֶת־תִּמְנָ֣ה וּבְנוֹתֶ֔יהָ וְאֶת־גִּמְז֖וֹ וְאֶת־בְּנֹתֶ֑יהָ וַיֵּשְׁב֖וּ שָֽׁם׃
+TOK: 0:וּפְלִשְׁתִּ֣ים 1:פָּשְׁט֗וּ 2:בְּעָרֵ֨י 3:הַשְּׁפֵלָ֣ה 4:וְהַנֶּגֶב֮ 5:לִֽיהוּדָה֒ 6:וַֽ֠יִּלְכְּדוּ 7:אֶת־ 8:בֵּֽית־ 9:שֶׁ֨מֶשׁ 10:וְאֶת־ 11:אַיָּל֜וֹן 12:וְאֶת־ 13:הַגְּדֵר֗וֹת 14:וְאֶת־ 15:שׂוֹכ֤וֹ 16:וּבְנוֹתֶ֙יהָ֙ 17:וְאֶת־ 18:תִּמְנָ֣ה 19:וּבְנוֹתֶ֔יהָ 20:וְאֶת־ 21:גִּמְז֖וֹ 22:וְאֶת־ 23:בְּנֹתֶ֑יהָ 24:וַיֵּשְׁב֖וּ 25:שָֽׁם׃
+EN: The Philistines had also raided the#0 cities of#0 the#1 foothills and#0 the#2 Negev of#1 Judah, capturing and#1 occupying Beth-shemesh, Aijalon, and#2 Gederoth, as#0 well as#1 Soco, Timnah, and#3 Gimzo with their villages.
+g 2 = the#0 cities
+g 3 = of#0 the foothills
+g 4 = and#0 the Negev
+g 5 = of#1 Judah
+g 6 = capturing
+g 8 9 = Beth-shemesh
+g 11 = Aijalon
+g 12 = and#2
+g 13 = Gederoth
+g 14 = as#0 well as
+g 15 = Soco
+g 18 = Timnah
+g 20 = and#3
+g 21 = Gimzo
+g 24 = and#1 occupying
+g 0 = The Philistines + also
+g 1 = had + raided
+g 16 = with their villages
+s 7 10 17 22 = object markers without separate English words
+s 19 23 = the village description is repeated in Hebrew but printed once in BSB
+s 25 = location implicit after naming the occupied towns
+
+@ 28:19
+HE: כִּֽי־הִכְנִ֤יעַ יְהוָה֙ אֶת־יְהוּדָ֔ה בַּעֲב֖וּר אָחָ֣ז מֶֽלֶךְ־יִשְׂרָאֵ֑ל כִּ֤י הִפְרִ֙יעַ֙ בִּֽיהוּדָ֔ה וּמָע֥וֹל מַ֖עַל בַּיהוָֽה׃
+TOK: 0:כִּֽי־ 1:הִכְנִ֤יעַ 2:יְהוָה֙ 3:אֶת־ 4:יְהוּדָ֔ה 5:בַּעֲב֖וּר 6:אָחָ֣ז 7:מֶֽלֶךְ־ 8:יִשְׂרָאֵ֑ל 9:כִּ֤י 10:הִפְרִ֙יעַ֙ 11:בִּֽיהוּדָ֔ה 12:וּמָע֥וֹל 13:מַ֖עַל 14:בַּיהוָֽה׃
+EN: For the#0 LORD#0 humbled Judah#0 because Ahaz king of Israel had#0 thrown off restraint in Judah#1 and had#1 been most unfaithful to the#1 LORD#1.
+g 0 = For
+g 1 = humbled
+g 2 = the#0 LORD
+g 4 = Judah#0
+g 5 = because
+g 6 = Ahaz
+g 7 = king
+g 8 = of Israel
+g 10 = had#0 thrown off restraint
+g 11 = in Judah
+g 14 = to the LORD
+g 12 13 = and had been most unfaithful
+s 3 = object marker without a separate English word
+s 9 = explanatory conjunction implicit in the recast after because
+
+@ 28:20
+HE: וַיָּבֹ֣א עָלָ֔יו תִּלְּגַ֥ת פִּלְנְאֶ֖סֶר מֶ֣לֶךְ אַשּׁ֑וּר וַיָּ֥צַר ל֖וֹ וְלֹ֥א חֲזָֽקוֹ׃
+TOK: 0:וַיָּבֹ֣א 1:עָלָ֔יו 2:תִּלְּגַ֥ת 3:פִּלְנְאֶ֖סֶר 4:מֶ֣לֶךְ 5:אַשּׁ֑וּר 6:וַיָּ֥צַר 7:ל֖וֹ 8:וְלֹ֥א 9:חֲזָֽקוֹ׃
+EN: Then Tiglath-pileser king of Assyria came to Ahaz but afflicted him#0 rather than strengthening him#1.
+g 0 = Then + came
+g 2 3 = Tiglath-pileser
+g 4 = king
+g 5 = of Assyria
+g 6 = but afflicted
+g 7 = him#0
+g 8 = rather than
+g 9 = strengthening him
+g 1 = to
+t Ahaz = BSB names the referent of the motion preposition's suffix
+
+@ 28:21
+HE: כִּֽי־חָלַ֤ק אָחָז֙ אֶת־בֵּ֣ית יְהוָ֔ה וְאֶת־בֵּ֥ית הַמֶּ֖לֶךְ וְהַשָּׂרִ֑ים וַיִּתֵּן֙ לְמֶ֣לֶךְ אַשּׁ֔וּר וְלֹ֥א לְעֶזְרָ֖ה לֽוֹ׃
+TOK: 0:כִּֽי־ 1:חָלַ֤ק 2:אָחָז֙ 3:אֶת־ 4:בֵּ֣ית 5:יְהוָ֔ה 6:וְאֶת־ 7:בֵּ֥ית 8:הַמֶּ֖לֶךְ 9:וְהַשָּׂרִ֑ים 10:וַיִּתֵּן֙ 11:לְמֶ֣לֶךְ 12:אַשּׁ֔וּר 13:וְלֹ֥א 14:לְעֶזְרָ֖ה 15:לֽוֹ׃
+EN: Although Ahaz had#0 taken a portion from#0 the#0 house of#0 the#1 LORD, from#1 the#2 royal palace, and#0 from#2 the#3 princes and#1 had#1 presented it#0 to the#4 king of#1 Assyria, it#1 did not help him.
+g 0 = Although
+g 1 = had#0 taken a portion
+g 2 = Ahaz
+g 4 = from#0 the house
+g 5 = of#0 the LORD
+g 6 = from#1
+g 7 = palace
+g 8 = the#2 royal
+g 9 = and#0 from the princes
+g 10 = and#1 had presented
+g 11 = to the king
+g 12 = of#1 Assyria
+g 15 = him
+g 13 = not
+g 14 = did + help
+s 3 = object marker without a separate English word
+t it#0 = BSB supplies the object recalling the portion
+t it#1 = BSB supplies the subject recalling the attempted payment
+
+@ 28:22
+HE: וּבְעֵת֙ הָצֵ֣ר ל֔וֹ וַיּ֖וֹסֶף לִמְע֣וֹל בַּיהוָ֑ה ה֖וּא הַמֶּ֥לֶךְ אָחָֽז׃
+TOK: 0:וּבְעֵת֙ 1:הָצֵ֣ר 2:ל֔וֹ 3:וַיּ֖וֹסֶף 4:לִמְע֣וֹל 5:בַּיהוָ֑ה 6:ה֖וּא 7:הַמֶּ֥לֶךְ 8:אָחָֽז׃
+EN: In the#0 time of his distress, King Ahaz became even more unfaithful to the#1 LORD.
+g 0 = In the time
+g 3 = became even more
+g 4 = unfaithful
+g 5 = to the LORD
+g 7 = King
+g 8 = Ahaz
+g 1 = of + distress
+g 2 = his
+s 6 = independent Hebrew pronoun is implicit with the stated name
+
+@ 28:23
+HE: וַיִּזְבַּ֗ח לֵֽאלֹהֵ֣י דַרְמֶשֶׂק֮ הַמַּכִּ֣ים בּוֹ֒ וַיֹּ֗אמֶר כִּ֠י אֱלֹהֵ֤י מַלְכֵֽי־אֲרָם֙ הֵ֚ם מַעְזְרִ֣ים אוֹתָ֔ם לָהֶ֥ם אֲזַבֵּ֖חַ וְיַעְזְר֑וּנִי וְהֵ֛ם הָֽיוּ־ל֥וֹ לְהַכְשִׁיל֖וֹ וּלְכָל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּזְבַּ֗ח 1:לֵֽאלֹהֵ֣י 2:דַרְמֶשֶׂק֮ 3:הַמַּכִּ֣ים 4:בּוֹ֒ 5:וַיֹּ֗אמֶר 6:כִּ֠י 7:אֱלֹהֵ֤י 8:מַלְכֵֽי־ 9:אֲרָם֙ 10:הֵ֚ם 11:מַעְזְרִ֣ים 12:אוֹתָ֔ם 13:לָהֶ֥ם 14:אֲזַבֵּ֖חַ 15:וְיַעְזְר֑וּנִי 16:וְהֵ֛ם 17:הָֽיוּ־ 18:ל֥וֹ 19:לְהַכְשִׁיל֖וֹ 20:וּלְכָל־ 21:יִשְׂרָאֵֽל׃
+EN: Since Damascus had defeated him, he sacrificed to#0 their gods#0 and#0 said, “Because the#0 gods#1 of#0 the#1 kings of#1 Aram have helped them#0, I will sacrifice to#1 them#1 that they may help me.” But these gods#2 were the#2 downfall of#2 Ahaz and#1 of#3 all Israel.
+g 6 = Because
+g 7 = the#0 gods
+g 8 = of#0 the kings
+g 9 = of#1 Aram
+g 11 = have helped
+g 12 = them#0
+g 13 = to#1 them
+g 14 = I will sacrifice
+g 15 = that they may help me
+g 16 = But these gods
+g 17 = were
+g 18 = of#2 Ahaz
+g 19 = the#2 downfall
+g 20 = and#1 of all
+g 21 = Israel
+g 0 = he sacrificed
+g 1 = to#0 + gods#0
+g 2 = Damascus
+g 3 = had defeated
+g 4 = him
+g 5 = and#0 said
+s 10 = independent pronoun is implicit after the named subject gods
+t Since = BSB makes the reason explicit
+t their = BSB replaces the possessive place relation by a possessive pronoun
+
+@ 28:24
+HE: וַיֶּאֱסֹ֨ף אָחָ֜ז אֶת־כְּלֵ֣י בֵית־הָֽאֱלֹהִ֗ים וַיְקַצֵּץ֙ אֶת־כְּלֵ֣י בֵית־הָֽאֱלֹהִ֔ים וַיִּסְגֹּ֖ר אֶת־דַּלְת֣וֹת בֵּית־יְהוָ֑ה וַיַּ֨עַשׂ ל֧וֹ מִזְבְּח֛וֹת בְּכָל־פִּנָּ֖ה בִּירוּשָׁלִָֽם׃
+TOK: 0:וַיֶּאֱסֹ֨ף 1:אָחָ֜ז 2:אֶת־ 3:כְּלֵ֣י 4:בֵית־ 5:הָֽאֱלֹהִ֗ים 6:וַיְקַצֵּץ֙ 7:אֶת־ 8:כְּלֵ֣י 9:בֵית־ 10:הָֽאֱלֹהִ֔ים 11:וַיִּסְגֹּ֖ר 12:אֶת־ 13:דַּלְת֣וֹת 14:בֵּית־ 15:יְהוָ֑ה 16:וַיַּ֨עַשׂ 17:ל֧וֹ 18:מִזְבְּח֛וֹת 19:בְּכָל־ 20:פִּנָּ֖ה 21:בִּירוּשָׁלִָֽם׃
+EN: Then Ahaz gathered up#0 the#0 articles of#0 the#1 house#0 of#1 God, cut them into pieces, shut the#2 doors of#2 the#3 house#1 of#3 the#4 LORD, and set up#1 altars of#4 his own on every street corner in Jerusalem.
+g 0 = Then + gathered up
+g 1 = Ahaz
+g 3 = the#0 articles
+g 4 = of#0 the house
+g 5 = of#1 God
+g 11 = shut
+g 13 = the#2 doors
+g 14 = of#2 the house
+g 15 = of#3 the LORD
+g 16 = and set up
+g 17 = of#4 his own
+g 18 = altars
+g 19 = on every
+g 21 = in Jerusalem
+g 6 = cut + into pieces
+g 8 = them
+g 20 = corner
+s 2 7 12 = object markers without separate English words
+s 9 10 = the house of God is not restated in the English pronoun them
+t street = BSB names the kind of corner
+
+@ 28:25
+HE: וּבְכָל־עִ֨יר וָעִ֤יר לִֽיהוּדָה֙ עָשָׂ֣ה בָמ֔וֹת לְקַטֵּ֖ר לֵֽאלֹהִ֣ים אֲחֵרִ֑ים וַיַּכְעֵ֕ס אֶת־יְהוָ֖ה אֱלֹהֵ֥י אֲבֹתָֽיו׃
+TOK: 0:וּבְכָל־ 1:עִ֨יר 2:וָעִ֤יר 3:לִֽיהוּדָה֙ 4:עָשָׂ֣ה 5:בָמ֔וֹת 6:לְקַטֵּ֖ר 7:לֵֽאלֹהִ֣ים 8:אֲחֵרִ֑ים 9:וַיַּכְעֵ֕ס 10:אֶת־ 11:יְהוָ֖ה 12:אֱלֹהֵ֥י 13:אֲבֹתָֽיו׃
+EN: In every city of#0 Judah he#0 built high places to#0 offer incense to#1 other gods, and so he#1 provoked the#0 LORD, the#1 God of#1 his fathers.
+g 0 = In every
+g 1 2 = city
+g 3 = of#0 Judah
+g 4 = he#0 built
+g 5 = high places
+g 6 = to#0 offer incense
+g 7 = to#1 + gods
+g 8 = other
+g 9 = and so he provoked
+g 11 = the#0 LORD
+g 12 = the#1 God
+g 13 = of#1 his fathers
+s 10 = object marker without a separate English word
+
+@ 28:26
+HE: וְיֶ֤תֶר דְּבָרָיו֙ וְכָל־דְּרָכָ֔יו הָרִאשֹׁנִ֖ים וְהָאַחֲרוֹנִ֑ים הִנָּ֣ם כְּתוּבִ֔ים עַל־סֵ֥פֶר מַלְכֵֽי־יְהוּדָ֖ה וְיִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֤תֶר 1:דְּבָרָיו֙ 2:וְכָל־ 3:דְּרָכָ֔יו 4:הָרִאשֹׁנִ֖ים 5:וְהָאַחֲרוֹנִ֑ים 6:הִנָּ֣ם 7:כְּתוּבִ֔ים 8:עַל־ 9:סֵ֥פֶר 10:מַלְכֵֽי־ 11:יְהוּדָ֖ה 12:וְיִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Ahaz and#0 all his ways, from beginning to end, they are indeed written in the#2 Book of#2 the#3 Kings of#3 Judah and#1 Israel.
+g 0 = As for the rest
+g 2 = and#0 all
+g 3 = his ways
+g 4 = from beginning
+g 5 = to end
+g 7 = written
+g 8 = in
+g 9 = the#2 Book
+g 10 = of#2 the Kings
+g 11 = of#3 Judah
+g 12 = and#1 Israel
+g 1 = of#0 the acts
+g 6 = they + indeed
+t of#1 Ahaz = BSB names the referent of the possessive suffix
+t are = supplied auxiliary in the written-record formula
+
+@ 28:27
+HE: וַיִּשְׁכַּ֨ב אָחָ֜ז עִם־אֲבֹתָ֗יו וַֽיִּקְבְּרֻ֤הוּ בָעִיר֙ בִּיר֣וּשָׁלִַ֔ם כִּ֚י לֹ֣א הֱבִיאֻ֔הוּ לְקִבְרֵ֖י מַלְכֵ֣י יִשְׂרָאֵ֑ל וַיִּמְלֹ֛ךְ יְחִזְקִיָּ֥הֽוּ בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֨ב 1:אָחָ֜ז 2:עִם־ 3:אֲבֹתָ֗יו 4:וַֽיִּקְבְּרֻ֤הוּ 5:בָעִיר֙ 6:בִּיר֣וּשָׁלִַ֔ם 7:כִּ֚י 8:לֹ֣א 9:הֱבִיאֻ֔הוּ 10:לְקִבְרֵ֖י 11:מַלְכֵ֣י 12:יִשְׂרָאֵ֑ל 13:וַיִּמְלֹ֛ךְ 14:יְחִזְקִיָּ֥הֽוּ 15:בְנ֖וֹ 16:תַּחְתָּֽיו׃
+EN: And#0 Ahaz rested with his#0 fathers and was#0 buried in#0 the#0 city of#0 Jerusalem, but he was#1 not placed in#1 the#1 tombs of#1 the#2 kings of#2 Israel. And#1 his#1 son Hezekiah reigned in#2 his#2 place.
+g 0 = And#0 + rested
+g 1 = Ahaz
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and was buried
+g 5 = in#0 the city
+g 6 = of#0 Jerusalem
+g 7 = but
+g 10 = in#1 the tombs
+g 11 = of#1 the kings
+g 12 = of#2 Israel
+g 13 = And#1 + reigned
+g 14 = Hezekiah
+g 15 = his#1 son
+g 16 = in#2 his place
+g 8 = not
+g 9 = he was + placed
