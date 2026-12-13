@@ -81,6 +81,28 @@ class LsvOldTestamentLinksTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'distinct ascending'):
             BUILDER.take([1, 1], {1: 'test'}, set(), 'Hebrew')
 
+    def test_genesis_split_has_one_owner_for_each_hebrew_word(self):
+        packet = BUILDER.read(self.corpus.root / BUILDER.REVIEWS / 'genesis-8.json')
+        verses = BUILDER.check(self.corpus, packet)
+        BUILDER.check_source_ownership('Genesis', verses)
+        lead = verses['8:15']['groups']
+        self.assertTrue(any(a['verse'] == 16 for g in lead for a in g.get('sourceAnchors', [])))
+        split = verses['8:16']
+        self.assertEqual(split['sourceReference'], {'chapter': 8, 'verse': 17})
+        self.assertEqual(len(split['review']['movedSource']), 6)
+        self.assertEqual(len(verses['8:17']['review']['movedSource']), 15)
+        split['review']['movedSource'][0]['destination'] = '8:15'
+        with self.assertRaisesRegex(ValueError, 'no matching decision at 8:15'):
+            BUILDER.check_source_ownership('Genesis', verses)
+
+    def test_source_gap_cannot_own_a_word_already_linked_in_another_verse(self):
+        owner = {'groups': [{'source': [0, 4]}], 'review': {'sourceNotes': []}}
+        other = {'groups': [], 'review': {'sourceNotes': [
+            {'chapter': 1, 'verse': 2, 'startOffset': 0, 'endOffset': 4},
+        ]}}
+        with self.assertRaisesRegex(ValueError, 'duplicate source word'):
+            BUILDER.check_source_ownership('Test', {'1:2': owner, '1:3': other})
+
     def test_build_requires_independent_review_registration(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)

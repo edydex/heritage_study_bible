@@ -165,6 +165,7 @@ def editor(corpus, book, chapter, reference_map):
     lines = [f'# LSV OT {book} {chapter}',
              '# g Hebrew indices = English indices (+ between non-contiguous ranges)',
              '# s Hebrew indices = reason | t English indices = reason',
+             '# m Hebrew indices = chapter:verse where the LSV accounts for the words',
              '# v variant-id = source-text, follow-G, follow-Q, follow-S, or uncertain']
     for ref in chapter_refs:
         src_ref = reference_map.get(ref, ref if ref in sources else None)
@@ -255,11 +256,11 @@ def resolve_verse(corpus, book, ref, row):
     for group in row['groups']:
         words = take(group['sourceTokens'], sources_by_index, used_source, 'Hebrew')
         source_ranges = [span(text, word) for _, text, word in words]
-        require(group['targetTokens'], 'Group needs a English phrase')
+        require(group['targetTokens'], 'Group needs an English phrase')
         targets_spans = []
         for indices in group['targetTokens']:
             require(indices and indices == list(range(indices[0], indices[-1] + 1)),
-                    'A English range must contain consecutive words')
+                    'An English range must contain consecutive words')
             phrase = take(indices, targets_by_index, used_target, 'English')
             targets_spans.append(js_range(target, phrase[0].start(), phrase[-1].end()))
         targets_spans.sort()
@@ -292,6 +293,16 @@ def resolve_verse(corpus, book, ref, row):
                     text, token, loc = target, word, {}
                 a, b = span(text, token)
                 notes.append({**loc, 'startOffset': a, 'endOffset': b, 'reason': note['reason']})
+    # A split Hebrew verse occurs in more than one review row. Its words
+    # belong to exactly one row each, including words intentionally omitted.
+    moves = []
+    for move in row.get('movedSource', []):
+        destination = move['destination']
+        require(destination in targets and destination != ref, 'Invalid LSV destination')
+        for word_ref, text, token in take(move['tokens'], sources_by_index, used_source, 'moved source'):
+            start, end = span(text, token)
+            moves.append({'reference': word_ref, 'startOffset': start, 'endOffset': end,
+                          'destination': destination})
     require(used_source == sources_by_index.keys() and used_target == targets_by_index.keys(),
             f'Unaccounted for word indices: Hebrew {sorted(sources_by_index.keys() - used_source)}; '
             f'English {sorted(targets_by_index.keys() - used_target)}')
@@ -299,6 +310,8 @@ def resolve_verse(corpus, book, ref, row):
              'review': {'sourceNotes': sorted(source_notes, key=lambda n: n['startOffset']),
                         'targetNotes': sorted(target_notes, key=lambda n: n['startOffset']),
                         'completeAccounting': True}}
+    if moves:
+        entry['review']['movedSource'] = moves
     decisions = row.get('variantReadings', {})
     actual_variants = variant_records(corpus, book, refs[:1])
     optional = variant_records(corpus, book, refs[1:]) | ranged_variant_candidates(corpus, book, refs or [ref])
@@ -403,7 +416,7 @@ def compile_editor(corpus, text):
                 ]
             rows[ref] = current
             continue
-        match = re.fullmatch(r'([gstv]) (.+?) = (.+)', line)
+        match = re.fullmatch(r'([gstmv]) (.+?) = (.+)', line)
         require(match and current is not None, f'Invalid review line: {line}')
         kind, left, right = match.groups()
         if kind == 'g':
@@ -413,6 +426,8 @@ def compile_editor(corpus, text):
             if note:
                 group['note'] = note
             current['groups'].append(group)
+        elif kind == 'm':
+            current.setdefault('movedSource', []).append({'tokens': checked_indices(left), 'destination': right})
         elif kind == 'v':
             require(right in {'source-text', 'follow-G', 'follow-Q', 'follow-S', 'uncertain'}
                     and left not in current['variantReadings'], f'Invalid variant decision: {line}')
@@ -424,6 +439,38 @@ def compile_editor(corpus, text):
                 'chapter': chapter, 'verses': rows}
     check(corpus, resource)
     return resource
+
+
+def check_source_ownership(book, verses):
+    """Reject duplicate decisions and verify every transfer at its actual destination."""
+    owners = {}
+    transfers = []
+    for ref, entry in verses.items():
+        home = entry.get('sourceReference')
+
+        def position(anchor):
+            return (f"{anchor['chapter']}:{anchor['verse']}", anchor['startOffset'], anchor['endOffset'])
+
+        def claim(key):
+            require(key not in owners, f'{book} {ref}: duplicate source word {key} in {owners.get(key)}')
+            owners[key] = ref
+
+        source = f"{home['chapter']}:{home['verse']}" if home else ref
+        for group in entry['groups']:
+            if 'sourceAnchors' in group:
+                for anchor in group['sourceAnchors']:
+                    claim(position(anchor))
+            else:
+                for start, end in group.get('sourceRanges', [group['source']]):
+                    claim((source, start, end))
+        for note in entry['review']['sourceNotes']:
+            claim(position(note))
+        for move in entry['review'].get('movedSource', []):
+            key = move['reference'], move['startOffset'], move['endOffset']
+            transfers.append((ref, key, move['destination']))
+    for ref, key, destination in transfers:
+        require(owners.get(key) == destination,
+                f'{book} {ref}: source word {key} has no matching decision at {destination}')
 
 
 def build(corpus, registry, output):
@@ -461,6 +508,7 @@ def build(corpus, registry, output):
               'provenance': provenance}
     manifest = {**common, 'books': {}, 'reviewedResources': resources}
     for name, verses in books.items():
+        check_source_ownership(name, verses)
         filename = f'{slug(name)}.json'
         _, targets = corpus.book(name)
         ordered = dict(sorted(verses.items(), key=lambda i: ref_key(i[0])))

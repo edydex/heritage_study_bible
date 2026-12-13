@@ -60,7 +60,11 @@ python3 scripts/original-languages/build-lsv-ot-links.py build --output /tmp/lsv
 Supply `--reference-map` to `draft` when the target has moved a whole or
 partial source verse. A list selects multiple actual Hebrew rows. For a
 split across two translated rows, attach each Hebrew word only to the row
-where the LSV renders it. A locally installed Hebrew superscription can
+where the LSV renders it. Use `m <indices> = <chapter>:<verse>` for the
+other words in a shared Hebrew row. The book check verifies the precise
+source position at the named destination, including a documented omission.
+For example, LSV Genesis 8:16 and 8:17 divide Hebrew 8:17. Its first fifteen
+words belong to 8:16 and the remaining six to 8:17. A locally installed Hebrew superscription can
 be a supplemental source at chapter:0.
 
 A separate reviewer reads every verse and checks each word link from the
