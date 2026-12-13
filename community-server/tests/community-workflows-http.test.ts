@@ -66,8 +66,10 @@ test('real HTTP calendar privacy, persistent defaults, tag sorting and sermon pr
     const sorted = await call(`songs?sort=tags&limit=100&where[slug][contains]=${prefix}`)
     assert.equal(sorted.status, 200, JSON.stringify(sorted.value))
     assert.deepEqual(sorted.value.docs.map((song: any) => song.title), ['Alpha', 'Middle', 'Zulu'].map(title => `${prefix}-${title}`))
-    await call(`songs/${songs[0]}`, 'PATCH', { tags: ['solo'] })
-    assert.deepEqual((await call(`songs/${songs[0]}`)).value.tags, ['solo'])
+    // Category: the starting names keep their spelling, and the church can add its own.
+    await call(`songs/${songs[0]}`, 'PATCH', { tags: ['solo', ' youth ', 'Worship  team', 'Youth'] })
+    assert.deepEqual((await call(`songs/${songs[0]}`)).value.tags, ['Solo', 'Youth', 'Worship team'])
+    assert.equal((await call(`songs/${songs[0]}`, 'PATCH', { tags: ['x'.repeat(41)] })).status, 400)
 
     const requestId = randomUUID()
     const data = { requestId, title: `${prefix}-sermon`, speaker: 'Rehearsal pastor', serviceDate: '2026-09-20', language: 'en' }
@@ -107,6 +109,40 @@ test('real HTTP calendar privacy, persistent defaults, tag sorting and sermon pr
     assert.equal(copiedImage.status, 200)
     assert.equal(createHash('sha256').update(Buffer.from(await copiedImage.arrayBuffer())).digest('hex'), imageHash)
     assert.equal((await call('community/sermon-presentations')).value.items[0].syncId, created.value.syncId)
+
+    // Title, speaker and date change after the sermon was made; its slides follow them.
+    const listed = (await call('community/sermon-presentations')).value.items.find((item: any) => item.syncId === created.value.syncId)
+    assert.equal(listed.revision, reopened.value.sermonRevision)
+    const details = { title: `${prefix}-renamed`, speaker: 'Visiting pastor', serviceDate: '2026-09-27', baseRevision: listed.revision }
+    const renamed = await call(path, 'PATCH', details)
+    assert.equal(renamed.status, 200, JSON.stringify(renamed.value))
+    assert.notEqual(renamed.value.revision, listed.revision)
+    const afterRename = await call(path)
+    assert.equal(afterRename.value.sermonDocument.titles.en, `${prefix}-renamed`)
+    assert.equal(afterRename.value.sermonDocument.speaker.name, 'Visiting pastor')
+    assert.equal(afterRename.value.sermonDocument.serviceDate, '2026-09-27')
+    const slidesAfter = core.parseHeritageServiceDocumentSource(afterRename.value.serviceDocument.documentSource).project
+    assert.equal(slidesAfter.title, `${prefix}-renamed`)
+    assert.equal(slidesAfter.serviceDate, '2026-09-27')
+    assert.ok(JSON.stringify(slidesAfter).includes('Будьте терпеливы'))
+    const relisted = (await call('community/sermon-presentations')).value.items.find((item: any) => item.syncId === created.value.syncId)
+    assert.equal(relisted.title, `${prefix}-renamed`)
+    assert.equal(relisted.serviceDate, '2026-09-27')
+    assert.equal((await call(path, 'PATCH', details)).status, 412)
+    assert.equal((await call(path, 'PATCH', { ...details, baseRevision: renamed.value.revision, title: ' ' })).status, 400)
+    assert.equal((await call(path, 'PATCH', { ...details, baseRevision: renamed.value.revision, extra: true })).status, 400)
+    assert.equal((await call(path, 'PATCH', details, false)).status, 401)
+    assert.equal(relisted.published, false)
+
+    // Archive: refused against an older revision, then the sermon leaves the list for good.
+    assert.equal((await call(`${path}/archive`, 'POST', { baseRevision: listed.revision })).status, 412)
+    assert.equal((await call(`${path}/archive`, 'POST', {})).status, 400)
+    assert.equal((await call(`${path}/archive`, 'POST', { baseRevision: relisted.revision }, false)).status, 401)
+    const archived = await call(`${path}/archive`, 'POST', { baseRevision: relisted.revision })
+    assert.equal(archived.status, 200, JSON.stringify(archived.value))
+    assert.equal((await call(`${path}/archive`, 'POST', { baseRevision: relisted.revision })).status, 200)
+    assert.ok(!(await call('community/sermon-presentations')).value.items.some((item: any) => item.syncId === created.value.syncId))
+    assert.equal((await call(path, 'PATCH', { ...details, baseRevision: relisted.revision })).status, 412)
   } finally {
     for (const id of events) await call(`events/${id}`, 'DELETE')
     for (const id of songs) await call(`songs/${id}`, 'PATCH', {status:'archived',songbookVisibility:'private'})

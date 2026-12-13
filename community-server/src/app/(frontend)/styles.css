@@ -20,6 +20,7 @@ button, input, select, textarea { font: inherit; }
 .site-header__inner { display: flex; align-items: center; justify-content: space-between; width: min(1180px, calc(100% - 40px)); min-height: 76px; margin: 0 auto; gap: 32px; }
 .site-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .site-brand__mark { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 50%; color: white; background: var(--green); font: 700 21px/1 Georgia, serif; }
+.site-brand__logo { display: block; width: auto; height: 44px; max-width: 160px; object-fit: contain; }
 .site-brand span:last-child { display: grid; gap: 2px; }
 .site-brand strong { font-family: Georgia, serif; font-size: 17px; }
 .site-brand small { color: var(--muted); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
@@ -115,8 +116,11 @@ button, input, select, textarea { font: inherit; }
   .site-brand { flex-basis: 100%; }
   .site-brand strong { font-size: 14px; }
   .site-brand small { display: none; }
-  .site-header nav { gap: 4px; flex-wrap: wrap; }
-  .site-header nav a { padding: 9px 8px; font-size: 12px; }
+  /* One row of pages that scrolls sideways on narrow phones, instead of wrapping onto two. */
+  .site-header nav { gap: 4px; flex-wrap: nowrap; width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .site-header nav::-webkit-scrollbar { display: none; }
+  .site-header nav a { padding: 9px 10px; font-size: 13px; white-space: nowrap; flex: none; }
+  .site-brand__logo { height: 36px; }
   .site-main, .live-page, .site-footer { width: min(100% - 28px, 1120px); }
   .home-hero { grid-template-columns: 1fr; min-height: auto; padding-top: 70px; }
   .home-hero__card { min-height: 270px; border-radius: 130px 130px 20px 20px; }
@@ -258,3 +262,23 @@ button, input, select, textarea { font: inherit; }
 .serving-page__group-note { display: flex; gap: 10px; align-items: center; }
 .serving-page__group-note input { flex: 1; }
 .serving-page__group small { color: var(--muted); }
+
+/* Online giving (/give). The sign-up form's own styles live in packages/calendar-ui/calendar.css. */
+.church-giving { max-width: 520px; }
+.church-giving form { display: grid; gap: 14px; }
+.church-giving label { display: grid; gap: 6px; font-weight: 650; }
+.church-giving input, .church-giving select { min-height: 46px; padding: 0 12px; border: 1px solid var(--line, #d5ddd8); border-radius: 10px; background: var(--surface, white); font-weight: 400; }
+.church-giving__frequency { display: flex; gap: 6px; margin: 0; padding: 4px; border: 0; border-radius: 999px; background: var(--surface-muted, #eef2ef); }
+.church-giving__frequency button, .church-giving__presets button { flex: 1; min-height: 42px; border: 1px solid transparent; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; }
+.church-giving__frequency button[aria-pressed='true'] { background: var(--surface, white); color: var(--green-dark); box-shadow: 0 1px 4px #17251f15; font-weight: 700; }
+.church-giving__presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.church-giving__presets button { border-color: var(--line, #d5ddd8); }
+.church-giving__presets button[aria-pressed='true'] { border-color: var(--green); color: var(--green-dark); font-weight: 700; }
+.church-giving__thanks { padding: 12px 14px; border-radius: 10px; background: #e7f4ec; color: var(--green-dark); }
+.church-giving__test { padding: 10px 12px; border-radius: 10px; background: #fff6dc; color: #6b5200; }
+.church-giving .church-signup__languages { display: inline-flex; gap: 4px; margin: 0 0 12px; padding: 4px; border-radius: 999px; background: var(--surface-muted, #eef2ef); }
+.church-giving .church-signup__languages button { min-height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; }
+.church-giving .church-signup__languages button[aria-pressed='true'] { background: var(--surface, white); color: var(--green-dark); box-shadow: 0 1px 4px #17251f15; font-weight: 700; }
+
+/* An event page on a theme: the footer gets the header's frosted backing so it stays readable. */
+body:has(.church-event--themed) .site-footer { padding-inline: 20px; border-radius: 14px; background: rgb(251 250 246 / 90%); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }

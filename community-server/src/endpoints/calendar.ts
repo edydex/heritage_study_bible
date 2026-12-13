@@ -1,3 +1,4 @@
+import { eventAbilities } from '@/lib/eventOrganizers'
 import { eventFileLinks } from '@/endpoints/eventFiles'
 import { headersWithCors, type Endpoint, type PayloadRequest, type Where } from 'payload'
 import { sql } from 'drizzle-orm'
@@ -5,6 +6,8 @@ import { getConfiguredCommunityId } from '@/lib/configuredCommunity'
 import { communityRequestAccess } from '@/lib/communityMemberRequest'
 import { calendarHost, eventPageUrl, feedLinks, feedTokenMatches } from '@/lib/calendarFeeds'
 import { transactionDatabase } from '@/lib/syncDatabase'
+import { publicUrl } from '@/lib/publicConfig'
+import { coverPresetPath, isCoverPreset } from '@/lib/coverPresets'
 import {
   addDays, buildIcs, canonicalTimeZone, eventIsPublic, eventOccurrences, localDate, validDate, validTimeOfDay, zeffyForm,
 } from '../../packages/calendar-core/index.js'
@@ -37,7 +40,8 @@ const notCancelled: Where = { or: [{ cancelled: { equals: false } }, { cancelled
 function visibleEvent(doc: any, access: { authenticated: boolean; manager: boolean }, communityId: number | string) {
   return { id: doc.id, title: doc.title, description: doc.description, startsAt: doc.startsAt, endsAt: doc.endsAt,
     timeZone: canonicalTimeZone(doc.timeZone) || 'UTC', allDay: Boolean(doc.allDay), location: doc.location, address: doc.address || null, url: doc.url,
-    zeffyUrl: zeffyForm(doc.zeffyUrl)?.url ?? null,
+    // The church's own sign-up form wins over a Zeffy link left on the same event.
+    zeffyUrl: doc.registration?.enabled === true ? null : zeffyForm(doc.zeffyUrl)?.url ?? null,
     recurrence: doc.recurrence, repeatInterval: doc.repeatInterval, repeatUntil: doc.repeatUntil, monthlyPattern: doc.monthlyPattern || 'date',
     showWithEvents: Boolean(doc.showWithEvents),
     // Used to work out each date; never returned as a list.
@@ -100,7 +104,7 @@ export const calendarEndpoints: Endpoint[] = [
         events.push(...eventOccurrences(visibleEvent(doc, access, id), from, to, { includeCancelled }))
       }
       events.sort((a, b) => a.startsAt.localeCompare(b.startsAt) || a.title.localeCompare(b.title) || Number(a.id) - Number(b.id))
-      return json(req, { events, timeZone: canonicalTimeZone(church.timeZone) || 'UTC', authenticated: access.authenticated, canManage: access.can('events') })
+      return json(req, { events, timeZone: canonicalTimeZone(church.timeZone) || 'UTC', authenticated: access.authenticated, canManage: access.can('events'), canAdd: access.can('events') })
     } catch (error: any) {
       if (error?.tooLarge) return json(req, { error: 'The calendar is too large to load. Please contact your church administrator.' }, 422)
       req.payload.logger.error({ err: error }, 'Calendar failed'); return json(req, { error: 'Could not load the church calendar.' }, 500)
@@ -117,7 +121,16 @@ export const calendarEndpoints: Endpoint[] = [
       const doc = result.docs[0]
       if (!doc || (!access.authenticated && !eventIsPublic(doc, church.calendarDefaultVisibility || 'members'))
         || (doc.visibility === 'leaders' && !access.manager)) return json(req, { error: 'This event is unavailable or requires church membership.' }, 404)
-      const safe = visibleEvent(doc, access, id)
+      // The cover picture, served small by the website (app/(frontend)/events/[id]/cover) for public events.
+      const coverId = doc.coverImage && typeof doc.coverImage === 'object' ? doc.coverImage.id : doc.coverImage
+      // An uploaded cover picture (public events only), and the page theme the whole event page sits on
+      // (a built-in background, which shows nothing private).
+      const uploaded = coverId && eventIsPublic(doc, church.calendarDefaultVisibility || 'members')
+        ? `${publicUrl}/events/${encodeURIComponent(String(doc.id))}/cover?v=${encodeURIComponent(String(coverId))}` : null
+      const theme = isCoverPreset(doc.coverPreset) ? doc.coverPreset : null
+      const safe = { ...visibleEvent(doc, access, id), coverImage: uploaded,
+        theme, themeImage: theme ? `${publicUrl}${coverPresetPath(theme)}` : null,
+        coverStyle: doc.coverStyle === 'above' ? 'above' : 'overlay' }
       const occurrenceDate = date || localDate(safe.startsAt, safe.timeZone)
       const event = eventOccurrences(safe, occurrenceDate, occurrenceDate, { includeCancelled: true }).find(item => item.date === occurrenceDate)
       if (!event) return json(req, { error: 'This event does not occur on that date.' }, 404)
@@ -129,7 +142,10 @@ export const calendarEndpoints: Endpoint[] = [
       }
       // Files the viewer may download on this date, each with its own expiring link.
       const files = await eventFileLinks(req, doc.id, access, doc.recurrence && doc.recurrence !== 'none' ? occurrenceDate : null)
-      return json(req, { event: { ...event, files }, authenticated: access.authenticated, canManage: access.can('events') })
+      const can = access.authenticated ? await eventAbilities(req.payload, access, doc.id, req) : null
+      return json(req, { event: { ...event, files }, authenticated: access.authenticated, canManage: access.can('events'),
+        // What the app offers on this event: Edit and Sign-ups.
+        can: can ? { edit: can.edit, signups: can.signups } : null })
     } catch (error) { req.payload.logger.error({ err: error }, 'Event details failed'); return json(req, { error: 'Could not load this event. Please try again.' }, 500) }
   } })),
   // Calendar subscriptions: public events for everyone, every event behind the members' private link.

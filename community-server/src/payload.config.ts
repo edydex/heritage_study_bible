@@ -9,6 +9,8 @@ import { bibleImportEndpoints } from './endpoints/bibleImports'
 import { sermonPresentationEndpoints } from './endpoints/sermonPresentations'
 import { calendarEndpoints } from './endpoints/calendar'
 import { eventRegistrationEndpoints } from './endpoints/eventRegistration'
+import { eventManageEndpoints } from './endpoints/eventManage'
+import { showLiveEndpoints } from './endpoints/showLive'
 import { postgresAdapter, type PostgresAdapterArgs } from '@payloadcms/db-postgres'
 import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
 import { lexicalEditor } from '@payloadcms/richtext-lexical'
@@ -37,6 +39,7 @@ import { HomeGroups } from '@/collections/HomeGroups'
 import { HomeGroupWeeks } from '@/collections/HomeGroupWeeks'
 import { homeGroupEndpoints } from '@/endpoints/homeGroups'
 import { zeffyEndpoints } from '@/endpoints/zeffy'
+import { stripeEndpoints } from '@/endpoints/stripe'
 import { peopleAccessEndpoints } from '@/endpoints/peopleAccess'
 import { ServingAssignments } from '@/collections/ServingAssignments'
 import { ServingBlockouts } from '@/collections/ServingBlockouts'
@@ -52,6 +55,7 @@ import { eventFileEndpoints } from '@/endpoints/eventFiles'
 import { eventDateEndpoints } from '@/endpoints/eventDates'
 import { Media } from '@/collections/Media'
 import { Memberships } from '@/collections/Memberships'
+import { Gifts } from '@/collections/Gifts'
 import { PlanCohorts } from '@/collections/PlanCohorts'
 import { PlanNotes } from '@/collections/PlanNotes'
 import { ReadingPlans } from '@/collections/ReadingPlans'
@@ -98,9 +102,11 @@ const appOrigins = (process.env.HERITAGE_APP_ORIGINS || 'http://localhost:5173,h
   .map(value => value.trim())
   .filter(Boolean)
 const communityOrigin = new URL(publicUrl).origin
-// libre.church, the church app of the same suite, talks to every church's server.
+// libre.church, the church app of the same suite, talks to every church's server, and so does
+// libre.show, where services are prepared and presented (signed in through libre.church).
 const churchAppOrigin = new URL(process.env.LIBRE_CHURCH_APP_URL || 'https://libre.church').origin
-const allowedOrigins = [...new Set([...appOrigins, communityOrigin, churchAppOrigin])]
+const showAppOrigin = new URL(process.env.LIBRE_SHOW_APP_URL || 'https://libre.show').origin
+const allowedOrigins = [...new Set([...appOrigins, communityOrigin, churchAppOrigin, showAppOrigin])]
 
 type RawRelationshipColumn = {
   name?: string
@@ -174,6 +180,7 @@ export default buildConfig({
         // Signed in, but the workspace is not for them (Basic members): point them to the church app.
         unauthorized: { Component: '@/components/WorkspaceUnauthorized' },
         serving: { Component: '@/components/Serving', exact: true, meta: { title: 'Serving' }, path: '/serving' },
+        signups: { Component: '@/components/Signups', exact: true, meta: { title: 'Sign-ups' }, path: '/sign-ups' },
         churchSettings: { Component: '@/components/ChurchSettings', exact: true, meta: { title: 'Church settings' }, path: '/church-settings' },
         dashboard: {
           Component: '@/components/AdminDashboard',
@@ -231,6 +238,7 @@ export default buildConfig({
     CommunityAuthRateLimits,
     Communities,
     Memberships,
+    Gifts,
     People,
     PeoplePhotos,
     Households,
@@ -297,11 +305,14 @@ export default buildConfig({
     ...bibleImportEndpoints,
     ...calendarEndpoints,
     ...eventRegistrationEndpoints,
+    ...eventManageEndpoints,
+    ...showLiveEndpoints,
     ...servingEndpoints,
     ...meEndpoints,
     ...churchInviteEndpoints,
     ...homeGroupEndpoints,
     ...zeffyEndpoints,
+    ...stripeEndpoints,
     ...peopleAccessEndpoints,
     ...eventFileEndpoints,
     ...eventDateEndpoints,

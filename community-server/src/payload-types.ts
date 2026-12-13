@@ -75,6 +75,7 @@ export interface Config {
     'community-auth-rate-limits': CommunityAuthRateLimit;
     communities: Community;
     memberships: Membership;
+    gifts: Gift;
     people: Person;
     'people-photos': PeoplePhoto;
     households: Household;
@@ -132,6 +133,7 @@ export interface Config {
     'community-auth-rate-limits': CommunityAuthRateLimitsSelect<false> | CommunityAuthRateLimitsSelect<true>;
     communities: CommunitiesSelect<false> | CommunitiesSelect<true>;
     memberships: MembershipsSelect<false> | MembershipsSelect<true>;
+    gifts: GiftsSelect<false> | GiftsSelect<true>;
     people: PeopleSelect<false> | PeopleSelect<true>;
     'people-photos': PeoplePhotosSelect<false> | PeoplePhotosSelect<true>;
     households: HouseholdsSelect<false> | HouseholdsSelect<true>;
@@ -258,6 +260,9 @@ export interface Community {
     | number
     | boolean
     | null;
+  /**
+   * Shown at the top of the church website, as the browser-tab and phone home-screen icon, and in link previews. A square logo (or one with some space around it) works best.
+   */
   logo?: (number | null) | Media;
   timeZone: string;
   /**
@@ -278,6 +283,22 @@ export interface Community {
   zeffyWebhookSecret?: string | null;
   zeffyLastEventAt?: string | null;
   zeffyLastError?: string | null;
+  stripeApiKey?: string | null;
+  stripeWebhookSecret?: string | null;
+  stripeMode?: string | null;
+  stripeLastEventAt?: string | null;
+  stripeLastError?: string | null;
+  givingEnabled?: boolean | null;
+  givingFunds?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  givingPortalUrl?: string | null;
   allowDirectoryListing?: boolean | null;
   contentServerEnabled?: boolean | null;
   liveService?: {
@@ -480,6 +501,36 @@ export interface Membership {
   createdAt: string;
 }
 /**
+ * Online gifts through Stripe. Refunds and failed bank payments update here automatically. Test-mode gifts can be deleted.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gifts".
+ */
+export interface Gift {
+  id: number;
+  community?: (number | null) | Community;
+  donorName?: string | null;
+  email?: string | null;
+  amount?: string | null;
+  amountCents: number;
+  currency?: string | null;
+  frequency: 'one-time' | 'monthly';
+  fund?: string | null;
+  status: 'pending' | 'paid' | 'failed' | 'refunded';
+  /**
+   * test or live
+   */
+  mode?: string | null;
+  paidAt?: string | null;
+  stripeCheckoutId?: string | null;
+  stripePaymentIntentId?: string | null;
+  stripeInvoiceId?: string | null;
+  stripeSubscriptionId?: string | null;
+  stripeCustomerId?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * Everyone in the church directory, including children and visitors who never sign in.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -649,6 +700,12 @@ export interface Event {
   address?: string | null;
   description?: string | null;
   /**
+   * Shown at the top of the event page and in link previews when the event is shared. A wide photo works best.
+   */
+  coverImage?: (number | null) | Media;
+  coverPreset?: ('night' | 'autumn' | 'spring' | 'summer' | 'winter' | 'sunny') | null;
+  coverStyle?: ('overlay' | 'above') | null;
+  /**
    * For a recurring event, this applies to the entire series. Leaders only means church owners, administrators and leaders, for example a pastoral council.
    */
   visibility: 'inherit' | 'public' | 'members' | 'leaders';
@@ -713,6 +770,13 @@ export interface Event {
     | string
     | number
     | boolean
+    | null;
+  organizers?:
+    | {
+        person: number | Person;
+        role: 'organizer' | 'signups';
+        id?: string | null;
+      }[]
     | null;
   defaultReminderMinutes?: number | null;
   /**
@@ -998,6 +1062,7 @@ export interface Song {
    */
   lyrics?: string | null;
   authors?: string[] | null;
+  tags?: string[] | null;
   russianChordSheet?: string | null;
   chordSheet?: string | null;
   description?: string | null;
@@ -1006,7 +1071,6 @@ export interface Song {
    * The primary language when adding this song to a service. You can change it per service.
    */
   defaultSongLanguage: 'ru' | 'en';
-  tags?: ('solo' | 'choir' | 'communal')[] | null;
   key?: string | null;
   tempo?: number | null;
   choirScores?: (number | Media)[] | null;
@@ -1696,10 +1760,19 @@ export interface EventRegistration {
   event: number | Event;
   status: 'confirmed' | 'waitlisted' | 'cancelled';
   name: string;
-  email: string;
+  email?: string | null;
   phone?: string | null;
   partySize: number;
   answers?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  people?:
     | {
         [k: string]: unknown;
       }
@@ -1715,6 +1788,8 @@ export interface EventRegistration {
    */
   paidNote?: string | null;
   zeffyPaymentId?: string | null;
+  stripeCheckoutId?: string | null;
+  stripePaymentIntentId?: string | null;
   user?: (number | null) | User;
   language?: string | null;
   manageTokenHash?: string | null;
@@ -1859,6 +1934,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'memberships';
         value: number | Membership;
+      } | null)
+    | ({
+        relationTo: 'gifts';
+        value: number | Gift;
       } | null)
     | ({
         relationTo: 'people';
@@ -2182,6 +2261,14 @@ export interface CommunitiesSelect<T extends boolean = true> {
   zeffyWebhookSecret?: T;
   zeffyLastEventAt?: T;
   zeffyLastError?: T;
+  stripeApiKey?: T;
+  stripeWebhookSecret?: T;
+  stripeMode?: T;
+  stripeLastEventAt?: T;
+  stripeLastError?: T;
+  givingEnabled?: T;
+  givingFunds?: T;
+  givingPortalUrl?: T;
   allowDirectoryListing?: T;
   contentServerEnabled?: T;
   liveService?:
@@ -2205,6 +2292,30 @@ export interface MembershipsSelect<T extends boolean = true> {
   role?: T;
   permissions?: T;
   joinedAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gifts_select".
+ */
+export interface GiftsSelect<T extends boolean = true> {
+  community?: T;
+  donorName?: T;
+  email?: T;
+  amount?: T;
+  amountCents?: T;
+  currency?: T;
+  frequency?: T;
+  fund?: T;
+  status?: T;
+  mode?: T;
+  paidAt?: T;
+  stripeCheckoutId?: T;
+  stripePaymentIntentId?: T;
+  stripeInvoiceId?: T;
+  stripeSubscriptionId?: T;
+  stripeCustomerId?: T;
   updatedAt?: T;
   createdAt?: T;
 }
@@ -2514,12 +2625,12 @@ export interface SongsSelect<T extends boolean = true> {
   russianLyrics?: T;
   lyrics?: T;
   authors?: T;
+  tags?: T;
   russianChordSheet?: T;
   chordSheet?: T;
   description?: T;
   alternateTitles?: T;
   defaultSongLanguage?: T;
-  tags?: T;
   key?: T;
   tempo?: T;
   choirScores?: T;
@@ -2911,6 +3022,9 @@ export interface EventsSelect<T extends boolean = true> {
   location?: T;
   address?: T;
   description?: T;
+  coverImage?: T;
+  coverPreset?: T;
+  coverStyle?: T;
   visibility?: T;
   cancelled?: T;
   recurrence?: T;
@@ -2943,6 +3057,13 @@ export interface EventsSelect<T extends boolean = true> {
   zeffyUrl?: T;
   zeffyCampaignId?: T;
   zeffyCashRateIds?: T;
+  organizers?:
+    | T
+    | {
+        person?: T;
+        role?: T;
+        id?: T;
+      };
   defaultReminderMinutes?: T;
   url?: T;
   rsvpEnabled?: T;
@@ -2999,10 +3120,13 @@ export interface EventRegistrationsSelect<T extends boolean = true> {
   phone?: T;
   partySize?: T;
   answers?: T;
+  people?: T;
   amountDueCents?: T;
   paid?: T;
   paidNote?: T;
   zeffyPaymentId?: T;
+  stripeCheckoutId?: T;
+  stripePaymentIntentId?: T;
   user?: T;
   language?: T;
   manageTokenHash?: T;

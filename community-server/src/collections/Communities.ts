@@ -33,7 +33,8 @@ export const Communities: CollectionConfig = {
     { name: 'description', label: 'Short public description', type: 'textarea' },
     { name: 'website', label: 'Public server address', type: 'text', admin: { readOnly: true } },
     { name: 'presentationSlides', type: 'json', admin: { hidden: true }, access: { read: () => false, create: () => false, update: () => false } },
-    { name: 'logo', label: 'Church logo', type: 'upload', relationTo: 'media' },
+    { name: 'logo', label: 'Church logo', type: 'upload', relationTo: 'media',
+      admin: { description: 'Shown at the top of the church website, as the browser-tab and phone home-screen icon, and in link previews. A square logo (or one with some space around it) works best.' } },
     { name: 'timeZone', label: 'Default event time zone', validate: (value: unknown) => validTimeZone(value) || 'Choose a valid time zone such as America/Los_Angeles.', type: 'text', defaultValue: 'America/Los_Angeles', required: true, admin: { components: { Field: '@/components/TimeZoneField#default' } } },
     {
       name: 'joinPolicy',
@@ -63,6 +64,18 @@ export const Communities: CollectionConfig = {
     { name: 'zeffyWebhookSecret', type: 'text', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
     { name: 'zeffyLastEventAt', type: 'date', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
     { name: 'zeffyLastError', type: 'text', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    // Stripe (online payments and giving). The restricted key and webhook secret are sealed and never leave the server.
+    { name: 'stripeConnection', type: 'ui', admin: { components: { Field: '@/components/StripeConnectionField#default' } } },
+    { name: 'stripeApiKey', type: 'text', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    { name: 'stripeWebhookSecret', type: 'text', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    { name: 'stripeMode', type: 'text', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    { name: 'stripeLastEventAt', type: 'date', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    { name: 'stripeLastError', type: 'text', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    // Online giving (through Stripe): whether the giving page is open, and the funds people can give to.
+    { name: 'givingEnabled', type: 'checkbox', defaultValue: false, hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    { name: 'givingFunds', type: 'json', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
+    // Stripe's no-code customer portal login link, where givers change or cancel a monthly gift.
+    { name: 'givingPortalUrl', type: 'text', hidden: true, access: { read: () => false, create: () => false, update: () => false } },
     { name: 'allowDirectoryListing', label: 'Show a public member directory', type: 'checkbox', defaultValue: false },
     { name: 'contentServerEnabled', label: 'Publish church resources to Heritage', type: 'checkbox', defaultValue: true },
     {

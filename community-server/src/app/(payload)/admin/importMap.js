@@ -3,6 +3,7 @@ import { PersonalPresentationPreference as PersonalPresentationPreference_227344
 import { default as default_0bef48e2ba46070d0450e759ffa990b3 } from '@/components/PeopleListRedirect'
 import { default as default_1179b5096c0d2f1819ea8a4e278c029d } from '@/components/TimeZoneField'
 import { default as default_d43a875325b05db2af51ee870fbea081 } from '@/components/ZeffyConnectionField'
+import { default as default_d6bc2dc7b85567959ec222e3dfb81a23 } from '@/components/StripeConnectionField'
 import { default as default_c9cefe429fe1e75c1a08d195c85500c3 } from '@/components/DateOnlyField'
 import { default as default_c7ccba580778778429853539c077fad6 } from '@/components/PersonAccountNotice'
 import { default as default_9253495b35311fc9723935fd72b9b1da } from '@/components/HouseholdsListRedirect'
@@ -18,6 +19,8 @@ import { default as default_09a466818a6e4e8ad7509a2278d7389d } from '@/component
 import { default as default_638cc3a6244187b6f69e5748f348c5ef } from '@/components/SongPptxImport'
 import { default as default_efacbf2b3cb153771eef2d90d3988c93 } from '@/components/SongTitleCell'
 import { default as default_f108fb54074db7e7faa71a5bda493c40 } from '@/components/SongLyricsField'
+import { default as default_85731d8f0f7242b39d88eb97c276b7a4 } from '@/components/SongCategoryCell'
+import { default as default_716e948bd3a86094f1fda6135e8278ee } from '@/components/SongCategoryField'
 import { default as default_f9b16f304a5590964bea58d15adcf605 } from '@/components/SongChordsRow'
 import { default as default_7981ca6a0bab43e438b9c17684a0ac46 } from '@/components/SongLanguageCell'
 import { default as default_93ab3325f18916a6030901e32d709416 } from '@/components/SongListGuide'
@@ -47,6 +50,8 @@ import { UnderlineFeatureClient as UnderlineFeatureClient_e70f5e05f09f93e00b997e
 import { BoldFeatureClient as BoldFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { ItalicFeatureClient as ItalicFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { default as default_de37bb9e52771921313c67c491e1bc18 } from '@/components/EventTimeField'
+import { default as default_21b6017dede4b39537a067400ea3c604 } from '@/components/CoverPresetField'
+import { default as default_4b12ef200865dd975e8f1a9e6847f427 } from '@/components/CoverStyleField'
 import { default as default_1bcbdc0555a04e709da9cc8c3249de90 } from '@/components/MonthlyPatternField'
 import { default as default_5c194e53a52d5bed01e3f07b82e4a65d } from '@/components/RepeatIntervalField'
 import { default as default_dd60008580b161c50120802ca8822ebc } from '@/components/RepeatPreviewField'
@@ -55,7 +60,6 @@ import { default as default_182e239a319c74795f85367a837bbe36 } from '@/component
 import { default as default_26228953f214da610410318a27d4a6e3 } from '@/components/ServingTeamsPreviewField'
 import { default as default_c7295520b98a92860201eb6e333a5dad } from '@/components/EventRegistrationsPanel'
 import { default as default_d390e27bb755b7e554e36db7be804442 } from '@/components/RegistrationSettingsField'
-import { default as default_c70bb9ef8b577a7a4a1364b61dab1f81 } from '@/components/ZeffyFormField'
 import { default as default_11a11c277f6e59acc2a19ea09ad8fdad } from '@/components/EventFilesPanel'
 import { default as default_c03da918e88e4a667a6b0a5791aa38fd } from '@/components/ReminderField'
 import { default as default_11da70e19fc4e82f9e441f9ef3707d09 } from '@/components/EventsCalendar'
@@ -66,6 +70,7 @@ import { default as default_e0b48401a02b5ae04fb61f404a26aaaf } from '@/component
 import { default as default_628fe6ba015feadf63f9f21be796721b } from '@/components/People'
 import { default as default_a22daffdc8d96210f84ef5d8145a6894 } from '@/components/WorkspaceUnauthorized'
 import { default as default_87008e549ebe4179e05b74889afad30c } from '@/components/Serving'
+import { default as default_45cffcdd6f4a45a2ae03022bce4607cb } from '@/components/Signups'
 import { default as default_da4b43bb0c416255d26b791177244c87 } from '@/components/ChurchSettings'
 import { default as default_d2e5e8cdcf265e3c61c4d683161d9698 } from '@/components/AdminDashboard'
 import { default as default_e0426a678041ec284c3119b11a0f7516 } from '@/components/BibleTranslations'
@@ -82,6 +87,7 @@ export const importMap = {
   "@/components/PeopleListRedirect#default": default_0bef48e2ba46070d0450e759ffa990b3,
   "@/components/TimeZoneField#default": default_1179b5096c0d2f1819ea8a4e278c029d,
   "@/components/ZeffyConnectionField#default": default_d43a875325b05db2af51ee870fbea081,
+  "@/components/StripeConnectionField#default": default_d6bc2dc7b85567959ec222e3dfb81a23,
   "@/components/DateOnlyField#default": default_c9cefe429fe1e75c1a08d195c85500c3,
   "@/components/PersonAccountNotice#default": default_c7ccba580778778429853539c077fad6,
   "@/components/HouseholdsListRedirect#default": default_9253495b35311fc9723935fd72b9b1da,
@@ -97,6 +103,8 @@ export const importMap = {
   "@/components/SongPptxImport#default": default_638cc3a6244187b6f69e5748f348c5ef,
   "@/components/SongTitleCell#default": default_efacbf2b3cb153771eef2d90d3988c93,
   "@/components/SongLyricsField#default": default_f108fb54074db7e7faa71a5bda493c40,
+  "@/components/SongCategoryCell#default": default_85731d8f0f7242b39d88eb97c276b7a4,
+  "@/components/SongCategoryField#default": default_716e948bd3a86094f1fda6135e8278ee,
   "@/components/SongChordsRow#default": default_f9b16f304a5590964bea58d15adcf605,
   "@/components/SongLanguageCell#default": default_7981ca6a0bab43e438b9c17684a0ac46,
   "@/components/SongListGuide#default": default_93ab3325f18916a6030901e32d709416,
@@ -126,6 +134,8 @@ export const importMap = {
   "@payloadcms/richtext-lexical/client#BoldFeatureClient": BoldFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#ItalicFeatureClient": ItalicFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@/components/EventTimeField#default": default_de37bb9e52771921313c67c491e1bc18,
+  "@/components/CoverPresetField#default": default_21b6017dede4b39537a067400ea3c604,
+  "@/components/CoverStyleField#default": default_4b12ef200865dd975e8f1a9e6847f427,
   "@/components/MonthlyPatternField#default": default_1bcbdc0555a04e709da9cc8c3249de90,
   "@/components/RepeatIntervalField#default": default_5c194e53a52d5bed01e3f07b82e4a65d,
   "@/components/RepeatPreviewField#default": default_dd60008580b161c50120802ca8822ebc,
@@ -134,7 +144,6 @@ export const importMap = {
   "@/components/ServingTeamsPreviewField#default": default_26228953f214da610410318a27d4a6e3,
   "@/components/EventRegistrationsPanel#default": default_c7295520b98a92860201eb6e333a5dad,
   "@/components/RegistrationSettingsField#default": default_d390e27bb755b7e554e36db7be804442,
-  "@/components/ZeffyFormField#default": default_c70bb9ef8b577a7a4a1364b61dab1f81,
   "@/components/EventFilesPanel#default": default_11a11c277f6e59acc2a19ea09ad8fdad,
   "@/components/ReminderField#default": default_c03da918e88e4a667a6b0a5791aa38fd,
   "@/components/EventsCalendar#default": default_11da70e19fc4e82f9e441f9ef3707d09,
@@ -145,6 +154,7 @@ export const importMap = {
   "@/components/People#default": default_628fe6ba015feadf63f9f21be796721b,
   "@/components/WorkspaceUnauthorized#default": default_a22daffdc8d96210f84ef5d8145a6894,
   "@/components/Serving#default": default_87008e549ebe4179e05b74889afad30c,
+  "@/components/Signups#default": default_45cffcdd6f4a45a2ae03022bce4607cb,
   "@/components/ChurchSettings#default": default_da4b43bb0c416255d26b791177244c87,
   "@/components/AdminDashboard#default": default_d2e5e8cdcf265e3c61c4d683161d9698,
   "@/components/BibleTranslations#default": default_e0426a678041ec284c3119b11a0f7516,
