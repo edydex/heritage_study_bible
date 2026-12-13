@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Exodus 35–40, 214 installed verses. Both passes complete. 2,542 link groups. The peer revised decisions in 6 verses. Registered readings by decision: source-text (2).
 - Exodus 28–34, 238 installed verses. Both passes complete. 3,238 link groups. The peer revised decisions in 7 verses. Registered readings by decision: source-text (3).
 - Number wording follow-up. Split the components of directly matching hundreds in 15 Genesis verses and Exodus 12:37. This adds 15 and 2 groups respectively to the original batch counts. Reordered expressions and counts spanning repeated units are still grouped (rules 20, 45).
 - Exodus 21–27, 216 installed verses. Both passes complete. 2,542 link groups. The peer revised decisions in 3 verses. Registered readings by decision: source-text (2).
@@ -29,6 +30,16 @@ Two high-priority wording checks for the edition owner are recorded in the links
 - Genesis 41:36 in the [LSV](https://biblehub.com/lsv/genesis/41.htm) omits the [Hebrew negative](https://biblehub.com/interlinear/genesis/41-36.htm). Only the conjunction in ולא has an English match. Both the conjunction and the verb carry notes.
 
 Both readings are already in the checked-in eBible source and remain unchanged. In 49:24 the English son and written stone remain unlinked.
+
+### Exodus ready for spot-check
+
+All 40 chapters and 1,213 installed verses have both passes. The 15,925 groups and explicit gaps account for 16,713 Hebrew and 32,184 LSV words. Of 27 registered decisions, 26 agree with the installed source. At 8:23 “a division” agrees with the registered Greek wording. The two sides remain separate at that location. At 12:27–28 the people's response stays anchored to the end of the preceding Hebrew verse.
+
+These places warrant an edition check. Each is present in the pinned eBible file as well as in the linked edition. The LSV text remains unchanged.
+
+- At [23:8](https://biblehub.com/lsv/exodus/23.htm) LSV has “binds” where the [Hebrew verb](https://biblehub.com/interlinear/exodus/23-8.htm) ordinarily means to blind. See also the notes on [23:24](https://biblehub.com/interlinear/exodus/23-24.htm) and [23:27](https://biblehub.com/interlinear/exodus/23-27.htm).
+- At [26:9](https://biblehub.com/lsv/exodus/26.htm) the two mentions of six curtains have separate links. The second occurrence corresponds to [a singular noun and an ordinal](https://biblehub.com/interlinear/exodus/26-9.htm), the sixth curtain.
+- At [29:2](https://biblehub.com/lsv/exodus/29.htm) the single preparation with oil corresponds most closely to the second of [two Hebrew preparations](https://biblehub.com/interlinear/exodus/29-2.htm), based on the anointing verb. The preceding four words about mixing with oil remain an explicit gap.
 
 ### Reader handoff
 
