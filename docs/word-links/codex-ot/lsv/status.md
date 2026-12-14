@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Numbers 7–10, 174 installed verses. Both passes complete. 2,094 link groups. The peer revised decisions in 1 verse. Registered readings by decision: source-text (8).
 - Numbers 13–17, 182 installed verses. Both passes complete. 2,357 link groups. The peer revised decisions in 7 verses. Registered readings by decision: source-text (6).
 - Numbers 5–6, 58 installed verses. Both passes complete. 781 link groups. The peer revised decisions in 1 verse. Registered readings by decision: none.
 - Duration follow-up. Reviewed 16 cases across 15 verses. English “for” introducing a duration now stays with the count. The unit stays separate. Explicit Hebrew prepositions and causal “for” retain their own anchors. The group totals are unchanged.
@@ -57,6 +58,11 @@ These places warrant an edition check. Each is present in the pinned eBible file
 ### Leviticus source check
 
 [LSV Leviticus 15:25](https://biblehub.com/lsv/leviticus/15.htm) has “within” where the [pointed Hebrew](https://biblehub.com/interlinear/leviticus/15-25.htm) has בלא, “not in”. Both sides of this difference remain unlinked. The installed text was left intact.
+
+### Numbers source checks
+
+- Numbers 3:22, 28 and 34 sum to 22,300. Verse 39 reads 22,000. Both LSV and the installed Hebrew have this difference. The link at 3:28 retains 8,600 as printed. The firstborn total in 3:43 and the redemption figures in 3:46–50 likewise retain their printed values.
+- [LSV Numbers 7:88](https://biblehub.com/lsv/numbers/7.htm) uses the same timing as 7:84. At 7:88 the [Hebrew word](https://biblehub.com/interlinear/numbers/7-88.htm) is אחרי, “after”. Both sides of that difference remain explicit gaps. The shared anointing phrase keeps its links.
 
 ### Reader handoff
 

@@ -1,0 +1,3 @@
+### Numbers 8 LSV first semantic review
+
+Read all 26 UXLC and LSV verses. In vv2–4 distinguish the lights, the lighting verb, and both appearances of the lampstand work. V11 “consecrated” is an added predicate. At num-8-13 LSV goes straight from Levites to the position before Aaron, without the G addition. V16 the repeated passive gives emphasis, “certainly given.” Preserve each of the five references to sons of Israel in v19 and the separate repeated commands and fulfillments in vv20–22. V24 has two supplied copulas. V26 את is tagged as the object marker, with the English “with” on ministered.
