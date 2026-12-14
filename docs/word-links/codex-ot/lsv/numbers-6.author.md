@@ -1,0 +1,3 @@
+### Numbers 6 LSV first semantic review
+
+Read all 27 UXLC and LSV verses. Separate the vow, act of vowing and Nazarite in v2. V3 maps each prohibition and the two types of vinegar independently. V5 takes the LSV expression for פרע separately from the hair and head nouns. V9 distinguishes both terms of suddenness and both occurrences of shaving. V13 changes the Hebrew object into the English subject of a passive. In vv14–20 keep each offering and each repeated designation separate. The hair term explicit in v18 is an English addition in v19. Vv24–26 keep each YHWH and each second-person suffix on the right occurrence, with “cause … to shine” on יאר. No registered witness choices or qere.

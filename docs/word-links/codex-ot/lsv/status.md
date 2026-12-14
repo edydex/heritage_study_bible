@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Numbers 5–6, 58 installed verses. Both passes complete. 781 link groups. The peer revised decisions in 1 verse. Registered readings by decision: none.
 - Duration follow-up. Reviewed 16 cases across 15 verses. English “for” introducing a duration now stays with the count. The unit stays separate. Explicit Hebrew prepositions and causal “for” retain their own anchors. The group totals are unchanged.
 - Numbers 11–12, 51 installed verses. Both passes complete. 725 link groups. The peer revised decisions in 1 verse. Registered readings by decision: source-text (1).
 - Numbers 1–4, 188 installed verses. Both passes complete. 2,110 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (11).
