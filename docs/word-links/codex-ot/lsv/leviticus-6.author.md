@@ -1,0 +1,3 @@
+### Leviticus 6 LSV first pass
+
+Checked all 30 verses. The physical references for 6:1–7 are Lev.5.20–26 and 6:8 starts Lev.6.1. The installed display keys already handle the shift. At 6:2 fellowship condenses בתשומת יד. At 6:9 the resumptive pronoun has no separate rendering and remains is supplied. At 6:10 the second possessive before the trousers is supplied. LSV treats את before the burnt offering as with, as at 1:8. At 6:15 one belongs to a finite verb, and on with the bare altar belongs to the incense verb. At 6:27,30 any of reflects a partitive prefix, and 6:30 no combines כל with לא. No registered variant decisions.
