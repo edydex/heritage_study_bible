@@ -1,0 +1,3 @@
+### Leviticus 19 LSV first pass
+
+Checked all 37 verses and ran the OSHB marker check. At 19:9 completely renders the sense of finishing in the finite verb and reap renders the infinitive. At 19:13,20,33,34 the concordance identifies H854 with, distinguished from the H853 object him later in 19:33. At 19:20 freedom is a noun, but she is free reflects a finite passive. At 19:23 kinds is supplied, the three forms of ערל remain separate, and for food renders the construct. At 19:36 the four occurrences of righteous correspond individually in order, with you on לכם and have on יהיה. No registered variant decisions.
