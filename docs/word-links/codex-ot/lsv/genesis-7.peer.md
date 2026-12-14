@@ -4,4 +4,6 @@ Checked every word in 24 rows. In 7:11 grouped the ordinary definite article wit
 
 A second look at 7:6, 7:11 separated the number words with individual English equivalents in the same order, consistent with Exodus 14:7. Each prefix stays with its own number.
 
+Duration follow-up at 7:4, 7:12, 7:17, 7:24. Kept “for” with the count introducing the duration, as in Exodus 29:30. The unit retains its own anchor.
+
 Strict compilation and installed-source checks passed 24/24 verses and 320 link groups.

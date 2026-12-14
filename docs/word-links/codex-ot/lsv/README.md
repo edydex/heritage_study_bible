@@ -23,6 +23,12 @@ target text and verse keys.
   or possessed noun. Give supplied words and omitted Hebrew wording a reason
   when they have no counterpart. Brackets remain exactly where the LSV
   prints them. A word inside brackets is still reviewed for correspondence.
+- In a bare duration such as “for seven days”, keep “for” on the count
+  and “days” on the unit. Preserve a separate word or prefix when it
+  expresses the preposition itself. Distinguish the causal “for” in
+  Leviticus 8:33. An inverted hyphenated count such as “forty-nine” in
+  Leviticus 25:8 stays together. Keep individually expressed hundreds
+  and thousands separate as in Numbers 1:46.
 - Link a repeated form to the specific occurrence. Where the LSV renders a
   Hebrew idiom as one phrase, group the words that jointly convey that phrase.
   Keep adjacent words with independent meanings in their own groups.
