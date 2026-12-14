@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Leviticus 8–12, 135 installed verses. Both passes complete. 1,832 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (4).
 - Leviticus 4–7, 122 installed verses. Both passes complete. 1,699 link groups. The peer revised decisions in 1 verses. Registered readings by decision: follow-S (1), source-text (2).
 - Leviticus 1–3, 50 installed verses. Both passes complete. 667 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (2).
 - Exodus 35–40, 214 installed verses. Both passes complete. 2,542 link groups. The peer revised decisions in 6 verses. Registered readings by decision: source-text (2).
