@@ -29,6 +29,9 @@ target text and verse keys.
   Leviticus 8:33. An inverted hyphenated count such as “forty-nine” in
   Leviticus 25:8 stays together. Keep individually expressed hundreds
   and thousands separate as in Numbers 1:46.
+- For a possessive phrase such as “a father’s house” in Numbers 3:24,
+  keep “a father’s” together and give “house” its own anchor. The same
+  applies to “the king’s” in Numbers 21:22.
 - Link a repeated form to the specific occurrence. Where the LSV renders a
   Hebrew idiom as one phrase, group the words that jointly convey that phrase.
   Keep adjacent words with independent meanings in their own groups.

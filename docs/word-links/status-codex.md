@@ -147,7 +147,7 @@
 
 Both passes and the full source and target checks are complete for these books. Counts compare the actual group spans in the first pass with the accepted review including follow-up changes. See [the chapter log](codex-ot/lsv/status.md) for decisions and the Psalm title handoff.
 
-- LSV Genesis 1–50, 1,533 verses. Kept 19,585 first-pass groups and replaced 60 with 73 for 19,658 final groups. 47 registered readings. Samaritan agreement at 4:8 and 37:36. The decisions at 31:53a and 49:10 remain uncertain. Check the LSV wording at 27:40 and 41:36.
+- LSV Genesis 1–50, 1,533 verses. Kept 19,583 first-pass groups and replaced 62 with 75 for 19,658 final groups. 47 registered readings. Samaritan agreement at 4:8 and 37:36. The decisions at 31:53a and 49:10 remain uncertain. Check the LSV wording at 27:40 and 41:36.
 - LSV Exodus 1–40, 1,213 verses. Kept 15,861 first-pass groups and replaced 42 with 64 for 15,925 final groups. 27 registered readings. Greek agreement at 8:23. Check the wording at 23:8, 26:9 and 29:2.
 - LSV Leviticus 1–27, 859 verses. Kept 11,411 first-pass groups and replaced 26 with 28 for 11,439 final groups. 23 registered readings. Samaritan agreement at 7:21. Greek agreement at 17:8, 10 and 13, with Samaritan agreement also at 17:13. The divergent words at 15:25 were left unlinked.
 - LSV Ruth 1–4, 85 verses. Kept 1,224 first-pass groups and replaced 17 with 14 for 1,238 final groups. 7 registered readings. Greek agreement at 4:20. No undecided registered readings.

@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Possessive phrases. The article stays with the possessive noun in Genesis 49:9 and both phrases at Numbers 11:31, matching Numbers 3:24, 17:2, 21:22 and 25:15. This changes the spans only.
 - Numbers 18–21, 118 installed verses. Both passes complete. 1,681 link groups. The peer revised decisions in 2 verses. Registered readings by decision: source-text (7).
 - Numbers 7–10, 174 installed verses. Both passes complete. 2,094 link groups. The peer revised decisions in 1 verse. Registered readings by decision: source-text (8).
 - Numbers 13–17, 182 installed verses. Both passes complete. 2,357 link groups. The peer revised decisions in 7 verses. Registered readings by decision: source-text (6).
