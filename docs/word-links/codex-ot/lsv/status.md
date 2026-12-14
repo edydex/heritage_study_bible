@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Numbers 31–36, 228 installed verses. Both passes complete. 2,581 link groups. The peer revised decisions in 1 verse. Registered readings by decision: follow-S (1), source-text (3).
 - Mount Hor. Corrected Numbers 20:22, 23, 25, 27 and 21:4 after comparing them with Numbers 33–34. The first noun is Hor (H2023), the second Mount (H2022). A preposition prefixed to Hor stays there.
 - Numbers 22–30, 289 installed verses. Both passes complete. 3,472 link groups. The peer revised decisions in 2 verses. Registered readings by decision: follow-S (1), source-text (10).
 - Possessive phrases. The article stays with the possessive noun in Genesis 49:9 and both phrases at Numbers 11:31, matching Numbers 3:24, 17:2, 21:22 and 25:15. This changes the spans only.
@@ -67,6 +68,9 @@ These places warrant an edition check. Each is present in the pinned eBible file
 
 - Numbers 3:22, 28 and 34 sum to 22,300. Verse 39 reads 22,000. Both LSV and the installed Hebrew have this difference. The link at 3:28 retains 8,600 as printed. The firstborn total in 3:43 and the redemption figures in 3:46–50 likewise retain their printed values.
 - [LSV Numbers 7:88](https://biblehub.com/lsv/numbers/7.htm) uses the same timing as 7:84. At 7:88 the [Hebrew word](https://biblehub.com/interlinear/numbers/7-88.htm) is אחרי, “after”. Both sides of that difference remain explicit gaps. The shared anointing phrase keeps its links.
+- In Numbers 24:7, only the alternate name Agag corresponds to the Hebrew name. The LSV’s Gog matches [Swete’s Greek text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg004/tlg0527.tlg004.1st1K-grc1.xml#L4645-L4649). That name falls outside the registered reading about the first two clauses.
+- At [LSV Numbers 35:28](https://biblehub.com/lsv/numbers/35.htm) the second city differs from the [Hebrew](https://biblehub.com/interlinear/numbers/35-28.htm) ארץ, “land”. The first city has its own link. The second and the unmatched Hebrew word have separate gap notes.
+- Checked all eleven occurrences of H2023 in this book against H2022. English “Mount Hor” reverses the Hebrew sequence. Numbers 26:1 combines two physical source references and 29:40 uses Num.30.1, leaving 30:1–16 aligned with Num.30.2–17.
 
 ### Reader handoff
 

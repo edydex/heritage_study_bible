@@ -1,0 +1,3 @@
+### Numbers 36 LSV first pass
+
+Checked all 13 verses. At 36:2 the second command is passive and the inheritance phrase reorders Zelophehad and our brother. The opening of 36:3 supplies if and given, and other has no adjective there, unlike another at 36:9. Both repeated which is theirs phrases keep the verb and possessor distinct. At 36:6 the two wishes and two wife phrases have separate anchors. At 36:7 the second tribe has a separate preposition, unlike 36:9. At 36:11 all five daughters are in the order printed here, and the fathers’ brothers phrase renders the single word for their uncles. At 36:12 to men is supplied. No qere or registered variant.

@@ -1,0 +1,3 @@
+### Numbers 32 LSV first semantic review
+
+Checked all 42 verses. Distinguished has [belonged] in v1 and possessive have in v4, both questions in v6, the written position and causative reading for discourage in v7, and the oath's negative force in v11. LSV follows the age condition in v11 and hastening in v17. V13 [for] goes with forty. In v32 [to] belongs to passing over, unlike directional Gilead at v39. V34 Dihon corresponds to the same Hebrew name as Dibon at v3. Atroth and Shophan are separate in v35, the two Beth names are hyphenated in v36. V38 reverses the two names phrases and supplies these in the second.
