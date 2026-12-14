@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Leviticus 13–15, 149 installed verses. Both passes complete. 2,083 link groups. The peer revised decisions in 5 verses. Registered readings by decision: source-text (3).
 - Preposition follow-up. In Genesis 21:2, 34:2, 34:9 and 49:1 “with” belongs to the verb and the personal pronoun to the object suffix. Leviticus 7:30 now links “as” with the wave offering as in 8:27, 8:29 and 9:21. Group counts are unchanged.
 - Leviticus 8–12, 135 installed verses. Both passes complete. 1,832 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (4).
 - Leviticus 4–7, 122 installed verses. Both passes complete. 1,699 link groups. The peer revised decisions in 1 verse. Registered readings by decision: follow-S (1), source-text (2).
@@ -44,6 +45,10 @@ These places warrant an edition check. Each is present in the pinned eBible file
 - At [23:8](https://biblehub.com/lsv/exodus/23.htm) LSV has “binds” where the [Hebrew verb](https://biblehub.com/interlinear/exodus/23-8.htm) ordinarily means to blind. See also the notes on [23:24](https://biblehub.com/interlinear/exodus/23-24.htm) and [23:27](https://biblehub.com/interlinear/exodus/23-27.htm).
 - At [26:9](https://biblehub.com/lsv/exodus/26.htm) the two mentions of six curtains have separate links. The second occurrence corresponds to [a singular noun and an ordinal](https://biblehub.com/interlinear/exodus/26-9.htm), the sixth curtain.
 - At [29:2](https://biblehub.com/lsv/exodus/29.htm) the single preparation with oil corresponds most closely to the second of [two Hebrew preparations](https://biblehub.com/interlinear/exodus/29-2.htm), based on the anointing verb. The preceding four words about mixing with oil remain an explicit gap.
+
+### Leviticus source check
+
+[LSV Leviticus 15:25](https://biblehub.com/lsv/leviticus/15.htm) has “within” where the [pointed Hebrew](https://biblehub.com/interlinear/leviticus/15-25.htm) has בלא, “not in”. Both sides of this difference remain unlinked. The installed text was left intact.
 
 ### Reader handoff
 
