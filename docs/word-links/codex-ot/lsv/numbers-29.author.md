@@ -1,0 +1,3 @@
+### Numbers 29 LSV first semantic review
+
+Checked each of the 40 verses, including Num.30.1 under displayed 29:40. Kept the two convocation and shouting clauses in v1 distinct. The duration in v12 carries [for] on seven. In each offering I followed the local animal order, numbers, prefixed conjunctions, and separate drink and grain offerings. V18 uses sheep where later formulas have lambs. LSV uses singular drink offering for the plural form in v31 and the ordinance where the Hebrew has a possessive suffix in v33. In v39 apart and from split across the two words. No listed witness or qere decisions.

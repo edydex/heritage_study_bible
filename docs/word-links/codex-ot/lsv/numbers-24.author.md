@@ -1,0 +1,3 @@
+### Numbers 24 LSV first pass
+
+Checked all 25 verses. At 24:7 the opening water and seed clauses retain the Hebrew, so num-24-7 is source-text. The later name difference falls outside that record. Only the printed alternative Agag suits the Hebrew, with than on its prefix and Gog and or left unlinked. At 24:17 has destroyed gives the Hebrew verb. The description of shut eyes at 24:3,15 is adjectival, unlike is blessed and is cursed on the passive participles at 24:9. With in 24:8 belongs on the arrows as instrument. In 24:19 One gives the subject of rules. At 24:23 the temporal infinitive with suffix carries when, does and this. The ships have no motion verb in 24:24.

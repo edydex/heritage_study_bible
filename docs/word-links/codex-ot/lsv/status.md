@@ -2,6 +2,8 @@
 
 ## Ready for spot-check
 
+- Mount Hor. Corrected Numbers 20:22, 23, 25, 27 and 21:4 after comparing them with Numbers 33–34. The first noun is Hor (H2023), the second Mount (H2022). A preposition prefixed to Hor stays there.
+- Numbers 22–30, 289 installed verses. Both passes complete. 3,472 link groups. The peer revised decisions in 2 verses. Registered readings by decision: follow-S (1), source-text (10).
 - Possessive phrases. The article stays with the possessive noun in Genesis 49:9 and both phrases at Numbers 11:31, matching Numbers 3:24, 17:2, 21:22 and 25:15. This changes the spans only.
 - Numbers 18–21, 118 installed verses. Both passes complete. 1,681 link groups. The peer revised decisions in 2 verses. Registered readings by decision: source-text (7).
 - Numbers 7–10, 174 installed verses. Both passes complete. 2,094 link groups. The peer revised decisions in 1 verse. Registered readings by decision: source-text (8).
