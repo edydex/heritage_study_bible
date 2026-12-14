@@ -10,3 +10,5 @@ Read all 28 installed Hebrew and Ukrainian verses and each link and gap, includi
 - 9:28 Ukrainian and Hebrew say four hundred and twenty talents. Pinned Swete 9:28 gives one hundred and twenty.
 
 Compiler and complete accounting checks passed for all 28 verses.
+
+Follow-up check by Codex lead and ukrk_ot_verify. In 9:26 each word of Червоне море now has its own anchor as in Numbers 14:25. The adjective corresponds to the second part of the traditional name, without identifying a Hebrew color term.
