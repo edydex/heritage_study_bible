@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Numbers 11–12, 51 installed verses. Both passes complete. 725 link groups. The peer revised decisions in 1 verse. Registered readings by decision: source-text (1).
 - Numbers 1–4, 188 installed verses. Both passes complete. 2,110 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (11).
 - Leviticus 26–27, 80 installed verses. Both passes complete. 991 link groups. The peer revised decisions in 1 verse. Registered readings by decision: source-text (1).
 - Leviticus 22–25, 155 installed verses. Both passes complete. 1,936 link groups. The peer revised decisions in 4 verses. Registered readings by decision: source-text (2).
