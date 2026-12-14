@@ -2,8 +2,9 @@
 
 ## Ready for spot-check
 
+- Preposition follow-up. In Genesis 21:2, 34:2, 34:9 and 49:1 “with” belongs to the verb and the personal pronoun to the object suffix. Leviticus 7:30 now links “as” with the wave offering as in 8:27, 8:29 and 9:21. Group counts are unchanged.
 - Leviticus 8–12, 135 installed verses. Both passes complete. 1,832 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (4).
-- Leviticus 4–7, 122 installed verses. Both passes complete. 1,699 link groups. The peer revised decisions in 1 verses. Registered readings by decision: follow-S (1), source-text (2).
+- Leviticus 4–7, 122 installed verses. Both passes complete. 1,699 link groups. The peer revised decisions in 1 verse. Registered readings by decision: follow-S (1), source-text (2).
 - Leviticus 1–3, 50 installed verses. Both passes complete. 667 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (2).
 - Exodus 35–40, 214 installed verses. Both passes complete. 2,542 link groups. The peer revised decisions in 6 verses. Registered readings by decision: source-text (2).
 - Exodus 28–34, 238 installed verses. Both passes complete. 3,238 link groups. The peer revised decisions in 7 verses. Registered readings by decision: source-text (3).
