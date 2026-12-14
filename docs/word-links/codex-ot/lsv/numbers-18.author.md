@@ -1,0 +1,3 @@
+### Numbers 18 LSV first pass
+
+Checked all 32 verses and all eleven H854 positions. In 18:1–2 each with you has its own anchor. At 18:6 they are precedes the noun a gift in an English nominal clause, while the following given renders נתנים. In 18:7 everything renders כל דבר. At 18:9–10 the plural noun in the superlative carries most, as in Leviticus 6:17. At 18:16 for five belongs to the count. At 18:17 the result as a fire offering stays together. The second continuous in 18:19 and the second to you are distinct. In 18:23 the emphatic pronoun after the Levite has no separate rendering. At 18:26 all three occurrences of tithe, and at 18:28 both raised offerings, have separate Hebrew anchors.

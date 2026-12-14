@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Numbers 18–21, 118 installed verses. Both passes complete. 1,681 link groups. The peer revised decisions in 2 verses. Registered readings by decision: source-text (7).
 - Numbers 7–10, 174 installed verses. Both passes complete. 2,094 link groups. The peer revised decisions in 1 verse. Registered readings by decision: source-text (8).
 - Numbers 13–17, 182 installed verses. Both passes complete. 2,357 link groups. The peer revised decisions in 7 verses. Registered readings by decision: source-text (6).
 - Numbers 5–6, 58 installed verses. Both passes complete. 781 link groups. The peer revised decisions in 1 verse. Registered readings by decision: none.
