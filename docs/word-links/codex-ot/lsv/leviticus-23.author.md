@@ -1,0 +1,3 @@
+### Leviticus 23 LSV first semantic review
+
+Read all 44 UXLC and LSV verses, keeping each occurrence of a date, proclamation or offering separate. Vv2,4,37 omit the Hebrew resumed object after the relative. V2 הם and v27 הוא carry copulas, whereas vv3,28,32,36 retain subject pronouns. Each prohibition of work renders כל and לא together as “no.” V17 supplies a counting unit with bread. First-fruits has an actual source term there and in v20. At lev-23-18 the “perfect ones” describes the lambs and has an explicit source. LSV has no second qualification added as in G/S. In vv27,32 keep reflexive “yourselves” on נפשתיכם. V41 uses חג for the first celebration but only the verb חגג for the second. V44 attaches “concerning” to the speech verb.
