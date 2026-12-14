@@ -2,6 +2,8 @@
 
 ## Ready for spot-check
 
+- A consistency check with Deuteronomy 1–4 separated identifiable name components in Genesis, Exodus, Numbers and Ruth. The 46 additional groups include repeated Beth-Lehem, Beer-Sheba, Padan-Aram, Poti-Pherah, Kadesh-Barnea, Pi-Hahiroth, Ba‘al-Peor and Ba‘al-Zephon. A name at a textual difference keeps the gap, as in Numbers 33:8. At Exodus 12:46 the partitive now includes “[any] of”. Earlier batch counts describe the initial reviews.
+- Deuteronomy 1–4, 161 installed verses. Both passes complete. 2,364 link groups. The peer revised decisions in 3 verses. Registered readings by decision: source-text (3).
 - Numbers 31–36, 228 installed verses. Both passes complete. 2,581 link groups. The peer revised decisions in 1 verse. Registered readings by decision: follow-S (1), source-text (3).
 - Mount Hor. Corrected Numbers 20:22, 23, 25, 27 and 21:4 after comparing them with Numbers 33–34. The first noun is Hor (H2023), the second Mount (H2022). A preposition prefixed to Hor stays there.
 - Numbers 22–30, 289 installed verses. Both passes complete. 3,472 link groups. The peer revised decisions in 2 verses. Registered readings by decision: follow-S (1), source-text (10).
@@ -41,7 +43,7 @@ The first drafts used the installed Hebrew and LSV text with registered BSB link
 
 ### Genesis ready for spot-check
 
-Both passes cover all 50 chapters and 1,533 installed rows. The peer checks revised 26 verses in the original batches and one more in a consistency check. In 11:9 the bracketed subject of “has called” now matches the same construction in 25:30, 29:34 and 50:11. A subsequent number check separated directly corresponding number words in fifteen verses. The resulting 19,658 link groups and explicit gaps account for 20,612 Hebrew and 38,693 English words, including the shared rows in chapters 8, 10 and 35. Of 47 registered decisions, 43 retain the installed source, 4:8 and 37:36 agree with the Samaritan reading with additional Greek support, and 31:53a and 49:10 remain uncertain. Agreement describes the wording and does not establish which witness the translators consulted.
+Both passes cover all 50 chapters and 1,533 installed rows. The peer checks revised 26 verses in the original batches and one more in a consistency check. In 11:9 the bracketed subject of “has called” now matches the same construction in 25:30, 29:34 and 50:11. A subsequent number check separated directly corresponding number words in fifteen verses. The resulting 19,687 link groups and explicit gaps account for 20,612 Hebrew and 38,693 English words, including the shared rows in chapters 8, 10 and 35. Of 47 registered decisions, 43 retain the installed source, 4:8 and 37:36 agree with the Samaritan reading with additional Greek support, and 31:53a and 49:10 remain uncertain. Agreement describes the wording and does not establish which witness the translators consulted.
 
 Two high-priority wording checks for the edition owner are recorded in the links.
 
@@ -52,7 +54,7 @@ Both readings are already in the checked-in eBible source and remain unchanged. 
 
 ### Exodus ready for spot-check
 
-All 40 chapters and 1,213 installed verses have both passes. The 15,925 groups and explicit gaps account for 16,713 Hebrew and 32,184 LSV words. Of 27 registered decisions, 26 agree with the installed source. At 8:23 “a division” agrees with the registered Greek wording. The two sides remain separate at that location. At 12:27–28 the people's response stays anchored to the end of the preceding Hebrew verse.
+All 40 chapters and 1,213 installed verses have both passes. The 15,929 groups and explicit gaps account for 16,713 Hebrew and 32,184 LSV words. Of 27 registered decisions, 26 agree with the installed source. At 8:23 “a division” agrees with the registered Greek wording. The two sides remain separate at that location. At 12:27–28 the people's response stays anchored to the end of the preceding Hebrew verse.
 
 These places warrant an edition check. Each is present in the pinned eBible file as well as in the linked edition. The LSV text remains unchanged.
 

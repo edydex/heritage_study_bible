@@ -1,0 +1,5 @@
+### Deuteronomy 1 LSV independent semantic review
+
+Read all 46 pairs in order. The lone Suph in 1:1 has H5489, distinct from H5488 in the two-part Red Sea at 1:40. Verified each component of Di-Zahab, Mount Seir, both Kadesh-Barnea mentions, and the inverted Euphrates River. At 1:17 הוא carries “is”, and מכם contributes the force of “too” as in Exodus 18:18. At 1:22 the word brought back introduces its subject with “[concerning]”, and בה recurs in English as “in” and “into it”. The suffix of ינחלנה at 1:38 accounts for “[it]”, unlike the supply at 1:25. In 1:32 I moved “are” to אינכם, parallel to איננו with “is not” before “deeper” at Leviticus 13:34. LSV uses “steadfast” as an adjective. In 1:39 “They are” renders a singular verb with a collective antecedent, and 1:41 “his” belongs to the suffix on מלחמתו. The duration at 1:46 matches Numbers 20:15. No reference shifts, qere or registered witness differences.
+
+Strict compilation and installed-source checks passed 46/46 verses and 631 link groups.

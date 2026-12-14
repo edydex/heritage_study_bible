@@ -1,0 +1,3 @@
+### Deuteronomy 1 LSV first semantic review
+
+Checked all 46 verses, including both kings, their cities, directional endings and the cited speaker changes. Di-Zahab, Mount Seir, Kadesh-Barnea, Euphrates River and Red Sea retain separate corresponding words. The travel verbs in v2 and several copulas are English additions. V17 has the pronoun functioning as copula and the comparative too on מכם as in Exodus 18:18. V19 through follows go, v22 concerning specifies the content of word and the single locative בה is expressed twice. V25 adds an object while v38 [it] corresponds to a suffix. The oath has negative force at v35. Kept the possessive of v41 on the suffix of the Hebrew word for war. No listed qere or witness decisions.

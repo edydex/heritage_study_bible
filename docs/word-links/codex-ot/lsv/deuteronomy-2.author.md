@@ -1,0 +1,3 @@
+### Deuteronomy 2 LSV first semantic review
+
+Checked all 37 verses with the installed Hebrew, including directional endings, named mountains and brooks, both way occurrences in v27 and the separate possess imperatives in v31. The partitive [any] follows prefixed מן in vv5,9,19. The second causal כי in v5 lacks a separate conjunction. V18 even marks an apposition in English. In v24 [it] has no suffix, unlike v19. LSV has your God in v30 and the Hebrew construction and anything which in v37, where an additional [not] is supplied rather than a second source negative. V33 his sons follows the plural qere בניו at written בנו. In v36 the last [is] belongs to the Hebrew verb, with the other two copulas supplied.

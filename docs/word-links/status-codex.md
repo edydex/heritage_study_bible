@@ -147,12 +147,12 @@
 
 Both passes and the full source and target checks are complete for these books. Counts compare the actual group spans in the first pass with the accepted review including follow-up changes. See [the chapter log](codex-ot/lsv/status.md) for decisions and the Psalm title handoff.
 
-- LSV Genesis 1–50, 1,533 verses. Kept 19,583 first-pass groups and replaced 62 with 75 for 19,658 final groups. 47 registered readings. Samaritan agreement at 4:8 and 37:36. The decisions at 31:53a and 49:10 remain uncertain. Check the LSV wording at 27:40 and 41:36.
-- LSV Exodus 1–40, 1,213 verses. Kept 15,861 first-pass groups and replaced 42 with 64 for 15,925 final groups. 27 registered readings. Greek agreement at 8:23. Check the wording at 23:8, 26:9 and 29:2.
+- LSV Genesis 1–50, 1,533 verses. Kept 19,554 first-pass groups and replaced 91 with 133 for 19,687 final groups. 47 registered readings. Samaritan agreement at 4:8 and 37:36. The decisions at 31:53a and 49:10 remain uncertain. Check the LSV wording at 27:40 and 41:36.
+- LSV Exodus 1–40, 1,213 verses. Kept 15,856 first-pass groups and replaced 47 with 73 for 15,929 final groups. 27 registered readings. Greek agreement at 8:23. Check the wording at 23:8, 26:9 and 29:2.
 - LSV Leviticus 1–27, 859 verses. Kept 11,411 first-pass groups and replaced 26 with 28 for 11,439 final groups. 23 registered readings. Samaritan agreement at 7:21. Greek agreement at 17:8, 10 and 13, with Samaritan agreement also at 17:13. The divergent words at 15:25 were left unlinked.
-- LSV Ruth 1–4, 85 verses. Kept 1,224 first-pass groups and replaced 17 with 14 for 1,238 final groups. 7 registered readings. Greek agreement at 4:20. No undecided registered readings.
+- LSV Ruth 1–4, 85 verses. Kept 1,217 first-pass groups and replaced 24 with 28 for 1,245 final groups. 7 registered readings. Greek agreement at 4:20. No undecided registered readings.
 - LSV Jonah 1–4, 48 verses. Kept 667 first-pass groups with no changes. 3 registered readings. All three decisions follow the installed source. The fish clause uses 1:17, physical Hebrew Jonah 2:1.
-- LSV Numbers 1–36, 1,288 verses. Kept 15,759 first-pass groups and replaced 40 with 42 for 15,801 final groups. Of 48 registered readings, 46 follow the installed Hebrew and two agree with the Samaritan reading (26:39, 33:8). See the chapter log for 3:28 and 39, 7:88, 24:7 and 35:28. Displayed Numbers 29:40 uses Num.30.1.
+- LSV Numbers 1–36, 1,288 verses. Kept 15,753 first-pass groups and replaced 46 with 54 for 15,807 final groups. Of 48 registered readings, 46 follow the installed Hebrew and two agree with the Samaritan reading (26:39, 33:8). See the chapter log for 3:28 and 39, 7:88, 24:7 and 35:28. Displayed Numbers 29:40 uses Num.30.1.
 
 ## Findings for Claude
 

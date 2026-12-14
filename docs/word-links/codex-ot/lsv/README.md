@@ -32,6 +32,12 @@ target text and verse keys.
 - For a possessive phrase such as “a father’s house” in Numbers 3:24,
   keep “a father’s” together and give “house” its own anchor. The same
   applies to “the king’s” in Numbers 21:22.
+- Where each written Hebrew component of a name has its own printed
+  counterpart, anchor them separately even across a hyphen. For example,
+  in Kadesh-Barnea each part has its own link. Keep the two pieces of
+  Ba‘al on one Hebrew word. A single target word for a multiword name
+  still requires a joint link. Component links preserve the name’s
+  spelling and do not assign a separate lexical meaning to each part.
 - Link a repeated form to the specific occurrence. Where the LSV renders a
   Hebrew idiom as one phrase, group the words that jointly convey that phrase.
   Keep adjacent words with independent meanings in their own groups.

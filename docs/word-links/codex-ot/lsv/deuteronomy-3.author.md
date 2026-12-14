@@ -1,0 +1,3 @@
+### Deuteronomy 3 LSV first pass
+
+Checked all 29 verses against Deut.3.1–29. No qere or registered variant. In 3:1 at identifies the site of coming out. In 3:9 the two names for Hermon follow their separate verbs. At 3:11 the question has no verb, so the copula is supplied, and length and breadth each have their own cubit word. The first which in 3:12 and namely in 3:14 are supplied. Each part of Havoth-Jair has an anchor. In 3:16 Arnon follows Brook but Jabbok precedes it in Hebrew. In 3:17 the second Sea and the Salt are distinct, with the sun-rising on מזרחה. Both spellings of Joshua at 3:21 and 3:28 use the respective printed forms. At 3:26 the prohibition differs from the declaration at 3:27. At 3:29 Beth and Peor remain separate.
