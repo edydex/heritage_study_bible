@@ -139,3 +139,18 @@ test('Spanish OT keeps the Hebrew chapter shift and both words for será quemada
   await expect(dialog.locator('[data-studied-source-reference]')).toHaveText('Hebrew Lev 6:23')
   await expect(dialog.getByLabel('Verse wording')).toHaveValue('BES')
 })
+
+test('Spanish OT distinguishes Deuel in Numbers 1:14 from the different Hebrew name in 2:14', async ({ page }) => {
+  await page.goto('/#/numbers/1/14?t=BES,ORIGINAL')
+  const name = word(page, 'BES', 14, /^Deuel$/)
+  await name.click()
+  const source = paired(page, 'ORIGINAL', 14)
+  await expect(source).toHaveCount(1)
+  expect((await source.textContent()).replace(/[^א-ת]/g, '')).toBe('דעואל')
+  await page.goto('/#/numbers/2/14?t=BES,ORIGINAL')
+  await expect(name).toHaveAttribute('data-word-paired', 'false')
+  await word(page, 'BES', 14, /^Eliasaf$/).click()
+  await expect(source).toHaveCount(1)
+  expect((await source.textContent()).replace(/[^א-ת]/g, '')).toBe('אליסף')
+  await expect(name).toHaveAttribute('aria-pressed', 'false')
+})
