@@ -1,0 +1,3 @@
+# BES Leviticus 10 · author review
+
+Checked all 20 verses. In 1 the two fires and the two Spanish negatives have different anchors. In 6 the repeated negative purpose and the divine name supplied with anger are distinct from the explicit name at the end. In 12–14 the explicit copular pronoun, the recipients and their portion have separate anchors. The sons in the second half of 14 are expressed collectively by the dative. In 15 the breast is named three times, the thigh twice. In 16 the emphatic search is a single group. In 17 and 18 checked the pronouns separately from the supplied subject and the expanded offering. No registered variant or qere.

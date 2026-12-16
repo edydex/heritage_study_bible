@@ -1,17 +1,17 @@
 # BES Old Testament progress
 
-Both passes cover 108 of 929 chapters and 3,117 of 23,145 numbered verses. The remaining 20,028 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 126 of 929 chapters and 3,744 of 23,145 numbered verses. The remaining 19,401 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Genesis | 1–50 | 1,533 | 17,458 | 17,360 | 116 | 98 | 30,118 | 1,595 |
 | Exodus | 1–40 | 1,213 | 14,282 | 14,112 | 158 | 170 | 25,336 | 1,354 |
-| Leviticus | 1–9 | 232 | 2,896 | 2,875 | 22 | 21 | 5,537 | 308 |
+| Leviticus | 1–27 | 859 | 10,291 | 10,184 | 107 | 107 | 19,278 | 1,034 |
 | Ruth | 1–4 | 85 | 1,120 | 1,111 | 10 | 9 | 1,981 | 153 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 67,575 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 82,042 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -36,6 +36,11 @@ Each of the 67,575 Spanish words has a recorded correspondence or a gap reason. 
 - `exod-8-3` · follow-G
 - `exod-8-23` · follow-G
 - `exod-14-25` · follow-S
+- `lev-14-31` · uncertain
+- `lev-16-1` · uncertain
+- `lev-17-8` · follow-G
+- `lev-17-10` · follow-G
+- `lev-17-13` · follow-G
 - `ruth-4-4` · follow-G
 - `ruth-4-20` · follow-G
 - `jonah-2-4` · follow-G
