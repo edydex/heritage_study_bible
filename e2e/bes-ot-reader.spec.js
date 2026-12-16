@@ -124,3 +124,18 @@ test('Spanish OT keeps a motion verb from Exodus 36:4 on the following Spanish r
   await expect(paired(page, 'BES', 5)).toHaveText(['fueron', 'a'])
   await expect(paired(page, 'BES', 4)).toHaveCount(0)
 })
+
+test('Spanish OT keeps the Hebrew chapter shift and both words for será quemada', async ({ page }) => {
+  await page.goto('/#/leviticus/6/30?t=BES,ORIGINAL')
+  await word(page, 'BES', 30, /^quemada$/).click()
+  const source = paired(page, 'ORIGINAL', 30)
+  await expect(source).toHaveCount(2)
+  expect((await source.allTextContents()).map(s => s.replace(/[^א-ת]/g, ''))).toEqual(['באש', 'תשרף'])
+  await source.last().click()
+  await expect(paired(page, 'BES', 30)).toHaveText(['será', 'quemada'])
+  await expect(word(page, 'BES', 30, /^completo$/)).toHaveAttribute('data-word-paired', 'false')
+  await source.last().press('Shift+Enter')
+  const dialog = page.getByRole('dialog', { name: /Word study/ })
+  await expect(dialog.locator('[data-studied-source-reference]')).toHaveText('Hebrew Lev 6:23')
+  await expect(dialog.getByLabel('Verse wording')).toHaveValue('BES')
+})
