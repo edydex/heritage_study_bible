@@ -76,3 +76,38 @@ test('Spanish OT Jonah keeps a moved verb attached to the beginning of the next 
   await expect(paired(page, 'ORIGINAL', 2)).toHaveCount(1)
   await expect(paired(page, 'ORIGINAL', 1)).toHaveCount(0)
 })
+
+test.describe('Spanish OT on a phone', () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
+  test('holding the second half of an Aramaic name opens just that word in Spanish Word Study', async ({ page }) => {
+    await page.goto('/#/genesis/31/47?t=BES,ORIGINAL')
+    const first = word(page, 'BES', 47, /^Jegar$/)
+    const second = word(page, 'BES', 47, /^sahaduta$/)
+    await first.tap()
+    const selected = paired(page, 'ORIGINAL', 47)
+    await expect(selected).toHaveCount(1)
+    expect((await selected.textContent()).replace(/[^א-ת]/g, '')).toBe('יגר')
+    await second.tap()
+    await expect(selected).toHaveCount(1)
+    expect((await selected.textContent()).replace(/[^א-ת]/g, '')).toBe('שהדותא')
+    const rect = await second.boundingBox()
+    const touch = await page.context().newCDPSession(page)
+    const dialog = page.getByRole('dialog', { name: /Word study/ })
+    try {
+      await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [
+        { x: rect.x + rect.width / 2, y: rect.y + rect.height / 2, id: 1 },
+      ] })
+      await expect(dialog).toBeVisible()
+    } finally {
+      await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+      await touch.detach()
+    }
+    await expect(dialog.getByLabel('Verse wording')).toHaveValue('BES')
+    await expect(dialog.locator('h3')).toContainText('H3026 b')
+    await expect(dialog.locator('h3')).toContainText('Aramaic')
+    await expect(dialog.locator('[data-occurrence-translation="BES"] mark')).toHaveText('sahaduta')
+    await dialog.getByRole('button', { name: 'Close word study' }).tap()
+    await expect(second).toHaveAttribute('aria-pressed', 'true')
+    await expect(first).toHaveAttribute('aria-pressed', 'false')
+  })
+})
