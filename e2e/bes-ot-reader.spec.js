@@ -111,3 +111,16 @@ test.describe('Spanish OT on a phone', () => {
     await expect(first).toHaveAttribute('aria-pressed', 'false')
   })
 })
+
+test('Spanish OT keeps a motion verb from Exodus 36:4 on the following Spanish row', async ({ page }) => {
+  await page.goto('/#/exodus/36/5?t=BES,ORIGINAL')
+  const motion = word(page, 'BES', 5, /^fueron$/)
+  await motion.click()
+  const selected = paired(page, 'ORIGINAL', 4)
+  await expect(selected).toHaveCount(1)
+  expect((await selected.textContent()).replace(/[^א-ת]/g, '')).toBe('ויבאו')
+  await expect(paired(page, 'ORIGINAL', 5)).toHaveCount(0)
+  await selected.click()
+  await expect(paired(page, 'BES', 5)).toHaveText(['fueron', 'a'])
+  await expect(paired(page, 'BES', 4)).toHaveCount(0)
+})

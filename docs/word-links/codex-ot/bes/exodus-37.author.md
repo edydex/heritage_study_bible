@@ -1,0 +1,3 @@
+# BES Exodus 37 · author review
+
+Checked 29 verses and compared the ark, table and lampstand instructions in chapter 25 and altar in 30. The final paired ends in 8, including written קצוותו read קְצוֹתָיו, are not restated by BES. The common verb of making supplies the initial and participial expressions there. In 9 and 19 kept the added Spanish possessives separate from the unsuffixed Hebrew words. In 17 linked the restated metal to the first occurrence under rule 32. In 21 BES gives the position of the bud once, unlike the enumeration in 25:35. In 25 the verbal anchor for forming a single piece is explicit.
