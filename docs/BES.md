@@ -20,6 +20,12 @@ The publisher does not identify a specific Greek edition in the supplied metadat
 
 The upstream word tags need independent review. In Genesis 1:2 the same Hebrew identifier H5921 is attached to many unrelated Spanish words. The importer strips the tags. Spanish word-form lookup preserves stress and ñ. Greek and Hebrew occurrences can show BES verse context.
 
+### Old Testament links
+
+Open BES beside Original languages in the Old Testament. Chapters with two completed reviews show Spanish and Hebrew word matches. Tap to compare words or hold one to open Word Study. For example, in Genesis 2:5 the first Dios points to the end of Hebrew 2:4 and the second to Hebrew 2:5. In Psalm 23 the title and opening line have separate links. Pending chapters retain Spanish reading and word lookup. Word Study shows verse context without highlights wherever a checked correspondence is unavailable.
+
+See the [book and chapter list](word-links/codex-ot/bes/status.md) and [review procedure](word-links/codex-ot/bes/README.md). A recorded gap can reflect supplied wording, a difference between editions or an unresolved match.
+
 ### Reviewed New Testament links
 
 Select BES beside Original languages (Nestle 1904) or a supported NT translation. Tap a paired word to see both sides, or hold it for its Greek lemma. A Spanish word without a match opens Spanish word-form lookup. For example, Colossians 1:13 (`/#/colossians/1/13?t=BES,ORIGINAL`) pairs **libró** with **ἐρύσατο**. The blood phrase in the next verse has no corresponding words in this Greek edition. In 3 John the last eleven Greek words are numbered 1:15 and the Spanish greeting is part of 1:14. Their links retain those two different references. The existing Romans and Colossians grammar pilot uses the actual linked Greek occurrence.

@@ -1,3 +1,4 @@
+import spanishOT from './besOtReviewedChapters.json'
 import spanishChapters from './besReviewedChapters.json'
 import { splitParagraphText } from '../utils/verseLayout'
 import { projectPsalmTitleLinks } from '../services/psalmTitleLinks'
@@ -37,7 +38,7 @@ export function storeGreekSource(id) {
 const translationLinks = new Map()
 
 export function hasSpanishWordLinks(book, chapter) {
-  return spanishChapters[book]?.includes(chapter) ?? false
+  return Boolean(spanishOT[book]?.[chapter] || spanishChapters[book]?.includes(chapter))
 }
 
 export const greekWordLinkTranslations = ['BSB', 'LSV', 'KJV', 'SYNO-W', 'UKRK', 'BES']
@@ -65,7 +66,7 @@ export function loadGreekWordLinks(book, targetId = 'BSB') {
 }
 
 export const HEBREW_SOURCE_REVISION = '3d15126fb1ef74867fc1434be1942e837932691f'
-export const hebrewWordLinkTranslations = ['BSB', 'SYNO-W', 'UKRK']
+export const hebrewWordLinkTranslations = ['BSB', 'SYNO-W', 'UKRK', 'BES']
 export const OT_WORD_LINKS_NOTE = 'Word links for the Old Testament come from Berean’s translation tables and are not yet reviewed.'
 export const OT_WORD_LINKS_REVIEWED_NOTE = 'Word links in this chapter start from Berean’s translation tables and are reviewed.'
 // Old Testament files are compact: a group omits its id (its index in the
@@ -87,12 +88,30 @@ export function expandCompactWordLinks(data) {
   return { ...data, verses }
 }
 
+// A stale or partial resource cannot introduce unreviewed Spanish chapters.
+// Check the original verse positions before splitting Psalm headings for display.
+function checkSpanishOt(data, book) {
+  const approved = spanishOT[book]
+  const reject = () => { throw new Error('Spanish OT word links do not match the reviewed chapters.') }
+  if (!approved || data.status !== 'reviewed' || !data.verses) reject()
+  let count = 0
+  for (const [chapter, review] of Object.entries(approved)) {
+    for (let verse = 1; verse <= review.verses; verse++) {
+      const entry = data.verses[chapter + ':' + verse]
+      if (entry?.review?.completeAccounting !== true || entry.review.sha256 !== review.sha256) reject()
+      count++
+    }
+  }
+  if (count !== Object.keys(data.verses).length) reject()
+}
+
 // Old Testament word links, one file per book and translation. They pin the
 // installed Hebrew edition; the exact verse texts are checked per verse. A
 // translation's book without a file (404) has no links yet: the error says
 // so, and the reader shows the chapter without links instead of an error.
 export function loadHebrewWordLinks(book, targetId = 'BSB') {
   if (!hebrewWordLinkTranslations.includes(targetId) || !hebrewOriginalBooks[book]) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+  if (targetId === 'BES' && !spanishOT[book]) return Promise.resolve(null)
   const key = `OT:${targetId}:${book}`
   if (!translationLinks.has(key)) {
     const request = fetch(`${import.meta.env.BASE_URL}data/original-languages/${targetId.toLowerCase()}-ot-word-links/${hebrewOriginalBooks[book]}`)
@@ -104,6 +123,7 @@ export function loadHebrewWordLinks(book, targetId = 'BSB') {
       .then(data => {
         if (data.schemaVersion !== 1 || data.sourceId !== 'WLC-OSHB' || data.targetId !== targetId || data.book !== book
           || data.provenance?.hebrewRevision !== HEBREW_SOURCE_REVISION) throw new Error('Word mapping source does not match.')
+        if (targetId === 'BES') checkSpanishOt(data, book)
         return projectPsalmTitleLinks(expandCompactWordLinks(data), targetId)
       }).catch(error => { if (!error.notInstalled) translationLinks.delete(key); throw error })
     translationLinks.set(key, request)

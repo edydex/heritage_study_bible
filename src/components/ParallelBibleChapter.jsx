@@ -149,11 +149,11 @@ function ParallelBibleChapter({
   const linkTranslations = [...greekWordLinkTranslations, 'ORIGINAL']
   // Old Testament: the translation's links beside the Hebrew column, where
   // that book's link file is installed.
-  const hebrewLinks = hebrew && hebrewWordLinkTranslations.includes(primaryTranslationId)
-    && missingLinks !== `${primaryTranslationId}:${bookName}`
   const spanishChapter = primaryTranslationId === 'BES' ? primaryChapter : secondaryTranslationId === 'BES' ? secondaryChapter : null
   const spanishLinks = primaryTranslationId === 'BES' ? alignment?.primary : alignment?.secondary
-  const spanishPending = source.id === 'N1904' && spanishChapter && !hasSpanishWordLinks(bookName, primaryChapter.number)
+  const spanishPending = (hebrew || source.id === 'N1904') && spanishChapter && !hasSpanishWordLinks(bookName, primaryChapter.number)
+  const hebrewLinks = hebrew && !spanishPending && hebrewWordLinkTranslations.includes(primaryTranslationId)
+    && missingLinks !== `${primaryTranslationId}:${bookName}`
   const canLink = hebrewLinks || (source.id === 'N1904' && !spanishPending
     && linkTranslations.includes(primaryTranslationId) && linkTranslations.includes(secondaryTranslationId))
   useEffect(() => {
@@ -442,14 +442,14 @@ function ParallelBibleChapter({
           {!selectionMode && <p className="mt-2 text-xs">Tap a word to highlight its match in both columns. Hold it, or choose Study word, for occurrences.</p>}
           {russianChapter && alignment && <p className="mt-1 text-xs" data-russian-link-coverage="true">Russian Synodal: {reviewedVerseCount(russianChapter, russianLinks)} of {russianChapter.verses.length} verses in this chapter have reviewed word links.</p>}
           {ukrainianChapter && alignment && <p className="mt-1 text-xs">{UKRK_DISPLAY_ABBR}: {reviewedUkrainianVerses} of {ukrainianChapter.verses.length} verses have reviewed word links.</p>}
-          {spanishChapter && alignment && <p className="mt-1 text-xs" data-spanish-link-coverage>BES · {reviewedVerseCount(spanishChapter, spanishLinks)} of {spanishChapter.verses.length} verses reviewed. Words without a Greek counterpart stay unlinked.</p>}
+          {spanishChapter && alignment && <p className="mt-1 text-xs" data-spanish-link-coverage>BES · {reviewedVerseCount(spanishChapter, spanishLinks)} of {spanishChapter.verses.length} verses reviewed. Words without a {hebrew ? 'Hebrew or Aramaic' : 'Greek'} counterpart stay unlinked.</p>}
           {original && ((ukrainianChapterReviewed && referencesDiffer(ukrainianChapter, ukrainianLinks)) || referencesDiffer(spanishChapter, spanishLinks)) && <p className="mt-1 text-xs">Both editions keep their own verse numbers. Select a word to see its linked verse in the other column.</p>}
-          {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Linked words share a color and pattern across both columns. Nearby matches favor distinct colors and textures. B&W mode uses underline patterns. Hold a word, or press Shift+Enter, for word study.</p>{hebrew && <p className="mt-1">BSB links start from Berean’s translation tables and are reviewed. Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}{!hebrew && <p className="mt-1">BSB uses Berean’s translation tables and reviewed repairs. KJV uses CrossWire’s published tags with verse-by-verse corrections. LSV, BES, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}</details>}
+          {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Linked words share a color and pattern across both columns. Nearby matches favor distinct colors and textures. B&W mode uses underline patterns. Hold a word, or press Shift+Enter, for word study.</p>{hebrew && <p className="mt-1">BSB links start from Berean’s translation tables and are reviewed. BES, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}{!hebrew && <p className="mt-1">BSB uses Berean’s translation tables and reviewed repairs. KJV uses CrossWire’s published tags with verse-by-verse corrections. LSV, BES, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}</details>}
           {selectionMode && showWordLinks && <p className="mt-1 text-xs">Word links pause while selecting verses.</p>}
         </> : spanishPending ? (
           <p className="mt-1 text-xs" data-word-links-unavailable>Spanish word links will appear here after this chapter passes both reviews. Hold a word in either column to study its occurrences.</p>
         ) : spanishChapter && hebrew ? (
-          <p className="mt-1 text-xs" data-word-links-unavailable>Spanish word links are unavailable for the Old Testament. Hold a word in either column to study its occurrences.</p>
+          <p className="mt-1 text-xs" data-word-links-unavailable>Spanish word links are unavailable for this book. Hold a word in either column to study its occurrences.</p>
         ) : textusReceptus ? <p className="mt-1 text-xs" data-word-links-unavailable>Word links are not available for the Textus Receptus yet.</p>
           : !separateOriginal && <p className="mt-1 text-xs">{hebrew ? 'Tap a Hebrew or Aramaic word, then choose Study word (or hold it), to find its source lemma throughout the Old Testament, including inflected forms. Strong’s identifiers follow OSHB. This translation has no word links in this book yet.' : 'Word links are available in reviewed Greek New Testament passages. Tap a word, then choose Study word (or hold it), for occurrences.'}</p>}
         {linkError && <p role="status" className="mt-2">{linkError} <button className="underline" onClick={() => setLinkRetry(value => value + 1)}>Retry links</button></p>}
