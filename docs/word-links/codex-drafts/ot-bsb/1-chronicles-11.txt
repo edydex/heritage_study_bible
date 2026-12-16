@@ -1,0 +1,765 @@
+# Old Testament BSB review: 1 Chronicles 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַיִּקָּבְצ֧וּ כָֽל־יִשְׂרָאֵ֛ל אֶל־דָּוִ֖יד חֶבְר֣וֹנָה לֵאמֹ֑ר הִנֵּ֛ה עַצְמְךָ֥ וּֽבְשָׂרְךָ֖ אֲנָֽחְנוּ׃
+TOK: 0:וַיִּקָּבְצ֧וּ 1:כָֽל־ 2:יִשְׂרָאֵ֛ל 3:אֶל־ 4:דָּוִ֖יד 5:חֶבְר֣וֹנָה 6:לֵאמֹ֑ר 7:הִנֵּ֛ה 8:עַצְמְךָ֥ 9:וּֽבְשָׂרְךָ֖ 10:אֲנָֽחְנוּ׃
+EN: Then all Israel came together to David at Hebron and#0 said, “Here we are, your own flesh and#1 blood.
+g 0 = Then + came together
+g 1 = all
+g 2 = Israel
+g 3 = to
+g 4 = David
+g 5 = at Hebron
+g 6 = and#0 said
+g 7 = Here
+g 10 = we
+g 8 9 = your own flesh and blood // The two Hebrew nouns “your bone and your flesh” form the English kinship idiom.
+t are = Supplied copula in “Here we are”; the Hebrew prints the presentative and “we.”
+
+@ 11:2
+HE: גַּם־תְּמ֣וֹל גַּם־שִׁלְשׁ֗וֹם גַּ֚ם בִּהְי֣וֹת שָׁא֣וּל מֶ֔לֶךְ אַתָּ֛ה הַמּוֹצִ֥יא וְהַמֵּבִ֖יא אֶת־יִשְׂרָאֵ֑ל וַיֹּאמֶר֩ יְהוָ֨ה אֱלֹהֶ֜יךָ לְךָ֗ אַתָּ֨ה תִרְעֶ֤ה אֶת־עַמִּי֙ אֶת־יִשְׂרָאֵ֔ל וְאַתָּה֙ תִּהְיֶ֣ה נָגִ֔יד עַ֖ל עַמִּ֥י יִשְׂרָאֵֽל׃
+TOK: 0:גַּם־ 1:תְּמ֣וֹל 2:גַּם־ 3:שִׁלְשׁ֗וֹם 4:גַּ֚ם 5:בִּהְי֣וֹת 6:שָׁא֣וּל 7:מֶ֔לֶךְ 8:אַתָּ֛ה 9:הַמּוֹצִ֥יא 10:וְהַמֵּבִ֖יא 11:אֶת־ 12:יִשְׂרָאֵ֑ל 13:וַיֹּאמֶר֩ 14:יְהוָ֨ה 15:אֱלֹהֶ֜יךָ 16:לְךָ֗ 17:אַתָּ֨ה 18:תִרְעֶ֤ה 19:אֶת־ 20:עַמִּי֙ 21:אֶת־ 22:יִשְׂרָאֵ֔ל 23:וְאַתָּה֙ 24:תִּהְיֶ֣ה 25:נָגִ֔יד 26:עַ֖ל 27:עַמִּ֥י 28:יִשְׂרָאֵֽל׃
+EN: Even in times past, while Saul was king, you#0 were the#0 one who led Israel#0 out and#0 brought them#0 back. And the#1 LORD your God said, ‘You will#0 shepherd My people Israel#1, and#1 you#1 will#1 be ruler over them#1.’”
+g 7 = king
+g 8 = you#0
+g 13 = And + said
+g 14 = the#1 LORD
+g 15 = your God
+g 17 = You
+g 18 = will#0 shepherd
+g 20 = My people
+g 22 = Israel#1
+g 23 = and#1 you
+g 24 = will#1 be
+g 25 = ruler
+g 26 = over
+g 0 1 2 3 = Even in times past // The doubled “yesterday and the third day” expresses the past.
+g 5 = while + was
+g 6 = Saul
+g 9 = the#0 one who led + out
+g 10 = and#0 brought + back
+g 12 = Israel#0 + them#0 // The one shared object is reprised as a pronoun in BSB.
+g 27 28 = them#1 // The appositional “My people Israel” is expressed by a pronoun.
+s 4 = The additional “also” is left implicit where the BSB opens the “while” clause.
+s 11 = Direct-object marker for Israel leaving and returning.
+s 16 = BSB leaves the addressee of “said to you” implicit.
+s 19 = Direct-object marker before “My people.”
+s 21 = Direct-object marker before the appositional Israel.
+t were = The independent “you” and following participle are stated without a Hebrew copula.
+
+@ 11:3
+HE: וַ֠יָּבֹאוּ כָּל־זִקְנֵ֨י יִשְׂרָאֵ֤ל אֶל־הַמֶּ֙לֶךְ֙ חֶבְר֔וֹנָה וַיִּכְרֹת֩ לָהֶ֨ם דָּוִ֥יד בְּרִ֛ית בְּחֶבְר֖וֹן לִפְנֵ֣י יְהוָ֑ה וַיִּמְשְׁח֨וּ אֶת־דָּוִ֤יד לְמֶ֙לֶךְ֙ עַל־יִשְׂרָאֵ֔ל כִּדְבַ֥ר יְהוָ֖ה בְּיַד־שְׁמוּאֵֽל׃
+TOK: 0:וַ֠יָּבֹאוּ 1:כָּל־ 2:זִקְנֵ֨י 3:יִשְׂרָאֵ֤ל 4:אֶל־ 5:הַמֶּ֙לֶךְ֙ 6:חֶבְר֔וֹנָה 7:וַיִּכְרֹת֩ 8:לָהֶ֨ם 9:דָּוִ֥יד 10:בְּרִ֛ית 11:בְּחֶבְר֖וֹן 12:לִפְנֵ֣י 13:יְהוָ֑ה 14:וַיִּמְשְׁח֨וּ 15:אֶת־ 16:דָּוִ֤יד 17:לְמֶ֙לֶךְ֙ 18:עַל־ 19:יִשְׂרָאֵ֔ל 20:כִּדְבַ֥ר 21:יְהוָ֖ה 22:בְּיַד־ 23:שְׁמוּאֵֽל׃
+EN: So all the#0 elders of#0 Israel#0 came to#0 the#1 king#0 at Hebron, where David made a covenant with them before the#2 LORD#0. And they anointed him king#1 over Israel#1, according to#1 the#3 word of#1 the#4 LORD#1 through Samuel.
+g 0 = So + came
+g 1 = all
+g 2 = the#0 elders
+g 3 = of#0 Israel
+g 4 = to#0
+g 5 = the#1 king
+g 6 = at Hebron
+g 7 = made
+g 8 = with them
+g 9 = David
+g 10 = a covenant
+g 11 = where
+g 12 = before
+g 13 = the#2 LORD
+g 14 = And they anointed
+g 17 = king#1
+g 18 = over
+g 19 = Israel#1
+g 20 = according to the word
+g 21 = of#1 the LORD
+g 22 = through
+g 23 = Samuel
+g 15 16 = him // The explicit marked object “David” is recast as a pronoun.
+
+@ 11:4
+HE: וַיֵּ֨לֶךְ דָּוִ֧יד וְכָל־יִשְׂרָאֵ֛ל יְרוּשָׁלִַ֖ם הִ֣יא יְב֑וּס וְשָׁם֙ הַיְבוּסִ֔י יֹשְׁבֵ֖י הָאָֽרֶץ׃
+TOK: 0:וַיֵּ֨לֶךְ 1:דָּוִ֧יד 2:וְכָל־ 3:יִשְׂרָאֵ֛ל 4:יְרוּשָׁלִַ֖ם 5:הִ֣יא 6:יְב֑וּס 7:וְשָׁם֙ 8:הַיְבוּסִ֔י 9:יֹשְׁבֵ֖י 10:הָאָֽרֶץ׃
+EN: Then David and all the#0 Israelites marched to Jerusalem (that is, Jebus), where the#1 Jebusites inhabited the#2 land.
+g 2 = and all
+g 3 = the#0 Israelites
+g 5 = that is
+g 6 = Jebus
+g 7 = where
+g 8 = the#1 Jebusites
+g 9 = inhabited
+g 10 = the#2 land
+g 0 = Then + marched to
+g 1 = David
+g 4 = Jerusalem
+
+@ 11:5
+HE: וַיֹּ֨אמְר֜וּ יֹשְׁבֵ֤י יְבוּס֙ לְדָוִ֔יד לֹ֥א תָב֖וֹא הֵ֑נָּה וַיִּלְכֹּ֤ד דָּוִיד֙ אֶת־מְצֻדַ֣ת צִיּ֔וֹן הִ֖יא עִ֥יר דָּוִֽיד׃
+TOK: 0:וַיֹּ֨אמְר֜וּ 1:יֹשְׁבֵ֤י 2:יְבוּס֙ 3:לְדָוִ֔יד 4:לֹ֥א 5:תָב֖וֹא 6:הֵ֑נָּה 7:וַיִּלְכֹּ֤ד 8:דָּוִיד֙ 9:אֶת־ 10:מְצֻדַ֣ת 11:צִיּ֔וֹן 12:הִ֖יא 13:עִ֥יר 14:דָּוִֽיד׃
+EN: The people of#0 Jebus said to David#0, “You will never get in here.”  Nevertheless, David#1 captured the#0 fortress of#1 Zion (that is, the#1 City of#2 David#2).
+g 0 = said
+g 1 = The people
+g 2 = of#0 Jebus
+g 3 = to David
+g 6 = here
+g 10 = the#0 fortress
+g 11 = of#1 Zion
+g 12 = that is
+g 13 = the#1 City
+g 14 = of#2 David
+g 4 = never
+g 5 = You will + get in // BSB gives the opponents' prediction rather than a separately worded command.
+g 7 = Nevertheless, + captured
+g 8 = David#1
+s 9 = Direct-object marker for the fortress.
+
+@ 11:6
+HE: וַיֹּ֣אמֶר דָּוִ֔יד כָּל־מַכֵּ֤ה יְבוּסִי֙ בָּרִ֣אשׁוֹנָ֔ה יִהְיֶ֥ה לְרֹ֖אשׁ וּלְשָׂ֑ר וַיַּ֧עַל בָּרִאשׁוֹנָ֛ה יוֹאָ֥ב בֶּן־צְרוּיָ֖ה וַיְהִ֥י לְרֹֽאשׁ׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֔יד 2:כָּל־ 3:מַכֵּ֤ה 4:יְבוּסִי֙ 5:בָּרִ֣אשׁוֹנָ֔ה 6:יִהְיֶ֥ה 7:לְרֹ֖אשׁ 8:וּלְשָׂ֑ר 9:וַיַּ֧עַל 10:בָּרִאשׁוֹנָ֛ה 11:יוֹאָ֥ב 12:בֶּן־ 13:צְרוּיָ֖ה 14:וַיְהִ֥י 15:לְרֹֽאשׁ׃
+EN: Now David had said, “Whoever is the#0 first#0 to strike down a Jebusite will become chief#0 commander.”  And Joab son of Zeruiah went up first#1, and he became the#1 chief#1.
+g 0 = Now + had said
+g 1 = David
+g 2 = Whoever
+g 3 = to strike down
+g 4 = a Jebusite
+g 6 = will become
+g 9 = And + went up
+g 10 = first#1
+g 11 = Joab
+g 12 = son
+g 13 = of Zeruiah
+g 14 = and he became
+g 15 = the#1 chief
+g 5 = the#0 first
+g 7 8 = chief#0 commander // Both titles contribute to the compound title.
+t is = English supplies a copula in the circumlocution for “first to strike.”
+
+@ 11:7
+HE: וַיֵּ֥שֶׁב דָּוִ֖יד בַּמְצָ֑ד עַל־כֵּ֥ן קָרְאוּ־ל֖וֹ עִ֥יר דָּוִֽיד׃
+TOK: 0:וַיֵּ֥שֶׁב 1:דָּוִ֖יד 2:בַּמְצָ֑ד 3:עַל־ 4:כֵּ֥ן 5:קָרְאוּ־ 6:ל֖וֹ 7:עִ֥יר 8:דָּוִֽיד׃
+EN: So David#0 took up residence in the#0 fortress; that is why it was called the#1 City of David#1.
+g 0 = So + took up residence
+g 1 = David#0
+g 2 = in the fortress
+g 7 = the#1 City
+g 8 = of David
+g 3 4 = that is why // The two-word inference marker functions as a single unit.
+g 5 = was called
+g 6 = it // The pronominal recipient “to it” becomes the subject when English makes the naming passive.
+
+@ 11:8
+HE: וַיִּ֤בֶן הָעִיר֙ מִסָּבִ֔יב מִן־הַמִּלּ֖וֹא וְעַד־הַסָּבִ֑יב וְיוֹאָ֕ב יְחַיֶּ֖ה אֶת־שְׁאָ֥ר הָעִֽיר׃
+TOK: 0:וַיִּ֤בֶן 1:הָעִיר֙ 2:מִסָּבִ֔יב 3:מִן־ 4:הַמִּלּ֖וֹא 5:וְעַד־ 6:הַסָּבִ֑יב 7:וְיוֹאָ֕ב 8:יְחַיֶּ֖ה 9:אֶת־ 10:שְׁאָ֥ר 11:הָעִֽיר׃
+EN: He built up the#0 city#0 around it, from the#1 supporting terraces to the#2 surrounding wall, while Joab restored the#3 rest of the#4 city#1.
+g 0 = He built up
+g 1 = the#0 city
+g 3 = from
+g 4 = the#1 supporting terraces
+g 5 = to
+g 6 = the#2 surrounding wall
+g 7 = while Joab
+g 8 = restored
+g 10 = the#3 rest
+g 11 = of the city
+g 2 = around
+s 9 = Direct-object marker before “the rest.”
+t it = English supplies the object of “around” from context.
+
+@ 11:9
+HE: וַיֵּ֥לֶךְ דָּוִ֖יד הָל֣וֹךְ וְגָד֑וֹל וַיהוָ֥ה צְבָא֖וֹת עִמּֽוֹ׃
+TOK: 0:וַיֵּ֥לֶךְ 1:דָּוִ֖יד 2:הָל֣וֹךְ 3:וְגָד֑וֹל 4:וַיהוָ֥ה 5:צְבָא֖וֹת 6:עִמּֽוֹ׃
+EN: And David became greater#0 and greater#1, for the LORD of Hosts was with him.
+g 1 = David
+g 4 = for the LORD
+g 5 = of Hosts
+g 0 2 3 = And + became greater and greater // The motion verb, repeated infinitive and adjective express increasing greatness as one construction.
+g 6 = with him
+t was = Supplied copula in the clause about the LORD of Hosts.
+
+@ 11:10
+HE: וְאֵ֨לֶּה רָאשֵׁ֤י הַגִּבּוֹרִים֙ אֲשֶׁ֣ר לְדָוִ֔יד הַמִּתְחַזְּקִ֨ים עִמּ֧וֹ בְמַלְכוּת֛וֹ עִם־כָּל־יִשְׂרָאֵ֖ל לְהַמְלִיכ֑וֹ כִּדְבַ֥ר יְהוָ֖ה עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וְאֵ֨לֶּה 1:רָאשֵׁ֤י 2:הַגִּבּוֹרִים֙ 3:אֲשֶׁ֣ר 4:לְדָוִ֔יד 5:הַמִּתְחַזְּקִ֨ים 6:עִמּ֧וֹ 7:בְמַלְכוּת֛וֹ 8:עִם־ 9:כָּל־ 10:יִשְׂרָאֵ֖ל 11:לְהַמְלִיכ֑וֹ 12:כִּדְבַ֥ר 13:יְהוָ֖ה 14:עַל־ 15:יִשְׂרָאֵֽל׃
+EN: Now these were the#0 chiefs of#0 David’s mighty men, who, together with all Israel#0, bolstered and strengthened his kingdom, according to the#1 word of#1 the#2 LORD concerning Israel#1.
+g 0 = Now these
+g 1 = the#0 chiefs
+g 2 = mighty men
+g 3 = who
+g 4 = of#0 David’s
+g 7 = his kingdom
+g 9 = all
+g 10 = Israel#0
+g 13 = of#1 the LORD
+g 14 = concerning
+g 15 = Israel#1
+g 5 = bolstered and strengthened
+g 8 = together with
+g 12 = according to the word
+s 6 = The personal complement “with him” belongs to the strengthening participle and is left implicit in the English.
+s 11 = The Hebrew gives the purpose “to make him king”; BSB folds the result into the strengthening of his kingdom.
+t were = Supplied copula in the identification.
+
+@ 11:11
+HE: וְאֵ֛לֶּה מִסְפַּ֥ר הַגִּבֹּרִ֖ים אֲשֶׁ֣ר לְדָוִ֑יד יָשָׁבְעָ֣ם בֶּן־חַכְמוֹנִ֗י רֹ֚אשׁ השלושים הֽוּא־עוֹרֵ֧ר אֶת־חֲנִית֛וֹ עַל־שְׁלֹשׁ־מֵא֥וֹת חָלָ֖ל בְּפַ֥עַם אֶחָֽת׃
+TOK: 0:וְאֵ֛לֶּה 1:מִסְפַּ֥ר 2:הַגִּבֹּרִ֖ים 3:אֲשֶׁ֣ר 4:לְדָוִ֑יד 5:יָשָׁבְעָ֣ם 6:בֶּן־ 7:חַכְמוֹנִ֗י 8:רֹ֚אשׁ 9:השלושים 10:הֽוּא־ 11:עוֹרֵ֧ר 12:אֶת־ 13:חֲנִית֛וֹ 14:עַל־ 15:שְׁלֹשׁ־ 16:מֵא֥וֹת 17:חָלָ֖ל 18:בְּפַ֥עַם 19:אֶחָֽת׃
+EN: This is the#0 list of#0 David’s mighty men#0:  Jashobeam son of#1 Hachmoni was chief of#2 the#1 officers; he#0 wielded his spear against three hundred men#1, whom he#1 killed at one time.
+g 0 = This
+g 1 = the#0 list
+g 2 = mighty men
+g 4 = of#0 David’s
+g 5 = Jashobeam
+g 6 = son
+g 7 = of#1 Hachmoni
+g 8 = chief
+g 10 = he#0
+g 11 = wielded
+g 13 = his spear
+g 14 = against
+g 18 = at + time
+g 19 = one
+g 9 = of#2 the officers // BSB follows qere הַשָּׁלִישִׁים “officers”; the written consonants השלושים give “the Thirty.”
+g 15 16 = three hundred
+g 17 = men#1, whom he killed // The substantival “slain” is expanded into a noun and a relative clause.
+s 3 = The relative clause marking David's possession is compressed to a possessive in English.
+s 12 = Direct-object marker for the spear.
+t is = Supplied copula in the opening identification.
+t was = Supplied copula before “chief.”
+
+@ 11:12
+HE: וְאַחֲרָ֛יו אֶלְעָזָ֥ר בֶּן־דּוֹד֖וֹ הָאֲחוֹחִ֑י ה֖וּא בִּשְׁלוֹשָׁ֥ה הַגִּבֹּרִֽים׃
+TOK: 0:וְאַחֲרָ֛יו 1:אֶלְעָזָ֥ר 2:בֶּן־ 3:דּוֹד֖וֹ 4:הָאֲחוֹחִ֑י 5:ה֖וּא 6:בִּשְׁלוֹשָׁ֥ה 7:הַגִּבֹּרִֽים׃
+EN: Next in command was Eleazar son of#0 Dodo the#0 Ahohite, one of#1 the#1 three mighty men.
+g 0 = Next in command
+g 1 = Eleazar
+g 2 = son
+g 3 = of#0 Dodo
+g 4 = the#0 Ahohite
+g 7 = mighty men
+g 5 = one // BSB expresses the independent “he” inside the partitive description.
+g 6 = of#1 the three
+t was = Supplied copula in the sequence of names.
+
+@ 11:13
+HE: הֽוּא־הָיָ֨ה עִם־דָּוִ֜יד בַּפַּ֣ס דַּמִּ֗ים וְהַפְּלִשְׁתִּים֙ נֶאֱסְפוּ־שָׁ֣ם לַמִּלְחָמָ֔ה וַתְּהִ֛י חֶלְקַ֥ת הַשָּׂדֶ֖ה מְלֵאָ֣ה שְׂעוֹרִ֑ים וְהָעָ֥ם נָ֖סוּ מִפְּנֵ֥י פְלִשְׁתִּֽים׃
+TOK: 0:הֽוּא־ 1:הָיָ֨ה 2:עִם־ 3:דָּוִ֜יד 4:בַּפַּ֣ס 5:דַּמִּ֗ים 6:וְהַפְּלִשְׁתִּים֙ 7:נֶאֱסְפוּ־ 8:שָׁ֣ם 9:לַמִּלְחָמָ֔ה 10:וַתְּהִ֛י 11:חֶלְקַ֥ת 12:הַשָּׂדֶ֖ה 13:מְלֵאָ֣ה 14:שְׂעוֹרִ֑ים 15:וְהָעָ֥ם 16:נָ֖סוּ 17:מִפְּנֵ֥י 18:פְלִשְׁתִּֽים׃
+EN: He was with#0 David at Pas-dammim when the#0 Philistines#0 gathered there for battle. At the#1 place with#1 a field full of barley, the#2 troops fled from the#3 Philistines#1.
+g 0 = He
+g 1 = was
+g 2 = with#0
+g 3 = David
+g 4 5 = at Pas-dammim
+g 6 = when the Philistines
+g 7 = gathered
+g 8 = there
+g 9 = for battle
+g 15 = the#2 troops
+g 16 = fled
+g 17 = from
+g 18 = the#3 Philistines
+g 10 = with#1 // The existential clause is recast as an accompanying description.
+g 11 = the#1 place // The allotment noun identifies the place.
+g 12 = a field
+g 13 = full
+g 14 = of barley
+t At = BSB adds a locative opening to the Hebrew's existential clause.
+
+@ 11:14
+HE: וַיִּֽתְיַצְּב֤וּ בְתוֹךְ־הַחֶלְקָה֙ וַיַּצִּיל֔וּהָ וַיַּכּ֖וּ אֶת־פְּלִשְׁתִּ֑ים וַיּ֥וֹשַׁע יְהוָ֖ה תְּשׁוּעָ֥ה גְדוֹלָֽה׃
+TOK: 0:וַיִּֽתְיַצְּב֤וּ 1:בְתוֹךְ־ 2:הַחֶלְקָה֙ 3:וַיַּצִּיל֔וּהָ 4:וַיַּכּ֖וּ 5:אֶת־ 6:פְּלִשְׁתִּ֑ים 7:וַיּ֥וֹשַׁע 8:יְהוָ֖ה 9:תְּשׁוּעָ֥ה 10:גְדוֹלָֽה׃
+EN: But Eleazar and#0 David stationed themselves in the#0 middle of the#1 field and#1 defended it. They struck down the#2 Philistines, and#2 the#3 LORD brought about a great victory.
+g 1 = in the middle
+g 2 = of the field
+g 3 = and#1 defended it
+g 4 = They struck down
+g 6 = the#2 Philistines
+g 7 = and#2 + brought about
+g 8 = the#3 LORD
+g 9 = victory
+g 10 = a great
+g 0 = But + stationed themselves
+s 5 = Direct-object marker for the Philistines.
+t Eleazar and David = Hebrew gives the plural verb with no named subjects; BSB identifies them from context.
+
+@ 11:15
+HE: וַיֵּרְד֡וּ שְֽׁלוֹשָׁה֩ מִן־הַשְּׁלוֹשִׁ֨ים רֹ֤אשׁ עַל־הַצֻּר֙ אֶל־דָּוִ֔יד אֶל־מְעָרַ֖ת עֲדֻלָּ֑ם וּמַחֲנֵ֣ה פְלִשְׁתִּ֔ים חֹנָ֖ה בְּעֵ֥מֶק רְפָאִֽים׃
+TOK: 0:וַיֵּרְד֡וּ 1:שְֽׁלוֹשָׁה֩ 2:מִן־ 3:הַשְּׁלוֹשִׁ֨ים 4:רֹ֤אשׁ 5:עַל־ 6:הַצֻּר֙ 7:אֶל־ 8:דָּוִ֔יד 9:אֶל־ 10:מְעָרַ֖ת 11:עֲדֻלָּ֑ם 12:וּמַחֲנֵ֣ה 13:פְלִשְׁתִּ֔ים 14:חֹנָ֖ה 15:בְּעֵ֥מֶק 16:רְפָאִֽים׃
+EN: Three of#0 the#0 thirty chief men went down to#0 David, to#1 the#1 rock at the#2 cave of#1 Adullam, while a company of#2 Philistines was encamped in the#3 Valley of#3 Rephaim.
+g 0 = went down
+g 1 = Three
+g 2 = of#0
+g 3 = the#0 thirty
+g 4 = chief men
+g 5 = to#1
+g 6 = the#1 rock
+g 7 = to#0
+g 8 = David
+g 9 = at
+g 10 = the#2 cave
+g 11 = of#1 Adullam
+g 12 = while a company
+g 13 = of#2 Philistines
+g 14 = was encamped
+g 15 = in the Valley
+g 16 = of#3 Rephaim
+
+@ 11:16
+HE: וְדָוִ֖יד אָ֣ז בַּמְּצוּדָ֑ה וּנְצִ֣יב פְּלִשְׁתִּ֔ים אָ֖ז בְּבֵ֥ית לָֽחֶם׃
+TOK: 0:וְדָוִ֖יד 1:אָ֣ז 2:בַּמְּצוּדָ֑ה 3:וּנְצִ֣יב 4:פְּלִשְׁתִּ֔ים 5:אָ֖ז 6:בְּבֵ֥ית 7:לָֽחֶם׃
+EN: At that time David was#0 in the#0 stronghold, and the#1 garrison of the#2 Philistines was#1 at Bethlehem.
+g 0 = David
+g 1 = At that time
+g 2 = in the stronghold
+g 3 = and the garrison
+g 4 = of the Philistines
+g 6 7 = at Bethlehem
+s 5 = The Hebrew repeats “then” in the second clause; the English shares the opening time phrase.
+t was#0 = Supplied copula in the stronghold clause.
+t was#1 = Supplied copula in the garrison clause.
+
+@ 11:17
+HE: ויתאו דָּוִ֖יד וַיֹּאמַ֑ר מִ֚י יַשְׁקֵ֣נִי מַ֔יִם מִבּ֥וֹר בֵּֽית־לֶ֖חֶם אֲשֶׁ֥ר בַּשָּֽׁעַר׃
+TOK: 0:ויתאו 1:דָּוִ֖יד 2:וַיֹּאמַ֑ר 3:מִ֚י 4:יַשְׁקֵ֣נִי 5:מַ֔יִם 6:מִבּ֥וֹר 7:בֵּֽית־ 8:לֶ֖חֶם 9:אֲשֶׁ֥ר 10:בַּשָּֽׁעַר׃
+EN: David longed for water#0 and said, “Oh, that someone would get me a drink of#0 water#1 from the#0 well near the#1 gate of#1 Bethlehem!”
+g 1 = David
+g 2 = and said
+g 3 = Oh, that someone
+g 4 = would get me a drink
+g 6 = from the well
+g 10 = near the gate
+g 0 = longed for // The written and read spellings carry the same verb of longing.
+g 5 = water#0 + of#0 water // English names water before the quotation as well as in it.
+g 7 8 = of#1 Bethlehem
+s 9 = English compresses the relative “which was” to the location phrase.
+
+@ 11:18
+HE: וַיִּבְקְע֨וּ הַשְּׁלֹשָׁ֜ה בְּמַחֲנֵ֣ה פְלִשְׁתִּ֗ים וַיִּֽשְׁאֲבוּ־מַ֙יִם֙ מִבּ֤וֹר בֵּֽית־לֶ֙חֶם֙ אֲשֶׁ֣ר בַּשַּׁ֔עַר וַיִּשְׂא֖וּ וַיָּבִ֣אוּ אֶל־דָּוִ֑יד וְלֹֽא־אָבָ֤ה דָוִיד֙ לִשְׁתּוֹתָ֔ם וַיְנַסֵּ֥ךְ אֹתָ֖ם לַיהוָֽה׃
+TOK: 0:וַיִּבְקְע֨וּ 1:הַשְּׁלֹשָׁ֜ה 2:בְּמַחֲנֵ֣ה 3:פְלִשְׁתִּ֗ים 4:וַיִּֽשְׁאֲבוּ־ 5:מַ֙יִם֙ 6:מִבּ֤וֹר 7:בֵּֽית־ 8:לֶ֙חֶם֙ 9:אֲשֶׁ֣ר 10:בַּשַּׁ֔עַר 11:וַיִּשְׂא֖וּ 12:וַיָּבִ֣אוּ 13:אֶל־ 14:דָּוִ֑יד 15:וְלֹֽא־ 16:אָבָ֤ה 17:דָוִיד֙ 18:לִשְׁתּוֹתָ֔ם 19:וַיְנַסֵּ֥ךְ 20:אֹתָ֖ם 21:לַיהוָֽה׃
+EN: So the#0 Three broke through the#1 Philistine camp, drew water from the#2 well at the#3 gate of Bethlehem, and brought it#0 back to#0 David. But he#0 refused to#1 drink it#1; instead, he#1 poured it#2 out to#2 the#4 LORD,
+g 0 = So + broke
+g 1 = the#0 Three
+g 2 = through + camp
+g 3 = the#1 Philistine
+g 4 = drew
+g 5 = water
+g 6 = from the well
+g 10 = at the gate
+g 14 = David
+g 17 = he#0
+g 18 = to#1 drink it
+g 21 = to#2 the LORD
+g 7 8 = of Bethlehem
+g 11 12 = and brought + back // Both carrying and arriving contribute to the return expression.
+g 13 = to#0
+g 15 16 = But + refused // English gives the negative plus willingness as “refused.”
+g 19 = instead, he poured + out
+g 20 = it#2 // The written direct-object pronoun refers to the water.
+s 9 = English compresses the relative “which was” to a location phrase.
+t it#0 = BSB supplies the water as the object of bringing.
+
+@ 11:19
+HE: וַיֹּ֡אמֶר חָלִילָה֩ לִּ֨י מֵאֱלֹהַ֜י מֵעֲשׂ֣וֹת זֹ֗את הֲדַ֣ם הָאֲנָשִׁים֩ הָאֵ֨לֶּה אֶשְׁתֶּ֤ה בְנַפְשׁוֹתָם֙ כִּ֣י בְנַפְשׁוֹתָ֣ם הֱבִיא֔וּם וְלֹ֥א אָבָ֖ה לִשְׁתּוֹתָ֑ם אֵ֣לֶּה עָשׂ֔וּ שְׁלֹ֖שֶׁת הַגִּבּוֹרִֽים׃
+TOK: 0:וַיֹּ֡אמֶר 1:חָלִילָה֩ 2:לִּ֨י 3:מֵאֱלֹהַ֜י 4:מֵעֲשׂ֣וֹת 5:זֹ֗את 6:הֲדַ֣ם 7:הָאֲנָשִׁים֩ 8:הָאֵ֨לֶּה 9:אֶשְׁתֶּ֤ה 10:בְנַפְשׁוֹתָם֙ 11:כִּ֣י 12:בְנַפְשׁוֹתָ֣ם 13:הֱבִיא֔וּם 14:וְלֹ֥א 15:אָבָ֖ה 16:לִשְׁתּוֹתָ֑ם 17:אֵ֣לֶּה 18:עָשׂ֔וּ 19:שְׁלֹ֖שֶׁת 20:הַגִּבּוֹרִֽים׃
+EN: saying, “Far be it#0 from me, my God, to#0 do this! How can I drink#0 the#0 blood of#0 these men#0 who risked their#0 lives#0?” Because they had brought it#1 at the#1 risk of#1 their#1 lives#1, David refused to#1 drink#1 it#2.  Such were the#2 exploits of#2 the#3 three mighty men#1.
+g 0 = saying
+g 1 = Far be it
+g 2 = from me
+g 3 = my God
+g 4 = to#0 do
+g 5 = this
+g 10 = who risked their lives
+g 11 = Because
+g 12 = at the risk of their lives
+g 13 = they had brought it
+g 16 = to#1 drink it
+g 17 = Such
+g 18 = were the exploits
+g 19 = of#2 the three
+g 20 = mighty men
+g 6 = How + the#0 blood // The interrogative prefix introduces the question.
+g 7 = of#0 + men#0
+g 8 = these
+g 9 = can I drink
+g 14 15 = refused // The negative with the willingness verb forms the refusal.
+t David = English names the person expressed by a third-person verb ending.
+
+@ 11:20
+HE: וְאַבְשַׁ֣י אֲחִֽי־יוֹאָ֗ב ה֤וּא הָיָה֙ רֹ֣אשׁ הַשְּׁלוֹשָׁ֔ה וְהוּא֙ עוֹרֵ֣ר אֶת־חֲנִית֔וֹ עַל־שְׁלֹ֥שׁ מֵא֖וֹת חָלָ֑ל ולא־שֵׁ֖ם בַּשְּׁלוֹשָֽׁה׃
+TOK: 0:וְאַבְשַׁ֣י 1:אֲחִֽי־ 2:יוֹאָ֗ב 3:ה֤וּא 4:הָיָה֙ 5:רֹ֣אשׁ 6:הַשְּׁלוֹשָׁ֔ה 7:וְהוּא֙ 8:עוֹרֵ֣ר 9:אֶת־ 10:חֲנִית֔וֹ 11:עַל־ 12:שְׁלֹ֥שׁ 13:מֵא֖וֹת 14:חָלָ֑ל 15:ולא־ 16:שֵׁ֖ם 17:בַּשְּׁלוֹשָֽׁה׃
+EN: Now Abishai, the#0 brother of#0 Joab, was chief of#1 the#1 Three#0, and#0 he lifted his spear against three hundred men, killed them, and#1 won a name along with the#2 Three#1.
+g 0 = Now Abishai
+g 1 = the#0 brother
+g 2 = of#0 Joab
+g 4 = was
+g 5 = chief
+g 6 = of#1 the Three
+g 10 = his spear
+g 11 = against
+g 16 = a name
+g 7 = and#0 he
+g 8 = lifted
+g 12 13 = three hundred
+g 14 = men, killed them // The slain are recast as the group of men and the subsequent description of their fate.
+g 15 = and#1 won // BSB follows qere וְלוֹ “and to him” in the expression of gaining a name.
+g 17 = along with the Three
+s 3 = The emphatic “he” resumes Abishai in the first clause and has no English word of its own.
+s 9 = Direct-object marker for his spear.
+
+@ 11:21
+HE: מִן־הַשְּׁלוֹשָׁ֤ה בַשְּׁנַ֙יִם֙ נִכְבָּ֔ד וַיְהִ֥י לָהֶ֖ם לְשָׂ֑ר וְעַד־הַשְּׁלוֹשָׁ֖ה לֹֽא־בָֽא׃
+TOK: 0:מִן־ 1:הַשְּׁלוֹשָׁ֤ה 2:בַשְּׁנַ֙יִם֙ 3:נִכְבָּ֔ד 4:וַיְהִ֥י 5:לָהֶ֖ם 6:לְשָׂ֑ר 7:וְעַד־ 8:הַשְּׁלוֹשָׁ֖ה 9:לֹֽא־ 10:בָֽא׃
+EN: He was#0 doubly honored above the#0 Three#0, and he#0 became their commander, even though he#1 was#1 not included among the#1 Three#1.
+g 0 = above
+g 1 = the#0 Three
+g 4 = and he became
+g 5 = their
+g 6 = commander
+g 2 = doubly
+g 3 = He was + honored
+g 7 = even though + among
+g 8 = the#1 Three
+g 9 = not
+g 10 = he#1 was + included
+
+@ 11:22
+HE: בְּנָיָ֨ה בֶן־יְהוֹיָדָ֧ע בֶּן־אִֽישׁ־חַ֛יִל רַב־פְּעָלִ֖ים מִֽן־קַבְצְאֵ֑ל ה֣וּא הִכָּ֗ה אֵ֣ת שְׁנֵ֤י אֲרִיאֵל֙ מוֹאָ֔ב וְ֠הוּא יָרַ֞ד וְהִכָּ֧ה אֶֽת־הָאֲרִ֛י בְּת֥וֹךְ הַבּ֖וֹר בְּי֥וֹם הַשָּֽׁלֶג׃
+TOK: 0:בְּנָיָ֨ה 1:בֶן־ 2:יְהוֹיָדָ֧ע 3:בֶּן־ 4:אִֽישׁ־ 5:חַ֛יִל 6:רַב־ 7:פְּעָלִ֖ים 8:מִֽן־ 9:קַבְצְאֵ֑ל 10:ה֣וּא 11:הִכָּ֗ה 12:אֵ֣ת 13:שְׁנֵ֤י 14:אֲרִיאֵל֙ 15:מוֹאָ֔ב 16:וְ֠הוּא 17:יָרַ֞ד 18:וְהִכָּ֧ה 19:אֶֽת־ 20:הָאֲרִ֛י 21:בְּת֥וֹךְ 22:הַבּ֖וֹר 23:בְּי֥וֹם 24:הַשָּֽׁלֶג׃
+EN: And Benaiah son of#0 Jehoiada was a#0 man#0 of#1 valor from Kabzeel, a#1 man#1 of#2 many exploits. He struck down#0 two champions of#3 Moab, and#0 on a#2 snowy day he went down#1 into a#3 pit and#1 killed a#4 lion.
+g 1 = son
+g 2 = of#0 Jehoiada
+g 5 = of#1 valor
+g 8 = from
+g 9 = Kabzeel
+g 10 = He
+g 11 = struck down
+g 13 = two
+g 14 = champions
+g 15 = of#3 Moab
+g 17 = went down
+g 18 = and#1 killed
+g 20 = a#4 lion
+g 21 = into
+g 22 = a#3 pit
+g 23 = on + day
+g 0 = Benaiah
+g 3 4 = a#0 man + a#1 man // BSB repeats the head noun to introduce the second description.
+g 6 = many
+g 7 = of#2 + exploits
+g 16 = and#0 + he
+g 24 = a#2 snowy
+s 12 = Direct-object marker for the two champions.
+s 19 = Direct-object marker for the lion.
+t And = The opening source word has no conjunction.
+t was = Supplied copula in the description of Benaiah.
+
+@ 11:23
+HE: וְהֽוּא־הִכָּה֩ אֶת־הָאִ֨ישׁ הַמִּצְרִ֜י אִ֥ישׁ מִדָּ֣ה׀ חָמֵ֣שׁ בָּאַמָּ֗ה וּבְיַ֨ד הַמִּצְרִ֤י חֲנִית֙ כִּמְנ֣וֹר אֹרְגִ֔ים וַיֵּ֥רֶד אֵלָ֖יו בַּשָּׁ֑בֶט וַיִּגְזֹ֤ל אֶֽת־הַחֲנִית֙ מִיַּ֣ד הַמִּצְרִ֔י וַיַּהַרְגֵ֖הוּ בַּחֲנִיתֽוֹ׃
+TOK: 0:וְהֽוּא־ 1:הִכָּה֩ 2:אֶת־ 3:הָאִ֨ישׁ 4:הַמִּצְרִ֜י 5:אִ֥ישׁ 6:מִדָּ֣ה׀ 7:חָמֵ֣שׁ 8:בָּאַמָּ֗ה 9:וּבְיַ֨ד 10:הַמִּצְרִ֤י 11:חֲנִית֙ 12:כִּמְנ֣וֹר 13:אֹרְגִ֔ים 14:וַיֵּ֥רֶד 15:אֵלָ֖יו 16:בַּשָּׁ֑בֶט 17:וַיִּגְזֹ֤ל 18:אֶֽת־ 19:הַחֲנִית֙ 20:מִיַּ֣ד 21:הַמִּצְרִ֔י 22:וַיַּהַרְגֵ֖הוּ 23:בַּחֲנִיתֽוֹ׃
+EN: He also killed#0 an Egyptian#0, a#0 huge man five cubits tall. Although the#0 Egyptian#1 had a#1 spear#0 like a#2 weaver’s beam in his#0 hand#0, Benaiah went against him with#0 a#3 club, snatched the#1 spear#1 from his#1 hand#1, and killed#1 the#2 Egyptian#2 with#1 his#2 own spear#2.
+g 7 = five
+g 8 = cubits
+g 16 = with#0 a club
+g 17 = snatched
+g 19 = the#1 spear
+g 20 = from + hand#1
+g 21 = his#1
+g 0 = He also
+g 1 = killed#0
+g 3 4 = an Egyptian
+g 5 = a#0 + man
+g 6 = huge
+g 9 = Although + in his hand
+g 10 = the#0 Egyptian
+g 11 = a#1 spear
+g 12 = like a + beam
+g 13 = weaver’s
+g 14 = went
+g 15 = against him
+g 22 = and killed + the#2 Egyptian // The common noun identifies the referent of the pronominal object suffix.
+g 23 = with#1 his + spear#2
+s 2 = Direct-object marker for the Egyptian.
+s 18 = Direct-object marker for the spear.
+t had = The English verb expands the Hebrew man's possession phrase, literally “in the hand of the Egyptian.”
+t Benaiah = The subject's proper name is supplied from context.
+t tall = BSB states the direction of the five-cubit measurement explicitly.
+t own = The Hebrew suffix supplies possession and BSB gives it an additional emphasis.
+
+@ 11:24
+HE: אֵ֣לֶּה עָשָׂ֔ה בְּנָיָ֖הוּ בֶּן־יְהוֹיָדָ֑ע וְלוֹ־שֵׁ֖ם בִּשְׁלוֹשָׁ֥ה הַגִּבֹּרִֽים׃
+TOK: 0:אֵ֣לֶּה 1:עָשָׂ֔ה 2:בְּנָיָ֖הוּ 3:בֶּן־ 4:יְהוֹיָדָ֑ע 5:וְלוֹ־ 6:שֵׁ֖ם 7:בִּשְׁלוֹשָׁ֥ה 8:הַגִּבֹּרִֽים׃
+EN: These were the#0 exploits of#0 Benaiah son of#1 Jehoiada, who won a name alongside the#1 three mighty men.
+g 0 = These
+g 1 = were the exploits
+g 2 = of#0 Benaiah
+g 3 = son
+g 4 = of#1 Jehoiada
+g 5 = who won
+g 6 = a name
+g 8 = mighty men
+g 7 = alongside the three
+
+@ 11:25
+HE: מִן־הַשְּׁלוֹשִׁ֗ים הִנּ֤וֹ נִכְבָּד֙ ה֔וּא וְאֶל־הַשְּׁלוֹשָׁ֖ה לֹא־בָ֑א וַיְשִׂימֵ֥הוּ דָוִ֖יד עַל־מִשְׁמַעְתּֽוֹ׃
+TOK: 0:מִן־ 1:הַשְּׁלוֹשִׁ֗ים 2:הִנּ֤וֹ 3:נִכְבָּד֙ 4:ה֔וּא 5:וְאֶל־ 6:הַשְּׁלוֹשָׁ֖ה 7:לֹא־ 8:בָ֑א 9:וַיְשִׂימֵ֥הוּ 10:דָוִ֖יד 11:עַל־ 12:מִשְׁמַעְתּֽוֹ׃
+EN: He was most honored among the#0 Thirty, but he did not become one of the#1 Three. And David appointed him over his guard.
+g 0 = among
+g 1 = the#0 Thirty
+g 6 = the#1 Three
+g 9 = And + appointed him
+g 10 = David
+g 11 = over
+g 12 = his guard
+g 3 = was most honored
+g 4 = he
+g 5 = but + one of
+g 7 = not
+g 8 = did + become
+g 2 = He // The presentative carries a third-person suffix, which forms the earlier English subject.
+
+@ 11:26
+HE: וְגִבּוֹרֵ֖י הַחֲיָלִ֑ים עֲשָׂה־אֵל֙ אֲחִ֣י יוֹאָ֔ב אֶלְחָנָ֥ן בֶּן־דּוֹד֖וֹ מִבֵּ֥ית לָֽחֶם׃
+TOK: 0:וְגִבּוֹרֵ֖י 1:הַחֲיָלִ֑ים 2:עֲשָׂה־ 3:אֵל֙ 4:אֲחִ֣י 5:יוֹאָ֔ב 6:אֶלְחָנָ֥ן 7:בֶּן־ 8:דּוֹד֖וֹ 9:מִבֵּ֥ית 10:לָֽחֶם׃
+EN: Now these were the#0 mighty men:  Asahel the#1 brother of#0 Joab,   Elhanan son of#1 Dodo of#2 Bethlehem,
+g 2 3 = Asahel
+g 4 = the#1 brother
+g 5 = of#0 Joab
+g 6 = Elhanan
+g 7 = son
+g 8 = of#1 Dodo
+g 9 10 = of#2 Bethlehem
+g 0 1 = Now + the#0 mighty men // The title is a construct joined with the word for the forces.
+t these were = BSB supplies a subject and copula for the heading.
+
+@ 11:27
+HE: שַׁמּוֹת֙ הַהֲרוֹרִ֔י חֶ֖לֶץ הַפְּלוֹנִֽי׃
+TOK: 0:שַׁמּוֹת֙ 1:הַהֲרוֹרִ֔י 2:חֶ֖לֶץ 3:הַפְּלוֹנִֽי׃
+EN: Shammoth the#0 Harorite,   Helez the#1 Pelonite,
+g 0 = Shammoth
+g 1 = the#0 Harorite
+g 2 = Helez
+g 3 = the#1 Pelonite
+
+@ 11:28
+HE: עִירָ֤א בֶן־עִקֵּשׁ֙ הַתְּקוֹעִ֔י אֲבִיעֶ֖זֶר הָעֲנְּתוֹתִֽי׃
+TOK: 0:עִירָ֤א 1:בֶן־ 2:עִקֵּשׁ֙ 3:הַתְּקוֹעִ֔י 4:אֲבִיעֶ֖זֶר 5:הָעֲנְּתוֹתִֽי׃
+EN: Ira son of Ikkesh the#0 Tekoite,   Abiezer the#1 Anathothite,
+g 0 = Ira
+g 1 = son
+g 2 = of Ikkesh
+g 3 = the#0 Tekoite
+g 4 = Abiezer
+g 5 = the#1 Anathothite
+
+@ 11:29
+HE: סִבְּכַי֙ הַחֻ֣שָׁתִ֔י עִילַ֖י הָאֲחוֹחִֽי׃
+TOK: 0:סִבְּכַי֙ 1:הַחֻ֣שָׁתִ֔י 2:עִילַ֖י 3:הָאֲחוֹחִֽי׃
+EN: Sibbecai the#0 Hushathite,   Ilai the#1 Ahohite,
+g 0 = Sibbecai
+g 1 = the#0 Hushathite
+g 2 = Ilai
+g 3 = the#1 Ahohite
+
+@ 11:30
+HE: מַהְרַי֙ הַנְּטֹ֣פָתִ֔י חֵ֥לֶד בֶּֽן־בַּֽעֲנָ֖ה הַנְּטוֹפָתִֽי׃
+TOK: 0:מַהְרַי֙ 1:הַנְּטֹ֣פָתִ֔י 2:חֵ֥לֶד 3:בֶּֽן־ 4:בַּֽעֲנָ֖ה 5:הַנְּטוֹפָתִֽי׃
+EN: Maharai the#0 Netophathite#0,   Heled son of Baanah the#1 Netophathite#1,
+g 0 = Maharai
+g 1 = the#0 Netophathite
+g 2 = Heled
+g 3 = son
+g 4 = of Baanah
+g 5 = the#1 Netophathite
+
+@ 11:31
+HE: אִיתַ֣י בֶּן־רִיבַ֗י מִגִּבְעַת֙ בְּנֵ֣י בִנְיָמִ֔ן בְּנָיָ֖ה הַפִּרְעָתֹנִֽי׃
+TOK: 0:אִיתַ֣י 1:בֶּן־ 2:רִיבַ֗י 3:מִגִּבְעַת֙ 4:בְּנֵ֣י 5:בִנְיָמִ֔ן 6:בְּנָיָ֖ה 7:הַפִּרְעָתֹנִֽי׃
+EN: Ithai son of#0 Ribai from Gibeah of#1 the#0 Benjamites,   Benaiah the#1 Pirathonite,
+g 0 = Ithai
+g 1 = son
+g 2 = of#0 Ribai
+g 3 = from Gibeah
+g 6 = Benaiah
+g 7 = the#1 Pirathonite
+g 4 5 = of#1 the Benjamites // The English ethnonym renders the two-word lineage.
+
+@ 11:32
+HE: חוּרַי֙ מִנַּ֣חֲלֵי גָ֔עַשׁ אֲבִיאֵ֖ל הָעַרְבָתִֽי׃
+TOK: 0:חוּרַי֙ 1:מִנַּ֣חֲלֵי 2:גָ֔עַשׁ 3:אֲבִיאֵ֖ל 4:הָעַרְבָתִֽי׃
+EN: Hurai from the#0 brooks of Gaash,   Abiel the#1 Arbathite,
+g 0 = Hurai
+g 1 = from the brooks
+g 2 = of Gaash
+g 3 = Abiel
+g 4 = the#1 Arbathite
+
+@ 11:33
+HE: עַזְמָ֙וֶת֙ הַבַּ֣חֲרוּמִ֔י אֶלְיַחְבָּ֖א הַשַּׁעַלְבֹנִֽי׃
+TOK: 0:עַזְמָ֙וֶת֙ 1:הַבַּ֣חֲרוּמִ֔י 2:אֶלְיַחְבָּ֖א 3:הַשַּׁעַלְבֹנִֽי׃
+EN: Azmaveth the#0 Baharumite,   Eliahba the#1 Shaalbonite,
+g 0 = Azmaveth
+g 1 = the#0 Baharumite
+g 2 = Eliahba
+g 3 = the#1 Shaalbonite
+
+@ 11:34
+HE: בְּנֵ֗י הָשֵׁם֙ הַגִּ֣זוֹנִ֔י יוֹנָתָ֥ן בֶּן־שָׁגֵ֖ה הַהֲרָרִֽי׃
+TOK: 0:בְּנֵ֗י 1:הָשֵׁם֙ 2:הַגִּ֣זוֹנִ֔י 3:יוֹנָתָ֥ן 4:בֶּן־ 5:שָׁגֵ֖ה 6:הַהֲרָרִֽי׃
+EN: the#0 sons of#0 Hashem the#1 Gizonite,   Jonathan son of#1 Shagee the#2 Hararite,
+g 0 = the#0 sons
+g 1 = of#0 Hashem
+g 2 = the#1 Gizonite
+g 3 = Jonathan
+g 4 = son
+g 5 = of#1 Shagee
+g 6 = the#2 Hararite
+
+@ 11:35
+HE: אֲחִיאָ֧ם בֶּן־שָׂכָ֛ר הַהֲרָרִ֖י אֱלִיפַ֥ל בֶּן־אֽוּר׃
+TOK: 0:אֲחִיאָ֧ם 1:בֶּן־ 2:שָׂכָ֛ר 3:הַהֲרָרִ֖י 4:אֱלִיפַ֥ל 5:בֶּן־ 6:אֽוּר׃
+EN: Ahiam son#0 of#0 Sachar the Hararite,   Eliphal son#1 of#1 Ur,
+g 0 = Ahiam
+g 1 = son#0
+g 2 = of#0 Sachar
+g 3 = the Hararite
+g 4 = Eliphal
+g 5 = son#1
+g 6 = of#1 Ur
+
+@ 11:36
+HE: חֵ֚פֶר הַמְּכֵ֣רָתִ֔י אֲחִיָּ֖ה הַפְּלֹנִֽי׃
+TOK: 0:חֵ֚פֶר 1:הַמְּכֵ֣רָתִ֔י 2:אֲחִיָּ֖ה 3:הַפְּלֹנִֽי׃
+EN: Hepher the#0 Mecherathite,   Ahijah the#1 Pelonite,
+g 0 = Hepher
+g 1 = the#0 Mecherathite
+g 2 = Ahijah
+g 3 = the#1 Pelonite
+
+@ 11:37
+HE: חֶצְרוֹ֙ הַֽכַּרְמְלִ֔י נַעֲרַ֖י בֶּן־אֶזְבָּֽי׃
+TOK: 0:חֶצְרוֹ֙ 1:הַֽכַּרְמְלִ֔י 2:נַעֲרַ֖י 3:בֶּן־ 4:אֶזְבָּֽי׃
+EN: Hezro the Carmelite,   Naarai son of Ezbai,
+g 0 = Hezro
+g 1 = the Carmelite
+g 2 = Naarai
+g 3 = son
+g 4 = of Ezbai
+
+@ 11:38
+HE: יוֹאֵל֙ אֲחִ֣י נָתָ֔ן מִבְחָ֖ר בֶּן־הַגְרִֽי׃
+TOK: 0:יוֹאֵל֙ 1:אֲחִ֣י 2:נָתָ֔ן 3:מִבְחָ֖ר 4:בֶּן־ 5:הַגְרִֽי׃
+EN: Joel the brother of#0 Nathan,   Mibhar son of#1 Hagri,
+g 0 = Joel
+g 1 = the brother
+g 2 = of#0 Nathan
+g 3 = Mibhar
+g 4 = son
+g 5 = of#1 Hagri
+
+@ 11:39
+HE: צֶ֖לֶק הָעַמּוֹנִ֑י נַחְרַי֙ הַבֵּ֣רֹתִ֔י נֹשֵׂ֕א כְּלֵ֖י יוֹאָ֥ב בֶּן־צְרוּיָֽה׃
+TOK: 0:צֶ֖לֶק 1:הָעַמּוֹנִ֑י 2:נַחְרַי֙ 3:הַבֵּ֣רֹתִ֔י 4:נֹשֵׂ֕א 5:כְּלֵ֖י 6:יוֹאָ֥ב 7:בֶּן־ 8:צְרוּיָֽה׃
+EN: Zelek the#0 Ammonite,   Naharai the#1 Beerothite, the#2 armor-bearer of#0 Joab son of#1 Zeruiah,
+g 0 = Zelek
+g 1 = the#0 Ammonite
+g 2 = Naharai
+g 3 = the#1 Beerothite
+g 6 = of#0 Joab
+g 7 = son
+g 8 = of#1 Zeruiah
+g 4 5 = the#2 armor-bearer // Both words in the construct are present in the compound title.
+
+@ 11:40
+HE: עִירָא֙ הַיִּתְרִ֔י גָּרֵ֖ב הַיִּתְרִֽי׃
+TOK: 0:עִירָא֙ 1:הַיִּתְרִ֔י 2:גָּרֵ֖ב 3:הַיִּתְרִֽי׃
+EN: Ira the#0 Ithrite#0,   Gareb the#1 Ithrite#1,
+g 0 = Ira
+g 1 = the#0 Ithrite
+g 2 = Gareb
+g 3 = the#1 Ithrite
+
+@ 11:41
+HE: אֽוּרִיָּה֙ הַחִתִּ֔י זָבָ֖ד בֶּן־אַחְלָֽי׃
+TOK: 0:אֽוּרִיָּה֙ 1:הַחִתִּ֔י 2:זָבָ֖ד 3:בֶּן־ 4:אַחְלָֽי׃
+EN: Uriah the Hittite,   Zabad son of Ahlai,
+g 0 = Uriah
+g 1 = the Hittite
+g 2 = Zabad
+g 3 = son
+g 4 = of Ahlai
+
+@ 11:42
+HE: עֲדִינָ֨א בֶן־שִׁיזָ֜א הָרֽאוּבֵנִ֗י רֹ֛אשׁ לָרֽאוּבֵנִ֖י וְעָלָ֥יו שְׁלוֹשִֽׁים׃
+TOK: 0:עֲדִינָ֨א 1:בֶן־ 2:שִׁיזָ֜א 3:הָרֽאוּבֵנִ֗י 4:רֹ֛אשׁ 5:לָרֽאוּבֵנִ֖י 6:וְעָלָ֥יו 7:שְׁלוֹשִֽׁים׃
+EN: Adina son of#0 Shiza the#0 Reubenite, chief of#1 the#1 Reubenites, and the#2 thirty with him,
+g 0 = Adina
+g 1 = son
+g 2 = of#0 Shiza
+g 3 = the#0 Reubenite
+g 4 = chief
+g 5 = of#1 the Reubenites
+g 6 = and + with him
+g 7 = the#2 thirty
+
+@ 11:43
+HE: חָנָן֙ בֶּֽן־מַעֲכָ֔ה וְיוֹשָׁפָ֖ט הַמִּתְנִֽי׃
+TOK: 0:חָנָן֙ 1:בֶּֽן־ 2:מַעֲכָ֔ה 3:וְיוֹשָׁפָ֖ט 4:הַמִּתְנִֽי׃
+EN: Hanan son of Maacah,   Joshaphat the Mithnite,
+g 0 = Hanan
+g 1 = son
+g 2 = of Maacah
+g 3 = Joshaphat
+g 4 = the Mithnite
+
+@ 11:44
+HE: עֻזִיָּ֖א הָעֲשְׁתְּרָתִ֑י שָׁמָע֙ ויעואל בְּנֵ֖י חוֹתָ֥ם הָעֲרֹעֵרִֽי׃
+TOK: 0:עֻזִיָּ֖א 1:הָעֲשְׁתְּרָתִ֑י 2:שָׁמָע֙ 3:ויעואל 4:בְּנֵ֖י 5:חוֹתָ֥ם 6:הָעֲרֹעֵרִֽי׃
+EN: Uzzia the#0 Ashterathite,   Shama and Jeiel the#1 sons of Hotham the#2 Aroerite,
+g 0 = Uzzia
+g 1 = the#0 Ashterathite
+g 2 = Shama
+g 4 = the#1 sons
+g 5 = of Hotham
+g 6 = the#2 Aroerite
+g 3 = and Jeiel // The spelling follows qere וִיעִיאֵל where the written form is ויעואל.
+
+@ 11:45
+HE: יְדִֽיעֲאֵל֙ בֶּן־שִׁמְרִ֔י וְיֹחָ֥א אָחִ֖יו הַתִּיצִֽי׃
+TOK: 0:יְדִֽיעֲאֵל֙ 1:בֶּן־ 2:שִׁמְרִ֔י 3:וְיֹחָ֥א 4:אָחִ֖יו 5:הַתִּיצִֽי׃
+EN: Jediael son of Shimri and his brother Joha the Tizite,
+g 0 = Jediael
+g 1 = son
+g 2 = of Shimri
+g 3 = and + Joha
+g 4 = his brother
+g 5 = the Tizite
+
+@ 11:46
+HE: אֱלִיאֵל֙ הַֽמַּחֲוִ֔ים וִירִיבַ֥י וְיוֹשַׁוְיָ֖ה בְּנֵ֣י אֶלְנָ֑עַם וְיִתְמָ֖ה הַמּוֹאָבִֽי׃
+TOK: 0:אֱלִיאֵל֙ 1:הַֽמַּחֲוִ֔ים 2:וִירִיבַ֥י 3:וְיוֹשַׁוְיָ֖ה 4:בְּנֵ֣י 5:אֶלְנָ֑עַם 6:וְיִתְמָ֖ה 7:הַמּוֹאָבִֽי׃
+EN: Eliel the#0 Mahavite,   Jeribai and Joshaviah, the#1 sons of Elnaam,   Ithmah the#2 Moabite,
+g 0 = Eliel
+g 1 = the#0 Mahavite
+g 2 = Jeribai
+g 3 = and Joshaviah
+g 4 = the#1 sons
+g 5 = of Elnaam
+g 6 = Ithmah
+g 7 = the#2 Moabite
+
+@ 11:47
+HE: אֱלִיאֵ֣ל וְעוֹבֵ֔ד וְיַעֲשִׂיאֵ֖ל הַמְּצֹבָיָֽה׃
+TOK: 0:אֱלִיאֵ֣ל 1:וְעוֹבֵ֔ד 2:וְיַעֲשִׂיאֵ֖ל 3:הַמְּצֹבָיָֽה׃
+EN: Eliel, Obed, and Jaasiel the Mezobaite.
+g 0 = Eliel
+g 1 = Obed
+g 2 = and Jaasiel
+g 3 = the Mezobaite

@@ -1,0 +1,519 @@
+# Old Testament BSB review: Ezekiel 38
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 38:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: And the#0 word of the#1 LORD came to me, saying,
+g 0 = And + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 38:2
+HE: בֶּן־אָדָ֗ם שִׂ֤ים פָּנֶ֙יךָ֙ אֶל־גּוֹג֙ אֶ֣רֶץ הַמָּג֔וֹג נְשִׂ֕יא רֹ֖אשׁ מֶ֣שֶׁךְ וְתֻבָ֑ל וְהִנָּבֵ֖א עָלָֽיו׃
+TOK: 0:בֶּן־ 1:אָדָ֗ם 2:שִׂ֤ים 3:פָּנֶ֙יךָ֙ 4:אֶל־ 5:גּוֹג֙ 6:אֶ֣רֶץ 7:הַמָּג֔וֹג 8:נְשִׂ֕יא 9:רֹ֖אשׁ 10:מֶ֣שֶׁךְ 11:וְתֻבָ֑ל 12:וְהִנָּבֵ֖א 13:עָלָֽיו׃
+EN: “Son of#0 man, set your face against#0 Gog of#1 the#0 land of#2 Magog, the#1 chief prince of#3 Meshech and Tubal. Prophesy against#1 him
+g 0 = Son
+g 1 = of#0 man
+g 2 = set
+g 3 = your face
+g 4 = against#0
+g 5 = Gog
+g 6 = of#1 the land
+g 7 = of#2 Magog
+g 10 = of#3 Meshech
+g 11 = and Tubal
+g 12 = Prophesy
+g 13 = against#1 him
+g 8 = prince
+g 9 = the#1 chief
+
+@ 38:3
+HE: וְאָ֣מַרְתָּ֔ כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה הִנְנִ֤י אֵלֶ֙יךָ֙ גּ֔וֹג נְשִׂ֕יא רֹ֖אשׁ מֶ֥שֶׁךְ וְתֻבָֽל׃
+TOK: 0:וְאָ֣מַרְתָּ֔ 1:כֹּ֥ה 2:אָמַ֖ר 3:אֲדֹנָ֣י 4:יְהוִ֑ה 5:הִנְנִ֤י 6:אֵלֶ֙יךָ֙ 7:גּ֔וֹג 8:נְשִׂ֕יא 9:רֹ֖אשׁ 10:מֶ֥שֶׁךְ 11:וְתֻבָֽל׃
+EN: and#0 declare that this is what the Lord GOD says: Behold, I am against you, O Gog, chief prince of Meshech and#1 Tubal.
+g 0 = and#0 declare
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 7 = O Gog
+g 8 = prince
+g 9 = chief
+g 10 = of Meshech
+g 11 = and#1 Tubal
+g 1 = this is what
+g 5 = Behold I // The suffix in the presentative supplies the first person.
+g 6 = against you
+t that = English introduces the declaration with an implied complementizer.
+t am = English supplies the copula.
+
+@ 38:4
+HE: וְשׁ֣וֹבַבְתִּ֔יךָ וְנָתַתִּ֥י חַחִ֖ים בִּלְחָיֶ֑יךָ וְהוֹצֵאתִי֩ אוֹתְךָ֨ וְאֶת־כָּל־חֵילֶ֜ךָ סוּסִ֣ים וּפָרָשִׁ֗ים לְבֻשֵׁ֤י מִכְלוֹל֙ כֻּלָּ֔ם קָהָ֥ל רָב֙ צִנָּ֣ה וּמָגֵ֔ן תֹּפְשֵׂ֥י חֲרָב֖וֹת כֻּלָּֽם׃
+TOK: 0:וְשׁ֣וֹבַבְתִּ֔יךָ 1:וְנָתַתִּ֥י 2:חַחִ֖ים 3:בִּלְחָיֶ֑יךָ 4:וְהוֹצֵאתִי֩ 5:אוֹתְךָ֨ 6:וְאֶת־ 7:כָּל־ 8:חֵילֶ֜ךָ 9:סוּסִ֣ים 10:וּפָרָשִׁ֗ים 11:לְבֻשֵׁ֤י 12:מִכְלוֹל֙ 13:כֻּלָּ֔ם 14:קָהָ֥ל 15:רָב֙ 16:צִנָּ֣ה 17:וּמָגֵ֔ן 18:תֹּפְשֵׂ֥י 19:חֲרָב֖וֹת 20:כֻּלָּֽם׃
+EN: I will turn you#0 around, put hooks in#0 your#0 jaws, and#0 bring you#1 out with#0 all#0 your#1 army—your#2 horses, your#3 horsemen in#1 full armor, and#1 a great company armed with#1 shields and#2 bucklers, all#1 brandishing their swords.
+g 0 = I will turn you around
+g 1 = put
+g 2 = hooks
+g 3 = in#0 your jaws
+g 8 = your#1 army
+g 14 = company
+g 15 = a great
+g 17 = and#2 bucklers
+g 18 = brandishing
+g 20 = all#1
+g 4 = and#0 bring + out
+g 5 = you#1 // The suffixed independent marker supplies the object pronoun.
+g 6 = with#0 // The coordinated army is expressed comitatively.
+g 7 = all#0
+g 9 = horses
+g 10 = horsemen
+g 11 = in#1 // The participle for wearing is expressed through the instrumental construction.
+g 12 = full armor
+s 13 = The first “all of them” is implicit in the English list.
+g 16 = with#1 shields
+g 19 = swords
+t your#2 = English supplies the possessive for the horses.
+t your#3 = English supplies the possessive for the horsemen.
+t their = English supplies the possessive for the swords.
+t armed = English supplies the participle for the shield-bearing company.
+t and#1 = English supplies the junction before the company.
+
+@ 38:5
+HE: פָּרַ֛ס כּ֥וּשׁ וּפ֖וּט אִתָּ֑ם כֻּלָּ֖ם מָגֵ֥ן וְכוֹבָֽע׃
+TOK: 0:פָּרַ֛ס 1:כּ֥וּשׁ 2:וּפ֖וּט 3:אִתָּ֑ם 4:כֻּלָּ֖ם 5:מָגֵ֥ן 6:וְכוֹבָֽע׃
+EN: Persia, Cush, and#0 Put will accompany them, all with shields and#1 helmets,
+g 0 = Persia
+g 1 = Cush
+g 2 = and#0 Put
+g 4 = all
+g 5 = with shields
+g 6 = and#1 helmets
+g 3 = will accompany them // The English verb expresses the Hebrew comitative with its suffix.
+
+@ 38:6
+HE: גֹּ֚מֶר וְכָל־אֲגַפֶּ֔יהָ בֵּ֚ית תּֽוֹגַרְמָ֔ה יַרְכְּתֵ֥י צָפ֖וֹן וְאֶת־כָּל־אֲגַפָּ֑יו עַמִּ֥ים רַבִּ֖ים אִתָּֽךְ׃
+TOK: 0:גֹּ֚מֶר 1:וְכָל־ 2:אֲגַפֶּ֔יהָ 3:בֵּ֚ית 4:תּֽוֹגַרְמָ֔ה 5:יַרְכְּתֵ֥י 6:צָפ֖וֹן 7:וְאֶת־ 8:כָּל־ 9:אֲגַפָּ֑יו 10:עַמִּ֥ים 11:רַבִּ֖ים 12:אִתָּֽךְ׃
+EN: as#0 well as#1 Gomer with#0 all#0 its#0 troops#0, and Beth-togarmah from the#0 far north with#1 all#1 its#1 troops#1—the#1 many nations with#2 you.
+g 0 = Gomer
+g 1 = with#0 all
+g 2 = its#0 troops
+g 5 = from the far
+g 6 = north
+g 9 = its#1 troops
+g 10 = nations
+g 11 = the#1 many
+g 12 = with#2 you
+g 3 4 = Beth-togarmah // One printed place name represents both parts of the construct.
+g 8 = all#1
+g 7 = with#1
+t and = English coordinates the separate place names.
+t as#0 well as = English supplies the connector before the unprefixed name Gomer.
+
+@ 38:7
+HE: הִכֹּן֙ וְהָכֵ֣ן לְךָ֔ אַתָּ֕ה וְכָל־קְהָלֶ֖ךָ הַנִּקְהָלִ֣ים עָלֶ֑יךָ וְהָיִ֥יתָ לָהֶ֖ם לְמִשְׁמָֽר׃
+TOK: 0:הִכֹּן֙ 1:וְהָכֵ֣ן 2:לְךָ֔ 3:אַתָּ֕ה 4:וְכָל־ 5:קְהָלֶ֖ךָ 6:הַנִּקְהָלִ֣ים 7:עָלֶ֑יךָ 8:וְהָיִ֥יתָ 9:לָהֶ֖ם 10:לְמִשְׁמָֽר׃
+EN: Get ready; prepare yourself, you#0 and all your company gathered around you#1; you#2 will be their guard.
+g 0 = Get ready
+g 1 = prepare
+g 2 = yourself
+g 3 = you#0
+g 4 = and all
+g 5 = your company
+g 6 = gathered
+g 7 = around you
+g 8 = you#2 will be
+g 9 = their
+g 10 = guard
+
+@ 38:8
+HE: מִיָּמִ֣ים רַבִּים֮ תִּפָּקֵד֒ בְּאַחֲרִ֨ית הַשָּׁנִ֜ים תָּב֣וֹא׀ אֶל־אֶ֣רֶץ׀ מְשׁוֹבֶ֣בֶת מֵחֶ֗רֶב מְקֻבֶּ֙צֶת֙ מֵעַמִּ֣ים רַבִּ֔ים עַ֚ל הָרֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁר־הָי֥וּ לְחָרְבָּ֖ה תָּמִ֑יד וְהִיא֙ מֵעַמִּ֣ים הוּצָ֔אָה וְיָשְׁב֥וּ לָבֶ֖טַח כֻּלָּֽם׃
+TOK: 0:מִיָּמִ֣ים 1:רַבִּים֮ 2:תִּפָּקֵד֒ 3:בְּאַחֲרִ֨ית 4:הַשָּׁנִ֜ים 5:תָּב֣וֹא׀ 6:אֶל־ 7:אֶ֣רֶץ׀ 8:מְשׁוֹבֶ֣בֶת 9:מֵחֶ֗רֶב 10:מְקֻבֶּ֙צֶת֙ 11:מֵעַמִּ֣ים 12:רַבִּ֔ים 13:עַ֚ל 14:הָרֵ֣י 15:יִשְׂרָאֵ֔ל 16:אֲשֶׁר־ 17:הָי֥וּ 18:לְחָרְבָּ֖ה 19:תָּמִ֑יד 20:וְהִיא֙ 21:מֵעַמִּ֣ים 22:הוּצָ֔אָה 23:וְיָשְׁב֥וּ 24:לָבֶ֖טַח 25:כֻּלָּֽם׃
+EN: After a#0 long#0 time you#0 will#0 be summoned. In the#0 latter years you#1 will#1 enter a#1 land that has recovered from#0 war, whose people were gathered from#1 many nations#0 to the#1 mountains of Israel, which had#0 long#1 been#0 desolate. They had#1 been#1 brought out from#2 the#2 nations#1, and all now dwell securely.
+g 2 = you#0 will be summoned
+g 3 = In the latter
+g 4 = years
+g 5 = you#1 will enter
+g 8 = that has recovered
+g 9 = from#0 war
+g 10 = were gathered
+g 11 = from#1 + nations#0
+g 12 = many
+g 13 = to
+g 14 = the#1 mountains
+g 15 = of Israel
+g 16 = which
+g 18 = desolate
+g 20 = They
+g 21 = from#2 the nations
+g 22 = had#1 been brought out
+g 24 = securely
+g 0 = After + time
+g 1 = a#0 long
+g 7 = a#1 land
+g 17 = had#0 + been#0
+g 19 = long#1
+g 23 = and + now dwell
+g 25 = all
+s 6 = English enter takes a direct object.
+t whose people = English names the people being gathered under the description of the land.
+
+@ 38:9
+HE: וְעָלִ֙יתָ֙ כַּשֹּׁאָ֣ה תָב֔וֹא כֶּעָנָ֛ן לְכַסּ֥וֹת הָאָ֖רֶץ תִּֽהְיֶ֑ה אַתָּה֙ וְכָל־אֲגַפֶּ֔יךָ וְעַמִּ֥ים רַבִּ֖ים אוֹתָֽךְ׃
+TOK: 0:וְעָלִ֙יתָ֙ 1:כַּשֹּׁאָ֣ה 2:תָב֔וֹא 3:כֶּעָנָ֛ן 4:לְכַסּ֥וֹת 5:הָאָ֖רֶץ 6:תִּֽהְיֶ֑ה 7:אַתָּה֙ 8:וְכָל־ 9:אֲגַפֶּ֔יךָ 10:וְעַמִּ֥ים 11:רַבִּ֖ים 12:אוֹתָֽךְ׃
+EN: You and#0 all your troops, and#1 many peoples with you#0 will#0 go up, advancing like#0 a#0 thunderstorm; you#1 will#1 be like#1 a#1 cloud covering the land.
+g 0 = will#0 go up
+g 1 = like#0 a thunderstorm
+g 2 = advancing
+g 3 = like#1 a cloud
+g 4 = covering
+g 5 = the land
+g 6 = you#1 will be
+g 7 = You
+g 8 = and#0 all
+g 9 = your troops
+g 10 = and#1 + peoples
+g 11 = many
+g 12 = with you
+
+@ 38:10
+HE: כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה וְהָיָ֣ה׀ בַּיּ֣וֹם הַה֗וּא יַעֲל֤וּ דְבָרִים֙ עַל־לְבָבֶ֔ךָ וְחָשַׁבְתָּ֖ מַחֲשֶׁ֥בֶת רָעָֽה׃
+TOK: 0:כֹּ֥ה 1:אָמַ֖ר 2:אֲדֹנָ֣י 3:יְהוִ֑ה 4:וְהָיָ֣ה׀ 5:בַּיּ֣וֹם 6:הַה֗וּא 7:יַעֲל֤וּ 8:דְבָרִים֙ 9:עַל־ 10:לְבָבֶ֔ךָ 11:וְחָשַׁבְתָּ֖ 12:מַחֲשֶׁ֥בֶת 13:רָעָֽה׃
+EN: This is what the Lord GOD says: On that day, thoughts will#0 arise in your mind, and you will#1 devise an evil plan.
+g 0 = This is what
+g 1 = says
+g 2 = the Lord
+g 3 = GOD
+g 5 = On + day
+g 6 = that
+g 7 = will#0 arise
+g 8 = thoughts
+g 9 = in
+g 10 = your mind
+g 11 = and you will devise
+g 12 = plan
+g 13 = an evil
+s 4 = The opening event formula is implicit before the date.
+
+@ 38:11
+HE: וְאָמַרְתָּ֗ אֶֽעֱלֶה֙ עַל־אֶ֣רֶץ פְּרָז֔וֹת אָבוֹא֙ הַשֹּׁ֣קְטִ֔ים יֹשְׁבֵ֖י לָבֶ֑טַח כֻּלָּ֗ם יֹֽשְׁבִים֙ בְּאֵ֣ין חוֹמָ֔ה וּבְרִ֥יחַ וּדְלָתַ֖יִם אֵ֥ין לָהֶֽם׃
+TOK: 0:וְאָמַרְתָּ֗ 1:אֶֽעֱלֶה֙ 2:עַל־ 3:אֶ֣רֶץ 4:פְּרָז֔וֹת 5:אָבוֹא֙ 6:הַשֹּׁ֣קְטִ֔ים 7:יֹשְׁבֵ֖י 8:לָבֶ֑טַח 9:כֻּלָּ֗ם 10:יֹֽשְׁבִים֙ 11:בְּאֵ֣ין 12:חוֹמָ֔ה 13:וּבְרִ֥יחַ 14:וּדְלָתַ֖יִם 15:אֵ֥ין 16:לָהֶֽם׃
+EN: You will#0 say, ‘I#0 will#1 go up against#0 a#0 land of#0 unwalled villages; I#1 will#2 come against#1 a#1 tranquil people who dwell securely, all of#1 them living without walls or#0 bars or#1 gates—
+g 0 = You will say
+g 1 = I#0 will go up
+g 2 = against#0
+g 3 = a#0 land
+g 4 = of#0 unwalled villages
+g 7 = who dwell
+g 8 = securely
+g 11 = without
+g 12 = walls
+g 14 = or#1 gates
+g 5 = I#1 will come against
+g 6 = a#1 tranquil
+g 9 = all of them
+g 10 = living
+g 13 = or#0 bars // English uses “or” for the conjunction under the negative.
+s 15 = The second negative is implicit in the single English negative introducing the list.
+t people = English supplies the noun with the substantival adjective.
+s 16 = The second negative possession phrase is implicit after without.
+
+@ 38:12
+HE: לִשְׁלֹ֥ל שָׁלָ֖ל וְלָבֹ֣ז בַּ֑ז לְהָשִׁ֨יב יָדְךָ֜ עַל־חֳרָב֣וֹת נוֹשָׁבֹ֗ת וְאֶל־עַם֙ מְאֻסָּ֣ף מִגּוֹיִ֔ם עֹשֶׂה֙ מִקְנֶ֣ה וְקִנְיָ֔ן יֹשְׁבֵ֖י עַל־טַבּ֥וּר הָאָֽרֶץ׃
+TOK: 0:לִשְׁלֹ֥ל 1:שָׁלָ֖ל 2:וְלָבֹ֣ז 3:בַּ֑ז 4:לְהָשִׁ֨יב 5:יָדְךָ֜ 6:עַל־ 7:חֳרָב֣וֹת 8:נוֹשָׁבֹ֗ת 9:וְאֶל־ 10:עַם֙ 11:מְאֻסָּ֣ף 12:מִגּוֹיִ֔ם 13:עֹשֶׂה֙ 14:מִקְנֶ֣ה 15:וְקִנְיָ֔ן 16:יֹשְׁבֵ֖י 17:עַל־ 18:טַבּ֥וּר 19:הָאָֽרֶץ׃
+EN: in order to#0 seize the#0 spoil and#0 carry off the#1 plunder, to#1 turn a#0 hand against#0 the#2 desolate places now inhabited and#1 against#1 a#1 people gathered from the#3 nations, who#0 have acquired livestock and#2 possessions and#3 who#1 live at the#4 center of the#5 land.’
+g 0 = in order to seize
+g 1 = the#0 spoil
+g 4 = to#1 turn
+g 5 = a#0 hand
+g 6 = against#0
+g 7 = the#2 desolate places
+g 8 = now inhabited
+g 9 = and#1 against
+g 10 = a#1 people
+g 11 = gathered
+g 12 = from the nations
+g 14 = livestock
+g 15 = and#2 possessions
+g 17 = at
+g 18 = the#4 center
+g 19 = of the land
+g 2 = and#0 carry off
+g 3 = the#1 plunder
+g 13 = have acquired
+g 16 = live
+t who#0 = English supplies a relative connection for the first participial clause.
+t and#3 who = English supplies a relative connection for the next participial clause.
+
+@ 38:13
+HE: שְׁבָ֡א וּ֠דְדָן וְסֹחֲרֵ֨י תַרְשִׁ֤ישׁ וְכָל־כְּפִרֶ֙יהָ֙ יֹאמְר֣וּ לְךָ֔ הֲלִשְׁלֹ֤ל שָׁלָל֙ אַתָּ֣ה בָ֔א הֲלָבֹ֥ז בַּ֖ז הִקְהַ֣לְתָּ קְהָלֶ֑ךָ לָשֵׂ֣את׀ כֶּ֣סֶף וְזָהָ֗ב לָקַ֙חַת֙ מִקְנֶ֣ה וְקִנְיָ֔ן לִשְׁלֹ֖ל שָׁלָ֥ל גָּדֽוֹל׃
+TOK: 0:שְׁבָ֡א 1:וּ֠דְדָן 2:וְסֹחֲרֵ֨י 3:תַרְשִׁ֤ישׁ 4:וְכָל־ 5:כְּפִרֶ֙יהָ֙ 6:יֹאמְר֣וּ 7:לְךָ֔ 8:הֲלִשְׁלֹ֤ל 9:שָׁלָל֙ 10:אַתָּ֣ה 11:בָ֔א 12:הֲלָבֹ֥ז 13:בַּ֖ז 14:הִקְהַ֣לְתָּ 15:קְהָלֶ֑ךָ 16:לָשֵׂ֣את׀ 17:כֶּ֣סֶף 18:וְזָהָ֗ב 19:לָקַ֙חַת֙ 20:מִקְנֶ֣ה 21:וְקִנְיָ֔ן 22:לִשְׁלֹ֖ל 23:שָׁלָ֥ל 24:גָּדֽוֹל׃
+EN: Sheba and#0 Dedan and#1 the#0 merchants of Tarshish with#0 all its villages will ask, ‘Have#0 you#0 come to#0 capture the#1 plunder? Have#1 you#1 assembled your hordes to#1 carry away loot, to#2 make off with#1 silver and#2 gold, to#3 take cattle and#3 goods, to#4 seize great spoil?’
+g 0 = Sheba
+g 1 = and#0 Dedan
+g 2 = and#1 the merchants
+g 3 = of Tarshish
+g 4 = with#0 all
+g 5 = its villages
+g 6 = will ask
+g 8 = to#0 capture
+g 9 = the#1 plunder
+g 12 = to#1 carry away
+g 13 = loot
+g 14 = Have#1 you assembled
+g 15 = your hordes
+g 16 = to#2 make off
+g 17 = with#1 silver
+g 18 = and#2 gold
+g 19 = to#3 take
+g 20 = cattle
+g 21 = and#3 goods
+g 22 = to#4 seize
+g 23 = spoil
+g 24 = great
+g 10 = you#0
+g 11 = Have#0 + come // English perfect auxiliary belongs to the verb of coming.
+s 7 = The person addressed is implicit in the following direct speech.
+
+@ 38:14
+HE: לָכֵן֙ הִנָּבֵ֣א בֶן־אָדָ֔ם וְאָמַרְתָּ֣ לְג֔וֹג כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה הֲל֣וֹא׀ בַּיּ֣וֹם הַה֗וּא בְּשֶׁ֨בֶת עַמִּ֧י יִשְׂרָאֵ֛ל לָבֶ֖טַח תֵּדָֽע׃
+TOK: 0:לָכֵן֙ 1:הִנָּבֵ֣א 2:בֶן־ 3:אָדָ֔ם 4:וְאָמַרְתָּ֣ 5:לְג֔וֹג 6:כֹּ֥ה 7:אָמַ֖ר 8:אֲדֹנָ֣י 9:יְהוִ֑ה 10:הֲל֣וֹא׀ 11:בַּיּ֣וֹם 12:הַה֗וּא 13:בְּשֶׁ֨בֶת 14:עַמִּ֧י 15:יִשְׂרָאֵ֛ל 16:לָבֶ֖טַח 17:תֵּדָֽע׃
+EN: Therefore prophesy, son of#0 man, and tell Gog that#0 this#0 is what the Lord GOD says: On that#1 day when My people Israel are dwelling securely, will you not take notice of#1 this#1?
+g 0 = Therefore
+g 1 = prophesy
+g 2 = son
+g 3 = of#0 man
+g 4 = and tell
+g 5 = Gog
+g 7 = says
+g 8 = the Lord
+g 9 = GOD
+g 11 = On + day
+g 12 = that#1
+g 15 = Israel
+g 16 = securely
+g 6 = this#0 is what
+g 10 = not
+g 13 = when + are dwelling
+g 14 = My people
+g 17 = will you + take notice
+t that#0 = English introduces the declaration with a complementizer.
+t of#1 this = English supplies the object of noticing.
+
+@ 38:15
+HE: וּבָ֤אתָ מִמְּקֽוֹמְךָ֙ מִיַּרְכְּתֵ֣י צָפ֔וֹן אַתָּ֕ה וְעַמִּ֥ים רַבִּ֖ים אִתָּ֑ךְ רֹכְבֵ֤י סוּסִים֙ כֻּלָּ֔ם קָהָ֥ל גָּד֖וֹל וְחַ֥יִל רָֽב׃
+TOK: 0:וּבָ֤אתָ 1:מִמְּקֽוֹמְךָ֙ 2:מִיַּרְכְּתֵ֣י 3:צָפ֔וֹן 4:אַתָּ֕ה 5:וְעַמִּ֥ים 6:רַבִּ֖ים 7:אִתָּ֑ךְ 8:רֹכְבֵ֤י 9:סוּסִים֙ 10:כֻּלָּ֔ם 11:קָהָ֥ל 12:גָּד֖וֹל 13:וְחַ֥יִל 14:רָֽב׃
+EN: And you#0 will come from your place out of the far north—you#1 and many peoples with you#2, all riding horses—a#0 mighty horde, a#1 huge army.
+g 0 = And you will come
+g 1 = from your place
+g 2 = out of the far
+g 3 = north
+g 4 = you#1
+g 5 = and + peoples
+g 6 = many
+g 7 = with you
+g 8 = riding
+g 9 = horses
+g 10 = all
+g 11 = horde
+g 12 = a#0 mighty
+g 14 = a#1 huge
+g 13 = army // The English list is asyndetic and the Hebrew word carries the conjunction.
+
+@ 38:16
+HE: וְעָלִ֙יתָ֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל כֶּֽעָנָ֖ן לְכַסּ֣וֹת הָאָ֑רֶץ בְּאַחֲרִ֨ית הַיָּמִ֜ים תִּֽהְיֶ֗ה וַהֲבִאוֹתִ֙יךָ֙ עַל־אַרְצִ֔י לְמַעַן֩ דַּ֨עַת הַגּוֹיִ֜ם אֹתִ֗י בְּהִקָּדְשִׁ֥י בְךָ֛ לְעֵינֵיהֶ֖ם גּֽוֹג׃
+TOK: 0:וְעָלִ֙יתָ֙ 1:עַל־ 2:עַמִּ֣י 3:יִשְׂרָאֵ֔ל 4:כֶּֽעָנָ֖ן 5:לְכַסּ֣וֹת 6:הָאָ֑רֶץ 7:בְּאַחֲרִ֨ית 8:הַיָּמִ֜ים 9:תִּֽהְיֶ֗ה 10:וַהֲבִאוֹתִ֙יךָ֙ 11:עַל־ 12:אַרְצִ֔י 13:לְמַעַן֩ 14:דַּ֨עַת 15:הַגּוֹיִ֜ם 16:אֹתִ֗י 17:בְּהִקָּדְשִׁ֥י 18:בְךָ֛ 19:לְעֵינֵיהֶ֖ם 20:גּֽוֹג׃
+EN: You will#0 advance against#0 My#0 people Israel like a cloud covering the#0 land#0. It will#1 happen in#0 the#1 latter days, O Gog, that#0 I#0 will#2 bring you#0 against#1 My#1 land#1, so that#1 the#2 nations may know Me when I#1 show Myself holy in#1 you#1 before their eyes.
+g 0 = You will advance
+g 1 = against#0
+g 2 = My#0 people
+g 3 = Israel
+g 4 = like a cloud
+g 5 = covering
+g 6 = the#0 land
+g 7 = in#0 the latter
+g 8 = days
+g 9 = It will happen
+g 11 = against#1
+g 12 = My#1 land
+g 13 = so that
+g 14 = may know
+g 15 = the#2 nations
+g 16 = Me
+g 18 = in#1 you
+g 19 = before their eyes
+g 20 = O Gog
+g 10 = I#0 will bring you
+g 17 = when I show Myself holy
+t that#0 = English subordinates the bringing clause to “It will happen.”
+
+@ 38:17
+HE: כֹּֽה־אָמַ֞ר אֲדֹנָ֣י יְהוִ֗ה הַֽאַתָּה־ה֨וּא אֲשֶׁר־דִּבַּ֜רְתִּי בְּיָמִ֣ים קַדְמוֹנִ֗ים בְּיַד֙ עֲבָדַי֙ נְבִיאֵ֣י יִשְׂרָאֵ֔ל הַֽנִבְּאִ֛ים בַּיָּמִ֥ים הָהֵ֖ם שָׁנִ֑ים לְהָבִ֥יא אֹתְךָ֖ עֲלֵיהֶֽם׃
+TOK: 0:כֹּֽה־ 1:אָמַ֞ר 2:אֲדֹנָ֣י 3:יְהוִ֗ה 4:הַֽאַתָּה־ 5:ה֨וּא 6:אֲשֶׁר־ 7:דִּבַּ֜רְתִּי 8:בְּיָמִ֣ים 9:קַדְמוֹנִ֗ים 10:בְּיַד֙ 11:עֲבָדַי֙ 12:נְבִיאֵ֣י 13:יִשְׂרָאֵ֔ל 14:הַֽנִבְּאִ֛ים 15:בַּיָּמִ֥ים 16:הָהֵ֖ם 17:שָׁנִ֑ים 18:לְהָבִ֥יא 19:אֹתְךָ֖ 20:עֲלֵיהֶֽם׃
+EN: This is what the#0 Lord GOD says: Are you#0 the#1 one of#0 whom I#0 have spoken in#0 former days through My servants, the#2 prophets of#1 Israel, who in#1 those times prophesied for years that I#1 would bring you#1 against them?
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = you#0
+g 5 = the#1 one
+g 6 = of#0 whom
+g 7 = I#0 have spoken
+g 8 = in#0 + days
+g 9 = former
+g 10 = through
+g 11 = My servants
+g 12 = the#2 prophets
+g 13 = of#1 Israel
+g 19 = you#1
+g 20 = against them
+g 14 = prophesied
+g 15 = in#1 + times
+g 16 = those
+g 17 = for years // The unprefixed noun is a temporal duration.
+g 18 = that I would bring
+t who = English supplies a relative pronoun for the attributive participle.
+t Are = English supplies a nominal copula.
+
+@ 38:18
+HE: וְהָיָ֣ה׀ בַּיּ֣וֹם הַה֗וּא בְּי֨וֹם בּ֥וֹא גוֹג֙ עַל־אַדְמַ֣ת יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֣י יְהוִ֑ה תַּעֲלֶ֥ה חֲמָתִ֖י בְּאַפִּֽי׃
+TOK: 0:וְהָיָ֣ה׀ 1:בַּיּ֣וֹם 2:הַה֗וּא 3:בְּי֨וֹם 4:בּ֥וֹא 5:גוֹג֙ 6:עַל־ 7:אַדְמַ֣ת 8:יִשְׂרָאֵ֔ל 9:נְאֻ֖ם 10:אֲדֹנָ֣י 11:יְהוִ֑ה 12:תַּעֲלֶ֥ה 13:חֲמָתִ֖י 14:בְּאַפִּֽי׃
+EN: Now on that day when Gog comes against the#0 land of Israel, declares the#1 Lord GOD, My wrath will flare up.
+g 0 = Now
+g 1 = on + day
+g 2 = that
+g 4 = comes
+g 6 = against
+g 7 = the#0 land
+g 8 = of Israel
+g 9 = declares
+g 10 = the#1 Lord
+g 11 = GOD
+g 12 = will flare up
+g 13 = My wrath
+g 5 = Gog
+g 3 = when // The second “in the day of” is an English temporal connector.
+s 14 = The fury phrase is implicit after wrath.
+
+@ 38:19
+HE: וּבְקִנְאָתִ֥י בְאֵשׁ־עֶבְרָתִ֖י דִּבַּ֑רְתִּי אִם־לֹ֣א׀ בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ רַ֣עַשׁ גָּד֔וֹל עַ֖ל אַדְמַ֥ת יִשְׂרָאֵֽל׃
+TOK: 0:וּבְקִנְאָתִ֥י 1:בְאֵשׁ־ 2:עֶבְרָתִ֖י 3:דִּבַּ֑רְתִּי 4:אִם־ 5:לֹ֣א׀ 6:בַּיּ֣וֹם 7:הַה֗וּא 8:יִֽהְיֶה֙ 9:רַ֣עַשׁ 10:גָּד֔וֹל 11:עַ֖ל 12:אַדְמַ֥ת 13:יִשְׂרָאֵֽל׃
+EN: In My zeal and fiery rage I proclaim that#0 on that#1 day there will be a great earthquake in the land of Israel.
+g 0 = In My zeal
+g 2 = rage
+g 3 = I proclaim
+g 8 = there will be
+g 9 = earthquake
+g 10 = a great
+g 11 = in
+g 12 = the land
+g 13 = of Israel
+g 1 = fiery
+g 6 = on + day
+g 7 = that#1
+t and = English joins the prepositional phrases.
+t that#0 = English introduces the proclamation with a complementizer.
+s 4 5 = The emphatic oath wording is implicit in the direct prediction.
+
+@ 38:20
+HE: וְרָעֲשׁ֣וּ מִפָּנַ֡י דְּגֵ֣י הַיָּם֩ וְע֨וֹף הַשָּׁמַ֜יִם וְחַיַּ֣ת הַשָּׂדֶ֗ה וְכָל־הָרֶ֙מֶשׂ֙ הָרֹמֵ֣שׂ עַל־הָֽאֲדָמָ֔ה וְכֹל֙ הָֽאָדָ֔ם אֲשֶׁ֖ר עַל־פְּנֵ֣י הָאֲדָמָ֑ה וְנֶהֶרְס֣וּ הֶהָרִ֗ים וְנָֽפְלוּ֙ הַמַּדְרֵג֔וֹת וְכָל־חוֹמָ֖ה לָאָ֥רֶץ תִּפּֽוֹל׃
+TOK: 0:וְרָעֲשׁ֣וּ 1:מִפָּנַ֡י 2:דְּגֵ֣י 3:הַיָּם֩ 4:וְע֨וֹף 5:הַשָּׁמַ֜יִם 6:וְחַיַּ֣ת 7:הַשָּׂדֶ֗ה 8:וְכָל־ 9:הָרֶ֙מֶשׂ֙ 10:הָרֹמֵ֣שׂ 11:עַל־ 12:הָֽאֲדָמָ֔ה 13:וְכֹל֙ 14:הָֽאָדָ֔ם 15:אֲשֶׁ֖ר 16:עַל־ 17:פְּנֵ֣י 18:הָאֲדָמָ֑ה 19:וְנֶהֶרְס֣וּ 20:הֶהָרִ֗ים 21:וְנָֽפְלוּ֙ 22:הַמַּדְרֵג֔וֹת 23:וְכָל־ 24:חוֹמָ֖ה 25:לָאָ֥רֶץ 26:תִּפּֽוֹל׃
+EN: The#0 fish of#0 the#0 sea, the#1 birds of#1 the#2 air, the#3 beasts of#2 the#4 field, every#0 creature that crawls upon the#5 ground#0, and#0 all mankind on the#6 face of#3 the#7 earth will#0 tremble at My presence. The#1 mountains will#1 be thrown down, the#8 cliffs will#2 collapse, and#1 every#1 wall will#3 fall to the#9 ground#1.
+g 0 = will#0 tremble
+g 1 = at My presence
+g 2 = The#0 fish
+g 3 = of#0 the sea
+g 4 = the#1 birds
+g 5 = of#1 the air
+g 6 = the#3 beasts
+g 7 = of#2 the field
+g 8 = every#0
+g 9 = creature
+g 10 = that crawls
+g 11 = upon
+g 12 = the#5 ground
+g 13 = and#0 all
+g 14 = mankind
+g 16 = on
+g 17 = the#6 face
+g 18 = of#3 the earth
+g 19 = will#1 be thrown down
+g 21 = will#2 collapse
+g 22 = the#8 cliffs
+g 23 = and#1 every
+g 24 = wall
+g 25 = to the ground
+g 26 = will#3 fall
+g 20 = The mountains
+s 15 = English leaves the relative pronoun implicit in the locative modifier.
+
+@ 38:21
+HE: וְקָרָ֨אתִי עָלָ֤יו לְכָל־הָרַי֙ חֶ֔רֶב נְאֻ֖ם אֲדֹנָ֣י יְהוִ֑ה חֶ֥רֶב אִ֖ישׁ בְּאָחִ֥יו תִּֽהְיֶֽה׃
+TOK: 0:וְקָרָ֨אתִי 1:עָלָ֤יו 2:לְכָל־ 3:הָרַי֙ 4:חֶ֔רֶב 5:נְאֻ֖ם 6:אֲדֹנָ֣י 7:יְהוִ֑ה 8:חֶ֥רֶב 9:אִ֖ישׁ 10:בְּאָחִ֥יו 11:תִּֽהְיֶֽה׃
+EN: And I will#0 summon a sword#0 against#0 Gog on all My mountains, declares the Lord GOD, and every man’s sword#1 will#1 be against#1 his brother.
+g 0 = And I will summon
+g 2 = on all
+g 3 = My mountains
+g 4 = a sword
+g 5 = declares
+g 6 = the Lord
+g 7 = GOD
+g 8 = sword#1
+g 10 = against#1 his brother
+g 11 = will#1 be
+g 1 = against#0
+g 9 = every man’s
+t Gog = English names the referent of the prepositional suffix.
+t and = English joins the following clause.
+
+@ 38:22
+HE: וְנִשְׁפַּטְתִּ֥י אִתּ֖וֹ בְּדֶ֣בֶר וּבְדָ֑ם וְגֶ֣שֶׁם שׁוֹטֵף֩ וְאַבְנֵ֨י אֶלְגָּבִ֜ישׁ אֵ֣שׁ וְגָפְרִ֗ית אַמְטִ֤יר עָלָיו֙ וְעַל־אֲגַפָּ֔יו וְעַל־עַמִּ֥ים רַבִּ֖ים אֲשֶׁ֥ר אִתּֽוֹ׃
+TOK: 0:וְנִשְׁפַּטְתִּ֥י 1:אִתּ֖וֹ 2:בְּדֶ֣בֶר 3:וּבְדָ֑ם 4:וְגֶ֣שֶׁם 5:שׁוֹטֵף֩ 6:וְאַבְנֵ֨י 7:אֶלְגָּבִ֜ישׁ 8:אֵ֣שׁ 9:וְגָפְרִ֗ית 10:אַמְטִ֤יר 11:עָלָיו֙ 12:וְעַל־ 13:אֲגַפָּ֔יו 14:וְעַל־ 15:עַמִּ֥ים 16:רַבִּ֖ים 17:אֲשֶׁ֥ר 18:אִתּֽוֹ׃
+EN: I#0 will#0 execute judgment upon him#0 with#0 plague and#0 bloodshed. I#1 will#1 pour out torrents of rain, hailstones, fire, and#1 sulfur on#0 him#1 and#2 on#1 his troops and#3 on#2 the many nations with#1 him#2.
+g 0 = I#0 will execute judgment
+g 1 = upon him
+g 2 = with#0 plague
+g 3 = and#0 bloodshed
+g 4 = of rain
+g 5 = torrents
+g 8 = fire
+g 9 = and#1 sulfur
+g 10 = I#1 will pour out
+g 11 = on#0 him
+g 12 = and#2 on
+g 13 = his troops
+g 14 = and#3 on
+g 15 = nations
+g 16 = the many
+g 18 = with#1 him
+g 6 7 = hailstones // The Hebrew construct gives the stones and their icy material.
+s 17 = English uses an attributive prepositional phrase.
+
+@ 38:23
+HE: וְהִתְגַּדִּלְתִּי֙ וְהִ֨תְקַדִּשְׁתִּ֔י וְנ֣וֹדַעְתִּ֔י לְעֵינֵ֖י גּוֹיִ֣ם רַבִּ֑ים וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְהִתְגַּדִּלְתִּי֙ 1:וְהִ֨תְקַדִּשְׁתִּ֔י 2:וְנ֣וֹדַעְתִּ֔י 3:לְעֵינֵ֖י 4:גּוֹיִ֣ם 5:רַבִּ֑ים 6:וְיָדְע֖וּ 7:כִּֽי־ 8:אֲנִ֥י 9:יְהוָֽה׃
+EN: I#0 will#0 magnify and#0 sanctify Myself#0, and#1 will#1 reveal Myself#1 in the#0 sight of many nations. Then they will#2 know that I#1 am the#1 LORD.
+g 0 = I#0 will magnify
+g 3 = in the sight
+g 6 = Then they will know
+g 7 = that
+g 8 = I#1
+g 9 = the#1 LORD
+g 1 = and#0 sanctify Myself
+g 2 = and#1 will reveal Myself
+g 4 = of + nations
+g 5 = many
+t am = English supplies the nominal copula.

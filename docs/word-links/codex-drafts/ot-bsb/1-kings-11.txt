@@ -1,0 +1,927 @@
+# Old Testament BSB review: 1 Kings 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וְהַמֶּ֣לֶךְ שְׁלֹמֹ֗ה אָהַ֞ב נָשִׁ֧ים נָכְרִיּ֛וֹת רַבּ֖וֹת וְאֶת־בַּת־פַּרְעֹ֑ה מוֹאֲבִיּ֤וֹת עַמֳּנִיּוֹת֙ אֲדֹ֣מִיֹּ֔ת צֵדְנִיֹּ֖ת חִתִּיֹּֽת׃
+TOK: 0:וְהַמֶּ֣לֶךְ 1:שְׁלֹמֹ֗ה 2:אָהַ֞ב 3:נָשִׁ֧ים 4:נָכְרִיּ֛וֹת 5:רַבּ֖וֹת 6:וְאֶת־ 7:בַּת־ 8:פַּרְעֹ֑ה 9:מוֹאֲבִיּ֤וֹת 10:עַמֳּנִיּוֹת֙ 11:אֲדֹ֣מִיֹּ֔ת 12:צֵדְנִיֹּ֖ת 13:חִתִּיֹּֽת׃
+EN: King Solomon, however, loved many foreign women#0 along with the daughter of#0 Pharaoh—women#1 of#1 Moab, Ammon, Edom, and Sidon, as#0 well as#1 Hittite women#2.
+g 0 = King + however
+g 1 = Solomon
+g 2 = loved
+g 3 = women#0
+g 4 = foreign
+g 5 = many
+g 8 = of#0 Pharaoh
+g 9 = women#1 of Moab
+g 10 = Ammon
+g 11 = Edom
+g 6 = along with // The ו on the object marker adds Pharaoh's daughter to the statement.
+g 7 = the daughter
+g 12 = Sidon
+g 13 = Hittite women
+t and = Supplied list conjunction before the Sidonian gentilic.
+t as#0 well as = Supplied list connective before the Hittite gentilic.
+
+@ 11:2
+HE: מִן־הַגּוֹיִ֗ם אֲשֶׁ֣ר אָֽמַר־יְהוָה֩ אֶל־בְּנֵ֨י יִשְׂרָאֵ֜ל לֹֽא־תָבֹ֣אוּ בָהֶ֗ם וְהֵם֙ לֹא־יָבֹ֣אוּ בָכֶ֔ם אָכֵן֙ יַטּ֣וּ אֶת־לְבַבְכֶ֔ם אַחֲרֵ֖י אֱלֹהֵיהֶ֑ם בָּהֶ֛ם דָּבַ֥ק שְׁלֹמֹ֖ה לְאַהֲבָֽה׃
+TOK: 0:מִן־ 1:הַגּוֹיִ֗ם 2:אֲשֶׁ֣ר 3:אָֽמַר־ 4:יְהוָה֩ 5:אֶל־ 6:בְּנֵ֨י 7:יִשְׂרָאֵ֜ל 8:לֹֽא־ 9:תָבֹ֣אוּ 10:בָהֶ֗ם 11:וְהֵם֙ 12:לֹא־ 13:יָבֹ֣אוּ 14:בָכֶ֔ם 15:אָכֵן֙ 16:יַטּ֣וּ 17:אֶת־ 18:לְבַבְכֶ֔ם 19:אַחֲרֵ֖י 20:אֱלֹהֵיהֶ֑ם 21:בָּהֶ֛ם 22:דָּבַ֥ק 23:שְׁלֹמֹ֖ה 24:לְאַהֲבָֽה׃
+EN: These women#0 were from the#0 nations about which the#1 LORD had told the#2 Israelites, “You must not intermarry with them, for surely they will turn your hearts after their gods.” Yet Solomon clung to these women#1 in love.
+g 1 = the#0 nations
+g 2 = about which
+g 3 = had told
+g 4 = the#1 LORD
+g 10 = with them
+g 15 = for surely
+g 16 = they will turn
+g 18 = your hearts
+g 19 = after
+g 20 = their gods
+g 21 = to these women
+g 22 = clung
+g 24 = in love
+g 0 = from
+g 6 7 = the#2 Israelites // "Sons of Israel" is one gentilic.
+g 8 = must not
+g 9 = You + intermarry // The negative prohibition owns "must not"; the verb carries the implied subject.
+g 23 = Solomon
+s 5 = The command's preposition "to" is implicit in "told".
+s 11 12 13 14 = The reverse prohibition "and they shall not enter among you" has no separate English rendering after "intermarry".
+s 17 = Direct-object marker with no English word.
+t These women were = BSB supplies the subject and verb before the source "from the nations".
+t Yet = Supplied English discourse connective before Solomon's action.
+
+@ 11:3
+HE: וַיְהִי־ל֣וֹ נָשִׁ֗ים שָׂרוֹת֙ שְׁבַ֣ע מֵא֔וֹת וּפִֽלַגְשִׁ֖ים שְׁלֹ֣שׁ מֵא֑וֹת וַיַּטּ֥וּ נָשָׁ֖יו אֶת־לִבּֽוֹ׃
+TOK: 0:וַיְהִי־ 1:ל֣וֹ 2:נָשִׁ֗ים 3:שָׂרוֹת֙ 4:שְׁבַ֣ע 5:מֵא֔וֹת 6:וּפִֽלַגְשִׁ֖ים 7:שְׁלֹ֣שׁ 8:מֵא֑וֹת 9:וַיַּטּ֥וּ 10:נָשָׁ֖יו 11:אֶת־ 12:לִבּֽוֹ׃
+EN: He had seven hundred#0 wives#0 of royal birth and#0 three hundred#1 concubines—and#1 his#0 wives#1 turned his#1 heart away.
+g 2 = wives#0
+g 3 = of royal birth
+g 4 = seven
+g 5 = hundred#0
+g 6 = and#0 + concubines
+g 7 = three
+g 8 = hundred#1
+g 10 = his#0 wives
+g 0 = had
+g 1 = He // Hebrew "there was to him" is recast as possession; the dative supplies the possessor.
+g 9 = and#1 + turned + away
+g 12 = his#1 heart
+s 11 = Direct-object marker with no English word.
+
+@ 11:4
+HE: וַיְהִ֗י לְעֵת֙ זִקְנַ֣ת שְׁלֹמֹ֔ה נָשָׁיו֙ הִטּ֣וּ אֶת־לְבָב֔וֹ אַחֲרֵ֖י אֱלֹהִ֣ים אֲחֵרִ֑ים וְלֹא־הָיָ֨ה לְבָב֤וֹ שָׁלֵם֙ עִם־יְהוָ֣ה אֱלֹהָ֔יו כִּלְבַ֖ב דָּוִ֥יד אָבִֽיו׃
+TOK: 0:וַיְהִ֗י 1:לְעֵת֙ 2:זִקְנַ֣ת 3:שְׁלֹמֹ֔ה 4:נָשָׁיו֙ 5:הִטּ֣וּ 6:אֶת־ 7:לְבָב֔וֹ 8:אַחֲרֵ֖י 9:אֱלֹהִ֣ים 10:אֲחֵרִ֑ים 11:וְלֹא־ 12:הָיָ֨ה 13:לְבָב֤וֹ 14:שָׁלֵם֙ 15:עִם־ 16:יְהוָ֣ה 17:אֱלֹהָ֔יו 18:כִּלְבַ֖ב 19:דָּוִ֥יד 20:אָבִֽיו׃
+EN: For when Solomon grew old, his#0 wives turned his#1 heart after other gods, and he was not wholeheartedly devoted to the LORD his#2 God, as his#3 father David had been.
+g 2 = old
+g 3 = Solomon
+g 4 = his#0 wives
+g 5 = turned
+g 7 = his#1 heart
+g 8 = after
+g 9 = gods
+g 10 = other
+g 13 = wholeheartedly
+g 14 = devoted
+g 15 = to
+g 16 = the LORD
+g 17 = his#2 God
+g 0 = For + grew
+g 1 = when
+g 11 = and + not
+g 12 = he was
+g 18 = as // BSB recasts the comparison "as the heart of" as a comparison of conduct.
+g 19 = David
+g 20 = his#3 father
+s 6 = Direct-object marker with no English word.
+t had been = The comparison supplies the verb from the preceding clause.
+
+@ 11:5
+HE: וַיֵּ֣לֶךְ שְׁלֹמֹ֔ה אַחֲרֵ֣י עַשְׁתֹּ֔רֶת אֱלֹהֵ֖י צִדֹנִ֑ים וְאַחֲרֵ֣י מִלְכֹּ֔ם שִׁקֻּ֖ץ עַמֹּנִֽים׃
+TOK: 0:וַיֵּ֣לֶךְ 1:שְׁלֹמֹ֔ה 2:אַחֲרֵ֣י 3:עַשְׁתֹּ֔רֶת 4:אֱלֹהֵ֖י 5:צִדֹנִ֑ים 6:וְאַחֲרֵ֣י 7:מִלְכֹּ֔ם 8:שִׁקֻּ֖ץ 9:עַמֹּנִֽים׃
+EN: Solomon followed Ashtoreth the#0 goddess of#0 the#1 Sidonians and Milcom the#2 abomination of#1 the#3 Ammonites.
+g 1 = Solomon
+g 3 = Ashtoreth
+g 4 = the#0 goddess
+g 5 = of#0 the Sidonians
+g 6 = and
+g 7 = Milcom
+g 8 = the#2 abomination
+g 9 = of#1 the Ammonites
+g 0 2 = followed // The motion verb and "after" together give "followed".
+
+@ 11:6
+HE: וַיַּ֧עַשׂ שְׁלֹמֹ֛ה הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה וְלֹ֥א מִלֵּ֛א אַחֲרֵ֥י יְהוָ֖ה כְּדָוִ֥ד אָבִֽיו׃
+TOK: 0:וַיַּ֧עַשׂ 1:שְׁלֹמֹ֛ה 2:הָרַ֖ע 3:בְּעֵינֵ֣י 4:יְהוָ֑ה 5:וְלֹ֥א 6:מִלֵּ֛א 7:אַחֲרֵ֥י 8:יְהוָ֖ה 9:כְּדָוִ֥ד 10:אָבִֽיו׃
+EN: So Solomon did#0 evil in the#0 sight of the#1 LORD#0; unlike his father David, he did#1 not follow the#2 LORD#1 completely.
+g 0 = So + did#0
+g 1 = Solomon
+g 2 = evil
+g 3 = in the sight
+g 4 = of the LORD
+g 8 = the#2 LORD
+g 5 = not
+g 6 7 = he did + follow + completely // The Hebrew expression means "fully follow after".
+g 9 = unlike + David // The comparison is negative in BSB because the main claim is negative.
+g 10 = his father
+
+@ 11:7
+HE: אָז֩ יִבְנֶ֨ה שְׁלֹמֹ֜ה בָּמָ֗ה לִכְמוֹשׁ֙ שִׁקֻּ֣ץ מוֹאָ֔ב בָּהָ֕ר אֲשֶׁ֖ר עַל־פְּנֵ֣י יְרוּשָׁלִָ֑ם וּלְמֹ֕לֶךְ שִׁקֻּ֖ץ בְּנֵ֥י עַמּֽוֹן׃
+TOK: 0:אָז֩ 1:יִבְנֶ֨ה 2:שְׁלֹמֹ֜ה 3:בָּמָ֗ה 4:לִכְמוֹשׁ֙ 5:שִׁקֻּ֣ץ 6:מוֹאָ֔ב 7:בָּהָ֕ר 8:אֲשֶׁ֖ר 9:עַל־ 10:פְּנֵ֣י 11:יְרוּשָׁלִָ֑ם 12:וּלְמֹ֕לֶךְ 13:שִׁקֻּ֖ץ 14:בְּנֵ֥י 15:עַמּֽוֹן׃
+EN: At that time on a#0 hill east of#0 Jerusalem, Solomon built a#1 high place for#0 Chemosh the#0 abomination#0 of#1 Moab and for#1 Molech the#1 abomination#1 of#2 the#2 Ammonites.
+g 0 = At that time
+g 1 = built
+g 2 = Solomon
+g 3 = a#1 high place
+g 4 = for#0 Chemosh
+g 5 = the#0 abomination
+g 6 = of#1 Moab
+g 7 = on a hill
+g 11 = Jerusalem
+g 12 = and for Molech
+g 13 = the#1 abomination
+g 9 10 = east of // "In front of" is read geographically as east.
+g 14 15 = of#2 the Ammonites // The source "sons of Ammon" is a single gentilic.
+s 8 = The English directional modifier implies the source relative.
+
+@ 11:8
+HE: וְכֵ֣ן עָשָׂ֔ה לְכָל־נָשָׁ֖יו הַנָּכְרִיּ֑וֹת מַקְטִיר֥וֹת וּֽמְזַבְּח֖וֹת לֵאלֹהֵיהֶֽן׃
+TOK: 0:וְכֵ֣ן 1:עָשָׂ֔ה 2:לְכָל־ 3:נָשָׁ֖יו 4:הַנָּכְרִיּ֑וֹת 5:מַקְטִיר֥וֹת 6:וּֽמְזַבְּח֖וֹת 7:לֵאלֹהֵיהֶֽן׃
+EN: He did the same for all his foreign wives, who burned incense and sacrificed to their gods.
+g 0 = the same
+g 1 = He did
+g 2 = for all
+g 3 = his + wives
+g 4 = foreign
+g 5 = who burned incense
+g 6 = and sacrificed
+g 7 = to their gods
+
+@ 11:9
+HE: וַיִּתְאַנַּ֥ף יְהוָ֖ה בִּשְׁלֹמֹ֑ה כִּֽי־נָטָ֣ה לְבָב֗וֹ מֵעִ֤ם יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הַנִּרְאָ֥ה אֵלָ֖יו פַּעֲמָֽיִם׃
+TOK: 0:וַיִּתְאַנַּ֥ף 1:יְהוָ֖ה 2:בִּשְׁלֹמֹ֑ה 3:כִּֽי־ 4:נָטָ֣ה 5:לְבָב֗וֹ 6:מֵעִ֤ם 7:יְהוָה֙ 8:אֱלֹהֵ֣י 9:יִשְׂרָאֵ֔ל 10:הַנִּרְאָ֥ה 11:אֵלָ֖יו 12:פַּעֲמָֽיִם׃
+EN: Now the#0 LORD#0 grew angry with Solomon, because his heart had#0 turned away from the#1 LORD#1, the#2 God of Israel, who had#1 appeared to him twice.
+g 0 = Now + grew angry
+g 1 = the#0 LORD
+g 2 = with Solomon
+g 3 = because
+g 4 = had#0 turned away
+g 5 = his heart
+g 6 = from
+g 7 = the#1 LORD
+g 8 = the#2 God
+g 9 = of Israel
+g 10 = who had appeared
+g 11 = to him
+g 12 = twice
+
+@ 11:10
+HE: וְצִוָּ֤ה אֵלָיו֙ עַל־הַדָּבָ֣ר הַזֶּ֔ה לְבִ֨לְתִּי־לֶ֔כֶת אַחֲרֵ֖י אֱלֹהִ֣ים אֲחֵרִ֑ים וְלֹ֣א שָׁמַ֔ר אֵ֥ת אֲשֶׁר־צִוָּ֖ה יְהוָֽה׃
+TOK: 0:וְצִוָּ֤ה 1:אֵלָיו֙ 2:עַל־ 3:הַדָּבָ֣ר 4:הַזֶּ֔ה 5:לְבִ֨לְתִּי־ 6:לֶ֔כֶת 7:אַחֲרֵ֖י 8:אֱלֹהִ֣ים 9:אֲחֵרִ֑ים 10:וְלֹ֣א 11:שָׁמַ֔ר 12:אֵ֥ת 13:אֲשֶׁר־ 14:צִוָּ֖ה 15:יְהוָֽה׃
+EN: Although He had warned Solomon#0 explicitly not#0 to follow other gods, Solomon#1 did not#1 keep the LORD’s command.
+g 0 = Although He had warned
+g 5 = not#0
+g 8 = gods
+g 9 = other
+g 15 = the LORD’s
+g 2 3 4 = explicitly // BSB recasts "concerning this matter" as an explicit warning.
+g 6 7 = to follow // "Go after" gives "follow"; the negative remains separately linked.
+g 10 = not#1
+g 11 = did + keep
+g 13 14 = command // The relative construction "what [the LORD] commanded" is rendered as a nominal.
+s 1 = The preposition suffix "to him" is rendered by the proper name; keep the name unlinked per rule 36.
+s 12 = Direct-object marker with no English word.
+t Solomon#0 = BSB names the recipient supplied by the preposition suffix.
+t Solomon#1 = BSB names the subject supplied by the verb ending.
+
+@ 11:11
+HE: וַיֹּ֨אמֶר יְהוָ֜ה לִשְׁלֹמֹ֗ה יַ֚עַן אֲשֶׁ֣ר הָֽיְתָה־זֹּ֣את עִמָּ֔ךְ וְלֹ֤א שָׁמַ֙רְתָּ֙ בְּרִיתִ֣י וְחֻקֹּתַ֔י אֲשֶׁ֥ר צִוִּ֖יתִי עָלֶ֑יךָ קָרֹ֨עַ אֶקְרַ֤ע אֶת־הַמַּמְלָכָה֙ מֵֽעָלֶ֔יךָ וּנְתַתִּ֖יהָ לְעַבְדֶּֽךָ׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:לִשְׁלֹמֹ֗ה 3:יַ֚עַן 4:אֲשֶׁ֣ר 5:הָֽיְתָה־ 6:זֹּ֣את 7:עִמָּ֔ךְ 8:וְלֹ֤א 9:שָׁמַ֙רְתָּ֙ 10:בְּרִיתִ֣י 11:וְחֻקֹּתַ֔י 12:אֲשֶׁ֥ר 13:צִוִּ֖יתִי 14:עָלֶ֑יךָ 15:קָרֹ֨עַ 16:אֶקְרַ֤ע 17:אֶת־ 18:הַמַּמְלָכָה֙ 19:מֵֽעָלֶ֔יךָ 20:וּנְתַתִּ֖יהָ 21:לְעַבְדֶּֽךָ׃
+EN: Then the#0 LORD said to#0 Solomon, “Because you#0 have#0 done this and#0 have#1 not kept My#0 covenant and#1 My#1 statutes, which I#0 have#2 commanded you#1, I#1 will tear the#1 kingdom away from you#2 and#2 give it to#1 your servant.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0 Solomon
+g 6 = this
+g 10 = My#0 covenant
+g 11 = and#1 My statutes
+g 12 = which
+g 13 = I#0 have commanded
+g 14 = you#1
+g 18 = the#1 kingdom
+g 20 = and#2 give it
+g 21 = to#1 your servant
+g 3 4 = Because // The two particles express a single cause.
+g 5 = have#0 done
+g 7 = you#0 // BSB makes the participant from "with you" the subject.
+g 8 = and#0 + not
+g 9 = have#1 + kept
+g 15 16 = I#1 will tear // The emphatic infinitive and finite verb share one English predicate.
+g 19 = away from you
+s 17 = Direct-object marker with no English word.
+
+@ 11:12
+HE: אַךְ־בְּיָמֶ֙יךָ֙ לֹ֣א אֶעֱשֶׂ֔נָּה לְמַ֖עַן דָּוִ֣ד אָבִ֑יךָ מִיַּ֥ד בִּנְךָ֖ אֶקְרָעֶֽנָּה׃
+TOK: 0:אַךְ־ 1:בְּיָמֶ֙יךָ֙ 2:לֹ֣א 3:אֶעֱשֶׂ֔נָּה 4:לְמַ֖עַן 5:דָּוִ֣ד 6:אָבִ֑יךָ 7:מִיַּ֥ד 8:בִּנְךָ֖ 9:אֶקְרָעֶֽנָּה׃
+EN: Nevertheless, for the#0 sake of#0 your#0 father David, I#0 will#0 not do it#0 during your#1 lifetime; I#1 will#1 tear it#1 out of#1 the#1 hand of#2 your#2 son.
+g 0 = Nevertheless
+g 4 = for the sake
+g 5 = David
+g 6 = of#0 your father
+g 7 = out of the hand
+g 8 = of#2 your son
+g 9 = I#1 will tear it
+g 1 = during your lifetime
+g 2 = not
+g 3 = I#0 will + do it // The object suffix supplies "it".
+
+@ 11:13
+HE: רַ֤ק אֶת־כָּל־הַמַּמְלָכָה֙ לֹ֣א אֶקְרָ֔ע שֵׁ֥בֶט אֶחָ֖ד אֶתֵּ֣ן לִבְנֶ֑ךָ לְמַ֙עַן֙ דָּוִ֣ד עַבְדִּ֔י וּלְמַ֥עַן יְרוּשָׁלִַ֖ם אֲשֶׁ֥ר בָּחָֽרְתִּי׃
+TOK: 0:רַ֤ק 1:אֶת־ 2:כָּל־ 3:הַמַּמְלָכָה֙ 4:לֹ֣א 5:אֶקְרָ֔ע 6:שֵׁ֥בֶט 7:אֶחָ֖ד 8:אֶתֵּ֣ן 9:לִבְנֶ֑ךָ 10:לְמַ֙עַן֙ 11:דָּוִ֣ד 12:עַבְדִּ֔י 13:וּלְמַ֥עַן 14:יְרוּשָׁלִַ֖ם 15:אֲשֶׁ֥ר 16:בָּחָֽרְתִּי׃
+EN: Yet I#0 will#0 not tear the#0 whole kingdom away from him. I#1 will#1 give one tribe to your son for#0 the#1 sake#0 of#0 My servant David and for#1 the#2 sake#1 of#1 Jerusalem, which I#2 have chosen.”
+g 0 = Yet
+g 3 = kingdom
+g 6 = tribe
+g 7 = one
+g 8 = I#1 will give
+g 9 = to your son
+g 10 = for#0 the sake
+g 11 = David
+g 12 = of#0 My servant
+g 13 = and for the sake
+g 14 = of#1 Jerusalem
+g 15 = which
+g 16 = I#2 have chosen
+g 2 = the#0 whole
+g 4 = not
+g 5 = I#0 will + tear + away
+s 1 = Direct-object marker with no English word.
+t from him = BSB restates the direction and implied possessor from the preceding context.
+
+@ 11:14
+HE: וַיָּ֨קֶם יְהוָ֤ה שָׂטָן֙ לִשְׁלֹמֹ֔ה אֵ֖ת הֲדַ֣ד הָאֲדֹמִ֑י מִזֶּ֧רַע הַמֶּ֛לֶךְ ה֖וּא בֶּאֱדֽוֹם׃
+TOK: 0:וַיָּ֨קֶם 1:יְהוָ֤ה 2:שָׂטָן֙ 3:לִשְׁלֹמֹ֔ה 4:אֵ֖ת 5:הֲדַ֣ד 6:הָאֲדֹמִ֑י 7:מִזֶּ֧רַע 8:הַמֶּ֛לֶךְ 9:ה֖וּא 10:בֶּאֱדֽוֹם׃
+EN: Then the#0 LORD raised up against Solomon an adversary, Hadad the#1 Edomite, from the#2 royal line of Edom.
+g 0 = Then + raised up
+g 1 = the#0 LORD
+g 2 = an adversary
+g 3 = against Solomon
+g 5 = Hadad
+g 6 = the#1 Edomite
+g 7 = from + line
+g 8 = the#2 royal
+g 10 = of Edom
+s 4 = Direct-object marker with no English word.
+s 9 = The resumptive "he" in Hadad's pedigree has no separate English expression.
+
+@ 11:15
+HE: וַיְהִ֗י בִּֽהְי֤וֹת דָּוִד֙ אֶת־אֱד֔וֹם בַּעֲל֗וֹת יוֹאָב֙ שַׂ֣ר הַצָּבָ֔א לְקַבֵּ֖ר אֶת־הַחֲלָלִ֑ים וַיַּ֥ךְ כָּל־זָכָ֖ר בֶּאֱדֽוֹם׃
+TOK: 0:וַיְהִ֗י 1:בִּֽהְי֤וֹת 2:דָּוִד֙ 3:אֶת־ 4:אֱד֔וֹם 5:בַּעֲל֗וֹת 6:יוֹאָב֙ 7:שַׂ֣ר 8:הַצָּבָ֔א 9:לְקַבֵּ֖ר 10:אֶת־ 11:הַחֲלָלִ֑ים 12:וַיַּ֥ךְ 13:כָּל־ 14:זָכָ֖ר 15:בֶּאֱדֽוֹם׃
+EN: Earlier, when David was in#0 Edom#0, Joab the#0 commander of the#1 army had#0 gone to bury the#2 dead and had#1 struck down every male in#1 Edom#1.
+g 0 = Earlier
+g 5 = had#0 gone
+g 6 = Joab
+g 7 = the#0 commander
+g 8 = of the army
+g 9 = to bury
+g 11 = the#2 dead
+g 12 = and had struck down
+g 13 = every
+g 14 = male
+g 15 = in#1 Edom
+g 1 = when + was // The prefixed ב makes the first infinitive temporal.
+g 2 = David
+g 3 = in#0 // H854 "with" gives the setting in BSB's "in Edom".
+g 4 = Edom#0
+s 10 = Direct-object marker with no English word.
+
+@ 11:16
+HE: כִּ֣י שֵׁ֧שֶׁת חֳדָשִׁ֛ים יָֽשַׁב־שָׁ֥ם יוֹאָ֖ב וְכָל־יִשְׂרָאֵ֑ל עַד־הִכְרִ֥ית כָּל־זָכָ֖ר בֶּאֱדֽוֹם׃
+TOK: 0:כִּ֣י 1:שֵׁ֧שֶׁת 2:חֳדָשִׁ֛ים 3:יָֽשַׁב־ 4:שָׁ֥ם 5:יוֹאָ֖ב 6:וְכָל־ 7:יִשְׂרָאֵ֑ל 8:עַד־ 9:הִכְרִ֥ית 10:כָּל־ 11:זָכָ֖ר 12:בֶּאֱדֽוֹם׃
+EN: Joab and all Israel had#0 stayed there six months, until he had#1 killed every male in Edom.
+g 1 = six
+g 2 = months
+g 3 = had#0 stayed
+g 4 = there
+g 5 = Joab
+g 6 = and all
+g 7 = Israel
+g 8 = until
+g 9 = he had killed
+g 10 = every
+g 11 = male
+g 12 = in Edom
+s 0 = The explanatory "for" is left implicit at the start of the English sentence.
+
+@ 11:17
+HE: וַיִּבְרַ֣ח אֲדַ֡ד הוּא֩ וַאֲנָשִׁ֨ים אֲדֹמִיִּ֜ים מֵעַבְדֵ֥י אָבִ֛יו אִתּ֖וֹ לָב֣וֹא מִצְרָ֑יִם וַהֲדַ֖ד נַ֥עַר קָטָֽן׃
+TOK: 0:וַיִּבְרַ֣ח 1:אֲדַ֡ד 2:הוּא֩ 3:וַאֲנָשִׁ֨ים 4:אֲדֹמִיִּ֜ים 5:מֵעַבְדֵ֥י 6:אָבִ֛יו 7:אִתּ֖וֹ 8:לָב֣וֹא 9:מִצְרָ֑יִם 10:וַהֲדַ֖ד 11:נַ֥עַר 12:קָטָֽן׃
+EN: But Hadad, still just a young boy, had fled to Egypt, along with some Edomites who were servants of his father.
+g 5 = who + servants
+g 6 = of his father
+g 7 = along with
+g 11 = boy
+g 12 = a young
+g 0 = But + had fled
+g 1 = Hadad
+g 3 4 = some Edomites // "Edomite men" is expressed by the gentilic alone.
+g 8 = to // The second motion predicate is compressed to the directional wording.
+g 9 = Egypt
+s 2 = The emphatic independent pronoun has no separate English after Hadad's name.
+s 10 = The BSB turns the repetition of Hadad into an apposition.
+t were = Supplied copula before "servants".
+t still just = BSB supplies the temporal qualification in the age description.
+
+@ 11:18
+HE: וַיָּקֻ֙מוּ֙ מִמִּדְיָ֔ן וַיָּבֹ֖אוּ פָּארָ֑ן וַיִּקְחוּ֩ אֲנָשִׁ֨ים עִמָּ֜ם מִפָּארָ֗ן וַיָּבֹ֤אוּ מִצְרַ֙יִם֙ אֶל־פַּרְעֹ֣ה מֶֽלֶךְ־מִצְרַ֔יִם וַיִּתֶּן־ל֣וֹ בַ֗יִת וְלֶ֙חֶם֙ אָ֣מַר ל֔וֹ וְאֶ֖רֶץ נָ֥תַן לֽוֹ׃
+TOK: 0:וַיָּקֻ֙מוּ֙ 1:מִמִּדְיָ֔ן 2:וַיָּבֹ֖אוּ 3:פָּארָ֑ן 4:וַיִּקְחוּ֩ 5:אֲנָשִׁ֨ים 6:עִמָּ֜ם 7:מִפָּארָ֗ן 8:וַיָּבֹ֤אוּ 9:מִצְרַ֙יִם֙ 10:אֶל־ 11:פַּרְעֹ֣ה 12:מֶֽלֶךְ־ 13:מִצְרַ֔יִם 14:וַיִּתֶּן־ 15:ל֣וֹ 16:בַ֗יִת 17:וְלֶ֙חֶם֙ 18:אָ֣מַר 19:ל֔וֹ 20:וְאֶ֖רֶץ 21:נָ֥תַן 22:לֽוֹ׃
+EN: Hadad#0 and#0 his men#0 set out from#0 Midian and#1 went#0 to#0 Paran#0. They took men#1 from#1 Paran#1 with#0 them and#2 went#1 to#1 Egypt#0, to#2 Pharaoh king of Egypt#1, who gave Hadad#1 a house and#3 land and#4 provided him with#1 food.
+g 1 = from#0 Midian
+g 4 = They took
+g 5 = men#1
+g 6 = with#0 them
+g 7 = from#1 Paran
+g 10 = to#2
+g 11 = Pharaoh
+g 12 = king
+g 13 = of Egypt
+g 14 = who gave
+g 16 = a house
+g 19 = him
+g 20 = and#3 land
+g 0 = set out
+g 2 = and#1 went to
+g 3 = Paran#0
+g 8 = and#2 went to
+g 9 = Egypt#0
+g 17 = and#4 + food // The noun carries the printed conjunction.
+g 18 = provided + with#1
+s 15 = "To him" is made explicit as the proper name Hadad; leave the name unlinked per rule 36.
+s 21 = The second giving verb is covered by the single BSB "gave", which has both house and land as objects.
+s 22 = BSB names the recipient only once in the reordered gift list.
+t Hadad#0 and his men = BSB supplies proper name and group from the preceding context as the subject of the plural verb.
+t Hadad#1 = BSB names the recipient of the house from the pronominal suffix.
+
+@ 11:19
+HE: וַיִּמְצָ֨א הֲדַ֥ד חֵ֛ן בְּעֵינֵ֥י פַרְעֹ֖ה מְאֹ֑ד וַיִּתֶּן־ל֤וֹ אִשָּׁה֙ אֶת־אֲח֣וֹת אִשְׁתּ֔וֹ אֲח֖וֹת תַּחְפְּנֵ֥יס הַגְּבִירָֽה׃
+TOK: 0:וַיִּמְצָ֨א 1:הֲדַ֥ד 2:חֵ֛ן 3:בְּעֵינֵ֥י 4:פַרְעֹ֖ה 5:מְאֹ֑ד 6:וַיִּתֶּן־ 7:ל֤וֹ 8:אִשָּׁה֙ 9:אֶת־ 10:אֲח֣וֹת 11:אִשְׁתּ֔וֹ 12:אֲח֖וֹת 13:תַּחְפְּנֵ֥יס 14:הַגְּבִירָֽה׃
+EN: There Hadad found such great favor in#0 the#0 sight of#0 Pharaoh that he gave to him in#1 marriage the#1 sister of#1 Queen Tahpenes, his own wife.
+g 0 = found
+g 2 = favor
+g 3 = in#0 the sight
+g 4 = of#0 Pharaoh
+g 5 = such great
+g 6 = that he gave
+g 7 = to him
+g 8 = in#1 marriage
+g 11 = his own wife
+g 13 = Tahpenes
+g 14 = of#1 Queen
+g 1 = Hadad
+g 10 = the#1 sister
+s 9 = Direct-object marker with no English word.
+s 12 = Hebrew repeats the sister noun to name her relation to Tahpenes; BSB prints it once.
+t There = BSB supplies a locative pointing back to Egypt.
+
+@ 11:20
+HE: וַתֵּ֨לֶד ל֜וֹ אֲח֣וֹת תַּחְפְּנֵ֗יס אֵ֚ת גְּנֻבַ֣ת בְּנ֔וֹ וַתִּגְמְלֵ֣הוּ תַחְפְּנֵ֔ס בְּת֖וֹךְ בֵּ֣ית פַּרְעֹ֑ה וַיְהִ֤י גְנֻבַת֙ בֵּ֣ית פַּרְעֹ֔ה בְּת֖וֹךְ בְּנֵ֥י פַרְעֹֽה׃
+TOK: 0:וַתֵּ֨לֶד 1:ל֜וֹ 2:אֲח֣וֹת 3:תַּחְפְּנֵ֗יס 4:אֵ֚ת 5:גְּנֻבַ֣ת 6:בְּנ֔וֹ 7:וַתִּגְמְלֵ֣הוּ 8:תַחְפְּנֵ֔ס 9:בְּת֖וֹךְ 10:בֵּ֣ית 11:פַּרְעֹ֑ה 12:וַיְהִ֤י 13:גְנֻבַת֙ 14:בֵּ֣ית 15:פַּרְעֹ֔ה 16:בְּת֖וֹךְ 17:בְּנֵ֥י 18:פַרְעֹֽה׃
+EN: And the#0 sister of#0 Tahpenes#0 bore Hadad a son named Genubath#0. Tahpenes#1 herself weaned him in Pharaoh’s palace, and Genubath#1 lived there among the#1 sons of#1 Pharaoh.
+g 0 = And + bore
+g 2 = the#0 sister
+g 3 = of#0 Tahpenes
+g 6 = a son
+g 7 = weaned him
+g 9 = in
+g 10 = palace
+g 11 = Pharaoh’s
+g 12 = and + lived
+g 13 = Genubath#1
+g 16 = among
+g 17 = the#1 sons
+g 18 = of#1 Pharaoh
+g 5 = Genubath#0
+g 8 = Tahpenes#1
+g 14 15 = there // Repeated "Pharaoh's palace" is shortened to a locative adverb.
+s 1 = The dative "to him" becomes the supplied proper name Hadad.
+s 4 = Direct-object marker with no English word.
+t Hadad = BSB makes the dative pronoun explicit with a proper name.
+t named = Supplied verb introducing the child's name.
+t herself = Supplied emphasis on the repeated name.
+
+@ 11:21
+HE: וַהֲדַ֞ד שָׁמַ֣ע בְּמִצְרַ֗יִם כִּֽי־שָׁכַ֤ב דָּוִד֙ עִם־אֲבֹתָ֔יו וְכִי־מֵ֖ת יוֹאָ֣ב שַֽׂר־הַצָּבָ֑א וַיֹּ֤אמֶר הֲדַד֙ אֶל־פַּרְעֹ֔ה שַׁלְּחֵ֖נִי וְאֵלֵ֥ךְ אֶל־אַרְצִֽי׃
+TOK: 0:וַהֲדַ֞ד 1:שָׁמַ֣ע 2:בְּמִצְרַ֗יִם 3:כִּֽי־ 4:שָׁכַ֤ב 5:דָּוִד֙ 6:עִם־ 7:אֲבֹתָ֔יו 8:וְכִי־ 9:מֵ֖ת 10:יוֹאָ֣ב 11:שַֽׂר־ 12:הַצָּבָ֑א 13:וַיֹּ֤אמֶר 14:הֲדַד֙ 15:אֶל־ 16:פַּרְעֹ֔ה 17:שַׁלְּחֵ֖נִי 18:וְאֵלֵ֥ךְ 19:אֶל־ 20:אַרְצִֽי׃
+EN: When Hadad heard in Egypt that#0 David had rested with his fathers and that#1 Joab, the#0 commander of the#1 army, was dead, he said to#0 Pharaoh, “Let me go, that#2 I may return to#1 my own country.”
+g 0 = When Hadad
+g 1 = heard
+g 2 = in Egypt
+g 3 = that#0
+g 4 = had rested
+g 5 = David
+g 6 = with
+g 7 = his fathers
+g 8 = and that
+g 9 = was dead
+g 10 = Joab
+g 11 = the#0 commander
+g 12 = of the army
+g 13 = said
+g 14 = he
+g 15 = to#0
+g 16 = Pharaoh
+g 17 = Let me go
+g 18 = that#2 I may return
+g 19 = to#1
+g 20 = my own country
+
+@ 11:22
+HE: וַיֹּ֧אמֶר ל֣וֹ פַרְעֹ֗ה כִּ֠י מָה־אַתָּ֤ה חָסֵר֙ עִמִּ֔י וְהִנְּךָ֥ מְבַקֵּ֖שׁ לָלֶ֣כֶת אֶל־אַרְצֶ֑ךָ וַיֹּ֣אמֶֽר׀ לֹ֔א כִּ֥י שַׁלֵּ֖חַ תְּשַׁלְּחֵֽנִי׃
+TOK: 0:וַיֹּ֧אמֶר 1:ל֣וֹ 2:פַרְעֹ֗ה 3:כִּ֠י 4:מָה־ 5:אַתָּ֤ה 6:חָסֵר֙ 7:עִמִּ֔י 8:וְהִנְּךָ֥ 9:מְבַקֵּ֖שׁ 10:לָלֶ֣כֶת 11:אֶל־ 12:אַרְצֶ֑ךָ 13:וַיֹּ֣אמֶֽר׀ 14:לֹ֔א 15:כִּ֥י 16:שַׁלֵּ֖חַ 17:תְּשַׁלְּחֵֽנִי׃
+EN: But Pharaoh asked him, “What have you#0 lacked here with me#0 that you#1 suddenly want to#0 go#0 back to#1 your own country?”  “Nothing,” Hadad replied, “but please let me#1 go#1.”
+g 0 = But + asked
+g 1 = him
+g 2 = Pharaoh
+g 4 = What
+g 8 = that you suddenly
+g 9 = want
+g 10 = to#0 go back
+g 11 = to#1
+g 12 = your own country
+g 13 = replied
+g 14 = Nothing
+g 15 = but
+g 16 17 = please let me go
+g 5 = you#0
+g 6 = have + lacked
+g 7 = with me
+s 3 = The emphatic/causal particle has no separate English rendering in the initial question.
+t here = BSB supplies the locative adverb before "with me".
+t Hadad = BSB names the subject of the reply from context.
+
+@ 11:23
+HE: וַיָּ֨קֶם אֱלֹהִ֥ים לוֹ֙ שָׂטָ֔ן אֶת־רְז֖וֹן בֶּן־אֶלְיָדָ֑ע אֲשֶׁ֣ר בָּרַ֗ח מֵאֵ֛ת הֲדַדְעֶ֥זֶר מֶֽלֶךְ־צוֹבָ֖ה אֲדֹנָֽיו׃
+TOK: 0:וַיָּ֨קֶם 1:אֱלֹהִ֥ים 2:לוֹ֙ 3:שָׂטָ֔ן 4:אֶת־ 5:רְז֖וֹן 6:בֶּן־ 7:אֶלְיָדָ֑ע 8:אֲשֶׁ֣ר 9:בָּרַ֗ח 10:מֵאֵ֛ת 11:הֲדַדְעֶ֥זֶר 12:מֶֽלֶךְ־ 13:צוֹבָ֖ה 14:אֲדֹנָֽיו׃
+EN: And God raised up against Solomon another adversary, Rezon the son of#0 Eliada, who had fled from his master, Hadadezer king of#1 Zobah,
+g 0 = And + raised up
+g 1 = God
+g 3 = adversary
+g 5 = Rezon
+g 6 = the son
+g 7 = of#0 Eliada
+g 8 = who
+g 9 = had fled
+g 10 = from
+g 11 = Hadadezer
+g 12 = king
+g 13 = of#1 Zobah
+g 14 = his master
+g 2 = against // The preposition supplies the adversarial relation.
+s 4 = Direct-object marker with no English word.
+t another = BSB supplies the contrast with Hadad.
+t Solomon = BSB identifies the dative pronoun by name.
+
+@ 11:24
+HE: וַיִּקְבֹּ֤ץ עָלָיו֙ אֲנָשִׁ֔ים וַיְהִ֣י שַׂר־גְּד֔וּד בַּהֲרֹ֥ג דָּוִ֖ד אֹתָ֑ם וַיֵּלְכ֤וּ דַמֶּ֙שֶׂק֙ וַיֵּ֣שְׁבוּ בָ֔הּ וַֽיִּמְלְכ֖וּ בְּדַמָּֽשֶׂק׃
+TOK: 0:וַיִּקְבֹּ֤ץ 1:עָלָיו֙ 2:אֲנָשִׁ֔ים 3:וַיְהִ֣י 4:שַׂר־ 5:גְּד֔וּד 6:בַּהֲרֹ֥ג 7:דָּוִ֖ד 8:אֹתָ֑ם 9:וַיֵּלְכ֤וּ 10:דַמֶּ֙שֶׂק֙ 11:וַיֵּ֣שְׁבוּ 12:בָ֔הּ 13:וַֽיִּמְלְכ֖וּ 14:בְּדַמָּֽשֶׂק׃
+EN: and#0 had gathered men to#0 himself. When David killed the Zobaites, Rezon captained a band of raiders and#1 went to#1 Damascus, where they settled and#2 gained control.
+g 0 = and#0 had gathered
+g 1 = to#0 himself
+g 2 = men
+g 8 = the Zobaites
+g 13 = and#2 gained control
+g 3 4 = captained // "Became chief of" is expressed by a single verb.
+g 5 = a band of raiders // Hebrew denotes a troop or raiding band.
+g 6 = When + killed
+g 7 = David
+g 9 = and#1 went to
+g 10 = Damascus
+g 11 = they settled
+g 12 = where // The locative suffix "in it" is rendered as the relative "where".
+s 14 = Damascus is repeated as the place of rule; the BSB names it once.
+t Rezon = BSB prints the name for the verb's implicit subject.
+
+@ 11:25
+HE: וַיְהִ֨י שָׂטָ֤ן לְיִשְׂרָאֵל֙ כָּל־יְמֵ֣י שְׁלֹמֹ֔ה וְאֶת־הָרָעָ֖ה אֲשֶׁ֣ר הֲדָ֑ד וַיָּ֙קָץ֙ בְּיִשְׂרָאֵ֔ל וַיִּמְלֹ֖ךְ עַל־אֲרָֽם׃
+TOK: 0:וַיְהִ֨י 1:שָׂטָ֤ן 2:לְיִשְׂרָאֵל֙ 3:כָּל־ 4:יְמֵ֣י 5:שְׁלֹמֹ֔ה 6:וְאֶת־ 7:הָרָעָ֖ה 8:אֲשֶׁ֣ר 9:הֲדָ֑ד 10:וַיָּ֙קָץ֙ 11:בְּיִשְׂרָאֵ֔ל 12:וַיִּמְלֹ֖ךְ 13:עַל־ 14:אֲרָֽם׃
+EN: Rezon#0 was Israel’s enemy throughout the#0 days of Solomon, adding to the#1 trouble caused by Hadad. So Rezon#1 ruled over Aram with hostility toward Israel.
+g 1 = enemy
+g 2 = Israel’s
+g 3 = throughout
+g 4 = the#0 days
+g 5 = of Solomon
+g 6 = adding to
+g 7 = the#1 trouble
+g 8 = caused by
+g 9 = Hadad
+g 10 = with hostility
+g 11 = toward Israel
+g 12 = So + ruled
+g 13 = over
+g 14 = Aram
+g 0 = was
+t Rezon#0 = BSB supplies the proper name for the implied subject of "was".
+t Rezon#1 = BSB supplies the proper name for the implied subject of "ruled".
+
+@ 11:26
+HE: וְיָרָבְעָם֩ בֶּן־נְבָ֨ט אֶפְרָתִ֜י מִן־הַצְּרֵדָ֗ה וְשֵׁ֤ם אִמּוֹ֙ צְרוּעָה֙ אִשָּׁ֣ה אַלְמָנָ֔ה עֶ֖בֶד לִשְׁלֹמֹ֑ה וַיָּ֥רֶם יָ֖ד בַּמֶּֽלֶךְ׃
+TOK: 0:וְיָרָבְעָם֩ 1:בֶּן־ 2:נְבָ֨ט 3:אֶפְרָתִ֜י 4:מִן־ 5:הַצְּרֵדָ֗ה 6:וְשֵׁ֤ם 7:אִמּוֹ֙ 8:צְרוּעָה֙ 9:אִשָּׁ֣ה 10:אַלְמָנָ֔ה 11:עֶ֖בֶד 12:לִשְׁלֹמֹ֑ה 13:וַיָּ֥רֶם 14:יָ֖ד 15:בַּמֶּֽלֶךְ׃
+EN: Now Jeroboam#0 son of#0 Nebat was#0 an Ephraimite from Zeredah whose mother was#1 a#0 widow named Zeruah. Jeroboam#1 was#2 a#1 servant of#1 Solomon, but he rebelled against the king,
+g 0 = Now Jeroboam
+g 1 = son
+g 2 = of#0 Nebat
+g 3 = an Ephraimite
+g 4 = from
+g 5 = Zeredah
+g 6 = named
+g 7 = whose mother
+g 8 = Zeruah
+g 11 = a#1 servant
+g 12 = of#1 Solomon
+g 15 = against the king
+g 9 10 = a#0 widow // The common noun "woman" and "widow" are rendered together in one English noun.
+g 13 14 = but he rebelled // "Raised a hand" is a single idiom in its opposition context.
+t was#0 = Copula supplied before the gentilic.
+t was#1 = Copula supplied before the widow description.
+t Jeroboam#1 was = Recapitulates the earlier name and supplies a copula before "a servant".
+
+@ 11:27
+HE: וְזֶ֣ה הַדָּבָ֔ר אֲשֶׁר־הֵרִ֥ים יָ֖ד בַּמֶּ֑לֶךְ שְׁלֹמֹה֙ בָּנָ֣ה אֶת־הַמִּלּ֔וֹא סָגַ֕ר אֶת־פֶּ֕רֶץ עִ֖יר דָּוִ֥ד אָבִֽיו׃
+TOK: 0:וְזֶ֣ה 1:הַדָּבָ֔ר 2:אֲשֶׁר־ 3:הֵרִ֥ים 4:יָ֖ד 5:בַּמֶּ֑לֶךְ 6:שְׁלֹמֹה֙ 7:בָּנָ֣ה 8:אֶת־ 9:הַמִּלּ֔וֹא 10:סָגַ֕ר 11:אֶת־ 12:פֶּ֕רֶץ 13:עִ֖יר 14:דָּוִ֥ד 15:אָבִֽיו׃
+EN: and#0 this is the#0 account of#0 his#0 rebellion against the#1 king.  Solomon had built the#2 supporting terraces and#1 repaired the#3 gap in the#4 wall of#1 the#5 city of#2 his#1 father David.
+g 0 = and#0 this
+g 5 = against the king
+g 6 = Solomon
+g 7 = had built
+g 9 = the#2 supporting terraces
+g 13 = of#1 the city
+g 14 = David
+g 15 = of#2 his father
+g 1 = the#0 account
+g 3 4 = of#0 his rebellion // The literal raised-hand idiom becomes a noun phrase.
+g 10 = repaired
+g 12 = the#3 gap
+s 2 = The relative clause is recast as "of his rebellion", without a separate relative word.
+s 8 11 = Direct-object markers without English words.
+t is = Supplied copula before "the account."
+t and#1 = Supplied conjunction before "repaired" in the asyndetic sequence.
+t in the wall = The BSB supplies the wall explicitly after the source noun "gap".
+
+@ 11:28
+HE: וְהָאִ֥ישׁ יָרָבְעָ֖ם גִּבּ֣וֹר חָ֑יִל וַיַּ֨רְא שְׁלֹמֹ֜ה אֶת־הַנַּ֗עַר כִּֽי־עֹשֵׂ֤ה מְלָאכָה֙ ה֔וּא וַיַּפְקֵ֣ד אֹת֔וֹ לְכָל־סֵ֖בֶל בֵּ֥ית יוֹסֵֽף׃
+TOK: 0:וְהָאִ֥ישׁ 1:יָרָבְעָ֖ם 2:גִּבּ֣וֹר 3:חָ֑יִל 4:וַיַּ֨רְא 5:שְׁלֹמֹ֜ה 6:אֶת־ 7:הַנַּ֗עַר 8:כִּֽי־ 9:עֹשֵׂ֤ה 10:מְלָאכָה֙ 11:ה֔וּא 12:וַיַּפְקֵ֣ד 13:אֹת֔וֹ 14:לְכָל־ 15:סֵ֖בֶל 16:בֵּ֥ית 17:יוֹסֵֽף׃
+EN: Now Jeroboam was#0 a mighty man#0 of#0 valor. So when Solomon noticed that the#0 young man#1 was#1 industrious, he put him in charge of#1 the#1 whole labor force of#2 the#2 house of#3 Joseph.
+g 0 = Now + man#0
+g 1 = Jeroboam
+g 2 = a mighty
+g 3 = of#0 valor
+g 7 = the#0 young man
+g 8 = that
+g 11 = was#1
+g 14 = of#1 the whole
+g 15 = labor force
+g 16 = of#2 the house
+g 17 = of#3 Joseph
+g 4 = So when + noticed
+g 5 = Solomon
+g 9 10 = industrious // "Doing work" is expressed as a description of the youth.
+g 12 = he put + in charge
+g 13 = him // The suffixed object marker carries the object explicitly.
+s 6 = Direct-object marker with no English word.
+t was#0 = Supplied copula before the predicate description "a mighty man".
+
+@ 11:29
+HE: וַֽיְהִי֙ בָּעֵ֣ת הַהִ֔יא וְיָֽרָבְעָ֖ם יָצָ֣א מִירוּשָׁלִָ֑ם וַיִּמְצָ֣א אֹת֡וֹ אֲחִיָּה֩ הַשִּׁילֹנִ֨י הַנָּבִ֜יא בַּדֶּ֗רֶךְ וְה֤וּא מִתְכַּסֶּה֙ בְּשַׂלְמָ֣ה חֲדָשָׁ֔ה וּשְׁנֵיהֶ֥ם לְבַדָּ֖ם בַּשָּׂדֶֽה׃
+TOK: 0:וַֽיְהִי֙ 1:בָּעֵ֣ת 2:הַהִ֔יא 3:וְיָֽרָבְעָ֖ם 4:יָצָ֣א 5:מִירוּשָׁלִָ֑ם 6:וַיִּמְצָ֣א 7:אֹת֡וֹ 8:אֲחִיָּה֩ 9:הַשִּׁילֹנִ֨י 10:הַנָּבִ֜יא 11:בַּדֶּ֗רֶךְ 12:וְה֤וּא 13:מִתְכַּסֶּה֙ 14:בְּשַׂלְמָ֣ה 15:חֲדָשָׁ֔ה 16:וּשְׁנֵיהֶ֥ם 17:לְבַדָּ֖ם 18:בַּשָּׂדֶֽה׃
+EN: During that time, the#0 prophet Ahijah#0 the#1 Shilonite met Jeroboam on the#2 road as he was going out of#0 Jerusalem. Now Ahijah#1 had wrapped himself in#0 a new cloak, and the#3 two of#1 them were alone in#1 the#4 open field.
+g 2 = that
+g 3 = as he
+g 4 = was going out
+g 5 = of#0 Jerusalem
+g 6 = met
+g 7 = Jeroboam
+g 8 = Ahijah#0
+g 9 = the#1 Shilonite
+g 10 = the#0 prophet
+g 11 = on the road
+g 12 = Now Ahijah
+g 13 = had wrapped himself
+g 14 = in#0 + cloak
+g 15 = a new
+g 18 = in#1 the open field
+g 1 = During + time
+g 16 = and the two of them // "Both of them" supplies the possessive suffix.
+g 17 = alone
+s 0 = The introductory narrative verb is implicit in the temporal setup.
+t were = Supplied copula before "alone".
+
+@ 11:30
+HE: וַיִּתְפֹּ֣שׂ אֲחִיָּ֔ה בַּשַּׂלְמָ֥ה הַחֲדָשָׁ֖ה אֲשֶׁ֣ר עָלָ֑יו וַיִּ֨קְרָעֶ֔הָ שְׁנֵ֥ים עָשָׂ֖ר קְרָעִֽים׃
+TOK: 0:וַיִּתְפֹּ֣שׂ 1:אֲחִיָּ֔ה 2:בַּשַּׂלְמָ֥ה 3:הַחֲדָשָׁ֖ה 4:אֲשֶׁ֣ר 5:עָלָ֑יו 6:וַיִּ֨קְרָעֶ֔הָ 7:שְׁנֵ֥ים 8:עָשָׂ֖ר 9:קְרָעִֽים׃
+EN: And Ahijah took hold of the new cloak he was wearing, tore it into twelve pieces,
+g 0 = And + took hold
+g 1 = Ahijah
+g 5 = he was wearing
+g 6 = tore it
+g 2 = of the + cloak // The preposition on the cloak supplies the object of "took hold".
+g 3 = new
+g 7 8 = twelve
+g 9 = into + pieces // The English resultative preposition belongs to the noun for the result.
+s 4 = BSB uses a zero relative in "he was wearing".
+
+@ 11:31
+HE: וַיֹּ֙אמֶר֙ לְיָֽרָבְעָ֔ם קַח־לְךָ֖ עֲשָׂרָ֣ה קְרָעִ֑ים כִּ֣י כֹה֩ אָמַ֨ר יְהוָ֜ה אֱלֹהֵ֣י יִשְׂרָאֵ֗ל הִנְנִ֨י קֹרֵ֤עַ אֶת־הַמַּמְלָכָה֙ מִיַּ֣ד שְׁלֹמֹ֔ה וְנָתַתִּ֣י לְךָ֔ אֵ֖ת עֲשָׂרָ֥ה הַשְּׁבָטִֽים׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:לְיָֽרָבְעָ֔ם 2:קַח־ 3:לְךָ֖ 4:עֲשָׂרָ֣ה 5:קְרָעִ֑ים 6:כִּ֣י 7:כֹה֩ 8:אָמַ֨ר 9:יְהוָ֜ה 10:אֱלֹהֵ֣י 11:יִשְׂרָאֵ֗ל 12:הִנְנִ֨י 13:קֹרֵ֤עַ 14:אֶת־ 15:הַמַּמְלָכָה֙ 16:מִיַּ֣ד 17:שְׁלֹמֹ֔ה 18:וְנָתַתִּ֣י 19:לְךָ֔ 20:אֵ֖ת 21:עֲשָׂרָ֥ה 22:הַשְּׁבָטִֽים׃
+EN: and#0 said to Jeroboam, “Take ten#0 pieces for#0 yourself, for#1 this is what the#0 LORD, the#1 God of#0 Israel, says: ‘Behold, I#0 will#0 tear the#2 kingdom out of#1 the#3 hand of#2 Solomon, and#1 I#1 will#1 give you ten#1 tribes.
+g 0 = and#0 said
+g 1 = to Jeroboam
+g 2 = Take
+g 3 = for#0 yourself
+g 4 = ten#0
+g 5 = pieces
+g 6 = for#1
+g 7 = this is what
+g 8 = says
+g 9 = the#0 LORD
+g 10 = the#1 God
+g 11 = of#0 Israel
+g 15 = the#2 kingdom
+g 16 = out of the hand
+g 17 = of#2 Solomon
+g 18 = and#1 I will give
+g 19 = you
+g 21 = ten#1
+g 22 = tribes
+g 12 = Behold + I#0 // The first-person suffix belongs to the presentation particle.
+g 13 = will#0 tear
+s 14 20 = Direct-object markers without English words.
+
+@ 11:32
+HE: וְהַשֵּׁ֥בֶט הָאֶחָ֖ד יִֽהְיֶה־לּ֑וֹ לְמַ֣עַן׀ עַבְדִּ֣י דָוִ֗ד וּלְמַ֙עַן֙ יְר֣וּשָׁלִַ֔ם הָעִיר֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי בָ֔הּ מִכֹּ֖ל שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהַשֵּׁ֥בֶט 1:הָאֶחָ֖ד 2:יִֽהְיֶה־ 3:לּ֑וֹ 4:לְמַ֣עַן׀ 5:עַבְדִּ֣י 6:דָוִ֗ד 7:וּלְמַ֙עַן֙ 8:יְר֣וּשָׁלִַ֔ם 9:הָעִיר֙ 10:אֲשֶׁ֣ר 11:בָּחַ֣רְתִּי 12:בָ֔הּ 13:מִכֹּ֖ל 14:שִׁבְטֵ֥י 15:יִשְׂרָאֵֽל׃
+EN: But one tribe will remain for#0 the#0 sake#0 of#0 My servant David and for#1 the#1 sake#1 of#1 Jerusalem, the#2 city I have chosen out of#2 all the#3 tribes of#3 Israel.
+g 0 = But + tribe
+g 1 = one
+g 2 = will remain
+g 4 = for#0 the sake
+g 5 = of#0 My servant
+g 6 = David
+g 7 = and for the sake
+g 8 = of#1 Jerusalem
+g 9 = the#2 city
+g 11 = I have chosen
+g 13 = out of all
+g 14 = the#3 tribes
+g 15 = of#3 Israel
+s 3 = The BSB leaves the possession "for him" implicit in "will remain".
+s 10 = A zero relative follows "city" in BSB.
+s 12 = The repeated prepositional object is absorbed by English "the city I have chosen".
+
+@ 11:33
+HE: יַ֣עַן׀ אֲשֶׁ֣ר עֲזָב֗וּנִי וַיִּֽשְׁתַּחֲווּ֮ לְעַשְׁתֹּרֶת֮ אֱלֹהֵ֣י צִֽדֹנִין֒ לִכְמוֹשׁ֙ אֱלֹהֵ֣י מוֹאָ֔ב וּלְמִלְכֹּ֖ם אֱלֹהֵ֣י בְנֵֽי־עַמּ֑וֹן וְלֹֽא־הָלְכ֣וּ בִדְרָכַ֗י לַעֲשׂ֨וֹת הַיָּשָׁ֧ר בְּעֵינַ֛י וְחֻקֹּתַ֥י וּמִשְׁפָּטַ֖י כְּדָוִ֥ד אָבִֽיו׃
+TOK: 0:יַ֣עַן׀ 1:אֲשֶׁ֣ר 2:עֲזָב֗וּנִי 3:וַיִּֽשְׁתַּחֲווּ֮ 4:לְעַשְׁתֹּרֶת֮ 5:אֱלֹהֵ֣י 6:צִֽדֹנִין֒ 7:לִכְמוֹשׁ֙ 8:אֱלֹהֵ֣י 9:מוֹאָ֔ב 10:וּלְמִלְכֹּ֖ם 11:אֱלֹהֵ֣י 12:בְנֵֽי־ 13:עַמּ֑וֹן 14:וְלֹֽא־ 15:הָלְכ֣וּ 16:בִדְרָכַ֗י 17:לַעֲשׂ֨וֹת 18:הַיָּשָׁ֧ר 19:בְּעֵינַ֛י 20:וְחֻקֹּתַ֥י 21:וּמִשְׁפָּטַ֖י 22:כְּדָוִ֥ד 23:אָבִֽיו׃
+EN: For they have#0 forsaken Me to worship Ashtoreth the#0 goddess of#0 the#1 Sidonians, Chemosh the#2 god#0 of#1 the#3 Moabites, and#0 Milcom the#4 god#1 of#2 the#5 Ammonites. They have#1 not walked in#0 My#0 ways, nor#0 done what is right in#1 My#1 eyes, nor#1 kept My#2 statutes and#1 judgments, as Solomon’s father David did.
+g 3 = to worship
+g 4 = Ashtoreth
+g 5 = the#0 goddess
+g 6 = of#0 the Sidonians
+g 7 = Chemosh
+g 8 = the#2 god
+g 9 = of#1 the Moabites
+g 10 = and#0 Milcom
+g 11 = the#4 god
+g 16 = in#0 My ways
+g 18 = what + right
+g 19 = in#1 My eyes
+g 21 = and#1 judgments
+g 0 1 = For // The two particles form a single connector.
+g 2 = they have forsaken Me // BSB retains the plural form in the installed text.
+g 12 13 = of#2 the Ammonites
+g 14 = not + nor#0 + nor#1 // BSB restates the scope of the negative with two coordinated "nor" clauses.
+g 15 = They have + walked
+g 17 = done
+g 20 = My#2 statutes
+g 22 = as + David
+g 23 = father
+t is = Copula supplied before "right".
+t kept = BSB supplies a distinct verb for the coordinated statutes and judgments.
+t Solomon’s = BSB names the person referred to by the suffix on "father".
+t did = BSB supplies a verb in the comparison with David.
+
+@ 11:34
+HE: וְלֹֽא־אֶקַּ֥ח אֶת־כָּל־הַמַּמְלָכָ֖ה מִיָּד֑וֹ כִּ֣י׀ נָשִׂ֣יא אֲשִׁתֶ֗נּוּ כֹּ֚ל יְמֵ֣י חַיָּ֔יו לְמַ֨עַן דָּוִ֤ד עַבְדִּי֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי אֹת֔וֹ אֲשֶׁ֥ר שָׁמַ֖ר מִצְוֺתַ֥י וְחֻקֹּתָֽי׃
+TOK: 0:וְלֹֽא־ 1:אֶקַּ֥ח 2:אֶת־ 3:כָּל־ 4:הַמַּמְלָכָ֖ה 5:מִיָּד֑וֹ 6:כִּ֣י׀ 7:נָשִׂ֣יא 8:אֲשִׁתֶ֗נּוּ 9:כֹּ֚ל 10:יְמֵ֣י 11:חַיָּ֔יו 12:לְמַ֨עַן 13:דָּוִ֤ד 14:עַבְדִּי֙ 15:אֲשֶׁ֣ר 16:בָּחַ֣רְתִּי 17:אֹת֔וֹ 18:אֲשֶׁ֥ר 19:שָׁמַ֖ר 20:מִצְוֺתַ֥י 21:וְחֻקֹּתָֽי׃
+EN: Nevertheless, I#0 will not take the#0 whole kingdom out of#0 Solomon’s hand, because#0 I#1 have made him ruler all the#1 days of#1 his life for the#2 sake of#2 David My#0 servant, whom I#2 chose because#1 he kept My#1 commandments and statutes.
+g 3 = the#0 whole
+g 4 = kingdom
+g 6 = because#0
+g 7 = ruler
+g 8 = I#1 have made him
+g 9 = all
+g 10 = the#1 days
+g 11 = of#1 his life
+g 12 = for the sake
+g 13 = of#2 David
+g 14 = My#0 servant
+g 15 = whom
+g 16 = I#2 chose
+g 18 = because#1
+g 19 = he kept
+g 20 = My#1 commandments
+g 21 = and statutes
+g 0 = Nevertheless + not
+g 1 = I#0 will + take
+g 5 = out of + hand
+s 2 = Direct-object marker with no English word.
+s 17 = The suffixed object marker reiterates the object already introduced by "whom".
+t Solomon’s = Proper name supplied for the possessive suffix on "hand" (rule 36).
+
+@ 11:35
+HE: וְלָקַחְתִּ֥י הַמְּלוּכָ֖ה מִיַּ֣ד בְּנ֑וֹ וּנְתַתִּ֣יהָ לְּךָ֔ אֵ֖ת עֲשֶׂ֥רֶת הַשְּׁבָטִֽים׃
+TOK: 0:וְלָקַחְתִּ֥י 1:הַמְּלוּכָ֖ה 2:מִיַּ֣ד 3:בְּנ֑וֹ 4:וּנְתַתִּ֣יהָ 5:לְּךָ֔ 6:אֵ֖ת 7:עֲשֶׂ֥רֶת 8:הַשְּׁבָטִֽים׃
+EN: But I will take ten tribes of#0 the#0 kingdom from the#1 hand of#1 his son and give them to you.
+g 0 = But I will take
+g 1 = of#0 the kingdom
+g 2 = from the hand
+g 3 = of#1 his son
+g 4 = and give them
+g 5 = to you
+g 7 = ten
+g 8 = tribes
+s 6 = Direct-object marker with no English word.
+
+@ 11:36
+HE: וְלִבְנ֖וֹ אֶתֵּ֣ן שֵֽׁבֶט־אֶחָ֑ד לְמַ֣עַן הֱיֽוֹת־נִ֣יר לְדָֽוִיד־עַ֠בְדִּי כָּֽל־הַיָּמִ֤ים׀ לְפָנַי֙ בִּיר֣וּשָׁלִַ֔ם הָעִיר֙ אֲשֶׁ֣ר בָּחַ֣רְתִּי לִ֔י לָשׂ֥וּם שְׁמִ֖י שָֽׁם׃
+TOK: 0:וְלִבְנ֖וֹ 1:אֶתֵּ֣ן 2:שֵֽׁבֶט־ 3:אֶחָ֑ד 4:לְמַ֣עַן 5:הֱיֽוֹת־ 6:נִ֣יר 7:לְדָֽוִיד־ 8:עַ֠בְדִּי 9:כָּֽל־ 10:הַיָּמִ֤ים׀ 11:לְפָנַי֙ 12:בִּיר֣וּשָׁלִַ֔ם 13:הָעִיר֙ 14:אֲשֶׁ֣ר 15:בָּחַ֣רְתִּי 16:לִ֔י 17:לָשׂ֥וּם 18:שְׁמִ֖י 19:שָֽׁם׃
+EN: I#0 will#0 give one tribe to#0 his son, so that My#0 servant David will#1 always have a lamp before Me in Jerusalem, the city where I#1 chose to#1 put My#1 Name.
+g 0 = to#0 his son
+g 1 = I#0 will give
+g 2 = tribe
+g 3 = one
+g 4 = so that
+g 6 = a lamp
+g 7 = David
+g 8 = My#0 servant
+g 11 = before Me
+g 12 = in Jerusalem
+g 13 = the city
+g 14 = where
+g 15 = I#1 chose
+g 17 = to#1 put
+g 18 = My#1 Name
+g 5 = will#1 + have
+g 9 10 = always // "All the days" is a single adverbial unit.
+s 16 = Dative "for myself" has no separate wording in the BSB.
+s 19 = Locative "there" is already expressed by the city-relative "where".
+
+@ 11:37
+HE: וְאֹתְךָ֣ אֶקַּ֔ח וּמָ֣לַכְתָּ֔ בְּכֹ֥ל אֲשֶׁר־תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וְהָיִ֥יתָ מֶּ֖לֶךְ עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וְאֹתְךָ֣ 1:אֶקַּ֔ח 2:וּמָ֣לַכְתָּ֔ 3:בְּכֹ֥ל 4:אֲשֶׁר־ 5:תְּאַוֶּ֖ה 6:נַפְשֶׁ֑ךָ 7:וְהָיִ֥יתָ 8:מֶּ֖לֶךְ 9:עַל־ 10:יִשְׂרָאֵֽל׃
+EN: But as for you#0, I will#0 take you#1, and#0 you#2 shall reign over#0 all that your heart desires, and#1 you#3 will#1 be king over#1 Israel.
+g 2 = and#0 you shall reign
+g 3 = over#0 all
+g 4 = that
+g 5 = desires
+g 6 = your heart
+g 7 = and#1 you will be
+g 8 = king
+g 9 = over#1
+g 10 = Israel
+g 0 = But as for you + you#1 // BSB repeats the explicit object after using it to mark the topic.
+g 1 = I will take
+
+@ 11:38
+HE: וְהָיָ֗ה אִם־תִּשְׁמַע֮ אֶת־כָּל־אֲשֶׁ֣ר אֲצַוַּךָ֒ וְהָלַכְתָּ֣ בִדְרָכַ֗י וְעָשִׂ֨יתָ הַיָּשָׁ֤ר בְּעֵינַי֙ לִשְׁמ֤וֹר חֻקּוֹתַי֙ וּמִצְוֺתַ֔י כַּאֲשֶׁ֥ר עָשָׂ֖ה דָּוִ֣ד עַבְדִּ֑י וְהָיִ֣יתִי עִמָּ֗ךְ וּבָנִ֨יתִי לְךָ֤ בַֽיִת־נֶאֱמָן֙ כַּאֲשֶׁ֣ר בָּנִ֣יתִי לְדָוִ֔ד וְנָתַתִּ֥י לְךָ֖ אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וְהָיָ֗ה 1:אִם־ 2:תִּשְׁמַע֮ 3:אֶת־ 4:כָּל־ 5:אֲשֶׁ֣ר 6:אֲצַוַּךָ֒ 7:וְהָלַכְתָּ֣ 8:בִדְרָכַ֗י 9:וְעָשִׂ֨יתָ 10:הַיָּשָׁ֤ר 11:בְּעֵינַי֙ 12:לִשְׁמ֤וֹר 13:חֻקּוֹתַי֙ 14:וּמִצְוֺתַ֔י 15:כַּאֲשֶׁ֥ר 16:עָשָׂ֖ה 17:דָּוִ֣ד 18:עַבְדִּ֑י 19:וְהָיִ֣יתִי 20:עִמָּ֗ךְ 21:וּבָנִ֨יתִי 22:לְךָ֤ 23:בַֽיִת־ 24:נֶאֱמָן֙ 25:כַּאֲשֶׁ֣ר 26:בָּנִ֣יתִי 27:לְדָוִ֔ד 28:וְנָתַתִּ֥י 29:לְךָ֖ 30:אֶת־ 31:יִשְׂרָאֵֽל׃
+EN: If you#0 listen to#0 all that I#0 command you#1, walk in#0 My#0 ways, and#0 do what is right in#1 My#1 sight in#2 order to#1 keep My#2 statutes and#1 commandments as#0 My#3 servant David#0 did, then I#1 will#0 be with you#2. I#2 will#1 build you#3 a lasting dynasty just as#1 I#3 built for David#1, and#2 I#4 will#2 give Israel to#2 you#4.
+g 1 = If
+g 2 = you#0 listen to
+g 4 = all
+g 5 = that
+g 6 = I#0 command you
+g 7 = walk
+g 8 = in#0 My ways
+g 9 = and#0 do
+g 10 = what + right
+g 11 = in#1 My sight
+g 12 = in#2 order to keep
+g 13 = My#2 statutes
+g 14 = and#1 commandments
+g 15 = as#0
+g 16 = did
+g 17 = David#0
+g 18 = My#3 servant
+g 19 = then I will be
+g 20 = with you
+g 21 = I#2 will build
+g 22 = you#3
+g 23 = dynasty
+g 24 = a lasting
+g 25 = just as
+g 26 = I#3 built
+g 27 = for David
+g 28 = and#2 I will give
+g 29 = to#2 you
+g 31 = Israel
+s 0 = The introductory "and it shall be" has no separate English beside the conditional.
+s 3 30 = Direct-object markers without English words.
+t is = Copula supplied before "right".
+
+@ 11:39
+HE: וַֽאעַנֶּ֛ה אֶת־זֶ֥רַע דָּוִ֖ד לְמַ֣עַן זֹ֑את אַ֖ךְ לֹ֥א כָל־הַיָּמִֽים׃
+TOK: 0:וַֽאעַנֶּ֛ה 1:אֶת־ 2:זֶ֥רַע 3:דָּוִ֖ד 4:לְמַ֣עַן 5:זֹ֑את 6:אַ֖ךְ 7:לֹ֥א 8:כָל־ 9:הַיָּמִֽים׃
+EN: Because of this, I will humble David’s descendants—but not forever.’”
+g 0 = I will humble
+g 2 = descendants
+g 3 = David’s
+g 6 = but
+g 7 = not
+g 4 = Because of
+g 5 = this
+g 8 9 = forever // "All the days" is expressed as the adverb "forever".
+s 1 = Direct-object marker with no English word.
+
+@ 11:40
+HE: וַיְבַקֵּ֥שׁ שְׁלֹמֹ֖ה לְהָמִ֣ית אֶת־יָרָבְעָ֑ם וַיָּ֣קָם יָרָבְעָ֗ם וַיִּבְרַ֤ח מִצְרַ֙יִם֙ אֶל־שִׁישַׁ֣ק מֶֽלֶךְ־מִצְרַ֔יִם וַיְהִ֥י בְמִצְרַ֖יִם עַד־מ֥וֹת שְׁלֹמֹֽה׃
+TOK: 0:וַיְבַקֵּ֥שׁ 1:שְׁלֹמֹ֖ה 2:לְהָמִ֣ית 3:אֶת־ 4:יָרָבְעָ֑ם 5:וַיָּ֣קָם 6:יָרָבְעָ֗ם 7:וַיִּבְרַ֤ח 8:מִצְרַ֙יִם֙ 9:אֶל־ 10:שִׁישַׁ֣ק 11:מֶֽלֶךְ־ 12:מִצְרַ֔יִם 13:וַיְהִ֥י 14:בְמִצְרַ֖יִם 15:עַד־ 16:מ֥וֹת 17:שְׁלֹמֹֽה׃
+EN: Solomon#0 therefore sought to#0 kill Jeroboam#0. But Jeroboam#1 arose and fled to#1 Egypt#0, to#2 Shishak king of#0 Egypt#1, where he remained until the death of#1 Solomon#1.
+g 0 = therefore sought
+g 1 = Solomon#0
+g 2 = to#0 kill
+g 4 = Jeroboam#0
+g 5 = But + arose
+g 6 = Jeroboam#1
+g 9 = to#2
+g 10 = Shishak
+g 11 = king
+g 12 = of#0 Egypt
+g 13 = he remained
+g 14 = where
+g 15 = until
+g 16 = the death
+g 17 = of#1 Solomon
+g 7 = and fled to
+g 8 = Egypt#0
+s 3 = Direct-object marker with no English word.
+
+@ 11:41
+HE: וְיֶ֨תֶר דִּבְרֵ֧י שְׁלֹמֹ֛ה וְכָל־אֲשֶׁ֥ר עָשָׂ֖ה וְחָכְמָת֑וֹ הֲלֽוֹא־הֵ֣ם כְּתֻבִ֔ים עַל־סֵ֖פֶר דִּבְרֵ֥י שְׁלֹמֹֽה׃
+TOK: 0:וְיֶ֨תֶר 1:דִּבְרֵ֧י 2:שְׁלֹמֹ֛ה 3:וְכָל־ 4:אֲשֶׁ֥ר 5:עָשָׂ֖ה 6:וְחָכְמָת֑וֹ 7:הֲלֽוֹא־ 8:הֵ֣ם 9:כְּתֻבִ֔ים 10:עַל־ 11:סֵ֖פֶר 12:דִּבְרֵ֥י 13:שְׁלֹמֹֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Solomon#0—all that he did, as#0 well as#1 his wisdom—are they not written in the#2 Book of#2 the#3 Acts of#3 Solomon#1?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Solomon
+g 3 = all
+g 4 = that
+g 5 = he did
+g 6 = as#0 well as his wisdom
+g 7 = not
+g 8 = they
+g 10 = in
+g 11 = the#2 Book
+g 12 = of#2 the Acts
+g 13 = of#3 Solomon
+g 9 = are + written // The passive auxiliary belongs to the participle under rule 29.
+
+@ 11:42
+HE: וְהַיָּמִ֗ים אֲשֶׁר֩ מָלַ֨ךְ שְׁלֹמֹ֤ה בִירוּשָׁלִַ֙ם֙ עַל־כָּל־יִשְׂרָאֵ֔ל אַרְבָּעִ֖ים שָׁנָֽה׃
+TOK: 0:וְהַיָּמִ֗ים 1:אֲשֶׁר֩ 2:מָלַ֨ךְ 3:שְׁלֹמֹ֤ה 4:בִירוּשָׁלִַ֙ם֙ 5:עַל־ 6:כָּל־ 7:יִשְׂרָאֵ֔ל 8:אַרְבָּעִ֖ים 9:שָׁנָֽה׃
+EN: Thus the time that Solomon reigned in Jerusalem over all Israel was forty years.
+g 0 = Thus the time
+g 1 = that
+g 2 = reigned
+g 3 = Solomon
+g 4 = in Jerusalem
+g 5 = over
+g 6 = all
+g 7 = Israel
+g 8 = forty
+g 9 = years
+t was = BSB supplies the copula before the duration.
+
+@ 11:43
+HE: וַיִּשְׁכַּ֤ב שְׁלֹמֹה֙ עִם־אֲבֹתָ֔יו וַיִּ֨קָּבֵ֔ר בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ רְחַבְעָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:שְׁלֹמֹה֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּ֨קָּבֵ֔ר 5:בְּעִ֖יר 6:דָּוִ֣ד 7:אָבִ֑יו 8:וַיִּמְלֹ֛ךְ 9:רְחַבְעָ֥ם 10:בְּנ֖וֹ 11:תַּחְתָּֽיו׃
+EN: And#0 Solomon rested with his#0 fathers and was buried in#0 the city of his#1 father David. And#1 his#2 son Rehoboam reigned in#1 his#3 place.
+g 0 = And#0 + rested
+g 1 = Solomon
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and was buried
+g 5 = in#0 the city
+g 6 = David
+g 7 = of his father
+g 8 = And#1 + reigned
+g 9 = Rehoboam
+g 10 = his#2 son
+g 11 = in#1 his place

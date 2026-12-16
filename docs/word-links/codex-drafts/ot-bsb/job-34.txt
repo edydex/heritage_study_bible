@@ -1,0 +1,507 @@
+# Old Testament BSB review: Job 34
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 34:1
+HE: וַיַּ֥עַן אֱלִיה֗וּא וַיֹּאמַֽר׃
+TOK: 0:וַיַּ֥עַן 1:אֱלִיה֗וּא 2:וַיֹּאמַֽר׃
+EN: Then Elihu continued:
+g 1 = Elihu
+g 0 2 = Then + continued
+
+@ 34:2
+HE: שִׁמְע֣וּ חֲכָמִ֣ים מִלָּ֑י וְ֝יֹדְעִ֗ים הַאֲזִ֥ינוּ לִֽי׃
+TOK: 0:שִׁמְע֣וּ 1:חֲכָמִ֣ים 2:מִלָּ֑י 3:וְ֝יֹדְעִ֗ים 4:הַאֲזִ֥ינוּ 5:לִֽי׃
+EN: “Hear my words, O#0 wise men#0; give ear to me, O#1 men#1 of learning.
+g 0 = Hear
+g 1 = O#0 wise men
+g 2 = my words
+g 3 = O#1 men of learning
+g 4 = give ear
+g 5 = to me
+
+@ 34:3
+HE: כִּי־אֹ֭זֶן מִלִּ֣ין תִּבְחָ֑ן וְ֝חֵ֗ךְ יִטְעַ֥ם לֶאֱכֹֽל׃
+TOK: 0:כִּי־ 1:אֹ֭זֶן 2:מִלִּ֣ין 3:תִּבְחָ֑ן 4:וְ֝חֵ֗ךְ 5:יִטְעַ֥ם 6:לֶאֱכֹֽל׃
+EN: For the#0 ear tests words as the#1 mouth tastes food.
+g 0 = For
+g 1 = the#0 ear
+g 2 = words
+g 3 = tests
+g 4 = as the mouth
+g 5 = tastes
+g 6 = food
+
+@ 34:4
+HE: מִשְׁפָּ֥ט נִבְחֲרָה־לָּ֑נוּ נֵדְעָ֖ה בֵינֵ֣ינוּ מַה־טּֽוֹב׃
+TOK: 0:מִשְׁפָּ֥ט 1:נִבְחֲרָה־ 2:לָּ֑נוּ 3:נֵדְעָ֖ה 4:בֵינֵ֣ינוּ 5:מַה־ 6:טּֽוֹב׃
+EN: Let us#0 choose for ourselves what#0 is#0 right; let us#1 learn together what#1 is#1 good.
+g 0 = what#0 is right
+g 1 = Let us choose
+g 2 = for ourselves
+g 3 = let us learn
+g 4 = together
+g 5 = what#1
+g 6 = good
+t is#1 = English supplies the copula before the quality of goodness.
+
+@ 34:5
+HE: כִּֽי־אָ֭מַר אִיּ֣וֹב צָדַ֑קְתִּי וְ֝אֵ֗ל הֵסִ֥יר מִשְׁפָּטִֽי׃
+TOK: 0:כִּֽי־ 1:אָ֭מַר 2:אִיּ֣וֹב 3:צָדַ֑קְתִּי 4:וְ֝אֵ֗ל 5:הֵסִ֥יר 6:מִשְׁפָּטִֽי׃
+EN: For Job has#0 declared, ‘I am righteous, yet God has#1 deprived me of justice.
+g 0 = For
+g 1 = has#0 declared
+g 2 = Job
+g 3 = I am righteous
+g 4 = yet God
+g 5 = has#1 deprived me of
+g 6 = justice
+
+@ 34:6
+HE: עַל־מִשְׁפָּטִ֥י אֲכַזֵּ֑ב אָנ֖וּשׁ חִצִּ֣י בְלִי־פָֽשַׁע׃
+TOK: 0:עַל־ 1:מִשְׁפָּטִ֥י 2:אֲכַזֵּ֑ב 3:אָנ֖וּשׁ 4:חִצִּ֣י 5:בְלִי־ 6:פָֽשַׁע׃
+EN: Would I#0 lie about my case? My wound is incurable, though I#1 am without transgression.’
+g 0 = about
+g 1 = my case
+g 2 = Would I lie
+g 4 = My wound
+g 5 = though I am without
+g 6 = transgression
+g 3 = incurable
+t is = English supplies the copula before the condition.
+
+@ 34:7
+HE: מִי־גֶ֥בֶר כְּאִיּ֑וֹב יִֽשְׁתֶּה־לַּ֥עַג כַּמָּֽיִם׃
+TOK: 0:מִי־ 1:גֶ֥בֶר 2:כְּאִיּ֑וֹב 3:יִֽשְׁתֶּה־ 4:לַּ֥עַג 5:כַּמָּֽיִם׃
+EN: What man is like#0 Job, who drinks up derision like#1 water?
+g 0 = What
+g 1 = man
+g 3 = drinks up
+g 4 = derision
+g 5 = like#1 water
+g 2 = like#0 Job
+t is = English supplies the copula in the comparison.
+t who = English supplies the relative marker for the following action.
+
+@ 34:8
+HE: וְאָרַ֣ח לְ֭חֶבְרָה עִם־פֹּ֣עֲלֵי אָ֑וֶן וְ֝לָלֶ֗כֶת עִם־אַנְשֵׁי־רֶֽשַׁע׃
+TOK: 0:וְאָרַ֣ח 1:לְ֭חֶבְרָה 2:עִם־ 3:פֹּ֣עֲלֵי 4:אָ֑וֶן 5:וְ֝לָלֶ֗כֶת 6:עִם־ 7:אַנְשֵׁי־ 8:רֶֽשַׁע׃
+EN: He keeps company with#0 evildoers and walks with#1 wicked men.
+g 0 = He keeps
+g 1 = company
+g 2 = with#0
+g 5 = and walks
+g 6 = with#1
+g 7 = men
+g 8 = wicked
+g 3 4 = evildoers
+
+@ 34:9
+HE: כִּֽי־אָ֭מַר לֹ֣א יִסְכָּן־גָּ֑בֶר בִּ֝רְצֹת֗וֹ עִם־אֱלֹהִֽים׃
+TOK: 0:כִּֽי־ 1:אָ֭מַר 2:לֹ֣א 3:יִסְכָּן־ 4:גָּ֑בֶר 5:בִּ֝רְצֹת֗וֹ 6:עִם־ 7:אֱלֹהִֽים׃
+EN: For he#0 has said, ‘It profits a man nothing that he#1 should delight in God.’
+g 0 = For
+g 1 = he#0 has said
+g 2 = nothing
+g 3 = It profits
+g 4 = a man
+g 5 = that he should delight
+g 6 = in
+g 7 = God
+
+@ 34:10
+HE: לָכֵ֤ן׀ אַֽנֲשֵׁ֥י לֵבָ֗ב שִׁמְע֫וּ לִ֥י חָלִ֖לָה לָאֵ֥ל מֵרֶ֗שַׁע וְשַׁדַּ֥י מֵעָֽוֶל׃
+TOK: 0:לָכֵ֤ן׀ 1:אַֽנֲשֵׁ֥י 2:לֵבָ֗ב 3:שִׁמְע֫וּ 4:לִ֥י 5:חָלִ֖לָה 6:לָאֵ֥ל 7:מֵרֶ֗שַׁע 8:וְשַׁדַּ֥י 9:מֵעָֽוֶל׃
+EN: Therefore listen to#0 me, O men of understanding. Far be it from#0 God to#1 do wrong, and from#1 the Almighty to#2 act unjustly.
+g 0 = Therefore
+g 1 = O men
+g 2 = of understanding
+g 3 = listen
+g 4 = to#0 me
+g 5 = Far be it
+g 6 = from#0 God
+g 7 = to#1 do wrong
+g 8 = and from the Almighty
+g 9 = to#2 act unjustly
+
+@ 34:11
+HE: כִּ֤י פֹ֣עַל אָ֭דָם יְשַׁלֶּם־ל֑וֹ וּֽכְאֹ֥רַח אִ֝֗ישׁ יַמְצִאֶֽנּוּ׃
+TOK: 0:כִּ֤י 1:פֹ֣עַל 2:אָ֭דָם 3:יְשַׁלֶּם־ 4:ל֑וֹ 5:וּֽכְאֹ֥רַח 6:אִ֝֗ישׁ 7:יַמְצִאֶֽנּוּ׃
+EN: For according#0 to#0 a#0 man’s#0 deeds He#0 repays him; according#1 to#1 a#1 man’s#1 ways He#1 brings consequences.
+g 0 = For
+g 1 2 = according#0 to a man’s deeds
+g 3 = He#0 repays
+g 4 = him
+g 7 = He#1 brings consequences
+g 5 = according#1 to + ways
+g 6 = a#1 man’s
+
+@ 34:12
+HE: אַף־אָמְנָ֗ם אֵ֥ל לֹֽא־יַרְשִׁ֑יעַ וְ֝שַׁדַּ֗י לֹֽא־יְעַוֵּ֥ת מִשְׁפָּֽט׃
+TOK: 0:אַף־ 1:אָמְנָ֗ם 2:אֵ֥ל 3:לֹֽא־ 4:יַרְשִׁ֑יעַ 5:וְ֝שַׁדַּ֗י 6:לֹֽא־ 7:יְעַוֵּ֥ת 8:מִשְׁפָּֽט׃
+EN: Indeed, it is true that God does#0 not#0 act wickedly, and the Almighty does#1 not#1 pervert justice.
+g 0 = Indeed
+g 1 = true
+g 2 = that God
+g 3 = does#0 not
+g 4 = act wickedly
+g 5 = and the Almighty
+g 6 = does#1 not
+g 7 = pervert
+g 8 = justice
+t it is = English supplies the introductory subject and copula.
+
+@ 34:13
+HE: מִֽי־פָקַ֣ד עָלָ֣יו אָ֑רְצָה וּמִ֥י שָׂ֝֗ם תֵּבֵ֥ל כֻּלָּֽהּ׃
+TOK: 0:מִֽי־ 1:פָקַ֣ד 2:עָלָ֣יו 3:אָ֑רְצָה 4:וּמִ֥י 5:שָׂ֝֗ם 6:תֵּבֵ֥ל 7:כֻּלָּֽהּ׃
+EN: Who#0 gave Him#0 charge over#0 the#0 earth? Who#1 appointed Him#1 over#1 the#1 whole world?
+g 0 = Who#0
+g 3 = over#0 the earth
+g 4 = Who#1
+g 6 = world
+g 1 = gave + charge
+g 2 = Him#0
+g 5 = appointed + over#1
+g 7 = the#1 whole
+t Him#1 = English repeats the person appointed as the object of the second question.
+
+@ 34:14
+HE: אִם־יָשִׂ֣ים אֵלָ֣יו לִבּ֑וֹ רוּח֥וֹ וְ֝נִשְׁמָת֗וֹ אֵלָ֥יו יֶאֱסֹֽף׃
+TOK: 0:אִם־ 1:יָשִׂ֣ים 2:אֵלָ֣יו 3:לִבּ֑וֹ 4:רוּח֥וֹ 5:וְ֝נִשְׁמָת֗וֹ 6:אֵלָ֥יו 7:יֶאֱסֹֽף׃
+EN: If He were to#0 set His#0 heart to#1 it and#0 withdraw His#1 Spirit and#1 breath,
+g 0 = If
+g 1 = He were to set
+g 2 = to#1 it
+g 3 = His#0 heart
+g 4 = His#1 Spirit
+g 5 = and#1 breath
+g 7 = and#0 withdraw
+s 6 = English leaves the destination of the spirit and breath unstated.
+
+@ 34:15
+HE: יִגְוַ֣ע כָּל־בָּשָׂ֣ר יָ֑חַד וְ֝אָדָ֗ם עַל־עָפָ֥ר יָשֽׁוּב׃
+TOK: 0:יִגְוַ֣ע 1:כָּל־ 2:בָּשָׂ֣ר 3:יָ֑חַד 4:וְ֝אָדָ֗ם 5:עַל־ 6:עָפָ֥ר 7:יָשֽׁוּב׃
+EN: all flesh would#0 perish together and mankind would#1 return to the dust.
+g 0 = would#0 perish
+g 1 = all
+g 2 = flesh
+g 3 = together
+g 4 = and mankind
+g 5 = to
+g 6 = the dust
+g 7 = would#1 return
+
+@ 34:16
+HE: וְאִם־בִּ֥ינָה שִׁמְעָה־זֹּ֑את הַ֝אֲזִ֗ינָה לְק֣וֹל מִלָּֽי׃
+TOK: 0:וְאִם־ 1:בִּ֥ינָה 2:שִׁמְעָה־ 3:זֹּ֑את 4:הַ֝אֲזִ֗ינָה 5:לְק֣וֹל 6:מִלָּֽי׃
+EN: If you have understanding, hear this; listen to my words.
+g 0 = If
+g 1 = you have understanding
+g 2 = hear
+g 3 = this
+g 6 = my words
+g 4 = listen
+g 5 = to
+
+@ 34:17
+HE: הַאַ֬ף שׂוֹנֵ֣א מִשְׁפָּ֣ט יַחֲב֑וֹשׁ וְאִם־צַדִּ֖יק כַּבִּ֣יר תַּרְשִֽׁיעַ׃
+TOK: 0:הַאַ֬ף 1:שׂוֹנֵ֣א 2:מִשְׁפָּ֣ט 3:יַחֲב֑וֹשׁ 4:וְאִם־ 5:צַדִּ֖יק 6:כַּבִּ֣יר 7:תַּרְשִֽׁיעַ׃
+EN: Could one who hates justice govern? Will you condemn the just and mighty One,
+g 0 = Could
+g 1 = one who hates
+g 2 = justice
+g 3 = govern
+g 5 = the just
+g 6 = and mighty One
+g 4 = Will
+g 7 = you condemn
+
+@ 34:18
+HE: הַאֲמֹ֣ר לְמֶ֣לֶךְ בְּלִיָּ֑עַל רָ֝שָׁ֗ע אֶל־נְדִיבִֽים׃
+TOK: 0:הַאֲמֹ֣ר 1:לְמֶ֣לֶךְ 2:בְּלִיָּ֑עַל 3:רָ֝שָׁ֗ע 4:אֶל־ 5:נְדִיבִֽים׃
+EN: who says to#0 kings, ‘You#0 are#0 worthless!’ and to#1 nobles, ‘You#1 are#1 wicked,’
+g 1 = to#0 kings
+g 2 = worthless
+g 3 = wicked
+g 4 = and to
+g 5 = nobles
+s 0 = The interrogative specification is the registered source gap at job-34-18.
+t who says = BSB follows the Septuagint at registered variant job-34-18.
+t You#0 are = English supplies the subject and copula in the first declaration.
+t You#1 are = English supplies the subject and copula in the second declaration.
+
+@ 34:19
+HE: אֲשֶׁ֤ר לֹֽא־נָשָׂ֨א׀ פְּנֵ֥י שָׂרִ֗ים וְלֹ֣א נִּכַּר־שׁ֭וֹעַ לִפְנֵי־דָ֑ל כִּֽי־מַעֲשֵׂ֖ה יָדָ֣יו כֻּלָּֽם׃
+TOK: 0:אֲשֶׁ֤ר 1:לֹֽא־ 2:נָשָׂ֨א׀ 3:פְּנֵ֥י 4:שָׂרִ֗ים 5:וְלֹ֣א 6:נִּכַּר־ 7:שׁ֭וֹעַ 8:לִפְנֵי־ 9:דָ֑ל 10:כִּֽי־ 11:מַעֲשֵׂ֖ה 12:יָדָ֣יו 13:כֻּלָּֽם׃
+EN: who is not#0 partial to princes and does not#1 favor rich over poor? For they are all the work of His hands.
+g 0 = who
+g 4 = to princes
+g 5 = and does not
+g 6 = favor
+g 7 = rich
+g 8 = over
+g 9 = poor
+g 10 = For
+g 11 = the work
+g 12 = of His hands
+g 13 = they + all
+g 1 = not#0
+g 2 3 = partial
+t is = English supplies the copula before the first attribute.
+t are = English supplies the copula before the explanation.
+
+@ 34:20
+HE: רֶ֤גַע׀ יָמֻתוּ֮ וַחֲצ֢וֹת לָֽיְלָה יְגֹעֲשׁ֣וּ עָ֣ם וְיַעֲבֹ֑רוּ וְיָסִ֥ירוּ אַ֝בִּ֗יר לֹ֣א בְיָֽד׃
+TOK: 0:רֶ֤גַע׀ 1:יָמֻתוּ֮ 2:וַחֲצ֢וֹת 3:לָֽיְלָה 4:יְגֹעֲשׁ֣וּ 5:עָ֣ם 6:וְיַעֲבֹ֑רוּ 7:וְיָסִ֥ירוּ 8:אַ֝בִּ֗יר 9:לֹ֣א 10:בְיָֽד׃
+EN: They die in#0 an instant, in#1 the#0 middle of the#1 night. The people convulse and pass away; the#2 mighty are removed without human hand.
+g 0 = in#0 an instant
+g 1 = They die
+g 2 = in#1 the middle
+g 3 = of the night
+g 4 = convulse
+g 5 = The people
+g 6 = and pass away
+g 7 = are removed
+g 8 = the#2 mighty
+g 9 = without
+g 10 = human hand
+
+@ 34:21
+HE: כִּי־עֵ֭ינָיו עַל־דַּרְכֵי־אִ֑ישׁ וְֽכָל־צְעָדָ֥יו יִרְאֶֽה׃
+TOK: 0:כִּי־ 1:עֵ֭ינָיו 2:עַל־ 3:דַּרְכֵי־ 4:אִ֑ישׁ 5:וְֽכָל־ 6:צְעָדָ֥יו 7:יִרְאֶֽה׃
+EN: For His eyes are on the ways of a man, and He sees his every step.
+g 0 = For
+g 1 = His eyes
+g 2 = on
+g 3 = the ways
+g 4 = of a man
+g 5 6 = his every step
+g 7 = and He sees
+t are = English supplies the copula for the position of the eyes.
+
+@ 34:22
+HE: אֵֽין־חֹ֭שֶׁךְ וְאֵ֣ין צַלְמָ֑וֶת לְהִסָּ֥תֶר שָׁ֝֗ם פֹּ֣עֲלֵי אָֽוֶן׃
+TOK: 0:אֵֽין־ 1:חֹ֭שֶׁךְ 2:וְאֵ֣ין 3:צַלְמָ֑וֶת 4:לְהִסָּ֥תֶר 5:שָׁ֝֗ם 6:פֹּ֣עֲלֵי 7:אָֽוֶן׃
+EN: There is no darkness or deep shadow where the workers of iniquity can hide.
+g 0 = There is no
+g 1 = darkness
+g 2 = or
+g 3 = deep shadow
+g 4 = can hide
+g 5 = where
+g 6 = the workers
+g 7 = of iniquity
+
+@ 34:23
+HE: כִּ֤י לֹ֣א עַל־אִ֭ישׁ יָשִׂ֣ים ע֑וֹד לַהֲלֹ֥ךְ אֶל־אֵ֝֗ל בַּמִּשְׁפָּֽט׃
+TOK: 0:כִּ֤י 1:לֹ֣א 2:עַל־ 3:אִ֭ישׁ 4:יָשִׂ֣ים 5:ע֑וֹד 6:לַהֲלֹ֥ךְ 7:אֶל־ 8:אֵ֝֗ל 9:בַּמִּשְׁפָּֽט׃
+EN: For God need not examine a man further or have him approach for judgment.
+g 0 = For
+g 1 = need not
+g 3 = a man
+g 4 = examine
+g 5 = further
+g 6 = have him approach
+g 8 = God
+g 9 = for judgment
+s 2 = English uses examine transitively without a preposition.
+s 7 = English uses approach transitively without a separate destination preposition.
+t or = English supplies the connector introducing the second action.
+
+@ 34:24
+HE: יָרֹ֣עַ כַּבִּירִ֣ים לֹא־חֵ֑קֶר וַיַּעֲמֵ֖ד אֲחֵרִ֣ים תַּחְתָּֽם׃
+TOK: 0:יָרֹ֣עַ 1:כַּבִּירִ֣ים 2:לֹא־ 3:חֵ֑קֶר 4:וַיַּעֲמֵ֖ד 5:אֲחֵרִ֣ים 6:תַּחְתָּֽם׃
+EN: He shatters the mighty without inquiry and sets up others in their place.
+g 0 = He shatters
+g 1 = the mighty
+g 2 = without
+g 3 = inquiry
+g 4 = and sets up
+g 5 = others
+g 6 = in their place
+
+@ 34:25
+HE: לָכֵ֗ן יַ֭כִּיר מַעְבָּֽדֵיהֶ֑ם וְהָ֥פַךְ לַ֝֗יְלָה וְיִדַּכָּֽאוּ׃
+TOK: 0:לָכֵ֗ן 1:יַ֭כִּיר 2:מַעְבָּֽדֵיהֶ֑ם 3:וְהָ֥פַךְ 4:לַ֝֗יְלָה 5:וְיִדַּכָּֽאוּ׃
+EN: Therefore, He#0 recognizes their deeds; He#1 overthrows them in the night and they are crushed.
+g 0 = Therefore
+g 1 = He#0 recognizes
+g 2 = their deeds
+g 3 = He#1 overthrows
+g 4 = in the night
+g 5 = and they are crushed
+t them = English supplies the object of overthrow from the preceding context.
+
+@ 34:26
+HE: תַּֽחַת־רְשָׁעִ֥ים סְפָקָ֗ם בִּמְק֥וֹם רֹאִֽים׃
+TOK: 0:תַּֽחַת־ 1:רְשָׁעִ֥ים 2:סְפָקָ֗ם 3:בִּמְק֥וֹם 4:רֹאִֽים׃
+EN: He strikes them for their wickedness in full view,
+g 0 = for
+g 1 = their wickedness
+g 2 = He strikes them
+g 3 = in full
+g 4 = view
+
+@ 34:27
+HE: אֲשֶׁ֣ר עַל־כֵּ֭ן סָ֣רוּ מֵֽאַחֲרָ֑יו וְכָל־דְּ֝רָכָ֗יו לֹ֣א הִשְׂכִּֽילוּ׃
+TOK: 0:אֲשֶׁ֣ר 1:עַל־ 2:כֵּ֭ן 3:סָ֣רוּ 4:מֵֽאַחֲרָ֑יו 5:וְכָל־ 6:דְּ֝רָכָ֗יו 7:לֹ֣א 8:הִשְׂכִּֽילוּ׃
+EN: because they turned aside from Him and had no regard for any of His ways.
+g 3 = they turned aside
+g 4 = from Him
+g 5 = for any
+g 6 = of His ways
+g 7 = and had no
+g 8 = regard
+g 0 1 2 = because
+
+@ 34:28
+HE: לְהָבִ֣יא עָ֭לָיו צַֽעֲקַת־דָּ֑ל וְצַעֲקַ֖ת עֲנִיִּ֣ים יִשְׁמָֽע׃
+TOK: 0:לְהָבִ֣יא 1:עָ֭לָיו 2:צַֽעֲקַת־ 3:דָּ֑ל 4:וְצַעֲקַ֖ת 5:עֲנִיִּ֣ים 6:יִשְׁמָֽע׃
+EN: They caused the#0 cry of#0 the#1 poor to come before Him, and He heard the#2 outcry of#1 the#3 afflicted.
+g 1 = before Him
+g 3 = of#0 the poor
+g 5 = of#1 the afflicted
+g 0 = They caused + to come
+g 2 = the#0 cry
+g 4 = and + the#2 outcry
+g 6 = He heard
+
+@ 34:29
+HE: וְה֤וּא יַשְׁקִ֨ט׀ וּמִ֥י יַרְשִׁ֗עַ וְיַסְתֵּ֣ר פָּ֭נִים וּמִ֣י יְשׁוּרֶ֑נּוּ וְעַל־גּ֖וֹי וְעַל־אָדָ֣ם יָֽחַד׃
+TOK: 0:וְה֤וּא 1:יַשְׁקִ֨ט׀ 2:וּמִ֥י 3:יַרְשִׁ֗עַ 4:וְיַסְתֵּ֣ר 5:פָּ֭נִים 6:וּמִ֣י 7:יְשׁוּרֶ֑נּוּ 8:וְעַל־ 9:גּ֖וֹי 10:וְעַל־ 11:אָדָ֣ם 12:יָֽחַד׃
+EN: But when He#0 remains silent, who#0 can#0 condemn Him#0? When He#1 hides His face, who#1 can#1 see Him#1? Yet He#2 watches over both man and nation,
+g 0 = But when He
+g 1 = remains silent
+g 2 = who#0
+g 3 = can#0 condemn Him
+g 4 = When He hides
+g 5 = His face
+g 6 = who#1
+g 7 = can#1 see Him
+g 8 = Yet He watches over
+g 11 = man
+g 12 = both
+g 9 = nation
+g 10 = and
+
+@ 34:30
+HE: מִ֭מְּלֹךְ אָדָ֥ם חָנֵ֗ף מִמֹּ֥קְשֵׁי עָֽם׃
+TOK: 0:מִ֭מְּלֹךְ 1:אָדָ֥ם 2:חָנֵ֗ף 3:מִמֹּ֥קְשֵׁי 4:עָֽם׃
+EN: that godless men should not rule or lay snares for the people.
+g 0 = should not rule
+g 1 = men
+g 2 = that godless
+g 3 = or lay snares
+g 4 = for the people
+
+@ 34:31
+HE: כִּֽי־אֶל־אֵ֭ל הֶאָמַ֥ר נָשָׂ֗אתִי לֹ֣א אֶחְבֹּֽל׃
+TOK: 0:כִּֽי־ 1:אֶל־ 2:אֵ֭ל 3:הֶאָמַ֥ר 4:נָשָׂ֗אתִי 5:לֹ֣א 6:אֶחְבֹּֽל׃
+EN: Suppose someone says to God, ‘I#0 have endured my punishment; I#1 will offend no more.
+g 0 = Suppose
+g 1 = to
+g 2 = God
+g 3 = someone says
+g 4 = I#0 have endured my punishment
+g 5 = no more
+g 6 = I#1 will offend
+
+@ 34:32
+HE: בִּלְעֲדֵ֣י אֶ֭חֱזֶה אַתָּ֣ה הֹרֵ֑נִי אִֽם־עָ֥וֶל פָּ֝עַ֗לְתִּי לֹ֣א אֹסִֽיף׃
+TOK: 0:בִּלְעֲדֵ֣י 1:אֶ֭חֱזֶה 2:אַתָּ֣ה 3:הֹרֵ֑נִי 4:אִֽם־ 5:עָ֥וֶל 6:פָּ֝עַ֗לְתִּי 7:לֹ֣א 8:אֹסִֽיף׃
+EN: Teach me what I#0 cannot see; if I#1 have done wrong, I#2 will not do it again.’
+g 0 = what I cannot
+g 1 = see
+g 3 = Teach me
+g 4 = if
+g 5 = wrong
+g 6 = I#1 have done
+g 7 = I#2 will not
+g 8 = do it again
+s 2 = English conveys the addressee with an imperative without a separate subject.
+
+@ 34:33
+HE: הַֽמֵעִמְּךָ֬ יְשַׁלְמֶ֨נָּה כִּֽי־מָאַ֗סְתָּ כִּי־אַתָּ֣ה תִבְחַ֣ר וְלֹא־אָ֑נִי וּֽמַה־יָדַ֥עְתָּ דַבֵּֽר׃
+TOK: 0:הַֽמֵעִמְּךָ֬ 1:יְשַׁלְמֶ֨נָּה 2:כִּֽי־ 3:מָאַ֗סְתָּ 4:כִּי־ 5:אַתָּ֣ה 6:תִבְחַ֣ר 7:וְלֹא־ 8:אָ֑נִי 9:וּֽמַה־ 10:יָדַ֥עְתָּ 11:דַבֵּֽר׃
+EN: Should God repay you#0 on your own terms when you#1 have disavowed His? You must choose, not I; so tell me what you#2 know.
+g 0 = on your own terms
+g 2 = when
+g 5 = You
+g 6 = must choose
+g 7 = not
+g 8 = I
+g 9 = what
+g 10 = you#2 know
+g 11 = so tell me
+g 1 = Should + repay
+g 3 = you#1 have disavowed
+s 4 = English starts the choice clause directly without the emphasis connector.
+t God = English names the subject of repayment from context.
+t you#0 = English supplies the recipient under discussion.
+t His = English supplies the implicit reference to God's terms.
+
+@ 34:34
+HE: אַנְשֵׁ֣י לֵ֭בָב יֹ֣אמְרוּ לִ֑י וְגֶ֥בֶר חָ֝כָ֗ם שֹׁמֵ֥עַֽ לִֽי׃
+TOK: 0:אַנְשֵׁ֣י 1:לֵ֭בָב 2:יֹ֣אמְרוּ 3:לִ֑י 4:וְגֶ֥בֶר 5:חָ֝כָ֗ם 6:שֹׁמֵ֥עַֽ 7:לִֽי׃
+EN: Men of understanding will#0 declare to me#0, and the wise men who hear me#1 will#1 say:
+g 0 = Men
+g 1 = of understanding
+g 2 = will#0 declare
+g 3 = to me
+g 4 = and + men
+g 5 = the wise
+g 6 = who hear
+g 7 = me#1
+t will#1 say = English restates the governing speech verb in the second clause.
+
+@ 34:35
+HE: אִ֭יּוֹב לֹא־בְדַ֣עַת יְדַבֵּ֑ר וּ֝דְבָרָ֗יו לֹ֣א בְהַשְׂכֵּֽיל׃
+TOK: 0:אִ֭יּוֹב 1:לֹא־ 2:בְדַ֣עַת 3:יְדַבֵּ֑ר 4:וּ֝דְבָרָ֗יו 5:לֹ֣א 6:בְהַשְׂכֵּֽיל׃
+EN: ‘Job speaks without knowledge; his words lack insight.’
+g 0 = Job
+g 1 = without
+g 2 = knowledge
+g 3 = speaks
+g 4 = his words
+g 5 = lack
+g 6 = insight
+
+@ 34:36
+HE: אָבִ֗י יִבָּחֵ֣ן אִיּ֣וֹב עַד־נֶ֑צַח עַל־תְּ֝שֻׁבֹ֗ת בְּאַנְשֵׁי־אָֽוֶן׃
+TOK: 0:אָבִ֗י 1:יִבָּחֵ֣ן 2:אִיּ֣וֹב 3:עַד־ 4:נֶ֑צַח 5:עַל־ 6:תְּ֝שֻׁבֹ֗ת 7:בְּאַנְשֵׁי־ 8:אָֽוֶן׃
+EN: If only Job were tried to the utmost for answering like a wicked man.
+g 0 = If only
+g 1 = were tried
+g 2 = Job
+g 3 = to
+g 4 = the utmost
+g 5 = for
+g 6 = answering
+g 7 = man
+g 8 = like a wicked
+
+@ 34:37
+HE: כִּ֥י יֹ֘סִ֤יף עַֽל־חַטָּאת֣וֹ פֶ֭שַׁע בֵּינֵ֣ינוּ יִסְפּ֑וֹק וְיֶ֖רֶב אֲמָרָ֣יו לָאֵֽל׃
+TOK: 0:כִּ֥י 1:יֹ֘סִ֤יף 2:עַֽל־ 3:חַטָּאת֣וֹ 4:פֶ֭שַׁע 5:בֵּינֵ֣ינוּ 6:יִסְפּ֑וֹק 7:וְיֶ֖רֶב 8:אֲמָרָ֣יו 9:לָאֵֽל׃
+EN: For he#0 adds rebellion to his#0 sin; he#1 claps his#1 hands among us and multiplies his#2 words against God.”
+g 0 = For
+g 1 = he#0 adds
+g 2 = to
+g 3 = his#0 sin
+g 4 = rebellion
+g 5 = among us
+g 7 = and multiplies
+g 8 = his#2 words
+g 9 = against God
+g 6 = he#1 claps his hands

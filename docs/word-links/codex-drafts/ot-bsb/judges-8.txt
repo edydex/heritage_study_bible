@@ -1,0 +1,727 @@
+# Old Testament BSB review: Judges 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וַיֹּאמְר֨וּ אֵלָ֜יו אִ֣ישׁ אֶפְרַ֗יִם מָֽה־הַדָּבָ֤ר הַזֶּה֙ עָשִׂ֣יתָ לָּ֔נוּ לְבִלְתִּי֙ קְרֹ֣אות לָ֔נוּ כִּ֥י הָלַ֖כְתָּ לְהִלָּחֵ֣ם בְּמִדְיָ֑ן וַיְרִיב֥וּן אִתּ֖וֹ בְּחָזְקָֽה׃
+TOK: 0:וַיֹּאמְר֨וּ 1:אֵלָ֜יו 2:אִ֣ישׁ 3:אֶפְרַ֗יִם 4:מָֽה־ 5:הַדָּבָ֤ר 6:הַזֶּה֙ 7:עָשִׂ֣יתָ 8:לָּ֔נוּ 9:לְבִלְתִּי֙ 10:קְרֹ֣אות 11:לָ֔נוּ 12:כִּ֥י 13:הָלַ֖כְתָּ 14:לְהִלָּחֵ֣ם 15:בְּמִדְיָ֑ן 16:וַיְרִיב֥וּן 17:אִתּ֖וֹ 18:בְּחָזְקָֽה׃
+EN: Then the men of Ephraim said to#0 Gideon, “Why#0 have you#0 done this to#1 us#0? Why#1 did you#1 fail to#2 call us#1 when you#2 went to#3 fight against Midian?” And they contended with him violently.
+g 0 = Then + said
+g 1 = to#0
+g 2 = the men
+g 3 = of Ephraim
+g 4 = Why#0 + Why#1 // English repeats the interrogative for the second question.
+g 5 6 = this
+g 7 = have you done
+g 8 = to#1 us
+g 9 = did + fail
+g 10 = you#1 + to#2 call
+g 11 = us#1
+g 12 = when
+g 13 = you#2 went
+g 14 = to#3 fight
+g 15 = against Midian
+g 16 = And they contended
+g 17 = with him
+g 18 = violently
+t Gideon = Names the recipient of a prepositional suffix.
+
+@ 8:2
+HE: וַיֹּ֣אמֶר אֲלֵיהֶ֔ם מֶה־עָשִׂ֥יתִי עַתָּ֖ה כָּכֶ֑ם הֲל֗וֹא ט֛וֹב עֹלְל֥וֹת אֶפְרַ֖יִם מִבְצִ֥יר אֲבִיעֶֽזֶר׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֲלֵיהֶ֔ם 2:מֶה־ 3:עָשִׂ֥יתִי 4:עַתָּ֖ה 5:כָּכֶ֑ם 6:הֲל֗וֹא 7:ט֛וֹב 8:עֹלְל֥וֹת 9:אֶפְרַ֖יִם 10:מִבְצִ֥יר 11:אֲבִיעֶֽזֶר׃
+EN: But Gideon answered them, “Now what have I accomplished compared to you? Are not the#0 gleanings of#0 Ephraim better than the#1 grape harvest of#1 Abiezer?
+g 0 = But + answered
+g 1 = them
+g 2 = what
+g 3 = have I accomplished
+g 4 = Now
+g 5 = compared to you
+g 6 = Are not
+g 7 = better
+g 8 = the#0 gleanings
+g 9 = of#0 Ephraim
+g 10 = than the grape harvest
+g 11 = of#1 Abiezer
+t Gideon = Names the subject inferred from the verb.
+
+@ 8:3
+HE: בְּיֶדְכֶם֩ נָתַ֨ן אֱלֹהִ֜ים אֶת־שָׂרֵ֤י מִדְיָן֙ אֶת־עֹרֵ֣ב וְאֶת־זְאֵ֔ב וּמַה־יָּכֹ֖לְתִּי עֲשׂ֣וֹת כָּכֶ֑ם אָ֗ז רָפְתָ֤ה רוּחָם֙ מֵֽעָלָ֔יו בְּדַבְּר֖וֹ הַדָּבָ֥ר הַזֶּֽה׃
+TOK: 0:בְּיֶדְכֶם֩ 1:נָתַ֨ן 2:אֱלֹהִ֜ים 3:אֶת־ 4:שָׂרֵ֤י 5:מִדְיָן֙ 6:אֶת־ 7:עֹרֵ֣ב 8:וְאֶת־ 9:זְאֵ֔ב 10:וּמַה־ 11:יָּכֹ֖לְתִּי 12:עֲשׂ֣וֹת 13:כָּכֶ֑ם 14:אָ֗ז 15:רָפְתָ֤ה 16:רוּחָם֙ 17:מֵֽעָלָ֔יו 18:בְּדַבְּר֖וֹ 19:הַדָּבָ֥ר 20:הַזֶּֽה׃
+EN: God has delivered Oreb and Zeeb, the two princes of Midian, into your hand. What was I able to#0 do compared to#1 you?” When he had said this, their anger against him subsided.
+g 0 = into your hand
+g 1 = has delivered
+g 2 = God
+s 3 6 = Unexpressed direct-object markers.
+g 4 = the + princes
+g 5 = of Midian
+g 7 = Oreb
+g 8 = and
+g 9 = Zeeb
+g 10 = What
+g 11 = was I able
+g 12 = to#0 do
+g 13 = compared to you
+s 14 = Temporal “then” is implicit when the following saying is recast as a time clause.
+g 15 = subsided
+g 16 = their anger
+g 17 = against him
+g 18 = When he had said
+g 19 20 = this
+t two = The count of named leaders is made explicit in English.
+
+@ 8:4
+HE: וַיָּבֹ֥א גִדְע֖וֹן הַיַּרְדֵּ֑נָה עֹבֵ֣ר ה֗וּא וּשְׁלֹשׁ־מֵא֤וֹת הָאִישׁ֙ אֲשֶׁ֣ר אִתּ֔וֹ עֲיֵפִ֖ים וְרֹדְפִֽים׃
+TOK: 0:וַיָּבֹ֥א 1:גִדְע֖וֹן 2:הַיַּרְדֵּ֑נָה 3:עֹבֵ֣ר 4:ה֗וּא 5:וּשְׁלֹשׁ־ 6:מֵא֤וֹת 7:הָאִישׁ֙ 8:אֲשֶׁ֣ר 9:אִתּ֔וֹ 10:עֲיֵפִ֖ים 11:וְרֹדְפִֽים׃
+EN: Then Gideon and#0 his three hundred men came to the Jordan and#1 crossed it, exhausted yet still in pursuit.
+g 0 = Then + came
+g 1 = Gideon
+g 2 = to the Jordan
+g 3 = crossed
+s 4 = The independent resumptive pronoun is implicit after the named subject.
+g 5 = and#0 + three
+g 6 = hundred
+g 7 = men
+s 8 = The relative marker is implicit in the English possessive.
+g 9 = his // The men “with him” are phrased as his men.
+g 10 = exhausted
+g 11 = yet + in pursuit
+t and#1 = English adds a conjunction between its two finite verbs.
+t it = The object of “crossed” is inferred from the Jordan just named.
+t still = English makes persistence of pursuit explicit.
+
+@ 8:5
+HE: וַיֹּ֙אמֶר֙ לְאַנְשֵׁ֣י סֻכּ֔וֹת תְּנוּ־נָא֙ כִּכְּר֣וֹת לֶ֔חֶם לָעָ֖ם אֲשֶׁ֣ר בְּרַגְלָ֑י כִּי־עֲיֵפִ֣ים הֵ֔ם וְאָנֹכִ֗י רֹדֵ֛ף אַחֲרֵ֛י זֶ֥בַח וְצַלְמֻנָּ֖ע מַלְכֵ֥י מִדְיָֽן׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:לְאַנְשֵׁ֣י 2:סֻכּ֔וֹת 3:תְּנוּ־ 4:נָא֙ 5:כִּכְּר֣וֹת 6:לֶ֔חֶם 7:לָעָ֖ם 8:אֲשֶׁ֣ר 9:בְּרַגְלָ֑י 10:כִּי־ 11:עֲיֵפִ֣ים 12:הֵ֔ם 13:וְאָנֹכִ֗י 14:רֹדֵ֛ף 15:אַחֲרֵ֛י 16:זֶ֥בַח 17:וְצַלְמֻנָּ֖ע 18:מַלְכֵ֥י 19:מִדְיָֽן׃
+EN: So Gideon said to the#0 men of#0 Succoth, “Please give my troops some bread, for they are exhausted, and#0 I am still pursuing Zebah and#1 Zalmunna, the#1 kings of#1 Midian.”
+g 0 = So + said
+g 1 = to the men
+g 2 = of#0 Succoth
+g 3 = give
+g 4 = Please
+g 5 6 = some bread
+g 7 = troops
+s 8 = Relative marker is implicit in the English possessive.
+g 9 = my // “At my feet” is recast as the possession of the troops.
+g 10 = for
+g 11 = exhausted
+g 12 = they
+g 13 = and#0 I
+g 14 = am + pursuing
+s 15 = “After” is implicit in the English transitive verb.
+g 16 = Zebah
+g 17 = and#1 Zalmunna
+g 18 = the#1 kings
+g 19 = of#1 Midian
+t Gideon = Names the subject inferred from the verb.
+t are = English supplies the copula before the adjective.
+t still = English marks the continuity of the pursuit.
+
+@ 8:6
+HE: וַיֹּ֙אמֶר֙ שָׂרֵ֣י סֻכּ֔וֹת הֲ֠כַף זֶ֧בַח וְצַלְמֻנָּ֛ע עַתָּ֖ה בְּיָדֶ֑ךָ כִּֽי־נִתֵּ֥ן לִֽצְבָאֲךָ֖ לָֽחֶם׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:שָׂרֵ֣י 2:סֻכּ֔וֹת 3:הֲ֠כַף 4:זֶ֧בַח 5:וְצַלְמֻנָּ֛ע 6:עַתָּ֖ה 7:בְּיָדֶ֑ךָ 8:כִּֽי־ 9:נִתֵּ֥ן 10:לִֽצְבָאֲךָ֖ 11:לָֽחֶם׃
+EN: But the#0 leaders of#0 Succoth asked, “Are the#1 hands of#1 Zebah and Zalmunna already in your#0 possession, that we should give bread to your#1 army?”
+g 0 = But + asked
+g 1 = the#0 leaders
+g 2 = of#0 Succoth
+g 3 = the#1 hands
+g 4 = of#1 Zebah
+g 5 = and Zalmunna
+g 6 = already
+g 7 = in your possession
+g 8 = that
+g 9 = we should give
+g 10 = to your army
+g 11 = bread
+t Are = English supplies a copula to phrase the interrogative as a nominal question.
+
+@ 8:7
+HE: וַיֹּ֣אמֶר גִּדְע֔וֹן לָכֵ֗ן בְּתֵ֧ת יְהוָ֛ה אֶת־זֶ֥בַח וְאֶת־צַלְמֻנָּ֖ע בְּיָדִ֑י וְדַשְׁתִּי֙ אֶת־בְּשַׂרְכֶ֔ם אֶת־קוֹצֵ֥י הַמִּדְבָּ֖ר וְאֶת־הַֽבַּרְקֳנִֽים׃
+TOK: 0:וַיֹּ֣אמֶר 1:גִּדְע֔וֹן 2:לָכֵ֗ן 3:בְּתֵ֧ת 4:יְהוָ֛ה 5:אֶת־ 6:זֶ֥בַח 7:וְאֶת־ 8:צַלְמֻנָּ֖ע 9:בְּיָדִ֑י 10:וְדַשְׁתִּי֙ 11:אֶת־ 12:בְּשַׂרְכֶ֔ם 13:אֶת־ 14:קוֹצֵ֥י 15:הַמִּדְבָּ֖ר 16:וְאֶת־ 17:הַֽבַּרְקֳנִֽים׃
+EN: “Very well,” Gideon replied, “when the#0 LORD has delivered Zebah and#0 Zalmunna into my hand, I will tear your flesh with the#1 thorns and#1 briers of the#2 wilderness!”
+g 0 = replied
+g 1 = Gideon
+g 2 = Very well
+g 3 = when + has delivered
+g 4 = the#0 LORD
+s 5 11 = Unexpressed direct-object markers.
+g 6 = Zebah
+g 7 = and#0
+g 8 = Zalmunna
+g 9 = into my hand
+g 10 = I will tear
+g 12 = your flesh
+g 13 = with
+g 14 = the#1 thorns
+g 15 = of the wilderness
+g 16 = and#1
+g 17 = briers
+
+@ 8:8
+HE: וַיַּ֤עַל מִשָּׁם֙ פְּנוּאֵ֔ל וַיְדַבֵּ֥ר אֲלֵיהֶ֖ם כָּזֹ֑את וַיַּעֲנ֤וּ אוֹתוֹ֙ אַנְשֵׁ֣י פְנוּאֵ֔ל כַּאֲשֶׁ֥ר עָנ֖וּ אַנְשֵׁ֥י סֻכּֽוֹת׃
+TOK: 0:וַיַּ֤עַל 1:מִשָּׁם֙ 2:פְּנוּאֵ֔ל 3:וַיְדַבֵּ֥ר 4:אֲלֵיהֶ֖ם 5:כָּזֹ֑את 6:וַיַּעֲנ֤וּ 7:אוֹתוֹ֙ 8:אַנְשֵׁ֣י 9:פְנוּאֵ֔ל 10:כַּאֲשֶׁ֥ר 11:עָנ֖וּ 12:אַנְשֵׁ֥י 13:סֻכּֽוֹת׃
+EN: From there he went up to Penuel#0 and asked the#0 same#0 from them, but the#1 men#0 of#0 Penuel#1 gave the#2 same#1 response as the#3 men#1 of#1 Succoth.
+g 0 = he went up to
+g 1 = From there
+g 2 = Penuel#0
+g 3 = and asked
+g 4 = from them
+g 5 = the#0 same
+g 6 = but + gave + response
+s 7 = The recipient is implicit when the reply is expressed as “gave the same response.”
+g 8 = the#1 men
+g 9 = of#0 Penuel
+g 10 = the#2 same + as
+s 11 = The repeated answering is implicit in the comparison.
+g 12 = the#3 men
+g 13 = of#1 Succoth
+
+@ 8:9
+HE: וַיֹּ֛אמֶר גַּם־לְאַנְשֵׁ֥י פְנוּאֵ֖ל לֵאמֹ֑ר בְּשׁוּבִ֣י בְשָׁל֔וֹם אֶתֹּ֖ץ אֶת־הַמִּגְדָּ֥ל הַזֶּֽה׃
+TOK: 0:וַיֹּ֛אמֶר 1:גַּם־ 2:לְאַנְשֵׁ֥י 3:פְנוּאֵ֖ל 4:לֵאמֹ֑ר 5:בְּשׁוּבִ֣י 6:בְשָׁל֔וֹם 7:אֶתֹּ֖ץ 8:אֶת־ 9:הַמִּגְדָּ֥ל 10:הַזֶּֽה׃
+EN: So Gideon told the men of Penuel, “When I#0 return in triumph, I#1 will tear down this tower!”
+g 0 = So + told
+s 1 = Further address to another group is implicit without “also.”
+g 2 = the men
+g 3 = of Penuel
+s 4 = Quotative introduction is implicit in the punctuation.
+g 5 = When I return
+g 6 = in triumph
+g 7 = I#1 will tear down
+s 8 = Unexpressed direct-object marker.
+g 9 = tower
+g 10 = this
+t Gideon = Names the subject inferred from the verb.
+
+@ 8:10
+HE: וְזֶ֨בַח וְצַלְמֻנָּ֜ע בַּקַּרְקֹ֗ר וּמַחֲנֵיהֶ֤ם עִמָּם֙ כַּחֲמֵ֤שֶׁת עָשָׂר֙ אֶ֔לֶף כֹּ֚ל הַנּ֣וֹתָרִ֔ים מִכֹּ֖ל מַחֲנֵ֣ה בְנֵי־קֶ֑דֶם וְהַנֹּ֣פְלִ֔ים מֵאָ֨ה וְעֶשְׂרִ֥ים אֶ֛לֶף אִ֖ישׁ שֹׁ֥לֵֽף חָֽרֶב׃
+TOK: 0:וְזֶ֨בַח 1:וְצַלְמֻנָּ֜ע 2:בַּקַּרְקֹ֗ר 3:וּמַחֲנֵיהֶ֤ם 4:עִמָּם֙ 5:כַּחֲמֵ֤שֶׁת 6:עָשָׂר֙ 7:אֶ֔לֶף 8:כֹּ֚ל 9:הַנּ֣וֹתָרִ֔ים 10:מִכֹּ֖ל 11:מַחֲנֵ֣ה 12:בְנֵי־ 13:קֶ֑דֶם 14:וְהַנֹּ֣פְלִ֔ים 15:מֵאָ֨ה 16:וְעֶשְׂרִ֥ים 17:אֶ֛לֶף 18:אִ֖ישׁ 19:שֹׁ֥לֵֽף 20:חָֽרֶב׃
+EN: Now Zebah and#0 Zalmunna were#0 in Karkor with their army of#0 about fifteen thousand#0 men—all that were#1 left of#1 the#0 armies of#2 the#1 people of#3 the#2 east. A hundred and#1 twenty thousand#1 swordsmen had already fallen.
+g 0 = Now Zebah
+g 1 = and#0 Zalmunna
+g 2 = in Karkor
+g 3 = their army
+g 4 = with
+g 5 6 = of#0 about fifteen
+g 7 = thousand#0
+g 8 = all
+g 9 = that were left
+g 10 = of#1
+g 11 = the#0 armies
+g 12 = of#2 the people
+g 13 = of#3 the east
+g 14 = had + fallen
+g 15 = A hundred
+g 16 = and#1 twenty
+g 17 = thousand#1
+g 18 19 20 = swordsmen
+t were#0 = English adds the copula to the first locative clause.
+t men = Supplies the unit for the first troop count.
+t already = Explicit prior timing conveyed in context by the preceding balance after casualties.
+
+@ 8:11
+HE: וַיַּ֣עַל גִּדְע֗וֹן דֶּ֚רֶךְ הַשְּׁכוּנֵ֣י בָֽאֳהָלִ֔ים מִקֶּ֥דֶם לְנֹ֖בַח וְיָגְבֳּהָ֑ה וַיַּךְ֙ אֶת־הַֽמַּחֲנֶ֔ה וְהַֽמַּחֲנֶ֖ה הָ֥יָה בֶֽטַח׃
+TOK: 0:וַיַּ֣עַל 1:גִּדְע֗וֹן 2:דֶּ֚רֶךְ 3:הַשְּׁכוּנֵ֣י 4:בָֽאֳהָלִ֔ים 5:מִקֶּ֥דֶם 6:לְנֹ֖בַח 7:וְיָגְבֳּהָ֑ה 8:וַיַּךְ֙ 9:אֶת־ 10:הַֽמַּחֲנֶ֔ה 11:וְהַֽמַּחֲנֶ֖ה 12:הָ֥יָה 13:בֶֽטַח׃
+EN: And Gideon went up by#0 way of#0 the caravan route east of#1 Nobah and#0 Jogbehah, and#1 he attacked their army, taking them by#1 surprise.
+g 0 = And + went up
+g 1 = Gideon
+g 2 = by#0 way of + route
+g 3 4 = the caravan // A route of tent dwellers becomes the caravan route.
+g 5 = east
+g 6 = of#1 Nobah
+g 7 = and#0 Jogbehah
+g 8 = and#1 he attacked
+s 9 = Unexpressed direct-object marker.
+g 10 = army
+g 11 = them
+g 12 13 = taking + by#1 surprise // The army’s confidence is recast as the effect of the attack.
+t their = English makes the army’s affiliation explicit without a source possessive.
+
+@ 8:12
+HE: וַיָּנ֗וּסוּ זֶ֚בַח וְצַלְמֻנָּ֔ע וַיִּרְדֹּ֖ף אַחֲרֵיהֶ֑ם וַיִּלְכֹּ֞ד אֶת־שְׁנֵ֣י׀ מַלְכֵ֣י מִדְיָ֗ן אֶת־זֶ֙בַח֙ וְאֶת־צַלְמֻנָּ֔ע וְכָל־הַֽמַּחֲנֶ֖ה הֶחֱרִֽיד׃
+TOK: 0:וַיָּנ֗וּסוּ 1:זֶ֚בַח 2:וְצַלְמֻנָּ֔ע 3:וַיִּרְדֹּ֖ף 4:אַחֲרֵיהֶ֑ם 5:וַיִּלְכֹּ֞ד 6:אֶת־ 7:שְׁנֵ֣י׀ 8:מַלְכֵ֣י 9:מִדְיָ֗ן 10:אֶת־ 11:זֶ֙בַח֙ 12:וְאֶת־ 13:צַלְמֻנָּ֔ע 14:וְכָל־ 15:הַֽמַּחֲנֶ֖ה 16:הֶחֱרִֽיד׃
+EN: When Zebah and#0 Zalmunna fled, Gideon pursued and#1 captured these two kings of Midian, routing their entire army.
+g 0 = When + fled
+g 1 = Zebah
+g 2 = and#0 Zalmunna
+g 3 = pursued
+s 4 = “After them” is implicit when the direct object of pursuit is already understood.
+g 5 = and#1 captured
+s 6 10 = Unexpressed direct-object markers.
+g 7 = two
+g 8 = kings
+g 9 = of Midian
+s 11 12 13 = Second pair of kings’ names and its connector are implicit in the anaphoric “these two kings.”
+g 14 = entire
+g 15 = army
+g 16 = routing
+t Gideon = Names the subject inferred from the verb.
+t these = English supplies a demonstrative pointing to the previous names.
+t their = The Hebrew army noun is definite without a possessive.
+
+@ 8:13
+HE: וַיָּ֛שָׁב גִּדְע֥וֹן בֶּן־יוֹאָ֖שׁ מִן־הַמִּלְחָמָ֑ה מִֽלְמַעֲלֵ֖ה הֶחָֽרֶס׃
+TOK: 0:וַיָּ֛שָׁב 1:גִּדְע֥וֹן 2:בֶּן־ 3:יוֹאָ֖שׁ 4:מִן־ 5:הַמִּלְחָמָ֑ה 6:מִֽלְמַעֲלֵ֖ה 7:הֶחָֽרֶס׃
+EN: After this, Gideon son of#0 Joash returned from the#0 battle along the#1 Ascent of#1 Heres.
+g 0 = After this + returned
+g 1 = Gideon
+g 2 = son
+g 3 = of#0 Joash
+g 4 = from
+g 5 = the#0 battle
+g 6 = along the Ascent
+g 7 = of#1 Heres
+
+@ 8:14
+HE: וַיִּלְכָּד־נַ֛עַר מֵאַנְשֵׁ֥י סֻכּ֖וֹת וַיִּשְׁאָלֵ֑הוּ וַיִּכְתֹּ֨ב אֵלָ֜יו אֶת־שָׂרֵ֤י סֻכּוֹת֙ וְאֶת־זְקֵנֶ֔יהָ שִׁבְעִ֥ים וְשִׁבְעָ֖ה אִֽישׁ׃
+TOK: 0:וַיִּלְכָּד־ 1:נַ֛עַר 2:מֵאַנְשֵׁ֥י 3:סֻכּ֖וֹת 4:וַיִּשְׁאָלֵ֑הוּ 5:וַיִּכְתֹּ֨ב 6:אֵלָ֜יו 7:אֶת־ 8:שָׂרֵ֤י 9:סֻכּוֹת֙ 10:וְאֶת־ 11:זְקֵנֶ֔יהָ 12:שִׁבְעִ֥ים 13:וְשִׁבְעָ֖ה 14:אִֽישׁ׃
+EN: There he captured a young#0 man#0 of#0 Succoth#0 and#0 interrogated him#0. The young#1 man#1 wrote down for him#1 the#0 names of#1 the#1 seventy-seven leaders and#1 elders of#2 Succoth#1.
+g 0 = he captured
+g 1 = a young man + The young man // English repeats the earlier subject for the writing clause.
+g 2 = of#0
+g 3 = Succoth#0
+g 4 = and#0 interrogated him
+g 5 = wrote down
+g 6 = for him
+s 7 = Unexpressed direct-object marker.
+g 8 = the#1 + leaders
+g 9 = of#2 Succoth
+g 10 = and#1
+g 11 = elders
+g 12 13 = seventy-seven
+s 14 = “Men” is implicit in the total of the specified leaders and elders.
+t There = English supplies the location as a connective.
+t the#0 names of = Supplies what was written, since Hebrew uses the leaders and elders themselves as the direct object.
+
+@ 8:15
+HE: וַיָּבֹא֙ אֶל־אַנְשֵׁ֣י סֻכּ֔וֹת וַיֹּ֕אמֶר הִנֵּ֖ה זֶ֣בַח וְצַלְמֻנָּ֑ע אֲשֶׁר֩ חֵרַפְתֶּ֨ם אוֹתִ֜י לֵאמֹ֗ר הֲ֠כַף זֶ֣בַח וְצַלְמֻנָּ֤ע עַתָּה֙ בְּיָדֶ֔ךָ כִּ֥י נִתֵּ֛ן לַאֲנָשֶׁ֥יךָ הַיְּעֵפִ֖ים לָֽחֶם׃
+TOK: 0:וַיָּבֹא֙ 1:אֶל־ 2:אַנְשֵׁ֣י 3:סֻכּ֔וֹת 4:וַיֹּ֕אמֶר 5:הִנֵּ֖ה 6:זֶ֣בַח 7:וְצַלְמֻנָּ֑ע 8:אֲשֶׁר֩ 9:חֵרַפְתֶּ֨ם 10:אוֹתִ֜י 11:לֵאמֹ֗ר 12:הֲ֠כַף 13:זֶ֣בַח 14:וְצַלְמֻנָּ֤ע 15:עַתָּה֙ 16:בְּיָדֶ֔ךָ 17:כִּ֥י 18:נִתֵּ֛ן 19:לַאֲנָשֶׁ֥יךָ 20:הַיְּעֵפִ֖ים 21:לָֽחֶם׃
+EN: And Gideon went to#0 the#0 men#0 of#0 Succoth and#0 said, “Here are Zebah#0 and#1 Zalmunna#0, about whom you taunted me, saying, ‘Are the#1 hands of#1 Zebah#1 and#2 Zalmunna#1 already in your#0 possession, that we should give bread to#1 your#1 weary men#1?’”
+g 0 = And + went
+g 1 = to#0
+g 2 = the#0 men
+g 3 = of#0 Succoth
+g 4 = and#0 said
+g 5 = Here
+g 6 = Zebah#0
+g 7 = and#1 Zalmunna
+g 8 = about whom
+g 9 = you taunted
+g 10 = me
+g 11 = saying
+g 12 = the#1 hands
+g 13 = of#1 Zebah
+g 14 = and#2 Zalmunna
+g 15 = already
+g 16 = in your possession
+g 17 = that
+g 18 = we should give
+g 19 = to#1 your + men#1
+g 20 = weary
+g 21 = bread
+t Gideon = Names the subject inferred from the verb.
+t are = English supplies a copula for the deictic predicate “Here.”
+t Are = English supplies a copula in the quoted interrogative nominal clause, as in 8:6.
+
+@ 8:16
+HE: וַיִּקַּח֙ אֶת־זִקְנֵ֣י הָעִ֔יר וְאֶת־קוֹצֵ֥י הַמִּדְבָּ֖ר וְאֶת־הַֽבַּרְקֳנִ֑ים וַיֹּ֣דַע בָּהֶ֔ם אֵ֖ת אַנְשֵׁ֥י סֻכּֽוֹת׃
+TOK: 0:וַיִּקַּח֙ 1:אֶת־ 2:זִקְנֵ֣י 3:הָעִ֔יר 4:וְאֶת־ 5:קוֹצֵ֥י 6:הַמִּדְבָּ֖ר 7:וְאֶת־ 8:הַֽבַּרְקֳנִ֑ים 9:וַיֹּ֣דַע 10:בָּהֶ֔ם 11:אֵ֖ת 12:אַנְשֵׁ֥י 13:סֻכּֽוֹת׃
+EN: Then he#0 took the#0 elders of#0 the#1 city, and#0 using the#2 thorns and#1 briers of#1 the#3 wilderness, he#1 disciplined the#4 men of#2 Succoth.
+g 0 = Then he took
+s 1 11 = Unexpressed direct-object markers.
+g 2 = the#0 elders
+g 3 = of#0 the city
+g 4 = and#0
+g 5 = the#2 thorns
+g 6 = of#1 the wilderness
+g 7 = and#1
+g 8 = briers
+g 9 = he#1 disciplined // BSB’s main-text wording supports the installed causative "made know, taught."
+g 10 = using
+g 12 = the#4 men
+g 13 = of#2 Succoth
+
+@ 8:17
+HE: וְאֶת־מִגְדַּ֥ל פְּנוּאֵ֖ל נָתָ֑ץ וַֽיַּהֲרֹ֖ג אֶת־אַנְשֵׁ֥י הָעִֽיר׃
+TOK: 0:וְאֶת־ 1:מִגְדַּ֥ל 2:פְּנוּאֵ֖ל 3:נָתָ֑ץ 4:וַֽיַּהֲרֹ֖ג 5:אֶת־ 6:אַנְשֵׁ֥י 7:הָעִֽיר׃
+EN: He also pulled down the#0 tower of#0 Penuel and killed the#1 men of#1 the#2 city.
+g 0 = also
+g 1 = the#0 tower
+g 2 = of#0 Penuel
+g 3 = He + pulled down
+g 4 = and killed
+s 5 = Unexpressed direct-object marker.
+g 6 = the#1 men
+g 7 = of#1 the city
+
+@ 8:18
+HE: וַיֹּ֗אמֶר אֶל־זֶ֙בַח֙ וְאֶל־צַלְמֻנָּ֔ע אֵיפֹה֙ הָאֲנָשִׁ֔ים אֲשֶׁ֥ר הֲרַגְתֶּ֖ם בְּתָב֑וֹר וַֽיֹּאמרוּ֙ כָּמ֣וֹךָ כְמוֹהֶ֔ם אֶחָ֕ד כְּתֹ֖אַר בְּנֵ֥י הַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּ֗אמֶר 1:אֶל־ 2:זֶ֙בַח֙ 3:וְאֶל־ 4:צַלְמֻנָּ֔ע 5:אֵיפֹה֙ 6:הָאֲנָשִׁ֔ים 7:אֲשֶׁ֥ר 8:הֲרַגְתֶּ֖ם 9:בְּתָב֑וֹר 10:וַֽיֹּאמרוּ֙ 11:כָּמ֣וֹךָ 12:כְמוֹהֶ֔ם 13:אֶחָ֕ד 14:כְּתֹ֖אַר 15:בְּנֵ֥י 16:הַמֶּֽלֶךְ׃
+EN: Next, Gideon asked Zebah and Zalmunna, “What kind of#0 men did you#0 kill at Tabor?”  “Men like you#1,” they answered, “each one resembling the son of#1 a king.”
+g 0 = Next + asked
+s 1 = “To” has no separate English counterpart after transitive “asked.”
+g 2 = Zebah
+g 3 = and
+g 4 = Zalmunna
+g 5 = What kind // BSB construes the question by the answer’s description of the men.
+g 6 = of#0 men
+s 7 = The English question omits the relative marker.
+g 8 = did you kill
+g 9 = at Tabor
+g 10 = they answered
+g 11 = like you
+g 12 = Men // English names the comparand in the parallel “like them.”
+g 13 = each one
+g 14 = resembling
+g 15 = the son
+g 16 = of#1 a king
+t Gideon = Names the subject inferred from the verb.
+
+@ 8:19
+HE: וַיֹּאמַ֕ר אַחַ֥י בְּנֵֽי־אִמִּ֖י הֵ֑ם חַי־יְהוָ֗ה ל֚וּ הַחֲיִתֶ֣ם אוֹתָ֔ם לֹ֥א הָרַ֖גְתִּי אֶתְכֶֽם׃
+TOK: 0:וַיֹּאמַ֕ר 1:אַחַ֥י 2:בְּנֵֽי־ 3:אִמִּ֖י 4:הֵ֑ם 5:חַי־ 6:יְהוָ֗ה 7:ל֚וּ 8:הַחֲיִתֶ֣ם 9:אוֹתָ֔ם 10:לֹ֥א 11:הָרַ֖גְתִּי 12:אֶתְכֶֽם׃
+EN: “They were my#0 brothers,” Gideon replied, “the#0 sons of my#1 mother! As surely as the#1 LORD lives, if you#0 had let them live, I would not kill you#1.”
+g 0 = replied
+g 1 = my#0 brothers
+g 2 = the#0 sons
+g 3 = of my mother
+g 4 = They
+g 5 = As surely as + lives
+g 6 = the#1 LORD
+g 7 = if
+g 8 = you#0 had let + live
+g 9 = them
+g 10 = not
+g 11 = I would + kill
+g 12 = you#1
+t Gideon = Names the subject inferred from the verb.
+t were = English adds the copula after the independent pronoun.
+
+@ 8:20
+HE: וַיֹּ֙אמֶר֙ לְיֶ֣תֶר בְּכוֹר֔וֹ ק֖וּם הֲרֹ֣ג אוֹתָ֑ם וְלֹא־שָׁלַ֨ף הַנַּ֤עַר חַרְבּוֹ֙ כִּ֣י יָרֵ֔א כִּ֥י עוֹדֶ֖נּוּ נָֽעַר׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:לְיֶ֣תֶר 2:בְּכוֹר֔וֹ 3:ק֖וּם 4:הֲרֹ֣ג 5:אוֹתָ֑ם 6:וְלֹא־ 7:שָׁלַ֨ף 8:הַנַּ֤עַר 9:חַרְבּוֹ֙ 10:כִּ֣י 11:יָרֵ֔א 12:כִּ֥י 13:עוֹדֶ֖נּוּ 14:נָֽעַר׃
+EN: So he#0 said to Jether, his#0 firstborn, “Get up and kill them.” But the young man did not draw his#1 sword; he#1 was#0 fearful because he#2 was#1 still a youth.
+g 0 = So he said
+g 1 = to Jether
+g 2 = his#0 firstborn
+g 3 = Get up
+g 4 = kill
+g 5 = them
+g 6 = But + not
+g 7 = did + draw
+g 8 = the young man
+g 9 = his#1 sword
+s 10 = English leaves the first explanatory connector implicit across the semicolon.
+g 11 = he#1 was fearful
+g 12 = because
+g 13 = he#2 + still
+g 14 = a youth
+t and = English supplies the connector between the two adjacent commands.
+t was#1 = English adds the copula before “a youth.”
+
+@ 8:21
+HE: וַיֹּ֜אמֶר זֶ֣בַח וְצַלְמֻנָּ֗ע ק֤וּם אַתָּה֙ וּפְגַע־בָּ֔נוּ כִּ֥י כָאִ֖ישׁ גְּבוּרָת֑וֹ וַיָּ֣קָם גִּדְע֗וֹן וַֽיַּהֲרֹג֙ אֶת־זֶ֣בַח וְאֶת־צַלְמֻנָּ֔ע וַיִּקַּח֙ אֶת־הַשַּׂ֣הֲרֹנִ֔ים אֲשֶׁ֖ר בְּצַוְּארֵ֥י גְמַלֵּיהֶֽם׃
+TOK: 0:וַיֹּ֜אמֶר 1:זֶ֣בַח 2:וְצַלְמֻנָּ֗ע 3:ק֤וּם 4:אַתָּה֙ 5:וּפְגַע־ 6:בָּ֔נוּ 7:כִּ֥י 8:כָאִ֖ישׁ 9:גְּבוּרָת֑וֹ 10:וַיָּ֣קָם 11:גִּדְע֗וֹן 12:וַֽיַּהֲרֹג֙ 13:אֶת־ 14:זֶ֣בַח 15:וְאֶת־ 16:צַלְמֻנָּ֔ע 17:וַיִּקַּח֙ 18:אֶת־ 19:הַשַּׂ֣הֲרֹנִ֔ים 20:אֲשֶׁ֖ר 21:בְּצַוְּארֵ֥י 22:גְמַלֵּיהֶֽם׃
+EN: Then Zebah#0 and#0 Zalmunna#0 said, “Get up#0 and#1 kill us yourself, for as the#0 man is#0, so is#1 his strength.” So Gideon got up#1 and#2 killed Zebah#1 and#3 Zalmunna#1, and#4 he took the#1 crescent ornaments from the#2 necks of their camels.
+g 0 = Then + said
+g 1 = Zebah#0
+g 2 = and#0 Zalmunna
+g 3 = Get up
+g 4 = yourself
+g 5 = and#1 kill
+g 6 = us
+g 7 = for
+g 8 = as the man
+g 9 = so + his strength
+g 10 = So + got up
+g 11 = Gideon
+g 12 = and#2 killed
+s 13 18 = Unexpressed direct-object markers.
+g 14 = Zebah#1
+g 15 = and#3
+g 16 = Zalmunna#1
+g 17 = and#4 he took
+g 19 = the#1 crescent ornaments
+s 20 = The relative marker is implicit when the ornaments’ location becomes the source prepositional phrase.
+g 21 = from the necks
+g 22 = of their camels
+t is#0 = English supplies a copula for the first part of the comparison.
+t is#1 = English supplies a copula for the second part of the comparison.
+
+@ 8:22
+HE: וַיֹּאמְר֤וּ אִֽישׁ־יִשְׂרָאֵל֙ אֶל־גִּדְע֔וֹן מְשָׁל־בָּ֙נוּ֙ גַּם־אַתָּ֔ה גַּם־בִּנְךָ֖ גַּ֣ם בֶּן־בְּנֶ֑ךָ כִּ֥י הוֹשַׁעְתָּ֖נוּ מִיַּ֥ד מִדְיָֽן׃
+TOK: 0:וַיֹּאמְר֤וּ 1:אִֽישׁ־ 2:יִשְׂרָאֵל֙ 3:אֶל־ 4:גִּדְע֔וֹן 5:מְשָׁל־ 6:בָּ֙נוּ֙ 7:גַּם־ 8:אַתָּ֔ה 9:גַּם־ 10:בִּנְךָ֖ 11:גַּ֣ם 12:בֶּן־ 13:בְּנֶ֑ךָ 14:כִּ֥י 15:הוֹשַׁעְתָּ֖נוּ 16:מִיַּ֥ד 17:מִדְיָֽן׃
+EN: Then the#0 Israelites said to Gideon, “Rule over us#0—you#0 and#0 your son and#1 grandson—for you#1 have saved us#1 from the#1 hand of Midian.”
+g 0 = Then + said
+g 1 2 = the#0 Israelites
+g 3 = to
+g 4 = Gideon
+g 5 = Rule
+g 6 = over us
+s 7 = First “also” in the repeated construction is implicit before “you.”
+g 8 = you#0
+g 9 = and#0
+g 10 = your son
+g 11 = and#1
+g 12 13 = grandson
+g 14 = for
+g 15 = you#1 have saved us
+g 16 = from the hand
+g 17 = of Midian
+
+@ 8:23
+HE: וַיֹּ֤אמֶר אֲלֵהֶם֙ גִּדְע֔וֹן לֹֽא־אֶמְשֹׁ֤ל אֲנִי֙ בָּכֶ֔ם וְלֹֽא־יִמְשֹׁ֥ל בְּנִ֖י בָּכֶ֑ם יְהוָ֖ה יִמְשֹׁ֥ל בָּכֶֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֲלֵהֶם֙ 2:גִּדְע֔וֹן 3:לֹֽא־ 4:אֶמְשֹׁ֤ל 5:אֲנִי֙ 6:בָּכֶ֔ם 7:וְלֹֽא־ 8:יִמְשֹׁ֥ל 9:בְּנִ֖י 10:בָּכֶ֑ם 11:יְהוָ֖ה 12:יִמְשֹׁ֥ל 13:בָּכֶֽם׃
+EN: But Gideon replied, “I will#0 not rule#0 over#0 you#0, nor will#1 my son. The LORD shall rule#1 over#1 you#1.”
+g 0 = But + replied
+s 1 = Addressee is implicit after “replied.”
+g 2 = Gideon
+g 3 = not
+g 4 = will#0 + rule#0
+g 5 = I
+g 6 = over#0 you
+g 7 = nor
+g 8 = will#1
+g 9 = my son
+s 10 = “Over you” is implicit in the second negative clause, which ends with “will.”
+g 11 = The LORD
+g 12 = shall rule
+g 13 = over#1 you
+
+@ 8:24
+HE: וַיֹּ֨אמֶר אֲלֵהֶ֜ם גִּדְע֗וֹן אֶשְׁאֲלָ֤ה מִכֶּם֙ שְׁאֵלָ֔ה וּתְנוּ־לִ֕י אִ֖ישׁ נֶ֣זֶם שְׁלָל֑וֹ כִּֽי־נִזְמֵ֤י זָהָב֙ לָהֶ֔ם כִּ֥י יִשְׁמְעֵאלִ֖ים הֵֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֲלֵהֶ֜ם 2:גִּדְע֗וֹן 3:אֶשְׁאֲלָ֤ה 4:מִכֶּם֙ 5:שְׁאֵלָ֔ה 6:וּתְנוּ־ 7:לִ֕י 8:אִ֖ישׁ 9:נֶ֣זֶם 10:שְׁלָל֑וֹ 11:כִּֽי־ 12:נִזְמֵ֤י 13:זָהָב֙ 14:לָהֶ֔ם 15:כִּ֥י 16:יִשְׁמְעֵאלִ֖ים 17:הֵֽם׃
+EN: Then he added, “Let me#0 make a request of#0 you#0, that each of#1 you#1 give me#1 an earring from his plunder.” (For the enemies had gold earrings because they were Ishmaelites.)
+g 0 = Then + added
+s 1 = Addressee is implicit after “added.”
+g 2 = he
+g 3 = Let me make
+g 4 = of#0 you
+g 5 = a request
+g 6 = that + give
+g 7 = me#1
+g 8 = each of you
+g 9 = an earring
+g 10 = from his plunder
+g 11 = For
+g 12 = earrings
+g 13 = gold
+g 14 = the enemies had // Possessive לָהֶם is recast as “the enemies had.”
+g 15 = because
+g 16 = Ishmaelites
+g 17 = they
+t were = English supplies the copula after the pronoun in the nominal clause.
+
+@ 8:25
+HE: וַיֹּאמְר֖וּ נָת֣וֹן נִתֵּ֑ן וַֽיִּפְרְשׂוּ֙ אֶת־הַשִּׂמְלָ֔ה וַיַּשְׁלִ֣יכוּ שָׁ֔מָּה אִ֖ישׁ נֶ֥זֶם שְׁלָלֽוֹ׃
+TOK: 0:וַיֹּאמְר֖וּ 1:נָת֣וֹן 2:נִתֵּ֑ן 3:וַֽיִּפְרְשׂוּ֙ 4:אֶת־ 5:הַשִּׂמְלָ֔ה 6:וַיַּשְׁלִ֣יכוּ 7:שָׁ֔מָּה 8:אִ֖ישׁ 9:נֶ֥זֶם 10:שְׁלָלֽוֹ׃
+EN: “We will give them gladly,” they#0 replied.  So they#1 spread out a garment, and each man threw an earring from his plunder onto it.
+g 0 = they#0 replied
+g 1 2 = We will give + gladly
+g 3 = So they spread out
+s 4 = Unexpressed direct-object marker.
+g 5 = a garment
+g 6 = and + threw
+g 7 = onto it
+g 8 = each man
+g 9 = an earring
+g 10 = from his plunder
+t them = English supplies the earrings as the object of “give.”
+
+@ 8:26
+HE: וַיְהִ֗י מִשְׁקַ֞ל נִזְמֵ֤י הַזָּהָב֙ אֲשֶׁ֣ר שָׁאָ֔ל אֶ֥לֶף וּשְׁבַע־מֵא֖וֹת זָהָ֑ב לְ֠בַד מִן־הַשַּׂהֲרֹנִ֨ים וְהַנְּטִפ֜וֹת וּבִגְדֵ֣י הָאַרְגָּמָ֗ן שֶׁעַל֙ מַלְכֵ֣י מִדְיָ֔ן וּלְבַד֙ מִן־הָ֣עֲנָק֔וֹת אֲשֶׁ֖ר בְּצַוְּארֵ֥י גְמַלֵּיהֶֽם׃
+TOK: 0:וַיְהִ֗י 1:מִשְׁקַ֞ל 2:נִזְמֵ֤י 3:הַזָּהָב֙ 4:אֲשֶׁ֣ר 5:שָׁאָ֔ל 6:אֶ֥לֶף 7:וּשְׁבַע־ 8:מֵא֖וֹת 9:זָהָ֑ב 10:לְ֠בַד 11:מִן־ 12:הַשַּׂהֲרֹנִ֨ים 13:וְהַנְּטִפ֜וֹת 14:וּבִגְדֵ֣י 15:הָאַרְגָּמָ֗ן 16:שֶׁעַל֙ 17:מַלְכֵ֣י 18:מִדְיָ֔ן 19:וּלְבַד֙ 20:מִן־ 21:הָ֣עֲנָק֔וֹת 22:אֲשֶׁ֖ר 23:בְּצַוְּארֵ֥י 24:גְמַלֵּיהֶֽם׃
+EN: The weight of#0 the#0 gold earrings he had requested was 1,700 shekels, in addition to the#1 crescent ornaments, the#2 pendants, the#3 purple garments of#1 the#4 kings of#2 Midian, and the#5 chains from the#6 necks of#3 their camels.
+g 0 = was
+g 1 = The weight
+g 2 = earrings
+g 3 = of#0 the gold
+s 4 22 = Relative markers are implicit in the English constructions.
+g 5 = he had requested
+g 6 7 8 = 1,700
+s 9 = The material is already stated earlier. English prints an inferred weight unit here.
+g 10 = in addition to
+s 11 = “From” is implicit in English “in addition to.”
+g 12 = the#1 crescent ornaments
+g 13 = the#2 pendants
+g 14 = garments
+g 15 = the#3 purple
+g 16 = of#1
+g 17 = the#4 kings
+g 18 = of#2 Midian
+g 19 = and
+s 20 = The second phrase “in addition to” is implicit under the first one.
+g 21 = the#5 chains
+g 23 = from the necks
+g 24 = of#3 their camels
+t shekels = Supplies the inferred unit of weight.
+
+@ 8:27
+HE: וַיַּעַשׂ֩ אוֹת֨וֹ גִדְע֜וֹן לְאֵפ֗וֹד וַיַּצֵּ֨ג אוֹת֤וֹ בְעִירוֹ֙ בְּעָפְרָ֔ה וַיִּזְנ֧וּ כָֽל־יִשְׂרָאֵ֛ל אַחֲרָ֖יו שָׁ֑ם וַיְהִ֛י לְגִדְע֥וֹן וּלְבֵית֖וֹ לְמוֹקֵֽשׁ׃
+TOK: 0:וַיַּעַשׂ֩ 1:אוֹת֨וֹ 2:גִדְע֜וֹן 3:לְאֵפ֗וֹד 4:וַיַּצֵּ֨ג 5:אוֹת֤וֹ 6:בְעִירוֹ֙ 7:בְּעָפְרָ֔ה 8:וַיִּזְנ֧וּ 9:כָֽל־ 10:יִשְׂרָאֵ֛ל 11:אַחֲרָ֖יו 12:שָׁ֑ם 13:וַיְהִ֛י 14:לְגִדְע֥וֹן 15:וּלְבֵית֖וֹ 16:לְמוֹקֵֽשׁ׃
+EN: From all#0 this Gideon#0 made an ephod, which he placed in Ophrah, his#0 hometown. But soon all#1 Israel prostituted themselves by worshiping it#0 there, and#0 it#1 became a snare to Gideon#1 and#1 his#1 household.
+g 0 = made
+g 1 = From + this // The gold in the preceding account becomes the expressed material of manufacture.
+g 2 = Gideon#0
+g 3 = an ephod
+g 4 = he placed
+g 5 = which // The object's attached pronoun becomes a relative connector in English.
+g 6 = his#0 hometown
+g 7 = in Ophrah
+g 8 = But + prostituted themselves
+g 9 = all#1
+g 10 = Israel
+g 11 = it#0
+g 12 = there
+g 13 = and#0 it became
+g 14 = to Gideon
+g 15 = and#1 his household
+g 16 = a snare
+t all#0 = English makes the extent of the material explicit.
+t soon = English supplies the timing of the response.
+t by worshiping = Makes explicit the form of Israel’s unfaithfulness without a separate Hebrew worship verb.
+
+@ 8:28
+HE: וַיִּכָּנַ֣ע מִדְיָ֗ן לִפְנֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְלֹ֥א יָסְפ֖וּ לָשֵׂ֣את רֹאשָׁ֑ם וַתִּשְׁקֹ֥ט הָאָ֛רֶץ אַרְבָּעִ֥ים שָׁנָ֖ה בִּימֵ֥י גִדְעֽוֹן׃
+TOK: 0:וַיִּכָּנַ֣ע 1:מִדְיָ֗ן 2:לִפְנֵי֙ 3:בְּנֵ֣י 4:יִשְׂרָאֵ֔ל 5:וְלֹ֥א 6:יָסְפ֖וּ 7:לָשֵׂ֣את 8:רֹאשָׁ֑ם 9:וַתִּשְׁקֹ֥ט 10:הָאָ֛רֶץ 11:אַרְבָּעִ֥ים 12:שָׁנָ֖ה 13:בִּימֵ֥י 14:גִדְעֽוֹן׃
+EN: In this way Midian was subdued before the#0 Israelites and did not raise its head again. So the#1 land had rest for forty years in the#2 days of Gideon,
+g 0 = was subdued
+g 1 = Midian
+g 2 = before
+g 3 4 = the#0 Israelites
+g 5 = and + not
+g 6 = did + again
+g 7 = raise
+g 8 = its head
+g 9 = So + had rest
+g 10 = the#1 land
+g 11 = forty
+g 12 = for + years
+g 13 = in the days
+g 14 = of Gideon
+t In this way = English introduces a concluding description of this manner.
+
+@ 8:29
+HE: וַיֵּ֛לֶךְ יְרֻבַּ֥עַל בֶּן־יוֹאָ֖שׁ וַיֵּ֥שֶׁב בְּבֵיתֽוֹ׃
+TOK: 0:וַיֵּ֛לֶךְ 1:יְרֻבַּ֥עַל 2:בֶּן־ 3:יוֹאָ֖שׁ 4:וַיֵּ֥שֶׁב 5:בְּבֵיתֽוֹ׃
+EN: and#0 he—Jerubbaal son of Joash—returned home and#1 settled down.
+g 0 = and#0 + returned
+g 1 = he Jerubbaal // The stated name is presented as an apposition to the English pronoun.
+g 2 = son
+g 3 = of Joash
+g 4 = and#1 settled down
+g 5 = home
+
+@ 8:30
+HE: וּלְגִדְע֗וֹן הָיוּ֙ שִׁבְעִ֣ים בָּנִ֔ים יֹצְאֵ֖י יְרֵכ֑וֹ כִּֽי־נָשִׁ֥ים רַבּ֖וֹת הָ֥יוּ לֽוֹ׃
+TOK: 0:וּלְגִדְע֗וֹן 1:הָיוּ֙ 2:שִׁבְעִ֣ים 3:בָּנִ֔ים 4:יֹצְאֵ֖י 5:יְרֵכ֑וֹ 6:כִּֽי־ 7:נָשִׁ֥ים 8:רַבּ֖וֹת 9:הָ֥יוּ 10:לֽוֹ׃
+EN: Gideon had#0 seventy sons of his own, since he had#1 many wives.
+g 0 = Gideon
+g 1 = had#0
+g 2 = seventy
+g 3 = sons
+g 4 5 = of his own
+g 6 = since
+g 7 = wives
+g 8 = many
+g 9 = had#1
+g 10 = he
+
+@ 8:31
+HE: וּפִֽילַגְשׁוֹ֙ אֲשֶׁ֣ר בִּשְׁכֶ֔ם יָֽלְדָה־לּ֥וֹ גַם־הִ֖יא בֵּ֑ן וַיָּ֥שֶׂם אֶת־שְׁמ֖וֹ אֲבִימֶֽלֶךְ׃
+TOK: 0:וּפִֽילַגְשׁוֹ֙ 1:אֲשֶׁ֣ר 2:בִּשְׁכֶ֔ם 3:יָֽלְדָה־ 4:לּ֥וֹ 5:גַם־ 6:הִ֖יא 7:בֵּ֑ן 8:וַיָּ֥שֶׂם 9:אֶת־ 10:שְׁמ֖וֹ 11:אֲבִימֶֽלֶךְ׃
+EN: His concubine, who dwelt in Shechem, also bore him#0 a son, and he named him#1 Abimelech.
+g 0 = His concubine
+g 1 = who
+g 2 = in Shechem
+g 3 = bore
+g 4 = him#0
+g 5 = also
+s 6 = The independent emphatic pronoun is implicit with the stated subject.
+g 7 = a son
+g 8 = and he named
+s 9 = Unexpressed direct-object marker.
+g 10 = him#1
+g 11 = Abimelech
+t dwelt = English supplies a verb in the locative relative clause.
+
+@ 8:32
+HE: וַיָּ֛מָת גִּדְע֥וֹן בֶּן־יוֹאָ֖שׁ בְּשֵׂיבָ֣ה טוֹבָ֑ה וַיִּקָּבֵ֗ר בְּקֶ֙בֶר֙ יוֹאָ֣שׁ אָבִ֔יו בְּעָפְרָ֖ה אֲבִ֥י הָֽעֶזְרִֽי׃
+TOK: 0:וַיָּ֛מָת 1:גִּדְע֥וֹן 2:בֶּן־ 3:יוֹאָ֖שׁ 4:בְּשֵׂיבָ֣ה 5:טוֹבָ֑ה 6:וַיִּקָּבֵ֗ר 7:בְּקֶ֙בֶר֙ 8:יוֹאָ֣שׁ 9:אָבִ֔יו 10:בְּעָפְרָ֖ה 11:אֲבִ֥י 12:הָֽעֶזְרִֽי׃
+EN: Later, Gideon son of#0 Joash#0 died at a ripe old age and was buried in#0 the#0 tomb of#1 his father Joash#1 in#1 Ophrah of#2 the#1 Abiezrites.
+g 0 = Later + died
+g 1 = Gideon
+g 2 = son
+g 3 = of#0 Joash
+g 4 = at a + old age
+g 5 = ripe
+g 6 = and was buried
+g 7 = in#0 the tomb
+g 8 = Joash#1
+g 9 = of#1 his father
+g 10 = in#1 Ophrah
+g 11 12 = of#2 the Abiezrites
+
+@ 8:33
+HE: וַיְהִ֗י כַּֽאֲשֶׁר֙ מֵ֣ת גִּדְע֔וֹן וַיָּשׁ֙וּבוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיִּזְנ֖וּ אַחֲרֵ֣י הַבְּעָלִ֑ים וַיָּשִׂ֧ימוּ לָהֶ֛ם בַּ֥עַל בְּרִ֖ית לֵאלֹהִֽים׃
+TOK: 0:וַיְהִ֗י 1:כַּֽאֲשֶׁר֙ 2:מֵ֣ת 3:גִּדְע֔וֹן 4:וַיָּשׁ֙וּבוּ֙ 5:בְּנֵ֣י 6:יִשְׂרָאֵ֔ל 7:וַיִּזְנ֖וּ 8:אַחֲרֵ֣י 9:הַבְּעָלִ֑ים 10:וַיָּשִׂ֧ימוּ 11:לָהֶ֛ם 12:בַּ֥עַל 13:בְּרִ֖ית 14:לֵאלֹהִֽים׃
+EN: And as#0 soon as#1 Gideon was dead, the#0 Israelites turned and#0 prostituted themselves with the#1 Baals, and#1 they set up Baal-berith as#2 their god.
+g 0 = And
+g 1 = as#0 soon as
+g 2 = was dead
+g 3 = Gideon
+g 4 = turned
+g 5 6 = the#0 Israelites
+g 7 = and#0 prostituted themselves
+g 8 = with
+g 9 = the#1 Baals
+g 10 = and#1 they set up
+g 11 = their
+g 12 13 = Baal-berith
+g 14 = as#2 + god
+
+@ 8:34
+HE: וְלֹ֤א זָֽכְרוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־יְהוָ֖ה אֱלֹהֵיהֶ֑ם הַמַּצִּ֥יל אוֹתָ֛ם מִיַּ֥ד כָּל־אֹיְבֵיהֶ֖ם מִסָּבִֽיב׃
+TOK: 0:וְלֹ֤א 1:זָֽכְרוּ֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:אֶת־ 5:יְהוָ֖ה 6:אֱלֹהֵיהֶ֑ם 7:הַמַּצִּ֥יל 8:אוֹתָ֛ם 9:מִיַּ֥ד 10:כָּל־ 11:אֹיְבֵיהֶ֖ם 12:מִסָּבִֽיב׃
+EN: The Israelites failed to remember the#0 LORD their#0 God who had delivered them from the#1 hands of all their#1 enemies on every side.
+g 0 = failed
+g 1 = to remember
+g 2 3 = The Israelites
+s 4 = Unexpressed direct-object marker.
+g 5 = the#0 LORD
+g 6 = their#0 God
+g 7 = who had delivered
+g 8 = them
+g 9 = from the hands
+g 10 = of all
+g 11 = their#1 enemies
+g 12 = on every side
+
+@ 8:35
+HE: וְלֹֽא־עָשׂ֣וּ חֶ֔סֶד עִם־בֵּ֥ית יְרֻבַּ֖עַל גִּדְע֑וֹן כְּכָל־הַטּוֹבָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה עִם־יִשְׂרָאֵֽל׃
+TOK: 0:וְלֹֽא־ 1:עָשׂ֣וּ 2:חֶ֔סֶד 3:עִם־ 4:בֵּ֥ית 5:יְרֻבַּ֖עַל 6:גִּדְע֑וֹן 7:כְּכָל־ 8:הַטּוֹבָ֔ה 9:אֲשֶׁ֥ר 10:עָשָׂ֖ה 11:עִם־ 12:יִשְׂרָאֵֽל׃
+EN: They did not show kindness to the#0 house of Jerubbaal (that is, Gideon) for#0 all the#1 good things he had done for#1 Israel.
+g 0 = not
+g 1 = They did + show
+g 2 = kindness
+g 3 = to
+g 4 = the#0 house
+g 5 = of Jerubbaal
+g 6 = Gideon
+g 7 = for#0 all
+g 8 = the#1 good things
+s 9 = Relative marker is implicit in the English clause “he had done.”
+g 10 = he had done
+g 11 = for#1
+g 12 = Israel
+t that is = English signals the apposition of Gideon to Jerubbaal.

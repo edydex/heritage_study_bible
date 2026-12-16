@@ -1,0 +1,369 @@
+# Old Testament BSB review: Joshua 14
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 14:1
+HE: וְאֵ֛לֶּה אֲשֶׁר־נָחֲל֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל בְּאֶ֣רֶץ כְּנָ֑עַן אֲשֶׁ֨ר נִֽחֲל֜וּ אוֹתָ֗ם אֶלְעָזָ֤ר הַכֹּהֵן֙ וִיהוֹשֻׁ֣עַ בִּן־נ֔וּן וְרָאשֵׁ֛י אֲב֥וֹת הַמַּטּ֖וֹת לִבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְאֵ֛לֶּה 1:אֲשֶׁר־ 2:נָחֲל֥וּ 3:בְנֵֽי־ 4:יִשְׂרָאֵ֖ל 5:בְּאֶ֣רֶץ 6:כְּנָ֑עַן 7:אֲשֶׁ֨ר 8:נִֽחֲל֜וּ 9:אוֹתָ֗ם 10:אֶלְעָזָ֤ר 11:הַכֹּהֵן֙ 12:וִיהוֹשֻׁ֣עַ 13:בִּן־ 14:נ֔וּן 15:וְרָאשֵׁ֛י 16:אֲב֥וֹת 17:הַמַּטּ֖וֹת 18:לִבְנֵ֥י 19:יִשְׂרָאֵֽל׃
+EN: Now these are the#0 portions that the#1 Israelites inherited in the#2 land of#0 Canaan, as distributed by Eleazar the#3 priest, Joshua son of#1 Nun, and the#4 heads of#2 the#5 families of#3 the#6 tribes of#4 Israel.
+g 0 = Now these
+g 1 = that
+g 2 = inherited
+g 3 4 = the#1 Israelites
+g 5 = in the land
+g 6 = of#0 Canaan
+g 7 = as
+g 8 = distributed
+g 10 = by Eleazar
+g 11 = the#3 priest
+g 12 = Joshua
+g 13 = son
+g 14 = of#1 Nun
+g 15 = and the heads
+g 16 = of#2 the families
+g 17 = of#3 the tribes
+g 18 19 = of#4 Israel
+s 9 = The clause describing distribution refers back to the English portions without a separate object pronoun.
+t are the portions = English supplies a predicate and noun phrase after these.
+
+@ 14:2
+HE: בְּגוֹרַ֖ל נַחֲלָתָ֑ם כַּאֲשֶׁ֨ר צִוָּ֤ה יְהוָה֙ בְּיַד־מֹשֶׁ֔ה לְתִשְׁעַ֥ת הַמַּטּ֖וֹת וַחֲצִ֥י הַמַּטֶּֽה׃
+TOK: 0:בְּגוֹרַ֖ל 1:נַחֲלָתָ֑ם 2:כַּאֲשֶׁ֨ר 3:צִוָּ֤ה 4:יְהוָה֙ 5:בְּיַד־ 6:מֹשֶׁ֔ה 7:לְתִשְׁעַ֥ת 8:הַמַּטּ֖וֹת 9:וַחֲצִ֥י 10:הַמַּטֶּֽה׃
+EN: Their inheritance was assigned by lot for the#0 nine and a half tribes, as the#1 LORD had commanded through Moses.
+g 0 = by lot
+g 1 = Their inheritance
+g 2 = as
+g 3 = had commanded
+g 4 = the#1 LORD
+g 5 = through
+g 6 = Moses
+g 7 = for + nine
+g 8 = the#0 + tribes
+g 9 = and a half
+s 10 = BSB prints tribes only once for the whole and half units together.
+t was assigned = English spells out the distribution predicate.
+
+@ 14:3
+HE: כִּֽי־נָתַ֨ן מֹשֶׁ֜ה נַחֲלַ֨ת שְׁנֵ֤י הַמַּטּוֹת֙ וַחֲצִ֣י הַמַּטֶּ֔ה מֵעֵ֖בֶר לַיַּרְדֵּ֑ן וְלַ֨לְוִיִּ֔ם לֹֽא־נָתַ֥ן נַחֲלָ֖ה בְּתוֹכָֽם׃
+TOK: 0:כִּֽי־ 1:נָתַ֨ן 2:מֹשֶׁ֜ה 3:נַחֲלַ֨ת 4:שְׁנֵ֤י 5:הַמַּטּוֹת֙ 6:וַחֲצִ֣י 7:הַמַּטֶּ֔ה 8:מֵעֵ֖בֶר 9:לַיַּרְדֵּ֑ן 10:וְלַ֨לְוִיִּ֔ם 11:לֹֽא־ 12:נָתַ֥ן 13:נַחֲלָ֖ה 14:בְּתוֹכָֽם׃
+EN: For Moses had given the#0 inheritance#0 east of the#1 Jordan to#0 the#2 other two and a half tribes. But he granted no inheritance#1 among them to#1 the#3 Levites.
+g 0 = For
+g 1 = had given
+g 2 = Moses
+g 3 = the#0 inheritance
+g 4 = two
+g 5 = the#2 + tribes
+g 6 = and a half
+g 8 = east of
+g 9 = the#1 Jordan
+g 10 = But + to#1 the Levites
+g 11 = no
+g 12 = he granted
+g 13 = inheritance#1
+g 14 = among them
+s 7 = English prints tribes only once for the two and a half units.
+t to#0 = English introduces the first recipient with a preposition when it rephrases the Hebrew inheritance construction.
+t other = English distinguishes the tribes already assigned their inheritance.
+
+@ 14:4
+HE: כִּֽי־הָי֧וּ בְנֵֽי־יוֹסֵ֛ף שְׁנֵ֥י מַטּ֖וֹת מְנַשֶּׁ֣ה וְאֶפְרָ֑יִם וְלֹֽא־נָתְנוּ֩ חֵ֨לֶק לַלְוִיִּ֜ם בָּאָ֗רֶץ כִּ֤י אִם־עָרִים֙ לָשֶׁ֔בֶת וּמִ֨גְרְשֵׁיהֶ֔ם לְמִקְנֵיהֶ֖ם וּלְקִנְיָנָֽם׃
+TOK: 0:כִּֽי־ 1:הָי֧וּ 2:בְנֵֽי־ 3:יוֹסֵ֛ף 4:שְׁנֵ֥י 5:מַטּ֖וֹת 6:מְנַשֶּׁ֣ה 7:וְאֶפְרָ֑יִם 8:וְלֹֽא־ 9:נָתְנוּ֩ 10:חֵ֨לֶק 11:לַלְוִיִּ֜ם 12:בָּאָ֗רֶץ 13:כִּ֤י 14:אִם־ 15:עָרִים֙ 16:לָשֶׁ֔בֶת 17:וּמִ֨גְרְשֵׁיהֶ֔ם 18:לְמִקְנֵיהֶ֖ם 19:וּלְקִנְיָנָֽם׃
+EN: The descendants of#0 Joseph became two tribes, Manasseh and#0 Ephraim. And no portion of#1 the#0 land was given to#0 the#1 Levites, except for#0 cities in which to#1 live, along with pasturelands for#1 their flocks and#1 herds.
+g 1 = became
+g 2 = The descendants
+g 3 = of#0 Joseph
+g 4 = two
+g 5 = tribes
+g 6 = Manasseh
+g 7 = and#0 Ephraim
+g 8 = And no
+g 9 = was given
+g 10 = portion
+g 11 = to#0 the Levites
+g 12 = of#1 the land
+g 13 14 = except for
+g 15 = cities
+g 16 = in + to#1 live
+g 17 = along with pasturelands
+g 18 = for#1 their flocks
+g 19 = and#1 herds
+s 0 = English gives the background in a standalone sentence without the causal connective.
+t which = English adds a relative word for the city locations.
+
+@ 14:5
+HE: כַּאֲשֶׁ֨ר צִוָּ֤ה יְהוָה֙ אֶת־מֹשֶׁ֔ה כֵּ֥ן עָשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל וַֽיַּחְלְק֖וּ אֶת־הָאָֽרֶץ׃
+TOK: 0:כַּאֲשֶׁ֨ר 1:צִוָּ֤ה 2:יְהוָה֙ 3:אֶת־ 4:מֹשֶׁ֔ה 5:כֵּ֥ן 6:עָשׂ֖וּ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֑ל 9:וַֽיַּחְלְק֖וּ 10:אֶת־ 11:הָאָֽרֶץ׃
+EN: So the#0 Israelites did as the#1 LORD had commanded Moses, and they divided the#2 land.
+g 0 = as
+g 1 = had commanded
+g 2 = the#1 LORD
+g 4 = Moses
+g 5 = So
+g 6 = did
+g 7 8 = the#0 Israelites
+g 9 = and they divided
+g 11 = the#2 land
+s 3 10 = The object marker has no English counterpart.
+
+@ 14:6
+HE: וַיִּגְּשׁ֨וּ בְנֵֽי־יְהוּדָ֤ה אֶל־יְהוֹשֻׁ֙עַ֙ בַּגִּלְגָּ֔ל וַיֹּ֣אמֶר אֵלָ֔יו כָּלֵ֥ב בֶּן־יְפֻנֶּ֖ה הַקְּנִזִּ֑י אַתָּ֣ה יָדַ֡עְתָּ אֶֽת־הַדָּבָר֩ אֲשֶׁר־דִּבֶּ֨ר יְהוָ֜ה אֶל־מֹשֶׁ֣ה אִישׁ־הָאֱלֹהִ֗ים עַ֧ל אֹדוֹתַ֛י וְעַ֥ל אֹדוֹתֶ֖יךָ בְּקָדֵ֥שׁ בַּרְנֵֽעַ׃
+TOK: 0:וַיִּגְּשׁ֨וּ 1:בְנֵֽי־ 2:יְהוּדָ֤ה 3:אֶל־ 4:יְהוֹשֻׁ֙עַ֙ 5:בַּגִּלְגָּ֔ל 6:וַיֹּ֣אמֶר 7:אֵלָ֔יו 8:כָּלֵ֥ב 9:בֶּן־ 10:יְפֻנֶּ֖ה 11:הַקְּנִזִּ֑י 12:אַתָּ֣ה 13:יָדַ֡עְתָּ 14:אֶֽת־ 15:הַדָּבָר֩ 16:אֲשֶׁר־ 17:דִּבֶּ֨ר 18:יְהוָ֜ה 19:אֶל־ 20:מֹשֶׁ֣ה 21:אִישׁ־ 22:הָאֱלֹהִ֗ים 23:עַ֧ל 24:אֹדוֹתַ֛י 25:וְעַ֥ל 26:אֹדוֹתֶ֖יךָ 27:בְּקָדֵ֥שׁ 28:בַּרְנֵֽעַ׃
+EN: Then the#0 sons of#0 Judah approached Joshua at#0 Gilgal, and#0 Caleb son of#1 Jephunneh the#1 Kenizzite said#0 to#0 him, “You know what the#2 LORD said#1 to#1 Moses the#3 man of#2 God at#1 Kadesh-barnea about you and#1 me.
+g 0 = Then + approached
+g 1 = the#0 sons
+g 2 = of#0 Judah
+g 4 = Joshua
+g 5 = at#0 Gilgal
+g 6 = and#0 + said#0
+g 7 = to#0 him
+g 8 = Caleb
+g 9 = son
+g 10 = of#1 Jephunneh
+g 11 = the#1 Kenizzite
+g 12 = You
+g 13 = know
+g 15 16 = what
+g 17 = said#1
+g 18 = the#2 LORD
+g 19 = to#1
+g 20 = Moses
+g 21 = the#3 man
+g 22 = of#2 God
+g 23 = about
+g 24 = me
+g 25 = and#1
+g 26 = you
+g 27 28 = at#1 Kadesh-barnea
+s 3 = English uses approached with a direct object so the direction word is implicit.
+s 14 = Direct object marker without separate wording.
+
+@ 14:7
+HE: בֶּן־אַרְבָּעִ֨ים שָׁנָ֜ה אָנֹכִ֗י בִּ֠שְׁלֹחַ מֹשֶׁ֨ה עֶֽבֶד־יְהוָ֥ה אֹתִ֛י מִקָּדֵ֥שׁ בַּרְנֵ֖עַ לְרַגֵּ֣ל אֶת־הָאָ֑רֶץ וָאָשֵׁ֤ב אֹתוֹ֙ דָּבָ֔ר כַּאֲשֶׁ֖ר עִם־לְבָבִֽי׃
+TOK: 0:בֶּן־ 1:אַרְבָּעִ֨ים 2:שָׁנָ֜ה 3:אָנֹכִ֗י 4:בִּ֠שְׁלֹחַ 5:מֹשֶׁ֨ה 6:עֶֽבֶד־ 7:יְהוָ֥ה 8:אֹתִ֛י 9:מִקָּדֵ֥שׁ 10:בַּרְנֵ֖עַ 11:לְרַגֵּ֣ל 12:אֶת־ 13:הָאָ֑רֶץ 14:וָאָשֵׁ֤ב 15:אֹתוֹ֙ 16:דָּבָ֔ר 17:כַּאֲשֶׁ֖ר 18:עִם־ 19:לְבָבִֽי׃
+EN: I#0 was forty years old when Moses the#0 servant of the#1 LORD sent me from Kadesh-barnea to#0 spy out the#2 land, and I#1 brought back to#1 him an honest report.
+g 1 = forty
+g 2 = years
+g 3 = I#0
+g 4 = when + sent
+g 5 = Moses
+g 6 = the#0 servant
+g 7 = of the LORD
+g 8 = me
+g 9 10 = from Kadesh-barnea
+g 11 = to#0 spy out
+g 13 = the#2 land
+g 14 = and I brought back
+g 15 = to#1 him
+g 16 = an + report
+g 17 18 19 = honest
+s 0 = English uses the regular age expression without stating the age idiom's son.
+s 12 = The object marker has no English counterpart.
+t was = English supplies a copula for the age statement.
+t old = English completes the usual age formula.
+
+@ 14:8
+HE: וְאַחַי֙ אֲשֶׁ֣ר עָל֣וּ עִמִּ֔י הִמְסִ֖יו אֶת־לֵ֣ב הָעָ֑ם וְאָנֹכִ֣י מִלֵּ֔אתִי אַחֲרֵ֖י יְהוָ֥ה אֱלֹהָֽי׃
+TOK: 0:וְאַחַי֙ 1:אֲשֶׁ֣ר 2:עָל֣וּ 3:עִמִּ֔י 4:הִמְסִ֖יו 5:אֶת־ 6:לֵ֣ב 7:הָעָ֑ם 8:וְאָנֹכִ֣י 9:מִלֵּ֔אתִי 10:אַחֲרֵ֖י 11:יְהוָ֥ה 12:אֱלֹהָֽי׃
+EN: Although my#0 brothers who went with#0 me made the#0 hearts of the#1 people melt with#1 fear, I remained loyal to the#2 LORD my#1 God.
+g 0 = Although my brothers
+g 1 = who
+g 2 = went
+g 3 = with#0 me
+g 4 = made + melt
+g 6 = the#0 hearts
+g 7 = of the people
+g 8 = I
+g 9 = remained loyal
+g 10 = to
+g 11 = the#2 LORD
+g 12 = my#1 God
+s 5 = The object marker has no English counterpart.
+t with#1 fear = English spells out the implication of the hearts melting.
+
+@ 14:9
+HE: וַיִּשָּׁבַ֣ע מֹשֶׁ֗ה בַּיּ֣וֹם הַהוּא֮ לֵאמֹר֒ אִם־לֹ֗א הָאָ֙רֶץ֙ אֲשֶׁ֨ר דָּרְכָ֤ה רַגְלְךָ֙ בָּ֔הּ לְךָ֨ תִֽהְיֶ֧ה לְנַחֲלָ֛ה וּלְבָנֶ֖יךָ עַד־עוֹלָ֑ם כִּ֣י מִלֵּ֔אתָ אַחֲרֵ֖י יְהוָ֥ה אֱלֹהָֽי׃
+TOK: 0:וַיִּשָּׁבַ֣ע 1:מֹשֶׁ֗ה 2:בַּיּ֣וֹם 3:הַהוּא֮ 4:לֵאמֹר֒ 5:אִם־ 6:לֹ֗א 7:הָאָ֙רֶץ֙ 8:אֲשֶׁ֨ר 9:דָּרְכָ֤ה 10:רַגְלְךָ֙ 11:בָּ֔הּ 12:לְךָ֨ 13:תִֽהְיֶ֧ה 14:לְנַחֲלָ֛ה 15:וּלְבָנֶ֖יךָ 16:עַד־ 17:עוֹלָ֑ם 18:כִּ֣י 19:מִלֵּ֔אתָ 20:אַחֲרֵ֖י 21:יְהוָ֥ה 22:אֱלֹהָֽי׃
+EN: On that day Moses swore to#0 me, saying, ‘Surely the#0 land on which you#0 have#0 set foot will be an inheritance to#1 you#1 and your children forever, because you#2 have#1 wholly followed the#1 LORD my God.’
+g 0 = swore
+g 1 = Moses
+g 2 = On + day
+g 3 = that
+g 4 = saying
+g 5 6 = Surely
+g 7 = the#0 land
+g 8 = which
+g 9 = have#0 set
+g 10 = you#0 + foot
+g 11 = on
+g 12 = to#1 you
+g 13 = will be
+g 14 = an inheritance
+g 15 = and your children
+g 16 17 = forever
+g 18 = because
+g 19 = you#2 have wholly
+g 20 = followed
+g 21 = the#1 LORD
+g 22 = my God
+t to#0 me = English identifies Caleb as the understood addressee of the oath.
+
+@ 14:10
+HE: וְעַתָּ֗ה הִנֵּה֩ הֶחֱיָ֨ה יְהוָֽה׀ אוֹתִי֮ כַּאֲשֶׁ֣ר דִּבֵּר֒ זֶה֩ אַרְבָּעִ֨ים וְחָמֵ֜שׁ שָׁנָ֗ה מֵ֠אָז דִּבֶּ֨ר יְהוָ֜ה אֶת־הַדָּבָ֤ר הַזֶּה֙ אֶל־מֹשֶׁ֔ה אֲשֶׁר־הָלַ֥ךְ יִשְׂרָאֵ֖ל בַּמִּדְבָּ֑ר וְעַתָּה֙ הִנֵּ֣ה אָנֹכִ֣י הַיּ֔וֹם בֶּן־חָמֵ֥שׁ וּשְׁמוֹנִ֖ים שָׁנָֽה׃
+TOK: 0:וְעַתָּ֗ה 1:הִנֵּה֩ 2:הֶחֱיָ֨ה 3:יְהוָֽה׀ 4:אוֹתִי֮ 5:כַּאֲשֶׁ֣ר 6:דִּבֵּר֒ 7:זֶה֩ 8:אַרְבָּעִ֨ים 9:וְחָמֵ֜שׁ 10:שָׁנָ֗ה 11:מֵ֠אָז 12:דִּבֶּ֨ר 13:יְהוָ֜ה 14:אֶת־ 15:הַדָּבָ֤ר 16:הַזֶּה֙ 17:אֶל־ 18:מֹשֶׁ֔ה 19:אֲשֶׁר־ 20:הָלַ֥ךְ 21:יִשְׂרָאֵ֖ל 22:בַּמִּדְבָּ֑ר 23:וְעַתָּה֙ 24:הִנֵּ֣ה 25:אָנֹכִ֣י 26:הַיּ֔וֹם 27:בֶּן־ 28:חָמֵ֥שׁ 29:וּשְׁמוֹנִ֖ים 30:שָׁנָֽה׃
+EN: Now behold, as the#0 LORD promised, He#0 has kept me alive these forty-five#0 years#0 since He#1 spoke this word to Moses, while Israel wandered in the#1 wilderness. So here I am today, eighty-five#1 years#1 old,
+g 0 = Now
+g 1 = behold
+g 2 = has kept + alive
+g 3 = the#0 LORD + He#0
+g 4 = me
+g 5 = as
+g 6 = promised
+g 7 = these
+g 8 9 = forty-five
+g 10 = years#0
+g 11 = since
+g 12 = spoke
+g 13 = He#1
+g 15 = word
+g 16 = this
+g 17 = to
+g 18 = Moses
+g 19 = while
+g 20 = wandered
+g 21 = Israel
+g 22 = in the wilderness
+g 23 = So
+g 24 = here
+g 25 = I
+g 26 = today
+g 28 29 = eighty-five
+g 30 = years#1
+s 14 = Direct object marker without separate wording.
+s 27 = English uses the usual age construction without stating son.
+t am = English supplies the copula for the age statement.
+t old = English completes the age formula.
+
+@ 14:11
+HE: עוֹדֶ֨נִּי הַיּ֜וֹם חָזָ֗ק כַּֽאֲשֶׁר֙ בְּי֨וֹם שְׁלֹ֤חַ אוֹתִי֙ מֹשֶׁ֔ה כְּכֹ֥חִי אָ֖ז וּכְכֹ֣חִי עָ֑תָּה לַמִּלְחָמָ֖ה וְלָצֵ֥את וְלָבֽוֹא׃
+TOK: 0:עוֹדֶ֨נִּי 1:הַיּ֜וֹם 2:חָזָ֗ק 3:כַּֽאֲשֶׁר֙ 4:בְּי֨וֹם 5:שְׁלֹ֤חַ 6:אוֹתִי֙ 7:מֹשֶׁ֔ה 8:כְּכֹ֥חִי 9:אָ֖ז 10:וּכְכֹ֣חִי 11:עָ֑תָּה 12:לַמִּלְחָמָ֖ה 13:וְלָצֵ֥את 14:וְלָבֽוֹא׃
+EN: still as#0 strong today as#1 I was#0 the day Moses sent me out#0. As my strength was#1 then, so it is now for#0 war, for#1 going out#1, and for#2 coming in.
+g 0 = still
+g 1 = today
+g 2 = as#0 strong
+g 3 = as#1
+g 4 = the day
+g 5 = sent + out#0
+g 6 = me
+g 7 = Moses
+g 8 = As my strength
+g 9 = then
+g 10 = so it
+g 11 = now
+g 12 = for#0 war
+g 13 = for#1 going out
+g 14 = and for coming in
+t I was = English supplies a subject and copula for the comparison with Moses' sending.
+t was#1 = English supplies a copula before then.
+t is = English supplies a copula before now.
+
+@ 14:12
+HE: וְעַתָּ֗ה תְּנָה־לִּי֙ אֶת־הָהָ֣ר הַזֶּ֔ה אֲשֶׁר־דִּבֶּ֥ר יְהוָ֖ה בַּיּ֣וֹם הַה֑וּא כִּ֣י אַתָּֽה־שָׁמַעְתָּ֩ בַיּ֨וֹם הַה֜וּא כִּֽי־עֲנָקִ֣ים שָׁ֗ם וְעָרִים֙ גְּדֹל֣וֹת בְּצֻר֔וֹת אוּלַ֨י יְהוָ֤ה אוֹתִי֙ וְה֣וֹרַשְׁתִּ֔ים כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהוָֽה׃
+TOK: 0:וְעַתָּ֗ה 1:תְּנָה־ 2:לִּי֙ 3:אֶת־ 4:הָהָ֣ר 5:הַזֶּ֔ה 6:אֲשֶׁר־ 7:דִּבֶּ֥ר 8:יְהוָ֖ה 9:בַּיּ֣וֹם 10:הַה֑וּא 11:כִּ֣י 12:אַתָּֽה־ 13:שָׁמַעְתָּ֩ 14:בַיּ֨וֹם 15:הַה֜וּא 16:כִּֽי־ 17:עֲנָקִ֣ים 18:שָׁ֗ם 19:וְעָרִים֙ 20:גְּדֹל֣וֹת 21:בְּצֻר֔וֹת 22:אוּלַ֨י 23:יְהוָ֤ה 24:אוֹתִי֙ 25:וְה֣וֹרַשְׁתִּ֔ים 26:כַּאֲשֶׁ֖ר 27:דִּבֶּ֥ר 28:יְהוָֽה׃
+EN: Now therefore give me#0 this hill country that#0 the#0 LORD#0 promised me#1 on that#1 day, for you yourself heard then that#2 the#1 Anakim were there, with#0 great and fortified cities. Perhaps with#1 the#2 LORD’s help I will drive them out, as the#3 LORD#1 has spoken.”
+g 0 = Now therefore
+g 1 = give
+g 2 = me#0
+g 4 = hill country
+g 5 = this
+g 6 = that#0
+g 7 = promised
+g 8 = the#0 LORD
+g 9 = on + day
+g 10 = that#1
+g 11 = for
+g 12 = you yourself
+g 13 = heard
+g 14 15 = then
+g 16 = that#2
+g 17 = the#1 Anakim
+g 18 = there
+g 19 = with#0 + cities
+g 20 = great
+g 21 = fortified
+g 22 = Perhaps
+g 23 = the#2 LORD’s
+g 24 = with#1
+g 25 = I will drive them out
+g 26 = as
+g 27 = has spoken
+g 28 = the#3 LORD
+s 3 = The object marker has no English counterpart.
+t me#1 = English names the understood recipient of the promise.
+t were = English supplies a copula in the report.
+t and = English explicitly coordinates the modifiers of cities.
+t help = English makes the sense of the LORD being with Caleb explicit.
+
+@ 14:13
+HE: וַֽיְבָרְכֵ֖הוּ יְהוֹשֻׁ֑עַ וַיִּתֵּ֧ן אֶת־חֶבְר֛וֹן לְכָלֵ֥ב בֶּן־יְפֻנֶּ֖ה לְנַחֲלָֽה׃
+TOK: 0:וַֽיְבָרְכֵ֖הוּ 1:יְהוֹשֻׁ֑עַ 2:וַיִּתֵּ֧ן 3:אֶת־ 4:חֶבְר֛וֹן 5:לְכָלֵ֥ב 6:בֶּן־ 7:יְפֻנֶּ֖ה 8:לְנַחֲלָֽה׃
+EN: Then Joshua blessed Caleb son of Jephunneh and gave him Hebron as his inheritance.
+g 0 = Then + blessed
+g 1 = Joshua
+g 2 = and gave
+g 4 = Hebron
+g 5 = Caleb + him
+g 6 = son
+g 7 = of Jephunneh
+g 8 = as + inheritance
+s 3 = Direct object marker without separate wording.
+t his = English adds a possessive before inheritance.
+
+@ 14:14
+HE: עַל־כֵּ֣ן הָיְתָֽה־חֶ֠בְרוֹן לְכָלֵ֨ב בֶּן־יְפֻנֶּ֤ה הַקְּנִזִּי֙ לְֽנַחֲלָ֔ה עַ֖ד הַיּ֣וֹם הַזֶּ֑ה יַ֚עַן אֲשֶׁ֣ר מִלֵּ֔א אַחֲרֵ֕י יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:עַל־ 1:כֵּ֣ן 2:הָיְתָֽה־ 3:חֶ֠בְרוֹן 4:לְכָלֵ֨ב 5:בֶּן־ 6:יְפֻנֶּ֤ה 7:הַקְּנִזִּי֙ 8:לְֽנַחֲלָ֔ה 9:עַ֖ד 10:הַיּ֣וֹם 11:הַזֶּ֑ה 12:יַ֚עַן 13:אֲשֶׁ֣ר 14:מִלֵּ֔א 15:אַחֲרֵ֕י 16:יְהוָ֖ה 17:אֱלֹהֵ֥י 18:יִשְׂרָאֵֽל׃
+EN: Therefore Hebron belongs to#0 Caleb son of#0 Jephunneh the#0 Kenizzite as an inheritance to#1 this day, because he wholly followed the#1 LORD, the#2 God of#1 Israel.
+g 0 1 = Therefore
+g 2 = belongs
+g 3 = Hebron
+g 4 = to#0 Caleb
+g 5 = son
+g 6 = of#0 Jephunneh
+g 7 = the#0 Kenizzite
+g 8 = as an inheritance
+g 9 = to#1
+g 10 = day
+g 11 = this
+g 12 13 = because
+g 14 = he wholly
+g 15 = followed
+g 16 = the#1 LORD
+g 17 = the#2 God
+g 18 = of#1 Israel
+
+@ 14:15
+HE: וְשֵׁ֨ם חֶבְר֤וֹן לְפָנִים֙ קִרְיַ֣ת אַרְבַּ֔ע הָאָדָ֧ם הַגָּד֛וֹל בָּעֲנָקִ֖ים ה֑וּא וְהָאָ֥רֶץ שָׁקְטָ֖ה מִמִּלְחָמָֽה׃
+TOK: 0:וְשֵׁ֨ם 1:חֶבְר֤וֹן 2:לְפָנִים֙ 3:קִרְיַ֣ת 4:אַרְבַּ֔ע 5:הָאָדָ֧ם 6:הַגָּד֛וֹל 7:בָּעֲנָקִ֖ים 8:ה֑וּא 9:וְהָאָ֥רֶץ 10:שָׁקְטָ֖ה 11:מִמִּלְחָמָֽה׃
+EN: (Hebron used to be called Kiriath-arba, after Arba, the#0 greatest man among the#1 Anakim.)  Then the#2 land had rest from war.
+g 0 = called
+g 1 = Hebron
+g 2 = used to be
+g 3 4 = Kiriath-arba
+g 5 = man
+g 6 = the#0 greatest
+g 7 = among the Anakim
+g 8 = Arba
+g 9 = Then the land
+g 10 = had rest
+g 11 = from war
+t after = English supplies a connective to explain the name.

@@ -1,0 +1,382 @@
+# Old Testament BSB review: Job 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: וַ֭יַּעַן אֱלִיפַ֥ז הַֽתֵּמָנִ֗י וַיֹּאמַֽר׃
+TOK: 0:וַ֭יַּעַן 1:אֱלִיפַ֥ז 2:הַֽתֵּמָנִ֗י 3:וַיֹּאמַֽר׃
+EN: Then Eliphaz the Temanite replied:
+g 0 = Then + replied
+g 1 = Eliphaz
+g 2 = the Temanite
+s 3 = English uses the reply verb without repeating the second speech verb.
+
+@ 22:2
+HE: הַלְאֵ֥ל יִסְכָּן־גָּ֑בֶר כִּֽי־יִסְכֹּ֖ן עָלֵ֣ימוֹ מַשְׂכִּֽיל׃
+TOK: 0:הַלְאֵ֥ל 1:יִסְכָּן־ 2:גָּ֑בֶר 3:כִּֽי־ 4:יִסְכֹּ֖ן 5:עָלֵ֣ימוֹ 6:מַשְׂכִּֽיל׃
+EN: “Can#0 a#0 man#0 be of use to God? Can#1 even a#1 wise man#1 benefit Him?
+g 1 = be of use
+g 5 = Him
+g 6 = a#1 wise man
+g 0 = Can#0 + to God
+g 2 = a#0 man
+g 3 = even
+g 4 = Can#1 + benefit
+
+@ 22:3
+HE: הַחֵ֣פֶץ לְ֭שַׁדַּי כִּ֣י תִצְדָּ֑ק וְאִם־בֶּ֝֗צַע כִּֽי־תַתֵּ֥ם דְּרָכֶֽיךָ׃
+TOK: 0:הַחֵ֣פֶץ 1:לְ֭שַׁדַּי 2:כִּ֣י 3:תִצְדָּ֑ק 4:וְאִם־ 5:בֶּ֝֗צַע 6:כִּֽי־ 7:תַתֵּ֥ם 8:דְּרָכֶֽיךָ׃
+EN: Does#0 it delight the Almighty that you are#0 righteous? Does#1 He profit if your ways are#1 blameless?
+g 0 = Does#0 it delight
+g 2 = that
+g 3 = you are righteous
+g 6 = if
+g 7 = are#1 blameless
+g 8 = your ways
+g 1 = the Almighty + He // English repeats the referent as a pronoun in the second question.
+g 4 = Does#1
+g 5 = profit
+
+@ 22:4
+HE: הֲֽ֭מִיִּרְאָ֣תְךָ יֹכִיחֶ֑ךָ יָב֥וֹא עִ֝מְּךָ֗ בַּמִּשְׁפָּֽט׃
+TOK: 0:הֲֽ֭מִיִּרְאָ֣תְךָ 1:יֹכִיחֶ֑ךָ 2:יָב֥וֹא 3:עִ֝מְּךָ֗ 4:בַּמִּשְׁפָּֽט׃
+EN: Is it for your reverence that He rebukes you#0 and enters into judgment against you#1?
+g 2 = and enters
+g 3 = against you
+g 4 = into judgment
+g 0 = for your reverence
+g 1 = He rebukes you
+t Is it = English supplies the introductory subject and copula.
+t that = English supplies the complementizer after the prefaced cause.
+
+@ 22:5
+HE: הֲלֹ֣א רָעָֽתְךָ֣ רַבָּ֑ה וְאֵֽין־קֵ֝֗ץ לַעֲוֺנֹתֶֽיךָ׃
+TOK: 0:הֲלֹ֣א 1:רָעָֽתְךָ֣ 2:רַבָּ֑ה 3:וְאֵֽין־ 4:קֵ֝֗ץ 5:לַעֲוֺנֹתֶֽיךָ׃
+EN: Is not#0 your#0 wickedness great? Are not#1 your#1 iniquities endless?
+g 1 = your#0 wickedness
+g 2 = great
+g 0 = not#0 + not#1 // The Hebrew rhetorical force continues into the BSB's second question.
+g 3 4 = endless // The Hebrew says there is no end.
+g 5 = your#1 iniquities
+t Is = Supplied copula in the first question.
+t Are = Supplied copula in the second question.
+
+@ 22:6
+HE: כִּֽי־תַחְבֹּ֣ל אַחֶ֣יךָ חִנָּ֑ם וּבִגְדֵ֖י עֲרוּמִּ֣ים תַּפְשִֽׁיט׃
+TOK: 0:כִּֽי־ 1:תַחְבֹּ֣ל 2:אַחֶ֣יךָ 3:חִנָּ֑ם 4:וּבִגְדֵ֖י 5:עֲרוּמִּ֣ים 6:תַּפְשִֽׁיט׃
+EN: For you needlessly demanded security from your brothers and deprived the naked of their clothing.
+g 0 = For
+g 2 = from your brothers
+g 1 = you + demanded security
+g 3 = needlessly
+g 4 = and + of + clothing
+g 5 = the naked + their // The clothing construct identifies its owners by this adjective.
+g 6 = deprived
+
+@ 22:7
+HE: לֹא־מַ֭יִם עָיֵ֣ף תַּשְׁקֶ֑ה וּ֝מֵרָעֵ֗ב תִּֽמְנַֽע־לָֽחֶם׃
+TOK: 0:לֹא־ 1:מַ֭יִם 2:עָיֵ֣ף 3:תַּשְׁקֶ֑ה 4:וּ֝מֵרָעֵ֗ב 5:תִּֽמְנַֽע־ 6:לָֽחֶם׃
+EN: You gave no water to the#0 weary and withheld food from the#1 famished,
+g 0 = no
+g 1 = water
+g 2 = to the weary
+g 3 = You gave
+g 6 = food
+g 4 = and + from the famished
+g 5 = withheld
+
+@ 22:8
+HE: וְאִ֣ישׁ זְ֭רוֹעַ ל֣וֹ הָאָ֑רֶץ וּנְשׂ֥וּא פָ֝נִ֗ים יֵ֣שֶׁב בָּֽהּ׃
+TOK: 0:וְאִ֣ישׁ 1:זְ֭רוֹעַ 2:ל֣וֹ 3:הָאָ֑רֶץ 4:וּנְשׂ֥וּא 5:פָ֝נִ֗ים 6:יֵ֣שֶׁב 7:בָּֽהּ׃
+EN: while the land belonged to a#0 mighty man#0, and a#1 man#1 of honor lived on it.
+g 6 = lived
+g 7 = on it
+g 0 1 = while + a mighty man // “Man of arm” describes the powerful man.
+g 2 = belonged to
+g 3 = the land
+g 4 5 = and a man of honor // The lifted-face idiom specifies his standing.
+
+@ 22:9
+HE: אַ֭לְמָנוֹת שִׁלַּ֣חְתָּ רֵיקָ֑ם וּזְרֹע֖וֹת יְתֹמִ֣ים יְדֻכָּֽא׃
+TOK: 0:אַ֭לְמָנוֹת 1:שִׁלַּ֣חְתָּ 2:רֵיקָ֑ם 3:וּזְרֹע֖וֹת 4:יְתֹמִ֣ים 5:יְדֻכָּֽא׃
+EN: You sent widows away empty-handed, and the#0 strength of the#1 fatherless was crushed.
+g 2 = empty-handed
+g 3 = and the strength
+g 4 = of the fatherless
+g 5 = was crushed
+g 0 = widows
+g 1 = You sent + away
+
+@ 22:10
+HE: עַל־כֵּ֭ן סְבִיבוֹתֶ֣יךָ פַחִ֑ים וִֽ֝יבַהֶלְךָ פַּ֣חַד פִּתְאֹֽם׃
+TOK: 0:עַל־ 1:כֵּ֭ן 2:סְבִיבוֹתֶ֣יךָ 3:פַחִ֑ים 4:וִֽ֝יבַהֶלְךָ 5:פַּ֣חַד 6:פִּתְאֹֽם׃
+EN: Therefore snares surround you#0, and sudden peril terrifies you#1;
+g 2 = surround you
+g 3 = snares
+g 5 = peril
+g 0 1 = Therefore
+g 4 = and + terrifies you
+g 6 = sudden
+
+@ 22:11
+HE: אוֹ־חֹ֥שֶׁךְ לֹֽא־תִרְאֶ֑ה וְֽשִׁפְעַת־מַ֥יִם תְּכַסֶּֽךָּ׃
+TOK: 0:אוֹ־ 1:חֹ֥שֶׁךְ 2:לֹֽא־ 3:תִרְאֶ֑ה 4:וְֽשִׁפְעַת־ 5:מַ֥יִם 6:תְּכַסֶּֽךָּ׃
+EN: it is so dark you#0 cannot see, and a flood of water covers you#1.
+g 1 = so dark
+g 4 = and a flood
+g 5 = of water
+g 6 = covers you
+g 2 = cannot
+g 3 = you#0 + see
+s 0 = English does not separately express the alternative conjunction.
+t it is = English supplies an impersonal subject and copula to express the darkness.
+
+@ 22:12
+HE: הֲֽלֹא־אֱ֭לוֹהַּ גֹּ֣בַהּ שָׁמָ֑יִם וּרְאֵ֤ה רֹ֖אשׁ כּוֹכָבִ֣ים כִּי־רָֽמּוּ׃
+TOK: 0:הֲֽלֹא־ 1:אֱ֭לוֹהַּ 2:גֹּ֣בַהּ 3:שָׁמָ֑יִם 4:וּרְאֵ֤ה 5:רֹ֖אשׁ 6:כּוֹכָבִ֣ים 7:כִּי־ 8:רָֽמּוּ׃
+EN: Is not God as#0 high as#1 the#0 heavens? Look at the#1 highest stars, how lofty they are!
+g 1 = God
+g 2 = as#0 high
+g 3 = as#1 the heavens
+g 4 = Look at
+g 5 = the#1 highest
+g 6 = stars
+g 7 = how
+g 8 = lofty they are
+g 0 = not
+t Is = Supplied copula in the first question.
+
+@ 22:13
+HE: וְֽ֭אָמַרְתָּ מַה־יָּ֣דַֽע אֵ֑ל הַבְעַ֖ד עֲרָפֶ֣ל יִשְׁפּֽוֹט׃
+TOK: 0:וְֽ֭אָמַרְתָּ 1:מַה־ 2:יָּ֣דַֽע 3:אֵ֑ל 4:הַבְעַ֖ד 5:עֲרָפֶ֣ל 6:יִשְׁפּֽוֹט׃
+EN: Yet you say: ‘What does God know? Does He judge through thick darkness?
+g 0 = Yet you say
+g 1 = What
+g 5 = thick darkness
+g 2 = does + know
+g 3 = God
+g 4 = Does + through
+g 6 = He judge
+
+@ 22:14
+HE: עָבִ֣ים סֵֽתֶר־ל֭וֹ וְלֹ֣א יִרְאֶ֑ה וְח֥וּג שָׁ֝מַ֗יִם יִתְהַלָּֽךְ׃
+TOK: 0:עָבִ֣ים 1:סֵֽתֶר־ 2:ל֭וֹ 3:וְלֹ֣א 4:יִרְאֶ֑ה 5:וְח֥וּג 6:שָׁ֝מַ֗יִם 7:יִתְהַלָּֽךְ׃
+EN: Thick clouds veil Him so He#0 does not see us as He#1 traverses the vault of heaven.’
+g 0 = Thick clouds
+g 1 = veil
+g 2 = Him
+g 6 = of heaven
+g 3 = so + not
+g 4 = He#0 does + see
+g 5 = as + the vault
+g 7 = He#1 traverses
+t us = BSB supplies what the speaker says God does not see.
+
+@ 22:15
+HE: הַאֹ֣רַח עוֹלָ֣ם תִּשְׁמֹ֑ר אֲשֶׁ֖ר דָּרְכ֣וּ מְתֵי־אָֽוֶן׃
+TOK: 0:הַאֹ֣רַח 1:עוֹלָ֣ם 2:תִּשְׁמֹ֑ר 3:אֲשֶׁ֖ר 4:דָּרְכ֣וּ 5:מְתֵי־ 6:אָֽוֶן׃
+EN: Will you stay on the ancient path that wicked men have trod?
+g 0 = path
+g 3 = that
+g 4 = have trod
+g 5 = men
+g 6 = wicked
+g 1 = the ancient
+g 2 = Will you stay on
+
+@ 22:16
+HE: אֲשֶֽׁר־קֻמְּט֥וּ וְלֹא־עֵ֑ת נָ֝הָ֗ר יוּצַ֥ק יְסוֹדָֽם׃
+TOK: 0:אֲשֶֽׁר־ 1:קֻמְּט֥וּ 2:וְלֹא־ 3:עֵ֑ת 4:נָ֝הָ֗ר 5:יוּצַ֥ק 6:יְסוֹדָֽם׃
+EN: They were#0 snatched away#0 before their#0 time, and their#1 foundations were#1 swept away#1 by a flood.
+g 0 = They
+g 1 = were#0 snatched away
+g 2 = before
+g 4 = by a flood
+g 5 = were#1 swept away
+g 3 = time
+g 6 = their#1 foundations
+t their#0 = The first time noun has no possessive suffix.
+t and = English adds a connector to relate the two events.
+
+@ 22:17
+HE: הָאֹמְרִ֣ים לָ֭אֵל ס֣וּר מִמֶּ֑נּוּ וּמַה־יִּפְעַ֖ל שַׁדַּ֣י לָֽמוֹ׃
+TOK: 0:הָאֹמְרִ֣ים 1:לָ֭אֵל 2:ס֣וּר 3:מִמֶּ֑נּוּ 4:וּמַה־ 5:יִּפְעַ֖ל 6:שַׁדַּ֣י 7:לָֽמוֹ׃
+EN: They said to#0 God, ‘Depart from us#0. What can the Almighty do to#1 us#1?’
+g 0 = They said
+g 1 = to#0 God
+g 2 = Depart
+g 3 = from us
+g 4 = What
+g 5 = can + do
+g 6 = the Almighty
+s 7 = Variant job-22-17: the installed Hebrew pronoun is third-person plural.
+t to#1 us = Variant job-22-17: BSB reads first-person plural as in the recorded Greek reading.
+
+@ 22:18
+HE: וְה֤וּא מִלֵּ֣א בָתֵּיהֶ֣ם ט֑וֹב וַעֲצַ֥ת רְ֝שָׁעִ֗ים רָ֣חֲקָה מֶֽנִּי׃
+TOK: 0:וְה֤וּא 1:מִלֵּ֣א 2:בָתֵּיהֶ֣ם 3:ט֑וֹב 4:וַעֲצַ֥ת 5:רְ֝שָׁעִ֗ים 6:רָ֣חֲקָה 7:מֶֽנִּי׃
+EN: But it was He who filled their houses with good things; so I stay far from the#0 counsel of the#1 wicked.
+g 2 = their houses
+g 3 = with good things
+g 5 = of the wicked
+g 0 = But + He
+g 1 = filled
+g 4 = the#0 counsel
+g 6 = so + stay far
+g 7 = I + from // The prepositional first-person object becomes the subject when BSB changes the sentence perspective.
+t it was = BSB adds the cleft introduction.
+t who = BSB supplies the relative in the cleft.
+
+@ 22:19
+HE: יִרְא֣וּ צַדִּיקִ֣ים וְיִשְׂמָ֑חוּ וְ֝נָקִ֗י יִלְעַג־לָֽמוֹ׃
+TOK: 0:יִרְא֣וּ 1:צַדִּיקִ֣ים 2:וְיִשְׂמָ֑חוּ 3:וְ֝נָקִ֗י 4:יִלְעַג־ 5:לָֽמוֹ׃
+EN: The righteous see it and are glad; the innocent mock them:
+g 0 = see
+g 1 = The righteous
+g 2 = and are glad
+g 3 = the innocent
+g 4 = mock
+g 5 = them
+t it = The source seeing verb leaves its object implicit.
+
+@ 22:20
+HE: אִם־לֹ֣א נִכְחַ֣ד קִימָ֑נוּ וְ֝יִתְרָ֗ם אָ֣כְלָה אֵֽשׁ׃
+TOK: 0:אִם־ 1:לֹ֣א 2:נִכְחַ֣ד 3:קִימָ֑נוּ 4:וְ֝יִתְרָ֗ם 5:אָ֣כְלָה 6:אֵֽשׁ׃
+EN: ‘Surely our foes are destroyed, and fire has consumed their excess.’
+g 2 = are destroyed
+g 3 = our foes
+g 4 = and + their excess
+g 5 = has consumed
+g 6 = fire
+g 0 1 = Surely // The condition and negative together form a rhetorical expression of certainty.
+
+@ 22:21
+HE: הַסְכֶּן־נָ֣א עִמּ֑וֹ וּשְׁלם בָּ֝הֶ֗ם תְּֽבוֹאַתְךָ֥ טוֹבָֽה׃
+TOK: 0:הַסְכֶּן־ 1:נָ֣א 2:עִמּ֑וֹ 3:וּשְׁלם 4:בָּ֝הֶ֗ם 5:תְּֽבוֹאַתְךָ֥ 6:טוֹבָֽה׃
+EN: Reconcile now and be at peace with Him; thereby good will come to you.
+g 0 = Reconcile
+g 1 = now
+g 2 = with Him
+g 3 = and be at peace
+g 4 = thereby
+g 5 = will come to you
+g 6 = good
+
+@ 22:22
+HE: קַח־נָ֣א מִפִּ֣יו תּוֹרָ֑ה וְשִׂ֥ים אֲ֝מָרָ֗יו בִּלְבָבֶֽךָ׃
+TOK: 0:קַח־ 1:נָ֣א 2:מִפִּ֣יו 3:תּוֹרָ֑ה 4:וְשִׂ֥ים 5:אֲ֝מָרָ֗יו 6:בִּלְבָבֶֽךָ׃
+EN: Receive instruction from His#0 mouth, and lay up His#1 words in your heart.
+g 0 = Receive
+g 2 = from His mouth
+g 3 = instruction
+g 4 = and lay up
+g 5 = His#1 words
+g 6 = in your heart
+s 1 = The polite imperative marker has no separate English word.
+
+@ 22:23
+HE: אִם־תָּשׁ֣וּב עַד־שַׁ֭דַּי תִּבָּנֶ֑ה תַּרְחִ֥יק עַ֝וְלָ֗ה מֵאָהֳלֶֽךָ׃
+TOK: 0:אִם־ 1:תָּשׁ֣וּב 2:עַד־ 3:שַׁ֭דַּי 4:תִּבָּנֶ֑ה 5:תַּרְחִ֥יק 6:עַ֝וְלָ֗ה 7:מֵאָהֳלֶֽךָ׃
+EN: If#0 you#0 return to the Almighty, you#1 will be restored. If#1 you#2 remove injustice from your tents
+g 1 = you#0 return
+g 2 = to
+g 3 = the Almighty
+g 4 = you#1 will be restored
+g 6 = injustice
+g 7 = from your tents
+g 0 = If#0 + If#1 // BSB repeats the conditional particle in the second condition.
+g 5 = you#2 remove
+
+@ 22:24
+HE: וְשִׁית־עַל־עָפָ֥ר בָּ֑צֶר וּבְצ֖וּר נְחָלִ֣ים אוֹפִֽיר׃
+TOK: 0:וְשִׁית־ 1:עַל־ 2:עָפָ֥ר 3:בָּ֑צֶר 4:וּבְצ֖וּר 5:נְחָלִ֣ים 6:אוֹפִֽיר׃
+EN: and#0 consign your gold#0 to#0 the#0 dust and#1 the#1 gold#1 of#0 Ophir to#1 the#2 stones of#1 the#3 ravines,
+g 0 = and#0 consign
+g 1 = to#0
+g 2 = the#0 dust
+g 4 = and#1 + to#1 the stones
+g 5 = of#1 the ravines
+g 6 = the#1 gold of Ophir
+g 3 = gold#0
+t your = The Hebrew gold noun has no possessive suffix.
+
+@ 22:25
+HE: וְהָיָ֣ה שַׁדַּ֣י בְּצָרֶ֑יךָ וְכֶ֖סֶף תּוֹעָפ֣וֹת לָֽךְ׃
+TOK: 0:וְהָיָ֣ה 1:שַׁדַּ֣י 2:בְּצָרֶ֑יךָ 3:וְכֶ֖סֶף 4:תּוֹעָפ֣וֹת 5:לָֽךְ׃
+EN: then the#0 Almighty will be your gold and the#1 finest silver for you.
+g 0 = then + will be
+g 1 = the#0 Almighty
+g 2 = your gold
+g 3 = and + silver
+g 4 = the#1 finest
+g 5 = for you
+
+@ 22:26
+HE: כִּי־אָ֭ז עַל־שַׁדַּ֣י תִּתְעַנָּ֑ג וְתִשָּׂ֖א אֶל־אֱל֣וֹהַּ פָּנֶֽיךָ׃
+TOK: 0:כִּי־ 1:אָ֭ז 2:עַל־ 3:שַׁדַּ֣י 4:תִּתְעַנָּ֑ג 5:וְתִשָּׂ֖א 6:אֶל־ 7:אֱל֣וֹהַּ 8:פָּנֶֽיךָ׃
+EN: Surely then you will delight in the Almighty and lift up your face to God.
+g 0 = Surely
+g 1 = then
+g 2 = in
+g 3 = the Almighty
+g 4 = you will delight
+g 5 = and lift up
+g 6 = to
+g 7 = God
+g 8 = your face
+
+@ 22:27
+HE: תַּעְתִּ֣יר אֵ֭לָיו וְיִשְׁמָעֶ֑ךָּ וּנְדָרֶ֥יךָ תְשַׁלֵּֽם׃
+TOK: 0:תַּעְתִּ֣יר 1:אֵ֭לָיו 2:וְיִשְׁמָעֶ֑ךָּ 3:וּנְדָרֶ֥יךָ 4:תְשַׁלֵּֽם׃
+EN: You will#0 pray to Him, and#0 He will#1 hear you#0, and#1 you#1 will#2 fulfill your vows.
+g 0 = You will pray
+g 1 = to Him
+g 2 = and#0 He will hear you
+g 3 = and#1 + your vows
+g 4 = you#1 will + fulfill
+
+@ 22:28
+HE: וְֽתִגְזַר־א֖וֹמֶר וְיָ֣קָם לָ֑ךְ וְעַל־דְּ֝רָכֶ֗יךָ נָ֣גַֽהּ אֽוֹר׃
+TOK: 0:וְֽתִגְזַר־ 1:א֖וֹמֶר 2:וְיָ֣קָם 3:לָ֑ךְ 4:וְעַל־ 5:דְּ֝רָכֶ֗יךָ 6:נָ֣גַֽהּ 7:אֽוֹר׃
+EN: Your decisions will#0 be carried out, and light will#1 shine on your ways.
+g 2 = will#0 be carried out
+g 4 = and + on
+g 5 = your ways
+g 6 = will#1 shine
+g 7 = light
+g 0 1 = Your decisions // “You decree a word” is recast as the noun “decisions.”
+s 3 = English leaves the benefactive “for you” implicit in the result.
+
+@ 22:29
+HE: כִּֽי־הִ֭שְׁפִּילוּ וַתֹּ֣אמֶר גֵּוָ֑ה וְשַׁ֖ח עֵינַ֣יִם יוֹשִֽׁעַ׃
+TOK: 0:כִּֽי־ 1:הִ֭שְׁפִּילוּ 2:וַתֹּ֣אמֶר 3:גֵּוָ֑ה 4:וְשַׁ֖ח 5:עֵינַ֣יִם 6:יוֹשִֽׁעַ׃
+EN: When men are brought low and you say, ‘Lift them up!’ then He will save the lowly.
+g 0 = When
+g 1 = men are brought low
+g 2 = and you say
+g 3 = Lift them up
+g 6 = then He will save
+g 4 5 = the lowly // The two words express lowliness by the figure of downcast eyes.
+
+@ 22:30
+HE: יְמַלֵּ֥ט אִֽי־נָקִ֑י וְ֝נִּמְלַ֗ט בְּבֹ֣ר כַּפֶּֽיךָ׃
+TOK: 0:יְמַלֵּ֥ט 1:אִֽי־ 2:נָקִ֑י 3:וְ֝נִּמְלַ֗ט 4:בְּבֹ֣ר 5:כַּפֶּֽיךָ׃
+EN: He will deliver even one who is not innocent, rescuing him through the cleanness of your hands.”
+g 0 = He will deliver
+g 1 = one who is not
+g 2 = innocent
+g 3 = rescuing him
+g 4 = through the cleanness
+g 5 = of your hands
+t even = BSB adds emphasis to the stated non-innocent recipient.

@@ -1,0 +1,237 @@
+# Old Testament BSB review: Isaiah 61
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 61:1
+HE: ר֛וּחַ אֲדֹנָ֥י יְהוִ֖ה עָלָ֑י יַ֡עַן מָשַׁח֩ יְהוָ֨ה אֹתִ֜י לְבַשֵּׂ֣ר עֲנָוִ֗ים שְׁלָחַ֙נִי֙ לַחֲבֹ֣שׁ לְנִשְׁבְּרֵי־לֵ֔ב לִקְרֹ֤א לִשְׁבוּיִם֙ דְּר֔וֹר וְלַאֲסוּרִ֖ים פְּקַח־קֽוֹחַ׃
+TOK: 0:ר֛וּחַ 1:אֲדֹנָ֥י 2:יְהוִ֖ה 3:עָלָ֑י 4:יַ֡עַן 5:מָשַׁח֩ 6:יְהוָ֨ה 7:אֹתִ֜י 8:לְבַשֵּׂ֣ר 9:עֲנָוִ֗ים 10:שְׁלָחַ֙נִי֙ 11:לַחֲבֹ֣שׁ 12:לְנִשְׁבְּרֵי־ 13:לֵ֔ב 14:לִקְרֹ֤א 15:לִשְׁבוּיִם֙ 16:דְּר֔וֹר 17:וְלַאֲסוּרִ֖ים 18:פְּקַח־ 19:קֽוֹחַ׃
+EN: The Spirit of the#0 Lord GOD is on Me#0, because the#1 LORD has#0 anointed Me#1 to#0 preach good news to#1 the#2 poor. He has#1 sent Me#2 to#2 bind up the#3 brokenhearted, to#3 proclaim liberty to#4 the#4 captives and freedom to#5 the#5 prisoners,
+g 0 = The Spirit
+g 1 = of the Lord
+g 2 = GOD
+g 4 = because
+g 6 = the#1 LORD
+g 8 = to#0 preach good news
+g 9 = to#1 the poor
+g 10 = He has sent Me
+g 11 = to#2 bind up
+g 14 = to#3 proclaim
+g 15 = to#4 the captives
+g 16 = liberty
+g 17 = and + to#5 the prisoners
+g 18 19 = freedom
+g 3 = on Me
+g 5 = has#0 anointed
+g 7 = Me#1
+g 12 13 = the#3 brokenhearted
+t is = supplied copula in the Spirit clause
+
+@ 61:2
+HE: לִקְרֹ֤א שְׁנַת־רָצוֹן֙ לַֽיהוָ֔ה וְי֥וֹם נָקָ֖ם לֵאלֹהֵ֑ינוּ לְנַחֵ֖ם כָּל־אֲבֵלִֽים׃
+TOK: 0:לִקְרֹ֤א 1:שְׁנַת־ 2:רָצוֹן֙ 3:לַֽיהוָ֔ה 4:וְי֥וֹם 5:נָקָ֖ם 6:לֵאלֹהֵ֑ינוּ 7:לְנַחֵ֖ם 8:כָּל־ 9:אֲבֵלִֽים׃
+EN: to#0 proclaim the#0 year of#0 the#1 LORD’s favor and the#2 day of#1 our God’s vengeance, to#1 comfort all who mourn,
+g 0 = to#0 proclaim
+g 2 = favor
+g 5 = vengeance
+g 7 = to#1 comfort
+g 8 = all
+g 9 = who mourn
+g 1 = the#0 year of
+g 3 = the#1 LORD’s
+g 4 = and the day of
+g 6 = our God’s
+
+@ 61:3
+HE: לָשׂ֣וּם׀ לַאֲבֵלֵ֣י צִיּ֗וֹן לָתֵת֩ לָהֶ֨ם פְּאֵ֜ר תַּ֣חַת אֵ֗פֶר שֶׁ֤מֶן שָׂשׂוֹן֙ תַּ֣חַת אֵ֔בֶל מַעֲטֵ֣ה תְהִלָּ֔ה תַּ֖חַת ר֣וּחַ כֵּהָ֑ה וְקֹרָ֤א לָהֶם֙ אֵילֵ֣י הַצֶּ֔דֶק מַטַּ֥ע יְהוָ֖ה לְהִתְפָּאֵֽר׃
+TOK: 0:לָשׂ֣וּם׀ 1:לַאֲבֵלֵ֣י 2:צִיּ֗וֹן 3:לָתֵת֩ 4:לָהֶ֨ם 5:פְּאֵ֜ר 6:תַּ֣חַת 7:אֵ֗פֶר 8:שֶׁ֤מֶן 9:שָׂשׂוֹן֙ 10:תַּ֣חַת 11:אֵ֔בֶל 12:מַעֲטֵ֣ה 13:תְהִלָּ֔ה 14:תַּ֖חַת 15:ר֣וּחַ 16:כֵּהָ֑ה 17:וְקֹרָ֤א 18:לָהֶם֙ 19:אֵילֵ֣י 20:הַצֶּ֔דֶק 21:מַטַּ֥ע 22:יְהוָ֖ה 23:לְהִתְפָּאֵֽר׃
+EN: to#0 console the#0 mourners in Zion— to#1 give them a#0 crown of#0 beauty for#0 ashes, the#1 oil of#1 joy for#1 mourning, and a#1 garment of#2 praise for#2 a#2 spirit of#3 despair. So they will be#0 called oaks of#4 righteousness, the#2 planting of#5 the#3 LORD, that He may be#1 glorified.
+g 0 = to#0 console
+g 1 = the#0 mourners
+g 2 = in Zion
+g 3 = to#1 give
+g 4 = them
+g 5 = a#0 crown of beauty
+g 6 = for#0
+g 7 = ashes
+g 8 = the#1 oil
+g 9 = of#1 joy
+g 10 = for#1
+g 11 = mourning
+g 13 = of#2 praise
+g 14 = for#2
+g 15 = a#2 spirit
+g 16 = of#3 despair
+g 19 = oaks
+g 20 = of#4 righteousness
+g 21 = the#2 planting
+g 22 = of#5 the LORD
+g 23 = that He may be glorified
+g 12 = a#1 garment
+g 17 18 = So they will be called
+t and = English coordinates the final clothing image
+
+@ 61:4
+HE: וּבָנוּ֙ חָרְב֣וֹת עוֹלָ֔ם שֹׁמְמ֥וֹת רִֽאשֹׁנִ֖ים יְקוֹמֵ֑מוּ וְחִדְּשׁוּ֙ עָ֣רֵי חֹ֔רֶב שֹׁמְמ֖וֹת דּ֥וֹר וָדֽוֹר׃
+TOK: 0:וּבָנוּ֙ 1:חָרְב֣וֹת 2:עוֹלָ֔ם 3:שֹׁמְמ֥וֹת 4:רִֽאשֹׁנִ֖ים 5:יְקוֹמֵ֑מוּ 6:וְחִדְּשׁוּ֙ 7:עָ֣רֵי 8:חֹ֔רֶב 9:שֹׁמְמ֖וֹת 10:דּ֥וֹר 11:וָדֽוֹר׃
+EN: They will#0 rebuild the#0 ancient ruins; they#0 will#1 restore the#1 places long devastated; they#1 will#2 renew the#2 ruined cities, the#3 desolations of many generations.
+g 0 = They will rebuild
+g 1 = ruins
+g 2 = the#0 ancient
+g 5 = they#0 will restore
+g 6 = they#1 will renew
+g 7 = cities
+g 8 = the#2 ruined
+g 9 = the#3 desolations
+g 3 = the#1 places + devastated
+g 4 = long
+g 10 11 = of many generations
+
+@ 61:5
+HE: וְעָמְד֣וּ זָרִ֔ים וְרָע֖וּ צֹאנְכֶ֑ם וּבְנֵ֣י נֵכָ֔ר אִכָּרֵיכֶ֖ם וְכֹרְמֵיכֶֽם׃
+TOK: 0:וְעָמְד֣וּ 1:זָרִ֔ים 2:וְרָע֖וּ 3:צֹאנְכֶ֑ם 4:וּבְנֵ֣י 5:נֵכָ֔ר 6:אִכָּרֵיכֶ֖ם 7:וְכֹרְמֵיכֶֽם׃
+EN: Strangers will#0 stand and#0 feed your#0 flocks, and#1 foreigners will#1 be your#1 plowmen and#2 vinedressers.
+g 0 = will#0 stand
+g 1 = Strangers
+g 2 = and#0 feed
+g 3 = your#0 flocks
+g 7 = and#2 vinedressers
+g 4 5 = and#1 foreigners
+g 6 = your#1 plowmen
+t will#1 be = supplied copula and future auxiliary in the second clause
+
+@ 61:6
+HE: וְאַתֶּ֗ם כֹּהֲנֵ֤י יְהוָה֙ תִּקָּרֵ֔אוּ מְשָׁרְתֵ֣י אֱלֹהֵ֔ינוּ יֵאָמֵ֖ר לָכֶ֑ם חֵ֤יל גּוֹיִם֙ תֹּאכֵ֔לוּ וּבִכְבוֹדָ֖ם תִּתְיַמָּֽרוּ׃
+TOK: 0:וְאַתֶּ֗ם 1:כֹּהֲנֵ֤י 2:יְהוָה֙ 3:תִּקָּרֵ֔אוּ 4:מְשָׁרְתֵ֣י 5:אֱלֹהֵ֔ינוּ 6:יֵאָמֵ֖ר 7:לָכֶ֑ם 8:חֵ֤יל 9:גּוֹיִם֙ 10:תֹּאכֵ֔לוּ 11:וּבִכְבוֹדָ֖ם 12:תִּתְיַמָּֽרוּ׃
+EN: But you#0 will#0 be called the#0 priests of#0 the#1 LORD; they will#1 speak of#1 you#1 as ministers of#2 our God; you#2 will#2 feed on the#2 wealth of#3 nations, and you#3 will#3 boast in their riches.
+g 0 = But you
+g 1 = the#0 priests
+g 2 = of#0 the LORD
+g 3 = will#0 be called
+g 4 = as ministers
+g 5 = of#2 our God
+g 6 = they will speak
+g 7 = of#1 you
+g 8 = the#2 wealth
+g 9 = of#3 nations
+g 10 = you#2 will feed on
+g 11 = and + in their riches
+g 12 = you#3 will boast
+
+@ 61:7
+HE: תַּ֤חַת בָּשְׁתְּכֶם֙ מִשְׁנֶ֔ה וּכְלִמָּ֖ה יָרֹ֣נּוּ חֶלְקָ֑ם לָכֵ֤ן בְּאַרְצָם֙ מִשְׁנֶ֣ה יִירָ֔שׁוּ שִׂמְחַ֥ת עוֹלָ֖ם תִּהְיֶ֥ה לָהֶֽם׃
+TOK: 0:תַּ֤חַת 1:בָּשְׁתְּכֶם֙ 2:מִשְׁנֶ֔ה 3:וּכְלִמָּ֖ה 4:יָרֹ֣נּוּ 5:חֶלְקָ֑ם 6:לָכֵ֤ן 7:בְּאַרְצָם֙ 8:מִשְׁנֶ֣ה 9:יִירָ֔שׁוּ 10:שִׂמְחַ֥ת 11:עוֹלָ֖ם 12:תִּהְיֶ֥ה 13:לָהֶֽם׃
+EN: Instead of#0 shame, My people will#0 have a#0 double#0 portion#0, and#0 instead of#1 humiliation, they#0 will#1 rejoice in#0 their#0 share; and#1 so they#1 will#2 inherit a#1 double#1 portion#1 in#1 their#1 land, and#2 everlasting joy will#3 be theirs.
+g 2 = double#0 portion
+g 3 = and#0 + humiliation
+g 4 = they#0 will rejoice
+g 5 = in#0 their share
+g 7 = in#1 their land
+g 8 = a#1 double portion
+g 9 = they#1 will inherit
+g 10 = joy
+g 12 = will#3 be
+g 13 = theirs
+g 0 = Instead of
+g 1 = shame
+g 6 = so
+g 11 = everlasting
+t My people will have a = BSB supplies subject and predication at the first comparison
+t instead of = BSB repeats the comparison before humiliation
+t and#1 = English marks the consequence clause
+t and#2 = English introduces the promise of everlasting joy
+
+@ 61:8
+HE: כִּ֣י אֲנִ֤י יְהוָה֙ אֹהֵ֣ב מִשְׁפָּ֔ט שֹׂנֵ֥א גָזֵ֖ל בְּעוֹלָ֑ה וְנָתַתִּ֤י פְעֻלָּתָם֙ בֶּאֱמֶ֔ת וּבְרִ֥ית עוֹלָ֖ם אֶכְר֥וֹת לָהֶֽם׃
+TOK: 0:כִּ֣י 1:אֲנִ֤י 2:יְהוָה֙ 3:אֹהֵ֣ב 4:מִשְׁפָּ֔ט 5:שֹׂנֵ֥א 6:גָזֵ֖ל 7:בְּעוֹלָ֑ה 8:וְנָתַתִּ֤י 9:פְעֻלָּתָם֙ 10:בֶּאֱמֶ֔ת 11:וּבְרִ֥ית 12:עוֹלָ֖ם 13:אֶכְר֥וֹת 14:לָהֶֽם׃
+EN: For I#0, the LORD, love justice; I#1 hate robbery and#0 iniquity; in My faithfulness I#2 will give them#0 their recompense and#1 make an everlasting covenant with them#1.
+g 0 = For
+g 1 = I#0
+g 2 = the LORD
+g 3 = love
+g 4 = justice
+g 5 = I#1 hate
+g 6 = robbery
+g 8 = I#2 will give them
+g 9 = their recompense
+g 10 = in My faithfulness
+g 12 = an everlasting
+g 14 = with them
+g 7 = iniquity
+g 11 = and#1 + covenant
+g 13 = make
+t and#0 = English coordinates the two things hated
+
+@ 61:9
+HE: וְנוֹדַ֤ע בַּגּוֹיִם֙ זַרְעָ֔ם וְצֶאֱצָאֵיהֶ֖ם בְּת֣וֹךְ הָעַמִּ֑ים כָּל־רֹֽאֵיהֶם֙ יַכִּיר֔וּם כִּ֛י הֵ֥ם זֶ֖רַע בֵּרַ֥ךְ יְהוָֽה׃
+TOK: 0:וְנוֹדַ֤ע 1:בַּגּוֹיִם֙ 2:זַרְעָ֔ם 3:וְצֶאֱצָאֵיהֶ֖ם 4:בְּת֣וֹךְ 5:הָעַמִּ֑ים 6:כָּל־ 7:רֹֽאֵיהֶם֙ 8:יַכִּיר֔וּם 9:כִּ֛י 10:הֵ֥ם 11:זֶ֖רַע 12:בֵּרַ֥ךְ 13:יְהוָֽה׃
+EN: Their descendants will#0 be known among#0 the#0 nations, and their offspring among#1 the#1 peoples. All who see them will#1 acknowledge that they are a people the#2 LORD has blessed.
+g 0 = will#0 be known
+g 1 = among#0 the nations
+g 2 = Their descendants
+g 3 = and their offspring
+g 4 = among#1
+g 5 = the#1 peoples
+g 6 = All
+g 7 = who see them
+g 8 = will#1 acknowledge
+g 9 = that
+g 10 = they
+g 11 = a people
+g 12 = has blessed
+g 13 = the#2 LORD
+t are = supplied copula with the independent subject
+
+@ 61:10
+HE: שׂ֧וֹשׂ אָשִׂ֣ישׂ בַּֽיהוָ֗ה תָּגֵ֤ל נַפְשִׁי֙ בֵּֽאלֹהַ֔י כִּ֤י הִלְבִּישַׁ֙נִי֙ בִּגְדֵי־יֶ֔שַׁע מְעִ֥יל צְדָקָ֖ה יְעָטָ֑נִי כֶּֽחָתָן֙ יְכַהֵ֣ן פְּאֵ֔ר וְכַכַּלָּ֖ה תַּעְדֶּ֥ה כֵלֶֽיהָ׃
+TOK: 0:שׂ֧וֹשׂ 1:אָשִׂ֣ישׂ 2:בַּֽיהוָ֗ה 3:תָּגֵ֤ל 4:נַפְשִׁי֙ 5:בֵּֽאלֹהַ֔י 6:כִּ֤י 7:הִלְבִּישַׁ֙נִי֙ 8:בִּגְדֵי־ 9:יֶ֔שַׁע 10:מְעִ֥יל 11:צְדָקָ֖ה 12:יְעָטָ֑נִי 13:כֶּֽחָתָן֙ 14:יְכַהֵ֣ן 15:פְּאֵ֔ר 16:וְכַכַּלָּ֖ה 17:תַּעְדֶּ֥ה 18:כֵלֶֽיהָ׃
+EN: I will#0 rejoice greatly in#0 the LORD, my#0 soul will#1 exult in#1 my#1 God; for He has clothed me#0 with#0 garments of#0 salvation and wrapped me#1 in#2 a#0 robe of#1 righteousness, as#0 a#1 bridegroom wears a#2 priestly headdress, as#1 a#3 bride adorns herself with#1 her jewels.
+g 0 1 = I will rejoice greatly
+g 2 = in#0 the LORD
+g 3 = will#1 exult
+g 4 = my#0 soul
+g 5 = in#1 my God
+g 6 = for
+g 7 = He has clothed me
+g 8 = with#0 garments
+g 9 = of#0 salvation
+g 10 = in#2 a robe
+g 11 = of#1 righteousness
+g 12 = and wrapped me
+g 13 = as#0 a bridegroom
+g 14 = wears a priestly
+g 15 = headdress
+g 16 = as#1 a bride
+g 17 = adorns herself
+g 18 = with#1 her jewels
+
+@ 61:11
+HE: כִּ֤י כָאָ֙רֶץ֙ תּוֹצִ֣יא צִמְחָ֔הּ וּכְגַנָּ֖ה זֵרוּעֶ֣יהָ תַצְמִ֑יחַ כֵּ֣ן׀ אֲדֹנָ֣י יְהוִ֗ה יַצְמִ֤יחַ צְדָקָה֙ וּתְהִלָּ֔ה נֶ֖גֶד כָּל־הַגּוֹיִֽם׃
+TOK: 0:כִּ֤י 1:כָאָ֙רֶץ֙ 2:תּוֹצִ֣יא 3:צִמְחָ֔הּ 4:וּכְגַנָּ֖ה 5:זֵרוּעֶ֣יהָ 6:תַצְמִ֑יחַ 7:כֵּ֣ן׀ 8:אֲדֹנָ֣י 9:יְהוִ֗ה 10:יַצְמִ֤יחַ 11:צְדָקָה֙ 12:וּתְהִלָּ֔ה 13:נֶ֖גֶד 14:כָּל־ 15:הַגּוֹיִֽם׃
+EN: For as#0 the#0 earth brings forth its growth, and#0 as#1 a garden enables seed to#0 spring#0 up#0, so the#1 Lord GOD will cause righteousness and#1 praise to#1 spring#1 up#1 before all the#2 nations.
+g 0 = For
+g 1 = as#0 the earth
+g 2 = brings forth
+g 3 = its growth
+g 4 = and#0 as a garden
+g 7 = so
+g 8 = the#1 Lord
+g 9 = GOD
+g 12 = and#1 praise
+g 13 = before
+g 14 = all
+g 15 = the#2 nations
+g 5 = seed
+g 6 = enables + to#0 spring up
+g 10 = will cause + to#1 spring up
+g 11 = righteousness

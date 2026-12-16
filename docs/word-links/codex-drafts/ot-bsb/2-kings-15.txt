@@ -1,0 +1,783 @@
+# Old Testament BSB review: 2 Kings 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: בִּשְׁנַ֨ת עֶשְׂרִ֤ים וָשֶׁ֙בַע֙ שָׁנָ֔ה לְיָרָבְעָ֖ם מֶ֣לֶךְ יִשְׂרָאֵ֑ל מָלַ֛ךְ עֲזַרְיָ֥ה בֶן־אֲמַצְיָ֖ה מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:בִּשְׁנַ֨ת 1:עֶשְׂרִ֤ים 2:וָשֶׁ֙בַע֙ 3:שָׁנָ֔ה 4:לְיָרָבְעָ֖ם 5:מֶ֣לֶךְ 6:יִשְׂרָאֵ֑ל 7:מָלַ֛ךְ 8:עֲזַרְיָ֥ה 9:בֶן־ 10:אֲמַצְיָ֖ה 11:מֶ֥לֶךְ 12:יְהוּדָֽה׃
+EN: In the twenty-seventh year of#0 Jeroboam’s reign over Israel, Azariah son of#1 Amaziah became king of#2 Judah.
+g 0 = In + year
+g 4 = of#0 Jeroboam’s
+g 5 = reign
+g 6 = over Israel
+g 8 = Azariah
+g 9 = son
+g 10 = of#1 Amaziah
+g 12 = of#2 Judah
+g 1 2 = the twenty-seventh
+g 7 11 = became king
+s 3 = English states the regnal time unit once.
+
+@ 15:2
+HE: בֶּן־שֵׁ֨שׁ עֶשְׂרֵ֤ה שָׁנָה֙ הָיָ֣ה בְמָלְכ֔וֹ וַחֲמִשִּׁ֤ים וּשְׁתַּ֙יִם֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ יְכָלְיָ֖הוּ מִירוּשָׁלִָֽם׃
+TOK: 0:בֶּן־ 1:שֵׁ֨שׁ 2:עֶשְׂרֵ֤ה 3:שָׁנָה֙ 4:הָיָ֣ה 5:בְמָלְכ֔וֹ 6:וַחֲמִשִּׁ֤ים 7:וּשְׁתַּ֙יִם֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:יְכָלְיָ֖הוּ 14:מִירוּשָׁלִָֽם׃
+EN: He was#0 sixteen years#0 old when he#0 became king, and he#1 reigned in Jerusalem#0 fifty-two years#1. His mother’s name was#1 Jecoliah; she was#2 from Jerusalem#1.
+g 1 2 = sixteen
+g 4 = He was
+g 5 = when he became king
+g 8 = years#1
+g 9 = and he reigned
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 13 = Jecoliah
+g 3 = years#0
+g 6 7 = fifty-two
+g 14 = from Jerusalem
+s 0 = English conveys the age relationship through the year unit.
+t old = English supplies the age adjective.
+t was#1 = English supplies the copula before the name.
+t she was = English supplies the subject and copula before the hometown.
+
+@ 15:3
+HE: וַיַּ֥עַשׂ הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה אֲמַצְיָ֥הוּ אָבִֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הַיָּשָׁ֖ר 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשָׂ֖ה 7:אֲמַצְיָ֥הוּ 8:אָבִֽיו׃
+EN: And he did what was right in the#0 eyes of the#1 LORD, just as his father Amaziah had done.
+g 0 = And he did
+g 1 = right
+g 2 = in the eyes
+g 3 = of the LORD
+g 4 = just as
+g 6 = had done
+g 7 = Amaziah
+g 8 = his father
+s 5 = English gives the comparison without an explicit relative marker.
+t what was = English supplies the relative form and copula before right.
+
+@ 15:4
+HE: רַ֥ק הַבָּמ֖וֹת לֹא־סָ֑רוּ ע֥וֹד הָעָ֛ם מְזַבְּחִ֥ים וּֽמְקַטְּרִ֖ים בַּבָּמֽוֹת׃
+TOK: 0:רַ֥ק 1:הַבָּמ֖וֹת 2:לֹא־ 3:סָ֑רוּ 4:ע֥וֹד 5:הָעָ֛ם 6:מְזַבְּחִ֥ים 7:וּֽמְקַטְּרִ֖ים 8:בַּבָּמֽוֹת׃
+EN: Nevertheless, the#0 high places were not taken away; the#1 people continued sacrificing and burning incense there.
+g 0 = Nevertheless
+g 1 = the#0 high places
+g 4 = continued
+g 5 = the#1 people
+g 6 = sacrificing
+g 7 = and burning incense
+g 8 = there
+g 2 = not
+g 3 = were + taken away
+
+@ 15:5
+HE: וַיְנַגַּ֨ע יְהוָ֜ה אֶת־הַמֶּ֗לֶךְ וַיְהִ֤י מְצֹרָע֙ עַד־י֣וֹם מֹת֔וֹ וַיֵּ֖שֶׁב בְּבֵ֣ית הַחָפְשִׁ֑ית וְיוֹתָ֤ם בֶּן־הַמֶּ֙לֶךְ֙ עַל־הַבַּ֔יִת שֹׁפֵ֖ט אֶת־עַ֥ם הָאָֽרֶץ׃
+TOK: 0:וַיְנַגַּ֨ע 1:יְהוָ֜ה 2:אֶת־ 3:הַמֶּ֗לֶךְ 4:וַיְהִ֤י 5:מְצֹרָע֙ 6:עַד־ 7:י֣וֹם 8:מֹת֔וֹ 9:וַיֵּ֖שֶׁב 10:בְּבֵ֣ית 11:הַחָפְשִׁ֑ית 12:וְיוֹתָ֤ם 13:בֶּן־ 14:הַמֶּ֙לֶךְ֙ 15:עַל־ 16:הַבַּ֔יִת 17:שֹׁפֵ֖ט 18:אֶת־ 19:עַ֥ם 20:הָאָֽרֶץ׃
+EN: And the#0 LORD afflicted the#1 king with leprosy until the#2 day he#0 died, so that he#1 lived in a separate house while his son Jotham had charge of#0 the#3 palace and governed the#4 people of#1 the#5 land.
+g 1 = the#0 LORD
+g 3 = the#1 king
+g 6 = until
+g 7 = the#2 day
+g 8 = he#0 died
+g 9 = so that he lived
+g 10 = in + house
+g 11 = a separate
+g 13 = son
+g 16 = the#3 palace
+g 19 = the#4 people
+g 20 = of#1 the land
+g 0 = And + afflicted + with
+g 4 5 = leprosy
+g 12 = while + Jotham
+g 14 = his
+g 15 = had charge of
+g 17 = governed
+s 2 18 = These direct-object markers have no separate English words.
+t and = English supplies the coordination between the duties.
+
+@ 15:6
+HE: וְיֶ֛תֶר דִּבְרֵ֥י עֲזַרְיָ֖הוּ וְכָל־אֲשֶׁ֣ר עָשָׂ֑ה הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:עֲזַרְיָ֖הוּ 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:הֲלֹא־ 7:הֵ֣ם 8:כְּתוּבִ֗ים 9:עַל־ 10:סֵ֛פֶר 11:דִּבְרֵ֥י 12:הַיָּמִ֖ים 13:לְמַלְכֵ֥י 14:יְהוּדָֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Azariah, along with all his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Judah?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Azariah
+g 3 = along with all
+g 9 = in
+g 10 = the#2 Book
+g 13 = of#3 the Kings
+g 14 = of#4 Judah
+g 5 = his accomplishments
+g 6 = not
+g 7 = they
+g 8 = are + written
+g 11 12 = of#2 the Chronicles
+s 4 = English gives the accomplishment as a noun phrase.
+
+@ 15:7
+HE: וַיִּשְׁכַּ֤ב עֲזַרְיָה֙ עִם־אֲבֹתָ֔יו וַיִּקְבְּר֥וּ אֹת֛וֹ עִם־אֲבֹתָ֖יו בְּעִ֣יר דָּוִ֑ד וַיִּמְלֹ֛ךְ יוֹתָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:עֲזַרְיָה֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּקְבְּר֥וּ 5:אֹת֛וֹ 6:עִם־ 7:אֲבֹתָ֖יו 8:בְּעִ֣יר 9:דָּוִ֑ד 10:וַיִּמְלֹ֛ךְ 11:יוֹתָ֥ם 12:בְּנ֖וֹ 13:תַּחְתָּֽיו׃
+EN: And#0 Azariah rested with his#0 fathers and was buried near them in#0 the City of David. And#1 his#1 son Jotham reigned in#1 his#2 place.
+g 0 = And#0 + rested
+g 1 = Azariah
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and was buried
+g 6 = near
+g 7 = them
+g 8 = in#0 the City
+g 9 = of David
+g 10 = And#1 + reigned
+g 11 = Jotham
+g 12 = his#1 son
+g 13 = in#1 his place
+s 5 = The person buried is implicit in the recast passive.
+
+@ 15:8
+HE: בִּשְׁנַ֨ת שְׁלֹשִׁ֤ים וּשְׁמֹנֶה֙ שָׁנָ֔ה לַעֲזַרְיָ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה מָ֠לַךְ זְכַרְיָ֨הוּ בֶן־יָרָבְעָ֧ם עַל־יִשְׂרָאֵ֛ל בְּשֹׁמְר֖וֹן שִׁשָּׁ֥ה חֳדָשִֽׁים׃
+TOK: 0:בִּשְׁנַ֨ת 1:שְׁלֹשִׁ֤ים 2:וּשְׁמֹנֶה֙ 3:שָׁנָ֔ה 4:לַעֲזַרְיָ֖הוּ 5:מֶ֣לֶךְ 6:יְהוּדָ֑ה 7:מָ֠לַךְ 8:זְכַרְיָ֨הוּ 9:בֶן־ 10:יָרָבְעָ֧ם 11:עַל־ 12:יִשְׂרָאֵ֛ל 13:בְּשֹׁמְר֖וֹן 14:שִׁשָּׁ֥ה 15:חֳדָשִֽׁים׃
+EN: In the thirty-eighth year of#0 Azariah’s reign over Judah, Zechariah son of#1 Jeroboam became king of#2 Israel, and he reigned in Samaria six months.
+g 0 = In + year
+g 4 = of#0 Azariah’s
+g 5 = reign
+g 6 = over Judah
+g 8 = Zechariah
+g 9 = son
+g 10 = of#1 Jeroboam
+g 11 = of#2
+g 12 = Israel
+g 13 = in Samaria
+g 14 = six
+g 15 = months
+g 1 2 = the thirty-eighth
+g 7 = became king + he reigned
+s 3 = English states the regnal time unit once.
+t and = English coordinates the repeated reign clauses.
+
+@ 15:9
+HE: וַיַּ֤עַשׂ הָרַע֙ בְּעֵינֵ֣י יְהוָ֔ה כַּאֲשֶׁ֥ר עָשׂ֖וּ אֲבֹתָ֑יו לֹ֣א סָ֗ר מֵֽחַטֹּאות֙ יָרָבְעָ֣ם בֶּן־נְבָ֔ט אֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֤עַשׂ 1:הָרַע֙ 2:בְּעֵינֵ֣י 3:יְהוָ֔ה 4:כַּאֲשֶׁ֥ר 5:עָשׂ֖וּ 6:אֲבֹתָ֑יו 7:לֹ֣א 8:סָ֗ר 9:מֵֽחַטֹּאות֙ 10:יָרָבְעָ֣ם 11:בֶּן־ 12:נְבָ֔ט 13:אֲשֶׁ֥ר 14:הֶחֱטִ֖יא 15:אֶת־ 16:יִשְׂרָאֵֽל׃
+EN: And he did#0 evil in the#0 sight of#0 the#1 LORD, as his fathers had#0 done. He did#1 not turn away from the#2 sins that Jeroboam son of#1 Nebat had#1 caused Israel to commit.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of#0 the LORD
+g 4 = as
+g 5 = had#0 done
+g 6 = his fathers
+g 10 = Jeroboam
+g 11 = son
+g 12 = of#1 Nebat
+g 7 = not
+g 8 = He did + turn away
+g 9 = from the sins
+g 13 = that
+g 14 = had#1 caused + to commit
+g 16 = Israel
+s 15 = The direct-object marker has no separate English word.
+
+@ 15:10
+HE: וַיִּקְשֹׁ֤ר עָלָיו֙ שַׁלֻּ֣ם בֶּן־יָבֵ֔שׁ וַיַּכֵּ֥הוּ קָֽבָלְ־עָ֖ם וַיְמִיתֵ֑הוּ וַיִּמְלֹ֖ךְ תַּחְתָּֽיו׃
+TOK: 0:וַיִּקְשֹׁ֤ר 1:עָלָיו֙ 2:שַׁלֻּ֣ם 3:בֶּן־ 4:יָבֵ֔שׁ 5:וַיַּכֵּ֥הוּ 6:קָֽבָלְ־ 7:עָ֖ם 8:וַיְמִיתֵ֑הוּ 9:וַיִּמְלֹ֖ךְ 10:תַּחְתָּֽיו׃
+EN: Then Shallum son of#0 Jabesh conspired against Zechariah, struck him#0 down and#0 killed him#1 in#0 front of#1 the people, and#1 reigned in#1 his place.
+g 0 = Then + conspired
+g 2 = Shallum
+g 3 = son
+g 4 = of#0 Jabesh
+g 5 = struck him down
+g 6 = in#0 front of
+g 7 = the people
+g 8 = and#0 killed him
+g 9 = and#1 reigned
+g 10 = in#1 his place
+g 1 = against
+t Zechariah = English names the person indicated by the prepositional suffix.
+
+@ 15:11
+HE: וְיֶ֖תֶר דִּבְרֵ֣י זְכַרְיָ֑ה הִנָּ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֖תֶר 1:דִּבְרֵ֣י 2:זְכַרְיָ֑ה 3:הִנָּ֣ם 4:כְּתוּבִ֗ים 5:עַל־ 6:סֵ֛פֶר 7:דִּבְרֵ֥י 8:הַיָּמִ֖ים 9:לְמַלְכֵ֥י 10:יִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Zechariah, they are indeed written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Israel.
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Zechariah
+g 5 = in
+g 6 = the#2 Book
+g 9 = of#3 the Kings
+g 10 = of#4 Israel
+g 3 = they + indeed
+g 4 = are + written
+g 7 8 = of#2 the Chronicles
+
+@ 15:12
+HE: ה֣וּא דְבַר־יְהוָ֗ה אֲשֶׁ֨ר דִּבֶּ֤ר אֶל־יֵהוּא֙ לֵאמֹ֔ר בְּנֵ֣י רְבִיעִ֔ים יֵשְׁב֥וּ לְךָ֖ עַל־כִּסֵּ֣א יִשְׂרָאֵ֑ל וַֽיְהִי־כֵֽן׃
+TOK: 0:ה֣וּא 1:דְבַר־ 2:יְהוָ֗ה 3:אֲשֶׁ֨ר 4:דִּבֶּ֤ר 5:אֶל־ 6:יֵהוּא֙ 7:לֵאמֹ֔ר 8:בְּנֵ֣י 9:רְבִיעִ֔ים 10:יֵשְׁב֥וּ 11:לְךָ֖ 12:עַל־ 13:כִּסֵּ֣א 14:יִשְׂרָאֵ֑ל 15:וַֽיְהִי־ 16:כֵֽן׃
+EN: So the#0 word of#0 the#1 LORD spoken to Jehu was fulfilled: “Four generations of#1 your sons will sit on the#2 throne of#2 Israel.”
+g 2 = of#0 the LORD
+g 4 = spoken
+g 5 = to
+g 6 = Jehu
+g 9 = Four generations
+g 10 = will sit
+g 12 = on
+g 13 = the#2 throne
+g 14 = of#2 Israel
+g 0 = So
+g 1 = the#0 word
+g 8 = of#1 + sons
+g 11 = your
+g 15 16 = was fulfilled
+s 3 = English expresses the speaking without a relative marker.
+s 7 = English opens the quotation after the report of the word.
+
+@ 15:13
+HE: שַׁלּ֤וּם בֶּן־יָבֵישׁ֙ מָלַ֔ךְ בִּשְׁנַ֨ת שְׁלֹשִׁ֤ים וָתֵ֙שַׁע֙ שָׁנָ֔ה לְעֻזִיָּ֖ה מֶ֣לֶךְ יְהוּדָ֑ה וַיִּמְלֹ֥ךְ יֶֽרַח־יָמִ֖ים בְּשֹׁמְרֽוֹן׃
+TOK: 0:שַׁלּ֤וּם 1:בֶּן־ 2:יָבֵישׁ֙ 3:מָלַ֔ךְ 4:בִּשְׁנַ֨ת 5:שְׁלֹשִׁ֤ים 6:וָתֵ֙שַׁע֙ 7:שָׁנָ֔ה 8:לְעֻזִיָּ֖ה 9:מֶ֣לֶךְ 10:יְהוּדָ֑ה 11:וַיִּמְלֹ֥ךְ 12:יֶֽרַח־ 13:יָמִ֖ים 14:בְּשֹׁמְרֽוֹן׃
+EN: In the thirty-ninth year of#0 Uzziah’s reign over Judah, Shallum son of#1 Jabesh became king, and he reigned in Samaria one full month.
+g 0 = Shallum
+g 1 = son
+g 2 = of#1 Jabesh
+g 3 = became king
+g 4 = In + year
+g 8 = of#0 Uzziah’s
+g 9 = reign
+g 10 = over Judah
+g 11 = and he reigned
+g 14 = in Samaria
+g 5 6 = the thirty-ninth
+g 12 13 = one full month
+s 7 = English states the regnal time unit once.
+
+@ 15:14
+HE: וַיַּעַל֩ מְנַחֵ֨ם בֶּן־גָּדִ֜י מִתִּרְצָ֗ה וַיָּבֹא֙ שֹׁמְר֔וֹן וַיַּ֛ךְ אֶת־שַׁלּ֥וּם בֶּן־יָבֵ֖ישׁ בְּשֹׁמְר֑וֹן וַיְמִיתֵ֖הוּ וַיִּמְלֹ֥ךְ תַּחְתָּֽיו׃
+TOK: 0:וַיַּעַל֩ 1:מְנַחֵ֨ם 2:בֶּן־ 3:גָּדִ֜י 4:מִתִּרְצָ֗ה 5:וַיָּבֹא֙ 6:שֹׁמְר֔וֹן 7:וַיַּ֛ךְ 8:אֶת־ 9:שַׁלּ֥וּם 10:בֶּן־ 11:יָבֵ֖ישׁ 12:בְּשֹׁמְר֑וֹן 13:וַיְמִיתֵ֖הוּ 14:וַיִּמְלֹ֥ךְ 15:תַּחְתָּֽיו׃
+EN: Then Menahem son#0 of#0 Gadi went up from Tirzah to Samaria, struck down and#0 killed Shallum son#1 of#1 Jabesh, and#1 reigned in his place.
+g 1 = Menahem
+g 2 = son#0
+g 3 = of#0 Gadi
+g 4 = from Tirzah
+g 7 = struck down
+g 9 = Shallum
+g 10 = son#1
+g 11 = of#1 Jabesh
+g 13 = and#0 killed
+g 14 = and#1 reigned
+g 15 = in his place
+g 0 5 = Then + went up + to
+g 6 = Samaria
+s 8 = The direct-object marker has no separate English word.
+s 12 = English states the events' location once.
+
+@ 15:15
+HE: וְיֶ֙תֶר֙ דִּבְרֵ֣י שַׁלּ֔וּם וְקִשְׁר֖וֹ אֲשֶׁ֣ר קָשָׁ֑ר הִנָּ֣ם כְּתֻבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֙תֶר֙ 1:דִּבְרֵ֣י 2:שַׁלּ֔וּם 3:וְקִשְׁר֖וֹ 4:אֲשֶׁ֣ר 5:קָשָׁ֑ר 6:הִנָּ֣ם 7:כְּתֻבִ֗ים 8:עַל־ 9:סֵ֛פֶר 10:דִּבְרֵ֥י 11:הַיָּמִ֖ים 12:לְמַלְכֵ֥י 13:יִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Shallum, along with the#2 conspiracy he led, they are indeed written in the#3 Book of#2 the#4 Chronicles of#3 the#5 Kings of#4 Israel.
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Shallum
+g 3 = along with the conspiracy
+g 5 = he led
+g 8 = in
+g 9 = the#3 Book
+g 12 = of#3 the Kings
+g 13 = of#4 Israel
+g 6 = they + indeed
+g 7 = are + written
+g 10 11 = of#2 the Chronicles
+s 4 = English gives the additional act without a relative marker.
+
+@ 15:16
+HE: אָ֣ז יַכֶּֽה־מְ֠נַחֵם אֶת־תִּפְסַ֨ח וְאֶת־כָּל־אֲשֶׁר־בָּ֤הּ וְאֶת־גְּבוּלֶ֙יהָ֙ מִתִּרְצָ֔ה כִּ֛י לֹ֥א פָתַ֖ח וַיַּ֑ךְ אֵ֛ת כָּל־הֶהָ֥רוֹתֶ֖יהָ בִּקֵּֽעַ׃
+TOK: 0:אָ֣ז 1:יַכֶּֽה־ 2:מְ֠נַחֵם 3:אֶת־ 4:תִּפְסַ֨ח 5:וְאֶת־ 6:כָּל־ 7:אֲשֶׁר־ 8:בָּ֤הּ 9:וְאֶת־ 10:גְּבוּלֶ֙יהָ֙ 11:מִתִּרְצָ֔ה 12:כִּ֛י 13:לֹ֥א 14:פָתַ֖ח 15:וַיַּ֑ךְ 16:אֵ֛ת 17:כָּל־ 18:הֶהָ֥רוֹתֶ֖יהָ 19:בִּקֵּֽעַ׃
+EN: At that time Menahem, starting from Tirzah, attacked#0 Tiphsah#0 and#0 everyone in its vicinity, because they would not open#0 their gates. So he attacked#1 Tiphsah#1 and#1 ripped open#1 all the pregnant women.
+g 0 = At that time
+g 1 = attacked#0
+g 2 = Menahem
+g 4 = Tiphsah#0
+g 5 = and#0
+g 6 = everyone
+g 12 = because
+g 15 = So he attacked
+g 17 = all
+g 18 = the pregnant women
+g 19 = and#1 ripped open
+g 8 = in its
+g 10 = vicinity
+g 11 = from Tirzah
+g 13 = not
+g 14 = they would + open#0
+s 3 9 16 = These direct-object markers have no separate English words.
+s 7 = English gives the relative description as a phrase of location.
+t starting = English introduces the departure point.
+t their gates = English supplies the object of opening from the city setting.
+t Tiphsah#1 = English names the implicit object of the second attack.
+
+@ 15:17
+HE: בִּשְׁנַ֨ת שְׁלֹשִׁ֤ים וָתֵ֙שַׁע֙ שָׁנָ֔ה לַעֲזַרְיָ֖ה מֶ֣לֶךְ יְהוּדָ֑ה מָ֠לַךְ מְנַחֵ֨ם בֶּן־גָּדִ֧י עַל־יִשְׂרָאֵ֛ל עֶ֥שֶׂר שָׁנִ֖ים בְּשֹׁמְרֽוֹן׃
+TOK: 0:בִּשְׁנַ֨ת 1:שְׁלֹשִׁ֤ים 2:וָתֵ֙שַׁע֙ 3:שָׁנָ֔ה 4:לַעֲזַרְיָ֖ה 5:מֶ֣לֶךְ 6:יְהוּדָ֑ה 7:מָ֠לַךְ 8:מְנַחֵ֨ם 9:בֶּן־ 10:גָּדִ֧י 11:עַל־ 12:יִשְׂרָאֵ֛ל 13:עֶ֥שֶׂר 14:שָׁנִ֖ים 15:בְּשֹׁמְרֽוֹן׃
+EN: In the thirty-ninth year of#0 Azariah’s reign over Judah, Menahem son of#1 Gadi became king of#2 Israel, and he reigned in Samaria ten years.
+g 0 = In + year
+g 4 = of#0 Azariah’s
+g 5 = reign
+g 6 = over Judah
+g 8 = Menahem
+g 9 = son
+g 10 = of#1 Gadi
+g 11 = of#2
+g 12 = Israel
+g 13 = ten
+g 14 = years
+g 15 = in Samaria
+g 1 2 = the thirty-ninth
+g 7 = became king + he reigned
+s 3 = English states the regnal time unit once.
+t and = English coordinates the repeated reign clauses.
+
+@ 15:18
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה לֹ֣א סָ֠ר מֵעַ֨ל חַטֹּ֜אות יָרָבְעָ֧ם בֶּן־נְבָ֛ט אֲשֶׁר־הֶחֱטִ֥יא אֶת־יִשְׂרָאֵ֖ל כָּל־יָמָֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:לֹ֣א 5:סָ֠ר 6:מֵעַ֨ל 7:חַטֹּ֜אות 8:יָרָבְעָ֧ם 9:בֶּן־ 10:נְבָ֛ט 11:אֲשֶׁר־ 12:הֶחֱטִ֥יא 13:אֶת־ 14:יִשְׂרָאֵ֖ל 15:כָּל־ 16:יָמָֽיו׃
+EN: And he#0 did#0 evil in the#0 sight of#0 the#1 LORD, and throughout his reign he#1 did#1 not turn away from the#2 sins that Jeroboam son of#1 Nebat had caused Israel to commit.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of#0 the LORD
+g 6 = from
+g 8 = Jeroboam
+g 9 = son
+g 10 = of#1 Nebat
+g 16 = his reign
+g 4 = not
+g 5 = he#1 did + turn away
+g 7 = the#2 sins
+g 11 = that
+g 12 = had caused + to commit
+g 14 = Israel
+g 15 = throughout
+s 13 = The direct-object marker has no separate English word.
+t and = English supplies the coordination into the duration clause.
+
+@ 15:19
+HE: בָּ֣א פ֤וּל מֶֽלֶךְ־אַשּׁוּר֙ עַל־הָאָ֔רֶץ וַיִּתֵּ֤ן מְנַחֵם֙ לְפ֔וּל אֶ֖לֶף כִּכַּר־כָּ֑סֶף לִהְי֤וֹת יָדָיו֙ אִתּ֔וֹ לְהַחֲזִ֥יק הַמַּמְלָכָ֖ה בְּיָדֽוֹ׃
+TOK: 0:בָּ֣א 1:פ֤וּל 2:מֶֽלֶךְ־ 3:אַשּׁוּר֙ 4:עַל־ 5:הָאָ֔רֶץ 6:וַיִּתֵּ֤ן 7:מְנַחֵם֙ 8:לְפ֔וּל 9:אֶ֖לֶף 10:כִּכַּר־ 11:כָּ֑סֶף 12:לִהְי֤וֹת 13:יָדָיו֙ 14:אִתּ֔וֹ 15:לְהַחֲזִ֥יק 16:הַמַּמְלָכָ֖ה 17:בְּיָדֽוֹ׃
+EN: Then Pul#0 king of#0 Assyria invaded the#0 land, and#0 Menahem gave Pul#1 a thousand talents of#1 silver in order to gain his#0 support and#1 strengthen his#1 own grip on the#1 kingdom.
+g 2 = king
+g 3 = of#0 Assyria
+g 5 = the#0 land
+g 6 = and#0 + gave
+g 7 = Menahem
+g 8 = Pul#1
+g 9 = a thousand
+g 10 = talents
+g 11 = of#1 silver
+g 0 4 = invaded
+g 1 = Pul#0
+g 12 13 14 = in order to gain his support
+g 15 = strengthen
+g 16 = on the kingdom
+g 17 = his#1 + grip
+t Then = English supplies the transition into the invasion.
+t and#1 = English coordinates the two statements of purpose.
+t own = English emphasizes the possessive before grip.
+
+@ 15:20
+HE: וַיֹּצֵא֩ מְנַחֵ֨ם אֶת־הַכֶּ֜סֶף עַל־יִשְׂרָאֵ֗ל עַ֚ל כָּל־גִּבּוֹרֵ֣י הַחַ֔יִל לָתֵת֙ לְמֶ֣לֶךְ אַשּׁ֔וּר חֲמִשִּׁ֧ים שְׁקָלִ֛ים כֶּ֖סֶף לְאִ֣ישׁ אֶחָ֑ד וַיָּ֙שָׁב֙ מֶ֣לֶךְ אַשּׁ֔וּר וְלֹא־עָ֥מַד שָׁ֖ם בָּאָֽרֶץ׃
+TOK: 0:וַיֹּצֵא֩ 1:מְנַחֵ֨ם 2:אֶת־ 3:הַכֶּ֜סֶף 4:עַל־ 5:יִשְׂרָאֵ֗ל 6:עַ֚ל 7:כָּל־ 8:גִּבּוֹרֵ֣י 9:הַחַ֔יִל 10:לָתֵת֙ 11:לְמֶ֣לֶךְ 12:אַשּׁ֔וּר 13:חֲמִשִּׁ֧ים 14:שְׁקָלִ֛ים 15:כֶּ֖סֶף 16:לְאִ֣ישׁ 17:אֶחָ֑ד 18:וַיָּ֙שָׁב֙ 19:מֶ֣לֶךְ 20:אַשּׁ֔וּר 21:וְלֹא־ 22:עָ֥מַד 23:שָׁ֖ם 24:בָּאָֽרֶץ׃
+EN: Menahem exacted this money from#0 each#0 of#0 the#0 wealthy men of#1 Israel—fifty shekels of#2 silver from#1 each#1 man—to#0 give to#1 the#1 king#0 of#3 Assyria#0. So the#2 king#1 of#4 Assyria#1 withdrew and did not remain in the#3 land.
+g 0 = exacted
+g 1 = Menahem
+g 4 6 = from#0
+g 5 = of#1 Israel
+g 7 = each#0
+g 10 = to#0 give
+g 11 = to#1 the king
+g 12 = of#3 Assyria
+g 13 = fifty
+g 14 = shekels
+g 15 = of#2 silver
+g 18 = So + withdrew
+g 19 = the#2 king
+g 20 = of#4 Assyria
+g 24 = in the land
+g 3 = money
+g 8 9 = of#0 the wealthy men
+g 16 = from#1 + man
+g 17 = each#1
+g 21 = and + not
+g 22 = did + remain
+s 2 = The direct-object marker has no separate English word.
+s 23 = English states the location as in the land.
+t this = English supplies the demonstrative preceding the money.
+
+@ 15:21
+HE: וְיֶ֛תֶר דִּבְרֵ֥י מְנַחֵ֖ם וְכָל־אֲשֶׁ֣ר עָשָׂ֑ה הֲלוֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:מְנַחֵ֖ם 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:הֲלוֹא־ 7:הֵ֣ם 8:כְּתוּבִ֗ים 9:עַל־ 10:סֵ֛פֶר 11:דִּבְרֵ֥י 12:הַיָּמִ֖ים 13:לְמַלְכֵ֥י 14:יִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Menahem, along with all his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Israel?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Menahem
+g 3 = along with all
+g 9 = in
+g 10 = the#2 Book
+g 13 = of#3 the Kings
+g 14 = of#4 Israel
+g 5 = his accomplishments
+g 6 = not
+g 7 = they
+g 8 = are + written
+g 11 12 = of#2 the Chronicles
+s 4 = English gives the account as a recast noun.
+
+@ 15:22
+HE: וַיִּשְׁכַּ֥ב מְנַחֵ֖ם עִם־אֲבֹתָ֑יו וַיִּמְלֹ֛ךְ פְּקַחְיָ֥ה בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֥ב 1:מְנַחֵ֖ם 2:עִם־ 3:אֲבֹתָ֑יו 4:וַיִּמְלֹ֛ךְ 5:פְּקַחְיָ֥ה 6:בְנ֖וֹ 7:תַּחְתָּֽיו׃
+EN: And Menahem rested with his#0 fathers, and his#1 son Pekahiah reigned in his#2 place.
+g 0 = And + rested
+g 1 = Menahem
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and + reigned
+g 5 = Pekahiah
+g 6 = his#1 son
+g 7 = in his place
+
+@ 15:23
+HE: בִּשְׁנַת֙ חֲמִשִּׁ֣ים שָׁנָ֔ה לַעֲזַרְיָ֖ה מֶ֣לֶךְ יְהוּדָ֑ה מָ֠לַךְ פְּקַֽחְיָ֨ה בֶן־מְנַחֵ֧ם עַל־יִשְׂרָאֵ֛ל בְּשֹׁמְר֖וֹן שְׁנָתָֽיִם׃
+TOK: 0:בִּשְׁנַת֙ 1:חֲמִשִּׁ֣ים 2:שָׁנָ֔ה 3:לַעֲזַרְיָ֖ה 4:מֶ֣לֶךְ 5:יְהוּדָ֑ה 6:מָ֠לַךְ 7:פְּקַֽחְיָ֨ה 8:בֶן־ 9:מְנַחֵ֧ם 10:עַל־ 11:יִשְׂרָאֵ֛ל 12:בְּשֹׁמְר֖וֹן 13:שְׁנָתָֽיִם׃
+EN: In the fiftieth year of#0 Azariah’s reign over Judah, Pekahiah son of#1 Menahem became king of#2 Israel and reigned in Samaria two years.
+g 0 = In + year
+g 1 = the fiftieth
+g 3 = of#0 Azariah’s
+g 4 = reign
+g 5 = over Judah
+g 7 = Pekahiah
+g 8 = son
+g 9 = of#1 Menahem
+g 10 = of#2
+g 11 = Israel
+g 13 = two years
+g 6 = became king + reigned
+g 12 = in Samaria
+s 2 = English states the regnal time unit once.
+t and = English coordinates the two reign clauses.
+
+@ 15:24
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה לֹ֣א סָ֗ר מֵֽחַטֹּאות֙ יָרָבְעָ֣ם בֶּן־נְבָ֔ט אֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:לֹ֣א 5:סָ֗ר 6:מֵֽחַטֹּאות֙ 7:יָרָבְעָ֣ם 8:בֶּן־ 9:נְבָ֔ט 10:אֲשֶׁ֥ר 11:הֶחֱטִ֖יא 12:אֶת־ 13:יִשְׂרָאֵֽל׃
+EN: And he did#0 evil in the#0 sight of#0 the#1 LORD and did#1 not turn away from the#2 sins that Jeroboam son of#1 Nebat had caused Israel to commit.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of#0 the LORD
+g 7 = Jeroboam
+g 8 = son
+g 9 = of#1 Nebat
+g 4 = not
+g 5 = did#1 + turn away
+g 6 = from the sins
+g 10 = that
+g 11 = had caused + to commit
+g 13 = Israel
+s 12 = The direct-object marker has no separate English word.
+t and = English supplies the conjunction before the description of the conduct.
+
+@ 15:25
+HE: וַיִּקְשֹׁ֣ר עָלָיו֩ פֶּ֨קַח בֶּן־רְמַלְיָ֜הוּ שָׁלִישׁ֗וֹ וַיַּכֵּ֨הוּ בְשֹׁמְר֜וֹן בְּאַרְמ֤וֹן בֵּית־מלך אֶת־אַרְגֹּ֣ב וְאֶת־הָאַרְיֵ֔ה וְעִמּ֛וֹ חֲמִשִּׁ֥ים אִ֖ישׁ מִבְּנֵ֣י גִלְעָדִ֑ים וַיְמִיתֵ֖הוּ וַיִּמְלֹ֥ךְ תַּחְתָּֽיו׃
+TOK: 0:וַיִּקְשֹׁ֣ר 1:עָלָיו֩ 2:פֶּ֨קַח 3:בֶּן־ 4:רְמַלְיָ֜הוּ 5:שָׁלִישׁ֗וֹ 6:וַיַּכֵּ֨הוּ 7:בְשֹׁמְר֜וֹן 8:בְּאַרְמ֤וֹן 9:בֵּית־ 10:מלך 11:אֶת־ 12:אַרְגֹּ֣ב 13:וְאֶת־ 14:הָאַרְיֵ֔ה 15:וְעִמּ֛וֹ 16:חֲמִשִּׁ֥ים 17:אִ֖ישׁ 18:מִבְּנֵ֣י 19:גִלְעָדִ֑ים 20:וַיְמִיתֵ֖הוּ 21:וַיִּמְלֹ֥ךְ 22:תַּחְתָּֽיו׃
+EN: Then his#0 officer, Pekah#0 son of#0 Remaliah, conspired against him along with Argob, Arieh, and#0 fifty men of#1 Gilead. And at the#0 citadel of#2 the#1 king’s palace in#0 Samaria, Pekah#1 struck down and#1 killed Pekahiah and#2 reigned in#1 his#1 place.
+g 1 = against him
+g 2 = Pekah#0
+g 3 = son
+g 4 = of#0 Remaliah
+g 7 = in#0 Samaria
+g 11 = along with
+g 12 = Argob
+g 14 = Arieh
+g 15 = and#0
+g 16 = fifty
+g 17 = men
+g 18 = of#1
+g 19 = Gilead
+g 20 = and#1 killed
+g 21 = and#2 reigned
+g 22 = in#1 his place
+g 0 = Then + conspired
+g 5 = his#0 officer
+g 6 = And + struck down
+g 8 = at the citadel
+g 9 = of#2 + palace
+g 10 = the#1 king’s
+s 13 = English uses punctuation at the second associating preposition in the list.
+t Pekah#1 = English names the implicit subject of the attack.
+t Pekahiah = English names the person indicated by the object suffix.
+
+@ 15:26
+HE: וְיֶ֛תֶר דִּבְרֵ֥י פְקַחְיָ֖ה וְכָל־אֲשֶׁ֣ר עָשָׂ֑ה הִנָּ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:פְקַחְיָ֖ה 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:הִנָּ֣ם 7:כְּתוּבִ֗ים 8:עַל־ 9:סֵ֛פֶר 10:דִּבְרֵ֥י 11:הַיָּמִ֖ים 12:לְמַלְכֵ֥י 13:יִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Pekahiah, along with all his accomplishments, they are indeed written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Israel.
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Pekahiah
+g 3 = along with all
+g 8 = in
+g 9 = the#2 Book
+g 12 = of#3 the Kings
+g 13 = of#4 Israel
+g 5 = his accomplishments
+g 6 = they + indeed
+g 7 = are + written
+g 10 11 = of#2 the Chronicles
+s 4 = English recasts the relative clause as a noun phrase.
+
+@ 15:27
+HE: בִּשְׁנַ֨ת חֲמִשִּׁ֤ים וּשְׁתַּ֙יִם֙ שָׁנָ֔ה לַעֲזַרְיָ֖ה מֶ֣לֶךְ יְהוּדָ֑ה מָ֠לַךְ פֶּ֣קַח בֶּן־רְמַלְיָ֧הוּ עַל־יִשְׂרָאֵ֛ל בְּשֹׁמְר֖וֹן עֶשְׂרִ֥ים שָׁנָֽה׃
+TOK: 0:בִּשְׁנַ֨ת 1:חֲמִשִּׁ֤ים 2:וּשְׁתַּ֙יִם֙ 3:שָׁנָ֔ה 4:לַעֲזַרְיָ֖ה 5:מֶ֣לֶךְ 6:יְהוּדָ֑ה 7:מָ֠לַךְ 8:פֶּ֣קַח 9:בֶּן־ 10:רְמַלְיָ֧הוּ 11:עַל־ 12:יִשְׂרָאֵ֛ל 13:בְּשֹׁמְר֖וֹן 14:עֶשְׂרִ֥ים 15:שָׁנָֽה׃
+EN: In the fifty-second year of#0 Azariah’s reign over Judah, Pekah son of#1 Remaliah became king of#2 Israel, and he reigned in Samaria twenty years.
+g 0 = In + year
+g 4 = of#0 Azariah’s
+g 5 = reign
+g 6 = over Judah
+g 8 = Pekah
+g 9 = son
+g 10 = of#1 Remaliah
+g 11 = of#2
+g 12 = Israel
+g 13 = in Samaria
+g 14 = twenty
+g 15 = years
+g 1 2 = the fifty-second
+g 7 = became king + he reigned
+s 3 = English states the time unit once in the regnal opening.
+t and = English coordinates the recast reign clauses.
+
+@ 15:28
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה לֹ֣א סָ֗ר מִן־חַטֹּאות֙ יָרָבְעָ֣ם בֶּן־נְבָ֔ט אֲשֶׁ֥ר הֶחֱטִ֖יא אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:לֹ֣א 5:סָ֗ר 6:מִן־ 7:חַטֹּאות֙ 8:יָרָבְעָ֣ם 9:בֶּן־ 10:נְבָ֔ט 11:אֲשֶׁ֥ר 12:הֶחֱטִ֖יא 13:אֶת־ 14:יִשְׂרָאֵֽל׃
+EN: And he did#0 evil in the#0 sight of#0 the#1 LORD and did#1 not turn away from the#2 sins that Jeroboam son of#1 Nebat had caused Israel to commit.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of#0 the LORD
+g 6 = from
+g 8 = Jeroboam
+g 9 = son
+g 10 = of#1 Nebat
+g 4 = not
+g 5 = did#1 + turn away
+g 7 = the#2 sins
+g 11 = that
+g 12 = had caused + to commit
+g 14 = Israel
+s 13 = The direct-object marker has no separate English word.
+t and = English supplies the conjunction before the description of the conduct.
+
+@ 15:29
+HE: בִּימֵ֞י פֶּ֣קַח מֶֽלֶךְ־יִשְׂרָאֵ֗ל בָּא֮ תִּגְלַ֣ת פִּלְאֶסֶר֮ מֶ֣לֶךְ אַשּׁוּר֒ וַיִּקַּ֣ח אֶת־עִיּ֡וֹן וְאֶת־אָבֵ֣ל בֵּֽית־מַעֲכָ֡ה וְאֶת־יָ֠נוֹחַ וְאֶת־קֶ֨דֶשׁ וְאֶת־חָצ֤וֹר וְאֶת־הַגִּלְעָד֙ וְאֶת־הַגָּלִ֔ילָה כֹּ֖ל אֶ֣רֶץ נַפְתָּלִ֑י וַיַּגְלֵ֖ם אַשּֽׁוּרָה׃
+TOK: 0:בִּימֵ֞י 1:פֶּ֣קַח 2:מֶֽלֶךְ־ 3:יִשְׂרָאֵ֗ל 4:בָּא֮ 5:תִּגְלַ֣ת 6:פִּלְאֶסֶר֮ 7:מֶ֣לֶךְ 8:אַשּׁוּר֒ 9:וַיִּקַּ֣ח 10:אֶת־ 11:עִיּ֡וֹן 12:וְאֶת־ 13:אָבֵ֣ל 14:בֵּֽית־ 15:מַעֲכָ֡ה 16:וְאֶת־ 17:יָ֠נוֹחַ 18:וְאֶת־ 19:קֶ֨דֶשׁ 20:וְאֶת־ 21:חָצ֤וֹר 22:וְאֶת־ 23:הַגִּלְעָד֙ 24:וְאֶת־ 25:הַגָּלִ֔ילָה 26:כֹּ֖ל 27:אֶ֣רֶץ 28:נַפְתָּלִ֑י 29:וַיַּגְלֵ֖ם 30:אַשּֽׁוּרָה׃
+EN: In the#0 days of#0 Pekah king#0 of#1 Israel, Tiglath-pileser king#1 of#2 Assyria#0 came and#0 captured Ijon, Abel-beth-maacah, Janoah, Kedesh, Hazor, Gilead, and#1 Galilee, including all the#1 land of#3 Naphtali, and#2 he took the#2 people as captives to Assyria#1.
+g 0 = In the days
+g 1 = of#0 Pekah
+g 2 = king#0
+g 3 = of#1 Israel
+g 4 = came
+g 5 6 = Tiglath-pileser
+g 7 = king#1
+g 8 = of#2 Assyria
+g 9 = and#0 captured
+g 11 = Ijon
+g 17 = Janoah
+g 19 = Kedesh
+g 21 = Hazor
+g 23 = Gilead
+g 24 = and#1
+g 25 = Galilee
+g 27 = the#1 land
+g 28 = of#3 Naphtali
+g 30 = to Assyria
+g 13 14 15 = Abel-beth-maacah
+g 26 = all
+g 29 = and#2 he took + as captives
+s 10 12 16 18 20 22 = These object and list markers have no separate English words.
+t including = English introduces the more inclusive geographic description.
+t the#2 people = English identifies the persons indicated by the deporting verb's object suffix.
+
+@ 15:30
+HE: וַיִּקְשָׁר־קֶ֜שֶׁר הוֹשֵׁ֣עַ בֶּן־אֵלָ֗ה עַל־פֶּ֙קַח֙ בֶּן־רְמַלְיָ֔הוּ וַיַּכֵּ֙הוּ֙ וַיְמִיתֵ֔הוּ וַיִּמְלֹ֖ךְ תַּחְתָּ֑יו בִּשְׁנַ֣ת עֶשְׂרִ֔ים לְיוֹתָ֖ם בֶּן־עֻזִיָּֽה׃
+TOK: 0:וַיִּקְשָׁר־ 1:קֶ֜שֶׁר 2:הוֹשֵׁ֣עַ 3:בֶּן־ 4:אֵלָ֗ה 5:עַל־ 6:פֶּ֙קַח֙ 7:בֶּן־ 8:רְמַלְיָ֔הוּ 9:וַיַּכֵּ֙הוּ֙ 10:וַיְמִיתֵ֔הוּ 11:וַיִּמְלֹ֖ךְ 12:תַּחְתָּ֑יו 13:בִּשְׁנַ֣ת 14:עֶשְׂרִ֔ים 15:לְיוֹתָ֖ם 16:בֶּן־ 17:עֻזִיָּֽה׃
+EN: Then Hoshea#0 son#0 of#0 Elah led a conspiracy against Pekah#0 son#1 of#1 Remaliah. In the twentieth year of#2 Jotham son#2 of#3 Uzziah, Hoshea#1 attacked Pekah#1, killed him, and reigned in his place.
+g 0 = Then + led
+g 1 = a conspiracy
+g 2 = Hoshea#0
+g 3 = son#0
+g 4 = of#0 Elah
+g 5 = against
+g 6 = Pekah#0
+g 7 = son#1
+g 8 = of#1 Remaliah
+g 9 = attacked
+g 10 = killed him
+g 11 = and reigned
+g 12 = in his place
+g 13 = In + year
+g 14 = the twentieth
+g 15 = of#2 Jotham
+g 16 = son#2
+g 17 = of#3 Uzziah
+t Hoshea#1 = English repeats the name of the implicit attacker.
+t Pekah#1 = English repeats the name indicated by the object suffix.
+
+@ 15:31
+HE: וְיֶ֥תֶר דִּבְרֵי־פֶ֖קַח וְכָל־אֲשֶׁ֣ר עָשָׂ֑ה הִנָּ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֥תֶר 1:דִּבְרֵי־ 2:פֶ֖קַח 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:הִנָּ֣ם 7:כְּתוּבִ֗ים 8:עַל־ 9:סֵ֛פֶר 10:דִּבְרֵ֥י 11:הַיָּמִ֖ים 12:לְמַלְכֵ֥י 13:יִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Pekah, along with all his accomplishments, they are indeed written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Israel.
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Pekah
+g 3 = along with all
+g 8 = in
+g 9 = the#2 Book
+g 12 = of#3 the Kings
+g 13 = of#4 Israel
+g 5 = his accomplishments
+g 6 = they + indeed
+g 7 = are + written
+g 10 11 = of#2 the Chronicles
+s 4 = English recasts the relative clause as a noun phrase.
+
+@ 15:32
+HE: בִּשְׁנַ֣ת שְׁתַּ֔יִם לְפֶ֥קַח בֶּן־רְמַלְיָ֖הוּ מֶ֣לֶךְ יִשְׂרָאֵ֑ל מָלַ֛ךְ יוֹתָ֥ם בֶּן־עֻזִיָּ֖הוּ מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:בִּשְׁנַ֣ת 1:שְׁתַּ֔יִם 2:לְפֶ֥קַח 3:בֶּן־ 4:רְמַלְיָ֖הוּ 5:מֶ֣לֶךְ 6:יִשְׂרָאֵ֑ל 7:מָלַ֛ךְ 8:יוֹתָ֥ם 9:בֶּן־ 10:עֻזִיָּ֖הוּ 11:מֶ֥לֶךְ 12:יְהוּדָֽה׃
+EN: In the#0 second year of#0 the#1 reign of#1 Pekah son#0 of#2 Remaliah over Israel, Jotham son#1 of#3 Uzziah became king of#4 Judah.
+g 0 = In + year
+g 1 = the#0 second
+g 2 = of#1 Pekah
+g 3 = son#0
+g 4 = of#2 Remaliah
+g 5 = of#0 the reign
+g 6 = over Israel
+g 8 = Jotham
+g 9 = son#1
+g 10 = of#3 Uzziah
+g 12 = of#4 Judah
+g 7 11 = became king
+
+@ 15:33
+HE: בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ הָיָ֣ה בְמָלְכ֔וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ יְרוּשָׁ֖א בַּת־צָדֽוֹק׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וְחָמֵ֤שׁ 3:שָׁנָה֙ 4:הָיָ֣ה 5:בְמָלְכ֔וֹ 6:וְשֵׁשׁ־ 7:עֶשְׂרֵ֣ה 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:יְרוּשָׁ֖א 14:בַּת־ 15:צָדֽוֹק׃
+EN: He was#0 twenty-five years#0 old when he#0 became king, and he#1 reigned in Jerusalem sixteen years#1. His mother’s name was#1 Jerusha daughter of Zadok.
+g 4 = He was
+g 5 = when he became king
+g 6 7 = sixteen
+g 8 = years#1
+g 9 = and he reigned
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 13 = Jerusha
+g 14 = daughter
+g 15 = of Zadok
+g 1 2 = twenty-five
+g 3 = years#0
+s 0 = English gives the age through the year unit.
+t old = English supplies the age adjective.
+t was#1 = English supplies the copula before the name.
+
+@ 15:34
+HE: וַיַּ֥עַשׂ הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֧ל אֲשֶׁר־עָשָׂ֛ה עֻזִיָּ֥הוּ אָבִ֖יו עָשָֽׂה׃
+TOK: 0:וַיַּ֥עַשׂ 1:הַיָּשָׁ֖ר 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֧ל 5:אֲשֶׁר־ 6:עָשָׂ֛ה 7:עֻזִיָּ֥הוּ 8:אָבִ֖יו 9:עָשָֽׂה׃
+EN: And he did what was right in the#0 eyes of the#1 LORD, just as his father Uzziah had done.
+g 0 = And he did
+g 1 = right
+g 2 = in the eyes
+g 3 = of the LORD
+g 4 = just as
+g 6 = had done
+g 7 = Uzziah
+g 8 = his father
+s 5 = English leaves the relative marker implicit in the comparison.
+s 9 = English states the act once in the first clause.
+t what was = English supplies the relative form and copula before right.
+
+@ 15:35
+HE: רַ֤ק הַבָּמוֹת֙ לֹ֣א סָ֔רוּ ע֗וֹד הָעָ֛ם מְזַבְּחִ֥ים וּֽמְקַטְּרִ֖ים בַּבָּמ֑וֹת ה֗וּא בָּנָ֛ה אֶת־שַׁ֥עַר בֵּית־יְהוָ֖ה הָעֶלְיֽוֹן׃
+TOK: 0:רַ֤ק 1:הַבָּמוֹת֙ 2:לֹ֣א 3:סָ֔רוּ 4:ע֗וֹד 5:הָעָ֛ם 6:מְזַבְּחִ֥ים 7:וּֽמְקַטְּרִ֖ים 8:בַּבָּמ֑וֹת 9:ה֗וּא 10:בָּנָ֛ה 11:אֶת־ 12:שַׁ֥עַר 13:בֵּית־ 14:יְהוָ֖ה 15:הָעֶלְיֽוֹן׃
+EN: Nevertheless, the#0 high places were not taken away; the#1 people continued sacrificing and burning incense there.  Jotham rebuilt the#2 Upper Gate of#0 the#3 house of#1 the#4 LORD.
+g 0 = Nevertheless
+g 1 = the#0 high places
+g 4 = continued
+g 5 = the#1 people
+g 6 = sacrificing
+g 7 = and burning incense
+g 8 = there
+g 9 = Jotham
+g 10 = rebuilt
+g 13 = of#0 the house
+g 14 = of#1 the LORD
+g 2 = not
+g 3 = were + taken away
+g 12 = the#2 + Gate
+g 15 = Upper
+s 11 = The direct-object marker has no separate English word.
+
+@ 15:36
+HE: וְיֶ֛תֶר דִּבְרֵ֥י יוֹתָ֖ם אֲשֶׁ֣ר עָשָׂ֑ה הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:יוֹתָ֖ם 3:אֲשֶׁ֣ר 4:עָשָׂ֑ה 5:הֲלֹא־ 6:הֵ֣ם 7:כְּתוּבִ֗ים 8:עַל־ 9:סֵ֛פֶר 10:דִּבְרֵ֥י 11:הַיָּמִ֖ים 12:לְמַלְכֵ֥י 13:יְהוּדָֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Jotham, along with his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Judah?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Jotham
+g 5 = not
+g 6 = they
+g 8 = in
+g 9 = the#2 Book
+g 12 = of#3 the Kings
+g 13 = of#4 Judah
+g 4 = his accomplishments
+g 7 = are + written
+g 10 11 = of#2 the Chronicles
+s 3 = English gives the relative clause as a noun phrase.
+t along with = English supplies the introductory conjunction before the accomplishments.
+
+@ 15:37
+HE: בַּיָּמִ֣ים הָהֵ֔ם הֵחֵ֣ל יְהוָ֗ה לְהַשְׁלִ֙יחַ֙ בִּֽיהוּדָ֔ה רְצִ֖ין מֶ֣לֶךְ אֲרָ֑ם וְאֵ֖ת פֶּ֥קַח בֶּן־רְמַלְיָֽהוּ׃
+TOK: 0:בַּיָּמִ֣ים 1:הָהֵ֔ם 2:הֵחֵ֣ל 3:יְהוָ֗ה 4:לְהַשְׁלִ֙יחַ֙ 5:בִּֽיהוּדָ֔ה 6:רְצִ֖ין 7:מֶ֣לֶךְ 8:אֲרָ֑ם 9:וְאֵ֖ת 10:פֶּ֥קַח 11:בֶּן־ 12:רְמַלְיָֽהוּ׃
+EN: (In those days the LORD began to send Rezin king of#0 Aram and Pekah son of#1 Remaliah against Judah.)
+g 0 = In + days
+g 1 = those
+g 2 = began
+g 3 = the LORD
+g 4 = to send
+g 5 = against Judah
+g 6 = Rezin
+g 7 = king
+g 8 = of#0 Aram
+g 9 = and
+g 10 = Pekah
+g 11 = son
+g 12 = of#1 Remaliah
+
+@ 15:38
+HE: וַיִּשְׁכַּ֤ב יוֹתָם֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵר֙ עִם־אֲבֹתָ֔יו בְּעִ֖יר דָּוִ֣ד אָבִ֑יו וַיִּמְלֹ֛ךְ אָחָ֥ז בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:יוֹתָם֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּקָּבֵר֙ 5:עִם־ 6:אֲבֹתָ֔יו 7:בְּעִ֖יר 8:דָּוִ֣ד 9:אָבִ֑יו 10:וַיִּמְלֹ֛ךְ 11:אָחָ֥ז 12:בְּנ֖וֹ 13:תַּחְתָּֽיו׃
+EN: And#0 Jotham rested with#0 his#0 fathers and was buried with#1 them in#0 the City of David his#1 father. And#1 his#2 son Ahaz reigned in#1 his#3 place.
+g 0 = And#0 + rested
+g 1 = Jotham
+g 2 = with#0
+g 3 = his#0 fathers
+g 4 = and was buried
+g 5 = with#1
+g 6 = them
+g 7 = in#0 the City
+g 8 = of David
+g 9 = his#1 father
+g 10 = And#1 + reigned
+g 11 = Ahaz
+g 12 = his#2 son
+g 13 = in#1 his place

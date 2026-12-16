@@ -1,0 +1,399 @@
+# Old Testament BSB review: Leviticus 24
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 24:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 24:2
+HE: צַ֞ו אֶת־בְּנֵ֣י יִשְׂרָאֵ֗ל וְיִקְח֨וּ אֵלֶ֜יךָ שֶׁ֣מֶן זַ֥יִת זָ֛ךְ כָּתִ֖ית לַמָּא֑וֹר לְהַעֲלֹ֥ת נֵ֖ר תָּמִֽיד׃
+TOK: 0:צַ֞ו 1:אֶת־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֗ל 4:וְיִקְח֨וּ 5:אֵלֶ֜יךָ 6:שֶׁ֣מֶן 7:זַ֥יִת 8:זָ֛ךְ 9:כָּתִ֖ית 10:לַמָּא֑וֹר 11:לְהַעֲלֹ֥ת 12:נֵ֖ר 13:תָּמִֽיד׃
+EN: “Command the#0 Israelites to#0 bring you pure oil of pressed olives for the#1 light, to#1 keep the#2 lamps burning continually.
+g 0 = Command
+g 4 = to#0 bring
+g 5 = you
+g 6 = oil
+g 8 = pure
+g 10 = for the light
+g 13 = continually
+g 2 3 = the#0 Israelites
+g 7 = of + olives
+g 9 = pressed
+g 11 = to#1 keep + burning
+g 12 = the#2 lamps
+s 1 = The object marker has no English counterpart.
+
+@ 24:3
+HE: מִחוּץ֩ לְפָרֹ֨כֶת הָעֵדֻ֜ת בְּאֹ֣הֶל מוֹעֵ֗ד יַעֲרֹךְ֩ אֹת֨וֹ אַהֲרֹ֜ן מֵעֶ֧רֶב עַד־בֹּ֛קֶר לִפְנֵ֥י יְהוָ֖ה תָּמִ֑יד חֻקַּ֥ת עוֹלָ֖ם לְדֹרֹֽתֵיכֶֽם׃
+TOK: 0:מִחוּץ֩ 1:לְפָרֹ֨כֶת 2:הָעֵדֻ֜ת 3:בְּאֹ֣הֶל 4:מוֹעֵ֗ד 5:יַעֲרֹךְ֩ 6:אֹת֨וֹ 7:אַהֲרֹ֜ן 8:מֵעֶ֧רֶב 9:עַד־ 10:בֹּ֛קֶר 11:לִפְנֵ֥י 12:יְהוָ֖ה 13:תָּמִ֑יד 14:חֻקַּ֥ת 15:עוֹלָ֖ם 16:לְדֹרֹֽתֵיכֶֽם׃
+EN: Outside the#0 veil of#0 the#1 Testimony in the#2 Tent of#1 Meeting, Aaron is#0 to#0 tend the#3 lamps continually before the#4 LORD from evening until morning. This is#1 to#1 be a permanent statute for the#5 generations to#2 come.
+g 0 = Outside
+g 1 = the#0 veil
+g 2 = of#0 the Testimony
+g 3 = in the Tent
+g 4 = of#1 Meeting
+g 5 = is#0 to tend
+g 6 = the#3 lamps
+g 7 = Aaron
+g 8 = from evening
+g 9 = until
+g 10 = morning
+g 11 = before
+g 12 = the#4 LORD
+g 13 = continually
+g 16 = for the generations to come
+g 14 = a + statute
+g 15 = permanent
+t This is to be = BSB supplies the subject and copula for the statute.
+
+@ 24:4
+HE: עַ֚ל הַמְּנֹרָ֣ה הַטְּהֹרָ֔ה יַעֲרֹ֖ךְ אֶת־הַנֵּר֑וֹת לִפְנֵ֥י יְהוָ֖ה תָּמִֽיד׃
+TOK: 0:עַ֚ל 1:הַמְּנֹרָ֣ה 2:הַטְּהֹרָ֔ה 3:יַעֲרֹ֖ךְ 4:אֶת־ 5:הַנֵּר֑וֹת 6:לִפְנֵ֥י 7:יְהוָ֖ה 8:תָּמִֽיד׃
+EN: He shall tend the#0 lamps on the#1 pure gold lampstand before the#2 LORD continually.
+g 0 = on
+g 3 = He shall tend
+g 5 = the#0 lamps
+g 6 = before
+g 7 = the#2 LORD
+g 8 = continually
+g 1 = the#1 + lampstand
+g 2 = pure
+s 4 = The object marker has no English counterpart.
+t gold = BSB identifies the material from the lampstand instructions.
+
+@ 24:5
+HE: וְלָקַחְתָּ֣ סֹ֔לֶת וְאָפִיתָ֣ אֹתָ֔הּ שְׁתֵּ֥ים עֶשְׂרֵ֖ה חַלּ֑וֹת שְׁנֵי֙ עֶשְׂרֹנִ֔ים יִהְיֶ֖ה הַֽחַלָּ֥ה הָאֶחָֽת׃
+TOK: 0:וְלָקַחְתָּ֣ 1:סֹ֔לֶת 2:וְאָפִיתָ֣ 3:אֹתָ֔הּ 4:שְׁתֵּ֥ים 5:עֶשְׂרֵ֖ה 6:חַלּ֑וֹת 7:שְׁנֵי֙ 8:עֶשְׂרֹנִ֔ים 9:יִהְיֶ֖ה 10:הַֽחַלָּ֥ה 11:הָאֶחָֽת׃
+EN: You are also to take fine flour and bake twelve loaves, using two-tenths of an ephah for each loaf,
+g 0 = You are also to take
+g 1 = fine flour
+g 2 = and bake
+g 4 5 = twelve
+g 6 = loaves
+g 9 = using
+g 10 = loaf
+g 11 = for each
+g 7 = two
+g 8 = tenths of an ephah
+s 3 = BSB gives the baked loaves as the object without repeating the flour as a pronoun.
+
+@ 24:6
+HE: וְשַׂמְתָּ֥ אוֹתָ֛ם שְׁתַּ֥יִם מַֽעֲרָכ֖וֹת שֵׁ֣שׁ הַֽמַּעֲרָ֑כֶת עַ֛ל הַשֻּׁלְחָ֥ן הַטָּהֹ֖ר לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְשַׂמְתָּ֥ 1:אוֹתָ֛ם 2:שְׁתַּ֥יִם 3:מַֽעֲרָכ֖וֹת 4:שֵׁ֣שׁ 5:הַֽמַּעֲרָ֑כֶת 6:עַ֛ל 7:הַשֻּׁלְחָ֥ן 8:הַטָּהֹ֖ר 9:לִפְנֵ֥י 10:יְהוָֽה׃
+EN: and set them in two rows—six per row—on the#0 table of pure gold before the#1 LORD.
+g 1 = them
+g 3 = rows
+g 4 = six
+g 5 = per row
+g 6 = on
+g 7 = the#0 table
+g 9 = before
+g 10 = the#1 LORD
+g 0 = and set + in
+g 2 = two
+g 8 = of pure
+t gold = BSB identifies the material from the table instructions.
+
+@ 24:7
+HE: וְנָתַתָּ֥ עַל־הַֽמַּעֲרֶ֖כֶת לְבֹנָ֣ה זַכָּ֑ה וְהָיְתָ֤ה לַלֶּ֙חֶם֙ לְאַזְכָּרָ֔ה אִשֶּׁ֖ה לַֽיהוָֽה׃
+TOK: 0:וְנָתַתָּ֥ 1:עַל־ 2:הַֽמַּעֲרֶ֖כֶת 3:לְבֹנָ֣ה 4:זַכָּ֑ה 5:וְהָיְתָ֤ה 6:לַלֶּ֙חֶם֙ 7:לְאַזְכָּרָ֔ה 8:אִשֶּׁ֖ה 9:לַֽיהוָֽה׃
+EN: And you are to#0 place pure frankincense near each row, so that it may serve as a memorial portion for the#0 bread, an offering made by fire to#1 the#1 LORD.
+g 0 = And you are to place
+g 1 = near
+g 2 = each row
+g 3 = frankincense
+g 4 = pure
+g 5 = so that it may serve
+g 6 = for the bread
+g 7 = as a memorial portion
+g 9 = to#1 the LORD
+g 8 = an offering made by fire
+
+@ 24:8
+HE: בְּי֨וֹם הַשַּׁבָּ֜ת בְּי֣וֹם הַשַּׁבָּ֗ת יַֽעַרְכֶ֛נּוּ לִפְנֵ֥י יְהוָ֖ה תָּמִ֑יד מֵאֵ֥ת בְּנֵֽי־יִשְׂרָאֵ֖ל בְּרִ֥ית עוֹלָֽם׃
+TOK: 0:בְּי֨וֹם 1:הַשַּׁבָּ֜ת 2:בְּי֣וֹם 3:הַשַּׁבָּ֗ת 4:יַֽעַרְכֶ֛נּוּ 5:לִפְנֵ֥י 6:יְהוָ֖ה 7:תָּמִ֑יד 8:מֵאֵ֥ת 9:בְּנֵֽי־ 10:יִשְׂרָאֵ֖ל 11:בְּרִ֥ית 12:עוֹלָֽם׃
+EN: Every Sabbath day the#0 bread is to be set out before the#1 LORD on behalf of the#2 Israelites as a permanent covenant.
+g 5 = before
+g 6 = the#1 LORD
+g 0 = day
+g 1 = Sabbath
+g 4 = the#0 bread is to be set out // BSB names the referent of the object suffix as its passive subject.
+g 7 = Every
+g 8 = on behalf of
+g 9 10 = the#2 Israelites
+g 11 = as a + covenant
+g 12 = permanent
+s 2 3 = BSB gives the repeated Sabbath reference once.
+
+@ 24:9
+HE: וְהָֽיְתָה֙ לְאַהֲרֹ֣ן וּלְבָנָ֔יו וַאֲכָלֻ֖הוּ בְּמָק֣וֹם קָדֹ֑שׁ כִּ֡י קֹדֶשׁ֩ קָֽדָשִׁ֨ים ה֥וּא ל֛וֹ מֵאִשֵּׁ֥י יְהוָ֖ה חָק־עוֹלָֽם׃
+TOK: 0:וְהָֽיְתָה֙ 1:לְאַהֲרֹ֣ן 2:וּלְבָנָ֔יו 3:וַאֲכָלֻ֖הוּ 4:בְּמָק֣וֹם 5:קָדֹ֑שׁ 6:כִּ֡י 7:קֹדֶשׁ֩ 8:קָֽדָשִׁ֨ים 9:ה֥וּא 10:ל֛וֹ 11:מֵאִשֵּׁ֥י 12:יְהוָ֖ה 13:חָק־ 14:עוֹלָֽם׃
+EN: It belongs to#0 Aaron and his#0 sons, who are to#1 eat it#0 in a#0 holy#0 place; for it#1 is to#2 him a#1 most holy#1 part of the#0 offerings made by fire to#3 the#1 LORD—his#1 portion forever.”
+g 2 = and his sons
+g 6 = for
+g 9 = it#1
+g 10 = to#2 him
+g 13 = portion
+g 14 = forever
+g 0 = It belongs
+g 1 = to#0 Aaron
+g 3 = who are to eat it
+g 4 = in a + place
+g 5 = holy#0
+g 7 8 = a#1 most holy
+g 11 = of the offerings made by fire
+g 12 = to#3 the LORD
+t is = BSB supplies a copula for the material description.
+t part = BSB supplies the relation to the offerings.
+t his#1 = BSB restates the earlier recipient as a possessive.
+
+@ 24:10
+HE: וַיֵּצֵא֙ בֶּן־אִשָּׁ֣ה יִשְׂרְאֵלִ֔ית וְהוּא֙ בֶּן־אִ֣ישׁ מִצְרִ֔י בְּת֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וַיִּנָּצוּ֙ בַּֽמַּחֲנֶ֔ה בֶּ֚ן הַיִּשְׁרְאֵלִ֔ית וְאִ֖ישׁ הַיִּשְׂרְאֵלִֽי׃
+TOK: 0:וַיֵּצֵא֙ 1:בֶּן־ 2:אִשָּׁ֣ה 3:יִשְׂרְאֵלִ֔ית 4:וְהוּא֙ 5:בֶּן־ 6:אִ֣ישׁ 7:מִצְרִ֔י 8:בְּת֖וֹךְ 9:בְּנֵ֣י 10:יִשְׂרָאֵ֑ל 11:וַיִּנָּצוּ֙ 12:בַּֽמַּחֲנֶ֔ה 13:בֶּ֚ן 14:הַיִּשְׁרְאֵלִ֔ית 15:וְאִ֖ישׁ 16:הַיִּשְׂרְאֵלִֽי׃
+EN: Now the#0 son of an#0 Israelite#0 mother and#0 an#1 Egyptian father went out#0 among the#1 Israelites, and#1 a fight broke out#1 in the#2 camp between him and#2 an#2 Israelite#1.
+g 8 = among
+g 9 10 = the#1 Israelites
+g 11 = and#1 a fight broke out
+g 12 = in the camp
+g 0 = Now + went out
+g 1 = the#0 son
+g 2 = of an + mother
+g 3 = Israelite#0
+g 4 = and#0
+g 7 = Egyptian
+g 6 = an#1 + father
+g 13 = him
+g 15 = and#2 + an#2
+g 16 = Israelite#1
+s 5 = The BSB links both parents to the first occurrence of “son.”
+s 14 = The BSB uses a pronoun for the repeated designation.
+t between = BSB supplies a preposition in its description of the fight.
+
+@ 24:11
+HE: וַ֠יִּקֹּב בֶּן־הָֽאִשָּׁ֨ה הַיִּשְׂרְאֵלִ֤ית אֶת־הַשֵּׁם֙ וַיְקַלֵּ֔ל וַיָּבִ֥יאוּ אֹת֖וֹ אֶל־מֹשֶׁ֑ה וְשֵׁ֥ם אִמּ֛וֹ שְׁלֹמִ֥ית בַּת־דִּבְרִ֖י לְמַטֵּה־דָֽן׃
+TOK: 0:וַ֠יִּקֹּב 1:בֶּן־ 2:הָֽאִשָּׁ֨ה 3:הַיִּשְׂרְאֵלִ֤ית 4:אֶת־ 5:הַשֵּׁם֙ 6:וַיְקַלֵּ֔ל 7:וַיָּבִ֥יאוּ 8:אֹת֖וֹ 9:אֶל־ 10:מֹשֶׁ֑ה 11:וְשֵׁ֥ם 12:אִמּ֛וֹ 13:שְׁלֹמִ֥ית 14:בַּת־ 15:דִּבְרִ֖י 16:לְמַטֵּה־ 17:דָֽן׃
+EN: The son of#0 the#0 Israelite woman blasphemed the#1 Name with a curse. So they brought him to Moses. (His mother’s name was Shelomith daughter of#1 Dibri, of#2 the#2 tribe of#3 Dan.)
+g 0 = blasphemed
+g 1 = The son
+g 5 = the#1 Name
+g 6 = with a curse
+g 7 = So they brought
+g 8 = him
+g 9 = to
+g 10 = Moses
+g 11 = name
+g 12 = His mother’s
+g 13 = Shelomith
+g 14 = daughter
+g 15 = of#1 Dibri
+g 16 = of#2 the tribe
+g 17 = of#3 Dan
+g 2 = of#0 the + woman
+g 3 = Israelite
+s 4 = The object marker has no English counterpart.
+t was = BSB supplies the copula in naming the mother.
+
+@ 24:12
+HE: וַיַּנִּיחֻ֖הוּ בַּמִּשְׁמָ֑ר לִפְרֹ֥שׁ לָהֶ֖ם עַל־פִּ֥י יְהוָֽה׃
+TOK: 0:וַיַּנִּיחֻ֖הוּ 1:בַּמִּשְׁמָ֑ר 2:לִפְרֹ֥שׁ 3:לָהֶ֖ם 4:עַל־ 5:פִּ֥י 6:יְהוָֽה׃
+EN: They placed him in custody until the#0 will of the#1 LORD should be made clear to them.
+g 0 = They placed him
+g 1 = in custody
+g 3 = to them
+g 6 = of the LORD
+g 2 = until + should be made clear
+g 4 5 = the#0 will
+
+@ 24:13
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 24:14
+HE: הוֹצֵ֣א אֶת־הַֽמְקַלֵּ֗ל אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וְסָמְכ֧וּ כָֽל־הַשֹּׁמְעִ֛ים אֶת־יְדֵיהֶ֖ם עַל־רֹאשׁ֑וֹ וְרָגְמ֥וּ אֹת֖וֹ כָּל־הָעֵדָֽה׃
+TOK: 0:הוֹצֵ֣א 1:אֶת־ 2:הַֽמְקַלֵּ֗ל 3:אֶל־ 4:מִחוּץ֙ 5:לַֽמַּחֲנֶ֔ה 6:וְסָמְכ֧וּ 7:כָֽל־ 8:הַשֹּׁמְעִ֛ים 9:אֶת־ 10:יְדֵיהֶ֖ם 11:עַל־ 12:רֹאשׁ֑וֹ 13:וְרָגְמ֥וּ 14:אֹת֖וֹ 15:כָּל־ 16:הָעֵדָֽה׃
+EN: “Take the#0 blasphemer outside the#1 camp, and have#0 all who heard him#0 lay their hands on his head; then have#1 the#2 whole assembly stone him#1.
+g 0 = Take
+g 2 = the#0 blasphemer
+g 5 = the#1 camp
+g 8 = who heard
+g 10 = their hands
+g 11 = on
+g 12 = his head
+g 14 = him#1
+g 16 = assembly
+g 3 4 = outside
+g 6 = and have + lay
+g 7 = all
+g 13 = then have + stone
+g 15 = the#2 whole
+s 1 9 = The object markers have no English counterpart.
+t him#0 = BSB supplies the object of hearing.
+
+@ 24:15
+HE: וְאֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל תְּדַבֵּ֣ר לֵאמֹ֑ר אִ֥ישׁ אִ֛ישׁ כִּֽי־יְקַלֵּ֥ל אֱלֹהָ֖יו וְנָשָׂ֥א חֶטְאֽוֹ׃
+TOK: 0:וְאֶל־ 1:בְּנֵ֥י 2:יִשְׂרָאֵ֖ל 3:תְּדַבֵּ֣ר 4:לֵאמֹ֑ר 5:אִ֥ישׁ 6:אִ֛ישׁ 7:כִּֽי־ 8:יְקַלֵּ֥ל 9:אֱלֹהָ֖יו 10:וְנָשָׂ֥א 11:חֶטְאֽוֹ׃
+EN: And you are to tell the#0 Israelites, ‘If anyone curses his#0 God, he shall bear the#1 consequences of his#1 sin.
+g 5 6 = anyone
+g 7 = If
+g 8 = curses
+g 9 = his#0 God
+g 0 = And
+g 1 2 = the#0 Israelites
+g 3 = you are to tell
+g 10 = he shall bear
+g 11 = of his sin
+s 4 = The introductory verb of saying has no separate English after “tell.”
+t the#1 consequences = BSB specifies what it means to bear one's sin.
+
+@ 24:16
+HE: וְנֹקֵ֤ב שֵׁם־יְהוָה֙ מ֣וֹת יוּמָ֔ת רָג֥וֹם יִרְגְּמוּ־ב֖וֹ כָּל־הָעֵדָ֑ה כַּגֵּר֙ כָּֽאֶזְרָ֔ח בְּנָקְבוֹ־שֵׁ֖ם יוּמָֽת׃
+TOK: 0:וְנֹקֵ֤ב 1:שֵׁם־ 2:יְהוָה֙ 3:מ֣וֹת 4:יוּמָ֔ת 5:רָג֥וֹם 6:יִרְגְּמוּ־ 7:ב֖וֹ 8:כָּל־ 9:הָעֵדָ֑ה 10:כַּגֵּר֙ 11:כָּֽאֶזְרָ֔ח 12:בְּנָקְבוֹ־ 13:שֵׁ֖ם 14:יוּמָֽת׃
+EN: Whoever blasphemes#0 the#0 name of the#1 LORD must#0 surely#0 be#0 put#0 to#0 death#0; the#2 whole assembly must#1 surely#1 stone him, whether he#0 is a foreign resident or native; if he#1 blasphemes#1 the#3 Name, he#2 must#2 be#1 put#1 to#1 death#1.
+g 0 = Whoever blasphemes
+g 1 = the#0 name
+g 2 = of the LORD
+g 3 4 = must#0 surely be put to death
+g 5 6 = must#1 surely stone
+g 7 = him
+g 11 = or native
+g 12 = if he blasphemes
+g 13 = the#3 Name
+g 14 = he#2 must be put to death
+g 8 = whole
+g 9 = the#2 + assembly
+g 10 = whether + a foreign resident
+t he#0 is = BSB supplies the subject and copula in the two-part description.
+
+@ 24:17
+HE: וְאִ֕ישׁ כִּ֥י יַכֶּ֖ה כָּל־נֶ֣פֶשׁ אָדָ֑ם מ֖וֹת יוּמָֽת׃
+TOK: 0:וְאִ֕ישׁ 1:כִּ֥י 2:יַכֶּ֖ה 3:כָּל־ 4:נֶ֣פֶשׁ 5:אָדָ֑ם 6:מ֖וֹת 7:יוּמָֽת׃
+EN: And if a man takes the life of anyone else, he must surely be put to death.
+g 6 7 = he must surely be put to death
+g 0 = And + a man
+g 1 = if
+g 2 = takes
+g 3 = anyone
+g 4 = the life
+g 5 = of + else
+
+@ 24:18
+HE: וּמַכֵּ֥ה נֶֽפֶשׁ־בְּהֵמָ֖ה יְשַׁלְּמֶ֑נָּה נֶ֖פֶשׁ תַּ֥חַת נָֽפֶשׁ׃
+TOK: 0:וּמַכֵּ֥ה 1:נֶֽפֶשׁ־ 2:בְּהֵמָ֖ה 3:יְשַׁלְּמֶ֑נָּה 4:נֶ֖פֶשׁ 5:תַּ֥חַת 6:נָֽפֶשׁ׃
+EN: Whoever kills an animal must make restitution—life#0 for life#1.
+g 0 = Whoever kills
+g 2 = an animal
+g 3 = must make restitution
+g 5 = for
+g 4 = life#0
+g 6 = life#1
+s 1 = English “kills an animal” incorporates the reference to animal life without naming it.
+
+@ 24:19
+HE: וְאִ֕ישׁ כִּֽי־יִתֵּ֥ן מ֖וּם בַּעֲמִית֑וֹ כַּאֲשֶׁ֣ר עָשָׂ֔ה כֵּ֖ן יֵעָ֥שֶׂה לּֽוֹ׃
+TOK: 0:וְאִ֕ישׁ 1:כִּֽי־ 2:יִתֵּ֥ן 3:מ֖וּם 4:בַּעֲמִית֑וֹ 5:כַּאֲשֶׁ֣ר 6:עָשָׂ֔ה 7:כֵּ֖ן 8:יֵעָ֥שֶׂה 9:לּֽוֹ׃
+EN: If anyone injures his neighbor, whatever he has done#0 must be done#1 to him:
+g 0 = anyone
+g 1 = If
+g 4 = his neighbor
+g 5 = whatever
+g 6 = he has done
+g 8 = must be done
+g 9 = to him
+g 2 3 = injures
+s 7 = BSB leaves the manner reference implicit after “whatever.”
+
+@ 24:20
+HE: שֶׁ֚בֶר תַּ֣חַת שֶׁ֔בֶר עַ֚יִן תַּ֣חַת עַ֔יִן שֵׁ֖ן תַּ֣חַת שֵׁ֑ן כַּאֲשֶׁ֨ר יִתֵּ֥ן מוּם֙ בָּֽאָדָ֔ם כֵּ֖ן יִנָּ֥תֶן בּֽוֹ׃
+TOK: 0:שֶׁ֚בֶר 1:תַּ֣חַת 2:שֶׁ֔בֶר 3:עַ֚יִן 4:תַּ֣חַת 5:עַ֔יִן 6:שֵׁ֖ן 7:תַּ֣חַת 8:שֵׁ֑ן 9:כַּאֲשֶׁ֨ר 10:יִתֵּ֥ן 11:מוּם֙ 12:בָּֽאָדָ֔ם 13:כֵּ֖ן 14:יִנָּ֥תֶן 15:בּֽוֹ׃
+EN: fracture#0 for#0 fracture#1, eye#0 for#1 eye#1, tooth#0 for#2 tooth#1. Just as he injured the#0 other person, the#1 same must be inflicted on him.
+g 0 = fracture#0
+g 1 = for#0
+g 2 = fracture#1
+g 3 = eye#0
+g 4 = for#1
+g 5 = eye#1
+g 6 = tooth#0
+g 7 = for#2
+g 8 = tooth#1
+g 9 = Just as
+g 12 = the#0 other person
+g 13 = the#1 same
+g 14 = must be inflicted
+g 15 = on him
+g 10 11 = he injured
+
+@ 24:21
+HE: וּמַכֵּ֥ה בְהֵמָ֖ה יְשַׁלְּמֶ֑נָּה וּמַכֵּ֥ה אָדָ֖ם יוּמָֽת׃
+TOK: 0:וּמַכֵּ֥ה 1:בְהֵמָ֖ה 2:יְשַׁלְּמֶ֑נָּה 3:וּמַכֵּ֥ה 4:אָדָ֖ם 5:יוּמָֽת׃
+EN: Whoever kills#0 an animal must#0 make restitution, but whoever kills#1 a man must#1 be put to death.
+g 0 = Whoever kills
+g 1 = an animal
+g 2 = must#0 make restitution
+g 3 = but whoever kills
+g 4 = a man
+g 5 = must#1 be put to death
+
+@ 24:22
+HE: מִשְׁפַּ֤ט אֶחָד֙ יִהְיֶ֣ה לָכֶ֔ם כַּגֵּ֥ר כָּאֶזְרָ֖ח יִהְיֶ֑ה כִּ֛י אֲנִ֥י יְהוָ֖ה אֱלֹהֵיכֶֽם׃
+TOK: 0:מִשְׁפַּ֤ט 1:אֶחָד֙ 2:יִהְיֶ֣ה 3:לָכֶ֔ם 4:כַּגֵּ֥ר 5:כָּאֶזְרָ֖ח 6:יִהְיֶ֑ה 7:כִּ֛י 8:אֲנִ֥י 9:יְהוָ֖ה 10:אֱלֹהֵיכֶֽם׃
+EN: You are to have the#0 same standard of law for#0 the#1 foreign resident and the#2 native; for#1 I am the#3 LORD your God.’”
+g 0 = standard of law
+g 1 = the#0 same
+g 4 = for#0 the foreign resident
+g 7 = for#1
+g 8 = I
+g 9 = the#3 LORD
+g 10 = your God
+g 2 = are to have
+g 3 = You
+g 5 = the#2 native
+s 6 = BSB presents one applicable standard without repeating the verb.
+t and = BSB coordinates equal applications of the law.
+t am = BSB supplies a copula in the divine identification.
+
+@ 24:23
+HE: וַיְדַבֵּ֣ר מֹשֶׁה֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ וַיּוֹצִ֣יאוּ אֶת־הַֽמְקַלֵּ֗ל אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וַיִּרְגְּמ֥וּ אֹת֖וֹ אָ֑בֶן וּבְנֵֽי־יִשְׂרָאֵ֣ל עָשׂ֔וּ כַּֽאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיְדַבֵּ֣ר 1:מֹשֶׁה֮ 2:אֶל־ 3:בְּנֵ֣י 4:יִשְׂרָאֵל֒ 5:וַיּוֹצִ֣יאוּ 6:אֶת־ 7:הַֽמְקַלֵּ֗ל 8:אֶל־ 9:מִחוּץ֙ 10:לַֽמַּחֲנֶ֔ה 11:וַיִּרְגְּמ֥וּ 12:אֹת֖וֹ 13:אָ֑בֶן 14:וּבְנֵֽי־ 15:יִשְׂרָאֵ֣ל 16:עָשׂ֔וּ 17:כַּֽאֲשֶׁ֛ר 18:צִוָּ֥ה 19:יְהוָ֖ה 20:אֶת־ 21:מֹשֶֽׁה׃
+EN: Then Moses#0 spoke to the#0 Israelites#0, and#0 they took the#1 blasphemer outside the#2 camp and#1 stoned him. So the#3 Israelites#1 did as the#4 LORD had commanded Moses#1.
+g 0 = Then + spoke
+g 1 = Moses#0
+g 2 = to
+g 5 = and#0 they took
+g 7 = the#1 blasphemer
+g 8 9 = outside
+g 10 = the#2 camp
+g 11 = and#1 stoned
+g 16 = did
+g 17 = as
+g 18 = had commanded
+g 19 = the#4 LORD
+g 21 = Moses#1
+g 3 4 = the#0 Israelites
+g 12 = him
+g 14 15 = So the Israelites
+s 6 20 = The object markers have no English counterpart.
+s 13 = The means is incorporated into the English verb “stoned.”

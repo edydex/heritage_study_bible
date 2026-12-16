@@ -1,0 +1,385 @@
+# Old Testament BSB review: Job 39
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 39:1
+HE: הֲיָדַ֗עְתָּ עֵ֭ת לֶ֣דֶת יַעֲלֵי־סָ֑לַע חֹלֵ֖ל אַיָּל֣וֹת תִּשְׁמֹֽר׃
+TOK: 0:הֲיָדַ֗עְתָּ 1:עֵ֭ת 2:לֶ֣דֶת 3:יַעֲלֵי־ 4:סָ֑לַע 5:חֹלֵ֖ל 6:אַיָּל֣וֹת 7:תִּשְׁמֹֽר׃
+EN: “Do you#0 know when mountain goats give birth? Have you#1 watched the doe bear her fawn?
+g 0 = Do you know
+g 1 = when
+g 2 = give birth
+g 5 = bear her fawn
+g 6 = the doe
+g 7 = Have you watched
+g 3 4 = mountain goats
+
+@ 39:2
+HE: תִּסְפֹּ֣ר יְרָחִ֣ים תְּמַלֶּ֑אנָה וְ֝יָדַעְתָּ֜ עֵ֣ת לִדְתָּֽנָה׃
+TOK: 0:תִּסְפֹּ֣ר 1:יְרָחִ֣ים 2:תְּמַלֶּ֑אנָה 3:וְ֝יָדַעְתָּ֜ 4:עֵ֣ת 5:לִדְתָּֽנָה׃
+EN: Can you#0 count the#0 months they#0 are pregnant? Do you#1 know the#1 time they#1 give birth?
+g 0 = Can you count
+g 1 = the#0 months
+g 2 = they#0 are pregnant
+g 3 = Do you know
+g 4 = the#1 time
+g 5 = they#1 give birth
+
+@ 39:3
+HE: תִּ֭כְרַעְנָה יַלְדֵיהֶ֣ן תְּפַלַּ֑חְנָה חֶבְלֵיהֶ֥ם תְּשַׁלַּֽחְנָה׃
+TOK: 0:תִּ֭כְרַעְנָה 1:יַלְדֵיהֶ֣ן 2:תְּפַלַּ֑חְנָה 3:חֶבְלֵיהֶ֥ם 4:תְּשַׁלַּֽחְנָה׃
+EN: They crouch down and bring forth their#0 young; they deliver their#1 newborn.
+g 0 = They crouch down
+g 1 = their#0 young
+g 2 = and bring forth
+g 3 = their#1 newborn
+g 4 = they deliver
+
+@ 39:4
+HE: יַחְלְמ֣וּ בְ֭נֵיהֶם יִרְבּ֣וּ בַבָּ֑ר יָ֝צְא֗וּ וְלֹא־שָׁ֥בוּ לָֽמוֹ׃
+TOK: 0:יַחְלְמ֣וּ 1:בְ֭נֵיהֶם 2:יִרְבּ֣וּ 3:בַבָּ֑ר 4:יָ֝צְא֗וּ 5:וְלֹא־ 6:שָׁ֥בוּ 7:לָֽמוֹ׃
+EN: Their young ones thrive and#0 grow up in the open field; they leave and#1 do not return.
+g 0 = thrive
+g 1 = Their young ones
+g 2 = and#0 grow up
+g 3 = in the open field
+g 4 = they leave
+g 5 = and#1 do not
+g 6 = return
+s 7 = English leaves the people or animals to whom they would return implicit.
+
+@ 39:5
+HE: מִֽי־שִׁלַּ֣ח פֶּ֣רֶא חָפְשִׁ֑י וּמֹסְר֥וֹת עָ֝ר֗וֹד מִ֣י פִתֵּֽחַ׃
+TOK: 0:מִֽי־ 1:שִׁלַּ֣ח 2:פֶּ֣רֶא 3:חָפְשִׁ֑י 4:וּמֹסְר֥וֹת 5:עָ֝ר֗וֹד 6:מִ֣י 7:פִתֵּֽחַ׃
+EN: Who#0 set the#0 wild donkey#0 free? Who#1 released the#1 swift donkey#1 from the#2 harness?
+g 0 = Who#0
+g 1 = set
+g 2 = the#0 wild donkey
+g 3 = free
+g 4 = from the harness
+g 5 = the#1 swift donkey
+g 6 = Who#1
+g 7 = released
+
+@ 39:6
+HE: אֲשֶׁר־שַׂ֣מְתִּי עֲרָבָ֣ה בֵית֑וֹ וּֽמִשְׁכְּנוֹתָ֥יו מְלֵֽחָה׃
+TOK: 0:אֲשֶׁר־ 1:שַׂ֣מְתִּי 2:עֲרָבָ֣ה 3:בֵית֑וֹ 4:וּֽמִשְׁכְּנוֹתָ֥יו 5:מְלֵֽחָה׃
+EN: I made the#0 wilderness his#0 home and the#1 salt flats his#1 dwelling.
+g 1 = I made
+g 2 = the#0 wilderness
+g 3 = his#0 home
+g 4 = and + his#1 dwelling
+g 5 = the#1 salt flats
+s 0 = English starts a new sentence without retaining the relative marker.
+
+@ 39:7
+HE: יִ֭שְׂחַק לַהֲמ֣וֹן קִרְיָ֑ה תְּשֻׁא֥וֹת נ֝וֹגֵ֗שׂ לֹ֣א יִשְׁמָֽע׃
+TOK: 0:יִ֭שְׂחַק 1:לַהֲמ֣וֹן 2:קִרְיָ֑ה 3:תְּשֻׁא֥וֹת 4:נ֝וֹגֵ֗שׂ 5:לֹ֣א 6:יִשְׁמָֽע׃
+EN: He scorns the#0 tumult of#0 the#1 city and never hears the#2 shouts of#1 a driver.
+g 0 = He scorns
+g 1 = the#0 tumult
+g 2 = of#0 the city
+g 3 = the#2 shouts
+g 4 = of#1 a driver
+g 5 = and never
+g 6 = hears
+
+@ 39:8
+HE: יְת֣וּר הָרִ֣ים מִרְעֵ֑הוּ וְאַחַ֖ר כָּל־יָר֣וֹק יִדְרֽוֹשׁ׃
+TOK: 0:יְת֣וּר 1:הָרִ֣ים 2:מִרְעֵ֑הוּ 3:וְאַחַ֖ר 4:כָּל־ 5:יָר֣וֹק 6:יִדְרֽוֹשׁ׃
+EN: He roams the mountains for#0 pasture, searching for#1 any green thing.
+g 0 = He roams
+g 1 = the mountains
+g 2 = for#0 pasture
+g 3 = for#1
+g 4 = any
+g 5 = green thing
+g 6 = searching
+
+@ 39:9
+HE: הֲיֹ֣אבֶה רֵּ֣ים עָבְדֶ֑ךָ אִם־יָ֝לִ֗ין עַל־אֲבוּסֶֽךָ׃
+TOK: 0:הֲיֹ֣אבֶה 1:רֵּ֣ים 2:עָבְדֶ֑ךָ 3:אִם־ 4:יָ֝לִ֗ין 5:עַל־ 6:אֲבוּסֶֽךָ׃
+EN: Will#0 the wild ox consent to serve you? Will#1 he stay by your manger at night?
+g 2 = to serve you
+g 5 = by
+g 0 = Will#0 + consent
+g 1 = the wild ox
+g 3 = Will#1
+g 4 = he stay + at night
+g 6 = your manger
+
+@ 39:10
+HE: הֲֽתִקְשָׁר־רֵ֭ים בְּתֶ֣לֶם עֲבֹת֑וֹ אִם־יְשַׂדֵּ֖ד עֲמָקִ֣ים אַחֲרֶֽיךָ׃
+TOK: 0:הֲֽתִקְשָׁר־ 1:רֵ֭ים 2:בְּתֶ֣לֶם 3:עֲבֹת֑וֹ 4:אִם־ 5:יְשַׂדֵּ֖ד 6:עֲמָקִ֣ים 7:אַחֲרֶֽיךָ׃
+EN: Can you#0 hold him to the#0 furrow with a harness? Will he plow the#1 valleys behind you#1?
+g 0 = Can you hold
+g 1 = him
+g 2 = to the furrow
+g 3 = with a harness
+g 6 = the#1 valleys
+g 7 = behind you
+g 4 = Will
+g 5 = he plow
+
+@ 39:11
+HE: הֲֽתִבְטַח־בּ֭וֹ כִּי־רַ֣ב כֹּח֑וֹ וְתַעֲזֹ֖ב אֵלָ֣יו יְגִיעֶֽךָ׃
+TOK: 0:הֲֽתִבְטַח־ 1:בּ֭וֹ 2:כִּי־ 3:רַ֣ב 4:כֹּח֑וֹ 5:וְתַעֲזֹ֖ב 6:אֵלָ֣יו 7:יְגִיעֶֽךָ׃
+EN: Can you#0 rely on his great strength? Will you#1 leave your hard work to him?
+g 0 = Can you rely
+g 1 = on his
+g 3 = great
+g 4 = strength
+g 5 = Will you leave
+g 6 = to him
+g 7 = your hard work
+s 2 = English expresses the reason directly as the ground of reliance, without a separate causal conjunction.
+
+@ 39:12
+HE: הֲתַאֲמִ֣ין בּ֭וֹ כִּי־ישוב זַרְעֶ֑ךָ וְֽגָרְנְךָ֥ יֶאֱסֹֽף׃
+TOK: 0:הֲתַאֲמִ֣ין 1:בּ֭וֹ 2:כִּי־ 3:ישוב 4:זַרְעֶ֑ךָ 5:וְֽגָרְנְךָ֥ 6:יֶאֱסֹֽף׃
+EN: Can you trust him to#0 bring in your#0 grain and gather it to#1 your#1 threshing floor?
+g 0 = Can you trust
+g 1 = him
+g 2 = to#0
+g 3 = bring in
+g 4 = your#0 grain
+g 5 = to#1 your threshing floor
+g 6 = and gather it
+
+@ 39:13
+HE: כְּנַף־רְנָנִ֥ים נֶעֱלָ֑סָה אִם־אֶ֝בְרָ֗ה חֲסִידָ֥ה וְנֹצָֽה׃
+TOK: 0:כְּנַף־ 1:רְנָנִ֥ים 2:נֶעֱלָ֑סָה 3:אִם־ 4:אֶ֝בְרָ֗ה 5:חֲסִידָ֥ה 6:וְנֹצָֽה׃
+EN: The wings of#0 the#0 ostrich flap joyfully, but cannot match the#1 pinions and feathers of#1 the#2 stork.
+g 0 = The wings
+g 1 = of#0 the ostrich
+g 2 = flap joyfully
+g 3 = but cannot
+g 4 = the#1 pinions
+g 5 = of#1 the stork
+g 6 = and feathers
+t match = English supplies the comparative predicate.
+
+@ 39:14
+HE: כִּֽי־תַעֲזֹ֣ב לָאָ֣רֶץ בֵּצֶ֑יהָ וְֽעַל־עָפָ֥ר תְּחַמֵּֽם׃
+TOK: 0:כִּֽי־ 1:תַעֲזֹ֣ב 2:לָאָ֣רֶץ 3:בֵּצֶ֑יהָ 4:וְֽעַל־ 5:עָפָ֥ר 6:תְּחַמֵּֽם׃
+EN: For she leaves her eggs on the#0 ground and lets them warm in the#1 sand.
+g 0 = For
+g 1 = she leaves
+g 2 = on the ground
+g 3 = her eggs
+g 4 = in
+g 5 = the#1 sand
+g 6 = and lets them warm
+
+@ 39:15
+HE: וַ֭תִּשְׁכַּח כִּי־רֶ֣גֶל תְּזוּרֶ֑הָ וְחַיַּ֖ת הַשָּׂדֶ֣ה תְּדוּשֶֽׁהָ׃
+TOK: 0:וַ֭תִּשְׁכַּח 1:כִּי־ 2:רֶ֣גֶל 3:תְּזוּרֶ֑הָ 4:וְחַיַּ֖ת 5:הַשָּׂדֶ֣ה 6:תְּדוּשֶֽׁהָ׃
+EN: She forgets that a#0 foot may#0 crush them#0, or a#1 wild animal may#1 trample them#1.
+g 0 = She forgets
+g 1 = that
+g 2 = a#0 foot
+g 3 = may#0 crush them
+g 6 = may#1 trample them
+g 4 = or + animal
+g 5 = a#1 wild
+
+@ 39:16
+HE: הִקְשִׁ֣יחַ בָּנֶ֣יהָ לְּלֹא־לָ֑הּ לְרִ֖יק יְגִיעָ֣הּ בְּלִי־פָֽחַד׃
+TOK: 0:הִקְשִׁ֣יחַ 1:בָּנֶ֣יהָ 2:לְּלֹא־ 3:לָ֑הּ 4:לְרִ֖יק 5:יְגִיעָ֣הּ 6:בְּלִי־ 7:פָֽחַד׃
+EN: She treats her#0 young harshly, as if not her#1 own, with no concern that her#2 labor was in vain.
+g 2 = as if not
+g 3 = her#1 own
+g 4 = in vain
+g 5 = that her labor
+g 6 = with no
+g 7 = concern
+g 0 = She treats + harshly
+g 1 = her#0 young
+t was = English supplies the copula before the assessment.
+
+@ 39:17
+HE: כִּֽי־הִשָּׁ֣הּ אֱל֣וֹהַּ חָכְמָ֑ה וְלֹא־חָ֥לַק לָ֝֗הּ בַּבִּינָֽה׃
+TOK: 0:כִּֽי־ 1:הִשָּׁ֣הּ 2:אֱל֣וֹהַּ 3:חָכְמָ֑ה 4:וְלֹא־ 5:חָ֥לַק 6:לָ֝֗הּ 7:בַּבִּינָֽה׃
+EN: For God has#0 deprived her#0 of wisdom; He has#1 not endowed her#1 with understanding.
+g 0 = For
+g 1 = has#0 deprived her
+g 2 = God
+g 3 = of wisdom
+g 4 = He has not
+g 5 = endowed
+g 6 = her#1
+g 7 = with understanding
+
+@ 39:18
+HE: כָּ֭עֵת בַּמָּר֣וֹם תַּמְרִ֑יא תִּֽשְׂחַ֥ק לַ֝סּ֗וּס וּלְרֹֽכְבֽוֹ׃
+TOK: 0:כָּ֭עֵת 1:בַּמָּר֣וֹם 2:תַּמְרִ֑יא 3:תִּֽשְׂחַ֥ק 4:לַ֝סּ֗וּס 5:וּלְרֹֽכְבֽוֹ׃
+EN: Yet when she#0 proudly spreads her wings, she#1 laughs at the horse and its rider.
+g 0 = Yet when
+g 3 = she#1 laughs
+g 4 = at the horse
+g 5 = and its rider
+g 1 = proudly
+g 2 = she#0 + spreads her wings
+
+@ 39:19
+HE: הֲתִתֵּ֣ן לַסּ֣וּס גְּבוּרָ֑ה הֲתַלְבִּ֖ישׁ צַוָּאר֣וֹ רַעְמָֽה׃
+TOK: 0:הֲתִתֵּ֣ן 1:לַסּ֣וּס 2:גְּבוּרָ֑ה 3:הֲתַלְבִּ֖ישׁ 4:צַוָּאר֣וֹ 5:רַעְמָֽה׃
+EN: Do you give strength to the horse or adorn his neck with a mane?
+g 0 = Do you give
+g 1 = to the horse
+g 2 = strength
+g 3 = or adorn
+g 4 = his neck
+g 5 = with a mane
+
+@ 39:20
+HE: הְֽ֭תַרְעִישֶׁנּוּ כָּאַרְבֶּ֑ה ה֖וֹד נַחְר֣וֹ אֵימָֽה׃
+TOK: 0:הְֽ֭תַרְעִישֶׁנּוּ 1:כָּאַרְבֶּ֑ה 2:ה֖וֹד 3:נַחְר֣וֹ 4:אֵימָֽה׃
+EN: Do you make him leap like a locust, striking terror with his proud snorting?
+g 0 = Do you make him leap
+g 1 = like a locust
+g 2 = with + proud
+g 3 = his + snorting
+g 4 = terror
+t striking = English supplies a participle before the term for terror.
+
+@ 39:21
+HE: יַחְפְּר֣וּ בָ֭עֵמֶק וְיָשִׂ֣ישׂ בְּכֹ֑חַ יֵ֝צֵ֗א לִקְרַאת־נָֽשֶׁק׃
+TOK: 0:יַחְפְּר֣וּ 1:בָ֭עֵמֶק 2:וְיָשִׂ֣ישׂ 3:בְּכֹ֑חַ 4:יֵ֝צֵ֗א 5:לִקְרַאת־ 6:נָֽשֶׁק׃
+EN: He paws in#0 the valley and rejoices in#1 his strength; he charges into battle.
+g 0 = He paws
+g 1 = in#0 the valley
+g 2 = and rejoices
+g 3 = in#1 his strength
+g 4 = he charges
+g 5 = into
+g 6 = battle
+
+@ 39:22
+HE: יִשְׂחַ֣ק לְ֭פַחַד וְלֹ֣א יֵחָ֑ת וְלֹֽא־יָ֝שׁ֗וּב מִפְּנֵי־חָֽרֶב׃
+TOK: 0:יִשְׂחַ֣ק 1:לְ֭פַחַד 2:וְלֹ֣א 3:יֵחָ֑ת 4:וְלֹֽא־ 5:יָ֝שׁ֗וּב 6:מִפְּנֵי־ 7:חָֽרֶב׃
+EN: He laughs at fear, frightened of nothing; he does not turn back from the sword.
+g 0 = He laughs
+g 1 = at fear
+g 2 = of nothing
+g 3 = frightened
+g 4 = he does not
+g 5 = turn back
+g 6 = from
+g 7 = the sword
+
+@ 39:23
+HE: עָ֭לָיו תִּרְנֶ֣ה אַשְׁפָּ֑ה לַ֖הַב חֲנִ֣ית וְכִידֽוֹן׃
+TOK: 0:עָ֭לָיו 1:תִּרְנֶ֣ה 2:אַשְׁפָּ֑ה 3:לַ֖הַב 4:חֲנִ֣ית 5:וְכִידֽוֹן׃
+EN: A quiver rattles at his side, along with a flashing spear and lance.
+g 0 = at his side
+g 1 = rattles
+g 2 = A quiver
+g 3 = along with a flashing
+g 4 = spear
+g 5 = and lance
+
+@ 39:24
+HE: בְּרַ֣עַשׁ וְ֭רֹגֶז יְגַמֶּא־אָ֑רֶץ וְלֹֽא־יַ֝אֲמִ֗ין כִּי־ק֥וֹל שׁוֹפָֽר׃
+TOK: 0:בְּרַ֣עַשׁ 1:וְ֭רֹגֶז 2:יְגַמֶּא־ 3:אָ֑רֶץ 4:וְלֹֽא־ 5:יַ֝אֲמִ֗ין 6:כִּי־ 7:ק֥וֹל 8:שׁוֹפָֽר׃
+EN: Trembling with excitement, he#0 devours the#0 distance; he#1 cannot stand still when the#1 ram’s horn sounds.
+g 0 = Trembling
+g 1 = with excitement
+g 2 = he#0 devours
+g 3 = the#0 distance
+g 4 = he#1 cannot
+g 5 = stand still
+g 7 = sounds
+g 6 = when
+g 8 = the#1 ram’s horn
+
+@ 39:25
+HE: בְּדֵ֤י שֹׁפָ֨ר׀ יֹ֘אמַ֤ר הֶאָ֗ח וּֽ֭מֵרָחוֹק יָרִ֣יחַ מִלְחָמָ֑ה רַ֥עַם שָׂ֝רִים וּתְרוּעָֽה׃
+TOK: 0:בְּדֵ֤י 1:שֹׁפָ֨ר׀ 2:יֹ֘אמַ֤ר 3:הֶאָ֗ח 4:וּֽ֭מֵרָחוֹק 5:יָרִ֣יחַ 6:מִלְחָמָ֑ה 7:רַ֥עַם 8:שָׂ֝רִים 9:וּתְרוּעָֽה׃
+EN: At the#0 blast of#0 the#1 horn, he snorts with fervor. He catches the#2 scent of#1 battle from afar— the#3 shouts of#2 captains and the#4 cry of#3 war.
+g 0 = At
+g 2 = he snorts
+g 3 = with fervor
+g 4 = from afar
+g 5 = He catches the scent
+g 6 = of#1 battle
+g 7 = the#3 shouts
+g 8 = of#2 captains
+g 9 = and the cry of war
+g 1 = the#1 horn
+t the#0 blast of = English identifies the utterance of the horn.
+
+@ 39:26
+HE: הֲֽ֭מִבִּינָ֣תְךָ יַֽאֲבֶר־נֵ֑ץ יִפְרֹ֖שׂ כנפו לְתֵימָֽן׃
+TOK: 0:הֲֽ֭מִבִּינָ֣תְךָ 1:יַֽאֲבֶר־ 2:נֵ֑ץ 3:יִפְרֹ֖שׂ 4:כנפו 5:לְתֵימָֽן׃
+EN: Does the#0 hawk take flight by your understanding and spread his wings toward the#1 south?
+g 1 = take flight
+g 3 = and spread
+g 4 = his wings
+g 5 = toward the south
+g 0 = Does + by your understanding
+g 2 = the#0 hawk
+
+@ 39:27
+HE: אִם־עַל־פִּ֭יךָ יַגְבִּ֣יהַּ נָ֑שֶׁר וְ֝כִ֗י יָרִ֥ים קִנּֽוֹ׃
+TOK: 0:אִם־ 1:עַל־ 2:פִּ֭יךָ 3:יַגְבִּ֣יהַּ 4:נָ֑שֶׁר 5:וְ֝כִ֗י 6:יָרִ֥ים 7:קִנּֽוֹ׃
+EN: Does the eagle soar at your command and make his nest on high?
+g 1 = at
+g 2 = your command
+g 3 = soar
+g 0 = Does
+g 4 = the eagle
+g 5 = and
+g 6 = make + on high
+g 7 = his nest
+
+@ 39:28
+HE: סֶ֣לַע יִ֭שְׁכֹּן וְיִתְלֹנָ֑ן עַ֥ל שֶׁן־סֶ֝֗לַע וּמְצוּדָֽה׃
+TOK: 0:סֶ֣לַע 1:יִ֭שְׁכֹּן 2:וְיִתְלֹנָ֑ן 3:עַ֥ל 4:שֶׁן־ 5:סֶ֝֗לַע 6:וּמְצוּדָֽה׃
+EN: He dwells on#0 a#0 cliff and lodges there; his stronghold is on#1 a#1 rocky crag.
+g 0 = on#0 a cliff
+g 1 = He dwells
+g 2 = and lodges there
+g 4 = crag
+g 5 = a#1 rocky
+g 3 = on#1
+g 6 = stronghold
+t his = English identifies the fortress as the eagle's.
+t is = English supplies the copula before the location.
+
+@ 39:29
+HE: מִשָּׁ֥ם חָֽפַר־אֹ֑כֶל לְ֝מֵרָח֗וֹק עֵינָ֥יו יַבִּֽיטוּ׃
+TOK: 0:מִשָּׁ֥ם 1:חָֽפַר־ 2:אֹ֑כֶל 3:לְ֝מֵרָח֗וֹק 4:עֵינָ֥יו 5:יַבִּֽיטוּ׃
+EN: From there he spies out food; his eyes see it from afar.
+g 0 = From there
+g 1 = he spies
+g 2 = out food
+g 3 = from afar
+g 4 = his eyes
+g 5 = see
+t it = English supplies an object referring to the food.
+
+@ 39:30
+HE: וְאֶפְרֹחָ֥ו יְעַלְעוּ־דָ֑ם וּבַאֲשֶׁ֥ר חֲ֝לָלִ֗ים שָׁ֣ם הֽוּא׃
+TOK: 0:וְאֶפְרֹחָ֥ו 1:יְעַלְעוּ־ 2:דָ֑ם 3:וּבַאֲשֶׁ֥ר 4:חֲ֝לָלִ֗ים 5:שָׁ֣ם 6:הֽוּא׃
+EN: His young ones feast on blood; and where the slain are, there he is.”
+g 0 = His young ones
+g 1 = feast on
+g 2 = blood
+g 3 = and where
+g 4 = the slain
+g 5 = there
+g 6 = he
+t are = English supplies the copula in the relative clause.
+t is = English supplies the copula before the second location.

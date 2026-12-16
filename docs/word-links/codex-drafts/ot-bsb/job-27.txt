@@ -1,0 +1,306 @@
+# Old Testament BSB review: Job 27
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 27:1
+HE: וַיֹּ֣סֶף אִ֭יּוֹב שְׂאֵ֥ת מְשָׁל֗וֹ וַיֹּאמַֽר׃
+TOK: 0:וַיֹּ֣סֶף 1:אִ֭יּוֹב 2:שְׂאֵ֥ת 3:מְשָׁל֗וֹ 4:וַיֹּאמַֽר׃
+EN: Job continued his discourse:
+g 1 = Job
+g 3 = his discourse
+g 0 2 = continued
+s 4 = the separate speech verb is omitted after the introduction of the discourse
+
+@ 27:2
+HE: חַי אֵ֭ל הֵסִ֣יר מִשְׁפָּטִ֑י וְ֝שַׁדַּ֗י הֵמַ֥ר נַפְשִֽׁי׃
+TOK: 0:חַי 1:אֵ֭ל 2:הֵסִ֣יר 3:מִשְׁפָּטִ֑י 4:וְ֝שַׁדַּ֗י 5:הֵמַ֥ר 6:נַפְשִֽׁי׃
+EN: “As surely as God lives, who#0 has#0 deprived me of justice— the Almighty, who#1 has#1 embittered my soul—
+g 4 = the Almighty
+g 6 = my soul
+g 0 = As surely as + lives
+g 1 = God
+g 2 = has#0 deprived + of
+g 3 = me + justice
+g 5 = has#1 embittered
+t who#0 = the BSB subordinates the finite verb “has deprived” to the antecedent “God”
+t who#1 = the BSB subordinates the finite verb “has embittered” to the title “the Almighty”
+
+@ 27:3
+HE: כִּֽי־כָל־ע֣וֹד נִשְׁמָתִ֣י בִ֑י וְר֖וּחַ אֱל֣וֹהַּ בְּאַפִּֽי׃
+TOK: 0:כִּֽי־ 1:כָל־ 2:ע֣וֹד 3:נִשְׁמָתִ֣י 4:בִ֑י 5:וְר֖וּחַ 6:אֱל֣וֹהַּ 7:בְּאַפִּֽי׃
+EN: as#0 long as#1 my#0 breath#0 is still within me and the breath#1 of God remains in my#1 nostrils,
+g 3 = my#0 breath
+g 4 = within me
+g 5 = and the breath
+g 6 = of God
+s 0 = the Hebrew clause connector introducing the oath condition is implicit in the BSB's construction
+g 1 2 = as#0 long as + still
+g 7 = in my nostrils
+t is = English supplies the copula to state that breath is in him
+t remains = English adds a predicate to state that God's breath is in his nostrils
+
+@ 27:4
+HE: אִם־תְּדַבֵּ֣רְנָה שְׂפָתַ֣י עַוְלָ֑ה וּ֝לְשׁוֹנִ֗י אִם־יֶהְגֶּ֥ה רְמִיָּֽה׃
+TOK: 0:אִם־ 1:תְּדַבֵּ֣רְנָה 2:שְׂפָתַ֣י 3:עַוְלָ֑ה 4:וּ֝לְשׁוֹנִ֗י 5:אִם־ 6:יֶהְגֶּ֥ה 7:רְמִיָּֽה׃
+EN: my#0 lips will#0 not#0 speak wickedness, and my#1 tongue will#1 not#1 utter deceit.
+g 2 = my#0 lips
+g 3 = wickedness
+g 4 = and my tongue
+g 7 = deceit
+g 0 = not#0
+g 1 = will#0 + speak
+g 5 = not#1
+g 6 = will#1 + utter
+
+@ 27:5
+HE: חָלִ֣ילָה לִּי֮ אִם־אַצְדִּ֢יק אֶ֫תְכֶ֥ם עַד־אֶגְוָ֑ע לֹא־אָסִ֖יר תֻּמָּתִ֣י מִמֶּֽנִּי׃
+TOK: 0:חָלִ֣ילָה 1:לִּי֮ 2:אִם־ 3:אַצְדִּ֢יק 4:אֶ֫תְכֶ֥ם 5:עַד־ 6:אֶגְוָ֑ע 7:לֹא־ 8:אָסִ֖יר 9:תֻּמָּתִ֣י 10:מִמֶּֽנִּי׃
+EN: I#0 will#0 never say that you are right; I#1 will#1 maintain my integrity until I#2 die.
+g 5 = until
+g 6 = I#2 die
+g 9 = my integrity
+g 0 1 2 = I#0 will never
+g 3 = say that + are right
+g 4 = you
+g 7 8 10 = I#1 will maintain
+
+@ 27:6
+HE: בְּצִדְקָתִ֣י הֶ֭חֱזַקְתִּי וְלֹ֣א אַרְפֶּ֑הָ לֹֽא־יֶחֱרַ֥ף לְ֝בָבִ֗י מִיָּמָֽי׃
+TOK: 0:בְּצִדְקָתִ֣י 1:הֶ֭חֱזַקְתִּי 2:וְלֹ֣א 3:אַרְפֶּ֑הָ 4:לֹֽא־ 5:יֶחֱרַ֥ף 6:לְ֝בָבִ֗י 7:מִיָּמָֽי׃
+EN: I#0 will#0 cling to my#0 righteousness and never let go. As long as I#1 live, my#1 conscience will#1 not accuse me.
+g 2 = and never
+g 3 = let go
+g 6 = my#1 conscience
+g 7 = As long as I live
+g 0 = to my righteousness
+g 1 = I#0 will cling
+g 4 = not
+g 5 = will#1 + accuse me
+
+@ 27:7
+HE: יְהִ֣י כְ֭רָשָׁע אֹ֣יְבִ֑י וּמִתְקוֹמְמִ֥י כְעַוָּֽל׃
+TOK: 0:יְהִ֣י 1:כְ֭רָשָׁע 2:אֹ֣יְבִ֑י 3:וּמִתְקוֹמְמִ֥י 4:כְעַוָּֽל׃
+EN: May my#0 enemy be like#0 the#0 wicked and my#1 opponent like#1 the#1 unjust.
+g 1 = like#0 the wicked
+g 3 = and my opponent
+g 4 = like#1 the unjust
+g 0 = May + be
+g 2 = my#0 enemy
+
+@ 27:8
+HE: כִּ֤י מַה־תִּקְוַ֣ת חָ֭נֵף כִּ֣י יִבְצָ֑ע כִּ֤י יֵ֖שֶׁל אֱל֣וֹהַּ נַפְשֽׁוֹ׃
+TOK: 0:כִּ֤י 1:מַה־ 2:תִּקְוַ֣ת 3:חָ֭נֵף 4:כִּ֣י 5:יִבְצָ֑ע 6:כִּ֤י 7:יֵ֖שֶׁל 8:אֱל֣וֹהַּ 9:נַפְשֽׁוֹ׃
+EN: For what is#0 the#0 hope of the#1 godless when#0 he is#1 cut off, when#1 God takes away his life?
+g 0 = For
+g 1 = what
+g 2 = the#0 hope
+g 3 = of the godless
+g 4 = when#0
+g 5 = he is cut off
+g 6 = when#1
+g 7 = takes away
+g 8 = God
+g 9 = his life
+t is#0 = English supplies the copula in the interrogative noun clause
+
+@ 27:9
+HE: הַֽ֭צַעֲקָתוֹ יִשְׁמַ֥ע׀ אֵ֑ל כִּֽי־תָב֖וֹא עָלָ֣יו צָרָֽה׃
+TOK: 0:הַֽ֭צַעֲקָתוֹ 1:יִשְׁמַ֥ע׀ 2:אֵ֑ל 3:כִּֽי־ 4:תָב֖וֹא 5:עָלָ֣יו 6:צָרָֽה׃
+EN: Will God hear his cry when distress comes upon him?
+g 0 = his cry
+g 3 = when
+g 4 = comes
+g 5 = upon him
+g 6 = distress
+g 1 = Will + hear
+g 2 = God
+
+@ 27:10
+HE: אִם־עַל־שַׁדַּ֥י יִתְעַנָּ֑ג יִקְרָ֖א אֱל֣וֹהַּ בְּכָל־עֵֽת׃
+TOK: 0:אִם־ 1:עַל־ 2:שַׁדַּ֥י 3:יִתְעַנָּ֑ג 4:יִקְרָ֖א 5:אֱל֣וֹהַּ 6:בְּכָל־ 7:עֵֽת׃
+EN: Will#0 he#0 delight in the Almighty? Will#1 he#1 call upon God at all times?
+g 1 = in
+g 2 = the Almighty
+g 3 = Will#0 he delight
+g 4 = Will#1 he call upon
+g 5 = God
+g 6 = at all
+g 7 = times
+s 0 = the Hebrew question particle is represented by English auxiliary inversion
+
+@ 27:11
+HE: אוֹרֶ֣ה אֶתְכֶ֣ם בְּיַד־אֵ֑ל אֲשֶׁ֥ר עִם־שַׁ֝דַּ֗י לֹ֣א אֲכַחֵֽד׃
+TOK: 0:אוֹרֶ֣ה 1:אֶתְכֶ֣ם 2:בְּיַד־ 3:אֵ֑ל 4:אֲשֶׁ֥ר 5:עִם־ 6:שַׁ֝דַּ֗י 7:לֹ֣א 8:אֲכַחֵֽד׃
+EN: I#0 will#0 instruct you in the#0 power of#0 God. I#1 will#1 not conceal the#1 ways of#1 the#2 Almighty.
+g 0 = I#0 will instruct
+g 1 = you
+g 2 = in the power
+g 3 = of#0 God
+g 6 = the#2 Almighty
+g 4 5 = the#1 ways of
+g 7 = not
+g 8 = I#1 will + conceal
+
+@ 27:12
+HE: הֵן־אַתֶּ֣ם כֻּלְּכֶ֣ם חֲזִיתֶ֑ם וְלָמָּה־זֶּ֝֗ה הֶ֣בֶל תֶּהְבָּֽלוּ׃
+TOK: 0:הֵן־ 1:אַתֶּ֣ם 2:כֻּלְּכֶ֣ם 3:חֲזִיתֶ֑ם 4:וְלָמָּה־ 5:זֶּ֝֗ה 6:הֶ֣בֶל 7:תֶּהְבָּֽלוּ׃
+EN: Surely all of you#0 have seen it for yourselves. Why then do you#1 keep up this empty talk?
+g 0 = Surely
+g 1 = for yourselves
+g 2 = all of you
+g 3 = have seen
+g 4 = Why then
+g 6 = empty talk
+g 5 = this
+g 7 = do you keep up
+t it = English supplies the object of seeing from the matter under discussion
+
+@ 27:13
+HE: זֶ֤ה׀ חֵֽלֶק־אָדָ֖ם רָשָׁ֥ע׀ עִם־אֵ֑ל וְֽנַחֲלַ֥ת עָ֝רִיצִ֗ים מִשַׁדַּ֥י יִקָּֽחוּ׃
+TOK: 0:זֶ֤ה׀ 1:חֵֽלֶק־ 2:אָדָ֖ם 3:רָשָׁ֥ע׀ 4:עִם־ 5:אֵ֑ל 6:וְֽנַחֲלַ֥ת 7:עָ֝רִיצִ֗ים 8:מִשַׁדַּ֥י 9:יִקָּֽחוּ׃
+EN: This is the#0 wicked man’s portion from#0 God— the#1 heritage the#2 ruthless receive from#1 the#3 Almighty.
+g 0 = This
+g 1 = portion
+g 2 = man’s
+g 3 = the#0 wicked
+g 4 = from#0
+g 5 = God
+g 6 = the#1 heritage
+g 7 = the#2 ruthless
+g 8 = from#1 the Almighty
+g 9 = receive
+t is = English supplies the copula in naming the wicked person's portion
+
+@ 27:14
+HE: אִם־יִרְבּ֣וּ בָנָ֣יו לְמוֹ־חָ֑רֶב וְ֝צֶאֱצָאָ֗יו לֹ֣א יִשְׂבְּעוּ־לָֽחֶם׃
+TOK: 0:אִם־ 1:יִרְבּ֣וּ 2:בָנָ֣יו 3:לְמוֹ־ 4:חָ֑רֶב 5:וְ֝צֶאֱצָאָ֗יו 6:לֹ֣א 7:יִשְׂבְּעוּ־ 8:לָֽחֶם׃
+EN: Though his#0 sons are#0 many, they are#1 destined for the sword; and his#1 offspring will never have enough food.
+g 0 = Though
+g 1 = are#0 many
+g 2 = his#0 sons
+g 4 = the sword
+g 5 = and his offspring
+g 8 = food
+g 3 = they + for
+g 6 = never
+g 7 = will + have enough
+t are#1 destined = English supplies the implied destination predicate before “for the sword”
+
+@ 27:15
+HE: שרידו בַּמָּ֣וֶת יִקָּבֵ֑רוּ וְ֝אַלְמְנֹתָ֗יו לֹ֣א תִבְכֶּֽינָה׃
+TOK: 0:שרידו 1:בַּמָּ֣וֶת 2:יִקָּבֵ֑רוּ 3:וְ֝אַלְמְנֹתָ֗יו 4:לֹ֣א 5:תִבְכֶּֽינָה׃
+EN: His survivors will#0 be buried by the plague, and their widows will#1 not weep for them.
+g 0 = His survivors
+g 1 = by the plague
+g 2 = will#0 be buried
+g 3 = and their widows
+g 4 = not
+g 5 = will#1 + weep
+t for them = the English names the implied object of the widows' grief
+
+@ 27:16
+HE: אִם־יִצְבֹּ֣ר כֶּעָפָ֣ר כָּ֑סֶף וְ֝כַחֹ֗מֶר יָכִ֥ין מַלְבּֽוּשׁ׃
+TOK: 0:אִם־ 1:יִצְבֹּ֣ר 2:כֶּעָפָ֣ר 3:כָּ֑סֶף 4:וְ֝כַחֹ֗מֶר 5:יָכִ֥ין 6:מַלְבּֽוּשׁ׃
+EN: Though he heaps up#0 silver like#0 dust and piles up#1 a wardrobe like#1 clay,
+g 0 = Though
+g 1 = he heaps up
+g 2 = like#0 dust
+g 3 = silver
+g 6 = a wardrobe
+g 4 = and + like#1 clay
+g 5 = piles up
+
+@ 27:17
+HE: יָ֭כִין וְצַדִּ֣יק יִלְבָּ֑שׁ וְ֝כֶ֗סֶף נָקִ֥י יַחֲלֹֽק׃
+TOK: 0:יָ֭כִין 1:וְצַדִּ֣יק 2:יִלְבָּ֑שׁ 3:וְ֝כֶ֗סֶף 4:נָקִ֥י 5:יַחֲלֹֽק׃
+EN: what he lays up, the#0 righteous will#0 wear, and his silver will#1 be divided by the#1 innocent.
+g 0 = what he lays up
+g 1 = the#0 righteous
+g 2 = will#0 wear
+g 4 = by the innocent
+g 5 = will#1 be divided
+g 3 = and + silver
+t his = the BSB adds the preceding man's ownership of the silver
+
+@ 27:18
+HE: בָּנָ֣ה כָעָ֣שׁ בֵּית֑וֹ וּ֝כְסֻכָּ֗ה עָשָׂ֥ה נֹצֵֽר׃
+TOK: 0:בָּנָ֣ה 1:כָעָ֣שׁ 2:בֵּית֑וֹ 3:וּ֝כְסֻכָּ֗ה 4:עָשָׂ֥ה 5:נֹצֵֽר׃
+EN: The house he built is like#0 a#0 moth’s cocoon, like#1 a#1 hut set up by a#2 watchman.
+g 0 = he built
+g 2 = The house
+g 3 = like#1 a hut
+g 4 = set up
+g 5 = by a watchman
+g 1 = like#0 a moth’s
+t is = the BSB supplies the copula when it makes the house the subject of comparison
+t cocoon = the BSB specifies which home of the moth is compared with the house
+
+@ 27:19
+HE: עָשִׁ֣יר יִ֭שְׁכַּב וְלֹ֣א יֵאָסֵ֑ף עֵינָ֖יו פָּקַ֣ח וְאֵינֶֽנּוּ׃
+TOK: 0:עָשִׁ֣יר 1:יִ֭שְׁכַּב 2:וְלֹ֣א 3:יֵאָסֵ֑ף 4:עֵינָ֖יו 5:פָּקַ֣ח 6:וְאֵינֶֽנּוּ׃
+EN: He lies down wealthy, but will do so no more; when he opens his eyes, all is gone.
+g 0 = wealthy
+g 1 = He lies down
+g 4 = his eyes
+g 5 = when he opens
+g 2 = but + no
+g 6 = is gone
+s 3 = the Hebrew says “be gathered” where the BSB follows the registered Greek “add” in the sense of repeating
+t will do so = the BSB verbal phrase follows the registered Greek verb “add” in the context of repeating the action
+t more = the completion of the English “no more” reflects the registered Greek repetition wording
+t all = English supplies an explicit subject for the disappearance
+
+@ 27:20
+HE: תַּשִּׂיגֵ֣הוּ כַ֭מַּיִם בַּלָּה֑וֹת לַ֝֗יְלָה גְּנָבַ֥תּוּ סוּפָֽה׃
+TOK: 0:תַּשִּׂיגֵ֣הוּ 1:כַ֭מַּיִם 2:בַּלָּה֑וֹת 3:לַ֝֗יְלָה 4:גְּנָבַ֥תּוּ 5:סוּפָֽה׃
+EN: Terrors overtake him#0 like a#0 flood; a#1 tempest sweeps him#1 away in the night.
+g 0 = overtake him
+g 1 = like a flood
+g 2 = Terrors
+g 3 = in the night
+g 4 = sweeps him away
+g 5 = a#1 tempest
+
+@ 27:21
+HE: יִשָּׂאֵ֣הוּ קָדִ֣ים וְיֵלַ֑ךְ וִֽ֝ישָׂעֲרֵ֗הוּ מִמְּקֹמֽוֹ׃
+TOK: 0:יִשָּׂאֵ֣הוּ 1:קָדִ֣ים 2:וְיֵלַ֑ךְ 3:וִֽ֝ישָׂעֲרֵ֗הוּ 4:מִמְּקֹמֽוֹ׃
+EN: The east wind carries him#0 away, and he is gone; it sweeps him#1 out of his place.
+g 0 = carries him away
+g 1 = The east wind
+g 2 = and he is gone
+g 3 = it sweeps him
+g 4 = out of his place
+
+@ 27:22
+HE: וְיַשְׁלֵ֣ךְ עָ֭לָיו וְלֹ֣א יַחְמֹ֑ל מִ֝יָּד֗וֹ בָּר֥וֹחַ יִבְרָֽח׃
+TOK: 0:וְיַשְׁלֵ֣ךְ 1:עָ֭לָיו 2:וְלֹ֣א 3:יַחְמֹ֑ל 4:מִ֝יָּד֗וֹ 5:בָּר֥וֹחַ 6:יִבְרָֽח׃
+EN: It hurls itself against him without mercy as he flees headlong from its power.
+g 1 = against him
+g 2 = without
+g 3 = mercy
+g 4 = from its power
+g 5 6 = as he flees headlong
+g 0 = It hurls
+t itself = English gives the hurling verb a reflexive object absent in the Hebrew
+
+@ 27:23
+HE: יִשְׂפֹּ֣ק עָלֵ֣ימוֹ כַפֵּ֑ימוֹ וְיִשְׁרֹ֥ק עָ֝לָ֗יו מִמְּקֹמֽוֹ׃
+TOK: 0:יִשְׂפֹּ֣ק 1:עָלֵ֣ימוֹ 2:כַפֵּ֑ימוֹ 3:וְיִשְׁרֹ֥ק 4:עָ֝לָ֗יו 5:מִמְּקֹמֽוֹ׃
+EN: It claps its hands at him#0 and hisses him#1 out of his place.
+g 0 = It claps
+g 1 = at him
+g 2 = its hands
+g 3 = and hisses
+g 4 = him#1
+g 5 = out of his place

@@ -1,0 +1,447 @@
+# Old Testament BSB review: 2 Chronicles 21
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 21:1
+HE: וַיִּשְׁכַּ֤ב יְהֽוֹשָׁפָט֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵ֥ר עִם־אֲבֹתָ֖יו בְּעִ֣יר דָּוִ֑יד וַיִּמְלֹ֛ךְ יְהוֹרָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:יְהֽוֹשָׁפָט֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּקָּבֵ֥ר 5:עִם־ 6:אֲבֹתָ֖יו 7:בְּעִ֣יר 8:דָּוִ֑יד 9:וַיִּמְלֹ֛ךְ 10:יְהוֹרָ֥ם 11:בְּנ֖וֹ 12:תַּחְתָּֽיו׃
+EN: And#0 Jehoshaphat rested with#0 his#0 fathers and was buried with#1 them in#0 the City of David. And#1 his#1 son Jehoram reigned in#1 his#2 place.
+g 0 = And#0 + rested
+g 1 = Jehoshaphat
+g 2 = with#0
+g 3 = his#0 fathers
+g 4 = and was buried
+g 5 = with#1
+g 6 = them
+g 7 = in#0 the City
+g 8 = of David
+g 9 = And#1 + reigned
+g 10 = Jehoram
+g 11 = his#1 son
+g 12 = in#1 his place
+
+@ 21:2
+HE: וְלֽוֹ־אַחִ֞ים בְּנֵ֣י יְהוֹשָׁפָ֗ט עֲזַרְיָ֤ה וִֽיחִיאֵל֙ וּזְכַרְיָ֣הוּ וַעֲזַרְיָ֔הוּ וּמִיכָאֵ֖ל וּשְׁפַטְיָ֑הוּ כָּל־אֵ֕לֶּה בְּנֵ֖י יְהוֹשָׁפָ֥ט מֶֽלֶךְ־יִשְׂרָאֵֽל׃
+TOK: 0:וְלֽוֹ־ 1:אַחִ֞ים 2:בְּנֵ֣י 3:יְהוֹשָׁפָ֗ט 4:עֲזַרְיָ֤ה 5:וִֽיחִיאֵל֙ 6:וּזְכַרְיָ֣הוּ 7:וַעֲזַרְיָ֔הוּ 8:וּמִיכָאֵ֖ל 9:וּשְׁפַטְיָ֑הוּ 10:כָּל־ 11:אֵ֕לֶּה 12:בְּנֵ֖י 13:יְהוֹשָׁפָ֥ט 14:מֶֽלֶךְ־ 15:יִשְׂרָאֵֽל׃
+EN: Jehoram’s brothers, the sons#0 of#0 Jehoshaphat#0, were#0 Azariah#0, Jehiel, Zechariah, Azariah#1, Michael, and Shephatiah; these were#1 all sons#1 of#1 Jehoshaphat#1 king of#2 Israel.
+g 2 = the sons
+g 3 = of#0 Jehoshaphat
+g 4 = Azariah#0
+g 5 = Jehiel
+g 6 = Zechariah
+g 7 = Azariah#1
+g 8 = Michael
+g 9 = and Shephatiah
+g 10 = all
+g 11 = these
+g 12 = sons#1
+g 13 = of#1 Jehoshaphat
+g 14 = king
+g 15 = of#2 Israel
+g 1 = brothers
+s 0 = possessive preposition with a suffix, expanded into a name by BSB
+t Jehoram’s = BSB names the referent of the suffix
+t were#0 = supplied copula for the first list
+t were#1 = supplied copula before the closing identity
+
+@ 21:3
+HE: וַיִּתֵּ֣ן לָהֶ֣ם׀ אֲ֠בִיהֶם מַתָּנ֨וֹת רַבּ֜וֹת לְכֶ֤סֶף וּלְזָהָב֙ וּלְמִגְדָּנ֔וֹת עִם־עָרֵ֥י מְצֻר֖וֹת בִּֽיהוּדָ֑ה וְאֶת־הַמַּמְלָכָ֛ה נָתַ֥ן לִֽיהוֹרָ֖ם כִּי־ה֥וּא הַבְּכֽוֹר׃
+TOK: 0:וַיִּתֵּ֣ן 1:לָהֶ֣ם׀ 2:אֲ֠בִיהֶם 3:מַתָּנ֨וֹת 4:רַבּ֜וֹת 5:לְכֶ֤סֶף 6:וּלְזָהָב֙ 7:וּלְמִגְדָּנ֔וֹת 8:עִם־ 9:עָרֵ֥י 10:מְצֻר֖וֹת 11:בִּֽיהוּדָ֑ה 12:וְאֶת־ 13:הַמַּמְלָכָ֛ה 14:נָתַ֥ן 15:לִֽיהוֹרָ֖ם 16:כִּי־ 17:ה֥וּא 18:הַבְּכֽוֹר׃
+EN: Their father had given them many gifts of silver and#0 gold and#1 precious things, as#0 well as#1 the#0 fortified cities in Judah; but he#0 gave the#1 kingdom to Jehoram because he#1 was the#2 firstborn.
+g 2 = Their father
+g 3 = gifts
+g 4 = many
+g 5 = of silver
+g 6 = and#0 gold
+g 7 = and#1 precious things
+g 8 = as#0 well as
+g 9 = cities
+g 10 = the#0 fortified
+g 11 = in Judah
+g 12 = but
+g 13 = the#1 kingdom
+g 14 = he#0 gave
+g 15 = to Jehoram
+g 16 = because
+g 17 = he#1
+g 18 = the#2 firstborn
+g 0 = had given
+g 1 = them
+t was = supplied copula before firstborn
+
+@ 21:4
+HE: וַיָּ֨קָם יְהוֹרָ֜ם עַל־מַמְלֶ֤כַת אָבִיו֙ וַיִּתְחַזַּ֔ק וַיַּהֲרֹ֥ג אֶת־כָּל־אֶחָ֖יו בֶּחָ֑רֶב וְגַ֖ם מִשָּׂרֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיָּ֨קָם 1:יְהוֹרָ֜ם 2:עַל־ 3:מַמְלֶ֤כַת 4:אָבִיו֙ 5:וַיִּתְחַזַּ֔ק 6:וַיַּהֲרֹ֥ג 7:אֶת־ 8:כָּל־ 9:אֶחָ֖יו 10:בֶּחָ֑רֶב 11:וְגַ֖ם 12:מִשָּׂרֵ֥י 13:יִשְׂרָאֵֽל׃
+EN: When Jehoram had established himself#0 over his#0 father’s kingdom, he strengthened himself#1 by putting to the#0 sword all his#1 brothers along with some of#0 the#1 princes of#1 Israel.
+g 0 = When + had established himself
+g 1 = Jehoram
+g 2 = over
+g 3 = kingdom
+g 4 = his#0 father’s
+g 5 = he strengthened himself
+g 6 = by putting
+g 8 = all
+g 9 = his#1 brothers
+g 10 = to the sword
+g 11 = along with
+g 12 = of#0 the princes
+g 13 = of#1 Israel
+s 7 = object marker without a separate English word
+t some = BSB supplies the partitive subject
+
+@ 21:5
+HE: בֶּן־שְׁלֹשִׁ֥ים וּשְׁתַּ֛יִם שָׁנָ֖ה יְהוֹרָ֣ם בְּמָלְכ֑וֹ וּשְׁמוֹנֶ֣ה שָׁנִ֔ים מָלַ֖ךְ בִּירוּשָׁלִָֽם׃
+TOK: 0:בֶּן־ 1:שְׁלֹשִׁ֥ים 2:וּשְׁתַּ֛יִם 3:שָׁנָ֖ה 4:יְהוֹרָ֣ם 5:בְּמָלְכ֑וֹ 6:וּשְׁמוֹנֶ֣ה 7:שָׁנִ֔ים 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָֽם׃
+EN: Jehoram was thirty-two years#0 old when he#0 became king, and he#1 reigned in Jerusalem eight years#1.
+g 4 = Jehoram
+g 5 = when he became king
+g 7 = years#1
+g 9 = in Jerusalem
+g 0 = old
+g 1 2 = thirty-two
+g 3 = years#0
+g 6 = and + eight
+g 8 = he#1 reigned
+t was = supplied copula before the age
+
+@ 21:6
+HE: וַיֵּ֜לֶךְ בְּדֶ֣רֶךְ׀ מַלְכֵ֣י יִשְׂרָאֵ֗ל כַּאֲשֶׁ֤ר עָשׂוּ֙ בֵּ֣ית אַחְאָ֔ב כִּ֚י בַּת־אַחְאָ֔ב הָ֥יְתָה לּ֖וֹ אִשָּׁ֑ה וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֥י יְהוָֽה׃
+TOK: 0:וַיֵּ֜לֶךְ 1:בְּדֶ֣רֶךְ׀ 2:מַלְכֵ֣י 3:יִשְׂרָאֵ֗ל 4:כַּאֲשֶׁ֤ר 5:עָשׂוּ֙ 6:בֵּ֣ית 7:אַחְאָ֔ב 8:כִּ֚י 9:בַּת־ 10:אַחְאָ֔ב 11:הָ֥יְתָה 12:לּ֖וֹ 13:אִשָּׁ֑ה 14:וַיַּ֥עַשׂ 15:הָרַ֖ע 16:בְּעֵינֵ֥י 17:יְהוָֽה׃
+EN: And Jehoram walked in#0 the#0 ways of#0 the#1 kings of#1 Israel, just as the#2 house of#2 Ahab#0 had done. For he married a daughter of#3 Ahab#1 and did evil in#1 the#3 sight of#4 the#4 LORD.
+g 0 = And + walked
+g 1 = in#0 the ways
+g 2 = of#0 the kings
+g 3 = of#1 Israel
+g 4 = just as
+g 5 = had done
+g 6 = the#2 house
+g 7 = of#2 Ahab
+g 8 = For
+g 9 = a daughter
+g 10 = of#3 Ahab
+g 12 = he
+g 14 = and did
+g 15 = evil
+g 16 = in#1 the sight
+g 17 = of#4 the LORD
+g 11 13 = married // wife was to him, recast as a verb
+t Jehoram = BSB names the subject of the opening action
+
+@ 21:7
+HE: וְלֹא־אָבָ֣ה יְהוָ֗ה לְהַשְׁחִית֙ אֶת־בֵּ֣ית דָּוִ֔יד לְמַ֣עַן הַבְּרִ֔ית אֲשֶׁ֥ר כָּרַ֖ת לְדָוִ֑יד וְכַאֲשֶׁ֣ר אָמַ֗ר לָתֵ֨ת ל֥וֹ נִ֛יר וּלְבָנָ֖יו כָּל־הַיָּמִֽים׃
+TOK: 0:וְלֹא־ 1:אָבָ֣ה 2:יְהוָ֗ה 3:לְהַשְׁחִית֙ 4:אֶת־ 5:בֵּ֣ית 6:דָּוִ֔יד 7:לְמַ֣עַן 8:הַבְּרִ֔ית 9:אֲשֶׁ֥ר 10:כָּרַ֖ת 11:לְדָוִ֑יד 12:וְכַאֲשֶׁ֣ר 13:אָמַ֗ר 14:לָתֵ֨ת 15:ל֥וֹ 16:נִ֛יר 17:וּלְבָנָ֖יו 18:כָּל־ 19:הַיָּמִֽים׃
+EN: Yet the#0 LORD was unwilling to#0 destroy the#1 house of#0 David#0, because of#1 the#2 covenant He#0 had#0 made with David#1, and#0 since He#1 had#1 promised to#1 maintain a lamp for David#2 and#1 his descendants forever.
+g 3 = to#0 destroy
+g 5 = the#1 house
+g 6 = of#0 David
+g 7 = because of
+g 8 = the#2 covenant
+g 10 = He#0 had made
+g 11 = with David
+g 12 = and#0 since
+g 13 = He#1 had promised
+g 14 = to#1 maintain
+g 16 = a lamp
+g 17 = and#1 his descendants
+g 0 1 = Yet + was unwilling
+g 2 = the#0 LORD
+g 15 = for
+g 18 19 = forever
+s 4 = object marker without a separate English word
+s 9 = relative marker implicit in BSB's relative clause
+t David#2 = BSB names the referent of the preposition suffix
+
+@ 21:8
+HE: בְּיָמָיו֙ פָּשַׁ֣ע אֱד֔וֹם מִתַּ֖חַת יַד־יְהוּדָ֑ה וַיַּמְלִ֥יכוּ עֲלֵיהֶ֖ם מֶֽלֶךְ׃
+TOK: 0:בְּיָמָיו֙ 1:פָּשַׁ֣ע 2:אֱד֔וֹם 3:מִתַּ֖חַת 4:יַד־ 5:יְהוּדָ֑ה 6:וַיַּמְלִ֥יכוּ 7:עֲלֵיהֶ֖ם 8:מֶֽלֶךְ׃
+EN: In the#0 days of#0 Jehoram, Edom rebelled against the#1 hand of#1 Judah and appointed their own king.
+g 1 = rebelled
+g 2 = Edom
+g 3 = against
+g 4 = the#1 hand
+g 5 = of#1 Judah
+g 6 = and appointed
+g 7 = their own
+g 8 = king
+g 0 = In the days
+t of#0 Jehoram = BSB names the referent of the suffix
+
+@ 21:9
+HE: וַיַּֽעֲבֹ֤ר יְהוֹרָם֙ עִם־שָׂרָ֔יו וְכָל־הָרֶ֖כֶב עִמּ֑וֹ וַיְהִי֙ קָ֣ם לַ֔יְלָה וַיַּ֗ךְ אֶת־אֱדוֹם֙ הַסּוֹבֵ֣ב אֵלָ֔יו וְאֵ֖ת שָׂרֵ֥י הָרָֽכֶב׃
+TOK: 0:וַיַּֽעֲבֹ֤ר 1:יְהוֹרָם֙ 2:עִם־ 3:שָׂרָ֔יו 4:וְכָל־ 5:הָרֶ֖כֶב 6:עִמּ֑וֹ 7:וַיְהִי֙ 8:קָ֣ם 9:לַ֔יְלָה 10:וַיַּ֗ךְ 11:אֶת־ 12:אֱדוֹם֙ 13:הַסּוֹבֵ֣ב 14:אֵלָ֔יו 15:וְאֵ֖ת 16:שָׂרֵ֥י 17:הָרָֽכֶב׃
+EN: So Jehoram crossed into Edom with his#0 officers and#0 all his#1 chariots. When the Edomites surrounded him and#1 his#2 chariot commanders, he rose up and#2 attacked by night.
+g 0 = So + crossed
+g 1 = Jehoram
+g 4 = and#0 all
+g 8 = he rose up
+g 9 = by night
+g 10 = and#2 attacked
+g 13 = surrounded
+g 14 = him
+g 15 = and#1
+g 16 = commanders
+g 2 = with
+g 3 = his#0 officers
+g 5 = chariots
+g 12 = the Edomites
+g 17 = chariot
+s 6 = BSB recasts the statement that the chariots were with Jehoram
+s 7 = Hebrew narrative frame is recast around the surrounding Edomites
+s 11 = object marker without a separate English word
+t into Edom = BSB supplies the crossing destination from the context
+t his#1 = BSB identifies the chariots accompanying Jehoram
+t When = BSB makes the time relation explicit
+t his#2 = BSB identifies the commanders as Jehoram's
+
+@ 21:10
+HE: וַיִּפְשַׁ֨ע אֱד֜וֹם מִתַּ֣חַת יַד־יְהוּדָ֗ה עַ֚ד הַיּ֣וֹם הַזֶּ֔ה אָ֣ז תִּפְשַׁ֥ע לִבְנָ֛ה בָּעֵ֥ת הַהִ֖יא מִתַּ֣חַת יָד֑וֹ כִּ֣י עָזַ֔ב אֶת־יְהוָ֖ה אֱלֹהֵ֥י אֲבֹתָֽיו׃
+TOK: 0:וַיִּפְשַׁ֨ע 1:אֱד֜וֹם 2:מִתַּ֣חַת 3:יַד־ 4:יְהוּדָ֗ה 5:עַ֚ד 6:הַיּ֣וֹם 7:הַזֶּ֔ה 8:אָ֣ז 9:תִּפְשַׁ֥ע 10:לִבְנָ֛ה 11:בָּעֵ֥ת 12:הַהִ֖יא 13:מִתַּ֣חַת 14:יָד֑וֹ 15:כִּ֣י 16:עָזַ֔ב 17:אֶת־ 18:יְהוָ֖ה 19:אֱלֹהֵ֥י 20:אֲבֹתָֽיו׃
+EN: So to this day Edom has been in rebellion against#0 the#0 hand of#0 Judah. Likewise, Libnah rebelled against#1 his#0 rule at the#1 same time, because Jehoram had forsaken the#2 LORD, the#3 God of#1 his#1 fathers.
+g 1 = Edom
+g 2 = against#0
+g 6 = day
+g 7 = this
+g 8 = Likewise
+g 9 = rebelled
+g 10 = Libnah
+g 11 = at + time
+g 12 = the#1 same
+g 13 = against#1
+g 15 = because
+g 16 = had forsaken
+g 18 = the#2 LORD
+g 19 = the#3 God
+g 20 = of#1 his fathers
+g 0 = So + has been in rebellion
+g 3 = the#0 hand
+g 4 = of#0 Judah
+g 5 = to
+g 14 = his#0 rule
+s 17 = object marker without a separate English word
+t Jehoram = BSB names the subject of the final verb
+
+@ 21:11
+HE: גַּם־ה֥וּא עָשָֽׂה־בָמ֖וֹת בְּהָרֵ֣י יְהוּדָ֑ה וַיֶּ֙זֶן֙ אֶת־יֹשְׁבֵ֣י יְרוּשָׁלִַ֔ם וַיַּדַּ֖ח אֶת־יְהוּדָֽה׃
+TOK: 0:גַּם־ 1:ה֥וּא 2:עָשָֽׂה־ 3:בָמ֖וֹת 4:בְּהָרֵ֣י 5:יְהוּדָ֑ה 6:וַיֶּ֙זֶן֙ 7:אֶת־ 8:יֹשְׁבֵ֣י 9:יְרוּשָׁלִַ֔ם 10:וַיַּדַּ֖ח 11:אֶת־ 12:יְהוּדָֽה׃
+EN: Jehoram had#0 also built high places on the#0 hills of#0 Judah#0; he had#1 caused the#1 people of#1 Jerusalem to prostitute themselves and had#2 led Judah#1 astray.
+g 1 = Jehoram
+g 3 = high places
+g 4 = on the hills
+g 5 = of#0 Judah
+g 9 = of#1 Jerusalem
+g 0 = also
+g 2 = had#0 + built
+g 6 = he had caused + to prostitute themselves
+g 8 = the#1 people
+g 10 = and + had#2 led + astray
+g 12 = Judah#1
+s 7 11 = object markers without separate English words
+
+@ 21:12
+HE: וַיָּבֹ֤א אֵלָיו֙ מִכְתָּ֔ב מֵֽאֵלִיָּ֥הוּ הַנָּבִ֖יא לֵאמֹ֑ר כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה אֱלֹהֵי֙ דָּוִ֣יד אָבִ֔יךָ תַּ֗חַת אֲשֶׁ֤ר לֹֽא־הָלַ֙כְתָּ֙ בְּדַרְכֵי֙ יְהוֹשָׁפָ֣ט אָבִ֔יךָ וּבְדַרְכֵ֖י אָסָ֥א מֶֽלֶךְ־יְהוּדָֽה׃
+TOK: 0:וַיָּבֹ֤א 1:אֵלָיו֙ 2:מִכְתָּ֔ב 3:מֵֽאֵלִיָּ֥הוּ 4:הַנָּבִ֖יא 5:לֵאמֹ֑ר 6:כֹּ֣ה׀ 7:אָמַ֣ר 8:יְהוָ֗ה 9:אֱלֹהֵי֙ 10:דָּוִ֣יד 11:אָבִ֔יךָ 12:תַּ֗חַת 13:אֲשֶׁ֤ר 14:לֹֽא־ 15:הָלַ֙כְתָּ֙ 16:בְּדַרְכֵי֙ 17:יְהוֹשָׁפָ֣ט 18:אָבִ֔יךָ 19:וּבְדַרְכֵ֖י 20:אָסָ֥א 21:מֶֽלֶךְ־ 22:יְהוּדָֽה׃
+EN: Then a letter came to Jehoram from Elijah the#0 prophet, which stated:  “This is what the#1 LORD, the#2 God of#0 your#0 father#0 David, says:  ‘You have not walked in the#3 ways of#1 your#1 father#1 Jehoshaphat or of#2 Asa king of#3 Judah,
+g 0 = Then + came
+g 2 = a letter
+g 3 = from Elijah
+g 4 = the#0 prophet
+g 5 = which stated
+g 6 = This is what
+g 7 = says
+g 8 = the#1 LORD
+g 9 = the#2 God
+g 10 = David
+g 11 = of#0 your father
+g 16 = in the ways
+g 17 = Jehoshaphat
+g 18 = of#1 your father
+g 19 = or
+g 20 = of#2 Asa
+g 21 = king
+g 22 = of#3 Judah
+g 1 = to
+g 14 = not
+g 15 = You have + walked
+s 12 13 = because clause is recast as direct exposition continued in the next verse
+t Jehoram = BSB names the recipient expressed by the preposition suffix
+
+@ 21:13
+HE: וַתֵּ֗לֶךְ בְּדֶ֙רֶךְ֙ מַלְכֵ֣י יִשְׂרָאֵ֔ל וַתַּזְנֶ֤ה אֶת־יְהוּדָה֙ וְאֶת־יֹשְׁבֵ֣י יְרוּשָׁלִַ֔ם כְּהַזְנ֖וֹת בֵּ֣ית אַחְאָ֑ב וְגַ֨ם אֶת־אַחֶ֧יךָ בֵית־אָבִ֛יךָ הַטּוֹבִ֥ים מִמְּךָ֖ הָרָֽגְתָּ׃
+TOK: 0:וַתֵּ֗לֶךְ 1:בְּדֶ֙רֶךְ֙ 2:מַלְכֵ֣י 3:יִשְׂרָאֵ֔ל 4:וַתַּזְנֶ֤ה 5:אֶת־ 6:יְהוּדָה֙ 7:וְאֶת־ 8:יֹשְׁבֵ֣י 9:יְרוּשָׁלִַ֔ם 10:כְּהַזְנ֖וֹת 11:בֵּ֣ית 12:אַחְאָ֑ב 13:וְגַ֨ם 14:אֶת־ 15:אַחֶ֧יךָ 16:בֵית־ 17:אָבִ֛יךָ 18:הַטּוֹבִ֥ים 19:מִמְּךָ֖ 20:הָרָֽגְתָּ׃
+EN: but you#0 have#0 walked in the#0 ways of#0 the#1 kings of#1 Israel and#0 have#1 caused Judah and#1 the#2 people of#2 Jerusalem to prostitute themselves, just as the#3 house of#3 Ahab prostituted itself. You have#2 also killed your#0 brothers, your#1 father’s family, who were better than you#1.
+g 0 = but you have walked
+g 1 = in the ways
+g 2 = of#0 the kings
+g 3 = of#1 Israel
+g 9 = of#2 Jerusalem
+g 12 = of#3 Ahab
+g 15 = your#0 brothers
+g 16 = family
+g 17 = your#1 father’s
+g 18 = who + better
+g 19 = than you
+g 4 = and#0 have caused + to prostitute themselves
+g 6 = Judah
+g 7 = and#1
+g 8 = the#2 people
+g 10 = just as + prostituted itself
+g 11 = the#3 house
+g 13 = also
+g 20 = You have + killed
+s 5 14 = object markers without separate English words
+t were = supplied copula before the comparison
+
+@ 21:14
+HE: הִנֵּ֣ה יְהוָ֗ה נֹגֵ֛ף מַגֵּפָ֥ה גְדוֹלָ֖ה בְּעַמֶּ֑ךָ וּבְבָנֶ֥יךָ וּבְנָשֶׁ֖יךָ וּבְכָל־רְכוּשֶֽׁךָ׃
+TOK: 0:הִנֵּ֣ה 1:יְהוָ֗ה 2:נֹגֵ֛ף 3:מַגֵּפָ֥ה 4:גְדוֹלָ֖ה 5:בְּעַמֶּ֑ךָ 6:וּבְבָנֶ֥יךָ 7:וּבְנָשֶׁ֖יךָ 8:וּבְכָל־ 9:רְכוּשֶֽׁךָ׃
+EN: So behold, the LORD is about to strike your#0 people, your#1 sons, your#2 wives, and all your#3 possessions with a serious blow.
+g 1 = the LORD
+g 2 = is about to strike
+g 5 = your#0 people
+g 6 = your#1 sons
+g 7 = your#2 wives
+g 8 = and all
+g 9 = your#3 possessions
+g 0 = behold
+g 3 = with a + blow
+g 4 = serious
+t So = BSB draws the consequence of the previous accusations
+
+@ 21:15
+HE: וְאַתָּ֛ה בָּחֳלָיִ֥ים רַבִּ֖ים בְּמַחֲלֵ֣ה מֵעֶ֑יךָ עַד־יֵצְא֤וּ מֵעֶ֙יךָ֙ מִן־הַחֹ֔לִי יָמִ֖ים עַל־יָמִֽים׃
+TOK: 0:וְאַתָּ֛ה 1:בָּחֳלָיִ֥ים 2:רַבִּ֖ים 3:בְּמַחֲלֵ֣ה 4:מֵעֶ֑יךָ 5:עַד־ 6:יֵצְא֤וּ 7:מֵעֶ֙יךָ֙ 8:מִן־ 9:הַחֹ֔לִי 10:יָמִ֖ים 11:עַל־ 12:יָמִֽים׃
+EN: And day#0 after day#1 you yourself will suffer from a#0 severe illness, a#1 disease of your#0 bowels#0, until it causes your#1 bowels#1 to come out.’”
+g 0 = And + you yourself
+g 3 = a#1 disease
+g 4 = of your bowels
+g 5 = until
+g 6 = to come out
+g 7 = your#1 bowels
+g 8 = causes
+g 9 = it
+g 10 = day#0
+g 11 = after
+g 12 = day#1
+g 1 = from a + illness
+g 2 = severe
+t will suffer = BSB supplies a verb for the stated illnesses
+
+@ 21:16
+HE: וַיָּ֨עַר יְהוָ֜ה עַל־יְהוֹרָ֗ם אֵ֣ת ר֤וּחַ הַפְּלִשְׁתִּים֙ וְהָ֣עַרְבִ֔ים אֲשֶׁ֖ר עַל־יַ֥ד כּוּשִֽׁים׃
+TOK: 0:וַיָּ֨עַר 1:יְהוָ֜ה 2:עַל־ 3:יְהוֹרָ֗ם 4:אֵ֣ת 5:ר֤וּחַ 6:הַפְּלִשְׁתִּים֙ 7:וְהָ֣עַרְבִ֔ים 8:אֲשֶׁ֖ר 9:עַל־ 10:יַ֥ד 11:כּוּשִֽׁים׃
+EN: Then the#0 LORD stirred against Jehoram the#1 spirit of the#2 Philistines and Arabs who lived near the#3 Cushites.
+g 0 = Then + stirred
+g 1 = the#0 LORD
+g 2 = against
+g 3 = Jehoram
+g 5 = the#1 spirit
+g 6 = of the Philistines
+g 7 = and Arabs
+g 8 = who
+g 11 = the#3 Cushites
+g 9 10 = near
+s 4 = object marker without a separate English word
+t lived = BSB supplies the residence verb for the location
+
+@ 21:17
+HE: וַיַּעֲל֤וּ בִֽיהוּדָה֙ וַיִּבְקָע֔וּהָ וַיִּשְׁבּ֗וּ אֵ֤ת כָּל־הָרְכוּשׁ֙ הַנִּמְצָ֣א לְבֵית־הַמֶּ֔לֶךְ וְגַם־בָּנָ֖יו וְנָשָׁ֑יו וְלֹ֤א נִשְׁאַר־לוֹ֙ בֵּ֔ן כִּ֥י אִם־יְהוֹאָחָ֖ז קְטֹ֥ן בָּנָֽיו׃
+TOK: 0:וַיַּעֲל֤וּ 1:בִֽיהוּדָה֙ 2:וַיִּבְקָע֔וּהָ 3:וַיִּשְׁבּ֗וּ 4:אֵ֤ת 5:כָּל־ 6:הָרְכוּשׁ֙ 7:הַנִּמְצָ֣א 8:לְבֵית־ 9:הַמֶּ֔לֶךְ 10:וְגַם־ 11:בָּנָ֖יו 12:וְנָשָׁ֑יו 13:וְלֹ֤א 14:נִשְׁאַר־ 15:לוֹ֙ 16:בֵּ֔ן 17:כִּ֥י 18:אִם־ 19:יְהוֹאָחָ֖ז 20:קְטֹ֥ן 21:בָּנָֽיו׃
+EN: So they went to#0 war against Judah, invaded it, and#0 carried off all the#0 possessions found in the#1 king’s palace, along with his#0 sons and#1 wives; not a son was left to#1 him except Jehoahaz, his#1 youngest.
+g 0 = So they went to war
+g 1 = against Judah
+g 2 = invaded it
+g 3 = and#0 carried off
+g 5 = all
+g 6 = the#0 possessions
+g 7 = found
+g 10 = along with
+g 11 = his#0 sons
+g 12 = and#1 wives
+g 13 = not
+g 14 = was left
+g 15 = to#1 him
+g 16 = a son
+g 19 = Jehoahaz
+g 8 = in + palace
+g 9 = the#1 king’s
+g 17 18 = except
+g 20 = youngest
+g 21 = his#1
+s 4 = object marker without a separate English word
+
+@ 21:18
+HE: וְאַחֲרֵ֖י כָּל־זֹ֑את נְגָפ֨וֹ יְהוָ֧ה׀ בְּמֵעָ֛יו לָחֳלִ֖י לְאֵ֥ין מַרְפֵּֽא׃
+TOK: 0:וְאַחֲרֵ֖י 1:כָּל־ 2:זֹ֑את 3:נְגָפ֨וֹ 4:יְהוָ֧ה׀ 5:בְּמֵעָ֛יו 6:לָחֳלִ֖י 7:לְאֵ֥ין 8:מַרְפֵּֽא׃
+EN: After all this, the#0 LORD afflicted Jehoram with an incurable disease of the#1 bowels.
+g 0 = After
+g 1 = all
+g 2 = this
+g 3 = afflicted
+g 4 = the#0 LORD
+g 5 = of the bowels
+g 6 = with an + disease
+g 7 8 = incurable
+t Jehoram = BSB names the referent of the object suffix
+
+@ 21:19
+HE: וַיְהִ֣י לְיָמִ֣ים׀ מִיָּמִ֡ים וּכְעֵת֩ צֵ֨את הַקֵּ֜ץ לְיָמִ֣ים׀ שְׁנַ֗יִם יָצְא֤וּ מֵעָיו֙ עִם־חָלְי֔וֹ וַיָּ֖מָת בְּתַחֲלֻאִ֣ים רָעִ֑ים וְלֹא־עָ֨שׂוּ ל֥וֹ עַמּ֛וֹ שְׂרֵפָ֖ה כִּשְׂרֵפַ֥ת אֲבֹתָֽיו׃
+TOK: 0:וַיְהִ֣י 1:לְיָמִ֣ים׀ 2:מִיָּמִ֡ים 3:וּכְעֵת֩ 4:צֵ֨את 5:הַקֵּ֜ץ 6:לְיָמִ֣ים׀ 7:שְׁנַ֗יִם 8:יָצְא֤וּ 9:מֵעָיו֙ 10:עִם־ 11:חָלְי֔וֹ 12:וַיָּ֖מָת 13:בְּתַחֲלֻאִ֣ים 14:רָעִ֑ים 15:וְלֹא־ 16:עָ֨שׂוּ 17:ל֥וֹ 18:עַמּ֛וֹ 19:שְׂרֵפָ֖ה 20:כִּשְׂרֵפַ֥ת 21:אֲבֹתָֽיו׃
+EN: This continued day#0 after day#1 until two full years had#0 passed. Finally, his#0 intestines came out because of his#1 disease, and he died in#0 severe pain. And his#2 people did not make a fire in#1 his#3 honor as they had#1 done for his#4 fathers.
+g 0 = This continued
+g 1 = day#0
+g 2 = after day
+g 4 = had#0 passed
+g 8 = came out
+g 9 = his#0 intestines
+g 10 = because of
+g 11 = his#1 disease
+g 12 = and he died
+g 13 = in#0 + pain
+g 14 = severe
+g 15 = And + did not
+g 16 = make
+g 18 = his#2 people
+g 19 = a fire
+g 21 = for his fathers
+g 3 = until
+g 5 = full + Finally
+g 6 = years
+g 7 = two
+g 17 = in#1 his
+g 20 = as they had done // BSB uses a substitute verb for making a comparison fire
+t honor = BSB states the purpose of the fire
+
+@ 21:20
+HE: בֶּן־שְׁלֹשִׁ֤ים וּשְׁתַּ֙יִם֙ הָיָ֣ה בְמָלְכ֔וֹ וּשְׁמוֹנֶ֣ה שָׁנִ֔ים מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וַיֵּ֙לֶךְ֙ בְּלֹ֣א חֶמְדָּ֔ה וַֽיִּקְבְּרֻ֙הוּ֙ בְּעִ֣יר דָּוִ֔יד וְלֹ֖א בְּקִבְר֥וֹת הַמְּלָכִֽים׃
+TOK: 0:בֶּן־ 1:שְׁלֹשִׁ֤ים 2:וּשְׁתַּ֙יִם֙ 3:הָיָ֣ה 4:בְמָלְכ֔וֹ 5:וּשְׁמוֹנֶ֣ה 6:שָׁנִ֔ים 7:מָלַ֖ךְ 8:בִּירוּשָׁלִָ֑ם 9:וַיֵּ֙לֶךְ֙ 10:בְּלֹ֣א 11:חֶמְדָּ֔ה 12:וַֽיִּקְבְּרֻ֙הוּ֙ 13:בְּעִ֣יר 14:דָּוִ֔יד 15:וְלֹ֖א 16:בְּקִבְר֥וֹת 17:הַמְּלָכִֽים׃
+EN: Jehoram was#0 thirty-two years#0 old when he#0 became king, and#0 he#1 reigned in#0 Jerusalem eight years#1. He died, to no one’s regret, and#1 was#1 buried in#1 the#0 City of#0 David, but not in#2 the#1 tombs of#1 the#2 kings.
+g 4 = when he became king
+g 6 = years#1
+g 8 = in#0 Jerusalem
+g 9 = He died
+g 10 = to no
+g 11 = one’s regret
+g 12 = and#1 was buried
+g 13 = in#1 the City
+g 14 = of#0 David
+g 15 = but not
+g 16 = in#2 the tombs
+g 17 = of#1 the kings
+g 0 = old
+g 1 2 = thirty-two
+g 3 = was#0
+g 5 = and#0 + eight
+g 7 = he#1 reigned
+t Jehoram = BSB names the subject of the age clause
+t years#0 = BSB supplies the age unit in the son-of-number expression

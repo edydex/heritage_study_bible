@@ -1,0 +1,248 @@
+# Old Testament BSB review: Isaiah 53
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 53:1
+HE: מִ֥י הֶאֱמִ֖ין לִשְׁמֻעָתֵ֑נוּ וּזְר֥וֹעַ יְהוָ֖ה עַל־מִ֥י נִגְלָֽתָה׃
+TOK: 0:מִ֥י 1:הֶאֱמִ֖ין 2:לִשְׁמֻעָתֵ֑נוּ 3:וּזְר֥וֹעַ 4:יְהוָ֖ה 5:עַל־ 6:מִ֥י 7:נִגְלָֽתָה׃
+EN: Who has#0 believed our message? And to whom has#1 the#0 arm of the#1 LORD been revealed?
+g 0 = Who
+g 1 = has#0 believed
+g 2 = our message
+g 4 = of the LORD
+g 6 = whom
+g 3 = And + the#0 arm
+g 5 = to
+g 7 = has#1 + been revealed
+
+@ 53:2
+HE: וַיַּ֨עַל כַּיּוֹנֵ֜ק לְפָנָ֗יו וְכַשֹּׁ֙רֶשׁ֙ מֵאֶ֣רֶץ צִיָּ֔ה לֹא־תֹ֥אַר ל֖וֹ וְלֹ֣א הָדָ֑ר וְנִרְאֵ֥הוּ וְלֹֽא־מַרְאֶ֖ה וְנֶחְמְדֵֽהוּ׃
+TOK: 0:וַיַּ֨עַל 1:כַּיּוֹנֵ֜ק 2:לְפָנָ֗יו 3:וְכַשֹּׁ֙רֶשׁ֙ 4:מֵאֶ֣רֶץ 5:צִיָּ֔ה 6:לֹא־ 7:תֹ֥אַר 8:ל֖וֹ 9:וְלֹ֣א 10:הָדָ֑ר 11:וְנִרְאֵ֥הוּ 12:וְלֹֽא־ 13:מַרְאֶ֖ה 14:וְנֶחְמְדֵֽהוּ׃
+EN: He#0 grew up before Him#0 like#0 a#0 tender shoot, and like#1 a#1 root out of dry ground. He#1 had no#0 stately form or majesty to attract us, no#1 beauty that we should desire Him#1.
+g 0 = He#0 grew up
+g 1 = like#0 a tender shoot
+g 2 = before Him
+g 3 = and like a root
+g 7 = form
+g 11 = to attract us
+g 12 = no#1
+g 13 = beauty
+g 14 = that we should desire Him
+g 4 = out of + ground
+g 5 = dry
+g 6 = no#0
+g 8 = He#1 had
+g 9 = or
+g 10 = majesty
+t stately = supplied descriptor of form
+
+@ 53:3
+HE: נִבְזֶה֙ וַחֲדַ֣ל אִישִׁ֔ים אִ֥ישׁ מַכְאֹב֖וֹת וִיד֣וּעַ חֹ֑לִי וּכְמַסְתֵּ֤ר פָּנִים֙ מִמֶּ֔נּוּ נִבְזֶ֖ה וְלֹ֥א חֲשַׁבְנֻֽהוּ׃
+TOK: 0:נִבְזֶה֙ 1:וַחֲדַ֣ל 2:אִישִׁ֔ים 3:אִ֥ישׁ 4:מַכְאֹב֖וֹת 5:וִיד֣וּעַ 6:חֹ֑לִי 7:וּכְמַסְתֵּ֤ר 8:פָּנִים֙ 9:מִמֶּ֔נּוּ 10:נִבְזֶ֖ה 11:וְלֹ֥א 12:חֲשַׁבְנֻֽהוּ׃
+EN: He#0 was#0 despised#0 and#0 rejected by men#0, a man of sorrows, acquainted with grief. Like one from whom men#1 hide their faces, He#1 was#1 despised#1, and#1 we esteemed Him not.
+g 0 = He#0 was despised
+g 1 = and#0 rejected
+g 2 = by men
+g 3 = a man
+g 4 = of sorrows
+g 6 = with grief
+g 8 = their faces
+g 10 = He#1 was despised
+g 11 = not
+g 12 = and#1 we esteemed Him
+g 5 = acquainted
+g 7 = Like one + hide
+g 9 = from whom
+t men#1 = generic subject supplied for the act of hiding
+
+@ 53:4
+HE: אָכֵ֤ן חֳלָיֵ֙נוּ֙ ה֣וּא נָשָׂ֔א וּמַכְאֹבֵ֖ינוּ סְבָלָ֑ם וַאֲנַ֣חְנוּ חֲשַׁבְנֻ֔הוּ נָג֛וּעַ מֻכֵּ֥ה אֱלֹהִ֖ים וּמְעֻנֶּֽה׃
+TOK: 0:אָכֵ֤ן 1:חֳלָיֵ֙נוּ֙ 2:ה֣וּא 3:נָשָׂ֔א 4:וּמַכְאֹבֵ֖ינוּ 5:סְבָלָ֑ם 6:וַאֲנַ֣חְנוּ 7:חֲשַׁבְנֻ֔הוּ 8:נָג֛וּעַ 9:מֻכֵּ֥ה 10:אֱלֹהִ֖ים 11:וּמְעֻנֶּֽה׃
+EN: Surely He took on our#0 infirmities and#0 carried our#1 sorrows; yet we considered Him stricken by God, struck down and#1 afflicted.
+g 0 = Surely
+g 1 = our#0 infirmities
+g 2 = He
+g 4 = our#1 sorrows
+g 5 = and#0 carried
+g 6 = yet we
+g 7 = considered Him
+g 8 = stricken
+g 11 = and#1 afflicted
+g 3 = took on
+g 9 = struck down
+g 10 = by God
+
+@ 53:5
+HE: וְהוּא֙ מְחֹלָ֣ל מִפְּשָׁעֵ֔נוּ מְדֻכָּ֖א מֵעֲוֺנֹתֵ֑ינוּ מוּסַ֤ר שְׁלוֹמֵ֙נוּ֙ עָלָ֔יו וּבַחֲבֻרָת֖וֹ נִרְפָּא־לָֽנוּ׃
+TOK: 0:וְהוּא֙ 1:מְחֹלָ֣ל 2:מִפְּשָׁעֵ֔נוּ 3:מְדֻכָּ֖א 4:מֵעֲוֺנֹתֵ֑ינוּ 5:מוּסַ֤ר 6:שְׁלוֹמֵ֙נוּ֙ 7:עָלָ֔יו 8:וּבַחֲבֻרָת֖וֹ 9:נִרְפָּא־ 10:לָֽנוּ׃
+EN: But He#0 was#0 pierced for#0 our#0 transgressions, He#1 was#1 crushed for#1 our#1 iniquities; the punishment that brought us peace was#2 upon Him, and by His stripes we are healed.
+g 0 = But He
+g 1 = was#0 pierced
+g 2 = for#0 our transgressions
+g 3 = He#1 was crushed
+g 4 = for#1 our iniquities
+g 5 = the punishment
+g 6 = that brought us peace
+g 8 = and by His stripes
+g 7 = upon Him
+g 9 10 = we are healed
+t was#2 = supplied copula in the clause about punishment
+
+@ 53:6
+HE: כֻּלָּ֙נוּ֙ כַּצֹּ֣אן תָּעִ֔ינוּ אִ֥ישׁ לְדַרְכּ֖וֹ פָּנִ֑ינוּ וַֽיהוָה֙ הִפְגִּ֣יעַ בּ֔וֹ אֵ֖ת עֲוֺ֥ן כֻּלָּֽנוּ׃
+TOK: 0:כֻּלָּ֙נוּ֙ 1:כַּצֹּ֣אן 2:תָּעִ֔ינוּ 3:אִ֥ישׁ 4:לְדַרְכּ֖וֹ 5:פָּנִ֑ינוּ 6:וַֽיהוָה֙ 7:הִפְגִּ֣יעַ 8:בּ֔וֹ 9:אֵ֖ת 10:עֲוֺ֥ן 11:כֻּלָּֽנוּ׃
+EN: We all#0 like sheep have gone astray, each one has#0 turned to his own way; and the#0 LORD has#1 laid upon Him the#1 iniquity of us all#1.
+g 0 = We all
+g 1 = like sheep
+g 2 = have gone astray
+g 3 = each one
+g 4 = to his own way
+g 5 = has#0 turned
+g 6 = and the LORD
+g 7 = has#1 laid
+g 10 = the#1 iniquity
+g 11 = of us all
+g 8 = upon Him
+s 9 = object marker without separate English wording
+
+@ 53:7
+HE: נִגַּ֨שׂ וְה֣וּא נַעֲנֶה֮ וְלֹ֣א יִפְתַּח־פִּיו֒ כַּשֶּׂה֙ לַטֶּ֣בַח יוּבָ֔ל וּכְרָחֵ֕ל לִפְנֵ֥י גֹזְזֶ֖יהָ נֶאֱלָ֑מָה וְלֹ֥א יִפְתַּ֖ח פִּֽיו׃
+TOK: 0:נִגַּ֨שׂ 1:וְה֣וּא 2:נַעֲנֶה֮ 3:וְלֹ֣א 4:יִפְתַּח־ 5:פִּיו֒ 6:כַּשֶּׂה֙ 7:לַטֶּ֣בַח 8:יוּבָ֔ל 9:וּכְרָחֵ֕ל 10:לִפְנֵ֥י 11:גֹזְזֶ֖יהָ 12:נֶאֱלָ֑מָה 13:וְלֹ֥א 14:יִפְתַּ֖ח 15:פִּֽיו׃
+EN: He#0 was#0 oppressed and#0 afflicted, yet He#1 did#0 not#0 open#0 His#0 mouth#0. He#2 was#1 led like a#0 lamb to the slaughter, and#1 as a#1 sheep before her shearers is silent, so He#3 did#1 not#1 open#1 His#1 mouth#1.
+g 0 = He#0 was oppressed
+g 4 = open#0
+g 5 = His#0 mouth
+g 6 = like a lamb
+g 7 = to the slaughter
+g 8 = He#2 was led
+g 9 = and#1 as a sheep
+g 10 = before
+g 11 = her shearers
+g 12 = is silent
+g 13 = so He did not
+g 14 = open#1
+g 15 = His#1 mouth
+g 1 = and#0
+g 2 = afflicted
+g 3 = yet He did not
+
+@ 53:8
+HE: מֵעֹ֤צֶר וּמִמִּשְׁפָּט֙ לֻקָּ֔ח וְאֶת־דּוֹר֖וֹ מִ֣י יְשׂוֹחֵ֑חַ כִּ֤י נִגְזַר֙ מֵאֶ֣רֶץ חַיִּ֔ים מִפֶּ֥שַׁע עַמִּ֖י נֶ֥גַע לָֽמוֹ׃
+TOK: 0:מֵעֹ֤צֶר 1:וּמִמִּשְׁפָּט֙ 2:לֻקָּ֔ח 3:וְאֶת־ 4:דּוֹר֖וֹ 5:מִ֣י 6:יְשׂוֹחֵ֑חַ 7:כִּ֤י 8:נִגְזַר֙ 9:מֵאֶ֣רֶץ 10:חַיִּ֔ים 11:מִפֶּ֥שַׁע 12:עַמִּ֖י 13:נֶ֥גַע 14:לָֽמוֹ׃
+EN: By oppression and#0 judgment He#0 was#0 taken away, and#1 who can recount His descendants? For He#1 was#1 cut off from the#0 land of#0 the#1 living; He#2 was#2 stricken for the#2 transgression of#1 My people.
+g 0 = By oppression
+g 1 = and#0 judgment
+g 2 = He#0 was taken away
+g 3 = and#1
+g 4 = His descendants
+g 5 = who
+g 6 = can recount
+g 7 = For
+g 8 = He#1 was cut off
+g 9 = from the land
+g 10 = of#0 the living
+g 11 = for the transgression
+g 12 = of#1 My people
+g 13 14 = He#2 + stricken
+t was#2 = English supplies the copula to describe the stroke
+
+@ 53:9
+HE: וַיִּתֵּ֤ן אֶת־רְשָׁעִים֙ קִבְר֔וֹ וְאֶת־עָשִׁ֖יר בְּמֹתָ֑יו עַ֚ל לֹא־חָמָ֣ס עָשָׂ֔ה וְלֹ֥א מִרְמָ֖ה בְּפִֽיו׃
+TOK: 0:וַיִּתֵּ֤ן 1:אֶת־ 2:רְשָׁעִים֙ 3:קִבְר֔וֹ 4:וְאֶת־ 5:עָשִׁ֖יר 6:בְּמֹתָ֑יו 7:עַ֚ל 8:לֹא־ 9:חָמָ֣ס 10:עָשָׂ֔ה 11:וְלֹ֥א 12:מִרְמָ֖ה 13:בְּפִֽיו׃
+EN: He#0 was#0 assigned a#0 grave with#0 the wicked, and with#1 a#1 rich man in#0 His#0 death, although He#1 had done no violence, nor was#1 any deceit in#1 His#1 mouth.
+g 0 = He#0 was assigned
+g 1 = with#0
+g 2 = the wicked
+g 3 = a#0 grave
+g 4 = and with
+g 5 = a#1 rich man
+g 6 = in#0 His death
+g 7 = although
+g 8 = no
+g 9 = violence
+g 10 = He#1 had done
+g 11 = nor
+g 12 = any deceit
+g 13 = in#1 His mouth
+t was#1 = supplied copula in the negative clause about deceit
+
+@ 53:10
+HE: וַיהוָ֞ה חָפֵ֤ץ דַּכְּאוֹ֙ הֶֽחֱלִ֔י אִם־תָּשִׂ֤ים אָשָׁם֙ נַפְשׁ֔וֹ יִרְאֶ֥ה זֶ֖רַע יַאֲרִ֣יךְ יָמִ֑ים וְחֵ֥פֶץ יְהוָ֖ה בְּיָד֥וֹ יִצְלָֽח׃
+TOK: 0:וַיהוָ֞ה 1:חָפֵ֤ץ 2:דַּכְּאוֹ֙ 3:הֶֽחֱלִ֔י 4:אִם־ 5:תָּשִׂ֤ים 6:אָשָׁם֙ 7:נַפְשׁ֔וֹ 8:יִרְאֶ֥ה 9:זֶ֖רַע 10:יַאֲרִ֣יךְ 11:יָמִ֑ים 12:וְחֵ֥פֶץ 13:יְהוָ֖ה 14:בְּיָד֥וֹ 15:יִצְלָֽח׃
+EN: Yet it was the#0 LORD’s will#0 to#0 crush Him#0 and#0 to#1 cause Him#1 to#2 suffer; and#1 when His#0 soul is made a guilt offering, He#0 will#1 see His#1 offspring, He#1 will#2 prolong His#2 days, and#2 the#1 good pleasure of the#2 LORD will#3 prosper in His#3 hand.
+g 1 = will#0
+g 2 = to#0 crush Him
+g 5 = is made
+g 6 = a guilt offering
+g 7 = His#0 soul
+g 8 = He#0 will see
+g 9 = offspring
+g 10 = He#1 will prolong
+g 12 = and#2 the good pleasure
+g 13 = of the LORD
+g 14 = in His hand
+g 15 = will#3 prosper
+g 0 = Yet + the#0 LORD’s
+g 3 = to#1 cause Him to suffer
+g 4 = when
+g 11 = days
+t it was = supplied cleft before the LORD’s will
+t and#0 = supplied conjunction joining the two verbal actions
+t and#1 = supplied conjunction introducing the conditional clause
+t His#1 = supplied ownership of offspring
+t His#2 = supplied ownership of days
+
+@ 53:11
+HE: מֵעֲמַ֤ל נַפְשׁוֹ֙ יִרְאֶ֣ה יִשְׂבָּ֔ע בְּדַעְתּ֗וֹ יַצְדִּ֥יק צַדִּ֛יק עַבְדִּ֖י לָֽרַבִּ֑ים וַעֲוֺנֹתָ֖ם ה֥וּא יִסְבֹּֽל׃
+TOK: 0:מֵעֲמַ֤ל 1:נַפְשׁוֹ֙ 2:יִרְאֶ֣ה 3:יִשְׂבָּ֔ע 4:בְּדַעְתּ֗וֹ 5:יַצְדִּ֥יק 6:צַדִּ֛יק 7:עַבְדִּ֖י 8:לָֽרַבִּ֑ים 9:וַעֲוֺנֹתָ֖ם 10:ה֥וּא 11:יִסְבֹּֽל׃
+EN: After the#0 anguish of#0 His#0 soul, He#0 will#0 see the#1 light of#1 life and#0 be satisfied. By His#1 knowledge My righteous Servant will#1 justify many, and#1 He#1 will#2 bear their iniquities.
+g 0 = After the anguish
+g 1 = of#0 His soul
+g 3 = and#0 be satisfied
+g 4 = By His knowledge
+g 5 = will#1 justify
+g 6 = righteous
+g 7 = My + Servant
+g 8 = many
+g 9 = and#1 + their iniquities
+g 10 = He#1
+g 11 = will#2 bear
+s 2 = isa-53-11: the existing verb borders the witness addition
+t He#0 will see the light of life = isa-53-11: Scrolls and Greek light addition carried by the existing verb
+
+@ 53:12
+HE: לָכֵ֞ן אֲחַלֶּק־ל֣וֹ בָרַבִּ֗ים וְאֶת־עֲצוּמִים֮ יְחַלֵּ֣ק שָׁלָל֒ תַּ֗חַת אֲשֶׁ֨ר הֶעֱרָ֤ה לַמָּ֙וֶת֙ נַפְשׁ֔וֹ וְאֶת־פֹּשְׁעִ֖ים נִמְנָ֑ה וְהוּא֙ חֵטְא־רַבִּ֣ים נָשָׂ֔א וְלַפֹּשְׁעִ֖ים יַפְגִּֽיעַ׃
+TOK: 0:לָכֵ֞ן 1:אֲחַלֶּק־ 2:ל֣וֹ 3:בָרַבִּ֗ים 4:וְאֶת־ 5:עֲצוּמִים֮ 6:יְחַלֵּ֣ק 7:שָׁלָל֒ 8:תַּ֗חַת 9:אֲשֶׁ֨ר 10:הֶעֱרָ֤ה 11:לַמָּ֙וֶת֙ 12:נַפְשׁ֔וֹ 13:וְאֶת־ 14:פֹּשְׁעִ֖ים 15:נִמְנָ֑ה 16:וְהוּא֙ 17:חֵטְא־ 18:רַבִּ֣ים 19:נָשָׂ֔א 20:וְלַפֹּשְׁעִ֖ים 21:יַפְגִּֽיעַ׃
+EN: Therefore I will#0 allot Him a portion with#0 the#0 great, and#0 He#0 will#1 divide the#1 spoils with#1 the#2 strong, because He#1 has poured out His life unto death, and#1 He#2 was numbered with#2 the#3 transgressors#0. Yet He#3 bore the#4 sin of many and#2 made intercession for the#5 transgressors#1.
+g 0 = Therefore
+g 3 = with#0 the great
+g 5 = the#2 strong
+g 7 = the#1 spoils
+g 10 = He#1 has poured out
+g 11 = unto death
+g 12 = His life
+g 14 = the#3 transgressors
+g 16 = Yet He
+g 17 = the#4 sin
+g 18 = of many
+g 19 = bore
+g 1 = I will allot + a portion
+g 2 = Him
+g 4 = and#0 + with#1
+g 6 = He#0 will divide
+g 8 9 = because
+g 13 = and#1 + with#2
+g 15 = He#2 was numbered
+g 20 = and#2 + for the transgressors
+g 21 = made intercession

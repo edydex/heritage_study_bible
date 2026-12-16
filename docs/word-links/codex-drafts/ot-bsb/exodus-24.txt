@@ -1,0 +1,361 @@
+# Old Testament BSB review: Exodus 24
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 24:1
+HE: וְאֶל־מֹשֶׁ֨ה אָמַ֜ר עֲלֵ֣ה אֶל־יְהוָ֗ה אַתָּה֙ וְאַהֲרֹן֙ נָדָ֣ב וַאֲבִיה֔וּא וְשִׁבְעִ֖ים מִזִּקְנֵ֣י יִשְׂרָאֵ֑ל וְהִשְׁתַּחֲוִיתֶ֖ם מֵרָחֹֽק׃
+TOK: 0:וְאֶל־ 1:מֹשֶׁ֨ה 2:אָמַ֜ר 3:עֲלֵ֣ה 4:אֶל־ 5:יְהוָ֗ה 6:אַתָּה֙ 7:וְאַהֲרֹן֙ 8:נָדָ֣ב 9:וַאֲבִיה֔וּא 10:וְשִׁבְעִ֖ים 11:מִזִּקְנֵ֣י 12:יִשְׂרָאֵ֑ל 13:וְהִשְׁתַּחֲוִיתֶ֖ם 14:מֵרָחֹֽק׃
+EN: Then the#0 LORD#0 said to#0 Moses, “Come up to#1 the#1 LORD#1—you#0 and#0 Aaron, Nadab and#1 Abihu, and#2 seventy of Israel’s elders—and#3 you#1 are to#2 worship at a distance.
+g 0 = Then + to#0
+g 1 = Moses
+g 2 = said
+g 3 = Come up
+g 4 = to#1
+g 5 = the#1 LORD
+g 6 = you#0
+g 7 = and#0 Aaron
+g 8 = Nadab
+g 9 = and#1 Abihu
+g 10 = and#2 seventy
+g 11 = of + elders
+g 12 = Israel’s
+g 13 = and#3 you are to worship
+g 14 = at a distance
+t the#0 LORD = Supplied name for the implicit speaker of “said”.
+
+@ 24:2
+HE: וְנִגַּ֨שׁ מֹשֶׁ֤ה לְבַדּוֹ֙ אֶל־יְהוָ֔ה וְהֵ֖ם לֹ֣א יִגָּ֑שׁוּ וְהָעָ֕ם לֹ֥א יַעֲל֖וּ עִמּֽוֹ׃
+TOK: 0:וְנִגַּ֨שׁ 1:מֹשֶׁ֤ה 2:לְבַדּוֹ֙ 3:אֶל־ 4:יְהוָ֔ה 5:וְהֵ֖ם 6:לֹ֣א 7:יִגָּ֑שׁוּ 8:וְהָעָ֕ם 9:לֹ֥א 10:יַעֲל֖וּ 11:עִמּֽוֹ׃
+EN: Moses alone shall approach the#0 LORD, but the#1 others must not#0 come near. And the#2 people may not#1 go up with him.”
+g 0 = shall approach
+g 1 = Moses
+g 2 = alone
+g 4 = the#0 LORD
+g 5 = but the others
+g 6 = not#0
+g 7 = must + come near
+g 8 = And the people
+g 9 = may not
+g 10 = go up
+g 11 = with him
+s 3 = The destination preposition is implicit in the transitive verb “approach”.
+
+@ 24:3
+HE: וַיָּבֹ֣א מֹשֶׁ֗ה וַיְסַפֵּ֤ר לָעָם֙ אֵ֚ת כָּל־דִּבְרֵ֣י יְהוָ֔ה וְאֵ֖ת כָּל־הַמִּשְׁפָּטִ֑ים וַיַּ֨עַן כָּל־הָעָ֜ם ק֤וֹל אֶחָד֙ וַיֹּ֣אמְר֔וּ כָּל־הַדְּבָרִ֛ים אֲשֶׁר־דִּבֶּ֥ר יְהוָ֖ה נַעֲשֶֽׂה׃
+TOK: 0:וַיָּבֹ֣א 1:מֹשֶׁ֗ה 2:וַיְסַפֵּ֤ר 3:לָעָם֙ 4:אֵ֚ת 5:כָּל־ 6:דִּבְרֵ֣י 7:יְהוָ֔ה 8:וְאֵ֖ת 9:כָּל־ 10:הַמִּשְׁפָּטִ֑ים 11:וַיַּ֨עַן 12:כָּל־ 13:הָעָ֜ם 14:ק֤וֹל 15:אֶחָד֙ 16:וַיֹּ֣אמְר֔וּ 17:כָּל־ 18:הַדְּבָרִ֛ים 19:אֲשֶׁר־ 20:דִּבֶּ֥ר 21:יְהוָ֖ה 22:נַעֲשֶֽׂה׃
+EN: When Moses came and#0 told the#0 people all#0 the#1 words#0 and#1 ordinances of the#2 LORD#0, they all#1 responded with one voice: “All the#3 words#1 that the#4 LORD#1 has spoken, we will do.”
+g 0 = When + came
+g 1 = Moses
+g 2 = and#0 told
+g 3 = the#0 people
+g 5 = all#0
+g 6 = the#1 words
+g 7 = of the LORD
+g 8 = and#1
+g 10 = ordinances
+g 11 = responded
+g 12 = all#1
+g 13 = they
+g 14 = with + voice
+g 15 = one
+g 17 = All
+g 18 = the#3 words
+g 19 = that
+g 20 = has spoken
+g 21 = the#4 LORD
+g 22 = we will do
+s 4 = The object marker has no English counterpart.
+s 9 = The repeated “all” is expressed through the single quantifier on the preceding object.
+s 16 = Hebrew's “and they said” is implicit in the introduction of the direct speech with “responded”.
+
+@ 24:4
+HE: וַיִּכְתֹּ֣ב מֹשֶׁ֗ה אֵ֚ת כָּל־דִּבְרֵ֣י יְהוָ֔ה וַיַּשְׁכֵּ֣ם בַּבֹּ֔קֶר וַיִּ֥בֶן מִזְבֵּ֖חַ תַּ֣חַת הָהָ֑ר וּשְׁתֵּ֤ים עֶשְׂרֵה֙ מַצֵּבָ֔ה לִשְׁנֵ֥ים עָשָׂ֖ר שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּכְתֹּ֣ב 1:מֹשֶׁ֗ה 2:אֵ֚ת 3:כָּל־ 4:דִּבְרֵ֣י 5:יְהוָ֔ה 6:וַיַּשְׁכֵּ֣ם 7:בַּבֹּ֔קֶר 8:וַיִּ֥בֶן 9:מִזְבֵּ֖חַ 10:תַּ֣חַת 11:הָהָ֑ר 12:וּשְׁתֵּ֤ים 13:עֶשְׂרֵה֙ 14:מַצֵּבָ֔ה 15:לִשְׁנֵ֥ים 16:עָשָׂ֖ר 17:שִׁבְטֵ֥י 18:יִשְׂרָאֵֽל׃
+EN: And Moses wrote down all the#0 words of#0 the#1 LORD.  Early the#2 next morning he got up and built an altar at the#3 base of#1 the#4 mountain, along with twelve#0 pillars for the#5 twelve#1 tribes of#2 Israel.
+g 0 = And + wrote down
+g 1 = Moses
+g 3 = all
+g 4 = the#0 words
+g 5 = of#0 the LORD
+g 6 = Early + he got up
+g 7 = the#2 next morning
+g 8 = and built
+g 9 = an altar
+g 10 = at the base of
+g 11 = the#4 mountain
+g 12 13 = along with twelve
+g 14 = pillars
+g 15 16 = for the twelve
+g 17 = tribes
+g 18 = of#2 Israel
+s 2 = The object marker has no English counterpart.
+
+@ 24:5
+HE: וַיִּשְׁלַ֗ח אֶֽת־נַעֲרֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַֽיַּעֲל֖וּ עֹלֹ֑ת וַֽיִּזְבְּח֞וּ זְבָחִ֧ים שְׁלָמִ֛ים לַיהוָ֖ה פָּרִֽים׃
+TOK: 0:וַיִּשְׁלַ֗ח 1:אֶֽת־ 2:נַעֲרֵי֙ 3:בְּנֵ֣י 4:יִשְׂרָאֵ֔ל 5:וַֽיַּעֲל֖וּ 6:עֹלֹ֑ת 7:וַֽיִּזְבְּח֞וּ 8:זְבָחִ֧ים 9:שְׁלָמִ֛ים 10:לַיהוָ֖ה 11:פָּרִֽים׃
+EN: Then he sent out some young#0 men of Israel, and#0 they offered burnt offerings#0 and#1 sacrificed young#1 bulls as peace offerings#1 to the LORD.
+g 0 = Then he sent out
+g 2 = young#0 men
+g 4 = of Israel
+g 5 = and#0 they offered
+g 6 = burnt offerings
+g 7 = and#1 sacrificed
+g 8 9 = as peace offerings
+g 10 = to the LORD
+g 11 = young#1 bulls
+s 1 = The object marker has no English counterpart.
+s 3 = BSB compresses “sons of Israel” into the national origin phrase “of Israel”.
+t some = Supplied quantifier for the Hebrew's unquantified plural noun.
+
+@ 24:6
+HE: וַיִּקַּ֤ח מֹשֶׁה֙ חֲצִ֣י הַדָּ֔ם וַיָּ֖שֶׂם בָּאַגָּנֹ֑ת וַחֲצִ֣י הַדָּ֔ם זָרַ֖ק עַל־הַמִּזְבֵּֽחַ׃
+TOK: 0:וַיִּקַּ֤ח 1:מֹשֶׁה֙ 2:חֲצִ֣י 3:הַדָּ֔ם 4:וַיָּ֖שֶׂם 5:בָּאַגָּנֹ֑ת 6:וַחֲצִ֣י 7:הַדָּ֔ם 8:זָרַ֖ק 9:עַל־ 10:הַמִּזְבֵּֽחַ׃
+EN: Moses took half#0 of the#0 blood and#0 put it in bowls, and#1 the#1 other half#1 he sprinkled on the#2 altar.
+g 0 = took
+g 1 = Moses
+g 2 = half#0
+g 3 = of the blood
+g 4 = and#0 put
+g 5 = in bowls
+g 6 = and#1 + half#1
+g 8 = he sprinkled
+g 9 = on
+g 10 = the#2 altar
+s 7 = The second mention of the blood is implicit in “the other half”.
+t it = Supplied object of “put”.
+t the#1 other = Supplied description distinguishing the second half from the first.
+
+@ 24:7
+HE: וַיִּקַּח֙ סֵ֣פֶר הַבְּרִ֔ית וַיִּקְרָ֖א בְּאָזְנֵ֣י הָעָ֑ם וַיֹּ֣אמְר֔וּ כֹּ֛ל אֲשֶׁר־דִּבֶּ֥ר יְהוָ֖ה נַעֲשֶׂ֥ה וְנִשְׁמָֽע׃
+TOK: 0:וַיִּקַּח֙ 1:סֵ֣פֶר 2:הַבְּרִ֔ית 3:וַיִּקְרָ֖א 4:בְּאָזְנֵ֣י 5:הָעָ֑ם 6:וַיֹּ֣אמְר֔וּ 7:כֹּ֛ל 8:אֲשֶׁר־ 9:דִּבֶּ֥ר 10:יְהוָ֖ה 11:נַעֲשֶׂ֥ה 12:וְנִשְׁמָֽע׃
+EN: Then he took the#0 Book of the#1 Covenant and#0 read it to the#2 people, who replied, “All that the#3 LORD has spoken we#0 will#0 do, and#1 we#1 will#1 be obedient.”
+g 0 = Then he took
+g 1 = the#0 Book
+g 2 = of the Covenant
+g 3 = and#0 read
+g 4 = to
+g 5 = the#2 people
+g 6 = who replied
+g 7 = All
+g 8 = that
+g 9 = has spoken
+g 10 = the#3 LORD
+g 11 = we#0 will do
+g 12 = and#1 we will be obedient
+t it = Supplied direct object of “read”.
+
+@ 24:8
+HE: וַיִּקַּ֤ח מֹשֶׁה֙ אֶת־הַדָּ֔ם וַיִּזְרֹ֖ק עַל־הָעָ֑ם וַיֹּ֗אמֶר הִנֵּ֤ה דַֽם־הַבְּרִית֙ אֲשֶׁ֨ר כָּרַ֤ת יְהוָה֙ עִמָּכֶ֔ם עַ֥ל כָּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
+TOK: 0:וַיִּקַּ֤ח 1:מֹשֶׁה֙ 2:אֶת־ 3:הַדָּ֔ם 4:וַיִּזְרֹ֖ק 5:עַל־ 6:הָעָ֑ם 7:וַיֹּ֗אמֶר 8:הִנֵּ֤ה 9:דַֽם־ 10:הַבְּרִית֙ 11:אֲשֶׁ֨ר 12:כָּרַ֤ת 13:יְהוָה֙ 14:עִמָּכֶ֔ם 15:עַ֥ל 16:כָּל־ 17:הַדְּבָרִ֖ים 18:הָאֵֽלֶּה׃
+EN: So Moses took the#0 blood#0, sprinkled it on the#1 people, and said, “This is the#2 blood#1 of the#3 covenant that the#4 LORD has made with#0 you in accordance with#1 all these words.”
+g 0 = So + took
+g 1 = Moses
+g 3 = the#0 blood
+g 4 = sprinkled
+g 5 = on
+g 6 = the#1 people
+g 7 = and said
+g 8 = This
+g 9 = the#2 blood
+g 10 = of the covenant
+g 11 = that
+g 12 = has made
+g 13 = the#4 LORD
+g 14 = with#0 you
+g 15 = in accordance with
+g 16 = all
+g 17 = words
+g 18 = these
+s 2 = The object marker has no English counterpart.
+t it = Supplied direct object of “sprinkled”.
+t is = Supplied copula identifying the blood.
+
+@ 24:9
+HE: וַיַּ֥עַל מֹשֶׁ֖ה וְאַהֲרֹ֑ן נָדָב֙ וַאֲבִיה֔וּא וְשִׁבְעִ֖ים מִזִּקְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֥עַל 1:מֹשֶׁ֖ה 2:וְאַהֲרֹ֑ן 3:נָדָב֙ 4:וַאֲבִיה֔וּא 5:וְשִׁבְעִ֖ים 6:מִזִּקְנֵ֥י 7:יִשְׂרָאֵֽל׃
+EN: Then Moses went up with Aaron, Nadab and#0 Abihu, and#1 seventy of#0 the elders of#1 Israel,
+g 0 = Then + went up
+g 1 = Moses
+g 2 = with Aaron
+g 3 = Nadab
+g 4 = and#0 Abihu
+g 5 = and#1 seventy
+g 6 = of#0 the elders
+g 7 = of#1 Israel
+
+@ 24:10
+HE: וַיִּרְא֕וּ אֵ֖ת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וְתַ֣חַת רַגְלָ֗יו כְּמַעֲשֵׂה֙ לִבְנַ֣ת הַסַּפִּ֔יר וּכְעֶ֥צֶם הַשָּׁמַ֖יִם לָטֹֽהַר׃
+TOK: 0:וַיִּרְא֕וּ 1:אֵ֖ת 2:אֱלֹהֵ֣י 3:יִשְׂרָאֵ֑ל 4:וְתַ֣חַת 5:רַגְלָ֗יו 6:כְּמַעֲשֵׂה֙ 7:לִבְנַ֣ת 8:הַסַּפִּ֔יר 9:וּכְעֶ֥צֶם 10:הַשָּׁמַ֖יִם 11:לָטֹֽהַר׃
+EN: and they saw the#0 God of#0 Israel. Under His feet was a#0 work like a#1 pavement made of#1 sapphire, as#0 clear as#1 the#1 sky itself.
+g 0 = and they saw
+g 2 = the#0 God
+g 3 = of#0 Israel
+g 4 = Under
+g 5 = His feet
+g 6 = a#0 work + like
+g 7 = a#1 pavement
+g 8 = of#1 sapphire
+g 9 = as#1 + itself
+g 10 = the#1 sky
+g 11 = as#0 clear
+s 1 = The object marker has no English counterpart.
+t made = Supplied participle in the material description of the pavement.
+t was = Supplied copula introducing the description under His feet.
+
+@ 24:11
+HE: וְאֶל־אֲצִילֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לֹ֥א שָׁלַ֖ח יָד֑וֹ וַֽיֶּחֱזוּ֙ אֶת־הָ֣אֱלֹהִ֔ים וַיֹּאכְל֖וּ וַיִּשְׁתּֽוּ׃
+TOK: 0:וְאֶל־ 1:אֲצִילֵי֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:לֹ֥א 5:שָׁלַ֖ח 6:יָד֑וֹ 7:וַֽיֶּחֱזוּ֙ 8:אֶת־ 9:הָ֣אֱלֹהִ֔ים 10:וַיֹּאכְל֖וּ 11:וַיִּשְׁתּֽוּ׃
+EN: But God did not lay His hand on the nobles of Israel; they#0 saw Him, and#0 they#1 ate and#1 drank.
+g 0 = But + on
+g 1 = the nobles
+g 3 = of Israel
+g 4 = not
+g 5 = did + lay
+g 6 = His hand
+g 7 = they#0 saw
+g 9 = Him
+g 10 = and#0 they ate
+g 11 = and#1 drank
+s 2 = BSB compresses “sons of Israel” into the national affiliation “of Israel”.
+s 8 = The object marker has no English counterpart.
+t God = Supplied name for the implicit subject of “lay”.
+
+@ 24:12
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה עֲלֵ֥ה אֵלַ֛י הָהָ֖רָה וֶהְיֵה־שָׁ֑ם וְאֶתְּנָ֨ה לְךָ֜ אֶת־לֻחֹ֣ת הָאֶ֗בֶן וְהַתּוֹרָה֙ וְהַמִּצְוָ֔ה אֲשֶׁ֥ר כָּתַ֖בְתִּי לְהוֹרֹתָֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:עֲלֵ֥ה 5:אֵלַ֛י 6:הָהָ֖רָה 7:וֶהְיֵה־ 8:שָׁ֑ם 9:וְאֶתְּנָ֨ה 10:לְךָ֜ 11:אֶת־ 12:לֻחֹ֣ת 13:הָאֶ֗בֶן 14:וְהַתּוֹרָה֙ 15:וְהַמִּצְוָ֔ה 16:אֲשֶׁ֥ר 17:כָּתַ֖בְתִּי 18:לְהוֹרֹתָֽם׃
+EN: Then the#0 LORD said to#0 Moses, “Come up to#1 Me on the#1 mountain and#0 stay here, so that I#0 may give you the#2 tablets of stone, with the#3 law and#1 commandments I#1 have written for their instruction.”
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Come up
+g 5 = to#1 Me
+g 6 = on the mountain
+g 7 = and#0 stay
+g 8 = here
+g 9 = so that I may give
+g 10 = you
+g 12 = the#2 tablets
+g 13 = of stone
+g 14 = with the law
+g 15 = and#1 commandments
+g 17 = I#1 have written
+g 18 = for their instruction
+s 11 = The object marker has no English counterpart.
+s 16 = The relative is implicit in “commandments I have written”.
+
+@ 24:13
+HE: וַיָּ֣קָם מֹשֶׁ֔ה וִיהוֹשֻׁ֖עַ מְשָׁרְת֑וֹ וַיַּ֥עַל מֹשֶׁ֖ה אֶל־הַ֥ר הָאֱלֹהִֽים׃
+TOK: 0:וַיָּ֣קָם 1:מֹשֶׁ֔ה 2:וִיהוֹשֻׁ֖עַ 3:מְשָׁרְת֑וֹ 4:וַיַּ֥עַל 5:מֹשֶׁ֖ה 6:אֶל־ 7:הַ֥ר 8:הָאֱלֹהִֽים׃
+EN: So Moses set out with Joshua his attendant and went up on the mountain of God.
+g 0 = So + set out
+g 1 = Moses
+g 2 = with Joshua
+g 3 = his attendant
+g 4 = and went up
+g 6 = on
+g 7 = the mountain
+g 8 = of God
+s 5 = Hebrew repeats Moses as the subject of “went up”, where BSB carries forward the name from the preceding clause.
+
+@ 24:14
+HE: וְאֶל־הַזְּקֵנִ֤ים אָמַר֙ שְׁבוּ־לָ֣נוּ בָזֶ֔ה עַ֥ד אֲשֶׁר־נָשׁ֖וּב אֲלֵיכֶ֑ם וְהִנֵּ֨ה אַהֲרֹ֤ן וְחוּר֙ עִמָּכֶ֔ם מִי־בַ֥עַל דְּבָרִ֖ים יִגַּ֥שׁ אֲלֵהֶֽם׃
+TOK: 0:וְאֶל־ 1:הַזְּקֵנִ֤ים 2:אָמַר֙ 3:שְׁבוּ־ 4:לָ֣נוּ 5:בָזֶ֔ה 6:עַ֥ד 7:אֲשֶׁר־ 8:נָשׁ֖וּב 9:אֲלֵיכֶ֑ם 10:וְהִנֵּ֨ה 11:אַהֲרֹ֤ן 12:וְחוּר֙ 13:עִמָּכֶ֔ם 14:מִי־ 15:בַ֥עַל 16:דְּבָרִ֖ים 17:יִגַּ֥שׁ 18:אֲלֵהֶֽם׃
+EN: And he said to#0 the elders, “Wait here#0 for us until we return to#1 you#0. Aaron and Hur are here#1 with you#1. Whoever has a dispute can go to#2 them.”
+g 0 = And + to#0
+g 1 = the elders
+g 2 = he said
+g 3 = Wait
+g 4 = for us
+g 5 = here#0
+g 6 7 = until
+g 8 = we return
+g 9 = to#1 you
+g 10 = here#1
+g 11 = Aaron
+g 12 = and Hur
+g 13 = with you
+g 14 = Whoever
+g 15 16 = has a dispute
+g 17 = can go
+g 18 = to#2 them
+t are = Supplied verb in the clause that presents Aaron and Hur as present.
+
+@ 24:15
+HE: וַיַּ֥עַל מֹשֶׁ֖ה אֶל־הָהָ֑ר וַיְכַ֥ס הֶעָנָ֖ן אֶת־הָהָֽר׃
+TOK: 0:וַיַּ֥עַל 1:מֹשֶׁ֖ה 2:אֶל־ 3:הָהָ֑ר 4:וַיְכַ֥ס 5:הֶעָנָ֖ן 6:אֶת־ 7:הָהָֽר׃
+EN: When Moses went up on the#0 mountain, the#1 cloud covered it,
+g 0 = When + went up
+g 1 = Moses
+g 2 = on
+g 3 = the#0 mountain
+g 4 = covered
+g 5 = the#1 cloud
+g 7 = it
+s 6 = The object marker has no English counterpart.
+
+@ 24:16
+HE: וַיִּשְׁכֹּ֤ן כְּבוֹד־יְהוָה֙ עַל־הַ֣ר סִינַ֔י וַיְכַסֵּ֥הוּ הֶעָנָ֖ן שֵׁ֣שֶׁת יָמִ֑ים וַיִּקְרָ֧א אֶל־מֹשֶׁ֛ה בַּיּ֥וֹם הַשְּׁבִיעִ֖י מִתּ֥וֹךְ הֶעָנָֽן׃
+TOK: 0:וַיִּשְׁכֹּ֤ן 1:כְּבוֹד־ 2:יְהוָה֙ 3:עַל־ 4:הַ֣ר 5:סִינַ֔י 6:וַיְכַסֵּ֥הוּ 7:הֶעָנָ֖ן 8:שֵׁ֣שֶׁת 9:יָמִ֑ים 10:וַיִּקְרָ֧א 11:אֶל־ 12:מֹשֶׁ֛ה 13:בַּיּ֥וֹם 14:הַשְּׁבִיעִ֖י 15:מִתּ֥וֹךְ 16:הֶעָנָֽן׃
+EN: and#0 the#0 glory of the#1 LORD#0 settled on#0 Mount Sinai. For six days the#2 cloud#0 covered it, and#1 on#1 the#3 seventh day the#4 LORD#1 called to Moses from within the#5 cloud#1.
+g 0 = and#0 + settled
+g 1 = the#0 glory
+g 2 = of the LORD
+g 3 = on#0
+g 4 5 = Mount Sinai
+g 6 = covered it
+g 7 = the#2 cloud
+g 8 = six
+g 9 = For + days
+g 10 = and#1 + called
+g 11 = to
+g 12 = Moses
+g 13 = on#1 + day
+g 14 = the#3 seventh
+g 15 = from within
+g 16 = the#5 cloud
+t the#4 LORD = Supplied name for the implicit subject of “called”.
+
+@ 24:17
+HE: וּמַרְאֵה֙ כְּב֣וֹד יְהוָ֔ה כְּאֵ֥שׁ אֹכֶ֖לֶת בְּרֹ֣אשׁ הָהָ֑ר לְעֵינֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וּמַרְאֵה֙ 1:כְּב֣וֹד 2:יְהוָ֔ה 3:כְּאֵ֥שׁ 4:אֹכֶ֖לֶת 5:בְּרֹ֣אשׁ 6:הָהָ֑ר 7:לְעֵינֵ֖י 8:בְּנֵ֥י 9:יִשְׂרָאֵֽל׃
+EN: And the#0 sight of#0 the#1 glory of#1 the#2 LORD was like a consuming fire on the#3 mountaintop in the#4 eyes of#2 the#5 Israelites.
+g 0 = And the sight
+g 1 = of#0 the glory
+g 2 = of#1 the LORD
+g 3 = like a + fire
+g 4 = consuming
+g 5 6 = on the mountaintop
+g 7 = in the eyes
+g 8 9 = of#2 the Israelites
+t was = Supplied copula before the comparison to fire.
+
+@ 24:18
+HE: וַיָּבֹ֥א מֹשֶׁ֛ה בְּת֥וֹךְ הֶעָנָ֖ן וַיַּ֣עַל אֶל־הָהָ֑ר וַיְהִ֤י מֹשֶׁה֙ בָּהָ֔ר אַרְבָּעִ֣ים י֔וֹם וְאַרְבָּעִ֖ים לָֽיְלָה׃
+TOK: 0:וַיָּבֹ֥א 1:מֹשֶׁ֛ה 2:בְּת֥וֹךְ 3:הֶעָנָ֖ן 4:וַיַּ֣עַל 5:אֶל־ 6:הָהָ֑ר 7:וַיְהִ֤י 8:מֹשֶׁה֙ 9:בָּהָ֔ר 10:אַרְבָּעִ֣ים 11:י֔וֹם 12:וְאַרְבָּעִ֖ים 13:לָֽיְלָה׃
+EN: Moses entered the#0 cloud as he#0 went up on#0 the#1 mountain#0, and#0 he#1 remained on#1 the#2 mountain#1 forty#0 days and#1 forty#1 nights.
+g 0 = entered
+g 1 = Moses
+g 3 = the#0 cloud
+g 4 = as he went up
+g 5 = on#0
+g 6 = the#1 mountain
+g 7 = and#0 + remained
+g 8 = he#1
+g 9 = on#1 the mountain
+g 10 = forty#0
+g 11 = days
+g 12 = and#1 forty
+g 13 = nights
+s 2 = “Into the midst of” is implicit in the English transitive verb “entered”.

@@ -1,0 +1,764 @@
+# Old Testament BSB review: Leviticus 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = Hebrew “saying” is implicit in the speech introduction.
+
+@ 8:2
+HE: קַ֤ח אֶֽת־אַהֲרֹן֙ וְאֶת־בָּנָ֣יו אִתּ֔וֹ וְאֵת֙ הַבְּגָדִ֔ים וְאֵ֖ת שֶׁ֣מֶן הַמִּשְׁחָ֑ה וְאֵ֣ת׀ פַּ֣ר הַֽחַטָּ֗את וְאֵת֙ שְׁנֵ֣י הָֽאֵילִ֔ים וְאֵ֖ת סַ֥ל הַמַּצּֽוֹת׃
+TOK: 0:קַ֤ח 1:אֶֽת־ 2:אַהֲרֹן֙ 3:וְאֶת־ 4:בָּנָ֣יו 5:אִתּ֔וֹ 6:וְאֵת֙ 7:הַבְּגָדִ֔ים 8:וְאֵ֖ת 9:שֶׁ֣מֶן 10:הַמִּשְׁחָ֑ה 11:וְאֵ֣ת׀ 12:פַּ֣ר 13:הַֽחַטָּ֗את 14:וְאֵת֙ 15:שְׁנֵ֣י 16:הָֽאֵילִ֔ים 17:וְאֵ֖ת 18:סַ֥ל 19:הַמַּצּֽוֹת׃
+EN: “Take Aaron and#0 his sons, their garments, the#0 anointing oil, the#1 bull of#0 the#2 sin offering, the#3 two rams, and#1 the#4 basket of#1 unleavened bread,
+g 0 = Take
+s 1 = Untranslated direct-object marker.
+g 2 = Aaron
+g 3 = and#0
+g 4 = his sons
+s 5 = H854 means “with him,” implicit in “Aaron and his sons.”
+s 6 8 11 14 = The conjunctions on these object markers are implicit in the English list.
+g 7 = garments
+g 9 = oil
+g 10 = the#0 anointing
+g 12 = the#1 bull
+g 13 = of#0 the sin offering
+g 15 = the#3 two
+g 16 = rams
+g 17 = and#1
+g 18 = the#4 basket
+g 19 = of#1 unleavened bread
+t their = BSB supplies a possessive for the garments; Hebrew uses only the article.
+
+@ 8:3
+HE: וְאֵ֥ת כָּל־הָעֵדָ֖ה הַקְהֵ֑ל אֶל־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְאֵ֥ת 1:כָּל־ 2:הָעֵדָ֖ה 3:הַקְהֵ֑ל 4:אֶל־ 5:פֶּ֖תַח 6:אֹ֥הֶל 7:מוֹעֵֽד׃
+EN: and assemble the#0 whole congregation at the#1 entrance to the#2 Tent of Meeting.”
+g 0 = and
+g 1 = the#0 whole
+g 2 = congregation
+g 3 = assemble
+g 4 = at
+g 5 = the#1 entrance
+g 6 = to the Tent
+g 7 = of Meeting
+
+@ 8:4
+HE: וַיַּ֣עַשׂ מֹשֶׁ֔ה כַּֽאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֹת֑וֹ וַתִּקָּהֵל֙ הָֽעֵדָ֔ה אֶל־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וַיַּ֣עַשׂ 1:מֹשֶׁ֔ה 2:כַּֽאֲשֶׁ֛ר 3:צִוָּ֥ה 4:יְהוָ֖ה 5:אֹת֑וֹ 6:וַתִּקָּהֵל֙ 7:הָֽעֵדָ֔ה 8:אֶל־ 9:פֶּ֖תַח 10:אֹ֥הֶל 11:מוֹעֵֽד׃
+EN: So Moses did as the#0 LORD had commanded him, and the#1 assembly gathered at the#2 entrance to the#3 Tent of Meeting.
+g 0 = So + did
+g 1 = Moses
+g 2 = as
+g 3 = had commanded
+g 4 = the#0 LORD
+g 5 = him
+g 6 = and + gathered
+g 7 = the#1 assembly
+g 8 = at
+g 9 = the#2 entrance
+g 10 = to the Tent
+g 11 = of Meeting
+
+@ 8:5
+HE: וַיֹּ֥אמֶר מֹשֶׁ֖ה אֶל־הָעֵדָ֑ה זֶ֣ה הַדָּבָ֔ר אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה לַעֲשֽׂוֹת׃
+TOK: 0:וַיֹּ֥אמֶר 1:מֹשֶׁ֖ה 2:אֶל־ 3:הָעֵדָ֑ה 4:זֶ֣ה 5:הַדָּבָ֔ר 6:אֲשֶׁר־ 7:צִוָּ֥ה 8:יְהוָ֖ה 9:לַעֲשֽׂוֹת׃
+EN: And Moses said to#0 them, “This is what the LORD has commanded to#1 be done.”
+g 0 = And + said
+g 1 = Moses
+g 2 = to#0
+g 3 = them // BSB refers to the printed “assembly” with a pronoun.
+g 4 = This
+g 5 6 = what
+g 7 = has commanded
+g 8 = the LORD
+g 9 = to#1 be done
+t is = Supplied copula in the Hebrew demonstrative clause.
+
+@ 8:6
+HE: וַיַּקְרֵ֣ב מֹשֶׁ֔ה אֶֽת־אַהֲרֹ֖ן וְאֶת־בָּנָ֑יו וַיִּרְחַ֥ץ אֹתָ֖ם בַּמָּֽיִם׃
+TOK: 0:וַיַּקְרֵ֣ב 1:מֹשֶׁ֔ה 2:אֶֽת־ 3:אַהֲרֹ֖ן 4:וְאֶת־ 5:בָּנָ֑יו 6:וַיִּרְחַ֥ץ 7:אֹתָ֖ם 8:בַּמָּֽיִם׃
+EN: Then Moses presented Aaron and#0 his sons and#1 washed them with water.
+g 0 = Then + presented
+g 1 = Moses
+s 2 = Untranslated direct-object marker.
+g 3 = Aaron
+g 4 = and#0
+g 5 = his sons
+g 6 = and#1 washed
+g 7 = them
+g 8 = with water
+
+@ 8:7
+HE: וַיִּתֵּ֨ן עָלָ֜יו אֶת־הַכֻּתֹּ֗נֶת וַיַּחְגֹּ֤ר אֹתוֹ֙ בָּֽאַבְנֵ֔ט וַיַּלְבֵּ֤שׁ אֹתוֹ֙ אֶֽת־הַמְּעִ֔יל וַיִּתֵּ֥ן עָלָ֖יו אֶת־הָאֵפֹ֑ד וַיַּחְגֹּ֣ר אֹת֗וֹ בְּחֵ֙שֶׁב֙ הָֽאֵפֹ֔ד וַיֶּאְפֹּ֥ד ל֖וֹ בּֽוֹ׃
+TOK: 0:וַיִּתֵּ֨ן 1:עָלָ֜יו 2:אֶת־ 3:הַכֻּתֹּ֗נֶת 4:וַיַּחְגֹּ֤ר 5:אֹתוֹ֙ 6:בָּֽאַבְנֵ֔ט 7:וַיַּלְבֵּ֤שׁ 8:אֹתוֹ֙ 9:אֶֽת־ 10:הַמְּעִ֔יל 11:וַיִּתֵּ֥ן 12:עָלָ֖יו 13:אֶת־ 14:הָאֵפֹ֑ד 15:וַיַּחְגֹּ֣ר 16:אֹת֗וֹ 17:בְּחֵ֙שֶׁב֙ 18:הָֽאֵפֹ֔ד 19:וַיֶּאְפֹּ֥ד 20:ל֖וֹ 21:בּֽוֹ׃
+EN: He#0 put#0 the#0 tunic on#0 Aaron, tied#0 the#1 sash around#0 him#0, clothed him#1 with the#2 robe, and#0 put#1 the#3 ephod#0 on#1 him#2. He#1 tied#1 the#4 woven band of the#5 ephod#1 around#1 him#3 and#1 fastened it to him#4.
+g 0 = He#0 put
+g 1 = on#0
+s 2 13 = Untranslated direct-object markers.
+g 3 = the#0 tunic
+g 4 = tied#0 + around#0
+g 5 = him#0
+g 6 = the#1 sash
+g 7 = clothed
+g 8 = him#1
+g 9 = with // The installed Hebrew identifies this form as the preposition H854.
+g 10 = the#2 robe
+g 11 = and#0 put
+g 12 = on#1 him
+g 14 = the#3 ephod
+g 15 = He#1 tied + around#1
+g 16 = him#3
+g 17 = the#4 woven band
+g 18 = of the ephod
+g 19 = and#1 fastened
+g 20 = to him
+g 21 = it // BSB makes “with it” the direct object of its recast “fastened.”
+t Aaron = BSB supplies the name in place of the suffix on “upon him.”
+
+@ 8:8
+HE: וַיָּ֥שֶׂם עָלָ֖יו אֶת־הַחֹ֑שֶׁן וַיִּתֵּן֙ אֶל־הַחֹ֔שֶׁן אֶת־הָאוּרִ֖ים וְאֶת־הַתֻּמִּֽים׃
+TOK: 0:וַיָּ֥שֶׂם 1:עָלָ֖יו 2:אֶת־ 3:הַחֹ֑שֶׁן 4:וַיִּתֵּן֙ 5:אֶל־ 6:הַחֹ֔שֶׁן 7:אֶת־ 8:הָאוּרִ֖ים 9:וְאֶת־ 10:הַתֻּמִּֽים׃
+EN: Then he put the#0 breastpiece#0 on him and#0 placed the#1 Urim and#1 Thummim in the#2 breastpiece#1.
+g 0 = Then he put
+g 1 = on him
+s 2 7 = Untranslated direct-object markers.
+g 3 = the#0 breastpiece
+g 4 = and#0 placed
+g 5 = in
+g 6 = the#2 breastpiece
+g 8 = the#1 Urim
+g 9 = and#1
+g 10 = Thummim
+
+@ 8:9
+HE: וַיָּ֥שֶׂם אֶת־הַמִּצְנֶ֖פֶת עַל־רֹאשׁ֑וֹ וַיָּ֨שֶׂם עַֽל־הַמִּצְנֶ֜פֶת אֶל־מ֣וּל פָּנָ֗יו אֵ֣ת צִ֤יץ הַזָּהָב֙ נֵ֣זֶר הַקֹּ֔דֶשׁ כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיָּ֥שֶׂם 1:אֶת־ 2:הַמִּצְנֶ֖פֶת 3:עַל־ 4:רֹאשׁ֑וֹ 5:וַיָּ֨שֶׂם 6:עַֽל־ 7:הַמִּצְנֶ֜פֶת 8:אֶל־ 9:מ֣וּל 10:פָּנָ֗יו 11:אֵ֣ת 12:צִ֤יץ 13:הַזָּהָב֙ 14:נֵ֣זֶר 15:הַקֹּ֔דֶשׁ 16:כַּאֲשֶׁ֛ר 17:צִוָּ֥ה 18:יְהוָ֖ה 19:אֶת־ 20:מֹשֶֽׁה׃
+EN: Moses also put the#0 turban#0 on#0 Aaron’s head and set the#1 gold plate, the#2 holy diadem, on#1 the#3 front of the#4 turban#1, as the#5 LORD had commanded him.
+g 0 = also put
+s 1 11 19 = Untranslated direct-object markers.
+g 2 = the#0 turban
+g 3 = on#0
+g 4 = head
+g 5 = and set
+s 6 = The first Hebrew location “on” is implicit in the more specific front-of-turban phrase.
+g 7 = of the turban
+g 8 9 10 = on#1 the front
+g 12 = plate
+g 13 = the#1 gold
+g 14 = diadem
+g 15 = the#2 holy
+g 16 = as
+g 17 = had commanded
+g 18 = the#5 LORD
+g 20 = him
+t Moses = BSB supplies the name from the subject of “put.”
+t Aaron’s = BSB supplies the name represented by the possessive suffix on “head.”
+
+@ 8:10
+HE: וַיִּקַּ֤ח מֹשֶׁה֙ אֶת־שֶׁ֣מֶן הַמִּשְׁחָ֔ה וַיִּמְשַׁ֥ח אֶת־הַמִּשְׁכָּ֖ן וְאֶת־כָּל־אֲשֶׁר־בּ֑וֹ וַיְקַדֵּ֖שׁ אֹתָֽם׃
+TOK: 0:וַיִּקַּ֤ח 1:מֹשֶׁה֙ 2:אֶת־ 3:שֶׁ֣מֶן 4:הַמִּשְׁחָ֔ה 5:וַיִּמְשַׁ֥ח 6:אֶת־ 7:הַמִּשְׁכָּ֖ן 8:וְאֶת־ 9:כָּל־ 10:אֲשֶׁר־ 11:בּ֑וֹ 12:וַיְקַדֵּ֖שׁ 13:אֹתָֽם׃
+EN: Next, Moses took the#0 anointing oil and#0 anointed the#1 tabernacle and#1 everything in it; and#2 so he consecrated them.
+g 0 = Next + took
+g 1 = Moses
+s 2 6 = Untranslated direct-object markers.
+g 3 = oil
+g 4 = the#0 anointing
+g 5 = and#0 anointed
+g 7 = the#1 tabernacle
+g 8 = and#1
+g 9 10 = everything
+g 11 = in it
+g 12 = and#2 so he consecrated
+g 13 = them
+
+@ 8:11
+HE: וַיַּ֥ז מִמֶּ֛נּוּ עַֽל־הַמִּזְבֵּ֖חַ שֶׁ֣בַע פְּעָמִ֑ים וַיִּמְשַׁ֨ח אֶת־הַמִּזְבֵּ֜חַ וְאֶת־כָּל־כֵּלָ֗יו וְאֶת־הַכִּיֹּ֛ר וְאֶת־כַּנּ֖וֹ לְקַדְּשָֽׁם׃
+TOK: 0:וַיַּ֥ז 1:מִמֶּ֛נּוּ 2:עַֽל־ 3:הַמִּזְבֵּ֖חַ 4:שֶׁ֣בַע 5:פְּעָמִ֑ים 6:וַיִּמְשַׁ֨ח 7:אֶת־ 8:הַמִּזְבֵּ֜חַ 9:וְאֶת־ 10:כָּל־ 11:כֵּלָ֗יו 12:וְאֶת־ 13:הַכִּיֹּ֛ר 14:וְאֶת־ 15:כַּנּ֖וֹ 16:לְקַדְּשָֽׁם׃
+EN: He sprinkled some of the#0 oil on the#1 altar#0 seven times, anointing the#2 altar#1 and#0 all its#0 utensils, and#1 the#3 basin with its#1 stand, to consecrate them.
+g 0 = He sprinkled
+g 1 = some of the oil // BSB names the referent of “some of it.”
+g 2 = on
+g 3 = the#1 altar
+g 4 = seven
+g 5 = times
+g 6 = anointing
+s 7 = Untranslated direct-object marker.
+g 8 = the#2 altar
+g 9 = and#0
+g 10 = all
+g 11 = its#0 utensils
+g 12 = and#1
+g 13 = the#3 basin
+g 14 = with
+g 15 = its#1 stand
+g 16 = to consecrate them
+
+@ 8:12
+HE: וַיִּצֹק֙ מִשֶּׁ֣מֶן הַמִּשְׁחָ֔ה עַ֖ל רֹ֣אשׁ אַהֲרֹ֑ן וַיִּמְשַׁ֥ח אֹת֖וֹ לְקַדְּשֽׁוֹ׃
+TOK: 0:וַיִּצֹק֙ 1:מִשֶּׁ֣מֶן 2:הַמִּשְׁחָ֔ה 3:עַ֖ל 4:רֹ֣אשׁ 5:אַהֲרֹ֑ן 6:וַיִּמְשַׁ֥ח 7:אֹת֖וֹ 8:לְקַדְּשֽׁוֹ׃
+EN: He also poured some of the anointing oil on Aaron’s head and anointed him#0 to consecrate him#1.
+g 0 = He also poured
+g 1 = some of + oil
+g 2 = the anointing
+g 3 = on
+g 4 = head
+g 5 = Aaron’s
+g 6 = and anointed
+g 7 = him#0
+g 8 = to consecrate him
+
+@ 8:13
+HE: וַיַּקְרֵ֨ב מֹשֶׁ֜ה אֶת־בְּנֵ֣י אַהֲרֹ֗ן וַיַּלְבִּשֵׁ֤ם כֻּתֳּנֹת֙ וַיַּחְגֹּ֤ר אֹתָם֙ אַבְנֵ֔ט וַיַּחֲבֹ֥שׁ לָהֶ֖ם מִגְבָּע֑וֹת כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיַּקְרֵ֨ב 1:מֹשֶׁ֜ה 2:אֶת־ 3:בְּנֵ֣י 4:אַהֲרֹ֗ן 5:וַיַּלְבִּשֵׁ֤ם 6:כֻּתֳּנֹת֙ 7:וַיַּחְגֹּ֤ר 8:אֹתָם֙ 9:אַבְנֵ֔ט 10:וַיַּחֲבֹ֥שׁ 11:לָהֶ֖ם 12:מִגְבָּע֑וֹת 13:כַּאֲשֶׁ֛ר 14:צִוָּ֥ה 15:יְהוָ֖ה 16:אֶת־ 17:מֹשֶֽׁה׃
+EN: Then Moses presented Aaron’s sons, put tunics on#0 them#0, wrapped sashes around them#1, and tied headbands on#1 them#2, just as the LORD had commanded him.
+g 0 = Then + presented
+g 1 = Moses
+s 2 16 = Untranslated direct-object markers.
+g 3 = sons
+g 4 = Aaron’s
+g 5 = put + on#0 them
+g 6 = tunics
+g 7 = wrapped + around
+g 8 = them#1
+g 9 = sashes
+g 10 = and tied
+g 11 = on#1 them
+g 12 = headbands
+g 13 = just as
+g 14 = had commanded
+g 15 = the LORD
+g 17 = him
+
+@ 8:14
+HE: וַיַּגֵּ֕שׁ אֵ֖ת פַּ֣ר הַֽחַטָּ֑את וַיִּסְמֹ֨ךְ אַהֲרֹ֤ן וּבָנָיו֙ אֶת־יְדֵיהֶ֔ם עַל־רֹ֖אשׁ פַּ֥ר הַֽחַטָּֽאת׃
+TOK: 0:וַיַּגֵּ֕שׁ 1:אֵ֖ת 2:פַּ֣ר 3:הַֽחַטָּ֑את 4:וַיִּסְמֹ֨ךְ 5:אַהֲרֹ֤ן 6:וּבָנָיו֙ 7:אֶת־ 8:יְדֵיהֶ֔ם 9:עַל־ 10:רֹ֖אשׁ 11:פַּ֥ר 12:הַֽחַטָּֽאת׃
+EN: Moses then brought the#0 bull near for the#1 sin offering, and#0 Aaron and#1 his sons laid their hands on its head.
+g 0 = then brought + near
+s 1 7 = Untranslated direct-object markers.
+g 2 = the#0 bull
+g 3 = for the sin offering
+g 4 = and#0 + laid
+g 5 = Aaron
+g 6 = and#1 his sons
+g 8 = their hands
+g 9 = on
+g 10 = head
+g 11 12 = its // BSB substitutes a possessive for “of the bull of the sin offering.”
+t Moses = BSB supplies the name from the subject of “brought.”
+
+@ 8:15
+HE: וַיִּשְׁחָ֗ט וַיִּקַּ֨ח מֹשֶׁ֤ה אֶת־הַדָּם֙ וַ֠יִּתֵּן עַל־קַרְנ֨וֹת הַמִּזְבֵּ֤חַ סָבִיב֙ בְּאֶצְבָּע֔וֹ וַיְחַטֵּ֖א אֶת־הַמִּזְבֵּ֑חַ וְאֶת־הַדָּ֗ם יָצַק֙ אֶל־יְס֣וֹד הַמִּזְבֵּ֔חַ וַֽיְקַדְּשֵׁ֖הוּ לְכַפֵּ֥ר עָלָֽיו׃
+TOK: 0:וַיִּשְׁחָ֗ט 1:וַיִּקַּ֨ח 2:מֹשֶׁ֤ה 3:אֶת־ 4:הַדָּם֙ 5:וַ֠יִּתֵּן 6:עַל־ 7:קַרְנ֨וֹת 8:הַמִּזְבֵּ֤חַ 9:סָבִיב֙ 10:בְּאֶצְבָּע֔וֹ 11:וַיְחַטֵּ֖א 12:אֶת־ 13:הַמִּזְבֵּ֑חַ 14:וְאֶת־ 15:הַדָּ֗ם 16:יָצַק֙ 17:אֶל־ 18:יְס֣וֹד 19:הַמִּזְבֵּ֔חַ 20:וַֽיְקַדְּשֵׁ֖הוּ 21:לְכַפֵּ֥ר 22:עָלָֽיו׃
+EN: Moses slaughtered the#0 bull, took some of#0 the#1 blood#0, and#0 applied it#0 with his finger to all four horns of#1 the#2 altar#0, purifying the#3 altar#1. He poured out the#4 rest of#2 the#5 blood#1 at the#6 base of#3 the#7 altar#2 and#1 consecrated it#1 so that atonement could be made on it#2.
+g 0 = slaughtered
+g 1 = took
+g 2 = Moses
+s 3 12 = Untranslated direct-object markers.
+g 4 = the#1 blood
+g 5 = and#0 applied
+g 6 = to
+g 7 = horns
+g 8 = of#1 the altar
+g 9 = all
+g 10 = with his finger
+g 11 = purifying
+g 13 = the#3 altar
+s 14 = Its conjunction is implicit in the transition to the next English sentence.
+g 15 = the#5 blood
+g 16 = He poured out
+g 17 = at
+g 18 = the#6 base
+g 19 = of#3 the altar
+g 20 = and#1 consecrated it
+g 21 = so that atonement could be made
+g 22 = on it
+t the#0 bull = BSB supplies the slaughtered animal from the preceding verse.
+t four = BSB gives the number of the horns; Hebrew expresses the position all around.
+t some of = BSB specifies a portion of the blood; Hebrew says “the blood.”
+t it#0 = BSB supplies the blood as the object of “applied.”
+t the#4 rest of = BSB specifies the remaining blood from the context.
+
+@ 8:16
+HE: וַיִּקַּ֗ח אֶֽת־כָּל־הַחֵלֶב֮ אֲשֶׁ֣ר עַל־הַקֶּרֶב֒ וְאֵת֙ יֹתֶ֣רֶת הַכָּבֵ֔ד וְאֶת־שְׁתֵּ֥י הַכְּלָיֹ֖ת וְאֶֽת חֶלְבְּהֶ֑ן וַיַּקְטֵ֥ר מֹשֶׁ֖ה הַמִּזְבֵּֽחָה׃
+TOK: 0:וַיִּקַּ֗ח 1:אֶֽת־ 2:כָּל־ 3:הַחֵלֶב֮ 4:אֲשֶׁ֣ר 5:עַל־ 6:הַקֶּרֶב֒ 7:וְאֵת֙ 8:יֹתֶ֣רֶת 9:הַכָּבֵ֔ד 10:וְאֶת־ 11:שְׁתֵּ֥י 12:הַכְּלָיֹ֖ת 13:וְאֶֽת 14:חֶלְבְּהֶ֑ן 15:וַיַּקְטֵ֥ר 16:מֹשֶׁ֖ה 17:הַמִּזְבֵּֽחָה׃
+EN: Moses also took all#0 the#0 fat#0 that was on#0 the#1 entrails, the#2 lobe of the#3 liver, and#0 both kidneys and#1 their fat#1, and#2 burned it all#1 on#1 the#4 altar.
+g 0 = also took
+s 1 = Untranslated direct-object marker.
+g 2 = all#0
+g 3 = the#0 fat
+g 4 = that
+g 5 = on#0
+g 6 = the#1 entrails
+s 7 = Its conjunction is implicit in the English list.
+g 8 = the#2 lobe
+g 9 = of the liver
+g 10 = and#0
+g 11 = both
+g 12 = kidneys
+g 13 = and#1
+g 14 = their fat
+g 15 = and#2 burned
+g 16 = Moses
+g 17 = on#1 the altar
+t it all = BSB supplies the object and quantity after “burned.”
+t was = Supplied copula in “that was on the entrails.”
+
+@ 8:17
+HE: וְאֶת־הַפָּ֤ר וְאֶת־עֹרוֹ֙ וְאֶת־בְּשָׂר֣וֹ וְאֶת־פִּרְשׁ֔וֹ שָׂרַ֣ף בָּאֵ֔שׁ מִח֖וּץ לַֽמַּחֲנֶ֑ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וְאֶת־ 1:הַפָּ֤ר 2:וְאֶת־ 3:עֹרוֹ֙ 4:וְאֶת־ 5:בְּשָׂר֣וֹ 6:וְאֶת־ 7:פִּרְשׁ֔וֹ 8:שָׂרַ֣ף 9:בָּאֵ֔שׁ 10:מִח֖וּץ 11:לַֽמַּחֲנֶ֑ה 12:כַּאֲשֶׁ֛ר 13:צִוָּ֥ה 14:יְהוָ֖ה 15:אֶת־ 16:מֹשֶֽׁה׃
+EN: But the#0 bull with its hide, flesh, and dung he burned outside the#1 camp, as the#2 LORD had commanded him.
+g 0 = But
+g 1 = the#0 bull
+g 2 = with
+g 3 = its hide
+s 4 = Its conjunction is implicit in the English list.
+g 5 = flesh
+g 6 = and
+g 7 = dung
+g 8 = he burned
+s 9 = “In the fire” is implicit in “burned.”
+g 10 = outside
+g 11 = the#1 camp
+g 12 = as
+g 13 = had commanded
+g 14 = the#2 LORD
+s 15 = Untranslated direct-object marker.
+g 16 = him
+
+@ 8:18
+HE: וַיַּקְרֵ֕ב אֵ֖ת אֵ֣יל הָעֹלָ֑ה וַֽיִּסְמְכ֞וּ אַהֲרֹ֧ן וּבָנָ֛יו אֶת־יְדֵיהֶ֖ם עַל־רֹ֥אשׁ הָאָֽיִל׃
+TOK: 0:וַיַּקְרֵ֕ב 1:אֵ֖ת 2:אֵ֣יל 3:הָעֹלָ֑ה 4:וַֽיִּסְמְכ֞וּ 5:אַהֲרֹ֧ן 6:וּבָנָ֛יו 7:אֶת־ 8:יְדֵיהֶ֖ם 9:עַל־ 10:רֹ֥אשׁ 11:הָאָֽיִל׃
+EN: Then Moses presented the#0 ram for the#1 burnt offering, and#0 Aaron and#1 his sons laid their hands on its head.
+g 0 = Then + presented
+s 1 7 = Untranslated direct-object markers.
+g 2 = the#0 ram
+g 3 = for the burnt offering
+g 4 = and#0 + laid
+g 5 = Aaron
+g 6 = and#1 his sons
+g 8 = their hands
+g 9 = on
+g 10 = head
+g 11 = its // BSB uses a possessive for “of the ram.”
+t Moses = BSB supplies the name from the subject of “presented.”
+
+@ 8:19
+HE: וַיִּשְׁחָ֑ט וַיִּזְרֹ֨ק מֹשֶׁ֧ה אֶת־הַדָּ֛ם עַל־הַמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:וַיִּשְׁחָ֑ט 1:וַיִּזְרֹ֨ק 2:מֹשֶׁ֧ה 3:אֶת־ 4:הַדָּ֛ם 5:עַל־ 6:הַמִּזְבֵּ֖חַ 7:סָבִֽיב׃
+EN: Moses slaughtered the#0 ram and sprinkled the#1 blood on all sides of the#2 altar.
+g 0 = slaughtered
+g 1 = and sprinkled
+g 2 = Moses
+s 3 = Untranslated direct-object marker.
+g 4 = the#1 blood
+g 5 = on
+g 6 = of the altar
+g 7 = all sides
+t the#0 ram = BSB supplies the slaughtered animal from the preceding verse.
+
+@ 8:20
+HE: וְאֶת־הָאַ֔יִל נִתַּ֖ח לִנְתָחָ֑יו וַיַּקְטֵ֤ר מֹשֶׁה֙ אֶת־הָרֹ֔אשׁ וְאֶת־הַנְּתָחִ֖ים וְאֶת־הַפָּֽדֶר׃
+TOK: 0:וְאֶת־ 1:הָאַ֔יִל 2:נִתַּ֖ח 3:לִנְתָחָ֑יו 4:וַיַּקְטֵ֤ר 5:מֹשֶׁה֙ 6:אֶת־ 7:הָרֹ֔אשׁ 8:וְאֶת־ 9:הַנְּתָחִ֖ים 10:וְאֶת־ 11:הַפָּֽדֶר׃
+EN: He cut the#0 ram into pieces#0 and#0 burned the#1 head, the#2 pieces#1, and#1 the#3 fat.
+s 0 8 = These conjunctions are implicit in the BSB’s clause and list.
+g 1 = the#0 ram
+g 2 = cut
+g 3 = into pieces
+g 4 = and#0 burned
+g 5 = He
+s 6 = Untranslated direct-object marker.
+g 7 = the#1 head
+g 9 = the#2 pieces
+g 10 = and#1
+g 11 = the#3 fat
+
+@ 8:21
+HE: וְאֶת־הַקֶּ֥רֶב וְאֶת־הַכְּרָעַ֖יִם רָחַ֣ץ בַּמָּ֑יִם וַיַּקְטֵר֩ מֹשֶׁ֨ה אֶת־כָּל־הָאַ֜יִל הַמִּזְבֵּ֗חָה עֹלָ֨ה ה֤וּא לְרֵֽיחַ־נִיחֹ֙חַ֙ אִשֶּׁ֥ה הוּא֙ לַיהוָ֔ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וְאֶת־ 1:הַקֶּ֥רֶב 2:וְאֶת־ 3:הַכְּרָעַ֖יִם 4:רָחַ֣ץ 5:בַּמָּ֑יִם 6:וַיַּקְטֵר֩ 7:מֹשֶׁ֨ה 8:אֶת־ 9:כָּל־ 10:הָאַ֜יִל 11:הַמִּזְבֵּ֗חָה 12:עֹלָ֨ה 13:ה֤וּא 14:לְרֵֽיחַ־ 15:נִיחֹ֙חַ֙ 16:אִשֶּׁ֥ה 17:הוּא֙ 18:לַיהוָ֔ה 19:כַּאֲשֶׁ֛ר 20:צִוָּ֥ה 21:יְהוָ֖ה 22:אֶת־ 23:מֹשֶֽׁה׃
+EN: He washed the#0 entrails and#0 legs with water and#1 burned the#1 entire ram on the#2 altar as#0 a#0 burnt offering#0, a#1 pleasing aroma, an offering#1 made by fire to the#3 LORD#0, just as#1 the#4 LORD#1 had commanded Moses.
+s 0 = The conjunction is implicit in the English transition.
+g 1 = the#0 entrails
+g 2 = and#0
+g 3 = legs
+g 4 = washed
+g 5 = with water
+g 6 = and#1 burned
+g 7 = He // BSB refers to the written Moses once across the two actions.
+s 8 22 = Untranslated direct-object markers.
+g 9 = the#1 entire
+g 10 = ram
+g 11 = on the altar
+g 12 = as#0 a burnt offering
+s 13 17 = The Hebrew pronouns are implicit in the English offering apposition.
+g 14 = aroma
+g 15 = a#1 pleasing
+g 16 = an offering made by fire
+g 18 = to the LORD
+g 19 = just as
+g 20 = had commanded
+g 21 = the#4 LORD
+g 23 = Moses
+
+@ 8:22
+HE: וַיַּקְרֵב֙ אֶת־הָאַ֣יִל הַשֵּׁנִ֔י אֵ֖יל הַמִּלֻּאִ֑ים וַֽיִּסְמְכ֞וּ אַהֲרֹ֧ן וּבָנָ֛יו אֶת־יְדֵיהֶ֖ם עַל־רֹ֥אשׁ הָאָֽיִל׃
+TOK: 0:וַיַּקְרֵב֙ 1:אֶת־ 2:הָאַ֣יִל 3:הַשֵּׁנִ֔י 4:אֵ֖יל 5:הַמִּלֻּאִ֑ים 6:וַֽיִּסְמְכ֞וּ 7:אַהֲרֹ֧ן 8:וּבָנָ֛יו 9:אֶת־ 10:יְדֵיהֶ֖ם 11:עַל־ 12:רֹ֥אשׁ 13:הָאָֽיִל׃
+EN: After that, Moses presented the#0 other ram#0, the#1 ram#1 of ordination, and#0 Aaron and#1 his sons laid their hands on its head.
+g 0 = After that + presented
+s 1 9 = Untranslated direct-object markers.
+g 2 = ram#0
+g 3 = the#0 other
+g 4 = the#1 ram
+g 5 = of ordination
+g 6 = and#0 + laid
+g 7 = Aaron
+g 8 = and#1 his sons
+g 10 = their hands
+g 11 = on
+g 12 = head
+g 13 = its
+t Moses = BSB supplies the name from the subject of “presented.”
+
+@ 8:23
+HE: וַיִּשְׁחָ֓ט׀ וַיִּקַּ֤ח מֹשֶׁה֙ מִדָּמ֔וֹ וַיִּתֵּ֛ן עַל־תְּנ֥וּךְ אֹֽזֶן־אַהֲרֹ֖ן הַיְמָנִ֑ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִֽית׃
+TOK: 0:וַיִּשְׁחָ֓ט׀ 1:וַיִּקַּ֤ח 2:מֹשֶׁה֙ 3:מִדָּמ֔וֹ 4:וַיִּתֵּ֛ן 5:עַל־ 6:תְּנ֥וּךְ 7:אֹֽזֶן־ 8:אַהֲרֹ֖ן 9:הַיְמָנִ֑ית 10:וְעַל־ 11:בֹּ֤הֶן 12:יָדוֹ֙ 13:הַיְמָנִ֔ית 14:וְעַל־ 15:בֹּ֥הֶן 16:רַגְל֖וֹ 17:הַיְמָנִֽית׃
+EN: Moses slaughtered the#0 ram and#0 took some of#0 its blood and#1 put it on#0 Aaron’s right#0 earlobe, on#1 the#1 thumb of#1 his#0 right#1 hand, and#2 on#2 the#2 big toe of#2 his#1 right#2 foot.
+g 0 = slaughtered
+g 1 = and#0 took
+g 2 = Moses
+g 3 = some of its blood
+g 4 = and#1 put
+g 5 = on#0
+g 6 7 = earlobe
+g 8 = Aaron’s
+g 9 = right#0
+g 10 = on#1
+g 11 = the#1 thumb
+g 12 = of#1 his + hand
+g 13 = right#1
+g 14 = and#2 on
+g 15 = the#2 big toe
+g 16 = of#2 his + foot
+g 17 = right#2
+t the#0 ram = BSB supplies the slaughtered animal from the preceding verse.
+t it = BSB supplies the blood as the object of “put.”
+
+@ 8:24
+HE: וַיַּקְרֵ֞ב אֶת־בְּנֵ֣י אַהֲרֹ֗ן וַיִתֵ֨ן מֹשֶׁ֤ה מִן־הַדָּם֙ עַל־תְּנ֤וּךְ אָזְנָם֙ הַיְמָנִ֔ית וְעַל־בֹּ֤הֶן יָדָם֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְלָ֖ם הַיְמָנִ֑ית וַיִּזְרֹ֨ק מֹשֶׁ֧ה אֶת־הַדָּ֛ם עַל־הַֽמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:וַיַּקְרֵ֞ב 1:אֶת־ 2:בְּנֵ֣י 3:אַהֲרֹ֗ן 4:וַיִתֵ֨ן 5:מֹשֶׁ֤ה 6:מִן־ 7:הַדָּם֙ 8:עַל־ 9:תְּנ֤וּךְ 10:אָזְנָם֙ 11:הַיְמָנִ֔ית 12:וְעַל־ 13:בֹּ֤הֶן 14:יָדָם֙ 15:הַיְמָנִ֔ית 16:וְעַל־ 17:בֹּ֥הֶן 18:רַגְלָ֖ם 19:הַיְמָנִ֑ית 20:וַיִּזְרֹ֨ק 21:מֹשֶׁ֧ה 22:אֶת־ 23:הַדָּ֛ם 24:עַל־ 25:הַֽמִּזְבֵּ֖חַ 26:סָבִֽיב׃
+EN: Moses also presented Aaron’s sons and#0 put some of#0 the#0 blood#0 on#0 their#0 right#0 earlobes, on#1 the#1 thumbs of#1 their#1 right#1 hands, and#1 on#2 the#2 big toes of#2 their#2 right#2 feet. Then he sprinkled the#3 blood#1 on#3 all sides of#3 the#4 altar.
+g 0 = also presented
+s 1 22 = Untranslated direct-object markers.
+g 2 = sons
+g 3 = Aaron’s
+g 4 = and#0 put
+g 5 = Moses
+g 6 = some of
+g 7 = the#0 blood
+g 8 = on#0
+g 9 10 = their#0 + earlobes
+g 11 = right#0
+g 12 = on#1
+g 13 = the#1 thumbs
+g 14 = of#1 their + hands
+g 15 = right#1
+g 16 = and#1 on
+g 17 = the#2 big toes
+g 18 = of#2 their + feet
+g 19 = right#2
+g 20 = Then + sprinkled
+g 21 = he
+g 23 = the#3 blood
+g 24 = on#3
+g 25 = of#3 the altar
+g 26 = all sides
+
+@ 8:25
+HE: וַיִּקַּ֞ח אֶת־הַחֵ֣לֶב וְאֶת־הָֽאַלְיָ֗ה וְאֶֽת־כָּל־הַחֵלֶב֮ אֲשֶׁ֣ר עַל־הַקֶּרֶב֒ וְאֵת֙ יֹתֶ֣רֶת הַכָּבֵ֔ד וְאֶת־שְׁתֵּ֥י הַכְּלָיֹ֖ת וְאֶֽת־חֶלְבְּהֶ֑ן וְאֵ֖ת שׁ֥וֹק הַיָּמִֽין׃
+TOK: 0:וַיִּקַּ֞ח 1:אֶת־ 2:הַחֵ֣לֶב 3:וְאֶת־ 4:הָֽאַלְיָ֗ה 5:וְאֶֽת־ 6:כָּל־ 7:הַחֵלֶב֮ 8:אֲשֶׁ֣ר 9:עַל־ 10:הַקֶּרֶב֒ 11:וְאֵת֙ 12:יֹתֶ֣רֶת 13:הַכָּבֵ֔ד 14:וְאֶת־ 15:שְׁתֵּ֥י 16:הַכְּלָיֹ֖ת 17:וְאֶֽת־ 18:חֶלְבְּהֶ֑ן 19:וְאֵ֖ת 20:שׁ֥וֹק 21:הַיָּמִֽין׃
+EN: And Moses took the#0 fat#0—the#1 fat#1 tail, all the#2 fat#2 that was on the#3 entrails, the#4 lobe of the#5 liver, and both kidneys with their fat#3—as#0 well as#1 the#6 right thigh.
+g 0 = And + took
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 fat
+s 3 5 11 = These conjunctions are implicit in the English list.
+g 4 = the#1 fat tail
+g 6 = all
+g 7 = the#2 fat
+g 8 = that
+g 9 = on
+g 10 = the#3 entrails
+g 12 = the#4 lobe
+g 13 = of the liver
+g 14 = and
+g 15 = both
+g 16 = kidneys
+g 17 = with
+g 18 = their fat
+g 19 = as#0 well as
+g 20 = thigh
+g 21 = the#6 right
+t Moses = BSB supplies the name from the subject of “took.”
+t was = Supplied copula in “that was on the entrails.”
+
+@ 8:26
+HE: וּמִסַּ֨ל הַמַּצּ֜וֹת אֲשֶׁ֣ר׀ לִפְנֵ֣י יְהוָ֗ה לָ֠קַח חַלַּ֨ת מַצָּ֤ה אַחַת֙ וְֽחַלַּ֨ת לֶ֥חֶם שֶׁ֛מֶן אַחַ֖ת וְרָקִ֣יק אֶחָ֑ד וַיָּ֙שֶׂם֙ עַל־הַ֣חֲלָבִ֔ים וְעַ֖ל שׁ֥וֹק הַיָּמִֽין׃
+TOK: 0:וּמִסַּ֨ל 1:הַמַּצּ֜וֹת 2:אֲשֶׁ֣ר׀ 3:לִפְנֵ֣י 4:יְהוָ֗ה 5:לָ֠קַח 6:חַלַּ֨ת 7:מַצָּ֤ה 8:אַחַת֙ 9:וְֽחַלַּ֨ת 10:לֶ֥חֶם 11:שֶׁ֛מֶן 12:אַחַ֖ת 13:וְרָקִ֣יק 14:אֶחָ֑ד 15:וַיָּ֙שֶׂם֙ 16:עַל־ 17:הַ֣חֲלָבִ֔ים 18:וְעַ֖ל 19:שׁ֥וֹק 20:הַיָּמִֽין׃
+EN: And from the#0 basket of#0 unleavened#0 bread#0 that was before the#1 LORD, he#0 took one#0 cake#0 of#1 unleavened#1 bread#1, one#1 cake#1 of#2 bread#2 made with oil, and#0 one#2 wafer, and#1 he#1 placed them on#0 the#2 fat portions and#2 on#1 the#3 right thigh.
+g 0 = And from the basket
+g 1 = of#0 unleavened bread
+g 2 = that
+g 3 = before
+g 4 = the#1 LORD
+g 5 = he#0 took
+g 6 = cake#0
+g 7 = of#1 unleavened bread
+g 8 = one#0
+g 9 = cake#1
+g 10 = of#2 bread
+g 11 = with oil
+g 12 = one#1
+g 13 = and#0 + wafer
+g 14 = one#2
+g 15 = and#1 he placed
+g 16 = on#0
+g 17 = the#2 fat portions
+g 18 = and#2 on
+g 19 = thigh
+g 20 = the#3 right
+t was = Supplied copula in the relative clause.
+t made = BSB supplies a verb for the Hebrew bread-and-oil noun phrase.
+t them = BSB supplies the bread and cakes as the object of “placed.”
+
+@ 8:27
+HE: וַיִּתֵּ֣ן אֶת־הַכֹּ֔ל עַ֚ל כַּפֵּ֣י אַהֲרֹ֔ן וְעַ֖ל כַּפֵּ֣י בָנָ֑יו וַיָּ֧נֶף אֹתָ֛ם תְּנוּפָ֖ה לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וַיִּתֵּ֣ן 1:אֶת־ 2:הַכֹּ֔ל 3:עַ֚ל 4:כַּפֵּ֣י 5:אַהֲרֹ֔ן 6:וְעַ֖ל 7:כַּפֵּ֣י 8:בָנָ֑יו 9:וַיָּ֧נֶף 10:אֹתָ֛ם 11:תְּנוּפָ֖ה 12:לִפְנֵ֥י 13:יְהוָֽה׃
+EN: He put all these in the#0 hands of Aaron and#0 his sons and#1 waved them before the#1 LORD as a wave offering.
+g 0 = He put
+s 1 = Untranslated direct-object marker.
+g 2 = all these
+g 3 = in
+g 4 = the#0 hands
+g 5 = of Aaron
+g 6 = and#0
+s 7 = The second “hands” is implicit in the English coordinated construction.
+g 8 = his sons
+g 9 = and#1 waved
+g 10 = them
+g 11 = as a wave offering
+g 12 = before
+g 13 = the#1 LORD
+
+@ 8:28
+HE: וַיִקַּ֨ח מֹשֶׁ֤ה אֹתָם֙ מֵעַ֣ל כַּפֵּיהֶ֔ם וַיַּקְטֵ֥ר הַמִּזְבֵּ֖חָה עַל־הָעֹלָ֑ה מִלֻּאִ֥ים הֵם֙ לְרֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֥ה ה֖וּא לַיהוָֽה׃
+TOK: 0:וַיִקַּ֨ח 1:מֹשֶׁ֤ה 2:אֹתָם֙ 3:מֵעַ֣ל 4:כַּפֵּיהֶ֔ם 5:וַיַּקְטֵ֥ר 6:הַמִּזְבֵּ֖חָה 7:עַל־ 8:הָעֹלָ֑ה 9:מִלֻּאִ֥ים 10:הֵם֙ 11:לְרֵ֣יחַ 12:נִיחֹ֔חַ 13:אִשֶּׁ֥ה 14:ה֖וּא 15:לַיהוָֽה׃
+EN: Then Moses took these from their hands and burned them on the#0 altar with the#1 burnt offering#0. This was an#0 ordination offering#1, a pleasing aroma, an#1 offering#2 made by fire to the#2 LORD.
+g 0 = Then + took
+g 1 = Moses
+g 2 = these
+g 3 = from
+g 4 = their hands
+g 5 = and burned
+g 6 = on the altar
+g 7 = with
+g 8 = the#1 burnt offering
+g 9 = an#0 ordination offering
+g 10 = This
+g 11 = aroma
+g 12 = a pleasing
+g 13 = an#1 offering made by fire
+s 14 = The second Hebrew pronoun is implicit in the English apposition.
+g 15 = to the LORD
+t was = Supplied copula in the Hebrew nominal clause.
+t them = BSB supplies the object of “burned” from the preceding clause.
+
+@ 8:29
+HE: וַיִקַּ֤ח מֹשֶׁה֙ אֶת־הֶ֣חָזֶ֔ה וַיְנִיפֵ֥הוּ תְנוּפָ֖ה לִפְנֵ֣י יְהוָ֑ה מֵאֵ֣יל הַמִּלֻּאִ֗ים לְמֹשֶׁ֤ה הָיָה֙ לְמָנָ֔ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיִקַּ֤ח 1:מֹשֶׁה֙ 2:אֶת־ 3:הֶ֣חָזֶ֔ה 4:וַיְנִיפֵ֥הוּ 5:תְנוּפָ֖ה 6:לִפְנֵ֣י 7:יְהוָ֑ה 8:מֵאֵ֣יל 9:הַמִּלֻּאִ֗ים 10:לְמֹשֶׁ֤ה 11:הָיָה֙ 12:לְמָנָ֔ה 13:כַּאֲשֶׁ֛ר 14:צִוָּ֥ה 15:יְהוָ֖ה 16:אֶת־ 17:מֹשֶֽׁה׃
+EN: He also took the#0 breast—Moses’ portion of#0 the#1 ram of#1 ordination—and waved it before the#2 LORD#0 as#0 a wave offering, as#1 the#3 LORD#1 had commanded him.
+g 0 = also took
+g 1 = He // BSB uses an English pronoun for the first written “Moses.”
+s 2 16 = Untranslated direct-object markers.
+g 3 = the#0 breast
+g 4 = and waved it
+g 5 = as#0 a wave offering
+g 6 = before
+g 7 = the#2 LORD
+g 8 = of#0 the ram
+g 9 = of#1 ordination
+g 10 = Moses
+s 11 = The verb “was” is implicit in the English apposition “Moses’ portion.”
+g 12 = portion
+g 13 = as#1
+g 14 = had commanded
+g 15 = the#3 LORD
+g 17 = him
+
+@ 8:30
+HE: וַיִּקַּ֨ח מֹשֶׁ֜ה מִשֶּׁ֣מֶן הַמִּשְׁחָ֗ה וּמִן־הַדָּם֮ אֲשֶׁ֣ר עַל־הַמִּזְבֵּחַ֒ וַיַּ֤ז עַֽל־אַהֲרֹן֙ עַל־בְּגָדָ֔יו וְעַל־בָּנָ֛יו וְעַל־בִּגְדֵ֥י בָנָ֖יו אִתּ֑וֹ וַיְקַדֵּ֤שׁ אֶֽת־אַהֲרֹן֙ אֶת־בְּגָדָ֔יו וְאֶת־בָּנָ֛יו וְאֶת־בִּגְדֵ֥י בָנָ֖יו אִתּֽוֹ׃
+TOK: 0:וַיִּקַּ֨ח 1:מֹשֶׁ֜ה 2:מִשֶּׁ֣מֶן 3:הַמִּשְׁחָ֗ה 4:וּמִן־ 5:הַדָּם֮ 6:אֲשֶׁ֣ר 7:עַל־ 8:הַמִּזְבֵּחַ֒ 9:וַיַּ֤ז 10:עַֽל־ 11:אַהֲרֹן֙ 12:עַל־ 13:בְּגָדָ֔יו 14:וְעַל־ 15:בָּנָ֛יו 16:וְעַל־ 17:בִּגְדֵ֥י 18:בָנָ֖יו 19:אִתּ֑וֹ 20:וַיְקַדֵּ֤שׁ 21:אֶֽת־ 22:אַהֲרֹן֙ 23:אֶת־ 24:בְּגָדָ֔יו 25:וְאֶת־ 26:בָּנָ֛יו 27:וְאֶת־ 28:בִּגְדֵ֥י 29:בָנָ֖יו 30:אִתּֽוֹ׃
+EN: Next, Moses took some#0 of#0 the#0 anointing oil and#0 some#1 of#1 the#1 blood that was on#0 the#2 altar and#1 sprinkled them on#1 Aaron#0 and#2 his#0 garments#0, and#3 on#2 his#1 sons#0 and#4 their#0 garments#1. So he consecrated Aaron#1 and#5 his#2 garments#2, as#0 well as#1 Aaron’s sons#1 and#6 their#1 garments#3.
+g 0 = Next + took
+g 1 = Moses
+g 2 = some#0 of + oil
+g 3 = the#0 anointing
+g 4 = and#0 some of
+g 5 = the#1 blood
+g 6 = that
+g 7 = on#0
+g 8 = the#2 altar
+g 9 = and#1 sprinkled
+g 10 = on#1
+g 11 = Aaron#0
+s 12 = This preposition is shared in the English description.
+g 13 = his#0 garments
+g 14 = and#3 on
+g 15 = his#1 sons
+g 16 = and#4
+g 17 = garments#1
+g 18 = their#0
+s 19 30 = The Hebrew “with him” is implicit in each English description of the family.
+g 20 = So he consecrated
+s 21 23 = Untranslated direct-object markers.
+g 22 = Aaron#1
+g 24 = his#2 garments
+g 25 = as#0 well as
+g 26 = Aaron’s sons // BSB spells out the referent of the Hebrew “his sons.”
+g 27 = and#6
+g 28 = garments#3
+g 29 = their#1
+t was = Supplied copula in the relative clause.
+t them = BSB supplies the materials as the object of “sprinkled.”
+t and#2 = BSB expresses a conjunction where Hebrew repeats the preposition only.
+t and#5 = BSB joins parallel marked objects where Hebrew has no conjunction.
+
+@ 8:31
+HE: וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶל־אַהֲרֹ֣ן וְאֶל־בָּנָ֗יו בַּשְּׁל֣וּ אֶת־הַבָּשָׂר֮ פֶּ֣תַח אֹ֣הֶל מוֹעֵד֒ וְשָׁם֙ תֹּאכְל֣וּ אֹת֔וֹ וְאֶ֨ת־הַלֶּ֔חֶם אֲשֶׁ֖ר בְּסַ֣ל הַמִּלֻּאִ֑ים כַּאֲשֶׁ֤ר צִוֵּ֙יתִי֙ לֵאמֹ֔ר אַהֲרֹ֥ן וּבָנָ֖יו יֹאכְלֻֽהוּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֜ה 2:אֶל־ 3:אַהֲרֹ֣ן 4:וְאֶל־ 5:בָּנָ֗יו 6:בַּשְּׁל֣וּ 7:אֶת־ 8:הַבָּשָׂר֮ 9:פֶּ֣תַח 10:אֹ֣הֶל 11:מוֹעֵד֒ 12:וְשָׁם֙ 13:תֹּאכְל֣וּ 14:אֹת֔וֹ 15:וְאֶ֨ת־ 16:הַלֶּ֔חֶם 17:אֲשֶׁ֖ר 18:בְּסַ֣ל 19:הַמִּלֻּאִ֑ים 20:כַּאֲשֶׁ֤ר 21:צִוֵּ֙יתִי֙ 22:לֵאמֹ֔ר 23:אַהֲרֹ֥ן 24:וּבָנָ֖יו 25:יֹאכְלֻֽהוּ׃
+EN: And Moses said to#0 Aaron#0 and#0 his#0 sons#0, “Boil the#0 meat at the#1 entrance to#1 the#2 Tent of#0 Meeting and#1 eat#0 it#0 there with the#3 bread that is in the#4 basket of#1 ordination offerings, as I commanded, saying, ‘Aaron#1 and#2 his#1 sons#1 are to#2 eat#1 it#1.’
+g 0 = And + said
+g 1 = Moses
+g 2 = to#0
+g 3 = Aaron#0
+g 4 = and#0
+g 5 = his#0 sons
+g 6 = Boil + at
+s 7 = Untranslated direct-object marker.
+g 8 = the#0 meat
+g 9 = the#1 entrance
+g 10 = to#1 the Tent
+g 11 = of#0 Meeting
+g 12 = and#1 + there
+g 13 = eat#0
+g 14 = it#0
+g 15 = with
+g 16 = the#3 bread
+g 17 = that
+g 18 = in the basket
+g 19 = of#1 ordination offerings
+g 20 = as
+g 21 = I commanded
+g 22 = saying
+g 23 = Aaron#1
+g 24 = and#2 his sons
+g 25 = are to eat it
+t is = Supplied copula in the relative clause.
+
+@ 8:32
+HE: וְהַנּוֹתָ֥ר בַּבָּשָׂ֖ר וּבַלָּ֑חֶם בָּאֵ֖שׁ תִּשְׂרֹֽפוּ׃
+TOK: 0:וְהַנּוֹתָ֥ר 1:בַּבָּשָׂ֖ר 2:וּבַלָּ֑חֶם 3:בָּאֵ֖שׁ 4:תִּשְׂרֹֽפוּ׃
+EN: Then you must burn up the#0 remainder of the#1 meat and bread.
+g 0 = Then + the#0 remainder
+g 1 = of the meat
+g 2 = and bread
+s 3 = “In the fire” is implicit in “burn up.”
+g 4 = you must burn up
+
+@ 8:33
+HE: וּמִפֶּתַח֩ אֹ֨הֶל מוֹעֵ֜ד לֹ֤א תֵֽצְאוּ֙ שִׁבְעַ֣ת יָמִ֔ים עַ֚ד י֣וֹם מְלֹ֔את יְמֵ֖י מִלֻּאֵיכֶ֑ם כִּ֚י שִׁבְעַ֣ת יָמִ֔ים יְמַלֵּ֖א אֶת־יֶדְכֶֽם׃
+TOK: 0:וּמִפֶּתַח֩ 1:אֹ֨הֶל 2:מוֹעֵ֜ד 3:לֹ֤א 4:תֵֽצְאוּ֙ 5:שִׁבְעַ֣ת 6:יָמִ֔ים 7:עַ֚ד 8:י֣וֹם 9:מְלֹ֔את 10:יְמֵ֖י 11:מִלֻּאֵיכֶ֑ם 12:כִּ֚י 13:שִׁבְעַ֣ת 14:יָמִ֔ים 15:יְמַלֵּ֖א 16:אֶת־ 17:יֶדְכֶֽם׃
+EN: You must not go outside the#0 entrance to#0 the#1 Tent of#0 Meeting for#0 seven#0 days#0, until the#2 days#1 of#1 your ordination are complete; for#1 it will take seven#1 days#2 to#1 ordain you.
+g 0 = outside the entrance
+g 1 = to#0 the Tent
+g 2 = of#0 Meeting
+g 3 = not
+g 4 = You must + go
+g 5 = for#0 seven
+g 6 = days#0
+g 7 = until
+s 8 = The singular “day” is implicit in the English reference to completion of the period.
+g 9 = are complete
+g 10 = the#2 days
+g 11 = of#1 your ordination
+g 12 = for#1
+g 13 = seven#1
+g 14 = days#2
+g 15 17 = to#1 ordain you // Hebrew “fill your hand” is the ordination idiom.
+s 16 = Untranslated direct-object marker.
+t it will take = BSB supplies a verb of duration for the bare Hebrew time phrase.
+
+@ 8:34
+HE: כַּאֲשֶׁ֥ר עָשָׂ֖ה בַּיּ֣וֹם הַזֶּ֑ה צִוָּ֧ה יְהוָ֛ה לַעֲשֹׂ֖ת לְכַפֵּ֥ר עֲלֵיכֶֽם׃
+TOK: 0:כַּאֲשֶׁ֥ר 1:עָשָׂ֖ה 2:בַּיּ֣וֹם 3:הַזֶּ֑ה 4:צִוָּ֧ה 5:יְהוָ֛ה 6:לַעֲשֹׂ֖ת 7:לְכַפֵּ֥ר 8:עֲלֵיכֶֽם׃
+EN: What has#0 been#0 done today has#1 been#1 commanded by the LORD in order to make atonement on your behalf.
+g 0 = What
+g 1 = has#0 been done
+g 2 3 = today
+g 4 = has#1 been commanded
+g 5 = by the LORD
+s 6 = The repeated “to do” is implicit in “has been commanded.”
+g 7 = in order to make atonement
+g 8 = on your behalf
+
+@ 8:35
+HE: וּפֶתַח֩ אֹ֨הֶל מוֹעֵ֜ד תֵּשְׁב֨וּ יוֹמָ֤ם וָלַ֙יְלָה֙ שִׁבְעַ֣ת יָמִ֔ים וּשְׁמַרְתֶּ֛ם אֶת־מִשְׁמֶ֥רֶת יְהוָ֖ה וְלֹ֣א תָמ֑וּתוּ כִּי־כֵ֖ן צֻוֵּֽיתִי׃
+TOK: 0:וּפֶתַח֩ 1:אֹ֨הֶל 2:מוֹעֵ֜ד 3:תֵּשְׁב֨וּ 4:יוֹמָ֤ם 5:וָלַ֙יְלָה֙ 6:שִׁבְעַ֣ת 7:יָמִ֔ים 8:וּשְׁמַרְתֶּ֛ם 9:אֶת־ 10:מִשְׁמֶ֥רֶת 11:יְהוָ֖ה 12:וְלֹ֣א 13:תָמ֑וּתוּ 14:כִּי־ 15:כֵ֖ן 16:צֻוֵּֽיתִי׃
+EN: You must remain at the#0 entrance to the#1 Tent of Meeting day and#0 night for#0 seven days and#1 keep the#2 LORD’s charge so that you will not die, for#1 this is what I have been commanded.”
+g 0 = the#0 entrance
+g 1 = to the Tent
+g 2 = of Meeting
+g 3 = You must remain at
+g 4 = day
+g 5 = and#0 night
+g 6 = for#0 seven
+g 7 = days
+g 8 = and#1 keep
+s 9 = Untranslated direct-object marker.
+g 10 = charge
+g 11 = the#2 LORD’s
+g 12 = so that + not
+g 13 = you will + die
+g 14 = for#1
+g 15 = this + what
+g 16 = I have been commanded
+t is = Supplied copula in the English demonstrative clause.
+
+@ 8:36
+HE: וַיַּ֥עַשׂ אַהֲרֹ֖ן וּבָנָ֑יו אֵ֚ת כָּל־הַדְּבָרִ֔ים אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה בְּיַד־מֹשֶֽׁה׃
+TOK: 0:וַיַּ֥עַשׂ 1:אַהֲרֹ֖ן 2:וּבָנָ֑יו 3:אֵ֚ת 4:כָּל־ 5:הַדְּבָרִ֔ים 6:אֲשֶׁר־ 7:צִוָּ֥ה 8:יְהוָ֖ה 9:בְּיַד־ 10:מֹשֶֽׁה׃
+EN: So Aaron and his sons did everything the LORD had commanded through Moses.
+g 0 = So + did
+g 1 = Aaron
+g 2 = and his sons
+s 3 = Untranslated direct-object marker.
+g 4 5 = everything
+s 6 = The Hebrew relative pronoun is implicit in “everything the LORD had commanded.”
+g 7 = had commanded
+g 8 = the LORD
+g 9 = through
+g 10 = Moses

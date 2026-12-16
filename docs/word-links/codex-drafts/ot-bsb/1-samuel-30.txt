@@ -1,0 +1,662 @@
+# Old Testament BSB review: 1 Samuel 30
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 30:1
+HE: וַיְהִ֞י בְּבֹ֨א דָוִ֧ד וַאֲנָשָׁ֛יו צִֽקְלַ֖ג בַּיּ֣וֹם הַשְּׁלִישִׁ֑י וַעֲמָלֵקִ֣י פָֽשְׁט֗וּ אֶל־נֶ֙גֶב֙ וְאֶל־צִ֣קְלַ֔ג וַיַּכּוּ֙ אֶת־צִ֣קְלַ֔ג וַיִּשְׂרְפ֥וּ אֹתָ֖הּ בָּאֵֽשׁ׃
+TOK: 0:וַיְהִ֞י 1:בְּבֹ֨א 2:דָוִ֧ד 3:וַאֲנָשָׁ֛יו 4:צִֽקְלַ֖ג 5:בַּיּ֣וֹם 6:הַשְּׁלִישִׁ֑י 7:וַעֲמָלֵקִ֣י 8:פָֽשְׁט֗וּ 9:אֶל־ 10:נֶ֙גֶב֙ 11:וְאֶל־ 12:צִ֣קְלַ֔ג 13:וַיַּכּוּ֙ 14:אֶת־ 15:צִ֣קְלַ֔ג 16:וַיִּשְׂרְפ֥וּ 17:אֹתָ֖הּ 18:בָּאֵֽשׁ׃
+EN: On the#0 third day David and#0 his men arrived in Ziklag#0, and#1 the#1 Amalekites had raided the#2 Negev, attacked Ziklag#1, and#2 burned it down.
+g 2 = David
+g 3 = and#0 his men
+g 5 = On + day
+g 6 = the#0 third
+g 7 = and#1 the Amalekites
+g 8 = had raided
+g 10 = the#2 Negev
+g 13 = attacked
+g 15 = Ziklag#1
+g 1 = arrived in
+g 4 = Ziklag#0
+g 16 18 = and#2 burned + down
+g 17 = it
+s 0 = BSB leaves the occurrence formula implicit before the temporal phrase.
+s 9 11 = The English raiding verb takes the destination directly.
+s 12 = BSB states the second raid destination with the following attack verb.
+s 14 = Direct-object marker.
+
+@ 30:2
+HE: וַיִּשְׁבּ֨וּ אֶת־הַנָּשִׁ֤ים אֲשֶׁר־בָּהּ֙ מִקָּטֹ֣ן וְעַד־גָּד֔וֹל לֹ֥א הֵמִ֖יתוּ אִ֑ישׁ וַיִּֽנְהֲג֔וּ וַיֵּלְכ֖וּ לְדַרְכָּֽם׃
+TOK: 0:וַיִּשְׁבּ֨וּ 1:אֶת־ 2:הַנָּשִׁ֤ים 3:אֲשֶׁר־ 4:בָּהּ֙ 5:מִקָּטֹ֣ן 6:וְעַד־ 7:גָּד֔וֹל 8:לֹ֥א 9:הֵמִ֖יתוּ 10:אִ֑ישׁ 11:וַיִּֽנְהֲג֔וּ 12:וַיֵּלְכ֖וּ 13:לְדַרְכָּֽם׃
+EN: They#0 had#0 taken captive the women and#0 all who were there, both young and#1 old. They#1 had#1 not killed anyone, but had#2 carried them off as they went on their way.
+g 0 = They#0 had taken captive
+g 3 = who
+g 4 = there
+g 5 = both young
+g 6 = and#1
+g 7 = old
+g 10 = anyone
+g 12 = as they went
+g 13 = on their way
+g 8 = not
+g 9 = They#1 had + killed
+g 11 = but had carried + off
+s 1 = Direct-object marker.
+s 2 = The neighboring women token is skipped at the registered addition 1sam-30-2.
+t the women and all = BSB follows the Septuagint addition at 1sam-30-2; this complete span carries the added words.
+t were = BSB supplies the copula before the location.
+t them = BSB restates the captives as the object of carrying away.
+
+@ 30:3
+HE: וַיָּבֹ֨א דָוִ֤ד וַֽאֲנָשָׁיו֙ אֶל־הָעִ֔יר וְהִנֵּ֥ה שְׂרוּפָ֖ה בָּאֵ֑שׁ וּנְשֵׁיהֶ֛ם וּבְנֵיהֶ֥ם וּבְנֹתֵיהֶ֖ם נִשְׁבּֽוּ׃
+TOK: 0:וַיָּבֹ֨א 1:דָוִ֤ד 2:וַֽאֲנָשָׁיו֙ 3:אֶל־ 4:הָעִ֔יר 5:וְהִנֵּ֥ה 6:שְׂרוּפָ֖ה 7:בָּאֵ֑שׁ 8:וּנְשֵׁיהֶ֛ם 9:וּבְנֵיהֶ֥ם 10:וּבְנֹתֵיהֶ֖ם 11:נִשְׁבּֽוּ׃
+EN: When David and#0 his men came to the city, they found it burned down and#1 their wives and#2 sons and#3 daughters taken captive.
+g 2 = and#0 his men
+g 3 = to
+g 4 = the city
+g 5 = they found
+g 8 = and#1 their wives
+g 9 = and#2 sons
+g 10 = and#3 daughters
+g 11 = taken captive
+g 0 = When + came
+g 1 = David
+g 6 7 = burned down
+t it = BSB supplies the object of found from the preceding city phrase.
+
+@ 30:4
+HE: וַיִּשָּׂ֨א דָוִ֜ד וְהָעָ֧ם אֲשֶׁר־אִתּ֛וֹ אֶת־קוֹלָ֖ם וַיִּבְכּ֑וּ עַ֣ד אֲשֶׁ֧ר אֵין־בָּהֶ֛ם כֹּ֖חַ לִבְכּֽוֹת׃
+TOK: 0:וַיִּשָּׂ֨א 1:דָוִ֜ד 2:וְהָעָ֧ם 3:אֲשֶׁר־ 4:אִתּ֛וֹ 5:אֶת־ 6:קוֹלָ֖ם 7:וַיִּבְכּ֑וּ 8:עַ֣ד 9:אֲשֶׁ֧ר 10:אֵין־ 11:בָּהֶ֛ם 12:כֹּ֖חַ 13:לִבְכּֽוֹת׃
+EN: So David and#0 the troops with him lifted up their voices and#1 wept until they had no strength left to weep.
+g 2 = and#0 the troops
+g 4 = with him
+g 6 = their voices
+g 7 = and#1 wept
+g 12 = strength
+g 0 = So + lifted up
+g 1 = David
+g 8 9 = until
+g 10 = no + left
+g 11 = they had // BSB expresses the prepositional suffix as a possessor in the finite sentence.
+g 13 = to weep
+s 3 = BSB uses a direct accompaniment phrase without the relative word.
+s 5 = Direct-object marker.
+
+@ 30:5
+HE: וּשְׁתֵּ֥י נְשֵֽׁי־דָוִ֖ד נִשְׁבּ֑וּ אֲחִינֹ֙עַם֙ הַיִּזְרְעֵלִ֔ית וַאֲבִיגַ֕יִל אֵ֖שֶׁת נָבָ֥ל הַֽכַּרְמְלִֽי׃
+TOK: 0:וּשְׁתֵּ֥י 1:נְשֵֽׁי־ 2:דָוִ֖ד 3:נִשְׁבּ֑וּ 4:אֲחִינֹ֙עַם֙ 5:הַיִּזְרְעֵלִ֔ית 6:וַאֲבִיגַ֕יִל 7:אֵ֖שֶׁת 8:נָבָ֥ל 9:הַֽכַּרְמְלִֽי׃
+EN: David’s two wives, Ahinoam of#0 Jezreel and Abigail the widow of#1 Nabal of#2 Carmel, had been taken captive.
+g 0 = two
+g 1 = wives
+g 2 = David’s
+g 3 = had been taken captive
+g 4 = Ahinoam
+g 5 = of#0 Jezreel
+g 6 = and Abigail
+g 7 = the widow
+g 8 = of#1 Nabal
+g 9 = of#2 Carmel
+
+@ 30:6
+HE: וַתֵּ֨צֶר לְדָוִ֜ד מְאֹ֗ד כִּֽי־אָמְר֤וּ הָעָם֙ לְסָקְל֔וֹ כִּֽי־מָ֙רָה֙ נֶ֣פֶשׁ כָּל־הָעָ֔ם אִ֖ישׁ עַל־בנו וְעַל־בְּנֹתָ֑יו וַיִּתְחַזֵּ֣ק דָּוִ֔ד בַּיהוָ֖ה אֱלֹהָֽיו׃
+TOK: 0:וַתֵּ֨צֶר 1:לְדָוִ֜ד 2:מְאֹ֗ד 3:כִּֽי־ 4:אָמְר֤וּ 5:הָעָם֙ 6:לְסָקְל֔וֹ 7:כִּֽי־ 8:מָ֙רָה֙ 9:נֶ֣פֶשׁ 10:כָּל־ 11:הָעָ֔ם 12:אִ֖ישׁ 13:עַל־ 14:בנו 15:וְעַל־ 16:בְּנֹתָ֑יו 17:וַיִּתְחַזֵּ֣ק 18:דָּוִ֔ד 19:בַּיהוָ֖ה 20:אֱלֹהָֽיו׃
+EN: And David#0 was greatly distressed because#0 the#0 people spoke of#0 stoning him, because#1 the#1 soul of#1 every man grieved for his#0 sons and daughters. But David#1 found strength in the#2 LORD his#1 God.
+g 1 = David#0
+g 3 = because#0
+g 4 = spoke
+g 5 = the#0 people
+g 6 = of#0 stoning him
+g 7 = because#1
+g 8 = grieved
+g 9 = the#1 soul
+g 13 = for
+g 15 = and
+g 16 = daughters
+g 17 = But + found strength
+g 18 = David#1
+g 19 = in the LORD
+g 20 = his#1 God
+g 0 = And + was + distressed
+g 2 = greatly
+g 10 = every
+g 12 = of#1 + man
+g 14 = his#0 sons // Written בנו; read בָּנָיו; BSB uses the plural of the read form.
+s 11 = BSB expresses the group distributively through the single noun for man.
+
+@ 30:7
+HE: וַיֹּ֣אמֶר דָּוִ֗ד אֶל־אֶבְיָתָ֤ר הַכֹּהֵן֙ בֶּן־אֲחִימֶ֔לֶךְ הַגִּֽישָׁה־נָּ֥א לִ֖י הָאֵפֹ֑ד וַיַּגֵּ֧שׁ אֶבְיָתָ֛ר אֶת־הָאֵפֹ֖ד אֶל־דָּוִֽד׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֗ד 2:אֶל־ 3:אֶבְיָתָ֤ר 4:הַכֹּהֵן֙ 5:בֶּן־ 6:אֲחִימֶ֔לֶךְ 7:הַגִּֽישָׁה־ 8:נָּ֥א 9:לִ֖י 10:הָאֵפֹ֑ד 11:וַיַּגֵּ֧שׁ 12:אֶבְיָתָ֛ר 13:אֶת־ 14:הָאֵפֹ֖ד 15:אֶל־ 16:דָּוִֽד׃
+EN: Then David said to#0 Abiathar#0 the#0 priest, the#1 son of Ahimelech, “Bring me the#2 ephod.”  So Abiathar#1 brought it to#1 him,
+g 0 = Then + said
+g 1 = David
+g 2 = to#0
+g 3 = Abiathar#0
+g 4 = the#0 priest
+g 5 = the#1 son
+g 6 = of Ahimelech
+g 7 = Bring
+g 9 = me
+g 10 = the#2 ephod
+g 11 = So + brought
+g 12 = Abiathar#1
+g 14 = it
+g 15 = to#1
+g 16 = him
+s 8 = The courtesy particle is implicit after Bring.
+s 13 = Direct-object marker.
+
+@ 30:8
+HE: וַיִּשְׁאַ֨ל דָּוִ֤ד בַּֽיהוָה֙ לֵאמֹ֔ר אֶרְדֹּ֛ף אַחֲרֵ֥י הַגְּדוּד־הַזֶּ֖ה הַֽאַשִּׂגֶ֑נּוּ וַיֹּ֤אמֶר לוֹ֙ רְדֹ֔ף כִּֽי־הַשֵּׂ֥ג תַּשִּׂ֖יג וְהַצֵּ֥ל תַּצִּֽיל׃
+TOK: 0:וַיִּשְׁאַ֨ל 1:דָּוִ֤ד 2:בַּֽיהוָה֙ 3:לֵאמֹ֔ר 4:אֶרְדֹּ֛ף 5:אַחֲרֵ֥י 6:הַגְּדוּד־ 7:הַזֶּ֖ה 8:הַֽאַשִּׂגֶ֑נּוּ 9:וַיֹּ֤אמֶר 10:לוֹ֙ 11:רְדֹ֔ף 12:כִּֽי־ 13:הַשֵּׂ֥ג 14:תַּשִּׂ֖יג 15:וְהַצֵּ֥ל 16:תַּצִּֽיל׃
+EN: and#0 David inquired of the#0 LORD#0: “Should I#0 pursue these raiders? Will I#1 overtake#0 them#0?”  “Pursue them#1,” the#1 LORD#1 replied, “for you will surely overtake#1 them#2 and#1 rescue the#2 captives.”
+g 0 = and#0 + inquired
+g 1 = David
+g 2 = of the LORD
+g 4 = Should I pursue
+g 6 = raiders
+g 7 = these
+g 8 = Will I overtake them
+g 9 = replied
+g 11 = Pursue
+g 12 = for
+g 13 14 = you will surely overtake
+g 15 16 = and#1 rescue
+s 3 = BSB starts the quotation directly after inquired.
+s 5 = BSB uses a direct object after pursue.
+s 10 = The recipient is implicit after replied.
+t them#1 = BSB supplies the object of Pursue from the question.
+t them#2 = BSB supplies the object of the promise to overtake.
+t the#1 LORD = BSB supplies the speaker from the inquiry.
+t the#2 captives = BSB supplies the object of rescue from the scene.
+
+@ 30:9
+HE: וַיֵּ֣לֶךְ דָּוִ֗ד ה֚וּא וְשֵׁשׁ־מֵא֥וֹת אִישׁ֙ אֲשֶׁ֣ר אִתּ֔וֹ וַיָּבֹ֖אוּ עַד־נַ֣חַל הַבְּשׂ֑וֹר וְהַנּֽוֹתָרִ֖ים עָמָֽדוּ׃
+TOK: 0:וַיֵּ֣לֶךְ 1:דָּוִ֗ד 2:ה֚וּא 3:וְשֵׁשׁ־ 4:מֵא֥וֹת 5:אִישׁ֙ 6:אֲשֶׁ֣ר 7:אִתּ֔וֹ 8:וַיָּבֹ֖אוּ 9:עַד־ 10:נַ֣חַל 11:הַבְּשׂ֑וֹר 12:וְהַנּֽוֹתָרִ֖ים 13:עָמָֽדוּ׃
+EN: So David and his six hundred men went to the Brook of Besor, where some stayed behind
+g 1 = David
+g 5 = men
+g 9 = to
+g 10 = the Brook
+g 11 = of Besor
+g 0 = So + went
+g 3 4 = and + six hundred
+g 7 = his // BSB recasts the accompaniment as a possessive identifying the group.
+g 12 = some
+g 13 = stayed behind
+s 2 = BSB does not repeat the named David as a separate pronoun.
+s 6 = BSB recasts the relative clause in a possessive.
+s 8 = The second movement verb is implicit in the link to the brook.
+t where = BSB supplies a locative connector for the following clause.
+
+@ 30:10
+HE: וַיִּרְדֹּ֣ף דָּוִ֔ד ה֖וּא וְאַרְבַּע־מֵא֣וֹת אִ֑ישׁ וַיַּֽעַמְדוּ֙ מָאתַ֣יִם אִ֔ישׁ אֲשֶׁ֣ר פִּגְּר֔וּ מֵעֲבֹ֖ר אֶת־נַ֥חַל הַבְּשֽׂוֹר׃
+TOK: 0:וַיִּרְדֹּ֣ף 1:דָּוִ֔ד 2:ה֖וּא 3:וְאַרְבַּע־ 4:מֵא֣וֹת 5:אִ֑ישׁ 6:וַיַּֽעַמְדוּ֙ 7:מָאתַ֣יִם 8:אִ֔ישׁ 9:אֲשֶׁ֣ר 10:פִּגְּר֔וּ 11:מֵעֲבֹ֖ר 12:אֶת־ 13:נַ֥חַל 14:הַבְּשֽׂוֹר׃
+EN: because two hundred#0 men#0 were too exhausted to cross the brook. But David and four hundred#1 men#1 continued in pursuit.
+g 5 = men#1
+g 7 = two hundred
+g 8 = men#0
+g 9 = because
+g 10 = were too exhausted
+g 11 = to cross
+g 13 = the brook
+g 0 = But + continued in pursuit
+g 1 = David
+g 3 4 = and four hundred
+s 2 = BSB uses the named David once.
+s 6 = BSB states staying behind in the previous verse.
+s 12 = The English verb cross takes the landmark directly.
+s 14 = BSB calls it the brook without repeating Besor.
+
+@ 30:11
+HE: וַֽיִּמְצְא֤וּ אִישׁ־מִצְרִי֙ בַּשָּׂדֶ֔ה וַיִּקְח֥וּ אֹת֖וֹ אֶל־דָּוִ֑ד וַיִּתְּנוּ־ל֥וֹ לֶ֙חֶם֙ וַיֹּ֔אכַל וַיַּשְׁקֻ֖הוּ מָֽיִם׃
+TOK: 0:וַֽיִּמְצְא֤וּ 1:אִישׁ־ 2:מִצְרִי֙ 3:בַּשָּׂדֶ֔ה 4:וַיִּקְח֥וּ 5:אֹת֖וֹ 6:אֶל־ 7:דָּוִ֑ד 8:וַיִּתְּנוּ־ 9:ל֥וֹ 10:לֶ֙חֶם֙ 11:וַיֹּ֔אכַל 12:וַיַּשְׁקֻ֖הוּ 13:מָֽיִם׃
+EN: Now his men found an Egyptian in the#0 field and#0 brought him to#0 David. They gave the#1 man water to#1 drink and#1 food to#2 eat—
+g 0 = Now + found
+g 3 = in the field
+g 4 = and#0 brought
+g 5 = him
+g 6 = to#0
+g 7 = David
+g 9 = the#1 man
+g 11 = to#2 eat
+g 12 = to#1 drink
+g 13 = water
+g 1 2 = an Egyptian
+g 8 = They gave + and#1
+g 10 = food
+t his men = BSB identifies the finders from the surrounding scene.
+
+@ 30:12
+HE: וַיִּתְּנוּ־לוֹ֩ פֶ֨לַח דְּבֵלָ֜ה וּשְׁנֵ֤י צִמֻּקִים֙ וַיֹּ֔אכַל וַתָּ֥שָׁב רוּח֖וֹ אֵלָ֑יו כִּ֠י לֹֽא־אָ֤כַל לֶ֙חֶם֙ וְלֹא־שָׁ֣תָה מַ֔יִם שְׁלֹשָׁ֥ה יָמִ֖ים וּשְׁלֹשָׁ֥ה לֵילֽוֹת׃
+TOK: 0:וַיִּתְּנוּ־ 1:לוֹ֩ 2:פֶ֨לַח 3:דְּבֵלָ֜ה 4:וּשְׁנֵ֤י 5:צִמֻּקִים֙ 6:וַיֹּ֔אכַל 7:וַתָּ֥שָׁב 8:רוּח֖וֹ 9:אֵלָ֑יו 10:כִּ֠י 11:לֹֽא־ 12:אָ֤כַל 13:לֶ֙חֶם֙ 14:וְלֹא־ 15:שָׁ֣תָה 16:מַ֔יִם 17:שְׁלֹשָׁ֥ה 18:יָמִ֖ים 19:וּשְׁלֹשָׁ֥ה 20:לֵילֽוֹת׃
+EN: a#0 piece of#0 a#1 fig cake and#0 two clusters of#1 raisins. So he#0 ate and#1 was revived, for#0 he#1 had#0 not had#1 any food or water for#1 three#0 days and#2 three#1 nights.
+g 2 = a#0 piece
+g 3 = of#0 a fig cake
+g 4 = and#0 two
+g 5 = clusters of raisins
+g 6 = So he ate
+g 10 = for#0
+g 13 = food
+g 16 = water
+g 17 = for#1 three
+g 18 = days
+g 19 = and#2 three
+g 20 = nights
+g 7 8 = and#1 was revived // BSB recasts the spirit returning as the person revived.
+g 11 = not
+g 12 = he#1 had + had#1
+g 14 = or
+s 0 1 = The giving action and its recipient are printed at the end of verse 11.
+s 9 = BSB leaves the recipient of the returned spirit implicit in the passive.
+s 15 = BSB uses the one verb for food and water without separately saying drank.
+t any = BSB supplies the determiner in the negative description.
+
+@ 30:13
+HE: וַיֹּ֨אמֶר ל֤וֹ דָוִד֙ לְֽמִי־אַ֔תָּה וְאֵ֥י מִזֶּ֖ה אָ֑תָּה וַיֹּ֜אמֶר נַ֧עַר מִצְרִ֣י אָנֹ֗כִי עֶ֚בֶד לְאִ֣ישׁ עֲמָֽלֵקִ֔י וַיַּעַזְבֵ֧נִי אֲדֹנִ֛י כִּ֥י חָלִ֖יתִי הַיּ֥וֹם שְׁלֹשָֽׁה׃
+TOK: 0:וַיֹּ֨אמֶר 1:ל֤וֹ 2:דָוִד֙ 3:לְֽמִי־ 4:אַ֔תָּה 5:וְאֵ֥י 6:מִזֶּ֖ה 7:אָ֑תָּה 8:וַיֹּ֜אמֶר 9:נַ֧עַר 10:מִצְרִ֣י 11:אָנֹ֗כִי 12:עֶ֚בֶד 13:לְאִ֣ישׁ 14:עֲמָֽלֵקִ֔י 15:וַיַּעַזְבֵ֧נִי 16:אֲדֹנִ֛י 17:כִּ֥י 18:חָלִ֖יתִי 19:הַיּ֥וֹם 20:שְׁלֹשָֽׁה׃
+EN: Then David asked him, “To whom do you#0 belong, and where are you#1 from?”  “I#0 am an#0 Egyptian,” he replied, “the slave of an#1 Amalekite. My master abandoned me three days ago when I#1 fell ill.
+g 0 = Then + asked
+g 1 = him
+g 2 = David
+g 3 = To whom
+g 5 = and where
+g 8 = he replied
+g 11 = I#0
+g 12 = the slave
+g 15 = abandoned me
+g 16 = My master
+g 17 = when
+g 18 = I#1 fell ill
+g 19 = days ago
+g 20 = three
+g 4 = you#0
+g 6 = from
+g 7 = you#1
+g 9 10 = an#0 Egyptian
+g 13 = of an
+g 14 = Amalekite
+t do = BSB supplies the auxiliary in its recast question.
+t belong = BSB supplies the possessive predicate in the first question.
+t are = BSB supplies the copula in the second question.
+t am = BSB supplies the copula identifying the speaker.
+
+@ 30:14
+HE: אֲנַ֡חְנוּ פָּשַׁ֜טְנוּ נֶ֧גֶב הַכְּרֵתִ֛י וְעַל־אֲשֶׁ֥ר לִֽיהוּדָ֖ה וְעַל־נֶ֣גֶב כָּלֵ֑ב וְאֶת־צִקְלַ֖ג שָׂרַ֥פְנוּ בָאֵֽשׁ׃
+TOK: 0:אֲנַ֡חְנוּ 1:פָּשַׁ֜טְנוּ 2:נֶ֧גֶב 3:הַכְּרֵתִ֛י 4:וְעַל־ 5:אֲשֶׁ֥ר 6:לִֽיהוּדָ֖ה 7:וְעַל־ 8:נֶ֣גֶב 9:כָּלֵ֑ב 10:וְאֶת־ 11:צִקְלַ֖ג 12:שָׂרַ֥פְנוּ 13:בָאֵֽשׁ׃
+EN: We raided the#0 Negev#0 of#0 the#1 Cherethites, the#2 territory of#1 Judah, and#0 the#3 Negev#1 of#2 Caleb, and#1 we burned down Ziklag.”
+g 0 = We
+g 1 = raided
+g 2 = the#0 Negev
+g 3 = of#0 the Cherethites
+g 7 = and#0
+g 8 = the#3 Negev
+g 9 = of#2 Caleb
+g 11 = Ziklag
+g 5 = the#2 territory // BSB renders the implied area in the relative phrase as a noun.
+g 6 = of#1 Judah
+g 10 = and#1
+g 12 13 = we burned down
+s 4 = BSB uses the implied source region directly after the first list item.
+
+@ 30:15
+HE: וַיֹּ֤אמֶר אֵלָיו֙ דָּוִ֔ד הֲתוֹרִדֵ֖נִי אֶל־הַגְּד֣וּד הַזֶּ֑ה וַיֹּ֡אמֶר הִשָּׁ֩בְעָה֩ לִּ֨י בֵֽאלֹהִ֜ים אִם־תְּמִיתֵ֗נִי וְאִם־תַּסְגִּרֵ֙נִי֙ בְּיַד־אֲדֹנִ֔י וְאוֹרִֽדְךָ֖ אֶל־הַגְּד֥וּד הַזֶּֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלָיו֙ 2:דָּוִ֔ד 3:הֲתוֹרִדֵ֖נִי 4:אֶל־ 5:הַגְּד֣וּד 6:הַזֶּ֑ה 7:וַיֹּ֡אמֶר 8:הִשָּׁ֩בְעָה֩ 9:לִּ֨י 10:בֵֽאלֹהִ֜ים 11:אִם־ 12:תְּמִיתֵ֗נִי 13:וְאִם־ 14:תַּסְגִּרֵ֙נִי֙ 15:בְּיַד־ 16:אֲדֹנִ֔י 17:וְאוֹרִֽדְךָ֖ 18:אֶל־ 19:הַגְּד֥וּד 20:הַזֶּֽה׃
+EN: “Will you#0 lead#0 me#0 to#0 these raiders?” David asked.  And the#0 man replied, “Swear to#1 me#1 by God that you#1 will#0 not kill me#2 or deliver me#3 into the#1 hand of my master, and I will#1 lead#1 you#2 to#2 them.”
+g 0 = asked
+g 2 = David
+g 3 = Will you lead me
+g 4 = to#0
+g 5 = raiders
+g 6 = these
+g 7 = And + replied
+g 8 = Swear
+g 9 = to#1 me
+g 10 = by God
+g 13 = or
+g 14 = deliver me
+g 15 = into the hand
+g 16 = of my master
+g 17 = and I will lead you
+g 18 = to#2
+g 19 = them
+g 11 = that + not
+g 12 = you#1 will + kill me
+s 1 = The addressee is implicit in the question and the speech tag.
+s 20 = The demonstrative is implicit in the pronoun for the raiders.
+t the#0 man = BSB supplies the speaker from the previous dialogue.
+
+@ 30:16
+HE: וַיֹּ֣רִדֵ֔הוּ וְהִנֵּ֥ה נְטֻשִׁ֖ים עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ אֹכְלִ֤ים וְשֹׁתִים֙ וְחֹ֣גְגִ֔ים בְּכֹל֙ הַשָּׁלָ֣ל הַגָּד֔וֹל אֲשֶׁ֥ר לָקְח֛וּ מֵאֶ֥רֶץ פְּלִשְׁתִּ֖ים וּמֵאֶ֥רֶץ יְהוּדָֽה׃
+TOK: 0:וַיֹּ֣רִדֵ֔הוּ 1:וְהִנֵּ֥ה 2:נְטֻשִׁ֖ים 3:עַל־ 4:פְּנֵ֣י 5:כָל־ 6:הָאָ֑רֶץ 7:אֹכְלִ֤ים 8:וְשֹׁתִים֙ 9:וְחֹ֣גְגִ֔ים 10:בְּכֹל֙ 11:הַשָּׁלָ֣ל 12:הַגָּד֔וֹל 13:אֲשֶׁ֥ר 14:לָקְח֛וּ 15:מֵאֶ֥רֶץ 16:פְּלִשְׁתִּ֖ים 17:וּמֵאֶ֥רֶץ 18:יְהוּדָֽה׃
+EN: So he led David down, and#0 there were the#0 Amalekites spread out over all the#1 land#0, eating, drinking, and#1 celebrating the#2 great amount of#0 plunder they had taken from the#3 land#1 of#1 the#4 Philistines and#2 the#5 land#2 of#2 Judah.
+g 0 = So he led + down
+g 2 = spread out
+g 3 = over
+g 5 = all
+g 6 = the#1 land
+g 7 = eating
+g 8 = drinking
+g 9 = and#1 celebrating
+g 14 = they had taken
+g 15 = from the land
+g 16 = of#1 the Philistines
+g 17 = and#2 the land
+g 18 = of#2 Judah
+g 1 = and#0 + there
+g 10 = amount
+g 11 = of#0 plunder
+g 12 = the#2 great
+s 4 = The surface noun is implicit in the spatial phrase over the land.
+s 13 = BSB leaves the relative marker implicit before they had taken.
+t were = BSB supplies the existential copula.
+t the#0 Amalekites = BSB identifies the group from the previous exchange.
+t David = BSB gives the name for the object suffix on led.
+
+@ 30:17
+HE: וַיַּכֵּ֥ם דָּוִ֛ד מֵהַנֶּ֥שֶׁף וְעַד־הָעֶ֖רֶב לְמָֽחֳרָתָ֑ם וְלֹֽא־נִמְלַ֤ט מֵהֶם֙ אִ֔ישׁ כִּי֩ אִם־אַרְבַּ֨ע מֵא֧וֹת אִֽישׁ־נַ֛עַר אֲשֶׁר־רָכְב֥וּ עַל־הַגְּמַלִּ֖ים וַיָּנֻֽסוּ׃
+TOK: 0:וַיַּכֵּ֥ם 1:דָּוִ֛ד 2:מֵהַנֶּ֥שֶׁף 3:וְעַד־ 4:הָעֶ֖רֶב 5:לְמָֽחֳרָתָ֑ם 6:וְלֹֽא־ 7:נִמְלַ֤ט 8:מֵהֶם֙ 9:אִ֔ישׁ 10:כִּי֩ 11:אִם־ 12:אַרְבַּ֨ע 13:מֵא֧וֹת 14:אִֽישׁ־ 15:נַ֛עַר 16:אֲשֶׁר־ 17:רָכְב֥וּ 18:עַל־ 19:הַגְּמַלִּ֖ים 20:וַיָּנֻֽסוּ׃
+EN: And David struck them down from twilight until the#0 evening of the#1 next day. Not a man escaped, except four hundred young men who fled, riding off on camels.
+g 0 = And + struck them down
+g 1 = David
+g 2 = from twilight
+g 3 = until
+g 4 = the#0 evening
+g 5 = of the next day
+g 6 = Not
+g 7 = escaped
+g 9 = a man
+g 14 = men
+g 15 = young
+g 16 = who
+g 17 = riding off
+g 18 = on
+g 19 = camels
+g 20 = fled
+g 10 11 = except
+g 12 13 = four hundred
+s 8 = The included group is implicit in the exception clause.
+
+@ 30:18
+HE: וַיַּצֵּ֣ל דָּוִ֔ד אֵ֛ת כָּל־אֲשֶׁ֥ר לָקְח֖וּ עֲמָלֵ֑ק וְאֶת־שְׁתֵּ֥י נָשָׁ֖יו הִצִּ֥יל דָּוִֽד׃
+TOK: 0:וַיַּצֵּ֣ל 1:דָּוִ֔ד 2:אֵ֛ת 3:כָּל־ 4:אֲשֶׁ֥ר 5:לָקְח֖וּ 6:עֲמָלֵ֑ק 7:וְאֶת־ 8:שְׁתֵּ֥י 9:נָשָׁ֖יו 10:הִצִּ֥יל 11:דָּוִֽד׃
+EN: So David recovered everything the Amalekites had taken, including his two wives.
+g 0 = So + recovered
+g 1 = David
+g 3 = everything
+g 5 = had taken
+g 6 = the Amalekites
+g 8 = two
+g 9 = his + wives
+g 7 = including
+s 2 = Direct-object marker.
+s 4 = BSB omits the separate relative marker after everything.
+s 10 11 = BSB gives the repeated recovery and agent once at the beginning.
+
+@ 30:19
+HE: וְלֹ֣א נֶעְדַּר־לָ֠הֶם מִן־הַקָּטֹ֨ן וְעַד־הַגָּד֜וֹל וְעַד־בָּנִ֤ים וּבָנוֹת֙ וּמִשָּׁלָ֔ל וְעַ֛ד כָּל־אֲשֶׁ֥ר לָקְח֖וּ לָהֶ֑ם הַכֹּ֖ל הֵשִׁ֥יב דָּוִֽד׃
+TOK: 0:וְלֹ֣א 1:נֶעְדַּר־ 2:לָ֠הֶם 3:מִן־ 4:הַקָּטֹ֨ן 5:וְעַד־ 6:הַגָּד֜וֹל 7:וְעַד־ 8:בָּנִ֤ים 9:וּבָנוֹת֙ 10:וּמִשָּׁלָ֔ל 11:וְעַ֛ד 12:כָּל־ 13:אֲשֶׁ֥ר 14:לָקְח֖וּ 15:לָהֶ֑ם 16:הַכֹּ֖ל 17:הֵשִׁ֥יב 18:דָּוִֽד׃
+EN: Nothing was missing, young or#0 old, son or#1 daughter, or#2 any of the#0 plunder the#1 Amalekites had taken. David brought everything back.
+g 0 = Nothing
+g 1 = was missing
+g 4 = young
+g 5 = or#0
+g 6 = old
+g 8 = son
+g 9 = or#1 daughter
+g 18 = David
+g 10 = or#2 + of the plunder
+g 12 = any
+g 14 = had taken
+g 16 = everything
+g 17 = brought + back
+s 2 = BSB leaves the beneficiaries implicit after missing.
+s 3 = BSB renders the age range as a direct list.
+s 7 = BSB lists the children without the additional introductory phrase.
+s 11 = BSB incorporates the renewed range in any.
+s 13 = The relative connector is implicit before had taken.
+s 15 = BSB leaves the possessors from whom the plunder was taken implicit.
+t the#1 Amalekites = BSB names the agent of had taken from the narrative.
+
+@ 30:20
+HE: וַיִּקַּ֣ח דָּוִ֔ד אֶת־כָּל־הַצֹּ֖אן וְהַבָּקָ֑ר נָהֲג֗וּ לִפְנֵי֙ הַמִּקְנֶ֣ה הַה֔וּא וַיֹּ֣אמְר֔וּ זֶ֖ה שְׁלַ֥ל דָּוִֽד׃
+TOK: 0:וַיִּקַּ֣ח 1:דָּוִ֔ד 2:אֶת־ 3:כָּל־ 4:הַצֹּ֖אן 5:וְהַבָּקָ֑ר 6:נָהֲג֗וּ 7:לִפְנֵי֙ 8:הַמִּקְנֶ֣ה 9:הַה֔וּא 10:וַיֹּ֣אמְר֔וּ 11:זֶ֖ה 12:שְׁלַ֥ל 13:דָּוִֽד׃
+EN: And he recovered all the#0 flocks and herds, which his men drove ahead of the#1 other livestock, calling out, “This is David’s plunder!”
+g 1 = he
+g 3 = all
+g 4 = the#0 flocks
+g 5 = and herds
+g 7 = ahead of
+g 10 = calling out
+g 11 = This
+g 12 = plunder
+g 13 = David’s
+g 0 = And + recovered
+g 6 = drove
+g 8 = the#1 + livestock
+g 9 = other
+s 2 = Direct-object marker.
+t which = BSB supplies the relative link before the driving clause.
+t his men = BSB supplies the named group from the previous action.
+t is = BSB supplies the copula in the description of the plunder.
+
+@ 30:21
+HE: וַיָּבֹ֣א דָוִ֗ד אֶל־מָאתַ֨יִם הָאֲנָשִׁ֜ים אֲשֶֽׁר־פִּגְּר֣וּ׀ מִלֶּ֣כֶת׀ אַחֲרֵ֣י דָוִ֗ד וַיֹּֽשִׁיבֻם֙ בְּנַ֣חַל הַבְּשׂ֔וֹר וַיֵּֽצְאוּ֙ לִקְרַ֣את דָּוִ֔ד וְלִקְרַ֖את הָעָ֣ם אֲשֶׁר־אִתּ֑וֹ וַיִּגַּ֤שׁ דָּוִד֙ אֶת־הָעָ֔ם וַיִּשְׁאַ֥ל לָהֶ֖ם לְשָׁלֽוֹם׃
+TOK: 0:וַיָּבֹ֣א 1:דָוִ֗ד 2:אֶל־ 3:מָאתַ֨יִם 4:הָאֲנָשִׁ֜ים 5:אֲשֶֽׁר־ 6:פִּגְּר֣וּ׀ 7:מִלֶּ֣כֶת׀ 8:אַחֲרֵ֣י 9:דָוִ֗ד 10:וַיֹּֽשִׁיבֻם֙ 11:בְּנַ֣חַל 12:הַבְּשׂ֔וֹר 13:וַיֵּֽצְאוּ֙ 14:לִקְרַ֣את 15:דָּוִ֔ד 16:וְלִקְרַ֖את 17:הָעָ֣ם 18:אֲשֶׁר־ 19:אִתּ֑וֹ 20:וַיִּגַּ֤שׁ 21:דָּוִד֙ 22:אֶת־ 23:הָעָ֔ם 24:וַיִּשְׁאַ֥ל 25:לָהֶ֖ם 26:לְשָׁלֽוֹם׃
+EN: When David#0 came#0 to#0 the#0 two hundred men#0 who had been too exhausted to#1 follow him#0 from the#1 Brook of Besor, they came#1 out to#2 meet him#1 and the#2 troops with him#2. As David#1 approached the#3 men#1, he greeted them,
+g 0 = When + came#0
+g 1 = David#0
+g 2 = to#0
+g 3 = two hundred
+g 4 = the#0 + men#0
+g 5 = who
+g 6 = had been too exhausted
+g 9 = him#0
+g 12 = of Besor
+g 13 = they came out
+g 14 = to#2 meet
+g 15 = him#1
+g 16 = and
+g 17 = the#2 troops
+g 19 = with him
+g 23 = the#3 men
+g 7 8 = to#1 follow
+g 11 = from the Brook
+g 20 = As + approached
+g 21 = David#1
+g 24 26 = he greeted
+g 25 = them
+s 10 = BSB places the Brook phrase after follow and leaves the separate staying-behind verb implicit.
+s 18 = The accompaniment phrase has no separate relative marker.
+s 22 = Direct-object marker.
+
+@ 30:22
+HE: וַיַּ֜עַן כָּל־אִֽישׁ־רָ֣ע וּבְלִיַּ֗עַל מֵֽהָאֲנָשִׁים֮ אֲשֶׁ֣ר הָלְכ֣וּ עִם־דָּוִד֒ וַיֹּאמְר֗וּ יַ֚עַן אֲשֶׁ֣ר לֹֽא־הָלְכ֣וּ עִמִּ֔י לֹֽא־נִתֵּ֣ן לָהֶ֔ם מֵהַשָּׁלָ֖ל אֲשֶׁ֣ר הִצַּ֑לְנוּ כִּֽי־אִם־אִ֤ישׁ אֶת־אִשְׁתּוֹ֙ וְאֶת־בָּנָ֔יו וְיִנְהֲג֖וּ וְיֵלֵֽכוּ׃
+TOK: 0:וַיַּ֜עַן 1:כָּל־ 2:אִֽישׁ־ 3:רָ֣ע 4:וּבְלִיַּ֗עַל 5:מֵֽהָאֲנָשִׁים֮ 6:אֲשֶׁ֣ר 7:הָלְכ֣וּ 8:עִם־ 9:דָּוִד֒ 10:וַיֹּאמְר֗וּ 11:יַ֚עַן 12:אֲשֶׁ֣ר 13:לֹֽא־ 14:הָלְכ֣וּ 15:עִמִּ֔י 16:לֹֽא־ 17:נִתֵּ֣ן 18:לָהֶ֔ם 19:מֵהַשָּׁלָ֖ל 20:אֲשֶׁ֣ר 21:הִצַּ֑לְנוּ 22:כִּֽי־ 23:אִם־ 24:אִ֤ישׁ 25:אֶת־ 26:אִשְׁתּוֹ֙ 27:וְאֶת־ 28:בָּנָ֔יו 29:וְיִנְהֲג֖וּ 30:וְיֵלֵֽכוּ׃
+EN: but all the#0 wicked and#0 worthless men among those who had gone with#0 David said, “Because they did not#0 go#0 with#1 us, we#0 will not#1 share with#2 them#0 the#1 plunder we#1 recovered, except for each man’s wife and#1 children. They may take them#1 and#2 go#1.”
+g 0 = but
+g 1 = all
+g 2 = men
+g 3 = the#0 wicked
+g 4 = and#0 worthless
+g 5 = among those
+g 6 = who
+g 7 = had gone
+g 8 = with#0
+g 9 = David
+g 10 = said
+g 11 = Because
+g 15 = with#1 us
+g 19 = the#1 plunder
+g 21 = we#1 recovered
+g 27 = and#1
+g 28 = children
+g 30 = and#2 go
+g 13 = not#0
+g 14 = they did + go#0
+g 16 = not#1
+g 17 = we#0 will + share
+g 18 = with#2 them
+g 22 23 = except
+g 24 = for each man’s
+g 26 = wife
+g 29 = They may take
+s 12 = The causal unit with Because expresses the introductory connector.
+s 20 = The relative marker is implicit before we recovered.
+s 25 = Direct-object marker.
+t them#1 = BSB supplies the object of take from the preceding exception.
+
+@ 30:23
+HE: וַיֹּ֣אמֶר דָּוִ֔ד לֹֽא־תַעֲשׂ֥וּ כֵ֖ן אֶחָ֑י אֵ֠ת אֲשֶׁר־נָתַ֨ן יְהוָ֥ה לָ֙נוּ֙ וַיִּשְׁמֹ֣ר אֹתָ֔נוּ וַיִּתֵּ֗ן אֶֽת־הַגְּד֛וּד הַבָּ֥א עָלֵ֖ינוּ בְּיָדֵֽנוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֔ד 2:לֹֽא־ 3:תַעֲשׂ֥וּ 4:כֵ֖ן 5:אֶחָ֑י 6:אֵ֠ת 7:אֲשֶׁר־ 8:נָתַ֨ן 9:יְהוָ֥ה 10:לָ֙נוּ֙ 11:וַיִּשְׁמֹ֣ר 12:אֹתָ֔נוּ 13:וַיִּתֵּ֗ן 14:אֶֽת־ 15:הַגְּד֛וּד 16:הַבָּ֥א 17:עָלֵ֖ינוּ 18:בְּיָדֵֽנוּ׃
+EN: But David said, “My brothers, you must not do this with what the#0 LORD has#0 given us#0. He has#1 protected us#1 and delivered into our hands the#1 raiders who came against us#2.
+g 0 = But + said
+g 1 = David
+g 2 = you must not
+g 3 = do
+g 4 = this
+g 5 = My brothers
+g 8 = has#0 given
+g 9 = the#0 LORD
+g 10 = us#0
+g 11 = He has protected
+g 12 = us#1
+g 13 = and delivered
+g 15 = the#1 raiders
+g 16 = who came
+g 17 = against us
+g 18 = into our hands
+g 6 = with
+g 7 = what
+s 14 = Direct-object marker.
+
+@ 30:24
+HE: וּמִי֙ יִשְׁמַ֣ע לָכֶ֔ם לַדָּבָ֖ר הַזֶּ֑ה כִּ֞י כְּחֵ֣לֶק׀ הַיֹּרֵ֣ד בַּמִּלְחָמָ֗ה וּֽכְחֵ֛לֶק הַיֹּשֵׁ֥ב עַל־הַכֵּלִ֖ים יַחְדָּ֥ו יַחֲלֹֽקוּ׃
+TOK: 0:וּמִי֙ 1:יִשְׁמַ֣ע 2:לָכֶ֔ם 3:לַדָּבָ֖ר 4:הַזֶּ֑ה 5:כִּ֞י 6:כְּחֵ֣לֶק׀ 7:הַיֹּרֵ֣ד 8:בַּמִּלְחָמָ֗ה 9:וּֽכְחֵ֛לֶק 10:הַיֹּשֵׁ֥ב 11:עַל־ 12:הַכֵּלִ֖ים 13:יַחְדָּ֥ו 14:יַחֲלֹֽקוּ׃
+EN: Who will#0 listen to#0 your proposal? The share#0 of#0 the#0 one#0 who#0 went to#1 battle will#1 match the#1 share#1 of#1 the#2 one#1 who#1 stayed with the#3 supplies. They will#2 share#2 alike.”
+g 0 = Who
+g 1 = will#0 listen
+g 2 = your
+g 3 = to#0 + proposal
+g 6 = The share
+g 7 = of#0 the one who went
+g 8 = to#1 battle
+g 9 = will#1 match the share
+g 10 = of#1 the one who stayed
+g 11 = with
+g 12 = the#3 supplies
+g 13 = alike
+g 14 = They will share
+s 4 = BSB leaves the demonstrative implicit in your proposal.
+s 5 = The explanatory transition is implicit between the sentences.
+
+@ 30:25
+HE: וַיְהִ֕י מֵֽהַיּ֥וֹם הַה֖וּא וָמָ֑עְלָה וַיְשִׂמֶ֜הָ לְחֹ֤ק וּלְמִשְׁפָּט֙ לְיִשְׂרָאֵ֔ל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיְהִ֕י 1:מֵֽהַיּ֥וֹם 2:הַה֖וּא 3:וָמָ֑עְלָה 4:וַיְשִׂמֶ֜הָ 5:לְחֹ֤ק 6:וּלְמִשְׁפָּט֙ 7:לְיִשְׂרָאֵ֔ל 8:עַ֖ד 9:הַיּ֥וֹם 10:הַזֶּֽה׃
+EN: And so it has been from that day#0 forward. David established this#0 statute as an ordinance for Israel to this#1 very day#1.
+g 0 = And so it has been
+g 1 = from + day#0
+g 2 = that
+g 3 = forward
+g 5 = statute
+g 7 = for Israel
+g 8 = to
+g 9 = day#1
+g 4 = established this
+g 6 = as an ordinance
+g 10 = this#1
+t David = BSB names the subject from the preceding speech.
+t very = BSB emphasizes the demonstrative.
+
+@ 30:26
+HE: וַיָּבֹ֤א דָוִד֙ אֶל־צִ֣קְלַ֔ג וַיְשַׁלַּ֧ח מֵֽהַשָּׁלָ֛ל לְזִקְנֵ֥י יְהוּדָ֖ה לְרֵעֵ֣הוּ לֵאמֹ֑ר הִנֵּ֤ה לָכֶם֙ בְּרָכָ֔ה מִשְּׁלַ֖ל אֹיְבֵ֥י יְהוָֽה׃
+TOK: 0:וַיָּבֹ֤א 1:דָוִד֙ 2:אֶל־ 3:צִ֣קְלַ֔ג 4:וַיְשַׁלַּ֧ח 5:מֵֽהַשָּׁלָ֛ל 6:לְזִקְנֵ֥י 7:יְהוּדָ֖ה 8:לְרֵעֵ֣הוּ 9:לֵאמֹ֑ר 10:הִנֵּ֤ה 11:לָכֶם֙ 12:בְּרָכָ֔ה 13:מִשְּׁלַ֖ל 14:אֹיְבֵ֥י 15:יְהוָֽה׃
+EN: When David arrived in Ziklag, he sent some of#0 the#0 plunder#0 to his friends, the#1 elders of#1 Judah, saying, “Here is a gift for you from the#2 plunder#1 of#2 the#3 LORD’s enemies.”
+g 0 = When + arrived
+g 1 = David
+g 2 = in
+g 3 = Ziklag
+g 4 = he sent
+g 5 = some of the plunder
+g 6 = the#1 elders
+g 7 = of#1 Judah
+g 8 = to his friends
+g 9 = saying
+g 10 = Here
+g 11 = for you
+g 12 = a gift
+g 13 = from the plunder
+g 14 = enemies
+g 15 = of#2 the LORD’s
+t is = BSB supplies the copula before a gift.
+
+@ 30:27
+HE: לַאֲשֶׁ֧ר בְּבֵֽית־אֵ֛ל וְלַאֲשֶׁ֥ר בְּרָמֽוֹת־נֶ֖גֶב וְלַאֲשֶׁ֥ר בְּיַתִּֽר׃
+TOK: 0:לַאֲשֶׁ֧ר 1:בְּבֵֽית־ 2:אֵ֛ל 3:וְלַאֲשֶׁ֥ר 4:בְּרָמֽוֹת־ 5:נֶ֖גֶב 6:וְלַאֲשֶׁ֥ר 7:בְּיַתִּֽר׃
+EN: He sent gifts to those in Bethel, Ramoth Negev, and Jattir;
+g 1 2 = in Bethel
+g 6 = and
+g 7 = Jattir
+g 0 = to those
+g 4 5 = Ramoth Negev
+s 3 = BSB uses the recipient wording once for the whole list.
+t He sent gifts = BSB restates the action and its objects at the start of the roster.
+
+@ 30:28
+HE: וְלַאֲשֶׁ֧ר בַּעֲרֹעֵ֛ר וְלַאֲשֶׁ֥ר בְּשִֽׂפְמ֖וֹת וְלַאֲשֶׁ֥ר בְּאֶשְׁתְּמֹֽעַ׃
+TOK: 0:וְלַאֲשֶׁ֧ר 1:בַּעֲרֹעֵ֛ר 2:וְלַאֲשֶׁ֥ר 3:בְּשִֽׂפְמ֖וֹת 4:וְלַאֲשֶׁ֥ר 5:בְּאֶשְׁתְּמֹֽעַ׃
+EN: to those in Aroer, Siphmoth, and Eshtemoa;
+g 0 = to those
+g 1 = in Aroer
+g 3 = Siphmoth
+g 4 = and
+g 5 = Eshtemoa
+s 2 = BSB uses the recipient wording once for the whole list.
+
+@ 30:29
+HE: וְלַאֲשֶׁ֣ר בְּרָכָ֗ל וְלַֽאֲשֶׁר֙ בְּעָרֵ֣י הַיְּרַחְמְאֵלִ֔י וְלַאֲשֶׁ֖ר בְּעָרֵ֥י הַקֵּינִֽי׃
+TOK: 0:וְלַאֲשֶׁ֣ר 1:בְּרָכָ֗ל 2:וְלַֽאֲשֶׁר֙ 3:בְּעָרֵ֣י 4:הַיְּרַחְמְאֵלִ֔י 5:וְלַאֲשֶׁ֖ר 6:בְּעָרֵ֥י 7:הַקֵּינִֽי׃
+EN: to those in#0 Racal and#0 in#1 the#0 cities of the#1 Jerahmeelites and#1 Kenites;
+g 0 = to those
+g 1 = in#0 Racal
+g 2 = and#0
+g 3 = in#1 the cities
+g 4 = of the Jerahmeelites
+g 5 = and#1
+g 7 = Kenites
+s 6 = BSB states the two cities phrases once for both peoples.
+
+@ 30:30
+HE: וְלַאֲשֶׁ֧ר בְּחָרְמָ֛ה וְלַאֲשֶׁ֥ר בְּבוֹר־עָשָׁ֖ן וְלַאֲשֶׁ֥ר בַּעֲתָֽךְ׃
+TOK: 0:וְלַאֲשֶׁ֧ר 1:בְּחָרְמָ֛ה 2:וְלַאֲשֶׁ֥ר 3:בְּבוֹר־ 4:עָשָׁ֖ן 5:וְלַאֲשֶׁ֥ר 6:בַּעֲתָֽךְ׃
+EN: to those in Hormah, Bor-ashan, and Athach;
+g 0 = to those
+g 1 = in Hormah
+g 3 4 = Bor-ashan
+g 5 = and
+g 6 = Athach
+s 2 = BSB uses the recipient wording once for the whole list.
+
+@ 30:31
+HE: וְלַאֲשֶׁ֖ר בְּחֶבְר֑וֹן וּֽלְכָל־הַמְּקֹמ֛וֹת אֲשֶֽׁר־הִתְהַלֶּךְ־שָׁ֥ם דָּוִ֖ד ה֥וּא וַאֲנָשָֽׁיו׃
+TOK: 0:וְלַאֲשֶׁ֖ר 1:בְּחֶבְר֑וֹן 2:וּֽלְכָל־ 3:הַמְּקֹמ֛וֹת 4:אֲשֶֽׁר־ 5:הִתְהַלֶּךְ־ 6:שָׁ֥ם 7:דָּוִ֖ד 8:ה֥וּא 9:וַאֲנָשָֽׁיו׃
+EN: and#0 to those in#0 Hebron and#1 in#1 all the places where David and#2 his men had roamed.
+g 0 = and#0 to those
+g 1 = in#0 Hebron
+g 2 = and#1 in all
+g 3 = the places
+g 4 = where
+g 5 = had roamed
+g 7 = David
+g 9 = and#2 his men
+s 6 = The location is implicit after where.
+s 8 = BSB uses the named David without adding a separate pronoun.

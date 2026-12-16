@@ -1,0 +1,366 @@
+# Old Testament BSB review: Job 28
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 28:1
+HE: כִּ֤י יֵ֣שׁ לַכֶּ֣סֶף מוֹצָ֑א וּ֝מָק֗וֹם לַזָּהָ֥ב יָזֹֽקּוּ׃
+TOK: 0:כִּ֤י 1:יֵ֣שׁ 2:לַכֶּ֣סֶף 3:מוֹצָ֑א 4:וּ֝מָק֗וֹם 5:לַזָּהָ֥ב 6:יָזֹֽקּוּ׃
+EN: “Surely there is#0 a#0 mine for silver and a#1 place where gold is#1 refined.
+g 0 = Surely
+g 1 = there is
+g 2 = for silver
+g 3 = a#0 mine
+g 6 = is#1 refined
+g 4 = and a place where
+g 5 = gold
+
+@ 28:2
+HE: בַּ֭רְזֶל מֵעָפָ֣ר יֻקָּ֑ח וְ֝אֶ֗בֶן יָצ֥וּק נְחוּשָֽׁה׃
+TOK: 0:בַּ֭רְזֶל 1:מֵעָפָ֣ר 2:יֻקָּ֑ח 3:וְ֝אֶ֗בֶן 4:יָצ֥וּק 5:נְחוּשָֽׁה׃
+EN: Iron is#0 taken from#0 the earth, and copper is#1 smelted from#1 ore.
+g 0 = Iron
+g 1 = from#0 the earth
+g 2 = is#0 taken
+g 5 = copper
+g 3 = and + ore
+g 4 = is#1 smelted from
+
+@ 28:3
+HE: קֵ֤ץ׀ שָׂ֤ם לַחֹ֗שֶׁךְ וּֽלְכָל־תַּ֭כְלִית ה֣וּא חוֹקֵ֑ר אֶ֖בֶן אֹ֣פֶל וְצַלְמָֽוֶת׃
+TOK: 0:קֵ֤ץ׀ 1:שָׂ֤ם 2:לַחֹ֗שֶׁךְ 3:וּֽלְכָל־ 4:תַּ֭כְלִית 5:ה֣וּא 6:חוֹקֵ֑ר 7:אֶ֖בֶן 8:אֹ֣פֶל 9:וְצַלְמָֽוֶת׃
+EN: Man puts an end to the#0 darkness#0; he probes the#1 farthest recesses for ore in deepest darkness#1.
+g 0 = an end
+g 1 = puts
+g 2 = to the darkness
+g 5 = he
+g 3 4 = the#1 farthest recesses
+g 6 = probes + for
+g 7 = ore
+g 8 9 = in deepest darkness
+t Man = English names the implicit subject of the first mining verb
+
+@ 28:4
+HE: פָּ֤רַץ נַ֨חַל׀ מֵֽעִם־גָּ֗ר הַֽנִּשְׁכָּחִ֥ים מִנִּי־רָ֑גֶל דַּ֖לּוּ מֵאֱנ֣וֹשׁ נָֽעוּ׃
+TOK: 0:פָּ֤רַץ 1:נַ֨חַל׀ 2:מֵֽעִם־ 3:גָּ֗ר 4:הַֽנִּשְׁכָּחִ֥ים 5:מִנִּי־ 6:רָ֑גֶל 7:דַּ֖לּוּ 8:מֵאֱנ֣וֹשׁ 9:נָֽעוּ׃
+EN: Far#0 from#0 human habitation he#0 cuts a shaft in places forgotten by the foot of man. Far#1 from#1 men he#1 dangles and sways.
+g 0 = he#0 cuts
+g 1 = a shaft
+g 3 = human habitation
+g 7 = he#1 dangles
+g 8 = Far#1 from men
+g 2 = Far#0 from
+g 4 = forgotten
+g 5 = by
+g 6 = the foot of man
+g 9 = sways
+t in places = English supplies the locations for the Hebrew participle “forgotten”
+t and = English joins the last two adjacent Hebrew verbs
+
+@ 28:5
+HE: אֶ֗רֶץ מִמֶּ֥נָּה יֵֽצֵא־לָ֑חֶם וְ֝תַחְתֶּ֗יהָ נֶהְפַּ֥ךְ כְּמוֹ־אֵֽשׁ׃
+TOK: 0:אֶ֗רֶץ 1:מִמֶּ֥נָּה 2:יֵֽצֵא־ 3:לָ֑חֶם 4:וְ֝תַחְתֶּ֗יהָ 5:נֶהְפַּ֥ךְ 6:כְּמוֹ־ 7:אֵֽשׁ׃
+EN: Food may come from#0 the earth, but from#1 below it is transformed as by fire.
+g 0 = the earth
+g 1 = from#0
+g 2 = may come
+g 3 = Food
+g 4 = but from below
+g 5 = it is transformed
+g 6 = as by
+g 7 = fire
+
+@ 28:6
+HE: מְקוֹם־סַפִּ֥יר אֲבָנֶ֑יהָ וְעַפְרֹ֖ת זָהָ֣ב לֽוֹ׃
+TOK: 0:מְקוֹם־ 1:סַפִּ֥יר 2:אֲבָנֶ֑יהָ 3:וְעַפְרֹ֖ת 4:זָהָ֣ב 5:לֽוֹ׃
+EN: Its rocks are the source of#0 sapphires, containing flecks of#1 gold.
+g 0 = the source
+g 1 = of#0 sapphires
+g 2 = Its rocks
+g 4 = of#1 gold
+g 3 = flecks
+g 5 = containing
+t are = English supplies the copula between the rocks and their mineral source
+
+@ 28:7
+HE: נָ֭תִיב לֹֽא־יְדָ֣עוֹ עָ֑יִט וְלֹ֥א שְׁ֝זָפַ֗תּוּ עֵ֣ין אַיָּֽה׃
+TOK: 0:נָ֭תִיב 1:לֹֽא־ 2:יְדָ֣עוֹ 3:עָ֑יִט 4:וְלֹ֥א 5:שְׁ֝זָפַ֗תּוּ 6:עֵ֣ין 7:אַיָּֽה׃
+EN: No bird of prey knows that path; no falcon’s eye has seen it.
+g 0 = that path
+g 1 = No
+g 2 = knows
+g 3 = bird of prey
+g 4 = no
+g 5 = has seen it
+g 6 = eye
+g 7 = falcon’s
+
+@ 28:8
+HE: לֹֽא־הִדְרִיכֻ֥הוּ בְנֵי־שָׁ֑חַץ לֹֽא־עָדָ֖ה עָלָ֣יו שָֽׁחַל׃
+TOK: 0:לֹֽא־ 1:הִדְרִיכֻ֥הוּ 2:בְנֵי־ 3:שָׁ֑חַץ 4:לֹֽא־ 5:עָדָ֖ה 6:עָלָ֣יו 7:שָֽׁחַל׃
+EN: Proud beasts have never trodden it#0; no lion has ever prowled over it#1.
+g 4 = no
+g 5 = has ever prowled
+g 6 = over it
+g 7 = lion
+g 0 = never
+g 1 = have + trodden it
+g 2 3 = Proud beasts
+
+@ 28:9
+HE: בַּֽ֭חַלָּמִישׁ שָׁלַ֣ח יָד֑וֹ הָפַ֖ךְ מִשֹּׁ֣רֶשׁ הָרִֽים׃
+TOK: 0:בַּֽ֭חַלָּמִישׁ 1:שָׁלַ֣ח 2:יָד֑וֹ 3:הָפַ֖ךְ 4:מִשֹּׁ֣רֶשׁ 5:הָרִֽים׃
+EN: The miner strikes the flint; he overturns mountains at their base.
+g 0 = the flint
+g 3 = he overturns
+g 4 = at their base
+g 5 = mountains
+g 1 2 = strikes
+t The miner = English names the unnamed worker implied by the context
+
+@ 28:10
+HE: בַּ֭צּוּרוֹת יְאֹרִ֣ים בִּקֵּ֑עַ וְכָל־יְ֝קָ֗ר רָאֲתָ֥ה עֵינֽוֹ׃
+TOK: 0:בַּ֭צּוּרוֹת 1:יְאֹרִ֣ים 2:בִּקֵּ֑עַ 3:וְכָל־ 4:יְ֝קָ֗ר 5:רָאֲתָ֥ה 6:עֵינֽוֹ׃
+EN: He hews out channels in the rocks, and his eyes spot every treasure.
+g 0 = in the rocks
+g 1 = channels
+g 2 = He hews out
+g 3 = and + every
+g 4 = treasure
+g 5 = spot
+g 6 = his eyes
+
+@ 28:11
+HE: מִ֭בְּכִי נְהָר֣וֹת חִבֵּ֑שׁ וְ֝תַעֲלֻמָ֗הּ יֹ֣צִא אֽוֹר׃
+TOK: 0:מִ֭בְּכִי 1:נְהָר֣וֹת 2:חִבֵּ֑שׁ 3:וְ֝תַעֲלֻמָ֗הּ 4:יֹ֣צִא 5:אֽוֹר׃
+EN: He stops up the#0 sources of the#1 streams to#0 bring what is hidden to#1 light.
+g 0 = the#0 sources
+g 1 = of the streams
+g 2 = He stops up
+g 3 = what + hidden
+g 4 = to#0 bring
+g 5 = to#1 light
+t is = English supplies an auxiliary to verbalize the Hebrew noun for the hidden thing
+
+@ 28:12
+HE: וְֽ֭הַחָכְמָה מֵאַ֣יִן תִּמָּצֵ֑א וְאֵ֥י זֶ֝ה מְק֣וֹם בִּינָֽה׃
+TOK: 0:וְֽ֭הַחָכְמָה 1:מֵאַ֣יִן 2:תִּמָּצֵ֑א 3:וְאֵ֥י 4:זֶ֝ה 5:מְק֣וֹם 6:בִּינָֽה׃
+EN: But where#0 can wisdom be found, and where#1 does understanding dwell?
+g 0 = But + wisdom
+g 1 = where#0
+g 2 = can + be found
+g 3 4 = and where
+g 5 = does + dwell
+g 6 = understanding
+
+@ 28:13
+HE: לֹא־יָדַ֣ע אֱנ֣וֹשׁ עֶרְכָּ֑הּ וְלֹ֥א תִ֝מָּצֵ֗א בְּאֶ֣רֶץ הַֽחַיִּֽים׃
+TOK: 0:לֹא־ 1:יָדַ֣ע 2:אֱנ֣וֹשׁ 3:עֶרְכָּ֑הּ 4:וְלֹ֥א 5:תִ֝מָּצֵ֗א 6:בְּאֶ֣רֶץ 7:הַֽחַיִּֽים׃
+EN: No man can know its value, nor is it found in the#0 land of the#1 living.
+g 0 = No
+g 1 = can know
+g 2 = man
+g 3 = its value
+g 4 = nor
+g 5 = is it found
+g 6 = in the land
+g 7 = of the living
+
+@ 28:14
+HE: תְּה֣וֹם אָ֭מַר לֹ֣א בִי־הִ֑יא וְיָ֥ם אָ֝מַ֗ר אֵ֣ין עִמָּדִֽי׃
+TOK: 0:תְּה֣וֹם 1:אָ֭מַר 2:לֹ֣א 3:בִי־ 4:הִ֑יא 5:וְיָ֥ם 6:אָ֝מַ֗ר 7:אֵ֣ין 8:עִמָּדִֽי׃
+EN: The ocean depths say, ‘It#0 is#0 not#0 in me#0,’ while the sea declares, ‘It#1 is#1 not#1 with me#1.’
+g 0 = The ocean depths
+g 1 = say
+g 2 = not#0
+g 3 = in me
+g 4 = It#0
+g 5 = while the sea
+g 6 = declares
+g 7 = It#1 is not
+g 8 = with me
+t is#0 = English supplies the copula after the separate Hebrew subject pronoun
+
+@ 28:15
+HE: לֹא־יֻתַּ֣ן סְג֣וֹר תַּחְתֶּ֑יהָ וְלֹ֥א יִ֝שָּׁקֵ֗ל כֶּ֣סֶף מְחִירָֽהּ׃
+TOK: 0:לֹא־ 1:יֻתַּ֣ן 2:סְג֣וֹר 3:תַּחְתֶּ֑יהָ 4:וְלֹ֥א 5:יִ֝שָּׁקֵ֗ל 6:כֶּ֣סֶף 7:מְחִירָֽהּ׃
+EN: It cannot be#0 bought with gold, nor can its price be#1 weighed out in silver.
+g 2 = gold
+g 3 = with
+g 4 = nor
+g 7 = its price
+g 0 = cannot
+g 1 = It + be#0 bought
+g 5 = can + be#1 weighed out in
+g 6 = silver
+
+@ 28:16
+HE: לֹֽא־תְ֭סֻלֶּה בְּכֶ֣תֶם אוֹפִ֑יר בְּשֹׁ֖הַם יָקָ֣ר וְסַפִּֽיר׃
+TOK: 0:לֹֽא־ 1:תְ֭סֻלֶּה 2:בְּכֶ֣תֶם 3:אוֹפִ֑יר 4:בְּשֹׁ֖הַם 5:יָקָ֣ר 6:וְסַפִּֽיר׃
+EN: It cannot be valued in#0 the gold of Ophir, in#1 precious onyx or sapphire.
+g 2 = in#0 the gold
+g 3 = of Ophir
+g 4 = in#1 + onyx
+g 5 = precious
+g 6 = or sapphire
+g 0 = cannot
+g 1 = It + be valued
+
+@ 28:17
+HE: לֹא־יַעַרְכֶ֣נָּה זָ֭הָב וּזְכוֹכִ֑ית וּתְמ֖וּרָתָ֣הּ כְּלִי־פָֽז׃
+TOK: 0:לֹא־ 1:יַעַרְכֶ֣נָּה 2:זָ֭הָב 3:וּזְכוֹכִ֑ית 4:וּתְמ֖וּרָתָ֣הּ 5:כְּלִי־ 6:פָֽז׃
+EN: Neither gold#0 nor#0 crystal can compare to it#0, nor#1 jewels of fine gold#1 be exchanged for it#1.
+g 0 = Neither
+g 1 = can compare to it
+g 2 = gold#0
+g 3 = nor#0 crystal
+g 6 = of fine gold
+g 4 = nor#1 + be exchanged for it
+g 5 = jewels
+
+@ 28:18
+HE: רָאמ֣וֹת וְ֭גָבִישׁ לֹ֣א יִזָּכֵ֑ר וּמֶ֥שֶׁךְ חָ֝כְמָ֗ה מִפְּנִינִֽים׃
+TOK: 0:רָאמ֣וֹת 1:וְ֭גָבִישׁ 2:לֹ֣א 3:יִזָּכֵ֑ר 4:וּמֶ֥שֶׁךְ 5:חָ֝כְמָ֗ה 6:מִפְּנִינִֽים׃
+EN: Coral and quartz are unworthy of#0 mention; the price of#1 wisdom is beyond rubies.
+g 0 = Coral
+g 1 = and quartz
+g 4 = the price
+g 5 = of#1 wisdom
+g 6 = beyond rubies
+g 2 = unworthy
+g 3 = are + of#0 mention
+t is = English supplies the copula in the comparison of wisdom with rubies
+
+@ 28:19
+HE: לֹֽא־יַ֭עַרְכֶנָּה פִּטְדַת־כּ֑וּשׁ בְּכֶ֥תֶם טָ֝ה֗וֹר לֹ֣א תְסֻלֶּֽה׃
+TOK: 0:לֹֽא־ 1:יַ֭עַרְכֶנָּה 2:פִּטְדַת־ 3:כּ֑וּשׁ 4:בְּכֶ֥תֶם 5:טָ֝ה֗וֹר 6:לֹ֣א 7:תְסֻלֶּֽה׃
+EN: Topaz from Cush cannot compare to it#0, nor can it#1 be valued in pure gold.
+g 0 = cannot
+g 1 = compare to it
+g 2 = Topaz
+g 3 = from Cush
+g 4 = in + gold
+g 5 = pure
+g 6 = nor
+g 7 = can it be valued
+
+@ 28:20
+HE: וְֽ֭הַחָכְמָה מֵאַ֣יִן תָּב֑וֹא וְאֵ֥י זֶ֝֗ה מְק֣וֹם בִּינָֽה׃
+TOK: 0:וְֽ֭הַחָכְמָה 1:מֵאַ֣יִן 2:תָּב֑וֹא 3:וְאֵ֥י 4:זֶ֝֗ה 5:מְק֣וֹם 6:בִּינָֽה׃
+EN: From where#0 then does#0 wisdom come, and where#1 does#1 understanding dwell?
+g 1 = From where
+g 0 = then + wisdom
+g 2 = does#0 + come
+g 3 4 = and where
+g 5 = does#1 + dwell
+g 6 = understanding
+
+@ 28:21
+HE: וְֽ֭נֶעֶלְמָה מֵעֵינֵ֣י כָל־חָ֑י וּמֵע֖וֹף הַשָּׁמַ֣יִם נִסְתָּֽרָה׃
+TOK: 0:וְֽ֭נֶעֶלְמָה 1:מֵעֵינֵ֣י 2:כָל־ 3:חָ֑י 4:וּמֵע֖וֹף 5:הַשָּׁמַ֣יִם 6:נִסְתָּֽרָה׃
+EN: It is hidden from#0 the#0 eyes of#0 every living thing and concealed from#1 the#1 birds of#1 the#2 air.
+g 0 = It is hidden
+g 1 = from#0 the eyes
+g 5 = of#1 the air
+g 2 = every
+g 3 = of#0 + living thing
+g 4 = and + from#1 the birds
+g 6 = concealed
+
+@ 28:22
+HE: אֲבַדּ֣וֹן וָ֭מָוֶת אָ֣מְר֑וּ בְּ֝אָזְנֵ֗ינוּ שָׁמַ֥עְנוּ שִׁמְעָֽהּ׃
+TOK: 0:אֲבַדּ֣וֹן 1:וָ֭מָוֶת 2:אָ֣מְר֑וּ 3:בְּ֝אָזְנֵ֗ינוּ 4:שָׁמַ֥עְנוּ 5:שִׁמְעָֽהּ׃
+EN: Abaddon and Death say, ‘We have heard a rumor about it.’
+g 0 = Abaddon
+g 1 = and Death
+g 2 = say
+g 4 = We have heard
+g 5 = a rumor about it
+s 3 = hearing “with our ears” is implied by the BSB “We have heard”
+
+@ 28:23
+HE: אֱ֭לֹהִים הֵבִ֣ין דַּרְכָּ֑הּ וְ֝ה֗וּא יָדַ֥ע אֶת־מְקוֹמָֽהּ׃
+TOK: 0:אֱ֭לֹהִים 1:הֵבִ֣ין 2:דַּרְכָּ֑הּ 3:וְ֝ה֗וּא 4:יָדַ֥ע 5:אֶת־ 6:מְקוֹמָֽהּ׃
+EN: But God understands its#0 way, and He knows its#1 place.
+g 1 = understands
+g 2 = its#0 way
+g 3 = and He
+g 4 = knows
+g 6 = its#1 place
+g 0 = God
+s 5 = the Hebrew direct-object marker is unspoken with the object of “knows”
+t But = English adds the contrast with the previous speakers
+
+@ 28:24
+HE: כִּי־ה֭וּא לִקְצוֹת־הָאָ֣רֶץ יַבִּ֑יט תַּ֖חַת כָּל־הַשָּׁמַ֣יִם יִרְאֶֽה׃
+TOK: 0:כִּי־ 1:ה֭וּא 2:לִקְצוֹת־ 3:הָאָ֣רֶץ 4:יַבִּ֑יט 5:תַּ֖חַת 6:כָּל־ 7:הַשָּׁמַ֣יִם 8:יִרְאֶֽה׃
+EN: For He looks to the#0 ends of the#1 earth and sees everything under the#2 heavens.
+g 0 = For
+g 1 = He
+g 2 = to the ends
+g 3 = of the earth
+g 4 = looks
+g 5 = under
+g 6 = everything
+g 7 = the#2 heavens
+g 8 = sees
+t and = English adds a conjunction before the parallel verb
+
+@ 28:25
+HE: לַעֲשׂ֣וֹת לָר֣וּחַ מִשְׁקָ֑ל וּ֝מַ֗יִם תִּכֵּ֥ן בְּמִדָּֽה׃
+TOK: 0:לַעֲשׂ֣וֹת 1:לָר֣וּחַ 2:מִשְׁקָ֑ל 3:וּ֝מַ֗יִם 4:תִּכֵּ֥ן 5:בְּמִדָּֽה׃
+EN: When God fixed the#0 weight of the#1 wind and measured out the#2 waters,
+g 1 = of the wind
+g 2 = the#0 weight
+g 3 = and + the#2 waters
+g 4 5 = measured out
+g 0 = When + fixed
+t God = English names the agent of the Hebrew infinitive from the preceding description
+
+@ 28:26
+HE: בַּעֲשֹׂת֣וֹ לַמָּטָ֣ר חֹ֑ק וְ֝דֶ֗רֶךְ לַחֲזִ֥יז קֹלֽוֹת׃
+TOK: 0:בַּעֲשֹׂת֣וֹ 1:לַמָּטָ֣ר 2:חֹ֑ק 3:וְ֝דֶ֗רֶךְ 4:לַחֲזִ֥יז 5:קֹלֽוֹת׃
+EN: when He set a#0 limit for#0 the#0 rain and a#1 path for#1 the#1 thunderbolt,
+g 0 = when He set
+g 1 = for#0 the rain
+g 2 = a#0 limit
+g 3 = and a path
+g 4 5 = for#1 the thunderbolt
+
+@ 28:27
+HE: אָ֣ז רָ֭אָהּ וַֽיְסַפְּרָ֑הּ הֱ֝כִינָ֗הּ וְגַם־חֲקָרָֽהּ׃
+TOK: 0:אָ֣ז 1:רָ֭אָהּ 2:וַֽיְסַפְּרָ֑הּ 3:הֱ֝כִינָ֗הּ 4:וְגַם־ 5:חֲקָרָֽהּ׃
+EN: then He#0 looked at wisdom and#0 appraised it#0; He#1 established it#1 and#1 searched it#2 out.
+g 0 = then
+g 2 = and#0 appraised it
+g 3 = He#1 established it
+g 1 = He#0 looked at wisdom
+g 4 = and#1
+g 5 = searched it out
+
+@ 28:28
+HE: וַיֹּ֤אמֶר׀ לָֽאָדָ֗ם הֵ֤ן יִרְאַ֣ת אֲ֭דֹנָי הִ֣יא חָכְמָ֑ה וְס֖וּר מֵרָ֣ע בִּינָֽה׃
+TOK: 0:וַיֹּ֤אמֶר׀ 1:לָֽאָדָ֗ם 2:הֵ֤ן 3:יִרְאַ֣ת 4:אֲ֭דֹנָי 5:הִ֣יא 6:חָכְמָ֑ה 7:וְס֖וּר 8:מֵרָ֣ע 9:בִּינָֽה׃
+EN: And He said to#0 man, ‘Behold, the#0 fear of the#1 Lord, that is#0 wisdom, and to#1 turn away from evil is#1 understanding.’”
+g 0 = And He said
+g 1 = to#0 man
+g 2 = Behold
+g 3 = the#0 fear
+g 4 = of the Lord
+g 5 = that
+g 6 = wisdom
+g 7 = and to turn away
+g 8 = from evil
+g 9 = understanding
+t is#0 = English supplies a copula when the pronoun identifies the fear of the Lord with wisdom
+t is#1 = English supplies a copula when the action of turning is identified with understanding

@@ -1,0 +1,325 @@
+# Old Testament BSB review: Isaiah 32
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 32:1
+HE: הֵ֥ן לְצֶ֖דֶק יִמְלָךְ־מֶ֑לֶךְ וּלְשָׂרִ֖ים לְמִשְׁפָּ֥ט יָשֹֽׂרוּ׃
+TOK: 0:הֵ֥ן 1:לְצֶ֖דֶק 2:יִמְלָךְ־ 3:מֶ֑לֶךְ 4:וּלְשָׂרִ֖ים 5:לְמִשְׁפָּ֥ט 6:יָשֹֽׂרוּ׃
+EN: Behold, a king will#0 reign in righteousness, and princes will#1 rule with justice.
+g 0 = Behold
+g 1 = in righteousness
+g 2 = will#0 reign
+g 3 = a king
+g 4 = and princes
+g 5 = with justice
+g 6 = will#1 rule
+
+@ 32:2
+HE: וְהָיָה־אִ֥ישׁ כְּמַֽחֲבֵא־ר֖וּחַ וְסֵ֣תֶר זָ֑רֶם כְּפַלְגֵי־מַ֣יִם בְּצָי֔וֹן כְּצֵ֥ל סֶֽלַע־כָּבֵ֖ד בְּאֶ֥רֶץ עֲיֵפָֽה׃
+TOK: 0:וְהָיָה־ 1:אִ֥ישׁ 2:כְּמַֽחֲבֵא־ 3:ר֖וּחַ 4:וְסֵ֣תֶר 5:זָ֑רֶם 6:כְּפַלְגֵי־ 7:מַ֣יִם 8:בְּצָי֔וֹן 9:כְּצֵ֥ל 10:סֶֽלַע־ 11:כָּבֵ֖ד 12:בְּאֶ֥רֶץ 13:עֲיֵפָֽה׃
+EN: Each will be like#0 a#0 shelter from#0 the#0 wind, a#1 refuge from#1 the#1 storm, like#1 streams of#0 water in#0 a#2 dry land#0, like#2 the#2 shadow of#1 a#3 great rock in#1 an arid land#1.
+g 0 = will be
+g 1 = Each
+g 2 = like#0 a shelter
+g 3 = from#0 the wind
+g 4 = a#1 refuge
+g 5 = from#1 the storm
+g 6 = like#1 streams
+g 7 = of#0 water
+g 8 = in#0 a dry land
+g 9 = like#2 the shadow
+g 12 = in#1 + land#1
+g 13 = an arid
+g 10 = of#1 a + rock
+g 11 = great
+
+@ 32:3
+HE: וְלֹ֥א תִשְׁעֶ֖ינָה עֵינֵ֣י רֹאִ֑ים וְאָזְנֵ֥י שֹׁמְעִ֖ים תִּקְשַֽׁבְנָה׃
+TOK: 0:וְלֹ֥א 1:תִשְׁעֶ֖ינָה 2:עֵינֵ֣י 3:רֹאִ֑ים 4:וְאָזְנֵ֥י 5:שֹׁמְעִ֖ים 6:תִּקְשַֽׁבְנָה׃
+EN: Then the#0 eyes of#0 those#0 who#0 see will#0 no longer be closed, and the#1 ears of#1 those#1 who#1 hear will#1 listen.
+g 2 = the#0 eyes
+g 3 = of#0 those who see
+g 4 = and the ears
+g 5 = of#1 those who hear
+g 6 = will#1 listen
+g 0 = Then + no longer
+g 1 = will#0 + be closed
+
+@ 32:4
+HE: וּלְבַ֥ב נִמְהָרִ֖ים יָבִ֣ין לָדָ֑עַת וּלְשׁ֣וֹן עִלְּגִ֔ים תְּמַהֵ֖ר לְדַבֵּ֥ר צָחֽוֹת׃
+TOK: 0:וּלְבַ֥ב 1:נִמְהָרִ֖ים 2:יָבִ֣ין 3:לָדָ֑עַת 4:וּלְשׁ֣וֹן 5:עִלְּגִ֔ים 6:תְּמַהֵ֖ר 7:לְדַבֵּ֥ר 8:צָחֽוֹת׃
+EN: The mind of the#0 rash will#0 know and#0 understand, and#1 the#1 stammering tongue will#1 speak clearly and#2 fluently.
+g 0 = The mind
+g 1 = of the rash
+g 4 = and#1 + tongue
+g 5 = the#1 stammering
+g 7 = will#1 speak
+g 8 = clearly
+g 2 = will#0 + understand
+g 3 = know
+g 6 = fluently
+t and#0 = English coordinates the knowing and understanding actions
+t and#2 = English adds a conjunction to coordinate the manner expressions
+
+@ 32:5
+HE: לֹֽא־יִקָּרֵ֥א ע֛וֹד לְנָבָ֖ל נָדִ֑יב וּלְכִילַ֕י לֹ֥א יֵֽאָמֵ֖ר שֽׁוֹעַ׃
+TOK: 0:לֹֽא־ 1:יִקָּרֵ֥א 2:ע֛וֹד 3:לְנָבָ֖ל 4:נָדִ֑יב 5:וּלְכִילַ֕י 6:לֹ֥א 7:יֵֽאָמֵ֖ר 8:שֽׁוֹעַ׃
+EN: No longer will a#0 fool be#0 called noble, nor a#1 scoundrel be#1 respected.
+g 0 = No
+g 3 = a#0 fool
+g 4 = noble
+g 5 = a#1 scoundrel
+g 6 = nor
+g 7 8 = be#1 respected
+g 1 = will + be#0 called
+g 2 = longer
+
+@ 32:6
+HE: כִּ֤י נָבָל֙ נְבָלָ֣ה יְדַבֵּ֔ר וְלִבּ֖וֹ יַעֲשֶׂה־אָ֑וֶן לַעֲשׂ֣וֹת חֹ֗נֶף וּלְדַבֵּ֤ר אֶל־יְהוָה֙ תּוֹעָ֔ה לְהָרִיק֙ נֶ֣פֶשׁ רָעֵ֔ב וּמַשְׁקֶ֥ה צָמֵ֖א יַחְסִֽיר׃
+TOK: 0:כִּ֤י 1:נָבָל֙ 2:נְבָלָ֣ה 3:יְדַבֵּ֔ר 4:וְלִבּ֖וֹ 5:יַעֲשֶׂה־ 6:אָ֑וֶן 7:לַעֲשׂ֣וֹת 8:חֹ֗נֶף 9:וּלְדַבֵּ֤ר 10:אֶל־ 11:יְהוָה֙ 12:תּוֹעָ֔ה 13:לְהָרִיק֙ 14:נֶ֣פֶשׁ 15:רָעֵ֔ב 16:וּמַשְׁקֶ֥ה 17:צָמֵ֖א 18:יַחְסִֽיר׃
+EN: For a fool speaks#0 foolishness; his mind plots iniquity. He practices ungodliness and#0 speaks#1 falsely about the#0 LORD; he leaves the#1 hungry empty and#1 deprives the#2 thirsty of drink.
+g 0 = For
+g 1 = a fool
+g 2 = foolishness
+g 3 = speaks#0
+g 4 = his mind
+g 5 = plots
+g 6 = iniquity
+g 7 = He practices
+g 8 = ungodliness
+g 9 = and#0 speaks
+g 10 = about
+g 11 = the#0 LORD
+g 12 = falsely
+g 16 = and#1 + drink
+g 13 = he leaves + empty
+g 14 15 = the#1 hungry
+g 17 = the#2 thirsty
+g 18 = deprives + of
+
+@ 32:7
+HE: וְכֵלַ֖י כֵּלָ֣יו רָעִ֑ים ה֚וּא זִמּ֣וֹת יָעָ֔ץ לְחַבֵּ֤ל ענוים בְּאִמְרֵי־שֶׁ֔קֶר וּבְדַבֵּ֥ר אֶבְי֖וֹן מִשְׁפָּֽט׃
+TOK: 0:וְכֵלַ֖י 1:כֵּלָ֣יו 2:רָעִ֑ים 3:ה֚וּא 4:זִמּ֣וֹת 5:יָעָ֔ץ 6:לְחַבֵּ֤ל 7:ענוים 8:בְּאִמְרֵי־ 9:שֶׁ֔קֶר 10:וּבְדַבֵּ֥ר 11:אֶבְי֖וֹן 12:מִשְׁפָּֽט׃
+EN: The weapons of#0 the#0 scoundrel are destructive; he hatches plots to destroy the#1 poor with lies, even when the#2 plea of#1 the#3 needy is just.
+g 0 = of#0 the scoundrel
+g 1 = The weapons
+g 2 = destructive
+g 3 = he
+g 4 = plots
+g 5 = hatches
+g 6 = to destroy
+g 7 = the#1 poor
+g 10 = even when the plea
+g 11 = of#1 the needy
+g 12 = just
+g 8 = with
+g 9 = lies
+t are = English supplies a copula before the predicate “destructive”
+t is = English supplies a copula between the plea and its justice
+
+@ 32:8
+HE: וְנָדִ֖יב נְדִיב֣וֹת יָעָ֑ץ וְה֖וּא עַל־נְדִיב֥וֹת יָקֽוּם׃
+TOK: 0:וְנָדִ֖יב 1:נְדִיב֣וֹת 2:יָעָ֑ץ 3:וְה֖וּא 4:עַל־ 5:נְדִיב֥וֹת 6:יָקֽוּם׃
+EN: But a noble man makes honorable plans; he stands up for worthy causes.
+g 0 = But a noble man
+g 1 = honorable plans
+g 2 = makes
+g 3 = he
+g 4 = for
+g 5 = worthy causes
+g 6 = stands up
+
+@ 32:9
+HE: נָשִׁים֙ שַֽׁאֲנַנּ֔וֹת קֹ֖מְנָה שְׁמַ֣עְנָה קוֹלִ֑י בָּנוֹת֙ בֹּֽטח֔וֹת הַאְזֵ֖נָּה אִמְרָתִֽי׃
+TOK: 0:נָשִׁים֙ 1:שַֽׁאֲנַנּ֔וֹת 2:קֹ֖מְנָה 3:שְׁמַ֣עְנָה 4:קוֹלִ֑י 5:בָּנוֹת֙ 6:בֹּֽטח֔וֹת 7:הַאְזֵ֖נָּה 8:אִמְרָתִֽי׃
+EN: Stand up, you#0 complacent women; listen to#0 me. Give ear to#1 my word, you#1 overconfident daughters.
+g 0 = women
+g 1 = you#0 complacent
+g 2 = Stand up
+g 5 = daughters
+g 6 = you#1 overconfident
+g 3 = listen + to#0
+g 4 = me
+g 7 = Give ear + to#1
+g 8 = my word
+
+@ 32:10
+HE: יָמִים֙ עַל־שָׁנָ֔ה תִּרְגַּ֖זְנָה בֹּֽטְח֑וֹת כִּ֚י כָּלָ֣ה בָצִ֔יר אֹ֖סֶף בְּלִ֥י יָבֽוֹא׃
+TOK: 0:יָמִים֙ 1:עַל־ 2:שָׁנָ֔ה 3:תִּרְגַּ֖זְנָה 4:בֹּֽטְח֑וֹת 5:כִּ֚י 6:כָּלָ֣ה 7:בָצִ֔יר 8:אֹ֖סֶף 9:בְּלִ֥י 10:יָבֽוֹא׃
+EN: In a#0 little more than a#1 year you will#0 tremble, O secure ones. For the#0 grape harvest#0 will#1 fail and the#1 fruit harvest#1 will#2 not arrive.
+g 2 = a#1 year
+g 3 = you will tremble
+g 5 = For
+g 6 = will#1 fail
+g 7 = the#0 grape harvest
+g 0 1 = In a little more than
+g 4 = secure ones
+g 8 = the#1 fruit harvest
+g 9 = not
+g 10 = will#2 + arrive
+t O = English marks direct address of the secure ones
+t and = English adds the conjunction between the two failures of harvest
+
+@ 32:11
+HE: חִרְדוּ֙ שַֽׁאֲנַנּ֔וֹת רְגָ֖זָה בֹּֽטְח֑וֹת פְּשֹׁ֣טָֽה וְעֹ֔רָה וַחֲג֖וֹרָה עַל־חֲלָצָֽיִם׃
+TOK: 0:חִרְדוּ֙ 1:שַֽׁאֲנַנּ֔וֹת 2:רְגָ֖זָה 3:בֹּֽטְח֑וֹת 4:פְּשֹׁ֣טָֽה 5:וְעֹ֔רָה 6:וַחֲג֖וֹרָה 7:עַל־ 8:חֲלָצָֽיִם׃
+EN: Shudder, you#0 ladies of#0 leisure; tremble, you#1 daughters of#1 complacency. Strip yourselves bare and put sackcloth around your waists.
+g 0 = Shudder
+g 1 = you#0 ladies of leisure
+g 2 = tremble
+g 3 = you#1 daughters of complacency
+g 4 = Strip
+g 5 = yourselves bare
+g 6 = and put
+g 7 = around
+g 8 = waists
+t sackcloth = English adds the unstated thing to be girded on in the mourning scene
+t your = English identifies the waists with the people being addressed
+
+@ 32:12
+HE: עַל־שָׁדַ֖יִם סֹֽפְדִ֑ים עַל־שְׂדֵי־חֶ֕מֶד עַל־גֶּ֖פֶן פֹּרִיָּֽה׃
+TOK: 0:עַל־ 1:שָׁדַ֖יִם 2:סֹֽפְדִ֑ים 3:עַל־ 4:שְׂדֵי־ 5:חֶ֕מֶד 6:עַל־ 7:גֶּ֖פֶן 8:פֹּרִיָּֽה׃
+EN: Beat your breasts for#0 the#0 pleasant fields, for#1 the#1 fruitful vines,
+g 2 = Beat
+g 3 = for#0
+s 0 = the preposition “upon” is implicit when the breasts become the direct object of “beat”
+g 1 = breasts
+g 4 = the#0 + fields
+g 5 = pleasant
+g 6 = for#1
+g 7 = the#1 + vines
+g 8 = fruitful
+t your = English supplies the owners of the breasts in direct address
+
+@ 32:13
+HE: עַ֚ל אַדְמַ֣ת עַמִּ֔י ק֥וֹץ שָׁמִ֖יר תַּֽעֲלֶ֑ה כִּ֚י עַל־כָּל־בָּתֵּ֣י מָשׂ֔וֹשׂ קִרְיָ֖ה עַלִּיזָֽה׃
+TOK: 0:עַ֚ל 1:אַדְמַ֣ת 2:עַמִּ֔י 3:ק֥וֹץ 4:שָׁמִ֖יר 5:תַּֽעֲלֶ֑ה 6:כִּ֚י 7:עַל־ 8:כָּל־ 9:בָּתֵּ֣י 10:מָשׂ֔וֹשׂ 11:קִרְיָ֖ה 12:עַלִּיזָֽה׃
+EN: and#0 for#0 the land of#0 my people, overgrown with thorns and#1 briers— even for#1 every house of#1 merriment in this city of#2 revelry.
+g 1 = the land
+g 2 = of#0 my people
+g 6 = even
+g 7 = for#1
+g 8 = every
+g 9 = house
+g 10 = of#1 merriment
+g 12 = of#2 revelry
+g 0 = for#0
+g 3 = thorns
+g 4 = briers
+g 5 = overgrown with
+g 11 = in + city
+t and#0 = English joins this continuation to the previous verse
+t and#1 = English supplies the conjunction between the paired plants
+t this = English adds a demonstrative to identify the city
+
+@ 32:14
+HE: כִּֽי־אַרְמ֣וֹן נֻטָּ֔שׁ הֲמ֥וֹן עִ֖יר עֻזָּ֑ב עֹ֣פֶל וָבַ֜חַן הָיָ֨ה בְעַ֤ד מְעָרוֹת֙ עַד־עוֹלָ֔ם מְשׂ֥וֹשׂ פְּרָאִ֖ים מִרְעֵ֥ה עֲדָרִֽים׃
+TOK: 0:כִּֽי־ 1:אַרְמ֣וֹן 2:נֻטָּ֔שׁ 3:הֲמ֥וֹן 4:עִ֖יר 5:עֻזָּ֑ב 6:עֹ֣פֶל 7:וָבַ֜חַן 8:הָיָ֨ה 9:בְעַ֤ד 10:מְעָרוֹת֙ 11:עַד־ 12:עוֹלָ֔ם 13:מְשׂ֥וֹשׂ 14:פְּרָאִ֖ים 15:מִרְעֵ֥ה 16:עֲדָרִֽים׃
+EN: For the#0 palace will#0 be forsaken, the#1 busy city abandoned. The hill and#0 the#2 watchtower will#1 become caves forever— the#3 delight of wild donkeys and#1 a pasture for flocks—
+g 0 = For
+g 1 = the#0 palace
+g 2 = will#0 be forsaken
+g 5 = abandoned
+g 6 = The hill
+g 7 = and#0 the watchtower
+g 8 = will#1 become
+g 10 = caves
+g 13 = the#3 delight
+g 14 = of wild donkeys
+g 16 = for flocks
+g 3 = busy
+g 4 = the#1 + city
+s 9 = the prefixed expression “in place of” is implicit in the BSB “become”
+g 11 12 = forever
+g 15 = a pasture
+t and#1 = English coordinates the paired descriptions of the ruined place
+
+@ 32:15
+HE: עַד־יֵ֨עָרֶ֥ה עָלֵ֛ינוּ ר֖וּחַ מִמָּר֑וֹם וְהָיָ֤ה מִדְבָּר֙ לַכַּרְמֶ֔ל וכרמל לַיַּ֥עַר יֵחָשֵֽׁב׃
+TOK: 0:עַד־ 1:יֵ֨עָרֶ֥ה 2:עָלֵ֛ינוּ 3:ר֖וּחַ 4:מִמָּר֑וֹם 5:וְהָיָ֤ה 6:מִדְבָּר֙ 7:לַכַּרְמֶ֔ל 8:וכרמל 9:לַיַּ֥עַר 10:יֵחָשֵֽׁב׃
+EN: until the#0 Spirit is poured out upon us from on high.   Then the#1 desert will#0 be an orchard#0, and the#2 orchard#1 will#1 seem like a forest.
+g 0 = until
+g 1 = is poured out
+g 2 = upon us
+g 3 = the#0 Spirit
+g 4 = from on high
+g 5 = Then + will#0 be
+g 6 = the#1 desert
+g 7 = an orchard
+g 8 = and the orchard
+g 9 = like a forest
+g 10 = will#1 seem
+
+@ 32:16
+HE: וְשָׁכַ֥ן בַּמִּדְבָּ֖ר מִשְׁפָּ֑ט וּצְדָקָ֖ה בַּכַּרְמֶ֥ל תֵּשֵֽׁב׃
+TOK: 0:וְשָׁכַ֥ן 1:בַּמִּדְבָּ֖ר 2:מִשְׁפָּ֑ט 3:וּצְדָקָ֖ה 4:בַּכַּרְמֶ֥ל 5:תֵּשֵֽׁב׃
+EN: Then justice will#0 inhabit the#0 wilderness, and righteousness will#1 dwell in the#1 fertile field.
+g 0 = Then + will#0 inhabit
+g 1 = the#0 wilderness
+g 2 = justice
+g 3 = and righteousness
+g 4 = in the fertile field
+g 5 = will#1 dwell
+
+@ 32:17
+HE: וְהָיָ֛ה מַעֲשֵׂ֥ה הַצְּדָקָ֖ה שָׁל֑וֹם וַֽעֲבֹדַת֙ הַצְּדָקָ֔ה הַשְׁקֵ֥ט וָבֶ֖טַח עַד־עוֹלָֽם׃
+TOK: 0:וְהָיָ֛ה 1:מַעֲשֵׂ֥ה 2:הַצְּדָקָ֖ה 3:שָׁל֑וֹם 4:וַֽעֲבֹדַת֙ 5:הַצְּדָקָ֔ה 6:הַשְׁקֵ֥ט 7:וָבֶ֖טַח 8:עַד־ 9:עוֹלָֽם׃
+EN: The work of#0 righteousness#0 will#0 be#0 peace; the service of#1 righteousness#1 will#1 be#1 quiet confidence forever.
+g 1 = The work
+g 2 = of#0 righteousness
+g 3 = peace
+g 4 = the service
+g 5 = of#1 righteousness
+g 7 = confidence
+g 0 = will#0 be + will#1 be
+g 6 = quiet
+g 8 9 = forever
+
+@ 32:18
+HE: וְיָשַׁ֥ב עַמִּ֖י בִּנְוֵ֣ה שָׁל֑וֹם וּֽבְמִשְׁכְּנוֹת֙ מִבְטַחִ֔ים וּבִמְנוּחֹ֖ת שַׁאֲנַנּֽוֹת׃
+TOK: 0:וְיָשַׁ֥ב 1:עַמִּ֖י 2:בִּנְוֵ֣ה 3:שָׁל֑וֹם 4:וּֽבְמִשְׁכְּנוֹת֙ 5:מִבְטַחִ֔ים 6:וּבִמְנוּחֹ֖ת 7:שַׁאֲנַנּֽוֹת׃
+EN: Then my people will dwell in#0 a peaceful place, in#1 safe and secure places of rest.
+g 0 = Then + will dwell
+g 1 = my people
+g 2 = in#0 + place
+g 3 = a peaceful
+g 6 = and + places of rest
+g 7 = secure
+g 4 = in#1
+g 5 = safe
+
+@ 32:19
+HE: וּבָרַ֖ד בְּרֶ֣דֶת הַיָּ֑עַר וּבַשִּׁפְלָ֖ה תִּשְׁפַּ֥ל הָעִֽיר׃
+TOK: 0:וּבָרַ֖ד 1:בְּרֶ֣דֶת 2:הַיָּ֑עַר 3:וּבַשִּׁפְלָ֖ה 4:תִּשְׁפַּ֥ל 5:הָעִֽיר׃
+EN: But hail will#0 level the#0 forest, and the#1 city will#1 sink to the#2 depths.
+g 0 = But hail
+g 1 = will#0 level
+g 2 = the#0 forest
+g 3 = and + to the depths
+g 4 = will#1 sink
+g 5 = the#1 city
+
+@ 32:20
+HE: אַשְׁרֵיכֶ֕ם זֹרְעֵ֖י עַל־כָּל־מָ֑יִם מְשַׁלְּחֵ֥י רֶֽגֶל־הַשּׁ֖וֹר וְהַחֲמֽוֹר׃
+TOK: 0:אַשְׁרֵיכֶ֕ם 1:זֹרְעֵ֖י 2:עַל־ 3:כָּל־ 4:מָ֑יִם 5:מְשַׁלְּחֵ֥י 6:רֶֽגֶל־ 7:הַשּׁ֖וֹר 8:וְהַחֲמֽוֹר׃
+EN: Blessed are those who#0 sow beside abundant waters, who#1 let the ox and donkey range freely.
+g 0 = Blessed
+g 1 = those who sow
+g 2 = beside
+g 3 = abundant
+g 4 = waters
+g 8 = and donkey
+g 5 6 = who#1 let + range freely
+g 7 = the ox
+t are = English supplies a copula before the participial descriptions of those who are blessed

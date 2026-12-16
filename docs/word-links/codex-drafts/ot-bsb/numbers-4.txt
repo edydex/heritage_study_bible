@@ -1,0 +1,869 @@
+# Old Testament BSB review: Numbers 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: Then the LORD said to Moses and Aaron,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = The speech formula is implicit in the opening of the quotation.
+
+@ 4:2
+HE: נָשֹׂ֗א אֶת־רֹאשׁ֙ בְּנֵ֣י קְהָ֔ת מִתּ֖וֹךְ בְּנֵ֣י לֵוִ֑י לְמִשְׁפְּחֹתָ֖ם לְבֵ֥ית אֲבֹתָֽם׃
+TOK: 0:נָשֹׂ֗א 1:אֶת־ 2:רֹאשׁ֙ 3:בְּנֵ֣י 4:קְהָ֔ת 5:מִתּ֖וֹךְ 6:בְּנֵ֣י 7:לֵוִ֑י 8:לְמִשְׁפְּחֹתָ֖ם 9:לְבֵ֥ית 10:אֲבֹתָֽם׃
+EN: “Take a census of the#0 Kohathites among the#1 Levites by their clans and families,
+g 0 2 = Take a census
+g 3 4 = of the Kohathites
+g 5 = among
+g 6 7 = the#1 Levites
+g 8 = by their clans
+g 9 10 = families
+s 1 = The object marker has no English counterpart.
+t and = Supplied coordinator between clans and families.
+
+@ 4:3
+HE: מִבֶּ֨ן שְׁלֹשִׁ֤ים שָׁנָה֙ וָמַ֔עְלָה וְעַ֖ד בֶּן־חֲמִשִּׁ֣ים שָׁנָ֑ה כָּל־בָּא֙ לַצָּבָ֔א לַעֲשׂ֥וֹת מְלָאכָ֖ה בְּאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:מִבֶּ֨ן 1:שְׁלֹשִׁ֤ים 2:שָׁנָה֙ 3:וָמַ֔עְלָה 4:וְעַ֖ד 5:בֶּן־ 6:חֲמִשִּׁ֣ים 7:שָׁנָ֑ה 8:כָּל־ 9:בָּא֙ 10:לַצָּבָ֔א 11:לַעֲשׂ֥וֹת 12:מְלָאכָ֖ה 13:בְּאֹ֥הֶל 14:מוֹעֵֽד׃
+EN: men from thirty to#0 fifty years old—everyone who is qualified to#1 serve in the#0 work at the#1 Tent of Meeting.
+g 0 = from + old
+g 1 = thirty
+g 2 = years
+g 4 = to#0
+g 6 = fifty
+g 8 = everyone
+g 9 = who is qualified
+g 10 = to#1 serve
+g 11 12 = in the work
+g 13 14 = at the Tent of Meeting
+s 3 = “And upward” is implicit in the stipulated age range.
+s 5 7 = The repeated age construction and unit are expressed once.
+t men = Supplied noun identifying the eligible range.
+
+@ 4:4
+HE: זֹ֛את עֲבֹדַ֥ת בְּנֵי־קְהָ֖ת בְּאֹ֣הֶל מוֹעֵ֑ד קֹ֖דֶשׁ הַקֳּדָשִֽׁים׃
+TOK: 0:זֹ֛את 1:עֲבֹדַ֥ת 2:בְּנֵי־ 3:קְהָ֖ת 4:בְּאֹ֣הֶל 5:מוֹעֵ֑ד 6:קֹ֖דֶשׁ 7:הַקֳּדָשִֽׁים׃
+EN: This service of#0 the#0 Kohathites at the#1 Tent of#1 Meeting regards the#2 most holy things.
+g 0 = This
+g 1 = service
+g 2 3 = of#0 the Kohathites
+g 4 5 = at the Tent of Meeting
+g 6 7 = the#2 most holy things
+t regards = Supplied verb linking the service to its objects.
+
+@ 4:5
+HE: וּבָ֨א אַהֲרֹ֤ן וּבָנָיו֙ בִּנְסֹ֣עַ הַֽמַּחֲנֶ֔ה וְהוֹרִ֕דוּ אֵ֖ת פָּרֹ֣כֶת הַמָּסָ֑ךְ וְכִ֨סּוּ־בָ֔הּ אֵ֖ת אֲרֹ֥ן הָעֵדֻֽת׃
+TOK: 0:וּבָ֨א 1:אַהֲרֹ֤ן 2:וּבָנָיו֙ 3:בִּנְסֹ֣עַ 4:הַֽמַּחֲנֶ֔ה 5:וְהוֹרִ֕דוּ 6:אֵ֖ת 7:פָּרֹ֣כֶת 8:הַמָּסָ֑ךְ 9:וְכִ֨סּוּ־ 10:בָ֔הּ 11:אֵ֖ת 12:אֲרֹ֥ן 13:הָעֵדֻֽת׃
+EN: Whenever the#0 camp sets out, Aaron and#0 his sons are to go in, take down the#1 veil of#0 the#2 curtain, and#1 cover the#3 ark of#1 the#4 Testimony with it.
+g 0 = are to go in
+g 1 = Aaron
+g 2 = and#0 his sons
+g 3 = Whenever + sets out
+g 4 = the#0 camp
+g 5 = take down
+g 7 = the#1 veil
+g 8 = of#0 the curtain
+g 9 = and#1 cover
+g 10 = with it
+g 12 = the#3 ark
+g 13 = of#1 the Testimony
+s 6 11 = The object markers have no English counterpart.
+
+@ 4:6
+HE: וְנָתְנ֣וּ עָלָ֗יו כְּסוּי֙ ע֣וֹר תַּ֔חַשׁ וּפָרְשׂ֧וּ בֶֽגֶד־כְּלִ֛יל תְּכֵ֖לֶת מִלְמָ֑עְלָה וְשָׂמ֖וּ בַּדָּֽיו׃
+TOK: 0:וְנָתְנ֣וּ 1:עָלָ֗יו 2:כְּסוּי֙ 3:ע֣וֹר 4:תַּ֔חַשׁ 5:וּפָרְשׂ֧וּ 6:בֶֽגֶד־ 7:כְּלִ֛יל 8:תְּכֵ֖לֶת 9:מִלְמָ֑עְלָה 10:וְשָׂמ֖וּ 11:בַּדָּֽיו׃
+EN: They are to place over#0 this a#0 covering of fine leather, spread a#1 solid blue cloth over#1 it, and insert its poles.
+g 0 = They are to place
+g 1 = over#0 this
+g 2 = a#0 covering
+g 3 4 = of fine leather
+g 5 = spread
+g 6 = a#1 + cloth
+g 7 = solid
+g 8 = blue
+g 9 = over#1
+g 10 = and insert
+g 11 = its poles
+t it = Supplied object of “over”, referring to the covering beneath.
+
+@ 4:7
+HE: וְעַ֣ל׀ שֻׁלְחַ֣ן הַפָּנִ֗ים יִפְרְשׂוּ֮ בֶּ֣גֶד תְּכֵלֶת֒ וְנָתְנ֣וּ עָ֠לָיו אֶת־הַקְּעָרֹ֤ת וְאֶת־הַכַּפֹּת֙ וְאֶת־הַמְּנַקִּיֹּ֔ת וְאֵ֖ת קְשׂ֣וֹת הַנָּ֑סֶךְ וְלֶ֥חֶם הַתָּמִ֖יד עָלָ֥יו יִהְיֶֽה׃
+TOK: 0:וְעַ֣ל׀ 1:שֻׁלְחַ֣ן 2:הַפָּנִ֗ים 3:יִפְרְשׂוּ֮ 4:בֶּ֣גֶד 5:תְּכֵלֶת֒ 6:וְנָתְנ֣וּ 7:עָ֠לָיו 8:אֶת־ 9:הַקְּעָרֹ֤ת 10:וְאֶת־ 11:הַכַּפֹּת֙ 12:וְאֶת־ 13:הַמְּנַקִּיֹּ֔ת 14:וְאֵ֖ת 15:קְשׂ֣וֹת 16:הַנָּ֑סֶךְ 17:וְלֶ֥חֶם 18:הַתָּמִ֖יד 19:עָלָ֥יו 20:יִהְיֶֽה׃
+EN: Over the#0 table of the#1 Presence they are to#0 spread a blue cloth and#0 place the#2 plates and#1 cups on#0 it#0, along with the#3 bowls and#2 pitchers for the#4 drink offering#0. The regular bread offering#1 is to#1 remain on#1 it#1.
+g 0 = Over
+g 1 = the#0 table
+g 2 = of the Presence
+g 3 = they are to spread
+g 4 = a + cloth
+g 5 = blue
+g 6 = and#0 place
+g 7 = on#0 it
+g 9 = the#2 plates
+g 10 = and#1
+g 11 = cups
+g 12 = along with
+g 13 = the#3 bowls
+g 14 = and#2
+g 15 = pitchers
+g 16 = for the drink offering
+g 17 = bread
+g 18 = The regular
+g 19 = on#1 it
+g 20 = is to remain
+s 8 = The object marker has no English counterpart.
+t offering#1 = Supplied classifier identifying the bread as an offering.
+
+@ 4:8
+HE: וּפָרְשׂ֣וּ עֲלֵיהֶ֗ם בֶּ֚גֶד תּוֹלַ֣עַת שָׁנִ֔י וְכִסּ֣וּ אֹת֔וֹ בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְשָׂמ֖וּ אֶת־בַּדָּֽיו׃
+TOK: 0:וּפָרְשׂ֣וּ 1:עֲלֵיהֶ֗ם 2:בֶּ֚גֶד 3:תּוֹלַ֣עַת 4:שָׁנִ֔י 5:וְכִסּ֣וּ 6:אֹת֔וֹ 7:בְּמִכְסֵ֖ה 8:ע֣וֹר 9:תָּ֑חַשׁ 10:וְשָׂמ֖וּ 11:אֶת־ 12:בַּדָּֽיו׃
+EN: And they shall spread a scarlet cloth over them#0, cover them#1 with fine leather, and insert the poles.
+g 0 = And they shall spread
+g 1 = over them
+g 2 = a + cloth
+g 3 4 = scarlet
+g 5 = cover
+g 6 = them#1
+g 7 = with
+g 8 9 = fine leather
+g 10 = and insert
+g 12 = the poles
+s 11 = The object marker has no English counterpart.
+
+@ 4:9
+HE: וְלָקְח֣וּ׀ בֶּ֣גֶד תְּכֵ֗לֶת וְכִסּ֞וּ אֶת־מְנֹרַ֤ת הַמָּאוֹר֙ וְאֶת־נֵ֣רֹתֶ֔יהָ וְאֶת־מַלְקָחֶ֖יהָ וְאֶת־מַחְתֹּתֶ֑יהָ וְאֵת֙ כָּל־כְּלֵ֣י שַׁמְנָ֔הּ אֲשֶׁ֥ר יְשָׁרְתוּ־לָ֖הּ בָּהֶֽם׃
+TOK: 0:וְלָקְח֣וּ׀ 1:בֶּ֣גֶד 2:תְּכֵ֗לֶת 3:וְכִסּ֞וּ 4:אֶת־ 5:מְנֹרַ֤ת 6:הַמָּאוֹר֙ 7:וְאֶת־ 8:נֵ֣רֹתֶ֔יהָ 9:וְאֶת־ 10:מַלְקָחֶ֖יהָ 11:וְאֶת־ 12:מַחְתֹּתֶ֑יהָ 13:וְאֵת֙ 14:כָּל־ 15:כְּלֵ֣י 16:שַׁמְנָ֔הּ 17:אֲשֶׁ֥ר 18:יְשָׁרְתוּ־ 19:לָ֖הּ 20:בָּהֶֽם׃
+EN: They are to#0 take a blue cloth and#0 cover the#0 lampstand used for light, together with#0 its lamps, wick trimmers, and#1 trays, as#0 well as#1 the#1 jars of oil with#1 which to#1 supply it.
+g 0 = They are to take
+g 1 = a + cloth
+g 2 = blue
+g 3 = and#0 cover
+g 5 = the#0 lampstand
+g 6 = used for light
+g 7 = together with
+g 8 = its lamps
+g 10 = wick trimmers
+g 11 = and#1
+g 12 = trays
+g 13 = as#0 well as
+g 15 = the#1 jars
+g 16 = of oil
+g 17 = which
+g 18 = to#1 supply
+g 19 = it
+g 20 = with#1
+s 4 9 = The object markers have no independent English counterpart.
+s 14 = The universal scope “all” is implicit in the definite list of jars.
+
+@ 4:10
+HE: וְנָתְנ֤וּ אֹתָהּ֙ וְאֶת־כָּל־כֵּלֶ֔יהָ אֶל־מִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְנָתְנ֖וּ עַל־הַמּֽוֹט׃
+TOK: 0:וְנָתְנ֤וּ 1:אֹתָהּ֙ 2:וְאֶת־ 3:כָּל־ 4:כֵּלֶ֔יהָ 5:אֶל־ 6:מִכְסֵ֖ה 7:ע֣וֹר 8:תָּ֑חַשׁ 9:וְנָתְנ֖וּ 10:עַל־ 11:הַמּֽוֹט׃
+EN: Then they shall wrap it#0 and#0 all its utensils inside a covering of fine leather and#1 put it#1 on the carrying frame.
+g 0 = Then they shall wrap
+g 1 = it#0
+g 2 = and#0
+g 3 = all
+g 4 = its utensils
+g 5 = inside
+g 6 = a covering
+g 7 8 = of fine leather
+g 9 = and#1 put
+g 10 = on
+g 11 = the carrying frame
+t it#1 = Supplied object of “put”, referring to the wrapped lampstand.
+
+@ 4:11
+HE: וְעַ֣ל׀ מִזְבַּ֣ח הַזָּהָ֗ב יִפְרְשׂוּ֙ בֶּ֣גֶד תְּכֵ֔לֶת וְכִסּ֣וּ אֹת֔וֹ בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְשָׂמ֖וּ אֶת־בַּדָּֽיו׃
+TOK: 0:וְעַ֣ל׀ 1:מִזְבַּ֣ח 2:הַזָּהָ֗ב 3:יִפְרְשׂוּ֙ 4:בֶּ֣גֶד 5:תְּכֵ֔לֶת 6:וְכִסּ֣וּ 7:אֹת֔וֹ 8:בְּמִכְסֵ֖ה 9:ע֣וֹר 10:תָּ֑חַשׁ 11:וְשָׂמ֖וּ 12:אֶת־ 13:בַּדָּֽיו׃
+EN: Over the#0 gold altar they are to spread a blue cloth, cover it with fine leather, and insert the#1 poles.
+g 0 = Over
+g 1 = the#0 + altar
+g 2 = gold
+g 3 = they are to spread
+g 4 = a + cloth
+g 5 = blue
+g 6 = cover
+g 7 = it
+g 8 = with
+g 9 10 = fine leather
+g 11 = and insert
+g 13 = the#1 poles
+s 12 = The object marker has no English counterpart.
+
+@ 4:12
+HE: וְלָקְחוּ֩ אֶת־כָּל־כְּלֵ֨י הַשָּׁרֵ֜ת אֲשֶׁ֧ר יְשָֽׁרְתוּ־בָ֣ם בַּקֹּ֗דֶשׁ וְנָֽתְנוּ֙ אֶל־בֶּ֣גֶד תְּכֵ֔לֶת וְכִסּ֣וּ אוֹתָ֔ם בְּמִכְסֵ֖ה ע֣וֹר תָּ֑חַשׁ וְנָתְנ֖וּ עַל־הַמּֽוֹט׃
+TOK: 0:וְלָקְחוּ֩ 1:אֶת־ 2:כָּל־ 3:כְּלֵ֨י 4:הַשָּׁרֵ֜ת 5:אֲשֶׁ֧ר 6:יְשָֽׁרְתוּ־ 7:בָ֣ם 8:בַּקֹּ֗דֶשׁ 9:וְנָֽתְנוּ֙ 10:אֶל־ 11:בֶּ֣גֶד 12:תְּכֵ֔לֶת 13:וְכִסּ֣וּ 14:אוֹתָ֔ם 15:בְּמִכְסֵ֖ה 16:ע֣וֹר 17:תָּ֑חַשׁ 18:וְנָתְנ֖וּ 19:עַל־ 20:הַמּֽוֹט׃
+EN: They are to take all the#0 utensils for serving in#0 the#1 sanctuary, place them#0 in#1 a blue cloth, cover them#1 with fine leather, and put them#2 on the#2 carrying frame.
+g 0 = They are to take
+g 2 = all
+g 3 = the#0 utensils
+g 4 = for serving
+g 8 = in#0 the sanctuary
+g 9 = place
+g 10 = in#1
+g 11 = a + cloth
+g 12 = blue
+g 13 = cover
+g 14 = them#1
+g 15 = with
+g 16 17 = fine leather
+g 18 = and put
+g 19 = on
+g 20 = the#2 carrying frame
+s 1 = The object marker has no English counterpart.
+s 5 6 7 = The clause about serving with the utensils is expressed once by “for serving”.
+t them#0 = Supplied object of “place”, referring to the utensils.
+t them#2 = Supplied object of “put”, referring to the wrapped utensils.
+
+@ 4:13
+HE: וְדִשְּׁנ֖וּ אֶת־הַמִּזְבֵּ֑חַ וּפָרְשׂ֣וּ עָלָ֔יו בֶּ֖גֶד אַרְגָּמָֽן׃
+TOK: 0:וְדִשְּׁנ֖וּ 1:אֶת־ 2:הַמִּזְבֵּ֑חַ 3:וּפָרְשׂ֣וּ 4:עָלָ֔יו 5:בֶּ֖גֶד 6:אַרְגָּמָֽן׃
+EN: Then they shall remove the#0 ashes from the#1 bronze altar, spread a purple cloth over it,
+g 0 = Then they shall remove the ashes
+g 2 = from the + altar
+g 3 = spread
+g 4 = over it
+g 5 = a + cloth
+g 6 = purple
+s 1 = The object marker has no English counterpart.
+t bronze = Supplied description distinguishing this altar.
+
+@ 4:14
+HE: וְנָתְנ֣וּ עָ֠לָיו אֶֽת־כָּל־כֵּלָ֞יו אֲשֶׁ֣ר יְֽשָׁרְת֧וּ עָלָ֣יו בָּהֶ֗ם אֶת־הַמַּחְתֹּ֤ת אֶת־הַמִּזְלָגֹת֙ וְאֶת־הַיָּעִ֣ים וְאֶת־הַמִּזְרָקֹ֔ת כֹּ֖ל כְּלֵ֣י הַמִּזְבֵּ֑חַ וּפָרְשׂ֣וּ עָלָ֗יו כְּס֛וּי ע֥וֹר תַּ֖חַשׁ וְשָׂמ֥וּ בַדָּֽיו׃
+TOK: 0:וְנָתְנ֣וּ 1:עָ֠לָיו 2:אֶֽת־ 3:כָּל־ 4:כֵּלָ֞יו 5:אֲשֶׁ֣ר 6:יְֽשָׁרְת֧וּ 7:עָלָ֣יו 8:בָּהֶ֗ם 9:אֶת־ 10:הַמַּחְתֹּ֤ת 11:אֶת־ 12:הַמִּזְלָגֹת֙ 13:וְאֶת־ 14:הַיָּעִ֣ים 15:וְאֶת־ 16:הַמִּזְרָקֹ֔ת 17:כֹּ֖ל 18:כְּלֵ֣י 19:הַמִּזְבֵּ֑חַ 20:וּפָרְשׂ֣וּ 21:עָלָ֗יו 22:כְּס֛וּי 23:ע֥וֹר 24:תַּ֖חַשׁ 25:וְשָׂמ֥וּ 26:בַדָּֽיו׃
+EN: and#0 place on it#0 all#0 the#0 vessels used to#0 serve there: the#1 firepans, meat forks, shovels, and#1 sprinkling bowls—all#1 the#2 equipment of#0 the#3 altar. They are to#1 spread over it#1 a covering of#1 fine leather and#2 insert the#4 poles.
+g 0 = and#0 place
+g 1 = on it
+g 3 = all#0
+g 4 = the#0 vessels
+g 6 = used to serve
+g 7 = there
+g 10 = the#1 firepans
+g 12 = meat forks
+g 14 = shovels
+g 15 = and#1
+g 16 = sprinkling bowls
+g 17 = all#1
+g 18 = the#2 equipment
+g 19 = of#0 the altar
+g 20 = They are to spread
+g 21 = over it
+g 22 = a covering
+g 23 24 = of#1 fine leather
+g 25 = and#2 insert
+g 26 = the#4 poles
+s 2 9 11 13 = The object markers have no independent English counterpart.
+s 5 = The relative is implicit in “used to serve there”.
+s 8 = “With them” is implicit in the description of the vessels used.
+
+@ 4:15
+HE: וְכִלָּ֣ה אַֽהֲרֹן־וּ֠בָנָיו לְכַסֹּ֨ת אֶת־הַקֹּ֜דֶשׁ וְאֶת־כָּל־כְּלֵ֣י הַקֹּדֶשׁ֮ בִּנְסֹ֣עַ הַֽמַּחֲנֶה֒ וְאַחֲרֵי־כֵ֗ן יָבֹ֤אוּ בְנֵי־קְהָת֙ לָשֵׂ֔את וְלֹֽא־יִגְּע֥וּ אֶל־הַקֹּ֖דֶשׁ וָמֵ֑תוּ אֵ֛לֶּה מַשָּׂ֥א בְנֵֽי־קְהָ֖ת בְּאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְכִלָּ֣ה 1:אַֽהֲרֹן־ 2:וּ֠בָנָיו 3:לְכַסֹּ֨ת 4:אֶת־ 5:הַקֹּ֜דֶשׁ 6:וְאֶת־ 7:כָּל־ 8:כְּלֵ֣י 9:הַקֹּדֶשׁ֮ 10:בִּנְסֹ֣עַ 11:הַֽמַּחֲנֶה֒ 12:וְאַחֲרֵי־ 13:כֵ֗ן 14:יָבֹ֤אוּ 15:בְנֵי־ 16:קְהָת֙ 17:לָשֵׂ֔את 18:וְלֹֽא־ 19:יִגְּע֥וּ 20:אֶל־ 21:הַקֹּ֖דֶשׁ 22:וָמֵ֑תוּ 23:אֵ֛לֶּה 24:מַשָּׂ֥א 25:בְנֵֽי־ 26:קְהָ֖ת 27:בְּאֹ֥הֶל 28:מוֹעֵֽד׃
+EN: When Aaron and#0 his sons have finished covering the#0 holy#0 objects#0 and#1 all their equipment, as#0 soon as#1 the#1 camp is ready to move, the#2 Kohathites#0 shall come and#2 do the#3 carrying. But they#0 must not touch the#4 holy#1 objects#1, or they#1 will die. These are the#5 transportation duties of#0 the#6 Kohathites#1 regarding the#7 Tent of#1 Meeting.
+g 0 = When + have finished
+g 1 = Aaron
+g 2 = and#0 his sons
+g 3 = covering
+g 5 = the#0 holy objects
+g 6 = and#1
+g 7 = all
+g 8 = their equipment
+g 10 = as soon as + is ready to move
+g 11 = the#1 camp
+g 14 = shall come
+g 15 16 = the#2 Kohathites
+g 17 = and#2 do the carrying
+g 18 = But + not
+g 19 = they#0 must + touch
+g 21 = the#4 holy objects
+g 22 = or they will die
+g 23 = These
+g 24 = the#5 transportation duties
+g 25 26 = of#0 the Kohathites
+g 27 28 = regarding the Tent of Meeting
+s 4 = The object marker has no English counterpart.
+s 9 = The second reference to holiness is implicit in the equipment belonging to the sacred objects.
+s 12 13 = “And after that” is implicit in the structure of the preceding time clauses.
+s 20 = The preposition is implicit in the transitive verb “touch”.
+t are = Supplied copula identifying the transportation duties.
+
+@ 4:16
+HE: וּפְקֻדַּ֞ת אֶלְעָזָ֣ר׀ בֶּן־אַהֲרֹ֣ן הַכֹּהֵ֗ן שֶׁ֤מֶן הַמָּאוֹר֙ וּקְטֹ֣רֶת הַסַּמִּ֔ים וּמִנְחַ֥ת הַתָּמִ֖יד וְשֶׁ֣מֶן הַמִּשְׁחָ֑ה פְּקֻדַּ֗ת כָּל־הַמִּשְׁכָּן֙ וְכָל־אֲשֶׁר־בּ֔וֹ בְּקֹ֖דֶשׁ וּבְכֵלָֽיו׃
+TOK: 0:וּפְקֻדַּ֞ת 1:אֶלְעָזָ֣ר׀ 2:בֶּן־ 3:אַהֲרֹ֣ן 4:הַכֹּהֵ֗ן 5:שֶׁ֤מֶן 6:הַמָּאוֹר֙ 7:וּקְטֹ֣רֶת 8:הַסַּמִּ֔ים 9:וּמִנְחַ֥ת 10:הַתָּמִ֖יד 11:וְשֶׁ֣מֶן 12:הַמִּשְׁחָ֑ה 13:פְּקֻדַּ֗ת 14:כָּל־ 15:הַמִּשְׁכָּן֙ 16:וְכָל־ 17:אֲשֶׁר־ 18:בּ֔וֹ 19:בְּקֹ֖דֶשׁ 20:וּבְכֵלָֽיו׃
+EN: Eleazar son of#0 Aaron the#0 priest shall oversee the#1 oil#0 for the#2 light, the#3 fragrant incense, the#4 daily grain offering, and#0 the#5 anointing oil#1. He has oversight of#1 the#6 entire tabernacle and#1 everything in it, including the#7 holy objects and#2 their utensils.”
+g 0 = shall oversee
+g 1 = Eleazar
+g 2 = son
+g 3 = of#0 Aaron
+g 4 = the#0 priest
+g 5 = the#1 oil
+g 6 = for the light
+g 7 = incense
+g 8 = the#3 fragrant
+g 9 = grain offering
+g 10 = the#4 daily
+g 11 = and#0 + oil#1
+g 12 = the#5 anointing
+g 13 = He has oversight of
+g 14 = entire
+g 15 = the#6 + tabernacle
+g 16 = and#1 everything
+g 18 = in it
+g 19 = including the holy objects
+g 20 = and#2 their utensils
+s 17 = The relative is implicit in “everything in it”.
+
+@ 4:17
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: Then the LORD said to Moses and Aaron,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = The speech formula is implicit in the opening of the quotation.
+
+@ 4:18
+HE: אַל־תַּכְרִ֕יתוּ אֶת־שֵׁ֖בֶט מִשְׁפְּחֹ֣ת הַקְּהָתִ֑י מִתּ֖וֹךְ הַלְוִיִּֽם׃
+TOK: 0:אַל־ 1:תַּכְרִ֕יתוּ 2:אֶת־ 3:שֵׁ֖בֶט 4:מִשְׁפְּחֹ֣ת 5:הַקְּהָתִ֑י 6:מִתּ֖וֹךְ 7:הַלְוִיִּֽם׃
+EN: “Do not allow the#0 Kohathite tribal clans to be cut off from among the#1 Levites.
+g 0 = Do not
+g 1 = allow + to be cut off
+g 3 = tribal
+g 4 = clans
+g 5 = the#0 Kohathite
+g 6 = from among
+g 7 = the#1 Levites
+s 2 = The object marker has no English counterpart.
+
+@ 4:19
+HE: וְזֹ֣את׀ עֲשׂ֣וּ לָהֶ֗ם וְחָיוּ֙ וְלֹ֣א יָמֻ֔תוּ בְּגִשְׁתָּ֖ם אֶת־קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים אַהֲרֹ֤ן וּבָנָיו֙ יָבֹ֔אוּ וְשָׂמ֣וּ אוֹתָ֗ם אִ֥ישׁ אִ֛ישׁ עַל־עֲבֹדָת֖וֹ וְאֶל־מַשָּׂאֽוֹ׃
+TOK: 0:וְזֹ֣את׀ 1:עֲשׂ֣וּ 2:לָהֶ֗ם 3:וְחָיוּ֙ 4:וְלֹ֣א 5:יָמֻ֔תוּ 6:בְּגִשְׁתָּ֖ם 7:אֶת־ 8:קֹ֣דֶשׁ 9:הַקֳּדָשִׁ֑ים 10:אַהֲרֹ֤ן 11:וּבָנָיו֙ 12:יָבֹ֔אוּ 13:וְשָׂמ֣וּ 14:אוֹתָ֗ם 15:אִ֥ישׁ 16:אִ֛ישׁ 17:עַל־ 18:עֲבֹדָת֖וֹ 19:וְאֶל־ 20:מַשָּׂאֽוֹ׃
+EN: In order that they#0 may live and#0 not die when they#1 come near the most holy things, do this for them: Aaron and#1 his#0 sons are to#0 go in and#2 assign each man his#1 task and#3 what he is to#1 carry.
+g 0 = this
+g 1 = do
+g 2 = for them
+g 3 = In order that they may live
+g 4 = and#0 not
+g 5 = die
+g 6 = when they come near
+g 8 9 = the most holy things
+g 10 = Aaron
+g 11 = and#1 his sons
+g 12 = are to go in
+g 13 = and#2 assign
+g 15 16 = each man
+g 18 = his#1 task
+g 19 = and#3
+g 20 = what he + to#1 carry
+s 7 = The object marker has no English counterpart.
+s 14 = The plural object is implicit in the distributive “each man”.
+s 17 = The Hebrew preposition is implicit in assigning the task to each man.
+t is = Supplied copula in the obligation to carry the assigned burden.
+
+@ 4:20
+HE: וְלֹא־יָבֹ֧אוּ לִרְא֛וֹת כְּבַלַּ֥ע אֶת־הַקֹּ֖דֶשׁ וָמֵֽתוּ׃
+TOK: 0:וְלֹא־ 1:יָבֹ֧אוּ 2:לִרְא֛וֹת 3:כְּבַלַּ֥ע 4:אֶת־ 5:הַקֹּ֖דֶשׁ 6:וָמֵֽתוּ׃
+EN: But the#0 Kohathites are not to go in and look at the#1 holy objects, even for a moment, or they will die.”
+g 0 = But + not
+g 1 = are + to go in
+g 2 = and look at
+g 3 = even for a moment
+g 5 = the#1 holy objects
+g 6 = or they will die
+s 4 = The object marker has no English counterpart.
+t the#0 Kohathites = Supplied name of the group addressed.
+
+@ 4:21
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 4:22
+HE: נָשֹׂ֗א אֶת־רֹ֛אשׁ בְּנֵ֥י גֵרְשׁ֖וֹן גַּם־הֵ֑ם לְבֵ֥ית אֲבֹתָ֖ם לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:נָשֹׂ֗א 1:אֶת־ 2:רֹ֛אשׁ 3:בְּנֵ֥י 4:גֵרְשׁ֖וֹן 5:גַּם־ 6:הֵ֑ם 7:לְבֵ֥ית 8:אֲבֹתָ֖ם 9:לְמִשְׁפְּחֹתָֽם׃
+EN: “Take a census of the Gershonites as well, by their families and clans,
+g 0 2 = Take a census
+g 3 4 = of the Gershonites
+g 5 = as well
+g 7 8 = by their families
+g 9 = clans
+s 1 = The object marker has no English counterpart.
+s 6 = The pronoun is implicit in “the Gershonites as well”.
+t and = Supplied coordinator between families and clans.
+
+@ 4:23
+HE: מִבֶּן֩ שְׁלֹשִׁ֨ים שָׁנָ֜ה וָמַ֗עְלָה עַ֛ד בֶּן־חֲמִשִּׁ֥ים שָׁנָ֖ה תִּפְקֹ֣ד אוֹתָ֑ם כָּל־הַבָּא֙ לִצְבֹ֣א צָבָ֔א לַעֲבֹ֥ד עֲבֹדָ֖ה בְּאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:מִבֶּן֩ 1:שְׁלֹשִׁ֨ים 2:שָׁנָ֜ה 3:וָמַ֗עְלָה 4:עַ֛ד 5:בֶּן־ 6:חֲמִשִּׁ֥ים 7:שָׁנָ֖ה 8:תִּפְקֹ֣ד 9:אוֹתָ֑ם 10:כָּל־ 11:הַבָּא֙ 12:לִצְבֹ֣א 13:צָבָ֔א 14:לַעֲבֹ֥ד 15:עֲבֹדָ֖ה 16:בְּאֹ֥הֶל 17:מוֹעֵֽד׃
+EN: from thirty to#0 fifty years old, counting everyone who comes to#1 serve in the#0 work at the#1 Tent of Meeting.
+g 0 = from + old
+g 1 = thirty
+g 2 = years
+g 4 = to#0
+g 6 = fifty
+g 8 = counting
+g 10 = everyone
+g 11 = who comes
+g 12 13 = to#1 serve
+g 14 15 = in the work
+g 16 17 = at the Tent of Meeting
+s 3 = “And upward” is implicit in the stipulated age range.
+s 5 7 = The repeated age construction and unit are expressed once.
+s 9 = The pronoun is implicit in the specification of who is counted.
+
+@ 4:24
+HE: זֹ֣את עֲבֹדַ֔ת מִשְׁפְּחֹ֖ת הַגֵּרְשֻׁנִּ֑י לַעֲבֹ֖ד וּלְמַשָּֽׂא׃
+TOK: 0:זֹ֣את 1:עֲבֹדַ֔ת 2:מִשְׁפְּחֹ֖ת 3:הַגֵּרְשֻׁנִּ֑י 4:לַעֲבֹ֖ד 5:וּלְמַשָּֽׂא׃
+EN: This is the#0 service of the#1 Gershonite clans regarding work and transport:
+g 0 = This
+g 1 = the#0 service
+g 2 = clans
+g 3 = of the Gershonite
+g 4 = regarding work
+g 5 = and transport
+t is = Supplied copula introducing the duties.
+
+@ 4:25
+HE: וְנָ֨שְׂא֜וּ אֶת־יְרִיעֹ֤ת הַמִּשְׁכָּן֙ וְאֶת־אֹ֣הֶל מוֹעֵ֔ד מִכְסֵ֕הוּ וּמִכְסֵ֛ה הַתַּ֥חַשׁ אֲשֶׁר־עָלָ֖יו מִלְמָ֑עְלָה וְאֶ֨ת־מָסַ֔ךְ פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְנָ֨שְׂא֜וּ 1:אֶת־ 2:יְרִיעֹ֤ת 3:הַמִּשְׁכָּן֙ 4:וְאֶת־ 5:אֹ֣הֶל 6:מוֹעֵ֔ד 7:מִכְסֵ֕הוּ 8:וּמִכְסֵ֛ה 9:הַתַּ֥חַשׁ 10:אֲשֶׁר־ 11:עָלָ֖יו 12:מִלְמָ֑עְלָה 13:וְאֶ֨ת־ 14:מָסַ֔ךְ 15:פֶּ֖תַח 16:אֹ֥הֶל 17:מוֹעֵֽד׃
+EN: They are to#0 carry the#0 curtains#0 of#0 the#1 tabernacle, the#2 Tent#0 of#1 Meeting#0 with the#3 covering of#2 fine leather over it, the#4 curtains#1 for the#5 entrance to#1 the#6 Tent#1 of#3 Meeting#1,
+g 0 = They are to carry
+g 2 = the#0 curtains
+g 3 = of#0 the tabernacle
+g 5 6 = the#2 Tent of Meeting
+g 7 = with the covering
+g 9 = of#2 fine leather
+g 11 = over it
+g 14 = the#4 curtains
+g 15 = for the entrance
+g 16 17 = to#1 the Tent of Meeting
+s 1 4 13 = The object markers have no independent English counterpart.
+s 8 = The second “covering” is implicit in the single reference to the covering of fine leather.
+s 10 = The relative is implicit in “over it”.
+s 12 = The upper position is already expressed in “over it”.
+
+@ 4:26
+HE: וְאֵת֩ קַלְעֵ֨י הֶֽחָצֵ֜ר וְאֶת־מָסַ֣ךְ׀ פֶּ֣תַח׀ שַׁ֣עַר הֶחָצֵ֗ר אֲשֶׁ֨ר עַל־הַמִּשְׁכָּ֤ן וְעַל־הַמִּזְבֵּ֙חַ֙ סָבִ֔יב וְאֵת֙ מֵֽיתְרֵיהֶ֔ם וְאֶֽת־כָּל־כְּלֵ֖י עֲבֹדָתָ֑ם וְאֵ֨ת כָּל־אֲשֶׁ֧ר יֵעָשֶׂ֛ה לָהֶ֖ם וְעָבָֽדוּ׃
+TOK: 0:וְאֵת֩ 1:קַלְעֵ֨י 2:הֶֽחָצֵ֜ר 3:וְאֶת־ 4:מָסַ֣ךְ׀ 5:פֶּ֣תַח׀ 6:שַׁ֣עַר 7:הֶחָצֵ֗ר 8:אֲשֶׁ֨ר 9:עַל־ 10:הַמִּשְׁכָּ֤ן 11:וְעַל־ 12:הַמִּזְבֵּ֙חַ֙ 13:סָבִ֔יב 14:וְאֵת֙ 15:מֵֽיתְרֵיהֶ֔ם 16:וְאֶֽת־ 17:כָּל־ 18:כְּלֵ֖י 19:עֲבֹדָתָ֑ם 20:וְאֵ֨ת 21:כָּל־ 22:אֲשֶׁ֧ר 23:יֵעָשֶׂ֛ה 24:לָהֶ֖ם 25:וְעָבָֽדוּ׃
+EN: the#0 curtains#0 of#0 the#1 courtyard#0, and#0 the#2 curtains#1 for#0 the#3 entrance at the#4 gate of#1 the#5 courtyard#1 that#0 surrounds the#6 tabernacle and#1 altar, along with#0 their#0 ropes and#2 all#0 the#7 equipment for#1 their#1 service. The Gershonites will do all#1 that#1 needs to be done with#1 these items.
+g 1 = the#0 curtains
+g 2 = of#0 the courtyard
+g 3 = and#0
+g 4 = the#2 curtains
+g 5 = for#0 the entrance
+g 6 = at the gate
+g 7 = of#1 the courtyard
+g 8 = that#0
+g 10 = the#6 tabernacle
+g 11 = and#1
+g 12 = altar
+g 13 = surrounds
+g 14 = along with
+g 15 = their#0 ropes
+g 16 = and#2
+g 17 = all#0
+g 18 = the#7 equipment
+g 19 = for#1 their service
+g 21 = all#1
+g 22 = that#1
+g 23 = needs to be done
+g 24 = with#1 these items
+g 25 = will do
+s 0 20 = The object markers have no independent English counterpart.
+s 9 = The preposition is implicit in the transitive verb “surrounds”.
+t The Gershonites = Supplied name for the implicit subject of “will do”.
+
+@ 4:27
+HE: עַל־פִּי֩ אַהֲרֹ֨ן וּבָנָ֜יו תִּהְיֶ֗ה כָּל־עֲבֹדַת֙ בְּנֵ֣י הַגֵּרְשֻׁנִּ֔י לְכָל־מַשָּׂאָ֔ם וּלְכֹ֖ל עֲבֹדָתָ֑ם וּפְקַדְתֶּ֤ם עֲלֵהֶם֙ בְּמִשְׁמֶ֔רֶת אֵ֖ת כָּל־מַשָּׂאָֽם׃
+TOK: 0:עַל־ 1:פִּי֩ 2:אַהֲרֹ֨ן 3:וּבָנָ֜יו 4:תִּהְיֶ֗ה 5:כָּל־ 6:עֲבֹדַת֙ 7:בְּנֵ֣י 8:הַגֵּרְשֻׁנִּ֔י 9:לְכָל־ 10:מַשָּׂאָ֔ם 11:וּלְכֹ֖ל 12:עֲבֹדָתָ֑ם 13:וּפְקַדְתֶּ֤ם 14:עֲלֵהֶם֙ 15:בְּמִשְׁמֶ֔רֶת 16:אֵ֖ת 17:כָּל־ 18:מַשָּׂאָֽם׃
+EN: All the#0 service of#0 the#1 Gershonites—all#0 their transport duties and#0 other work—is to#0 be done at the#2 direction of#1 Aaron and#1 his sons; you are#0 to#1 assign to#2 them all#1 that they are#1 responsible to#3 carry.
+g 0 = at
+g 1 = the#2 direction
+g 2 = of#1 Aaron
+g 3 = and#1 his sons
+g 4 = is to be done
+g 5 = All
+g 6 = the#0 service
+g 7 8 = of#0 the Gershonites
+g 9 = all#0
+g 10 = their transport duties
+g 11 = and#0
+g 12 = work
+g 13 = you are to assign
+g 14 = to#2 them
+g 15 = that they + responsible
+g 17 = all#1
+g 18 = to#3 carry
+s 16 = The object marker has no English counterpart.
+t other = Supplied distinction between work and transport.
+t are#1 = Supplied copula before “responsible”.
+
+@ 4:28
+HE: זֹ֣את עֲבֹדַ֗ת מִשְׁפְּחֹ֛ת בְּנֵ֥י הַגֵּרְשֻׁנִּ֖י בְּאֹ֣הֶל מוֹעֵ֑ד וּמִ֨שְׁמַרְתָּ֔ם בְּיַד֙ אִֽיתָמָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵֽן׃
+TOK: 0:זֹ֣את 1:עֲבֹדַ֗ת 2:מִשְׁפְּחֹ֛ת 3:בְּנֵ֥י 4:הַגֵּרְשֻׁנִּ֖י 5:בְּאֹ֣הֶל 6:מוֹעֵ֑ד 7:וּמִ֨שְׁמַרְתָּ֔ם 8:בְּיַד֙ 9:אִֽיתָמָ֔ר 10:בֶּֽן־ 11:אַהֲרֹ֖ן 12:הַכֹּהֵֽן׃
+EN: This is the#0 service of#0 the#1 Gershonite clans at the#2 Tent of#1 Meeting, and their duties shall be under the#3 direction of#2 Ithamar son of#3 Aaron the#4 priest.
+g 0 = This
+g 1 = the#0 service
+g 2 = clans
+g 3 4 = of#0 the Gershonite
+g 5 6 = at the Tent of Meeting
+g 7 = and their duties
+g 8 = under the direction
+g 9 = of#2 Ithamar
+g 10 = son
+g 11 = of#3 Aaron
+g 12 = the#4 priest
+t is = Supplied copula introducing the duties.
+t shall be = Supplied verb in the statement of who oversees their duties.
+
+@ 4:29
+HE: בְּנֵ֖י מְרָרִ֑י לְמִשְׁפְּחֹתָ֥ם לְבֵית־אֲבֹתָ֖ם תִּפְקֹ֥ד אֹתָֽם׃
+TOK: 0:בְּנֵ֖י 1:מְרָרִ֑י 2:לְמִשְׁפְּחֹתָ֥ם 3:לְבֵית־ 4:אֲבֹתָ֖ם 5:תִּפְקֹ֥ד 6:אֹתָֽם׃
+EN: As for the sons of Merari, you are to number them by their clans and families,
+g 0 = As for the sons
+g 1 = of Merari
+g 2 = by their clans
+g 3 4 = families
+g 5 = you are to number
+g 6 = them
+t and = Supplied coordinator between clans and families.
+
+@ 4:30
+HE: מִבֶּן֩ שְׁלֹשִׁ֨ים שָׁנָ֜ה וָמַ֗עְלָה וְעַ֛ד בֶּן־חֲמִשִּׁ֥ים שָׁנָ֖ה תִּפְקְדֵ֑ם כָּל־הַבָּא֙ לַצָּבָ֔א לַעֲבֹ֕ד אֶת־עֲבֹדַ֖ת אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:מִבֶּן֩ 1:שְׁלֹשִׁ֨ים 2:שָׁנָ֜ה 3:וָמַ֗עְלָה 4:וְעַ֛ד 5:בֶּן־ 6:חֲמִשִּׁ֥ים 7:שָׁנָ֖ה 8:תִּפְקְדֵ֑ם 9:כָּל־ 10:הַבָּא֙ 11:לַצָּבָ֔א 12:לַעֲבֹ֕ד 13:אֶת־ 14:עֲבֹדַ֖ת 15:אֹ֥הֶל 16:מוֹעֵֽד׃
+EN: from thirty to#0 fifty years old, counting everyone who comes to#1 serve in the#0 work of#0 the#1 Tent of#1 Meeting.
+g 0 = from + old
+g 1 = thirty
+g 2 = years
+g 4 = to#0
+g 6 = fifty
+g 8 = counting
+g 9 = everyone
+g 10 = who comes
+g 11 = to#1 serve
+g 12 14 = in the work
+g 15 16 = of#0 the Tent of Meeting
+s 3 = “And upward” is implicit in the stipulated age range.
+s 5 7 = The repeated age construction and unit are expressed once.
+s 13 = The object marker has no English counterpart.
+
+@ 4:31
+HE: וְזֹאת֙ מִשְׁמֶ֣רֶת מַשָּׂאָ֔ם לְכָל־עֲבֹדָתָ֖ם בְּאֹ֣הֶל מוֹעֵ֑ד קַרְשֵׁי֙ הַמִּשְׁכָּ֔ן וּבְרִיחָ֖יו וְעַמּוּדָ֥יו וַאֲדָנָֽיו׃
+TOK: 0:וְזֹאת֙ 1:מִשְׁמֶ֣רֶת 2:מַשָּׂאָ֔ם 3:לְכָל־ 4:עֲבֹדָתָ֖ם 5:בְּאֹ֣הֶל 6:מוֹעֵ֑ד 7:קַרְשֵׁי֙ 8:הַמִּשְׁכָּ֔ן 9:וּבְרִיחָ֖יו 10:וְעַמּוּדָ֥יו 11:וַאֲדָנָֽיו׃
+EN: This is the#0 duty for all their service at the#1 Tent of#0 Meeting: to carry the#2 frames of#1 the#3 tabernacle with its crossbars, posts, and bases,
+g 0 = This
+g 1 = the#0 duty
+g 2 = to carry
+g 3 = for all
+g 4 = their service
+g 5 6 = at the Tent of Meeting
+g 7 = the#2 frames
+g 8 = of#1 the tabernacle
+g 9 = with its crossbars
+g 10 = posts
+g 11 = and bases
+t is = Supplied copula introducing the duty.
+
+@ 4:32
+HE: וְעַמּוּדֵי֩ הֶחָצֵ֨ר סָבִ֜יב וְאַדְנֵיהֶ֗ם וִֽיתֵדֹתָם֙ וּמֵ֣יתְרֵיהֶ֔ם לְכָל־כְּלֵיהֶ֔ם וּלְכֹ֖ל עֲבֹדָתָ֑ם וּבְשֵׁמֹ֣ת תִּפְקְד֔וּ אֶת־כְּלֵ֖י מִשְׁמֶ֥רֶת מַשָּׂאָֽם׃
+TOK: 0:וְעַמּוּדֵי֩ 1:הֶחָצֵ֨ר 2:סָבִ֜יב 3:וְאַדְנֵיהֶ֗ם 4:וִֽיתֵדֹתָם֙ 5:וּמֵ֣יתְרֵיהֶ֔ם 6:לְכָל־ 7:כְּלֵיהֶ֔ם 8:וּלְכֹ֖ל 9:עֲבֹדָתָ֑ם 10:וּבְשֵׁמֹ֣ת 11:תִּפְקְד֔וּ 12:אֶת־ 13:כְּלֵ֖י 14:מִשְׁמֶ֥רֶת 15:מַשָּׂאָֽם׃
+EN: and#0 the#0 posts of the#1 surrounding courtyard with their#0 bases, tent pegs, and#1 ropes, including all their#1 equipment and#2 everything related to#0 their#2 use. You shall assign by name the#2 items that they are responsible to#1 carry.
+g 0 = and#0 the posts
+g 1 = of the + courtyard
+g 2 = surrounding
+g 3 = with their bases
+g 4 = tent pegs
+g 5 = and#1 ropes
+g 6 = including all
+g 7 = their#1 equipment
+g 8 = and#2 everything
+g 9 = related to their use
+g 10 = by name
+g 11 = You shall assign
+g 13 = the#2 items
+g 14 = that they + responsible
+g 15 = to#1 carry
+s 12 = The object marker has no English counterpart.
+t are = Supplied copula before “responsible”.
+
+@ 4:33
+HE: זֹ֣את עֲבֹדַ֗ת מִשְׁפְּחֹת֙ בְּנֵ֣י מְרָרִ֔י לְכָל־עֲבֹדָתָ֖ם בְּאֹ֣הֶל מוֹעֵ֑ד בְּיַד֙ אִֽיתָמָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵֽן׃
+TOK: 0:זֹ֣את 1:עֲבֹדַ֗ת 2:מִשְׁפְּחֹת֙ 3:בְּנֵ֣י 4:מְרָרִ֔י 5:לְכָל־ 6:עֲבֹדָתָ֖ם 7:בְּאֹ֣הֶל 8:מוֹעֵ֑ד 9:בְּיַד֙ 10:אִֽיתָמָ֔ר 11:בֶּֽן־ 12:אַהֲרֹ֖ן 13:הַכֹּהֵֽן׃
+EN: This is the#0 service of#0 the#1 Merarite clans according to all their work at the#2 Tent of#1 Meeting, under the#3 direction of#2 Ithamar son of#3 Aaron the#4 priest.”
+g 0 = This
+g 1 = the#0 service
+g 2 = clans
+g 3 4 = of#0 the Merarite
+g 5 = according to all
+g 6 = their work
+g 7 8 = at the Tent of Meeting
+g 9 = under the direction
+g 10 = of#2 Ithamar
+g 11 = son
+g 12 = of#3 Aaron
+g 13 = the#4 priest
+t is = Supplied copula introducing the duties.
+
+@ 4:34
+HE: וַיִּפְקֹ֨ד מֹשֶׁ֧ה וְאַהֲרֹ֛ן וּנְשִׂיאֵ֥י הָעֵדָ֖ה אֶת־בְּנֵ֣י הַקְּהָתִ֑י לְמִשְׁפְּחֹתָ֖ם וּלְבֵ֥ית אֲבֹתָֽם׃
+TOK: 0:וַיִּפְקֹ֨ד 1:מֹשֶׁ֧ה 2:וְאַהֲרֹ֛ן 3:וּנְשִׂיאֵ֥י 4:הָעֵדָ֖ה 5:אֶת־ 6:בְּנֵ֣י 7:הַקְּהָתִ֑י 8:לְמִשְׁפְּחֹתָ֖ם 9:וּלְבֵ֥ית 10:אֲבֹתָֽם׃
+EN: So Moses, Aaron, and#0 the#0 leaders of the#1 congregation numbered the#2 Kohathites by their clans and#1 families,
+g 0 = So + numbered
+g 1 = Moses
+g 2 = Aaron
+g 3 = and#0 the leaders
+g 4 = of the congregation
+g 6 7 = the#2 Kohathites
+g 8 = by their clans
+g 9 10 = and#1 families
+s 5 = The object marker has no English counterpart.
+
+@ 4:35
+HE: מִבֶּ֨ן שְׁלֹשִׁ֤ים שָׁנָה֙ וָמַ֔עְלָה וְעַ֖ד בֶּן־חֲמִשִּׁ֣ים שָׁנָ֑ה כָּל־הַבָּא֙ לַצָּבָ֔א לַעֲבֹדָ֖ה בְּאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:מִבֶּ֨ן 1:שְׁלֹשִׁ֤ים 2:שָׁנָה֙ 3:וָמַ֔עְלָה 4:וְעַ֖ד 5:בֶּן־ 6:חֲמִשִּׁ֣ים 7:שָׁנָ֑ה 8:כָּל־ 9:הַבָּא֙ 10:לַצָּבָ֔א 11:לַעֲבֹדָ֖ה 12:בְּאֹ֥הֶל 13:מוֹעֵֽד׃
+EN: everyone from thirty to#0 fifty years old who came to#1 serve in the#0 work at the#1 Tent of Meeting.
+g 0 = from + old
+g 1 = thirty
+g 2 = years
+g 4 = to#0
+g 6 = fifty
+g 8 = everyone
+g 9 = who came
+g 10 = to#1 serve
+g 11 = in the work
+g 12 13 = at the Tent of Meeting
+s 3 = “And upward” is implicit in the stipulated age range.
+s 5 7 = The repeated age construction and unit are expressed once.
+
+@ 4:36
+HE: וַיִּהְי֥וּ פְקֻדֵיהֶ֖ם לְמִשְׁפְּחֹתָ֑ם אַלְפַּ֕יִם שְׁבַ֥ע מֵא֖וֹת וַחֲמִשִּֽׁים׃
+TOK: 0:וַיִּהְי֥וּ 1:פְקֻדֵיהֶ֖ם 2:לְמִשְׁפְּחֹתָ֑ם 3:אַלְפַּ֕יִם 4:שְׁבַ֥ע 5:מֵא֖וֹת 6:וַחֲמִשִּֽׁים׃
+EN: And those numbered by their clans totaled 2,750.
+g 0 = And + totaled
+g 1 = those numbered
+g 2 = by their clans
+g 3 4 5 6 = 2,750
+
+@ 4:37
+HE: אֵ֤לֶּה פְקוּדֵי֙ מִשְׁפְּחֹ֣ת הַקְּהָתִ֔י כָּל־הָעֹבֵ֖ד בְּאֹ֣הֶל מוֹעֵ֑ד אֲשֶׁ֨ר פָּקַ֤ד מֹשֶׁה֙ וְאַהֲרֹ֔ן עַל־פִּ֥י יְהוָ֖ה בְּיַד־מֹשֶֽׁה׃
+TOK: 0:אֵ֤לֶּה 1:פְקוּדֵי֙ 2:מִשְׁפְּחֹ֣ת 3:הַקְּהָתִ֔י 4:כָּל־ 5:הָעֹבֵ֖ד 6:בְּאֹ֣הֶל 7:מוֹעֵ֑ד 8:אֲשֶׁ֨ר 9:פָּקַ֤ד 10:מֹשֶׁה֙ 11:וְאַהֲרֹ֔ן 12:עַל־ 13:פִּ֥י 14:יְהוָ֖ה 15:בְּיַד־ 16:מֹשֶֽׁה׃
+EN: These were counted from the#0 Kohathite clans, everyone who could serve at the#1 Tent of#0 Meeting. Moses#0 and Aaron numbered them according to the#2 command of#1 the#3 LORD through Moses#1.
+g 0 = These
+g 1 = were counted
+g 2 = from + clans
+g 3 = the#0 Kohathite
+g 4 = everyone
+g 5 = who could serve
+g 6 7 = at the Tent of Meeting
+g 8 = them
+g 9 = numbered
+g 10 = Moses#0
+g 11 = and Aaron
+g 12 = according to
+g 13 = the#2 command
+g 14 = of#1 the LORD
+g 15 = through
+g 16 = Moses#1
+
+@ 4:38
+HE: וּפְקוּדֵ֖י בְּנֵ֣י גֵרְשׁ֑וֹן לְמִשְׁפְּחוֹתָ֖ם וּלְבֵ֥ית אֲבֹתָֽם׃
+TOK: 0:וּפְקוּדֵ֖י 1:בְּנֵ֣י 2:גֵרְשׁ֑וֹן 3:לְמִשְׁפְּחוֹתָ֖ם 4:וּלְבֵ֥ית 5:אֲבֹתָֽם׃
+EN: Then the Gershonites were numbered by their clans and families,
+g 0 = Then + were numbered
+g 1 2 = the Gershonites
+g 3 = by their clans
+g 4 5 = and families
+
+@ 4:39
+HE: מִבֶּ֨ן שְׁלֹשִׁ֤ים שָׁנָה֙ וָמַ֔עְלָה וְעַ֖ד בֶּן־חֲמִשִּׁ֣ים שָׁנָ֑ה כָּל־הַבָּא֙ לַצָּבָ֔א לַעֲבֹדָ֖ה בְּאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:מִבֶּ֨ן 1:שְׁלֹשִׁ֤ים 2:שָׁנָה֙ 3:וָמַ֔עְלָה 4:וְעַ֖ד 5:בֶּן־ 6:חֲמִשִּׁ֣ים 7:שָׁנָ֑ה 8:כָּל־ 9:הַבָּא֙ 10:לַצָּבָ֔א 11:לַעֲבֹדָ֖ה 12:בְּאֹ֥הֶל 13:מוֹעֵֽד׃
+EN: everyone from thirty to#0 fifty years old who came to#1 serve in the#0 work at the#1 Tent of Meeting.
+g 0 = from + old
+g 1 = thirty
+g 2 = years
+g 4 = to#0
+g 6 = fifty
+g 8 = everyone
+g 9 = who came
+g 10 = to#1 serve
+g 11 = in the work
+g 12 13 = at the Tent of Meeting
+s 3 = “And upward” is implicit in the stipulated age range.
+s 5 7 = The repeated age construction and unit are expressed once.
+
+@ 4:40
+HE: וַיִּֽהְיוּ֙ פְּקֻ֣דֵיהֶ֔ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם אַלְפַּ֕יִם וְשֵׁ֥שׁ מֵא֖וֹת וּשְׁלֹשִֽׁים׃
+TOK: 0:וַיִּֽהְיוּ֙ 1:פְּקֻ֣דֵיהֶ֔ם 2:לְמִשְׁפְּחֹתָ֖ם 3:לְבֵ֣ית 4:אֲבֹתָ֑ם 5:אַלְפַּ֕יִם 6:וְשֵׁ֥שׁ 7:מֵא֖וֹת 8:וּשְׁלֹשִֽׁים׃
+EN: And those numbered by their clans and families totaled 2,630.
+g 0 = And + totaled
+g 1 = those numbered
+g 2 = by their clans
+g 3 4 = families
+g 5 6 7 8 = 2,630
+t and = Supplied coordinator between clans and families.
+
+@ 4:41
+HE: אֵ֣לֶּה פְקוּדֵ֗י מִשְׁפְּחֹת֙ בְּנֵ֣י גֵרְשׁ֔וֹן כָּל־הָעֹבֵ֖ד בְּאֹ֣הֶל מוֹעֵ֑ד אֲשֶׁ֨ר פָּקַ֥ד מֹשֶׁ֛ה וְאַהֲרֹ֖ן עַל־פִּ֥י יְהוָֽה׃
+TOK: 0:אֵ֣לֶּה 1:פְקוּדֵ֗י 2:מִשְׁפְּחֹת֙ 3:בְּנֵ֣י 4:גֵרְשׁ֔וֹן 5:כָּל־ 6:הָעֹבֵ֖ד 7:בְּאֹ֣הֶל 8:מוֹעֵ֑ד 9:אֲשֶׁ֨ר 10:פָּקַ֥ד 11:מֹשֶׁ֛ה 12:וְאַהֲרֹ֖ן 13:עַל־ 14:פִּ֥י 15:יְהוָֽה׃
+EN: These were counted#0 from the#0 Gershonite clans who served at#0 the#1 Tent of Meeting, whom Moses and Aaron counted#1 at#1 the#2 LORD’s command.
+g 0 = These
+g 1 = were counted
+g 2 = from + clans
+g 3 4 = the#0 Gershonite
+g 6 = who served
+g 7 8 = at#0 the Tent of Meeting
+g 9 = whom
+g 10 = counted#1
+g 11 = Moses
+g 12 = and Aaron
+g 13 = at#1
+g 14 = command
+g 15 = the#2 LORD’s
+s 5 = The scope of “all” is implicit in the complete group described.
+
+@ 4:42
+HE: וּפְקוּדֵ֕י מִשְׁפְּחֹ֖ת בְּנֵ֣י מְרָרִ֑י לְמִשְׁפְּחֹתָ֖ם לְבֵ֥ית אֲבֹתָֽם׃
+TOK: 0:וּפְקוּדֵ֕י 1:מִשְׁפְּחֹ֖ת 2:בְּנֵ֣י 3:מְרָרִ֑י 4:לְמִשְׁפְּחֹתָ֖ם 5:לְבֵ֥ית 6:אֲבֹתָֽם׃
+EN: And the Merarites were numbered by their clans and families,
+g 0 = And + were numbered
+g 2 3 = the Merarites
+g 4 = by their clans
+g 5 6 = families
+s 1 = The first mention of clans is expressed once in “by their clans”.
+t and = Supplied coordinator between clans and families.
+
+@ 4:43
+HE: מִבֶּ֨ן שְׁלֹשִׁ֤ים שָׁנָה֙ וָמַ֔עְלָה וְעַ֖ד בֶּן־חֲמִשִּׁ֣ים שָׁנָ֑ה כָּל־הַבָּא֙ לַצָּבָ֔א לַעֲבֹדָ֖ה בְּאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:מִבֶּ֨ן 1:שְׁלֹשִׁ֤ים 2:שָׁנָה֙ 3:וָמַ֔עְלָה 4:וְעַ֖ד 5:בֶּן־ 6:חֲמִשִּׁ֣ים 7:שָׁנָ֑ה 8:כָּל־ 9:הַבָּא֙ 10:לַצָּבָ֔א 11:לַעֲבֹדָ֖ה 12:בְּאֹ֥הֶל 13:מוֹעֵֽד׃
+EN: everyone from thirty to#0 fifty years old who came to#1 serve in the#0 work at the#1 Tent of Meeting.
+g 0 = from + old
+g 1 = thirty
+g 2 = years
+g 4 = to#0
+g 6 = fifty
+g 8 = everyone
+g 9 = who came
+g 10 = to#1 serve
+g 11 = in the work
+g 12 13 = at the Tent of Meeting
+s 3 = “And upward” is implicit in the stipulated age range.
+s 5 7 = The repeated age construction and unit are expressed once.
+
+@ 4:44
+HE: וַיִּהְי֥וּ פְקֻדֵיהֶ֖ם לְמִשְׁפְּחֹתָ֑ם שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּמָאתָֽיִם׃
+TOK: 0:וַיִּהְי֥וּ 1:פְקֻדֵיהֶ֖ם 2:לְמִשְׁפְּחֹתָ֑ם 3:שְׁלֹ֥שֶׁת 4:אֲלָפִ֖ים 5:וּמָאתָֽיִם׃
+EN: The men registered by their clans numbered 3,200.
+g 0 = numbered
+g 1 = The men registered
+g 2 = by their clans
+g 3 4 5 = 3,200
+
+@ 4:45
+HE: אֵ֣לֶּה פְקוּדֵ֔י מִשְׁפְּחֹ֖ת בְּנֵ֣י מְרָרִ֑י אֲשֶׁ֨ר פָּקַ֤ד מֹשֶׁה֙ וְאַהֲרֹ֔ן עַל־פִּ֥י יְהוָ֖ה בְּיַד־מֹשֶֽׁה׃
+TOK: 0:אֵ֣לֶּה 1:פְקוּדֵ֔י 2:מִשְׁפְּחֹ֖ת 3:בְּנֵ֣י 4:מְרָרִ֑י 5:אֲשֶׁ֨ר 6:פָּקַ֤ד 7:מֹשֶׁה֙ 8:וְאַהֲרֹ֔ן 9:עַל־ 10:פִּ֥י 11:יְהוָ֖ה 12:בְּיַד־ 13:מֹשֶֽׁה׃
+EN: These were counted from the#0 Merarite clans, whom Moses#0 and Aaron numbered at the#1 LORD’s command through Moses#1.
+g 0 = These
+g 1 = were counted
+g 2 = from + clans
+g 3 4 = the#0 Merarite
+g 5 = whom
+g 6 = numbered
+g 7 = Moses#0
+g 8 = and Aaron
+g 9 = at
+g 10 = command
+g 11 = the#1 LORD’s
+g 12 = through
+g 13 = Moses#1
+
+@ 4:46
+HE: כָּֽל־הַפְּקֻדִ֡ים אֲשֶׁר֩ פָּקַ֨ד מֹשֶׁ֧ה וְאַהֲרֹ֛ן וּנְשִׂיאֵ֥י יִשְׂרָאֵ֖ל אֶת־הַלְוִיִּ֑ם לְמִשְׁפְּחֹתָ֖ם וּלְבֵ֥ית אֲבֹתָֽם׃
+TOK: 0:כָּֽל־ 1:הַפְּקֻדִ֡ים 2:אֲשֶׁר֩ 3:פָּקַ֨ד 4:מֹשֶׁ֧ה 5:וְאַהֲרֹ֛ן 6:וּנְשִׂיאֵ֥י 7:יִשְׂרָאֵ֖ל 8:אֶת־ 9:הַלְוִיִּ֑ם 10:לְמִשְׁפְּחֹתָ֖ם 11:וּלְבֵ֥ית 12:אֲבֹתָֽם׃
+EN: So Moses, Aaron, and#0 the#0 leaders of Israel numbered by their clans and#1 families all the#1 Levites
+g 0 = all
+g 3 = numbered
+g 4 = Moses
+g 5 = Aaron
+g 6 = and#0 the leaders
+g 7 = of Israel
+g 9 = the#1 Levites
+g 10 = by their clans
+g 11 12 = and#1 families
+s 1 = The count is expressed once in the finite verb.
+s 2 = The relative is implicit in the recast independent clause.
+s 8 = The object marker has no English counterpart.
+t So = Supplied summary connective.
+
+@ 4:47
+HE: מִבֶּ֨ן שְׁלֹשִׁ֤ים שָׁנָה֙ וָמַ֔עְלָה וְעַ֖ד בֶּן־חֲמִשִּׁ֣ים שָׁנָ֑ה כָּל־הַבָּ֗א לַעֲבֹ֨ד עֲבֹדַ֧ת עֲבֹדָ֛ה וַעֲבֹדַ֥ת מַשָּׂ֖א בְּאֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:מִבֶּ֨ן 1:שְׁלֹשִׁ֤ים 2:שָׁנָה֙ 3:וָמַ֔עְלָה 4:וְעַ֖ד 5:בֶּן־ 6:חֲמִשִּׁ֣ים 7:שָׁנָ֑ה 8:כָּל־ 9:הַבָּ֗א 10:לַעֲבֹ֨ד 11:עֲבֹדַ֧ת 12:עֲבֹדָ֛ה 13:וַעֲבֹדַ֥ת 14:מַשָּׂ֖א 15:בְּאֹ֥הֶל 16:מוֹעֵֽד׃
+EN: from thirty to#0 fifty years old who came to#1 do the#0 work of#0 serving and carrying the#1 Tent of#1 Meeting.
+g 0 = from + old
+g 1 = thirty
+g 2 = years
+g 4 = to#0
+g 6 = fifty
+g 9 = who came
+g 10 = to#1 do
+g 11 = the#0 work
+g 12 = of#0 serving
+g 13 = and
+g 14 = carrying
+g 15 16 = the#1 Tent of Meeting
+s 3 = “And upward” is implicit in the stipulated age range.
+s 5 7 = The repeated age construction and unit are expressed once.
+s 8 = The scope of “all” is implicit in the group described here.
+
+@ 4:48
+HE: וַיִּהְי֖וּ פְּקֻדֵיהֶ֑ם שְׁמֹנַ֣ת אֲלָפִ֔ים וַחֲמֵ֥שׁ מֵא֖וֹת וּשְׁמֹנִֽים׃
+TOK: 0:וַיִּהְי֖וּ 1:פְּקֻדֵיהֶ֑ם 2:שְׁמֹנַ֣ת 3:אֲלָפִ֔ים 4:וַחֲמֵ֥שׁ 5:מֵא֖וֹת 6:וּשְׁמֹנִֽים׃
+EN: And the number of men was 8,580.
+g 0 = And + was
+g 1 = the number of men
+g 2 3 4 5 6 = 8,580
+
+@ 4:49
+HE: עַל־פִּ֨י יְהוָ֜ה פָּקַ֤ד אוֹתָם֙ בְּיַד מֹשֶׁ֔ה אִ֥ישׁ אִ֛ישׁ עַל־עֲבֹדָת֖וֹ וְעַל־מַשָּׂא֑וֹ וּפְקֻדָ֕יו אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:עַל־ 1:פִּ֨י 2:יְהוָ֜ה 3:פָּקַ֤ד 4:אוֹתָם֙ 5:בְּיַד 6:מֹשֶׁ֔ה 7:אִ֥ישׁ 8:אִ֛ישׁ 9:עַל־ 10:עֲבֹדָת֖וֹ 11:וְעַל־ 12:מַשָּׂא֑וֹ 13:וּפְקֻדָ֕יו 14:אֲשֶׁר־ 15:צִוָּ֥ה 16:יְהוָ֖ה 17:אֶת־ 18:מֹשֶֽׁה׃
+EN: At the#0 LORD’s command they were numbered through Moses#0 and#0 each one was assigned his work and#1 burden, as the#1 LORD had commanded Moses#1.
+g 0 = At
+g 1 = command
+g 2 = the#0 LORD’s
+g 3 = were numbered
+g 4 = they
+g 5 = through
+g 6 = Moses#0
+g 7 8 = each one
+g 10 = his work
+g 11 = and#1
+g 12 = burden
+g 13 = was assigned
+g 14 = as
+g 15 = had commanded
+g 16 = the#1 LORD
+g 18 = Moses#1
+s 9 = The Hebrew preposition is implicit in the transitive verb “assigned”.
+s 17 = The object marker has no English counterpart.
+t and#0 = Supplied connector between the numbering and the assignment.

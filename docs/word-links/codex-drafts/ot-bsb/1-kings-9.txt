@@ -1,0 +1,626 @@
+# Old Testament BSB review: 1 Kings 9
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 9:1
+HE: וַיְהִי֙ כְּכַלּ֣וֹת שְׁלֹמֹ֔ה לִבְנ֥וֹת אֶת־בֵּית־יְהוָ֖ה וְאֶת־בֵּ֣ית הַמֶּ֑לֶךְ וְאֵת֙ כָּל־חֵ֣שֶׁק שְׁלֹמֹ֔ה אֲשֶׁ֥ר חָפֵ֖ץ לַעֲשֽׂוֹת׃
+TOK: 0:וַיְהִי֙ 1:כְּכַלּ֣וֹת 2:שְׁלֹמֹ֔ה 3:לִבְנ֥וֹת 4:אֶת־ 5:בֵּית־ 6:יְהוָ֖ה 7:וְאֶת־ 8:בֵּ֣ית 9:הַמֶּ֑לֶךְ 10:וְאֵת֙ 11:כָּל־ 12:חֵ֣שֶׁק 13:שְׁלֹמֹ֔ה 14:אֲשֶׁ֥ר 15:חָפֵ֖ץ 16:לַעֲשֽׂוֹת׃
+EN: Now when Solomon had#0 finished building the#0 house of the#1 LORD and#0 the#2 royal palace, and#1 had#1 achieved all that he had#2 desired to do,
+g 0 = Now
+g 3 = building
+g 5 = the#0 house
+g 6 = of the LORD
+g 7 = and#0
+g 8 = palace
+g 9 = the#2 royal
+g 11 = all
+g 13 = he
+g 14 = that
+g 1 = when + had#0 finished
+g 2 = Solomon
+g 10 = and#1
+g 15 = had#2 desired
+g 16 = to do
+s 4 = Direct-object marker without separate English wording.
+s 12 = The BSB does not repeat the noun desire before the verb desired.
+t had#1 achieved = English supplies a predicate for the last coordinated construction object.
+
+@ 9:2
+HE: וַיֵּרָ֧א יְהוָ֛ה אֶל־שְׁלֹמֹ֖ה שֵׁנִ֑ית כַּאֲשֶׁ֛ר נִרְאָ֥ה אֵלָ֖יו בְּגִבְעֽוֹן׃
+TOK: 0:וַיֵּרָ֧א 1:יְהוָ֛ה 2:אֶל־ 3:שְׁלֹמֹ֖ה 4:שֵׁנִ֑ית 5:כַּאֲשֶׁ֛ר 6:נִרְאָ֥ה 7:אֵלָ֖יו 8:בְּגִבְעֽוֹן׃
+EN: the LORD appeared#0 to#0 him#0 a second time, as He had appeared#1 to#1 him#1 at Gibeon.
+g 0 = appeared#0
+g 1 = the LORD
+g 2 = to#0
+g 3 = him#0
+g 4 = a second
+g 5 = as
+g 6 = He had appeared
+g 7 = to#1 him
+g 8 = at Gibeon
+t time = English supplies a unit noun for the ordinal second.
+
+@ 9:3
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֵלָ֗יו שָׁ֠מַעְתִּי אֶת־תְּפִלָּתְךָ֣ וְאֶת־תְּחִנָּתְךָ֮ אֲשֶׁ֣ר הִתְחַנַּ֣נְתָּה לְפָנַי֒ הִקְדַּ֗שְׁתִּי אֶת־הַבַּ֤יִת הַזֶּה֙ אֲשֶׁ֣ר בָּנִ֔תָה לָשֽׂוּם־שְׁמִ֥י שָׁ֖ם עַד־עוֹלָ֑ם וְהָי֨וּ עֵינַ֧י וְלִבִּ֛י שָׁ֖ם כָּל־הַיָּמִֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֵלָ֗יו 3:שָׁ֠מַעְתִּי 4:אֶת־ 5:תְּפִלָּתְךָ֣ 6:וְאֶת־ 7:תְּחִנָּתְךָ֮ 8:אֲשֶׁ֣ר 9:הִתְחַנַּ֣נְתָּה 10:לְפָנַי֒ 11:הִקְדַּ֗שְׁתִּי 12:אֶת־ 13:הַבַּ֤יִת 14:הַזֶּה֙ 15:אֲשֶׁ֣ר 16:בָּנִ֔תָה 17:לָשֽׂוּם־ 18:שְׁמִ֥י 19:שָׁ֖ם 20:עַד־ 21:עוֹלָ֑ם 22:וְהָי֨וּ 23:עֵינַ֧י 24:וְלִבִּ֛י 25:שָׁ֖ם 26:כָּל־ 27:הַיָּמִֽים׃
+EN: And the LORD said to him:  “I#0 have#0 heard your prayer and#0 petition before Me. I#1 have#1 consecrated this temple you have#2 built by putting My#0 Name there#0 forever; My#1 eyes and#1 My#2 heart will be there#1 for all time.
+g 0 = And + said
+g 1 = the LORD
+g 2 = to him
+g 3 = I#0 have heard
+g 5 = your prayer
+g 6 = and#0
+g 7 = petition
+g 10 = before Me
+g 11 = I#1 have consecrated
+g 13 = temple
+g 14 = this
+g 17 = by putting
+g 18 = My#0 Name
+g 19 = there#0
+g 22 = will be
+g 23 = My#1 eyes
+g 24 = and#1 My heart
+g 25 = there#1
+g 26 = for all
+g 27 = time
+g 16 = you have built
+g 20 21 = forever
+s 4 12 = Direct-object markers without separate English wording.
+s 8 9 = The English leaves the repeated expression of making the petition implicit after petition.
+s 15 = The relative particle is implicit after this temple.
+
+@ 9:4
+HE: וְאַתָּ֞ה אִם־תֵּלֵ֣ךְ לְפָנַ֗י כַּאֲשֶׁ֨ר הָלַ֜ךְ דָּוִ֤ד אָבִ֙יךָ֙ בְּתָם־לֵבָ֣ב וּבְיֹ֔שֶׁר לַעֲשׂ֕וֹת כְּכֹ֖ל אֲשֶׁ֣ר צִוִּיתִ֑יךָ חֻקַּ֥י וּמִשְׁפָּטַ֖י תִּשְׁמֹֽר׃
+TOK: 0:וְאַתָּ֞ה 1:אִם־ 2:תֵּלֵ֣ךְ 3:לְפָנַ֗י 4:כַּאֲשֶׁ֨ר 5:הָלַ֜ךְ 6:דָּוִ֤ד 7:אָבִ֙יךָ֙ 8:בְּתָם־ 9:לֵבָ֣ב 10:וּבְיֹ֔שֶׁר 11:לַעֲשׂ֕וֹת 12:כְּכֹ֖ל 13:אֲשֶׁ֣ר 14:צִוִּיתִ֑יךָ 15:חֻקַּ֥י 16:וּמִשְׁפָּטַ֖י 17:תִּשְׁמֹֽר׃
+EN: And as#0 for you#0, if#0 you#1 walk before Me as#1 your father David walked, with a heart of integrity and#0 uprightness, doing all I have commanded you#2, and#1 if#1 you#3 keep My statutes and#2 ordinances,
+g 0 = And as for you
+g 1 = if#0
+g 2 = you#1 walk
+g 3 = before Me
+g 4 = as#1
+g 5 = walked
+g 6 = David
+g 7 = your father
+g 10 = and#0 uprightness
+g 11 = doing
+g 12 = all
+g 14 = I have commanded you
+g 15 = My statutes
+g 16 = and#2 ordinances
+g 8 = with + of integrity
+g 9 = a heart
+g 17 = you#3 keep
+s 13 = Relative particle implicit after all.
+t and#1 if = English restates the conditional connection before the final requirement.
+
+@ 9:5
+HE: וַהֲקִ֨מֹתִ֜י אֶת־כִּסֵּ֧א מַֽמְלַכְתְּךָ֛ עַל־יִשְׂרָאֵ֖ל לְעֹלָ֑ם כַּאֲשֶׁ֣ר דִּבַּ֗רְתִּי עַל־דָּוִ֤ד אָבִ֙יךָ֙ לֵאמֹ֔ר לֹֽא־יִכָּרֵ֤ת לְךָ֙ אִ֔ישׁ מֵעַ֖ל כִּסֵּ֥א יִשְׂרָאֵֽל׃
+TOK: 0:וַהֲקִ֨מֹתִ֜י 1:אֶת־ 2:כִּסֵּ֧א 3:מַֽמְלַכְתְּךָ֛ 4:עַל־ 5:יִשְׂרָאֵ֖ל 6:לְעֹלָ֑ם 7:כַּאֲשֶׁ֣ר 8:דִּבַּ֗רְתִּי 9:עַל־ 10:דָּוִ֤ד 11:אָבִ֙יךָ֙ 12:לֵאמֹ֔ר 13:לֹֽא־ 14:יִכָּרֵ֤ת 15:לְךָ֙ 16:אִ֔ישׁ 17:מֵעַ֖ל 18:כִּסֵּ֥א 19:יִשְׂרָאֵֽל׃
+EN: then I#0 will#0 establish your#0 royal throne#0 over Israel#0 forever, as I#1 promised your#1 father David when I#2 said, ‘You will#1 never fail to have a man on the throne#1 of Israel#1.’
+g 0 = then I will establish
+g 2 = throne#0
+g 3 = your#0 royal
+g 4 = over
+g 7 = as
+g 8 = I#1 promised
+g 10 = David
+g 11 = your#1 father
+g 12 = when I said
+g 17 = on
+g 18 = the throne
+g 19 = of Israel
+g 5 = Israel#0
+g 6 = forever
+g 13 = never
+g 14 = will#1 + fail to have
+g 15 = You
+g 16 = a man
+s 1 = Direct-object marker without separate English wording.
+s 9 = The BSB takes the recipient as a direct object of promised.
+
+@ 9:6
+HE: אִם־שׁ֨וֹב תְּשֻׁב֜וּן אַתֶּ֤ם וּבְנֵיכֶם֙ מֵֽאַחֲרַ֔י וְלֹ֤א תִשְׁמְרוּ֙ מִצְוֺתַ֣י חֻקֹּתַ֔י אֲשֶׁ֥ר נָתַ֖תִּי לִפְנֵיכֶ֑ם וַהֲלַכְתֶּ֗ם וַעֲבַדְתֶּם֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וְהִשְׁתַּחֲוִיתֶ֖ם לָהֶֽם׃
+TOK: 0:אִם־ 1:שׁ֨וֹב 2:תְּשֻׁב֜וּן 3:אַתֶּ֤ם 4:וּבְנֵיכֶם֙ 5:מֵֽאַחֲרַ֔י 6:וְלֹ֤א 7:תִשְׁמְרוּ֙ 8:מִצְוֺתַ֣י 9:חֻקֹּתַ֔י 10:אֲשֶׁ֥ר 11:נָתַ֖תִּי 12:לִפְנֵיכֶ֑ם 13:וַהֲלַכְתֶּ֗ם 14:וַעֲבַדְתֶּם֙ 15:אֱלֹהִ֣ים 16:אֲחֵרִ֔ים 17:וְהִשְׁתַּחֲוִיתֶ֖ם 18:לָהֶֽם׃
+EN: But if#0 indeed you#0 or your sons turn away from following Me and#0 do not keep the commandments and#1 statutes I have set before you#1, and#2 if#1 you#2 go off to serve and#3 worship other gods,
+g 1 = indeed
+g 2 = turn away
+g 3 = you#0
+g 4 = or your sons
+g 5 = from following Me
+g 8 = the commandments
+g 11 = I have set
+g 12 = before you
+g 14 = to serve
+g 15 = gods
+g 16 = other
+g 17 = and#3 worship
+g 0 = if#0
+g 6 = and#0 + not
+g 7 = do + keep
+g 9 = statutes
+g 13 = and#2 + you#2 go off
+s 10 = Relative particle implicit after statutes.
+s 18 = The same gods are understood as the object of worship.
+t But = English supplies a contrast with the preceding promise.
+t and#1 = English adds a conjunction between commandments and statutes.
+t if#1 = English explicitly restates the condition before going to serve other gods.
+
+@ 9:7
+HE: וְהִכְרַתִּ֣י אֶת־יִשְׂרָאֵ֗ל מֵעַ֨ל פְּנֵ֤י הָאֲדָמָה֙ אֲשֶׁ֣ר נָתַ֣תִּי לָהֶ֔ם וְאֶת־הַבַּ֙יִת֙ אֲשֶׁ֣ר הִקְדַּ֣שְׁתִּי לִשְׁמִ֔י אֲשַׁלַּ֖ח מֵעַ֣ל פָּנָ֑י וְהָיָ֧ה יִשְׂרָאֵ֛ל לְמָשָׁ֥ל וְלִשְׁנִינָ֖ה בְּכָל־הָעַמִּֽים׃
+TOK: 0:וְהִכְרַתִּ֣י 1:אֶת־ 2:יִשְׂרָאֵ֗ל 3:מֵעַ֨ל 4:פְּנֵ֤י 5:הָאֲדָמָה֙ 6:אֲשֶׁ֣ר 7:נָתַ֣תִּי 8:לָהֶ֔ם 9:וְאֶת־ 10:הַבַּ֙יִת֙ 11:אֲשֶׁ֣ר 12:הִקְדַּ֣שְׁתִּי 13:לִשְׁמִ֔י 14:אֲשַׁלַּ֖ח 15:מֵעַ֣ל 16:פָּנָ֑י 17:וְהָיָ֧ה 18:יִשְׂרָאֵ֛ל 19:לְמָשָׁ֥ל 20:וְלִשְׁנִינָ֖ה 21:בְּכָל־ 22:הָעַמִּֽים׃
+EN: then I#0 will#0 cut off Israel#0 from#0 the land that I#1 have#0 given them, and#0 I#2 will#1 banish from#1 My#0 presence this temple I#3 have#1 sanctified for My#1 Name. Then Israel#1 will#2 become an object of scorn and#1 ridicule among all peoples.
+g 0 = then I will cut off
+g 2 = Israel#0
+g 5 = the land
+g 6 = that
+g 7 = I#1 have given
+g 8 = them
+g 10 = temple
+g 12 = I#3 have sanctified
+g 13 = for My Name
+g 15 = from#1
+g 16 = My#0 presence
+g 17 = Then + will#2 become
+g 18 = Israel#1
+g 19 = an object of scorn
+g 20 = and#1 ridicule
+g 21 = among all
+g 22 = peoples
+g 3 4 = from#0
+g 9 = and#0
+g 14 = I#2 will banish
+s 1 = Direct-object marker without separate English wording.
+s 11 = The relative particle is implicit after temple.
+t this = English explicitly identifies the temple just consecrated.
+
+@ 9:8
+HE: וְהַבַּ֤יִת הַזֶּה֙ יִהְיֶ֣ה עֶלְי֔וֹן כָּל־עֹבֵ֥ר עָלָ֖יו יִשֹּׁ֣ם וְשָׁרָ֑ק וְאָמְר֗וּ עַל־מֶ֨ה עָשָׂ֤ה יְהוָה֙ כָּ֔כָה לָאָ֥רֶץ הַזֹּ֖את וְלַבַּ֥יִת הַזֶּֽה׃
+TOK: 0:וְהַבַּ֤יִת 1:הַזֶּה֙ 2:יִהְיֶ֣ה 3:עֶלְי֔וֹן 4:כָּל־ 5:עֹבֵ֥ר 6:עָלָ֖יו 7:יִשֹּׁ֣ם 8:וְשָׁרָ֑ק 9:וְאָמְר֗וּ 10:עַל־ 11:מֶ֨ה 12:עָשָׂ֤ה 13:יְהוָה֙ 14:כָּ֔כָה 15:לָאָ֥רֶץ 16:הַזֹּ֖את 17:וְלַבַּ֥יִת 18:הַזֶּֽה׃
+EN: And when this#0 temple#0 has#0 become a#0 heap of rubble, all who pass by it will#0 be appalled and#0 will#1 hiss and#1 say, ‘Why has#1 the LORD done such a#1 thing to#0 this#1 land and#2 to#1 this#2 temple#1?’
+g 2 = has#0 become
+g 4 = all
+g 5 = who pass
+g 6 = by it
+g 7 = will#0 be appalled
+g 8 = and#0 will hiss
+g 9 = and#1 say
+g 14 = such a thing
+g 15 = to#0 + land
+g 16 = this#1
+g 17 = and#2 to + temple#1
+g 18 = this#2
+g 0 = And when + temple#0
+g 1 = this#0
+g 10 11 = Why
+g 12 = has#1 + done
+g 13 = the LORD
+s 3 = Variant place 1kgs-9-8; the BSB prints destruction where the installed Hebrew describes the temple as exalted.
+t a#0 heap of rubble = Variant place 1kgs-9-8; the BSB follows the alternate reading attested in some Septuagint manuscripts.
+
+@ 9:9
+HE: וְאָמְר֗וּ עַל֩ אֲשֶׁ֨ר עָזְב֜וּ אֶת־יְהוָ֣ה אֱלֹהֵיהֶ֗ם אֲשֶׁ֨ר הוֹצִ֣יא אֶת־אֲבֹתָם֮ מֵאֶ֣רֶץ מִצְרַיִם֒ וַֽיַּחֲזִ֙קוּ֙ בֵּאלֹהִ֣ים אֲחֵרִ֔ים וישתחו לָהֶ֖ם וַיַּעֲבְדֻ֑ם עַל־כֵּ֗ן הֵבִ֤יא יְהוָה֙ עֲלֵיהֶ֔ם אֵ֥ת כָּל־הָרָעָ֖ה הַזֹּֽאת׃
+TOK: 0:וְאָמְר֗וּ 1:עַל֩ 2:אֲשֶׁ֨ר 3:עָזְב֜וּ 4:אֶת־ 5:יְהוָ֣ה 6:אֱלֹהֵיהֶ֗ם 7:אֲשֶׁ֨ר 8:הוֹצִ֣יא 9:אֶת־ 10:אֲבֹתָם֮ 11:מֵאֶ֣רֶץ 12:מִצְרַיִם֒ 13:וַֽיַּחֲזִ֙קוּ֙ 14:בֵּאלֹהִ֣ים 15:אֲחֵרִ֔ים 16:וישתחו 17:לָהֶ֖ם 18:וַיַּעֲבְדֻ֑ם 19:עַל־ 20:כֵּ֗ן 21:הֵבִ֤יא 22:יְהוָה֙ 23:עֲלֵיהֶ֔ם 24:אֵ֥ת 25:כָּל־ 26:הָרָעָ֖ה 27:הַזֹּֽאת׃
+EN: And others will answer, ‘Because they have#0 forsaken the#0 LORD#0 their#0 God who brought#0 their#1 fathers out of#0 the#1 land of#1 Egypt, and#0 have#1 embraced other gods, worshiping and#1 serving them#0—because of#2 this#0, the#2 LORD#1 has brought#1 all this#1 disaster upon them#1.’”
+g 0 = And + will answer
+g 3 = they have forsaken
+g 5 = the#0 LORD
+g 6 = their#0 God
+g 7 = who
+g 10 = their#1 fathers
+g 12 = of#1 Egypt
+g 13 = and#0 have embraced
+g 14 = gods
+g 15 = other
+g 18 = and#1 serving them
+g 19 = because of
+g 20 = this#0
+g 21 = has brought
+g 22 = the#2 LORD
+g 23 = upon them
+g 25 = all
+g 26 = disaster
+g 27 = this#1
+g 1 2 = Because
+g 8 = brought#0 + out
+g 11 = of#0 the land
+g 16 = worshiping // Written וישתחו; read וַיִּשְׁתַּחֲווּ, matching the action of bowing in worship.
+s 4 9 24 = Direct-object markers without separate English wording.
+s 17 = The English shares the explicit object them with serving instead of repeating it.
+t others = English specifies the speakers of the answering verb.
+
+@ 9:10
+HE: וַיְהִ֗י מִקְצֵה֙ עֶשְׂרִ֣ים שָׁנָ֔ה אֲשֶׁר־בָּנָ֥ה שְׁלֹמֹ֖ה אֶת־שְׁנֵ֣י הַבָּתִּ֑ים אֶת־בֵּ֥ית יְהוָ֖ה וְאֶת־בֵּ֥ית הַמֶּֽלֶךְ׃
+TOK: 0:וַיְהִ֗י 1:מִקְצֵה֙ 2:עֶשְׂרִ֣ים 3:שָׁנָ֔ה 4:אֲשֶׁר־ 5:בָּנָ֥ה 6:שְׁלֹמֹ֖ה 7:אֶת־ 8:שְׁנֵ֣י 9:הַבָּתִּ֑ים 10:אֶת־ 11:בֵּ֥ית 12:יְהוָ֖ה 13:וְאֶת־ 14:בֵּ֥ית 15:הַמֶּֽלֶךְ׃
+EN: Now at the#0 end of#0 the#1 twenty years during which Solomon built these two houses, the#2 house of#1 the#3 LORD and the#4 royal palace,
+g 0 = Now
+g 3 = years
+g 4 = during which
+g 5 = built
+g 6 = Solomon
+g 9 = houses
+g 11 = the#2 house
+g 12 = of#1 the LORD
+g 13 = and
+g 14 = palace
+g 15 = the#4 royal
+g 1 = at the end of
+g 2 = the#1 twenty
+g 8 = two
+s 7 10 = Direct-object markers without separate English wording.
+t these = English identifies the houses already in view.
+
+@ 9:11
+HE: חִירָ֣ם מֶֽלֶךְ־צֹ֠ר נִשָּׂ֨א אֶת־שְׁלֹמֹ֜ה בַּעֲצֵי֩ אֲרָזִ֨ים וּבַעֲצֵ֧י בְרוֹשִׁ֛ים וּבַזָּהָ֖ב לְכָל־חֶפְצ֑וֹ אָ֡ז יִתֵּן֩ הַמֶּ֨לֶךְ שְׁלֹמֹ֤ה לְחִירָם֙ עֶשְׂרִ֣ים עִ֔יר בְּאֶ֖רֶץ הַגָּלִֽיל׃
+TOK: 0:חִירָ֣ם 1:מֶֽלֶךְ־ 2:צֹ֠ר 3:נִשָּׂ֨א 4:אֶת־ 5:שְׁלֹמֹ֜ה 6:בַּעֲצֵי֩ 7:אֲרָזִ֨ים 8:וּבַעֲצֵ֧י 9:בְרוֹשִׁ֛ים 10:וּבַזָּהָ֖ב 11:לְכָל־ 12:חֶפְצ֑וֹ 13:אָ֡ז 14:יִתֵּן֩ 15:הַמֶּ֨לֶךְ 16:שְׁלֹמֹ֤ה 17:לְחִירָם֙ 18:עֶשְׂרִ֣ים 19:עִ֔יר 20:בְּאֶ֖רֶץ 21:הַגָּלִֽיל׃
+EN: King Solomon gave twenty towns in the land of#0 Galilee to Hiram king of#1 Tyre, who had supplied him with cedar and#0 cypress logs and#1 gold for his every desire.
+g 1 = king
+g 2 = of#1 Tyre
+g 3 = who had supplied
+g 5 = him
+g 8 = and#0
+g 9 = cypress
+g 10 = and#1 gold
+g 11 = for + every
+g 12 = his + desire
+g 14 = gave
+g 15 = King
+g 16 = Solomon
+g 18 = twenty
+g 19 = towns
+g 20 = in the land
+g 21 = of#0 Galilee
+g 0 = Hiram
+g 6 = with + logs
+g 7 = cedar
+g 17 = to // The Hebrew repeats Hiram for the recipient; the BSB names him once.
+s 4 = Direct-object marker without separate English wording.
+s 13 = The BSB leaves the temporal then implicit after the preceding time clause.
+
+@ 9:12
+HE: וַיֵּצֵ֤א חִירָם֙ מִצֹּ֔ר לִרְאוֹת֙ אֶת־הֶ֣עָרִ֔ים אֲשֶׁ֥ר נָתַן־ל֖וֹ שְׁלֹמֹ֑ה וְלֹ֥א יָשְׁר֖וּ בְּעֵינָֽיו׃
+TOK: 0:וַיֵּצֵ֤א 1:חִירָם֙ 2:מִצֹּ֔ר 3:לִרְאוֹת֙ 4:אֶת־ 5:הֶ֣עָרִ֔ים 6:אֲשֶׁ֥ר 7:נָתַן־ 8:ל֖וֹ 9:שְׁלֹמֹ֑ה 10:וְלֹ֥א 11:יָשְׁר֖וּ 12:בְּעֵינָֽיו׃
+EN: So Hiram went out from Tyre to inspect the towns that Solomon had given him, but he was not pleased with them.
+g 0 = So + went out
+g 1 = Hiram
+g 2 = from Tyre
+g 3 = to inspect
+g 5 = the towns
+g 6 = that
+g 7 = had given
+g 8 = him
+g 9 = Solomon
+g 10 = but + not
+g 11 = was + pleased with
+g 12 = he // Their being unsuitable in his eyes is recast with the evaluator as subject.
+s 4 = Direct-object marker without separate English wording.
+t them = English restates the towns as the object of being pleased.
+
+@ 9:13
+HE: וַיֹּ֕אמֶר מָ֚ה הֶעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־נָתַ֥תָּה לִּ֖י אָחִ֑י וַיִּקְרָ֤א לָהֶם֙ אֶ֣רֶץ כָּב֔וּל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיֹּ֕אמֶר 1:מָ֚ה 2:הֶעָרִ֣ים 3:הָאֵ֔לֶּה 4:אֲשֶׁר־ 5:נָתַ֥תָּה 6:לִּ֖י 7:אָחִ֑י 8:וַיִּקְרָ֤א 9:לָהֶם֙ 10:אֶ֣רֶץ 11:כָּב֔וּל 12:עַ֖ד 13:הַיּ֥וֹם 14:הַזֶּֽה׃
+EN: “What are#0 these towns you have given me, my brother?” asked Hiram, and he called#0 them the Land of Cabul, as they are#1 called#1 to this day.
+g 0 = asked
+g 1 = What
+g 2 = towns
+g 3 = these
+g 5 = you have given
+g 6 = me
+g 7 = my brother
+g 8 = and he called
+g 9 = them
+g 10 = the Land
+g 11 = of Cabul
+g 13 = day
+g 14 = this
+g 12 = to
+s 4 = The relative particle is implicit after these towns.
+t are#0 = English supplies a copula in the opening question.
+t Hiram = English supplies the speaker's name from context.
+t as they are called = English repeats the naming in a passive clause before the duration.
+
+@ 9:14
+HE: וַיִּשְׁלַ֥ח חִירָ֖ם לַמֶּ֑לֶךְ מֵאָ֥ה וְעֶשְׂרִ֖ים כִּכַּ֥ר זָהָֽב׃
+TOK: 0:וַיִּשְׁלַ֥ח 1:חִירָ֖ם 2:לַמֶּ֑לֶךְ 3:מֵאָ֥ה 4:וְעֶשְׂרִ֖ים 5:כִּכַּ֥ר 6:זָהָֽב׃
+EN: And Hiram had sent the king 120 talents of gold.
+g 0 = And + had sent
+g 1 = Hiram
+g 2 = the king
+g 5 = talents
+g 6 = of gold
+g 3 4 = 120
+
+@ 9:15
+HE: וְזֶ֨ה דְבַר־הַמַּ֜ס אֲשֶֽׁר־הֶעֱלָ֣ה׀ הַמֶּ֣לֶךְ שְׁלֹמֹ֗ה לִבְנוֹת֩ אֶת־בֵּ֨ית יְהוָ֤ה וְאֶת־בֵּיתוֹ֙ וְאֶת־הַמִּלּ֔וֹא וְאֵ֖ת חוֹמַ֣ת יְרוּשָׁלִָ֑ם וְאֶת־חָצֹ֥ר וְאֶת־מְגִדּ֖וֹ וְאֶת־גָּֽזֶר׃
+TOK: 0:וְזֶ֨ה 1:דְבַר־ 2:הַמַּ֜ס 3:אֲשֶֽׁר־ 4:הֶעֱלָ֣ה׀ 5:הַמֶּ֣לֶךְ 6:שְׁלֹמֹ֗ה 7:לִבְנוֹת֩ 8:אֶת־ 9:בֵּ֨ית 10:יְהוָ֤ה 11:וְאֶת־ 12:בֵּיתוֹ֙ 13:וְאֶת־ 14:הַמִּלּ֔וֹא 15:וְאֵ֖ת 16:חוֹמַ֣ת 17:יְרוּשָׁלִָ֑ם 18:וְאֶת־ 19:חָצֹ֥ר 20:וְאֶת־ 21:מְגִדּ֖וֹ 22:וְאֶת־ 23:גָּֽזֶר׃
+EN: This is the#0 account of#0 the#1 forced labor that King Solomon imposed to build the#2 house of#1 the#3 LORD, his own palace, the#4 supporting terraces, and#0 the#5 wall of#2 Jerusalem, as#0 well as#1 Hazor, Megiddo, and#1 Gezer.
+g 0 = This
+g 1 = the#0 account
+g 2 = of#0 the forced labor
+g 3 = that
+g 4 = imposed
+g 5 = King
+g 6 = Solomon
+g 7 = to build
+g 9 = the#2 house
+g 10 = of#1 the LORD
+g 12 = his own palace
+g 14 = the#4 supporting terraces
+g 15 = and#0
+g 16 = the#5 wall
+g 17 = of#2 Jerusalem
+g 18 = as#0 well as
+g 19 = Hazor
+g 21 = Megiddo
+g 22 = and#1
+g 23 = Gezer
+s 8 = Direct-object marker without separate English wording.
+s 11 13 20 = The BSB does not state these conjunctions as separate words in the list.
+t is = English supplies a copula before the account.
+
+@ 9:16
+HE: פַּרְעֹ֨ה מֶֽלֶךְ־מִצְרַ֜יִם עָלָ֗ה וַיִּלְכֹּ֤ד אֶת־גֶּ֙זֶר֙ וַיִּשְׂרְפָ֣הּ בָּאֵ֔שׁ וְאֶת־הַֽכְּנַעֲנִ֛י הַיֹּשֵׁ֥ב בָּעִ֖יר הָרָ֑ג וַֽיִּתְּנָהּ֙ שִׁלֻּחִ֔ים לְבִתּ֖וֹ אֵ֥שֶׁת שְׁלֹמֹֽה׃
+TOK: 0:פַּרְעֹ֨ה 1:מֶֽלֶךְ־ 2:מִצְרַ֜יִם 3:עָלָ֗ה 4:וַיִּלְכֹּ֤ד 5:אֶת־ 6:גֶּ֙זֶר֙ 7:וַיִּשְׂרְפָ֣הּ 8:בָּאֵ֔שׁ 9:וְאֶת־ 10:הַֽכְּנַעֲנִ֛י 11:הַיֹּשֵׁ֥ב 12:בָּעִ֖יר 13:הָרָ֑ג 14:וַֽיִּתְּנָהּ֙ 15:שִׁלֻּחִ֔ים 16:לְבִתּ֖וֹ 17:אֵ֥שֶׁת 18:שְׁלֹמֹֽה׃
+EN: Pharaoh king of Egypt had#0 attacked and#0 captured Gezer. He had#1 set it#0 on fire, killed the#0 Canaanites who lived in the#1 city, and#1 given it#1 as a dowry to his daughter, Solomon’s wife.
+g 0 = Pharaoh
+g 1 = king
+g 2 = of Egypt
+g 3 = had#0 attacked
+g 4 = and#0 captured
+g 6 = Gezer
+g 7 = He had set it
+g 8 = on fire
+g 10 = the#0 Canaanites
+g 11 = who lived
+g 12 = in the city
+g 13 = killed
+g 16 = to his daughter
+g 17 = wife
+g 18 = Solomon’s
+g 14 = and#1 given it
+g 15 = as a dowry
+s 5 9 = Direct-object markers without separate English wording.
+
+@ 9:17
+HE: וַיִּ֤בֶן שְׁלֹמֹה֙ אֶת־גָּ֔זֶר וְאֶת־בֵּ֥ית חֹרֹ֖ן תַּחְתּֽוֹן׃
+TOK: 0:וַיִּ֤בֶן 1:שְׁלֹמֹה֙ 2:אֶת־ 3:גָּ֔זֶר 4:וְאֶת־ 5:בֵּ֥ית 6:חֹרֹ֖ן 7:תַּחְתּֽוֹן׃
+EN: So Solomon rebuilt Gezer, Lower Beth-horon,
+g 0 = So + rebuilt
+g 1 = Solomon
+g 3 = Gezer
+g 5 6 = Beth-horon
+g 7 = Lower
+s 2 = Direct-object marker without separate English wording.
+s 4 = A comma replaces the coordinating marker between the first two sites.
+
+@ 9:18
+HE: וְאֶֽת־בַּעֲלָ֛ת וְאֶת־תמר בַּמִּדְבָּ֖ר בָּאָֽרֶץ׃
+TOK: 0:וְאֶֽת־ 1:בַּעֲלָ֛ת 2:וְאֶת־ 3:תמר 4:בַּמִּדְבָּ֖ר 5:בָּאָֽרֶץ׃
+EN: Baalath, and Tamar in the Wilderness of Judah,
+g 1 = Baalath
+g 2 = and
+g 4 = in the Wilderness
+g 3 = Tamar // The BSB follows written תמר; the alternative qere is תַּדְמֹר.
+s 0 = The English continues an existing list without the first conjunction of this verse.
+s 5 = The Hebrew unspecified in the land has no separate English phrase.
+t of Judah = English identifies the wilderness through a geographic name not present in this Hebrew verse.
+
+@ 9:19
+HE: וְאֵ֨ת כָּל־עָרֵ֤י הַֽמִּסְכְּנוֹת֙ אֲשֶׁ֣ר הָי֣וּ לִשְׁלֹמֹ֔ה וְאֵת֙ עָרֵ֣י הָרֶ֔כֶב וְאֵ֖ת עָרֵ֣י הַפָּרָשִׁ֑ים וְאֵ֣ת׀ חֵ֣שֶׁק שְׁלֹמֹ֗ה אֲשֶׁ֤ר חָשַׁק֙ לִבְנ֤וֹת בִּירוּשָׁלִַ֙ם֙ וּבַלְּבָנ֔וֹן וּבְכֹ֖ל אֶ֥רֶץ מֶמְשַׁלְתּֽוֹ׃
+TOK: 0:וְאֵ֨ת 1:כָּל־ 2:עָרֵ֤י 3:הַֽמִּסְכְּנוֹת֙ 4:אֲשֶׁ֣ר 5:הָי֣וּ 6:לִשְׁלֹמֹ֔ה 7:וְאֵת֙ 8:עָרֵ֣י 9:הָרֶ֔כֶב 10:וְאֵ֖ת 11:עָרֵ֣י 12:הַפָּרָשִׁ֑ים 13:וְאֵ֣ת׀ 14:חֵ֣שֶׁק 15:שְׁלֹמֹ֗ה 16:אֲשֶׁ֤ר 17:חָשַׁק֙ 18:לִבְנ֤וֹת 19:בִּירוּשָׁלִַ֙ם֙ 20:וּבַלְּבָנ֔וֹן 21:וּבְכֹ֖ל 22:אֶ֥רֶץ 23:מֶמְשַׁלְתּֽוֹ׃
+EN: as#0 well as#1 all the#0 store cities that Solomon had for his#0 chariots and#0 horses—whatever he desired to build in Jerusalem, Lebanon, and#1 throughout the#1 land of his#1 dominion.
+g 2 = cities
+g 3 = the#0 store
+g 4 = that
+g 5 = had
+g 6 = Solomon
+g 15 = he
+g 16 = whatever
+g 18 = to build
+g 19 = in Jerusalem
+g 20 = Lebanon
+g 21 = and#1 throughout
+g 22 = the#1 land
+g 23 = of his dominion
+g 0 = as#0 well as
+g 1 = all
+g 8 = for
+g 9 = chariots
+g 10 = and#0
+g 12 = horses
+g 17 = desired
+s 7 11 13 = The BSB condenses the construction list without separate English wording for these coordinators and the repeated city noun.
+s 14 = The repeated noun of desire is implicit in the following verb.
+t his#0 = English supplies the royal possessor of the chariots and horses.
+
+@ 9:20
+HE: כָּל־הָ֠עָם הַנּוֹתָ֨ר מִן־הָאֱמֹרִ֜י הַחִתִּ֤י הַפְּרִזִּי֙ הַחִוִּ֣י וְהַיְבוּסִ֔י אֲשֶׁ֛ר לֹֽא־מִבְּנֵ֥י יִשְׂרָאֵ֖ל הֵֽמָּה׃
+TOK: 0:כָּל־ 1:הָ֠עָם 2:הַנּוֹתָ֨ר 3:מִן־ 4:הָאֱמֹרִ֜י 5:הַחִתִּ֤י 6:הַפְּרִזִּי֙ 7:הַחִוִּ֣י 8:וְהַיְבוּסִ֔י 9:אֲשֶׁ֛ר 10:לֹֽא־ 11:מִבְּנֵ֥י 12:יִשְׂרָאֵ֖ל 13:הֵֽמָּה׃
+EN: As for all the#0 people#0 who#0 remained of the#1 Amorites, Hittites, Perizzites, Hivites, and Jebusites (the#2 people#1 who#1 were not Israelites)—
+g 1 = the#0 people
+g 2 = who#0 remained
+g 3 = of
+g 4 = the#1 Amorites
+g 5 = Hittites
+g 6 = Perizzites
+g 7 = Hivites
+g 8 = and Jebusites
+g 10 = not
+g 0 = all
+g 9 = who#1
+g 11 12 = Israelites
+s 13 = The emphatic pronoun is implicit in the relative clause.
+t As for = English presents the survivors as the topic.
+t the#2 people = English restates the subject in the parenthetical identification.
+t were = English supplies a copula before not Israelites.
+
+@ 9:21
+HE: בְּנֵיהֶ֗ם אֲשֶׁ֨ר נֹתְר֤וּ אַחֲרֵיהֶם֙ בָּאָ֔רֶץ אֲשֶׁ֧ר לֹֽא־יָכְל֛וּ בְּנֵ֥י יִשְׂרָאֵ֖ל לְהַֽחֲרִימָ֑ם וַיַּעֲלֵ֤ם שְׁלֹמֹה֙ לְמַס־עֹבֵ֔ד עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:בְּנֵיהֶ֗ם 1:אֲשֶׁ֨ר 2:נֹתְר֤וּ 3:אַחֲרֵיהֶם֙ 4:בָּאָ֔רֶץ 5:אֲשֶׁ֧ר 6:לֹֽא־ 7:יָכְל֛וּ 8:בְּנֵ֥י 9:יִשְׂרָאֵ֖ל 10:לְהַֽחֲרִימָ֑ם 11:וַיַּעֲלֵ֤ם 12:שְׁלֹמֹה֙ 13:לְמַס־ 14:עֹבֵ֔ד 15:עַ֖ד 16:הַיּ֥וֹם 17:הַזֶּֽה׃
+EN: their descendants who remained in the#0 land, those whom the#1 Israelites were unable to#0 devote to#1 destruction—Solomon conscripted these people to#2 be forced laborers, as they are to#3 this day.
+g 0 = their descendants
+g 1 = who
+g 2 = remained
+g 4 = in the land
+g 5 = those whom
+g 10 = to#0 devote to destruction
+g 11 = conscripted these people
+g 12 = Solomon
+g 13 = to#2 be forced
+g 14 = laborers
+g 16 = day
+g 17 = this
+g 6 7 = were unable
+g 8 9 = the#1 Israelites
+g 15 = to#3
+s 3 = After them is implicit in the description of the descendants who remained.
+t as they are = English supplies a clause describing the continuation of their status.
+
+@ 9:22
+HE: וּמִבְּנֵי֙ יִשְׂרָאֵ֔ל לֹֽא־נָתַ֥ן שְׁלֹמֹ֖ה עָ֑בֶד כִּי־הֵ֞ם אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וַעֲבָדָיו֙ וְשָׂרָ֣יו וְשָׁלִשָׁ֔יו וְשָׂרֵ֥י רִכְבּ֖וֹ וּפָרָשָֽׁיו׃
+TOK: 0:וּמִבְּנֵי֙ 1:יִשְׂרָאֵ֔ל 2:לֹֽא־ 3:נָתַ֥ן 4:שְׁלֹמֹ֖ה 5:עָ֑בֶד 6:כִּי־ 7:הֵ֞ם 8:אַנְשֵׁ֣י 9:הַמִּלְחָמָ֗ה 10:וַעֲבָדָיו֙ 11:וְשָׂרָ֣יו 12:וְשָׁלִשָׁ֔יו 13:וְשָׂרֵ֥י 14:רִכְבּ֖וֹ 15:וּפָרָשָֽׁיו׃
+EN: But Solomon did not consign any of#0 the#0 Israelites to slavery, because they were his#0 men of#1 war, his#1 servants, his#2 officers, his#3 captains, and#0 the#1 commanders of#2 his#4 chariots and#1 cavalry.
+g 0 1 = But + any of the Israelites
+g 4 = Solomon
+g 5 = to slavery
+g 6 = because
+g 7 = they
+g 9 = of#1 war
+g 10 = his#1 servants
+g 11 = his#2 officers
+g 12 = his#3 captains
+g 13 = and#0 the commanders
+g 14 = of#2 his chariots
+g 15 = and#1 cavalry
+g 2 = not
+g 3 = did + consign
+g 8 = men
+t his#0 = English supplies the king's relationship to the men of war.
+t were = English supplies a copula connecting the men and their roles.
+
+@ 9:23
+HE: אֵ֣לֶּה׀ שָׂרֵ֣י הַנִצָּבִ֗ים אֲשֶׁ֤ר עַל־הַמְּלָאכָה֙ לִשְׁלֹמֹ֔ה חֲמִשִּׁ֖ים וַחֲמֵ֣שׁ מֵא֑וֹת הָרֹדִ֣ים בָּעָ֔ם הָעֹשִׂ֖ים בַּמְּלָאכָֽה׃
+TOK: 0:אֵ֣לֶּה׀ 1:שָׂרֵ֣י 2:הַנִצָּבִ֗ים 3:אֲשֶׁ֤ר 4:עַל־ 5:הַמְּלָאכָה֙ 6:לִשְׁלֹמֹ֔ה 7:חֲמִשִּׁ֖ים 8:וַחֲמֵ֣שׁ 9:מֵא֑וֹת 10:הָרֹדִ֣ים 11:בָּעָ֔ם 12:הָעֹשִׂ֖ים 13:בַּמְּלָאכָֽה׃
+EN: They were also the#0 chief officers over#0 Solomon’s projects: 550 supervisors over#1 the#1 people who did the#2 work.
+g 0 = They
+g 1 = the#0 chief
+g 2 = officers
+g 4 = over#0
+g 5 = projects
+g 6 = Solomon’s
+g 12 = who did
+g 13 = the#2 work
+g 7 8 9 = 550
+g 10 = supervisors
+g 11 = over#1 the people
+s 3 = The BSB states the appointment as a phrase without the relative particle.
+t were also = English supplies a copula and connector after the demonstrative subject.
+
+@ 9:24
+HE: אַ֣ךְ בַּת־פַּרְעֹ֗ה עָֽלְתָה֙ מֵעִ֣יר דָּוִ֔ד אֶל־בֵּיתָ֖הּ אֲשֶׁ֣ר בָּֽנָה־לָ֑הּ אָ֖ז בָּנָ֥ה אֶת־הַמִּלּֽוֹא׃
+TOK: 0:אַ֣ךְ 1:בַּת־ 2:פַּרְעֹ֗ה 3:עָֽלְתָה֙ 4:מֵעִ֣יר 5:דָּוִ֔ד 6:אֶל־ 7:בֵּיתָ֖הּ 8:אֲשֶׁ֣ר 9:בָּֽנָה־ 10:לָ֑הּ 11:אָ֖ז 12:בָּנָ֥ה 13:אֶת־ 14:הַמִּלּֽוֹא׃
+EN: As soon as Pharaoh’s daughter had#0 come up from the#0 City of David to the#1 palace that Solomon had#1 built#0 for her, he built#1 the#2 supporting terraces.
+g 0 = As soon as
+g 1 = daughter
+g 2 = Pharaoh’s
+g 3 = had#0 come up
+g 4 = from the City
+g 5 = of David
+g 6 = to
+g 7 = the#1 palace
+g 8 = that
+g 9 = had#1 built
+g 10 = for her
+g 14 = the#2 supporting terraces
+g 12 = he built
+s 11 = The BSB states the temporal relationship with as soon as in the opening clause.
+s 13 = Direct-object marker without separate English wording.
+t Solomon = English supplies the builder's name in the first building clause.
+
+@ 9:25
+HE: וְהֶעֱלָ֣ה שְׁלֹמֹ֡ה שָׁלֹשׁ֩ פְּעָמִ֨ים בַּשָּׁנָ֜ה עֹל֣וֹת וּשְׁלָמִ֗ים עַל־הַמִּזְבֵּ֙חַ֙ אֲשֶׁ֣ר בָּנָ֣ה לַיהוָ֔ה וְהַקְטֵ֣יר אִתּ֔וֹ אֲשֶׁ֖ר לִפְנֵ֣י יְהוָ֑ה וְשִׁלַּ֖ם אֶת־הַבָּֽיִת׃
+TOK: 0:וְהֶעֱלָ֣ה 1:שְׁלֹמֹ֡ה 2:שָׁלֹשׁ֩ 3:פְּעָמִ֨ים 4:בַּשָּׁנָ֜ה 5:עֹל֣וֹת 6:וּשְׁלָמִ֗ים 7:עַל־ 8:הַמִּזְבֵּ֙חַ֙ 9:אֲשֶׁ֣ר 10:בָּנָ֣ה 11:לַיהוָ֔ה 12:וְהַקְטֵ֣יר 13:אִתּ֔וֹ 14:אֲשֶׁ֖ר 15:לִפְנֵ֣י 16:יְהוָ֑ה 17:וְשִׁלַּ֖ם 18:אֶת־ 19:הַבָּֽיִת׃
+EN: Three times a year Solomon offered burnt offerings#0 and peace offerings#1 on the#0 altar he#0 had built for the#1 LORD#0, burning incense with them before the#2 LORD#1. So he#1 completed the#3 temple.
+g 0 = offered
+g 1 = Solomon
+g 2 = Three
+g 3 = times
+g 4 = a year
+g 5 = burnt offerings
+g 6 = and peace offerings
+g 7 = on
+g 8 = the#0 altar
+g 10 = he#0 had built
+g 11 = for the LORD
+g 12 = burning incense
+g 15 = before
+g 16 = the#2 LORD
+g 17 = So he completed
+g 19 = the#3 temple
+g 13 = with them // The BSB uses a plural reference with the Hebrew comitative's singular suffix.
+s 9 14 = Relative particles without separate wording in the BSB clauses.
+s 18 = Direct-object marker without separate English wording.
+
+@ 9:26
+HE: וָאֳנִ֡י עָשָׂה֩ הַמֶּ֨לֶךְ שְׁלֹמֹ֜ה בְּעֶצְיֽוֹן־גֶּ֨בֶר אֲשֶׁ֧ר אֶת־אֵל֛וֹת עַל־שְׂפַ֥ת יַם־ס֖וּף בְּאֶ֥רֶץ אֱדֽוֹם׃
+TOK: 0:וָאֳנִ֡י 1:עָשָׂה֩ 2:הַמֶּ֨לֶךְ 3:שְׁלֹמֹ֜ה 4:בְּעֶצְיֽוֹן־ 5:גֶּ֨בֶר 6:אֲשֶׁ֧ר 7:אֶת־ 8:אֵל֛וֹת 9:עַל־ 10:שְׂפַ֥ת 11:יַם־ 12:ס֖וּף 13:בְּאֶ֥רֶץ 14:אֱדֽוֹם׃
+EN: King Solomon also assembled a fleet of#0 ships at Ezion-geber, which is near Eloth in Edom, on the#0 shore of#1 the#1 Red Sea.
+g 2 = King
+g 3 = Solomon
+g 4 5 = at Ezion-geber
+g 6 = which
+g 8 = Eloth
+g 9 = on
+g 10 = the#0 shore
+g 0 = also + a fleet of ships
+g 1 = assembled
+g 7 = near
+g 11 12 = of#1 the Red Sea
+g 13 14 = in Edom
+t is = English supplies a copula in the location clause.
+
+@ 9:27
+HE: וַיִּשְׁלַ֨ח חִירָ֤ם בָּֽאֳנִי֙ אֶת־עֲבָדָ֔יו אַנְשֵׁ֣י אֳנִיּ֔וֹת יֹדְעֵ֖י הַיָּ֑ם עִ֖ם עַבְדֵ֥י שְׁלֹמֹֽה׃
+TOK: 0:וַיִּשְׁלַ֨ח 1:חִירָ֤ם 2:בָּֽאֳנִי֙ 3:אֶת־ 4:עֲבָדָ֔יו 5:אַנְשֵׁ֣י 6:אֳנִיּ֔וֹת 7:יֹדְעֵ֖י 8:הַיָּ֑ם 9:עִ֖ם 10:עַבְדֵ֥י 11:שְׁלֹמֹֽה׃
+EN: And Hiram sent his servants#0, men who knew the#0 sea, to serve in the#1 fleet with Solomon’s servants#1.
+g 0 = And + sent
+g 1 = Hiram
+g 2 = in the fleet
+g 4 = his servants
+g 7 = who knew
+g 8 = the#0 sea
+g 9 = with
+g 10 = servants#1
+g 11 = Solomon’s
+g 5 = men
+s 3 = Direct-object marker without separate English wording.
+s 6 = The BSB expresses the men's association with ships through the context, rather than describing them as men of ships.
+t to serve = English supplies the purpose of Hiram's sending his servants.
+
+@ 9:28
+HE: וַיָּבֹ֣אוּ אוֹפִ֔ירָה וַיִּקְח֤וּ מִשָּׁם֙ זָהָ֔ב אַרְבַּע־מֵא֥וֹת וְעֶשְׂרִ֖ים כִּכָּ֑ר וַיָּבִ֖אוּ אֶל־הַמֶּ֥לֶךְ שְׁלֹמֹֽה׃
+TOK: 0:וַיָּבֹ֣אוּ 1:אוֹפִ֔ירָה 2:וַיִּקְח֤וּ 3:מִשָּׁם֙ 4:זָהָ֔ב 5:אַרְבַּע־ 6:מֵא֥וֹת 7:וְעֶשְׂרִ֖ים 8:כִּכָּ֑ר 9:וַיָּבִ֖אוּ 10:אֶל־ 11:הַמֶּ֥לֶךְ 12:שְׁלֹמֹֽה׃
+EN: They sailed to#0 Ophir and#0 imported gold from there—420 talents—and#1 delivered it to#1 Solomon.
+g 0 = They sailed
+g 1 = to#0 Ophir
+g 2 = and#0 imported
+g 3 = from there
+g 4 = gold
+g 8 = talents
+g 9 = and#1 delivered
+g 12 = Solomon
+g 5 6 7 = 420
+g 10 = to#1
+s 11 = The BSB omits Solomon's royal title at the end of the verse.
+t it = English resumes the gold as the object of delivered.

@@ -1,0 +1,868 @@
+# Old Testament BSB review: 2 Samuel 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וַתְּהִ֤י הַמִּלְחָמָה֙ אֲרֻכָּ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְדָוִד֙ הֹלֵ֣ךְ וְחָזֵ֔ק וּבֵ֥ית שָׁא֖וּל הֹלְכִ֥ים וְדַלִּֽים׃
+TOK: 0:וַתְּהִ֤י 1:הַמִּלְחָמָה֙ 2:אֲרֻכָּ֔ה 3:בֵּ֚ין 4:בֵּ֣ית 5:שָׁא֔וּל 6:וּבֵ֖ין 7:בֵּ֣ית 8:דָּוִ֑ד 9:וְדָוִד֙ 10:הֹלֵ֣ךְ 11:וְחָזֵ֔ק 12:וּבֵ֥ית 13:שָׁא֖וּל 14:הֹלְכִ֥ים 15:וְדַלִּֽים׃
+EN: Now the#0 war between the#1 house#0 of#0 Saul#0 and#0 the#2 house#1 of#1 David#0 was protracted. And David#1 grew#0 stronger#0 and#1 stronger#1, while the#3 house#2 of#2 Saul#1 grew#1 weaker#0 and#2 weaker#1.
+g 2 = protracted
+g 3 = between
+g 4 = the#1 house
+g 5 = of#0 Saul
+g 6 = and#0
+g 7 = the#2 house
+g 8 = of#1 David
+g 9 = And David
+g 10 = grew#0
+g 12 = while the house
+g 13 = of#2 Saul
+g 14 = grew#1
+g 0 = Now + was
+g 1 = the#0 war
+g 11 = stronger#0 and stronger
+g 15 = weaker#0 and weaker
+
+@ 3:2
+HE: וילדו לְדָוִ֛ד בָּנִ֖ים בְּחֶבְר֑וֹן וַיְהִ֤י בְכוֹרוֹ֙ אַמְנ֔וֹן לַאֲחִינֹ֖עַם הַיִּזְרְעֵאלִֽת׃
+TOK: 0:וילדו 1:לְדָוִ֛ד 2:בָּנִ֖ים 3:בְּחֶבְר֑וֹן 4:וַיְהִ֤י 5:בְכוֹרוֹ֙ 6:אַמְנ֔וֹן 7:לַאֲחִינֹ֖עַם 8:הַיִּזְרְעֵאלִֽת׃
+EN: And sons were born to David in Hebron:  His firstborn was Amnon, by Ahinoam of Jezreel;
+g 0 = And + were born
+g 1 = to David
+g 2 = sons
+g 3 = in Hebron
+g 4 = was
+g 5 = His firstborn
+g 6 = Amnon
+g 7 = by Ahinoam
+g 8 = of Jezreel
+
+@ 3:3
+HE: וּמִשְׁנֵ֣הוּ כִלְאָ֔ב לאביגל אֵ֖שֶׁת נָבָ֣ל הַֽכַּרְמְלִ֑י וְהַשְּׁלִשִׁי֙ אַבְשָׁל֣וֹם בֶּֽן־מַעֲכָ֔ה בַּת־תַּלְמַ֖י מֶ֥לֶךְ גְּשֽׁוּר׃
+TOK: 0:וּמִשְׁנֵ֣הוּ 1:כִלְאָ֔ב 2:לאביגל 3:אֵ֖שֶׁת 4:נָבָ֣ל 5:הַֽכַּרְמְלִ֑י 6:וְהַשְּׁלִשִׁי֙ 7:אַבְשָׁל֣וֹם 8:בֶּֽן־ 9:מַעֲכָ֔ה 10:בַּת־ 11:תַּלְמַ֖י 12:מֶ֥לֶךְ 13:גְּשֽׁוּר׃
+EN: his#0 second was#0 Chileab, by Abigail the#0 widow of#0 Nabal of#1 Carmel;   his#1 third was#1 Absalom, the#1 son of#2 Maacah daughter of#3 King Talmai of#4 Geshur;
+g 0 = his#0 second
+g 1 = Chileab
+g 2 = by Abigail
+g 3 = the#0 widow
+g 4 = of#0 Nabal
+g 5 = of#1 Carmel
+g 7 = Absalom
+g 8 = the#1 son
+g 9 = of#2 Maacah
+g 10 = daughter
+g 13 = of#4 Geshur
+g 6 = third
+g 11 = of#3 + Talmai
+g 12 = King
+t his#1 = English supplies the possessive before the second ordinal.
+t was#0 = English supplies the copula of the second-son clause.
+t was#1 = English supplies the copula of the third-son clause.
+
+@ 3:4
+HE: וְהָרְבִיעִ֖י אֲדֹנִיָּ֣ה בֶן־חַגִּ֑ית וְהַחֲמִישִׁ֖י שְׁפַטְיָ֥ה בֶן־אֲבִיטָֽל׃
+TOK: 0:וְהָרְבִיעִ֖י 1:אֲדֹנִיָּ֣ה 2:בֶן־ 3:חַגִּ֑ית 4:וְהַחֲמִישִׁ֖י 5:שְׁפַטְיָ֥ה 6:בֶן־ 7:אֲבִיטָֽל׃
+EN: his#0 fourth was#0 Adonijah, the#0 son#0 of#0 Haggith;   his#1 fifth was#1 Shephatiah, the#1 son#1 of#1 Abital;
+g 1 = Adonijah
+g 2 = the#0 son
+g 3 = of#0 Haggith
+g 5 = Shephatiah
+g 6 = the#1 son
+g 7 = of#1 Abital
+g 0 = fourth
+g 4 = fifth
+t his#0 = English supplies the possessive with the fourth ordinal.
+t his#1 = English supplies the possessive with the fifth ordinal.
+t was#0 = English supplies the copula of the fourth-son clause.
+t was#1 = English supplies the copula of the fifth-son clause.
+
+@ 3:5
+HE: וְהַשִׁשִּׁי יִתְרְעָ֔ם לְעֶגְלָ֖ה אֵ֣שֶׁת דָּוִ֑ד אֵ֛לֶּה יֻלְּד֥וּ לְדָוִ֖ד בְּחֶבְרֽוֹן׃
+TOK: 0:וְהַשִׁשִּׁי 1:יִתְרְעָ֔ם 2:לְעֶגְלָ֖ה 3:אֵ֣שֶׁת 4:דָּוִ֑ד 5:אֵ֛לֶּה 6:יֻלְּד֥וּ 7:לְדָוִ֖ד 8:בְּחֶבְרֽוֹן׃
+EN: and his sixth was Ithream, by David’s wife Eglah.   These sons were born to David in Hebron.
+g 1 = Ithream
+g 3 = wife
+g 5 = These sons
+g 6 = were born
+g 7 = to David
+g 8 = in Hebron
+g 0 = and + sixth
+g 2 = by + Eglah
+g 4 = David’s
+t his = English supplies the possessive with the ordinal.
+t was = English supplies the copula of the sixth-son clause.
+
+@ 3:6
+HE: וַיְהִ֗י בִּֽהְיוֹת֙ הַמִּלְחָמָ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְאַבְנֵ֛ר הָיָ֥ה מִתְחַזֵּ֖ק בְּבֵ֥ית שָׁאֽוּל׃
+TOK: 0:וַיְהִ֗י 1:בִּֽהְיוֹת֙ 2:הַמִּלְחָמָ֔ה 3:בֵּ֚ין 4:בֵּ֣ית 5:שָׁא֔וּל 6:וּבֵ֖ין 7:בֵּ֣ית 8:דָּוִ֑ד 9:וְאַבְנֵ֛ר 10:הָיָ֥ה 11:מִתְחַזֵּ֖ק 12:בְּבֵ֥ית 13:שָׁאֽוּל׃
+EN: During the#0 war between the#1 house#0 of#0 Saul#0 and the#2 house#1 of#1 David, Abner had continued to strengthen his position in the#3 house#2 of#2 Saul#1.
+g 0 1 = During
+g 2 = the#0 war
+g 3 = between
+g 4 = the#1 house
+g 5 = of#0 Saul
+g 6 = and
+g 7 = the#2 house
+g 8 = of#1 David
+g 9 = Abner
+g 12 = in the house
+g 13 = of#2 Saul
+g 10 = had continued
+g 11 = to strengthen
+t his position = English specifies what Abner strengthened.
+
+@ 3:7
+HE: וּלְשָׁא֣וּל פִּלֶ֔גֶשׁ וּשְׁמָ֖הּ רִצְפָּ֣ה בַת־אַיָּ֑ה וַיֹּ֙אמֶר֙ אֶל־אַבְנֵ֔ר מַדּ֥וּעַ בָּ֖אתָה אֶל־פִּילֶ֥גֶשׁ אָבִֽי׃
+TOK: 0:וּלְשָׁא֣וּל 1:פִּלֶ֔גֶשׁ 2:וּשְׁמָ֖הּ 3:רִצְפָּ֣ה 4:בַת־ 5:אַיָּ֑ה 6:וַיֹּ֙אמֶר֙ 7:אֶל־ 8:אַבְנֵ֔ר 9:מַדּ֥וּעַ 10:בָּ֖אתָה 11:אֶל־ 12:פִּילֶ֥גֶשׁ 13:אָבִֽי׃
+EN: Meanwhile, Saul had a concubine#0 named Rizpah, the daughter of Aiah. So Ish-bosheth questioned Abner, “Why did you sleep with my father’s concubine#1?”
+g 2 = named
+g 3 = Rizpah
+g 4 = the daughter
+g 5 = of Aiah
+g 8 = Abner
+g 9 = Why
+g 12 = concubine#1
+g 13 = my father’s
+g 0 = Meanwhile, Saul had
+g 1 = a concubine
+g 6 = So + questioned
+g 10 = did you sleep
+g 11 = with
+s 7 = English questioned takes the addressee directly.
+t Ish-bosheth = English supplies the speaker's name.
+
+@ 3:8
+HE: וַיִּחַר֩ לְאַבְנֵ֨ר מְאֹ֜ד עַל־דִּבְרֵ֣י אִֽישׁ־בֹּ֗שֶׁת וַיֹּ֙אמֶר֙ הֲרֹ֨אשׁ כֶּ֥לֶב אָנֹ֘כִי֮ אֲשֶׁ֣ר לִֽיהוּדָה֒ הַיּ֨וֹם אֶֽעֱשֶׂה־חֶ֜סֶד עִם־בֵּ֣ית׀ שָׁא֣וּל אָבִ֗יךָ אֶל־אֶחָיו֙ וְאֶל־מֵ֣רֵעֵ֔הוּ וְלֹ֥א הִמְצִיתִ֖ךָ בְּיַד־דָּוִ֑ד וַתִּפְקֹ֥ד עָלַ֛י עֲוֺ֥ן הָאִשָּׁ֖ה הַיּֽוֹם׃
+TOK: 0:וַיִּחַר֩ 1:לְאַבְנֵ֨ר 2:מְאֹ֜ד 3:עַל־ 4:דִּבְרֵ֣י 5:אִֽישׁ־ 6:בֹּ֗שֶׁת 7:וַיֹּ֙אמֶר֙ 8:הֲרֹ֨אשׁ 9:כֶּ֥לֶב 10:אָנֹ֘כִי֮ 11:אֲשֶׁ֣ר 12:לִֽיהוּדָה֒ 13:הַיּ֨וֹם 14:אֶֽעֱשֶׂה־ 15:חֶ֜סֶד 16:עִם־ 17:בֵּ֣ית׀ 18:שָׁא֣וּל 19:אָבִ֗יךָ 20:אֶל־ 21:אֶחָיו֙ 22:וְאֶל־ 23:מֵ֣רֵעֵ֔הוּ 24:וְלֹ֥א 25:הִמְצִיתִ֖ךָ 26:בְּיַד־ 27:דָּוִ֑ד 28:וַתִּפְקֹ֥ד 29:עָלַ֛י 30:עֲוֺ֥ן 31:הָאִשָּׁ֖ה 32:הַיּֽוֹם׃
+EN: Abner was furious over Ish-bosheth’s accusation. “Am I#0 the#0 head of#0 a dog that belongs to#0 Judah?” he asked. “All this#0 time I#1 have#0 been loyal to#1 the#1 house of#1 your father Saul, to#2 his#0 brothers, and to#3 his#1 friends. I#2 have#1 not delivered you#0 into the#2 hand of#2 David, but now you#1 accuse me of#3 wrongdoing with this#1 woman!
+g 1 = Abner
+g 3 = over
+g 4 = accusation
+g 5 6 = Ish-bosheth’s
+g 7 = he asked
+g 8 = the#0 head
+g 9 = of#0 a dog
+g 10 = I#0
+g 11 = that
+g 13 = All this time
+g 14 15 = I#1 have been loyal
+g 16 = to#1
+g 17 = the#1 house
+g 18 = Saul
+g 19 = of#1 your father
+g 20 = to#2
+g 21 = his#0 brothers
+g 22 = and to
+g 23 = his#1 friends
+g 26 = into the hand
+g 27 = of#2 David
+g 29 = me
+g 30 = of#3 wrongdoing
+g 0 2 = was furious
+g 12 = to#0 Judah
+g 24 = not
+g 25 = I#2 have + delivered you
+g 28 = but + you#1 accuse
+g 31 = with + woman
+g 32 = now
+t Am = English supplies the copula of the rhetorical question.
+t belongs = English supplies a finite verb for the relation to Judah.
+t this#1 = English supplies the demonstrative before the woman.
+
+@ 3:9
+HE: כֹּֽה־יַעֲשֶׂ֤ה אֱלֹהִים֙ לְאַבְנֵ֔ר וְכֹ֖ה יֹסִ֣יף ל֑וֹ כִּ֗י כַּאֲשֶׁ֨ר נִשְׁבַּ֤ע יְהוָה֙ לְדָוִ֔ד כִּֽי־כֵ֖ן אֶֽעֶשֶׂה־לּֽוֹ׃
+TOK: 0:כֹּֽה־ 1:יַעֲשֶׂ֤ה 2:אֱלֹהִים֙ 3:לְאַבְנֵ֔ר 4:וְכֹ֖ה 5:יֹסִ֣יף 6:ל֑וֹ 7:כִּ֗י 8:כַּאֲשֶׁ֨ר 9:נִשְׁבַּ֤ע 10:יְהוָה֙ 11:לְדָוִ֔ד 12:כִּֽי־ 13:כֵ֖ן 14:אֶֽעֶשֶׂה־ 15:לּֽוֹ׃
+EN: May God punish Abner, and ever so severely, if I do#0 not do#1 for David what the LORD has sworn to him:
+g 3 = Abner
+g 4 = and ever so
+g 5 = severely
+g 7 = if
+g 8 = what
+g 10 = the LORD
+g 0 1 = May + punish
+g 2 = God
+g 9 = has sworn
+g 11 = to him // English uses a pronoun for the named recipient of the oath.
+g 14 = I + do#1
+g 15 = for
+s 6 = The repeated recipient of the curse is implicit.
+s 12 13 = English uses the stated preceding content as the object of do.
+t David = English supplies the name of the beneficiary referred to by the Hebrew suffix.
+t do not = English casts the emphatic content of the oath as a negative condition.
+
+@ 3:10
+HE: לְהַֽעֲבִ֥יר הַמַּמְלָכָ֖ה מִבֵּ֣ית שָׁא֑וּל וּלְהָקִ֞ים אֶת־כִּסֵּ֣א דָוִ֗ד עַל־יִשְׂרָאֵל֙ וְעַל־יְהוּדָ֔ה מִדָּ֖ן וְעַד־בְּאֵ֥ר שָֽׁבַע׃
+TOK: 0:לְהַֽעֲבִ֥יר 1:הַמַּמְלָכָ֖ה 2:מִבֵּ֣ית 3:שָׁא֑וּל 4:וּלְהָקִ֞ים 5:אֶת־ 6:כִּסֵּ֣א 7:דָוִ֗ד 8:עַל־ 9:יִשְׂרָאֵל֙ 10:וְעַל־ 11:יְהוּדָ֔ה 12:מִדָּ֖ן 13:וְעַד־ 14:בְּאֵ֥ר 15:שָֽׁבַע׃
+EN: to#0 transfer the#0 kingdom from#0 the#1 house of#0 Saul and#0 to#1 establish the#2 throne of#1 David over Israel and#1 Judah, from#1 Dan to#2 Beersheba.”
+g 0 = to#0 transfer
+g 1 = the#0 kingdom
+g 2 = from#0 the house
+g 3 = of#0 Saul
+g 4 = and#0 to establish
+g 6 = the#2 throne
+g 7 = of#1 David
+g 8 = over
+g 9 = Israel
+g 10 = and#1
+g 11 = Judah
+g 12 = from#1 Dan
+g 13 = to#2
+g 14 15 = Beersheba
+s 5 = The direct-object marker has no separate English word.
+
+@ 3:11
+HE: וְלֹֽא־יָכֹ֣ל ע֔וֹד לְהָשִׁ֥יב אֶת־אַבְנֵ֖ר דָּבָ֑ר מִיִּרְאָת֖וֹ אֹתֽוֹ׃
+TOK: 0:וְלֹֽא־ 1:יָכֹ֣ל 2:ע֔וֹד 3:לְהָשִׁ֥יב 4:אֶת־ 5:אַבְנֵ֖ר 6:דָּבָ֑ר 7:מִיִּרְאָת֖וֹ 8:אֹתֽוֹ׃
+EN: And for fear of Abner, Ish-bosheth did not dare to#0 say another word to#1 him.
+g 8 = of Abner
+g 0 = And + not
+g 1 = did + dare
+g 2 = another
+g 3 = to#0 say + to#1
+g 5 = him
+g 6 = word
+g 7 = for fear
+s 4 = The direct-object marker has no separate English word.
+t Ish-bosheth = English supplies the subject's name from context.
+
+@ 3:12
+HE: וַיִּשְׁלַח֩ אַבְנֵ֨ר מַלְאָכִ֧ים׀ אֶל־דָּוִ֛ד תחתו לֵאמֹ֖ר לְמִי־אָ֑רֶץ לֵאמֹ֗ר כָּרְתָ֤ה בְרִֽיתְךָ֙ אִתִּ֔י וְהִנֵּה֙ יָדִ֣י עִמָּ֔ךְ לְהָסֵ֥ב אֵלֶ֖יךָ אֶת־כָּל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּשְׁלַח֩ 1:אַבְנֵ֨ר 2:מַלְאָכִ֧ים׀ 3:אֶל־ 4:דָּוִ֛ד 5:תחתו 6:לֵאמֹ֖ר 7:לְמִי־ 8:אָ֑רֶץ 9:לֵאמֹ֗ר 10:כָּרְתָ֤ה 11:בְרִֽיתְךָ֙ 12:אִתִּ֔י 13:וְהִנֵּה֙ 14:יָדִ֣י 15:עִמָּ֔ךְ 16:לְהָסֵ֥ב 17:אֵלֶ֖יךָ 18:אֶת־ 19:כָּל־ 20:יִשְׂרָאֵֽל׃
+EN: Then Abner sent messengers in his place to#0 say to#1 David, “To whom does the land belong? Make your covenant with#0 me, and surely my hand will be with#1 you#0 to#2 bring all Israel over to#3 you#1.”
+g 0 = Then + sent
+g 1 = Abner
+g 2 = messengers
+g 3 = to#1
+g 4 = David
+g 6 = to#0 say
+g 7 = To whom
+g 8 = the land
+g 10 = Make
+g 11 = your covenant
+g 12 = with#0 me
+g 13 = and surely
+g 14 = my hand
+g 15 = with#1 you
+g 19 = all
+g 20 = Israel
+g 5 = in his place
+g 16 = to#2 bring + over
+g 17 = to#3 you
+s 9 = English leaves the second speech introduction implicit before Make.
+s 18 = The direct-object marker has no separate English word.
+t does = English supplies a verb auxiliary for the question.
+t belong = English supplies a predicate for the possession question.
+t will be = English supplies a copula for the pledge of support.
+
+@ 3:13
+HE: וַיֹּ֣אמֶר ט֔וֹב אֲנִ֕י אֶכְרֹ֥ת אִתְּךָ֖ בְּרִ֑ית אַ֣ךְ דָּבָ֣ר אֶחָ֡ד אָנֹכִי֩ שֹׁאֵ֨ל מֵאִתְּךָ֤ לֵאמֹר֙ לֹא־תִרְאֶ֣ה אֶת־פָּנַ֔י כִּ֣י׀ אִם־לִפְנֵ֣י הֱבִיאֲךָ֗ אֵ֚ת מִיכַ֣ל בַּת־שָׁא֔וּל בְּבֹאֲךָ֖ לִרְא֥וֹת אֶת־פָּנָֽי׃
+TOK: 0:וַיֹּ֣אמֶר 1:ט֔וֹב 2:אֲנִ֕י 3:אֶכְרֹ֥ת 4:אִתְּךָ֖ 5:בְּרִ֑ית 6:אַ֣ךְ 7:דָּבָ֣ר 8:אֶחָ֡ד 9:אָנֹכִי֩ 10:שֹׁאֵ֨ל 11:מֵאִתְּךָ֤ 12:לֵאמֹר֙ 13:לֹא־ 14:תִרְאֶ֣ה 15:אֶת־ 16:פָּנַ֔י 17:כִּ֣י׀ 18:אִם־ 19:לִפְנֵ֣י 20:הֱבִיאֲךָ֗ 21:אֵ֚ת 22:מִיכַ֣ל 23:בַּת־ 24:שָׁא֔וּל 25:בְּבֹאֲךָ֖ 26:לִרְא֥וֹת 27:אֶת־ 28:פָּנָֽי׃
+EN: “Good,” replied David, “I#0 will make a covenant with you#0. But there is one thing I#1 require of you#1: Do not appear before me#0 unless you#2 bring Saul’s daughter Michal when you#3 come to see me#1.”
+g 1 = Good
+g 2 = I#0
+g 3 = will make
+g 4 = with you
+g 5 = a covenant
+g 6 = But
+g 7 = thing
+g 9 = I#1
+g 10 = require
+g 11 = of you
+g 13 = Do not
+g 14 = appear
+g 16 = before me
+g 20 = you#2 bring
+g 22 = Michal
+g 23 = daughter
+g 24 = Saul’s
+g 25 = when you come
+g 0 = replied
+g 8 = one
+g 17 18 = unless
+g 26 = to see
+g 28 = me#1
+s 12 = The introductory speech formula is implicit before the instruction.
+s 19 = The priority of bringing Michal is implicit in the condition.
+s 15 21 27 = These direct-object markers have no separate English words.
+t David = English supplies the respondent's name.
+t there is = English supplies the existential expression introducing the condition.
+
+@ 3:14
+HE: וַיִּשְׁלַ֤ח דָּוִד֙ מַלְאָכִ֔ים אֶל־אִֽישׁ־בֹּ֥שֶׁת בֶּן־שָׁא֖וּל לֵאמֹ֑ר תְּנָ֤ה אֶת־אִשְׁתִּי֙ אֶת־מִיכַ֔ל אֲשֶׁר֙ אֵרַ֣שְׂתִּי לִ֔י בְּמֵאָ֖ה עָרְל֥וֹת פְּלִשְׁתִּֽים׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:דָּוִד֙ 2:מַלְאָכִ֔ים 3:אֶל־ 4:אִֽישׁ־ 5:בֹּ֥שֶׁת 6:בֶּן־ 7:שָׁא֖וּל 8:לֵאמֹ֑ר 9:תְּנָ֤ה 10:אֶת־ 11:אִשְׁתִּי֙ 12:אֶת־ 13:מִיכַ֔ל 14:אֲשֶׁר֙ 15:אֵרַ֣שְׂתִּי 16:לִ֔י 17:בְּמֵאָ֖ה 18:עָרְל֥וֹת 19:פְּלִשְׁתִּֽים׃
+EN: Then David sent messengers to#0 say to#1 Ish-bosheth son of Saul, “Give me back my wife, Michal, whom I betrothed to#2 myself for a hundred Philistine foreskins.”
+g 0 = Then + sent
+g 1 = David
+g 2 = messengers
+g 3 = to#1
+g 4 5 = Ish-bosheth
+g 6 = son
+g 7 = of Saul
+g 8 = to#0 say
+g 9 = Give
+g 13 = Michal
+g 14 = whom
+g 15 = I betrothed
+g 16 = to#2 myself
+g 17 = for a hundred
+g 18 = foreskins
+g 19 = Philistine
+g 11 = my wife
+s 10 12 = These direct-object markers have no separate English words.
+t me = English supplies the recipient of Give.
+t back = English supplies the direction of the requested transfer.
+
+@ 3:15
+HE: וַיִּשְׁלַח֙ אִ֣ישׁ בֹּ֔שֶׁת וַיִּקָּחֶ֖הָ מֵ֣עִֽם אִ֑ישׁ מֵעִ֖ם פַּלְטִיאֵ֥ל בֶּן־לוש׃
+TOK: 0:וַיִּשְׁלַח֙ 1:אִ֣ישׁ 2:בֹּ֔שֶׁת 3:וַיִּקָּחֶ֖הָ 4:מֵ֣עִֽם 5:אִ֑ישׁ 6:מֵעִ֖ם 7:פַּלְטִיאֵ֥ל 8:בֶּן־ 9:לוש׃
+EN: So Ish-bosheth sent and took Michal from her husband Paltiel son of Laish.
+g 0 = So + sent
+g 1 2 = Ish-bosheth
+g 3 = and took
+g 4 = from
+g 5 = husband
+g 7 = Paltiel
+g 8 = son
+g 9 = of Laish
+s 6 = The repetition of from is implicit before the appositional name.
+t Michal = English supplies the referent of the pronoun suffix on took.
+t her = English supplies the possessor before husband.
+
+@ 3:16
+HE: וַיֵּ֨לֶךְ אִתָּ֜הּ אִישָׁ֗הּ הָל֧וֹךְ וּבָכֹ֛ה אַחֲרֶ֖יהָ עַד־בַּֽחֻרִ֑ים וַיֹּ֨אמֶר אֵלָ֥יו אַבְנֵ֛ר לֵ֥ךְ שׁ֖וּב וַיָּשֹֽׁב׃
+TOK: 0:וַיֵּ֨לֶךְ 1:אִתָּ֜הּ 2:אִישָׁ֗הּ 3:הָל֧וֹךְ 4:וּבָכֹ֛ה 5:אַחֲרֶ֖יהָ 6:עַד־ 7:בַּֽחֻרִ֑ים 8:וַיֹּ֨אמֶר 9:אֵלָ֥יו 10:אַבְנֵ֛ר 11:לֵ֥ךְ 12:שׁ֖וּב 13:וַיָּשֹֽׁב׃
+EN: Her husband followed her, weeping all the way to#0 Bahurim. Then Abner said to#1 him, “Go back.” So he returned home.
+g 2 = Her husband
+g 4 = weeping
+g 7 = Bahurim
+g 8 = Then + said
+g 9 = to#1 him
+g 10 = Abner
+g 13 = So he returned
+g 0 5 = followed her
+g 3 = all the way
+g 6 = to#0
+g 11 = Go
+g 12 = back
+s 1 = English gives the accompaniment in the following expression of following her.
+t home = English supplies the destination of the return.
+
+@ 3:17
+HE: וּדְבַר־אַבְנֵ֣ר הָיָ֔ה עִם־זִקְנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר גַּם־תְּמוֹל֙ גַּם־שִׁלְשֹׁ֔ם הֱיִיתֶ֞ם מְבַקְשִׁ֧ים אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עֲלֵיכֶֽם׃
+TOK: 0:וּדְבַר־ 1:אַבְנֵ֣ר 2:הָיָ֔ה 3:עִם־ 4:זִקְנֵ֥י 5:יִשְׂרָאֵ֖ל 6:לֵאמֹ֑ר 7:גַּם־ 8:תְּמוֹל֙ 9:גַּם־ 10:שִׁלְשֹׁ֔ם 11:הֱיִיתֶ֞ם 12:מְבַקְשִׁ֧ים 13:אֶת־ 14:דָּוִ֛ד 15:לְמֶ֖לֶךְ 16:עֲלֵיכֶֽם׃
+EN: Now Abner conferred with the#0 elders of Israel and said, “In the#1 past you sought David as your king.
+g 1 = Abner
+g 3 = with
+g 4 = the#0 elders
+g 5 = of Israel
+g 6 = and said
+g 14 = David
+g 0 2 = Now + conferred
+g 7 8 9 10 = In the past
+g 11 = you
+g 12 = sought
+g 15 = as + king
+g 16 = your
+s 13 = The direct-object marker has no separate English word.
+
+@ 3:18
+HE: וְעַתָּ֖ה עֲשׂ֑וּ כִּ֣י יְהוָ֗ה אָמַ֤ר אֶל־דָּוִד֙ לֵאמֹ֔ר בְּיַ֣ד׀ דָּוִ֣ד עַבְדִּ֗י הוֹשִׁ֜יעַ אֶת־עַמִּ֤י יִשְׂרָאֵל֙ מִיַּ֣ד פְּלִשְׁתִּ֔ים וּמִיַּ֖ד כָּל־אֹיְבֵיהֶֽם׃
+TOK: 0:וְעַתָּ֖ה 1:עֲשׂ֑וּ 2:כִּ֣י 3:יְהוָ֗ה 4:אָמַ֤ר 5:אֶל־ 6:דָּוִד֙ 7:לֵאמֹ֔ר 8:בְּיַ֣ד׀ 9:דָּוִ֣ד 10:עַבְדִּ֗י 11:הוֹשִׁ֜יעַ 12:אֶת־ 13:עַמִּ֤י 14:יִשְׂרָאֵל֙ 15:מִיַּ֣ד 16:פְּלִשְׁתִּ֔ים 17:וּמִיַּ֖ד 18:כָּל־ 19:אֹיְבֵיהֶֽם׃
+EN: Now take action, because the#0 LORD has said to David#0, ‘Through My#0 servant David#1 I will save My#1 people Israel from the#1 hands of#0 the#2 Philistines and of#1 all their enemies.’”
+g 0 = Now
+g 1 = take action
+g 2 = because
+g 3 = the#0 LORD
+g 4 = has said
+g 5 = to
+g 6 = David#0
+g 8 = Through
+g 9 = David#1
+g 10 = My#0 servant
+g 11 = I will save
+g 13 = My#1 people
+g 14 = Israel
+g 15 = from the hands
+g 16 = of#0 the Philistines
+g 17 = and
+g 18 = all
+g 19 = of#1 + their enemies
+s 7 = English leaves the formula introducing the quoted words implicit.
+s 12 = The direct-object marker has no separate English word.
+
+@ 3:19
+HE: וַיְדַבֵּ֥ר גַּם־אַבְנֵ֖ר בְּאָזְנֵ֣י בִנְיָמִ֑ין וַיֵּ֣לֶךְ גַּם־אַבְנֵ֗ר לְדַבֵּ֞ר בְּאָזְנֵ֤י דָוִד֙ בְּחֶבְר֔וֹן אֵ֤ת כָּל־אֲשֶׁר־טוֹב֙ בְּעֵינֵ֣י יִשְׂרָאֵ֔ל וּבְעֵינֵ֖י כָּל־בֵּ֥ית בִּנְיָמִֽן׃
+TOK: 0:וַיְדַבֵּ֥ר 1:גַּם־ 2:אַבְנֵ֖ר 3:בְּאָזְנֵ֣י 4:בִנְיָמִ֑ין 5:וַיֵּ֣לֶךְ 6:גַּם־ 7:אַבְנֵ֗ר 8:לְדַבֵּ֞ר 9:בְּאָזְנֵ֤י 10:דָוִד֙ 11:בְּחֶבְר֔וֹן 12:אֵ֤ת 13:כָּל־ 14:אֲשֶׁר־ 15:טוֹב֙ 16:בְּעֵינֵ֣י 17:יִשְׂרָאֵ֔ל 18:וּבְעֵינֵ֖י 19:כָּל־ 20:בֵּ֥ית 21:בִּנְיָמִֽן׃
+EN: Abner also spoke to#0 the#0 Benjamites and#0 went to#1 Hebron to#2 tell David all that seemed good to#3 Israel and#1 to#4 the#1 whole house of Benjamin.
+g 1 = also
+g 2 = Abner
+g 4 = the#0 Benjamites
+g 8 = to#2 tell
+g 10 = David
+g 11 = to#1 Hebron
+g 13 = all
+g 14 = that
+g 15 = seemed good
+g 20 = house
+g 21 = of Benjamin
+g 0 = spoke
+g 3 = to#0
+g 5 = and#0 went
+g 16 = to#3
+g 17 = Israel
+g 18 = and#1 to
+g 19 = the#1 whole
+s 6 7 = English makes the repeated subject and additive marker implicit in the coordination.
+s 9 = The reference to David's hearing is implicit in tell.
+s 12 = The direct-object marker has no separate English word.
+
+@ 3:20
+HE: וַיָּבֹ֨א אַבְנֵ֤ר אֶל־דָּוִד֙ חֶבְר֔וֹן וְאִתּ֖וֹ עֶשְׂרִ֣ים אֲנָשִׁ֑ים וַיַּ֨עַשׂ דָּוִ֧ד לְאַבְנֵ֛ר וְלַאֲנָשִׁ֥ים אֲשֶׁר־אִתּ֖וֹ מִשְׁתֶּֽה׃
+TOK: 0:וַיָּבֹ֨א 1:אַבְנֵ֤ר 2:אֶל־ 3:דָּוִד֙ 4:חֶבְר֔וֹן 5:וְאִתּ֖וֹ 6:עֶשְׂרִ֣ים 7:אֲנָשִׁ֑ים 8:וַיַּ֨עַשׂ 9:דָּוִ֧ד 10:לְאַבְנֵ֛ר 11:וְלַאֲנָשִׁ֥ים 12:אֲשֶׁר־ 13:אִתּ֖וֹ 14:מִשְׁתֶּֽה׃
+EN: When Abner and twenty of his men came to David#0 at Hebron, David#1 held a feast for them.
+g 2 = to
+g 3 = David#0
+g 4 = at Hebron
+g 6 = twenty
+g 8 = held
+g 9 = David#1
+g 14 = a feast
+g 0 = When + came
+g 1 = Abner
+g 5 = and + his
+g 7 = of + men
+g 10 11 = for them // English replaces the two named groups with a shared pronoun.
+s 12 13 = English leaves the relatives who were with Abner implicit in the group already mentioned.
+
+@ 3:21
+HE: וַיֹּ֣אמֶר אַבְנֵ֣ר אֶל־דָּוִ֡ד אָק֣וּמָה׀ וְֽאֵלֵ֡כָה וְאֶקְבְּצָה֩ אֶל־אֲדֹנִ֨י הַמֶּ֜לֶךְ אֶת־כָּל־יִשְׂרָאֵ֗ל וְיִכְרְת֤וּ אִתְּךָ֙ בְּרִ֔ית וּמָ֣לַכְתָּ֔ בְּכֹ֥ל אֲשֶׁר־תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וַיְּשַׁלַּ֥ח דָּוִ֛ד אֶת־אַבְנֵ֖ר וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אַבְנֵ֣ר 2:אֶל־ 3:דָּוִ֡ד 4:אָק֣וּמָה׀ 5:וְֽאֵלֵ֡כָה 6:וְאֶקְבְּצָה֩ 7:אֶל־ 8:אֲדֹנִ֨י 9:הַמֶּ֜לֶךְ 10:אֶת־ 11:כָּל־ 12:יִשְׂרָאֵ֗ל 13:וְיִכְרְת֤וּ 14:אִתְּךָ֙ 15:בְּרִ֔ית 16:וּמָ֣לַכְתָּ֔ 17:בְּכֹ֥ל 18:אֲשֶׁר־ 19:תְּאַוֶּ֖ה 20:נַפְשֶׁ֑ךָ 21:וַיְּשַׁלַּ֥ח 22:דָּוִ֛ד 23:אֶת־ 24:אַבְנֵ֖ר 25:וַיֵּ֥לֶךְ 26:בְּשָׁלֽוֹם׃
+EN: Then Abner#0 said to#0 David#0, “Let me go at once, and#0 I will gather all#0 Israel to#1 my lord the king, that#0 they may#0 make a covenant with you#0, and#1 that#1 you#1 may#1 rule over all#1 that#2 your heart desires.”  So David#1 dismissed Abner#1, and#2 he went in peace.
+g 0 = Then + said
+g 1 = Abner#0
+g 2 = to#0
+g 3 = David#0
+g 6 = and#0 I will gather
+g 7 = to#1
+g 8 = my lord
+g 9 = the king
+g 11 = all#0
+g 12 = Israel
+g 13 = that#0 they may make
+g 14 = with you
+g 15 = a covenant
+g 16 = and#1 that you may rule
+g 17 = over all
+g 18 = that#2
+g 19 = desires
+g 20 = your heart
+g 21 = So + dismissed
+g 22 = David#1
+g 24 = Abner#1
+g 25 = and#2 he went
+g 26 = in peace
+g 4 = at once
+g 5 = Let me go
+s 10 23 = These direct-object markers have no separate English words.
+
+@ 3:22
+HE: וְהִנֵּה֩ עַבְדֵ֨י דָוִ֤ד וְיוֹאָב֙ בָּ֣א מֵֽהַגְּד֔וּד וְשָׁלָ֥ל רָ֖ב עִמָּ֣ם הֵבִ֑יאוּ וְאַבְנֵ֗ר אֵינֶ֤נּוּ עִם־דָּוִד֙ בְּחֶבְר֔וֹן כִּ֥י שִׁלְּח֖וֹ וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃
+TOK: 0:וְהִנֵּה֩ 1:עַבְדֵ֨י 2:דָוִ֤ד 3:וְיוֹאָב֙ 4:בָּ֣א 5:מֵֽהַגְּד֔וּד 6:וְשָׁלָ֥ל 7:רָ֖ב 8:עִמָּ֣ם 9:הֵבִ֑יאוּ 10:וְאַבְנֵ֗ר 11:אֵינֶ֤נּוּ 12:עִם־ 13:דָּוִד֙ 14:בְּחֶבְר֔וֹן 15:כִּ֥י 16:שִׁלְּח֖וֹ 17:וַיֵּ֥לֶךְ 18:בְּשָׁלֽוֹם׃
+EN: Just then David’s soldiers and Joab returned from a#0 raid, bringing with#0 them a#1 great plunder. But Abner was not with#1 David#0 in#0 Hebron because David#1 had sent him on his way in#1 peace.
+g 0 = Just then
+g 1 = soldiers
+g 2 = David’s
+g 3 = and Joab
+g 4 = returned
+g 5 = from a raid
+g 6 = plunder
+g 7 = a#1 great
+g 8 = with#0 them
+g 9 = bringing
+g 10 = But Abner
+g 11 = not
+g 12 = with#1
+g 13 = David#0
+g 14 = in#0 Hebron
+g 15 = because
+g 17 = on his way
+g 18 = in#1 peace
+g 16 = had sent him
+t David#1 = English supplies the sender's name from context.
+t was = English supplies the copula in the statement of absence.
+
+@ 3:23
+HE: וְיוֹאָ֛ב וְכָל־הַצָּבָ֥א אֲשֶׁר־אִתּ֖וֹ בָּ֑אוּ וַיַּגִּ֤דוּ לְיוֹאָב֙ לֵאמֹ֔ר בָּֽא־אַבְנֵ֤ר בֶּן־נֵר֙ אֶל־הַמֶּ֔לֶךְ וַֽיְשַׁלְּחֵ֖הוּ וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃
+TOK: 0:וְיוֹאָ֛ב 1:וְכָל־ 2:הַצָּבָ֥א 3:אֲשֶׁר־ 4:אִתּ֖וֹ 5:בָּ֑אוּ 6:וַיַּגִּ֤דוּ 7:לְיוֹאָב֙ 8:לֵאמֹ֔ר 9:בָּֽא־ 10:אַבְנֵ֤ר 11:בֶּן־ 12:נֵר֙ 13:אֶל־ 14:הַמֶּ֔לֶךְ 15:וַֽיְשַׁלְּחֵ֖הוּ 16:וַיֵּ֥לֶךְ 17:בְּשָׁלֽוֹם׃
+EN: When Joab and all his#0 troops arrived, he was informed, “Abner son of Ner came to see the king, who sent him on his#1 way in peace.”
+g 0 = When Joab
+g 1 = and all
+g 5 = arrived
+g 6 = was informed
+g 7 = he
+g 9 = came
+g 10 = Abner
+g 11 = son
+g 12 = of Ner
+g 13 = to
+g 15 = who sent him
+g 16 = on his way
+g 17 = in peace
+g 2 = troops
+g 4 = his#0
+g 14 = the king
+s 3 = The relative marker is implicit in the possessive description.
+s 8 = English introduces the quoted report directly after informed.
+t see = English supplies the verb of the visit.
+
+@ 3:24
+HE: וַיָּבֹ֤א יוֹאָב֙ אֶל־הַמֶּ֔לֶךְ וַיֹּ֖אמֶר מֶ֣ה עָשִׂ֑יתָה הִנֵּה־בָ֤א אַבְנֵר֙ אֵלֶ֔יךָ לָמָּה־זֶּ֥ה שִׁלַּחְתּ֖וֹ וַיֵּ֥לֶךְ הָלֽוֹךְ׃
+TOK: 0:וַיָּבֹ֤א 1:יוֹאָב֙ 2:אֶל־ 3:הַמֶּ֔לֶךְ 4:וַיֹּ֖אמֶר 5:מֶ֣ה 6:עָשִׂ֑יתָה 7:הִנֵּה־ 8:בָ֤א 9:אַבְנֵר֙ 10:אֵלֶ֔יךָ 11:לָמָּה־ 12:זֶּ֥ה 13:שִׁלַּחְתּ֖וֹ 14:וַיֵּ֥לֶךְ 15:הָלֽוֹךְ׃
+EN: So Joab went to#0 the king and said, “What have you#0 done? Look, Abner came to#1 you#1. Why did you#2 dismiss him? Now he is getting away!
+g 0 = So + went
+g 1 = Joab
+g 2 = to#0
+g 3 = the king
+g 4 = and said
+g 5 = What
+g 6 = have you done
+g 7 = Look
+g 8 = came
+g 9 = Abner
+g 10 = to#1 you
+g 13 = did you dismiss him
+g 14 15 = Now he is getting away
+g 11 12 = Why
+
+@ 3:25
+HE: יָדַ֙עְתָּ֙ אֶת־אַבְנֵ֣ר בֶּן־נֵ֔ר כִּ֥י לְפַתֹּתְךָ֖ בָּ֑א וְלָדַ֜עַת אֶת־מוֹצָֽאֲךָ֙ וְאֶת־מבואך וְלָדַ֕עַת אֵ֛ת כָּל־אֲשֶׁ֥ר אַתָּ֖ה עֹשֶֽׂה׃
+TOK: 0:יָדַ֙עְתָּ֙ 1:אֶת־ 2:אַבְנֵ֣ר 3:בֶּן־ 4:נֵ֔ר 5:כִּ֥י 6:לְפַתֹּתְךָ֖ 7:בָּ֑א 8:וְלָדַ֜עַת 9:אֶת־ 10:מוֹצָֽאֲךָ֙ 11:וְאֶת־ 12:מבואך 13:וְלָדַ֕עַת 14:אֵ֛ת 15:כָּל־ 16:אֲשֶׁ֥ר 17:אַתָּ֖ה 18:עֹשֶֽׂה׃
+EN: Surely you#0 realize that#0 Abner son of Ner came to#0 deceive you#1 and#0 to#1 track your movements and#1 all that#1 you#2 are doing.”
+g 0 = Surely you realize
+g 2 = Abner
+g 3 = son
+g 4 = of Ner
+g 5 = that#0
+g 6 = to#0 deceive you
+g 7 = came
+g 16 = that#1
+g 8 = and#0 + to#1 track
+g 10 12 = your movements // English expresses both going out and coming in with one phrase.
+g 13 = and#1
+g 15 = all
+g 17 = you#2
+g 18 = are doing
+s 1 9 14 = These direct-object markers have no separate English words.
+s 11 = The coordination of going out and coming in is implicit in movements.
+
+@ 3:26
+HE: וַיֵּצֵ֤א יוֹאָב֙ מֵעִ֣ם דָּוִ֔ד וַיִּשְׁלַ֤ח מַלְאָכִים֙ אַחֲרֵ֣י אַבְנֵ֔ר וַיָּשִׁ֥בוּ אֹת֖וֹ מִבּ֣וֹר הַסִּרָ֑ה וְדָוִ֖ד לֹ֥א יָדָֽע׃
+TOK: 0:וַיֵּצֵ֤א 1:יוֹאָב֙ 2:מֵעִ֣ם 3:דָּוִ֔ד 4:וַיִּשְׁלַ֤ח 5:מַלְאָכִים֙ 6:אַחֲרֵ֣י 7:אַבְנֵ֔ר 8:וַיָּשִׁ֥בוּ 9:אֹת֖וֹ 10:מִבּ֣וֹר 11:הַסִּרָ֑ה 12:וְדָוִ֖ד 13:לֹ֥א 14:יָדָֽע׃
+EN: As soon as Joab had left David#0, he sent messengers after Abner, who brought him back from the well of#0 Sirah; but David#1 was unaware of#1 it.
+g 3 = David#0
+g 4 = he sent
+g 5 = messengers
+g 6 = after
+g 7 = Abner
+g 10 = from the well
+g 11 = of#0 Sirah
+g 12 = but David
+g 0 = As soon as + had left
+g 1 = Joab
+g 8 = who brought + back
+g 9 = him
+g 13 14 = was unaware of
+s 2 = English left expresses the departure from David without a separate preposition.
+t it = English supplies the object of awareness.
+
+@ 3:27
+HE: וַיָּ֤שָׁב אַבְנֵר֙ חֶבְר֔וֹן וַיַּטֵּ֤הוּ יוֹאָב֙ אֶל־תּ֣וֹךְ הַשַּׁ֔עַר לְדַבֵּ֥ר אִתּ֖וֹ בַּשֶּׁ֑לִי וַיַּכֵּ֤הוּ שָׁם֙ הַחֹ֔מֶשׁ וַיָּ֕מָת בְּדַ֖ם עֲשָׂה־אֵ֥ל אָחִֽיו׃
+TOK: 0:וַיָּ֤שָׁב 1:אַבְנֵר֙ 2:חֶבְר֔וֹן 3:וַיַּטֵּ֤הוּ 4:יוֹאָב֙ 5:אֶל־ 6:תּ֣וֹךְ 7:הַשַּׁ֔עַר 8:לְדַבֵּ֥ר 9:אִתּ֖וֹ 10:בַּשֶּׁ֑לִי 11:וַיַּכֵּ֤הוּ 12:שָׁם֙ 13:הַחֹ֔מֶשׁ 14:וַיָּ֕מָת 15:בְּדַ֖ם 16:עֲשָׂה־ 17:אֵ֥ל 18:אָחִֽיו׃
+EN: When Abner#0 returned to#0 Hebron, Joab#0 pulled him#0 aside into the#0 gateway, as if to#1 speak to#2 him#1 privately, and there Joab#1 stabbed him#2 in the#1 stomach. So Abner#1 died on account of#0 the#2 blood of#1 Joab’s brother Asahel.
+g 1 = Abner#0
+g 3 = pulled him aside
+g 4 = Joab#0
+g 7 = the#0 gateway
+g 15 = on account of the blood
+g 16 17 = Asahel
+g 0 = When + returned to
+g 2 = Hebron
+g 5 6 = into
+g 8 = to#1 speak
+g 9 = to#2 him
+g 10 = privately
+g 11 = and + stabbed him + in
+g 12 = there
+g 13 = the#1 stomach
+g 14 = So + died
+g 18 = of#1 + brother
+t as if = English supplies a qualification of Joab's apparent purpose.
+t Joab#1 = English supplies the second action's subject from context.
+t Abner#1 = English supplies the subject of died from context.
+t Joab’s = English supplies the name of the brother's possessor.
+
+@ 3:28
+HE: וַיִּשְׁמַ֤ע דָּוִד֙ מֵאַ֣חֲרֵי כֵ֔ן וַיֹּ֗אמֶר נָקִ֨י אָנֹכִ֧י וּמַמְלַכְתִּ֛י מֵעִ֥ם יְהוָ֖ה עַד־עוֹלָ֑ם מִדְּמֵ֖י אַבְנֵ֥ר בֶּן־נֵֽר׃
+TOK: 0:וַיִּשְׁמַ֤ע 1:דָּוִד֙ 2:מֵאַ֣חֲרֵי 3:כֵ֔ן 4:וַיֹּ֗אמֶר 5:נָקִ֨י 6:אָנֹכִ֧י 7:וּמַמְלַכְתִּ֛י 8:מֵעִ֥ם 9:יְהוָ֖ה 10:עַד־ 11:עוֹלָ֑ם 12:מִדְּמֵ֖י 13:אַבְנֵ֥ר 14:בֶּן־ 15:נֵֽר׃
+EN: Afterward, David heard about this and#0 said, “I and#1 my kingdom are forever guiltless before the#0 LORD concerning the#1 blood of#0 Abner son of#1 Ner.
+g 0 = heard
+g 1 = David
+g 4 = and#0 said
+g 5 = guiltless
+g 6 = I
+g 7 = and#1 my kingdom
+g 8 = before
+g 9 = the#0 LORD
+g 10 11 = forever
+g 12 = concerning the blood
+g 13 = of#0 Abner
+g 14 = son
+g 15 = of#1 Ner
+g 2 3 = Afterward
+t about this = English supplies the matter David heard about.
+t are = English supplies the copula of the declaration.
+
+@ 3:29
+HE: יָחֻ֙לוּ֙ עַל־רֹ֣אשׁ יוֹאָ֔ב וְאֶ֖ל כָּל־בֵּ֣ית אָבִ֑יו וְֽאַל־יִכָּרֵ֣ת מִבֵּ֣ית יוֹאָ֡ב זָ֠ב וּמְצֹרָ֞ע וּמַחֲזִ֥יק בַּפֶּ֛לֶךְ וְנֹפֵ֥ל בַּחֶ֖רֶב וַחֲסַר־לָֽחֶם׃
+TOK: 0:יָחֻ֙לוּ֙ 1:עַל־ 2:רֹ֣אשׁ 3:יוֹאָ֔ב 4:וְאֶ֖ל 5:כָּל־ 6:בֵּ֣ית 7:אָבִ֑יו 8:וְֽאַל־ 9:יִכָּרֵ֣ת 10:מִבֵּ֣ית 11:יוֹאָ֡ב 12:זָ֠ב 13:וּמְצֹרָ֞ע 14:וּמַחֲזִ֥יק 15:בַּפֶּ֛לֶךְ 16:וְנֹפֵ֥ל 17:בַּחֶ֖רֶב 18:וַחֲסַר־ 19:לָֽחֶם׃
+EN: May it whirl over the#0 heads of#0 Joab#0 and#0 the#1 entire house#0 of#1 his father, and#1 may the#2 house#1 of#2 Joab#1 never be without one#0 having a#0 discharge or#0 skin disease, or#1 one#1 who leans on a#1 staff or#2 falls by the#3 sword or#3 lacks food.”
+g 0 = May it whirl
+g 1 = over
+g 3 = of#0 Joab
+g 5 = the#1 entire
+g 6 = house#0
+g 7 = of#1 his father
+g 9 = be without
+g 11 = of#2 Joab
+g 12 = one#0 having a discharge
+g 13 = or#0 skin disease
+g 14 = or#1 one who leans
+g 15 = on a staff
+g 16 = or#2 falls
+g 17 = by the sword
+g 18 = or#3 lacks
+g 19 = food
+g 2 = the#0 heads
+g 4 = and#0
+g 8 = and#1 may + never
+g 10 = the#2 house
+
+@ 3:30
+HE: וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו הָרְג֖וּ לְאַבְנֵ֑ר עַל֩ אֲשֶׁ֨ר הֵמִ֜ית אֶת־עֲשָׂהאֵ֧ל אֲחִיהֶ֛ם בְּגִבְע֖וֹן בַּמִּלְחָמָֽה׃
+TOK: 0:וְיוֹאָב֙ 1:וַאֲבִישַׁ֣י 2:אָחִ֔יו 3:הָרְג֖וּ 4:לְאַבְנֵ֑ר 5:עַל֩ 6:אֲשֶׁ֨ר 7:הֵמִ֜ית 8:אֶת־ 9:עֲשָׂהאֵ֧ל 10:אֲחִיהֶ֛ם 11:בְּגִבְע֖וֹן 12:בַּמִּלְחָמָֽה׃
+EN: (Joab and his brother#0 Abishai murdered Abner because he had killed their brother#1 Asahel in the battle at Gibeon.)
+g 0 = Joab
+g 1 = and + Abishai
+g 2 = his brother
+g 3 = murdered
+g 4 = Abner
+g 7 = he had killed
+g 9 = Asahel
+g 10 = their brother
+g 11 = at Gibeon
+g 12 = in the battle
+g 5 6 = because
+s 8 = The direct-object marker has no separate English word.
+
+@ 3:31
+HE: וַיֹּאמֶר֩ דָּוִ֨ד אֶל־יוֹאָ֜ב וְאֶל־כָּל־הָעָ֣ם אֲשֶׁר־אִתּ֗וֹ קִרְע֤וּ בִגְדֵיכֶם֙ וְחִגְר֣וּ שַׂקִּ֔ים וְסִפְד֖וּ לִפְנֵ֣י אַבְנֵ֑ר וְהַמֶּ֣לֶךְ דָּוִ֔ד הֹלֵ֖ךְ אַחֲרֵ֥י הַמִּטָּֽה׃
+TOK: 0:וַיֹּאמֶר֩ 1:דָּוִ֨ד 2:אֶל־ 3:יוֹאָ֜ב 4:וְאֶל־ 5:כָּל־ 6:הָעָ֣ם 7:אֲשֶׁר־ 8:אִתּ֗וֹ 9:קִרְע֤וּ 10:בִגְדֵיכֶם֙ 11:וְחִגְר֣וּ 12:שַׂקִּ֔ים 13:וְסִפְד֖וּ 14:לִפְנֵ֣י 15:אַבְנֵ֑ר 16:וְהַמֶּ֣לֶךְ 17:דָּוִ֔ד 18:הֹלֵ֖ךְ 19:אַחֲרֵ֥י 20:הַמִּטָּֽה׃
+EN: Then David#0 ordered Joab and#0 all the#0 people with him, “Tear your clothes, put on sackcloth, and#1 mourn before Abner.” And King David#1 himself walked behind the#1 funeral bier.
+g 0 = Then + ordered
+g 1 = David#0
+g 3 = Joab
+g 4 = and#0
+g 5 = all
+g 6 = the#0 people
+g 8 = with him
+g 9 = Tear
+g 10 = your clothes
+g 11 = put on
+g 12 = sackcloth
+g 13 = and#1 mourn
+g 14 = before
+g 15 = Abner
+g 16 = And King
+g 18 = walked
+g 19 = behind
+g 20 = the#1 funeral bier
+g 17 = David#1
+s 2 = English ordered takes the addressee directly.
+s 7 = The relative marker is implicit in the phrase with him.
+t himself = English supplies emphasis on David.
+
+@ 3:32
+HE: וַיִּקְבְּר֥וּ אֶת־אַבְנֵ֖ר בְּחֶבְר֑וֹן וַיִשָּׂ֧א הַמֶּ֣לֶךְ אֶת־קוֹל֗וֹ וַיֵּבְךְּ֙ אֶל־קֶ֣בֶר אַבְנֵ֔ר וַיִּבְכּ֖וּ כָּל־הָעָֽם׃
+TOK: 0:וַיִּקְבְּר֥וּ 1:אֶת־ 2:אַבְנֵ֖ר 3:בְּחֶבְר֑וֹן 4:וַיִשָּׂ֧א 5:הַמֶּ֣לֶךְ 6:אֶת־ 7:קוֹל֗וֹ 8:וַיֵּבְךְּ֙ 9:אֶל־ 10:קֶ֣בֶר 11:אַבְנֵ֔ר 12:וַיִּבְכּ֖וּ 13:כָּל־ 14:הָעָֽם׃
+EN: When they buried Abner in Hebron, the#0 king wept#0 aloud at Abner’s tomb, and all the#1 people wept#1.
+g 0 = When they buried
+g 2 = Abner
+g 3 = in Hebron
+g 5 = the#0 king
+g 8 = wept#0
+g 9 = at
+g 10 = tomb
+g 11 = Abner’s
+g 12 = and + wept#1
+g 13 = all
+g 14 = the#1 people
+g 4 7 = aloud
+s 1 6 = These direct-object markers have no separate English words.
+
+@ 3:33
+HE: וַיְקֹנֵ֥ן הַמֶּ֛לֶךְ אֶל־אַבְנֵ֖ר וַיֹּאמַ֑ר הַכְּמ֥וֹת נָבָ֖ל יָמ֥וּת אַבְנֵֽר׃
+TOK: 0:וַיְקֹנֵ֥ן 1:הַמֶּ֛לֶךְ 2:אֶל־ 3:אַבְנֵ֖ר 4:וַיֹּאמַ֑ר 5:הַכְּמ֥וֹת 6:נָבָ֖ל 7:יָמ֥וּת 8:אַבְנֵֽר׃
+EN: And the#0 king sang this lament for Abner#0:  “Should Abner#1 die the#1 death of a fool?
+g 1 = the#0 king
+g 2 = for
+g 3 = Abner#0
+g 5 = the#1 death
+g 6 = of a fool
+g 0 = And + sang + lament
+g 7 = Should + die
+g 8 = Abner#1
+s 4 = English introduces the lament directly.
+t this = English supplies the demonstrative before lament.
+
+@ 3:34
+HE: יָדֶ֣ךָ לֹֽא־אֲסֻר֗וֹת וְרַגְלֶ֙יךָ֙ לֹא־לִנְחֻשְׁתַּ֣יִם הֻגַּ֔שׁוּ כִּנְפ֛וֹל לִפְנֵ֥י בְנֵֽי־עַוְלָ֖ה נָפָ֑לְתָּ וַיֹּסִ֥פוּ כָל־הָעָ֖ם לִבְכּ֥וֹת עָלָֽיו׃
+TOK: 0:יָדֶ֣ךָ 1:לֹֽא־ 2:אֲסֻר֗וֹת 3:וְרַגְלֶ֙יךָ֙ 4:לֹא־ 5:לִנְחֻשְׁתַּ֣יִם 6:הֻגַּ֔שׁוּ 7:כִּנְפ֛וֹל 8:לִפְנֵ֥י 9:בְנֵֽי־ 10:עַוְלָ֖ה 11:נָפָ֑לְתָּ 12:וַיֹּסִ֥פוּ 13:כָל־ 14:הָעָ֖ם 15:לִבְכּ֥וֹת 16:עָלָֽיו׃
+EN: Your hands were#0 not#0 bound, your feet were#1 not#1 fettered. As a man falls before the#0 wicked, so also you fell.”   And all the#1 people wept over him even more.
+g 0 = Your hands
+g 3 = your feet
+g 8 = before
+g 9 10 = the#0 wicked
+g 11 = you fell
+g 12 = And + even more
+g 13 = all
+g 14 = the#1 people
+g 15 = wept
+g 16 = over him
+g 1 = not#0
+g 2 = were#0 + bound
+g 4 = not#1
+g 5 6 = were#1 + fettered
+g 7 = As + falls
+t a man = English supplies the general subject of the comparison.
+t so also = English supplies the corresponding expression in the conclusion.
+
+@ 3:35
+HE: וַיָּבֹ֣א כָל־הָעָ֗ם לְהַבְר֧וֹת אֶת־דָּוִ֛ד לֶ֖חֶם בְּע֣וֹד הַיּ֑וֹם וַיִּשָּׁבַ֨ע דָּוִ֜ד לֵאמֹ֗ר כֹּ֣ה יַעֲשֶׂה־לִּ֤י אֱלֹהִים֙ וְכֹ֣ה יֹסִ֔יף כִּ֣י אִם־לִפְנֵ֧י בֽוֹא־הַשֶּׁ֛מֶשׁ אֶטְעַם־לֶ֖חֶם א֥וֹ כָל־מְאֽוּמָה׃
+TOK: 0:וַיָּבֹ֣א 1:כָל־ 2:הָעָ֗ם 3:לְהַבְר֧וֹת 4:אֶת־ 5:דָּוִ֛ד 6:לֶ֖חֶם 7:בְּע֣וֹד 8:הַיּ֑וֹם 9:וַיִּשָּׁבַ֨ע 10:דָּוִ֜ד 11:לֵאמֹ֗ר 12:כֹּ֣ה 13:יַעֲשֶׂה־ 14:לִּ֤י 15:אֱלֹהִים֙ 16:וְכֹ֣ה 17:יֹסִ֔יף 18:כִּ֣י 19:אִם־ 20:לִפְנֵ֧י 21:בֽוֹא־ 22:הַשֶּׁ֛מֶשׁ 23:אֶטְעַם־ 24:לֶ֖חֶם 25:א֥וֹ 26:כָל־ 27:מְאֽוּמָה׃
+EN: Then all the#0 people came and#0 urged David#0 to eat something while it was still day, but David#1 took an oath, saying, “May God punish me, and#1 ever so severely, if I taste bread or anything else before the#1 sun sets!”
+g 0 = Then + came
+g 1 = all
+g 2 = the#0 people
+g 6 = something
+g 8 = day
+g 9 = but + took an oath
+g 10 = David#1
+g 11 = saying
+g 14 = me
+g 16 = and#1 ever so
+g 17 = severely
+g 19 = if
+g 20 = before
+g 21 = sets
+g 22 = the#1 sun
+g 23 = I taste
+g 24 = bread
+g 25 = or
+g 3 = urged + to eat
+g 5 = David#0
+g 7 = while + still
+g 12 13 = May + punish
+g 15 = God
+g 26 27 = anything else
+s 4 = The direct-object marker has no separate English word.
+s 18 = English expresses the oath's condition without an additional emphatic particle.
+t and#0 = English recasts the purpose of the visit as a coordinated action.
+t it was = English supplies the subject and predicate of the time clause.
+
+@ 3:36
+HE: וְכָל־הָעָ֣ם הִכִּ֔ירוּ וַיִּיטַ֖ב בְּעֵֽינֵיהֶ֑ם כְּכֹל֙ אֲשֶׁ֣ר עָשָׂ֣ה הַמֶּ֔לֶךְ בְּעֵינֵ֥י כָל־הָעָ֖ם טֽוֹב׃
+TOK: 0:וְכָל־ 1:הָעָ֣ם 2:הִכִּ֔ירוּ 3:וַיִּיטַ֖ב 4:בְּעֵֽינֵיהֶ֑ם 5:כְּכֹל֙ 6:אֲשֶׁ֣ר 7:עָשָׂ֣ה 8:הַמֶּ֔לֶךְ 9:בְּעֵינֵ֥י 10:כָל־ 11:הָעָ֖ם 12:טֽוֹב׃
+EN: All the#0 people took note and were pleased#0. In fact, everything the#1 king did pleased#1 them.
+g 0 = All
+g 1 = the#0 people
+g 2 = took note
+g 5 = In fact, everything
+g 7 = did
+g 8 = the#1 king
+g 3 4 = and were pleased
+g 10 11 = them
+g 12 = pleased#1
+s 6 = The relative marker is implicit before the king did.
+s 9 = English recasts the second expression of being good in their eyes as pleased them.
+
+@ 3:37
+HE: וַיֵּדְע֧וּ כָל־הָעָ֛ם וְכָל־יִשְׂרָאֵ֖ל בַּיּ֣וֹם הַה֑וּא כִּ֣י לֹ֤א הָיְתָה֙ מֵֽהַמֶּ֔לֶךְ לְהָמִ֖ית אֶת־אַבְנֵ֥ר בֶּן־נֵֽר׃
+TOK: 0:וַיֵּדְע֧וּ 1:כָל־ 2:הָעָ֛ם 3:וְכָל־ 4:יִשְׂרָאֵ֖ל 5:בַּיּ֣וֹם 6:הַה֑וּא 7:כִּ֣י 8:לֹ֤א 9:הָיְתָה֙ 10:מֵֽהַמֶּ֔לֶךְ 11:לְהָמִ֖ית 12:אֶת־ 13:אַבְנֵ֥ר 14:בֶּן־ 15:נֵֽר׃
+EN: So on that#0 day all#0 the#0 troops and all#1 Israel were convinced that#1 the#1 king had no part in the#2 murder of#0 Abner son of#1 Ner.
+g 1 = all#0
+g 2 = the#0 troops
+g 3 = and all
+g 4 = Israel
+g 5 = on + day
+g 7 = that#1
+g 10 = the#1 king
+g 11 = in the murder
+g 13 = of#0 Abner
+g 14 = son
+g 15 = of#1 Ner
+g 0 = So + were convinced
+g 6 = that#0
+g 8 = no
+g 9 = had
+s 12 = The direct-object marker has no separate English word.
+t part = English supplies a noun for the king's involvement.
+
+@ 3:38
+HE: וַיֹּ֥אמֶר הַמֶּ֖לֶךְ אֶל־עֲבָדָ֑יו הֲל֣וֹא תֵדְע֔וּ כִּי־שַׂ֣ר וְגָד֗וֹל נָפַ֛ל הַיּ֥וֹם הַזֶּ֖ה בְּיִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֥אמֶר 1:הַמֶּ֖לֶךְ 2:אֶל־ 3:עֲבָדָ֑יו 4:הֲל֣וֹא 5:תֵדְע֔וּ 6:כִּי־ 7:שַׂ֣ר 8:וְגָד֗וֹל 9:נָפַ֛ל 10:הַיּ֥וֹם 11:הַזֶּ֖ה 12:בְּיִשְׂרָאֵֽל׃
+EN: Then the king said to his servants, “Do you not realize that a great prince has fallen today in Israel?
+g 0 = Then + said
+g 1 = the king
+g 2 = to
+g 3 = his servants
+g 4 = Do you not
+g 5 = realize
+g 6 = that
+g 7 = prince
+g 8 = a great
+g 9 = has fallen
+g 12 = in Israel
+g 10 11 = today
+
+@ 3:39
+HE: וְאָנֹכִ֨י הַיּ֥וֹם רַךְ֙ וּמָשׁ֣וּחַ מֶ֔לֶךְ וְהָאֲנָשִׁ֥ים הָאֵ֛לֶּה בְּנֵ֥י צְרוּיָ֖ה קָשִׁ֣ים מִמֶּ֑נִּי יְשַׁלֵּ֧ם יְהוָ֛ה לְעֹשֵׂ֥ה הָרָעָ֖ה כְּרָעָתֽוֹ׃
+TOK: 0:וְאָנֹכִ֨י 1:הַיּ֥וֹם 2:רַךְ֙ 3:וּמָשׁ֣וּחַ 4:מֶ֔לֶךְ 5:וְהָאֲנָשִׁ֥ים 6:הָאֵ֛לֶּה 7:בְּנֵ֥י 8:צְרוּיָ֖ה 9:קָשִׁ֣ים 10:מִמֶּ֑נִּי 11:יְשַׁלֵּ֧ם 12:יְהוָ֛ה 13:לְעֹשֵׂ֥ה 14:הָרָעָ֖ה 15:כְּרָעָתֽוֹ׃
+EN: And I am weak this day, though anointed as king, and these men, the#0 sons of Zeruiah, are too fierce for me. May the#1 LORD repay the#2 evildoer according to his evil!”
+g 0 = And I
+g 1 = this day
+g 2 = weak
+g 3 = though anointed
+g 4 = as king
+g 5 = and + men
+g 6 = these
+g 7 = the#0 sons
+g 8 = of Zeruiah
+g 9 = too fierce
+g 10 = for me
+g 11 = May + repay
+g 12 = the#1 LORD
+g 15 = according to his evil
+g 13 14 = the#2 evildoer
+t am = English supplies the copula before weak.
+t are = English supplies the copula before fierce.

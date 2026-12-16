@@ -1,0 +1,681 @@
+# Old Testament BSB review: 2 Samuel 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: וַיֹּ֥אמֶר אֲחִיתֹ֖פֶל אֶל־אַבְשָׁלֹ֑ם אֶבְחֲרָ֣ה נָּ֗א שְׁנֵים־עָשָׂ֥ר אֶ֙לֶף֙ אִ֔ישׁ וְאָק֛וּמָה וְאֶרְדְּפָ֥ה אַחֲרֵי־דָוִ֖ד הַלָּֽיְלָה׃
+TOK: 0:וַיֹּ֥אמֶר 1:אֲחִיתֹ֖פֶל 2:אֶל־ 3:אַבְשָׁלֹ֑ם 4:אֶבְחֲרָ֣ה 5:נָּ֗א 6:שְׁנֵים־ 7:עָשָׂ֥ר 8:אֶ֙לֶף֙ 9:אִ֔ישׁ 10:וְאָק֛וּמָה 11:וְאֶרְדְּפָ֥ה 12:אַחֲרֵי־ 13:דָוִ֖ד 14:הַלָּֽיְלָה׃
+EN: Furthermore, Ahithophel said to Absalom, “Let me choose twelve thousand men and set out tonight in pursuit of David.
+g 2 = to
+g 3 = Absalom
+g 4 = Let me choose
+g 8 = thousand
+g 9 = men
+g 10 = and set out
+g 13 = David
+g 14 = tonight
+g 0 = Furthermore, + said
+g 1 = Ahithophel
+g 6 7 = twelve
+g 11 = in pursuit
+g 12 = of
+s 5 = Entreaty particle implicit in let me.
+
+@ 17:2
+HE: וְאָב֣וֹא עָלָ֗יו וְה֤וּא יָגֵ֙עַ֙ וּרְפֵ֣ה יָדַ֔יִם וְהַֽחֲרַדְתִּ֣י אֹת֔וֹ וְנָ֖ס כָּל־הָעָ֣ם אֲשֶׁר־אִתּ֑וֹ וְהִכֵּיתִ֥י אֶת־הַמֶּ֖לֶךְ לְבַדּֽוֹ׃
+TOK: 0:וְאָב֣וֹא 1:עָלָ֗יו 2:וְה֤וּא 3:יָגֵ֙עַ֙ 4:וּרְפֵ֣ה 5:יָדַ֔יִם 6:וְהַֽחֲרַדְתִּ֣י 7:אֹת֔וֹ 8:וְנָ֖ס 9:כָּל־ 10:הָעָ֣ם 11:אֲשֶׁר־ 12:אִתּ֑וֹ 13:וְהִכֵּיתִ֥י 14:אֶת־ 15:הַמֶּ֖לֶךְ 16:לְבַדּֽוֹ׃
+EN: I#0 will#0 attack him#0 while he is weak and#0 weary; I#1 will#1 throw him#1 into a panic, and#1 all the#0 people with him#2 will#2 flee; I#2 will#3 strike down only the#1 king
+g 8 = and#1 + will#2 flee
+g 9 = all
+g 10 = the#0 people
+g 12 = with him
+g 15 = the#1 king
+g 16 = only
+g 0 = I#0 will attack
+g 1 = him#0
+g 2 = while he
+g 3 = weary
+g 4 = and#0 + weak
+g 6 = I#1 will throw + into a panic
+g 7 = him#1
+g 13 = I#2 will strike down
+s 5 = Hands is implicit in the idiom rendered weak.
+s 11 = The relative particle is implicit in English with him.
+s 14 = Direct-object marker without separate English wording.
+t is = English copula supplied for the adjectives weak and weary.
+
+@ 17:3
+HE: וְאָשִׁ֥יבָה כָל־הָעָ֖ם אֵלֶ֑יךָ כְּשׁ֣וּב הַכֹּ֔ל הָאִישׁ֙ אֲשֶׁ֣ר אַתָּ֣ה מְבַקֵּ֔שׁ כָּל־הָעָ֖ם יִהְיֶ֥ה שָׁלֽוֹם׃
+TOK: 0:וְאָשִׁ֥יבָה 1:כָל־ 2:הָעָ֖ם 3:אֵלֶ֑יךָ 4:כְּשׁ֣וּב 5:הַכֹּ֔ל 6:הָאִישׁ֙ 7:אֲשֶׁ֣ר 8:אַתָּ֣ה 9:מְבַקֵּ֔שׁ 10:כָּל־ 11:הָעָ֖ם 12:יִהְיֶ֥ה 13:שָׁלֽוֹם׃
+EN: and bring all#0 the#0 people#0 back to#0 you as a bride returning to#1 her husband. You seek the#1 life of only one man; then all#1 the#2 people#1 will be at peace.”
+g 2 = the#0 people
+g 3 = to#0 you
+g 11 = the#2 people
+g 12 = will be
+g 13 = at peace
+g 0 = and bring + back
+g 1 = all#0
+g 10 = all#1
+s 4 5 6 7 8 9 = Variant place 2sam-17-3; the BSB prints the bride comparison and the alternate formulation of the one man sought.
+t as a bride returning to her husband. You seek the life of only one man = Variant place 2sam-17-3; the BSB prints a different witness across the whole registered span.
+t then = English supplies the consequence marker before the final statement.
+
+@ 17:4
+HE: וַיִּישַׁ֥ר הַדָּבָ֖ר בְּעֵינֵ֣י אַבְשָׁלֹ֑ם וּבְעֵינֵ֖י כָּל־זִקְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּישַׁ֥ר 1:הַדָּבָ֖ר 2:בְּעֵינֵ֣י 3:אַבְשָׁלֹ֑ם 4:וּבְעֵינֵ֖י 5:כָּל־ 6:זִקְנֵ֥י 7:יִשְׂרָאֵֽל׃
+EN: This proposal seemed good to Absalom and all the elders of Israel.
+g 1 = This proposal
+g 4 = and
+g 5 = all
+g 6 = the elders
+g 7 = of Israel
+g 0 = seemed good
+g 2 = to
+g 3 = Absalom
+
+@ 17:5
+HE: וַיֹּ֙אמֶר֙ אַבְשָׁל֔וֹם קְרָ֣א נָ֔א גַּ֖ם לְחוּשַׁ֣י הָאַרְכִּ֑י וְנִשְׁמְעָ֥ה מַה־בְּפִ֖יו גַּם־הֽוּא׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:אַבְשָׁל֔וֹם 2:קְרָ֣א 3:נָ֔א 4:גַּ֖ם 5:לְחוּשַׁ֣י 6:הָאַרְכִּ֑י 7:וְנִשְׁמְעָ֥ה 8:מַה־ 9:בְּפִ֖יו 10:גַּם־ 11:הֽוּא׃
+EN: Then Absalom said, “Summon Hushai the Archite as well, and let us hear what he too has to say.”
+g 0 = Then + said
+g 1 = Absalom
+g 2 = Summon
+g 4 = as well
+g 5 = Hushai
+g 6 = the Archite
+g 7 = and let us hear
+g 8 = what
+g 9 = has to say
+g 10 = too
+g 11 = he
+s 3 = The entreaty particle is implicit in the imperative summon.
+
+@ 17:6
+HE: וַיָּבֹ֣א חוּשַׁי֮ אֶל־אַבְשָׁלוֹם֒ וַיֹּאמֶר֩ אַבְשָׁל֨וֹם אֵלָ֜יו לֵאמֹ֗ר כַּדָּבָ֤ר הַזֶּה֙ דִּבֶּ֣ר אֲחִיתֹ֔פֶל הֲנַעֲשֶׂ֖ה אֶת־דְּבָר֑וֹ אִם־אַ֖יִן אַתָּ֥ה דַבֵּֽר׃
+TOK: 0:וַיָּבֹ֣א 1:חוּשַׁי֮ 2:אֶל־ 3:אַבְשָׁלוֹם֒ 4:וַיֹּאמֶר֩ 5:אַבְשָׁל֨וֹם 6:אֵלָ֜יו 7:לֵאמֹ֗ר 8:כַּדָּבָ֤ר 9:הַזֶּה֙ 10:דִּבֶּ֣ר 11:אֲחִיתֹ֔פֶל 12:הֲנַעֲשֶׂ֖ה 13:אֶת־ 14:דְּבָר֑וֹ 15:אִם־ 16:אַ֖יִן 17:אַתָּ֥ה 18:דַבֵּֽר׃
+EN: So Hushai came to Absalom, who told him, “Ahithophel has spoken this proposal. Should we carry it out? If not, what do you say?”
+g 0 = So + came
+g 1 = Hushai
+g 2 = to
+g 3 = Absalom
+g 8 = proposal
+g 9 = this
+g 10 = has spoken
+g 11 = Ahithophel
+g 15 = If
+g 16 = not
+g 18 = say
+g 4 = told
+g 5 = who
+g 6 = him
+g 12 = Should we carry + out
+g 14 = it
+g 17 = you
+s 7 = The speech formula is implicit in the punctuation before the quotation.
+s 13 = Direct-object marker without separate English wording.
+t what do = English explicitly asks about the content of the imperative speak.
+
+@ 17:7
+HE: וַיֹּ֥אמֶר חוּשַׁ֖י אֶל־אַבְשָׁל֑וֹם לֹֽא־טוֹבָ֧ה הָעֵצָ֛ה אֲשֶׁר־יָעַ֥ץ אֲחִיתֹ֖פֶל בַּפַּ֥עַם הַזֹּֽאת׃
+TOK: 0:וַיֹּ֥אמֶר 1:חוּשַׁ֖י 2:אֶל־ 3:אַבְשָׁל֑וֹם 4:לֹֽא־ 5:טוֹבָ֧ה 6:הָעֵצָ֛ה 7:אֲשֶׁר־ 8:יָעַ֥ץ 9:אֲחִיתֹ֖פֶל 10:בַּפַּ֥עַם 11:הַזֹּֽאת׃
+EN: Hushai replied, “This time the advice of Ahithophel is not sound.”
+g 0 = replied
+g 1 = Hushai
+g 5 = sound
+g 6 = the advice
+g 9 = of Ahithophel
+g 10 = time
+g 11 = This
+g 4 = not
+s 2 3 = Hushai’s addressee remains implicit in the BSB’s replied.
+s 7 8 = Which he advised is implicit in the preceding advice of Ahithophel.
+t is = English copula supplied before not sound.
+
+@ 17:8
+HE: וַיֹּ֣אמֶר חוּשַׁ֗י אַתָּ֣ה יָ֠דַעְתָּ אֶת־אָבִ֨יךָ וְאֶת־אֲנָשָׁ֜יו כִּ֧י גִבֹּרִ֣ים הֵ֗מָּה וּמָרֵ֥י נֶ֙פֶשׁ֙ הֵ֔מָּה כְּדֹ֥ב שַׁכּ֖וּל בַּשָּׂדֶ֑ה וְאָבִ֙יךָ֙ אִ֣ישׁ מִלְחָמָ֔ה וְלֹ֥א יָלִ֖ין אֶת־הָעָֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:חוּשַׁ֗י 2:אַתָּ֣ה 3:יָ֠דַעְתָּ 4:אֶת־ 5:אָבִ֨יךָ 6:וְאֶת־ 7:אֲנָשָׁ֜יו 8:כִּ֧י 9:גִבֹּרִ֣ים 10:הֵ֗מָּה 11:וּמָרֵ֥י 12:נֶ֙פֶשׁ֙ 13:הֵ֔מָּה 14:כְּדֹ֥ב 15:שַׁכּ֖וּל 16:בַּשָּׂדֶ֑ה 17:וְאָבִ֙יךָ֙ 18:אִ֣ישׁ 19:מִלְחָמָ֔ה 20:וְלֹ֥א 21:יָלִ֖ין 22:אֶת־ 23:הָעָֽם׃
+EN: He continued, “You know your#0 father#0 and#0 his men#0. They are mighty men#1, and#1 as#0 fierce as#1 a#0 wild bear robbed of#0 her cubs. Moreover, your#1 father#1 is a#1 man of#1 war who will not spend the#0 night with the#1 troops.
+g 0 = continued
+g 1 = He
+g 2 = You
+g 3 = know
+g 5 = your#0 father
+g 6 = and#0
+g 7 = his men
+g 9 = mighty men
+g 10 = They
+g 15 = robbed of her cubs
+g 17 = Moreover, your father
+g 18 = a#1 man
+g 19 = of#1 war
+g 22 = with
+g 23 = the#1 troops
+g 11 12 = and#1 + fierce // Bitter of soul is rendered by the adjective fierce.
+g 14 = as#0 + as#1 a + bear
+g 16 = wild
+g 20 = not
+g 21 = will + spend the night
+s 4 = Direct-object marker without separate English wording.
+s 8 = The BSB starts a new sentence instead of introducing a that clause.
+s 13 = The repeated subject they is implicit before as fierce.
+t are = English copula supplied before mighty men.
+t is = English copula supplied before a man of war.
+t who = English relative pronoun supplied to join the clauses.
+
+@ 17:9
+HE: הִנֵּ֨ה עַתָּ֤ה הֽוּא־נֶחְבָּא֙ בְּאַחַ֣ת הַפְּחָתִ֔ים א֖וֹ בְּאַחַ֣ד הַמְּקוֹמֹ֑ת וְהָיָ֗ה כִּנְפֹ֤ל בָּהֶם֙ בַּתְּחִלָּ֔ה וְשָׁמַ֤ע הַשֹּׁמֵ֙עַ֙ וְאָמַ֔ר הָֽיְתָה֙ מַגֵּפָ֔ה בָּעָ֕ם אֲשֶׁ֖ר אַחֲרֵ֥י אַבְשָׁלֹֽם׃
+TOK: 0:הִנֵּ֨ה 1:עַתָּ֤ה 2:הֽוּא־ 3:נֶחְבָּא֙ 4:בְּאַחַ֣ת 5:הַפְּחָתִ֔ים 6:א֖וֹ 7:בְּאַחַ֣ד 8:הַמְּקוֹמֹ֑ת 9:וְהָיָ֗ה 10:כִּנְפֹ֤ל 11:בָּהֶם֙ 12:בַּתְּחִלָּ֔ה 13:וְשָׁמַ֤ע 14:הַשֹּׁמֵ֙עַ֙ 15:וְאָמַ֔ר 16:הָֽיְתָה֙ 17:מַגֵּפָ֔ה 18:בָּעָ֕ם 19:אֲשֶׁ֖ר 20:אַחֲרֵ֥י 21:אַבְשָׁלֹֽם׃
+EN: Surely by now he is hiding in a#0 cave or some#0 other location. If some#1 of#0 your troops#0 fall first, whoever hears of#1 it will say, ‘There has been a#1 slaughter among the troops#1 who follow Absalom.’
+g 0 = Surely
+g 1 = by now
+g 2 = he
+g 3 = is hiding
+g 4 = in a
+g 5 = cave
+g 6 = or
+g 8 = location
+g 12 = first
+g 13 14 = whoever hears
+g 15 = will say
+g 17 = a#1 slaughter
+g 18 = among the troops
+g 19 = who
+g 20 = follow
+g 21 = Absalom
+g 7 = some#0
+g 10 = If + fall
+g 11 = some#1 of your troops
+g 16 = There has been
+s 9 = The Hebrew event-introducing formula is implicit in the BSB's conditional construction.
+t other = English supplies other to contrast the location with the cave.
+t of#1 it = English expresses the content of hearing by reference back to the attack.
+
+@ 17:10
+HE: וְה֣וּא גַם־בֶּן־חַ֗יִל אֲשֶׁ֥ר לִבּ֛וֹ כְּלֵ֥ב הָאַרְיֵ֖ה הִמֵּ֣ס יִמָּ֑ס כִּֽי־יֹדֵ֤עַ כָּל־יִשְׂרָאֵל֙ כִּי־גִבּ֣וֹר אָבִ֔יךָ וּבְנֵי־חַ֖יִל אֲשֶׁ֥ר אִתּֽוֹ׃
+TOK: 0:וְה֣וּא 1:גַם־ 2:בֶּן־ 3:חַ֗יִל 4:אֲשֶׁ֥ר 5:לִבּ֛וֹ 6:כְּלֵ֥ב 7:הָאַרְיֵ֖ה 8:הִמֵּ֣ס 9:יִמָּ֑ס 10:כִּֽי־ 11:יֹדֵ֤עַ 12:כָּל־ 13:יִשְׂרָאֵל֙ 14:כִּי־ 15:גִבּ֣וֹר 16:אָבִ֔יךָ 17:וּבְנֵי־ 18:חַ֖יִל 19:אֲשֶׁ֥ר 20:אִתּֽוֹ׃
+EN: Then even the#0 most valiant#0 soldier with#0 the#1 heart of a#0 lion will melt with#1 fear, because all Israel knows that your father is a#1 mighty man who has valiant#1 men with#2 him.
+g 0 = Then
+g 1 = even
+g 2 = soldier
+g 10 = because
+g 11 = knows
+g 12 = all
+g 13 = Israel
+g 14 = that
+g 15 = a#1 mighty man
+g 16 = your father
+g 17 = men
+g 20 = with#2 him
+g 3 = the#0 + valiant#0
+g 5 6 = with#0 the heart of
+g 7 = a#0 lion
+g 8 9 = will melt
+g 18 = valiant#1
+s 4 = The BSB represents the relative possession through with the heart.
+s 19 = The relative particle before with him has no separate BSB wording.
+t most = English intensifies valiant before soldier.
+t with#1 fear = English makes explicit what melting means in this account.
+t is = English copula supplied before a mighty man.
+t who has = English introduces the accompanying men with a possessive relative construction.
+
+@ 17:11
+HE: כִּ֣י יָעַ֗צְתִּי הֵ֠אָסֹף יֵאָסֵ֨ף עָלֶ֤יךָ כָל־יִשְׂרָאֵל֙ מִדָּן֙ וְעַד־בְּאֵ֣ר שֶׁ֔בַע כַּח֥וֹל אֲשֶׁר־עַל־הַיָּ֖ם לָרֹ֑ב וּפָנֶ֥יךָ הֹלְכִ֖ים בַּקְרָֽב׃
+TOK: 0:כִּ֣י 1:יָעַ֗צְתִּי 2:הֵ֠אָסֹף 3:יֵאָסֵ֨ף 4:עָלֶ֤יךָ 5:כָל־ 6:יִשְׂרָאֵל֙ 7:מִדָּן֙ 8:וְעַד־ 9:בְּאֵ֣ר 10:שֶׁ֔בַע 11:כַּח֥וֹל 12:אֲשֶׁר־ 13:עַל־ 14:הַיָּ֖ם 15:לָרֹ֑ב 16:וּפָנֶ֥יךָ 17:הֹלְכִ֖ים 18:בַּקְרָֽב׃
+EN: Instead, I advise that#0 all Israel from Dan to#0 Beersheba—a multitude like the#0 sand on the#1 seashore—be gathered to#1 you#0, and that#1 you#1 yourself lead them into battle.
+g 0 = Instead
+g 1 = I advise
+g 2 3 = be gathered
+g 4 = to#1 you
+g 6 = Israel
+g 7 = from Dan
+g 8 = to#0
+g 9 10 = Beersheba
+g 11 = like the sand
+g 13 = on
+g 14 = the#1 seashore
+g 15 = a multitude
+g 18 = into battle
+g 5 = all
+g 16 17 = and + you#1 yourself lead // Your face going in battle expresses personal leadership.
+s 12 = The relative particle is implicit in on the seashore.
+t that#0 = English clause marker introducing the advice.
+t that#1 = English repeats that in the second clause of advice.
+t them = English makes the object of leadership explicit.
+
+@ 17:12
+HE: וּבָ֣אנוּ אֵלָ֗יו באחת הַמְּקוֹמֹת֙ אֲשֶׁ֣ר נִמְצָ֣א שָׁ֔ם וְנַ֣חְנוּ עָלָ֔יו כַּאֲשֶׁ֛ר יִפֹּ֥ל הַטַּ֖ל עַל־הָאֲדָמָ֑ה וְלֹֽא־נ֥וֹתַר בּ֛וֹ וּבְכָל־הָאֲנָשִׁ֥ים אֲשֶׁר־אִתּ֖וֹ גַּם־אֶחָֽד׃
+TOK: 0:וּבָ֣אנוּ 1:אֵלָ֗יו 2:באחת 3:הַמְּקוֹמֹת֙ 4:אֲשֶׁ֣ר 5:נִמְצָ֣א 6:שָׁ֔ם 7:וְנַ֣חְנוּ 8:עָלָ֔יו 9:כַּאֲשֶׁ֛ר 10:יִפֹּ֥ל 11:הַטַּ֖ל 12:עַל־ 13:הָאֲדָמָ֑ה 14:וְלֹֽא־ 15:נ֥וֹתַר 16:בּ֛וֹ 17:וּבְכָל־ 18:הָאֲנָשִׁ֥ים 19:אֲשֶׁר־ 20:אִתּ֖וֹ 21:גַּם־ 22:אֶחָֽד׃
+EN: Then we#0 will#0 attack David wherever we#1 find him#0, and we#2 will#1 descend on#0 him#1 like dew on#1 the#0 ground. And of all the#1 men with him#2, not even one will#2 remain.
+g 0 = Then we will attack
+g 1 = David
+g 5 = we#1 find him
+g 8 = on#0 him
+g 9 = like
+g 11 = dew
+g 12 = on#1
+g 13 = the#0 ground
+g 14 = not
+g 15 = will#2 remain
+g 17 = And of all
+g 18 = the#1 men
+g 20 = with him
+g 21 = even
+g 22 = one
+g 2 3 4 6 = wherever // Qere בְּאַחַד supplies the number in in one of the places where he is found.
+g 7 = and we will descend
+s 10 = The falling of dew is implicit in the English comparison.
+s 16 = The BSB names David as the target earlier without restating of him in the final clause.
+s 19 = The relative particle is implicit in with him.
+
+@ 17:13
+HE: וְאִם־אֶל־עִיר֙ יֵֽאָסֵ֔ף וְהִשִּׂ֧יאוּ כָֽל־יִשְׂרָאֵ֛ל אֶל־הָעִ֥יר הַהִ֖יא חֲבָלִ֑ים וְסָחַ֤בְנוּ אֹתוֹ֙ עַד־הַנַּ֔חַל עַ֛ד אֲשֶֽׁר־לֹא־נִמְצָ֥א שָׁ֖ם גַּם־צְרֽוֹר׃
+TOK: 0:וְאִם־ 1:אֶל־ 2:עִיר֙ 3:יֵֽאָסֵ֔ף 4:וְהִשִּׂ֧יאוּ 5:כָֽל־ 6:יִשְׂרָאֵ֛ל 7:אֶל־ 8:הָעִ֥יר 9:הַהִ֖יא 10:חֲבָלִ֑ים 11:וְסָחַ֤בְנוּ 12:אֹתוֹ֙ 13:עַד־ 14:הַנַּ֔חַל 15:עַ֛ד 16:אֲשֶֽׁר־ 17:לֹא־ 18:נִמְצָ֥א 19:שָׁ֖ם 20:גַּם־ 21:צְרֽוֹר׃
+EN: If he retreats to#0 a#0 city#0, all Israel will#0 bring ropes to#1 that city#1, and we will#1 drag it down to#2 the valley until not even a#1 pebble can be found.”
+g 0 = If
+g 1 = to#0
+g 2 = a#0 city
+g 3 = he retreats
+g 4 = will#0 bring
+g 5 = all
+g 6 = Israel
+g 7 = to#1
+g 8 = city#1
+g 9 = that
+g 10 = ropes
+g 11 = and we will drag
+g 12 = it
+g 14 = the valley
+g 17 = not
+g 18 = can be found
+g 20 = even
+g 21 = a#1 pebble
+g 13 = to#2
+g 15 16 = until
+s 19 = There is implicit after the reference to the valley.
+t down = The English supplies the direction of dragging into the valley.
+
+@ 17:14
+HE: וַיֹּ֤אמֶר אַבְשָׁלוֹם֙ וְכָל־אִ֣ישׁ יִשְׂרָאֵ֔ל טוֹבָ֗ה עֲצַת֙ חוּשַׁ֣י הָאַרְכִּ֔י מֵעֲצַ֖ת אֲחִיתֹ֑פֶל וַיהוָ֣ה צִוָּ֗ה לְהָפֵ֞ר אֶת־עֲצַ֤ת אֲחִיתֹ֙פֶל֙ הַטּוֹבָ֔ה לְבַעֲב֗וּר הָבִ֧יא יְהוָ֛ה אֶל־אַבְשָׁל֖וֹם אֶת־הָרָעָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אַבְשָׁלוֹם֙ 2:וְכָל־ 3:אִ֣ישׁ 4:יִשְׂרָאֵ֔ל 5:טוֹבָ֗ה 6:עֲצַת֙ 7:חוּשַׁ֣י 8:הָאַרְכִּ֔י 9:מֵעֲצַ֖ת 10:אֲחִיתֹ֑פֶל 11:וַיהוָ֣ה 12:צִוָּ֗ה 13:לְהָפֵ֞ר 14:אֶת־ 15:עֲצַ֤ת 16:אֲחִיתֹ֙פֶל֙ 17:הַטּוֹבָ֔ה 18:לְבַעֲב֗וּר 19:הָבִ֧יא 20:יְהוָ֛ה 21:אֶל־ 22:אַבְשָׁל֖וֹם 23:אֶת־ 24:הָרָעָֽה׃
+EN: Then Absalom#0 and all the#0 men of#0 Israel said, “The advice of#1 Hushai the#1 Archite is better than that of#2 Ahithophel#0.” For the#2 LORD had purposed to#0 thwart the#3 good counsel of#3 Ahithophel#1 in order to#1 bring disaster on Absalom#1.
+g 2 = and all
+g 3 = the#0 men
+g 4 = of#0 Israel
+g 5 = better
+g 6 = The advice
+g 7 = of#1 Hushai
+g 8 = the#1 Archite
+g 9 = than that
+g 10 = of#2 Ahithophel
+g 11 = For the LORD
+g 12 = had purposed
+g 13 = to#0 thwart
+g 15 = counsel
+g 16 = of#3 Ahithophel
+g 17 = the#3 good
+g 18 = in order to
+g 19 = bring
+g 21 = on
+g 22 = Absalom#1
+g 24 = disaster
+g 0 = Then + said
+g 1 = Absalom#0
+s 14 23 = Direct-object markers without separate English wording.
+s 20 = The purposive clause does not repeat the LORD as its subject in English.
+t is = English copula supplied before better.
+
+@ 17:15
+HE: וַיֹּ֣אמֶר חוּשַׁ֗י אֶל־צָד֤וֹק וְאֶל־אֶבְיָתָר֙ הַכֹּ֣הֲנִ֔ים כָּזֹ֣את וְכָזֹ֗את יָעַ֤ץ אֲחִיתֹ֙פֶל֙ אֶת־אַבְשָׁלֹ֔ם וְאֵ֖ת זִקְנֵ֣י יִשְׂרָאֵ֑ל וְכָזֹ֥את וְכָזֹ֖את יָעַ֥צְתִּי אָֽנִי׃
+TOK: 0:וַיֹּ֣אמֶר 1:חוּשַׁ֗י 2:אֶל־ 3:צָד֤וֹק 4:וְאֶל־ 5:אֶבְיָתָר֙ 6:הַכֹּ֣הֲנִ֔ים 7:כָּזֹ֣את 8:וְכָזֹ֗את 9:יָעַ֤ץ 10:אֲחִיתֹ֙פֶל֙ 11:אֶת־ 12:אַבְשָׁלֹ֔ם 13:וְאֵ֖ת 14:זִקְנֵ֣י 15:יִשְׂרָאֵ֑ל 16:וְכָזֹ֥את 17:וְכָזֹ֖את 18:יָעַ֥צְתִּי 19:אָֽנִי׃
+EN: So Hushai told Zadok and#0 Abiathar, the#0 priests, “This is#0 what#0 Ahithophel has advised#0 Absalom and#1 the#1 elders of Israel, and#2 this is#1 what#1 I have advised#1.
+g 0 = So + told
+g 1 = Hushai
+g 3 = Zadok
+g 4 = and#0
+g 5 = Abiathar
+g 6 = the#0 priests
+g 7 8 = This + what#0
+g 9 = has advised
+g 10 = Ahithophel
+g 12 = Absalom
+g 13 = and#1
+g 14 = the#1 elders
+g 15 = of Israel
+g 16 17 = and#2 this + what#1
+g 18 = have advised
+g 19 = I
+s 2 = The verb told takes a direct personal object in English.
+s 11 = Direct-object marker without separate English wording.
+t is#0 = English copula supplied in the first this is what clause.
+t is#1 = English copula supplied in the second this is what clause.
+
+@ 17:16
+HE: וְעַתָּ֡ה שִׁלְח֣וּ מְהֵרָה֩ וְהַגִּ֨ידוּ לְדָוִ֜ד לֵאמֹ֗ר אַל־תָּ֤לֶן הַלַּ֙יְלָה֙ בְּעַֽרְב֣וֹת הַמִּדְבָּ֔ר וְגַ֖ם עָב֣וֹר תַּעֲב֑וֹר פֶּ֚ן יְבֻלַּ֣ע לַמֶּ֔לֶךְ וּלְכָל־הָעָ֖ם אֲשֶׁ֥ר אִתּֽוֹ׃
+TOK: 0:וְעַתָּ֡ה 1:שִׁלְח֣וּ 2:מְהֵרָה֩ 3:וְהַגִּ֨ידוּ 4:לְדָוִ֜ד 5:לֵאמֹ֗ר 6:אַל־ 7:תָּ֤לֶן 8:הַלַּ֙יְלָה֙ 9:בְּעַֽרְב֣וֹת 10:הַמִּדְבָּ֔ר 11:וְגַ֖ם 12:עָב֣וֹר 13:תַּעֲב֑וֹר 14:פֶּ֚ן 15:יְבֻלַּ֣ע 16:לַמֶּ֔לֶךְ 17:וּלְכָל־ 18:הָעָ֖ם 19:אֲשֶׁ֥ר 20:אִתּֽוֹ׃
+EN: Now send quickly and#0 tell David, ‘Do not spend the#0 night at the#1 fords of the#2 wilderness, but be#0 sure to cross over. Otherwise the#3 king and#1 all the#4 people with him will be#1 swallowed up.’”
+g 0 = Now
+g 1 = send
+g 2 = quickly
+g 3 = and#0 tell
+g 4 = David
+g 6 = Do not
+g 7 = spend
+g 8 = the#0 night
+g 9 = at the fords
+g 10 = of the wilderness
+g 11 = but
+g 12 13 = be#0 sure to cross over
+g 14 = Otherwise
+g 15 = will be swallowed up
+g 16 = the#3 king
+g 17 = and#1 all
+g 18 = the#4 people
+g 20 = with him
+s 5 = The speech formula is implicit in the opening of the quotation.
+s 19 = The relative particle is implicit in with him.
+
+@ 17:17
+HE: וִיהוֹנָתָ֨ן וַאֲחִימַ֜עַץ עֹמְדִ֣ים בְּעֵין־רֹגֵ֗ל וְהָלְכָ֤ה הַשִּׁפְחָה֙ וְהִגִּ֣ידָה לָהֶ֔ם וְהֵם֙ יֵֽלְכ֔וּ וְהִגִּ֖ידוּ לַמֶּ֣לֶךְ דָּוִ֑ד כִּ֣י לֹ֥א יוּכְל֛וּ לְהֵרָא֖וֹת לָב֥וֹא הָעִֽירָה׃
+TOK: 0:וִיהוֹנָתָ֨ן 1:וַאֲחִימַ֜עַץ 2:עֹמְדִ֣ים 3:בְּעֵין־ 4:רֹגֵ֗ל 5:וְהָלְכָ֤ה 6:הַשִּׁפְחָה֙ 7:וְהִגִּ֣ידָה 8:לָהֶ֔ם 9:וְהֵם֙ 10:יֵֽלְכ֔וּ 11:וְהִגִּ֖ידוּ 12:לַמֶּ֣לֶךְ 13:דָּוִ֑ד 14:כִּ֣י 15:לֹ֥א 16:יוּכְל֛וּ 17:לְהֵרָא֖וֹת 18:לָב֥וֹא 19:הָעִֽירָה׃
+EN: Now Jonathan and#0 Ahimaaz were staying at En-rogel, where a servant girl would#0 come and#1 pass along information to them. They in turn would#1 go and#2 inform King David, for they dared not be seen entering the city.
+g 0 = Now Jonathan
+g 1 = and#0 Ahimaaz
+g 2 = were staying
+g 3 4 = at En-rogel
+g 5 = would#0 come
+g 7 = and#1 pass along information
+g 8 = to them
+g 11 = and#2 inform
+g 12 = King
+g 13 = David
+g 14 = for
+g 15 = not
+g 16 = they dared
+g 17 = be seen
+g 18 = entering
+g 19 = the city
+g 6 = a servant girl
+g 9 = They in turn
+g 10 = would#1 go
+t where = English subordinates the next clause to the location in the preceding clause.
+
+@ 17:18
+HE: וַיַּ֤רְא אֹתָם֙ נַ֔עַר וַיַּגֵּ֖ד לְאַבְשָׁלֹ֑ם וַיֵּלְכוּ֩ שְׁנֵיהֶ֨ם מְהֵרָ֜ה וַיָּבֹ֣אוּ׀ אֶל־בֵּֽית־אִ֣ישׁ בְּבַחוּרִ֗ים וְל֥וֹ בְאֵ֛ר בַּחֲצֵר֖וֹ וַיֵּ֥רְדוּ שָֽׁם׃
+TOK: 0:וַיַּ֤רְא 1:אֹתָם֙ 2:נַ֔עַר 3:וַיַּגֵּ֖ד 4:לְאַבְשָׁלֹ֑ם 5:וַיֵּלְכוּ֩ 6:שְׁנֵיהֶ֨ם 7:מְהֵרָ֜ה 8:וַיָּבֹ֣אוּ׀ 9:אֶל־ 10:בֵּֽית־ 11:אִ֣ישׁ 12:בְּבַחוּרִ֗ים 13:וְל֥וֹ 14:בְאֵ֛ר 15:בַּחֲצֵר֖וֹ 16:וַיֵּ֥רְדוּ 17:שָֽׁם׃
+EN: But a#0 young man#0 did see them and#0 told Absalom. So the#0 two left quickly and#1 came to the#1 house of a#1 man#1 in#0 Bahurim. He had a#2 well in#1 his courtyard, and#2 they climbed down into it.
+g 0 = But + did see
+g 1 = them
+g 2 = a#0 young man
+g 3 = and#0 told
+g 4 = Absalom
+g 5 = So + left
+g 6 = the#0 two
+g 7 = quickly
+g 8 = and#1 came
+g 9 = to
+g 10 = the#1 house
+g 11 = of a man
+g 12 = in#0 Bahurim
+g 13 = He had
+g 14 = a#2 well
+g 15 = in#1 his courtyard
+g 16 = and#2 they climbed down
+g 17 = into it
+
+@ 17:19
+HE: וַתִּקַּ֣ח הָאִשָּׁ֗ה וַתִּפְרֹ֤שׂ אֶת־הַמָּסָךְ֙ עַל־פְּנֵ֣י הַבְּאֵ֔ר וַתִּשְׁטַ֥ח עָלָ֖יו הָֽרִפ֑וֹת וְלֹ֥א נוֹדַ֖ע דָּבָֽר׃
+TOK: 0:וַתִּקַּ֣ח 1:הָאִשָּׁ֗ה 2:וַתִּפְרֹ֤שׂ 3:אֶת־ 4:הַמָּסָךְ֙ 5:עַל־ 6:פְּנֵ֣י 7:הַבְּאֵ֔ר 8:וַתִּשְׁטַ֥ח 9:עָלָ֖יו 10:הָֽרִפ֑וֹת 11:וְלֹ֥א 12:נוֹדַ֖ע 13:דָּבָֽר׃
+EN: Then the#0 man’s wife took a#0 covering and spread it#0 over#0 the#1 mouth of the#2 well, scattering grain over#1 it#1 so nobody would know a#1 thing.
+g 0 = Then + took
+g 1 = wife
+g 4 = a#0 covering
+g 6 = the#1 mouth
+g 7 = of the well
+g 9 = over#1 it
+g 10 = grain
+g 11 = so nobody
+g 12 = would know
+g 13 = a#1 thing
+g 2 = and spread
+g 5 = over#0
+g 8 = scattering
+s 3 = Direct-object marker without separate English wording.
+t the#0 man’s = English identifies the woman by relationship to the owner in v. 18.
+t it#0 = Pronoun resumes the covering as the object of spread.
+
+@ 17:20
+HE: וַיָּבֹ֣אוּ עַבְדֵי֩ אַבְשָׁל֨וֹם אֶֽל־הָאִשָּׁ֜ה הַבַּ֗יְתָה וַיֹּֽאמְרוּ֙ אַיֵּ֗ה אֲחִימַ֙עַץ֙ וִיה֣וֹנָתָ֔ן וַתֹּ֤אמֶר לָהֶם֙ הָֽאִשָּׁ֔ה עָבְר֖וּ מִיכַ֣ל הַמָּ֑יִם וַיְבַקְשׁוּ֙ וְלֹ֣א מָצָ֔אוּ וַיָּשֻׁ֖בוּ יְרוּשָׁלִָֽם׃
+TOK: 0:וַיָּבֹ֣אוּ 1:עַבְדֵי֩ 2:אַבְשָׁל֨וֹם 3:אֶֽל־ 4:הָאִשָּׁ֜ה 5:הַבַּ֗יְתָה 6:וַיֹּֽאמְרוּ֙ 7:אַיֵּ֗ה 8:אֲחִימַ֙עַץ֙ 9:וִיה֣וֹנָתָ֔ן 10:וַתֹּ֤אמֶר 11:לָהֶם֙ 12:הָֽאִשָּׁ֔ה 13:עָבְר֖וּ 14:מִיכַ֣ל 15:הַמָּ֑יִם 16:וַיְבַקְשׁוּ֙ 17:וְלֹ֣א 18:מָצָ֔אוּ 19:וַיָּשֻׁ֖בוּ 20:יְרוּשָׁלִָֽם׃
+EN: When Absalom’s servants came to#0 the#0 woman at the#1 house, they#0 asked, “Where are Ahimaaz and Jonathan?”  “They have crossed over the#2 brook,” she replied. The men searched but did not find them, so they#1 returned to#1 Jerusalem.
+g 0 = When + came
+g 1 = servants
+g 2 = Absalom’s
+g 3 = to#0
+g 4 = the#0 woman
+g 5 = at the house
+g 6 = they#0 asked
+g 7 = Where
+g 8 = Ahimaaz
+g 9 = and Jonathan
+g 10 = replied
+g 12 = she
+g 13 = They have crossed over
+g 19 = so they returned
+g 20 = to#1 Jerusalem
+g 14 15 = the#2 brook // The BSB gives one term for the water crossing.
+g 16 = searched
+g 17 = but + not
+g 18 = did + find
+s 11 = The addressee to them is implicit in her reply.
+t are = English copula supplied for the question where.
+t The men = English makes the subject of searching explicit.
+t them = English makes those sought the object of find.
+
+@ 17:21
+HE: וַיְהִ֣י׀ אַחֲרֵ֣י לֶכְתָּ֗ם וַֽיַּעֲלוּ֙ מֵֽהַבְּאֵ֔ר וַיֵּ֣לְכ֔וּ וַיַּגִּ֖דוּ לַמֶּ֣לֶךְ דָּוִ֑ד וַיֹּאמְר֣וּ אֶל־דָּוִ֗ד ק֣וּמוּ וְעִבְר֤וּ מְהֵרָה֙ אֶת־הַמַּ֔יִם כִּי־כָ֛כָה יָעַ֥ץ עֲלֵיכֶ֖ם אֲחִיתֹֽפֶל׃
+TOK: 0:וַיְהִ֣י׀ 1:אַחֲרֵ֣י 2:לֶכְתָּ֗ם 3:וַֽיַּעֲלוּ֙ 4:מֵֽהַבְּאֵ֔ר 5:וַיֵּ֣לְכ֔וּ 6:וַיַּגִּ֖דוּ 7:לַמֶּ֣לֶךְ 8:דָּוִ֑ד 9:וַיֹּאמְר֣וּ 10:אֶל־ 11:דָּוִ֗ד 12:ק֣וּמוּ 13:וְעִבְר֤וּ 14:מְהֵרָה֙ 15:אֶת־ 16:הַמַּ֔יִם 17:כִּי־ 18:כָ֛כָה 19:יָעַ֥ץ 20:עֲלֵיכֶ֖ם 21:אֲחִיתֹֽפֶל׃
+EN: After the#0 men had gone, Ahimaaz and#0 Jonathan climbed up#0 out of the#1 well and#1 went to inform King David, saying, “Get up#1 and#2 cross over the#2 river at once, for Ahithophel has given this advice against you.”
+g 1 = After
+g 2 = had gone
+g 4 = out of the well
+g 5 = and#1 went
+g 6 = to inform
+g 7 = King
+g 8 = David
+g 9 = saying
+g 12 = Get up
+g 13 = and#2 cross over
+g 14 = at once
+g 16 = the#2 river
+g 17 = for
+g 20 = against you
+g 21 = Ahithophel
+g 3 = climbed up
+g 18 = this
+g 19 = has given + advice
+s 0 = The event-introducing construction has no separate wording before after.
+s 10 11 = The English does not repeat David as the addressee before the quotation.
+s 15 = Direct-object marker without separate English wording.
+t the#0 men = English gives an explicit noun for those who had gone.
+t Ahimaaz and Jonathan = English gives the names of the climbers from the preceding scene.
+
+@ 17:22
+HE: וַיָּ֣קָם דָּוִ֗ד וְכָל־הָעָם֙ אֲשֶׁ֣ר אִתּ֔וֹ וַיַּעַבְר֖וּ אֶת־הַיַּרְדֵּ֑ן עַד־א֣וֹר הַבֹּ֗קֶר עַד־אַחַד֙ לֹ֣א נֶעְדָּ֔ר אֲשֶׁ֥ר לֹא־עָבַ֖ר אֶת־הַיַּרְדֵּֽן׃
+TOK: 0:וַיָּ֣קָם 1:דָּוִ֗ד 2:וְכָל־ 3:הָעָם֙ 4:אֲשֶׁ֣ר 5:אִתּ֔וֹ 6:וַיַּעַבְר֖וּ 7:אֶת־ 8:הַיַּרְדֵּ֑ן 9:עַד־ 10:א֣וֹר 11:הַבֹּ֗קֶר 12:עַד־ 13:אַחַד֙ 14:לֹ֣א 15:נֶעְדָּ֔ר 16:אֲשֶׁ֥ר 17:לֹא־ 18:עָבַ֖ר 19:אֶת־ 20:הַיַּרְדֵּֽן׃
+EN: So David and#0 all the#0 people with him got up and#1 crossed#0 the#1 Jordan#0. By daybreak, there was no one left who had not crossed#1 the#2 Jordan#1.
+g 2 = and#0 all
+g 3 = the#0 people
+g 5 = with him
+g 6 = and#1 crossed
+g 8 = the#1 Jordan
+g 9 = By
+g 13 = one
+g 15 = left
+g 16 = who
+g 20 = the#2 Jordan
+g 0 = So + got up
+g 1 = David
+g 10 11 = daybreak
+g 14 = no
+g 17 = not
+g 18 = had + crossed#1
+s 4 = Relative particle implicit in with him.
+s 7 19 = Direct-object markers without separate English wording.
+s 12 = The emphatic limit up to one is expressed as the absence of even one.
+t there was = English supplied existential construction in there was no one left.
+
+@ 17:23
+HE: וַאֲחִיתֹ֣פֶל רָאָ֗ה כִּ֣י לֹ֣א נֶעֶשְׂתָה֮ עֲצָתוֹ֒ וַיַּחֲבֹ֣שׁ אֶֽת־הַחֲמ֗וֹר וַיָּ֜קָם וַיֵּ֤לֶךְ אֶל־בֵּיתוֹ֙ אֶל־עִיר֔וֹ וַיְצַ֥ו אֶל־בֵּית֖וֹ וַיֵּחָנַ֑ק וַיָּ֕מָת וַיִּקָּבֵ֖ר בְּקֶ֥בֶר אָבִֽיו׃
+TOK: 0:וַאֲחִיתֹ֣פֶל 1:רָאָ֗ה 2:כִּ֣י 3:לֹ֣א 4:נֶעֶשְׂתָה֮ 5:עֲצָתוֹ֒ 6:וַיַּחֲבֹ֣שׁ 7:אֶֽת־ 8:הַחֲמ֗וֹר 9:וַיָּ֜קָם 10:וַיֵּ֤לֶךְ 11:אֶל־ 12:בֵּיתוֹ֙ 13:אֶל־ 14:עִיר֔וֹ 15:וַיְצַ֥ו 16:אֶל־ 17:בֵּית֖וֹ 18:וַיֵּחָנַ֑ק 19:וַיָּ֕מָת 20:וַיִּקָּבֵ֖ר 21:בְּקֶ֥בֶר 22:אָבִֽיו׃
+EN: When Ahithophel saw that his#0 advice had not been followed, he#0 saddled his#1 donkey and#0 set out for his#2 house in#0 his#3 hometown. He put his#4 affairs in#1 order and#1 hanged himself. So he#1 died and#2 was buried in#2 his#5 father’s tomb.
+g 2 = that
+g 5 = his#0 advice
+g 6 = he#0 saddled
+g 11 = for
+g 12 = his#2 house
+g 13 = in#0
+g 14 = his#3 hometown
+g 18 = and#1 hanged himself
+g 19 = So he died
+g 20 = and#2 was buried
+g 21 = in#2 + tomb
+g 22 = his#5 father’s
+g 0 = Ahithophel
+g 1 = When + saw
+g 3 = not
+g 4 = had + been followed
+g 8 = donkey
+g 9 10 = and#0 set out
+g 15 16 17 = He put his affairs in order // He gave orders to his household is rendered by an English idiom.
+s 7 = Direct-object marker without separate English wording.
+t his#1 = English supplies the possessor of the donkey from context.
+
+@ 17:24
+HE: וְדָוִ֖ד בָּ֣א מַחֲנָ֑יְמָה וְאַבְשָׁלֹ֗ם עָבַר֙ אֶת־הַיַּרְדֵּ֔ן ה֕וּא וְכָל־אִ֥ישׁ יִשְׂרָאֵ֖ל עִמּֽוֹ׃
+TOK: 0:וְדָוִ֖ד 1:בָּ֣א 2:מַחֲנָ֑יְמָה 3:וְאַבְשָׁלֹ֗ם 4:עָבַר֙ 5:אֶת־ 6:הַיַּרְדֵּ֔ן 7:ה֕וּא 8:וְכָל־ 9:אִ֥ישׁ 10:יִשְׂרָאֵ֖ל 11:עִמּֽוֹ׃
+EN: Then David went to Mahanaim, and Absalom crossed the#0 Jordan with all the#1 men of Israel.
+g 0 = Then David
+g 1 = went
+g 2 = to Mahanaim
+g 3 = and Absalom
+g 4 = crossed
+g 6 = the#0 Jordan
+g 8 = all
+g 9 = the#1 men
+g 10 = of Israel
+g 11 = with
+s 5 = Direct-object marker without separate English wording.
+s 7 = The BSB does not repeat the subject Absalom with an emphatic he.
+
+@ 17:25
+HE: וְאֶת־עֲמָשָׂ֗א שָׂ֧ם אַבְשָׁלֹ֛ם תַּ֥חַת יוֹאָ֖ב עַל־הַצָּבָ֑א וַעֲמָשָׂ֣א בֶן־אִ֗ישׁ וּשְׁמוֹ֙ יִתְרָ֣א הַיִּשְׂרְאֵלִ֔י אֲשֶׁר־בָּא֙ אֶל־אֲבִיגַ֣ל בַּת־נָחָ֔שׁ אֲח֥וֹת צְרוּיָ֖ה אֵ֥ם יוֹאָֽב׃
+TOK: 0:וְאֶת־ 1:עֲמָשָׂ֗א 2:שָׂ֧ם 3:אַבְשָׁלֹ֛ם 4:תַּ֥חַת 5:יוֹאָ֖ב 6:עַל־ 7:הַצָּבָ֑א 8:וַעֲמָשָׂ֣א 9:בֶן־ 10:אִ֗ישׁ 11:וּשְׁמוֹ֙ 12:יִתְרָ֣א 13:הַיִּשְׂרְאֵלִ֔י 14:אֲשֶׁר־ 15:בָּא֙ 16:אֶל־ 17:אֲבִיגַ֣ל 18:בַּת־ 19:נָחָ֔שׁ 20:אֲח֥וֹת 21:צְרוּיָ֖ה 22:אֵ֥ם 23:יוֹאָֽב׃
+EN: Absalom had#0 appointed Amasa#0 over the#0 army in place of#0 Joab#0. Amasa#1 was the#1 son of#1 a man named Ithra, the#2 Ishmaelite who had#1 married Abigail, the#3 daughter of#2 Nahash and sister of#3 Zeruiah the#4 mother of#4 Joab#1.
+g 1 = Amasa#0
+g 2 = had#0 appointed
+g 3 = Absalom
+g 6 = over
+g 7 = the#0 army
+g 8 = Amasa#1
+g 9 = the#1 son
+g 10 = of#1 a man
+g 11 = named
+g 12 = Ithra
+g 14 = who
+g 15 = had#1 married
+g 17 = Abigail
+g 18 = the#3 daughter
+g 19 = of#2 Nahash
+g 21 = of#3 Zeruiah
+g 22 = the#4 mother
+g 23 = of#4 Joab
+g 4 = in place of
+g 5 = Joab#0
+g 20 = sister
+s 0 = The coordinated direct-object marker has no separate English wording at the start of the sentence.
+s 13 = Variant place 2sam-17-25a; the BSB prints Ishmaelite where the installed Hebrew gives Israelite.
+s 16 = The complement of the marriage idiom is direct in English rather than marked with to.
+t was = English copula supplied before the genealogy.
+t the#2 Ishmaelite = Variant place 2sam-17-25a; the BSB prints the alternate reading.
+t and = English coordinates the description sister with the preceding description daughter.
+
+@ 17:26
+HE: וַיִּ֤חַן יִשְׂרָאֵל֙ וְאַבְשָׁלֹ֔ם אֶ֖רֶץ הַגִּלְעָֽד׃
+TOK: 0:וַיִּ֤חַן 1:יִשְׂרָאֵל֙ 2:וְאַבְשָׁלֹ֔ם 3:אֶ֖רֶץ 4:הַגִּלְעָֽד׃
+EN: So the#0 Israelites and Absalom camped in the#1 land of Gilead.
+g 2 = and Absalom
+g 3 = in the land
+g 4 = of Gilead
+g 0 = So + camped
+g 1 = the#0 Israelites
+
+@ 17:27
+HE: וַיְהִ֕י כְּב֥וֹא דָוִ֖ד מַחֲנָ֑יְמָה וְשֹׁבִ֨י בֶן־נָחָ֜שׁ מֵרַבַּ֣ת בְּנֵֽי־עַמּ֗וֹן וּמָכִ֤יר בֶּן־עַמִּיאֵל֙ מִלֹּ֣א דְבָ֔ר וּבַרְזִלַּ֥י הַגִּלְעָדִ֖י מֵרֹגְלִֽים׃
+TOK: 0:וַיְהִ֕י 1:כְּב֥וֹא 2:דָוִ֖ד 3:מַחֲנָ֑יְמָה 4:וְשֹׁבִ֨י 5:בֶן־ 6:נָחָ֜שׁ 7:מֵרַבַּ֣ת 8:בְּנֵֽי־ 9:עַמּ֗וֹן 10:וּמָכִ֤יר 11:בֶּן־ 12:עַמִּיאֵל֙ 13:מִלֹּ֣א 14:דְבָ֔ר 15:וּבַרְזִלַּ֥י 16:הַגִּלְעָדִ֖י 17:מֵרֹגְלִֽים׃
+EN: When David came to Mahanaim, he was met by Shobi son#0 of#0 Nahash from#0 Rabbah of#1 the#0 Ammonites, Machir son#1 of#2 Ammiel from#1 Lo-debar, and Barzillai the#1 Gileadite from#2 Rogelim.
+g 3 = to Mahanaim
+g 4 = Shobi
+g 5 = son#0
+g 6 = of#0 Nahash
+g 7 = from#0 Rabbah
+g 10 = Machir
+g 11 = son#1
+g 12 = of#2 Ammiel
+g 13 14 = from#1 Lo-debar
+g 15 = and Barzillai
+g 16 = the#1 Gileadite
+g 17 = from#2 Rogelim
+g 1 = When + came
+g 2 = David
+g 8 9 = of#1 the Ammonites
+s 0 = The event-introducing construction has no separate wording before when.
+t he was met by = The BSB supplies a verb for the list of men that leads to the action in v. 29.
+
+@ 17:28
+HE: מִשְׁכָּ֤ב וְסַפּוֹת֙ וּכְלִ֣י יוֹצֵ֔ר וְחִטִּ֥ים וּשְׂעֹרִ֖ים וְקֶ֣מַח וְקָלִ֑י וּפ֥וֹל וַעֲדָשִׁ֖ים וְקָלִֽי׃
+TOK: 0:מִשְׁכָּ֤ב 1:וְסַפּוֹת֙ 2:וּכְלִ֣י 3:יוֹצֵ֔ר 4:וְחִטִּ֥ים 5:וּשְׂעֹרִ֖ים 6:וְקֶ֣מַח 7:וְקָלִ֑י 8:וּפ֥וֹל 9:וַעֲדָשִׁ֖ים 10:וְקָלִֽי׃
+EN: They brought beds, basins, and earthen vessels, as#0 well as#1 wheat, barley, flour, roasted grain, beans, lentils,
+g 0 = beds
+g 1 = basins
+g 4 = as#0 well as wheat
+g 5 = barley
+g 6 = flour
+g 7 = roasted grain
+g 8 = beans
+g 9 = lentils
+g 2 = and + vessels
+g 3 = earthen
+s 10 = Variant place 2sam-17-28b; the repeated roasted seeds or grain is absent from the BSB.
+t They brought = English places the verb attested in v. 29 at the start of the list also.
+
+@ 17:29
+HE: וּדְבַ֣שׁ וְחֶמְאָ֗ה וְצֹאן֙ וּשְׁפ֣וֹת בָּקָ֔ר הִגִּ֧ישׁוּ לְדָוִ֛ד וְלָעָ֥ם אֲשֶׁר־אִתּ֖וֹ לֶאֱכ֑וֹל כִּ֣י אָמְר֔וּ הָעָ֗ם רָעֵ֛ב וְעָיֵ֥ף וְצָמֵ֖א בַּמִּדְבָּֽר׃
+TOK: 0:וּדְבַ֣שׁ 1:וְחֶמְאָ֗ה 2:וְצֹאן֙ 3:וּשְׁפ֣וֹת 4:בָּקָ֔ר 5:הִגִּ֧ישׁוּ 6:לְדָוִ֛ד 7:וְלָעָ֥ם 8:אֲשֶׁר־ 9:אִתּ֖וֹ 10:לֶאֱכ֑וֹל 11:כִּ֣י 12:אָמְר֔וּ 13:הָעָ֗ם 14:רָעֵ֛ב 15:וְעָיֵ֥ף 16:וְצָמֵ֖א 17:בַּמִּדְבָּֽר׃
+EN: honey, curds, sheep, and#0 cheese from the#0 herd for David and#1 his people#0 to eat. For they said, “The people#1 have become hungry, exhausted, and#2 thirsty in the#1 wilderness.”
+g 0 = honey
+g 1 = curds
+g 2 = sheep
+g 3 = and#0 cheese
+g 4 = from the herd
+g 6 = for David
+g 10 = to eat
+g 11 = For
+g 12 = they said
+g 13 = The people
+g 14 = have become hungry
+g 15 = exhausted
+g 16 = and#2 thirsty
+g 17 = in the wilderness
+g 7 8 9 = and#1 his people // The English possessive recasts the Hebrew people who were with him.
+s 5 = The BSB puts the bringing verb in v. 28, outside this verse's link scope.

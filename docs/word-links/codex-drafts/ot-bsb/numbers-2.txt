@@ -1,0 +1,437 @@
+# Old Testament BSB review: Numbers 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: Then the LORD said to Moses and Aaron:
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = The speech formula is implicit in the opening of the quotation.
+
+@ 2:2
+HE: אִ֣ישׁ עַל־דִּגְל֤וֹ בְאֹתֹת֙ לְבֵ֣ית אֲבֹתָ֔ם יַחֲנ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל מִנֶּ֕גֶד סָבִ֥יב לְאֹֽהֶל־מוֹעֵ֖ד יַחֲנֽוּ׃
+TOK: 0:אִ֣ישׁ 1:עַל־ 2:דִּגְל֤וֹ 3:בְאֹתֹת֙ 4:לְבֵ֣ית 5:אֲבֹתָ֔ם 6:יַחֲנ֖וּ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֑ל 9:מִנֶּ֕גֶד 10:סָבִ֥יב 11:לְאֹֽהֶל־ 12:מוֹעֵ֖ד 13:יַחֲנֽוּ׃
+EN: “The Israelites are to camp around the#0 Tent of#0 Meeting at a distance from it, each man under his#0 standard, with the#1 banners of#1 his#1 family.
+g 0 = each man
+g 1 = under
+g 2 = his#0 standard
+g 3 = with the banners
+g 4 5 = of#1 his family
+g 6 = are to camp
+g 7 8 = The Israelites
+g 9 = at a distance from it
+g 10 = around
+g 11 12 = the#0 Tent of Meeting
+s 13 = The second instruction to camp is expressed once.
+
+@ 2:3
+HE: וְהַחֹנִים֙ קֵ֣דְמָה מִזְרָ֔חָה דֶּ֛גֶל מַחֲנֵ֥ה יְהוּדָ֖ה לְצִבְאֹתָ֑ם וְנָשִׂיא֙ לִבְנֵ֣י יְהוּדָ֔ה נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃
+TOK: 0:וְהַחֹנִים֙ 1:קֵ֣דְמָה 2:מִזְרָ֔חָה 3:דֶּ֛גֶל 4:מַחֲנֵ֥ה 5:יְהוּדָ֖ה 6:לְצִבְאֹתָ֑ם 7:וְנָשִׂיא֙ 8:לִבְנֵ֣י 9:יְהוּדָ֔ה 10:נַחְשׁ֖וֹן 11:בֶּן־ 12:עַמִּינָדָֽב׃
+EN: On the#0 east side, toward the#1 sunrise, the#2 divisions of Judah are to camp under their standard:
+g 0 = are to camp
+g 1 = On the east side
+g 2 = toward the sunrise
+g 3 = under their standard
+g 5 = of Judah
+g 6 = the#2 divisions
+s 4 = The first reference to the camp is implicit in the injunction to camp.
+s 7 8 9 10 11 12 = The BSB places Judah's leader and patronymic in verse 4.
+
+@ 2:4
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם אַרְבָּעָ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:אַרְבָּעָ֧ה 3:וְשִׁבְעִ֛ים 4:אֶ֖לֶף 5:וְשֵׁ֥שׁ 6:מֵאֽוֹת׃
+EN: The leader of#0 the descendants of#1 Judah is Nahshon son of#2 Amminadab, and his division numbers 74,600.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 74,600
+t The leader of the descendants of Judah is Nahshon son of Amminadab = The BSB prints the leader and patronymic here for Hebrew words in verse 3.
+
+@ 2:5
+HE: וְהַחֹנִ֥ים עָלָ֖יו מַטֵּ֣ה יִשָּׂשכָ֑ר וְנָשִׂיא֙ לִבְנֵ֣י יִשָּׂשכָ֔ר נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃
+TOK: 0:וְהַחֹנִ֥ים 1:עָלָ֖יו 2:מַטֵּ֣ה 3:יִשָּׂשכָ֑ר 4:וְנָשִׂיא֙ 5:לִבְנֵ֣י 6:יִשָּׂשכָ֔ר 7:נְתַנְאֵ֖ל 8:בֶּן־ 9:צוּעָֽר׃
+EN: The#0 tribe of#0 Issachar will camp next to it. The#1 leader of#1 the Issacharites is Nethanel son of#2 Zuar,
+g 0 = will camp
+g 1 = next to it
+g 2 = The#0 tribe
+g 3 = of#0 Issachar
+g 4 = The#1 leader
+g 5 6 = of#1 the Issacharites
+g 7 = Nethanel
+g 8 = son
+g 9 = of#2 Zuar
+t is = Supplied copula naming the leader.
+
+@ 2:6
+HE: וּצְבָא֖וֹ וּפְקֻדָ֑יו אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדָ֑יו 2:אַרְבָּעָ֧ה 3:וַחֲמִשִּׁ֛ים 4:אֶ֖לֶף 5:וְאַרְבַּ֥ע 6:מֵאֽוֹת׃
+EN: and his division numbers 54,400.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 54,400
+
+@ 2:7
+HE: מַטֵּ֖ה זְבוּלֻ֑ן וְנָשִׂיא֙ לִבְנֵ֣י זְבוּלֻ֔ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃
+TOK: 0:מַטֵּ֖ה 1:זְבוּלֻ֑ן 2:וְנָשִׂיא֙ 3:לִבְנֵ֣י 4:זְבוּלֻ֔ן 5:אֱלִיאָ֖ב 6:בֶּן־ 7:חֵלֹֽן׃
+EN: Next will be the#0 tribe of#0 Zebulun. The leader of#1 the#1 Zebulunites is Eliab son of#2 Helon,
+g 0 = the#0 tribe
+g 1 = of#0 Zebulun
+g 2 = The leader
+g 3 4 = of#1 the Zebulunites
+g 5 = Eliab
+g 6 = son
+g 7 = of#2 Helon
+t Next will be = Supplied location transition to the neighboring camp.
+t is = Supplied copula naming the leader.
+
+@ 2:8
+HE: וּצְבָא֖וֹ וּפְקֻדָ֑יו שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדָ֑יו 2:שִׁבְעָ֧ה 3:וַחֲמִשִּׁ֛ים 4:אֶ֖לֶף 5:וְאַרְבַּ֥ע 6:מֵאֽוֹת׃
+EN: and his division numbers 57,400.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 57,400
+
+@ 2:9
+HE: כָּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה יְהוּדָ֗ה מְאַ֨ת אֶ֜לֶף וּשְׁמֹנִ֥ים אֶ֛לֶף וְשֵֽׁשֶׁת־אֲלָפִ֥ים וְאַרְבַּע־מֵא֖וֹת לְצִבְאֹתָ֑ם רִאשֹׁנָ֖ה יִסָּֽעוּ׃
+TOK: 0:כָּֽל־ 1:הַפְּקֻדִ֞ים 2:לְמַחֲנֵ֣ה 3:יְהוּדָ֗ה 4:מְאַ֨ת 5:אֶ֜לֶף 6:וּשְׁמֹנִ֥ים 7:אֶ֛לֶף 8:וְשֵֽׁשֶׁת־ 9:אֲלָפִ֥ים 10:וְאַרְבַּע־ 11:מֵא֖וֹת 12:לְצִבְאֹתָ֑ם 13:רִאשֹׁנָ֖ה 14:יִסָּֽעוּ׃
+EN: The total number of#0 men in the#0 divisions of#1 the#1 camp of#2 Judah is 186,400; they shall set out first.
+g 0 = The total
+g 1 = number of men
+g 2 = of#1 the camp
+g 3 = of#2 Judah
+g 4 5 6 7 8 9 10 11 = 186,400
+g 12 = in the divisions
+g 13 = first
+g 14 = they shall set out
+t is = Supplied copula introducing the total.
+
+@ 2:10
+HE: דֶּ֣גֶל מַחֲנֵ֧ה רְאוּבֵ֛ן תֵּימָ֖נָה לְצִבְאֹתָ֑ם וְנָשִׂיא֙ לִבְנֵ֣י רְאוּבֵ֔ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃
+TOK: 0:דֶּ֣גֶל 1:מַחֲנֵ֧ה 2:רְאוּבֵ֛ן 3:תֵּימָ֖נָה 4:לְצִבְאֹתָ֑ם 5:וְנָשִׂיא֙ 6:לִבְנֵ֣י 7:רְאוּבֵ֔ן 8:אֱלִיצ֖וּר 9:בֶּן־ 10:שְׁדֵיאֽוּר׃
+EN: On the#0 south side, the#1 divisions of Reuben are to camp under their standard:
+g 0 = under their standard
+g 1 = to camp
+g 2 = of Reuben
+g 3 = On the south side
+g 4 = the#1 divisions
+s 5 6 7 8 9 10 = The BSB places Reuben's leader and patronymic in verse 11.
+t are = Supplied auxiliary for the required encampment.
+
+@ 2:11
+HE: וּצְבָא֖וֹ וּפְקֻדָ֑יו שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדָ֑יו 2:שִׁשָּׁ֧ה 3:וְאַרְבָּעִ֛ים 4:אֶ֖לֶף 5:וַחֲמֵ֥שׁ 6:מֵאֽוֹת׃
+EN: The leader of#0 the Reubenites is Elizur son of#1 Shedeur, and his division numbers 46,500.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 46,500
+t The leader of the Reubenites is Elizur son of Shedeur = The BSB prints the leader and patronymic here for Hebrew words in verse 10.
+
+@ 2:12
+HE: וְהַחוֹנִ֥ם עָלָ֖יו מַטֵּ֣ה שִׁמְע֑וֹן וְנָשִׂיא֙ לִבְנֵ֣י שִׁמְע֔וֹן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽי־שַׁדָּֽי׃
+TOK: 0:וְהַחוֹנִ֥ם 1:עָלָ֖יו 2:מַטֵּ֣ה 3:שִׁמְע֑וֹן 4:וְנָשִׂיא֙ 5:לִבְנֵ֣י 6:שִׁמְע֔וֹן 7:שְׁלֻמִיאֵ֖ל 8:בֶּן־ 9:צוּרִֽי־ 10:שַׁדָּֽי׃
+EN: The#0 tribe of#0 Simeon will camp next to it. The#1 leader of#1 the Simeonites is Shelumiel son of#2 Zurishaddai,
+g 0 = will camp
+g 1 = next to it
+g 2 = The#0 tribe
+g 3 = of#0 Simeon
+g 4 = The#1 leader
+g 5 6 = of#1 the Simeonites
+g 7 = Shelumiel
+g 8 = son
+g 9 10 = of#2 Zurishaddai
+t is = Supplied copula naming the leader.
+
+@ 2:13
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:תִּשְׁעָ֧ה 3:וַחֲמִשִּׁ֛ים 4:אֶ֖לֶף 5:וּשְׁלֹ֥שׁ 6:מֵאֽוֹת׃
+EN: and his division numbers 59,300.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 59,300
+
+@ 2:14
+HE: וְמַטֵּ֖ה גָּ֑ד וְנָשִׂיא֙ לִבְנֵ֣י גָ֔ד אֶלְיָסָ֖ף בֶּן־רְעוּאֵֽל׃
+TOK: 0:וְמַטֵּ֖ה 1:גָּ֑ד 2:וְנָשִׂיא֙ 3:לִבְנֵ֣י 4:גָ֔ד 5:אֶלְיָסָ֖ף 6:בֶּן־ 7:רְעוּאֵֽל׃
+EN: Next will be the#0 tribe of#0 Gad. The leader of#1 the#1 Gadites is Eliasaph son of#2 Deuel,
+g 0 = the#0 tribe
+g 1 = of#0 Gad
+g 2 = The leader
+g 3 4 = of#1 the Gadites
+g 5 = Eliasaph
+g 6 = son of
+s 7 = Variant place num-2-14: the installed Hebrew reads Reuel.
+t Next will be = Supplied location transition to the neighboring camp.
+t is = Supplied copula naming the leader.
+t Deuel = Variant place num-2-14: BSB follows the Deuel reading attested in SP and other witnesses named in the footnote.
+
+@ 2:15
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם חֲמִשָׁ֤ה וְאַרְבָּעִים֙ אֶ֔לֶף וְשֵׁ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:חֲמִשָׁ֤ה 3:וְאַרְבָּעִים֙ 4:אֶ֔לֶף 5:וְשֵׁ֥שׁ 6:מֵא֖וֹת 7:וַחֲמִשִּֽׁים׃
+EN: and his division numbers 45,650.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 7 = 45,650
+
+@ 2:16
+HE: כָּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה רְאוּבֵ֗ן מְאַ֨ת אֶ֜לֶף וְאֶחָ֨ד וַחֲמִשִּׁ֥ים אֶ֛לֶף וְאַרְבַּע־מֵא֥וֹת וַחֲמִשִּׁ֖ים לְצִבְאֹתָ֑ם וּשְׁנִיִּ֖ם יִסָּֽעוּ׃
+TOK: 0:כָּֽל־ 1:הַפְּקֻדִ֞ים 2:לְמַחֲנֵ֣ה 3:רְאוּבֵ֗ן 4:מְאַ֨ת 5:אֶ֜לֶף 6:וְאֶחָ֨ד 7:וַחֲמִשִּׁ֥ים 8:אֶ֛לֶף 9:וְאַרְבַּע־ 10:מֵא֥וֹת 11:וַחֲמִשִּׁ֖ים 12:לְצִבְאֹתָ֑ם 13:וּשְׁנִיִּ֖ם 14:יִסָּֽעוּ׃
+EN: The total number of#0 men in the#0 divisions of#1 the#1 camp of#2 Reuben is 151,450; they shall set out second.
+g 0 = The total
+g 1 = number of men
+g 2 = of#1 the camp
+g 3 = of#2 Reuben
+g 4 5 6 7 8 9 10 11 = 151,450
+g 12 = in the divisions
+g 13 = second
+g 14 = they shall set out
+t is = Supplied copula introducing the total.
+
+@ 2:17
+HE: וְנָסַ֧ע אֹֽהֶל־מוֹעֵ֛ד מַחֲנֵ֥ה הַלְוִיִּ֖ם בְּת֣וֹךְ הַֽמַּחֲנֹ֑ת כַּאֲשֶׁ֤ר יַחֲנוּ֙ כֵּ֣ן יִסָּ֔עוּ אִ֥ישׁ עַל־יָד֖וֹ לְדִגְלֵיהֶֽם׃
+TOK: 0:וְנָסַ֧ע 1:אֹֽהֶל־ 2:מוֹעֵ֛ד 3:מַחֲנֵ֥ה 4:הַלְוִיִּ֖ם 5:בְּת֣וֹךְ 6:הַֽמַּחֲנֹ֑ת 7:כַּאֲשֶׁ֤ר 8:יַחֲנוּ֙ 9:כֵּ֣ן 10:יִסָּ֔עוּ 11:אִ֥ישׁ 12:עַל־ 13:יָד֖וֹ 14:לְדִגְלֵיהֶֽם׃
+EN: In the#0 middle of#0 the#1 camps, the#2 Tent of#1 Meeting is to#0 travel with the#3 camp of#2 the#4 Levites. They are to#1 set out in#0 the#5 order they encamped, each in#1 his#0 own place under his#1 standard.
+g 0 = is to travel
+g 1 2 = the#2 Tent of Meeting
+g 3 = with the camp
+g 4 = of#2 the Levites
+g 5 = In the middle
+g 6 = of#0 the camps
+g 7 = in#0 the order
+g 8 = they encamped
+g 10 = They are to set out
+g 11 = each
+g 12 = in#1
+g 13 = his#0 own place
+g 14 = under his standard
+s 9 = The matching clause “so they are to set out” is expressed through “in the order” and the set-out clause.
+
+@ 2:18
+HE: דֶּ֣גֶל מַחֲנֵ֥ה אֶפְרַ֛יִם לְצִבְאֹתָ֖ם יָ֑מָּה וְנָשִׂיא֙ לִבְנֵ֣י אֶפְרַ֔יִם אֱלִישָׁמָ֖ע בֶּן־עַמִּיהֽוּד׃
+TOK: 0:דֶּ֣גֶל 1:מַחֲנֵ֥ה 2:אֶפְרַ֛יִם 3:לְצִבְאֹתָ֖ם 4:יָ֑מָּה 5:וְנָשִׂיא֙ 6:לִבְנֵ֣י 7:אֶפְרַ֔יִם 8:אֱלִישָׁמָ֖ע 9:בֶּן־ 10:עַמִּיהֽוּד׃
+EN: On the#0 west side, the#1 divisions of Ephraim are to camp under their standard:
+g 0 = under their standard
+g 1 = to camp
+g 2 = of Ephraim
+g 3 = the#1 divisions
+g 4 = On the west side
+s 5 6 7 8 9 10 = The BSB places Ephraim's leader and patronymic in verse 19.
+t are = Supplied auxiliary for the required encampment.
+
+@ 2:19
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:אַרְבָּעִ֥ים 3:אֶ֖לֶף 4:וַחֲמֵ֥שׁ 5:מֵאֽוֹת׃
+EN: The leader of#0 the Ephraimites is Elishama son of#1 Ammihud, and his division numbers 40,500.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 = 40,500
+t The leader of the Ephraimites is Elishama son of Ammihud = The BSB prints the leader and patronymic here for Hebrew words in verse 18.
+
+@ 2:20
+HE: וְעָלָ֖יו מַטֵּ֣ה מְנַשֶּׁ֑ה וְנָשִׂיא֙ לִבְנֵ֣י מְנַשֶּׁ֔ה גַּמְלִיאֵ֖ל בֶּן־פְּדָהצֽוּר׃
+TOK: 0:וְעָלָ֖יו 1:מַטֵּ֣ה 2:מְנַשֶּׁ֑ה 3:וְנָשִׂיא֙ 4:לִבְנֵ֣י 5:מְנַשֶּׁ֔ה 6:גַּמְלִיאֵ֖ל 7:בֶּן־ 8:פְּדָהצֽוּר׃
+EN: The#0 tribe of#0 Manasseh will be next to it. The#1 leader of#1 the Manassites is Gamaliel son of#2 Pedahzur,
+g 0 = next to it
+g 1 = The#0 tribe
+g 2 = of#0 Manasseh
+g 3 = The#1 leader
+g 4 5 = of#1 the Manassites
+g 6 = Gamaliel
+g 7 = son
+g 8 = of#2 Pedahzur
+t will be = Supplied verb indicating the neighboring camp's position.
+t is = Supplied copula naming the leader.
+
+@ 2:21
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וּמָאתָֽיִם׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:שְׁנַ֧יִם 3:וּשְׁלֹשִׁ֛ים 4:אֶ֖לֶף 5:וּמָאתָֽיִם׃
+EN: and his division numbers 32,200.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 = 32,200
+
+@ 2:22
+HE: וּמַטֵּ֖ה בִּנְיָמִ֑ן וְנָשִׂיא֙ לִבְנֵ֣י בִנְיָמִ֔ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃
+TOK: 0:וּמַטֵּ֖ה 1:בִּנְיָמִ֑ן 2:וְנָשִׂיא֙ 3:לִבְנֵ֣י 4:בִנְיָמִ֔ן 5:אֲבִידָ֖ן 6:בֶּן־ 7:גִּדְעֹנִֽי׃
+EN: Next will be the#0 tribe of#0 Benjamin. The leader of#1 the#1 Benjamites is Abidan son of#2 Gideoni,
+g 0 = the#0 tribe
+g 1 = of#0 Benjamin
+g 2 = The leader
+g 3 4 = of#1 the Benjamites
+g 5 = Abidan
+g 6 = son
+g 7 = of#2 Gideoni
+t Next will be = Supplied location transition to the neighboring camp.
+t is = Supplied copula naming the leader.
+
+@ 2:23
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:חֲמִשָּׁ֧ה 3:וּשְׁלֹשִׁ֛ים 4:אֶ֖לֶף 5:וְאַרְבַּ֥ע 6:מֵאֽוֹת׃
+EN: and his division numbers 35,400.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 35,400
+
+@ 2:24
+HE: כָּֽל־הַפְּקֻדִ֞ים לְמַחֲנֵ֣ה אֶפְרַ֗יִם מְאַ֥ת אֶ֛לֶף וּשְׁמֹֽנַת־אֲלָפִ֥ים וּמֵאָ֖ה לְצִבְאֹתָ֑ם וּשְׁלִשִׁ֖ים יִסָּֽעוּ׃
+TOK: 0:כָּֽל־ 1:הַפְּקֻדִ֞ים 2:לְמַחֲנֵ֣ה 3:אֶפְרַ֗יִם 4:מְאַ֥ת 5:אֶ֛לֶף 6:וּשְׁמֹֽנַת־ 7:אֲלָפִ֥ים 8:וּמֵאָ֖ה 9:לְצִבְאֹתָ֑ם 10:וּשְׁלִשִׁ֖ים 11:יִסָּֽעוּ׃
+EN: The total number of#0 men in the#0 divisions of#1 the#1 camp of#2 Ephraim is 108,100; they shall set out third.
+g 0 = The total
+g 1 = number of men
+g 2 = of#1 the camp
+g 3 = of#2 Ephraim
+g 4 5 6 7 8 = 108,100
+g 9 = in the divisions
+g 10 = third
+g 11 = they shall set out
+t is = Supplied copula introducing the total.
+
+@ 2:25
+HE: דֶּ֣גֶל מַחֲנֵ֥ה דָ֛ן צָפֹ֖נָה לְצִבְאֹתָ֑ם וְנָשִׂיא֙ לִבְנֵ֣י דָ֔ן אֲחִיעֶ֖זֶר בֶּן־עַמִּֽישַׁדָּֽי׃
+TOK: 0:דֶּ֣גֶל 1:מַחֲנֵ֥ה 2:דָ֛ן 3:צָפֹ֖נָה 4:לְצִבְאֹתָ֑ם 5:וְנָשִׂיא֙ 6:לִבְנֵ֣י 7:דָ֔ן 8:אֲחִיעֶ֖זֶר 9:בֶּן־ 10:עַמִּֽישַׁדָּֽי׃
+EN: On the#0 north side, the#1 divisions of Dan are to camp under their standard:
+g 0 = under their standard
+g 1 = to camp
+g 2 = of Dan
+g 3 = On the north side
+g 4 = the#1 divisions
+s 5 6 7 8 9 10 = The BSB places Dan's leader and patronymic in verse 26.
+t are = Supplied auxiliary for the required encampment.
+
+@ 2:26
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם שְׁנַ֧יִם וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:שְׁנַ֧יִם 3:וְשִׁשִּׁ֛ים 4:אֶ֖לֶף 5:וּשְׁבַ֥ע 6:מֵאֽוֹת׃
+EN: The leader of#0 the Danites is Ahiezer son of#1 Ammishaddai, and his division numbers 62,700.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 62,700
+t The leader of the Danites is Ahiezer son of Ammishaddai = The BSB prints the leader and patronymic here for Hebrew words in verse 25.
+
+@ 2:27
+HE: וְהַחֹנִ֥ים עָלָ֖יו מַטֵּ֣ה אָשֵׁ֑ר וְנָשִׂיא֙ לִבְנֵ֣י אָשֵׁ֔ר פַּגְעִיאֵ֖ל בֶּן־עָכְרָֽן׃
+TOK: 0:וְהַחֹנִ֥ים 1:עָלָ֖יו 2:מַטֵּ֣ה 3:אָשֵׁ֑ר 4:וְנָשִׂיא֙ 5:לִבְנֵ֣י 6:אָשֵׁ֔ר 7:פַּגְעִיאֵ֖ל 8:בֶּן־ 9:עָכְרָֽן׃
+EN: The#0 tribe of#0 Asher will camp next to it. The#1 leader of#1 the Asherites is Pagiel son of#2 Ocran,
+g 0 = will camp
+g 1 = next to it
+g 2 = The#0 tribe
+g 3 = of#0 Asher
+g 4 = The#1 leader
+g 5 6 = of#1 the Asherites
+g 7 = Pagiel
+g 8 = son
+g 9 = of#2 Ocran
+t is = Supplied copula naming the leader.
+
+@ 2:28
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם אֶחָ֧ד וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:אֶחָ֧ד 3:וְאַרְבָּעִ֛ים 4:אֶ֖לֶף 5:וַחֲמֵ֥שׁ 6:מֵאֽוֹת׃
+EN: and his division numbers 41,500.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 41,500
+
+@ 2:29
+HE: וּמַטֵּ֖ה נַפְתָּלִ֑י וְנָשִׂיא֙ לִבְנֵ֣י נַפְתָּלִ֔י אֲחִירַ֖ע בֶּן־עֵינָֽן׃
+TOK: 0:וּמַטֵּ֖ה 1:נַפְתָּלִ֑י 2:וְנָשִׂיא֙ 3:לִבְנֵ֣י 4:נַפְתָּלִ֔י 5:אֲחִירַ֖ע 6:בֶּן־ 7:עֵינָֽן׃
+EN: Next will be the#0 tribe of#0 Naphtali. The leader of#1 the#1 Naphtalites is Ahira son of#2 Enan,
+g 0 = the#0 tribe
+g 1 = of#0 Naphtali
+g 2 = The leader
+g 3 4 = of#1 the Naphtalites
+g 5 = Ahira
+g 6 = son
+g 7 = of#2 Enan
+t Next will be = Supplied location transition to the neighboring camp.
+t is = Supplied copula naming the leader.
+
+@ 2:30
+HE: וּצְבָא֖וֹ וּפְקֻדֵיהֶ֑ם שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:וּצְבָא֖וֹ 1:וּפְקֻדֵיהֶ֑ם 2:שְׁלֹשָׁ֧ה 3:וַחֲמִשִּׁ֛ים 4:אֶ֖לֶף 5:וְאַרְבַּ֥ע 6:מֵאֽוֹת׃
+EN: and his division numbers 53,400.
+g 0 = and his division
+g 1 = numbers
+g 2 3 4 5 6 = 53,400
+
+@ 2:31
+HE: כָּל־הַפְּקֻדִים֙ לְמַ֣חֲנֵה דָ֔ן מְאַ֣ת אֶ֗לֶף וְשִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְשֵׁ֣שׁ מֵא֑וֹת לָאַחֲרֹנָ֥ה יִסְע֖וּ לְדִגְלֵיהֶֽם׃
+TOK: 0:כָּל־ 1:הַפְּקֻדִים֙ 2:לְמַ֣חֲנֵה 3:דָ֔ן 4:מְאַ֣ת 5:אֶ֗לֶף 6:וְשִׁבְעָ֧ה 7:וַחֲמִשִּׁ֛ים 8:אֶ֖לֶף 9:וְשֵׁ֣שׁ 10:מֵא֑וֹת 11:לָאַחֲרֹנָ֥ה 12:יִסְע֖וּ 13:לְדִגְלֵיהֶֽם׃
+EN: The total number of#0 men in the camp of#1 Dan is 157,600; they shall set out last, under their standards.”
+g 0 = The total
+g 1 = number of men
+g 2 = in the camp
+g 3 = of#1 Dan
+g 4 5 6 7 8 9 10 = 157,600
+g 11 = last
+g 12 = they shall set out
+g 13 = under their standards
+t is = Supplied copula introducing the total.
+
+@ 2:32
+HE: אֵ֛לֶּה פְּקוּדֵ֥י בְנֵֽי־יִשְׂרָאֵ֖ל לְבֵ֣ית אֲבֹתָ֑ם כָּל־פְּקוּדֵ֤י הַֽמַּחֲנֹת֙ לְצִבְאֹתָ֔ם שֵׁשׁ־מֵא֥וֹת אֶ֙לֶף֙ וּשְׁלֹ֣שֶׁת אֲלָפִ֔ים וַחֲמֵ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃
+TOK: 0:אֵ֛לֶּה 1:פְּקוּדֵ֥י 2:בְנֵֽי־ 3:יִשְׂרָאֵ֖ל 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:כָּל־ 7:פְּקוּדֵ֤י 8:הַֽמַּחֲנֹת֙ 9:לְצִבְאֹתָ֔ם 10:שֵׁשׁ־ 11:מֵא֥וֹת 12:אֶ֙לֶף֙ 13:וּשְׁלֹ֣שֶׁת 14:אֲלָפִ֔ים 15:וַחֲמֵ֥שׁ 16:מֵא֖וֹת 17:וַחֲמִשִּֽׁים׃
+EN: These are the#0 Israelites, numbered according to their#0 families. The total of those counted in the#1 camps, by their#1 divisions, was 603,550.
+g 0 = These
+g 1 = numbered
+g 2 3 = the#0 Israelites
+g 4 5 = according to their families
+g 6 = The total
+g 7 = of those counted
+g 8 = in the camps
+g 9 = by their divisions
+g 10 11 12 13 14 15 16 17 = 603,550
+t are = Supplied copula introducing those counted.
+t was = Supplied copula introducing the total.
+
+@ 2:33
+HE: וְהַ֨לְוִיִּ֔ם לֹ֣א הָתְפָּקְד֔וּ בְּת֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וְהַ֨לְוִיִּ֔ם 1:לֹ֣א 2:הָתְפָּקְד֔וּ 3:בְּת֖וֹךְ 4:בְּנֵ֣י 5:יִשְׂרָאֵ֑ל 6:כַּאֲשֶׁ֛ר 7:צִוָּ֥ה 8:יְהוָ֖ה 9:אֶת־ 10:מֹשֶֽׁה׃
+EN: But the#0 Levites were not counted among the#1 other Israelites, as the#2 LORD had commanded Moses.
+g 0 = But the Levites
+g 1 = not
+g 2 = were + counted
+g 3 = among
+g 4 5 = the#1 + Israelites
+g 6 = as
+g 7 = had commanded
+g 8 = the#2 LORD
+g 10 = Moses
+s 9 = The object marker has no English counterpart.
+t other = Supplied distinction between the Levites and the rest of Israel.
+
+@ 2:34
+HE: וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹל אֲשֶׁר־צִוָּ֨ה יְהוָ֜ה אֶת־מֹשֶׁ֗ה כֵּֽן־חָנ֤וּ לְדִגְלֵיהֶם֙ וְכֵ֣ן נָסָ֔עוּ אִ֥ישׁ לְמִשְׁפְּחֹתָ֖יו עַל־בֵּ֥ית אֲבֹתָֽיו׃
+TOK: 0:וַֽיַּעֲשׂ֖וּ 1:בְּנֵ֣י 2:יִשְׂרָאֵ֑ל 3:כְּ֠כֹל 4:אֲשֶׁר־ 5:צִוָּ֨ה 6:יְהוָ֜ה 7:אֶת־ 8:מֹשֶׁ֗ה 9:כֵּֽן־ 10:חָנ֤וּ 11:לְדִגְלֵיהֶם֙ 12:וְכֵ֣ן 13:נָסָ֔עוּ 14:אִ֥ישׁ 15:לְמִשְׁפְּחֹתָ֖יו 16:עַל־ 17:בֵּ֥ית 18:אֲבֹתָֽיו׃
+EN: So the#0 Israelites did everything the#1 LORD commanded Moses; they camped under their standards in#0 this way#0 and#0 set out in#1 the#2 same way#1, each man with his#0 clan and#1 his#1 family.
+g 0 = So + did
+g 1 2 = the#0 Israelites
+g 3 = everything
+g 5 = commanded
+g 6 = the#1 LORD
+g 8 = Moses
+g 9 = in#0 this way
+g 10 = they camped
+g 11 = under their standards
+g 12 = and#0 + in#1 the same way
+g 13 = set out
+g 14 = each man
+g 15 = with his clan
+g 16 17 18 = his#1 family
+s 4 = The relative is implicit in “everything the LORD commanded”.
+s 7 = The object marker has no English counterpart.
+t and#1 = Supplied coordinator between clan and family.

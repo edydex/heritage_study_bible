@@ -1,0 +1,272 @@
+# Old Testament BSB review: Numbers 36
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 36:1
+HE: וַֽיִקְרְב֞וּ רָאשֵׁ֣י הָֽאָב֗וֹת לְמִשְׁפַּ֤חַת בְּנֵֽי־גִלְעָד֙ בֶּן־מָכִ֣יר בֶּן־מְנַשֶּׁ֔ה מִֽמִּשְׁפְּחֹ֖ת בְּנֵ֣י יוֹסֵ֑ף וַֽיְדַבְּר֞וּ לִפְנֵ֤י מֹשֶׁה֙ וְלִפְנֵ֣י הַנְּשִׂאִ֔ים רָאשֵׁ֥י אָב֖וֹת לִבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַֽיִקְרְב֞וּ 1:רָאשֵׁ֣י 2:הָֽאָב֗וֹת 3:לְמִשְׁפַּ֤חַת 4:בְּנֵֽי־ 5:גִלְעָד֙ 6:בֶּן־ 7:מָכִ֣יר 8:בֶּן־ 9:מְנַשֶּׁ֔ה 10:מִֽמִּשְׁפְּחֹ֖ת 11:בְּנֵ֣י 12:יוֹסֵ֑ף 13:וַֽיְדַבְּר֞וּ 14:לִפְנֵ֤י 15:מֹשֶׁה֙ 16:וְלִפְנֵ֣י 17:הַנְּשִׂאִ֔ים 18:רָאשֵׁ֥י 19:אָב֖וֹת 20:לִבְנֵ֥י 21:יִשְׂרָאֵֽל׃
+EN: Now the#0 family heads#0 of#0 the#1 clan of#1 Gilead son#0 of#2 Machir son#1 of#3 Manasseh, one of#4 the#2 clans of#5 Joseph, approached Moses and#0 the#3 leaders who were the#4 heads#1 of#6 the#5 Israelite families and#1 addressed them,
+g 0 = Now + approached
+g 1 2 = the#0 family heads
+g 3 = of#0 the clan
+g 4 5 = of#1 Gilead
+g 6 = son#0
+g 7 = of#2 Machir
+g 8 = son#1
+g 9 = of#3 Manasseh
+g 10 = of#4 the clans
+g 11 12 = of#5 Joseph
+g 13 = and#1 addressed
+g 15 = Moses
+g 16 = and#0
+g 17 = the#3 leaders
+g 18 = the#4 heads
+g 19 = families
+g 20 21 = of#6 the Israelite
+s 14 = The direction “before” is implicit in “approached Moses”.
+t one = Supplied classifier specifying the relation to Joseph's clans.
+t them = Supplied object of “addressed”, referring to Moses and the leaders.
+t who were = Supplied relative and copula before the description of the leaders.
+
+@ 36:2
+HE: וַיֹּאמְר֗וּ אֶת־אֲדֹנִי֙ צִוָּ֣ה יְהוָ֔ה לָתֵ֨ת אֶת־הָאָ֧רֶץ בְּנַחֲלָ֛ה בְּגוֹרָ֖ל לִבְנֵ֣י יִשְׂרָאֵ֑ל וַֽאדֹנִי֙ צֻוָּ֣ה בַֽיהוָ֔ה לָתֵ֗ת אֶֽת־נַחֲלַ֛ת צְלָפְחָ֥ד אָחִ֖ינוּ לִבְנֹתָֽיו׃
+TOK: 0:וַיֹּאמְר֗וּ 1:אֶת־ 2:אֲדֹנִי֙ 3:צִוָּ֣ה 4:יְהוָ֔ה 5:לָתֵ֨ת 6:אֶת־ 7:הָאָ֧רֶץ 8:בְּנַחֲלָ֛ה 9:בְּגוֹרָ֖ל 10:לִבְנֵ֣י 11:יִשְׂרָאֵ֑ל 12:וַֽאדֹנִי֙ 13:צֻוָּ֣ה 14:בַֽיהוָ֔ה 15:לָתֵ֗ת 16:אֶֽת־ 17:נַחֲלַ֛ת 18:צְלָפְחָ֥ד 19:אָחִ֖ינוּ 20:לִבְנֹתָֽיו׃
+EN: saying, “When the#0 LORD commanded#0 my lord to#0 give#0 the#1 land as an inheritance#0 to#1 the#2 Israelites by lot, He also commanded#1 him to#2 give#1 the#3 inheritance#1 of our brother Zelophehad to#3 his daughters.
+g 0 = saying
+g 2 = my lord
+g 3 = commanded#0
+g 4 = the#0 LORD
+g 5 = to#0 give
+g 7 = the#1 land
+g 8 = as an inheritance
+g 9 = by lot
+g 10 11 = to#1 the Israelites
+g 12 = also + him
+g 13 = commanded#1
+g 14 = He
+g 15 = to#2 give
+g 17 = the#3 inheritance
+g 18 = Zelophehad
+g 19 = of our brother
+g 20 = to#3 his daughters
+s 1 6 16 = The object markers have no English counterpart.
+t When = Supplied connective relating the two commands.
+
+@ 36:3
+HE: וְ֠הָיוּ לְאֶחָ֞ד מִבְּנֵ֨י שִׁבְטֵ֥י בְנֵֽי־יִשְׂרָאֵל֮ לְנָשִׁים֒ וְנִגְרְעָ֤ה נַחֲלָתָן֙ מִנַּחֲלַ֣ת אֲבֹתֵ֔ינוּ וְנוֹסַ֕ף עַ֚ל נַחֲלַ֣ת הַמַּטֶּ֔ה אֲשֶׁ֥ר תִּהְיֶ֖ינָה לָהֶ֑ם וּמִגֹּרַ֥ל נַחֲלָתֵ֖נוּ יִגָּרֵֽעַ׃
+TOK: 0:וְ֠הָיוּ 1:לְאֶחָ֞ד 2:מִבְּנֵ֨י 3:שִׁבְטֵ֥י 4:בְנֵֽי־ 5:יִשְׂרָאֵל֮ 6:לְנָשִׁים֒ 7:וְנִגְרְעָ֤ה 8:נַחֲלָתָן֙ 9:מִנַּחֲלַ֣ת 10:אֲבֹתֵ֔ינוּ 11:וְנוֹסַ֕ף 12:עַ֚ל 13:נַחֲלַ֣ת 14:הַמַּטֶּ֔ה 15:אֲשֶׁ֥ר 16:תִּהְיֶ֖ינָה 17:לָהֶ֑ם 18:וּמִגֹּרַ֥ל 19:נַחֲלָתֵ֖נוּ 20:יִגָּרֵֽעַ׃
+EN: But if they#0 marry#0 any of#0 the#0 men from#0 the#1 other tribes of#1 Israel, their inheritance#0 will be#0 withdrawn from#1 the#2 portion of#2 our#0 fathers and added to the#3 tribe into which they#1 marry#1. So our#1 allotted inheritance#1 would be#1 taken away.
+g 0 = But if they
+g 1 = any
+g 2 = of the men + from#0
+g 3 = the#1 + tribes
+g 4 5 = of#1 Israel
+g 6 = marry#0
+g 7 = will be withdrawn
+g 8 = their inheritance
+g 9 = from#1 the portion
+g 10 = of#2 our fathers
+g 11 = and added
+g 12 = to
+g 14 = the#3 tribe
+g 15 = into which
+g 16 17 = they#1 marry
+g 18 = So + allotted
+g 19 = our#1 + inheritance#1
+g 20 = would be taken away
+s 13 = The tribe's inheritance is implicit in “added to the tribe”.
+t other = Supplied adjective distinguishing the tribes from the sisters' own.
+
+@ 36:4
+HE: וְאִם־יִהְיֶ֣ה הַיֹּבֵל֮ לִבְנֵ֣י יִשְׂרָאֵל֒ וְנֽוֹסְפָה֙ נַחֲלָתָ֔ן עַ֚ל נַחֲלַ֣ת הַמַּטֶּ֔ה אֲשֶׁ֥ר תִּהְיֶ֖ינָה לָהֶ֑ם וּמִֽנַּחֲלַת֙ מַטֵּ֣ה אֲבֹתֵ֔ינוּ יִגָּרַ֖ע נַחֲלָתָֽן׃
+TOK: 0:וְאִם־ 1:יִהְיֶ֣ה 2:הַיֹּבֵל֮ 3:לִבְנֵ֣י 4:יִשְׂרָאֵל֒ 5:וְנֽוֹסְפָה֙ 6:נַחֲלָתָ֔ן 7:עַ֚ל 8:נַחֲלַ֣ת 9:הַמַּטֶּ֔ה 10:אֲשֶׁ֥ר 11:תִּהְיֶ֖ינָה 12:לָהֶ֑ם 13:וּמִֽנַּחֲלַת֙ 14:מַטֵּ֣ה 15:אֲבֹתֵ֔ינוּ 16:יִגָּרַ֖ע 17:נַחֲלָתָֽן׃
+EN: And when the#0 Jubilee for the#1 Israelites comes, their inheritance will be added to the#2 tribe#0 into which they marry and taken away from the#3 tribe#1 of our fathers.”
+g 0 = And when
+g 1 = comes
+g 2 = the#0 Jubilee
+g 3 4 = for the Israelites
+g 5 = will be added
+g 6 = their inheritance
+g 7 = to
+g 9 = the#2 tribe
+g 10 = into which
+g 11 12 = they marry
+g 13 = and + from
+g 14 = the#3 tribe
+g 15 = of our fathers
+g 16 = taken away
+s 8 = The tribe's inheritance is implicit in “added to the tribe”.
+s 17 = The second “their inheritance” is implicit in the continuing subject of the sentence.
+
+@ 36:5
+HE: וַיְצַ֤ו מֹשֶׁה֙ אֶת־בְּנֵ֣י יִשְׂרָאֵ֔ל עַל־פִּ֥י יְהוָ֖ה לֵאמֹ֑ר כֵּ֛ן מַטֵּ֥ה בְנֵֽי־יוֹסֵ֖ף דֹּבְרִֽים׃
+TOK: 0:וַיְצַ֤ו 1:מֹשֶׁה֙ 2:אֶת־ 3:בְּנֵ֣י 4:יִשְׂרָאֵ֔ל 5:עַל־ 6:פִּ֥י 7:יְהוָ֖ה 8:לֵאמֹ֑ר 9:כֵּ֛ן 10:מַטֵּ֥ה 11:בְנֵֽי־ 12:יוֹסֵ֖ף 13:דֹּבְרִֽים׃
+EN: So at the#0 word of#0 the#1 LORD, Moses commanded the#2 Israelites: “The tribe of#1 the#3 sons of#2 Joseph speaks correctly.
+g 0 = So + commanded
+g 1 = Moses
+g 3 4 = the#2 Israelites
+g 5 = at
+g 6 = the#0 word
+g 7 = of#0 the LORD
+g 9 = correctly
+g 10 = The tribe
+g 11 = of#1 the sons
+g 12 = of#2 Joseph
+g 13 = speaks
+s 2 = The object marker has no English counterpart.
+s 8 = The speech formula is implicit in the opening of the quotation.
+
+@ 36:6
+HE: זֶ֣ה הַדָּבָ֞ר אֲשֶׁר־צִוָּ֣ה יְהוָ֗ה לִבְנ֤וֹת צְלָפְחָד֙ לֵאמֹ֔ר לַטּ֥וֹב בְּעֵינֵיהֶ֖ם תִּהְיֶ֣ינָה לְנָשִׁ֑ים אַ֗ךְ לְמִשְׁפַּ֛חַת מַטֵּ֥ה אֲבִיהֶ֖ם תִּהְיֶ֥ינָה לְנָשִֽׁים׃
+TOK: 0:זֶ֣ה 1:הַדָּבָ֞ר 2:אֲשֶׁר־ 3:צִוָּ֣ה 4:יְהוָ֗ה 5:לִבְנ֤וֹת 6:צְלָפְחָד֙ 7:לֵאמֹ֔ר 8:לַטּ֥וֹב 9:בְּעֵינֵיהֶ֖ם 10:תִּהְיֶ֣ינָה 11:לְנָשִׁ֑ים 12:אַ֗ךְ 13:לְמִשְׁפַּ֛חַת 14:מַטֵּ֥ה 15:אֲבִיהֶ֖ם 16:תִּהְיֶ֥ינָה 17:לְנָשִֽׁים׃
+EN: This is what the#0 LORD has commanded concerning the#1 daughters of#0 Zelophehad: They may marry#0 anyone they#0 please, provided they#1 marry#1 within a clan of#1 the#2 tribe of#2 their father.
+g 0 = This
+g 1 2 = what
+g 3 = has commanded
+g 4 = the#0 LORD
+g 5 = concerning the daughters
+g 6 = of#0 Zelophehad
+g 8 9 = anyone they please
+g 10 11 = They may marry
+g 12 = provided
+g 13 = within a clan
+g 14 = of#1 the tribe
+g 15 = of#2 their father
+g 16 17 = they#1 marry
+s 7 = The speech formula is implicit in the opening of the quotation.
+t is = Supplied copula introducing the command.
+
+@ 36:7
+HE: וְלֹֽא־תִסֹּ֤ב נַחֲלָה֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל מִמַּטֶּ֖ה אֶל־מַטֶּ֑ה כִּ֣י אִ֗ישׁ בְּנַחֲלַת֙ מַטֵּ֣ה אֲבֹתָ֔יו יִדְבְּק֖וּ בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְלֹֽא־ 1:תִסֹּ֤ב 2:נַחֲלָה֙ 3:לִבְנֵ֣י 4:יִשְׂרָאֵ֔ל 5:מִמַּטֶּ֖ה 6:אֶל־ 7:מַטֶּ֑ה 8:כִּ֣י 9:אִ֗ישׁ 10:בְּנַחֲלַת֙ 11:מַטֵּ֣ה 12:אֲבֹתָ֔יו 13:יִדְבְּק֖וּ 14:בְּנֵ֥י 15:יִשְׂרָאֵֽל׃
+EN: No inheritance#0 in Israel may be transferred from tribe#0 to#0 tribe#1, because each of#0 the#0 Israelites is to#1 retain the#1 inheritance#1 of#1 the#2 tribe#2 of#2 his fathers.
+g 0 = No
+g 1 = may be transferred
+g 2 = inheritance#0
+g 3 4 = in Israel
+g 5 = from tribe
+g 6 = to#0
+g 7 = tribe#1
+g 8 = because
+g 9 = each
+g 10 = the#1 inheritance
+g 11 = of#1 the tribe
+g 12 = of#2 his fathers
+g 13 = is to retain
+g 14 15 = of#0 the Israelites
+
+@ 36:8
+HE: וְכָל־בַּ֞ת יֹרֶ֣שֶׁת נַחֲלָ֗ה מִמַּטּוֹת֮ בְּנֵ֣י יִשְׂרָאֵל֒ לְאֶחָ֗ד מִמִּשְׁפַּ֛חַת מַטֵּ֥ה אָבִ֖יהָ תִּהְיֶ֣ה לְאִשָּׁ֑ה לְמַ֗עַן יִֽירְשׁוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אִ֖ישׁ נַחֲלַ֥ת אֲבֹתָֽיו׃
+TOK: 0:וְכָל־ 1:בַּ֞ת 2:יֹרֶ֣שֶׁת 3:נַחֲלָ֗ה 4:מִמַּטּוֹת֮ 5:בְּנֵ֣י 6:יִשְׂרָאֵל֒ 7:לְאֶחָ֗ד 8:מִמִּשְׁפַּ֛חַת 9:מַטֵּ֥ה 10:אָבִ֖יהָ 11:תִּהְיֶ֣ה 12:לְאִשָּׁ֑ה 13:לְמַ֗עַן 14:יִֽירְשׁוּ֙ 15:בְּנֵ֣י 16:יִשְׂרָאֵ֔ל 17:אִ֖ישׁ 18:נַחֲלַ֥ת 19:אֲבֹתָֽיו׃
+EN: Every daughter who possesses an inheritance#0 from any Israelite#0 tribe#0 must marry within a clan of#0 the#0 tribe#1 of#1 her father, so that every Israelite#1 will possess the#1 inheritance#1 of#2 his fathers.
+g 0 = Every
+g 1 = daughter
+g 2 = who possesses
+g 3 = an inheritance
+g 4 = from any + tribe#0
+g 5 6 = Israelite#0
+g 8 = within a clan
+g 9 = of#0 the tribe
+g 10 = of#1 her father
+g 11 12 = must marry
+g 13 = so that
+g 14 = will possess
+g 15 16 = Israelite#1
+g 17 = every
+g 18 = the#1 inheritance
+g 19 = of#2 his fathers
+s 7 = The reference to marrying one man is implicit in “within a clan”.
+
+@ 36:9
+HE: וְלֹֽא־תִסֹּ֧ב נַחֲלָ֛ה מִמַּטֶּ֖ה לְמַטֶּ֣ה אַחֵ֑ר כִּי־אִישׁ֙ בְּנַ֣חֲלָת֔וֹ יִדְבְּק֕וּ מַטּ֖וֹת בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְלֹֽא־ 1:תִסֹּ֧ב 2:נַחֲלָ֛ה 3:מִמַּטֶּ֖ה 4:לְמַטֶּ֣ה 5:אַחֵ֑ר 6:כִּי־ 7:אִישׁ֙ 8:בְּנַ֣חֲלָת֔וֹ 9:יִדְבְּק֕וּ 10:מַטּ֖וֹת 11:בְּנֵ֥י 12:יִשְׂרָאֵֽל׃
+EN: No inheritance#0 may be transferred from one tribe#0 to another, for each tribe#1 of Israel must retain its inheritance#1.”
+g 0 = No
+g 1 = may be transferred
+g 2 = inheritance#0
+g 3 = from one tribe
+g 4 = to
+g 5 = another
+g 6 = for
+g 7 = each
+g 8 = its inheritance
+g 9 = must retain
+g 10 = tribe#1
+g 11 12 = of Israel
+
+@ 36:10
+HE: כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶׁ֑ה כֵּ֥ן עָשׂ֖וּ בְּנ֥וֹת צְלָפְחָֽד׃
+TOK: 0:כַּאֲשֶׁ֛ר 1:צִוָּ֥ה 2:יְהוָ֖ה 3:אֶת־ 4:מֹשֶׁ֑ה 5:כֵּ֥ן 6:עָשׂ֖וּ 7:בְּנ֥וֹת 8:צְלָפְחָֽד׃
+EN: So the#0 daughters of Zelophehad did as the#1 LORD had commanded Moses.
+g 0 = as
+g 1 = had commanded
+g 2 = the#1 LORD
+g 4 = Moses
+g 5 = So
+g 6 = did
+g 7 = the#0 daughters
+g 8 = of Zelophehad
+s 3 = The object marker has no English counterpart.
+
+@ 36:11
+HE: וַתִּהְיֶ֜ינָה מַחְלָ֣ה תִרְצָ֗ה וְחָגְלָ֧ה וּמִלְכָּ֛ה וְנֹעָ֖ה בְּנ֣וֹת צְלָפְחָ֑ד לִבְנֵ֥י דֹדֵיהֶ֖ן לְנָשִֽׁים׃
+TOK: 0:וַתִּהְיֶ֜ינָה 1:מַחְלָ֣ה 2:תִרְצָ֗ה 3:וְחָגְלָ֧ה 4:וּמִלְכָּ֛ה 5:וְנֹעָ֖ה 6:בְּנ֣וֹת 7:צְלָפְחָ֑ד 8:לִבְנֵ֥י 9:דֹדֵיהֶ֖ן 10:לְנָשִֽׁים׃
+EN: Mahlah, Tirzah, Hoglah, Milcah, and Noah, the daughters of Zelophehad, were married to cousins on their father’s side.
+g 0 10 = were married
+g 1 = Mahlah
+g 2 = Tirzah
+g 3 = Hoglah
+g 4 = Milcah
+g 5 = and Noah
+g 6 = the daughters
+g 7 = of Zelophehad
+g 8 9 = to cousins on their father’s side
+
+@ 36:12
+HE: מִֽמִּשְׁפְּחֹ֛ת בְּנֵֽי־מְנַשֶּׁ֥ה בֶן־יוֹסֵ֖ף הָי֣וּ לְנָשִׁ֑ים וַתְּהִי֙ נַחֲלָתָ֔ן עַל־מַטֵּ֖ה מִשְׁפַּ֥חַת אֲבִיהֶֽן׃
+TOK: 0:מִֽמִּשְׁפְּחֹ֛ת 1:בְּנֵֽי־ 2:מְנַשֶּׁ֥ה 3:בֶן־ 4:יוֹסֵ֖ף 5:הָי֣וּ 6:לְנָשִׁ֑ים 7:וַתְּהִי֙ 8:נַחֲלָתָ֔ן 9:עַל־ 10:מַטֵּ֖ה 11:מִשְׁפַּ֥חַת 12:אֲבִיהֶֽן׃
+EN: They married within#0 the#0 clans of#0 the#1 descendants of#1 Manasseh son of#2 Joseph, and their#0 inheritance remained within#1 the#2 tribe of#3 their#1 father’s clan.
+g 0 = within#0 the clans
+g 1 = of#0 the descendants
+g 2 = of#1 Manasseh
+g 3 = son
+g 4 = of#2 Joseph
+g 5 6 = They married
+g 7 = and + remained
+g 8 = their#0 inheritance
+g 9 = within#1
+g 10 = the#2 tribe
+g 11 = clan
+g 12 = of#3 their father’s
+
+@ 36:13
+HE: אֵ֣לֶּה הַמִּצְוֺ֞ת וְהַמִּשְׁפָּטִ֗ים אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה בְּיַד־מֹשֶׁ֖ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל בְּעַֽרְבֹ֣ת מוֹאָ֔ב עַ֖ל יַרְדֵּ֥ן יְרֵחֽוֹ׃
+TOK: 0:אֵ֣לֶּה 1:הַמִּצְוֺ֞ת 2:וְהַמִּשְׁפָּטִ֗ים 3:אֲשֶׁ֨ר 4:צִוָּ֧ה 5:יְהוָ֛ה 6:בְּיַד־ 7:מֹשֶׁ֖ה 8:אֶל־ 9:בְּנֵ֣י 10:יִשְׂרָאֵ֑ל 11:בְּעַֽרְבֹ֣ת 12:מוֹאָ֔ב 13:עַ֖ל 14:יַרְדֵּ֥ן 15:יְרֵחֽוֹ׃
+EN: These are the#0 commandments and ordinances that the#1 LORD gave the#2 Israelites through Moses on the#3 plains of Moab by the#4 Jordan across from Jericho.
+g 0 = These
+g 1 = the#0 commandments
+g 2 = and ordinances
+g 3 = that
+g 4 = gave
+g 5 = the#1 LORD
+g 6 = through
+g 7 = Moses
+g 9 10 = the#2 Israelites
+g 11 12 = on the plains of Moab
+g 13 = by
+g 14 = the#4 Jordan
+g 15 = Jericho
+s 8 = The recipient preposition is implicit in the English double-object construction.
+t are = Supplied copula introducing the closing summary.
+t across from = Supplied spatial description of the location by the Jordan.

@@ -1,0 +1,574 @@
+# Old Testament BSB review: Jeremiah 26
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 26:1
+HE: בְּרֵאשִׁ֗ית מַמְלְכ֛וּת יְהוֹיָקִ֥ים בֶּן־יֹאשִׁיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה הָיָה֙ הַדָּבָ֣ר הַזֶּ֔ה מֵאֵ֥ת יְהוָ֖ה לֵאמֹֽר׃
+TOK: 0:בְּרֵאשִׁ֗ית 1:מַמְלְכ֛וּת 2:יְהוֹיָקִ֥ים 3:בֶּן־ 4:יֹאשִׁיָּ֖הוּ 5:מֶ֣לֶךְ 6:יְהוּדָ֑ה 7:הָיָה֙ 8:הַדָּבָ֣ר 9:הַזֶּ֔ה 10:מֵאֵ֥ת 11:יְהוָ֖ה 12:לֵאמֹֽר׃
+EN: At the#0 beginning of#0 the#1 reign of#1 Jehoiakim son of#2 Josiah king of#3 Judah, this word came from the#2 LORD:
+g 0 = At the beginning
+g 1 = of#0 the reign
+g 2 = of#1 Jehoiakim
+g 3 = son
+g 4 = of#2 Josiah
+g 5 = king
+g 6 = of#3 Judah
+g 7 = came
+g 8 = word
+g 9 = this
+g 10 = from
+g 11 = the#2 LORD
+s 12 = speech marker implicit in the introduction to the quotation
+
+@ 26:2
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה עֲמֹד֮ בַּחֲצַ֣ר בֵּית־יְהוָה֒ וְדִבַּרְתָּ֞ עַל־כָּל־עָרֵ֣י יְהוּדָ֗ה הַבָּאִים֙ לְהִשְׁתַּחֲוֺ֣ת בֵּית־יְהוָ֔ה אֵ֚ת כָּל־הַדְּבָרִ֔ים אֲשֶׁ֥ר צִוִּיתִ֖יךָ לְדַבֵּ֣ר אֲלֵיהֶ֑ם אַל־תִּגְרַ֖ע דָּבָֽר׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:עֲמֹד֮ 4:בַּחֲצַ֣ר 5:בֵּית־ 6:יְהוָה֒ 7:וְדִבַּרְתָּ֞ 8:עַל־ 9:כָּל־ 10:עָרֵ֣י 11:יְהוּדָ֗ה 12:הַבָּאִים֙ 13:לְהִשְׁתַּחֲוֺ֣ת 14:בֵּית־ 15:יְהוָ֔ה 16:אֵ֚ת 17:כָּל־ 18:הַדְּבָרִ֔ים 19:אֲשֶׁ֥ר 20:צִוִּיתִ֖יךָ 21:לְדַבֵּ֣ר 22:אֲלֵיהֶ֑ם 23:אַל־ 24:תִּגְרַ֖ע 25:דָּבָֽר׃
+EN: “This is what the#0 LORD#0 says: Stand in the#1 courtyard of#0 the#2 house of#1 the#3 LORD#1 and speak#0 all#0 the#4 words I have commanded you to#0 speak#1 to#1 all#1 the#5 cities of#2 Judah who come to#2 worship there. Do not omit a word.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = Stand
+g 4 = in the courtyard
+g 5 = of#0 the house
+g 6 = of#1 the LORD
+g 7 = and speak
+g 10 = the#5 cities
+g 11 = of#2 Judah
+g 12 = who come
+g 13 = to#2 worship
+g 17 = all#0
+g 18 = the#4 words
+g 23 = Do not
+g 24 = omit
+g 25 = a word
+g 8 = to#1
+g 9 = all#1
+g 14 15 = there
+g 20 = I have commanded you
+g 21 = to#0 speak
+s 16 = direct-object marker before all the words
+s 19 = relative marker implicit before I have commanded
+s 22 = second recipient phrase is implicit in the earlier instruction to address the cities
+
+@ 26:3
+HE: אוּלַ֣י יִשְׁמְע֔וּ וְיָשֻׁ֕בוּ אִ֖ישׁ מִדַּרְכּ֣וֹ הָרָעָ֑ה וְנִחַמְתִּ֣י אֶל־הָרָעָ֗ה אֲשֶׁ֨ר אָנֹכִ֤י חֹשֵׁב֙ לַעֲשׂ֣וֹת לָהֶ֔ם מִפְּנֵ֖י רֹ֥עַ מַעַלְלֵיהֶֽם׃
+TOK: 0:אוּלַ֣י 1:יִשְׁמְע֔וּ 2:וְיָשֻׁ֕בוּ 3:אִ֖ישׁ 4:מִדַּרְכּ֣וֹ 5:הָרָעָ֑ה 6:וְנִחַמְתִּ֣י 7:אֶל־ 8:הָרָעָ֗ה 9:אֲשֶׁ֨ר 10:אָנֹכִ֤י 11:חֹשֵׁב֙ 12:לַעֲשׂ֣וֹת 13:לָהֶ֔ם 14:מִפְּנֵ֖י 15:רֹ֥עַ 16:מַעַלְלֵיהֶֽם׃
+EN: Perhaps they will listen and turn—each from his evil#0 way of#0 life—so that I#0 may relent of#1 the#0 disaster I#1 am planning to bring upon them because of#2 the#1 evil#1 of#3 their deeds.
+g 0 = Perhaps
+g 1 = they will listen
+g 2 = and turn
+g 3 = each
+g 5 = evil#0
+g 6 = so that I may relent
+g 7 = of#1
+g 8 = the#0 disaster
+g 10 = I#1
+g 11 = am planning
+g 12 = to bring
+g 13 = upon them
+g 14 = because of
+g 15 = the#1 evil
+g 16 = of#3 their deeds
+g 4 = from his + way
+s 9 = relative marker is implicit before I am planning
+t of#0 life = specification supplied with the way
+
+@ 26:4
+HE: וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם כֹּ֖ה אָמַ֣ר יְהוָ֑ה אִם־לֹ֤א תִשְׁמְעוּ֙ אֵלַ֔י לָלֶ֙כֶת֙ בְּת֣וֹרָתִ֔י אֲשֶׁ֥ר נָתַ֖תִּי לִפְנֵיכֶֽם׃
+TOK: 0:וְאָמַרְתָּ֣ 1:אֲלֵיהֶ֔ם 2:כֹּ֖ה 3:אָמַ֣ר 4:יְהוָ֑ה 5:אִם־ 6:לֹ֤א 7:תִשְׁמְעוּ֙ 8:אֵלַ֔י 9:לָלֶ֙כֶת֙ 10:בְּת֣וֹרָתִ֔י 11:אֲשֶׁ֥ר 12:נָתַ֖תִּי 13:לִפְנֵיכֶֽם׃
+EN: And you#0 are to#0 tell them that this is what the LORD says: ‘If you#1 do not listen to#1 Me and walk in My law, which I have set before you#2,
+g 2 = this is what
+g 3 = says
+g 4 = the LORD
+g 5 = If
+g 8 = to#1 Me
+g 9 = and walk
+g 10 = in My law
+g 11 = which
+g 12 = I have set
+g 13 = before you
+g 0 = And you are to tell
+g 1 = them
+g 6 = not
+g 7 = you#1 do + listen
+t that = connective supplied before the speech formula
+
+@ 26:5
+HE: לִשְׁמֹ֗עַ עַל־דִּבְרֵי֙ עֲבָדַ֣י הַנְּבִאִ֔ים אֲשֶׁ֥ר אָנֹכִ֖י שֹׁלֵ֣חַ אֲלֵיכֶ֑ם וְהַשְׁכֵּ֥ם וְשָׁלֹ֖חַ וְלֹ֥א שְׁמַעְתֶּֽם׃
+TOK: 0:לִשְׁמֹ֗עַ 1:עַל־ 2:דִּבְרֵי֙ 3:עֲבָדַ֣י 4:הַנְּבִאִ֔ים 5:אֲשֶׁ֥ר 6:אָנֹכִ֖י 7:שֹׁלֵ֣חַ 8:אֲלֵיכֶ֑ם 9:וְהַשְׁכֵּ֥ם 10:וְשָׁלֹ֖חַ 11:וְלֹ֥א 12:שְׁמַעְתֶּֽם׃
+EN: and#0 if you#0 do not#0 listen#0 to the#0 words of My servants the#1 prophets, whom I have sent you#1 again#0 and#1 again#1 even though you#2 did not#1 listen#1,
+g 1 = to
+g 2 = the#0 words
+g 3 = of My servants
+g 4 = the#1 prophets
+g 5 = whom
+g 6 = I
+g 7 = have sent
+g 8 = you#1
+g 9 = again#0
+g 10 = and#1 again
+g 0 = listen#0
+g 11 = even though + not#1
+g 12 = you#2 did + listen#1
+t and#0 if you do not = repeats the negative conditional from the preceding verse
+
+@ 26:6
+HE: וְנָתַתִּ֛י אֶת־הַבַּ֥יִת הַזֶּ֖ה כְּשִׁלֹ֑ה וְאֶת־הָעִ֤יר הזאתה אֶתֵּ֣ן לִקְלָלָ֔ה לְכֹ֖ל גּוֹיֵ֥י הָאָֽרֶץ׃
+TOK: 0:וְנָתַתִּ֛י 1:אֶת־ 2:הַבַּ֥יִת 3:הַזֶּ֖ה 4:כְּשִׁלֹ֑ה 5:וְאֶת־ 6:הָעִ֤יר 7:הזאתה 8:אֶתֵּ֣ן 9:לִקְלָלָ֔ה 10:לְכֹ֖ל 11:גּוֹיֵ֥י 12:הָאָֽרֶץ׃
+EN: then I#0 will#0 make#0 this#0 house like Shiloh, and I#1 will#1 make#1 this#1 city an object of#0 cursing among all the#0 nations of#1 the#1 earth.’”
+g 0 = then I will make
+g 2 = house
+g 3 = this#0
+g 4 = like Shiloh
+g 5 = and
+g 6 = city
+g 7 = this#1
+g 8 = I#1 will make
+g 9 = an object of cursing
+g 10 = among all
+g 11 = the#0 nations
+g 12 = of#1 the earth
+s 1 = direct-object marker before the house
+
+@ 26:7
+HE: וַֽיִּשְׁמְע֛וּ הַכֹּהֲנִ֥ים וְהַנְּבִאִ֖ים וְכָל־הָעָ֑ם אֶֽת־יִרְמְיָ֔הוּ מְדַבֵּ֛ר אֶת־הַדְּבָרִ֥ים הָאֵ֖לֶּה בְּבֵ֥ית יְהוָֽה׃
+TOK: 0:וַֽיִּשְׁמְע֛וּ 1:הַכֹּהֲנִ֥ים 2:וְהַנְּבִאִ֖ים 3:וְכָל־ 4:הָעָ֑ם 5:אֶֽת־ 6:יִרְמְיָ֔הוּ 7:מְדַבֵּ֛ר 8:אֶת־ 9:הַדְּבָרִ֥ים 10:הָאֵ֖לֶּה 11:בְּבֵ֥ית 12:יְהוָֽה׃
+EN: Now the#0 priests and#0 prophets and#1 all the#1 people heard Jeremiah speaking these words in the#2 house of the#3 LORD,
+g 2 = and#0 prophets
+g 3 = and#1 all
+g 4 = the#1 people
+g 6 = Jeremiah
+g 7 = speaking
+g 9 = words
+g 10 = these
+g 11 = in the house
+g 12 = of the LORD
+g 0 = Now + heard
+g 1 = the#0 priests
+s 5 = direct-object marker before Jeremiah
+s 8 = direct-object marker before these words
+
+@ 26:8
+HE: וַיְהִ֣י׀ כְּכַלּ֣וֹת יִרְמְיָ֗הוּ לְדַבֵּר֙ אֵ֣ת כָּל־אֲשֶׁר־צִוָּ֣ה יְהוָ֔ה לְדַבֵּ֖ר אֶל־כָּל־הָעָ֑ם וַיִּתְפְּשׂ֨וּ אֹת֜וֹ הַכֹּהֲנִ֧ים וְהַנְּבִאִ֛ים וְכָל־הָעָ֥ם לֵאמֹ֖ר מ֥וֹת תָּמֽוּת׃
+TOK: 0:וַיְהִ֣י׀ 1:כְּכַלּ֣וֹת 2:יִרְמְיָ֗הוּ 3:לְדַבֵּר֙ 4:אֵ֣ת 5:כָּל־ 6:אֲשֶׁר־ 7:צִוָּ֣ה 8:יְהוָ֔ה 9:לְדַבֵּ֖ר 10:אֶל־ 11:כָּל־ 12:הָעָ֑ם 13:וַיִּתְפְּשׂ֨וּ 14:אֹת֜וֹ 15:הַכֹּהֲנִ֧ים 16:וְהַנְּבִאִ֛ים 17:וְכָל־ 18:הָעָ֥ם 19:לֵאמֹ֖ר 20:מ֥וֹת 21:תָּמֽוּת׃
+EN: and#0 as#0 soon as#1 he had#0 finished telling all#0 the#0 people#0 everything the#1 LORD had#1 commanded him#0 to say, the#2 priests and#1 prophets and#2 all#1 the#3 people#1 seized him#1, shouting, “You must surely die!
+g 2 = he
+g 3 = telling
+g 5 = everything
+g 8 = the#1 LORD
+g 9 = to say
+g 11 = all#0
+g 12 = the#0 people
+g 15 = the#2 priests
+g 16 = and#1 prophets
+g 17 = and#2 all
+g 18 = the#3 people
+g 19 = shouting
+g 20 21 = You must surely die
+g 0 = and#0
+g 1 = as soon as + had#0 finished
+g 7 = had#1 commanded
+g 13 = seized
+g 14 = him#1
+s 4 = direct-object marker before everything
+s 6 = relative marker implicit in what the LORD commanded
+s 10 = the direction to the people is implicit when telling takes a direct object
+t him#0 = recipient supplied with the commanding verb
+
+@ 26:9
+HE: מַדּוּעַ֩ נִבֵ֨יתָ בְשֵׁם־יְהוָ֜ה לֵאמֹ֗ר כְּשִׁלוֹ֙ יִֽהְיֶה֙ הַבַּ֣יִת הַזֶּ֔ה וְהָעִ֥יר הַזֹּ֛את תֶּחֱרַ֖ב מֵאֵ֣ין יוֹשֵׁ֑ב וַיִּקָּהֵ֧ל כָּל־הָעָ֛ם אֶֽל־יִרְמְיָ֖הוּ בְּבֵ֥ית יְהוָֽה׃
+TOK: 0:מַדּוּעַ֩ 1:נִבֵ֨יתָ 2:בְשֵׁם־ 3:יְהוָ֜ה 4:לֵאמֹ֗ר 5:כְּשִׁלוֹ֙ 6:יִֽהְיֶה֙ 7:הַבַּ֣יִת 8:הַזֶּ֔ה 9:וְהָעִ֥יר 10:הַזֹּ֛את 11:תֶּחֱרַ֖ב 12:מֵאֵ֣ין 13:יוֹשֵׁ֑ב 14:וַיִּקָּהֵ֧ל 15:כָּל־ 16:הָעָ֛ם 17:אֶֽל־ 18:יִרְמְיָ֖הוּ 19:בְּבֵ֥ית 20:יְהוָֽה׃
+EN: How dare you prophesy in#0 the#0 name of#0 the#1 LORD#0 that this#0 house#0 will#0 become like Shiloh and#0 this#1 city will#1 be desolate and#1 deserted!”  And all the#2 people assembled against Jeremiah in#1 the#3 house#1 of#1 the#4 LORD#1.
+g 0 = How
+g 1 = dare you prophesy
+g 2 = in#0 the name
+g 3 = of#0 the LORD
+g 4 = that
+g 5 = like Shiloh
+g 6 = will#0 become
+g 7 = house#0
+g 8 = this#0
+g 9 = and#0 + city
+g 10 = this#1
+g 14 = And + assembled
+g 15 = all
+g 16 = the#2 people
+g 17 = against
+g 18 = Jeremiah
+g 19 = in#1 the house
+g 20 = of#1 the LORD
+g 11 = will#1 be desolate
+g 12 13 = and#1 deserted
+
+@ 26:10
+HE: וַֽיִּשְׁמְע֣וּ׀ שָׂרֵ֣י יְהוּדָ֗ה אֵ֚ת הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיַּעֲל֥וּ מִבֵּית־הַמֶּ֖לֶךְ בֵּ֣ית יְהוָ֑ה וַיֵּֽשְׁב֛וּ בְּפֶ֥תַח שַֽׁעַר־יְהוָ֖ה הֶחָדָֽשׁ׃
+TOK: 0:וַֽיִּשְׁמְע֣וּ׀ 1:שָׂרֵ֣י 2:יְהוּדָ֗ה 3:אֵ֚ת 4:הַדְּבָרִ֣ים 5:הָאֵ֔לֶּה 6:וַיַּעֲל֥וּ 7:מִבֵּית־ 8:הַמֶּ֖לֶךְ 9:בֵּ֣ית 10:יְהוָ֑ה 11:וַיֵּֽשְׁב֛וּ 12:בְּפֶ֥תַח 13:שַֽׁעַר־ 14:יְהוָ֖ה 15:הֶחָדָֽשׁ׃
+EN: When the#0 officials of#0 Judah heard these things, they went up from the#1 king’s palace to the#2 house of#1 the#3 LORD and sat there at the#4 entrance of#2 the#5 New Gate.
+g 0 = When + heard
+g 1 = the#0 officials
+g 2 = of#0 Judah
+g 4 = things
+g 5 = these
+g 6 = they went up
+g 7 = from + palace
+g 8 = the#1 king’s
+g 9 = to the house
+g 10 = of#1 the LORD
+g 11 = and sat
+g 12 = at the entrance
+g 13 = of#2 the + Gate
+g 15 = New
+s 3 = direct-object marker before these things
+s 14 = the LORD is the omitted owner of the gate, identified in the preceding temple reference
+t there = location supplied after sat
+
+@ 26:11
+HE: וַיֹּ֨אמְר֜וּ הַכֹּהֲנִ֤ים וְהַנְּבִאִים֙ אֶל־הַשָּׂרִ֔ים וְאֶל־כָּל־הָעָ֖ם לֵאמֹ֑ר מִשְׁפַּט־מָ֙וֶת֙ לָאִ֣ישׁ הַזֶּ֔ה כִּ֤י נִבָּא֙ אֶל־הָעִ֣יר הַזֹּ֔את כַּאֲשֶׁ֥ר שְׁמַעְתֶּ֖ם בְּאָזְנֵיכֶֽם׃
+TOK: 0:וַיֹּ֨אמְר֜וּ 1:הַכֹּהֲנִ֤ים 2:וְהַנְּבִאִים֙ 3:אֶל־ 4:הַשָּׂרִ֔ים 5:וְאֶל־ 6:כָּל־ 7:הָעָ֖ם 8:לֵאמֹ֑ר 9:מִשְׁפַּט־ 10:מָ֙וֶת֙ 11:לָאִ֣ישׁ 12:הַזֶּ֔ה 13:כִּ֤י 14:נִבָּא֙ 15:אֶל־ 16:הָעִ֣יר 17:הַזֹּ֔את 18:כַּאֲשֶׁ֥ר 19:שְׁמַעְתֶּ֖ם 20:בְּאָזְנֵיכֶֽם׃
+EN: Then the#0 priests and#0 prophets said to the#1 officials and#1 all the#2 people, “This man is worthy of death, for he has prophesied against this city, as you have heard with your own ears!”
+g 2 = and#0 prophets
+g 3 = to
+g 4 = the#1 officials
+g 5 = and#1
+g 6 = all
+g 7 = the#2 people
+g 9 = worthy
+g 10 = of death
+g 11 = man
+g 12 = This
+g 13 = for
+g 14 = he has prophesied
+g 15 = against
+g 16 = city
+g 17 = this
+g 18 = as
+g 19 = you have heard
+g 0 = Then + said
+g 1 = the#0 priests
+g 20 = with your + ears
+s 8 = speech marker implicit before the charge
+t own = emphasis supplied with the possessive on ears
+t is = copula supplied before worthy
+
+@ 26:12
+HE: וַיֹּ֤אמֶר יִרְמְיָ֙הוּ֙ אֶל־כָּל־הַשָּׂרִ֔ים וְאֶל־כָּל־הָעָ֖ם לֵאמֹ֑ר יְהוָ֣ה שְׁלָחַ֗נִי לְהִנָּבֵ֞א אֶל־הַבַּ֤יִת הַזֶּה֙ וְאֶל־הָעִ֣יר הַזֹּ֔את אֵ֥ת כָּל־הַדְּבָרִ֖ים אֲשֶׁ֥ר שְׁמַעְתֶּֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:יִרְמְיָ֙הוּ֙ 2:אֶל־ 3:כָּל־ 4:הַשָּׂרִ֔ים 5:וְאֶל־ 6:כָּל־ 7:הָעָ֖ם 8:לֵאמֹ֑ר 9:יְהוָ֣ה 10:שְׁלָחַ֗נִי 11:לְהִנָּבֵ֞א 12:אֶל־ 13:הַבַּ֤יִת 14:הַזֶּה֙ 15:וְאֶל־ 16:הָעִ֣יר 17:הַזֹּ֔את 18:אֵ֥ת 19:כָּל־ 20:הַדְּבָרִ֖ים 21:אֲשֶׁ֥ר 22:שְׁמַעְתֶּֽם׃
+EN: But Jeremiah said to#0 all#0 the#0 officials and#0 all#1 the#1 people, “The LORD sent me to#1 prophesy against#0 this#0 house and#1 against#1 this#1 city all#2 the#2 words that you have heard.
+g 0 = But + said
+g 1 = Jeremiah
+g 2 = to#0
+g 3 = all#0
+g 4 = the#0 officials
+g 5 = and#0
+g 6 = all#1
+g 7 = the#1 people
+g 9 = The LORD
+g 10 = sent me
+g 11 = to#1 prophesy
+g 12 = against#0
+g 13 = house
+g 14 = this#0
+g 15 = and#1 against
+g 16 = city
+g 17 = this#1
+g 19 = all#2
+g 20 = the#2 words
+g 21 = that
+g 22 = you have heard
+s 8 = speech marker represented by the start of the quotation
+s 18 = direct-object marker before the words
+
+@ 26:13
+HE: וְעַתָּ֗ה הֵיטִ֤יבוּ דַרְכֵיכֶם֙ וּמַ֣עַלְלֵיכֶ֔ם וְשִׁמְע֕וּ בְּק֖וֹל יְהוָ֣ה אֱלֹהֵיכֶ֑ם וְיִנָּחֵ֣ם יְהוָ֔ה אֶל־הָ֣רָעָ֔ה אֲשֶׁ֥ר דִּבֶּ֖ר עֲלֵיכֶֽם׃
+TOK: 0:וְעַתָּ֗ה 1:הֵיטִ֤יבוּ 2:דַרְכֵיכֶם֙ 3:וּמַ֣עַלְלֵיכֶ֔ם 4:וְשִׁמְע֕וּ 5:בְּק֖וֹל 6:יְהוָ֣ה 7:אֱלֹהֵיכֶ֑ם 8:וְיִנָּחֵ֣ם 9:יְהוָ֔ה 10:אֶל־ 11:הָ֣רָעָ֔ה 12:אֲשֶׁ֥ר 13:דִּבֶּ֖ר 14:עֲלֵיכֶֽם׃
+EN: So now, correct your#0 ways and#0 deeds, and#1 obey the#0 voice of#0 the#1 LORD your#1 God, so that He#0 might relent of#1 the#2 disaster He#1 has pronounced against you.
+g 0 = So now
+g 1 = correct
+g 2 = your#0 ways
+g 3 = and#0 deeds
+g 4 = and#1 obey
+g 5 = the#0 voice
+g 6 = of#0 the LORD
+g 7 = your#1 God
+g 8 = so that + might relent
+g 9 = He#0
+g 10 = of#1
+g 11 = the#2 disaster
+g 13 = He#1 has pronounced
+g 14 = against you
+s 12 = relative marker implicit before He has pronounced
+
+@ 26:14
+HE: וַאֲנִ֖י הִנְנִ֣י בְיֶדְכֶ֑ם עֲשׂוּ־לִ֛י כַּטּ֥וֹב וְכַיָּשָׁ֖ר בְּעֵינֵיכֶֽם׃
+TOK: 0:וַאֲנִ֖י 1:הִנְנִ֣י 2:בְיֶדְכֶ֑ם 3:עֲשׂוּ־ 4:לִ֛י 5:כַּטּ֥וֹב 6:וְכַיָּשָׁ֖ר 7:בְּעֵינֵיכֶֽם׃
+EN: As for me#0, here I am in your hands; do to me#1 what you think is good and right.
+g 0 = As for me
+g 3 = do
+g 4 = to me
+g 5 = good
+g 6 = and right
+g 7 = what you think
+g 1 = here I
+g 2 = in your hands
+t am = copula supplied after here I
+t is = copula supplied in the appraisal of the action
+
+@ 26:15
+HE: אַ֣ךְ׀ יָדֹ֣עַ תֵּדְע֗וּ כִּ֣י אִם־מְמִתִ֣ים אַתֶּם֮ אֹתִי֒ כִּי־דָ֣ם נָקִ֗י אַתֶּם֙ נֹתְנִ֣ים עֲלֵיכֶ֔ם וְאֶל־הָעִ֥יר הַזֹּ֖את וְאֶל־יֹשְׁבֶ֑יהָ כִּ֣י בֶאֱמֶ֗ת שְׁלָחַ֤נִי יְהוָה֙ עֲלֵיכֶ֔ם לְדַבֵּר֙ בְּאָזְנֵיכֶ֔ם אֵ֥ת כָּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
+TOK: 0:אַ֣ךְ׀ 1:יָדֹ֣עַ 2:תֵּדְע֗וּ 3:כִּ֣י 4:אִם־ 5:מְמִתִ֣ים 6:אַתֶּם֮ 7:אֹתִי֒ 8:כִּי־ 9:דָ֣ם 10:נָקִ֗י 11:אַתֶּם֙ 12:נֹתְנִ֣ים 13:עֲלֵיכֶ֔ם 14:וְאֶל־ 15:הָעִ֥יר 16:הַזֹּ֖את 17:וְאֶל־ 18:יֹשְׁבֶ֑יהָ 19:כִּ֣י 20:בֶאֱמֶ֗ת 21:שְׁלָחַ֤נִי 22:יְהוָה֙ 23:עֲלֵיכֶ֔ם 24:לְדַבֵּר֙ 25:בְּאָזְנֵיכֶ֔ם 26:אֵ֥ת 27:כָּל־ 28:הַדְּבָרִ֖ים 29:הָאֵֽלֶּה׃
+EN: But know for#0 certain that if you#0 put me#0 to#0 death, you#1 will bring innocent blood upon#0 yourselves, upon#1 this city, and upon#2 its residents; for#1 truly the LORD has sent me#1 to#1 speak all these words in your hearing.”
+g 0 = But
+g 1 2 = know for certain
+g 3 = that
+g 4 = if
+g 6 = you#0
+g 9 = blood
+g 10 = innocent
+g 11 = you#1
+g 12 = will bring
+g 13 = upon#0 yourselves
+g 14 = upon#1
+g 15 = city
+g 16 = this
+g 17 = and upon
+g 18 = its residents
+g 19 = for#1
+g 20 = truly
+g 21 = has sent me
+g 22 = the LORD
+g 24 = to#1 speak
+g 25 = in your hearing
+g 27 = all
+g 28 = words
+g 29 = these
+g 5 = put + to#0 death
+g 7 = me#0
+s 8 = second Hebrew that is implicit when English proceeds to the consequence
+s 23 = direction toward the listeners is implicit in the speaking and hearing clause
+s 26 = direct-object marker before these words
+
+@ 26:16
+HE: וַיֹּאמְר֤וּ הַשָּׂרִים֙ וְכָל־הָעָ֔ם אֶל־הַכֹּהֲנִ֖ים וְאֶל־הַנְּבִיאִ֑ים אֵין־לָאִ֤ישׁ הַזֶּה֙ מִשְׁפַּט־מָ֔וֶת כִּ֗י בְּשֵׁ֛ם יְהוָ֥ה אֱלֹהֵ֖ינוּ דִּבֶּ֥ר אֵלֵֽינוּ׃
+TOK: 0:וַיֹּאמְר֤וּ 1:הַשָּׂרִים֙ 2:וְכָל־ 3:הָעָ֔ם 4:אֶל־ 5:הַכֹּהֲנִ֖ים 6:וְאֶל־ 7:הַנְּבִיאִ֑ים 8:אֵין־ 9:לָאִ֤ישׁ 10:הַזֶּה֙ 11:מִשְׁפַּט־ 12:מָ֔וֶת 13:כִּ֗י 14:בְּשֵׁ֛ם 15:יְהוָ֥ה 16:אֱלֹהֵ֖ינוּ 17:דִּבֶּ֥ר 18:אֵלֵֽינוּ׃
+EN: Then the#0 officials and#0 all the#1 people told the#2 priests and#1 prophets, “This man is not worthy of#0 death, for he has spoken to us in the#3 name of#1 the#4 LORD our God!”
+g 2 = and#0 all
+g 3 = the#1 people
+g 5 = the#2 priests
+g 6 = and#1
+g 7 = prophets
+g 8 = not
+g 9 = man
+g 10 = This
+g 11 = worthy
+g 12 = of#0 death
+g 13 = for
+g 14 = in the name
+g 15 = of#1 the LORD
+g 16 = our God
+g 17 = he has spoken
+g 18 = to us
+g 0 = Then + told
+g 1 = the#0 officials
+s 4 = the addressee preposition is implicit before the direct object of told
+t is = copula supplied before worthy
+
+@ 26:17
+HE: וַיָּקֻ֣מוּ אֲנָשִׁ֔ים מִזִּקְנֵ֖י הָאָ֑רֶץ וַיֹּ֣אמְר֔וּ אֶל־כָּל־קְהַ֥ל הָעָ֖ם לֵאמֹֽר׃
+TOK: 0:וַיָּקֻ֣מוּ 1:אֲנָשִׁ֔ים 2:מִזִּקְנֵ֖י 3:הָאָ֑רֶץ 4:וַיֹּ֣אמְר֔וּ 5:אֶל־ 6:כָּל־ 7:קְהַ֥ל 8:הָעָ֖ם 9:לֵאמֹֽר׃
+EN: Some of#0 the#0 elders of#1 the#1 land stood up and said to the#2 whole assembly of#2 the#3 people,
+g 0 = stood up
+g 3 = of#1 the land
+g 4 = and said
+g 5 = to
+g 6 = the#2 whole
+g 7 = assembly
+g 8 = of#2 the people
+g 1 = Some
+g 2 = of#0 the elders
+s 9 = speech marker implicit before the quotation
+
+@ 26:18
+HE: מיכיה הַמּ֣וֹרַשְׁתִּ֔י הָיָ֣ה נִבָּ֔א בִּימֵ֖י חִזְקִיָּ֣הוּ מֶֽלֶךְ־יְהוּדָ֑ה וַיֹּ֣אמֶר אֶל־כָּל־עַם֩ יְהוּדָ֨ה לֵאמֹ֜ר כֹּֽה־אָמַ֣ר׀ יְהוָ֣ה צְבָא֗וֹת צִיּ֞וֹן שָׂדֶ֤ה תֵֽחָרֵשׁ֙ וִירוּשָׁלַ֙יִם֙ עִיִּ֣ים תִּֽהְיֶ֔ה וְהַ֥ר הַבַּ֖יִת לְבָמ֥וֹת יָֽעַר׃
+TOK: 0:מיכיה 1:הַמּ֣וֹרַשְׁתִּ֔י 2:הָיָ֣ה 3:נִבָּ֔א 4:בִּימֵ֖י 5:חִזְקִיָּ֣הוּ 6:מֶֽלֶךְ־ 7:יְהוּדָ֑ה 8:וַיֹּ֣אמֶר 9:אֶל־ 10:כָּל־ 11:עַם֩ 12:יְהוּדָ֨ה 13:לֵאמֹ֜ר 14:כֹּֽה־ 15:אָמַ֣ר׀ 16:יְהוָ֣ה 17:צְבָא֗וֹת 18:צִיּ֞וֹן 19:שָׂדֶ֤ה 20:תֵֽחָרֵשׁ֙ 21:וִירוּשָׁלַ֙יִם֙ 22:עִיִּ֣ים 23:תִּֽהְיֶ֔ה 24:וְהַ֥ר 25:הַבַּ֖יִת 26:לְבָמ֥וֹת 27:יָֽעַר׃
+EN: “Micah the#0 Moreshite prophesied in the#1 days of#0 Hezekiah king of#1 Judah#0 and#0 told all the#2 people of#2 Judah#1 that this is what the#3 LORD of#3 Hosts says:  ‘Zion will#0 be plowed like a#0 field, Jerusalem will#1 become a#1 heap of#4 rubble, and#1 the#4 temple mount a#2 wooded ridge.’
+g 0 = Micah
+g 1 = the#0 Moreshite
+g 4 = in the days
+g 5 = of#0 Hezekiah
+g 6 = king
+g 7 = of#1 Judah
+g 8 = and#0 told
+g 10 = all
+g 11 = the#2 people
+g 12 = of#2 Judah
+g 16 = the#3 LORD
+g 17 = of#3 Hosts
+g 18 = Zion
+g 20 = will#0 be plowed
+g 21 = Jerusalem
+g 22 = a#1 heap of rubble
+g 23 = will#1 become
+g 24 = and#1 + mount
+g 25 = the#4 temple
+g 2 3 = prophesied
+g 13 = that
+g 14 = this is what
+g 15 = says
+g 19 = a#0 field
+g 26 = a#2 + ridge
+g 27 = wooded
+s 9 = recipient preposition implicit when told takes a direct object
+t like = preposition supplied in the plowing comparison, as in Micah 3:12
+
+@ 26:19
+HE: הֶהָמֵ֣ת הֱ֠מִתֻהוּ חִזְקִיָּ֨הוּ מֶֽלֶךְ־יְהוּדָ֜ה וְכָל־יְהוּדָ֗ה הֲלֹא֮ יָרֵ֣א אֶת־יְהוָה֒ וַיְחַל֙ אֶת־פְּנֵ֣י יְהוָ֔ה וַיִּנָּ֣חֶם יְהוָ֔ה אֶל־הָרָעָ֖ה אֲשֶׁר־דִּבֶּ֣ר עֲלֵיהֶ֑ם וַאֲנַ֗חְנוּ עֹשִׂ֛ים רָעָ֥ה גְדוֹלָ֖ה עַל־נַפְשׁוֹתֵֽינוּ׃
+TOK: 0:הֶהָמֵ֣ת 1:הֱ֠מִתֻהוּ 2:חִזְקִיָּ֨הוּ 3:מֶֽלֶךְ־ 4:יְהוּדָ֜ה 5:וְכָל־ 6:יְהוּדָ֗ה 7:הֲלֹא֮ 8:יָרֵ֣א 9:אֶת־ 10:יְהוָה֒ 11:וַיְחַל֙ 12:אֶת־ 13:פְּנֵ֣י 14:יְהוָ֔ה 15:וַיִּנָּ֣חֶם 16:יְהוָ֔ה 17:אֶל־ 18:הָרָעָ֖ה 19:אֲשֶׁר־ 20:דִּבֶּ֣ר 21:עֲלֵיהֶ֑ם 22:וַאֲנַ֗חְנוּ 23:עֹשִׂ֛ים 24:רָעָ֥ה 25:גְדוֹלָ֖ה 26:עַל־ 27:נַפְשׁוֹתֵֽינוּ׃
+EN: Did#0 Hezekiah#0 king of#0 Judah#0 or anyone else in Judah#1 put him to#0 death? Did#1 Hezekiah#1 not#0 fear the#0 LORD#0 and#0 seek His favor, and#1 did not#1 the#1 LORD#1 relent of#1 the#2 disaster He had pronounced against them? But we are about to#1 bring great harm on ourselves!”
+g 3 = king
+g 4 = of#0 Judah
+g 6 = in Judah
+g 7 = Did#1 + not#0
+g 8 = fear
+g 10 = the#0 LORD
+g 11 = and#0 seek
+g 13 = favor
+g 14 = His
+g 17 = of#1
+g 18 = the#2 disaster
+g 20 = He had pronounced
+g 21 = against them
+g 22 = But we
+g 23 = are about to bring
+g 24 = harm
+g 25 = great
+g 26 = on
+g 27 = ourselves
+g 0 1 = Did#0 + put him to death
+g 2 = Hezekiah#0
+g 5 = or anyone else
+g 15 = and#1 + relent
+g 16 = the#1 LORD
+s 9 = direct-object marker before the LORD
+s 12 = direct-object marker before favor
+s 19 = relative marker implicit after the disaster
+t did not = English repeats the first question's negative frame before the relenting verb
+t Hezekiah#1 = proper name supplied from the first question for the fearing verb
+
+@ 26:20
+HE: וְגַם־אִ֗ישׁ הָיָ֤ה מִתְנַבֵּא֙ בְּשֵׁ֣ם יְהוָ֔ה אֽוּרִיָּ֙הוּ֙ בֶּֽן־שְׁמַעְיָ֔הוּ מִקִּרְיַ֖ת הַיְּעָרִ֑ים וַיִּנָּבֵ֞א עַל־הָעִ֤יר הַזֹּאת֙ וְעַל־הָאָ֣רֶץ הַזֹּ֔את כְּכֹ֖ל דִּבְרֵ֥י יִרְמְיָֽהוּ׃
+TOK: 0:וְגַם־ 1:אִ֗ישׁ 2:הָיָ֤ה 3:מִתְנַבֵּא֙ 4:בְּשֵׁ֣ם 5:יְהוָ֔ה 6:אֽוּרִיָּ֙הוּ֙ 7:בֶּֽן־ 8:שְׁמַעְיָ֔הוּ 9:מִקִּרְיַ֖ת 10:הַיְּעָרִ֑ים 11:וַיִּנָּבֵ֞א 12:עַל־ 13:הָעִ֤יר 14:הַזֹּאת֙ 15:וְעַל־ 16:הָאָ֣רֶץ 17:הַזֹּ֔את 18:כְּכֹ֖ל 19:דִּבְרֵ֥י 20:יִרְמְיָֽהוּ׃
+EN: Now there was another man prophesying in the#0 name of#0 the#1 LORD, Uriah son of#1 Shemaiah from Kiriath-jearim. He prophesied against#0 this#0 city and against#1 this#1 land the#2 same things that Jeremiah did.
+g 3 = prophesying
+g 4 = in the name
+g 5 = of#0 the LORD
+g 6 = Uriah
+g 7 = son
+g 8 = of#1 Shemaiah
+g 9 10 = from Kiriath-jearim
+g 11 = He prophesied
+g 12 = against#0
+g 13 = city
+g 14 = this#0
+g 15 = and against
+g 16 = land
+g 17 = this#1
+g 0 = Now + another
+g 1 = man
+g 2 = there was
+g 18 = the#2 same
+g 19 = things
+g 20 = Jeremiah
+t that = English relative connective supplied in the comparison
+t did = predicate supplied when the English describes the things Jeremiah spoke
+
+@ 26:21
+HE: וַיִּשְׁמַ֣ע הַמֶּֽלֶךְ־יְ֠הוֹיָקִים וְכָל־גִּבּוֹרָ֤יו וְכָל־הַשָּׂרִים֙ אֶת־דְּבָרָ֔יו וַיְבַקֵּ֥שׁ הַמֶּ֖לֶךְ הֲמִית֑וֹ וַיִּשְׁמַ֤ע אוּרִיָּ֙הוּ֙ וַיִּרָ֔א וַיִּבְרַ֖ח וַיָּבֹ֥א מִצְרָֽיִם׃
+TOK: 0:וַיִּשְׁמַ֣ע 1:הַמֶּֽלֶךְ־ 2:יְ֠הוֹיָקִים 3:וְכָל־ 4:גִּבּוֹרָ֤יו 5:וְכָל־ 6:הַשָּׂרִים֙ 7:אֶת־ 8:דְּבָרָ֔יו 9:וַיְבַקֵּ֥שׁ 10:הַמֶּ֖לֶךְ 11:הֲמִית֑וֹ 12:וַיִּשְׁמַ֤ע 13:אוּרִיָּ֙הוּ֙ 14:וַיִּרָ֔א 15:וַיִּבְרַ֖ח 16:וַיָּבֹ֥א 17:מִצְרָֽיִם׃
+EN: King Jehoiakim and#0 all his#0 mighty men and#1 officials heard his#1 words, and#2 the king sought to#0 put him to#1 death. But when Uriah found out about it, he fled in fear and#3 went to#2 Egypt.
+g 0 = heard
+g 1 = King
+g 2 = Jehoiakim
+g 3 = and#0 all
+g 4 = his#0 mighty men
+g 5 = and#1
+g 6 = officials
+g 8 = his#1 words
+g 9 = and#2 + sought
+g 10 = the king
+g 11 = to#0 put him to death
+g 14 = in fear
+g 15 = he fled
+g 12 = But when + found out
+g 13 = Uriah
+g 16 = and#3 went to
+g 17 = Egypt
+s 7 = direct-object marker before the words
+t about it = object of hearing supplied from the context
+
+@ 26:22
+HE: וַיִּשְׁלַ֞ח הַמֶּ֧לֶךְ יְהוֹיָקִ֛ים אֲנָשִׁ֖ים מִצְרָ֑יִם אֵ֣ת אֶלְנָתָ֧ן בֶּן־עַכְבּ֛וֹר וַאֲנָשִׁ֥ים אִתּ֖וֹ אֶל־מִצְרָֽיִם׃
+TOK: 0:וַיִּשְׁלַ֞ח 1:הַמֶּ֧לֶךְ 2:יְהוֹיָקִ֛ים 3:אֲנָשִׁ֖ים 4:מִצְרָ֑יִם 5:אֵ֣ת 6:אֶלְנָתָ֧ן 7:בֶּן־ 8:עַכְבּ֛וֹר 9:וַאֲנָשִׁ֥ים 10:אִתּ֖וֹ 11:אֶל־ 12:מִצְרָֽיִם׃
+EN: Then King Jehoiakim sent men#0 to Egypt: Elnathan son of Achbor along with some other men#1.
+g 0 = Then + sent
+g 1 = King
+g 2 = Jehoiakim
+g 3 = men#0
+g 4 = to Egypt
+g 6 = Elnathan
+g 7 = son
+g 8 = of Achbor
+g 10 = along with
+g 9 = men#1
+s 5 = direct-object marker before Elnathan
+s 11 12 = second to Egypt is carried from the first destination
+t some other = qualifier supplied to distinguish these men from Elnathan
+
+@ 26:23
+HE: וַיּוֹצִ֨יאוּ אֶת־אוּרִיָּ֜הוּ מִמִּצְרַ֗יִם וַיְבִאֻ֙הוּ֙ אֶל־הַמֶּ֣לֶךְ יְהוֹיָקִ֔ים וַיַּכֵּ֖הוּ בֶּחָ֑רֶב וַיַּשְׁלֵךְ֙ אֶת־נִבְלָת֔וֹ אֶל־קִבְרֵ֖י בְּנֵ֥י הָעָֽם׃
+TOK: 0:וַיּוֹצִ֨יאוּ 1:אֶת־ 2:אוּרִיָּ֜הוּ 3:מִמִּצְרַ֗יִם 4:וַיְבִאֻ֙הוּ֙ 5:אֶל־ 6:הַמֶּ֣לֶךְ 7:יְהוֹיָקִ֔ים 8:וַיַּכֵּ֖הוּ 9:בֶּחָ֑רֶב 10:וַיַּשְׁלֵךְ֙ 11:אֶת־ 12:נִבְלָת֔וֹ 13:אֶל־ 14:קִבְרֵ֖י 15:בְּנֵ֥י 16:הָעָֽם׃
+EN: They brought Uriah out of#0 Egypt and#0 took him#0 to#0 King Jehoiakim, who had him#1 put to#1 the#0 sword and#1 his body thrown into the#1 burial place of#1 the#2 common people.
+g 2 = Uriah
+g 4 = and#0 took him
+g 5 = to#0
+g 6 = King
+g 7 = Jehoiakim
+g 9 = to#1 the sword
+g 10 = and#1 + thrown
+g 12 = his body
+g 13 = into
+g 14 = the#1 burial place
+g 0 = They brought + out
+g 3 = of#0 Egypt
+g 8 = had him put
+g 15 16 = of#1 the common people
+s 1 = direct-object marker before Uriah
+s 11 = direct-object marker before the body
+t who = English relative connective makes the king the subject of the execution clause
+
+@ 26:24
+HE: אַ֗ךְ יַ֚ד אֲחִיקָ֣ם בֶּן־שָׁפָ֔ן הָיְתָ֖ה אֶֽת־יִרְמְיָ֑הוּ לְבִלְתִּ֛י תֵּת־אֹת֥וֹ בְיַד־הָעָ֖ם לַהֲמִיתֽוֹ׃
+TOK: 0:אַ֗ךְ 1:יַ֚ד 2:אֲחִיקָ֣ם 3:בֶּן־ 4:שָׁפָ֔ן 5:הָיְתָ֖ה 6:אֶֽת־ 7:יִרְמְיָ֑הוּ 8:לְבִלְתִּ֛י 9:תֵּת־ 10:אֹת֥וֹ 11:בְיַד־ 12:הָעָ֖ם 13:לַהֲמִיתֽוֹ׃
+EN: Nevertheless, Ahikam son of Shaphan supported Jeremiah, so he was not handed over to#0 the people to#1 be put to#2 death.
+g 0 = Nevertheless
+g 2 = Ahikam
+g 3 = son
+g 4 = of Shaphan
+g 7 = Jeremiah
+g 12 = the people
+g 13 = to#1 be put to death
+g 1 5 6 = supported
+g 8 = so + not
+g 9 = was + handed over
+g 10 = he
+g 11 = to#0

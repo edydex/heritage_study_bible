@@ -1,0 +1,330 @@
+# Old Testament BSB review: 2 Chronicles 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וַתִּשְׁלַם֙ כָּל־הַמְּלָאכָ֔ה אֲשֶׁר־עָשָׂ֥ה שְׁלֹמֹ֖ה לְבֵ֣ית יְהוָ֑ה וַיָּבֵ֨א שְׁלֹמֹ֜ה אֶת־קָדְשֵׁ֣י׀ דָּוִ֣יד אָבִ֗יו וְאֶת־הַכֶּ֤סֶף וְאֶת־הַזָּהָב֙ וְאֶת־כָּל־הַכֵּלִ֔ים נָתַ֕ן בְּאֹצְר֖וֹת בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:וַתִּשְׁלַם֙ 1:כָּל־ 2:הַמְּלָאכָ֔ה 3:אֲשֶׁר־ 4:עָשָׂ֥ה 5:שְׁלֹמֹ֖ה 6:לְבֵ֣ית 7:יְהוָ֑ה 8:וַיָּבֵ֨א 9:שְׁלֹמֹ֜ה 10:אֶת־ 11:קָדְשֵׁ֣י׀ 12:דָּוִ֣יד 13:אָבִ֗יו 14:וְאֶת־ 15:הַכֶּ֤סֶף 16:וְאֶת־ 17:הַזָּהָב֙ 18:וְאֶת־ 19:כָּל־ 20:הַכֵּלִ֔ים 21:נָתַ֕ן 22:בְּאֹצְר֖וֹת 23:בֵּ֥ית 24:הָאֱלֹהִֽים׃
+EN: So all#0 the#0 work that Solomon#0 had#0 performed for the#1 house#0 of#0 the#2 LORD was completed.  Then Solomon#1 brought in#0 the#3 items his father David had#1 dedicated—the#4 silver, the#5 gold, and#0 all#1 the#6 furnishings—and#1 he placed them in#1 the#7 treasuries of#1 the#8 house#1 of#2 God.
+g 0 = So + was completed
+g 1 = all#0
+g 2 = the#0 work
+g 3 = that
+g 4 = had#0 performed
+g 5 = Solomon#0
+g 6 = for the house
+g 7 = of#0 the LORD
+g 9 = Solomon#1
+g 12 = David
+g 13 = his father
+g 15 = the#4 silver
+g 17 = the#5 gold
+g 18 = and#0
+g 19 = all#1
+g 20 = the#6 furnishings
+g 22 = in#1 the treasuries
+g 23 = of#1 the house
+g 24 = of#2 God
+g 8 = Then + brought in
+g 11 = the#3 items + had#1 dedicated
+g 21 = he placed
+s 10 14 16 = The Hebrew object and list markers have no separate English words.
+t and#1 = English supplies the connector before the placement clause.
+t them = English supplies the object from the preceding items.
+
+@ 5:2
+HE: אָז֩ יַקְהֵ֨יל שְׁלֹמֹ֜ה אֶת־זִקְנֵ֣י יִשְׂרָאֵ֗ל וְאֶת־כָּל־רָאשֵׁ֨י הַמַּטּ֜וֹת נְשִׂיאֵ֧י הָאָב֛וֹת לִבְנֵ֥י יִשְׂרָאֵ֖ל אֶל־יְרוּשָׁלִָ֑ם לְֽהַעֲל֞וֹת אֶת־אֲר֧וֹן בְּרִית־יְהוָ֛ה מֵעִ֥יר דָּוִ֖יד הִ֥יא צִיּֽוֹן׃
+TOK: 0:אָז֩ 1:יַקְהֵ֨יל 2:שְׁלֹמֹ֜ה 3:אֶת־ 4:זִקְנֵ֣י 5:יִשְׂרָאֵ֗ל 6:וְאֶת־ 7:כָּל־ 8:רָאשֵׁ֨י 9:הַמַּטּ֜וֹת 10:נְשִׂיאֵ֧י 11:הָאָב֛וֹת 12:לִבְנֵ֥י 13:יִשְׂרָאֵ֖ל 14:אֶל־ 15:יְרוּשָׁלִָ֑ם 16:לְֽהַעֲל֞וֹת 17:אֶת־ 18:אֲר֧וֹן 19:בְּרִית־ 20:יְהוָ֛ה 21:מֵעִ֥יר 22:דָּוִ֖יד 23:הִ֥יא 24:צִיּֽוֹן׃
+EN: At that time Solomon assembled in Jerusalem the#0 elders of#0 Israel—all the#1 tribal heads and family leaders of#1 the#2 Israelites—to bring up the#3 ark of#2 the#4 covenant of#3 the#5 LORD from Zion, the#6 City of#4 David.
+g 0 = At that time
+g 1 = assembled
+g 2 = Solomon
+g 4 = the#0 elders
+g 5 = of#0 Israel
+g 7 = all
+g 8 = heads
+g 9 = the#1 tribal
+g 12 13 = of#1 the Israelites
+g 14 = in
+g 15 = Jerusalem
+g 16 = to bring up
+g 18 = the#3 ark
+g 19 = of#2 the covenant
+g 20 = of#3 the LORD
+g 22 = of#4 David
+g 10 = leaders
+g 11 = family
+g 21 = from + the#6 City
+g 24 = Zion
+s 3 6 17 = The Hebrew object and list markers have no separate English words.
+s 23 = English introduces the city name as an apposition without repeating the pronoun.
+t and = English supplies the connector between the tribal and family descriptions.
+
+@ 5:3
+HE: וַיִּקָהֲל֧וּ אֶל־הַמֶּ֛לֶךְ כָּל־אִ֥ישׁ יִשְׂרָאֵ֖ל בֶּחָ֑ג ה֖וּא הַחֹ֥דֶשׁ הַשְּׁבִעִֽי׃
+TOK: 0:וַיִּקָהֲל֧וּ 1:אֶל־ 2:הַמֶּ֛לֶךְ 3:כָּל־ 4:אִ֥ישׁ 5:יִשְׂרָאֵ֖ל 6:בֶּחָ֑ג 7:ה֖וּא 8:הַחֹ֥דֶשׁ 9:הַשְּׁבִעִֽי׃
+EN: So all the#0 men of Israel came together to the#1 king at the#2 feast in the#3 seventh month.
+g 0 = So + came together
+g 3 = all
+g 4 = the#0 men
+g 5 = of Israel
+g 6 = at the feast
+g 1 = to
+g 2 = the#1 king
+g 8 = in + month
+g 9 = the#3 seventh
+s 7 = English describes the feast month directly without the pronoun.
+
+@ 5:4
+HE: וַיָּבֹ֕אוּ כֹּ֖ל זִקְנֵ֣י יִשְׂרָאֵ֑ל וַיִּשְׂא֥וּ הַלְוִיִּ֖ם אֶת־הָאָרֽוֹן׃
+TOK: 0:וַיָּבֹ֕אוּ 1:כֹּ֖ל 2:זִקְנֵ֣י 3:יִשְׂרָאֵ֑ל 4:וַיִּשְׂא֥וּ 5:הַלְוִיִּ֖ם 6:אֶת־ 7:הָאָרֽוֹן׃
+EN: When all the#0 elders of Israel had arrived, the#1 Levites took up the#2 ark,
+g 0 = When + had arrived
+g 1 = all
+g 2 = the#0 elders
+g 3 = of Israel
+g 4 = took up
+g 5 = the#1 Levites
+g 7 = the#2 ark
+s 6 = The direct-object marker has no separate English word.
+
+@ 5:5
+HE: וַיַּעֲל֤וּ אֶת־הָאָרוֹן֙ וְאֶת־אֹ֣הֶל מוֹעֵ֔ד וְאֶת־כָּל־כְּלֵ֥י הַקֹּ֖דֶשׁ אֲשֶׁ֣ר בָּאֹ֑הֶל הֶעֱל֣וּ אֹתָ֔ם הַכֹּהֲנִ֖ים הַלְוִיִּֽם׃
+TOK: 0:וַיַּעֲל֤וּ 1:אֶת־ 2:הָאָרוֹן֙ 3:וְאֶת־ 4:אֹ֣הֶל 5:מוֹעֵ֔ד 6:וְאֶת־ 7:כָּל־ 8:כְּלֵ֥י 9:הַקֹּ֖דֶשׁ 10:אֲשֶׁ֣ר 11:בָּאֹ֑הֶל 12:הֶעֱל֣וּ 13:אֹתָ֔ם 14:הַכֹּהֲנִ֖ים 15:הַלְוִיִּֽם׃
+EN: and#0 they brought up#0 the#0 ark and#1 the#1 Tent of Meeting with all its sacred furnishings. The Levitical priests carried them up#1.
+g 0 = and#0 they brought up
+g 2 = the#0 ark
+g 3 = and#1
+g 4 = the#1 Tent
+g 5 = of Meeting
+g 6 = with
+g 7 = all
+g 8 = furnishings
+g 9 = sacred
+g 11 = its
+g 14 = priests
+g 15 = The Levitical
+g 12 = carried + up#1
+g 13 = them
+s 1 = The direct-object marker has no separate English word.
+s 10 = English expresses the tent relationship with a possessive rather than a relative marker.
+
+@ 5:6
+HE: וְהַמֶּ֣לֶךְ שְׁלֹמֹ֗ה וְכָל־עֲדַ֧ת יִשְׂרָאֵ֛ל הַנּוֹעָדִ֥ים עָלָ֖יו לִפְנֵ֣י הָאָר֑וֹן מְזַבְּחִים֙ צֹ֣אן וּבָקָ֔ר אֲשֶׁ֧ר לֹֽא־יִסָּפְר֛וּ וְלֹ֥א יִמָּנ֖וּ מֵרֹֽב׃
+TOK: 0:וְהַמֶּ֣לֶךְ 1:שְׁלֹמֹ֗ה 2:וְכָל־ 3:עֲדַ֧ת 4:יִשְׂרָאֵ֛ל 5:הַנּוֹעָדִ֥ים 6:עָלָ֖יו 7:לִפְנֵ֣י 8:הָאָר֑וֹן 9:מְזַבְּחִים֙ 10:צֹ֣אן 11:וּבָקָ֔ר 12:אֲשֶׁ֧ר 13:לֹֽא־ 14:יִסָּפְר֛וּ 15:וְלֹ֥א 16:יִמָּנ֖וּ 17:מֵרֹֽב׃
+EN: There, before the#0 ark, King Solomon and#0 the#1 whole congregation of Israel who had assembled with him sacrificed so many sheep and#1 oxen that they could not be counted or numbered.
+g 0 = King
+g 1 = Solomon
+g 2 = and#0 the whole
+g 3 = congregation
+g 4 = of Israel
+g 5 = who had assembled
+g 6 = with him
+g 8 = the#0 ark
+g 9 = sacrificed
+g 10 = sheep
+g 11 = and#1 oxen
+g 12 = that
+g 13 = they could not
+g 14 = be counted
+g 17 = so many
+g 7 = before
+g 15 = or
+g 16 = numbered
+t There = English supplies an introductory place reference.
+
+@ 5:7
+HE: וַיָּבִ֣יאוּ הַ֠כֹּהֲנִים אֶת־אֲר֨וֹן בְּרִית־יְהוָ֧ה אֶל־מְקוֹמ֛וֹ אֶל־דְּבִ֥יר הַבַּ֖יִת אֶל־קֹ֣דֶשׁ הַקְּדָשִׁ֑ים אֶל־תַּ֖חַת כַּנְפֵ֥י הַכְּרוּבִֽים׃
+TOK: 0:וַיָּבִ֣יאוּ 1:הַ֠כֹּהֲנִים 2:אֶת־ 3:אֲר֨וֹן 4:בְּרִית־ 5:יְהוָ֧ה 6:אֶל־ 7:מְקוֹמ֛וֹ 8:אֶל־ 9:דְּבִ֥יר 10:הַבַּ֖יִת 11:אֶל־ 12:קֹ֣דֶשׁ 13:הַקְּדָשִׁ֑ים 14:אֶל־ 15:תַּ֖חַת 16:כַּנְפֵ֥י 17:הַכְּרוּבִֽים׃
+EN: Then the#0 priests brought the#1 ark of#0 the#2 covenant of#1 the#3 LORD to its place in the#4 inner sanctuary of#2 the#5 temple, the#6 Most Holy Place, beneath the#7 wings of#3 the#8 cherubim.
+g 0 = Then + brought
+g 1 = the#0 priests
+g 3 = the#1 ark
+g 4 = of#0 the covenant
+g 5 = of#1 the LORD
+g 6 = to
+g 7 = its place
+g 8 = in
+g 9 = the#4 inner sanctuary
+g 10 = of#2 the temple
+g 12 13 = the#6 Most Holy Place
+g 16 = the#7 wings
+g 17 = of#3 the cherubim
+g 14 15 = beneath
+s 2 = The direct-object marker has no separate English word.
+s 11 = English identifies the inner sanctuary by apposition rather than repeating the preposition.
+
+@ 5:8
+HE: וַיִּהְי֤וּ הַכְּרוּבִים֙ פֹּרְשִׂ֣ים כְּנָפַ֔יִם עַל־מְק֖וֹם הָאָר֑וֹן וַיְכַסּ֧וּ הַכְּרוּבִ֛ים עַל־הָאָר֥וֹן וְעַל־בַּדָּ֖יו מִלְמָֽעְלָה׃
+TOK: 0:וַיִּהְי֤וּ 1:הַכְּרוּבִים֙ 2:פֹּרְשִׂ֣ים 3:כְּנָפַ֔יִם 4:עַל־ 5:מְק֖וֹם 6:הָאָר֑וֹן 7:וַיְכַסּ֧וּ 8:הַכְּרוּבִ֛ים 9:עַל־ 10:הָאָר֥וֹן 11:וְעַל־ 12:בַּדָּ֖יו 13:מִלְמָֽעְלָה׃
+EN: For the#0 cherubim spread their wings over the#1 place of the#2 ark#0 and#0 overshadowed the#3 ark#1 and#1 its poles.
+g 0 = For
+g 1 = the#0 cherubim
+g 2 = spread
+g 3 = their wings
+g 4 = over
+g 5 = the#1 place
+g 6 = of the ark
+g 7 = and#0 overshadowed
+g 10 = the#3 ark
+g 11 = and#1
+g 12 = its poles
+s 8 = English states the cherubim only once and shares the subject with both verbs.
+s 9 13 = English expresses the position through the verb overshadowed without separate prepositional wording.
+
+@ 5:9
+HE: וַֽיַּאֲרִיכוּ֮ הַבַּדִּים֒ וַיֵּרָאוּ֩ רָאשֵׁ֨י הַבַּדִּ֤ים מִן־הָאָרוֹן֙ עַל־פְּנֵ֣י הַדְּבִ֔יר וְלֹ֥א יֵרָא֖וּ הַח֑וּצָה וַֽיְהִי־שָׁ֔ם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַֽיַּאֲרִיכוּ֮ 1:הַבַּדִּים֒ 2:וַיֵּרָאוּ֩ 3:רָאשֵׁ֨י 4:הַבַּדִּ֤ים 5:מִן־ 6:הָאָרוֹן֙ 7:עַל־ 8:פְּנֵ֣י 9:הַדְּבִ֔יר 10:וְלֹ֥א 11:יֵרָא֖וּ 12:הַח֑וּצָה 13:וַֽיְהִי־ 14:שָׁ֔ם 15:עַ֖ד 16:הַיּ֥וֹם 17:הַזֶּֽה׃
+EN: The poles of#0 the#0 ark extended far enough that their ends were visible from#0 in front of#1 the#1 inner sanctuary, but not from#1 outside the#2 Holy Place; and they are there to this day.
+g 0 = extended far enough
+g 1 = The poles
+g 3 = ends
+g 5 = of#0
+g 6 = the#0 ark
+g 7 = from#0
+g 8 = in front
+g 9 = of#1 the inner sanctuary
+g 10 = but not
+g 13 = and they are
+g 14 = there
+g 15 = to
+g 16 = day
+g 17 = this
+g 2 = that + were visible
+g 4 = their
+g 12 = from#1 outside
+s 11 = English states the visibility verb only once and carries it into the contrast.
+t the Holy Place = English gives the location understood after the word for outside.
+
+@ 5:10
+HE: אֵ֚ין בָּֽאָר֔וֹן רַ֚ק שְׁנֵ֣י הַלֻּח֔וֹת אֲשֶׁר־נָתַ֥ן מֹשֶׁ֖ה בְּחֹרֵ֑ב אֲשֶׁ֨ר כָּרַ֤ת יְהוָה֙ עִם־בְּנֵ֣י יִשְׂרָאֵ֔ל בְּצֵאתָ֖ם מִמִּצְרָֽיִם׃
+TOK: 0:אֵ֚ין 1:בָּֽאָר֔וֹן 2:רַ֚ק 3:שְׁנֵ֣י 4:הַלֻּח֔וֹת 5:אֲשֶׁר־ 6:נָתַ֥ן 7:מֹשֶׁ֖ה 8:בְּחֹרֵ֑ב 9:אֲשֶׁ֨ר 10:כָּרַ֤ת 11:יְהוָה֙ 12:עִם־ 13:בְּנֵ֣י 14:יִשְׂרָאֵ֔ל 15:בְּצֵאתָ֖ם 16:מִמִּצְרָֽיִם׃
+EN: There was nothing in#0 the#0 ark except the#1 two tablets that Moses had#0 placed in#1 it at Horeb, where the#2 LORD had#1 made a covenant with the#3 Israelites after they had#2 come out of Egypt.
+g 0 = nothing
+g 1 = in#0 the ark
+g 2 = except
+g 3 = the#1 two
+g 4 = tablets
+g 5 = that
+g 7 = Moses
+g 8 = at Horeb
+g 9 = where
+g 10 = had#1 made a covenant
+g 11 = the#2 LORD
+g 12 = with
+g 15 = after they had come out
+g 16 = of Egypt
+g 6 = had#0 placed
+g 13 14 = the#3 Israelites
+t There was = English supplies the existential subject and copula.
+t in#1 it = English specifies the ark as the location of the placing from context.
+
+@ 5:11
+HE: וַיְהִ֕י בְּצֵ֥את הַכֹּהֲנִ֖ים מִן־הַקֹּ֑דֶשׁ כִּ֠י כָּל־הַכֹּהֲנִ֤ים הַֽנִּמְצְאִים֙ הִתְקַדָּ֔שׁוּ אֵ֖ין לִשְׁמ֥וֹר לְמַחְלְקֽוֹת׃
+TOK: 0:וַיְהִ֕י 1:בְּצֵ֥את 2:הַכֹּהֲנִ֖ים 3:מִן־ 4:הַקֹּ֑דֶשׁ 5:כִּ֠י 6:כָּל־ 7:הַכֹּהֲנִ֤ים 8:הַֽנִּמְצְאִים֙ 9:הִתְקַדָּ֔שׁוּ 10:אֵ֖ין 11:לִשְׁמ֥וֹר 12:לְמַחְלְקֽוֹת׃
+EN: Now all the#0 priests#0 who were present had consecrated themselves regardless of#0 their divisions. And when the#1 priests#1 came out of#1 the#2 Holy Place,
+g 0 = And when
+g 1 = came out
+g 2 = the#1 priests
+g 3 = of#1
+g 4 = the#2 Holy Place
+g 5 = Now
+g 6 = all
+g 7 = the#0 priests
+g 8 = who were present
+g 9 = had consecrated themselves
+g 12 = their divisions
+g 10 11 = regardless of
+
+@ 5:12
+HE: וְהַלְוִיִּ֣ם הַמְשֹׁרֲרִ֣ים לְכֻלָּ֡ם לְאָסָ֡ף לְהֵימָ֣ן לִֽ֠ידֻתוּן וְלִבְנֵיהֶ֨ם וְלַאֲחֵיהֶ֜ם מְלֻבָּשִׁ֣ים בּ֗וּץ בִּמְצִלְתַּ֙יִם֙ וּבִנְבָלִ֣ים וְכִנֹּר֔וֹת עֹמְדִ֖ים מִזְרָ֣ח לַמִּזְבֵּ֑חַ וְעִמָּהֶ֤ם כֹּֽהֲנִים֙ לְמֵאָ֣ה וְעֶשְׂרִ֔ים מחצררים בַּחֲצֹֽצְרֽוֹת׃
+TOK: 0:וְהַלְוִיִּ֣ם 1:הַמְשֹׁרֲרִ֣ים 2:לְכֻלָּ֡ם 3:לְאָסָ֡ף 4:לְהֵימָ֣ן 5:לִֽ֠ידֻתוּן 6:וְלִבְנֵיהֶ֨ם 7:וְלַאֲחֵיהֶ֜ם 8:מְלֻבָּשִׁ֣ים 9:בּ֗וּץ 10:בִּמְצִלְתַּ֙יִם֙ 11:וּבִנְבָלִ֣ים 12:וְכִנֹּר֔וֹת 13:עֹמְדִ֖ים 14:מִזְרָ֣ח 15:לַמִּזְבֵּ֑חַ 16:וְעִמָּהֶ֤ם 17:כֹּֽהֲנִים֙ 18:לְמֵאָ֣ה 19:וְעֶשְׂרִ֔ים 20:מחצררים 21:בַּחֲצֹֽצְרֽוֹת׃
+EN: all the#0 Levitical singers—Asaph, Heman, Jeduthun, and#0 their sons and#1 relatives—stood on the#1 east side of the#2 altar, dressed in fine linen and#2 playing cymbals, harps, and#3 lyres, accompanied by 120 priests sounding trumpets.
+g 0 = the#0 Levitical
+g 1 = singers
+g 2 = all
+g 3 = Asaph
+g 4 = Heman
+g 5 = Jeduthun
+g 6 = and#0 their sons
+g 7 = and#1 relatives
+g 8 = dressed
+g 9 = in fine linen
+g 11 = harps
+g 12 = and#3 lyres
+g 13 = stood
+g 14 = on the east side
+g 15 = of the altar
+g 16 = accompanied by
+g 17 = priests
+g 20 = sounding
+g 21 = trumpets
+g 10 = cymbals
+g 18 19 = 120
+t and#2 playing = English supplies a predicate for the instruments accompanying the singers.
+
+@ 5:13
+HE: וַיְהִ֣י כְ֠אֶחָד למחצצרים וְלַמְשֹֽׁרֲרִ֜ים לְהַשְׁמִ֣יעַ קוֹל־אֶחָ֗ד לְהַלֵּ֣ל וּלְהֹדוֹת֮ לַיהוָה֒ וּכְהָרִ֣ים ק֠וֹל בַּחֲצֹצְר֨וֹת וּבִמְצִלְתַּ֜יִם וּבִכְלֵ֣י הַשִּׁ֗יר וּבְהַלֵּ֤ל לַיהוָה֙ כִּ֣י ט֔וֹב כִּ֥י לְעוֹלָ֖ם חַסְדּ֑וֹ וְהַבַּ֛יִת מָלֵ֥א עָנָ֖ן בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַיְהִ֣י 1:כְ֠אֶחָד 2:למחצצרים 3:וְלַמְשֹֽׁרֲרִ֜ים 4:לְהַשְׁמִ֣יעַ 5:קוֹל־ 6:אֶחָ֗ד 7:לְהַלֵּ֣ל 8:וּלְהֹדוֹת֮ 9:לַיהוָה֒ 10:וּכְהָרִ֣ים 11:ק֠וֹל 12:בַּחֲצֹצְר֨וֹת 13:וּבִמְצִלְתַּ֜יִם 14:וּבִכְלֵ֣י 15:הַשִּׁ֗יר 16:וּבְהַלֵּ֤ל 17:לַיהוָה֙ 18:כִּ֣י 19:ט֔וֹב 20:כִּ֥י 21:לְעוֹלָ֖ם 22:חַסְדּ֑וֹ 23:וְהַבַּ֛יִת 24:מָלֵ֥א 25:עָנָ֖ן 26:בֵּ֥ית 27:יְהוָֽה׃
+EN: The trumpeters and#0 singers joined together to#0 praise#0 and#1 thank the#0 LORD#0 with#0 one voice. They lifted up their voices, accompanied by trumpets, cymbals, and#2 musical instruments, in praise#1 to#1 the#1 LORD#1:  “For He is good; His loving devotion endures forever.”   And the#2 temple, the#3 house of the#4 LORD#2, was filled with#1 a cloud
+g 1 = joined together
+g 2 = The trumpeters
+g 3 = and#0 singers
+g 5 = voice
+g 6 = with#0 one
+g 7 = to#0 praise
+g 8 = and#1 thank
+g 9 = the#0 LORD
+g 10 = They lifted up
+g 11 = their voices
+g 12 = accompanied by trumpets
+g 13 = cymbals
+g 14 = and#2 + instruments
+g 15 = musical
+g 16 = in praise
+g 17 = to#1 the LORD
+g 18 = For
+g 23 = And the temple
+g 26 = the#3 house
+g 27 = of the LORD
+g 19 = good
+g 21 = forever
+g 22 = His loving devotion
+g 24 = was filled + with#1
+g 25 = a cloud
+s 0 = BSB leaves the opening narrative formula unexpressed.
+s 4 = English conveys the sounding of the voice through the phrase with one voice.
+s 20 = The causal particle is not separately represented in the second half of the refrain.
+t He is = English supplies the subject and copula.
+t endures = English supplies the verb in the refrain.
+
+@ 5:14
+HE: וְלֹא־יָֽכְל֧וּ הַכֹּהֲנִ֛ים לַעֲמ֥וֹד לְשָׁרֵ֖ת מִפְּנֵ֣י הֶעָנָ֑ן כִּֽי־מָלֵ֥א כְבוֹד־יְהוָ֖ה אֶת־בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:וְלֹא־ 1:יָֽכְל֧וּ 2:הַכֹּהֲנִ֛ים 3:לַעֲמ֥וֹד 4:לְשָׁרֵ֖ת 5:מִפְּנֵ֣י 6:הֶעָנָ֑ן 7:כִּֽי־ 8:מָלֵ֥א 9:כְבוֹד־ 10:יְהוָ֖ה 11:אֶת־ 12:בֵּ֥ית 13:הָאֱלֹהִֽים׃
+EN: so that the#0 priests could not stand there to minister because of#0 the#1 cloud; for the#2 glory of#1 the#3 LORD filled the#4 house of#2 God.
+g 2 = the#0 priests
+g 4 = to minister
+g 7 = for
+g 8 = filled
+g 9 = the#2 glory
+g 10 = of#1 the LORD
+g 12 = the#4 house
+g 13 = of#2 God
+g 0 = so that + not
+g 1 = could
+g 3 = stand
+g 5 = because of
+g 6 = the#1 cloud
+s 11 = The direct-object marker has no separate English word.
+t there = English supplies the location of the standing.

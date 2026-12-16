@@ -1,0 +1,358 @@
+# Old Testament BSB review: Ezekiel 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 25:2
+HE: בֶּן־אָדָ֕ם שִׂ֥ים פָּנֶ֖יךָ אֶל־בְּנֵ֣י עַמּ֑וֹן וְהִנָּבֵ֖א עֲלֵיהֶֽם׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:שִׂ֥ים 3:פָּנֶ֖יךָ 4:אֶל־ 5:בְּנֵ֣י 6:עַמּ֑וֹן 7:וְהִנָּבֵ֖א 8:עֲלֵיהֶֽם׃
+EN: “Son of man, set your face against#0 the Ammonites and prophesy against#1 them.
+g 0 = Son
+g 1 = of man
+g 2 = set
+g 3 = your face
+g 4 = against#0
+g 7 = and prophesy
+g 8 = against#1 them
+g 5 6 = the Ammonites
+
+@ 25:3
+HE: וְאָֽמַרְתָּ֙ לִבְנֵ֣י עַמּ֔וֹן שִׁמְע֖וּ דְּבַר־אֲדֹנָ֣י יְהוִ֑ה כֹּה־אָמַ֣ר אֲדֹנָ֣י יְהוִ֡ה יַעַן֩ אָמְרֵ֨ךְ הֶאָ֜ח אֶל־מִקְדָּשִׁ֣י כִֽי־נִחָ֗ל וְאֶל־אַדְמַ֤ת יִשְׂרָאֵל֙ כִּ֣י נָשַׁ֔מָּה וְאֶל־בֵּ֣ית יְהוּדָ֔ה כִּ֥י הָלְכ֖וּ בַּגּוֹלָֽה׃
+TOK: 0:וְאָֽמַרְתָּ֙ 1:לִבְנֵ֣י 2:עַמּ֔וֹן 3:שִׁמְע֖וּ 4:דְּבַר־ 5:אֲדֹנָ֣י 6:יְהוִ֑ה 7:כֹּה־ 8:אָמַ֣ר 9:אֲדֹנָ֣י 10:יְהוִ֡ה 11:יַעַן֩ 12:אָמְרֵ֨ךְ 13:הֶאָ֜ח 14:אֶל־ 15:מִקְדָּשִׁ֣י 16:כִֽי־ 17:נִחָ֗ל 18:וְאֶל־ 19:אַדְמַ֤ת 20:יִשְׂרָאֵל֙ 21:כִּ֣י 22:נָשַׁ֔מָּה 23:וְאֶל־ 24:בֵּ֣ית 25:יְהוּדָ֔ה 26:כִּ֥י 27:הָלְכ֖וּ 28:בַּגּוֹלָֽה׃
+EN: Tell the#0 Ammonites to hear the#1 word of#0 the#2 Lord#0 GOD#0, for this is what the#3 Lord#1 GOD#1 says: ‘Because you exclaimed, “Aha!” when#0 My sanctuary was#0 profaned, when#1 the#4 land of#1 Israel was#1 laid waste, and when#2 the#5 house of#2 Judah went into exile,
+g 0 = Tell
+g 3 = to hear
+g 4 = the#1 word
+g 5 = of#0 the Lord
+g 6 = GOD#0
+g 8 = says
+g 9 = the#3 Lord
+g 10 = GOD#1
+g 11 = Because
+g 12 = you exclaimed
+g 13 = Aha
+g 17 = was#0 profaned
+g 20 = of#1 Israel
+g 22 = was#1 laid waste
+g 23 = and
+g 25 = of#2 Judah
+g 27 = went
+g 28 = into exile
+g 1 2 = the#0 Ammonites
+g 7 = this is what
+t for = English makes the reason relation to the call to hear explicit. The Hebrew begins with the speech formula.
+s 14 = The Hebrew uses the direction after the exclamation. BSB supplies a temporal construction instead.
+g 15 = My sanctuary
+g 16 = when#0
+s 18 = The Hebrew adds a second direction marker for the land. BSB uses the second temporal construction without a separate direction.
+g 19 = the#4 land
+g 21 = when#1
+g 24 = the#5 house
+g 26 = when#2
+
+@ 25:4
+HE: לָכֵ֡ן הִנְנִי֩ נֹתְנָ֨ךְ לִבְנֵי־קֶ֜דֶם לְמֽוֹרָשָׁ֗ה וְיִשְּׁב֤וּ טִירֽוֹתֵיהֶם֙ בָּ֔ךְ וְנָ֥תְנוּ בָ֖ךְ מִשְׁכְּנֵיהֶ֑ם הֵ֚מָּה יֹאכְל֣וּ פִרְיֵ֔ךְ וְהֵ֖מָּה יִשְׁתּ֥וּ חֲלָבֵֽךְ׃
+TOK: 0:לָכֵ֡ן 1:הִנְנִי֩ 2:נֹתְנָ֨ךְ 3:לִבְנֵי־ 4:קֶ֜דֶם 5:לְמֽוֹרָשָׁ֗ה 6:וְיִשְּׁב֤וּ 7:טִירֽוֹתֵיהֶם֙ 8:בָּ֔ךְ 9:וְנָ֥תְנוּ 10:בָ֖ךְ 11:מִשְׁכְּנֵיהֶ֑ם 12:הֵ֚מָּה 13:יֹאכְל֣וּ 14:פִרְיֵ֔ךְ 15:וְהֵ֖מָּה 16:יִשְׁתּ֥וּ 17:חֲלָבֵֽךְ׃
+EN: therefore I will#0 indeed give you#0 as a possession to the#0 people of the#1 East. They#0 will#1 set up their#0 camps and#0 pitch their#1 tents among you#1. They#1 will#2 eat your#0 fruit and#1 drink your#1 milk.
+g 0 = therefore
+g 3 = to the people
+g 4 = of the East
+g 5 = as a possession
+g 6 = They#0 will set up
+g 7 = their#0 camps
+g 9 = and#0 pitch
+g 11 = their#1 tents
+g 12 = They#1
+g 13 = will#2 eat
+g 14 = your#0 fruit
+g 17 = your#1 milk
+g 1 = indeed
+g 2 = I will + give you
+g 8 = among you
+s 10 = The Hebrew repeats the location for the pitching of tents. BSB states it once after both verbs.
+g 15 = and#1
+g 16 = drink
+
+@ 25:5
+HE: וְנָתַתִּ֤י אֶת־רַבָּה֙ לִנְוֵ֣ה גְמַלִּ֔ים וְאֶת־בְּנֵ֥י עַמּ֖וֹן לְמִרְבַּץ־צֹ֑אן וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְנָתַתִּ֤י 1:אֶת־ 2:רַבָּה֙ 3:לִנְוֵ֣ה 4:גְמַלִּ֔ים 5:וְאֶת־ 6:בְּנֵ֥י 7:עַמּ֖וֹן 8:לְמִרְבַּץ־ 9:צֹ֑אן 10:וִֽידַעְתֶּ֖ם 11:כִּֽי־ 12:אֲנִ֥י 13:יְהוָֽה׃
+EN: I#0 will#0 make Rabbah a#0 pasture for#0 camels, and Ammon a#1 resting place for#1 sheep. Then you will#1 know that I#1 am the LORD.’
+g 0 = I#0 will make
+g 2 = Rabbah
+g 3 = a#0 pasture
+g 4 = for#0 camels
+g 5 = and
+g 10 = Then you will know
+g 11 = that
+g 12 = I#1
+g 13 = the LORD
+s 1 = Hebrew marks Rabbah as a definite direct object. BSB places the name after make.
+g 6 7 = Ammon
+g 8 = a#1 resting place
+g 9 = for#1 sheep
+t am = BSB supplies a copula in the recognition formula.
+
+@ 25:6
+HE: כִּ֣י כֹ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֚עַן מַחְאֲךָ֣ יָ֔ד וְרַקְעֲךָ֖ בְּרָ֑גֶל וַתִּשְׂמַ֤ח בְּכָל־שָֽׁאטְךָ֙ בְּנֶ֔פֶשׁ אֶל־אַדְמַ֖ת יִשְׂרָאֵֽל׃
+TOK: 0:כִּ֣י 1:כֹ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:יַ֚עַן 6:מַחְאֲךָ֣ 7:יָ֔ד 8:וְרַקְעֲךָ֖ 9:בְּרָ֑גֶל 10:וַתִּשְׂמַ֤ח 11:בְּכָל־ 12:שָֽׁאטְךָ֙ 13:בְּנֶ֔פֶשׁ 14:אֶל־ 15:אַדְמַ֖ת 16:יִשְׂרָאֵֽל׃
+EN: For this is what the#0 Lord GOD says: ‘Because you clapped your#0 hands and#0 stomped your#1 feet and#1 rejoiced over the#1 land of#0 Israel with a heart full of#1 contempt,
+g 0 = For
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = Because
+g 6 = you clapped
+g 7 = your#0 hands
+g 8 = and#0 stomped
+g 9 = your#1 feet
+g 10 = and#1 rejoiced
+g 11 = full
+g 12 = of#1 contempt
+g 13 = with a heart
+g 14 = over
+g 15 = the#1 land
+g 16 = of#0 Israel
+
+@ 25:7
+HE: לָכֵ֡ן הִנְנִי֩ נָטִ֨יתִי אֶת־יָדִ֜י עָלֶ֗יךָ וּנְתַתִּ֤יךָֽ־לבג לַגּוֹיִ֔ם וְהִכְרַתִּ֙יךָ֙ מִן־הָ֣עַמִּ֔ים וְהַאֲבַדְתִּ֖יךָ מִן־הָאֲרָצ֑וֹת אַשְׁמִ֣ידְךָ֔ וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:לָכֵ֡ן 1:הִנְנִי֩ 2:נָטִ֨יתִי 3:אֶת־ 4:יָדִ֜י 5:עָלֶ֗יךָ 6:וּנְתַתִּ֤יךָֽ־ 7:לבג 8:לַגּוֹיִ֔ם 9:וְהִכְרַתִּ֙יךָ֙ 10:מִן־ 11:הָ֣עַמִּ֔ים 12:וְהַאֲבַדְתִּ֖יךָ 13:מִן־ 14:הָאֲרָצ֑וֹת 15:אַשְׁמִ֣ידְךָ֔ 16:וְיָדַעְתָּ֖ 17:כִּֽי־ 18:אֲנִ֥י 19:יְהוָֽה׃
+EN: therefore I#0 will#0 indeed stretch out My hand against you#0 and#0 give you#1 as plunder to the#0 nations. I#1 will#1 cut you#2 off from#0 the#1 peoples and#1 exterminate you#3 from#1 the#2 countries. I#2 will#2 destroy you#4, and#2 you#5 will#3 know that I#3 am the#3 LORD.’
+g 0 = therefore
+g 4 = My hand
+g 5 = against you
+g 6 = and#0 give you
+g 7 = as plunder
+g 8 = to the nations
+g 9 = I#1 will cut you off
+g 10 = from#0
+g 11 = the#1 peoples
+g 12 = and#1 exterminate you
+g 13 = from#1
+g 14 = the#2 countries
+g 15 = I#2 will destroy you
+g 16 = and#2 you will know
+g 17 = that
+g 18 = I#3
+g 19 = the#3 LORD
+g 1 = indeed
+g 2 = I#0 will + stretch out
+s 3 = Hebrew marks the hand as the direct object. BSB uses position after stretch out.
+t am = BSB supplies a copula after the expressed Hebrew first-person pronoun.
+
+@ 25:8
+HE: כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה יַ֗עַן אֲמֹ֤ר מוֹאָב֙ וְשֵׂעִ֔יר הִנֵּ֥ה כְּכָֽל־הַגּוֹיִ֖ם בֵּ֥ית יְהוּדָֽה׃
+TOK: 0:כֹּ֥ה 1:אָמַ֖ר 2:אֲדֹנָ֣י 3:יְהוִ֑ה 4:יַ֗עַן 5:אֲמֹ֤ר 6:מוֹאָב֙ 7:וְשֵׂעִ֔יר 8:הִנֵּ֥ה 9:כְּכָֽל־ 10:הַגּוֹיִ֖ם 11:בֵּ֥ית 12:יְהוּדָֽה׃
+EN: This is#0 what the#0 Lord GOD says: ‘Because Moab and Seir said, “Look, the#1 house of Judah is#1 like all the#2 other nations,”
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = Because
+g 5 = said
+g 6 = Moab
+g 7 = and Seir
+g 8 = Look
+g 9 = like all
+g 11 = the#1 house
+g 12 = of Judah
+g 10 = the#2 + nations
+t other = BSB explicitly excludes Judah from the comparison group. Hebrew says all the nations.
+t is#1 = BSB supplies a copula in the comparison.
+
+@ 25:9
+HE: לָכֵן֩ הִנְנִ֨י פֹתֵ֜חַ אֶת־כֶּ֤תֶף מוֹאָב֙ מֵהֶ֣עָרִ֔ים מֵֽעָרָ֖יו מִקָּצֵ֑הוּ צְבִ֗י אֶ֚רֶץ בֵּ֣ית הַיְשִׁימֹ֔ת בַּ֥עַל מְע֖וֹן וקריתמה׃
+TOK: 0:לָכֵן֩ 1:הִנְנִ֨י 2:פֹתֵ֜חַ 3:אֶת־ 4:כֶּ֤תֶף 5:מוֹאָב֙ 6:מֵהֶ֣עָרִ֔ים 7:מֵֽעָרָ֖יו 8:מִקָּצֵ֑הוּ 9:צְבִ֗י 10:אֶ֚רֶץ 11:בֵּ֣ית 12:הַיְשִׁימֹ֔ת 13:בַּ֥עַל 14:מְע֖וֹן 15:וקריתמה׃
+EN: therefore I will indeed expose the#0 flank of#0 Moab beginning with its frontier cities—Beth-jeshimoth, Baal-meon, and Kiriathaim—the#1 glory of#1 the#2 land.
+g 0 = therefore
+g 4 = the#0 flank
+g 5 = of#0 Moab
+g 9 = the#1 glory
+g 10 = of#1 the land
+g 11 12 = Beth-jeshimoth
+g 13 14 = Baal-meon
+g 15 = and Kiriathaim
+g 1 = indeed
+g 2 = I will + expose
+s 3 = Hebrew marks the flank as the direct object. BSB places the phrase after expose.
+g 6 = cities
+g 7 = its
+g 8 = beginning with + frontier
+
+@ 25:10
+HE: לִבְנֵי־קֶ֙דֶם֙ עַל־בְּנֵ֣י עַמּ֔וֹן וּנְתַתִּ֖יהָ לְמֽוֹרָשָׁ֑ה לְמַ֛עַן לֹֽא־תִזָּכֵ֥ר בְּנֵֽי־עַמּ֖וֹן בַּגּוֹיִֽם׃
+TOK: 0:לִבְנֵי־ 1:קֶ֙דֶם֙ 2:עַל־ 3:בְּנֵ֣י 4:עַמּ֔וֹן 5:וּנְתַתִּ֖יהָ 6:לְמֽוֹרָשָׁ֑ה 7:לְמַ֛עַן 8:לֹֽא־ 9:תִזָּכֵ֥ר 10:בְּנֵֽי־ 11:עַמּ֖וֹן 12:בַּגּוֹיִֽם׃
+EN: I will#0 give it along with the#0 Ammonites#0 as a possession to the#1 people of the#2 East, so that the#3 Ammonites#1 will#1 no longer be remembered among the#4 nations.
+g 1 = of the East
+g 2 = along with
+g 5 = I will give it
+g 6 = as a possession
+g 7 = so that
+g 10 11 = the#3 Ammonites
+g 12 = among the nations
+g 0 = to the people
+g 3 4 = the#0 Ammonites
+g 8 = no longer
+g 9 = will#1 + be remembered
+
+@ 25:11
+HE: וּבְמוֹאָ֖ב אֶעֱשֶׂ֣ה שְׁפָטִ֑ים וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וּבְמוֹאָ֖ב 1:אֶעֱשֶׂ֣ה 2:שְׁפָטִ֑ים 3:וְיָדְע֖וּ 4:כִּֽי־ 5:אֲנִ֥י 6:יְהוָֽה׃
+EN: So I#0 will#0 execute judgments on Moab, and they will#1 know that I#1 am the LORD.’
+g 2 = judgments
+g 3 = and they will know
+g 4 = that
+g 5 = I#1
+g 6 = the LORD
+g 0 = So + on Moab
+g 1 = I#0 will execute
+t am = BSB supplies a copula in the recognition formula.
+
+@ 25:12
+HE: כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֣עַן עֲשׂ֥וֹת אֱד֛וֹם בִּנְקֹ֥ם נָקָ֖ם לְבֵ֣ית יְהוּדָ֑ה וַיֶּאְשְׁמ֥וּ אָשׁ֖וֹם וְנִקְּמ֥וּ בָהֶֽם׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:יַ֣עַן 5:עֲשׂ֥וֹת 6:אֱד֛וֹם 7:בִּנְקֹ֥ם 8:נָקָ֖ם 9:לְבֵ֣ית 10:יְהוּדָ֑ה 11:וַיֶּאְשְׁמ֥וּ 12:אָשׁ֖וֹם 13:וְנִקְּמ֥וּ 14:בָהֶֽם׃
+EN: This is what the#0 Lord GOD says: ‘Because Edom acted vengefully against the#1 house of Judah, and in so doing incurred grievous guilt,
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = Because
+g 5 = acted
+g 6 = Edom
+g 9 = against the house
+g 10 = of Judah
+g 11 12 = incurred grievous guilt
+g 13 = and in so doing
+g 7 8 = vengefully
+s 14 = The Hebrew identifies the object of the repeated taking of vengeance. English leaves that object implicit with “in so doing.”
+
+@ 25:13
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וְנָטִ֤תִי יָדִי֙ עַל־אֱד֔וֹם וְהִכְרַתִּ֥י מִמֶּ֖נָּה אָדָ֣ם וּבְהֵמָ֑ה וּנְתַתִּ֤יהָ חָרְבָּה֙ מִתֵּימָ֔ן וּדְדָ֖נֶה בַּחֶ֥רֶב יִפֹּֽלוּ׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:וְנָטִ֤תִי 6:יָדִי֙ 7:עַל־ 8:אֱד֔וֹם 9:וְהִכְרַתִּ֥י 10:מִמֶּ֖נָּה 11:אָדָ֣ם 12:וּבְהֵמָ֑ה 13:וּנְתַתִּ֤יהָ 14:חָרְבָּה֙ 15:מִתֵּימָ֔ן 16:וּדְדָ֖נֶה 17:בַּחֶ֥רֶב 18:יִפֹּֽלוּ׃
+EN: therefore this is what the#0 Lord GOD says: I#0 will#0 stretch out My hand against Edom and#0 cut off from#0 it#0 both man and#1 beast. I#1 will#1 make it#1 a wasteland, and#2 from#1 Teman to Dedan they will#2 fall by the#1 sword.
+g 0 = therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = I#0 will stretch out
+g 6 = My hand
+g 7 = against
+g 8 = Edom
+g 9 = and#0 cut off
+g 10 = from#0 it
+g 11 = both man
+g 12 = and#1 beast
+g 17 = by the sword
+g 18 = they will fall
+g 13 = I#1 will make it
+g 14 = a wasteland
+g 15 = from#1 Teman
+g 16 = and#2 + to Dedan
+
+@ 25:14
+HE: וְנָתַתִּ֨י אֶת־נִקְמָתִ֜י בֶּאֱד֗וֹם בְּיַד֙ עַמִּ֣י יִשְׂרָאֵ֔ל וְעָשׂ֣וּ בֶאֱד֔וֹם כְּאַפִּ֖י וְכַחֲמָתִ֑י וְיָֽדְעוּ֙ אֶת־נִקְמָתִ֔י נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וְנָתַתִּ֨י 1:אֶת־ 2:נִקְמָתִ֜י 3:בֶּאֱד֗וֹם 4:בְּיַד֙ 5:עַמִּ֣י 6:יִשְׂרָאֵ֔ל 7:וְעָשׂ֣וּ 8:בֶאֱד֔וֹם 9:כְּאַפִּ֖י 10:וְכַחֲמָתִ֑י 11:וְיָֽדְעוּ֙ 12:אֶת־ 13:נִקְמָתִ֔י 14:נְאֻ֖ם 15:אֲדֹנָ֥י 16:יְהוִֽה׃
+EN: I will#0 take My#0 vengeance#0 on Edom#0 by the#0 hand of My#1 people Israel, and#0 they#0 will#1 deal with Edom#1 according to My#2 anger and#1 wrath. Then they#1 will#2 know My#3 vengeance#1, declares the#1 Lord GOD.’
+g 0 = I will take
+g 2 = My#0 vengeance
+g 3 = on Edom
+g 4 = by the hand
+g 5 = of My people
+g 6 = Israel
+g 7 = and#0 they will deal
+g 8 = with Edom
+g 9 = according to My anger
+g 10 = and#1 wrath
+g 11 = Then they will know
+g 13 = My#3 vengeance
+g 14 = declares
+g 15 = the#1 Lord
+g 16 = GOD
+s 1 = Hebrew marks the first vengeance phrase as the direct object of giving or taking vengeance.
+s 12 = Hebrew marks the vengeance that is known as a definite direct object.
+
+@ 25:15
+HE: כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֛עַן עֲשׂ֥וֹת פְּלִשְׁתִּ֖ים בִּנְקָמָ֑ה וַיִּנָּקְמ֤וּ נָקָם֙ בִּשְׁאָ֣ט בְּנֶ֔פֶשׁ לְמַשְׁחִ֖ית אֵיבַ֥ת עוֹלָֽם׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:יַ֛עַן 5:עֲשׂ֥וֹת 6:פְּלִשְׁתִּ֖ים 7:בִּנְקָמָ֑ה 8:וַיִּנָּקְמ֤וּ 9:נָקָם֙ 10:בִּשְׁאָ֣ט 11:בְּנֶ֔פֶשׁ 12:לְמַשְׁחִ֖ית 13:אֵיבַ֥ת 14:עוֹלָֽם׃
+EN: This is what the#0 Lord GOD says: ‘Because the#1 Philistines acted in vengeance#0, taking vengeance#1 with#0 malice of soul to destroy Judah with#1 ancient hostility,
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = Because
+g 5 = acted
+g 6 = the#1 Philistines
+g 7 = in vengeance
+g 8 = taking
+g 9 = vengeance#1
+g 10 = with#0 malice
+g 11 = of soul
+g 12 = to destroy
+g 13 = hostility
+t Judah = BSB identifies the people intended as the object of destruction. Hebrew has no name in this phrase.
+g 14 = ancient
+t with#1 = BSB supplies a preposition for the phrase describing hostility as enduring.
+
+@ 25:16
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה הִנְנִ֨י נוֹטֶ֤ה יָדִי֙ עַל־פְּלִשְׁתִּ֔ים וְהִכְרַתִּ֖י אֶת־כְּרֵתִ֑ים וְהַ֣אֲבַדְתִּ֔י אֶת־שְׁאֵרִ֖ית ח֥וֹף הַיָּֽם׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:הִנְנִ֨י 6:נוֹטֶ֤ה 7:יָדִי֙ 8:עַל־ 9:פְּלִשְׁתִּ֔ים 10:וְהִכְרַתִּ֖י 11:אֶת־ 12:כְּרֵתִ֑ים 13:וְהַ֣אֲבַדְתִּ֔י 14:אֶת־ 15:שְׁאֵרִ֖ית 16:ח֥וֹף 17:הַיָּֽם׃
+EN: therefore this is what the#0 Lord GOD says: Behold, I#0 will#0 stretch out My hand against the#1 Philistines, and#0 I#1 will#1 cut off the#2 Cherethites and#1 destroy the#3 remnant along the#4 coast.
+g 0 = therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = Behold
+g 6 = I#0 will stretch out
+g 7 = My hand
+g 8 = against
+g 9 = the#1 Philistines
+g 10 = and#0 I will cut off
+g 12 = the#2 Cherethites
+g 13 = and#1 destroy
+g 15 = the#3 remnant
+s 11 = Hebrew marks the Cherethites as the direct object. BSB names them after cut off.
+s 14 = Hebrew marks the remnant as the direct object. BSB places it immediately after destroy.
+g 16 = along the coast
+s 17 = The Hebrew completes the location as the coast of the sea. BSB states the coast only.
+
+@ 25:17
+HE: וְעָשִׂ֤יתִי בָם֙ נְקָמ֣וֹת גְּדֹל֔וֹת בְּתוֹכְח֖וֹת חֵמָ֑ה וְיָֽדְעוּ֙ כִּֽי־אֲנִ֣י יְהוָ֔ה בְּתִתִּ֥י אֶת־נִקְמָתִ֖י בָּֽם׃
+TOK: 0:וְעָשִׂ֤יתִי 1:בָם֙ 2:נְקָמ֣וֹת 3:גְּדֹל֔וֹת 4:בְּתוֹכְח֖וֹת 5:חֵמָ֑ה 6:וְיָֽדְעוּ֙ 7:כִּֽי־ 8:אֲנִ֣י 9:יְהוָ֔ה 10:בְּתִתִּ֥י 11:אֶת־ 12:נִקְמָתִ֖י 13:בָּֽם׃
+EN: I#0 will#0 execute great vengeance#0 against them#0 with furious reproof. Then they will#1 know that I#1 am the LORD, when I#2 lay My vengeance#1 upon them#1.’”
+g 0 = I#0 will execute
+g 1 = against them
+g 2 = vengeance#0
+g 3 = great
+g 4 = with + reproof
+g 5 = furious
+g 6 = Then they will know
+g 7 = that
+g 8 = I#1
+g 10 = when I lay
+g 12 = My vengeance
+g 13 = upon them
+g 9 = the LORD
+t am = BSB supplies the copula in the recognition formula.
+s 11 = Hebrew marks the vengeance as the object of laying. BSB places it after lay.

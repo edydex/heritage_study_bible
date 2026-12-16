@@ -1,0 +1,615 @@
+# Old Testament BSB review: 1 Samuel 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: וַיְהִ֗י כְּכַלֹּתוֹ֙ לְדַבֵּ֣ר אֶל־שָׁא֔וּל וְנֶ֙פֶשׁ֙ יְה֣וֹנָתָ֔ן נִקְשְׁרָ֖ה בְּנֶ֣פֶשׁ דָּוִ֑ד ויאהבו יְהוֹנָתָ֖ן כְּנַפְשֽׁוֹ׃
+TOK: 0:וַיְהִ֗י 1:כְּכַלֹּתוֹ֙ 2:לְדַבֵּ֣ר 3:אֶל־ 4:שָׁא֔וּל 5:וְנֶ֙פֶשׁ֙ 6:יְה֣וֹנָתָ֔ן 7:נִקְשְׁרָ֖ה 8:בְּנֶ֣פֶשׁ 9:דָּוִ֑ד 10:ויאהבו 11:יְהוֹנָתָ֖ן 12:כְּנַפְשֽׁוֹ׃
+EN: After David#0 had finished speaking with Saul, the souls of Jonathan#0 and#0 David#1 were knit together, and#1 Jonathan#1 loved him as himself.
+g 2 = speaking
+g 3 = with
+g 4 = Saul
+g 6 = of Jonathan
+g 7 = were knit together
+g 10 = and#1 + loved him
+g 11 = Jonathan#1
+g 12 = as himself
+s 0 = The opening narrative verb is implicit in the temporal clause.
+g 1 = After + had finished
+g 5 8 = the souls
+g 9 = and#0 David
+t David#0 = BSB supplies the named subject from the suffix on finished.
+
+@ 18:2
+HE: וַיִּקָּחֵ֥הוּ שָׁא֖וּל בַּיּ֣וֹם הַה֑וּא וְלֹ֣א נְתָנ֔וֹ לָשׁ֖וּב בֵּ֥ית אָבִֽיו׃
+TOK: 0:וַיִּקָּחֵ֥הוּ 1:שָׁא֖וּל 2:בַּיּ֣וֹם 3:הַה֑וּא 4:וְלֹ֣א 5:נְתָנ֔וֹ 6:לָשׁ֖וּב 7:בֵּ֥ית 8:אָבִֽיו׃
+EN: And from that day Saul kept David with him#0 and did not let him#1 return to his father’s house.
+g 1 = Saul
+g 7 = house
+g 0 = And + kept + with him
+g 2 = from + day
+g 3 = that
+g 4 = and + not
+g 5 = did + let him
+g 6 = return to
+g 8 = his father’s
+t David = BSB names the object suffix of kept.
+
+@ 18:3
+HE: וַיִּכְרֹ֧ת יְהוֹנָתָ֛ן וְדָוִ֖ד בְּרִ֑ית בְּאַהֲבָת֥וֹ אֹת֖וֹ כְּנַפְשֽׁוֹ׃
+TOK: 0:וַיִּכְרֹ֧ת 1:יְהוֹנָתָ֛ן 2:וְדָוִ֖ד 3:בְּרִ֑ית 4:בְּאַהֲבָת֥וֹ 5:אֹת֖וֹ 6:כְּנַפְשֽׁוֹ׃
+EN: Then Jonathan made a covenant with David because he loved him as himself.
+g 0 = Then + made
+g 1 = Jonathan
+g 2 = with David
+g 3 = a covenant
+g 4 = because he loved
+g 5 = him
+g 6 = as himself
+
+@ 18:4
+HE: וַיִּתְפַּשֵּׁ֣ט יְהוֹנָתָ֗ן אֶֽת־הַמְּעִיל֙ אֲשֶׁ֣ר עָלָ֔יו וַֽיִּתְּנֵ֖הוּ לְדָוִ֑ד וּמַדָּ֕יו וְעַד־חַרְבּ֥וֹ וְעַד־קַשְׁתּ֖וֹ וְעַד־חֲגֹרֽוֹ׃
+TOK: 0:וַיִּתְפַּשֵּׁ֣ט 1:יְהוֹנָתָ֗ן 2:אֶֽת־ 3:הַמְּעִיל֙ 4:אֲשֶׁ֣ר 5:עָלָ֔יו 6:וַֽיִּתְּנֵ֖הוּ 7:לְדָוִ֑ד 8:וּמַדָּ֕יו 9:וְעַד־ 10:חַרְבּ֥וֹ 11:וְעַד־ 12:קַשְׁתּ֖וֹ 13:וְעַד־ 14:חֲגֹרֽוֹ׃
+EN: And Jonathan removed the robe he was wearing and#0 gave it to David, along with his#0 tunic, his#1 sword, his#2 bow, and#1 his#3 belt.
+g 0 = And + removed
+g 1 = Jonathan
+g 3 = the robe
+g 5 = he was wearing
+g 8 = along with his tunic
+g 10 = his#1 sword
+g 12 = his#2 bow
+g 13 = and#1
+g 14 = his#3 belt
+g 6 = and#0 gave it
+g 7 = to David
+s 2 = Direct-object marker.
+s 4 = The relative is implicit before he was wearing.
+s 9 11 = BSB leaves the two enumeration markers implicit.
+
+@ 18:5
+HE: וַיֵּצֵ֨א דָוִ֜ד בְּכֹל֩ אֲשֶׁ֨ר יִשְׁלָחֶ֤נּוּ שָׁאוּל֙ יַשְׂכִּ֔יל וַיְשִׂמֵ֣הוּ שָׁא֔וּל עַ֖ל אַנְשֵׁ֣י הַמִּלְחָמָ֑ה וַיִּיטַב֙ בְּעֵינֵ֣י כָל־הָעָ֔ם וְגַ֕ם בְּעֵינֵ֖י עַבְדֵ֥י שָׁאֽוּל׃
+TOK: 0:וַיֵּצֵ֨א 1:דָוִ֜ד 2:בְּכֹל֩ 3:אֲשֶׁ֨ר 4:יִשְׁלָחֶ֤נּוּ 5:שָׁאוּל֙ 6:יַשְׂכִּ֔יל 7:וַיְשִׂמֵ֣הוּ 8:שָׁא֔וּל 9:עַ֖ל 10:אַנְשֵׁ֣י 11:הַמִּלְחָמָ֑ה 12:וַיִּיטַב֙ 13:בְּעֵינֵ֣י 14:כָל־ 15:הָעָ֔ם 16:וְגַ֕ם 17:בְּעֵינֵ֖י 18:עַבְדֵ֥י 19:שָׁאֽוּל׃
+EN: So David marched out and#0 prospered in#0 everything Saul#0 sent him#0 to do, and#1 Saul#1 set him#1 over the#0 men of#0 war. And this was pleasing in#1 the#1 sight of#1 all the#2 people, and#2 of#2 Saul’s officers as well.
+g 0 = So + marched out
+g 1 = David
+g 2 = in#0 everything
+g 4 = sent him to do
+g 5 = Saul#0
+g 6 = prospered
+g 7 = and#1 + set him
+g 8 = Saul#1
+g 9 = over
+g 10 = the#0 men
+g 11 = of#0 war
+g 12 = And this was pleasing
+g 13 = in#1 the sight
+g 14 = of#1 all
+g 15 = the#2 people
+g 18 = officers
+g 16 = and#2 + as well
+g 19 = of#2 Saul’s
+s 3 = The relative is implicit after everything.
+s 17 = BSB states the repeated in the sight relation once.
+t and#0 = BSB coordinates marched out and prospered.
+
+@ 18:6
+HE: וַיְהִ֣י בְּבוֹאָ֗ם בְּשׁ֤וּב דָּוִד֙ מֵהַכּ֣וֹת אֶת־הַפְּלִשְׁתִּ֔י וַתֵּצֶ֨אנָה הַנָּשִׁ֜ים מִכָּל־עָרֵ֤י יִשְׂרָאֵל֙ לשור וְהַמְּחֹל֔וֹת לִקְרַ֖את שָׁא֣וּל הַמֶּ֑לֶךְ בְּתֻפִּ֥ים בְּשִׂמְחָ֖ה וּבְשָׁלִשִֽׁים׃
+TOK: 0:וַיְהִ֣י 1:בְּבוֹאָ֗ם 2:בְּשׁ֤וּב 3:דָּוִד֙ 4:מֵהַכּ֣וֹת 5:אֶת־ 6:הַפְּלִשְׁתִּ֔י 7:וַתֵּצֶ֨אנָה 8:הַנָּשִׁ֜ים 9:מִכָּל־ 10:עָרֵ֤י 11:יִשְׂרָאֵל֙ 12:לשור 13:וְהַמְּחֹל֔וֹת 14:לִקְרַ֖את 15:שָׁא֣וּל 16:הַמֶּ֑לֶךְ 17:בְּתֻפִּ֥ים 18:בְּשִׂמְחָ֖ה 19:וּבְשָׁלִשִֽׁים׃
+EN: As the#0 troops were returning home after David had killed the#1 Philistine, the#2 women came out of#0 all the#3 cities of#1 Israel to meet King Saul with#0 singing and#0 dancing, with#1 joyful songs, and#1 with#2 tambourines and#2 other instruments.
+g 4 = had killed
+g 6 = the#1 Philistine
+g 7 = came out
+g 8 = the#2 women
+g 9 = of#0 all
+g 10 = the#3 cities
+g 11 = of#1 Israel
+g 12 = with#0 singing
+g 13 = and#0 dancing
+g 14 = to meet
+g 15 = Saul
+g 16 = King
+g 18 = with#1 joyful songs
+s 0 = BSB expresses the time frame with motion.
+g 1 = As + were returning home
+g 2 = after
+g 3 = David
+g 17 = with#2 tambourines
+g 19 = and#1 + and#2 + other instruments
+s 5 = Direct-object marker.
+t the#0 troops = BSB names the subject indicated by the plural suffix.
+
+@ 18:7
+HE: וַֽתַּעֲנֶ֛ינָה הַנָּשִׁ֥ים הַֽמְשַׂחֲק֖וֹת וַתֹּאמַ֑רְןָ הִכָּ֤ה שָׁאוּל֙ באלפו וְדָוִ֖ד בְּרִבְבֹתָֽיו׃
+TOK: 0:וַֽתַּעֲנֶ֛ינָה 1:הַנָּשִׁ֥ים 2:הַֽמְשַׂחֲק֖וֹת 3:וַתֹּאמַ֑רְןָ 4:הִכָּ֤ה 5:שָׁאוּל֙ 6:באלפו 7:וְדָוִ֖ד 8:בְּרִבְבֹתָֽיו׃
+EN: And as the women danced, they sang out:  “Saul has slain his#0 thousands#0, and David his#1 tens of thousands#1.”
+g 4 = has slain
+g 5 = Saul
+g 6 = his#0 thousands
+g 7 = and David
+g 8 = his#1 tens of thousands
+g 0 = And + they sang out
+g 1 = the women
+g 2 = danced
+s 3 = BSB gives the two speech verbs once as sang out.
+t as = BSB supplies the temporal conjunction.
+
+@ 18:8
+HE: וַיִּ֨חַר לְשָׁא֜וּל מְאֹ֗ד וַיֵּ֤רַע בְּעֵינָיו֙ הַדָּבָ֣ר הַזֶּ֔ה וַיֹּ֗אמֶר נָתְנ֤וּ לְדָוִד֙ רְבָב֔וֹת וְלִ֥י נָתְנ֖וּ הָאֲלָפִ֑ים וְע֥וֹד ל֖וֹ אַ֥ךְ הַמְּלוּכָֽה׃
+TOK: 0:וַיִּ֨חַר 1:לְשָׁא֜וּל 2:מְאֹ֗ד 3:וַיֵּ֤רַע 4:בְּעֵינָיו֙ 5:הַדָּבָ֣ר 6:הַזֶּ֔ה 7:וַיֹּ֗אמֶר 8:נָתְנ֤וּ 9:לְדָוִד֙ 10:רְבָב֔וֹת 11:וְלִ֥י 12:נָתְנ֖וּ 13:הָאֲלָפִ֑ים 14:וְע֥וֹד 15:ל֖וֹ 16:אַ֥ךְ 17:הַמְּלוּכָֽה׃
+EN: And Saul was furious and resented this song. “They have#0 ascribed tens of thousands#0 to#0 David,” he#0 said, “but#0 only thousands#1 to#1 me. What more can he#1 have#1 but#1 the kingdom?”
+g 1 = Saul
+g 5 = song
+g 6 = this
+g 7 = he#0 said
+g 8 = They have ascribed
+g 9 = to#0 David
+g 10 = tens of thousands
+g 13 = thousands#1
+g 14 = What more
+g 15 = can he have
+g 16 = but#1
+g 17 = the kingdom
+g 0 2 = And + was furious
+g 3 4 = and resented
+g 11 = but#0 + to#1 me
+s 12 = The repeated ascribing verb is implicit in the second clause.
+t only = BSB supplies an explicit contrast to David's count.
+
+@ 18:9
+HE: וַיְהִ֥י שָׁא֖וּל עון אֶת־דָּוִ֑ד מֵהַיּ֥וֹם הַה֖וּא וָהָֽלְאָה׃
+TOK: 0:וַיְהִ֥י 1:שָׁא֖וּל 2:עון 3:אֶת־ 4:דָּוִ֑ד 5:מֵהַיּ֥וֹם 6:הַה֖וּא 7:וָהָֽלְאָה׃
+EN: And from that day forward Saul kept a jealous eye on David.
+g 0 = And
+g 1 = Saul
+g 5 = from + day
+g 6 = that
+g 7 = forward
+g 2 = kept a jealous eye on // BSB follows qere עוֹיֵן beside written עון.
+g 4 = David
+s 3 = Direct-object marker.
+
+@ 18:10
+HE: וַיְהִ֣י מִֽמָּחֳרָ֗ת וַתִּצְלַ֣ח רוּחַ֩ אֱלֹהִ֨ים׀ רָעָ֤ה׀ אֶל־שָׁאוּל֙ וַיִּתְנַבֵּ֣א בְתוֹךְ־הַבַּ֔יִת וְדָוִ֛ד מְנַגֵּ֥ן בְּיָד֖וֹ כְּי֣וֹם׀ בְּי֑וֹם וְהַחֲנִ֖ית בְּיַד־שָׁאֽוּל׃
+TOK: 0:וַיְהִ֣י 1:מִֽמָּחֳרָ֗ת 2:וַתִּצְלַ֣ח 3:רוּחַ֩ 4:אֱלֹהִ֨ים׀ 5:רָעָ֤ה׀ 6:אֶל־ 7:שָׁאוּל֙ 8:וַיִּתְנַבֵּ֣א 9:בְתוֹךְ־ 10:הַבַּ֔יִת 11:וְדָוִ֛ד 12:מְנַגֵּ֥ן 13:בְּיָד֖וֹ 14:כְּי֣וֹם׀ 15:בְּי֑וֹם 16:וְהַחֲנִ֖ית 17:בְּיַד־ 18:שָׁאֽוּל׃
+EN: The next day a#0 spirit of distress sent from God came upon Saul#0, and he prophesied inside the#0 house while David played the#1 harp as usual. Now Saul#1 was holding a#1 spear,
+g 1 = The next day
+g 2 = came
+g 3 = a#0 spirit
+g 5 = of distress
+g 6 = upon
+g 7 = Saul#0
+g 8 = and he prophesied
+g 9 = inside the
+g 10 = house
+g 11 = while David
+g 12 = played
+g 14 15 = as usual
+g 16 = Now + a#1 spear
+g 4 = from God
+s 13 = The hand phrase with David's playing is implicit.
+g 17 = holding
+g 18 = Saul#1
+s 0 = BSB begins at the next-day expression.
+t sent = BSB supplies the predicate for the source relation.
+t the#1 harp = BSB supplies the instrument from context.
+t was = BSB supplies the copula.
+
+@ 18:11
+HE: וַיָּ֤טֶל שָׁאוּל֙ אֶֽת־הַחֲנִ֔ית וַיֹּ֕אמֶר אַכֶּ֥ה בְדָוִ֖ד וּבַקִּ֑יר וַיִּסֹּ֥ב דָּוִ֛ד מִפָּנָ֖יו פַּעֲמָֽיִם׃
+TOK: 0:וַיָּ֤טֶל 1:שָׁאוּל֙ 2:אֶֽת־ 3:הַחֲנִ֔ית 4:וַיֹּ֕אמֶר 5:אַכֶּ֥ה 6:בְדָוִ֖ד 7:וּבַקִּ֑יר 8:וַיִּסֹּ֥ב 9:דָּוִ֛ד 10:מִפָּנָ֖יו 11:פַּעֲמָֽיִם׃
+EN: and he hurled it, thinking, “I will pin David#0 to the wall.” But David#1 eluded him twice.
+g 1 = he
+g 4 = thinking
+g 5 = I will pin
+g 6 = David#0
+g 7 = to the wall
+g 8 = But + eluded
+g 9 = David#1
+g 10 = him
+g 11 = twice
+g 0 = and + hurled
+g 3 = it
+s 2 = Direct-object marker.
+
+@ 18:12
+HE: וַיִּרָ֥א שָׁא֖וּל מִלִּפְנֵ֣י דָוִ֑ד כִּֽי־הָיָ֤ה יְהוָה֙ עִמּ֔וֹ וּמֵעִ֥ם שָׁא֖וּל סָֽר׃
+TOK: 0:וַיִּרָ֥א 1:שָׁא֖וּל 2:מִלִּפְנֵ֣י 3:דָוִ֑ד 4:כִּֽי־ 5:הָיָ֤ה 6:יְהוָה֙ 7:עִמּ֔וֹ 8:וּמֵעִ֥ם 9:שָׁא֖וּל 10:סָֽר׃
+EN: So Saul#0 was#0 afraid of David#0, because the LORD was#1 with David#1 but had departed from Saul#1.
+g 0 = So + was#0 afraid
+g 1 = Saul#0
+g 2 = of
+g 3 = David#0
+g 4 = because
+g 5 = was#1
+g 6 = the LORD
+g 10 = had departed
+g 7 = with
+g 8 = but + from
+g 9 = Saul#1
+t David#1 = BSB names the suffix on with.
+
+@ 18:13
+HE: וַיְסִרֵ֤הוּ שָׁאוּל֙ מֵֽעִמּ֔וֹ וַיְשִׂמֵ֥הוּ ל֖וֹ שַׂר־אָ֑לֶף וַיֵּצֵ֥א וַיָּבֹ֖א לִפְנֵ֥י הָעָֽם׃
+TOK: 0:וַיְסִרֵ֤הוּ 1:שָׁאוּל֙ 2:מֵֽעִמּ֔וֹ 3:וַיְשִׂמֵ֥הוּ 4:ל֖וֹ 5:שַׂר־ 6:אָ֑לֶף 7:וַיֵּצֵ֥א 8:וַיָּבֹ֖א 9:לִפְנֵ֥י 10:הָעָֽם׃
+EN: Therefore Saul sent David#0 away and#0 gave him command of a thousand men. David#1 led the troops out to battle and#1 back,
+g 5 = command
+g 6 = of a thousand men
+g 0 = Therefore + sent
+g 1 = Saul
+g 2 = away
+g 3 = and#0 gave him
+g 7 9 = led + out
+g 8 = and#1 back
+g 10 = the troops
+s 4 = BSB leaves the second pronominal reference implicit after gave him.
+t David#0 = BSB names the object of sent from the verb suffix.
+t David#1 = BSB names the subject of led from context.
+t to battle = BSB supplies the context for going out.
+
+@ 18:14
+HE: וַיְהִ֥י דָוִ֛ד לְכָל־דְּרָכָ֖ו מַשְׂכִּ֑יל וַֽיהוָ֖ה עִמּֽוֹ׃
+TOK: 0:וַיְהִ֥י 1:דָוִ֛ד 2:לְכָל־ 3:דְּרָכָ֖ו 4:מַשְׂכִּ֑יל 5:וַֽיהוָ֖ה 6:עִמּֽוֹ׃
+EN: and he continued to prosper in all his ways, because the LORD was with him.
+g 2 = in all
+g 3 = his ways
+g 4 = to prosper
+g 0 = and + continued
+g 1 = he
+g 5 = the LORD
+g 6 = with him
+t because = BSB makes the Hebrew coordination causal.
+t was = BSB supplies the locative copula.
+
+@ 18:15
+HE: וַיַּ֣רְא שָׁא֔וּל אֲשֶׁר־ה֖וּא מַשְׂכִּ֣יל מְאֹ֑ד וַיָּ֖גָר מִפָּנָֽיו׃
+TOK: 0:וַיַּ֣רְא 1:שָׁא֔וּל 2:אֲשֶׁר־ 3:ה֖וּא 4:מַשְׂכִּ֣יל 5:מְאֹ֑ד 6:וַיָּ֖גָר 7:מִפָּנָֽיו׃
+EN: When Saul saw that David was#0 very successful, he was#1 afraid of him.
+g 0 = When + saw
+g 1 = Saul
+g 2 = that
+g 3 = David
+g 6 = he was afraid
+g 7 = of him
+g 4 = was#0 + successful
+g 5 = very
+
+@ 18:16
+HE: וְכָל־יִשְׂרָאֵל֙ וִיהוּדָ֔ה אֹהֵ֖ב אֶת־דָּוִ֑ד כִּֽי־ה֛וּא יוֹצֵ֥א וָבָ֖א לִפְנֵיהֶֽם׃
+TOK: 0:וְכָל־ 1:יִשְׂרָאֵל֙ 2:וִיהוּדָ֔ה 3:אֹהֵ֖ב 4:אֶת־ 5:דָּוִ֑ד 6:כִּֽי־ 7:ה֛וּא 8:יוֹצֵ֥א 9:וָבָ֖א 10:לִפְנֵיהֶֽם׃
+EN: But all Israel and#0 Judah loved David, because he was leading them out to battle and#1 back.
+g 0 = But all
+g 1 = Israel
+g 2 = and#0 Judah
+g 3 = loved
+g 5 = David
+g 6 = because
+g 7 = he
+g 8 10 = was leading them out
+g 9 = and#1 back
+s 4 = Direct-object marker.
+t to battle = BSB supplies the context for the movement.
+
+@ 18:17
+HE: וַיֹּ֨אמֶר שָׁא֜וּל אֶל־דָּוִ֗ד הִנֵּה֩ בִתִּ֨י הַגְּדוֹלָ֤ה מֵרַב֙ אֹתָהּ֙ אֶתֶּן־לְךָ֣ לְאִשָּׁ֔ה אַ֚ךְ הֱיֵה־לִּ֣י לְבֶן־חַ֔יִל וְהִלָּחֵ֖ם מִלְחֲמ֣וֹת יְהוָ֑ה וְשָׁא֣וּל אָמַ֗ר אַל־תְּהִ֤י יָדִי֙ בּ֔וֹ וּתְהִי־ב֖וֹ יַד־פְּלִשְׁתִּֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֜וּל 2:אֶל־ 3:דָּוִ֗ד 4:הִנֵּה֩ 5:בִתִּ֨י 6:הַגְּדוֹלָ֤ה 7:מֵרַב֙ 8:אֹתָהּ֙ 9:אֶתֶּן־ 10:לְךָ֣ 11:לְאִשָּׁ֔ה 12:אַ֚ךְ 13:הֱיֵה־ 14:לִּ֣י 15:לְבֶן־ 16:חַ֔יִל 17:וְהִלָּחֵ֖ם 18:מִלְחֲמ֣וֹת 19:יְהוָ֑ה 20:וְשָׁא֣וּל 21:אָמַ֗ר 22:אַל־ 23:תְּהִ֤י 24:יָדִי֙ 25:בּ֔וֹ 26:וּתְהִי־ 27:ב֖וֹ 28:יַד־ 29:פְּלִשְׁתִּֽים׃
+EN: Then Saul#0 said to#0 David, “Here is my#0 older daughter Merab. I#0 will give her to#1 you in marriage. Only be#0 valiant for me and fight the#0 LORD’s battles.” But Saul#1 was thinking, “I#1 need not raise my#1 hand#0 against#0 him#0; let the#1 hand#1 of the#2 Philistines be#1 against#1 him#1.”
+g 0 = Then + said
+g 1 = Saul#0
+g 2 = to#0
+g 3 = David
+g 4 = Here
+g 5 = my#0 + daughter
+g 6 = older
+g 7 = Merab
+g 10 = to#1 you
+g 11 = in marriage
+g 12 = Only
+g 13 = be#0
+g 14 = for me
+g 17 = and fight
+g 18 = battles
+g 19 = the#0 LORD’s
+g 20 = But Saul
+g 21 = was thinking
+g 22 23 = I#1 need not raise
+g 24 = my#1 hand
+g 25 = against#0 him
+g 27 = against#1 him
+g 29 = of the Philistines
+g 8 = her
+g 9 = I#0 will give
+g 15 16 = valiant
+g 26 = let + be#1
+g 28 = the#1 hand
+t is = BSB supplies the copula.
+
+@ 18:18
+HE: וַיֹּ֨אמֶר דָּוִ֜ד אֶל־שָׁא֗וּל מִ֤י אָֽנֹכִי֙ וּמִ֣י חַיַּ֔י מִשְׁפַּ֥חַת אָבִ֖י בְּיִשְׂרָאֵ֑ל כִּֽי־אֶהְיֶ֥ה חָתָ֖ן לַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜ד 2:אֶל־ 3:שָׁא֗וּל 4:מִ֤י 5:אָֽנֹכִי֙ 6:וּמִ֣י 7:חַיַּ֔י 8:מִשְׁפַּ֥חַת 9:אָבִ֖י 10:בְּיִשְׂרָאֵ֑ל 11:כִּֽי־ 12:אֶהְיֶ֥ה 13:חָתָ֖ן 14:לַמֶּֽלֶךְ׃
+EN: And David said to Saul, “Who am I#0, and what is my#0 family or my#1 father’s clan in#0 Israel, that I#1 should become the#0 son-in#1-law of the#1 king?”
+g 0 = And + said
+g 1 = David
+g 2 = to
+g 3 = Saul
+g 4 = Who
+g 5 = I#0
+g 6 = and what
+g 7 = my#0 family
+g 8 = clan
+g 10 = in#0 Israel
+g 11 = that
+g 12 = I#1 should become
+g 13 = the#0 son-in-law
+g 14 = of the king
+g 9 = my#1 father’s
+t or = BSB connects the family descriptions.
+t am = BSB supplies the copula in the first nominal question.
+t is = BSB supplies the copula in the second nominal question.
+
+@ 18:19
+HE: וַיְהִ֗י בְּעֵ֥ת תֵּ֛ת אֶת־מֵרַ֥ב בַּת־שָׁא֖וּל לְדָוִ֑ד וְהִ֧יא נִתְּנָ֛ה לְעַדְרִיאֵ֥ל הַמְּחֹלָתִ֖י לְאִשָּֽׁה׃
+TOK: 0:וַיְהִ֗י 1:בְּעֵ֥ת 2:תֵּ֛ת 3:אֶת־ 4:מֵרַ֥ב 5:בַּת־ 6:שָׁא֖וּל 7:לְדָוִ֑ד 8:וְהִ֧יא 9:נִתְּנָ֛ה 10:לְעַדְרִיאֵ֥ל 11:הַמְּחֹלָתִ֖י 12:לְאִשָּֽׁה׃
+EN: So when it was#0 time to#0 give Saul’s daughter Merab to#1 David, she was#1 given in marriage to#2 Adriel of Meholah.
+g 2 = to#0 give
+g 4 = Merab
+g 5 = daughter
+g 6 = Saul’s
+g 7 = to#1 David
+g 8 = she
+g 9 = was#1 given
+g 10 = to#2 Adriel
+g 11 = of Meholah
+g 12 = in marriage
+g 0 = So + it was
+g 1 = when + time
+s 3 = Direct-object marker.
+
+@ 18:20
+HE: וַתֶּאֱהַ֛ב מִיכַ֥ל בַּת־שָׁא֖וּל אֶת־דָּוִ֑ד וַיַּגִּ֣דוּ לְשָׁא֔וּל וַיִּשַׁ֥ר הַדָּבָ֖ר בְּעֵינָֽיו׃
+TOK: 0:וַתֶּאֱהַ֛ב 1:מִיכַ֥ל 2:בַּת־ 3:שָׁא֖וּל 4:אֶת־ 5:דָּוִ֑ד 6:וַיַּגִּ֣דוּ 7:לְשָׁא֔וּל 8:וַיִּשַׁ֥ר 9:הַדָּבָ֖ר 10:בְּעֵינָֽיו׃
+EN: Now Saul’s daughter Michal loved David, and when this was reported to Saul, it pleased him.
+g 0 = Now + loved
+g 1 = Michal
+g 2 = daughter
+g 3 = Saul’s
+g 5 = David
+g 7 = to Saul
+g 8 = pleased
+g 9 = it
+g 10 = him
+g 6 = and when + was reported
+s 4 = Direct-object marker.
+t this = BSB supplies the subject of the recast passive.
+
+@ 18:21
+HE: וַיֹּ֨אמֶר שָׁא֜וּל אֶתְּנֶ֤נָּה לּוֹ֙ וּתְהִי־ל֣וֹ לְמוֹקֵ֔שׁ וּתְהִי־ב֖וֹ יַד־פְּלִשְׁתִּ֑ים וַיֹּ֤אמֶר שָׁאוּל֙ אֶל־דָּוִ֔ד בִּשְׁתַּ֛יִם תִּתְחַתֵּ֥ן בִּ֖י הַיּֽוֹם׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֜וּל 2:אֶתְּנֶ֤נָּה 3:לּוֹ֙ 4:וּתְהִי־ 5:ל֣וֹ 6:לְמוֹקֵ֔שׁ 7:וּתְהִי־ 8:ב֖וֹ 9:יַד־ 10:פְּלִשְׁתִּ֑ים 11:וַיֹּ֤אמֶר 12:שָׁאוּל֙ 13:אֶל־ 14:דָּוִ֔ד 15:בִּשְׁתַּ֛יִם 16:תִּתְחַתֵּ֥ן 17:בִּ֖י 18:הַיּֽוֹם׃
+EN: “I will give her to#0 David#0,” Saul#0 thought, “so that she may#0 be#0 a#0 snare to#1 him#0, and the#0 hand of the#1 Philistines may#1 be#1 against him#1.” So Saul#1 said to#2 David#1, “For a#1 second time now you can be#2 my son-in-law.”
+g 0 = thought
+g 1 = Saul#0
+g 2 = I will give her
+g 4 = so that she may be
+g 5 = to#1 him
+g 6 = a#0 snare
+g 7 = and + may#1 be
+g 8 = against him
+g 9 = the#0 hand
+g 10 = of the Philistines
+g 11 = So + said
+g 12 = Saul#1
+g 13 = to#2
+g 14 = David#1
+g 15 = For a second
+g 18 = now
+g 3 = to#0
+g 16 = you can be + son-in-law
+g 17 = my
+t David#0 = BSB names the recipient suffix.
+t time = BSB supplies the unit for a second.
+
+@ 18:22
+HE: וַיְצַ֨ו שָׁא֜וּל אֶת־עֲבָדָ֗ו דַּבְּר֨וּ אֶל־דָּוִ֤ד בַּלָּט֙ לֵאמֹ֔ר הִנֵּ֨ה חָפֵ֤ץ בְּךָ֙ הַמֶּ֔לֶךְ וְכָל־עֲבָדָ֖יו אֲהֵב֑וּךָ וְעַתָּ֖ה הִתְחַתֵּ֥ן בַּמֶּֽלֶךְ׃
+TOK: 0:וַיְצַ֨ו 1:שָׁא֜וּל 2:אֶת־ 3:עֲבָדָ֗ו 4:דַּבְּר֨וּ 5:אֶל־ 6:דָּוִ֤ד 7:בַּלָּט֙ 8:לֵאמֹ֔ר 9:הִנֵּ֨ה 10:חָפֵ֤ץ 11:בְּךָ֙ 12:הַמֶּ֔לֶךְ 13:וְכָל־ 14:עֲבָדָ֖יו 15:אֲהֵב֑וּךָ 16:וְעַתָּ֖ה 17:הִתְחַתֵּ֥ן 18:בַּמֶּֽלֶךְ׃
+EN: Then Saul ordered his#0 servants#0, “Speak to David privately and#0 tell him, ‘Behold, the king is pleased with you#0, and#1 all his#1 servants#1 love you#1. Now therefore, become his#2 son-in-law.’”
+g 0 = Then + ordered
+g 1 = Saul
+g 3 = his#0 servants
+g 4 = Speak
+g 5 = to
+g 6 = David
+g 7 = privately
+g 9 = Behold
+g 10 = is pleased
+g 11 = with you
+g 12 = the king
+g 13 = and#1 all
+g 14 = his#1 servants
+g 15 = love you
+g 16 = Now therefore
+g 8 = and#0 tell
+g 17 = become + son-in-law
+g 18 = his#2
+s 2 = Direct-object marker.
+t him = BSB supplies the addressee of tell.
+
+@ 18:23
+HE: וַֽיְדַבְּר֞וּ עַבְדֵ֤י שָׁאוּל֙ בְּאָזְנֵ֣י דָוִ֔ד אֶת־הַדְּבָרִ֖ים הָאֵ֑לֶּה וַיֹּ֣אמֶר דָּוִ֗ד הַֽנְקַלָּ֤ה בְעֵֽינֵיכֶם֙ הִתְחַתֵּ֣ן בַּמֶּ֔לֶךְ וְאָנֹכִ֖י אִֽישׁ־רָ֥שׁ וְנִקְלֶֽה׃
+TOK: 0:וַֽיְדַבְּר֞וּ 1:עַבְדֵ֤י 2:שָׁאוּל֙ 3:בְּאָזְנֵ֣י 4:דָוִ֔ד 5:אֶת־ 6:הַדְּבָרִ֖ים 7:הָאֵ֑לֶּה 8:וַיֹּ֣אמֶר 9:דָּוִ֗ד 10:הַֽנְקַלָּ֤ה 11:בְעֵֽינֵיכֶם֙ 12:הִתְחַתֵּ֣ן 13:בַּמֶּ֔לֶךְ 14:וְאָנֹכִ֖י 15:אִֽישׁ־ 16:רָ֥שׁ 17:וְנִקְלֶֽה׃
+EN: But when Saul’s servants relayed these words to#0 David, he replied, “Does it seem trivial in#0 your sight to#1 be the#0 son-in#1-law of the#1 king? I am a poor man and lightly esteemed.”
+g 1 = servants
+g 6 = words
+g 7 = these
+g 8 = replied
+g 9 = he
+g 10 = Does it seem trivial
+g 11 = in#0 your sight
+g 12 = to#1 be the son-in-law
+g 13 = of the king
+g 14 = I
+g 17 = and lightly esteemed
+g 0 = But when + relayed
+g 2 = Saul’s
+g 3 = to#0
+g 4 = David
+g 15 = a + man
+g 16 = poor
+s 5 = Direct-object marker.
+t am = BSB supplies the copula.
+
+@ 18:24
+HE: וַיַּגִּ֜דוּ עַבְדֵ֥י שָׁא֛וּל ל֖וֹ לֵאמֹ֑ר כַּדְּבָרִ֥ים הָאֵ֖לֶּה דִּבֶּ֥ר דָּוִֽד׃
+TOK: 0:וַיַּגִּ֜דוּ 1:עַבְדֵ֥י 2:שָׁא֛וּל 3:ל֖וֹ 4:לֵאמֹ֑ר 5:כַּדְּבָרִ֥ים 6:הָאֵ֖לֶּה 7:דִּבֶּ֥ר 8:דָּוִֽד׃
+EN: And the servants told Saul what David had said.
+g 0 = And + told
+g 1 = the servants
+g 7 = had said
+g 8 = David
+g 5 6 = what
+s 2 = BSB states the name once, expanding the recipient suffix.
+s 4 = BSB leaves the two speech introductions implicit with told.
+s 3 = BSB spells out the recipient suffix as Saul.
+t Saul = BSB names the recipient of told from its suffix (rule 36).
+
+@ 18:25
+HE: וַיֹּ֨אמֶר שָׁא֜וּל כֹּֽה־תֹאמְר֣וּ לְדָוִ֗ד אֵֽין־חֵ֤פֶץ לַמֶּ֙לֶךְ֙ בְּמֹ֔הַר כִּ֗י בְּמֵאָה֙ עָרְל֣וֹת פְּלִשְׁתִּ֔ים לְהִנָּקֵ֖ם בְּאֹיְבֵ֣י הַמֶּ֑לֶךְ וְשָׁא֣וּל חָשַׁ֔ב לְהַפִּ֥יל אֶת־דָּוִ֖ד בְּיַד־פְּלִשְׁתִּֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֜וּל 2:כֹּֽה־ 3:תֹאמְר֣וּ 4:לְדָוִ֗ד 5:אֵֽין־ 6:חֵ֤פֶץ 7:לַמֶּ֙לֶךְ֙ 8:בְּמֹ֔הַר 9:כִּ֗י 10:בְּמֵאָה֙ 11:עָרְל֣וֹת 12:פְּלִשְׁתִּ֔ים 13:לְהִנָּקֵ֖ם 14:בְּאֹיְבֵ֣י 15:הַמֶּ֑לֶךְ 16:וְשָׁא֣וּל 17:חָשַׁ֔ב 18:לְהַפִּ֥יל 19:אֶת־ 20:דָּוִ֖ד 21:בְּיַד־ 22:פְּלִשְׁתִּֽים׃
+EN: Saul#0 replied, “Say to#0 David, ‘The king desires no other dowry but a hundred Philistine foreskins as revenge on his enemies.’” But Saul#1 intended to#1 cause David’s death at the#0 hands of the#1 Philistines.
+g 0 = replied
+g 1 = Saul#0
+g 3 = Say
+g 4 = to#0 David
+g 5 = no
+g 6 = desires
+g 7 = The king
+g 9 = but
+g 10 = a hundred
+g 11 = foreskins
+g 12 = Philistine
+g 13 = as revenge
+g 14 = on + enemies
+g 15 = his
+g 16 = But Saul
+g 17 = intended
+g 21 = at the hands
+g 22 = of the Philistines
+g 8 = dowry
+g 18 = to#1 cause + death
+g 20 = David’s
+s 2 = The introductory thus is implicit before the quotation.
+s 19 = Direct-object marker.
+t other = BSB supplies the modifier establishing a contrast.
+
+@ 18:26
+HE: וַיַּגִּ֨דוּ עֲבָדָ֤יו לְדָוִד֙ אֶת־הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיִּשַׁ֤ר הַדָּבָר֙ בְּעֵינֵ֣י דָוִ֔ד לְהִתְחַתֵּ֖ן בַּמֶּ֑לֶךְ וְלֹ֥א מָלְא֖וּ הַיָּמִֽים׃
+TOK: 0:וַיַּגִּ֨דוּ 1:עֲבָדָ֤יו 2:לְדָוִד֙ 3:אֶת־ 4:הַדְּבָרִ֣ים 5:הָאֵ֔לֶּה 6:וַיִּשַׁ֤ר 7:הַדָּבָר֙ 8:בְּעֵינֵ֣י 9:דָוִ֔ד 10:לְהִתְחַתֵּ֖ן 11:בַּמֶּ֑לֶךְ 12:וְלֹ֥א 13:מָלְא֖וּ 14:הַיָּמִֽים׃
+EN: When the#0 servants reported these terms to#0 David, he was pleased to#1 become the#1 king’s son-in-law. Before the#2 wedding day arrived,
+g 0 = When + reported
+g 1 = the#0 servants
+g 2 = to#0 David
+g 4 = terms
+g 5 = these
+g 6 = was pleased
+g 9 = he
+g 10 = to#1 become + son-in-law
+g 11 = the#1 king’s
+g 12 = Before
+g 13 = arrived
+g 14 = the#2 + day
+s 3 = Direct-object marker.
+s 7 8 = BSB recasts the construction good in his eyes with was pleased.
+t wedding = BSB supplies the determination of the day.
+
+@ 18:27
+HE: וַיָּ֨קָם דָּוִ֜ד וַיֵּ֣לֶךְ׀ ה֣וּא וַאֲנָשָׁ֗יו וַיַּ֣ךְ בַּפְּלִשְׁתִּים֮ מָאתַ֣יִם אִישׁ֒ וַיָּבֵ֤א דָוִד֙ אֶת־עָרְלֹ֣תֵיהֶ֔ם וַיְמַלְא֣וּם לַמֶּ֔לֶךְ לְהִתְחַתֵּ֖ן בַּמֶּ֑לֶךְ וַיִּתֶּן־ל֥וֹ שָׁא֛וּל אֶת־מִיכַ֥ל בִּתּ֖וֹ לְאִשָּֽׁה׃
+TOK: 0:וַיָּ֨קָם 1:דָּוִ֜ד 2:וַיֵּ֣לֶךְ׀ 3:ה֣וּא 4:וַאֲנָשָׁ֗יו 5:וַיַּ֣ךְ 6:בַּפְּלִשְׁתִּים֮ 7:מָאתַ֣יִם 8:אִישׁ֒ 9:וַיָּבֵ֤א 10:דָוִד֙ 11:אֶת־ 12:עָרְלֹ֣תֵיהֶ֔ם 13:וַיְמַלְא֣וּם 14:לַמֶּ֔לֶךְ 15:לְהִתְחַתֵּ֖ן 16:בַּמֶּ֑לֶךְ 17:וַיִּתֶּן־ 18:ל֥וֹ 19:שָׁא֛וּל 20:אֶת־ 21:מִיכַ֥ל 22:בִּתּ֖וֹ 23:לְאִשָּֽׁה׃
+EN: David#0 and#0 his#0 men went out and#1 killed two hundred Philistines. He brought their foreskins and#2 presented them as payment in#0 full to#0 become the king’s son-in#1-law. Then Saul gave his#1 daughter Michal to#1 David#1 in#2 marriage.
+g 1 = David#0
+g 2 = went out
+g 4 = and#0 his men
+g 5 = and#1 killed
+g 7 = two hundred
+g 9 = brought
+g 10 = He
+g 12 = their foreskins
+g 13 = and#2 presented them as payment in full
+g 17 = Then + gave
+g 19 = Saul
+g 21 = Michal
+g 22 = his#1 daughter
+g 23 = in#2 marriage
+g 6 8 = Philistines
+s 14 = BSB leaves the recipient of the payment implicit.
+g 15 = to#0 become + son-in-law
+s 0 = The opening rising action is implicit in went out.
+s 3 = The independent pronoun refers to David already named.
+s 11 20 = Direct-object markers.
+g 16 = the king’s
+g 18 = to#1
+t David#1 = BSB names the recipient suffix on gave.
+
+@ 18:28
+HE: וַיַּ֤רְא שָׁאוּל֙ וַיֵּ֔דַע כִּ֥י יְהוָ֖ה עִם־דָּוִ֑ד וּמִיכַ֥ל בַּת־שָׁא֖וּל אַהֵבַֽתְהוּ׃
+TOK: 0:וַיַּ֤רְא 1:שָׁאוּל֙ 2:וַיֵּ֔דַע 3:כִּ֥י 4:יְהוָ֖ה 5:עִם־ 6:דָּוִ֑ד 7:וּמִיכַ֥ל 8:בַּת־ 9:שָׁא֖וּל 10:אַהֵבַֽתְהוּ׃
+EN: When Saul realized that#0 the LORD was with David#0 and that#1 his daughter Michal loved David#1,
+g 1 = Saul
+g 3 = that#0
+g 4 = the LORD
+g 6 = David#0
+g 7 = and + Michal
+g 8 = daughter
+g 10 = loved
+g 0 = When
+g 2 = realized
+g 5 = with
+g 9 = his // BSB expresses the explicit Saul as a possessive pronoun.
+t was = BSB supplies the copula.
+t that#1 = BSB supplies the second complement conjunction.
+t David#1 = BSB names the object suffix on loved.
+
+@ 18:29
+HE: וַיֹּ֣אסֶף שָׁא֗וּל לֵרֹ֛א מִפְּנֵ֥י דָוִ֖ד ע֑וֹד וַיְהִ֥י שָׁא֛וּל אֹיֵ֥ב אֶת־דָּוִ֖ד כָּל־הַיָּמִֽים׃
+TOK: 0:וַיֹּ֣אסֶף 1:שָׁא֗וּל 2:לֵרֹ֛א 3:מִפְּנֵ֥י 4:דָוִ֖ד 5:ע֑וֹד 6:וַיְהִ֥י 7:שָׁא֛וּל 8:אֹיֵ֥ב 9:אֶת־ 10:דָּוִ֖ד 11:כָּל־ 12:הַיָּמִֽים׃
+EN: he grew even more afraid of David. So from then on Saul was David’s enemy.
+g 1 = he
+g 2 = afraid
+g 3 = of
+g 4 = David
+g 7 = Saul
+g 8 = enemy
+g 10 = David’s
+g 0 = grew + more
+g 5 = even
+g 6 = So + was
+g 11 12 = from then on
+s 9 = Direct-object marker.
+
+@ 18:30
+HE: וַיֵּצְא֖וּ שָׂרֵ֣י פְלִשְׁתִּ֑ים וַיְהִ֣י׀ מִדֵּ֣י צֵאתָ֗ם שָׂכַ֤ל דָּוִד֙ מִכֹּל֙ עַבְדֵ֣י שָׁא֔וּל וַיִּיקַ֥ר שְׁמ֖וֹ מְאֹֽד׃
+TOK: 0:וַיֵּצְא֖וּ 1:שָׂרֵ֣י 2:פְלִשְׁתִּ֑ים 3:וַיְהִ֣י׀ 4:מִדֵּ֣י 5:צֵאתָ֗ם 6:שָׂכַ֤ל 7:דָּוִד֙ 8:מִכֹּל֙ 9:עַבְדֵ֣י 10:שָׁא֔וּל 11:וַיִּיקַ֥ר 12:שְׁמ֖וֹ 13:מְאֹֽד׃
+EN: Every time the Philistine commanders came out for battle, David was#0 more successful than all of Saul’s officers, so that his name was#1 highly esteemed.
+g 0 = came out
+g 1 = commanders
+g 2 = the Philistine
+g 4 = Every time
+g 6 = was#0 more successful
+g 7 = David
+g 8 = than all
+g 9 = officers
+g 10 = of Saul’s
+g 12 = his name
+g 11 = so that + was#1 + esteemed
+g 13 = highly
+s 3 = BSB omits the narrative event verb.
+s 5 = BSB states the repeated coming out once.
+t for battle = BSB makes the object of the repeated action explicit.

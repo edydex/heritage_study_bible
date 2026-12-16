@@ -1,0 +1,838 @@
+# Old Testament BSB review: Leviticus 23
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 23:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 23:2
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם מוֹעֲדֵ֣י יְהוָ֔ה אֲשֶׁר־תִּקְרְא֥וּ אֹתָ֖ם מִקְרָאֵ֣י קֹ֑דֶשׁ אֵ֥לֶּה הֵ֖ם מוֹעֲדָֽי׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:וְאָמַרְתָּ֣ 5:אֲלֵהֶ֔ם 6:מוֹעֲדֵ֣י 7:יְהוָ֔ה 8:אֲשֶׁר־ 9:תִּקְרְא֥וּ 10:אֹתָ֖ם 11:מִקְרָאֵ֣י 12:קֹ֑דֶשׁ 13:אֵ֥לֶּה 14:הֵ֖ם 15:מוֹעֲדָֽי׃
+EN: “Speak to#0 the#0 Israelites and say to#1 them, ‘These are#0 My appointed feasts#0, the#1 feasts#1 of the#2 LORD that you are#1 to#2 proclaim as sacred assemblies.
+g 0 = Speak
+g 1 = to#0
+g 4 = and say
+g 5 = to#1 them
+g 6 = the#1 feasts
+g 7 = of the LORD
+g 8 = that
+g 9 = you are to proclaim
+g 11 = assemblies
+g 12 = as sacred
+g 13 = These
+g 15 = My appointed feasts
+g 2 3 = the#0 Israelites
+s 10 = BSB leaves the object pronoun implicit in the relative clause.
+s 14 = The pronoun is implicit after “These.”
+t are#0 = BSB supplies the copula.
+
+@ 23:3
+HE: שֵׁ֣שֶׁת יָמִים֮ תֵּעָשֶׂ֣ה מְלָאכָה֒ וּבַיּ֣וֹם הַשְּׁבִיעִ֗י שַׁבַּ֤ת שַׁבָּתוֹן֙ מִקְרָא־קֹ֔דֶשׁ כָּל־מְלָאכָ֖ה לֹ֣א תַעֲשׂ֑וּ שַׁבָּ֥ת הִוא֙ לַֽיהוָ֔ה בְּכֹ֖ל מֽוֹשְׁבֹתֵיכֶֽם׃
+TOK: 0:שֵׁ֣שֶׁת 1:יָמִים֮ 2:תֵּעָשֶׂ֣ה 3:מְלָאכָה֒ 4:וּבַיּ֣וֹם 5:הַשְּׁבִיעִ֗י 6:שַׁבַּ֤ת 7:שַׁבָּתוֹן֙ 8:מִקְרָא־ 9:קֹ֔דֶשׁ 10:כָּל־ 11:מְלָאכָ֖ה 12:לֹ֣א 13:תַעֲשׂ֑וּ 14:שַׁבָּ֥ת 15:הִוא֙ 16:לַֽיהוָ֔ה 17:בְּכֹ֖ל 18:מֽוֹשְׁבֹתֵיכֶֽם׃
+EN: For six days work#0 may be done, but the#0 seventh day#0 is#0 a#0 Sabbath#0 of#0 complete rest, a#1 day#1 of#1 sacred assembly. You must not do any work#1; wherever you live, it is#1 a#2 Sabbath#1 to the#1 LORD.
+g 0 = For six
+g 1 = days
+g 2 = may be done
+g 3 = work#0
+g 4 = but + day#0
+g 6 = a#0 Sabbath
+g 7 = of#0 complete rest
+g 10 = any
+g 11 = work#1
+g 14 = a#2 Sabbath
+g 15 = it
+g 16 = to the LORD
+g 17 = wherever
+g 18 = you live
+g 5 = the#0 seventh
+g 8 = of#1 + assembly
+g 9 = sacred
+g 12 = not
+g 13 = You must + do
+t a#1 day = BSB names the day in the description of the sacred assembly.
+t is#0 = BSB supplies the first copula.
+t is#1 = BSB supplies the second copula.
+
+@ 23:4
+HE: אֵ֚לֶּה מוֹעֲדֵ֣י יְהוָ֔ה מִקְרָאֵ֖י קֹ֑דֶשׁ אֲשֶׁר־תִּקְרְא֥וּ אֹתָ֖ם בְּמוֹעֲדָֽם׃
+TOK: 0:אֵ֚לֶּה 1:מוֹעֲדֵ֣י 2:יְהוָ֔ה 3:מִקְרָאֵ֖י 4:קֹ֑דֶשׁ 5:אֲשֶׁר־ 6:תִּקְרְא֥וּ 7:אֹתָ֖ם 8:בְּמוֹעֲדָֽם׃
+EN: These are#0 the#0 LORD’s appointed#0 feasts, the#1 sacred assemblies you are#1 to proclaim at their appointed#1 times.
+g 0 = These
+g 1 = appointed#0 feasts
+g 2 = the#0 LORD’s
+g 6 = you are to proclaim
+g 8 = at their appointed times
+g 3 = the#1 + assemblies
+g 4 = sacred
+s 5 7 = BSB uses an English relative construction with these elements implicit.
+t are#0 = BSB supplies the copula.
+
+@ 23:5
+HE: בַּחֹ֣דֶשׁ הָרִאשׁ֗וֹן בְּאַרְבָּעָ֥ה עָשָׂ֛ר לַחֹ֖דֶשׁ בֵּ֣ין הָעַרְבָּ֑יִם פֶּ֖סַח לַיהוָֽה׃
+TOK: 0:בַּחֹ֣דֶשׁ 1:הָרִאשׁ֗וֹן 2:בְּאַרְבָּעָ֥ה 3:עָשָׂ֛ר 4:לַחֹ֖דֶשׁ 5:בֵּ֣ין 6:הָעַרְבָּ֑יִם 7:פֶּ֖סַח 8:לַיהוָֽה׃
+EN: The Passover to the#0 LORD begins at twilight on the#1 fourteenth day of the#2 first month.
+g 2 3 = on the fourteenth
+g 4 = day
+g 6 = twilight
+g 7 = The Passover
+g 8 = to the LORD
+g 0 = of the + month
+g 1 = first
+g 5 = at
+t begins = BSB supplies a verb for the calendar date.
+
+@ 23:6
+HE: וּבַחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ לַחֹ֣דֶשׁ הַזֶּ֔ה חַ֥ג הַמַּצּ֖וֹת לַיהוָ֑ה שִׁבְעַ֥ת יָמִ֖ים מַצּ֥וֹת תֹּאכֵֽלוּ׃
+TOK: 0:וּבַחֲמִשָּׁ֨ה 1:עָשָׂ֥ר 2:יוֹם֙ 3:לַחֹ֣דֶשׁ 4:הַזֶּ֔ה 5:חַ֥ג 6:הַמַּצּ֖וֹת 7:לַיהוָ֑ה 8:שִׁבְעַ֥ת 9:יָמִ֖ים 10:מַצּ֥וֹת 11:תֹּאכֵֽלוּ׃
+EN: On the#0 fifteenth day of#0 the#1 same month begins the#2 Feast of#1 Unleavened Bread to the#3 LORD. For seven days you must eat unleavened bread.
+g 0 1 = On the fifteenth
+g 2 = day
+g 5 = the#2 Feast
+g 6 = of#1 Unleavened Bread
+g 7 = to the LORD
+g 8 = For seven
+g 9 = days
+g 10 = unleavened bread
+g 11 = you must eat
+g 3 = of#0 the + month
+g 4 = same
+t begins = BSB supplies a verb for the calendar date.
+
+@ 23:7
+HE: בַּיּוֹם֙ הָֽרִאשׁ֔וֹן מִקְרָא־קֹ֖דֶשׁ יִהְיֶ֣ה לָכֶ֑ם כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:בַּיּוֹם֙ 1:הָֽרִאשׁ֔וֹן 2:מִקְרָא־ 3:קֹ֖דֶשׁ 4:יִהְיֶ֣ה 5:לָכֶ֑ם 6:כָּל־ 7:מְלֶ֥אכֶת 8:עֲבֹדָ֖ה 9:לֹ֥א 10:תַעֲשֽׂוּ׃
+EN: On the first day you#0 are#0 to#0 hold a sacred assembly; you#1 are#1 not to#1 do any regular work.
+g 0 = On + day
+g 1 = the first
+g 6 = any
+g 7 = work
+g 8 = regular
+g 2 = a + assembly
+g 3 = sacred
+g 4 = are#0 to hold
+g 5 = you#0
+g 9 = not
+g 10 = you#1 are + to#1 do
+
+@ 23:8
+HE: וְהִקְרַבְתֶּ֥ם אִשֶּׁ֛ה לַיהוָ֖ה שִׁבְעַ֣ת יָמִ֑ים בַּיּ֤וֹם הַשְּׁבִיעִי֙ מִקְרָא־קֹ֔דֶשׁ כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:וְהִקְרַבְתֶּ֥ם 1:אִשֶּׁ֛ה 2:לַיהוָ֖ה 3:שִׁבְעַ֣ת 4:יָמִ֑ים 5:בַּיּ֤וֹם 6:הַשְּׁבִיעִי֙ 7:מִקְרָא־ 8:קֹ֔דֶשׁ 9:כָּל־ 10:מְלֶ֥אכֶת 11:עֲבֹדָ֖ה 12:לֹ֥א 13:תַעֲשֽׂוּ׃
+EN: For seven days you#0 are to#0 present an offering made by fire to#1 the#0 LORD. On the#1 seventh day there shall be a sacred assembly; you#1 must not do any regular work.’”
+g 0 = you#0 are to present
+g 2 = to#1 the LORD
+g 3 = For seven
+g 4 = days
+g 5 = On + day
+g 6 = the#1 seventh
+g 9 = any
+g 10 = work
+g 11 = regular
+g 1 = an offering made by fire
+g 7 = a + assembly
+g 8 = sacred
+g 12 = not
+g 13 = you#1 must + do
+t there shall be = BSB supplies a verb for the observance.
+
+@ 23:9
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 23:10
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם כִּֽי־תָבֹ֣אוּ אֶל־הָאָ֗רֶץ אֲשֶׁ֤ר אֲנִי֙ נֹתֵ֣ן לָכֶ֔ם וּקְצַרְתֶּ֖ם אֶת־קְצִירָ֑הּ וַהֲבֵאתֶ֥ם אֶת־עֹ֛מֶר רֵאשִׁ֥ית קְצִירְכֶ֖ם אֶל־הַכֹּהֵֽן׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:וְאָמַרְתָּ֣ 5:אֲלֵהֶ֔ם 6:כִּֽי־ 7:תָבֹ֣אוּ 8:אֶל־ 9:הָאָ֗רֶץ 10:אֲשֶׁ֤ר 11:אֲנִי֙ 12:נֹתֵ֣ן 13:לָכֶ֔ם 14:וּקְצַרְתֶּ֖ם 15:אֶת־ 16:קְצִירָ֑הּ 17:וַהֲבֵאתֶ֥ם 18:אֶת־ 19:עֹ֛מֶר 20:רֵאשִׁ֥ית 21:קְצִירְכֶ֖ם 22:אֶל־ 23:הַכֹּהֵֽן׃
+EN: “Speak to#0 the#0 Israelites and#0 say, ‘When you#0 enter the#1 land that I am giving you#1 and#1 you#2 reap its harvest#0, you#3 are to#1 bring to#2 the#2 priest a sheaf of#0 the#3 firstfruits of#1 your harvest#1.
+g 0 = Speak
+g 1 = to#0
+g 4 = and#0 say
+g 6 = When
+g 7 = you#0 enter
+g 9 = the#1 land
+g 10 = that
+g 11 = I
+g 12 = am giving
+g 13 = you#1
+g 14 = and#1 you reap
+g 16 = its harvest
+g 17 = you#3 are to bring
+g 19 = a sheaf
+g 20 = of#0 the firstfruits
+g 21 = of#1 your harvest
+g 22 = to#2
+g 23 = the#2 priest
+g 2 3 = the#0 Israelites
+s 5 = BSB leaves the group being addressed implicit after “say.”
+s 8 = English “enter” takes the place entered directly.
+s 15 18 = The object markers have no English counterpart.
+
+@ 23:11
+HE: וְהֵנִ֧יף אֶת־הָעֹ֛מֶר לִפְנֵ֥י יְהוָ֖ה לִֽרְצֹנְכֶ֑ם מִֽמָּחֳרַת֙ הַשַּׁבָּ֔ת יְנִיפֶ֖נּוּ הַכֹּהֵֽן׃
+TOK: 0:וְהֵנִ֧יף 1:אֶת־ 2:הָעֹ֛מֶר 3:לִפְנֵ֥י 4:יְהוָ֖ה 5:לִֽרְצֹנְכֶ֑ם 6:מִֽמָּחֳרַת֙ 7:הַשַּׁבָּ֔ת 8:יְנִיפֶ֖נּוּ 9:הַכֹּהֵֽן׃
+EN: And he shall wave#0 the#0 sheaf before the#1 LORD so that it#0 may be accepted on#0 your behalf; the#2 priest is to wave#1 it#1 on#1 the#3 day after the#4 Sabbath.
+g 0 = And he shall wave
+g 2 = the#0 sheaf
+g 3 = before
+g 4 = the#1 LORD
+g 5 = so that it may be accepted on your behalf
+g 6 = on#1 the day after
+g 7 = the#4 Sabbath
+g 8 = is to wave it
+g 9 = the#2 priest
+s 1 = The object marker has no English counterpart.
+
+@ 23:12
+HE: וַעֲשִׂיתֶ֕ם בְּי֥וֹם הֲנִֽיפְכֶ֖ם אֶת־הָעֹ֑מֶר כֶּ֣בֶשׂ תָּמִ֧ים בֶּן־שְׁנָת֛וֹ לְעֹלָ֖ה לַיהוָֽה׃
+TOK: 0:וַעֲשִׂיתֶ֕ם 1:בְּי֥וֹם 2:הֲנִֽיפְכֶ֖ם 3:אֶת־ 4:הָעֹ֑מֶר 5:כֶּ֣בֶשׂ 6:תָּמִ֧ים 7:בֶּן־ 8:שְׁנָת֛וֹ 9:לְעֹלָ֖ה 10:לַיהוָֽה׃
+EN: On the#0 day you#0 wave the#1 sheaf, you#1 shall offer a#0 year-old lamb without blemish as a#1 burnt offering to the#2 LORD,
+g 0 = you#1 shall offer
+g 1 = On the day
+g 2 = you#0 wave
+g 4 = the#1 sheaf
+g 6 = without blemish
+g 9 = as a burnt offering
+g 10 = to the LORD
+g 5 = a#0 + lamb
+g 7 8 = year-old
+s 3 = The object marker has no English counterpart.
+
+@ 23:13
+HE: וּמִנְחָתוֹ֩ שְׁנֵ֨י עֶשְׂרֹנִ֜ים סֹ֣לֶת בְּלוּלָ֥ה בַשֶּׁ֛מֶן אִשֶּׁ֥ה לַיהוָ֖ה רֵ֣יחַ נִיחֹ֑חַ וְנִסְכֹּ֥ה יַ֖יִן רְבִיעִ֥ת הַהִֽין׃
+TOK: 0:וּמִנְחָתוֹ֩ 1:שְׁנֵ֨י 2:עֶשְׂרֹנִ֜ים 3:סֹ֣לֶת 4:בְּלוּלָ֥ה 5:בַשֶּׁ֛מֶן 6:אִשֶּׁ֥ה 7:לַיהוָ֖ה 8:רֵ֣יחַ 9:נִיחֹ֑חַ 10:וְנִסְכֹּ֥ה 11:יַ֖יִן 12:רְבִיעִ֥ת 13:הַהִֽין׃
+EN: along with#0 its#0 grain offering#0 of#0 two-tenths of#1 an#0 ephah of#2 fine flour mixed with#1 oil—an#1 offering#1 made by fire to the LORD, a#0 pleasing aroma—and its#1 drink offering#2 of#3 a#1 quarter hin of#4 wine.
+g 0 = along with its grain offering
+g 3 = of#2 fine flour
+g 4 = mixed
+g 5 = with#1 oil
+g 7 = to the LORD
+g 10 = and its drink offering
+g 11 = of#4 wine
+g 1 = of#0 two
+g 2 = tenths of an ephah
+g 6 = an#1 offering made by fire
+g 8 = a#0 + aroma
+g 9 = pleasing
+g 12 = of#3 a quarter
+g 13 = hin
+
+@ 23:14
+HE: וְלֶחֶם֩ וְקָלִ֨י וְכַרְמֶ֜ל לֹ֣א תֹֽאכְל֗וּ עַד־עֶ֙צֶם֙ הַיּ֣וֹם הַזֶּ֔ה עַ֚ד הֲבִ֣יאֲכֶ֔ם אֶת־קָרְבַּ֖ן אֱלֹהֵיכֶ֑ם חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל מֹשְׁבֹֽתֵיכֶֽם׃
+TOK: 0:וְלֶחֶם֩ 1:וְקָלִ֨י 2:וְכַרְמֶ֜ל 3:לֹ֣א 4:תֹֽאכְל֗וּ 5:עַד־ 6:עֶ֙צֶם֙ 7:הַיּ֣וֹם 8:הַזֶּ֔ה 9:עַ֚ד 10:הֲבִ֣יאֲכֶ֔ם 11:אֶת־ 12:קָרְבַּ֖ן 13:אֱלֹהֵיכֶ֑ם 14:חֻקַּ֤ת 15:עוֹלָם֙ 16:לְדֹרֹ֣תֵיכֶ֔ם 17:בְּכֹ֖ל 18:מֹשְׁבֹֽתֵיכֶֽם׃
+EN: You must not eat any bread or#0 roasted or#1 new grain until the#0 very day you#0 have brought this offering to#0 your God. This is to#1 be a permanent statute for the#1 generations to#2 come, wherever you#1 live.
+g 0 = any bread
+g 1 = or#0 roasted
+g 2 = or#1 new grain
+g 6 = very
+g 7 = day
+g 10 = you#0 have brought
+g 12 = offering
+g 13 = to#0 your God
+g 16 = for the generations to come
+g 17 = wherever
+g 18 = you#1 live
+g 3 = not
+g 4 = You must + eat
+g 5 = until
+g 8 = the#0
+g 15 = permanent
+g 14 = a + statute
+s 9 = BSB gives the repeated time relation only once.
+s 11 = The object marker has no English counterpart.
+t this = BSB supplies a determiner for the named offering.
+t This is to be = BSB supplies the subject and copula for the statute.
+
+@ 23:15
+HE: וּסְפַרְתֶּ֤ם לָכֶם֙ מִמָּחֳרַ֣ת הַשַּׁבָּ֔ת מִיּוֹם֙ הֲבִ֣יאֲכֶ֔ם אֶת־עֹ֖מֶר הַתְּנוּפָ֑ה שֶׁ֥בַע שַׁבָּת֖וֹת תְּמִימֹ֥ת תִּהְיֶֽינָה׃
+TOK: 0:וּסְפַרְתֶּ֤ם 1:לָכֶם֙ 2:מִמָּחֳרַ֣ת 3:הַשַּׁבָּ֔ת 4:מִיּוֹם֙ 5:הֲבִ֣יאֲכֶ֔ם 6:אֶת־ 7:עֹ֖מֶר 8:הַתְּנוּפָ֑ה 9:שֶׁ֥בַע 10:שַׁבָּת֖וֹת 11:תְּמִימֹ֥ת 12:תִּהְיֶֽינָה׃
+EN: From the#0 day#0 after the#1 Sabbath, the#2 day#1 you#0 brought the#3 sheaf of the#4 wave offering, you#1 are to count off seven full weeks.
+g 0 = you#1 are to count off
+g 2 = From the day after
+g 3 = the#1 Sabbath
+g 4 = the#2 day
+g 5 = you#0 brought
+g 7 = the#3 sheaf
+g 8 = of the wave offering
+g 9 = seven
+g 10 = weeks
+g 11 = full
+s 1 = The benefactive is implicit in the instruction to count.
+s 6 = The object marker has no English counterpart.
+s 12 = BSB incorporates the predicate about the number of weeks into the earlier command.
+
+@ 23:16
+HE: עַ֣ד מִֽמָּחֳרַ֤ת הַשַּׁבָּת֙ הַשְּׁבִיעִ֔ת תִּסְפְּר֖וּ חֲמִשִּׁ֣ים י֑וֹם וְהִקְרַבְתֶּ֛ם מִנְחָ֥ה חֲדָשָׁ֖ה לַיהוָֽה׃
+TOK: 0:עַ֣ד 1:מִֽמָּחֳרַ֤ת 2:הַשַּׁבָּת֙ 3:הַשְּׁבִיעִ֔ת 4:תִּסְפְּר֖וּ 5:חֲמִשִּׁ֣ים 6:י֑וֹם 7:וְהִקְרַבְתֶּ֛ם 8:מִנְחָ֥ה 9:חֲדָשָׁ֖ה 10:לַיהוָֽה׃
+EN: You shall count off fifty days until the#0 day after the#1 seventh Sabbath, and then present an offering of new grain to the#2 LORD.
+g 0 = until
+g 1 = the#0 day after
+g 4 = You shall count off
+g 5 = fifty
+g 6 = days
+g 7 = and then present
+g 10 = to the LORD
+g 2 = the#1 + Sabbath
+g 3 = seventh
+g 8 = an offering of + grain
+g 9 = new
+
+@ 23:17
+HE: מִמּוֹשְׁבֹ֨תֵיכֶ֜ם תָּבִ֣יאּוּ׀ לֶ֣חֶם תְּנוּפָ֗ה שְׁ֚תַּיִם שְׁנֵ֣י עֶשְׂרֹנִ֔ים סֹ֣לֶת תִּהְיֶ֔ינָה חָמֵ֖ץ תֵּאָפֶ֑ינָה בִּכּוּרִ֖ים לַֽיהוָֽה׃
+TOK: 0:מִמּוֹשְׁבֹ֨תֵיכֶ֜ם 1:תָּבִ֣יאּוּ׀ 2:לֶ֣חֶם 3:תְּנוּפָ֗ה 4:שְׁ֚תַּיִם 5:שְׁנֵ֣י 6:עֶשְׂרֹנִ֔ים 7:סֹ֣לֶת 8:תִּהְיֶ֔ינָה 9:חָמֵ֖ץ 10:תֵּאָפֶ֑ינָה 11:בִּכּוּרִ֖ים 12:לַֽיהוָֽה׃
+EN: Bring two#0 loaves of#0 bread from#0 your dwellings as#0 a wave offering, each made from#1 two#1-tenths of#1 an ephah of#2 fine flour, baked with leaven, as#1 the#0 firstfruits to the#1 LORD.
+g 0 = from#0 your dwellings
+g 1 = Bring
+g 2 = loaves of bread
+g 3 = as#0 a wave offering
+g 4 = two#0
+g 7 = of#2 fine flour
+g 9 = with leaven
+g 10 = baked
+g 11 = as#1 the firstfruits
+g 12 = to the LORD
+g 5 = two#1
+g 6 = tenths of an ephah
+g 8 = made from
+t each = BSB supplies the distributive meaning for the loaves.
+
+@ 23:18
+HE: וְהִקְרַבְתֶּ֣ם עַל־הַלֶּ֗חֶם שִׁבְעַ֨ת כְּבָשִׂ֤ים תְּמִימִם֙ בְּנֵ֣י שָׁנָ֔ה וּפַ֧ר בֶּן־בָּקָ֛ר אֶחָ֖ד וְאֵילִ֣ם שְׁנָ֑יִם יִהְי֤וּ עֹלָה֙ לַֽיהוָ֔ה וּמִנְחָתָם֙ וְנִסְכֵּיהֶ֔ם אִשֵּׁ֥ה רֵֽיחַ־נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וְהִקְרַבְתֶּ֣ם 1:עַל־ 2:הַלֶּ֗חֶם 3:שִׁבְעַ֨ת 4:כְּבָשִׂ֤ים 5:תְּמִימִם֙ 6:בְּנֵ֣י 7:שָׁנָ֔ה 8:וּפַ֧ר 9:בֶּן־ 10:בָּקָ֛ר 11:אֶחָ֖ד 12:וְאֵילִ֣ם 13:שְׁנָ֑יִם 14:יִהְי֤וּ 15:עֹלָה֙ 16:לַֽיהוָ֔ה 17:וּמִנְחָתָם֙ 18:וְנִסְכֵּיהֶ֔ם 19:אִשֵּׁ֥ה 20:רֵֽיחַ־ 21:נִיחֹ֖חַ 22:לַיהוָֽה׃
+EN: Along with#0 the#0 bread you are to#0 present seven unblemished male lambs a#0 year old, one young bull, and#0 two rams. They will be a#1 burnt offering#0 to#1 the#1 LORD#0, together with#1 their grain offerings#0 and#1 drink offerings#1—an offering#1 made by fire, a#2 pleasing aroma to#2 the#2 LORD#1.
+g 0 = you are to present
+g 1 = Along with
+g 2 = the#0 bread
+g 3 = seven
+g 4 = male lambs
+g 5 = unblemished
+g 11 = one
+g 12 = and#0 + rams
+g 13 = two
+g 14 = They will be
+g 15 = a#1 burnt offering
+g 16 = to#1 the LORD
+g 17 = together with their grain offerings
+g 18 = and#1 drink offerings
+g 22 = to#2 the LORD
+g 6 7 = a#0 year old
+g 8 = bull
+g 9 10 = young
+g 19 = an offering made by fire
+g 20 = a#2 + aroma
+g 21 = pleasing
+
+@ 23:19
+HE: וַעֲשִׂיתֶ֛ם שְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּ֑את וּשְׁנֵ֧י כְבָשִׂ֛ים בְּנֵ֥י שָׁנָ֖ה לְזֶ֥בַח שְׁלָמִֽים׃
+TOK: 0:וַעֲשִׂיתֶ֛ם 1:שְׂעִיר־ 2:עִזִּ֥ים 3:אֶחָ֖ד 4:לְחַטָּ֑את 5:וּשְׁנֵ֧י 6:כְבָשִׂ֛ים 7:בְּנֵ֥י 8:שָׁנָ֖ה 9:לְזֶ֥בַח 10:שְׁלָמִֽים׃
+EN: You shall also prepare one male#0 goat as#0 a#0 sin offering#0 and two male#1 lambs a#1 year old as#1 a#2 peace offering#1.
+g 0 = You shall also prepare
+g 3 = one
+g 4 = as#0 a sin offering
+g 5 = and two
+g 6 = male#1 lambs
+g 1 = male#0
+g 2 = goat
+g 7 8 = a#1 year old
+g 9 10 = as#1 a peace offering
+
+@ 23:20
+HE: וְהֵנִ֣יף הַכֹּהֵ֣ן׀ אֹתָ֡ם עַל֩ לֶ֨חֶם הַבִּכּוּרִ֤ים תְּנוּפָה֙ לִפְנֵ֣י יְהוָ֔ה עַל־שְׁנֵ֖י כְּבָשִׂ֑ים קֹ֛דֶשׁ יִהְי֥וּ לַיהוָ֖ה לַכֹּהֵֽן׃
+TOK: 0:וְהֵנִ֣יף 1:הַכֹּהֵ֣ן׀ 2:אֹתָ֡ם 3:עַל֩ 4:לֶ֨חֶם 5:הַבִּכּוּרִ֤ים 6:תְּנוּפָה֙ 7:לִפְנֵ֣י 8:יְהוָ֔ה 9:עַל־ 10:שְׁנֵ֖י 11:כְּבָשִׂ֑ים 12:קֹ֛דֶשׁ 13:יִהְי֥וּ 14:לַיהוָ֖ה 15:לַכֹּהֵֽן׃
+EN: The#0 priest#0 is to#0 wave#0 the#0 lambs#0 as a wave#1 offering before the#1 LORD#0, together with the#2 bread#0 of the#3 firstfruits. The#1 bread#1 and the#4 two lambs#1 shall be holy to#1 the#5 LORD#1 for the#6 priest#1.
+g 0 = is to wave
+g 1 = The#0 priest
+g 2 = the#0 lambs
+g 3 = together with
+g 5 = of the firstfruits
+g 6 = as a wave offering
+g 7 = before
+g 8 = the#1 LORD
+g 12 = holy
+g 13 = shall be
+g 14 = to#1 the LORD
+g 15 = for the priest
+g 4 = the#2 bread + The#1 bread
+g 9 = and
+g 10 = two
+g 11 = the#4 + lambs#1
+
+@ 23:21
+HE: וּקְרָאתֶ֞ם בְּעֶ֣צֶם׀ הַיּ֣וֹם הַזֶּ֗ה מִֽקְרָא־קֹ֙דֶשׁ֙ יִהְיֶ֣ה לָכֶ֔ם כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֣א תַעֲשׂ֑וּ חֻקַּ֥ת עוֹלָ֛ם בְּכָל־מוֹשְׁבֹ֥תֵיכֶ֖ם לְדֹרֹֽתֵיכֶֽם׃
+TOK: 0:וּקְרָאתֶ֞ם 1:בְּעֶ֣צֶם׀ 2:הַיּ֣וֹם 3:הַזֶּ֗ה 4:מִֽקְרָא־ 5:קֹ֙דֶשׁ֙ 6:יִהְיֶ֣ה 7:לָכֶ֔ם 8:כָּל־ 9:מְלֶ֥אכֶת 10:עֲבֹדָ֖ה 11:לֹ֣א 12:תַעֲשׂ֑וּ 13:חֻקַּ֥ת 14:עוֹלָ֛ם 15:בְּכָל־ 16:מוֹשְׁבֹ֥תֵיכֶ֖ם 17:לְדֹרֹֽתֵיכֶֽם׃
+EN: On that same day you#0 are to#0 proclaim a#0 sacred assembly, and you#1 must not do any regular work. This is to#1 be a#1 permanent statute wherever you#2 live for the generations to#2 come.
+g 0 = you#0 are to proclaim
+g 2 = day
+g 8 = any
+g 15 = wherever
+g 16 = you#2 live
+g 17 = for the generations to come
+g 1 = On + same
+g 3 = that
+g 4 = a#0 + assembly
+g 5 = sacred
+g 9 = work
+g 10 = regular
+g 11 = not
+g 12 = you#1 must + do
+g 13 = a#1 + statute
+g 14 = permanent
+s 6 7 = The English command combines proclaiming and holding the assembly.
+t and = BSB connects the separate stipulations.
+t This is to be = BSB supplies the subject and copula for the statute.
+
+@ 23:22
+HE: וּֽבְקֻצְרְכֶ֞ם אֶת־קְצִ֣יר אַרְצְכֶ֗ם לֹֽא־תְכַלֶּ֞ה פְּאַ֤ת שָֽׂדְךָ֙ בְּקֻצְרֶ֔ךָ וְלֶ֥קֶט קְצִירְךָ֖ לֹ֣א תְלַקֵּ֑ט לֶֽעָנִ֤י וְלַגֵּר֙ תַּעֲזֹ֣ב אֹתָ֔ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וּֽבְקֻצְרְכֶ֞ם 1:אֶת־ 2:קְצִ֣יר 3:אַרְצְכֶ֗ם 4:לֹֽא־ 5:תְכַלֶּ֞ה 6:פְּאַ֤ת 7:שָֽׂדְךָ֙ 8:בְּקֻצְרֶ֔ךָ 9:וְלֶ֥קֶט 10:קְצִירְךָ֖ 11:לֹ֣א 12:תְלַקֵּ֑ט 13:לֶֽעָנִ֤י 14:וְלַגֵּר֙ 15:תַּעֲזֹ֣ב 16:אֹתָ֔ם 17:אֲנִ֖י 18:יְהוָ֥ה 19:אֱלֹהֵיכֶֽם׃
+EN: When you reap#0 the#0 harvest#0 of#0 your#0 land, do not reap#1 all the#1 way to the#2 edges of#1 your#1 field or gather the#3 gleanings of#2 your#2 harvest#1. Leave them for the#4 poor and the#5 foreign resident. I am the#6 LORD your#3 God.’”
+g 0 = When you reap
+g 2 = the#0 harvest
+g 3 = of#0 your land
+g 4 = do not
+g 7 = of#1 your field
+g 8 = reap#1
+g 9 = the#3 gleanings
+g 10 = of#2 your harvest
+g 13 = for the poor
+g 14 = and the foreign resident
+g 15 = Leave
+g 16 = them
+g 17 = I
+g 18 = the#6 LORD
+g 19 = your#3 God
+g 5 = all the way to
+g 6 = the#2 edges
+g 11 = or
+g 12 = gather
+s 1 = The object marker has no English counterpart.
+t am = BSB supplies a copula in the divine identification.
+
+@ 23:23
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: The LORD also said to Moses,
+g 2 = to
+g 3 = Moses
+g 0 = also said
+g 1 = The LORD
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 23:24
+HE: דַּבֵּ֛ר אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר בַּחֹ֨דֶשׁ הַשְּׁבִיעִ֜י בְּאֶחָ֣ד לַחֹ֗דֶשׁ יִהְיֶ֤ה לָכֶם֙ שַׁבָּת֔וֹן זִכְר֥וֹן תְּרוּעָ֖ה מִקְרָא־קֹֽדֶשׁ׃
+TOK: 0:דַּבֵּ֛ר 1:אֶל־ 2:בְּנֵ֥י 3:יִשְׂרָאֵ֖ל 4:לֵאמֹ֑ר 5:בַּחֹ֨דֶשׁ 6:הַשְּׁבִיעִ֜י 7:בְּאֶחָ֣ד 8:לַחֹ֗דֶשׁ 9:יִהְיֶ֤ה 10:לָכֶם֙ 11:שַׁבָּת֔וֹן 12:זִכְר֥וֹן 13:תְּרוּעָ֖ה 14:מִקְרָא־ 15:קֹֽדֶשׁ׃
+EN: “Speak to#0 the#0 Israelites and say, ‘On the#1 first day#0 of#0 the#2 seventh month you are to#1 have a#0 day#1 of#1 rest, a#1 sacred assembly announced by trumpet blasts.
+g 0 = Speak
+g 1 = to#0
+g 4 = say
+g 7 = On the first
+g 8 = day#0
+g 11 = a#0 day of rest
+g 12 = announced
+g 2 3 = the#0 Israelites
+g 5 = of#0 the + month
+g 6 = seventh
+g 9 = are to have
+g 10 = you
+g 13 = by trumpet blasts
+g 14 = a#1 + assembly
+g 15 = sacred
+t and = BSB supplies a connective between the two speech verbs.
+
+@ 23:25
+HE: כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֣א תַעֲשׂ֑וּ וְהִקְרַבְתֶּ֥ם אִשֶּׁ֖ה לַיהוָֽה׃
+TOK: 0:כָּל־ 1:מְלֶ֥אכֶת 2:עֲבֹדָ֖ה 3:לֹ֣א 4:תַעֲשׂ֑וּ 5:וְהִקְרַבְתֶּ֥ם 6:אִשֶּׁ֖ה 7:לַיהוָֽה׃
+EN: You must not do any regular work, but you are to#0 present an offering made by fire to#1 the LORD.’”
+g 0 = any
+g 5 = but you are to present
+g 7 = to#1 the LORD
+g 1 = work
+g 2 = regular
+g 3 = not
+g 4 = You must + do
+g 6 = an offering made by fire
+
+@ 23:26
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Again the LORD said to Moses,
+g 2 = to
+g 3 = Moses
+g 0 = Again + said
+g 1 = the LORD
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 23:27
+HE: אַ֡ךְ בֶּעָשׂ֣וֹר לַחֹדֶשׁ֩ הַשְּׁבִיעִ֨י הַזֶּ֜ה י֧וֹם הַכִּפֻּרִ֣ים ה֗וּא מִֽקְרָא־קֹ֙דֶשׁ֙ יִהְיֶ֣ה לָכֶ֔ם וְעִנִּיתֶ֖ם אֶת־נַפְשֹׁתֵיכֶ֑ם וְהִקְרַבְתֶּ֥ם אִשֶּׁ֖ה לַיהוָֽה׃
+TOK: 0:אַ֡ךְ 1:בֶּעָשׂ֣וֹר 2:לַחֹדֶשׁ֩ 3:הַשְּׁבִיעִ֨י 4:הַזֶּ֜ה 5:י֧וֹם 6:הַכִּפֻּרִ֣ים 7:ה֗וּא 8:מִֽקְרָא־ 9:קֹ֙דֶשׁ֙ 10:יִהְיֶ֣ה 11:לָכֶ֔ם 12:וְעִנִּיתֶ֖ם 13:אֶת־ 14:נַפְשֹׁתֵיכֶ֑ם 15:וְהִקְרַבְתֶּ֥ם 16:אִשֶּׁ֖ה 17:לַיהוָֽה׃
+EN: “The tenth day of#0 this seventh month is the#0 Day of#1 Atonement. You shall hold a sacred assembly and#0 humble yourselves, and#1 present an offering made by fire to the#1 LORD.
+g 3 = seventh
+g 5 = the#0 Day
+g 6 = of#1 Atonement
+g 12 = and#0 humble
+g 14 = yourselves
+g 15 = and#1 present
+g 17 = to the LORD
+g 1 = The tenth + day
+g 2 = of#0 + month
+g 4 = this
+g 8 = a + assembly
+g 9 = sacred
+g 10 = shall hold
+g 11 = You
+g 16 = an offering made by fire
+s 0 = The emphasis particle has no distinct equivalent in BSB.
+s 7 = BSB leaves the subject implicit in this clause with the date already stated.
+s 13 = The object marker has no English counterpart.
+t is = BSB supplies the copula for the date.
+
+@ 23:28
+HE: וְכָל־מְלָאכָה֙ לֹ֣א תַעֲשׂ֔וּ בְּעֶ֖צֶם הַיּ֣וֹם הַזֶּ֑ה כִּ֣י י֤וֹם כִּפֻּרִים֙ ה֔וּא לְכַפֵּ֣ר עֲלֵיכֶ֔ם לִפְנֵ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וְכָל־ 1:מְלָאכָה֙ 2:לֹ֣א 3:תַעֲשׂ֔וּ 4:בְּעֶ֖צֶם 5:הַיּ֣וֹם 6:הַזֶּ֑ה 7:כִּ֣י 8:י֤וֹם 9:כִּפֻּרִים֙ 10:ה֔וּא 11:לְכַפֵּ֣ר 12:עֲלֵיכֶ֔ם 13:לִפְנֵ֖י 14:יְהוָ֥ה 15:אֱלֹהֵיכֶֽם׃
+EN: On this day you#0 are not to do any work, for#0 it is#0 the#0 Day of Atonement, when atonement is#1 made for#1 you#1 before the#1 LORD your God.
+g 0 = any
+g 1 = work
+g 5 = day
+g 7 = for#0
+g 8 = the#0 Day
+g 9 = of Atonement
+g 10 = it
+g 11 = when atonement is made
+g 12 = for#1 you
+g 13 = before
+g 14 = the#1 LORD
+g 15 = your God
+g 2 = not
+g 3 = you#0 are + to do
+g 4 = On
+g 6 = this
+t is#0 = BSB supplies the copula for the date.
+
+@ 23:29
+HE: כִּ֤י כָל־הַנֶּ֙פֶשׁ֙ אֲשֶׁ֣ר לֹֽא־תְעֻנֶּ֔ה בְּעֶ֖צֶם הַיּ֣וֹם הַזֶּ֑ה וְנִכְרְתָ֖ה מֵֽעַמֶּֽיהָ׃
+TOK: 0:כִּ֤י 1:כָל־ 2:הַנֶּ֙פֶשׁ֙ 3:אֲשֶׁ֣ר 4:לֹֽא־ 5:תְעֻנֶּ֔ה 6:בְּעֶ֖צֶם 7:הַיּ֣וֹם 8:הַזֶּ֑ה 9:וְנִכְרְתָ֖ה 10:מֵֽעַמֶּֽיהָ׃
+EN: If anyone does not humble himself on this day, he must be cut off from his people.
+g 0 = If
+g 7 = day
+g 9 = he must be cut off
+g 10 = from his people
+g 1 2 = anyone
+g 4 = not
+g 5 = does + humble himself
+g 6 = on
+g 8 = this
+s 3 = BSB leaves the relative marker implicit after “anyone.”
+
+@ 23:30
+HE: וְכָל־הַנֶּ֗פֶשׁ אֲשֶׁ֤ר תַּעֲשֶׂה֙ כָּל־מְלָאכָ֔ה בְּעֶ֖צֶם הַיּ֣וֹם הַזֶּ֑ה וְהַֽאֲבַדְתִּ֛י אֶת־הַנֶּ֥פֶשׁ הַהִ֖וא מִקֶּ֥רֶב עַמָּֽהּ׃
+TOK: 0:וְכָל־ 1:הַנֶּ֗פֶשׁ 2:אֲשֶׁ֤ר 3:תַּעֲשֶׂה֙ 4:כָּל־ 5:מְלָאכָ֔ה 6:בְּעֶ֖צֶם 7:הַיּ֣וֹם 8:הַזֶּ֑ה 9:וְהַֽאֲבַדְתִּ֛י 10:אֶת־ 11:הַנֶּ֥פֶשׁ 12:הַהִ֖וא 13:מִקֶּ֥רֶב 14:עַמָּֽהּ׃
+EN: I will destroy from among his people anyone who does any work on this day.
+g 2 = who
+g 3 = does
+g 4 = any
+g 5 = work
+g 7 = day
+g 9 = I will destroy
+g 13 = from among
+g 14 = his people
+g 0 1 = anyone
+g 6 = on
+g 8 = this
+s 10 = The object marker has no English counterpart.
+s 11 12 = BSB uses the earlier “anyone” as the object without restating “that person.”
+
+@ 23:31
+HE: כָּל־מְלָאכָ֖ה לֹ֣א תַעֲשׂ֑וּ חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל מֹֽשְׁבֹֽתֵיכֶֽם׃
+TOK: 0:כָּל־ 1:מְלָאכָ֖ה 2:לֹ֣א 3:תַעֲשׂ֑וּ 4:חֻקַּ֤ת 5:עוֹלָם֙ 6:לְדֹרֹ֣תֵיכֶ֔ם 7:בְּכֹ֖ל 8:מֹֽשְׁבֹֽתֵיכֶֽם׃
+EN: You are not to#0 do any work at all. This is a permanent statute for the generations to#1 come, wherever you live.
+g 6 = for the generations to come
+g 7 = wherever
+g 8 = you live
+g 0 = any + at all
+g 1 = work
+g 2 = not
+g 3 = You are + to#0 do
+g 4 = a + statute
+g 5 = permanent
+t This is = BSB supplies the subject and copula for the statute.
+
+@ 23:32
+HE: שַׁבַּ֨ת שַׁבָּת֥וֹן הוּא֙ לָכֶ֔ם וְעִנִּיתֶ֖ם אֶת־נַפְשֹׁתֵיכֶ֑ם בְּתִשְׁעָ֤ה לַחֹ֙דֶשׁ֙ בָּעֶ֔רֶב מֵעֶ֣רֶב עַד־עֶ֔רֶב תִּשְׁבְּת֖וּ שַׁבַּתְּכֶֽם׃
+TOK: 0:שַׁבַּ֨ת 1:שַׁבָּת֥וֹן 2:הוּא֙ 3:לָכֶ֔ם 4:וְעִנִּיתֶ֖ם 5:אֶת־ 6:נַפְשֹׁתֵיכֶ֑ם 7:בְּתִשְׁעָ֤ה 8:לַחֹ֙דֶשׁ֙ 9:בָּעֶ֔רֶב 10:מֵעֶ֣רֶב 11:עַד־ 12:עֶ֔רֶב 13:תִּשְׁבְּת֖וּ 14:שַׁבַּתְּכֶֽם׃
+EN: It will be a Sabbath#0 of#0 complete rest for you#0, and you#1 shall humble yourselves. From the#0 evening#0 of#1 the#1 ninth day of#2 the#2 month until the#3 following evening#1 you#2 are to keep your Sabbath#1.”
+g 1 = of#0 complete rest
+g 2 = It
+g 3 = for you
+g 4 = and you shall humble
+g 6 = yourselves
+g 11 = until
+g 13 = you#2 are to keep
+g 14 = your Sabbath
+g 0 = a + Sabbath#0
+g 7 = the#1 ninth
+g 8 = of#2 the month
+g 10 = From the evening
+g 12 = the#3 + evening#1
+s 5 = The object marker has no English counterpart.
+s 9 = The second occurrence of evening and its preposition convey this location.
+t will be = BSB supplies the copula for the description of the Sabbath.
+t of#1 = BSB supplies the English preposition for the date.
+t day = BSB makes the day unit explicit.
+t following = BSB makes the sequence of the two evenings explicit.
+
+@ 23:33
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 23:34
+HE: דַּבֵּ֛ר אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר בַּחֲמִשָּׁ֨ה עָשָׂ֜ר י֗וֹם לַחֹ֤דֶשׁ הַשְּׁבִיעִי֙ הַזֶּ֔ה חַ֧ג הַסֻּכּ֛וֹת שִׁבְעַ֥ת יָמִ֖ים לַיהֹוָֽה׃
+TOK: 0:דַּבֵּ֛ר 1:אֶל־ 2:בְּנֵ֥י 3:יִשְׂרָאֵ֖ל 4:לֵאמֹ֑ר 5:בַּחֲמִשָּׁ֨ה 6:עָשָׂ֜ר 7:י֗וֹם 8:לַחֹ֤דֶשׁ 9:הַשְּׁבִיעִי֙ 10:הַזֶּ֔ה 11:חַ֧ג 12:הַסֻּכּ֛וֹת 13:שִׁבְעַ֥ת 14:יָמִ֖ים 15:לַיהֹוָֽה׃
+EN: “Speak to#0 the#0 Israelites and#0 say, ‘On the#1 fifteenth day of#0 the#2 seventh month the#3 Feast of#1 Tabernacles to#1 the#4 LORD begins, and#1 it continues for seven days.
+g 0 = Speak
+g 1 = to#0
+g 4 = say
+g 5 6 = On the fifteenth
+g 7 = day
+g 9 = seventh
+g 11 = the#3 Feast
+g 12 = of#1 Tabernacles
+g 14 = days
+g 15 = to#1 the LORD
+g 2 3 = the#0 Israelites
+g 8 = of#0 the + month
+g 13 = for seven
+s 10 = BSB gives the month without the Hebrew demonstrative.
+t and#0 = BSB adds a connective between the speech verbs.
+t begins = BSB supplies a verb for the calendar date.
+t and#1 it continues = BSB supplies the continuation clause for the duration.
+
+@ 23:35
+HE: בַּיּ֥וֹם הָרִאשׁ֖וֹן מִקְרָא־קֹ֑דֶשׁ כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:בַּיּ֥וֹם 1:הָרִאשׁ֖וֹן 2:מִקְרָא־ 3:קֹ֑דֶשׁ 4:כָּל־ 5:מְלֶ֥אכֶת 6:עֲבֹדָ֖ה 7:לֹ֥א 8:תַעֲשֽׂוּ׃
+EN: On the first day there shall be a sacred assembly. You must not do any regular work.
+g 0 = On + day
+g 1 = the first
+g 4 = any
+g 2 = a + assembly
+g 3 = sacred
+g 5 = work
+g 6 = regular
+g 7 = not
+g 8 = You must + do
+t there shall be = BSB supplies the verb for the observance.
+
+@ 23:36
+HE: שִׁבְעַ֣ת יָמִ֔ים תַּקְרִ֥יבוּ אִשֶּׁ֖ה לַיהוָ֑ה בַּיּ֣וֹם הַשְּׁמִינִ֡י מִקְרָא־קֹדֶשׁ֩ יִהְיֶ֨ה לָכֶ֜ם וְהִקְרַבְתֶּ֨ם אִשֶּׁ֤ה לַֽיהוָה֙ עֲצֶ֣רֶת הִ֔וא כָּל־מְלֶ֥אכֶת עֲבֹדָ֖ה לֹ֥א תַעֲשֽׂוּ׃
+TOK: 0:שִׁבְעַ֣ת 1:יָמִ֔ים 2:תַּקְרִ֥יבוּ 3:אִשֶּׁ֖ה 4:לַיהוָ֑ה 5:בַּיּ֣וֹם 6:הַשְּׁמִינִ֡י 7:מִקְרָא־ 8:קֹדֶשׁ֩ 9:יִהְיֶ֨ה 10:לָכֶ֜ם 11:וְהִקְרַבְתֶּ֨ם 12:אִשֶּׁ֤ה 13:לַֽיהוָה֙ 14:עֲצֶ֣רֶת 15:הִ֔וא 16:כָּל־ 17:מְלֶ֥אכֶת 18:עֲבֹדָ֖ה 19:לֹ֥א 20:תַעֲשֽׂוּ׃
+EN: For seven days you#0 are#0 to#0 present#0 an#0 offering#0 made#0 by#0 fire#0 to#1 the#0 LORD#0. On the#1 eighth day you#1 are#1 to#2 hold a#0 sacred assembly#0 and present#1 an#1 offering#1 made#1 by#1 fire#1 to#3 the#2 LORD#1. It is a#1 solemn assembly#1; you#2 must not do any regular work.
+g 0 = For seven
+g 1 = days
+g 2 = you#0 are to present
+g 4 = to#1 the LORD
+g 5 = On + day
+g 6 = the#1 eighth
+g 11 = and present
+g 13 = to#3 the LORD
+g 14 = a#1 solemn assembly
+g 15 = It
+g 16 = any
+g 3 = an#0 offering made by fire
+g 7 = a#0 + assembly#0
+g 8 = sacred
+g 9 = are#1 to hold
+g 10 = you#1
+g 12 = an#1 offering made by fire
+g 17 = work
+g 18 = regular
+g 19 = not
+g 20 = you#2 must + do
+t is = BSB supplies the copula for the description of the assembly.
+
+@ 23:37
+HE: אֵ֚לֶּה מוֹעֲדֵ֣י יְהוָ֔ה אֲשֶׁר־תִּקְרְא֥וּ אֹתָ֖ם מִקְרָאֵ֣י קֹ֑דֶשׁ לְהַקְרִ֨יב אִשֶּׁ֜ה לַיהוָ֗ה עֹלָ֧ה וּמִנְחָ֛ה זֶ֥בַח וּנְסָכִ֖ים דְּבַר־י֥וֹם בְּיוֹמֽוֹ׃
+TOK: 0:אֵ֚לֶּה 1:מוֹעֲדֵ֣י 2:יְהוָ֔ה 3:אֲשֶׁר־ 4:תִּקְרְא֥וּ 5:אֹתָ֖ם 6:מִקְרָאֵ֣י 7:קֹ֑דֶשׁ 8:לְהַקְרִ֨יב 9:אִשֶּׁ֜ה 10:לַיהוָ֗ה 11:עֹלָ֧ה 12:וּמִנְחָ֛ה 13:זֶ֥בַח 14:וּנְסָכִ֖ים 15:דְּבַר־ 16:י֥וֹם 17:בְּיוֹמֽוֹ׃
+EN: These are#0 the#0 LORD’s appointed feasts, which you are#1 to#0 proclaim as sacred assemblies for presenting offerings#0 by fire to#1 the#1 LORD—burnt offerings#1 and#0 grain offerings#2, sacrifices and#1 drink offerings#3, each on its designated day.
+g 0 = These
+g 1 = appointed feasts
+g 2 = the#0 LORD’s
+g 3 = which
+g 4 = you are to proclaim
+g 6 = assemblies
+g 7 = as sacred
+g 8 = for presenting
+g 10 = to#1 the LORD
+g 11 = burnt offerings
+g 12 = and#0 grain offerings
+g 13 = sacrifices
+g 14 = and#1 drink offerings
+g 9 = offerings#0 by fire
+g 15 = each + designated
+g 17 = on its + day
+s 5 = The object pronoun has no separate wording in the English relative clause.
+s 16 = The English names the day once.
+t are#0 = BSB supplies the copula.
+
+@ 23:38
+HE: מִלְּבַ֖ד שַׁבְּתֹ֣ת יְהוָ֑ה וּמִלְּבַ֣ד מַתְּנֽוֹתֵיכֶ֗ם וּמִלְּבַ֤ד כָּל־נִדְרֵיכֶם֙ וּמִלְּבַד֙ כָּל־נִדְב֣וֹתֵיכֶ֔ם אֲשֶׁ֥ר תִּתְּנ֖וּ לַיהוָֽה׃
+TOK: 0:מִלְּבַ֖ד 1:שַׁבְּתֹ֣ת 2:יְהוָ֑ה 3:וּמִלְּבַ֣ד 4:מַתְּנֽוֹתֵיכֶ֗ם 5:וּמִלְּבַ֤ד 6:כָּל־ 7:נִדְרֵיכֶם֙ 8:וּמִלְּבַד֙ 9:כָּל־ 10:נִדְב֣וֹתֵיכֶ֔ם 11:אֲשֶׁ֥ר 12:תִּתְּנ֖וּ 13:לַיהוָֽה׃
+EN: These offerings#0 are in#0 addition#0 to#0 the#0 offerings#1 for the#1 LORD’s Sabbaths, and#0 in#1 addition#1 to#1 your#0 gifts, to#2 all#0 your#1 vow offerings#2, and#1 to#3 all#1 the#2 freewill offerings#3 you give to#4 the#3 LORD.
+g 0 = in#0 addition to
+g 1 = Sabbaths
+g 7 = your#1 vow offerings
+g 10 = the#2 freewill offerings
+g 12 = you give
+g 13 = to#4 the LORD
+g 2 = the#1 LORD’s
+g 3 = and#0 in addition to
+g 4 = your#0 gifts
+g 5 = to#2
+g 6 = all#0
+g 8 = and#1 to
+g 9 = all#1
+s 11 = The English relative marker is implicit before “you give.”
+t These offerings are = BSB supplies the opening subject and verb.
+t the#0 offerings for = BSB explains how the offerings relate to the Sabbaths.
+
+@ 23:39
+HE: אַ֡ךְ בַּחֲמִשָּׁה֩ עָשָׂ֨ר י֜וֹם לַחֹ֣דֶשׁ הַשְּׁבִיעִ֗י בְּאָסְפְּכֶם֙ אֶת־תְּבוּאַ֣ת הָאָ֔רֶץ תָּחֹ֥גּוּ אֶת־חַג־יְהוָ֖ה שִׁבְעַ֣ת יָמִ֑ים בַּיּ֤וֹם הָֽרִאשׁוֹן֙ שַׁבָּת֔וֹן וּבַיּ֥וֹם הַשְּׁמִינִ֖י שַׁבָּתֽוֹן׃
+TOK: 0:אַ֡ךְ 1:בַּחֲמִשָּׁה֩ 2:עָשָׂ֨ר 3:י֜וֹם 4:לַחֹ֣דֶשׁ 5:הַשְּׁבִיעִ֗י 6:בְּאָסְפְּכֶם֙ 7:אֶת־ 8:תְּבוּאַ֣ת 9:הָאָ֔רֶץ 10:תָּחֹ֥גּוּ 11:אֶת־ 12:חַג־ 13:יְהוָ֖ה 14:שִׁבְעַ֣ת 15:יָמִ֑ים 16:בַּיּ֤וֹם 17:הָֽרִאשׁוֹן֙ 18:שַׁבָּת֔וֹן 19:וּבַיּ֥וֹם 20:הַשְּׁמִינִ֖י 21:שַׁבָּתֽוֹן׃
+EN: On the#0 fifteenth day#0 of#0 the#1 seventh month, after you#0 have gathered the#2 produce of#1 the#3 land, you#1 are to#0 celebrate a feast to#1 the#4 LORD for seven days. There shall be complete rest on#0 the#5 first day#1 and also on#1 the#6 eighth day#2.
+g 1 2 = On the fifteenth
+g 3 = day#0
+g 6 = after you have gathered
+g 8 = the#2 produce
+g 9 = of#1 the land
+g 10 = you#1 are to celebrate
+g 12 = a feast
+g 13 = to#1 the LORD
+g 14 = for seven
+g 15 = days
+g 16 = on#0 + day#1
+g 17 = the#5 first
+g 20 = the#6 eighth
+g 4 = of#0 the + month
+g 5 = seventh
+g 18 = complete rest
+g 19 = and also on + day#2
+s 0 = The emphasis particle has no distinct BSB wording.
+s 7 11 = The object markers have no English counterpart.
+s 21 = BSB shares the complete rest wording from the earlier clause.
+t There shall be = BSB supplies the verb for the observance.
+
+@ 23:40
+HE: וּלְקַחְתֶּ֨ם לָכֶ֜ם בַּיּ֣וֹם הָרִאשׁ֗וֹן פְּרִ֨י עֵ֤ץ הָדָר֙ כַּפֹּ֣ת תְּמָרִ֔ים וַעֲנַ֥ף עֵץ־עָבֹ֖ת וְעַרְבֵי־נָ֑חַל וּשְׂמַחְתֶּ֗ם לִפְנֵ֛י יְהוָ֥ה אֱלֹהֵיכֶ֖ם שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וּלְקַחְתֶּ֨ם 1:לָכֶ֜ם 2:בַּיּ֣וֹם 3:הָרִאשׁ֗וֹן 4:פְּרִ֨י 5:עֵ֤ץ 6:הָדָר֙ 7:כַּפֹּ֣ת 8:תְּמָרִ֔ים 9:וַעֲנַ֥ף 10:עֵץ־ 11:עָבֹ֖ת 12:וְעַרְבֵי־ 13:נָ֑חַל 14:וּשְׂמַחְתֶּ֗ם 15:לִפְנֵ֛י 16:יְהוָ֥ה 17:אֱלֹהֵיכֶ֖ם 18:שִׁבְעַ֥ת 19:יָמִֽים׃
+EN: On the#0 first day you#0 are#0 to#0 gather the#1 fruit of#0 majestic trees#0, the#2 branches of#1 palm trees#1, and#0 the#3 boughs of#2 leafy trees#2 and#1 of#3 willows of#4 the#4 brook. And you#1 are#1 to#1 rejoice before the#5 LORD your God for seven days.
+g 0 = you#0 are to gather
+g 2 = On + day
+g 3 = the#0 first
+g 4 = the#1 fruit
+g 7 = the#2 branches
+g 8 = of#1 palm trees
+g 9 = and#0 the boughs
+g 12 = and#1 of willows
+g 13 = of#4 the brook
+g 14 = And you are to rejoice
+g 15 = before
+g 16 = the#5 LORD
+g 17 = your God
+g 18 = for seven
+g 19 = days
+g 5 = of#0 + trees#0
+g 6 = majestic
+g 10 = of#2 + trees#2
+g 11 = leafy
+s 1 = The benefactive is implicit in the gathering instruction.
+
+@ 23:41
+HE: וְחַגֹּתֶ֤ם אֹתוֹ֙ חַ֣ג לַֽיהוָ֔ה שִׁבְעַ֥ת יָמִ֖ים בַּשָּׁנָ֑ה חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בַּחֹ֥דֶשׁ הַשְּׁבִיעִ֖י תָּחֹ֥גּוּ אֹתֽוֹ׃
+TOK: 0:וְחַגֹּתֶ֤ם 1:אֹתוֹ֙ 2:חַ֣ג 3:לַֽיהוָ֔ה 4:שִׁבְעַ֥ת 5:יָמִ֖ים 6:בַּשָּׁנָ֑ה 7:חֻקַּ֤ת 8:עוֹלָם֙ 9:לְדֹרֹ֣תֵיכֶ֔ם 10:בַּחֹ֥דֶשׁ 11:הַשְּׁבִיעִ֖י 12:תָּחֹ֥גּוּ 13:אֹתֽוֹ׃
+EN: You are#0 to#0 celebrate#0 this as a#0 feast to#1 the#0 LORD for#0 seven days each year. This is a#1 permanent statute for#1 the#1 generations to#2 come; you are#1 to#3 celebrate#1 it in the#2 seventh month.
+g 0 = You are to celebrate
+g 1 = this
+g 2 = as a feast
+g 3 = to#1 the LORD
+g 4 = for#0 seven
+g 5 = days
+g 6 = each year
+g 9 = for#1 the generations to come
+g 10 = in + month
+g 11 = the#2 seventh
+g 12 = you are to celebrate
+g 13 = it
+g 7 = a#1 + statute
+g 8 = permanent
+t This is = BSB supplies the subject and copula for the statute.
+
+@ 23:42
+HE: בַּסֻּכֹּ֥ת תֵּשְׁב֖וּ שִׁבְעַ֣ת יָמִ֑ים כָּל־הָֽאֶזְרָח֙ בְּיִשְׂרָאֵ֔ל יֵשְׁב֖וּ בַּסֻּכֹּֽת׃
+TOK: 0:בַּסֻּכֹּ֥ת 1:תֵּשְׁב֖וּ 2:שִׁבְעַ֣ת 3:יָמִ֑ים 4:כָּל־ 5:הָֽאֶזְרָח֙ 6:בְּיִשְׂרָאֵ֔ל 7:יֵשְׁב֖וּ 8:בַּסֻּכֹּֽת׃
+EN: You are to dwell#0 in#0 booths#0 for seven days. All the native-born of Israel must dwell#1 in#1 booths#1,
+g 0 = in#0 booths
+g 1 = You are to dwell
+g 2 = for seven
+g 3 = days
+g 4 = All
+g 5 = the native-born
+g 6 = of Israel
+g 7 = must dwell
+g 8 = in#1 booths
+
+@ 23:43
+HE: לְמַעַן֮ יֵדְע֣וּ דֹרֹֽתֵיכֶם֒ כִּ֣י בַסֻּכּ֗וֹת הוֹשַׁ֙בְתִּי֙ אֶת־בְּנֵ֣י יִשְׂרָאֵ֔ל בְּהוֹצִיאִ֥י אוֹתָ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:לְמַעַן֮ 1:יֵדְע֣וּ 2:דֹרֹֽתֵיכֶם֒ 3:כִּ֣י 4:בַסֻּכּ֗וֹת 5:הוֹשַׁ֙בְתִּי֙ 6:אֶת־ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֔ל 9:בְּהוֹצִיאִ֥י 10:אוֹתָ֖ם 11:מֵאֶ֣רֶץ 12:מִצְרָ֑יִם 13:אֲנִ֖י 14:יְהוָ֥ה 15:אֱלֹהֵיכֶֽם׃
+EN: so that#0 your#0 descendants may know that#1 I#0 made the#0 Israelites dwell in booths when I#1 brought them out of#0 the#1 land of#1 Egypt. I#2 am the#2 LORD your#1 God.’”
+g 0 = so that
+g 1 = may know
+g 2 = your#0 descendants
+g 3 = that#1
+g 4 = in booths
+g 11 = of#0 the land
+g 12 = of#1 Egypt
+g 13 = I#2
+g 14 = the#2 LORD
+g 15 = your#1 God
+g 5 = I#0 made + dwell
+g 7 8 = the#0 Israelites
+g 9 = when I brought + out
+g 10 = them
+s 6 = The object marker has no English counterpart.
+t am = BSB supplies a copula in the divine identification.
+
+@ 23:44
+HE: וַיְדַבֵּ֣ר מֹשֶׁ֔ה אֶת־מֹעֲדֵ֖י יְהוָ֑ה אֶל־בְּנֵ֖י יִשְׂרָאֵֽל׃
+TOK: 0:וַיְדַבֵּ֣ר 1:מֹשֶׁ֔ה 2:אֶת־ 3:מֹעֲדֵ֖י 4:יְהוָ֑ה 5:אֶל־ 6:בְּנֵ֖י 7:יִשְׂרָאֵֽל׃
+EN: So Moses announced to the#0 Israelites the#1 appointed feasts of the#2 LORD.
+g 0 = So + announced
+g 1 = Moses
+g 4 = of the LORD
+g 5 = to
+g 3 = the#1 appointed feasts
+g 6 7 = the#0 Israelites
+s 2 = The object marker has no English counterpart.

@@ -1,0 +1,664 @@
+# Old Testament BSB review: Ezra 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וְאֵ֛לֶּה רָאשֵׁ֥י אֲבֹתֵיהֶ֖ם וְהִתְיַחְשָׂ֑ם הָעֹלִ֣ים עִמִּ֗י בְּמַלְכ֛וּת אַרְתַּחְשַׁ֥סְתְּא הַמֶּ֖לֶךְ מִבָּבֶֽל׃
+TOK: 0:וְאֵ֛לֶּה 1:רָאשֵׁ֥י 2:אֲבֹתֵיהֶ֖ם 3:וְהִתְיַחְשָׂ֑ם 4:הָעֹלִ֣ים 5:עִמִּ֗י 6:בְּמַלְכ֛וּת 7:אַרְתַּחְשַׁ֥סְתְּא 8:הַמֶּ֖לֶךְ 9:מִבָּבֶֽל׃
+EN: These are the#0 family heads and genealogical records of#0 those who returned with me from Babylon during the#1 reign of#1 King Artaxerxes:
+g 0 = These
+g 1 = heads
+g 2 = the#0 family
+g 3 = and genealogical records
+g 4 = of#0 those who returned
+g 5 = with me
+g 6 = during the reign
+g 7 = Artaxerxes
+g 8 = of#1 King
+g 9 = from Babylon
+t are = supplied copula before the genealogy
+
+@ 8:2
+HE: מִבְּנֵ֤י פִֽינְחָס֙ גֵּֽרְשֹׁ֔ם מִבְּנֵ֥י אִיתָמָ֖ר דָּנִיֵּ֑אל מִבְּנֵ֥י דָוִ֖יד חַטּֽוּשׁ׃
+TOK: 0:מִבְּנֵ֤י 1:פִֽינְחָס֙ 2:גֵּֽרְשֹׁ֔ם 3:מִבְּנֵ֥י 4:אִיתָמָ֖ר 5:דָּנִיֵּ֑אל 6:מִבְּנֵ֥י 7:דָוִ֖יד 8:חַטּֽוּשׁ׃
+EN: from#0 the#0 descendants#0 of#0 Phinehas, Gershom;   from#1 the#1 descendants#1 of#1 Ithamar, Daniel;
+g 0 = from#0 the descendants
+g 1 = of#0 Phinehas
+g 2 = Gershom
+g 3 = from#1 the descendants
+g 4 = of#1 Ithamar
+g 5 = Daniel
+s 6 7 8 = the David and Hattush genealogy is printed at the beginning of BSB 8:3
+
+@ 8:3
+HE: מִבְּנֵ֣י שְׁכַנְיָ֔ה מִבְּנֵ֥י פַרְעֹ֖שׁ זְכַרְיָ֑ה וְעִמּ֛וֹ הִתְיַחֵ֥שׂ לִזְכָרִ֖ים מֵאָ֥ה וַחֲמִשִּֽׁים׃
+TOK: 0:מִבְּנֵ֣י 1:שְׁכַנְיָ֔ה 2:מִבְּנֵ֥י 3:פַרְעֹ֖שׁ 4:זְכַרְיָ֑ה 5:וְעִמּ֛וֹ 6:הִתְיַחֵ֥שׂ 7:לִזְכָרִ֖ים 8:מֵאָ֥ה 9:וַחֲמִשִּֽׁים׃
+EN: from#0 the#0 descendants#0 of#0 David, Hattush of#1 the#1 descendants#1 of#2 Shecaniah;   from#1 the#2 descendants#2 of#3 Parosh, Zechariah, and with him were registered 150 men;
+g 1 = of#2 Shecaniah
+g 2 = from#1 the descendants
+g 3 = of#3 Parosh
+g 4 = Zechariah
+g 5 = and with him
+g 6 = registered
+g 7 = men
+g 0 = of#1 the descendants
+g 8 9 = 150
+t from#0 the descendants of David, Hattush = the opening genealogy comes from Hebrew 8:2
+t were = supplied auxiliary before registered
+
+@ 8:4
+HE: מִבְּנֵי֙ פַּחַ֣ת מוֹאָ֔ב אֶלְיְהֽוֹעֵינַ֖י בֶּן־זְרַֽחְיָ֑ה וְעִמּ֖וֹ מָאתַ֥יִם הַזְּכָרִֽים׃
+TOK: 0:מִבְּנֵי֙ 1:פַּחַ֣ת 2:מוֹאָ֔ב 3:אֶלְיְהֽוֹעֵינַ֖י 4:בֶּן־ 5:זְרַֽחְיָ֑ה 6:וְעִמּ֖וֹ 7:מָאתַ֥יִם 8:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Pahath-Moab, Eliehoenai son of#1 Zerahiah, and with him 200 men;
+g 0 = from the descendants
+g 1 2 = of#0 Pahath-Moab
+g 3 = Eliehoenai
+g 4 = son
+g 5 = of#1 Zerahiah
+g 6 = and with him
+g 7 = 200
+g 8 = men
+
+@ 8:5
+HE: מִבְּנֵ֥י שְׁכַנְיָ֖ה בֶּן־יַחֲזִיאֵ֑ל וְעִמּ֕וֹ שְׁלֹ֥שׁ מֵא֖וֹת הַזְּכָרִֽים׃
+TOK: 0:מִבְּנֵ֥י 1:שְׁכַנְיָ֖ה 2:בֶּן־ 3:יַחֲזִיאֵ֑ל 4:וְעִמּ֕וֹ 5:שְׁלֹ֥שׁ 6:מֵא֖וֹת 7:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Zattu, Shecaniah son of#1 Jahaziel, and with him 300 men;
+g 1 = Shecaniah
+g 2 = son
+g 3 = of#1 Jahaziel
+g 4 = and with him
+g 5 6 = 300
+g 7 = men
+s 0 = variant place ezra-8-5: the family phrase is protected next to the Zattu addition
+t from the descendants of Zattu = variant place ezra-8-5: BSB follows some Greek manuscripts and compares 1 Esdras
+
+@ 8:6
+HE: וּמִבְּנֵ֣י עָדִ֔ין עֶ֖בֶד בֶּן־יוֹנָתָ֑ן וְעִמּ֖וֹ חֲמִשִּׁ֥ים הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֣י 1:עָדִ֔ין 2:עֶ֖בֶד 3:בֶּן־ 4:יוֹנָתָ֑ן 5:וְעִמּ֖וֹ 6:חֲמִשִּׁ֥ים 7:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Adin, Ebed son of#1 Jonathan, and with him 50 men;
+g 0 = from the descendants
+g 1 = of#0 Adin
+g 2 = Ebed
+g 3 = son
+g 4 = of#1 Jonathan
+g 5 = and with him
+g 6 = 50
+g 7 = men
+
+@ 8:7
+HE: וּמִבְּנֵ֣י עֵילָ֔ם יְשַֽׁעְיָ֖ה בֶּן־עֲתַלְיָ֑ה וְעִמּ֖וֹ שִׁבְעִ֥ים הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֣י 1:עֵילָ֔ם 2:יְשַֽׁעְיָ֖ה 3:בֶּן־ 4:עֲתַלְיָ֑ה 5:וְעִמּ֖וֹ 6:שִׁבְעִ֥ים 7:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Elam, Jeshaiah son of#1 Athaliah, and with him 70 men;
+g 0 = from the descendants
+g 1 = of#0 Elam
+g 2 = Jeshaiah
+g 3 = son
+g 4 = of#1 Athaliah
+g 5 = and with him
+g 6 = 70
+g 7 = men
+
+@ 8:8
+HE: וּמִבְּנֵ֣י שְׁפַטְיָ֔ה זְבַדְיָ֖ה בֶּן־מִֽיכָאֵ֑ל וְעִמּ֖וֹ שְׁמֹנִ֥ים הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֣י 1:שְׁפַטְיָ֔ה 2:זְבַדְיָ֖ה 3:בֶּן־ 4:מִֽיכָאֵ֑ל 5:וְעִמּ֖וֹ 6:שְׁמֹנִ֥ים 7:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Shephatiah, Zebadiah son of#1 Michael, and with him 80 men;
+g 0 = from the descendants
+g 1 = of#0 Shephatiah
+g 2 = Zebadiah
+g 3 = son
+g 4 = of#1 Michael
+g 5 = and with him
+g 6 = 80
+g 7 = men
+
+@ 8:9
+HE: מִבְּנֵ֣י יוֹאָ֔ב עֹבַדְיָ֖ה בֶּן־יְחִיאֵ֑ל וְעִמּ֕וֹ מָאתַ֛יִם וּשְׁמֹנָ֥ה עָשָׂ֖ר הַזְּכָרִֽים׃
+TOK: 0:מִבְּנֵ֣י 1:יוֹאָ֔ב 2:עֹבַדְיָ֖ה 3:בֶּן־ 4:יְחִיאֵ֑ל 5:וְעִמּ֕וֹ 6:מָאתַ֛יִם 7:וּשְׁמֹנָ֥ה 8:עָשָׂ֖ר 9:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Joab, Obadiah son of#1 Jehiel, and with him 218 men;
+g 0 = from the descendants
+g 1 = of#0 Joab
+g 2 = Obadiah
+g 3 = son
+g 4 = of#1 Jehiel
+g 5 = and with him
+g 9 = men
+g 6 7 8 = 218
+
+@ 8:10
+HE: וּמִבְּנֵ֥י שְׁלוֹמִ֖ית בֶּן־יוֹסִפְיָ֑ה וְעִמּ֕וֹ מֵאָ֥ה וְשִׁשִּׁ֖ים הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֥י 1:שְׁלוֹמִ֖ית 2:בֶּן־ 3:יוֹסִפְיָ֑ה 4:וְעִמּ֕וֹ 5:מֵאָ֥ה 6:וְשִׁשִּׁ֖ים 7:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Bani, Shelomith son of#1 Josiphiah, and with him 160 men;
+g 1 = Shelomith
+g 2 = son
+g 3 = of#1 Josiphiah
+g 4 = and with him
+g 7 = men
+g 5 6 = 160
+s 0 = variant place ezra-8-10: the family phrase is protected next to the Bani addition
+t from the descendants of Bani = variant place ezra-8-10: BSB follows some Greek manuscripts and compares 1 Esdras
+
+@ 8:11
+HE: וּמִבְּנֵ֣י בֵבַ֔י זְכַרְיָ֖ה בֶּן־בֵּבָ֑י וְעִמּ֕וֹ עֶשְׂרִ֥ים וּשְׁמֹנָ֖ה הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֣י 1:בֵבַ֔י 2:זְכַרְיָ֖ה 3:בֶּן־ 4:בֵּבָ֑י 5:וְעִמּ֕וֹ 6:עֶשְׂרִ֥ים 7:וּשְׁמֹנָ֖ה 8:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Bebai#0, Zechariah son of#1 Bebai#1, and with him 28 men;
+g 0 = from the descendants
+g 1 = of#0 Bebai
+g 2 = Zechariah
+g 3 = son
+g 4 = of#1 Bebai
+g 5 = and with him
+g 8 = men
+g 6 7 = 28
+
+@ 8:12
+HE: וּמִבְּנֵ֣י עַזְגָּ֔ד יוֹחָנָ֖ן בֶּן־הַקָּטָ֑ן וְעִמּ֕וֹ מֵאָ֥ה וַעֲשָׂרָ֖ה הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֣י 1:עַזְגָּ֔ד 2:יוֹחָנָ֖ן 3:בֶּן־ 4:הַקָּטָ֑ן 5:וְעִמּ֕וֹ 6:מֵאָ֥ה 7:וַעֲשָׂרָ֖ה 8:הַזְּכָרִֽים׃
+EN: from the descendants of#0 Azgad, Johanan son of#1 Hakkatan, and with him 110 men;
+g 0 = from the descendants
+g 1 = of#0 Azgad
+g 2 = Johanan
+g 3 = son
+g 4 = of#1 Hakkatan
+g 5 = and with him
+g 8 = men
+g 6 7 = 110
+
+@ 8:13
+HE: וּמִבְּנֵ֣י אֲדֹנִיקָם֮ אַחֲרֹנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֔ם אֱלִיפֶ֖לֶט יְעִיאֵ֣ל וּֽשְׁמַעְיָ֑ה וְעִמָּהֶ֖ם שִׁשִּׁ֥ים הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֣י 1:אֲדֹנִיקָם֮ 2:אַחֲרֹנִים֒ 3:וְאֵ֣לֶּה 4:שְׁמוֹתָ֔ם 5:אֱלִיפֶ֖לֶט 6:יְעִיאֵ֣ל 7:וּֽשְׁמַעְיָ֑ה 8:וְעִמָּהֶ֖ם 9:שִׁשִּׁ֥ים 10:הַזְּכָרִֽים׃
+EN: from the later descendants of Adonikam, these were their names: Eliphelet, Jeiel, and#0 Shemaiah, and#1 with them 60 men;
+g 1 = of Adonikam
+g 3 = these
+g 4 = their names
+g 5 = Eliphelet
+g 6 = Jeiel
+g 7 = and#0 Shemaiah
+g 8 = and#1 with them
+g 9 = 60
+g 10 = men
+g 0 = from + descendants
+g 2 = the later
+t were = supplied copula before the names
+
+@ 8:14
+HE: וּמִבְּנֵ֥י בִגְוַ֖י עוּתַ֣י וזבוד וְעִמּ֖וֹ שִׁבְעִ֥ים הַזְּכָרִֽים׃
+TOK: 0:וּמִבְּנֵ֥י 1:בִגְוַ֖י 2:עוּתַ֣י 3:וזבוד 4:וְעִמּ֖וֹ 5:שִׁבְעִ֥ים 6:הַזְּכָרִֽים׃
+EN: and#0 from the descendants of Bigvai, both Uthai and#1 Zaccur, and#2 with them 70 men.
+g 0 = and#0 from the descendants
+g 1 = of Bigvai
+g 2 = Uthai
+g 4 = and#2 with them
+g 5 = 70
+g 6 = men
+g 3 = and#1 Zaccur // written Zabbud, read Zaccur
+t both = BSB emphasizes the two names counted
+
+@ 8:15
+HE: וָֽאֶקְבְּצֵ֗ם אֶל־הַנָּהָר֙ הַבָּ֣א אֶֽל־אַהֲוָ֔א וַנַּחֲנֶ֥ה שָׁ֖ם יָמִ֣ים שְׁלֹשָׁ֑ה וָאָבִ֤ינָה בָעָם֙ וּבַכֹּ֣הֲנִ֔ים וּמִבְּנֵ֥י לֵוִ֖י לֹא־מָצָ֥אתִי שָֽׁם׃
+TOK: 0:וָֽאֶקְבְּצֵ֗ם 1:אֶל־ 2:הַנָּהָר֙ 3:הַבָּ֣א 4:אֶֽל־ 5:אַהֲוָ֔א 6:וַנַּחֲנֶ֥ה 7:שָׁ֖ם 8:יָמִ֣ים 9:שְׁלֹשָׁ֑ה 10:וָאָבִ֤ינָה 11:בָעָם֙ 12:וּבַכֹּ֣הֲנִ֔ים 13:וּמִבְּנֵ֥י 14:לֵוִ֖י 15:לֹא־ 16:מָצָ֥אתִי 17:שָֽׁם׃
+EN: Now I#0 assembled these exiles at the#0 canal that flows to Ahava, and#0 we camped there#0 three days. And when I#1 searched among the#1 people and#1 priests, I#2 found no Levites there#1.
+g 0 = Now I assembled
+g 1 = at
+g 2 = the#0 canal
+g 3 = that flows
+g 4 = to
+g 5 = Ahava
+g 6 = and#0 we camped
+g 7 = there#0
+g 8 = days
+g 9 = three
+g 10 = And when I searched
+g 11 = among the people
+g 12 = and#1 priests
+g 15 = no
+g 16 = I#2 found
+g 17 = there#1
+g 13 14 = Levites
+t these exiles = BSB describes the referent of the object suffix
+
+@ 8:16
+HE: וָאֶשְׁלְחָ֡ה לֶאֱלִיעֶ֡זֶר לַאֲרִיאֵ֡ל לִֽ֠שְׁמַעְיָה וּלְאֶלְנָתָ֨ן וּלְיָרִ֜יב וּלְאֶלְנָתָ֧ן וּלְנָתָ֛ן וְלִזְכַרְיָ֥ה וְלִמְשֻׁלָּ֖ם רָאשִׁ֑ים וּלְיוֹיָרִ֥יב וּלְאֶלְנָתָ֖ן מְבִינִֽים׃
+TOK: 0:וָאֶשְׁלְחָ֡ה 1:לֶאֱלִיעֶ֡זֶר 2:לַאֲרִיאֵ֡ל 3:לִֽ֠שְׁמַעְיָה 4:וּלְאֶלְנָתָ֨ן 5:וּלְיָרִ֜יב 6:וּלְאֶלְנָתָ֧ן 7:וּלְנָתָ֛ן 8:וְלִזְכַרְיָ֥ה 9:וְלִמְשֻׁלָּ֖ם 10:רָאשִׁ֑ים 11:וּלְיוֹיָרִ֥יב 12:וּלְאֶלְנָתָ֖ן 13:מְבִינִֽים׃
+EN: Then I summoned the#0 leaders: Eliezer, Ariel, Shemaiah, Elnathan#0, Jarib, Elnathan#1, Nathan, Zechariah, and#0 Meshullam, as#0 well as#1 the#1 teachers Joiarib and#1 Elnathan#2.
+g 0 = Then I summoned
+g 1 = Eliezer
+g 2 = Ariel
+g 3 = Shemaiah
+g 4 = Elnathan#0
+g 5 = Jarib
+g 6 = Elnathan#1
+g 7 = Nathan
+g 8 = Zechariah
+g 9 = and#0 Meshullam
+g 10 = the#0 leaders
+g 12 = and#1 Elnathan
+g 11 = as#0 well as + Joiarib
+g 13 = the#1 teachers
+
+@ 8:17
+HE: ואוצאה אוֹתָם֙ עַל־אִדּ֣וֹ הָרֹ֔אשׁ בְּכָסִפְיָ֖א הַמָּק֑וֹם וָאָשִׂימָה֩ בְּפִיהֶ֨ם דְּבָרִ֜ים לְ֠דַבֵּר אֶל־אִדּ֨וֹ אָחִ֤יו הנתונים בְּכָסִפְיָ֣א הַמָּק֔וֹם לְהָֽבִיא־לָ֥נוּ מְשָׁרְתִ֖ים לְבֵ֥ית אֱלֹהֵֽינוּ׃
+TOK: 0:ואוצאה 1:אוֹתָם֙ 2:עַל־ 3:אִדּ֣וֹ 4:הָרֹ֔אשׁ 5:בְּכָסִפְיָ֖א 6:הַמָּק֑וֹם 7:וָאָשִׂימָה֩ 8:בְּפִיהֶ֨ם 9:דְּבָרִ֜ים 10:לְ֠דַבֵּר 11:אֶל־ 12:אִדּ֨וֹ 13:אָחִ֤יו 14:הנתונים 15:בְּכָסִפְיָ֣א 16:הַמָּק֔וֹם 17:לְהָֽבִיא־ 18:לָ֥נוּ 19:מְשָׁרְתִ֖ים 20:לְבֵ֥ית 21:אֱלֹהֵֽינוּ׃
+EN: And I sent them to#0 Iddo, the#0 leader at#0 Casiphia#0, with a message for#0 him and his kinsmen, the#1 temple servants at#1 Casiphia#1, that they should bring to#1 us ministers for#1 the#2 house of our God.
+g 1 = them
+g 2 = to#0
+g 3 = Iddo
+g 4 = the#0 leader
+g 5 = at#0 Casiphia
+g 11 = for#0
+g 12 = him
+g 15 = at#1 Casiphia
+g 17 = that they should bring
+g 18 = to#1 us
+g 19 = ministers
+g 20 = for#1 the house
+g 21 = of our God
+g 0 = And I sent // read form of the motion verb
+g 7 8 9 10 = with a message // Hebrew idiom of putting words in mouths for speaking
+g 14 = the#1 temple servants // read form of Nethinim
+s 6 16 = BSB shows the named place each time and omits the general place designation
+s 13 = variant place ezra-8-17: the written kinship term is singular
+t and his kinsmen = variant place ezra-8-17: BSB follows the Greek plural
+
+@ 8:18
+HE: וַיָּבִ֨יאּוּ לָ֜נוּ כְּיַד־אֱלֹהֵ֨ינוּ הַטּוֹבָ֤ה עָלֵ֙ינוּ֙ אִ֣ישׁ שֶׂ֔כֶל מִבְּנֵ֣י מַחְלִ֔י בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵ֑ל וְשֵׁרֵֽבְיָ֛ה וּבָנָ֥יו וְאֶחָ֖יו שְׁמֹנָ֥ה עָשָֽׂר׃
+TOK: 0:וַיָּבִ֨יאּוּ 1:לָ֜נוּ 2:כְּיַד־ 3:אֱלֹהֵ֨ינוּ 4:הַטּוֹבָ֤ה 5:עָלֵ֙ינוּ֙ 6:אִ֣ישׁ 7:שֶׂ֔כֶל 8:מִבְּנֵ֣י 9:מַחְלִ֔י 10:בֶּן־ 11:לֵוִ֖י 12:בֶּן־ 13:יִשְׂרָאֵ֑ל 14:וְשֵׁרֵֽבְיָ֛ה 15:וּבָנָ֥יו 16:וְאֶחָ֖יו 17:שְׁמֹנָ֥ה 18:עָשָֽׂר׃
+EN: And since the#0 gracious hand of#0 our God was upon us#0, they brought us#1 Sherebiah—a man of#1 insight from the#1 descendants of#2 Mahli son#0 of#3 Levi, the#2 son#1 of#4 Israel—along with his sons and brothers, 18 men;
+g 1 = us#1
+g 3 = of#0 our God
+g 6 = a man
+g 7 = of#1 insight
+g 8 = from the descendants
+g 9 = of#2 Mahli
+g 10 = son#0
+g 11 = of#3 Levi
+g 12 = the#2 son
+g 13 = of#4 Israel
+g 14 = Sherebiah
+g 15 = along with his sons
+g 16 = and brothers
+g 0 = And + they brought
+g 2 = since + hand
+g 4 = the#0 gracious
+g 5 = upon us
+g 17 18 = 18
+t was = supplied copula before the presence phrase
+t men = BSB makes the census unit explicit
+
+@ 8:19
+HE: וְאֶת־חֲשַׁבְיָ֔ה וְאִתּ֥וֹ יְשַֽׁעְיָ֖ה מִבְּנֵ֣י מְרָרִ֑י אֶחָ֥יו וּבְנֵיהֶ֖ם עֶשְׂרִֽים׃
+TOK: 0:וְאֶת־ 1:חֲשַׁבְיָ֔ה 2:וְאִתּ֥וֹ 3:יְשַֽׁעְיָ֖ה 4:מִבְּנֵ֣י 5:מְרָרִ֑י 6:אֶחָ֥יו 7:וּבְנֵיהֶ֖ם 8:עֶשְׂרִֽים׃
+EN: also Hashabiah, together with Jeshaiah, from the descendants of Merari, and#0 his brothers and#1 their sons, 20 men.
+g 0 = also
+g 1 = Hashabiah
+g 3 = Jeshaiah
+g 4 = from the descendants
+g 5 = of Merari
+g 6 = and#0 his brothers
+g 7 = and#1 their sons
+g 2 = together with // the source uses the comitative preposition here
+g 8 = 20
+t men = BSB makes the census unit explicit
+
+@ 8:20
+HE: וּמִן־הַנְּתִינִ֗ים שֶׁנָּתַ֨ן דָּוִ֤יד וְהַשָּׂרִים֙ לַעֲבֹדַ֣ת הַלְוִיִּ֔ם נְתִינִ֖ים מָאתַ֣יִם וְעֶשְׂרִ֑ים כֻּלָּ֖ם נִקְּב֥וּ בְשֵׁמֽוֹת׃
+TOK: 0:וּמִן־ 1:הַנְּתִינִ֗ים 2:שֶׁנָּתַ֨ן 3:דָּוִ֤יד 4:וְהַשָּׂרִים֙ 5:לַעֲבֹדַ֣ת 6:הַלְוִיִּ֔ם 7:נְתִינִ֖ים 8:מָאתַ֣יִם 9:וְעֶשְׂרִ֑ים 10:כֻּלָּ֖ם 11:נִקְּב֥וּ 12:בְשֵׁמֽוֹת׃
+EN: They also brought 220 of the#0 temple servants, all designated by name. David and the#1 officials had appointed them to assist the#2 Levites.
+g 1 = the#0 temple servants
+g 2 = had appointed
+g 3 = David
+g 4 = and the officials
+g 5 = to assist
+g 6 = the#2 Levites
+g 7 = them
+g 10 = all
+g 11 = designated
+g 12 = by name
+g 0 = also + of
+g 8 9 = 220
+t They = BSB supplies the subject of the transfer
+t brought = BSB restates the transfer from the preceding verses
+
+@ 8:21
+HE: וָאֶקְרָ֨א שָׁ֥ם צוֹם֙ עַל־הַנָּהָ֣ר אַהֲוָ֔א לְהִתְעַנּ֖וֹת לִפְנֵ֣י אֱלֹהֵ֑ינוּ לְבַקֵּ֤שׁ מִמֶּ֙נּוּ֙ דֶּ֣רֶךְ יְשָׁרָ֔ה לָ֥נוּ וּלְטַפֵּ֖נוּ וּלְכָל־רְכוּשֵֽׁנוּ׃
+TOK: 0:וָאֶקְרָ֨א 1:שָׁ֥ם 2:צוֹם֙ 3:עַל־ 4:הַנָּהָ֣ר 5:אַהֲוָ֔א 6:לְהִתְעַנּ֖וֹת 7:לִפְנֵ֣י 8:אֱלֹהֵ֑ינוּ 9:לְבַקֵּ֤שׁ 10:מִמֶּ֙נּוּ֙ 11:דֶּ֣רֶךְ 12:יְשָׁרָ֔ה 13:לָ֥נוּ 14:וּלְטַפֵּ֖נוּ 15:וּלְכָל־ 16:רְכוּשֵֽׁנוּ׃
+EN: And there by the Ahava Canal I proclaimed a#0 fast, so that we might humble ourselves before our#0 God and#0 ask Him for#0 a#1 safe journey for#1 us and#1 our#1 children, with all our#2 possessions.
+g 2 = a#0 fast
+g 4 = Canal
+g 5 = the Ahava
+g 8 = our#0 God
+g 11 = journey
+g 12 = a#1 safe
+g 13 = for#1 us
+g 14 = and#1 our children
+g 15 = with all
+g 16 = our#2 possessions
+g 0 = And + I proclaimed
+g 1 = there
+g 3 = by
+g 6 = so that we might humble ourselves
+g 7 = before
+g 9 = and#0 ask + for#0
+g 10 = Him
+
+@ 8:22
+HE: כִּ֣י בֹ֗שְׁתִּי לִשְׁא֤וֹל מִן־הַמֶּ֙לֶךְ֙ חַ֣יִל וּפָרָשִׁ֔ים לְעָזְרֵ֥נוּ מֵאוֹיֵ֖ב בַּדָּ֑רֶךְ כִּֽי־אָמַ֨רְנוּ לַמֶּ֜לֶךְ לֵאמֹ֗ר יַד־אֱלֹהֵ֤ינוּ עַל־כָּל־מְבַקְשָׁיו֙ לְטוֹבָ֔ה וְעֻזּ֣וֹ וְאַפּ֔וֹ עַ֖ל כָּל־עֹזְבָֽיו׃
+TOK: 0:כִּ֣י 1:בֹ֗שְׁתִּי 2:לִשְׁא֤וֹל 3:מִן־ 4:הַמֶּ֙לֶךְ֙ 5:חַ֣יִל 6:וּפָרָשִׁ֔ים 7:לְעָזְרֵ֥נוּ 8:מֵאוֹיֵ֖ב 9:בַּדָּ֑רֶךְ 10:כִּֽי־ 11:אָמַ֨רְנוּ 12:לַמֶּ֜לֶךְ 13:לֵאמֹ֗ר 14:יַד־ 15:אֱלֹהֵ֤ינוּ 16:עַל־ 17:כָּל־ 18:מְבַקְשָׁיו֙ 19:לְטוֹבָ֔ה 20:וְעֻזּ֣וֹ 21:וְאַפּ֔וֹ 22:עַ֖ל 23:כָּל־ 24:עֹזְבָֽיו׃
+EN: For I was ashamed to#0 ask the#0 king for an escort of#0 soldiers and horsemen to#1 protect us from our#0 enemies on the#1 road, since we had told him, “The hand of#1 our#1 God is#0 gracious to#2 all#0 who#0 seek Him#0, but His great anger is#1 against all#1 who#1 forsake Him#1.”
+g 0 = For
+g 1 = I was ashamed
+g 6 = and horsemen
+g 7 = to#1 protect us
+g 9 = on the road
+g 10 = since
+g 14 = The hand
+g 15 = of#1 our God
+g 16 = to#2
+g 17 = all#0
+g 18 = who#0 seek Him
+g 19 = gracious
+g 23 = all#1
+g 24 = who#1 forsake Him
+g 2 = to#0 ask + for
+s 3 = preposition implicit in the English request
+g 4 = the#0 king
+g 5 = an escort of soldiers
+g 8 = from + enemies
+g 11 = we had told
+g 12 = him
+g 20 = but + great
+g 21 = His + anger
+g 22 = against
+s 13 = speech marker implicit before the quotation
+t our#0 = BSB names whose enemies were on the way
+t is#0 = supplied copula before gracious
+t is#1 = supplied copula before the objects of wrath
+
+@ 8:23
+HE: וַנָּצ֛וּמָה וַנְּבַקְשָׁ֥ה מֵאֱלֹהֵ֖ינוּ עַל־זֹ֑את וַיֵּעָתֵ֖ר לָֽנוּ׃
+TOK: 0:וַנָּצ֛וּמָה 1:וַנְּבַקְשָׁ֥ה 2:מֵאֱלֹהֵ֖ינוּ 3:עַל־ 4:זֹ֑את 5:וַיֵּעָתֵ֖ר 6:לָֽנוּ׃
+EN: So we fasted and#0 petitioned our#0 God about this, and#1 He granted our#1 request.
+g 0 = So we fasted
+g 1 = and#0 petitioned
+g 2 = our#0 God
+g 3 = about
+g 4 = this
+g 5 = and#1 He granted
+g 6 = our#1
+t request = BSB identifies the object of granting
+
+@ 8:24
+HE: וָאַבְדִּ֛ילָה מִשָּׂרֵ֥י הַכֹּהֲנִ֖ים שְׁנֵ֣ים עָשָׂ֑ר לְשֵׁרֵֽבְיָ֣ה חֲשַׁבְיָ֔ה וְעִמָּהֶ֥ם מֵאֲחֵיהֶ֖ם עֲשָׂרָֽה׃
+TOK: 0:וָאַבְדִּ֛ילָה 1:מִשָּׂרֵ֥י 2:הַכֹּהֲנִ֖ים 3:שְׁנֵ֣ים 4:עָשָׂ֑ר 5:לְשֵׁרֵֽבְיָ֣ה 6:חֲשַׁבְיָ֔ה 7:וְעִמָּהֶ֥ם 8:מֵאֲחֵיהֶ֖ם 9:עֲשָׂרָֽה׃
+EN: Then I set apart twelve of#0 the leading priests, together with Sherebiah, Hashabiah, and ten of#1 their brothers,
+g 0 = Then I set apart
+g 1 = of#0 the leading
+g 2 = priests
+g 3 4 = twelve
+g 5 = together with Sherebiah
+g 6 = Hashabiah
+g 7 = and
+g 8 = of#1 their brothers
+g 9 = ten
+
+@ 8:25
+HE: ואשקולה לָהֶ֔ם אֶת־הַכֶּ֥סֶף וְאֶת־הַזָּהָ֖ב וְאֶת־הַכֵּלִ֑ים תְּרוּמַ֣ת בֵּית־אֱלֹהֵ֗ינוּ הַהֵרִ֙ימוּ֙ הַמֶּ֙לֶךְ֙ וְיֹעֲצָ֣יו וְשָׂרָ֔יו וְכָל־יִשְׂרָאֵ֖ל הַנִּמְצָאִֽים׃
+TOK: 0:ואשקולה 1:לָהֶ֔ם 2:אֶת־ 3:הַכֶּ֥סֶף 4:וְאֶת־ 5:הַזָּהָ֖ב 6:וְאֶת־ 7:הַכֵּלִ֑ים 8:תְּרוּמַ֣ת 9:בֵּית־ 10:אֱלֹהֵ֗ינוּ 11:הַהֵרִ֙ימוּ֙ 12:הַמֶּ֙לֶךְ֙ 13:וְיֹעֲצָ֣יו 14:וְשָׂרָ֔יו 15:וְכָל־ 16:יִשְׂרָאֵ֖ל 17:הַנִּמְצָאִֽים׃
+EN: and#0 I weighed out to them the#0 contribution of#0 silver and#1 gold and#2 the#1 articles that the#2 king, his#0 counselors, his#1 leaders, and#3 all the#3 Israelites there had offered for the#4 house of#1 our God.
+g 1 = to them
+g 3 = of#0 silver
+g 4 = and#1
+g 5 = gold
+g 6 = and#2
+g 7 = the#1 articles
+g 8 = the#0 contribution
+g 9 = for the house
+g 10 = of#1 our God
+g 11 = had offered
+g 13 = his#0 counselors
+g 14 = his#1 leaders
+g 15 = and#3 all
+g 16 = the#3 Israelites
+g 17 = there
+g 0 = and#0 I weighed out // follows the read form of the weighing verb
+g 12 = the#2 king
+s 2 = object marker without a separate English word
+t that = BSB expresses the substantivized offering clause as a relative
+
+@ 8:26
+HE: וָאֶשְׁקֲלָ֨ה עַל־יָדָ֜ם כֶּ֗סֶף כִּכָּרִים֙ שֵֽׁשׁ־מֵא֣וֹת וַחֲמִשִׁ֔ים וּכְלֵי־כֶ֥סֶף מֵאָ֖ה לְכִכָּרִ֑ים זָהָ֖ב מֵאָ֥ה כִכָּֽר׃
+TOK: 0:וָאֶשְׁקֲלָ֨ה 1:עַל־ 2:יָדָ֜ם 3:כֶּ֗סֶף 4:כִּכָּרִים֙ 5:שֵֽׁשׁ־ 6:מֵא֣וֹת 7:וַחֲמִשִׁ֔ים 8:וּכְלֵי־ 9:כֶ֥סֶף 10:מֵאָ֖ה 11:לְכִכָּרִ֑ים 12:זָהָ֖ב 13:מֵאָ֥ה 14:כִכָּֽר׃
+EN: I weighed out into their hands 650 talents#0 of#0 silver#0, articles of#1 silver#1 weighing 100#0 talents#1, 100#1 talents#2 of#2 gold,
+g 0 = I weighed out
+g 1 = into
+g 2 = their hands
+g 3 = of#0 silver
+g 4 = talents#0
+g 8 = articles
+g 9 = of#1 silver
+g 10 = 100#0
+g 11 = talents#1
+g 12 = of#2 gold
+g 13 = 100#1
+g 14 = talents#2
+g 5 6 7 = 650
+t weighing = BSB adds an explicit verb for the quantity of silver articles
+
+@ 8:27
+HE: וּכְפֹרֵ֤י זָהָב֙ עֶשְׂרִ֔ים לַאֲדַרְכֹנִ֖ים אָ֑לֶף וּכְלֵ֨י נְחֹ֜שֶׁת מֻצְהָ֤ב טוֹבָה֙ שְׁנַ֔יִם חֲמוּדֹ֖ת כַּזָּהָֽב׃
+TOK: 0:וּכְפֹרֵ֤י 1:זָהָב֙ 2:עֶשְׂרִ֔ים 3:לַאֲדַרְכֹנִ֖ים 4:אָ֑לֶף 5:וּכְלֵ֨י 6:נְחֹ֜שֶׁת 7:מֻצְהָ֤ב 8:טוֹבָה֙ 9:שְׁנַ֔יִם 10:חֲמוּדֹ֖ת 11:כַּזָּהָֽב׃
+EN: 20 gold#0 bowls valued at 1,000 darics, and two articles of fine polished bronze, as#0 precious as#1 gold#1.
+g 0 = bowls
+g 1 = gold#0
+g 2 = 20
+g 4 = 1,000
+g 5 = and + articles
+g 7 = polished
+g 9 = two
+g 3 = at + darics
+g 6 = of + bronze
+g 8 = fine
+g 10 = as#0 precious
+g 11 = as#1 gold
+t valued = BSB supplies the verb for the valuation
+
+@ 8:28
+HE: וָאֹמְרָ֣ה אֲלֵהֶ֗ם אַתֶּ֥ם קֹ֙דֶשׁ֙ לַיהוָ֔ה וְהַכֵּלִ֖ים קֹ֑דֶשׁ וְהַכֶּ֤סֶף וְהַזָּהָב֙ נְדָבָ֔ה לַיהוָ֖ה אֱלֹהֵ֥י אֲבֹתֵיכֶֽם׃
+TOK: 0:וָאֹמְרָ֣ה 1:אֲלֵהֶ֗ם 2:אַתֶּ֥ם 3:קֹ֙דֶשׁ֙ 4:לַיהוָ֔ה 5:וְהַכֵּלִ֖ים 6:קֹ֑דֶשׁ 7:וְהַכֶּ֤סֶף 8:וְהַזָּהָב֙ 9:נְדָבָ֔ה 10:לַיהוָ֖ה 11:אֱלֹהֵ֥י 12:אֲבֹתֵיכֶֽם׃
+EN: Then I told them, “You are#0 holy#0 to#0 the#0 LORD#0, and#0 these articles are#1 holy#1. The silver and#1 gold are#2 a freewill offering to#1 the#1 LORD#1, the#2 God of your fathers.
+g 0 = Then I told
+g 1 = them
+g 2 = You
+g 3 = holy#0
+g 4 = to#0 the LORD
+g 6 = holy#1
+g 7 = The silver
+g 8 = and#1 gold
+g 9 = a freewill offering
+g 10 = to#1 the LORD
+g 11 = the#2 God
+g 12 = of your fathers
+g 5 = and#0 + articles
+t these = BSB supplies a demonstrative for the articles
+t are#0 = supplied copula before the priests' holiness
+t are#1 = supplied copula before the articles' holiness
+t are#2 = supplied copula before the offering description
+
+@ 8:29
+HE: שִׁקְד֣וּ וְשִׁמְר֗וּ עַֽד־תִּשְׁקְל֡וּ לִפְנֵי֩ שָׂרֵ֨י הַכֹּהֲנִ֧ים וְהַלְוִיִּ֛ם וְשָׂרֵֽי־הָאָב֥וֹת לְיִשְׂרָאֵ֖ל בִּירוּשָׁלִָ֑ם הַלִּשְׁכ֖וֹת בֵּ֥ית יְהוָֽה׃
+TOK: 0:שִׁקְד֣וּ 1:וְשִׁמְר֗וּ 2:עַֽד־ 3:תִּשְׁקְל֡וּ 4:לִפְנֵי֩ 5:שָׂרֵ֨י 6:הַכֹּהֲנִ֧ים 7:וְהַלְוִיִּ֛ם 8:וְשָׂרֵֽי־ 9:הָאָב֥וֹת 10:לְיִשְׂרָאֵ֖ל 11:בִּירוּשָׁלִָ֑ם 12:הַלִּשְׁכ֖וֹת 13:בֵּ֥ית 14:יְהוָֽה׃
+EN: Guard them#0 carefully until you weigh them#1 out in#0 the#0 chambers of#0 the#1 house of#1 the#2 LORD in#1 Jerusalem before the#3 leading priests, Levites, and heads of#2 the#4 Israelite families.”
+g 2 = until
+g 4 = before
+g 5 = the#3 leading
+g 6 = priests
+g 7 = Levites
+g 8 = and heads
+g 11 = in#1 Jerusalem
+g 12 = in#0 the chambers
+g 13 = of#0 the house
+g 14 = of#1 the LORD
+g 0 = carefully
+g 1 = Guard
+g 3 = you weigh + out
+g 9 = of#2 the + families
+g 10 = Israelite
+t them#0 = BSB supplies the object of guarding
+t them#1 = BSB supplies the object of weighing
+
+@ 8:30
+HE: וְקִבְּלוּ֙ הַכֹּהֲנִ֣ים וְהַלְוִיִּ֔ם מִשְׁקַ֛ל הַכֶּ֥סֶף וְהַזָּהָ֖ב וְהַכֵּלִ֑ים לְהָבִ֥יא לִירוּשָׁלִַ֖ם לְבֵ֥ית אֱלֹהֵֽינוּ׃
+TOK: 0:וְקִבְּלוּ֙ 1:הַכֹּהֲנִ֣ים 2:וְהַלְוִיִּ֔ם 3:מִשְׁקַ֛ל 4:הַכֶּ֥סֶף 5:וְהַזָּהָ֖ב 6:וְהַכֵּלִ֑ים 7:לְהָבִ֥יא 8:לִירוּשָׁלִַ֖ם 9:לְבֵ֥ית 10:אֱלֹהֵֽינוּ׃
+EN: So the#0 priests and#0 Levites took charge of#0 the#1 silver and#1 gold and#2 sacred articles that had been weighed out to#0 be taken to#1 the#2 house of#1 our God in Jerusalem.
+g 2 = and#0 Levites
+g 3 = that had been weighed out
+g 4 = the#1 silver
+g 5 = and#1 gold
+g 7 = to#0 be taken
+g 8 = in Jerusalem
+g 9 = to#1 the house
+g 10 = of#1 our God
+g 0 = So + took charge of
+g 1 = the#0 priests
+g 6 = and#2 + articles
+t sacred = BSB qualifies the articles from the context
+
+@ 8:31
+HE: וַֽנִּסְּעָ֞ה מִנְּהַ֣ר אַֽהֲוָ֗א בִּשְׁנֵ֤ים עָשָׂר֙ לַחֹ֣דֶשׁ הָרִאשׁ֔וֹן לָלֶ֖כֶת יְרוּשָׁלִָ֑ם וְיַד־אֱלֹהֵ֙ינוּ֙ הָיְתָ֣ה עָלֵ֔ינוּ וַיַּ֨צִּילֵ֔נוּ מִכַּ֥ף אוֹיֵ֛ב וְאוֹרֵ֖ב עַל־הַדָּֽרֶךְ׃
+TOK: 0:וַֽנִּסְּעָ֞ה 1:מִנְּהַ֣ר 2:אַֽהֲוָ֗א 3:בִּשְׁנֵ֤ים 4:עָשָׂר֙ 5:לַחֹ֣דֶשׁ 6:הָרִאשׁ֔וֹן 7:לָלֶ֖כֶת 8:יְרוּשָׁלִָ֑ם 9:וְיַד־ 10:אֱלֹהֵ֙ינוּ֙ 11:הָיְתָ֣ה 12:עָלֵ֔ינוּ 13:וַיַּ֨צִּילֵ֔נוּ 14:מִכַּ֥ף 15:אוֹיֵ֛ב 16:וְאוֹרֵ֖ב 17:עַל־ 18:הַדָּֽרֶךְ׃
+EN: On the#0 twelfth day of#0 the#1 first month we set out from#0 the#2 Ahava Canal to#0 go to#1 Jerusalem, and#0 the#3 hand of#1 our God was upon us#0 to#2 protect us#1 from#1 the#4 hands of#2 the#5 enemies and#1 bandits along the#6 way.
+g 0 = we set out
+g 1 = from#0 + Canal
+g 2 = the#2 Ahava
+g 9 = and#0 the hand
+g 10 = of#1 our God
+g 11 = was
+g 12 = upon us
+g 13 = to#2 protect us
+g 14 = from#1 the hands
+g 15 = of#2 the enemies
+g 16 = and#1 bandits
+g 17 = along
+g 18 = the#6 way
+g 3 4 = On the twelfth
+g 5 = of#0 + month
+g 6 = the#1 first
+g 7 = to#0 go to
+g 8 = Jerusalem
+t day = BSB supplies the unit of the calendar date
+
+@ 8:32
+HE: וַנָּב֖וֹא יְרוּשָׁלִָ֑ם וַנֵּ֥שֶׁב שָׁ֖ם יָמִ֥ים שְׁלֹשָֽׁה׃
+TOK: 0:וַנָּב֖וֹא 1:יְרוּשָׁלִָ֑ם 2:וַנֵּ֥שֶׁב 3:שָׁ֖ם 4:יָמִ֥ים 5:שְׁלֹשָֽׁה׃
+EN: So we arrived at Jerusalem and rested there for three days.
+g 0 = So we arrived
+g 1 = at Jerusalem
+g 2 = and rested
+g 3 = there
+g 4 = days
+g 5 = for three
+
+@ 8:33
+HE: וּבַיּ֣וֹם הָרְבִיעִ֡י נִשְׁקַ֣ל הַכֶּסֶף֩ וְהַזָּהָ֨ב וְהַכֵּלִ֜ים בְּבֵ֣ית אֱלֹהֵ֗ינוּ עַ֠ל יַד־מְרֵמ֤וֹת בֶּן־אֽוּרִיָּה֙ הַכֹּהֵ֔ן וְעִמּ֖וֹ אֶלְעָזָ֣ר בֶּן־פִּֽינְחָ֑ס וְעִמָּהֶ֞ם יוֹזָבָ֧ד בֶּן־יֵשׁ֛וּעַ וְנֽוֹעַדְיָ֥ה בֶן־בִּנּ֖וּי הַלְוִיִּֽם׃
+TOK: 0:וּבַיּ֣וֹם 1:הָרְבִיעִ֡י 2:נִשְׁקַ֣ל 3:הַכֶּסֶף֩ 4:וְהַזָּהָ֨ב 5:וְהַכֵּלִ֜ים 6:בְּבֵ֣ית 7:אֱלֹהֵ֗ינוּ 8:עַ֠ל 9:יַד־ 10:מְרֵמ֤וֹת 11:בֶּן־ 12:אֽוּרִיָּה֙ 13:הַכֹּהֵ֔ן 14:וְעִמּ֖וֹ 15:אֶלְעָזָ֣ר 16:בֶּן־ 17:פִּֽינְחָ֑ס 18:וְעִמָּהֶ֞ם 19:יוֹזָבָ֧ד 20:בֶּן־ 21:יֵשׁ֛וּעַ 22:וְנֽוֹעַדְיָ֥ה 23:בֶן־ 24:בִּנּ֖וּי 25:הַלְוִיִּֽם׃
+EN: On the#0 fourth day, in the#1 house of#0 our God, we weighed out the#2 silver and#0 gold and#1 sacred articles into the#3 hand of#1 Meremoth son#0 of#2 Uriah, the#4 priest. Eleazar son#1 of#3 Phinehas was with#0 him, along with#1 the#5 Levites Jozabad son#2 of#4 Jeshua and#2 Noadiah son#3 of#5 Binnui.
+g 0 = On + day
+g 1 = the#0 fourth
+g 2 = we weighed out
+g 3 = the#2 silver
+g 4 = and#0 gold
+g 6 = in the house
+g 7 = of#0 our God
+g 8 = into
+g 9 = the#3 hand
+g 10 = of#1 Meremoth
+g 11 = son#0
+g 12 = of#2 Uriah
+g 13 = the#4 priest
+g 14 = with#0 him
+g 15 = Eleazar
+g 16 = son#1
+g 17 = of#3 Phinehas
+g 18 = along with
+g 19 = Jozabad
+g 20 = son#2
+g 21 = of#4 Jeshua
+g 22 = and#2 Noadiah
+g 23 = son#3
+g 24 = of#5 Binnui
+g 25 = the#5 Levites
+g 5 = and#1 + articles
+t sacred = BSB qualifies the articles from the context
+t was = supplied copula before the accompanying person
+
+@ 8:34
+HE: בְּמִסְפָּ֥ר בְּמִשְׁקָ֖ל לַכֹּ֑ל וַיִּכָּתֵ֥ב כָּֽל־הַמִּשְׁקָ֖ל בָּעֵ֥ת הַהִֽיא׃
+TOK: 0:בְּמִסְפָּ֥ר 1:בְּמִשְׁקָ֖ל 2:לַכֹּ֑ל 3:וַיִּכָּתֵ֥ב 4:כָּֽל־ 5:הַמִּשְׁקָ֖ל 6:בָּעֵ֥ת 7:הַהִֽיא׃
+EN: Everything was#0 verified by number and#0 weight#0, and#1 the total weight#1 was#1 recorded at that time.
+g 1 = and#0 weight
+g 2 = Everything
+g 3 = and#1 + was#1 recorded
+g 4 = the total
+g 5 = weight#1
+g 6 = at + time
+g 7 = that
+g 0 = by number
+t was#0 verified = BSB supplies the verb and auxiliary for the verification clause
+
+@ 8:35
+HE: הַ֠בָּאִים מֵֽהַשְּׁבִ֨י בְנֵֽי־הַגּוֹלָ֜ה הִקְרִ֥יבוּ עֹל֣וֹת׀ לֵאלֹהֵ֣י יִשְׂרָאֵ֗ל פָּרִ֨ים שְׁנֵים־עָשָׂ֤ר עַל־כָּל־יִשְׂרָאֵל֙ אֵילִ֣ים׀ תִּשְׁעִ֣ים וְשִׁשָּׁ֗ה כְּבָשִׂים֙ שִׁבְעִ֣ים וְשִׁבְעָ֔ה צְפִירֵ֥י חַטָּ֖את שְׁנֵ֣ים עָשָׂ֑ר הַכֹּ֖ל עוֹלָ֥ה לַיהוָֽה׃
+TOK: 0:הַ֠בָּאִים 1:מֵֽהַשְּׁבִ֨י 2:בְנֵֽי־ 3:הַגּוֹלָ֜ה 4:הִקְרִ֥יבוּ 5:עֹל֣וֹת׀ 6:לֵאלֹהֵ֣י 7:יִשְׂרָאֵ֗ל 8:פָּרִ֨ים 9:שְׁנֵים־ 10:עָשָׂ֤ר 11:עַל־ 12:כָּל־ 13:יִשְׂרָאֵל֙ 14:אֵילִ֣ים׀ 15:תִּשְׁעִ֣ים 16:וְשִׁשָּׁ֗ה 17:כְּבָשִׂים֙ 18:שִׁבְעִ֣ים 19:וְשִׁבְעָ֔ה 20:צְפִירֵ֥י 21:חַטָּ֖את 22:שְׁנֵ֣ים 23:עָשָׂ֑ר 24:הַכֹּ֖ל 25:עוֹלָ֥ה 26:לַיהוָֽה׃
+EN: Then the#0 exiles who had returned from captivity sacrificed burnt#0 offerings to#0 the#1 God of#0 Israel#0: 12#0 bulls for all Israel#1, 96 rams, 77 lambs, and a#0 sin offering#0 of#1 12#1 male goats. All this was a#1 burnt#1 offering#1 to#1 the#2 LORD.
+g 0 = who had returned
+g 1 = from captivity
+g 5 = burnt#0 offerings
+g 6 = to#0 the God
+g 7 = of#0 Israel
+g 8 = bulls
+g 9 10 = 12#0
+g 11 = for
+g 12 = all
+g 13 = Israel#1
+g 14 = rams
+g 17 = lambs
+g 20 = male goats
+g 22 23 = of#1 12
+g 24 = All
+g 25 = a#1 burnt offering
+g 26 = to#1 the LORD
+g 2 3 = the#0 exiles
+g 4 = Then + sacrificed
+g 15 16 = 96
+g 18 19 = 77
+g 21 = a#0 sin offering
+t and = BSB supplies the final conjunction in the sacrifices list
+t this was = BSB supplies a demonstrative and copula in the conclusion
+
+@ 8:36
+HE: וַֽיִּתְּנ֣וּ׀ אֶת־דָּתֵ֣י הַמֶּ֗לֶךְ לַאֲחַשְׁדַּרְפְּנֵי֙ הַמֶּ֔לֶךְ וּפַחֲו֖וֹת עֵ֣בֶר הַנָּהָ֑ר וְנִשְּׂא֥וּ אֶת־הָעָ֖ם וְאֶת־בֵּֽית־הָאֱלֹהִֽים׃
+TOK: 0:וַֽיִּתְּנ֣וּ׀ 1:אֶת־ 2:דָּתֵ֣י 3:הַמֶּ֗לֶךְ 4:לַאֲחַשְׁדַּרְפְּנֵי֙ 5:הַמֶּ֔לֶךְ 6:וּפַחֲו֖וֹת 7:עֵ֣בֶר 8:הַנָּהָ֑ר 9:וְנִשְּׂא֥וּ 10:אֶת־ 11:הָעָ֖ם 12:וְאֶת־ 13:בֵּֽית־ 14:הָאֱלֹהִֽים׃
+EN: They also delivered the#0 king’s edicts to#0 the#1 royal satraps and#0 governors of#0 the#2 region west of#1 the#3 Euphrates, who proceeded to#1 assist the#4 people and#1 the#5 house of#2 God.
+g 0 = They also delivered
+g 2 = edicts
+g 3 = the#0 king’s
+g 4 = to#0 + satraps
+g 5 = the#1 royal
+g 6 = and#0 governors
+g 7 = of#0 the region west
+g 8 = of#1 the Euphrates
+g 9 = who proceeded to assist
+g 11 = the#4 people
+g 12 = and#1
+g 13 = the#5 house
+g 14 = of#2 God
+s 1 10 = object markers without separate English words

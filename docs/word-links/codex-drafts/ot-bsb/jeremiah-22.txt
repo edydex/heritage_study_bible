@@ -1,0 +1,643 @@
+# Old Testament BSB review: Jeremiah 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: כֹּ֚ה אָמַ֣ר יְהוָ֔ה רֵ֖ד בֵּֽית־מֶ֣לֶךְ יְהוּדָ֑ה וְדִבַּרְתָּ֣ שָׁ֔ם אֶת־הַדָּבָ֖ר הַזֶּֽה׃
+TOK: 0:כֹּ֚ה 1:אָמַ֣ר 2:יְהוָ֔ה 3:רֵ֖ד 4:בֵּֽית־ 5:מֶ֣לֶךְ 6:יְהוּדָ֑ה 7:וְדִבַּרְתָּ֣ 8:שָׁ֔ם 9:אֶת־ 10:הַדָּבָ֖ר 11:הַזֶּֽה׃
+EN: This is what the#0 LORD says: “Go down to the#1 palace of#0 the#2 king of#1 Judah and proclaim this message there,
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 5 = of#0 the king
+g 6 = of#1 Judah
+g 7 = and proclaim
+g 8 = there
+g 10 = message
+g 11 = this
+g 3 = Go down to
+g 4 = the#1 palace
+s 9 = direct-object marker before the message
+
+@ 22:2
+HE: וְאָֽמַרְתָּ֙ שְׁמַ֣ע דְּבַר־יְהוָ֔ה מֶ֣לֶךְ יְהוּדָ֔ה הַיֹּשֵׁ֖ב עַל־כִּסֵּ֣א דָוִ֑ד אַתָּ֤ה וַעֲבָדֶ֙יךָ֙ וְעַמְּךָ֔ הַבָּאִ֖ים בַּשְּׁעָרִ֥ים הָאֵֽלֶּה׃
+TOK: 0:וְאָֽמַרְתָּ֙ 1:שְׁמַ֣ע 2:דְּבַר־ 3:יְהוָ֔ה 4:מֶ֣לֶךְ 5:יְהוּדָ֔ה 6:הַיֹּשֵׁ֖ב 7:עַל־ 8:כִּסֵּ֣א 9:דָוִ֑ד 10:אַתָּ֤ה 11:וַעֲבָדֶ֙יךָ֙ 12:וְעַמְּךָ֔ 13:הַבָּאִ֖ים 14:בַּשְּׁעָרִ֥ים 15:הָאֵֽלֶּה׃
+EN: saying, ‘Hear the#0 word of#0 the#1 LORD, O king of#1 Judah, who#0 sits on the#2 throne of#2 David—you and#0 your#0 officials and#1 your#1 people who#1 enter these gates.
+g 0 = saying
+g 1 = Hear
+g 2 = the#0 word
+g 3 = of#0 the LORD
+g 5 = of#1 Judah
+g 6 = who#0 sits
+g 7 = on
+g 8 = the#2 throne
+g 9 = of#2 David
+g 10 = you
+g 11 = and#0 your officials
+g 12 = and#1 your people
+g 13 = who#1 enter
+g 14 = gates
+g 15 = these
+g 4 = king
+t O = English vocative before the king
+
+@ 22:3
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה עֲשׂ֤וּ מִשְׁפָּט֙ וּצְדָקָ֔ה וְהַצִּ֥ילוּ גָז֖וּל מִיַּ֣ד עָשׁ֑וֹק וְגֵר֩ יָת֨וֹם וְאַלְמָנָ֤ה אַל־תֹּנוּ֙ אַל־תַּחְמֹ֔סוּ וְדָ֣ם נָקִ֔י אַֽל־תִּשְׁפְּכ֖וּ בַּמָּק֥וֹם הַזֶּֽה׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:עֲשׂ֤וּ 4:מִשְׁפָּט֙ 5:וּצְדָקָ֔ה 6:וְהַצִּ֥ילוּ 7:גָז֖וּל 8:מִיַּ֣ד 9:עָשׁ֑וֹק 10:וְגֵר֩ 11:יָת֨וֹם 12:וְאַלְמָנָ֤ה 13:אַל־ 14:תֹּנוּ֙ 15:אַל־ 16:תַּחְמֹ֔סוּ 17:וְדָ֣ם 18:נָקִ֔י 19:אַֽל־ 20:תִּשְׁפְּכ֖וּ 21:בַּמָּק֥וֹם 22:הַזֶּֽה׃
+EN: This is what the#0 LORD says: Administer justice and righteousness. Rescue the#1 victim of#0 robbery from the#2 hand of#1 his oppressor. Do#0 no wrong or#0 violence to the#3 foreigner, the#4 fatherless, or#1 the#5 widow. Do#1 not shed innocent blood in this place.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = Administer
+g 4 = justice
+g 5 = and righteousness
+g 6 = Rescue
+g 7 = the#1 victim of robbery
+g 8 = from the hand
+g 10 = to the foreigner
+g 11 = the#4 fatherless
+g 12 = or#1 the widow
+g 13 = Do#0 no
+g 14 = wrong
+g 17 = blood
+g 18 = innocent
+g 19 = Do#1 not
+g 20 = shed
+g 21 = in + place
+g 22 = this
+g 9 = of#1 + oppressor
+g 15 = or#0
+g 16 = violence
+t his = possessive supplied for the victim's oppressor
+
+@ 22:4
+HE: כִּ֤י אִם־עָשׂוֹ֙ תַּֽעֲשׂ֔וּ אֶת־הַדָּבָ֖ר הַזֶּ֑ה וּבָ֣אוּ בְשַׁעֲרֵ֣י הַבַּ֣יִת הַזֶּ֡ה מְלָכִים֩ יֹשְׁבִ֨ים לְדָוִ֜ד עַל־כִּסְא֗וֹ רֹֽכְבִים֙ בָּרֶ֣כֶב וּבַסּוּסִ֔ים ה֥וּא ועבדו וְעַמּֽוֹ׃
+TOK: 0:כִּ֤י 1:אִם־ 2:עָשׂוֹ֙ 3:תַּֽעֲשׂ֔וּ 4:אֶת־ 5:הַדָּבָ֖ר 6:הַזֶּ֑ה 7:וּבָ֣אוּ 8:בְשַׁעֲרֵ֣י 9:הַבַּ֣יִת 10:הַזֶּ֡ה 11:מְלָכִים֩ 12:יֹשְׁבִ֨ים 13:לְדָוִ֜ד 14:עַל־ 15:כִּסְא֗וֹ 16:רֹֽכְבִים֙ 17:בָּרֶ֣כֶב 18:וּבַסּוּסִ֔ים 19:ה֥וּא 20:ועבדו 21:וְעַמּֽוֹ׃
+EN: For if you will#0 indeed carry out these commands, then kings who sit on#0 David’s throne will#1 enter through the gates of this palace riding on#1 chariots and#0 horses—they and#1 their#0 officials and#2 their#1 people.
+g 0 = For
+g 1 = if
+g 2 3 = you will indeed carry out
+g 5 = commands
+g 6 = these
+g 7 = then + will#1 enter
+g 8 = through the gates
+g 11 = kings
+g 12 = who sit
+g 13 = David’s
+g 14 = on#0
+g 15 = throne
+g 16 = riding
+g 17 = on#1 chariots
+g 18 = and#0 horses
+g 19 = they
+g 20 = and#1 their officials
+g 21 = and#2 their people
+g 9 = of + palace
+g 10 = this
+s 4 = direct-object marker before these commands
+
+@ 22:5
+HE: וְאִם֙ לֹ֣א תִשְׁמְע֔וּ אֶת־הַדְּבָרִ֖ים הָאֵ֑לֶּה בִּ֤י נִשְׁבַּ֙עְתִּי֙ נְאֻם־יְהוָ֔ה כִּי־לְחָרְבָּ֥ה יִֽהְיֶ֖ה הַבַּ֥יִת הַזֶּֽה׃
+TOK: 0:וְאִם֙ 1:לֹ֣א 2:תִשְׁמְע֔וּ 3:אֶת־ 4:הַדְּבָרִ֖ים 5:הָאֵ֑לֶּה 6:בִּ֤י 7:נִשְׁבַּ֙עְתִּי֙ 8:נְאֻם־ 9:יְהוָ֔ה 10:כִּי־ 11:לְחָרְבָּ֥ה 12:יִֽהְיֶ֖ה 13:הַבַּ֥יִת 14:הַזֶּֽה׃
+EN: But if you do not obey these words, then I swear by Myself, declares the LORD, that this house will become a pile of rubble.’”
+g 0 = But if
+g 4 = words
+g 5 = these
+g 6 = by Myself
+g 8 = declares
+g 9 = the LORD
+g 10 = that
+g 11 = a pile of rubble
+g 12 = will become
+g 13 = house
+g 14 = this
+g 1 = not
+g 2 = you do + obey
+g 7 = I swear
+s 3 = direct-object marker before these words
+t then = English transition supplied for the oath clause
+
+@ 22:6
+HE: כִּֽי־כֹ֣ה׀ אָמַ֣ר יְהוָ֗ה עַל־בֵּית֙ מֶ֣לֶךְ יְהוּדָ֔ה גִּלְעָ֥ד אַתָּ֛ה לִ֖י רֹ֣אשׁ הַלְּבָנ֑וֹן אִם־לֹ֤א אֲשִֽׁיתְךָ֙ מִדְבָּ֔ר עָרִ֖ים לֹ֥א נושבה׃
+TOK: 0:כִּֽי־ 1:כֹ֣ה׀ 2:אָמַ֣ר 3:יְהוָ֗ה 4:עַל־ 5:בֵּית֙ 6:מֶ֣לֶךְ 7:יְהוּדָ֔ה 8:גִּלְעָ֥ד 9:אַתָּ֛ה 10:לִ֖י 11:רֹ֣אשׁ 12:הַלְּבָנ֑וֹן 13:אִם־ 14:לֹ֤א 15:אֲשִֽׁיתְךָ֙ 16:מִדְבָּ֔ר 17:עָרִ֖ים 18:לֹ֥א 19:נושבה׃
+EN: For this is what the#0 LORD says concerning the#1 house of#0 the#2 king of#1 Judah:  “You are#0 like#0 Gilead to Me, like#1 the#3 summit of#2 Lebanon; but I will surely turn you into a desert, like#2 cities that are#1 uninhabited.
+g 0 = For
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = concerning
+g 5 = the#1 house
+g 6 = of#0 the king
+g 7 = of#1 Judah
+g 9 = You
+g 10 = to Me
+g 12 = of#2 Lebanon
+g 16 = into a desert
+g 8 = Gilead
+g 11 = the#3 summit
+g 13 14 = but + surely
+g 15 = I will + turn you
+g 17 = cities
+g 18 19 = that are uninhabited
+t are#0 = copula supplied with the first comparison
+t like#0 = English comparison supplied before Gilead
+t like#1 = English comparison supplied before Lebanon's summit
+t like#2 = English comparison supplied before the cities
+
+@ 22:7
+HE: וְקִדַּשְׁתִּ֥י עָלֶ֛יךָ מַשְׁחִתִ֖ים אִ֣ישׁ וְכֵלָ֑יו וְכָֽרְתוּ֙ מִבְחַ֣ר אֲרָזֶ֔יךָ וְהִפִּ֖ילוּ עַל־הָאֵֽשׁ׃
+TOK: 0:וְקִדַּשְׁתִּ֥י 1:עָלֶ֛יךָ 2:מַשְׁחִתִ֖ים 3:אִ֣ישׁ 4:וְכֵלָ֑יו 5:וְכָֽרְתוּ֙ 6:מִבְחַ֣ר 7:אֲרָזֶ֔יךָ 8:וְהִפִּ֖ילוּ 9:עַל־ 10:הָאֵֽשׁ׃
+EN: I will#0 appoint destroyers against you, each man with his weapons, and#0 they will#1 cut down the#0 choicest of your cedars and#1 throw them into the#1 fire.
+g 0 = I will appoint
+g 1 = against you
+g 2 = destroyers
+g 3 = each man
+g 4 = with his weapons
+g 5 = and#0 they will cut down
+g 6 = the#0 choicest
+g 7 = of your cedars
+g 9 = into
+g 10 = the#1 fire
+g 8 = and#1 throw
+t them = object supplied from the cedars just named
+
+@ 22:8
+HE: וְעָֽבְרוּ֙ גּוֹיִ֣ם רַבִּ֔ים עַ֖ל הָעִ֣יר הַזֹּ֑את וְאָֽמְרוּ֙ אִ֣ישׁ אֶל־רֵעֵ֔הוּ עַל־מֶ֨ה עָשָׂ֤ה יְהוָה֙ כָּ֔כָה לָעִ֥יר הַגְּדוֹלָ֖ה הַזֹּֽאת׃
+TOK: 0:וְעָֽבְרוּ֙ 1:גּוֹיִ֣ם 2:רַבִּ֔ים 3:עַ֖ל 4:הָעִ֣יר 5:הַזֹּ֑את 6:וְאָֽמְרוּ֙ 7:אִ֣ישׁ 8:אֶל־ 9:רֵעֵ֔הוּ 10:עַל־ 11:מֶ֨ה 12:עָשָׂ֤ה 13:יְהוָה֙ 14:כָּ֔כָה 15:לָעִ֥יר 16:הַגְּדוֹלָ֖ה 17:הַזֹּֽאת׃
+EN: And many nations will pass by this#0 city#0 and ask one another, ‘Why has the LORD done such a thing to this#1 great city#1?’
+g 0 = And + will pass
+g 1 = nations
+g 2 = many
+g 3 = by
+g 4 = city#0
+g 5 = this#0
+g 6 = and ask
+g 7 = one
+g 9 = another
+g 14 = such a thing
+g 16 = great
+g 10 11 = Why
+g 12 = has + done
+g 13 = the LORD
+g 15 = to + city#1
+g 17 = this#1
+s 8 = Hebrew to is implicit as ask takes a direct object
+
+@ 22:9
+HE: וְאָ֣מְר֔וּ עַ֚ל אֲשֶׁ֣ר עָֽזְב֔וּ אֶת־בְּרִ֥ית יְהוָ֖ה אֱלֹֽהֵיהֶ֑ם וַיִּֽשְׁתַּחֲו֛וּ לֵאלֹהִ֥ים אֲחֵרִ֖ים וַיַּעַבְדֽוּם׃
+TOK: 0:וְאָ֣מְר֔וּ 1:עַ֚ל 2:אֲשֶׁ֣ר 3:עָֽזְב֔וּ 4:אֶת־ 5:בְּרִ֥ית 6:יְהוָ֖ה 7:אֱלֹֽהֵיהֶ֑ם 8:וַיִּֽשְׁתַּחֲו֛וּ 9:לֵאלֹהִ֥ים 10:אֲחֵרִ֖ים 11:וַיַּעַבְדֽוּם׃
+EN: Then people will reply, ‘Because they have#0 forsaken the#0 covenant of the#1 LORD their God and#0 have#1 worshiped and#1 served other gods.’”
+g 0 = Then + will reply
+g 3 = they have forsaken
+g 5 = the#0 covenant
+g 6 = of the LORD
+g 7 = their God
+g 8 = and#0 have worshiped
+g 9 = gods
+g 10 = other
+g 11 = and#1 served
+g 1 2 = Because
+s 4 = direct-object marker before the covenant
+t people = subject supplied for the replying verb
+
+@ 22:10
+HE: אַל־תִּבְכּ֣וּ לְמֵ֔ת וְאַל־תָּנֻ֖דוּ ל֑וֹ בְּכ֤וּ בָכוֹ֙ לַֽהֹלֵ֔ךְ כִּ֣י לֹ֤א יָשׁוּב֙ ע֔וֹד וְרָאָ֖ה אֶת־אֶ֥רֶץ מוֹלַדְתּֽוֹ׃
+TOK: 0:אַל־ 1:תִּבְכּ֣וּ 2:לְמֵ֔ת 3:וְאַל־ 4:תָּנֻ֖דוּ 5:ל֑וֹ 6:בְּכ֤וּ 7:בָכוֹ֙ 8:לַֽהֹלֵ֔ךְ 9:כִּ֣י 10:לֹ֤א 11:יָשׁוּב֙ 12:ע֔וֹד 13:וְרָאָ֖ה 14:אֶת־ 15:אֶ֥רֶץ 16:מוֹלַדְתּֽוֹ׃
+EN: Do not#0 weep for#0 the#0 dead king; do not#1 mourn his#0 loss. Weep bitterly for#1 the#1 one who is exiled, for#2 he will never return to see his#1 native land.
+g 0 = Do not
+g 1 = weep
+g 3 = do not
+g 6 7 = Weep bitterly
+g 9 = for#2
+g 13 = to see
+g 15 = land
+g 16 = his#1 native
+g 2 = for#0 the dead
+g 4 = mourn
+g 5 = his#0
+g 8 = for#1 the one who is exiled
+g 10 12 = never
+g 11 = he will + return
+s 14 = direct-object marker before the land
+t king = noun supplied to identify the deceased
+t loss = English object supplied as the mourning phrase is recast
+
+@ 22:11
+HE: כִּ֣י כֹ֣ה אָֽמַר־יְ֠הוָה אֶל־שַׁלֻּ֨ם בֶּן־יֹאשִׁיָּ֜הוּ מֶ֣לֶךְ יְהוּדָ֗ה הַמֹּלֵךְ֙ תַּ֚חַת יֹאשִׁיָּ֣הוּ אָבִ֔יו אֲשֶׁ֥ר יָצָ֖א מִן־הַמָּק֣וֹם הַזֶּ֑ה לֹֽא־יָשׁ֥וּב שָׁ֖ם עֽוֹד׃
+TOK: 0:כִּ֣י 1:כֹ֣ה 2:אָֽמַר־ 3:יְ֠הוָה 4:אֶל־ 5:שַׁלֻּ֨ם 6:בֶּן־ 7:יֹאשִׁיָּ֜הוּ 8:מֶ֣לֶךְ 9:יְהוּדָ֗ה 10:הַמֹּלֵךְ֙ 11:תַּ֚חַת 12:יֹאשִׁיָּ֣הוּ 13:אָבִ֔יו 14:אֲשֶׁ֥ר 15:יָצָ֖א 16:מִן־ 17:הַמָּק֣וֹם 18:הַזֶּ֑ה 19:לֹֽא־ 20:יָשׁ֥וּב 21:שָׁ֖ם 22:עֽוֹד׃
+EN: For this#0 is what the LORD says concerning Shallum son of#0 Josiah#0, king of#1 Judah, who succeeded his father Josiah#1 but has gone forth from this#1 place: “He will never return,
+g 0 = For
+g 1 = this#0 is what
+g 2 = says
+g 3 = the LORD
+g 4 = concerning
+g 5 = Shallum
+g 6 = son
+g 7 = of#0 Josiah
+g 8 = king
+g 9 = of#1 Judah
+g 12 = Josiah#1
+g 13 = his father
+g 15 = has gone forth
+g 16 = from
+g 17 = place
+g 18 = this#1
+g 10 11 = who succeeded
+g 19 22 = never
+g 20 = He will + return
+s 14 = relative marker is replaced by the English coordination
+s 21 = there refers to the place already named
+t but = connective supplied when the second relative is recast
+
+@ 22:12
+HE: כִּ֗י בִּמְק֛וֹם אֲשֶׁר־הִגְל֥וּ אֹת֖וֹ שָׁ֣ם יָמ֑וּת וְאֶת־הָאָ֥רֶץ הַזֹּ֖את לֹֽא־יִרְאֶ֥ה עֽוֹד׃
+TOK: 0:כִּ֗י 1:בִּמְק֛וֹם 2:אֲשֶׁר־ 3:הִגְל֥וּ 4:אֹת֖וֹ 5:שָׁ֣ם 6:יָמ֑וּת 7:וְאֶת־ 8:הָאָ֥רֶץ 9:הַזֹּ֖את 10:לֹֽא־ 11:יִרְאֶ֥ה 12:עֽוֹד׃
+EN: but he#0 will#0 die in the place to which he#1 was exiled; he#2 will#1 never see this land again.”
+g 0 = but
+g 1 = in the place
+g 6 = he#0 will die
+g 8 = land
+g 9 = this
+g 12 = again
+g 2 5 = to which
+g 3 = was exiled
+g 4 = he#1
+g 10 = never
+g 11 = he#2 will + see
+s 7 = direct-object marker before this land
+
+@ 22:13
+HE: ה֣וֹי בֹּנֶ֤ה בֵיתוֹ֙ בְּֽלֹא־צֶ֔דֶק וַעֲלִיּוֹתָ֖יו בְּלֹ֣א מִשְׁפָּ֑ט בְּרֵעֵ֙הוּ֙ יַעֲבֹ֣ד חִנָּ֔ם וּפֹעֲל֖וֹ לֹ֥א יִתֶּן־לֽוֹ׃
+TOK: 0:ה֣וֹי 1:בֹּנֶ֤ה 2:בֵיתוֹ֙ 3:בְּֽלֹא־ 4:צֶ֔דֶק 5:וַעֲלִיּוֹתָ֖יו 6:בְּלֹ֣א 7:מִשְׁפָּ֑ט 8:בְּרֵעֵ֙הוּ֙ 9:יַעֲבֹ֣ד 10:חִנָּ֔ם 11:וּפֹעֲל֖וֹ 12:לֹ֥א 13:יִתֶּן־ 14:לֽוֹ׃
+EN: “Woe to#0 him who#0 builds his#0 palace by unrighteousness, and#0 his#1 upper rooms without#0 justice, who#1 makes his#2 countrymen serve without#1 pay#0, and#1 fails to#1 pay#1 their wages,
+g 0 = Woe
+g 1 = to#0 him who builds
+g 2 = his#0 palace
+g 3 = by
+g 4 = unrighteousness
+g 5 = and#0 his upper rooms
+g 6 = without#0
+g 7 = justice
+g 10 = without#1 pay
+g 11 = wages
+g 12 = and#1 fails
+g 13 = to#1 pay
+g 14 = their
+g 8 = his#2 countrymen
+g 9 = who#1 makes + serve
+
+@ 22:14
+HE: הָאֹמֵ֗ר אֶבְנֶה־לִּי֙ בֵּ֣ית מִדּ֔וֹת וַעֲלִיּ֖וֹת מְרֻוָּחִ֑ים וְקָ֤רַֽע לוֹ֙ חַלּוֹנָ֔י וְסָפ֣וּן בָּאָ֔רֶז וּמָשׁ֖וֹחַ בַּשָּׁשַֽׁר׃
+TOK: 0:הָאֹמֵ֗ר 1:אֶבְנֶה־ 2:לִּי֙ 3:בֵּ֣ית 4:מִדּ֔וֹת 5:וַעֲלִיּ֖וֹת 6:מְרֻוָּחִ֑ים 7:וְקָ֤רַֽע 8:לוֹ֙ 9:חַלּוֹנָ֔י 10:וְסָפ֣וּן 11:בָּאָ֔רֶז 12:וּמָשׁ֖וֹחַ 13:בַּשָּׁשַֽׁר׃
+EN: who says, ‘I will build myself a great palace, with#0 spacious upper rooms.’ So he cuts windows in it#0, panels it#1 with#1 cedar, and paints it#2 with#2 vermilion.
+g 0 = who says
+g 1 = I will build
+g 2 = myself
+g 7 = So he cuts
+g 8 = in it
+g 9 = windows
+g 11 = with#1 cedar
+g 13 = with#2 vermilion
+g 3 = a + palace
+g 4 = great
+g 5 = with#0 + upper rooms
+g 6 = spacious
+g 10 = panels
+g 12 = and paints
+t it#1 = object supplied from the palace for paneling
+t it#2 = object supplied from the palace for painting
+
+@ 22:15
+HE: הֲתִֽמְלֹ֔ךְ כִּ֥י אַתָּ֖ה מְתַחֲרֶ֣ה בָאָ֑רֶז אָבִ֜יךָ הֲל֧וֹא אָכַ֣ל וְשָׁתָ֗ה וְעָשָׂ֤ה מִשְׁפָּט֙ וּצְדָקָ֔ה אָ֖ז ט֥וֹב לֽוֹ׃
+TOK: 0:הֲתִֽמְלֹ֔ךְ 1:כִּ֥י 2:אַתָּ֖ה 3:מְתַחֲרֶ֣ה 4:בָאָ֑רֶז 5:אָבִ֜יךָ 6:הֲל֧וֹא 7:אָכַ֣ל 8:וְשָׁתָ֗ה 9:וְעָשָׂ֤ה 10:מִשְׁפָּט֙ 11:וּצְדָקָ֔ה 12:אָ֖ז 13:ט֥וֹב 14:לֽוֹ׃
+EN: Does it#0 make you a king to excel in cedar? Did not your father have food and#0 drink? He administered justice and#1 righteousness, and#2 so it#1 went well with him.
+g 3 = to excel
+g 4 = in cedar
+g 5 = your father
+g 6 = Did not
+g 7 = have food
+g 8 = and#0 drink
+g 9 = He administered
+g 10 = justice
+g 11 = and#1 righteousness
+g 13 = it#1 went well
+g 14 = with him
+g 0 = Does it make + a king
+g 2 = you
+g 12 = so
+s 1 = Hebrew causal relationship represented by the English infinitive of excelling
+t and#2 = connective supplied before the conclusion
+
+@ 22:16
+HE: דָּ֛ן דִּין־עָנִ֥י וְאֶבְי֖וֹן אָ֣ז ט֑וֹב הֲלוֹא־הִ֛יא הַדַּ֥עַת אֹתִ֖י נְאֻם־יְהוָֽה׃
+TOK: 0:דָּ֛ן 1:דִּין־ 2:עָנִ֥י 3:וְאֶבְי֖וֹן 4:אָ֣ז 5:ט֑וֹב 6:הֲלוֹא־ 7:הִ֛יא 8:הַדַּ֥עַת 9:אֹתִ֖י 10:נְאֻם־ 11:יְהוָֽה׃
+EN: He took up the#0 cause of the#1 poor and#0 needy, and#1 so it#0 went well with him. Is this not what it#1 means to know Me?” declares the#2 LORD.
+g 0 = He took up
+g 1 = the#0 cause
+g 2 = of the poor
+g 3 = and#0 needy
+g 5 = it#0 went well
+g 6 = not
+g 7 = this
+g 8 = what it means to know
+g 9 = Me
+g 10 = declares
+g 11 = the#2 LORD
+g 4 = so
+t and#1 = connective supplied before the conclusion
+t with him = dative supplied from the first statement that it went well
+t Is = copula supplied in the question about knowing the LORD
+
+@ 22:17
+HE: כִּ֣י אֵ֤ין עֵינֶ֙יךָ֙ וְלִבְּךָ֔ כִּ֖י אִם־עַל־בִּצְעֶ֑ךָ וְעַ֤ל דַּֽם־הַנָּקִי֙ לִשְׁפּ֔וֹךְ וְעַל־הָעֹ֥שֶׁק וְעַל־הַמְּרוּצָ֖ה לַעֲשֽׂוֹת׃
+TOK: 0:כִּ֣י 1:אֵ֤ין 2:עֵינֶ֙יךָ֙ 3:וְלִבְּךָ֔ 4:כִּ֖י 5:אִם־ 6:עַל־ 7:בִּצְעֶ֑ךָ 8:וְעַ֤ל 9:דַּֽם־ 10:הַנָּקִי֙ 11:לִשְׁפּ֔וֹךְ 12:וְעַל־ 13:הָעֹ֥שֶׁק 14:וְעַל־ 15:הַמְּרוּצָ֖ה 16:לַעֲשֽׂוֹת׃
+EN: “But your#0 eyes and#0 heart are set on#0 nothing except your#1 own dishonest gain, on#1 shedding innocent blood, on#2 practicing extortion and#1 oppression.”
+g 0 = But
+g 1 = nothing
+g 2 = your#0 eyes
+g 3 = and#0 heart
+g 7 = your#1 own dishonest gain
+g 9 = blood
+g 10 = innocent
+g 13 = extortion
+g 14 = and#1
+g 15 = oppression
+g 4 5 = except
+g 6 = on#0
+g 8 = on#1
+g 11 = shedding
+g 12 = on#2
+g 16 = practicing
+t are set = predicate supplied after the first body-part phrase
+
+@ 22:18
+HE: לָכֵ֞ן כֹּֽה־אָמַ֣ר יְהוָ֗ה אֶל־יְהוֹיָקִ֤ים בֶּן־יֹאשִׁיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה לֹא־יִסְפְּד֣וּ ל֔וֹ ה֥וֹי אָחִ֖י וְה֣וֹי אָח֑וֹת לֹא־יִסְפְּד֣וּ ל֔וֹ ה֥וֹי אָד֖וֹן וְה֥וֹי הֹדֹֽה׃
+TOK: 0:לָכֵ֞ן 1:כֹּֽה־ 2:אָמַ֣ר 3:יְהוָ֗ה 4:אֶל־ 5:יְהוֹיָקִ֤ים 6:בֶּן־ 7:יֹאשִׁיָּ֙הוּ֙ 8:מֶ֣לֶךְ 9:יְהוּדָ֔ה 10:לֹא־ 11:יִסְפְּד֣וּ 12:ל֔וֹ 13:ה֥וֹי 14:אָחִ֖י 15:וְה֣וֹי 16:אָח֑וֹת 17:לֹא־ 18:יִסְפְּד֣וּ 19:ל֔וֹ 20:ה֥וֹי 21:אָד֖וֹן 22:וְה֥וֹי 23:הֹדֹֽה׃
+EN: Therefore this is what the LORD says concerning Jehoiakim son of#0 Josiah king of#1 Judah:  “They#0 will#0 not#0 mourn#0 for#0 him#0: ‘Alas#0, my#0 brother! Alas#1, my#1 sister!’ They#1 will#1 not#1 mourn#1 for#1 him#1: ‘Alas#2, my#2 master! Alas#3, his splendor!’
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the LORD
+g 4 = concerning
+g 5 = Jehoiakim
+g 6 = son
+g 7 = of#0 Josiah
+g 8 = king
+g 9 = of#1 Judah
+g 12 = for#0 him
+g 13 = Alas#0
+g 14 = my#0 brother
+g 15 = Alas#1
+g 19 = for#1 him
+g 20 = Alas#2
+g 22 = Alas#3
+g 23 = his splendor
+g 10 = not#0
+g 11 = They#0 will + mourn#0
+g 16 = sister
+g 17 = not#1
+g 18 = They#1 will + mourn#1
+g 21 = master
+t my#1 = English possessive supplied with sister
+t my#2 = English possessive supplied with master
+
+@ 22:19
+HE: קְבוּרַ֥ת חֲמ֖וֹר יִקָּבֵ֑ר סָח֣וֹב וְהַשְׁלֵ֔ךְ מֵהָ֖לְאָה לְשַׁעֲרֵ֥י יְרוּשָׁלִָֽם׃
+TOK: 0:קְבוּרַ֥ת 1:חֲמ֖וֹר 2:יִקָּבֵ֑ר 3:סָח֣וֹב 4:וְהַשְׁלֵ֔ךְ 5:מֵהָ֖לְאָה 6:לְשַׁעֲרֵ֥י 7:יְרוּשָׁלִָֽם׃
+EN: He will be buried like a donkey, dragged away and thrown outside the gates of Jerusalem.
+g 1 = like a donkey
+g 3 = dragged away
+g 4 = and thrown
+g 5 = outside
+g 6 = the gates
+g 7 = of Jerusalem
+g 0 2 = He will be buried
+
+@ 22:20
+HE: עֲלִ֤י הַלְּבָנוֹן֙ וּֽצְעָ֔קִי וּבַבָּשָׁ֖ן תְּנִ֣י קוֹלֵ֑ךְ וְצַֽעֲקִי֙ מֵֽעֲבָרִ֔ים כִּ֥י נִשְׁבְּר֖וּ כָּל־מְאַהֲבָֽיִךְ׃
+TOK: 0:עֲלִ֤י 1:הַלְּבָנוֹן֙ 2:וּֽצְעָ֔קִי 3:וּבַבָּשָׁ֖ן 4:תְּנִ֣י 5:קוֹלֵ֑ךְ 6:וְצַֽעֲקִי֙ 7:מֵֽעֲבָרִ֔ים 8:כִּ֥י 9:נִשְׁבְּר֖וּ 10:כָּל־ 11:מְאַהֲבָֽיִךְ׃
+EN: Go up to Lebanon and cry#0 out#0; raise your#0 voice in Bashan; cry#1 out#1 from Abarim, for all your#1 lovers have been crushed.
+g 2 = and cry out
+g 3 = in Bashan
+g 4 = raise
+g 5 = your#0 voice
+g 6 = cry#1 out
+g 7 = from Abarim
+g 8 = for
+g 9 = have been crushed
+g 10 = all
+g 11 = your#1 lovers
+g 0 = Go up to
+g 1 = Lebanon
+
+@ 22:21
+HE: דִּבַּ֤רְתִּי אֵלַ֙יִךְ֙ בְּשַׁלְוֺתַ֔יִךְ אָמַ֖רְתְּ לֹ֣א אֶשְׁמָ֑ע זֶ֤ה דַרְכֵּךְ֙ מִנְּעוּרַ֔יִךְ כִּ֥י לֹֽא־שָׁמַ֖עַתְּ בְּקוֹלִֽי׃
+TOK: 0:דִּבַּ֤רְתִּי 1:אֵלַ֙יִךְ֙ 2:בְּשַׁלְוֺתַ֔יִךְ 3:אָמַ֖רְתְּ 4:לֹ֣א 5:אֶשְׁמָ֑ע 6:זֶ֤ה 7:דַרְכֵּךְ֙ 8:מִנְּעוּרַ֔יִךְ 9:כִּ֥י 10:לֹֽא־ 11:שָׁמַ֖עַתְּ 12:בְּקוֹלִֽי׃
+EN: I#0 warned you#0 when you#1 were secure. You said, ‘I#1 will not#0 listen.’ This has been your way from youth, that you#2 have not#1 obeyed My voice.
+g 0 = I#0 warned
+g 1 = you#0
+g 2 = when you were secure
+g 3 = You said
+g 6 = This
+g 8 = from youth
+g 9 = that
+g 12 = My voice
+g 4 = not#0
+g 5 = I#1 will + listen
+g 7 = your way
+g 10 = not#1
+g 11 = you#2 have + obeyed
+t has been = copula supplied in the retrospective statement
+
+@ 22:22
+HE: כָּל־רֹעַ֙יִךְ֙ תִּרְעֶה־ר֔וּחַ וּֽמְאַהֲבַ֖יִךְ בַּשְּׁבִ֣י יֵלֵ֑כוּ כִּ֣י אָ֤ז תֵּבֹ֙שִׁי֙ וְנִכְלַ֔מְתְּ מִכֹּ֖ל רָעָתֵֽךְ׃
+TOK: 0:כָּל־ 1:רֹעַ֙יִךְ֙ 2:תִּרְעֶה־ 3:ר֔וּחַ 4:וּֽמְאַהֲבַ֖יִךְ 5:בַּשְּׁבִ֣י 6:יֵלֵ֑כוּ 7:כִּ֣י 8:אָ֤ז 9:תֵּבֹ֙שִׁי֙ 10:וְנִכְלַ֔מְתְּ 11:מִכֹּ֖ל 12:רָעָתֵֽךְ׃
+EN: The wind will#0 drive away all#0 your#0 shepherds, and#0 your#1 lovers will#1 go into captivity. Then you will#2 be ashamed and#1 humiliated because of all#1 your#2 wickedness.
+g 0 = all#0
+g 3 = The wind
+g 4 = and#0 your lovers
+g 5 = into captivity
+g 6 = will#1 go
+g 8 = Then
+g 9 = you will be ashamed
+g 10 = and#1 humiliated
+g 11 = because of all
+g 12 = your#2 wickedness
+g 1 = your#0 shepherds
+g 2 = will#0 drive away
+s 7 = explanatory particle is implicit as the consequences begin with then
+
+@ 22:23
+HE: ישבתי בַּלְּבָנ֔וֹן מקננתי בָּֽאֲרָזִ֑ים מַה־נֵּחַנְתְּ֙ בְּבֹא־לָ֣ךְ חֲבָלִ֔ים חִ֖יל כַּיֹלֵדָֽה׃
+TOK: 0:ישבתי 1:בַּלְּבָנ֔וֹן 2:מקננתי 3:בָּֽאֲרָזִ֑ים 4:מַה־ 5:נֵּחַנְתְּ֙ 6:בְּבֹא־ 7:לָ֣ךְ 8:חֲבָלִ֔ים 9:חִ֖יל 10:כַּיֹלֵדָֽה׃
+EN: O inhabitant of#0 Lebanon, nestled in#0 the cedars, how you#0 will groan when pangs of#1 anguish come upon you#1, agony like a woman in#1 labor.”
+g 1 = of#0 Lebanon
+g 2 = nestled
+g 3 = in#0 the cedars
+g 4 = how
+g 7 = upon you
+g 9 = agony
+g 10 = like a woman in labor
+g 0 = inhabitant
+g 6 = when + come
+g 8 = pangs of anguish
+s 5 = active variant jer-22-23: installed wording differs from the Greek groaning verb
+t O = English vocative before inhabitant
+t you#0 will groan = active variant jer-22-23: BSB follows Swete καταστενάξεις
+
+@ 22:24
+HE: חַי־אָנִי֮ נְאֻם־יְהוָה֒ כִּ֣י אִם־יִהְיֶ֞ה כָּנְיָ֤הוּ בֶן־יְהֽוֹיָקִים֙ מֶ֣לֶךְ יְהוּדָ֔ה חוֹתָ֖ם עַל־יַ֣ד יְמִינִ֑י כִּ֥י מִשָּׁ֖ם אֶתְּקֶֽנְךָּ׃
+TOK: 0:חַי־ 1:אָנִי֮ 2:נְאֻם־ 3:יְהוָה֒ 4:כִּ֣י 5:אִם־ 6:יִהְיֶ֞ה 7:כָּנְיָ֤הוּ 8:בֶן־ 9:יְהֽוֹיָקִים֙ 10:מֶ֣לֶךְ 11:יְהוּדָ֔ה 12:חוֹתָ֖ם 13:עַל־ 14:יַ֣ד 15:יְמִינִ֑י 16:כִּ֥י 17:מִשָּׁ֖ם 18:אֶתְּקֶֽנְךָּ׃
+EN: “As surely as I#0 live,” declares the LORD, “even if you#0, Coniah son of#0 Jehoiakim king of#1 Judah, were a signet ring on My right hand, I#1 would pull you#1 off.
+g 2 = declares
+g 3 = the LORD
+g 4 = even
+g 5 = if
+g 8 = son
+g 9 = of#0 Jehoiakim
+g 10 = king
+g 11 = of#1 Judah
+g 12 = a signet ring
+g 13 = on
+g 14 = hand
+g 15 = My right
+g 17 = off
+g 18 = I#1 would pull you
+g 0 = As surely as + live
+g 1 = I#0
+g 6 = you#0 + were
+g 7 = Coniah
+s 16 = oath's concluding particle is implicit before I would pull
+
+@ 22:25
+HE: וּנְתַתִּ֗יךָ בְּיַד֙ מְבַקְשֵׁ֣י נַפְשֶׁ֔ךָ וּבְיַ֛ד אֲשֶׁר־אַתָּ֥ה יָג֖וֹר מִפְּנֵיהֶ֑ם וּבְיַ֛ד נְבוּכַדְרֶאצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל וּבְיַ֥ד הַכַּשְׂדִּֽים׃
+TOK: 0:וּנְתַתִּ֗יךָ 1:בְּיַד֙ 2:מְבַקְשֵׁ֣י 3:נַפְשֶׁ֔ךָ 4:וּבְיַ֛ד 5:אֲשֶׁר־ 6:אַתָּ֥ה 7:יָג֖וֹר 8:מִפְּנֵיהֶ֑ם 9:וּבְיַ֛ד 10:נְבוּכַדְרֶאצַּ֥ר 11:מֶֽלֶךְ־ 12:בָּבֶ֖ל 13:וּבְיַ֥ד 14:הַכַּשְׂדִּֽים׃
+EN: In fact, I will hand you#0 over to#0 those you#1 dread, who want to#1 take your life—to#2 Nebuchadnezzar king of Babylon and to#3 the Chaldeans.
+g 0 = In fact, I will hand you over
+g 2 = who want to take
+g 3 = your life
+g 6 = you#1
+g 7 = dread
+g 11 = king
+g 12 = of Babylon
+g 4 = to#0
+g 5 = those
+g 9 = to#2
+g 10 = Nebuchadnezzar
+g 13 = and to
+g 14 = the Chaldeans
+s 1 = first into the hand of is implicit as the seekers and feared men are a single object of hand over
+s 8 = before them is implicit when dread directly takes those as its object
+
+@ 22:26
+HE: וְהֵֽטַלְתִּ֣י אֹתְךָ֗ וְאֶֽת־אִמְּךָ֙ אֲשֶׁ֣ר יְלָדַ֔תְךָ עַ֚ל הָאָ֣רֶץ אַחֶ֔רֶת אֲשֶׁ֥ר לֹֽא־יֻלַּדְתֶּ֖ם שָׁ֑ם וְשָׁ֖ם תָּמֽוּתוּ׃
+TOK: 0:וְהֵֽטַלְתִּ֣י 1:אֹתְךָ֗ 2:וְאֶֽת־ 3:אִמְּךָ֙ 4:אֲשֶׁ֣ר 5:יְלָדַ֔תְךָ 6:עַ֚ל 7:הָאָ֣רֶץ 8:אַחֶ֔רֶת 9:אֲשֶׁ֥ר 10:לֹֽא־ 11:יֻלַּדְתֶּ֖ם 12:שָׁ֑ם 13:וְשָׁ֖ם 14:תָּמֽוּתוּ׃
+EN: I will#0 hurl you#0 and#0 the mother who gave you#1 birth into another land, where neither of you#2 were born—and#1 there you#3 both will#1 die.
+g 0 = I will hurl
+g 1 = you#0
+g 2 = and#0
+g 3 = the mother
+g 4 = who
+g 5 = gave you birth
+g 6 = into
+g 7 = land
+g 8 = another
+g 10 = neither
+g 11 = of you were born
+g 9 12 = where
+g 13 = and#1 there
+g 14 = you#3 + will#1 die
+t both = English emphasis supplied for the two people already named
+
+@ 22:27
+HE: וְעַל־הָאָ֗רֶץ אֲשֶׁר־הֵ֛ם מְנַשְּׂאִ֥ים אֶת־נַפְשָׁ֖ם לָשׁ֣וּב שָׁ֑ם שָׁ֖מָּה לֹ֥א יָשֽׁוּבוּ׃
+TOK: 0:וְעַל־ 1:הָאָ֗רֶץ 2:אֲשֶׁר־ 3:הֵ֛ם 4:מְנַשְּׂאִ֥ים 5:אֶת־ 6:נַפְשָׁ֖ם 7:לָשׁ֣וּב 8:שָׁ֑ם 9:שָׁ֖מָּה 10:לֹ֥א 11:יָשֽׁוּבוּ׃
+EN: You will never return to the land for which you long.”
+g 0 = to
+g 1 = the land
+g 2 = for which
+g 3 = you
+g 4 6 = long
+g 10 = never
+g 11 = You will + return
+s 5 = direct-object marker before their soul in the longing idiom
+s 7 8 9 = repeated return and two locatives are expressed by the one return to the land
+
+@ 22:28
+HE: הַעֶ֨צֶב נִבְזֶ֜ה נָפ֗וּץ הָאִ֤ישׁ הַזֶּה֙ כָּנְיָ֔הוּ אִ֨ם־כְּלִ֔י אֵ֥ין חֵ֖פֶץ בּ֑וֹ מַדּ֤וּעַ הֽוּטֲלוּ֙ ה֣וּא וְזַרְע֔וֹ וְהֻ֨שְׁלְכ֔וּ עַל־הָאָ֖רֶץ אֲשֶׁ֥ר לֹא־יָדָֽעוּ׃
+TOK: 0:הַעֶ֨צֶב 1:נִבְזֶ֜ה 2:נָפ֗וּץ 3:הָאִ֤ישׁ 4:הַזֶּה֙ 5:כָּנְיָ֔הוּ 6:אִ֨ם־ 7:כְּלִ֔י 8:אֵ֥ין 9:חֵ֖פֶץ 10:בּ֑וֹ 11:מַדּ֤וּעַ 12:הֽוּטֲלוּ֙ 13:ה֣וּא 14:וְזַרְע֔וֹ 15:וְהֻ֨שְׁלְכ֔וּ 16:עַל־ 17:הָאָ֖רֶץ 18:אֲשֶׁ֥ר 19:לֹא־ 20:יָדָֽעוּ׃
+EN: Is this man Coniah a#0 despised and#0 shattered pot, a#1 jar that no one wants? Why are he and#1 his descendants hurled out and#2 cast into a#2 land they do not know?
+g 2 = shattered
+g 3 = man
+g 4 = this
+g 5 = Coniah
+g 7 = a#1 jar
+g 11 = Why
+g 13 = he
+g 14 = and#1 his descendants
+g 15 = and#2 cast
+g 16 = into
+g 17 = a#2 land
+g 0 = a#0 + pot
+g 1 = despised
+g 8 = that no one
+g 9 = wants
+g 12 = are + hurled out
+g 19 = not
+g 20 = they do + know
+s 6 = question alternative indicated by the comma before a jar
+s 10 = in it is implicit when the jar is the object of wants
+s 18 = relative marker implicit before they do not know
+t Is = supplied copula in the first nominal question
+t and#0 = supplied connective between despised and shattered
+
+@ 22:29
+HE: אֶ֥רֶץ אֶ֖רֶץ אָ֑רֶץ שִׁמְעִ֖י דְּבַר־יְהוָֽה׃
+TOK: 0:אֶ֥רֶץ 1:אֶ֖רֶץ 2:אָ֑רֶץ 3:שִׁמְעִ֖י 4:דְּבַר־ 5:יְהוָֽה׃
+EN: O land#0, land#1, land#2, hear the#0 word of the#1 LORD!
+g 1 = land#1
+g 2 = land#2
+g 3 = hear
+g 4 = the#0 word
+g 5 = of the LORD
+g 0 = land#0
+t O = English vocative before the first land
+
+@ 22:30
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה כִּתְב֞וּ אֶת־הָאִ֤ישׁ הַזֶּה֙ עֲרִירִ֔י גֶּ֖בֶר לֹא־יִצְלַ֣ח בְּיָמָ֑יו כִּי֩ לֹ֨א יִצְלַ֜ח מִזַּרְע֗וֹ אִ֚ישׁ יֹשֵׁב֙ עַל־כִּסֵּ֣א דָוִ֔ד וּמֹשֵׁ֥ל ע֖וֹד בִּיהוּדָֽה׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:כִּתְב֞וּ 4:אֶת־ 5:הָאִ֤ישׁ 6:הַזֶּה֙ 7:עֲרִירִ֔י 8:גֶּ֖בֶר 9:לֹא־ 10:יִצְלַ֣ח 11:בְּיָמָ֑יו 12:כִּי֩ 13:לֹ֨א 14:יִצְלַ֜ח 15:מִזַּרְע֗וֹ 16:אִ֚ישׁ 17:יֹשֵׁב֙ 18:עַל־ 19:כִּסֵּ֣א 20:דָוִ֔ד 21:וּמֹשֵׁ֥ל 22:ע֖וֹד 23:בִּיהוּדָֽה׃
+EN: This is what the#0 LORD says:  “Enroll this man#0 as childless, a man#1 who will#0 not prosper#0 in#0 his#0 lifetime. None of#0 his#1 descendants will#1 prosper#1 to#0 sit on the#1 throne of#1 David or to#1 rule again in#1 Judah.”
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = Enroll
+g 5 = man#0
+g 6 = this
+g 7 = as childless
+g 8 = a man
+g 11 = in#0 his lifetime
+g 14 = will#1 prosper
+g 15 = of#0 his descendants
+g 17 = to#0 sit
+g 18 = on
+g 19 = the#1 throne
+g 20 = of#1 David
+g 21 = or to rule
+g 22 = again
+g 23 = in#1 Judah
+g 9 = not
+g 10 = who will + prosper#0
+g 13 16 = None
+s 4 = direct-object marker before the man
+s 12 = explanatory particle implicit before the second statement about prospering

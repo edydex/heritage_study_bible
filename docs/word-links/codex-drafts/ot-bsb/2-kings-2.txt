@@ -1,0 +1,593 @@
+# Old Testament BSB review: 2 Kings 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וַיְהִ֗י בְּהַעֲל֤וֹת יְהוָה֙ אֶת־אֵ֣לִיָּ֔הוּ בַּֽסְעָרָ֖ה הַשָּׁמָ֑יִם וַיֵּ֧לֶךְ אֵלִיָּ֛הוּ וֶאֱלִישָׁ֖ע מִן־הַגִּלְגָּֽל׃
+TOK: 0:וַיְהִ֗י 1:בְּהַעֲל֤וֹת 2:יְהוָה֙ 3:אֶת־ 4:אֵ֣לִיָּ֔הוּ 5:בַּֽסְעָרָ֖ה 6:הַשָּׁמָ֑יִם 7:וַיֵּ֧לֶךְ 8:אֵלִיָּ֛הוּ 9:וֶאֱלִישָׁ֖ע 10:מִן־ 11:הַגִּלְגָּֽל׃
+EN: Shortly before the LORD took Elijah#0 up to heaven in a whirlwind, Elijah#1 and Elisha were on their way from Gilgal,
+g 0 = Shortly before
+g 2 = the LORD
+g 4 = Elijah#0
+g 5 = in a whirlwind
+g 7 = were on their way
+g 8 = Elijah#1
+g 9 = and Elisha
+g 10 = from
+g 11 = Gilgal
+g 1 = took + up to
+g 6 = heaven
+s 3 = The direct-object marker has no separate English word.
+
+@ 2:2
+HE: וַיֹּאמֶר֩ אֵלִיָּ֨הוּ אֶל־אֱלִישָׁ֜ע שֵֽׁב־נָ֣א פֹ֗ה כִּ֤י יְהוָה֙ שְׁלָחַ֣נִי עַד־בֵּֽית־אֵ֔ל וַיֹּ֣אמֶר אֱלִישָׁ֔ע חַי־יְהוָ֥ה וְחֵֽי־נַפְשְׁךָ֖ אִם־אֶעֶזְבֶ֑ךָּ וַיֵּרְד֖וּ בֵּֽית־אֵֽל׃
+TOK: 0:וַיֹּאמֶר֩ 1:אֵלִיָּ֨הוּ 2:אֶל־ 3:אֱלִישָׁ֜ע 4:שֵֽׁב־ 5:נָ֣א 6:פֹ֗ה 7:כִּ֤י 8:יְהוָה֙ 9:שְׁלָחַ֣נִי 10:עַד־ 11:בֵּֽית־ 12:אֵ֔ל 13:וַיֹּ֣אמֶר 14:אֱלִישָׁ֔ע 15:חַי־ 16:יְהוָ֥ה 17:וְחֵֽי־ 18:נַפְשְׁךָ֖ 19:אִם־ 20:אֶעֶזְבֶ֑ךָּ 21:וַיֵּרְד֖וּ 22:בֵּֽית־ 23:אֵֽל׃
+EN: and#0 Elijah said to#0 Elisha#0, “Please stay here, for the#0 LORD#0 has sent me on to#1 Bethel#0.”  But Elisha#1 replied, “As surely as#0 the#1 LORD#1 lives and#1 as#1 you#0 yourself live, I will not leave you#1.”  So they went down to#2 Bethel#1.
+g 0 = and#0 + said
+g 1 = Elijah
+g 2 = to#0
+g 3 = Elisha#0
+g 4 = stay
+g 5 = Please
+g 6 = here
+g 7 = for
+g 8 = the#0 LORD
+g 9 = has sent me
+g 10 = on to
+g 11 12 = Bethel#0
+g 13 = But + replied
+g 14 = Elisha#1
+g 15 = As surely as + lives
+g 16 = the#1 LORD
+g 17 = and#1 as + live
+g 18 = you#0 yourself
+g 19 = not
+g 20 = I will + leave you
+g 21 = So they went down + to#2
+g 22 23 = Bethel#1
+
+@ 2:3
+HE: וַיֵּצְא֨וּ בְנֵֽי־הַנְּבִיאִ֥ים אֲשֶׁר־בֵּֽית־אֵל֮ אֶל־אֱלִישָׁע֒ וַיֹּאמְר֣וּ אֵלָ֔יו הֲיָדַ֕עְתָּ כִּ֣י הַיּ֗וֹם יְהוָ֛ה לֹקֵ֥חַ אֶת־אֲדֹנֶ֖יךָ מֵעַ֣ל רֹאשֶׁ֑ךָ וַיֹּ֛אמֶר גַּם־אֲנִ֥י יָדַ֖עְתִּי הֶחֱשֽׁוּ׃
+TOK: 0:וַיֵּצְא֨וּ 1:בְנֵֽי־ 2:הַנְּבִיאִ֥ים 3:אֲשֶׁר־ 4:בֵּֽית־ 5:אֵל֮ 6:אֶל־ 7:אֱלִישָׁע֒ 8:וַיֹּאמְר֣וּ 9:אֵלָ֔יו 10:הֲיָדַ֕עְתָּ 11:כִּ֣י 12:הַיּ֗וֹם 13:יְהוָ֛ה 14:לֹקֵ֥חַ 15:אֶת־ 16:אֲדֹנֶ֖יךָ 17:מֵעַ֣ל 18:רֹאשֶׁ֑ךָ 19:וַיֹּ֛אמֶר 20:גַּם־ 21:אֲנִ֥י 22:יָדַ֖עְתִּי 23:הֶחֱשֽׁוּ׃
+EN: Then the#0 sons of#0 the#1 prophets at Bethel came out to Elisha and said, “Do#0 you#0 know#0 that the#2 LORD will take your master away from you#1 today?”  “Yes, I know#1,” he replied. “Do#1 not speak of#1 it.”
+g 0 = Then + came out
+g 1 = the#0 sons
+g 2 = of#0 the prophets
+g 4 5 = at Bethel
+g 6 = to
+g 7 = Elisha
+g 8 = and said
+g 10 = Do#0 you know
+g 11 = that
+g 12 = today
+g 13 = the#2 LORD
+g 16 = your master
+g 18 = you#1
+g 19 = he replied
+g 20 = Yes
+g 21 = I
+g 22 = know#1
+g 14 = will take + away
+g 17 = from
+g 23 = Do#1 not speak of
+s 3 = English gives the group's location in a reduced relative clause.
+s 9 = English leaves Elisha implicit as the recipient of the question.
+s 15 = The direct-object marker has no separate English word.
+t it = English supplies the object of speaking.
+
+@ 2:4
+HE: וַיֹּאמֶר֩ ל֨וֹ אֵלִיָּ֜הוּ אֱלִישָׁ֣ע׀ שֵֽׁב־נָ֣א פֹ֗ה כִּ֤י יְהוָה֙ שְׁלָחַ֣נִי יְרִיח֔וֹ וַיֹּ֕אמֶר חַי־יְהוָ֥ה וְחֵֽי־נַפְשְׁךָ֖ אִם־אֶעֶזְבֶ֑ךָּ וַיָּבֹ֖אוּ יְרִיחֽוֹ׃
+TOK: 0:וַיֹּאמֶר֩ 1:ל֨וֹ 2:אֵלִיָּ֜הוּ 3:אֱלִישָׁ֣ע׀ 4:שֵֽׁב־ 5:נָ֣א 6:פֹ֗ה 7:כִּ֤י 8:יְהוָה֙ 9:שְׁלָחַ֣נִי 10:יְרִיח֔וֹ 11:וַיֹּ֕אמֶר 12:חַי־ 13:יְהוָ֥ה 14:וְחֵֽי־ 15:נַפְשְׁךָ֖ 16:אִם־ 17:אֶעֶזְבֶ֑ךָּ 18:וַיָּבֹ֖אוּ 19:יְרִיחֽוֹ׃
+EN: And Elijah said to#0 Elisha#0, “Please stay here, for the#0 LORD#0 has sent me on to#1 Jericho#0.”  But Elisha#1 replied, “As surely as#0 the#1 LORD#1 lives and as#1 you#0 yourself live, I will not leave you#1.”  So they went to#2 Jericho#1.
+g 2 = Elijah
+g 3 = Elisha#0
+g 4 = stay
+g 5 = Please
+g 6 = here
+g 7 = for
+g 8 = the#0 LORD
+g 0 = And + said
+g 1 = to#0
+g 9 = has sent me + on to
+g 10 = Jericho#0
+g 11 = But + replied
+g 12 = As surely as + lives
+g 13 = the#1 LORD
+g 14 = and as + live
+g 15 = you#0 yourself
+g 16 = not
+g 17 = I will + leave you
+g 18 = So they went + to#2
+g 19 = Jericho#1
+t Elisha#1 = English names the implicit subject of the reply.
+
+@ 2:5
+HE: וַיִּגְּשׁ֨וּ בְנֵֽי־הַנְּבִיאִ֥ים אֲשֶׁר־בִּֽירִיחוֹ֮ אֶל־אֱלִישָׁע֒ וַיֹּאמְר֣וּ אֵלָ֔יו הֲיָדַ֕עְתָּ כִּ֣י הַיּ֗וֹם יְהוָ֛ה לֹקֵ֥חַ אֶת־אֲדֹנֶ֖יךָ מֵעַ֣ל רֹאשֶׁ֑ךָ וַיֹּ֛אמֶר גַּם־אֲנִ֥י יָדַ֖עְתִּי הֶחֱשֽׁוּ׃
+TOK: 0:וַיִּגְּשׁ֨וּ 1:בְנֵֽי־ 2:הַנְּבִיאִ֥ים 3:אֲשֶׁר־ 4:בִּֽירִיחוֹ֮ 5:אֶל־ 6:אֱלִישָׁע֒ 7:וַיֹּאמְר֣וּ 8:אֵלָ֔יו 9:הֲיָדַ֕עְתָּ 10:כִּ֣י 11:הַיּ֗וֹם 12:יְהוָ֛ה 13:לֹקֵ֥חַ 14:אֶת־ 15:אֲדֹנֶ֖יךָ 16:מֵעַ֣ל 17:רֹאשֶׁ֑ךָ 18:וַיֹּ֛אמֶר 19:גַּם־ 20:אֲנִ֥י 21:יָדַ֖עְתִּי 22:הֶחֱשֽׁוּ׃
+EN: Then the#0 sons of#0 the#1 prophets at Jericho came up to Elisha and said, “Do#0 you#0 know#0 that the#2 LORD will take your master away from you#1 today?”  “Yes, I know#1,” he replied. “Do#1 not speak of#1 it.”
+g 0 = Then + came up
+g 1 = the#0 sons
+g 2 = of#0 the prophets
+g 4 = at Jericho
+g 5 = to
+g 6 = Elisha
+g 7 = and said
+g 9 = Do#0 you know
+g 10 = that
+g 11 = today
+g 12 = the#2 LORD
+g 15 = your master
+g 17 = you#1
+g 18 = he replied
+g 19 = Yes
+g 20 = I
+g 21 = know#1
+g 13 = will take + away
+g 16 = from
+g 22 = Do#1 not speak of
+s 3 = English gives the group's location in a reduced relative clause.
+s 8 = English leaves Elisha implicit as the recipient of the question.
+s 14 = The direct-object marker has no separate English word.
+t it = English supplies the object of speaking.
+
+@ 2:6
+HE: וַיֹּאמֶר֩ ל֨וֹ אֵלִיָּ֜הוּ שֵֽׁב־נָ֣א פֹ֗ה כִּ֤י יְהוָה֙ שְׁלָחַ֣נִי הַיַּרְדֵּ֔נָה וַיֹּ֕אמֶר חַי־יְהוָ֥ה וְחֵֽי־נַפְשְׁךָ֖ אִם־אֶעֶזְבֶ֑ךָּ וַיֵּלְכ֖וּ שְׁנֵיהֶֽם׃
+TOK: 0:וַיֹּאמֶר֩ 1:ל֨וֹ 2:אֵלִיָּ֜הוּ 3:שֵֽׁב־ 4:נָ֣א 5:פֹ֗ה 6:כִּ֤י 7:יְהוָה֙ 8:שְׁלָחַ֣נִי 9:הַיַּרְדֵּ֔נָה 10:וַיֹּ֕אמֶר 11:חַי־ 12:יְהוָ֥ה 13:וְחֵֽי־ 14:נַפְשְׁךָ֖ 15:אִם־ 16:אֶעֶזְבֶ֑ךָּ 17:וַיֵּלְכ֖וּ 18:שְׁנֵיהֶֽם׃
+EN: And Elijah said to#0 Elisha#0, “Please stay here, for the#0 LORD#0 has sent me on#0 to#1 the#1 Jordan.”  But Elisha#1 replied, “As surely as#0 the#2 LORD#1 lives and as#1 you#0 yourself live, I will not leave you#1.”  So the#3 two of them went on#1.
+g 0 = And + said
+g 2 = Elijah
+g 3 = stay
+g 4 = Please
+g 5 = here
+g 6 = for
+g 7 = the#0 LORD
+g 8 = has sent me
+g 9 = on#0 to the Jordan
+g 17 = So + went on
+g 18 = the#3 two of them
+g 1 = to#0
+g 10 = But + replied
+g 11 = As surely as + lives
+g 12 = the#2 LORD
+g 13 = and as + live
+g 14 = you#0 yourself
+g 15 = not
+g 16 = I will + leave you
+t Elisha#0 = English identifies the addressee of the suffix.
+t Elisha#1 = English names the implicit subject of the reply.
+
+@ 2:7
+HE: וַחֲמִשִּׁ֨ים אִ֜ישׁ מִבְּנֵ֤י הַנְּבִיאִים֙ הָֽלְכ֔וּ וַיַּעַמְד֥וּ מִנֶּ֖גֶד מֵרָח֑וֹק וּשְׁנֵיהֶ֖ם עָמְד֥וּ עַל־הַיַּרְדֵּֽן׃
+TOK: 0:וַחֲמִשִּׁ֨ים 1:אִ֜ישׁ 2:מִבְּנֵ֤י 3:הַנְּבִיאִים֙ 4:הָֽלְכ֔וּ 5:וַיַּעַמְד֥וּ 6:מִנֶּ֖גֶד 7:מֵרָח֑וֹק 8:וּשְׁנֵיהֶ֖ם 9:עָמְד֥וּ 10:עַל־ 11:הַיַּרְדֵּֽן׃
+EN: Then a#0 company of#0 fifty of#1 the#0 sons of#2 the#1 prophets went and#0 stood#0 at a#1 distance, facing Elijah and#1 Elisha as the#2 two of#3 them stood#1 by the#3 Jordan.
+g 0 = Then + of#0 fifty
+g 1 = a#0 company
+g 2 = of#1 the sons
+g 3 = of#2 the prophets
+g 4 = went
+g 5 = and#0 stood
+g 6 = facing
+g 7 = at a distance
+g 10 = by
+g 11 = the#3 Jordan
+g 8 = as the two of them
+g 9 = stood#1
+t Elijah and Elisha = English supplies the people the prophets faced.
+
+@ 2:8
+HE: וַיִּקַּח֩ אֵלִיָּ֨הוּ אֶת־אַדַּרְתּ֤וֹ וַיִּגְלֹם֙ וַיַּכֶּ֣ה אֶת־הַמַּ֔יִם וַיֵּחָצ֖וּ הֵ֣נָּה וָהֵ֑נָה וַיַּעַבְר֥וּ שְׁנֵיהֶ֖ם בֶּחָרָבָֽה׃
+TOK: 0:וַיִּקַּח֩ 1:אֵלִיָּ֨הוּ 2:אֶת־ 3:אַדַּרְתּ֤וֹ 4:וַיִּגְלֹם֙ 5:וַיַּכֶּ֣ה 6:אֶת־ 7:הַמַּ֔יִם 8:וַיֵּחָצ֖וּ 9:הֵ֣נָּה 10:וָהֵ֑נָה 11:וַיַּעַבְר֥וּ 12:שְׁנֵיהֶ֖ם 13:בֶּחָרָבָֽה׃
+EN: And Elijah took his cloak, rolled it up, and#0 struck the#0 waters, which parted to#0 the#1 right and#1 to#1 the#2 left, so that the#3 two of them crossed over on dry ground.
+g 0 = And + took
+g 1 = Elijah
+g 3 = his cloak
+g 5 = and#0 struck
+g 7 = the#0 waters
+g 9 = to#0 the right
+g 10 = and#1 to the left
+g 13 = on dry ground
+g 4 = rolled + up
+g 8 = parted
+g 11 = so that + crossed over
+g 12 = the#3 two of them
+s 2 6 = These direct-object markers have no separate English words.
+t it = English supplies the object of rolled.
+t which = English recasts the opening of the next clause as a relative.
+
+@ 2:9
+HE: וַיְהִ֣י כְעָבְרָ֗ם וְאֵ֨לִיָּ֜הוּ אָמַ֤ר אֶל־אֱלִישָׁע֙ שְׁאַל֙ מָ֣ה אֶֽעֱשֶׂה־לָּ֔ךְ בְּטֶ֖רֶם אֶלָּקַ֣ח מֵעִמָּ֑ךְ וַיֹּ֣אמֶר אֱלִישָׁ֔ע וִֽיהִי נָ֛א פִּֽי־שְׁנַ֥יִם בְּרוּחֲךָ֖ אֵלָֽי׃
+TOK: 0:וַיְהִ֣י 1:כְעָבְרָ֗ם 2:וְאֵ֨לִיָּ֜הוּ 3:אָמַ֤ר 4:אֶל־ 5:אֱלִישָׁע֙ 6:שְׁאַל֙ 7:מָ֣ה 8:אֶֽעֱשֶׂה־ 9:לָּ֔ךְ 10:בְּטֶ֖רֶם 11:אֶלָּקַ֣ח 12:מֵעִמָּ֑ךְ 13:וַיֹּ֣אמֶר 14:אֱלִישָׁ֔ע 15:וִֽיהִי 16:נָ֛א 17:פִּֽי־ 18:שְׁנַ֥יִם 19:בְּרוּחֲךָ֖ 20:אֵלָֽי׃
+EN: After they had crossed over, Elijah said to Elisha#0, “Tell me#0, what can I#0 do for you#0 before I#1 am taken away from you#1?”  “Please, let me#1 inherit a double portion of your spirit,” Elisha#1 replied.
+g 2 = Elijah
+g 3 = said
+g 4 = to
+g 5 = Elisha#0
+g 7 = what
+g 8 = can I do
+g 9 = for you
+g 10 = before
+g 11 = I#1 am taken away
+g 12 = from you
+g 13 = replied
+g 14 = Elisha#1
+g 16 = Please
+g 17 = portion
+g 18 = a double
+g 1 = After they had crossed over
+g 6 = Tell
+g 15 = let + inherit
+g 19 = of your spirit
+g 20 = me#1
+s 0 = The narrative formula is implicit in the timing clause.
+t me#0 = English supplies the addressee of the request.
+
+@ 2:10
+HE: וַיֹּ֖אמֶר הִקְשִׁ֣יתָ לִשְׁא֑וֹל אִם־תִּרְאֶ֨ה אֹתִ֜י לֻקָּ֤ח מֵֽאִתָּךְ֙ יְהִֽי־לְךָ֣ כֵ֔ן וְאִם־אַ֖יִן לֹ֥א יִהְיֶֽה׃
+TOK: 0:וַיֹּ֖אמֶר 1:הִקְשִׁ֣יתָ 2:לִשְׁא֑וֹל 3:אִם־ 4:תִּרְאֶ֨ה 5:אֹתִ֜י 6:לֻקָּ֤ח 7:מֵֽאִתָּךְ֙ 8:יְהִֽי־ 9:לְךָ֣ 10:כֵ֔ן 11:וְאִם־ 12:אַ֖יִן 13:לֹ֥א 14:יִהְיֶֽה׃
+EN: “You have requested a difficult thing,” said Elijah. “Nevertheless, if#0 you#0 see me as I am taken from you#1, it#0 will#0 be#0 yours. But if#1 not#0, then it#1 will#1 not#1 be#1 so.”
+g 1 = a difficult thing
+g 2 = You have requested
+g 3 = if#0
+g 4 = you#0 see
+g 5 = me
+g 7 = from you
+g 8 = it#0 will be
+g 9 = yours
+g 11 = But if
+g 12 = not#0
+g 0 = said
+g 6 = I am taken
+g 13 = not#1
+g 14 = it#1 will + be#1
+s 10 = English does not repeat “so” after yours in the first conditional clause.
+t Elijah = English names the implicit speaker.
+t Nevertheless = English supplies the transition to the conditional promise.
+t as = English supplies the connector before the recast passive.
+t then = English supplies the condition's conclusion marker.
+t so = English supplies a predicate in the second clause.
+
+@ 2:11
+HE: וַיְהִ֗י הֵ֣מָּה הֹלְכִ֤ים הָלוֹךְ֙ וְדַבֵּ֔ר וְהִנֵּ֤ה רֶֽכֶב־אֵשׁ֙ וְס֣וּסֵי אֵ֔שׁ וַיַּפְרִ֖דוּ בֵּ֣ין שְׁנֵיהֶ֑ם וַיַּ֙עַל֙ אֵ֣לִיָּ֔הוּ בַּֽסְעָרָ֖ה הַשָּׁמָֽיִם׃
+TOK: 0:וַיְהִ֗י 1:הֵ֣מָּה 2:הֹלְכִ֤ים 3:הָלוֹךְ֙ 4:וְדַבֵּ֔ר 5:וְהִנֵּ֤ה 6:רֶֽכֶב־ 7:אֵשׁ֙ 8:וְס֣וּסֵי 9:אֵ֔שׁ 10:וַיַּפְרִ֖דוּ 11:בֵּ֣ין 12:שְׁנֵיהֶ֑ם 13:וַיַּ֙עַל֙ 14:אֵ֣לִיָּ֔הוּ 15:בַּֽסְעָרָ֖ה 16:הַשָּׁמָֽיִם׃
+EN: As they were walking along and#0 talking together, suddenly a#0 chariot of#0 fire#0 with horses of#1 fire#1 appeared and#1 separated the two of#2 them, and#2 Elijah went up into heaven in a#1 whirlwind.
+g 2 3 = were walking along
+g 4 = and#0 talking together
+g 6 = a#0 chariot
+g 7 = of#0 fire
+g 8 = with horses
+g 9 = of#1 fire
+g 12 = the two of them
+g 14 = Elijah
+g 15 = in a whirlwind
+g 0 = As
+g 1 = they
+g 5 = suddenly + appeared
+g 10 = and#1 separated
+g 13 = and#2 + went up into
+g 16 = heaven
+s 11 = The spatial relation between the two is implicit in separated.
+
+@ 2:12
+HE: וֶאֱלִישָׁ֣ע רֹאֶ֗ה וְה֤וּא מְצַעֵק֙ אָבִ֣י׀ אָבִ֗י רֶ֤כֶב יִשְׂרָאֵל֙ וּפָ֣רָשָׁ֔יו וְלֹ֥א רָאָ֖הוּ ע֑וֹד וַֽיַּחֲזֵק֙ בִּבְגָדָ֔יו וַיִּקְרָעֵ֖ם לִשְׁנַ֥יִם קְרָעִֽים׃
+TOK: 0:וֶאֱלִישָׁ֣ע 1:רֹאֶ֗ה 2:וְה֤וּא 3:מְצַעֵק֙ 4:אָבִ֣י׀ 5:אָבִ֗י 6:רֶ֤כֶב 7:יִשְׂרָאֵל֙ 8:וּפָ֣רָשָׁ֔יו 9:וְלֹ֥א 10:רָאָ֖הוּ 11:ע֑וֹד 12:וַֽיַּחֲזֵק֙ 13:בִּבְגָדָ֔יו 14:וַיִּקְרָעֵ֖ם 15:לִשְׁנַ֥יִם 16:קְרָעִֽים׃
+EN: As Elisha watched, he#0 cried out, “My father#0, my father#1, the chariots and horsemen of#0 Israel!” And he#1 saw Elijah no more. So taking hold of#1 his own clothes, he#2 tore them in two.
+g 0 = As Elisha
+g 1 = watched
+g 2 = he#0
+g 3 = cried out
+g 4 = My father
+g 5 = my father
+g 6 = the chariots
+g 7 = of#0 Israel
+g 8 = and horsemen
+g 11 = more
+g 12 = So taking hold
+g 14 = he#2 tore them
+g 9 = And + no
+g 10 = he#1 saw
+g 13 = of#1 his + clothes
+g 15 16 = in two
+t Elijah = English names the person in the object's suffix.
+t own = English emphasizes the possessive.
+
+@ 2:13
+HE: וַיָּ֙רֶם֙ אֶת־אַדֶּ֣רֶת אֵלִיָּ֔הוּ אֲשֶׁ֥ר נָפְלָ֖ה מֵעָלָ֑יו וַיָּ֥שָׁב וַֽיַּעֲמֹ֖ד עַל־שְׂפַ֥ת הַיַּרְדֵּֽן׃
+TOK: 0:וַיָּ֙רֶם֙ 1:אֶת־ 2:אַדֶּ֣רֶת 3:אֵלִיָּ֔הוּ 4:אֲשֶׁ֥ר 5:נָפְלָ֖ה 6:מֵעָלָ֑יו 7:וַיָּ֥שָׁב 8:וַֽיַּעֲמֹ֖ד 9:עַל־ 10:שְׂפַ֥ת 11:הַיַּרְדֵּֽן׃
+EN: Elisha also picked up the#0 cloak that had fallen from Elijah, and#0 he went back and#1 stood on the#1 bank of the#2 Jordan.
+g 2 = the#0 cloak
+g 4 = that
+g 5 = had fallen
+g 7 = and#0 he went back
+g 8 = and#1 stood
+g 9 = on
+g 10 = the#1 bank
+g 11 = of the Jordan
+g 0 = also picked up
+g 6 = from
+s 1 = The direct-object marker has no separate English word.
+g 3 = Elijah
+t Elisha = English names the implicit subject of the action.
+
+@ 2:14
+HE: וַיִּקַּח֩ אֶת־אַדֶּ֨רֶת אֵלִיָּ֜הוּ אֲשֶׁר־נָפְלָ֤ה מֵֽעָלָיו֙ וַיַּכֶּ֣ה אֶת־הַמַּ֔יִם וַיֹּאמַ֕ר אַיֵּ֕ה יְהוָ֖ה אֱלֹהֵ֣י אֵלִיָּ֑הוּ אַף־ה֣וּא׀ וַיַּכֶּ֣ה אֶת־הַמַּ֗יִם וַיֵּֽחָצוּ֙ הֵ֣נָּה וָהֵ֔נָּה וַֽיַּעֲבֹ֖ר אֱלִישָֽׁע׃
+TOK: 0:וַיִּקַּח֩ 1:אֶת־ 2:אַדֶּ֨רֶת 3:אֵלִיָּ֜הוּ 4:אֲשֶׁר־ 5:נָפְלָ֤ה 6:מֵֽעָלָיו֙ 7:וַיַּכֶּ֣ה 8:אֶת־ 9:הַמַּ֔יִם 10:וַיֹּאמַ֕ר 11:אַיֵּ֕ה 12:יְהוָ֖ה 13:אֱלֹהֵ֣י 14:אֵלִיָּ֑הוּ 15:אַף־ 16:ה֣וּא׀ 17:וַיַּכֶּ֣ה 18:אֶת־ 19:הַמַּ֗יִם 20:וַיֵּֽחָצוּ֙ 21:הֵ֣נָּה 22:וָהֵ֔נָּה 23:וַֽיַּעֲבֹ֖ר 24:אֱלִישָֽׁע׃
+EN: Then he#0 took the#0 cloak of#0 Elijah#0 that had#0 fallen from him and#0 struck#0 the#1 waters#0. “Where now is the#2 LORD, the#3 God of#1 Elijah#1?” he#1 asked.  And when he#2 had#1 struck#1 the#4 waters#1, they parted to#0 the#5 right and#1 to#1 the#6 left, and#2 Elisha crossed over.
+g 0 = Then he took
+g 2 = the#0 cloak
+g 3 = of#0 Elijah
+g 4 = that
+g 5 = had#0 fallen
+g 6 = from him
+g 7 = and#0 struck
+g 9 = the#1 waters
+g 10 = he#1 asked
+g 12 = the#2 LORD
+g 13 = the#3 God
+g 14 = of#1 Elijah
+g 19 = the#4 waters
+g 20 = they parted
+g 21 = to#0 the right
+g 22 = and#1 to the left
+g 23 = and#2 + crossed over
+g 24 = Elisha
+g 11 = Where
+g 15 = now
+g 16 = he#2
+g 17 = And when + had#1 struck
+s 1 8 18 = These direct-object markers have no separate English words.
+t is = English supplies the copula in the place question.
+
+@ 2:15
+HE: וַיִּרְאֻ֨הוּ בְנֵֽי־הַנְּבִיאִ֤ים אֲשֶׁר־בִּֽירִיחוֹ֙ מִנֶּ֔גֶד וַיֹּ֣אמְר֔וּ נָ֛חָה ר֥וּחַ אֵלִיָּ֖הוּ עַל־אֱלִישָׁ֑ע וַיָּבֹ֙אוּ֙ לִקְרָאת֔וֹ וַיִּשְׁתַּחֲווּ־ל֖וֹ אָֽרְצָה׃
+TOK: 0:וַיִּרְאֻ֨הוּ 1:בְנֵֽי־ 2:הַנְּבִיאִ֤ים 3:אֲשֶׁר־ 4:בִּֽירִיחוֹ֙ 5:מִנֶּ֔גֶד 6:וַיֹּ֣אמְר֔וּ 7:נָ֛חָה 8:ר֥וּחַ 9:אֵלִיָּ֖הוּ 10:עַל־ 11:אֱלִישָׁ֑ע 12:וַיָּבֹ֙אוּ֙ 13:לִקְרָאת֔וֹ 14:וַיִּשְׁתַּחֲווּ־ 15:ל֖וֹ 16:אָֽרְצָה׃
+EN: When the#0 sons of#0 the#1 prophets who were facing him#0 from Jericho saw what had happened, they#0 said, “The spirit of#1 Elijah rests on Elisha.” And they#1 went to#0 meet him#1 and bowed down to#1 the#2 ground before him#2.
+g 1 = the#0 sons
+g 2 = of#0 the prophets
+g 3 = who
+g 4 = from Jericho
+g 6 = they#0 said
+g 7 = rests
+g 8 = The spirit
+g 9 = of#1 Elijah
+g 10 = on
+g 11 = Elisha
+g 12 = And they went
+g 13 = to#0 meet him
+g 14 = and bowed down
+g 15 = before him
+g 16 = to#1 the ground
+g 0 = When + saw
+g 5 = facing
+t what had happened = English supplies a description of what the group saw instead of the verbal object suffix.
+t were = English supplies the auxiliary for the recast progressive relative clause.
+t him#0 = English supplies a pronominal object following the position description.
+
+@ 2:16
+HE: וַיֹּאמְר֣וּ אֵלָ֡יו הִנֵּה־נָ֣א יֵֽשׁ־אֶת־עֲבָדֶיךָ֩ חֲמִשִּׁ֨ים אֲנָשִׁ֜ים בְּנֵֽי־חַ֗יִל יֵ֣לְכוּ נָא֮ וִיבַקְשׁ֣וּ אֶת־אֲדֹנֶיךָ֒ פֶּן־נְשָׂאוֹ֙ ר֣וּחַ יְהוָ֔ה וַיַּשְׁלִכֵ֙הוּ֙ בְּאַחַ֣ד הֶהָרִ֔ים א֖וֹ בְּאַחַ֣ת הגיאות וַיֹּ֖אמֶר לֹ֥א תִשְׁלָֽחוּ׃
+TOK: 0:וַיֹּאמְר֣וּ 1:אֵלָ֡יו 2:הִנֵּה־ 3:נָ֣א 4:יֵֽשׁ־ 5:אֶת־ 6:עֲבָדֶיךָ֩ 7:חֲמִשִּׁ֨ים 8:אֲנָשִׁ֜ים 9:בְּנֵֽי־ 10:חַ֗יִל 11:יֵ֣לְכוּ 12:נָא֮ 13:וִיבַקְשׁ֣וּ 14:אֶת־ 15:אֲדֹנֶיךָ֒ 16:פֶּן־ 17:נְשָׂאוֹ֙ 18:ר֣וּחַ 19:יְהוָ֔ה 20:וַיַּשְׁלִכֵ֙הוּ֙ 21:בְּאַחַ֣ד 22:הֶהָרִ֔ים 23:א֖וֹ 24:בְּאַחַ֣ת 25:הגיאות 26:וַיֹּ֖אמֶר 27:לֹ֥א 28:תִשְׁלָֽחוּ׃
+EN: “Look now,” they said to Elisha#0, “we your#0 servants have fifty valiant men. Please let them#0 go and#0 search for your#1 master. Perhaps the#0 Spirit of#0 the#1 LORD has taken him#0 up and#1 put him#1 on one#0 of#1 the#2 mountains or in one#1 of#2 the#3 valleys.”  “Do not send them#1,” Elisha#1 replied.
+g 0 = they said
+g 2 = Look
+g 3 = now
+g 7 = fifty
+g 8 = men
+g 11 = let them go
+g 12 = Please
+g 13 = and#0 search for
+g 15 = your#1 master
+g 16 = Perhaps
+g 17 = has taken him up
+g 18 = the#0 Spirit
+g 19 = of#0 the LORD
+g 20 = and#1 put him
+g 21 = on one
+g 22 = of#1 the mountains
+g 23 = or
+g 24 = in one
+g 25 = of#2 the valleys
+g 26 = replied
+g 27 = Do not
+g 1 = to
+g 4 5 = have
+g 6 = your#0 servants
+g 9 10 = valiant
+g 28 = send
+s 14 = The direct-object marker has no separate English word.
+t Elisha#0 = English names the addressee of the suffixed preposition.
+t Elisha#1 = English names the implicit speaker of the reply.
+t we = English makes the company the subject of its possessive construction.
+t them#1 = English supplies the object of the negative command.
+
+@ 2:17
+HE: וַיִּפְצְרוּ־ב֥וֹ עַד־בֹּ֖שׁ וַיֹּ֣אמֶר שְׁלָ֑חוּ וַֽיִּשְׁלְחוּ֙ חֲמִשִּׁ֣ים אִ֔ישׁ וַיְבַקְשׁ֥וּ שְׁלֹשָֽׁה־יָמִ֖ים וְלֹ֥א מְצָאֻֽהוּ׃
+TOK: 0:וַיִּפְצְרוּ־ 1:ב֥וֹ 2:עַד־ 3:בֹּ֖שׁ 4:וַיֹּ֣אמֶר 5:שְׁלָ֑חוּ 6:וַֽיִּשְׁלְחוּ֙ 7:חֲמִשִּׁ֣ים 8:אִ֔ישׁ 9:וַיְבַקְשׁ֥וּ 10:שְׁלֹשָֽׁה־ 11:יָמִ֖ים 12:וְלֹ֥א 13:מְצָאֻֽהוּ׃
+EN: But when they#0 pressed him to the point of embarrassment, he said, “Send them.”  And they#1 sent fifty men, who searched for three days but did not find Elijah.
+g 0 = But when they pressed
+g 1 = him
+g 2 = to the point of
+g 3 = embarrassment
+g 4 = he said
+g 5 = Send
+g 6 = And they sent
+g 7 = fifty
+g 8 = men
+g 10 = three
+g 11 = days
+g 9 = searched for
+g 12 = but + not
+g 13 = did + find
+t who = English turns the next event into a relative clause about the men.
+t them = English supplies the referent of the positive imperative.
+t Elijah = English names the referent given by the object's suffix.
+
+@ 2:18
+HE: וַיָּשֻׁ֣בוּ אֵלָ֔יו וְה֖וּא יֹשֵׁ֣ב בִּירִיח֑וֹ וַיֹּ֣אמֶר אֲלֵהֶ֔ם הֲלֽוֹא־אָמַ֥רְתִּי אֲלֵיכֶ֖ם אַל־תֵּלֵֽכוּ׃
+TOK: 0:וַיָּשֻׁ֣בוּ 1:אֵלָ֔יו 2:וְה֖וּא 3:יֹשֵׁ֣ב 4:בִּירִיח֑וֹ 5:וַיֹּ֣אמֶר 6:אֲלֵהֶ֔ם 7:הֲלֽוֹא־ 8:אָמַ֥רְתִּי 9:אֲלֵיכֶ֖ם 10:אַל־ 11:תֵּלֵֽכוּ׃
+EN: When they returned to#0 Elisha, who was staying in Jericho, he said to#1 them, “Didn’t I tell you not to#2 go?”
+g 0 = When they returned
+g 2 = who
+g 3 = was staying
+g 4 = in Jericho
+g 5 = he said
+g 6 = to#1 them
+g 7 = Didn’t
+g 8 = I tell
+g 9 = you
+g 10 = not
+g 11 = to#2 go
+g 1 = to#0
+t Elisha = English supplies the name indicated by the prepositional suffix.
+
+@ 2:19
+HE: וַיֹּ֨אמְר֜וּ אַנְשֵׁ֤י הָעִיר֙ אֶל־אֱלִישָׁ֔ע הִנֵּה־נָ֞א מוֹשַׁ֤ב הָעִיר֙ ט֔וֹב כַּאֲשֶׁ֥ר אֲדֹנִ֖י רֹאֶ֑ה וְהַמַּ֥יִם רָעִ֖ים וְהָאָ֥רֶץ מְשַׁכָּֽלֶת׃
+TOK: 0:וַיֹּ֨אמְר֜וּ 1:אַנְשֵׁ֤י 2:הָעִיר֙ 3:אֶל־ 4:אֱלִישָׁ֔ע 5:הִנֵּה־ 6:נָ֞א 7:מוֹשַׁ֤ב 8:הָעִיר֙ 9:ט֔וֹב 10:כַּאֲשֶׁ֥ר 11:אֲדֹנִ֖י 12:רֹאֶ֑ה 13:וְהַמַּ֥יִם 14:רָעִ֖ים 15:וְהָאָ֥רֶץ 16:מְשַׁכָּֽלֶת׃
+EN: Then the#0 men of the#1 city said to Elisha, “Please note, our lord, that the#2 city’s location is#0 good, as you can see. But the#3 water is#1 bad and the#4 land is#2 unfruitful.”
+g 0 = Then + said
+g 1 = the#0 men
+g 2 = of the city
+g 3 = to
+g 4 = Elisha
+g 5 = note
+g 6 = Please
+g 7 = location
+g 9 = good
+g 10 = as
+g 13 = But the water
+g 14 = bad
+g 15 = and the land
+g 8 = the#2 city’s
+g 11 = lord
+g 12 = you can see
+g 16 = unfruitful
+t that = English introduces the content of the observation.
+t our = English gives the writers' relation to the person addressed.
+t is#0 = English supplies the copula before good.
+t is#1 = English supplies the copula before bad.
+t is#2 = English supplies the copula before the recast adjective.
+
+@ 2:20
+HE: וַיֹּ֗אמֶר קְחוּ־לִי֙ צְלֹחִ֣ית חֲדָשָׁ֔ה וְשִׂ֥ימוּ שָׁ֖ם מֶ֑לַח וַיִּקְח֖וּ אֵלָֽיו׃
+TOK: 0:וַיֹּ֗אמֶר 1:קְחוּ־ 2:לִי֙ 3:צְלֹחִ֣ית 4:חֲדָשָׁ֔ה 5:וְשִׂ֥ימוּ 6:שָׁ֖ם 7:מֶ֑לַח 8:וַיִּקְח֖וּ 9:אֵלָֽיו׃
+EN: “Bring me a new bowl,” he replied, “and put some salt in it#0.”  So they brought it#1 to him,
+g 0 = he replied
+g 1 = Bring
+g 2 = me
+g 5 = and put
+g 6 = in it
+g 7 = some salt
+g 8 = So they brought
+g 9 = to him
+g 3 = a + bowl
+g 4 = new
+t it#1 = English supplies the object of bringing.
+
+@ 2:21
+HE: וַיֵּצֵא֙ אֶל־מוֹצָ֣א הַמַּ֔יִם וַיַּשְׁלֶךְ־שָׁ֖ם מֶ֑לַח וַיֹּ֜אמֶר כֹּֽה־אָמַ֣ר יְהוָ֗ה רִפִּ֙אתִי֙ לַמַּ֣יִם הָאֵ֔לֶּה לֹֽא־יִהְיֶ֥ה מִשָּׁ֛ם ע֖וֹד מָ֥וֶת וּמְשַׁכָּֽלֶת׃
+TOK: 0:וַיֵּצֵא֙ 1:אֶל־ 2:מוֹצָ֣א 3:הַמַּ֔יִם 4:וַיַּשְׁלֶךְ־ 5:שָׁ֖ם 6:מֶ֑לַח 7:וַיֹּ֜אמֶר 8:כֹּֽה־ 9:אָמַ֣ר 10:יְהוָ֗ה 11:רִפִּ֙אתִי֙ 12:לַמַּ֣יִם 13:הָאֵ֔לֶּה 14:לֹֽא־ 15:יִהְיֶ֥ה 16:מִשָּׁ֛ם 17:ע֖וֹד 18:מָ֥וֶת 19:וּמְשַׁכָּֽלֶת׃
+EN: and#0 Elisha went out to the#0 spring, cast the#1 salt into it#0, and#1 said, “This is what the#2 LORD says: ‘I have healed this water. No longer will it#1 cause death or unfruitfulness.’”
+g 0 = and#0 + went out
+g 1 = to
+g 4 = cast
+g 5 = into it
+g 6 = the#1 salt
+g 7 = and#1 said
+g 8 = This is what
+g 9 = says
+g 10 = the#2 LORD
+g 11 = I have healed
+g 12 = water
+g 13 = this
+g 14 = No
+g 17 = longer
+g 18 = death
+g 19 = or unfruitfulness
+g 2 3 = the#0 spring
+g 15 = will
+g 16 = it#1
+t cause = English supplies a causative verb for the spring in the existential construction.
+t Elisha = English names the implicit subject of the movement.
+
+@ 2:22
+HE: וַיֵּרָפ֣וּ הַמַּ֔יִם עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּדְבַ֥ר אֱלִישָׁ֖ע אֲשֶׁ֥ר דִּבֵּֽר׃
+TOK: 0:וַיֵּרָפ֣וּ 1:הַמַּ֔יִם 2:עַ֖ד 3:הַיּ֣וֹם 4:הַזֶּ֑ה 5:כִּדְבַ֥ר 6:אֱלִישָׁ֖ע 7:אֲשֶׁ֥ר 8:דִּבֵּֽר׃
+EN: And the#0 waters there have been healthy to#0 this day, according to#1 the#1 word spoken by Elisha.
+g 0 = And + have been healthy
+g 1 = the#0 waters
+g 2 = to#0
+g 3 = day
+g 4 = this
+g 5 = according to the word
+g 6 = by Elisha
+g 8 = spoken
+s 7 = English gives the attribution as a reduced passive relative.
+t there = English supplies the location of the water in the result statement.
+
+@ 2:23
+HE: וַיַּ֥עַל מִשָּׁ֖ם בֵּֽית־אֵ֑ל וְה֣וּא׀ עֹלֶ֣ה בַדֶּ֗רֶךְ וּנְעָרִ֤ים קְטַנִּים֙ יָצְא֣וּ מִן־הָעִ֔יר וַיִּתְקַלְּסוּ־בוֹ֙ וַיֹּ֣אמְרוּ ל֔וֹ עֲלֵ֥ה קֵרֵ֖חַ עֲלֵ֥ה קֵרֵֽחַ׃
+TOK: 0:וַיַּ֥עַל 1:מִשָּׁ֖ם 2:בֵּֽית־ 3:אֵ֑ל 4:וְה֣וּא׀ 5:עֹלֶ֣ה 6:בַדֶּ֗רֶךְ 7:וּנְעָרִ֤ים 8:קְטַנִּים֙ 9:יָצְא֣וּ 10:מִן־ 11:הָעִ֔יר 12:וַיִּתְקַלְּסוּ־ 13:בוֹ֙ 14:וַיֹּ֣אמְרוּ 15:ל֔וֹ 16:עֲלֵ֥ה 17:קֵרֵ֖חַ 18:עֲלֵ֥ה 19:קֵרֵֽחַ׃
+EN: From there, Elisha went up#0 to Bethel, and#0 as he was walking up#1 the#0 road, a group of#0 boys came out of#1 the#1 city and#1 jeered at him, chanting, “Go#0 up#2, you#0 baldhead#0! Go#1 up#3, you#1 baldhead#1!”
+g 1 = From there
+g 4 = and#0 as he
+g 5 = was walking up
+g 6 = the#0 road
+g 9 = came out
+g 10 = of#1
+g 11 = the#1 city
+g 12 = and#1 jeered at
+g 13 = him
+g 14 = chanting
+g 16 = Go#0 up
+g 17 = you#0 baldhead
+g 18 = Go#1 up
+g 19 = you#1 baldhead
+g 0 = went up to
+g 2 3 = Bethel
+g 7 8 = boys
+s 15 = Elisha is implicit as the addressee of the taunts.
+t Elisha = English names the speaker from the preceding account.
+t a group of = English adds a collective expression for the Hebrew plural.
+
+@ 2:24
+HE: וַיִּ֤פֶן אַֽחֲרָיו֙ וַיִּרְאֵ֔ם וַֽיְקַלְלֵ֖ם בְּשֵׁ֣ם יְהוָ֑ה וַתֵּצֶ֨אנָה שְׁתַּ֤יִם דֻּבִּים֙ מִן־הַיַּ֔עַר וַתְּבַקַּ֣עְנָה מֵהֶ֔ם אַרְבָּעִ֥ים וּשְׁנֵ֖י יְלָדִֽים׃
+TOK: 0:וַיִּ֤פֶן 1:אַֽחֲרָיו֙ 2:וַיִּרְאֵ֔ם 3:וַֽיְקַלְלֵ֖ם 4:בְּשֵׁ֣ם 5:יְהוָ֑ה 6:וַתֵּצֶ֨אנָה 7:שְׁתַּ֤יִם 8:דֻּבִּים֙ 9:מִן־ 10:הַיַּ֔עַר 11:וַתְּבַקַּ֣עְנָה 12:מֵהֶ֔ם 13:אַרְבָּעִ֥ים 14:וּשְׁנֵ֖י 15:יְלָדִֽים׃
+EN: Then he turned around, looked at them#0, and#0 called down a curse on them#1 in the#0 name of#0 the#1 LORD.  Suddenly two#0 female bears came out of#1 the#2 woods and#1 mauled forty-two#1 of#2 the#3 boys.
+g 0 = Then he turned
+g 1 = around
+g 2 = looked at them
+g 3 = and#0 called down a curse on them
+g 4 = in the name
+g 5 = of#0 the LORD
+g 8 = female bears
+g 9 = of#1
+g 10 = the#2 woods
+g 11 = and#1 mauled
+g 6 = Suddenly + came out
+g 7 = two#0
+g 12 = of#2
+g 13 14 = forty-two
+g 15 = the#3 boys
+
+@ 2:25
+HE: וַיֵּ֥לֶךְ מִשָּׁ֖ם אֶל־הַ֣ר הַכַּרְמֶ֑ל וּמִשָּׁ֖ם שָׁ֥ב שֹׁמְרֽוֹן׃
+TOK: 0:וַיֵּ֥לֶךְ 1:מִשָּׁ֖ם 2:אֶל־ 3:הַ֣ר 4:הַכַּרְמֶ֑ל 5:וּמִשָּׁ֖ם 6:שָׁ֥ב 7:שֹׁמְרֽוֹן׃
+EN: And Elisha went on to#0 Mount Carmel, and from there he returned to#1 Samaria.
+g 2 = to#0
+g 3 = Mount
+g 4 = Carmel
+g 5 = and from there
+g 0 = And + went on
+g 6 = he returned + to#1
+g 7 = Samaria
+s 1 = BSB gives the movement as went on without restating its point of departure.
+t Elisha = English names the implicit subject of the movement.

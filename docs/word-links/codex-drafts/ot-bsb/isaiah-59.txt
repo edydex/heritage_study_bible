@@ -1,0 +1,409 @@
+# Old Testament BSB review: Isaiah 59
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 59:1
+HE: הֵ֛ן לֹֽא־קָצְרָ֥ה יַד־יְהוָ֖ה מֵֽהוֹשִׁ֑יעַ וְלֹא־כָבְדָ֥ה אָזְנ֖וֹ מִשְּׁמֽוֹעַ׃
+TOK: 0:הֵ֛ן 1:לֹֽא־ 2:קָצְרָ֥ה 3:יַד־ 4:יְהוָ֖ה 5:מֵֽהוֹשִׁ֑יעַ 6:וְלֹא־ 7:כָבְדָ֥ה 8:אָזְנ֖וֹ 9:מִשְּׁמֽוֹעַ׃
+EN: Surely the#0 arm of the#1 LORD is not too#0 short to#0 save, nor His ear too#1 dull to#1 hear.
+g 0 = Surely
+g 3 = the#0 arm
+g 4 = of the LORD
+g 5 = to#0 save
+g 7 = too#1 dull
+g 9 = to#1 hear
+g 1 = not
+g 2 = is + too#0 short
+g 6 = nor
+g 8 = His ear
+
+@ 59:2
+HE: כִּ֤י אִם־עֲוֺנֹֽתֵיכֶם֙ הָי֣וּ מַבְדִּלִ֔ים בֵּינֵכֶ֕ם לְבֵ֖ין אֱלֹֽהֵיכֶ֑ם וְחַטֹּֽאותֵיכֶ֗ם הִסְתִּ֧ירוּ פָנִ֛ים מִכֶּ֖ם מִשְּׁמֽוֹעַ׃
+TOK: 0:כִּ֤י 1:אִם־ 2:עֲוֺנֹֽתֵיכֶם֙ 3:הָי֣וּ 4:מַבְדִּלִ֔ים 5:בֵּינֵכֶ֕ם 6:לְבֵ֖ין 7:אֱלֹֽהֵיכֶ֑ם 8:וְחַטֹּֽאותֵיכֶ֗ם 9:הִסְתִּ֧ירוּ 10:פָנִ֛ים 11:מִכֶּ֖ם 12:מִשְּׁמֽוֹעַ׃
+EN: But your#0 iniquities have#0 built barriers between you#0 and#0 your#1 God, and#1 your#2 sins have#1 hidden His face from you#1, so that He does not hear.
+g 2 = your#0 iniquities
+g 8 = and#1 your sins
+g 9 = have#1 hidden
+g 10 = face
+g 11 = from you
+g 12 = so that He does not hear
+g 0 1 = But
+g 3 = have#0
+g 4 = built barriers
+g 5 = between you
+g 6 = and#0
+g 7 = your#1 God
+t His = BSB supplies the owner of the face
+
+@ 59:3
+HE: כִּ֤י כַפֵּיכֶם֙ נְגֹאֲל֣וּ בַדָּ֔ם וְאֶצְבְּעוֹתֵיכֶ֖ם בֶּֽעָוֺ֑ן שִׂפְתֽוֹתֵיכֶם֙ דִּבְּרוּ־שֶׁ֔קֶר לְשׁוֹנְכֶ֖ם עַוְלָ֥ה תֶהְגֶּֽה׃
+TOK: 0:כִּ֤י 1:כַפֵּיכֶם֙ 2:נְגֹאֲל֣וּ 3:בַדָּ֔ם 4:וְאֶצְבְּעוֹתֵיכֶ֖ם 5:בֶּֽעָוֺ֑ן 6:שִׂפְתֽוֹתֵיכֶם֙ 7:דִּבְּרוּ־ 8:שֶׁ֔קֶר 9:לְשׁוֹנְכֶ֖ם 10:עַוְלָ֥ה 11:תֶהְגֶּֽה׃
+EN: For your#0 hands are stained with#0 blood, and#0 your#1 fingers with#1 iniquity; your#2 lips have spoken lies, and#1 your#3 tongue mutters injustice.
+g 0 = For
+g 1 = your#0 hands
+g 2 = are stained
+g 3 = with#0 blood
+g 4 = and#0 your fingers
+g 5 = with#1 iniquity
+g 6 = your#2 lips
+g 7 = have spoken
+g 8 = lies
+g 9 = and#1 your tongue
+g 10 = injustice
+g 11 = mutters
+
+@ 59:4
+HE: אֵין־קֹרֵ֣א בְצֶ֔דֶק וְאֵ֥ין נִשְׁפָּ֖ט בֶּאֱמוּנָ֑ה בָּט֤וֹחַ עַל־תֹּ֙הוּ֙ וְדַבֶּר־שָׁ֔וְא הָר֥וֹ עָמָ֖ל וְהוֹלֵ֥יד אָֽוֶן׃
+TOK: 0:אֵין־ 1:קֹרֵ֣א 2:בְצֶ֔דֶק 3:וְאֵ֥ין 4:נִשְׁפָּ֖ט 5:בֶּאֱמוּנָ֑ה 6:בָּט֤וֹחַ 7:עַל־ 8:תֹּ֙הוּ֙ 9:וְדַבֶּר־ 10:שָׁ֔וְא 11:הָר֥וֹ 12:עָמָ֖ל 13:וְהוֹלֵ֥יד 14:אָֽוֶן׃
+EN: No one#0 calls for justice; no one#1 pleads his case honestly. They rely on empty pleas; they#0 tell lies; they#1 conceive mischief and give birth to iniquity.
+g 0 = No one
+g 1 = calls
+g 2 = for justice
+g 3 = no one
+g 4 = pleads his case
+g 5 = honestly
+g 6 = They rely
+g 7 = on
+g 8 = empty
+g 9 = they#0 tell
+g 10 = lies
+g 11 = they#1 conceive
+g 12 = mischief
+g 13 = and give birth to
+g 14 = iniquity
+t pleas = supplied noun based on the legal context
+
+@ 59:5
+HE: בֵּיצֵ֤י צִפְעוֹנִי֙ בִּקֵּ֔עוּ וְקוּרֵ֥י עַכָּבִ֖ישׁ יֶאֱרֹ֑גוּ הָאֹכֵ֤ל מִבֵּֽיצֵיהֶם֙ יָמ֔וּת וְהַזּוּרֶ֖ה תִּבָּקַ֥ע אֶפְעֶֽה׃
+TOK: 0:בֵּיצֵ֤י 1:צִפְעוֹנִי֙ 2:בִּקֵּ֔עוּ 3:וְקוּרֵ֥י 4:עַכָּבִ֖ישׁ 5:יֶאֱרֹ֑גוּ 6:הָאֹכֵ֤ל 7:מִבֵּֽיצֵיהֶם֙ 8:יָמ֔וּת 9:וְהַזּוּרֶ֖ה 10:תִּבָּקַ֥ע 11:אֶפְעֶֽה׃
+EN: They hatch the eggs#0 of vipers and#0 weave a#0 spider’s web. Whoever eats their eggs#1 will die; crack one open, and#1 a#1 viper is hatched.
+g 0 = the eggs
+g 1 = of vipers
+g 2 = They hatch
+g 4 = a#0 spider’s
+g 6 = Whoever eats
+g 7 = their eggs
+g 8 = will die
+g 10 = is hatched
+g 3 = and#0 + web
+g 5 = weave
+g 9 = crack one open + and#1
+g 11 = a#1 viper
+
+@ 59:6
+HE: קֽוּרֵיהֶם֙ לֹא־יִהְי֣וּ לְבֶ֔גֶד וְלֹ֥א יִתְכַּסּ֖וּ בְּמַֽעֲשֵׂיהֶ֑ם מַֽעֲשֵׂיהֶם֙ מַֽעֲשֵׂי־אָ֔וֶן וּפֹ֥עַל חָמָ֖ס בְּכַפֵּיהֶֽם׃
+TOK: 0:קֽוּרֵיהֶם֙ 1:לֹא־ 2:יִהְי֣וּ 3:לְבֶ֔גֶד 4:וְלֹ֥א 5:יִתְכַּסּ֖וּ 6:בְּמַֽעֲשֵׂיהֶ֑ם 7:מַֽעֲשֵׂיהֶם֙ 8:מַֽעֲשֵׂי־ 9:אָ֔וֶן 10:וּפֹ֥עַל 11:חָמָ֖ס 12:בְּכַפֵּיהֶֽם׃
+EN: Their#0 cobwebs cannot#0 be made into clothing, and#0 they cannot#1 cover themselves with their#0 works. Their#1 deeds#0 are#0 sinful deeds#1, and#1 acts of violence are#1 in their#1 hands.
+g 0 = Their#0 cobwebs
+g 1 = cannot#0
+g 2 = be made into
+g 3 = clothing
+g 4 = and#0 they cannot
+g 5 = cover themselves
+g 6 = with their works
+g 7 = Their#1 deeds
+g 8 = deeds#1
+g 9 = sinful
+g 10 = and#1 acts
+g 11 = of violence
+g 12 = in their hands
+t are#0 = supplied copula in the clause on sinful deeds
+t are#1 = supplied copula in the description of violence
+
+@ 59:7
+HE: רַגְלֵיהֶם֙ לָרַ֣ע יָרֻ֔צוּ וִֽימַהֲר֔וּ לִשְׁפֹּ֖ךְ דָּ֣ם נָקִ֑י מַחְשְׁבֽוֹתֵיהֶם֙ מַחְשְׁב֣וֹת אָ֔וֶן שֹׁ֥ד וָשֶׁ֖בֶר בִּמְסִלּוֹתָֽם׃
+TOK: 0:רַגְלֵיהֶם֙ 1:לָרַ֣ע 2:יָרֻ֔צוּ 3:וִֽימַהֲר֔וּ 4:לִשְׁפֹּ֖ךְ 5:דָּ֣ם 6:נָקִ֑י 7:מַחְשְׁבֽוֹתֵיהֶם֙ 8:מַחְשְׁב֣וֹת 9:אָ֔וֶן 10:שֹׁ֥ד 11:וָשֶׁ֖בֶר 12:בִּמְסִלּוֹתָֽם׃
+EN: Their#0 feet run to#0 evil; they are#0 swift to#1 shed innocent blood. Their#1 thoughts#0 are#1 sinful thoughts#1; ruin and destruction lie in their wake.
+g 0 = Their#0 feet
+g 1 = to#0 evil
+g 2 = run
+g 3 = they are swift
+g 4 = to#1 shed
+g 5 = blood
+g 6 = innocent
+g 7 = Their#1 thoughts
+g 8 = thoughts#1
+g 9 = sinful
+g 10 = ruin
+g 11 = and destruction
+g 12 = in their wake
+t are#1 = supplied copula in the description of thoughts
+t lie = supplied predicate in the ruin clause
+
+@ 59:8
+HE: דֶּ֤רֶךְ שָׁלוֹם֙ לֹ֣א יָדָ֔עוּ וְאֵ֥ין מִשְׁפָּ֖ט בְּמַעְגְּלוֹתָ֑ם נְתִיבֽוֹתֵיהֶם֙ עִקְּשׁ֣וּ לָהֶ֔ם כֹּ֚ל דֹּרֵ֣ךְ בָּ֔הּ לֹ֥א יָדַ֖ע שָׁלֽוֹם׃
+TOK: 0:דֶּ֤רֶךְ 1:שָׁלוֹם֙ 2:לֹ֣א 3:יָדָ֔עוּ 4:וְאֵ֥ין 5:מִשְׁפָּ֖ט 6:בְּמַעְגְּלוֹתָ֑ם 7:נְתִיבֽוֹתֵיהֶם֙ 8:עִקְּשׁ֣וּ 9:לָהֶ֔ם 10:כֹּ֚ל 11:דֹּרֵ֣ךְ 12:בָּ֔הּ 13:לֹ֥א 14:יָדַ֖ע 15:שָׁלֽוֹם׃
+EN: The way of peace#0 they have#0 not known, and there is no#0 justice in their tracks. They have#1 turned them#0 into crooked paths; no#1 one who treads on them#1 will know peace#1.
+g 0 = The way
+g 1 = of peace
+g 2 = they have not
+g 3 = known
+g 4 = and there is no
+g 5 = justice
+g 6 = in their tracks
+g 7 = paths
+g 11 = who treads
+g 12 = on them
+g 14 = will know
+g 15 = peace#1
+g 8 = They have turned + into crooked
+g 10 = one
+g 13 = no#1
+s 9 = personal beneficiary of the turning left implicit
+t them#0 = English resumes the object of turning
+
+@ 59:9
+HE: עַל־כֵּ֗ן רָחַ֤ק מִשְׁפָּט֙ מִמֶּ֔נּוּ וְלֹ֥א תַשִּׂיגֵ֖נוּ צְדָקָ֑ה נְקַוֶּ֤ה לָאוֹר֙ וְהִנֵּה־חֹ֔שֶׁךְ לִנְגֹה֖וֹת בָּאֲפֵל֥וֹת נְהַלֵּֽךְ׃
+TOK: 0:עַל־ 1:כֵּ֗ן 2:רָחַ֤ק 3:מִשְׁפָּט֙ 4:מִמֶּ֔נּוּ 5:וְלֹ֥א 6:תַשִּׂיגֵ֖נוּ 7:צְדָקָ֑ה 8:נְקַוֶּ֤ה 9:לָאוֹר֙ 10:וְהִנֵּה־ 11:חֹ֔שֶׁךְ 12:לִנְגֹה֖וֹת 13:בָּאֲפֵל֥וֹת 14:נְהַלֵּֽךְ׃
+EN: Therefore justice is#0 far from us#0, and righteousness does not reach us#1. We hope for#0 light, but#0 there is#1 darkness; for#1 brightness, but#1 we walk in gloom.
+g 2 = is#0 far
+g 3 = justice
+g 4 = from us
+g 5 = and + does not
+g 6 = reach us
+g 7 = righteousness
+g 8 = We hope
+g 9 = for#0 light
+g 10 = but#0 there
+g 11 = darkness
+g 12 = for#1 brightness
+g 13 = in gloom
+g 14 = we walk
+g 0 1 = Therefore
+t is#1 = supplied copula in the darkness clause
+t but#1 = English marks the last contrast
+
+@ 59:10
+HE: נְגַֽשְׁשָׁ֤ה כַֽעִוְרִים֙ קִ֔יר וּכְאֵ֥ין עֵינַ֖יִם נְגַשֵּׁ֑שָׁה כָּשַׁ֤לְנוּ בַֽצָּהֳרַ֙יִם֙ כַּנֶּ֔שֶׁף בָּאַשְׁמַנִּ֖ים כַּמֵּתִֽים׃
+TOK: 0:נְגַֽשְׁשָׁ֤ה 1:כַֽעִוְרִים֙ 2:קִ֔יר 3:וּכְאֵ֥ין 4:עֵינַ֖יִם 5:נְגַשֵּׁ֑שָׁה 6:כָּשַׁ֤לְנוּ 7:בַֽצָּהֳרַ֙יִם֙ 8:כַּנֶּ֔שֶׁף 9:בָּאַשְׁמַנִּ֖ים 10:כַּמֵּתִֽים׃
+EN: Like the#0 blind, we#0 feel our way along the#1 wall, groping like#0 those without eyes. We stumble at midday as in the#2 twilight; among the#3 vigorous we#1 are like#1 the#4 dead.
+g 0 = we#0 feel our way along
+g 1 = Like the blind
+g 2 = the#1 wall
+g 3 = like#0 those without
+g 4 = eyes
+g 5 = groping
+g 6 = We stumble
+g 7 = at midday
+g 8 = as in the twilight
+g 9 = among the vigorous
+g 10 = we#1 are like the dead
+
+@ 59:11
+HE: נֶהֱמֶ֤ה כַדֻּבִּים֙ כֻּלָּ֔נוּ וְכַיּוֹנִ֖ים הָגֹ֣ה נֶהְגֶּ֑ה נְקַוֶּ֤ה לַמִּשְׁפָּט֙ וָאַ֔יִן לִֽישׁוּעָ֖ה רָחֲקָ֥ה מִמֶּֽנּוּ׃
+TOK: 0:נֶהֱמֶ֤ה 1:כַדֻּבִּים֙ 2:כֻּלָּ֔נוּ 3:וְכַיּוֹנִ֖ים 4:הָגֹ֣ה 5:נֶהְגֶּ֑ה 6:נְקַוֶּ֤ה 7:לַמִּשְׁפָּט֙ 8:וָאַ֔יִן 9:לִֽישׁוּעָ֖ה 10:רָחֲקָ֥ה 11:מִמֶּֽנּוּ׃
+EN: We#0 all growl like#0 bears and moan like#1 doves. We#1 hope for#0 justice, but#0 find none, for#1 salvation, but#1 it is far from us.
+g 0 = growl
+g 1 = like#0 bears
+g 2 = We#0 all
+g 6 = We#1 hope
+g 7 = for#0 justice
+g 8 = but#0 + none
+g 9 = for#1 salvation
+g 10 = but#1 it is far
+g 11 = from us
+g 3 = and + like#1 doves
+g 4 5 = moan
+t find = supplied predicate in the negative result clause
+
+@ 59:12
+HE: כִּֽי־רַבּ֤וּ פְשָׁעֵ֙ינוּ֙ נֶגְדֶּ֔ךָ וְחַטֹּאותֵ֖ינוּ עָ֣נְתָה בָּ֑נוּ כִּֽי־פְשָׁעֵ֣ינוּ אִתָּ֔נוּ וַעֲוֺנֹתֵ֖ינוּ יְדַֽעֲנֽוּם׃
+TOK: 0:כִּֽי־ 1:רַבּ֤וּ 2:פְשָׁעֵ֙ינוּ֙ 3:נֶגְדֶּ֔ךָ 4:וְחַטֹּאותֵ֖ינוּ 5:עָ֣נְתָה 6:בָּ֑נוּ 7:כִּֽי־ 8:פְשָׁעֵ֣ינוּ 9:אִתָּ֔נוּ 10:וַעֲוֺנֹתֵ֖ינוּ 11:יְדַֽעֲנֽוּם׃
+EN: For our#0 transgressions#0 are#0 multiplied before You, and#0 our#1 sins testify against us#0. Our transgressions#1 are#1 indeed with us#1, and#1 we know our#2 iniquities:
+g 0 = For
+g 1 = are#0 multiplied
+g 2 = our#0 transgressions
+g 3 = before You
+g 4 = and#0 our sins
+g 5 = testify
+g 6 = against us
+g 7 = indeed
+g 8 = Our transgressions
+g 9 = with us
+g 10 = and#1 + our#2 iniquities
+g 11 = we know
+t are#1 = supplied copula in the clause with the comitative preposition
+
+@ 59:13
+HE: פָּשֹׁ֤עַ וְכַחֵשׁ֙ בַּֽיהוָ֔ה וְנָס֖וֹג מֵאַחַ֣ר אֱלֹהֵ֑ינוּ דַּבֶּר־עֹ֣שֶׁק וְסָרָ֔ה הֹר֧וֹ וְהֹג֛וֹ מִלֵּ֖ב דִּבְרֵי־שָֽׁקֶר׃
+TOK: 0:פָּשֹׁ֤עַ 1:וְכַחֵשׁ֙ 2:בַּֽיהוָ֔ה 3:וְנָס֖וֹג 4:מֵאַחַ֣ר 5:אֱלֹהֵ֑ינוּ 6:דַּבֶּר־ 7:עֹ֣שֶׁק 8:וְסָרָ֔ה 9:הֹר֧וֹ 10:וְהֹג֛וֹ 11:מִלֵּ֖ב 12:דִּבְרֵי־ 13:שָֽׁקֶר׃
+EN: rebelling and#0 denying the#0 LORD, turning away from#0 our God, speaking oppression and#1 revolt, conceiving and#2 uttering lies from#1 the#1 heart.
+g 0 = rebelling
+g 1 = and#0 denying
+g 2 = the#0 LORD
+g 3 = turning away
+g 4 = from#0
+g 5 = our God
+g 6 = speaking
+g 7 = oppression
+g 8 = and#1 revolt
+g 9 = conceiving
+g 10 = and#2 uttering
+g 11 = from#1 the heart
+g 12 13 = lies
+
+@ 59:14
+HE: וְהֻסַּ֤ג אָחוֹר֙ מִשְׁפָּ֔ט וּצְדָקָ֖ה מֵרָח֣וֹק תַּעֲמֹ֑ד כִּֽי־כָשְׁלָ֤ה בָֽרְחוֹב֙ אֱמֶ֔ת וּנְכֹחָ֖ה לֹא־תוּכַ֥ל לָבֽוֹא׃
+TOK: 0:וְהֻסַּ֤ג 1:אָחוֹר֙ 2:מִשְׁפָּ֔ט 3:וּצְדָקָ֖ה 4:מֵרָח֣וֹק 5:תַּעֲמֹ֑ד 6:כִּֽי־ 7:כָשְׁלָ֤ה 8:בָֽרְחוֹב֙ 9:אֱמֶ֔ת 10:וּנְכֹחָ֖ה 11:לֹא־ 12:תוּכַ֥ל 13:לָבֽוֹא׃
+EN: So justice is turned away, and#0 righteousness stands at a distance. For truth has stumbled in the public square, and#1 honesty cannot enter.
+g 2 = justice
+g 3 = and#0 righteousness
+g 4 = at a distance
+g 5 = stands
+g 6 = For
+g 7 = has stumbled
+g 8 = in the public square
+g 9 = truth
+g 10 = and#1 honesty
+g 13 = enter
+g 0 = So + is turned
+g 1 = away
+g 11 12 = cannot
+
+@ 59:15
+HE: וַתְּהִ֤י הָֽאֱמֶת֙ נֶעְדֶּ֔רֶת וְסָ֥ר מֵרָ֖ע מִשְׁתּוֹלֵ֑ל וַיַּ֧רְא יְהוָ֛ה וַיֵּ֥רַע בְּעֵינָ֖יו כִּֽי־אֵ֥ין מִשְׁפָּֽט׃
+TOK: 0:וַתְּהִ֤י 1:הָֽאֱמֶת֙ 2:נֶעְדֶּ֔רֶת 3:וְסָ֥ר 4:מֵרָ֖ע 5:מִשְׁתּוֹלֵ֑ל 6:וַיַּ֧רְא 7:יְהוָ֛ה 8:וַיֵּ֥רַע 9:בְּעֵינָ֖יו 10:כִּֽי־ 11:אֵ֥ין 12:מִשְׁפָּֽט׃
+EN: Truth is missing, and#0 whoever turns from evil becomes prey.   The LORD looked and#1 was#0 displeased that there was#1 no justice.
+g 0 = is
+g 1 = Truth
+g 2 = missing
+g 3 = and#0 whoever turns
+g 4 = from evil
+g 5 = becomes prey
+g 6 = looked
+g 7 = The LORD
+g 10 = that
+g 11 = there was no
+g 12 = justice
+g 8 9 = and#1 was displeased
+
+@ 59:16
+HE: וַיַּרְא֙ כִּֽי־אֵ֣ין אִ֔ישׁ וַיִּשְׁתּוֹמֵ֖ם כִּ֣י אֵ֣ין מַפְגִּ֑יעַ וַתּ֤וֹשַֽׁע לוֹ֙ זְרֹע֔וֹ וְצִדְקָת֖וֹ הִ֥יא סְמָכָֽתְהוּ׃
+TOK: 0:וַיַּרְא֙ 1:כִּֽי־ 2:אֵ֣ין 3:אִ֔ישׁ 4:וַיִּשְׁתּוֹמֵ֖ם 5:כִּ֣י 6:אֵ֣ין 7:מַפְגִּ֑יעַ 8:וַתּ֤וֹשַֽׁע 9:לוֹ֙ 10:זְרֹע֔וֹ 11:וְצִדְקָת֖וֹ 12:הִ֥יא 13:סְמָכָֽתְהוּ׃
+EN: He#0 saw that#0 there#0 was#0 no#0 man; He#1 was#1 amazed that#1 there#1 was#2 no#1 one to intercede. So His#0 own#0 arm brought salvation, and His#1 own#1 righteousness sustained Him.
+g 0 = He#0 saw
+g 1 = that#0
+g 2 = there#0 was no
+g 3 = man
+g 4 = He#1 was amazed
+g 5 = that#1
+g 6 = there#1 was no one
+g 7 = to intercede
+g 8 = So + brought salvation
+g 13 = sustained Him
+g 9 = own#0
+g 10 = His#0 + arm
+g 11 = and His + righteousness
+g 12 = own#1
+
+@ 59:17
+HE: וַיִּלְבַּ֤שׁ צְדָקָה֙ כַּשִּׁרְיָ֔ן וְכ֥וֹבַע יְשׁוּעָ֖ה בְּרֹאשׁ֑וֹ וַיִּלְבַּ֞שׁ בִּגְדֵ֤י נָקָם֙ תִּלְבֹּ֔שֶׁת וַיַּ֥עַט כַּמְעִ֖יל קִנְאָֽה׃
+TOK: 0:וַיִּלְבַּ֤שׁ 1:צְדָקָה֙ 2:כַּשִּׁרְיָ֔ן 3:וְכ֥וֹבַע 4:יְשׁוּעָ֖ה 5:בְּרֹאשׁ֑וֹ 6:וַיִּלְבַּ֞שׁ 7:בִּגְדֵ֤י 8:נָקָם֙ 9:תִּלְבֹּ֔שֶׁת 10:וַיַּ֥עַט 11:כַּמְעִ֖יל 12:קִנְאָֽה׃
+EN: He#0 put#0 on#0 righteousness like a#0 breastplate, and#0 the helmet of#0 salvation on#1 His head; He#1 put#1 on#2 garments of#1 vengeance and#1 wrapped Himself in a#1 cloak of#2 zeal.
+g 0 = He#0 put on
+g 1 = righteousness
+g 2 = like a breastplate
+g 3 = and#0 the helmet
+g 4 = of#0 salvation
+g 5 = on#1 His head
+g 6 = He#1 put on
+g 7 = garments
+g 8 = of#1 vengeance
+g 10 = and#1 wrapped Himself
+g 11 = in a cloak
+g 12 = of#2 zeal
+s 9 = clothing result implicit in putting on garments
+
+@ 59:18
+HE: כְּעַ֤ל גְּמֻלוֹת֙ כְּעַ֣ל יְשַׁלֵּ֔ם חֵמָ֣ה לְצָרָ֔יו גְּמ֖וּל לְאֹֽיְבָ֑יו לָאִיִּ֖ים גְּמ֥וּל יְשַׁלֵּֽם׃
+TOK: 0:כְּעַ֤ל 1:גְּמֻלוֹת֙ 2:כְּעַ֣ל 3:יְשַׁלֵּ֔ם 4:חֵמָ֣ה 5:לְצָרָ֔יו 6:גְּמ֖וּל 7:לְאֹֽיְבָ֑יו 8:לָאִיִּ֖ים 9:גְּמ֥וּל 10:יְשַׁלֵּֽם׃
+EN: So He will repay according to#0 their deeds: fury to#1 His#0 enemies, retribution to#2 His#1 foes, and recompense to#3 the islands.
+g 0 = according to
+g 1 = their deeds
+g 3 = So He will repay
+g 4 = fury
+g 5 = to#1 His enemies
+g 6 = retribution
+g 7 = to#2 His foes
+g 8 = to#3 the islands
+g 9 = recompense
+s 2 = repeated comparative expression remains implicit after the first
+s 10 = repeated repayment verb remains implicit after the first
+t and = English introduces the last item in the list
+
+@ 59:19
+HE: וְיִֽירְא֤וּ מִֽמַּעֲרָב֙ אֶת־שֵׁ֣ם יְהוָ֔ה וּמִמִּזְרַח־שֶׁ֖מֶשׁ אֶת־כְּבוֹד֑וֹ כִּֽי־יָב֤וֹא כַנָּהָר֙ צָ֔ר ר֥וּחַ יְהוָ֖ה נֹ֥סְסָה בֽוֹ׃
+TOK: 0:וְיִֽירְא֤וּ 1:מִֽמַּעֲרָב֙ 2:אֶת־ 3:שֵׁ֣ם 4:יְהוָ֔ה 5:וּמִמִּזְרַח־ 6:שֶׁ֖מֶשׁ 7:אֶת־ 8:כְּבוֹד֑וֹ 9:כִּֽי־ 10:יָב֤וֹא 11:כַנָּהָר֙ 12:צָ֔ר 13:ר֥וּחַ 14:יְהוָ֖ה 15:נֹ֥סְסָה 16:בֽוֹ׃
+EN: So shall they fear the#0 name of#0 the#1 LORD#0 where#0 the#2 sun sets, and His glory where#1 it rises. For He will come like a raging flood, driven by the#3 breath of#1 the#4 LORD#1.
+g 0 = So shall they fear
+g 1 = where#0 the sun sets
+g 3 = the#0 name
+g 4 = of#0 the LORD
+g 8 = His glory
+g 9 = For
+g 10 = He will come
+g 13 = by the breath
+g 14 = of#1 the LORD
+g 15 = driven
+g 5 = and + where#1 + rises
+g 6 = it
+g 11 = like a + flood
+g 12 = raging
+s 2 7 = object markers without separate English wording
+s 16 = original pronominal direction implicit in English passive
+
+@ 59:20
+HE: וּבָ֤א לְצִיּוֹן֙ גּוֹאֵ֔ל וּלְשָׁבֵ֥י פֶ֖שַׁע בְּיַֽעֲקֹ֑ב נְאֻ֖ם יְהוָֽה׃
+TOK: 0:וּבָ֤א 1:לְצִיּוֹן֙ 2:גּוֹאֵ֔ל 3:וּלְשָׁבֵ֥י 4:פֶ֖שַׁע 5:בְּיַֽעֲקֹ֑ב 6:נְאֻ֖ם 7:יְהוָֽה׃
+EN: “The Redeemer will come to#0 Zion, to#1 those in Jacob who turn from transgression,” declares the LORD.
+g 0 = will come
+g 1 = to#0 Zion
+g 2 = The Redeemer
+g 4 = from transgression
+g 6 = declares
+g 7 = the LORD
+g 3 = to#1 those + who turn
+g 5 = in Jacob
+
+@ 59:21
+HE: וַאֲנִ֗י זֹ֣את בְּרִיתִ֤י אוֹתָם֙ אָמַ֣ר יְהוָ֔ה רוּחִי֙ אֲשֶׁ֣ר עָלֶ֔יךָ וּדְבָרַ֖י אֲשֶׁר־שַׂ֣מְתִּי בְּפִ֑יךָ לֹֽא־יָמ֡וּשׁוּ מִפִּיךָ֩ וּמִפִּ֨י זַרְעֲךָ֜ וּמִפִּ֨י זֶ֤רַע זַרְעֲךָ֙ אָמַ֣ר יְהוָ֔ה מֵעַתָּ֖ה וְעַד־עוֹלָֽם׃
+TOK: 0:וַאֲנִ֗י 1:זֹ֣את 2:בְּרִיתִ֤י 3:אוֹתָם֙ 4:אָמַ֣ר 5:יְהוָ֔ה 6:רוּחִי֙ 7:אֲשֶׁ֣ר 8:עָלֶ֔יךָ 9:וּדְבָרַ֖י 10:אֲשֶׁר־ 11:שַׂ֣מְתִּי 12:בְּפִ֑יךָ 13:לֹֽא־ 14:יָמ֡וּשׁוּ 15:מִפִּיךָ֩ 16:וּמִפִּ֨י 17:זַרְעֲךָ֜ 18:וּמִפִּ֨י 19:זֶ֤רַע 20:זַרְעֲךָ֙ 21:אָמַ֣ר 22:יְהוָ֔ה 23:מֵעַתָּ֖ה 24:וְעַד־ 25:עוֹלָֽם׃
+EN: “As for Me, this is My#0 covenant with them,” says#0 the#0 LORD#0. “My#1 Spirit will#0 not#0 depart#0 from#0 you, and#0 My#2 words that I have put in your#0 mouth#0 will#1 not#1 depart#1 from#1 your#1 mouth#1 or from#2 the#1 mouths of your#2 children and#1 grandchildren, from#3 now on and#2 forevermore,” says#1 the#2 LORD#1.
+g 0 = As for Me
+g 1 = this
+g 2 = My#0 covenant
+g 3 = with them
+g 4 = says#0
+g 5 = the#0 LORD
+g 6 = My#1 Spirit
+g 8 = from#0 you
+g 9 = and#0 My words
+g 10 = that
+g 11 = I have put
+g 12 = in your mouth
+g 13 = will#1 not
+g 14 = depart#1
+g 15 = from#1 your mouth
+g 16 = or from the mouths
+g 17 = of your children
+g 18 = and#1
+g 19 20 = grandchildren
+g 21 = says#1
+g 22 = the#2 LORD
+g 23 = from#3 now on
+g 24 = and#2
+g 25 = forevermore
+s 7 = relative particle implicit when the first clause is recast
+t will#0 not depart = BSB repeats the following promise in recasting the relative clause
+t is = supplied copula in the covenant statement

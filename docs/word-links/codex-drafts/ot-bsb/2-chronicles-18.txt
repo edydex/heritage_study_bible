@@ -1,0 +1,755 @@
+# Old Testament BSB review: 2 Chronicles 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: וַיְהִ֧י לִֽיהוֹשָׁפָ֛ט עֹ֥שֶׁר וְכָב֖וֹד לָרֹ֑ב וַיִּתְחַתֵּ֖ן לְאַחְאָֽב׃
+TOK: 0:וַיְהִ֧י 1:לִֽיהוֹשָׁפָ֛ט 2:עֹ֥שֶׁר 3:וְכָב֖וֹד 4:לָרֹ֑ב 5:וַיִּתְחַתֵּ֖ן 6:לְאַחְאָֽב׃
+EN: Now Jehoshaphat had riches and#0 honor in abundance, and#1 he allied himself with Ahab by marriage.
+g 0 = Now + had
+g 1 = Jehoshaphat
+g 3 = and#0 honor
+g 2 = riches
+g 4 = in abundance
+g 5 = and#1 he allied himself + by marriage
+g 6 = with Ahab
+
+@ 18:2
+HE: וַיֵּרֶד֩ לְקֵ֨ץ שָׁנִ֤ים אֶל־אַחְאָב֙ לְשֹׁ֣מְר֔וֹן וַיִּֽזְבַּֽח־ל֨וֹ אַחְאָ֜ב צֹ֤אן וּבָקָר֙ לָרֹ֔ב וְלָעָ֖ם אֲשֶׁ֣ר עִמּ֑וֹ וַיְסִיתֵ֕הוּ לַעֲל֖וֹת אֶל־רָמ֥וֹת גִּלְעָֽד׃
+TOK: 0:וַיֵּרֶד֩ 1:לְקֵ֨ץ 2:שָׁנִ֤ים 3:אֶל־ 4:אַחְאָב֙ 5:לְשֹׁ֣מְר֔וֹן 6:וַיִּֽזְבַּֽח־ 7:ל֨וֹ 8:אַחְאָ֜ב 9:צֹ֤אן 10:וּבָקָר֙ 11:לָרֹ֔ב 12:וְלָעָ֖ם 13:אֲשֶׁ֣ר 14:עִמּ֑וֹ 15:וַיְסִיתֵ֕הוּ 16:לַעֲל֖וֹת 17:אֶל־ 18:רָמ֥וֹת 19:גִּלְעָֽד׃
+EN: And some years later he went down to#0 visit Ahab#0 in Samaria, where Ahab#1 sacrificed many sheep and#0 cattle for him#0 and#1 the people with him#1, and#2 urged him#2 to#1 march up to#2 Ramoth-gilead.
+g 0 = And + he went down
+g 3 = to#0
+g 5 = in Samaria
+g 7 = for him
+g 9 = sheep
+g 10 = and#0 cattle
+g 11 = many
+g 12 = and#1 the people
+g 14 = with him
+g 15 = and#2 urged him
+g 16 = to#1 march up
+g 17 = to#2
+g 1 = later
+g 2 = years
+g 4 = Ahab#0
+g 6 = where + sacrificed
+g 8 = Ahab#1
+g 18 19 = Ramoth-gilead
+s 13 = The Hebrew relative “who were” is compressed to the accompaniment phrase.
+t some = BSB adds an indefinite quantifier to the statement that years elapsed.
+t visit = The English makes the purpose of going to Ahab explicit.
+
+@ 18:3
+HE: וַיֹּ֜אמֶר אַחְאָ֣ב מֶֽלֶךְ־יִשְׂרָאֵ֗ל אֶל־יְהֽוֹשָׁפָט֙ מֶ֣לֶךְ יְהוּדָ֔ה הֲתֵלֵ֥ךְ עִמִּ֖י רָמֹ֣ת גִּלְעָ֑ד וַיֹּ֣אמֶר ל֗וֹ כָּמ֤וֹנִי כָמ֙וֹךָ֙ וּכְעַמְּךָ֣ עַמִּ֔י וְעִמְּךָ֖ בַּמִּלְחָמָֽה׃
+TOK: 0:וַיֹּ֜אמֶר 1:אַחְאָ֣ב 2:מֶֽלֶךְ־ 3:יִשְׂרָאֵ֗ל 4:אֶל־ 5:יְהֽוֹשָׁפָט֙ 6:מֶ֣לֶךְ 7:יְהוּדָ֔ה 8:הֲתֵלֵ֥ךְ 9:עִמִּ֖י 10:רָמֹ֣ת 11:גִּלְעָ֑ד 12:וַיֹּ֣אמֶר 13:ל֗וֹ 14:כָּמ֤וֹנִי 15:כָמ֙וֹךָ֙ 16:וּכְעַמְּךָ֣ 17:עַמִּ֔י 18:וְעִמְּךָ֖ 19:בַּמִּלְחָמָֽה׃
+EN: Ahab king#0 of#0 Israel asked Jehoshaphat#0 king#1 of#1 Judah, “Will you#0 go with me against Ramoth-gilead?”  And Jehoshaphat#1 replied, “I am like you#1, and my people#0 are your people#1; we will join you#2 in the war.”
+g 0 = asked
+g 1 = Ahab
+g 2 = king#0
+g 3 = of#0 Israel
+g 5 = Jehoshaphat#0
+g 6 = king#1
+g 7 = of#1 Judah
+g 9 = with me
+g 16 = and + your people
+g 17 = my people
+g 18 = we will join you
+g 19 = in the war
+g 8 = Will you go + against
+g 10 11 = Ramoth-gilead
+g 12 = And + replied
+g 14 = I
+g 15 = like you
+s 4 = The Hebrew preposition before Jehoshaphat is implicit in the English object of “asked.”
+s 13 = BSB gives the reply without restating its addressee.
+t Jehoshaphat#1 = BSB names the person who replies; the Hebrew verb has an implied subject.
+t am = Supplied copula in the personal comparison.
+t are = Supplied copula in the corresponding statement about the people.
+
+@ 18:4
+HE: וַיֹּ֥אמֶר יְהוֹשָׁפָ֖ט אֶל־מֶ֣לֶךְ יִשְׂרָאֵ֑ל דְּרָשׁ־נָ֥א כַיּ֖וֹם אֶת־דְּבַ֥ר יְהוָֽה׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוֹשָׁפָ֖ט 2:אֶל־ 3:מֶ֣לֶךְ 4:יִשְׂרָאֵ֑ל 5:דְּרָשׁ־ 6:נָ֥א 7:כַיּ֖וֹם 8:אֶת־ 9:דְּבַ֥ר 10:יְהוָֽה׃
+EN: But Jehoshaphat also said to the#0 king of#0 Israel, “Please inquire first for the#1 word of#1 the#2 LORD.”
+g 2 = to
+g 3 = the#0 king
+g 4 = of#0 Israel
+g 6 = Please
+g 7 = first
+g 10 = of#1 the LORD
+g 0 = But + also said
+g 1 = Jehoshaphat
+g 5 = inquire + for
+g 9 = the#1 word
+s 8 = Direct-object marker for the word.
+
+@ 18:5
+HE: וַיִּקְבֹּ֨ץ מֶֽלֶךְ־יִשְׂרָאֵ֥ל אֶֽת־הַנְּבִאִים֮ אַרְבַּ֣ע מֵא֣וֹת אִישׁ֒ וַיֹּ֣אמֶר אֲלֵהֶ֗ם הֲנֵלֵ֞ךְ אֶל־רָמֹ֥ת גִּלְעָ֛ד לַמִּלְחָמָ֖ה אִם־אֶחְדָּ֑ל וַיֹּאמְר֣וּ עֲלֵ֔ה וְיִתֵּ֥ן הָאֱלֹהִ֖ים בְּיַ֥ד הַמֶּֽלֶךְ׃
+TOK: 0:וַיִּקְבֹּ֨ץ 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵ֥ל 3:אֶֽת־ 4:הַנְּבִאִים֮ 5:אַרְבַּ֣ע 6:מֵא֣וֹת 7:אִישׁ֒ 8:וַיֹּ֣אמֶר 9:אֲלֵהֶ֗ם 10:הֲנֵלֵ֞ךְ 11:אֶל־ 12:רָמֹ֥ת 13:גִּלְעָ֛ד 14:לַמִּלְחָמָ֖ה 15:אִם־ 16:אֶחְדָּ֑ל 17:וַיֹּאמְר֣וּ 18:עֲלֵ֔ה 19:וְיִתֵּ֥ן 20:הָאֱלֹהִ֖ים 21:בְּיַ֥ד 22:הַמֶּֽלֶךְ׃
+EN: So the#0 king#0 of#0 Israel assembled the#1 prophets, four hundred men, and#0 asked them, “Should we#0 go to war against Ramoth-gilead, or should we#1 refrain?”  “Go up,” they replied, “and#1 God will deliver it into the#2 hand of#1 the#3 king#1.”
+g 0 = So + assembled
+g 1 = the#0 king
+g 2 = of#0 Israel
+g 4 = the#1 prophets
+g 5 = four
+g 6 = hundred
+g 7 = men
+g 10 = Should we go
+g 11 = against
+g 14 = to war
+g 15 = or
+g 16 = should we refrain
+g 17 = they replied
+g 18 = Go up
+g 20 = God
+g 21 = into the hand
+g 22 = of#1 the king
+g 8 = and#0 asked
+g 9 = them
+g 12 13 = Ramoth-gilead
+g 19 = and#1 + will deliver
+s 3 = Direct-object marker before the prophets.
+t it = BSB supplies the object of delivering.
+
+@ 18:6
+HE: וַיֹּ֙אמֶר֙ יְה֣וֹשָׁפָ֔ט הַאֵ֨ין פֹּ֥ה נָבִ֛יא לַיהוָ֖ה ע֑וֹד וְנִדְרְשָׁ֖ה מֵאֹתֽוֹ׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:יְה֣וֹשָׁפָ֔ט 2:הַאֵ֨ין 3:פֹּ֥ה 4:נָבִ֛יא 5:לַיהוָ֖ה 6:ע֑וֹד 7:וְנִדְרְשָׁ֖ה 8:מֵאֹתֽוֹ׃
+EN: But Jehoshaphat asked, “Is there not still a prophet of#0 the LORD here of#1 whom we can inquire?”
+g 0 = But + asked
+g 1 = Jehoshaphat
+g 2 = Is there not
+g 3 = here
+g 4 = a prophet
+g 5 = of#0 the LORD
+g 6 = still
+g 7 = we can inquire
+g 8 = of#1 whom
+
+@ 18:7
+HE: וַיֹּ֣אמֶר מֶֽלֶךְ־יִשְׂרָאֵ֣ל׀ אֶֽל־יְהוֹשָׁפָ֡ט ע֣וֹד אִישׁ־אֶחָ֡ד לִדְרוֹשׁ֩ אֶת־יְהוָ֨ה מֵֽאֹת֜וֹ וַאֲנִ֣י שְׂנֵאתִ֗יהוּ כִּֽי־אֵ֠ינֶנּוּ מִתְנַבֵּ֨א עָלַ֤י לְטוֹבָה֙ כִּ֣י כָל־יָמָ֣יו לְרָעָ֔ה ה֖וּא מִיכָ֣יְהוּ בֶן־יִמְלָ֑א וַיֹּ֙אמֶר֙ יְה֣וֹשָׁפָ֔ט אַל־יֹאמַ֥ר הַמֶּ֖לֶךְ כֵּֽן׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵ֣ל׀ 3:אֶֽל־ 4:יְהוֹשָׁפָ֡ט 5:ע֣וֹד 6:אִישׁ־ 7:אֶחָ֡ד 8:לִדְרוֹשׁ֩ 9:אֶת־ 10:יְהוָ֨ה 11:מֵֽאֹת֜וֹ 12:וַאֲנִ֣י 13:שְׂנֵאתִ֗יהוּ 14:כִּֽי־ 15:אֵ֠ינֶנּוּ 16:מִתְנַבֵּ֨א 17:עָלַ֤י 18:לְטוֹבָה֙ 19:כִּ֣י 20:כָל־ 21:יָמָ֣יו 22:לְרָעָ֔ה 23:ה֖וּא 24:מִיכָ֣יְהוּ 25:בֶן־ 26:יִמְלָ֑א 27:וַיֹּ֙אמֶר֙ 28:יְה֣וֹשָׁפָ֔ט 29:אַל־ 30:יֹאמַ֥ר 31:הַמֶּ֖לֶךְ 32:כֵּֽן׃
+EN: The#0 king#0 of#0 Israel answered, “There is#0 still one man who can ask the LORD, but#0 I hate him because he never prophesies anything good for me, but#1 only bad. He is#1 Micaiah son of#1 Imlah.”  “The#1 king#1 should not say that!” Jehoshaphat replied.
+g 0 = answered
+g 1 = The#0 king
+g 2 = of#0 Israel
+g 6 = man
+g 7 = one
+g 12 = but#0 I
+g 13 = hate him
+g 14 = because
+g 15 = he never
+g 16 = prophesies
+g 17 = for me
+g 18 = anything good
+g 22 = bad
+g 23 = He
+g 24 = Micaiah
+g 25 = son
+g 26 = of#1 Imlah
+g 28 = Jehoshaphat
+g 29 = should not
+g 31 = The#1 king
+g 32 = that
+g 5 = still
+g 8 = can ask
+g 10 = the LORD
+g 19 = but#1
+g 20 21 = only // Hebrew says that his prophecies are bad all his days, which BSB presents as exclusive.
+g 27 = replied
+g 30 = say
+s 3 4 = The English does not expressly name the recipient of the initial reply.
+s 9 = Direct-object marker before the LORD.
+s 11 = The Hebrew's “through him” is implicit as English makes the prophet the subject of asking.
+t There is = BSB supplies an existence construction before the noun.
+t who = English adds the relative before “can ask.”
+t is#1 = Supplied copula before Micaiah's name.
+
+@ 18:8
+HE: וַיִּקְרָא֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל אֶל־סָרִ֖יס אֶחָ֑ד וַיֹּ֕אמֶר מַהֵ֖ר מיכהו בֶן־יִמְלָֽא׃
+TOK: 0:וַיִּקְרָא֙ 1:מֶ֣לֶךְ 2:יִשְׂרָאֵ֔ל 3:אֶל־ 4:סָרִ֖יס 5:אֶחָ֑ד 6:וַיֹּ֕אמֶר 7:מַהֵ֖ר 8:מיכהו 9:בֶן־ 10:יִמְלָֽא׃
+EN: So the king of#0 Israel called one of#1 his officials and said, “Bring Micaiah son of#2 Imlah at once.”
+g 0 = So + called
+g 1 = the king
+g 2 = of#0 Israel
+g 5 = one
+g 6 = and said
+g 9 = son
+g 4 = of#1 + officials
+g 7 = at once
+g 8 = Micaiah // The read spelling names the same prophet as the written form.
+g 10 = of#2 Imlah
+s 3 = The Hebrew preposition with calling is implicit in the English direct object.
+t his = BSB supplies the possessive identifying the officials.
+t Bring = The Hebrew uses the command of haste without a separate bringing verb.
+
+@ 18:9
+HE: וּמֶ֣לֶךְ יִשְׂרָאֵ֡ל וִֽיהוֹשָׁפָ֣ט מֶֽלֶךְ־יְהוּדָ֡ה יוֹשְׁבִים֩ אִ֨ישׁ עַל־כִּסְא֜וֹ מְלֻבָּשִׁ֤ים בְּגָדִים֙ וְיֹשְׁבִ֣ים בְּגֹ֔רֶן פֶּ֖תַח שַׁ֣עַר שֹׁמְר֑וֹן וְכָל־הַ֨נְּבִיאִ֔ים מִֽתְנַבְּאִ֖ים לִפְנֵיהֶֽם׃
+TOK: 0:וּמֶ֣לֶךְ 1:יִשְׂרָאֵ֡ל 2:וִֽיהוֹשָׁפָ֣ט 3:מֶֽלֶךְ־ 4:יְהוּדָ֡ה 5:יוֹשְׁבִים֩ 6:אִ֨ישׁ 7:עַל־ 8:כִּסְא֜וֹ 9:מְלֻבָּשִׁ֤ים 10:בְּגָדִים֙ 11:וְיֹשְׁבִ֣ים 12:בְּגֹ֔רֶן 13:פֶּ֖תַח 14:שַׁ֣עַר 15:שֹׁמְר֑וֹן 16:וְכָל־ 17:הַ֨נְּבִיאִ֔ים 18:מִֽתְנַבְּאִ֖ים 19:לִפְנֵיהֶֽם׃
+EN: Dressed in royal attire, the#0 king#0 of#0 Israel and Jehoshaphat king#1 of#1 Judah were sitting on their thrones at the#1 threshing floor by the#2 entrance of#2 the#3 gate of#3 Samaria, with all the#4 prophets prophesying before them.
+g 0 = the#0 king
+g 1 = of#0 Israel
+g 2 = and Jehoshaphat
+g 3 = king#1
+g 4 = of#1 Judah
+g 7 = on
+g 8 = their thrones
+g 9 = Dressed
+g 12 = at the threshing floor
+g 13 = by the entrance
+g 14 = of#2 the gate
+g 15 = of#3 Samaria
+g 16 = with all
+g 17 = the#4 prophets
+g 18 = prophesying
+g 19 = before them
+g 5 = were sitting
+g 10 = in + attire
+s 6 = The distributive “each” is implicit in “their thrones.”
+s 11 = Hebrew repeats the sitting predicate before naming the threshing floor; English uses it once.
+t royal = BSB supplies the description of the clothing.
+
+@ 18:10
+HE: וַיַּ֥עַשׂ ל֛וֹ צִדְקִיָּ֥הוּ בֶֽן־כְּנַעֲנָ֖ה קַרְנֵ֣י בַרְזֶ֑ל וַיֹּ֙אמֶר֙ כֹּֽה־אָמַ֣ר יְהוָ֔ה בְּאֵ֛לֶּה תְּנַגַּ֥ח אֶת־אֲרָ֖ם עַד־כַּלּוֹתָֽם׃
+TOK: 0:וַיַּ֥עַשׂ 1:ל֛וֹ 2:צִדְקִיָּ֥הוּ 3:בֶֽן־ 4:כְּנַעֲנָ֖ה 5:קַרְנֵ֣י 6:בַרְזֶ֑ל 7:וַיֹּ֙אמֶר֙ 8:כֹּֽה־ 9:אָמַ֣ר 10:יְהוָ֔ה 11:בְּאֵ֛לֶּה 12:תְּנַגַּ֥ח 13:אֶת־ 14:אֲרָ֖ם 15:עַד־ 16:כַּלּוֹתָֽם׃
+EN: Now Zedekiah son of Chenaanah had made for himself iron horns and declared, “This is what the#0 LORD says: ‘With these you shall gore the#1 Arameans until they are finished off.’”
+g 0 = Now + had made
+g 1 = for himself
+g 2 = Zedekiah
+g 3 = son
+g 4 = of Chenaanah
+g 5 = horns
+g 6 = iron
+g 7 = and declared
+g 8 = This is what
+g 9 = says
+g 10 = the#0 LORD
+g 11 = With these
+g 12 = you shall gore
+g 14 = the#1 Arameans
+g 15 = until
+g 16 = they are finished off
+s 13 = Direct-object marker before the Arameans.
+
+@ 18:11
+HE: וְכָל־הַ֨נְּבִאִ֔ים נִבְּאִ֥ים כֵּ֖ן לֵאמֹ֑ר עֲלֵ֞ה רָמֹ֤ת גִּלְעָד֙ וְהַצְלַ֔ח וְנָתַ֥ן יְהוָ֖ה בְּיַ֥ד הַמֶּֽלֶךְ׃
+TOK: 0:וְכָל־ 1:הַ֨נְּבִאִ֔ים 2:נִבְּאִ֥ים 3:כֵּ֖ן 4:לֵאמֹ֑ר 5:עֲלֵ֞ה 6:רָמֹ֤ת 7:גִּלְעָד֙ 8:וְהַצְלַ֔ח 9:וְנָתַ֥ן 10:יְהוָ֖ה 11:בְּיַ֥ד 12:הַמֶּֽלֶךְ׃
+EN: And all the#0 prophets were prophesying the#1 same, saying, “Go up to Ramoth-gilead and prosper, for the#2 LORD will deliver it into the#3 hand of the#4 king.”
+g 0 = And all
+g 1 = the#0 prophets
+g 2 = were prophesying
+g 3 = the#1 same
+g 4 = saying
+g 5 = Go up
+g 11 = into the hand
+g 12 = of the king
+g 6 7 = to Ramoth-gilead
+g 8 = and prosper
+g 9 = for + will deliver
+g 10 = the#2 LORD
+t it = The BSB supplies what is to be delivered.
+
+@ 18:12
+HE: וְהַמַּלְאָ֞ךְ אֲשֶׁר־הָלַ֣ךְ׀ לִקְרֹ֣א לְמִיכָ֗יְהוּ דִּבֶּ֤ר אֵלָיו֙ לֵאמֹ֔ר הִנֵּ֞ה דִּבְרֵ֧י הַנְּבִאִ֛ים פֶּֽה־אֶחָ֥ד ט֖וֹב אֶל־הַמֶּ֑לֶךְ וִֽיהִי־נָ֧א דְבָרְךָ֛ כְּאַחַ֥ד מֵהֶ֖ם וְדִבַּ֥רְתָּ טּֽוֹב׃
+TOK: 0:וְהַמַּלְאָ֞ךְ 1:אֲשֶׁר־ 2:הָלַ֣ךְ׀ 3:לִקְרֹ֣א 4:לְמִיכָ֗יְהוּ 5:דִּבֶּ֤ר 6:אֵלָיו֙ 7:לֵאמֹ֔ר 8:הִנֵּ֞ה 9:דִּבְרֵ֧י 10:הַנְּבִאִ֛ים 11:פֶּֽה־ 12:אֶחָ֥ד 13:ט֖וֹב 14:אֶל־ 15:הַמֶּ֑לֶךְ 16:וִֽיהִי־ 17:נָ֧א 18:דְבָרְךָ֛ 19:כְּאַחַ֥ד 20:מֵהֶ֖ם 21:וְדִבַּ֥רְתָּ 22:טּֽוֹב׃
+EN: Then the#0 messenger who had gone to#0 call Micaiah instructed him, “Behold, with one accord the#1 words#0 of the#2 prophets are favorable to#1 the#3 king. So please let your words#1 be like theirs, and speak favorably.”
+g 0 = Then the messenger
+g 1 = who
+g 2 = had gone
+g 3 = to#0 call
+g 4 = Micaiah
+g 8 = Behold
+g 9 = the#1 words
+g 10 = of the prophets
+g 13 = favorable
+g 14 = to#1
+g 15 = the#3 king
+g 21 = and speak
+g 22 = favorably
+g 5 = instructed
+g 6 = him
+g 11 12 = with one accord // The idiom is literally “one mouth.”
+g 16 = So + let + be
+g 17 = please
+g 18 = your words
+g 19 20 = like theirs
+s 7 = English opens the quotation directly without a separate speech formula.
+t are = Supplied copula before “favorable.”
+
+@ 18:13
+HE: וַיֹּ֖אמֶר מִיכָ֑יְהוּ חַי־יְהוָ֕ה כִּ֛י אֶת־אֲשֶׁר־יֹאמַ֥ר אֱלֹהַ֖י אֹת֥וֹ אֲדַבֵּֽר׃
+TOK: 0:וַיֹּ֖אמֶר 1:מִיכָ֑יְהוּ 2:חַי־ 3:יְהוָ֕ה 4:כִּ֛י 5:אֶת־ 6:אֲשֶׁר־ 7:יֹאמַ֥ר 8:אֱלֹהַ֖י 9:אֹת֥וֹ 10:אֲדַבֵּֽר׃
+EN: But Micaiah said, “As surely as the LORD lives, I will speak whatever my God tells me.”
+g 0 = But + said
+g 1 = Micaiah
+g 6 = whatever
+g 8 = my God
+g 10 = I will speak
+g 2 = As surely as + lives
+g 3 = the LORD
+g 7 = tells
+s 4 = English does not separately express the oath connective.
+s 5 = Direct-object marker before the free relative.
+s 9 = The Hebrew resumes the object as “it”; English uses one statement of “whatever.”
+t me = The Hebrew telling verb has no pronominal suffix or stated recipient.
+
+@ 18:14
+HE: וַיָּבֹא֮ אֶל־הַמֶּלֶךְ֒ וַיֹּ֨אמֶר הַמֶּ֜לֶךְ אֵלָ֗יו מִיכָה֙ הֲנֵלֵ֞ךְ אֶל־רָמֹ֥ת גִּלְעָ֛ד לַמִּלְחָמָ֖ה אִם־אֶחְדָּ֑ל וַיֹּ֙אמֶר֙ עֲל֣וּ וְהַצְלִ֔יחוּ וְיִנָּתְנ֖וּ בְּיֶדְכֶֽם׃
+TOK: 0:וַיָּבֹא֮ 1:אֶל־ 2:הַמֶּלֶךְ֒ 3:וַיֹּ֨אמֶר 4:הַמֶּ֜לֶךְ 5:אֵלָ֗יו 6:מִיכָה֙ 7:הֲנֵלֵ֞ךְ 8:אֶל־ 9:רָמֹ֥ת 10:גִּלְעָ֛ד 11:לַמִּלְחָמָ֖ה 12:אִם־ 13:אֶחְדָּ֑ל 14:וַיֹּ֙אמֶר֙ 15:עֲל֣וּ 16:וְהַצְלִ֔יחוּ 17:וְיִנָּתְנ֖וּ 18:בְּיֶדְכֶֽם׃
+EN: When Micaiah#0 arrived, the king asked him, “Micaiah#1, should#0 we#0 go to war against Ramoth-gilead, or should#1 we#1 refrain?”  “Go up and triumph,” Micaiah#2 replied, “for they will be given into your hand.”
+g 3 = asked
+g 4 = the king
+g 5 = him
+g 6 = Micaiah#1
+g 7 = should#0 we go
+g 8 = against
+g 11 = to war
+g 12 = or
+g 13 = should#1 we refrain
+g 15 = Go up
+g 16 = and triumph
+g 18 = into your hand
+g 0 = When + arrived
+g 9 10 = Ramoth-gilead
+g 14 = replied
+g 17 = for they will be given
+s 1 2 = The destination “to the king” is made implicit before his question.
+t Micaiah#0 = BSB supplies the arriving participant's name.
+t Micaiah#2 = BSB supplies the replying participant's name.
+
+@ 18:15
+HE: וַיֹּ֤אמֶר אֵלָיו֙ הַמֶּ֔לֶךְ עַד־כַּמֶּ֥ה פְעָמִ֖ים אֲנִ֣י מַשְׁבִּיעֶ֑ךָ אֲ֠שֶׁר לֹֽא־תְדַבֵּ֥ר אֵלַ֛י רַק־אֱמֶ֖ת בְּשֵׁ֥ם יְהוָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלָיו֙ 2:הַמֶּ֔לֶךְ 3:עַד־ 4:כַּמֶּ֥ה 5:פְעָמִ֖ים 6:אֲנִ֣י 7:מַשְׁבִּיעֶ֑ךָ 8:אֲ֠שֶׁר 9:לֹֽא־ 10:תְדַבֵּ֥ר 11:אֵלַ֛י 12:רַק־ 13:אֱמֶ֖ת 14:בְּשֵׁ֥ם 15:יְהוָֽה׃
+EN: But the#0 king said to#0 him, “How many times must I make you swear not to#1 tell me anything but the#1 truth in the#2 name of the#3 LORD?”
+g 0 = But + said
+g 1 = to#0 him
+g 2 = the#0 king
+g 5 = times
+g 9 = not
+g 12 = anything but
+g 13 = the#1 truth
+g 14 = in the name
+g 15 = of the LORD
+g 3 4 = How many
+g 6 = I
+g 7 = must + make you swear
+g 10 = to#1 tell
+g 11 = me
+s 8 = The Hebrew relative purpose becomes an infinitive in the English.
+
+@ 18:16
+HE: וַיֹּ֗אמֶר רָאִ֤יתִי אֶת־כָּל־יִשְׂרָאֵל֙ נְפוֹצִ֣ים עַל־הֶֽהָרִ֔ים כַּצֹּ֕אן אֲשֶׁ֥ר אֵין־לָהֶ֖ן רֹעֶ֑ה וַיֹּ֤אמֶר יְהוָה֙ לֹֽא־אֲדֹנִ֣ים לָאֵ֔לֶּה יָשׁ֥וּבוּ אִישׁ־לְבֵית֖וֹ בְּשָׁלֽוֹם׃
+TOK: 0:וַיֹּ֗אמֶר 1:רָאִ֤יתִי 2:אֶת־ 3:כָּל־ 4:יִשְׂרָאֵל֙ 5:נְפוֹצִ֣ים 6:עַל־ 7:הֶֽהָרִ֔ים 8:כַּצֹּ֕אן 9:אֲשֶׁ֥ר 10:אֵין־ 11:לָהֶ֖ן 12:רֹעֶ֑ה 13:וַיֹּ֤אמֶר 14:יְהוָה֙ 15:לֹֽא־ 16:אֲדֹנִ֣ים 17:לָאֵ֔לֶּה 18:יָשׁ֥וּבוּ 19:אִישׁ־ 20:לְבֵית֖וֹ 21:בְּשָׁלֽוֹם׃
+EN: So Micaiah declared:  “I saw all Israel scattered on the#0 hills like sheep without a shepherd. And the#1 LORD said, ‘These people have no master; let each one return home in peace.’”
+g 1 = I saw
+g 3 = all
+g 4 = Israel
+g 5 = scattered
+g 6 = on
+g 7 = the#0 hills
+g 8 = like sheep
+g 12 = a shepherd
+g 13 = And + said
+g 14 = the#1 LORD
+g 15 = have no
+g 16 = master
+g 17 = These people
+g 18 = let + return
+g 19 = each one
+g 20 = home
+g 21 = in peace
+g 0 = So + declared
+g 10 11 = without // The Hebrew states there is no shepherd for them.
+s 2 = Direct-object marker before Israel.
+s 9 = English renders the shepherd description as a “without” phrase.
+t Micaiah = BSB supplies the name of the speaker.
+
+@ 18:17
+HE: וַיֹּ֥אמֶר מֶֽלֶךְ־יִשְׂרָאֵ֖ל אֶל־יְהוֹשָׁפָ֑ט הֲלֹא֙ אָמַ֣רְתִּי אֵלֶ֔יךָ לֹא־יִתְנַבֵּ֥א עָלַ֛י ט֖וֹב כִּ֥י אִם־לְרָֽע׃
+TOK: 0:וַיֹּ֥אמֶר 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵ֖ל 3:אֶל־ 4:יְהוֹשָׁפָ֑ט 5:הֲלֹא֙ 6:אָמַ֣רְתִּי 7:אֵלֶ֔יךָ 8:לֹא־ 9:יִתְנַבֵּ֥א 10:עָלַ֛י 11:ט֖וֹב 12:כִּ֥י 13:אִם־ 14:לְרָֽע׃
+EN: Then the king of Israel said to Jehoshaphat, “Did I not tell you that he never prophesies good for me, but only bad?”
+g 0 = Then + said
+g 1 = the king
+g 2 = of Israel
+g 3 = to
+g 4 = Jehoshaphat
+g 7 = you
+g 10 = for me
+g 11 = good
+g 14 = bad
+g 5 = not
+g 6 = Did I + tell
+g 8 = never
+g 9 = he + prophesies
+g 12 13 = but only
+t that = English adds a complementizer after “tell you.”
+
+@ 18:18
+HE: וַיֹּ֕אמֶר לָכֵ֖ן שִׁמְע֣וּ דְבַר־יְהוָ֑ה רָאִ֤יתִי אֶת־יְהוָה֙ יוֹשֵׁ֣ב עַל־כִּסְא֔וֹ וְכָל־צְבָ֤א הַשָּׁמַ֙יִם֙ עֹֽמְדִ֔ים עַל־יְמִינ֖וֹ וּשְׂמֹאלֽוֹ׃
+TOK: 0:וַיֹּ֕אמֶר 1:לָכֵ֖ן 2:שִׁמְע֣וּ 3:דְבַר־ 4:יְהוָ֑ה 5:רָאִ֤יתִי 6:אֶת־ 7:יְהוָה֙ 8:יוֹשֵׁ֣ב 9:עַל־ 10:כִּסְא֔וֹ 11:וְכָל־ 12:צְבָ֤א 13:הַשָּׁמַ֙יִם֙ 14:עֹֽמְדִ֔ים 15:עַל־ 16:יְמִינ֖וֹ 17:וּשְׂמֹאלֽוֹ׃
+EN: Micaiah continued, “Therefore hear the#0 word of#0 the#1 LORD#0: I saw the#2 LORD#1 sitting on#0 His#0 throne, and#0 all the#3 host of#1 heaven standing on#1 His#1 right and#1 on#2 His#2 left.
+g 1 = Therefore
+g 2 = hear
+g 3 = the#0 word
+g 4 = of#0 the LORD
+g 5 = I saw
+g 7 = the#2 LORD
+g 8 = sitting
+g 9 = on#0
+g 10 = His#0 throne
+g 11 = and#0 all
+g 12 = the#3 host
+g 13 = of#1 heaven
+g 14 = standing
+g 16 = His#1 right
+g 0 = continued
+g 15 = on#1 + on#2 // The location preposition is shared across the two directions in Hebrew and repeated in English.
+g 17 = and#1 + His#2 left
+s 6 = Direct-object marker before the LORD.
+t Micaiah = BSB supplies the name of the speaker.
+
+@ 18:19
+HE: וַיֹּ֣אמֶר יְהוָ֗ה מִ֤י יְפַתֶּה֙ אֶת־אַחְאָ֣ב מֶֽלֶךְ־יִשְׂרָאֵ֔ל וְיַ֕עַל וְיִפֹּ֖ל בְּרָמ֣וֹת גִּלְעָ֑ד וַיֹּ֕אמֶר זֶ֚ה אֹמֵ֣ר כָּ֔כָה וְזֶ֖ה אֹמֵ֥ר כָּֽכָה׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָ֗ה 2:מִ֤י 3:יְפַתֶּה֙ 4:אֶת־ 5:אַחְאָ֣ב 6:מֶֽלֶךְ־ 7:יִשְׂרָאֵ֔ל 8:וְיַ֕עַל 9:וְיִפֹּ֖ל 10:בְּרָמ֣וֹת 11:גִּלְעָ֑ד 12:וַיֹּ֕אמֶר 13:זֶ֚ה 14:אֹמֵ֣ר 15:כָּ֔כָה 16:וְזֶ֖ה 17:אֹמֵ֥ר 18:כָּֽכָה׃
+EN: And#0 the LORD said, ‘Who will entice Ahab king of Israel to march up and#0 fall at Ramoth-gilead?’  And#1 one suggested this, and#1 another that.
+g 0 = And#0 + said
+g 1 = the LORD
+g 2 = Who
+g 3 = will entice
+g 5 = Ahab
+g 6 = king
+g 7 = of Israel
+g 8 = to march up
+g 9 = and#0 fall
+g 13 = one
+g 15 = this
+g 16 = and#1 another
+g 18 = that
+g 10 11 = at Ramoth-gilead
+g 12 = And#1
+g 14 = suggested
+s 4 = Direct-object marker before Ahab.
+s 17 = The second speaking participle is implicit in the English “another that.”
+
+@ 18:20
+HE: וַיֵּצֵ֣א הָר֗וּחַ וַֽיַּעֲמֹד֙ לִפְנֵ֣י יְהוָ֔ה וַיֹּ֖אמֶר אֲנִ֣י אֲפַתֶּ֑נּוּ וַיֹּ֧אמֶר יְהוָ֛ה אֵלָ֖יו בַּמָּֽה׃
+TOK: 0:וַיֵּצֵ֣א 1:הָר֗וּחַ 2:וַֽיַּעֲמֹד֙ 3:לִפְנֵ֣י 4:יְהוָ֔ה 5:וַיֹּ֖אמֶר 6:אֲנִ֣י 7:אֲפַתֶּ֑נּוּ 8:וַיֹּ֧אמֶר 9:יְהוָ֛ה 10:אֵלָ֖יו 11:בַּמָּֽה׃
+EN: Then a spirit came forward, stood before the#0 LORD#0, and said, ‘I will entice him.’  ‘By what means?’ asked the#1 LORD#1.
+g 0 = Then + came forward
+g 1 = a spirit
+g 2 = stood
+g 3 = before
+g 4 = the#0 LORD
+g 5 = and said
+g 6 = I
+g 7 = will entice him
+g 8 = asked
+g 9 = the#1 LORD
+g 11 = By what means
+s 10 = The person asked is implicit in the question.
+
+@ 18:21
+HE: וַיֹּ֗אמֶר אֵצֵא֙ וְהָיִ֙יתִי֙ לְר֣וּחַ שֶׁ֔קֶר בְּפִ֖י כָּל־נְבִיאָ֑יו וַיֹּ֗אמֶר תְּפַתֶּה֙ וְגַם־תּוּכָ֔ל צֵ֖א וַעֲשֵׂה־כֵֽן׃
+TOK: 0:וַיֹּ֗אמֶר 1:אֵצֵא֙ 2:וְהָיִ֙יתִי֙ 3:לְר֣וּחַ 4:שֶׁ֔קֶר 5:בְּפִ֖י 6:כָּל־ 7:נְבִיאָ֑יו 8:וַיֹּ֗אמֶר 9:תְּפַתֶּה֙ 10:וְגַם־ 11:תּוּכָ֔ל 12:צֵ֖א 13:וַעֲשֵׂה־ 14:כֵֽן׃
+EN: And he replied, ‘I will#0 go out and#0 be a lying spirit in the#0 mouths of all his prophets.’  ‘You will#1 surely entice him and#1 prevail,’ said the#1 LORD. ‘Go and#2 do it.’
+g 0 = And he replied
+g 1 = I will go out
+g 2 = and#0 be
+g 7 = his prophets
+g 8 = said
+g 11 = prevail
+g 12 = Go
+g 13 = and#2 do
+g 14 = it
+g 3 = a + spirit
+g 4 = lying
+g 5 = in the mouths of
+g 6 = all
+g 9 = You will + entice him
+g 10 = surely + and#1
+t the#1 LORD = The Hebrew verb does not name its subject; BSB supplies the speaker.
+
+@ 18:22
+HE: וְעַתָּ֗ה הִנֵּ֨ה נָתַ֤ן יְהוָה֙ ר֣וּחַ שֶׁ֔קֶר בְּפִ֖י נְבִיאֶ֣יךָ אֵ֑לֶּה וַֽיהוָ֔ה דִּבֶּ֥ר עָלֶ֖יךָ רָעָֽה׃
+TOK: 0:וְעַתָּ֗ה 1:הִנֵּ֨ה 2:נָתַ֤ן 3:יְהוָה֙ 4:ר֣וּחַ 5:שֶׁ֔קֶר 6:בְּפִ֖י 7:נְבִיאֶ֣יךָ 8:אֵ֑לֶּה 9:וַֽיהוָ֔ה 10:דִּבֶּ֥ר 11:עָלֶ֖יךָ 12:רָעָֽה׃
+EN: So you#0 see, the#0 LORD#0 has#0 put a lying spirit in the#1 mouths of#0 these prophets of#1 yours, and the#2 LORD#1 has#1 pronounced disaster against you#1.”
+g 0 = So
+g 1 = you#0 see
+g 2 = has#0 put
+g 3 = the#0 LORD
+g 7 = prophets of yours
+g 9 = and the LORD
+g 10 = has#1 pronounced
+g 11 = against you
+g 12 = disaster
+g 4 = a + spirit
+g 5 = lying
+g 6 = in the mouths of
+g 8 = these
+
+@ 18:23
+HE: וַיִּגַּשׁ֙ צִדְקִיָּ֣הוּ בֶֽן־כְּנַעֲנָ֔ה וַיַּ֥ךְ אֶת־מִיכָ֖יְהוּ עַל־הַלֶּ֑חִי וַיֹּ֗אמֶר אֵ֣י זֶ֤ה הַדֶּ֙רֶךְ֙ עָבַ֧ר רֽוּחַ־יְהוָ֛ה מֵאִתִּ֖י לְדַבֵּ֥ר אֹתָֽךְ׃
+TOK: 0:וַיִּגַּשׁ֙ 1:צִדְקִיָּ֣הוּ 2:בֶֽן־ 3:כְּנַעֲנָ֔ה 4:וַיַּ֥ךְ 5:אֶת־ 6:מִיכָ֖יְהוּ 7:עַל־ 8:הַלֶּ֑חִי 9:וַיֹּ֗אמֶר 10:אֵ֣י 11:זֶ֤ה 12:הַדֶּ֙רֶךְ֙ 13:עָבַ֧ר 14:רֽוּחַ־ 15:יְהוָ֛ה 16:מֵאִתִּ֖י 17:לְדַבֵּ֥ר 18:אֹתָֽךְ׃
+EN: Then Zedekiah son of#0 Chenaanah went up, struck Micaiah in the#0 face, and demanded, “Which way did the#1 Spirit of#1 the#2 LORD go when He departed from me to speak with you?”
+g 0 = Then + went up
+g 1 = Zedekiah
+g 2 = son
+g 3 = of#0 Chenaanah
+g 4 = struck
+g 6 = Micaiah
+g 7 = in
+g 8 = the#0 face
+g 9 = and demanded
+g 15 = of#1 the LORD
+g 16 = from me
+g 17 = to speak
+g 18 = with you
+g 10 11 = Which
+g 12 = way
+g 13 = did + go + departed
+g 14 = the#1 Spirit
+s 5 = Direct-object marker before Micaiah.
+t when He = BSB expands the one motion predicate into a temporal subordinate clause.
+
+@ 18:24
+HE: וַיֹּ֣אמֶר מִיכָ֔יְהוּ הִנְּךָ֥ רֹאֶ֖ה בַּיּ֣וֹם הַה֑וּא אֲשֶׁ֥ר תָּב֛וֹא חֶ֥דֶר בְּחֶ֖דֶר לְהֵחָבֵֽא׃
+TOK: 0:וַיֹּ֣אמֶר 1:מִיכָ֔יְהוּ 2:הִנְּךָ֥ 3:רֹאֶ֖ה 4:בַּיּ֣וֹם 5:הַה֑וּא 6:אֲשֶׁ֥ר 7:תָּב֛וֹא 8:חֶ֥דֶר 9:בְּחֶ֖דֶר 10:לְהֵחָבֵֽא׃
+EN: Micaiah replied, “You will soon see, on that day when you go and hide in an inner room.”
+g 0 = replied
+g 1 = Micaiah
+g 4 = on + day
+g 5 = that
+g 6 = when
+g 7 = you go
+g 10 = hide
+g 2 = You // The presentative has a second-person suffix.
+g 3 = will + see
+g 8 9 = in an inner room // The repeated room noun gives the interior location.
+t soon = BSB adds the temporal emphasis.
+t and = English coordinates going and hiding.
+
+@ 18:25
+HE: וַיֹּ֙אמֶר֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל קְחוּ֙ אֶת־מִיכָ֔יְהוּ וַהֲשִׁיבֻ֖הוּ אֶל־אָמ֣וֹן שַׂר־הָעִ֑יר וְאֶל־יוֹאָ֖שׁ בֶּן־הַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:מֶ֣לֶךְ 2:יִשְׂרָאֵ֔ל 3:קְחוּ֙ 4:אֶת־ 5:מִיכָ֔יְהוּ 6:וַהֲשִׁיבֻ֖הוּ 7:אֶל־ 8:אָמ֣וֹן 9:שַׂר־ 10:הָעִ֑יר 11:וְאֶל־ 12:יוֹאָ֖שׁ 13:בֶּן־ 14:הַמֶּֽלֶךְ׃
+EN: And the#0 king of#0 Israel declared, “Take Micaiah and#0 return him to#0 Amon the#1 governor of#1 the#2 city and#1 to#1 Joash the#3 king’s son,
+g 0 = And + declared
+g 1 = the#0 king
+g 2 = of#0 Israel
+g 3 = Take
+g 5 = Micaiah
+g 6 = and#0 return him
+g 7 = to#0
+g 8 = Amon
+g 9 = the#1 governor
+g 10 = of#1 the city
+g 11 = and#1 to
+g 12 = Joash
+g 13 = son
+g 14 = the#3 king’s
+s 4 = Direct-object marker before Micaiah.
+
+@ 18:26
+HE: וַאֲמַרְתֶּ֗ם כֹּ֚ה אָמַ֣ר הַמֶּ֔לֶךְ שִׂ֥ימוּ זֶ֖ה בֵּ֣ית הַכֶּ֑לֶא וְהַאֲכִלֻ֜הוּ לֶ֤חֶם לַ֙חַץ֙ וּמַ֣יִם לַ֔חַץ עַ֖ד שׁוּבִ֥י בְשָׁלֽוֹם׃
+TOK: 0:וַאֲמַרְתֶּ֗ם 1:כֹּ֚ה 2:אָמַ֣ר 3:הַמֶּ֔לֶךְ 4:שִׂ֥ימוּ 5:זֶ֖ה 6:בֵּ֣ית 7:הַכֶּ֑לֶא 8:וְהַאֲכִלֻ֜הוּ 9:לֶ֤חֶם 10:לַ֙חַץ֙ 11:וּמַ֣יִם 12:לַ֔חַץ 13:עַ֖ד 14:שׁוּבִ֥י 15:בְשָׁלֽוֹם׃
+EN: and#0 tell them that this#0 is what the king says: ‘Put this#1 man in prison and#1 feed him only bread and#2 water until I return safely.’”
+g 2 = says
+g 3 = the king
+g 8 = and#1 feed him
+g 11 = and#2 water
+g 13 = until
+g 14 = I return
+g 15 = safely
+g 0 = and#0 tell
+g 1 = this#0 is what
+g 4 = Put + in
+g 5 = this#1
+g 6 7 = prison
+g 9 = bread
+g 10 = only // The first affliction term supplies the English restriction on the rations.
+s 12 = The second affliction word is implicit under the shared restriction.
+t them = BSB supplies the addressee of “tell.”
+t that = The complementizer is supplied in English.
+t man = English adds the noun identified by the demonstrative.
+
+@ 18:27
+HE: וַיֹּ֣אמֶר מִיכָ֔יְהוּ אִם־שׁ֤וֹב תָּשׁוּב֙ בְּשָׁל֔וֹם לֹא־דִבֶּ֥ר יְהוָ֖ה בִּ֑י וַיֹּ֕אמֶר שִׁמְע֖וּ עַמִּ֥ים כֻּלָּֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:מִיכָ֔יְהוּ 2:אִם־ 3:שׁ֤וֹב 4:תָּשׁוּב֙ 5:בְּשָׁל֔וֹם 6:לֹא־ 7:דִבֶּ֥ר 8:יְהוָ֖ה 9:בִּ֑י 10:וַיֹּ֕אמֶר 11:שִׁמְע֖וּ 12:עַמִּ֥ים 13:כֻּלָּֽם׃
+EN: But Micaiah replied, “If you#0 ever return safely, the LORD has not spoken through me.” Then he added, “Take heed, all you#1 people!”
+g 0 = But + replied
+g 1 = Micaiah
+g 2 = If
+g 3 4 = you#0 ever return
+g 5 = safely
+g 8 = the LORD
+g 10 = Then he added
+g 11 = Take heed
+g 12 = you#1 people
+g 13 = all
+g 6 = not
+g 7 = has + spoken
+g 9 = through me
+
+@ 18:28
+HE: וַיַּ֧עַל מֶֽלֶךְ־יִשְׂרָאֵ֛ל וִֽיהוֹשָׁפָ֥ט מֶֽלֶךְ־יְהוּדָ֖ה אֶל־רָמֹ֥ת גִּלְעָֽד׃
+TOK: 0:וַיַּ֧עַל 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵ֛ל 3:וִֽיהוֹשָׁפָ֥ט 4:מֶֽלֶךְ־ 5:יְהוּדָ֖ה 6:אֶל־ 7:רָמֹ֥ת 8:גִּלְעָֽד׃
+EN: So the king#0 of#0 Israel and Jehoshaphat king#1 of#1 Judah went up to Ramoth-gilead.
+g 2 = of#0 Israel
+g 3 = and Jehoshaphat
+g 4 = king#1
+g 5 = of#1 Judah
+g 6 = to
+g 0 = So + went up
+g 1 = the king
+g 7 8 = Ramoth-gilead
+
+@ 18:29
+HE: וַיֹּאמֶר֩ מֶ֨לֶךְ יִשְׂרָאֵ֜ל אֶל־יְהוֹשָׁפָ֗ט הִתְחַפֵּשׂ֙ וָב֣וֹא בַמִּלְחָמָ֔ה וְאַתָּ֖ה לְבַ֣שׁ בְּגָדֶ֑יךָ וַיִּתְחַפֵּשׂ֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל וַיָּבֹ֖אוּ בַּמִּלְחָמָֽה׃
+TOK: 0:וַיֹּאמֶר֩ 1:מֶ֨לֶךְ 2:יִשְׂרָאֵ֜ל 3:אֶל־ 4:יְהוֹשָׁפָ֗ט 5:הִתְחַפֵּשׂ֙ 6:וָב֣וֹא 7:בַמִּלְחָמָ֔ה 8:וְאַתָּ֖ה 9:לְבַ֣שׁ 10:בְּגָדֶ֑יךָ 11:וַיִּתְחַפֵּשׂ֙ 12:מֶ֣לֶךְ 13:יִשְׂרָאֵ֔ל 14:וַיָּבֹ֖אוּ 15:בַּמִּלְחָמָֽה׃
+EN: And the#0 king#0 of#0 Israel#0 said to Jehoshaphat, “I will disguise myself and#0 go into#0 battle#0, but you wear your royal robes.” So the#1 king#1 of#1 Israel#1 disguised himself and#1 went into#1 battle#1.
+g 0 = And + said
+g 1 = the#0 king
+g 2 = of#0 Israel
+g 3 = to
+g 4 = Jehoshaphat
+g 5 = I will disguise myself
+g 6 = and#0 go
+g 7 = into#0 battle
+g 8 = but you
+g 9 = wear
+g 11 = So + disguised himself
+g 12 = the#1 king
+g 13 = of#1 Israel
+g 14 = and#1 went
+g 15 = into#1 battle
+g 10 = your + robes
+t royal = The source says his garments without a separate descriptor of rank.
+
+@ 18:30
+HE: וּמֶ֣לֶךְ אֲרָ֡ם צִוָּה֩ אֶת־שָׂרֵ֨י הָרֶ֤כֶב אֲשֶׁר־לוֹ֙ לֵאמֹ֔ר לֹ֚א תִּלָּ֣חֲמ֔וּ אֶת־הַקָּטֹ֖ן אֶת־הַגָּד֑וֹל כִּ֛י אִֽם־אֶת־מֶ֥לֶךְ יִשְׂרָאֵ֖ל לְבַדּֽוֹ׃
+TOK: 0:וּמֶ֣לֶךְ 1:אֲרָ֡ם 2:צִוָּה֩ 3:אֶת־ 4:שָׂרֵ֨י 5:הָרֶ֤כֶב 6:אֲשֶׁר־ 7:לוֹ֙ 8:לֵאמֹ֔ר 9:לֹ֚א 10:תִּלָּ֣חֲמ֔וּ 11:אֶת־ 12:הַקָּטֹ֖ן 13:אֶת־ 14:הַגָּד֑וֹל 15:כִּ֛י 16:אִֽם־ 17:אֶת־ 18:מֶ֥לֶךְ 19:יִשְׂרָאֵ֖ל 20:לְבַדּֽוֹ׃
+EN: Now the#0 king#0 of#0 Aram had ordered his chariot commanders, “Do not fight with anyone, small or great, except the#1 king#1 of#1 Israel.”
+g 0 = Now the king
+g 1 = of#0 Aram
+g 2 = had ordered
+g 4 = commanders
+g 9 = Do not
+g 10 = fight
+g 12 = small
+g 13 = or
+g 14 = great
+g 18 = the#1 king
+g 19 = of#1 Israel
+g 5 = chariot
+g 7 = his
+g 11 = with // This is H854, the preposition governing the party fought.
+g 15 16 = except
+s 3 = Direct-object marker before the commanders.
+s 6 = The relative clause of possession is reduced to “his.”
+s 8 = English opens the quotation without separately repeating “saying.”
+s 17 = The preposition “with” is implicit after “except.”
+s 20 = The exclusivity is expressed by “except.”
+t anyone = BSB supplies a generic object for the two following size descriptions.
+
+@ 18:31
+HE: וַיְהִ֡י כִּרְאוֹת֩ שָׂרֵ֨י הָרֶ֜כֶב אֶת־יְהוֹשָׁפָ֗ט וְהֵ֤מָּה אָֽמְרוּ֙ מֶ֣לֶךְ יִשְׂרָאֵ֣ל ה֔וּא וַיָּסֹ֥בּוּ עָלָ֖יו לְהִלָּחֵ֑ם וַיִּזְעַ֤ק יְהֽוֹשָׁפָט֙ וַֽיהוָ֣ה עֲזָר֔וֹ וַיְסִיתֵ֥ם אֱלֹהִ֖ים מִמֶּֽנּוּ׃
+TOK: 0:וַיְהִ֡י 1:כִּרְאוֹת֩ 2:שָׂרֵ֨י 3:הָרֶ֜כֶב 4:אֶת־ 5:יְהוֹשָׁפָ֗ט 6:וְהֵ֤מָּה 7:אָֽמְרוּ֙ 8:מֶ֣לֶךְ 9:יִשְׂרָאֵ֣ל 10:ה֔וּא 11:וַיָּסֹ֥בּוּ 12:עָלָ֖יו 13:לְהִלָּחֵ֑ם 14:וַיִּזְעַ֤ק 15:יְהֽוֹשָׁפָט֙ 16:וַֽיהוָ֣ה 17:עֲזָר֔וֹ 18:וַיְסִיתֵ֥ם 19:אֱלֹהִ֖ים 20:מִמֶּֽנּוּ׃
+EN: When the#0 chariot commanders saw Jehoshaphat#0, they#0 said, “This is the#1 king of Israel!” So they#1 turned to fight against him#0, but Jehoshaphat#1 cried out, and the#2 LORD helped him#1. God drew them away from him#2.
+g 2 = commanders
+g 5 = Jehoshaphat#0
+g 6 = they#0
+g 7 = said
+g 8 = the#1 king
+g 9 = of Israel
+g 10 = This
+g 11 = So they turned
+g 12 = against him
+g 13 = to fight
+g 14 = but + cried out
+g 15 = Jehoshaphat#1
+g 16 = and the LORD
+g 17 = helped him
+g 18 = drew them away
+g 19 = God
+g 20 = from him
+g 1 = When + saw
+g 3 = the#0 chariot
+s 0 = The introductory narrative frame is implicit in the time clause.
+s 4 = Direct-object marker before Jehoshaphat.
+t is = Supplied copula before the identification of the king.
+
+@ 18:32
+HE: וַיְהִ֗י כִּרְאוֹת֙ שָׂרֵ֣י הָרֶ֔כֶב כִּ֥י לֹא־הָיָ֖ה מֶ֣לֶךְ יִשְׂרָאֵ֑ל וַיָּשֻׁ֖בוּ מֵאַחֲרָֽיו׃
+TOK: 0:וַיְהִ֗י 1:כִּרְאוֹת֙ 2:שָׂרֵ֣י 3:הָרֶ֔כֶב 4:כִּ֥י 5:לֹא־ 6:הָיָ֖ה 7:מֶ֣לֶךְ 8:יִשְׂרָאֵ֑ל 9:וַיָּשֻׁ֖בוּ 10:מֵאַחֲרָֽיו׃
+EN: And when the#0 chariot commanders saw that he was not the#1 king of Israel, they turned back from pursuing him.
+g 2 = commanders
+g 4 = that
+g 5 = not
+g 7 = the#1 king
+g 8 = of Israel
+g 9 = they turned back
+g 10 = from pursuing him
+g 0 = And
+g 1 = when + saw
+g 3 = the#0 chariot
+g 6 = he was
+
+@ 18:33
+HE: וְאִ֗ישׁ מָשַׁ֤ךְ בַּקֶּ֙שֶׁת֙ לְתֻמּ֔וֹ וַיַּךְ֙ אֶת־מֶ֣לֶךְ יִשְׂרָאֵ֔ל בֵּ֥ין הַדְּבָקִ֖ים וּבֵ֣ין הַשִּׁרְיָ֑ן וַיֹּ֣אמֶר לָֽרַכָּ֗ב הֲפֹ֧ךְ ידיך וְהוֹצֵאתַ֥נִי מִן־הַֽמַּחֲנֶ֖ה כִּ֥י הָחֳלֵֽיתִי׃
+TOK: 0:וְאִ֗ישׁ 1:מָשַׁ֤ךְ 2:בַּקֶּ֙שֶׁת֙ 3:לְתֻמּ֔וֹ 4:וַיַּךְ֙ 5:אֶת־ 6:מֶ֣לֶךְ 7:יִשְׂרָאֵ֔ל 8:בֵּ֥ין 9:הַדְּבָקִ֖ים 10:וּבֵ֣ין 11:הַשִּׁרְיָ֑ן 12:וַיֹּ֣אמֶר 13:לָֽרַכָּ֗ב 14:הֲפֹ֧ךְ 15:ידיך 16:וְהוֹצֵאתַ֥נִי 17:מִן־ 18:הַֽמַּחֲנֶ֖ה 19:כִּ֥י 20:הָחֳלֵֽיתִי׃
+EN: However, a certain man drew his#0 bow without taking special aim, and#0 he struck the#0 king#0 of#0 Israel between the#1 joints of#1 his#1 armor. So the#2 king#1 said to his#2 charioteer, “Turn around and#1 take me out of#2 the#3 battle, for I am badly wounded!”
+g 0 = However, a + man
+g 1 = drew
+g 3 = without taking special aim
+g 4 = and#0 he struck
+g 6 = the#0 king
+g 7 = of#0 Israel
+g 8 = between
+g 9 = the#1 joints
+g 12 = So + said
+g 16 = and#1 take me out
+g 17 = of#2
+g 18 = the#3 battle
+g 19 = for
+g 20 = I am badly wounded
+g 2 = bow
+g 11 = of#1 + armor
+g 13 = to + charioteer
+g 14 15 = Turn around // The idiom includes the driver's hand; the qere is singular where the written form is plural or dual.
+s 5 = Direct-object marker before the king of Israel.
+s 10 = The repeated “between” is implicit in BSB's single interval phrase.
+t certain = BSB makes the man's indefiniteness explicit.
+t his#0 = The bow noun has no possessive suffix.
+t his#1 = The armor noun is articular and has no possessive suffix.
+t his#2 = The Chronicles charioteer noun has no possessive suffix.
+t the#2 king = BSB names the speaker.
+
+@ 18:34
+HE: וַתַּ֤עַל הַמִּלְחָמָה֙ בַּיּ֣וֹם הַה֔וּא וּמֶ֣לֶךְ יִשְׂרָאֵ֗ל הָיָ֨ה מַעֲמִ֧יד בַּמֶּרְכָּבָ֛ה נֹ֥כַח אֲרָ֖ם עַד־הָעָ֑רֶב וַיָּ֕מָת לְעֵ֖ת בּ֥וֹא הַשָּֽׁמֶשׁ׃
+TOK: 0:וַתַּ֤עַל 1:הַמִּלְחָמָה֙ 2:בַּיּ֣וֹם 3:הַה֔וּא 4:וּמֶ֣לֶךְ 5:יִשְׂרָאֵ֗ל 6:הָיָ֨ה 7:מַעֲמִ֧יד 8:בַּמֶּרְכָּבָ֛ה 9:נֹ֥כַח 10:אֲרָ֖ם 11:עַד־ 12:הָעָ֑רֶב 13:וַיָּ֕מָת 14:לְעֵ֖ת 15:בּ֥וֹא 16:הַשָּֽׁמֶשׁ׃
+EN: The battle raged throughout that day, and the#0 king of Israel propped himself up in his chariot facing the#1 Arameans until evening. And at sunset he died.
+g 0 = raged
+g 1 = The battle
+g 4 = and the king
+g 5 = of Israel
+g 9 = facing
+g 10 = the#1 Arameans
+g 11 = until
+g 12 = evening
+g 2 = throughout + day
+g 3 = that
+g 6 7 = propped himself up // The finite auxiliary and active participle form a single predicate.
+g 8 = in + chariot
+g 13 = And + he died
+g 14 = at
+g 15 16 = sunset
+t his = BSB supplies the possessive on the chariot noun.

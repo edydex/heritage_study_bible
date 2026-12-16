@@ -1,0 +1,718 @@
+# Old Testament BSB review: Joshua 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: וַיֵּצֵ֞א הַגּוֹרָ֤ל הַשֵּׁנִי֙ לְשִׁמְע֔וֹן לְמַטֵּ֥ה בְנֵֽי־שִׁמְע֖וֹן לְמִשְׁפְּחוֹתָ֑ם וַֽיְהִי֙ נַֽחֲלָתָ֔ם בְּת֖וֹךְ נַחֲלַ֥ת בְּנֵֽי־יְהוּדָֽה׃
+TOK: 0:וַיֵּצֵ֞א 1:הַגּוֹרָ֤ל 2:הַשֵּׁנִי֙ 3:לְשִׁמְע֔וֹן 4:לְמַטֵּ֥ה 5:בְנֵֽי־ 6:שִׁמְע֖וֹן 7:לְמִשְׁפְּחוֹתָ֑ם 8:וַֽיְהִי֙ 9:נַֽחֲלָתָ֔ם 10:בְּת֖וֹךְ 11:נַחֲלַ֥ת 12:בְּנֵֽי־ 13:יְהוּדָֽה׃
+EN: The second lot came out for the#0 clans of#0 the#1 tribe of#1 Simeon:
+g 0 = came out
+g 1 = lot
+g 2 = The second
+g 3 = of#1 Simeon
+g 4 = of#0 the tribe
+g 7 = for the clans
+s 5 6 = The repeated identification of the tribe of Simeon is expressed once.
+s 8 9 10 11 12 13 = The clause placing this inheritance inside Judah's is printed in BSB 19:2.
+
+@ 19:2
+HE: וַיְהִ֥י לָהֶ֖ם בְּנַֽחֲלָתָ֑ם בְּאֵֽר־שֶׁ֥בַע וְשֶׁ֖בַע וּמוֹלָדָֽה׃
+TOK: 0:וַיְהִ֥י 1:לָהֶ֖ם 2:בְּנַֽחֲלָתָ֑ם 3:בְּאֵֽר־ 4:שֶׁ֥בַע 5:וְשֶׁ֖בַע 6:וּמוֹלָדָֽה׃
+EN: Their inheritance lay within the territory of Judah and included Beersheba (or Sheba), Moladah,
+g 0 1 2 = and included
+g 3 4 = Beersheba
+g 5 = or Sheba
+g 6 = Moladah
+t Their inheritance lay within the territory of Judah = The corresponding Hebrew clause is in 19:1.
+
+@ 19:3
+HE: וַחֲצַ֥ר שׁוּעָ֛ל וּבָלָ֖ה וָעָֽצֶם׃
+TOK: 0:וַחֲצַ֥ר 1:שׁוּעָ֛ל 2:וּבָלָ֖ה 3:וָעָֽצֶם׃
+EN: Hazar-shual, Balah, Ezem,
+g 0 1 = Hazar-shual
+g 2 = Balah
+g 3 = Ezem
+
+@ 19:4
+HE: וְאֶלְתּוֹלַ֥ד וּבְת֖וּל וְחָרְמָֽה׃
+TOK: 0:וְאֶלְתּוֹלַ֥ד 1:וּבְת֖וּל 2:וְחָרְמָֽה׃
+EN: Eltolad, Bethul, Hormah,
+g 0 = Eltolad
+g 1 = Bethul
+g 2 = Hormah
+
+@ 19:5
+HE: וְצִֽקְלַ֥ג וּבֵית־הַמַּרְכָּב֖וֹת וַחֲצַ֥ר סוּסָֽה׃
+TOK: 0:וְצִֽקְלַ֥ג 1:וּבֵית־ 2:הַמַּרְכָּב֖וֹת 3:וַחֲצַ֥ר 4:סוּסָֽה׃
+EN: Ziklag, Beth-marcaboth, Hazar-susah,
+g 0 = Ziklag
+g 1 2 = Beth-marcaboth
+g 3 4 = Hazar-susah
+
+@ 19:6
+HE: וּבֵ֥ית לְבָא֖וֹת וְשָֽׁרוּחֶ֑ן עָרִ֥ים שְׁלֹשׁ־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃
+TOK: 0:וּבֵ֥ית 1:לְבָא֖וֹת 2:וְשָֽׁרוּחֶ֑ן 3:עָרִ֥ים 4:שְׁלֹשׁ־ 5:עֶשְׂרֵ֖ה 6:וְחַצְרֵיהֶֽן׃
+EN: Beth-lebaoth, and Sharuhen—thirteen cities, along with their villages.
+g 0 1 = Beth-lebaoth
+g 2 = and Sharuhen
+g 3 = cities
+g 4 5 = thirteen
+g 6 = along with their villages
+
+@ 19:7
+HE: עַ֥יִן׀ רִמּ֖וֹן וָעֶ֣תֶר וְעָשָׁ֑ן עָרִ֥ים אַרְבַּ֖ע וְחַצְרֵיהֶֽן׃
+TOK: 0:עַ֥יִן׀ 1:רִמּ֖וֹן 2:וָעֶ֣תֶר 3:וְעָשָׁ֑ן 4:עָרִ֥ים 5:אַרְבַּ֖ע 6:וְחַצְרֵיהֶֽן׃
+EN: Ain, Rimmon, Ether, and Ashan—four cities, along with their villages,
+g 0 = Ain
+g 1 = Rimmon
+g 2 = Ether
+g 3 = and Ashan
+g 4 = cities
+g 5 = four
+g 6 = along with their villages
+
+@ 19:8
+HE: וְכָל־הַֽחֲצֵרִ֗ים אֲשֶׁ֤ר סְבִיבוֹת֙ הֶֽעָרִ֣ים הָאֵ֔לֶּה עַד־בַּֽעֲלַת בְּאֵ֖ר רָ֣אמַת נֶ֑גֶב זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־שִׁמְע֖וֹן לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:וְכָל־ 1:הַֽחֲצֵרִ֗ים 2:אֲשֶׁ֤ר 3:סְבִיבוֹת֙ 4:הֶֽעָרִ֣ים 5:הָאֵ֔לֶּה 6:עַד־ 7:בַּֽעֲלַת 8:בְּאֵ֖ר 9:רָ֣אמַת 10:נֶ֑גֶב 11:זֹ֗את 12:נַחֲלַ֛ת 13:מַטֵּ֥ה 14:בְנֵֽי־ 15:שִׁמְע֖וֹן 16:לְמִשְׁפְּחֹתָֽם׃
+EN: and all the#0 villages surrounding these cities as#0 far as#1 Baalath-beer (Ramah of#0 the#1 Negev).   This was the#2 inheritance of#1 the#3 clans of#2 the#4 tribe of#3 Simeon.
+g 0 = and all
+g 1 = the#0 villages
+g 3 = surrounding
+g 4 = cities
+g 5 = these
+g 6 = as#0 far as
+g 7 8 = Baalath-beer
+g 9 = Ramah
+g 10 = of#0 the Negev
+g 11 = This
+g 12 = the#2 inheritance
+g 13 = of#2 the tribe
+g 15 = of#3 Simeon
+g 16 = of#1 the clans
+s 2 = The relative is implicit in the participle “surrounding”.
+s 14 = The tribal relationship is already expressed by “tribe”.
+t was = Supplied copula in the inheritance summary.
+
+@ 19:9
+HE: מֵחֶ֙בֶל֙ בְּנֵ֣י יְהוּדָ֔ה נַחֲלַ֖ת בְּנֵ֣י שִׁמְע֑וֹן כִּֽי־הָיָ֞ה חֵ֤לֶק בְּנֵֽי־יְהוּדָה֙ רַ֣ב מֵהֶ֔ם וַיִּנְחֲל֥וּ בְנֵֽי־שִׁמְע֖וֹן בְּת֥וֹךְ נַחֲלָתָֽם׃
+TOK: 0:מֵחֶ֙בֶל֙ 1:בְּנֵ֣י 2:יְהוּדָ֔ה 3:נַחֲלַ֖ת 4:בְּנֵ֣י 5:שִׁמְע֑וֹן 6:כִּֽי־ 7:הָיָ֞ה 8:חֵ֤לֶק 9:בְּנֵֽי־ 10:יְהוּדָה֙ 11:רַ֣ב 12:מֵהֶ֔ם 13:וַיִּנְחֲל֥וּ 14:בְנֵֽי־ 15:שִׁמְע֖וֹן 16:בְּת֥וֹךְ 17:נַחֲלָתָֽם׃
+EN: The inheritance#0 of#0 the#0 Simeonites#0 was#0 taken from the#1 territory of#1 Judah, because the#2 share for#0 Judah’s#0 descendants was#1 too large for#1 them. So the#3 Simeonites#1 received an inheritance#1 within Judah’s#1 portion.
+g 0 = from the territory
+g 1 2 = of#1 Judah
+g 3 = The inheritance
+g 4 5 = of#0 the Simeonites
+g 6 = because
+g 7 = was#1
+g 8 = the#2 share
+g 9 = for#0 + descendants
+g 10 = Judah’s#0
+g 11 = too large
+g 12 = for#1 them
+g 13 = So + received an inheritance
+g 14 15 = the#3 Simeonites
+g 16 = within
+g 17 = portion
+t was#0 taken = Supplied verb phrase describing the transfer of the inheritance.
+t Judah’s#1 = Supplied name identifying the Hebrew possessive suffix on “portion”.
+
+@ 19:10
+HE: וַיַּ֙עַל֙ הַגּוֹרָ֣ל הַשְּׁלִישִׁ֔י לִבְנֵ֥י זְבוּלֻ֖ן לְמִשְׁפְּחֹתָ֑ם וַיְהִ֛י גְּב֥וּל נַחֲלָתָ֖ם עַד־שָׂרִֽיד׃
+TOK: 0:וַיַּ֙עַל֙ 1:הַגּוֹרָ֣ל 2:הַשְּׁלִישִׁ֔י 3:לִבְנֵ֥י 4:זְבוּלֻ֖ן 5:לְמִשְׁפְּחֹתָ֑ם 6:וַיְהִ֛י 7:גְּב֥וּל 8:נַחֲלָתָ֖ם 9:עַד־ 10:שָׂרִֽיד׃
+EN: The third lot came up for the#0 clans of#0 the#1 tribe of#1 Zebulun:
+g 0 = came up
+g 1 = lot
+g 2 = The third
+g 3 = of#0 the tribe
+g 4 = of#1 Zebulun
+g 5 = for the clans
+s 6 7 8 9 10 = The clause ending at Sarid is printed in BSB 19:11.
+
+@ 19:11
+HE: וְעָלָ֨ה גְבוּלָ֧ם׀ לַיָּ֛מָּה וּמַרְעֲלָ֖ה וּפָגַ֣ע בְּדַבָּ֑שֶׁת וּפָגַע֙ אֶל־הַנַּ֔חַל אֲשֶׁ֖ר עַל־פְּנֵ֥י יָקְנְעָֽם׃
+TOK: 0:וְעָלָ֨ה 1:גְבוּלָ֧ם׀ 2:לַיָּ֛מָּה 3:וּמַרְעֲלָ֖ה 4:וּפָגַ֣ע 5:בְּדַבָּ֑שֶׁת 6:וּפָגַע֙ 7:אֶל־ 8:הַנַּ֔חַל 9:אֲשֶׁ֖ר 10:עַל־ 11:פְּנֵ֥י 12:יָקְנְעָֽם׃
+EN: The border of#0 their inheritance stretched as#0 far as#1 Sarid. It went up westward to Maralah, reached Dabbesheth, and met the brook east of#1 Jokneam.
+g 0 = went up + to
+g 1 = It
+g 2 = westward
+g 3 = Maralah
+g 4 = reached
+g 5 = Dabbesheth
+g 6 = and met
+g 8 = the brook
+g 10 11 = east
+g 12 = of#1 Jokneam
+s 7 = The direction is implicit in the verb “met”.
+s 9 = The relative is implicit in the location east of Jokneam.
+t The border of their inheritance stretched as far as Sarid = The corresponding Hebrew clause is in 19:10.
+
+@ 19:12
+HE: וְשָׁ֣ב מִשָּׂרִ֗יד קֵ֚דְמָה מִזְרַ֣ח הַשֶּׁ֔מֶשׁ עַל־גְּב֥וּל כִּסְלֹ֖ת תָּבֹ֑ר וְיָצָ֥א אֶל־הַדָּֽבְרַ֖ת וְעָלָ֥ה יָפִֽיעַ׃
+TOK: 0:וְשָׁ֣ב 1:מִשָּׂרִ֗יד 2:קֵ֚דְמָה 3:מִזְרַ֣ח 4:הַשֶּׁ֔מֶשׁ 5:עַל־ 6:גְּב֥וּל 7:כִּסְלֹ֖ת 8:תָּבֹ֑ר 9:וְיָצָ֥א 10:אֶל־ 11:הַדָּֽבְרַ֖ת 12:וְעָלָ֥ה 13:יָפִֽיעַ׃
+EN: From Sarid it turned eastward along the border of Chisloth-tabor and#0 went on to#0 Daberath and#1 up to#1 Japhia.
+g 0 = it turned
+g 1 = From Sarid
+g 2 = eastward
+g 5 = along
+g 6 = the border
+g 7 8 = of Chisloth-tabor
+g 9 = and#0 went on
+g 10 = to#0
+g 11 = Daberath
+g 12 = and#1 up to
+g 13 = Japhia
+s 3 4 = The repeated specification of the direction of sunrise is expressed once as “eastward”.
+
+@ 19:13
+HE: וּמִשָּׁ֤ם עָבַר֙ קֵ֣דְמָה מִזְרָ֔חָה גִּתָּ֥ה חֵ֖פֶר עִתָּ֣ה קָצִ֑ין וְיָצָ֛א רִמּ֥וֹן הַמְּתֹאָ֖ר הַנֵּעָֽה׃
+TOK: 0:וּמִשָּׁ֤ם 1:עָבַר֙ 2:קֵ֣דְמָה 3:מִזְרָ֔חָה 4:גִּתָּ֥ה 5:חֵ֖פֶר 6:עִתָּ֣ה 7:קָצִ֑ין 8:וְיָצָ֛א 9:רִמּ֥וֹן 10:הַמְּתֹאָ֖ר 11:הַנֵּעָֽה׃
+EN: From there it#0 crossed eastward to#0 Gath-hepher and#0 to#1 Eth-kazin; it#1 extended to#2 Rimmon and#1 curved around toward Neah.
+g 0 = From there
+g 1 = it#0 crossed
+g 2 = eastward
+g 4 5 = to#0 Gath-hepher
+g 6 7 = to#1 Eth-kazin
+g 8 = it#1 extended to
+g 9 = Rimmon
+g 10 = curved around toward
+g 11 = Neah
+s 3 = The repeated eastern direction is expressed once.
+t and#0 = Supplied coordinator between the two destinations.
+t and#1 = Supplied coordinator before the description of the curve.
+
+@ 19:14
+HE: וְנָסַ֤ב אֹתוֹ֙ הַגְּב֔וּל מִצְּפ֖וֹן חַנָּתֹ֑ן וְהָיוּ֙ תֹּֽצְאֹתָ֔יו גֵּ֖י יִפְתַּח־אֵֽל׃
+TOK: 0:וְנָסַ֤ב 1:אֹתוֹ֙ 2:הַגְּב֔וּל 3:מִצְּפ֖וֹן 4:חַנָּתֹ֑ן 5:וְהָיוּ֙ 6:תֹּֽצְאֹתָ֔יו 7:גֵּ֖י 8:יִפְתַּח־ 9:אֵֽל׃
+EN: Then the#0 border circled around the#1 north side of#0 Neah to Hannathon and ended at the#2 Valley of#1 Iphtah-el.
+g 0 = Then + circled around + to
+g 1 = of#0 Neah // The place name identifies the Hebrew object pronoun.
+g 2 = the#0 border
+g 3 = the#1 north side
+g 4 = Hannathon
+g 5 6 = and ended at
+g 7 = the#2 Valley
+g 8 9 = of#1 Iphtah-el
+
+@ 19:15
+HE: וְקַטָּ֤ת וְנַֽהֲלָל֙ וְשִׁמְר֔וֹן וְיִדְאֲלָ֖ה וּבֵ֣ית לָ֑חֶם עָרִ֥ים שְׁתֵּים־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃
+TOK: 0:וְקַטָּ֤ת 1:וְנַֽהֲלָל֙ 2:וְשִׁמְר֔וֹן 3:וְיִדְאֲלָ֖ה 4:וּבֵ֣ית 5:לָ֑חֶם 6:עָרִ֥ים 7:שְׁתֵּים־ 8:עֶשְׂרֵ֖ה 9:וְחַצְרֵיהֶֽן׃
+EN: It also included Kattath, Nahalal, Shimron, Idalah, and Bethlehem. There were twelve cities, along with their villages.
+g 0 = also + Kattath
+g 1 = Nahalal
+g 2 = Shimron
+g 3 = Idalah
+g 4 5 = and Bethlehem
+g 6 = cities
+g 7 8 = twelve
+g 9 = along with their villages
+t It = Supplied subject identifying the territory.
+t included = Supplied verb introducing the additional cities.
+t There were = Supplied presentational clause introducing the tally.
+
+@ 19:16
+HE: זֹ֛את נַחֲלַ֥ת בְּנֵֽי־זְבוּלֻ֖ן לְמִשְׁפְּחוֹתָ֑ם הֶֽעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃
+TOK: 0:זֹ֛את 1:נַחֲלַ֥ת 2:בְּנֵֽי־ 3:זְבוּלֻ֖ן 4:לְמִשְׁפְּחוֹתָ֑ם 5:הֶֽעָרִ֥ים 6:הָאֵ֖לֶּה 7:וְחַצְרֵיהֶֽן׃
+EN: This was the#0 inheritance of#0 the#1 clans of#1 the#2 tribe of#2 Zebulun, including these cities and their villages.
+g 0 = This
+g 1 = the#0 inheritance
+g 2 = of#1 the tribe
+g 3 = of#2 Zebulun
+g 4 = of#0 the clans
+g 5 = cities
+g 6 = these
+g 7 = and their villages
+t including = Supplied verb introducing the accompanying enumeration.
+t was = Supplied copula in the inheritance summary.
+
+@ 19:17
+HE: לְיִ֨שָׂשכָ֔ר יָצָ֖א הַגּוֹרָ֣ל הָֽרְבִיעִ֑י לִבְנֵ֥י יִשָׂשכָ֖ר לְמִשְׁפְּחוֹתָֽם׃
+TOK: 0:לְיִ֨שָׂשכָ֔ר 1:יָצָ֖א 2:הַגּוֹרָ֣ל 3:הָֽרְבִיעִ֑י 4:לִבְנֵ֥י 5:יִשָׂשכָ֖ר 6:לְמִשְׁפְּחוֹתָֽם׃
+EN: The fourth lot came out for the#0 clans of#0 the#1 tribe of#1 Issachar:
+g 1 = came out
+g 2 = lot
+g 3 = The fourth
+g 4 = of#0 the tribe
+g 5 = of#1 Issachar
+g 6 = for the clans
+s 0 = The repeated attribution to Issachar is expressed once.
+
+@ 19:18
+HE: וַיְהִ֖י גְּבוּלָ֑ם יִזְרְעֶ֥אלָה וְהַכְּסוּלֹ֖ת וְשׁוּנֵֽם׃
+TOK: 0:וַיְהִ֖י 1:גְּבוּלָ֑ם 2:יִזְרְעֶ֥אלָה 3:וְהַכְּסוּלֹ֖ת 4:וְשׁוּנֵֽם׃
+EN: Their territory included Jezreel, Chesulloth, Shunem,
+g 0 = included
+g 1 = Their territory
+g 2 = Jezreel
+g 3 = Chesulloth
+g 4 = Shunem
+
+@ 19:19
+HE: וַחֲפָרַ֥יִם וְשִׁיאֹ֖ן וַאֲנָחֲרַֽת׃
+TOK: 0:וַחֲפָרַ֥יִם 1:וְשִׁיאֹ֖ן 2:וַאֲנָחֲרַֽת׃
+EN: Hapharaim, Shion, Anaharath,
+g 0 = Hapharaim
+g 1 = Shion
+g 2 = Anaharath
+
+@ 19:20
+HE: וְהָֽרַבִּ֥ית וְקִשְׁי֖וֹן וָאָֽבֶץ׃
+TOK: 0:וְהָֽרַבִּ֥ית 1:וְקִשְׁי֖וֹן 2:וָאָֽבֶץ׃
+EN: Rabbith, Kishion, Ebez,
+g 0 = Rabbith
+g 1 = Kishion
+g 2 = Ebez
+
+@ 19:21
+HE: וְרֶ֧מֶת וְעֵין־גַּנִּ֛ים וְעֵ֥ין חַדָּ֖ה וּבֵ֥ית פַּצֵּֽץ׃
+TOK: 0:וְרֶ֧מֶת 1:וְעֵין־ 2:גַּנִּ֛ים 3:וְעֵ֥ין 4:חַדָּ֖ה 5:וּבֵ֥ית 6:פַּצֵּֽץ׃
+EN: Remeth, En#0-gannim, En#1-haddah, and Beth-pazzez.
+g 0 = Remeth
+g 1 2 = En#0-gannim
+g 3 4 = En#1-haddah
+g 5 6 = and Beth-pazzez
+
+@ 19:22
+HE: וּפָגַע֩ הַגְּב֨וּל בְּתָב֤וֹר ושחצומה וּבֵ֣ית שֶׁ֔מֶשׁ וְהָי֛וּ תֹּצְא֥וֹת גְּבוּלָ֖ם הַיַּרְדֵּ֑ן עָרִ֥ים שֵׁשׁ־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃
+TOK: 0:וּפָגַע֩ 1:הַגְּב֨וּל 2:בְּתָב֤וֹר 3:ושחצומה 4:וּבֵ֣ית 5:שֶׁ֔מֶשׁ 6:וְהָי֛וּ 7:תֹּצְא֥וֹת 8:גְּבוּלָ֖ם 9:הַיַּרְדֵּ֑ן 10:עָרִ֥ים 11:שֵׁשׁ־ 12:עֶשְׂרֵ֖ה 13:וְחַצְרֵיהֶֽן׃
+EN: The border reached Tabor, Shahazumah, and#0 Beth-shemesh, and#1 ended at the Jordan. There were sixteen cities, along with their villages.
+g 0 = reached
+g 1 = The border
+g 2 = Tabor
+g 3 = Shahazumah // The English vowel is closer to written ושחצומה than to the qere וְשַׁחֲצִימָה.
+g 4 5 = and#0 Beth-shemesh
+g 6 7 = and#1 ended at
+g 9 = the Jordan
+g 10 = cities
+g 11 12 = sixteen
+g 13 = along with their villages
+s 8 = The repeated subject of the boundary clause is implicit.
+t There were = Supplied presentational clause introducing the tally.
+
+@ 19:23
+HE: זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־יִשָׂשכָ֖ר לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֖ים וְחַצְרֵיהֶֽן׃
+TOK: 0:זֹ֗את 1:נַחֲלַ֛ת 2:מַטֵּ֥ה 3:בְנֵֽי־ 4:יִשָׂשכָ֖ר 5:לְמִשְׁפְּחֹתָ֑ם 6:הֶעָרִ֖ים 7:וְחַצְרֵיהֶֽן׃
+EN: This was the#0 inheritance of#0 the#1 clans of#1 the#2 tribe of#2 Issachar, including these cities and their villages.
+g 0 = This
+g 1 = the#0 inheritance
+g 2 = of#1 the tribe
+g 4 = of#2 Issachar
+g 5 = of#0 the clans
+g 6 = cities
+g 7 = and their villages
+s 3 = The tribal relationship is already expressed by “tribe”.
+t including these = Supplied introduction to the accompanying enumeration.
+t was = Supplied copula in the inheritance summary.
+
+@ 19:24
+HE: וַיֵּצֵא֙ הַגּוֹרָ֣ל הַֽחֲמִישִׁ֔י לְמַטֵּ֥ה בְנֵֽי־אָשֵׁ֖ר לְמִשְׁפְּחוֹתָֽם׃
+TOK: 0:וַיֵּצֵא֙ 1:הַגּוֹרָ֣ל 2:הַֽחֲמִישִׁ֔י 3:לְמַטֵּ֥ה 4:בְנֵֽי־ 5:אָשֵׁ֖ר 6:לְמִשְׁפְּחוֹתָֽם׃
+EN: The fifth lot came out for the#0 clans of#0 the#1 tribe of#1 Asher:
+g 0 = came out
+g 1 = lot
+g 2 = The fifth
+g 3 = of#0 the tribe
+g 5 = of#1 Asher
+g 6 = for the clans
+s 4 = The tribal relationship is already expressed by “tribe”.
+
+@ 19:25
+HE: וַיְהִ֖י גְּבוּלָ֑ם חֶלְקַ֥ת וַחֲלִ֖י וָבֶ֥טֶן וְאַכְשָֽׁף׃
+TOK: 0:וַיְהִ֖י 1:גְּבוּלָ֑ם 2:חֶלְקַ֥ת 3:וַחֲלִ֖י 4:וָבֶ֥טֶן 5:וְאַכְשָֽׁף׃
+EN: Their territory included Helkath, Hali, Beten, Achshaph,
+g 0 = included
+g 1 = Their territory
+g 2 = Helkath
+g 3 = Hali
+g 4 = Beten
+g 5 = Achshaph
+
+@ 19:26
+HE: וְאַֽלַמֶּ֥לֶךְ וְעַמְעָ֖ד וּמִשְׁאָ֑ל וּפָגַ֤ע בְּכַרְמֶל֙ הַיָּ֔מָּה וּבְשִׁיח֖וֹר לִבְנָֽת׃
+TOK: 0:וְאַֽלַמֶּ֥לֶךְ 1:וְעַמְעָ֖ד 2:וּמִשְׁאָ֑ל 3:וּפָגַ֤ע 4:בְּכַרְמֶל֙ 5:הַיָּ֔מָּה 6:וּבְשִׁיח֖וֹר 7:לִבְנָֽת׃
+EN: Allammelech, Amad, and#0 Mishal. On the#0 west the#1 border touched Carmel and#1 Shihor-libnath,
+g 0 = Allammelech
+g 1 = Amad
+g 2 = and#0 Mishal
+g 3 = touched
+g 4 = Carmel
+g 5 = On the west
+g 6 7 = and#1 Shihor-libnath
+t the#1 border = Supplied subject from the surrounding boundary description.
+
+@ 19:27
+HE: וְשָׁ֨ב מִזְרַ֣ח הַשֶּׁמֶשׁ֮ בֵּ֣ית דָּגֹן֒ וּפָגַ֣ע בִּ֠זְבֻלוּן וּבְגֵ֨י יִפְתַּח־אֵ֥ל צָפ֛וֹנָה בֵּ֥ית הָעֵ֖מֶק וּנְעִיאֵ֑ל וְיָצָ֥א אֶל־כָּב֖וּל מִשְּׂמֹֽאל׃
+TOK: 0:וְשָׁ֨ב 1:מִזְרַ֣ח 2:הַשֶּׁמֶשׁ֮ 3:בֵּ֣ית 4:דָּגֹן֒ 5:וּפָגַ֣ע 6:בִּ֠זְבֻלוּן 7:וּבְגֵ֨י 8:יִפְתַּח־ 9:אֵ֥ל 10:צָפ֛וֹנָה 11:בֵּ֥ית 12:הָעֵ֖מֶק 13:וּנְעִיאֵ֑ל 14:וְיָצָ֥א 15:אֶל־ 16:כָּב֖וּל 17:מִשְּׂמֹֽאל׃
+EN: then turned eastward toward Beth#0-dagon, touched Zebulun and#0 the#0 Valley of Iphtah-el, and#1 went north to Beth#1-emek and#2 Neiel, passing Cabul on the#1 left.
+g 0 = then turned + toward
+g 1 2 = eastward
+g 3 4 = Beth#0-dagon
+g 5 = touched
+g 6 = Zebulun
+g 7 = and#0 the Valley
+g 8 9 = of Iphtah-el
+g 10 = north
+g 11 12 = Beth#1-emek
+g 13 = and#2 Neiel
+g 14 = passing
+g 16 = Cabul
+g 17 = on the left
+s 15 = The direction is implicit in “passing Cabul”.
+t and#1 went = Supplied coordination and movement before the direction north.
+t to = Supplied destination marker with the added motion predicate.
+
+@ 19:28
+HE: וְעֶבְרֹ֥ן וּרְחֹ֖ב וְחַמּ֣וֹן וְקָנָ֑ה עַ֖ד צִיד֥וֹן רַבָּֽה׃
+TOK: 0:וְעֶבְרֹ֥ן 1:וּרְחֹ֖ב 2:וְחַמּ֣וֹן 3:וְקָנָ֑ה 4:עַ֖ד 5:צִיד֥וֹן 6:רַבָּֽה׃
+EN: It went on to Ebron, Rehob, Hammon, and Kanah, as#0 far as#1 Greater Sidon.
+g 0 = Ebron
+g 1 = Rehob
+g 2 = Hammon
+g 3 = and Kanah
+g 4 = as#0 far as
+g 5 6 = Greater Sidon
+t It went on to = Supplied movement clause introducing the list.
+
+@ 19:29
+HE: וְשָׁ֤ב הַגְּבוּל֙ הָֽרָמָ֔ה וְעַד־עִ֖יר מִבְצַר־צֹ֑ר וְשָׁ֤ב הַגְּבוּל֙ חֹסָ֔ה ויהיו תֹצְאֹתָ֛יו הַיָּ֖מָּה מֵחֶ֥בֶל אַכְזִֽיבָה׃
+TOK: 0:וְשָׁ֤ב 1:הַגְּבוּל֙ 2:הָֽרָמָ֔ה 3:וְעַד־ 4:עִ֖יר 5:מִבְצַר־ 6:צֹ֑ר 7:וְשָׁ֤ב 8:הַגְּבוּל֙ 9:חֹסָ֔ה 10:ויהיו 11:תֹצְאֹתָ֛יו 12:הַיָּ֖מָּה 13:מֵחֶ֥בֶל 14:אַכְזִֽיבָה׃
+EN: The border then turned#0 back toward#0 Ramah as#0 far as#1 the#0 fortified city of#0 Tyre, turned#1 toward#1 Hosah, and came out at the#1 Sea in the#2 region of#1 Achzib,
+g 0 = then turned back toward
+g 1 = The border
+g 2 = Ramah
+g 3 = as#0 far as
+g 4 = the#0 + city
+g 5 = fortified
+g 6 = of#0 Tyre
+g 7 = turned#1 toward
+g 9 = Hosah
+g 10 11 = and came out // The qere וְהָיוּ is plural like written ויהיו. The BSB recasts the endpoint as one verbal clause.
+g 12 = at the Sea
+g 13 = in the region
+g 14 = of#1 Achzib
+s 8 = The repeated subject is implicit in the boundary description.
+
+@ 19:30
+HE: וְעֻמָ֥ה וַאֲפֵ֖ק וּרְחֹ֑ב עָרִ֛ים עֶשְׂרִ֥ים וּשְׁתַּ֖יִם וְחַצְרֵיהֶֽן׃
+TOK: 0:וְעֻמָ֥ה 1:וַאֲפֵ֖ק 2:וּרְחֹ֑ב 3:עָרִ֛ים 4:עֶשְׂרִ֥ים 5:וּשְׁתַּ֖יִם 6:וְחַצְרֵיהֶֽן׃
+EN: Ummah, Aphek, and Rehob. There were twenty-two cities, along with their villages.
+g 0 = Ummah
+g 1 = Aphek
+g 2 = and Rehob
+g 3 = cities
+g 4 5 = twenty-two
+g 6 = along with their villages
+t There were = Supplied presentational clause introducing the tally.
+
+@ 19:31
+HE: זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־אָשֵׁ֖ר לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃
+TOK: 0:זֹ֗את 1:נַחֲלַ֛ת 2:מַטֵּ֥ה 3:בְנֵֽי־ 4:אָשֵׁ֖ר 5:לְמִשְׁפְּחֹתָ֑ם 6:הֶעָרִ֥ים 7:הָאֵ֖לֶּה 8:וְחַצְרֵיהֶֽן׃
+EN: This was the#0 inheritance of#0 the#1 clans of#1 the#2 tribe of#2 Asher, including these cities and their villages.
+g 0 = This
+g 1 = the#0 inheritance
+g 2 = of#1 the tribe
+g 4 = of#2 Asher
+g 5 = of#0 the clans
+g 6 = cities
+g 7 = these
+g 8 = and their villages
+s 3 = The tribal relationship is already expressed by “tribe”.
+t including = Supplied verb introducing the accompanying enumeration.
+t was = Supplied copula in the inheritance summary.
+
+@ 19:32
+HE: לִבְנֵ֣י נַפְתָּלִ֔י יָצָ֖א הַגּוֹרָ֣ל הַשִּׁשִּׁ֑י לִבְנֵ֥י נַפְתָּלִ֖י לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:לִבְנֵ֣י 1:נַפְתָּלִ֔י 2:יָצָ֖א 3:הַגּוֹרָ֣ל 4:הַשִּׁשִּׁ֑י 5:לִבְנֵ֥י 6:נַפְתָּלִ֖י 7:לְמִשְׁפְּחֹתָֽם׃
+EN: The sixth lot came out for the#0 clans of#0 the#1 tribe of#1 Naphtali:
+g 2 = came out
+g 3 = lot
+g 4 = The sixth
+g 5 = of#0 the tribe
+g 6 = of#1 Naphtali
+g 7 = for the clans
+s 0 1 = The repeated attribution to Naphtali is expressed once.
+
+@ 19:33
+HE: וַיְהִ֣י גְבוּלָ֗ם מֵחֵ֨לֶף מֵֽאֵל֜וֹן בְּצַעֲנַנִּ֗ים וַאֲדָמִ֥י הַנֶּ֛קֶב וְיַבְנְאֵ֖ל עַד־לַקּ֑וּם וַיְהִ֥י תֹצְאֹתָ֖יו הַיַּרְדֵּֽן׃
+TOK: 0:וַיְהִ֣י 1:גְבוּלָ֗ם 2:מֵחֵ֨לֶף 3:מֵֽאֵל֜וֹן 4:בְּצַעֲנַנִּ֗ים 5:וַאֲדָמִ֥י 6:הַנֶּ֛קֶב 7:וְיַבְנְאֵ֖ל 8:עַד־ 9:לַקּ֑וּם 10:וַיְהִ֥י 11:תֹצְאֹתָ֖יו 12:הַיַּרְדֵּֽן׃
+EN: Their border started at#0 Heleph and#0 the#0 great tree of Zaanannim, passing Adami-nekeb and#1 Jabneel as#0 far as#1 Lakkum and#2 ending at#1 the#1 Jordan.
+g 0 = started
+g 1 = Their border
+g 2 = at#0 Heleph
+g 3 = the#0 great tree
+g 4 = of Zaanannim
+g 5 6 = Adami-nekeb
+g 7 = and#1 Jabneel
+g 8 = as#0 far as
+g 9 = Lakkum
+g 10 11 = and#2 ending at
+g 12 = the#1 Jordan
+t and#0 = Supplied coordinator between the two starting landmarks.
+t passing = Supplied motion verb describing the intervening landmarks.
+
+@ 19:34
+HE: וְשָׁ֨ב הַגְּב֥וּל יָ֙מָּה֙ אַזְנ֣וֹת תָּב֔וֹר וְיָצָ֥א מִשָּׁ֖ם חוּקֹ֑קָה וּפָגַ֨ע בִּזְבֻל֜וּן מִנֶּ֗גֶב וּבְאָשֵׁר֙ פָּגַ֣ע מִיָּ֔ם וּבִ֣יהוּדָ֔ה הַיַּרְדֵּ֖ן מִזְרַ֥ח הַשָּֽׁמֶשׁ׃
+TOK: 0:וְשָׁ֨ב 1:הַגְּב֥וּל 2:יָ֙מָּה֙ 3:אַזְנ֣וֹת 4:תָּב֔וֹר 5:וְיָצָ֥א 6:מִשָּׁ֖ם 7:חוּקֹ֑קָה 8:וּפָגַ֨ע 9:בִּזְבֻל֜וּן 10:מִנֶּ֗גֶב 11:וּבְאָשֵׁר֙ 12:פָּגַ֣ע 13:מִיָּ֔ם 14:וּבִ֣יהוּדָ֔ה 15:הַיַּרְדֵּ֖ן 16:מִזְרַ֥ח 17:הַשָּֽׁמֶשׁ׃
+EN: Then the#0 border turned westward to#0 Aznoth-tabor and#0 ran from there to#1 Hukkok, touching Zebulun on#0 the#1 south side, Asher on#1 the#2 west, and#1 Judah at the#3 Jordan on#2 the#4 east.
+g 0 = Then + turned + to#0
+g 1 = the#0 border
+g 2 = westward
+g 3 4 = Aznoth-tabor
+g 5 = and#0 ran
+g 6 = from there
+g 7 = to#1 Hukkok
+g 8 = touching
+g 9 = Zebulun
+g 10 = on#0 the south side
+g 11 = Asher
+g 13 = on#1 the west
+g 14 = and#1 Judah
+g 15 = at the Jordan
+g 16 17 = on#2 the east
+s 12 = The second “touching” is expressed once for the series of neighboring territories.
+
+@ 19:35
+HE: וְעָרֵ֖י מִבְצָ֑ר הַצִּדִּ֣ים צֵ֔ר וְחַמַּ֖ת רַקַּ֥ת וְכִנָּֽרֶת׃
+TOK: 0:וְעָרֵ֖י 1:מִבְצָ֑ר 2:הַצִּדִּ֣ים 3:צֵ֔ר 4:וְחַמַּ֖ת 5:רַקַּ֥ת 6:וְכִנָּֽרֶת׃
+EN: The fortified cities were Ziddim, Zer, Hammath, Rakkath, Chinnereth,
+g 0 = The + cities
+g 1 = fortified
+g 2 = Ziddim
+g 3 = Zer
+g 4 = Hammath
+g 5 = Rakkath
+g 6 = Chinnereth
+t were = Supplied copula introducing the list of fortified cities.
+
+@ 19:36
+HE: וַאֲדָמָ֥ה וְהָרָמָ֖ה וְחָצֽוֹר׃
+TOK: 0:וַאֲדָמָ֥ה 1:וְהָרָמָ֖ה 2:וְחָצֽוֹר׃
+EN: Adamah, Ramah, Hazor,
+g 0 = Adamah
+g 1 = Ramah
+g 2 = Hazor
+
+@ 19:37
+HE: וְקֶ֥דֶשׁ וְאֶדְרֶ֖עִי וְעֵ֥ין חָצֽוֹר׃
+TOK: 0:וְקֶ֥דֶשׁ 1:וְאֶדְרֶ֖עִי 2:וְעֵ֥ין 3:חָצֽוֹר׃
+EN: Kedesh, Edrei, En-hazor,
+g 0 = Kedesh
+g 1 = Edrei
+g 2 3 = En-hazor
+
+@ 19:38
+HE: וְיִרְאוֹן֙ וּמִגְדַּל־אֵ֔ל חֳרֵ֥ם וּבֵית־עֲנָ֖ת וּבֵ֣ית שָׁ֑מֶשׁ עָרִ֥ים תְּשַֽׁע־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃
+TOK: 0:וְיִרְאוֹן֙ 1:וּמִגְדַּל־ 2:אֵ֔ל 3:חֳרֵ֥ם 4:וּבֵית־ 5:עֲנָ֖ת 6:וּבֵ֣ית 7:שָׁ֑מֶשׁ 8:עָרִ֥ים 9:תְּשַֽׁע־ 10:עֶשְׂרֵ֖ה 11:וְחַצְרֵיהֶֽן׃
+EN: Iron, Migdal-el, Horem, Beth#0-anath, and Beth#1-shemesh. There were nineteen cities, along with their villages.
+g 0 = Iron
+g 1 2 = Migdal-el
+g 3 = Horem
+g 4 5 = Beth#0-anath
+g 6 7 = and Beth-shemesh
+g 8 = cities
+g 9 10 = nineteen
+g 11 = along with their villages
+t There were = Supplied presentational clause introducing the tally.
+
+@ 19:39
+HE: זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵֽי־נַפְתָּלִ֖י לְמִשְׁפְּחֹתָ֑ם הֶעָרִ֖ים וְחַצְרֵיהֶֽן׃
+TOK: 0:זֹ֗את 1:נַחֲלַ֛ת 2:מַטֵּ֥ה 3:בְנֵֽי־ 4:נַפְתָּלִ֖י 5:לְמִשְׁפְּחֹתָ֑ם 6:הֶעָרִ֖ים 7:וְחַצְרֵיהֶֽן׃
+EN: This was the#0 inheritance of#0 the#1 clans of#1 the#2 tribe of#2 Naphtali, including these cities and their villages.
+g 0 = This
+g 1 = the#0 inheritance
+g 2 = of#1 the tribe
+g 4 = of#2 Naphtali
+g 5 = of#0 the clans
+g 6 = cities
+g 7 = and their villages
+s 3 = The tribal relationship is already expressed by “tribe”.
+t including these = Supplied introduction to the accompanying enumeration.
+t was = Supplied copula in the inheritance summary.
+
+@ 19:40
+HE: לְמַטֵּ֥ה בְנֵי־דָ֖ן לְמִשְׁפְּחֹתָ֑ם יָצָ֖א הַגּוֹרָ֥ל הַשְּׁבִיעִֽי׃
+TOK: 0:לְמַטֵּ֥ה 1:בְנֵי־ 2:דָ֖ן 3:לְמִשְׁפְּחֹתָ֑ם 4:יָצָ֖א 5:הַגּוֹרָ֥ל 6:הַשְּׁבִיעִֽי׃
+EN: The seventh lot came out for the#0 clans of#0 the#1 tribe of#1 Dan:
+g 0 = of#0 the tribe
+g 2 = of#1 Dan
+g 3 = for the clans
+g 4 = came out
+g 5 = lot
+g 6 = The seventh
+s 1 = The tribal relationship is already expressed by “tribe”.
+
+@ 19:41
+HE: וַיְהִ֖י גְּב֣וּל נַחֲלָתָ֑ם צָרְעָ֥ה וְאֶשְׁתָּא֖וֹל וְעִ֥יר שָֽׁמֶשׁ׃
+TOK: 0:וַיְהִ֖י 1:גְּב֣וּל 2:נַחֲלָתָ֑ם 3:צָרְעָ֥ה 4:וְאֶשְׁתָּא֖וֹל 5:וְעִ֥יר 6:שָֽׁמֶשׁ׃
+EN: The territory of their inheritance included Zorah, Eshtaol, Ir-shemesh,
+g 0 = included
+g 1 = The territory
+g 2 = of their inheritance
+g 3 = Zorah
+g 4 = Eshtaol
+g 5 6 = Ir-shemesh
+
+@ 19:42
+HE: וְשַֽׁעֲלַבִּ֥ין וְאַיָּל֖וֹן וְיִתְלָֽה׃
+TOK: 0:וְשַֽׁעֲלַבִּ֥ין 1:וְאַיָּל֖וֹן 2:וְיִתְלָֽה׃
+EN: Shaalabbin, Aijalon, Ithlah,
+g 0 = Shaalabbin
+g 1 = Aijalon
+g 2 = Ithlah
+
+@ 19:43
+HE: וְאֵיל֥וֹן וְתִמְנָ֖תָה וְעֶקְרֽוֹן׃
+TOK: 0:וְאֵיל֥וֹן 1:וְתִמְנָ֖תָה 2:וְעֶקְרֽוֹן׃
+EN: Elon, Timnah, Ekron,
+g 0 = Elon
+g 1 = Timnah
+g 2 = Ekron
+
+@ 19:44
+HE: וְאֶלְתְּקֵ֥ה וְגִבְּת֖וֹן וּבַעֲלָֽת׃
+TOK: 0:וְאֶלְתְּקֵ֥ה 1:וְגִבְּת֖וֹן 2:וּבַעֲלָֽת׃
+EN: Eltekeh, Gibbethon, Baalath,
+g 0 = Eltekeh
+g 1 = Gibbethon
+g 2 = Baalath
+
+@ 19:45
+HE: וִיהֻ֥ד וּבְנֵֽי־בְרַ֖ק וְגַת־רִמּֽוֹן׃
+TOK: 0:וִיהֻ֥ד 1:וּבְנֵֽי־ 2:בְרַ֖ק 3:וְגַת־ 4:רִמּֽוֹן׃
+EN: Jehud, Bene-berak, Gath-rimmon,
+g 0 = Jehud
+g 1 2 = Bene-berak
+g 3 4 = Gath-rimmon
+
+@ 19:46
+HE: וּמֵ֥י הַיַּרְק֖וֹן וְהָֽרַקּ֑וֹן עִֽם־הַגְּב֖וּל מ֥וּל יָפֽוֹ׃
+TOK: 0:וּמֵ֥י 1:הַיַּרְק֖וֹן 2:וְהָֽרַקּ֑וֹן 3:עִֽם־ 4:הַגְּב֖וּל 5:מ֥וּל 6:יָפֽוֹ׃
+EN: Me-jarkon, and Rakkon, including the territory across from Joppa.
+g 0 1 = Me-jarkon
+g 2 = and Rakkon
+g 3 = including
+g 4 = the territory
+g 5 = across from
+g 6 = Joppa
+
+@ 19:47
+HE: וַיֵּצֵ֥א גְבוּל־בְּנֵי־דָ֖ן מֵהֶ֑ם וַיַּעֲל֣וּ בְנֵֽי־דָ֠ן וַיִּלָּחֲמ֨וּ עִם־לֶ֜שֶׁם וַיִּלְכְּד֥וּ אוֹתָ֣הּ׀ וַיַּכּ֧וּ אוֹתָ֣הּ לְפִי־חֶ֗רֶב וַיִּֽרְשׁ֤וּ אוֹתָהּ֙ וַיֵּ֣שְׁבוּ בָ֔הּ וַיִּקְרְא֤וּ לְלֶ֙שֶׁם֙ דָּ֔ן כְּשֵׁ֖ם דָּ֥ן אֲבִיהֶֽם׃
+TOK: 0:וַיֵּצֵ֥א 1:גְבוּל־ 2:בְּנֵי־ 3:דָ֖ן 4:מֵהֶ֑ם 5:וַיַּעֲל֣וּ 6:בְנֵֽי־ 7:דָ֠ן 8:וַיִּלָּחֲמ֨וּ 9:עִם־ 10:לֶ֜שֶׁם 11:וַיִּלְכְּד֥וּ 12:אוֹתָ֣הּ׀ 13:וַיַּכּ֧וּ 14:אוֹתָ֣הּ 15:לְפִי־ 16:חֶ֗רֶב 17:וַיִּֽרְשׁ֤וּ 18:אוֹתָהּ֙ 19:וַיֵּ֣שְׁבוּ 20:בָ֔הּ 21:וַיִּקְרְא֤וּ 22:לְלֶ֙שֶׁם֙ 23:דָּ֔ן 24:כְּשֵׁ֖ם 25:דָּ֥ן 26:אֲבִיהֶֽם׃
+EN: (Later, when the#0 territory of#0 the#1 Danites was lost to#0 them, they#0 went up and#0 fought against Leshem#0, captured it#0, and#1 put it#1 to#1 the#2 sword. So they#1 took possession of#1 Leshem#1, settled there, and#2 renamed it#2 after their father Dan.)
+g 0 = when + was lost
+g 1 = the#0 territory
+g 2 3 = of#0 the Danites
+g 4 = to#0 them
+g 5 = went up
+g 6 7 = they#0
+g 8 = and#0 fought
+g 9 = against
+g 10 = Leshem#0
+g 11 = captured
+g 12 = it#0
+g 13 = and#1 put
+g 14 = it#1
+g 15 16 = to#1 the sword
+g 17 = So they took possession of
+g 18 = Leshem#1 // The name specifies the Hebrew object pronoun (rule 44).
+g 19 = settled
+g 20 = there
+g 21 = and#2 renamed
+g 22 = it#2
+g 24 = after
+g 25 = Dan
+g 26 = their father
+s 23 = The resulting name is expressed once as the same name as their father.
+t Later = Supplied temporal placement of the parenthetical account.
+
+@ 19:48
+HE: זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־דָ֖ן לְמִשְׁפְּחֹתָ֑ם הֶֽעָרִ֥ים הָאֵ֖לֶּה וְחַצְרֵיהֶֽן׃
+TOK: 0:זֹ֗את 1:נַחֲלַ֛ת 2:מַטֵּ֥ה 3:בְנֵי־ 4:דָ֖ן 5:לְמִשְׁפְּחֹתָ֑ם 6:הֶֽעָרִ֥ים 7:הָאֵ֖לֶּה 8:וְחַצְרֵיהֶֽן׃
+EN: This was the#0 inheritance of#0 the#1 clans of#1 the#2 tribe of#2 Dan, including these cities and their villages.
+g 0 = This
+g 1 = the#0 inheritance
+g 2 = of#1 the tribe
+g 3 4 = of#2 Dan
+g 5 = of#0 the clans
+g 6 = cities
+g 7 = these
+g 8 = and their villages
+t including = Supplied verb introducing the accompanying enumeration.
+t was = Supplied copula in the inheritance summary.
+
+@ 19:49
+HE: וַיְכַלּ֥וּ לִנְחֹל־אֶת־הָאָ֖רֶץ לִגְבֽוּלֹתֶ֑יהָ וַיִּתְּנ֨וּ בְנֵי־יִשְׂרָאֵ֧ל נַחֲלָ֛ה לִיהוֹשֻׁ֥עַ בִּן־נ֖וּן בְּתוֹכָֽם׃
+TOK: 0:וַיְכַלּ֥וּ 1:לִנְחֹל־ 2:אֶת־ 3:הָאָ֖רֶץ 4:לִגְבֽוּלֹתֶ֑יהָ 5:וַיִּתְּנ֨וּ 6:בְנֵי־ 7:יִשְׂרָאֵ֧ל 8:נַחֲלָ֛ה 9:לִיהוֹשֻׁ֥עַ 10:בִּן־ 11:נ֖וּן 12:בְּתוֹכָֽם׃
+EN: When they had finished distributing the#0 land into its territories, the#1 Israelites gave Joshua son of Nun an inheritance among them,
+g 0 = When they had finished
+g 1 = distributing
+g 3 = the#0 land
+g 4 = into its territories
+g 5 = gave
+g 6 7 = the#1 Israelites
+g 8 = an inheritance
+g 9 = Joshua
+g 10 = son
+g 11 = of Nun
+g 12 = among them
+s 2 = The object marker has no English counterpart.
+
+@ 19:50
+HE: עַל־פִּ֨י יְהוָ֜ה נָ֣תְנוּ ל֗וֹ אֶת־הָעִיר֙ אֲשֶׁ֣ר שָׁאָ֔ל אֶת־תִּמְנַת־סֶ֖רַח בְּהַ֣ר אֶפְרָ֑יִם וַיִּבְנֶ֥ה אֶת־הָעִ֖יר וַיֵּ֥שֶׁב בָּֽהּ׃
+TOK: 0:עַל־ 1:פִּ֨י 2:יְהוָ֜ה 3:נָ֣תְנוּ 4:ל֗וֹ 5:אֶת־ 6:הָעִיר֙ 7:אֲשֶׁ֣ר 8:שָׁאָ֔ל 9:אֶת־ 10:תִּמְנַת־ 11:סֶ֖רַח 12:בְּהַ֣ר 13:אֶפְרָ֑יִם 14:וַיִּבְנֶ֥ה 15:אֶת־ 16:הָעִ֖יר 17:וַיֵּ֥שֶׁב 18:בָּֽהּ׃
+EN: as#0 the#0 LORD had commanded. They gave him the#1 city#0 of#0 Timnath-serah in#0 the#2 hill country of#1 Ephraim, as#1 he requested. He rebuilt the#3 city#1 and settled in#1 it.
+g 0 = as#0
+g 1 = had commanded
+g 2 = the#0 LORD
+g 3 = They gave
+g 4 = him
+g 6 = the#1 city
+g 7 = as#1
+g 8 = he requested
+g 10 11 = of#0 Timnath-serah
+g 12 = in#0 the hill country
+g 13 = of#1 Ephraim
+g 14 = He rebuilt
+g 16 = the#3 city
+g 17 = and settled
+g 18 = in#1 it
+s 5 9 15 = The object markers have no separate English counterparts.
+
+@ 19:51
+HE: אֵ֣לֶּה הַנְּחָלֹ֡ת אֲשֶׁ֣ר נִחֲל֣וּ אֶלְעָזָ֣ר הַכֹּהֵ֣ן׀ וִיהוֹשֻׁ֪עַ בִּן־נ֟וּן וְרָאשֵׁ֣י הָֽאָב֣וֹת לְמַטּוֹת֩ בְּנֵי־יִשְׂרָאֵ֨ל׀ בְּגוֹרָ֤ל׀ בְּשִׁלֹה֙ לִפְנֵ֣י יְהוָ֔ה פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וַיְכַלּ֕וּ מֵֽחַלֵּ֖ק אֶת־הָאָֽרֶץ׃
+TOK: 0:אֵ֣לֶּה 1:הַנְּחָלֹ֡ת 2:אֲשֶׁ֣ר 3:נִחֲל֣וּ 4:אֶלְעָזָ֣ר 5:הַכֹּהֵ֣ן׀ 6:וִיהוֹשֻׁ֪עַ 7:בִּן־ 8:נ֟וּן 9:וְרָאשֵׁ֣י 10:הָֽאָב֣וֹת 11:לְמַטּוֹת֩ 12:בְּנֵי־ 13:יִשְׂרָאֵ֨ל׀ 14:בְּגוֹרָ֤ל׀ 15:בְּשִׁלֹה֙ 16:לִפְנֵ֣י 17:יְהוָ֔ה 18:פֶּ֖תַח 19:אֹ֣הֶל 20:מוֹעֵ֑ד 21:וַיְכַלּ֕וּ 22:מֵֽחַלֵּ֖ק 23:אֶת־ 24:הָאָֽרֶץ׃
+EN: These are the#0 inheritances that Eleazar the#1 priest, Joshua son of#0 Nun, and the#2 heads of#1 the#3 families distributed by lot to#0 the#4 tribes of#2 Israel at#0 Shiloh before the#5 LORD at#1 the#6 entrance to#1 the#7 Tent of#3 Meeting. So they finished dividing up the#8 land.
+g 0 = These
+g 1 = the#0 inheritances
+g 2 = that
+g 3 = distributed
+g 4 = Eleazar
+g 5 = the#1 priest
+g 6 = Joshua
+g 7 = son
+g 8 = of#0 Nun
+g 9 = and the heads
+g 10 = of#1 the families
+g 11 = to#0 the tribes
+g 12 13 = of#2 Israel
+g 14 = by lot
+g 15 = at#0 Shiloh
+g 16 = before
+g 17 = the#5 LORD
+g 18 = at#1 the entrance
+g 19 = to#1 the Tent
+g 20 = of#3 Meeting
+g 21 = So they finished
+g 22 = dividing up
+g 24 = the#8 land
+s 23 = The object marker has no English counterpart.
+t are = Supplied copula introducing the summary.

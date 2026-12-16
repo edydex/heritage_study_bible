@@ -1,0 +1,508 @@
+# Old Testament BSB review: 2 Chronicles 36
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 36:1
+HE: וַיִּקְחוּ֙ עַם־הָאָ֔רֶץ אֶת־יְהוֹאָחָ֖ז בֶּן־יֹאשִׁיָּ֑הוּ וַיַּמְלִיכֻ֥הוּ תַֽחַת־אָבִ֖יו בִּירוּשָׁלִָֽם׃
+TOK: 0:וַיִּקְחוּ֙ 1:עַם־ 2:הָאָ֔רֶץ 3:אֶת־ 4:יְהוֹאָחָ֖ז 5:בֶּן־ 6:יֹאשִׁיָּ֑הוּ 7:וַיַּמְלִיכֻ֥הוּ 8:תַֽחַת־ 9:אָבִ֖יו 10:בִּירוּשָׁלִָֽם׃
+EN: Then the#0 people of#0 the#1 land took Jehoahaz son of#1 Josiah and made him king in#0 Jerusalem in#1 place of#2 his father.
+g 0 = Then + took
+g 1 = the#0 people
+g 2 = of#0 the land
+g 4 = Jehoahaz
+g 5 = son
+g 6 = of#1 Josiah
+g 7 = and made him king
+g 8 = in#1 place of
+g 9 = his father
+g 10 = in#0 Jerusalem
+s 3 = The direct-object marker has no separate English word.
+
+@ 36:2
+HE: בֶּן־שָׁל֧וֹשׁ וְעֶשְׂרִ֛ים שָׁנָ֖ה יוֹאָחָ֣ז בְּמָלְכ֑וֹ וּשְׁלֹשָׁ֣ה חֳדָשִׁ֔ים מָלַ֖ךְ בִּירוּשָׁלִָֽם׃
+TOK: 0:בֶּן־ 1:שָׁל֧וֹשׁ 2:וְעֶשְׂרִ֛ים 3:שָׁנָ֖ה 4:יוֹאָחָ֣ז 5:בְּמָלְכ֑וֹ 6:וּשְׁלֹשָׁ֣ה 7:חֳדָשִׁ֔ים 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָֽם׃
+EN: Jehoahaz was twenty-three#0 years old when he#0 became king, and he#1 reigned in Jerusalem three#1 months.
+g 4 = Jehoahaz
+g 5 = when he became king
+g 6 = three#1
+g 7 = months
+g 8 = and he reigned
+g 9 = in Jerusalem
+g 0 = old
+g 1 2 = twenty-three
+g 3 = years
+t was = English supplies the copula before the age.
+
+@ 36:3
+HE: וַיְסִירֵ֥הוּ מֶֽלֶךְ־מִצְרַ֖יִם בִּֽירוּשָׁלִָ֑ם וַֽיַּעֲנֹשׁ֙ אֶת־הָאָ֔רֶץ מֵאָ֥ה כִכַּר־כֶּ֖סֶף וְכִכַּ֥ר זָהָֽב׃
+TOK: 0:וַיְסִירֵ֥הוּ 1:מֶֽלֶךְ־ 2:מִצְרַ֖יִם 3:בִּֽירוּשָׁלִָ֑ם 4:וַֽיַּעֲנֹשׁ֙ 5:אֶת־ 6:הָאָ֔רֶץ 7:מֵאָ֥ה 8:כִכַּר־ 9:כֶּ֖סֶף 10:וְכִכַּ֥ר 11:זָהָֽב׃
+EN: And the king of#0 Egypt dethroned him in Jerusalem and#0 imposed on Judah a#0 levy of#1 a#1 hundred talents of#2 silver and#1 a#2 talent of#3 gold.
+g 0 = And + dethroned him
+g 1 = the king
+g 2 = of#0 Egypt
+g 3 = in Jerusalem
+g 7 = of#1 a hundred
+g 8 = talents
+g 9 = of#2 silver
+g 10 = and#1 a talent
+g 11 = of#3 gold
+g 4 = and#0 imposed + a#0 levy
+g 6 = on Judah
+s 5 = The direct-object marker has no separate English word.
+
+@ 36:4
+HE: וַיַּמְלֵ֨ךְ מֶֽלֶךְ־מִצְרַ֜יִם אֶת־אֶלְיָקִ֣ים אָחִ֗יו עַל־יְהוּדָה֙ וִיר֣וּשָׁלִַ֔ם וַיַּסֵּ֥ב אֶת־שְׁמ֖וֹ יְהוֹיָקִ֑ים וְאֶת־יוֹאָחָ֤ז אָחִיו֙ לָקַ֣ח נְכ֔וֹ וַיְבִיאֵ֖הוּ מִצְרָֽיְמָה׃
+TOK: 0:וַיַּמְלֵ֨ךְ 1:מֶֽלֶךְ־ 2:מִצְרַ֜יִם 3:אֶת־ 4:אֶלְיָקִ֣ים 5:אָחִ֗יו 6:עַל־ 7:יְהוּדָה֙ 8:וִיר֣וּשָׁלִַ֔ם 9:וַיַּסֵּ֥ב 10:אֶת־ 11:שְׁמ֖וֹ 12:יְהוֹיָקִ֑ים 13:וְאֶת־ 14:יוֹאָחָ֤ז 15:אָחִיו֙ 16:לָקַ֣ח 17:נְכ֔וֹ 18:וַיְבִיאֵ֖הוּ 19:מִצְרָֽיְמָה׃
+EN: Then Neco#0 king#0 of#0 Egypt#0 made Eliakim brother#0 of#1 Jehoahaz#0 king#1 over Judah and#0 Jerusalem, and#1 he changed Eliakim’s#0 name to#0 Jehoiakim. But Neco#1 took Eliakim’s#1 brother#1 Jehoahaz#1 and#2 carried him off to#1 Egypt#1.
+g 2 = of#0 Egypt
+g 6 = over
+g 7 = Judah
+g 8 = and#0 Jerusalem
+g 9 = and#1 he changed
+g 12 = to#0 Jehoiakim
+g 14 = Jehoahaz#1
+g 16 = took
+g 18 = and#2 carried him off
+g 19 = to#1 Egypt
+g 0 = Then + made + king#1
+g 1 = king#0
+g 4 = Eliakim
+g 5 = brother#0
+g 11 = name
+g 13 = But
+g 15 = brother#1
+g 17 = Neco#1
+s 3 10 = The direct-object markers have no separate English words.
+t Neco#0 = English identifies the king of Egypt by name.
+t of Jehoahaz = English names the referent of the first kinship suffix.
+t Eliakim’s#0 = English names the referent of the suffix on name.
+t Eliakim’s#1 = English names the referent of the second kinship suffix.
+
+@ 36:5
+HE: בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ יְהוֹיָקִ֣ים בְּמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וַיַּ֣עַשׂ הָרַ֔ע בְּעֵינֵ֖י יְהוָ֥ה אֱלֹהָֽיו׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וְחָמֵ֤שׁ 3:שָׁנָה֙ 4:יְהוֹיָקִ֣ים 5:בְּמָלְכ֔וֹ 6:וְאַחַ֤ת 7:עֶשְׂרֵה֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וַיַּ֣עַשׂ 12:הָרַ֔ע 13:בְּעֵינֵ֖י 14:יְהוָ֥ה 15:אֱלֹהָֽיו׃
+EN: Jehoiakim was twenty-five years#0 old when he#0 became king, and he#1 reigned in#0 Jerusalem eleven years#1. And he#2 did evil in#1 the#0 sight of the#1 LORD his God.
+g 4 = Jehoiakim
+g 5 = when he became king
+g 6 7 = eleven
+g 8 = years#1
+g 9 = and he reigned
+g 10 = in#0 Jerusalem
+g 11 = And he did
+g 12 = evil
+g 13 = in#1 the sight
+g 14 = of the LORD
+g 15 = his God
+g 0 = old
+g 1 2 = twenty-five
+g 3 = years#0
+t was = English supplies the copula before the age.
+
+@ 36:6
+HE: עָלָ֣יו עָלָ֔ה נְבוּכַדְנֶאצַּ֖ר מֶ֣לֶךְ בָּבֶ֑ל וַיַּֽאַסְרֵ֙הוּ֙ בַּֽנְחֻשְׁתַּ֔יִם לְהֹלִיכ֖וֹ בָּבֶֽלָה׃
+TOK: 0:עָלָ֣יו 1:עָלָ֔ה 2:נְבוּכַדְנֶאצַּ֖ר 3:מֶ֣לֶךְ 4:בָּבֶ֑ל 5:וַיַּֽאַסְרֵ֙הוּ֙ 6:בַּֽנְחֻשְׁתַּ֔יִם 7:לְהֹלִיכ֖וֹ 8:בָּבֶֽלָה׃
+EN: Then Nebuchadnezzar king of Babylon#0 came up against Jehoiakim and bound him#0 with bronze shackles to#0 take him#1 to#1 Babylon#1.
+g 1 = came up
+g 3 = king
+g 4 = of Babylon
+g 5 = and bound him
+g 6 = with bronze shackles
+g 7 = to#0 take him
+g 8 = to#1 Babylon
+g 0 = against
+g 2 = Nebuchadnezzar
+t Then = English supplies the transition to the next action.
+t Jehoiakim = English names the referent of the preposition’s suffix.
+
+@ 36:7
+HE: וּמִכְּלֵי֙ בֵּ֣ית יְהוָ֔ה הֵבִ֥יא נְבוּכַדְנֶאצַּ֖ר לְבָבֶ֑ל וַיִּתְּנֵ֥ם בְּהֵיכָל֖וֹ בְּבָבֶֽל׃
+TOK: 0:וּמִכְּלֵי֙ 1:בֵּ֣ית 2:יְהוָ֔ה 3:הֵבִ֥יא 4:נְבוּכַדְנֶאצַּ֖ר 5:לְבָבֶ֑ל 6:וַיִּתְּנֵ֥ם 7:בְּהֵיכָל֖וֹ 8:בְּבָבֶֽל׃
+EN: Nebuchadnezzar also took to Babylon#0 some of#0 the#0 articles from the#1 house of#1 the#2 LORD, and he put them in#0 his temple in#1 Babylon#1.
+g 1 = from the house
+g 2 = of#1 the LORD
+g 3 = took
+g 5 = to Babylon
+g 6 = and he put them
+g 7 = in#0 his temple
+g 8 = in#1 Babylon
+g 0 = also + of#0 the articles
+g 4 = Nebuchadnezzar
+t some = English spells out the partitive force of the preposition.
+
+@ 36:8
+HE: וְיֶתֶר֩ דִּבְרֵ֨י יְהֽוֹיָקִ֜ים וְתֹֽעֲבֹתָ֤יו אֲשֶׁר־עָשָׂה֙ וְהַנִּמְצָ֣א עָלָ֔יו הִנָּ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר מַלְכֵ֥י יִשְׂרָאֵ֖ל וִֽיהוּדָ֑ה וַיִּמְלֹ֛ךְ יְהוֹיָכִ֥ין בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וְיֶתֶר֩ 1:דִּבְרֵ֨י 2:יְהֽוֹיָקִ֜ים 3:וְתֹֽעֲבֹתָ֤יו 4:אֲשֶׁר־ 5:עָשָׂה֙ 6:וְהַנִּמְצָ֣א 7:עָלָ֔יו 8:הִנָּ֣ם 9:כְּתוּבִ֗ים 10:עַל־ 11:סֵ֛פֶר 12:מַלְכֵ֥י 13:יִשְׂרָאֵ֖ל 14:וִֽיהוּדָ֑ה 15:וַיִּמְלֹ֛ךְ 16:יְהוֹיָכִ֥ין 17:בְּנ֖וֹ 18:תַּחְתָּֽיו׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Jehoiakim, the#2 abominations he committed, and#0 all that was found against him, they are indeed written in#0 the#3 Book of#2 the#4 Kings of#3 Israel and#1 Judah. And his#0 son Jehoiachin reigned in#1 his#1 place.
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Jehoiakim
+g 3 = the#2 abominations
+g 5 = he committed
+g 6 = and#0 all that was found
+g 7 = against him
+g 8 = they are indeed
+g 9 = written
+g 10 = in#0
+g 11 = the#3 Book
+g 12 = of#2 the Kings
+g 13 = of#3 Israel
+g 14 = and#1 Judah
+g 15 = And + reigned
+g 16 = Jehoiachin
+g 17 = his#0 son
+g 18 = in#1 his place
+s 4 = English uses a zero relative after the abominations.
+
+@ 36:9
+HE: בֶּן־שְׁמוֹנֶ֤ה שָׁנִים֙ יְהוֹיָכִ֣ין בְּמָלְכ֔וֹ וּשְׁלֹשָׁ֤ה חֳדָשִׁים֙ וַעֲשֶׂ֣רֶת יָמִ֔ים מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֥י יְהוָֽה׃
+TOK: 0:בֶּן־ 1:שְׁמוֹנֶ֤ה 2:שָׁנִים֙ 3:יְהוֹיָכִ֣ין 4:בְּמָלְכ֔וֹ 5:וּשְׁלֹשָׁ֤ה 6:חֳדָשִׁים֙ 7:וַעֲשֶׂ֣רֶת 8:יָמִ֔ים 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וַיַּ֥עַשׂ 12:הָרַ֖ע 13:בְּעֵינֵ֥י 14:יְהוָֽה׃
+EN: Jehoiachin was eighteen years old when he#0 became king, and#0 he#1 reigned in#0 Jerusalem three months and#1 ten days. And he#2 did evil in#1 the#0 sight of the#1 LORD.
+g 0 = old
+g 2 = years
+g 3 = Jehoiachin
+g 4 = when he became king
+g 5 = three
+g 6 = months
+g 7 = and#1 ten
+g 8 = days
+g 9 = and#0 he reigned
+g 10 = in#0 Jerusalem
+g 11 = And he did
+g 12 = evil
+g 13 = in#1 the sight
+g 14 = of the LORD
+s 1 = The installed age eight is the registered gap at 2chr-36-9.
+t was = English supplies the copula before the age.
+t eighteen = BSB follows one Hebrew manuscript, some Septuagint manuscripts and Syriac at 2chr-36-9, and compares 2 Kings 24:8.
+
+@ 36:10
+HE: וְלִתְשׁוּבַ֣ת הַשָּׁנָ֗ה שָׁלַח֙ הַמֶּ֣לֶךְ נְבֽוּכַדְנֶאצַ֔ר וַיְבִאֵ֣הוּ בָבֶ֔לָה עִם־כְּלֵ֖י חֶמְדַּ֣ת בֵּית־יְהוָ֑ה וַיַּמְלֵךְ֙ אֶת־צִדְקִיָּ֣הוּ אָחִ֔יו עַל־יְהוּדָ֖ה וִֽירוּשָׁלִָֽם׃
+TOK: 0:וְלִתְשׁוּבַ֣ת 1:הַשָּׁנָ֗ה 2:שָׁלַח֙ 3:הַמֶּ֣לֶךְ 4:נְבֽוּכַדְנֶאצַ֔ר 5:וַיְבִאֵ֣הוּ 6:בָבֶ֔לָה 7:עִם־ 8:כְּלֵ֖י 9:חֶמְדַּ֣ת 10:בֵּית־ 11:יְהוָ֑ה 12:וַיַּמְלֵךְ֙ 13:אֶת־ 14:צִדְקִיָּ֣הוּ 15:אָחִ֔יו 16:עַל־ 17:יְהוּדָ֖ה 18:וִֽירוּשָׁלִָֽם׃
+EN: In the#0 spring, King Nebuchadnezzar summoned Jehoiachin and#0 brought him to Babylon, along with the#1 articles of#0 value from the#2 house of#1 the#3 LORD. And he made Jehoiachin’s relative Zedekiah king over Judah and#1 Jerusalem.
+g 2 = summoned
+g 3 = King
+g 4 = Nebuchadnezzar
+g 5 = and#0 brought him
+g 6 = to Babylon
+g 7 = along with
+g 8 = the#1 articles
+g 9 = of#0 value
+g 10 = from the house
+g 11 = of#1 the LORD
+g 14 = Zedekiah
+g 16 = over
+g 17 = Judah
+g 18 = and#1 Jerusalem
+g 0 1 = In the spring
+g 12 = And he made + king
+g 15 = relative
+s 13 = The direct-object marker has no separate English word.
+t Jehoiachin = English names the object understood from the preceding verse.
+t Jehoiachin’s = English explicitly names the referent of the relationship suffix.
+
+@ 36:11
+HE: בֶּן־עֶשְׂרִ֧ים וְאַחַ֛ת שָׁנָ֖ה צִדְקִיָּ֣הוּ בְמָלְכ֑וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָֽם׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֧ים 2:וְאַחַ֛ת 3:שָׁנָ֖ה 4:צִדְקִיָּ֣הוּ 5:בְמָלְכ֑וֹ 6:וְאַחַ֤ת 7:עֶשְׂרֵה֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָֽם׃
+EN: Zedekiah was twenty-one years#0 old when he#0 became king, and he#1 reigned in Jerusalem eleven years#1.
+g 4 = Zedekiah
+g 5 = when he became king
+g 6 7 = eleven
+g 8 = years#1
+g 9 = and he reigned
+g 10 = in Jerusalem
+g 0 = old
+g 1 2 = twenty-one
+g 3 = years#0
+t was = English supplies the copula before the age.
+
+@ 36:12
+HE: וַיַּ֣עַשׂ הָרַ֔ע בְּעֵינֵ֖י יְהוָ֣ה אֱלֹהָ֑יו לֹ֣א נִכְנַ֗ע מִלִּפְנֵ֛י יִרְמְיָ֥הוּ הַנָּבִ֖יא מִפִּ֥י יְהוָֽה׃
+TOK: 0:וַיַּ֣עַשׂ 1:הָרַ֔ע 2:בְּעֵינֵ֖י 3:יְהוָ֣ה 4:אֱלֹהָ֑יו 5:לֹ֣א 6:נִכְנַ֗ע 7:מִלִּפְנֵ֛י 8:יִרְמְיָ֥הוּ 9:הַנָּבִ֖יא 10:מִפִּ֥י 11:יְהוָֽה׃
+EN: And he did#0 evil in the#0 sight of the#1 LORD#0 his God and did#1 not humble himself before Jeremiah the#2 prophet, who spoke for the#3 LORD#1.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of the LORD
+g 4 = his God
+g 5 = and did not
+g 6 = humble himself
+g 7 = before
+g 8 = Jeremiah
+g 9 = the#2 prophet
+g 10 = for
+g 11 = the#3 LORD
+t who spoke = English supplies the relative speech clause for the expression of speaking from the LORD’s mouth.
+
+@ 36:13
+HE: וְ֠גַם בַּמֶּ֤לֶךְ נְבֽוּכַדְנֶאצַּר֙ מָרָ֔ד אֲשֶׁ֥ר הִשְׁבִּיע֖וֹ בֵּֽאלֹהִ֑ים וַיֶּ֤קֶשׁ אֶת־עָרְפּוֹ֙ וַיְאַמֵּ֣ץ אֶת־לְבָב֔וֹ מִשּׁ֕וּב אֶל־יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְ֠גַם 1:בַּמֶּ֤לֶךְ 2:נְבֽוּכַדְנֶאצַּר֙ 3:מָרָ֔ד 4:אֲשֶׁ֥ר 5:הִשְׁבִּיע֖וֹ 6:בֵּֽאלֹהִ֑ים 7:וַיֶּ֤קֶשׁ 8:אֶת־ 9:עָרְפּוֹ֙ 10:וַיְאַמֵּ֣ץ 11:אֶת־ 12:לְבָב֔וֹ 13:מִשּׁ֕וּב 14:אֶל־ 15:יְהוָ֖ה 16:אֱלֹהֵ֥י 17:יִשְׂרָאֵֽל׃
+EN: He also rebelled against#0 King Nebuchadnezzar, who had made him swear by God#0. But Zedekiah stiffened his#0 neck and hardened his#1 heart against#1 turning to the#0 LORD, the#1 God#1 of Israel.
+g 0 = He also
+g 1 = against#0 King
+g 2 = Nebuchadnezzar
+g 3 = rebelled
+g 4 = who
+g 5 = had made him swear
+g 6 = by God
+g 7 = But + stiffened
+g 9 = his#0 neck
+g 10 = and hardened
+g 12 = his#1 heart
+g 13 = against#1 turning
+g 14 = to
+g 15 = the#0 LORD
+g 16 = the#1 God
+g 17 = of Israel
+s 8 11 = The direct-object markers have no separate English words.
+t Zedekiah = English names the subject understood from the preceding verse.
+
+@ 36:14
+HE: גַּ֠ם כָּל־שָׂרֵ֨י הַכֹּהֲנִ֤ים וְהָעָם֙ הִרְבּ֣וּ לִמְעָול־מַ֔עַל כְּכֹ֖ל תֹּעֲב֣וֹת הַגּוֹיִ֑ם וַֽיְטַמְּאוּ֙ אֶת־בֵּ֣ית יְהוָ֔ה אֲשֶׁ֥ר הִקְדִּ֖ישׁ בִּירוּשָׁלִָֽם׃
+TOK: 0:גַּ֠ם 1:כָּל־ 2:שָׂרֵ֨י 3:הַכֹּהֲנִ֤ים 4:וְהָעָם֙ 5:הִרְבּ֣וּ 6:לִמְעָול־ 7:מַ֔עַל 8:כְּכֹ֖ל 9:תֹּעֲב֣וֹת 10:הַגּוֹיִ֑ם 11:וַֽיְטַמְּאוּ֙ 12:אֶת־ 13:בֵּ֣ית 14:יְהוָ֔ה 15:אֲשֶׁ֥ר 16:הִקְדִּ֖ישׁ 17:בִּירוּשָׁלִָֽם׃
+EN: Furthermore, all#0 the#0 leaders of#0 the#1 priests and#0 the#2 people multiplied their unfaithful deeds, following all#1 the#3 abominations of#1 the#4 nations, and#1 they defiled the#5 house of#2 the#6 LORD, which He had consecrated in Jerusalem.
+g 0 = Furthermore
+g 1 = all#0
+g 2 = the#0 leaders
+g 3 = of#0 the priests
+g 4 = and#0 the people
+g 5 = multiplied
+g 9 = the#3 abominations
+g 10 = of#1 the nations
+g 11 = and#1 they defiled
+g 13 = the#5 house
+g 14 = of#2 the LORD
+g 15 = which
+g 16 = He had consecrated
+g 17 = in Jerusalem
+g 6 7 = their unfaithful deeds
+g 8 = following all
+s 12 = The direct-object marker has no separate English word.
+
+@ 36:15
+HE: וַיִּשְׁלַ֡ח יְהוָה֩ אֱלֹהֵ֨י אֲבוֹתֵיהֶ֧ם עֲלֵיהֶ֛ם בְּיַ֥ד מַלְאָכָ֖יו הַשְׁכֵּ֣ם וְשָׁל֑וֹחַ כִּֽי־חָמַ֥ל עַל־עַמּ֖וֹ וְעַל־מְעוֹנֽוֹ׃
+TOK: 0:וַיִּשְׁלַ֡ח 1:יְהוָה֩ 2:אֱלֹהֵ֨י 3:אֲבוֹתֵיהֶ֧ם 4:עֲלֵיהֶ֛ם 5:בְּיַ֥ד 6:מַלְאָכָ֖יו 7:הַשְׁכֵּ֣ם 8:וְשָׁל֑וֹחַ 9:כִּֽי־ 10:חָמַ֥ל 11:עַל־ 12:עַמּ֖וֹ 13:וְעַל־ 14:מְעוֹנֽוֹ׃
+EN: Again and#0 again the#0 LORD, the#1 God of their fathers, sent word to His#0 people through His#1 messengers because He had compassion on#0 them and#1 on#1 His#2 dwelling place.
+g 1 = the#0 LORD
+g 2 = the#1 God
+g 3 = of their fathers
+g 5 = through
+g 6 = His#1 messengers
+g 9 = because
+g 10 = He had compassion
+g 11 = on#0
+g 12 = them
+g 13 = and#1 on
+g 14 = His#2 dwelling place
+g 0 = sent
+g 4 = to + people
+g 7 8 = Again and again
+t His#0 = English supplies the relationship to the named group of people.
+t word = English supplies the object of the sending.
+
+@ 36:16
+HE: וַיִּֽהְי֤וּ מַלְעִבִים֙ בְּמַלְאֲכֵ֣י הָאֱלֹהִ֔ים וּבוֹזִ֣ים דְּבָרָ֔יו וּמִֽתַּעְתְּעִ֖ים בִּנְבִאָ֑יו עַ֠ד עֲל֧וֹת חֲמַת־יְהוָ֛ה בְּעַמּ֖וֹ עַד־לְאֵ֥ין מַרְפֵּֽא׃
+TOK: 0:וַיִּֽהְי֤וּ 1:מַלְעִבִים֙ 2:בְּמַלְאֲכֵ֣י 3:הָאֱלֹהִ֔ים 4:וּבוֹזִ֣ים 5:דְּבָרָ֔יו 6:וּמִֽתַּעְתְּעִ֖ים 7:בִּנְבִאָ֑יו 8:עַ֠ד 9:עֲל֧וֹת 10:חֲמַת־ 11:יְהוָ֛ה 12:בְּעַמּ֖וֹ 13:עַד־ 14:לְאֵ֥ין 15:מַרְפֵּֽא׃
+EN: But they mocked the#0 messengers of#0 God, despising His#0 words and scoffing at His#1 prophets, until the#1 wrath of#1 the#2 LORD against His#2 people was stirred up beyond remedy.
+g 0 = But they
+g 1 = mocked
+g 2 = the#0 messengers
+g 3 = of#0 God
+g 4 = despising
+g 5 = His#0 words
+g 6 = and scoffing
+g 7 = at His prophets
+g 8 = until
+g 9 = was stirred up
+g 10 = the#1 wrath
+g 11 = of#1 the LORD
+g 12 = against His people
+g 15 = remedy
+g 13 14 = beyond
+
+@ 36:17
+HE: וַיַּ֨עַל עֲלֵיהֶ֜ם אֶת־מֶ֣לֶךְ כשדיים וַיַּהֲרֹ֨ג בַּחוּרֵיהֶ֤ם בַּחֶ֙רֶב֙ בְּבֵ֣ית מִקְדָּשָׁ֔ם וְלֹ֥א חָמַ֛ל עַל־בָּח֥וּר וּבְתוּלָ֖ה זָקֵ֣ן וְיָשֵׁ֑שׁ הַכֹּ֖ל נָתַ֥ן בְּיָדֽוֹ׃
+TOK: 0:וַיַּ֨עַל 1:עֲלֵיהֶ֜ם 2:אֶת־ 3:מֶ֣לֶךְ 4:כשדיים 5:וַיַּהֲרֹ֨ג 6:בַּחוּרֵיהֶ֤ם 7:בַּחֶ֙רֶב֙ 8:בְּבֵ֣ית 9:מִקְדָּשָׁ֔ם 10:וְלֹ֥א 11:חָמַ֛ל 12:עַל־ 13:בָּח֥וּר 14:וּבְתוּלָ֖ה 15:זָקֵ֣ן 16:וְיָשֵׁ֑שׁ 17:הַכֹּ֖ל 18:נָתַ֥ן 19:בְּיָדֽוֹ׃
+EN: So He brought up against them#0 the#0 king of#0 the#1 Chaldeans, who put their young#0 men#0 to the#2 sword in the#3 sanctuary, sparing neither#0 young#1 men#1 nor#0 young#2 women, neither#1 elderly nor#1 infirm. God gave them#1 all into the#4 hand of#1 Nebuchadnezzar,
+g 0 = So He brought up
+g 1 = against them
+g 3 = the#0 king
+g 4 = of#0 the Chaldeans
+g 5 = who put
+g 6 = their young men
+g 7 = to the sword
+g 8 9 = in the sanctuary
+g 10 = neither#0
+g 11 = sparing
+g 13 = young#1 men
+g 14 = nor#0 young women
+g 15 = neither#1 elderly
+g 16 = nor#1 infirm
+g 17 = all
+g 18 = gave
+g 19 = into the hand
+s 2 = The direct-object marker has no separate English word.
+s 12 = English uses the sparing verb transitively without a preposition.
+t God = English names the understood subject of giving.
+t them#1 = English supplies the personal object of giving.
+t of Nebuchadnezzar = English names the referent of the possessive suffix on the hand.
+
+@ 36:18
+HE: וְ֠כֹל כְּלֵ֞י בֵּ֤ית הָאֱלֹהִים֙ הַגְּדֹלִ֣ים וְהַקְּטַנִּ֔ים וְאֹֽצְרוֹת֙ בֵּ֣ית יְהוָ֔ה וְאֹצְר֥וֹת הַמֶּ֖לֶךְ וְשָׂרָ֑יו הַכֹּ֖ל הֵבִ֥יא בָבֶֽל׃
+TOK: 0:וְ֠כֹל 1:כְּלֵ֞י 2:בֵּ֤ית 3:הָאֱלֹהִים֙ 4:הַגְּדֹלִ֣ים 5:וְהַקְּטַנִּ֔ים 6:וְאֹֽצְרוֹת֙ 7:בֵּ֣ית 8:יְהוָ֔ה 9:וְאֹצְר֥וֹת 10:הַמֶּ֖לֶךְ 11:וְשָׂרָ֑יו 12:הַכֹּ֖ל 13:הֵבִ֥יא 14:בָבֶֽל׃
+EN: who carried off everything to Babylon—all the#0 articles of#0 the#1 house#0 of#1 God, both large and#0 small, and#1 the#2 treasures of#2 the#3 house#1 of#3 the#4 LORD and#2 of#4 the#5 king and#3 his officials.
+g 0 = all
+g 1 = the#0 articles
+g 2 = of#0 the house
+g 3 = of#1 God
+g 4 = both large
+g 5 = and#0 small
+g 6 = and#1 the treasures
+g 7 = of#2 the house
+g 8 = of#3 the LORD
+g 11 = and#3 his officials
+g 12 = everything
+g 13 = who carried off
+g 14 = to Babylon
+g 9 = and#2 + of#4
+g 10 = the#5 king
+
+@ 36:19
+HE: וַֽיִּשְׂרְפוּ֙ אֶת־בֵּ֣ית הָאֱלֹהִ֔ים וַֽיְנַתְּצ֔וּ אֵ֖ת חוֹמַ֣ת יְרוּשָׁלִָ֑ם וְכָל־אַרְמְנוֹתֶ֙יהָ֙ שָׂרְפ֣וּ בָאֵ֔שׁ וְכָל־כְּלֵ֥י מַחֲמַדֶּ֖יהָ לְהַשְׁחִֽית׃
+TOK: 0:וַֽיִּשְׂרְפוּ֙ 1:אֶת־ 2:בֵּ֣ית 3:הָאֱלֹהִ֔ים 4:וַֽיְנַתְּצ֔וּ 5:אֵ֖ת 6:חוֹמַ֣ת 7:יְרוּשָׁלִָ֑ם 8:וְכָל־ 9:אַרְמְנוֹתֶ֙יהָ֙ 10:שָׂרְפ֣וּ 11:בָאֵ֔שׁ 12:וְכָל־ 13:כְּלֵ֥י 14:מַחֲמַדֶּ֖יהָ 15:לְהַשְׁחִֽית׃
+EN: Then the#0 Chaldeans set fire to the#1 house of#0 God and#0 broke down#0 the#2 wall of#1 Jerusalem. They burned down#1 all the#3 palaces and#1 destroyed every article of#2 value.
+g 2 = the#1 house
+g 3 = of#0 God
+g 4 = and#0 broke down
+g 6 = the#2 wall
+g 7 = of#1 Jerusalem
+g 8 = all
+g 9 = the#3 palaces
+g 10 = They burned down
+g 12 = every
+g 13 = article
+g 14 = of#2 value
+g 15 = and#1 destroyed
+g 0 = Then + set fire to
+s 1 5 = The direct-object markers have no separate English words.
+s 11 = English expresses destruction by fire with the burning verb alone.
+t the#0 Chaldeans = English names the understood agent of the destruction.
+
+@ 36:20
+HE: וַיֶּ֛גֶל הַשְּׁאֵרִ֥ית מִן־הַחֶ֖רֶב אֶל־בָּבֶ֑ל וַֽיִּהְיוּ־ל֤וֹ וּלְבָנָיו֙ לַעֲבָדִ֔ים עַד־מְלֹ֖ךְ מַלְכ֥וּת פָּרָֽס׃
+TOK: 0:וַיֶּ֛גֶל 1:הַשְּׁאֵרִ֥ית 2:מִן־ 3:הַחֶ֖רֶב 4:אֶל־ 5:בָּבֶ֑ל 6:וַֽיִּהְיוּ־ 7:ל֤וֹ 8:וּלְבָנָיו֙ 9:לַעֲבָדִ֔ים 10:עַד־ 11:מְלֹ֖ךְ 12:מַלְכ֥וּת 13:פָּרָֽס׃
+EN: Those who escaped the#0 sword were carried by Nebuchadnezzar into exile in Babylon, and#0 they became servants to#0 him and#1 his sons until the#1 kingdom of Persia came to#1 power.
+g 1 = Those who escaped
+g 3 = the#0 sword
+g 4 = in
+g 5 = Babylon
+g 6 = and#0 they became
+g 7 = to#0 him
+g 8 = and#1 his sons
+g 9 = servants
+g 10 = until
+g 11 = came to power
+g 12 = the#1 kingdom
+g 13 = of Persia
+g 0 = were carried + into exile
+s 2 = English uses escaped transitively without a preposition.
+t by Nebuchadnezzar = English names the agent implied by the preceding narrative.
+
+@ 36:21
+HE: לְמַלֹּ֤אות דְּבַר־יְהוָה֙ בְּפִ֣י יִרְמְיָ֔הוּ עַד־רָצְתָ֥ה הָאָ֖רֶץ אֶת־שַׁבְּתוֹתֶ֑יהָ כָּל־יְמֵ֤י הָשַׁמָּה֙ שָׁבָ֔תָה לְמַלֹּ֖אות שִׁבְעִ֥ים שָׁנָֽה׃
+TOK: 0:לְמַלֹּ֤אות 1:דְּבַר־ 2:יְהוָה֙ 3:בְּפִ֣י 4:יִרְמְיָ֔הוּ 5:עַד־ 6:רָצְתָ֥ה 7:הָאָ֖רֶץ 8:אֶת־ 9:שַׁבְּתוֹתֶ֑יהָ 10:כָּל־ 11:יְמֵ֤י 12:הָשַׁמָּה֙ 13:שָׁבָ֔תָה 14:לְמַלֹּ֖אות 15:שִׁבְעִ֥ים 16:שָׁנָֽה׃
+EN: So the#0 land enjoyed its Sabbath rest all the#1 days of#0 the#2 desolation, until seventy years were completed, in fulfillment of#1 the#3 word of#2 the#4 LORD through Jeremiah.
+g 0 = in fulfillment
+g 1 = of#1 the word
+g 2 = of#2 the LORD
+g 5 = until
+g 6 = enjoyed
+g 9 = its Sabbath
+g 10 = all
+g 11 = the#1 days
+g 12 = of#0 the desolation
+g 13 = rest
+g 14 = were completed
+g 15 = seventy
+g 16 = years
+g 3 = through
+g 4 = Jeremiah
+g 7 = the#0 land
+s 8 = The direct-object marker has no separate English word.
+t So = English supplies a connector to introduce the outcome.
+
+@ 36:22
+HE: וּבִשְׁנַ֣ת אַחַ֗ת לְכ֙וֹרֶשׁ֙ מֶ֣לֶךְ פָּרַ֔ס לִכְל֥וֹת דְּבַר־יְהוָ֖ה בְּפִ֣י יִרְמְיָ֑הוּ הֵעִ֣יר יְהוָ֗ה אֶת־ר֙וּחַ֙ כּ֣וֹרֶשׁ מֶֽלֶךְ־פָּרַ֔ס וַיַּֽעֲבֶר־קוֹל֙ בְּכָל־מַלְכוּת֔וֹ וְגַם־בְּמִכְתָּ֖ב לֵאמֹֽר׃
+TOK: 0:וּבִשְׁנַ֣ת 1:אַחַ֗ת 2:לְכ֙וֹרֶשׁ֙ 3:מֶ֣לֶךְ 4:פָּרַ֔ס 5:לִכְל֥וֹת 6:דְּבַר־ 7:יְהוָ֖ה 8:בְּפִ֣י 9:יִרְמְיָ֑הוּ 10:הֵעִ֣יר 11:יְהוָ֗ה 12:אֶת־ 13:ר֙וּחַ֙ 14:כּ֣וֹרֶשׁ 15:מֶֽלֶךְ־ 16:פָּרַ֔ס 17:וַיַּֽעֲבֶר־ 18:קוֹל֙ 19:בְּכָל־ 20:מַלְכוּת֔וֹ 21:וְגַם־ 22:בְּמִכְתָּ֖ב 23:לֵאמֹֽר׃
+EN: In the#0 first year of#0 Cyrus#0 king#0 of#1 Persia#0, to#0 fulfill the#1 word of#2 the#2 LORD#0 spoken through Jeremiah, the#3 LORD#1 stirred the#4 spirit of#3 Cyrus#1 king#1 of#4 Persia#1 to#1 send a proclamation throughout his kingdom and to#2 put it in writing as follows:
+g 0 = In + year
+g 1 = the#0 first
+g 2 = of#0 Cyrus
+g 3 = king#0
+g 4 = of#1 Persia
+g 5 = to#0 fulfill
+g 6 = the#1 word
+g 7 = of#2 the LORD
+g 8 = spoken
+g 9 = through Jeremiah
+g 10 = stirred
+g 11 = the#3 LORD
+g 13 = the#4 spirit
+g 14 = of#3 Cyrus
+g 15 = king#1
+g 16 = of#4 Persia
+g 17 = to#1 send
+g 18 = a proclamation
+g 19 = throughout
+g 20 = his kingdom
+g 21 = and
+g 22 = to#2 put it in writing
+g 23 = as follows
+s 12 = The direct-object marker has no separate English word.
+
+@ 36:23
+HE: כֹּה־אָמַ֞ר כּ֣וֹרֶשׁ׀ מֶ֣לֶךְ פָּרַ֗ס כָּל־מַמְלְכ֤וֹת הָאָ֙רֶץ֙ נָ֣תַן לִ֗י יְהוָה֙ אֱלֹהֵ֣י הַשָּׁמַ֔יִם וְהֽוּא־פָקַ֤ד עָלַי֙ לִבְנֽוֹת־ל֣וֹ בַ֔יִת בִּירוּשָׁלִַ֖ם אֲשֶׁ֣ר בִּֽיהוּדָ֑ה מִֽי־בָכֶ֣ם מִכָּל־עַמּ֗וֹ יְהוָ֧ה אֱלֹהָ֛יו עִמּ֖וֹ וְיָֽעַל׃
+TOK: 0:כֹּה־ 1:אָמַ֞ר 2:כּ֣וֹרֶשׁ׀ 3:מֶ֣לֶךְ 4:פָּרַ֗ס 5:כָּל־ 6:מַמְלְכ֤וֹת 7:הָאָ֙רֶץ֙ 8:נָ֣תַן 9:לִ֗י 10:יְהוָה֙ 11:אֱלֹהֵ֣י 12:הַשָּׁמַ֔יִם 13:וְהֽוּא־ 14:פָקַ֤ד 15:עָלַי֙ 16:לִבְנֽוֹת־ 17:ל֣וֹ 18:בַ֔יִת 19:בִּירוּשָׁלִַ֖ם 20:אֲשֶׁ֣ר 21:בִּֽיהוּדָ֑ה 22:מִֽי־ 23:בָכֶ֣ם 24:מִכָּל־ 25:עַמּ֗וֹ 26:יְהוָ֧ה 27:אֱלֹהָ֛יו 28:עִמּ֖וֹ 29:וְיָֽעַל׃
+EN: “This is what Cyrus king of#0 Persia says:  ‘The LORD#0, the#0 God#0 of#1 heaven, who has#0 given me#0 all the#1 kingdoms of#2 the#2 earth, has#1 appointed me#1 to#0 build a house for Him at Jerusalem in Judah.  Whoever among you belongs to#1 His people, may#0 the#3 LORD#1 his God#1 be with him, and may#1 he go up.’”
+g 0 = This is what
+g 1 = says
+g 2 = Cyrus
+g 3 = king
+g 4 = of#0 Persia
+g 5 = all
+g 6 = the#1 kingdoms
+g 7 = of#2 the earth
+g 8 = has#0 given
+g 9 = me#0
+g 10 = The LORD
+g 11 = the#0 God
+g 12 = of#1 heaven
+g 13 = who
+g 14 = has#1 appointed
+g 15 = me#1
+g 16 = to#0 build
+g 17 = for Him
+g 18 = a house
+g 19 = at Jerusalem
+g 21 = in Judah
+g 22 = Whoever
+g 23 = among you
+g 24 = belongs to
+g 25 = His people
+g 27 = his God
+g 28 = with him
+g 29 = and may he go up
+g 26 = the#3 LORD
+s 20 = English expresses the location directly without a relative marker.
+t may#0 = English expresses the first wish with an auxiliary while the Hebrew has a nominal construction.
+t be = English supplies the copula of the wish.

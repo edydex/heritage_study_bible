@@ -1,0 +1,191 @@
+# Old Testament BSB review: Job 26
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 26:1
+HE: וַיַּ֥עַן אִיּ֗וֹב וַיֹּאמַֽר׃
+TOK: 0:וַיַּ֥עַן 1:אִיּ֗וֹב 2:וַיֹּאמַֽר׃
+EN: Then Job answered:
+g 0 = Then + answered
+g 1 = Job
+s 2 = the second speech verb is implicit in the introduction “answered”
+
+@ 26:2
+HE: מֶה־עָזַ֥רְתָּ לְלֹא־כֹ֑חַ ה֝וֹשַׁ֗עְתָּ זְר֣וֹעַ לֹא־עֹֽז׃
+TOK: 0:מֶה־ 1:עָזַ֥רְתָּ 2:לְלֹא־ 3:כֹ֑חַ 4:ה֝וֹשַׁ֗עְתָּ 5:זְר֣וֹעַ 6:לֹא־ 7:עֹֽז׃
+EN: “How you have helped the#0 powerless and saved the#1 arm that is feeble!
+g 0 = How
+g 1 = you have helped
+g 4 = saved
+g 5 = the#1 arm
+g 2 3 = the#0 powerless
+g 6 7 = that is feeble
+t and = English coordinates the two adjacent Hebrew clauses
+
+@ 26:3
+HE: מַה־יָּ֭עַצְתָּ לְלֹ֣א חָכְמָ֑ה וְ֝תוּשִׁיָּ֗ה לָרֹ֥ב הוֹדָֽעְתָּ׃
+TOK: 0:מַה־ 1:יָּ֭עַצְתָּ 2:לְלֹ֣א 3:חָכְמָ֑ה 4:וְ֝תוּשִׁיָּ֗ה 5:לָרֹ֥ב 6:הוֹדָֽעְתָּ׃
+EN: How you have counseled the unwise and provided fully sound insight!
+g 0 = How
+g 1 = you have counseled
+g 6 = provided
+g 2 3 = the unwise
+g 4 = and + sound insight
+g 5 = fully
+
+@ 26:4
+HE: אֶת־מִ֭י הִגַּ֣דְתָּ מִלִּ֑ין וְנִשְׁמַת־מִ֝י יָצְאָ֥ה מִמֶּֽךָּ׃
+TOK: 0:אֶת־ 1:מִ֭י 2:הִגַּ֣דְתָּ 3:מִלִּ֑ין 4:וְנִשְׁמַת־ 5:מִ֝י 6:יָצְאָ֥ה 7:מִמֶּֽךָּ׃
+EN: To whom have you#0 uttered these words? And whose spirit spoke through you#1?
+g 0 = To
+g 1 = whom
+g 2 = have you uttered
+g 4 = And + spirit
+g 5 = whose
+g 6 = spoke
+g 7 = through you
+g 3 = words
+t these = English supplies a demonstrative for the unmarked plural “words”
+
+@ 26:5
+HE: הָרְפָאִ֥ים יְחוֹלָ֑לוּ מִתַּ֥חַת מַ֝֗יִם וְשֹׁכְנֵיהֶֽם׃
+TOK: 0:הָרְפָאִ֥ים 1:יְחוֹלָ֑לוּ 2:מִתַּ֥חַת 3:מַ֝֗יִם 4:וְשֹׁכְנֵיהֶֽם׃
+EN: The dead tremble— those#0 beneath the waters and those#1 who dwell in them.
+g 0 = The dead
+g 1 = tremble
+g 3 = the waters
+g 4 = and those who dwell in them
+g 2 = beneath
+t those#0 = English supplies a repeated referent when it makes the place a separate phrase
+
+@ 26:6
+HE: עָר֣וֹם שְׁא֣וֹל נֶגְדּ֑וֹ וְאֵ֥ין כְּ֝ס֗וּת לָֽאֲבַדּֽוֹן׃
+TOK: 0:עָר֣וֹם 1:שְׁא֣וֹל 2:נֶגְדּ֑וֹ 3:וְאֵ֥ין 4:כְּ֝ס֗וּת 5:לָֽאֲבַדּֽוֹן׃
+EN: Sheol is naked before God, and Abaddon has no covering.
+g 0 = naked
+g 1 = Sheol
+g 3 = and + has no
+g 4 = covering
+g 5 = Abaddon
+g 2 = before
+t is = English supplies the copula in the description of Sheol as naked
+t God = English names the person designated by the Hebrew third-person suffix
+
+@ 26:7
+HE: נֹטֶ֣ה צָפ֣וֹן עַל־תֹּ֑הוּ תֹּ֥לֶה אֶ֝֗רֶץ עַל־בְּלִי־מָֽה׃
+TOK: 0:נֹטֶ֣ה 1:צָפ֣וֹן 2:עַל־ 3:תֹּ֑הוּ 4:תֹּ֥לֶה 5:אֶ֝֗רֶץ 6:עַל־ 7:בְּלִי־ 8:מָֽה׃
+EN: He#0 stretches out the#0 north over empty space; He#1 hangs the#1 earth upon nothing.
+g 0 = He#0 stretches out
+g 1 = the#0 north
+g 2 = over
+g 3 = empty space
+g 4 = He#1 hangs
+g 5 = the#1 earth
+g 6 = upon
+g 7 8 = nothing
+
+@ 26:8
+HE: צֹרֵֽר־מַ֥יִם בְּעָבָ֑יו וְלֹא־נִבְקַ֖ע עָנָ֣ן תַּחְתָּֽם׃
+TOK: 0:צֹרֵֽר־ 1:מַ֥יִם 2:בְּעָבָ֑יו 3:וְלֹא־ 4:נִבְקַ֖ע 5:עָנָ֣ן 6:תַּחְתָּֽם׃
+EN: He wraps up the#0 waters in His clouds#0, yet the#1 clouds#1 do not burst under their own weight.
+g 0 = He wraps up
+g 1 = the#0 waters
+g 2 = in His clouds
+g 3 = yet + not
+g 4 = do + burst
+g 5 = the#1 clouds
+g 6 = under their
+t own weight = English makes the type of load explicit
+
+@ 26:9
+HE: מְאַחֵ֥ז פְּנֵי־כִסֵּ֑ה פַּרְשֵׁ֖ז עָלָ֣יו עֲנָנֽוֹ׃
+TOK: 0:מְאַחֵ֥ז 1:פְּנֵי־ 2:כִסֵּ֑ה 3:פַּרְשֵׁ֖ז 4:עָלָ֣יו 5:עֲנָנֽוֹ׃
+EN: He covers the#0 face of the#1 full moon, spreading over it His cloud.
+g 0 = He covers
+g 1 = the#0 face
+g 2 = of the full moon
+g 3 = spreading
+g 4 = over it
+g 5 = His cloud
+
+@ 26:10
+HE: חֹֽק־חָ֭ג עַל־פְּנֵי־מָ֑יִם עַד־תַּכְלִ֖ית א֣וֹר עִם־חֹֽשֶׁךְ׃
+TOK: 0:חֹֽק־ 1:חָ֭ג 2:עַל־ 3:פְּנֵי־ 4:מָ֑יִם 5:עַד־ 6:תַּכְלִ֖ית 7:א֣וֹר 8:עִם־ 9:חֹֽשֶׁךְ׃
+EN: He has inscribed a horizon on the#0 face of the#1 waters at the#2 boundary between light and darkness.
+g 0 = a horizon
+g 1 = He has inscribed
+g 2 = on
+g 3 = the#0 face
+g 4 = of the waters
+g 5 = at
+g 6 = the#2 boundary
+g 7 = light
+g 8 = between
+g 9 = darkness
+t and = English supplies the connective implied by the paired terms following “between”
+
+@ 26:11
+HE: עַמּוּדֵ֣י שָׁמַ֣יִם יְרוֹפָ֑פוּ וְ֝יִתְמְה֗וּ מִגַּעֲרָתֽוֹ׃
+TOK: 0:עַמּוּדֵ֣י 1:שָׁמַ֣יִם 2:יְרוֹפָ֑פוּ 3:וְ֝יִתְמְה֗וּ 4:מִגַּעֲרָתֽוֹ׃
+EN: The foundations of heaven quake, astounded at His rebuke.
+g 0 = The foundations
+g 1 = of heaven
+g 2 = quake
+g 3 = astounded
+g 4 = at His rebuke
+
+@ 26:12
+HE: בְּ֭כֹחוֹ רָגַ֣ע הַיָּ֑ם ובתובנתו מָ֣חַץ רָֽהַב׃
+TOK: 0:בְּ֭כֹחוֹ 1:רָגַ֣ע 2:הַיָּ֑ם 3:ובתובנתו 4:מָ֣חַץ 5:רָֽהַב׃
+EN: By His#0 power He#0 stirred the sea; by His#1 understanding He#1 shattered Rahab.
+g 0 = By His power
+g 1 = He#0 stirred
+g 2 = the sea
+g 3 = by His understanding
+g 4 = He#1 shattered
+g 5 = Rahab
+
+@ 26:13
+HE: בְּ֭רוּחוֹ שָׁמַ֣יִם שִׁפְרָ֑ה חֹֽלֲלָ֥ה יָ֝ד֗וֹ נָחָ֥שׁ בָּרִֽיחַ׃
+TOK: 0:בְּ֭רוּחוֹ 1:שָׁמַ֣יִם 2:שִׁפְרָ֑ה 3:חֹֽלֲלָ֥ה 4:יָ֝ד֗וֹ 5:נָחָ֥שׁ 6:בָּרִֽיחַ׃
+EN: By His#0 breath the#0 skies were cleared; His#1 hand pierced the#1 fleeing serpent.
+g 0 = By His breath
+g 1 = the#0 skies
+g 2 = cleared
+g 3 = pierced
+g 4 = His#1 hand
+g 5 = serpent
+g 6 = the#1 fleeing
+t were = the BSB adds an auxiliary when it renders the Hebrew noun for splendor as “cleared”
+
+@ 26:14
+HE: הֶן־אֵ֤לֶּה׀ קְצ֬וֹת דרכו וּמַה־שֵּׁ֣מֶץ דָּ֭בָר נִשְׁמַע־בּ֑וֹ וְרַ֥עַם גבורתו מִ֣י יִתְבּוֹנָֽן׃
+TOK: 0:הֶן־ 1:אֵ֤לֶּה׀ 2:קְצ֬וֹת 3:דרכו 4:וּמַה־ 5:שֵּׁ֣מֶץ 6:דָּ֭בָר 7:נִשְׁמַע־ 8:בּ֑וֹ 9:וְרַ֥עַם 10:גבורתו 11:מִ֣י 12:יִתְבּוֹנָֽן׃
+EN: Indeed, these are but the#0 fringes of#0 His#0 ways; how faint is the#1 whisper we hear of#1 Him! Who then can understand the#2 thunder of#2 His#1 power?”
+g 0 = Indeed
+g 1 = these
+g 3 = of#0 His ways
+g 4 = how
+g 7 = we hear
+g 8 = of#1 Him
+g 9 = the#2 thunder
+g 10 = of#2 His power
+g 12 = can understand
+g 2 = the#0 fringes
+g 5 6 = faint + the#1 whisper
+g 11 = Who
+t are = English supplies a copula in the opening nominal clause
+t but = English adds restriction to the description of these actions as only the fringes
+t is = English supplies a copula when it makes faint the predicate
+t then = English adds the transition in the final question

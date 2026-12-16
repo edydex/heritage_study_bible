@@ -1,0 +1,847 @@
+# Old Testament BSB review: Leviticus 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַיְדַבֵּ֧ר יְהוָ֛ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹ֥ר אֲלֵהֶֽם׃
+TOK: 0:וַיְדַבֵּ֧ר 1:יְהוָ֛ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹ֥ר 7:אֲלֵהֶֽם׃
+EN: The LORD spoke again to Moses and Aaron, telling them,
+g 0 = spoke again
+g 1 = The LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+g 6 = telling
+g 7 = them
+
+@ 11:2
+HE: דַּבְּר֛וּ אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר זֹ֤את הַֽחַיָּה֙ אֲשֶׁ֣ר תֹּאכְל֔וּ מִכָּל־הַבְּהֵמָ֖ה אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃
+TOK: 0:דַּבְּר֛וּ 1:אֶל־ 2:בְּנֵ֥י 3:יִשְׂרָאֵ֖ל 4:לֵאמֹ֑ר 5:זֹ֤את 6:הַֽחַיָּה֙ 7:אֲשֶׁ֣ר 8:תֹּאכְל֔וּ 9:מִכָּל־ 10:הַבְּהֵמָ֖ה 11:אֲשֶׁ֥ר 12:עַל־ 13:הָאָֽרֶץ׃
+EN: “Say to the#0 Israelites, ‘Of all the#1 beasts of the#2 earth, these ones you may eat:
+g 0 = Say
+g 1 = to
+g 2 3 = the#0 Israelites
+s 4 = “Saying” is implicit in the introduction to the instructions.
+g 5 = these
+g 6 = ones
+s 7 = The relative pronoun is implicit in “these ones you may eat.”
+g 8 = you may eat
+g 9 = Of all
+g 10 = the#1 beasts
+s 11 = The relative pronoun before the location is implicit in “beasts of the earth.”
+g 12 = of
+g 13 = the#2 earth
+
+@ 11:3
+HE: כֹּ֣ל׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃
+TOK: 0:כֹּ֣ל׀ 1:מַפְרֶ֣סֶת 2:פַּרְסָ֗ה 3:וְשֹׁסַ֤עַת 4:שֶׁ֙סַע֙ 5:פְּרָסֹ֔ת 6:מַעֲלַ֥ת 7:גֵּרָ֖ה 8:בַּבְּהֵמָ֑ה 9:אֹתָ֖הּ 10:תֹּאכֵֽלוּ׃
+EN: You may eat any animal that#0 has a split hoof completely divided and that#1 chews the cud.
+g 0 = any
+g 1 = that#0 has
+g 2 = hoof
+g 3 4 = a split + completely divided
+s 5 = BSB mentions the hoof once where the Hebrew repeats the word.
+g 6 = that#1 chews
+g 7 = the cud
+g 8 = animal
+s 9 = The Hebrew object pronoun refers to the permitted animal and is implicit in English.
+g 10 = You may eat
+t and = BSB joins the hoof and cud requirements where the second Hebrew participle has no conjunction.
+
+@ 11:4
+HE: אַ֤ךְ אֶת־זֶה֙ לֹ֣א תֹֽאכְל֔וּ מִֽמַּעֲלֵי֙ הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֖י הַפַּרְסָ֑ה אֶֽת־הַ֠גָּמָל כִּֽי־מַעֲלֵ֨ה גֵרָ֜ה ה֗וּא וּפַרְסָה֙ אֵינֶ֣נּוּ מַפְרִ֔יס טָמֵ֥א ה֖וּא לָכֶֽם׃
+TOK: 0:אַ֤ךְ 1:אֶת־ 2:זֶה֙ 3:לֹ֣א 4:תֹֽאכְל֔וּ 5:מִֽמַּעֲלֵי֙ 6:הַגֵּרָ֔ה 7:וּמִמַּפְרִיסֵ֖י 8:הַפַּרְסָ֑ה 9:אֶֽת־ 10:הַ֠גָּמָל 11:כִּֽי־ 12:מַעֲלֵ֨ה 13:גֵרָ֜ה 14:ה֗וּא 15:וּפַרְסָה֙ 16:אֵינֶ֣נּוּ 17:מַפְרִ֔יס 18:טָמֵ֥א 19:ה֖וּא 20:לָכֶֽם׃
+EN: But of those that only#0 chew the#0 cud#0 or only#1 have#0 a#0 divided#0 hoof#0, you#0 are not#0 to eat the#1 following:  The camel, though it#0 chews the#2 cud#1, does not#1 have#1 a#1 divided#1 hoof#1; it#1 is unclean for you#1.
+g 0 = But
+s 1 9 = Untranslated direct-object markers.
+g 2 = the#1 following
+g 3 = not#0
+g 4 = you#0 are + to eat
+g 5 = of those that + chew
+g 6 = the#0 cud
+g 7 = or + have#0 a divided
+g 8 = hoof#0
+g 10 = The camel
+g 11 = though
+g 12 = chews
+g 13 = the#2 cud
+g 14 = it#0
+g 15 = hoof#1
+g 16 = not#1
+g 17 = does + have#1 a divided
+g 18 = unclean
+g 19 = it#1
+g 20 = for you
+t only#0 = BSB supplies the restrictive adverb for the first category.
+t only#1 = BSB supplies the restrictive adverb for the second category.
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:5
+HE: וְאֶת־הַשָּׁפָ֗ן כִּֽי־מַעֲלֵ֤ה גֵרָה֙ ה֔וּא וּפַרְסָ֖ה לֹ֣א יַפְרִ֑יס טָמֵ֥א ה֖וּא לָכֶֽם׃
+TOK: 0:וְאֶת־ 1:הַשָּׁפָ֗ן 2:כִּֽי־ 3:מַעֲלֵ֤ה 4:גֵרָה֙ 5:ה֔וּא 6:וּפַרְסָ֖ה 7:לֹ֣א 8:יַפְרִ֑יס 9:טָמֵ֥א 10:ה֖וּא 11:לָכֶֽם׃
+EN: The rock badger, though it#0 chews the cud, does not have a divided hoof; it#1 is unclean for you.
+s 0 = The conjunction is implicit in the next entry in the English list.
+g 1 = The rock badger
+g 2 = though
+g 3 = chews
+g 4 = the cud
+g 5 = it#0
+g 6 = hoof
+g 7 = not
+g 8 = does + have a divided
+g 9 = unclean
+g 10 = it#1
+g 11 = for you
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:6
+HE: וְאֶת־הָאַרְנֶ֗בֶת כִּֽי־מַעֲלַ֤ת גֵּרָה֙ הִ֔וא וּפַרְסָ֖ה לֹ֣א הִפְרִ֑יסָה טְמֵאָ֥ה הִ֖וא לָכֶֽם׃
+TOK: 0:וְאֶת־ 1:הָאַרְנֶ֗בֶת 2:כִּֽי־ 3:מַעֲלַ֤ת 4:גֵּרָה֙ 5:הִ֔וא 6:וּפַרְסָ֖ה 7:לֹ֣א 8:הִפְרִ֑יסָה 9:טְמֵאָ֥ה 10:הִ֖וא 11:לָכֶֽם׃
+EN: The rabbit, though it#0 chews the cud, does not have a divided hoof; it#1 is unclean for you.
+s 0 = The conjunction is implicit in the next entry in the English list.
+g 1 = The rabbit
+g 2 = though
+g 3 = chews
+g 4 = the cud
+g 5 = it#0
+g 6 = hoof
+g 7 = not
+g 8 = does + have a divided
+g 9 = unclean
+g 10 = it#1
+g 11 = for you
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:7
+HE: וְאֶת־הַ֠חֲזִיר כִּֽי־מַפְרִ֨יס פַּרְסָ֜ה ה֗וּא וְשֹׁסַ֥ע שֶׁ֙סַע֙ פַּרְסָ֔ה וְה֖וּא גֵּרָ֣ה לֹֽא־יִגָּ֑ר טָמֵ֥א ה֖וּא לָכֶֽם׃
+TOK: 0:וְאֶת־ 1:הַ֠חֲזִיר 2:כִּֽי־ 3:מַפְרִ֨יס 4:פַּרְסָ֜ה 5:ה֗וּא 6:וְשֹׁסַ֥ע 7:שֶׁ֙סַע֙ 8:פַּרְסָ֔ה 9:וְה֖וּא 10:גֵּרָ֣ה 11:לֹֽא־ 12:יִגָּ֑ר 13:טָמֵ֥א 14:ה֖וּא 15:לָכֶֽם׃
+EN: And the#0 pig, though it#0 has a split hoof completely divided, does not chew the#1 cud; it#1 is unclean for you.
+g 0 = And
+g 1 = the#0 pig
+g 2 = though
+g 3 = has
+g 4 = hoof
+g 5 = it#0
+g 6 7 = a split + completely divided
+s 8 9 = The repeated “hoof” and the pronoun before “chew” are implicit in the English description.
+g 10 = the#1 cud
+g 11 = not
+g 12 = does + chew
+g 13 = unclean
+g 14 = it#1
+g 15 = for you
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:8
+HE: מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וּבְנִבְלָתָ֖ם לֹ֣א תִגָּ֑עוּ טְמֵאִ֥ים הֵ֖ם לָכֶֽם׃
+TOK: 0:מִבְּשָׂרָם֙ 1:לֹ֣א 2:תֹאכֵ֔לוּ 3:וּבְנִבְלָתָ֖ם 4:לֹ֣א 5:תִגָּ֑עוּ 6:טְמֵאִ֥ים 7:הֵ֖ם 8:לָכֶֽם׃
+EN: You must not eat their#0 meat or touch their#1 carcasses; they are unclean for you.
+g 0 = their#0 meat
+g 1 = not
+g 2 = You must + eat
+g 3 = or + their#1 carcasses
+s 4 = The English shares its first negative with “touch.”
+g 5 = touch
+g 6 = unclean
+g 7 = they
+g 8 = for you
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:9
+HE: אֶת־זֶה֙ תֹּֽאכְל֔וּ מִכֹּ֖ל אֲשֶׁ֣ר בַּמָּ֑יִם כֹּ֣ל אֲשֶׁר־לוֹ֩ סְנַפִּ֨יר וְקַשְׂקֶ֜שֶׂת בַּמַּ֗יִם בַּיַּמִּ֛ים וּבַנְּחָלִ֖ים אֹתָ֥ם תֹּאכֵֽלוּ׃
+TOK: 0:אֶת־ 1:זֶה֙ 2:תֹּֽאכְל֔וּ 3:מִכֹּ֖ל 4:אֲשֶׁ֣ר 5:בַּמָּ֑יִם 6:כֹּ֣ל 7:אֲשֶׁר־ 8:לוֹ֩ 9:סְנַפִּ֨יר 10:וְקַשְׂקֶ֜שֶׂת 11:בַּמַּ֗יִם 12:בַּיַּמִּ֛ים 13:וּבַנְּחָלִ֖ים 14:אֹתָ֥ם 15:תֹּאכֵֽלוּ׃
+EN: Of all the#0 creatures that live in#0 the#1 water, whether in#1 the#2 seas or in#2 the#3 streams, you may eat anything with fins and scales.
+s 0 = Untranslated direct-object marker.
+s 1 14 = These pronouns identify the permitted creatures, implicit in the English “anything.”
+g 2 = you may eat
+g 3 = Of all
+g 4 = that
+g 5 = in#0 the water
+g 6 = anything
+s 7 = The relative pronoun is implicit before the English possessive phrase.
+g 8 = with
+g 9 = fins
+g 10 = and scales
+s 11 = The water is mentioned again in Hebrew before the seas and streams.
+g 12 = in#1 the seas
+g 13 = or in the streams
+s 15 = The second “you may eat” repeats the instruction already expressed in English.
+t the#0 creatures = BSB supplies the antecedent of the Hebrew relative clause.
+t live = BSB supplies the activity in the Hebrew phrase “that [are] in the water.”
+t whether = BSB supplies the connective before “in the seas.”
+
+@ 11:10
+HE: וְכֹל֩ אֲשֶׁ֨ר אֵֽין־ל֜וֹ סְנַפִּ֣יר וְקַשְׂקֶ֗שֶׂת בַּיַּמִּים֙ וּבַנְּחָלִ֔ים מִכֹּל֙ שֶׁ֣רֶץ הַמַּ֔יִם וּמִכֹּ֛ל נֶ֥פֶשׁ הַחַיָּ֖ה אֲשֶׁ֣ר בַּמָּ֑יִם שֶׁ֥קֶץ הֵ֖ם לָכֶֽם׃
+TOK: 0:וְכֹל֩ 1:אֲשֶׁ֨ר 2:אֵֽין־ 3:ל֜וֹ 4:סְנַפִּ֣יר 5:וְקַשְׂקֶ֗שֶׂת 6:בַּיַּמִּים֙ 7:וּבַנְּחָלִ֔ים 8:מִכֹּל֙ 9:שֶׁ֣רֶץ 10:הַמַּ֔יִם 11:וּמִכֹּ֛ל 12:נֶ֥פֶשׁ 13:הַחַיָּ֖ה 14:אֲשֶׁ֣ר 15:בַּמָּ֑יִם 16:שֶׁ֥קֶץ 17:הֵ֖ם 18:לָכֶֽם׃
+EN: But the#0 following among all the#1 teeming life and#0 creatures in#0 the#2 water are detestable to you: everything in#1 the#3 seas or streams that does not have fins and#1 scales.
+g 0 = But + everything
+g 1 = that
+g 2 = does not
+g 3 = have
+g 4 = fins
+g 5 = and#1 scales
+g 6 = in#1 the seas
+g 7 = or streams
+g 8 = among all
+g 9 = the#1 teeming life
+s 10 = Water is specified again by the later prefixed noun, where BSB states it once.
+g 11 = and#0
+g 12 13 = creatures
+s 14 = The relative pronoun is implicit in “creatures in the water.”
+g 15 = in#0 the water
+g 16 = detestable
+g 17 = the#0 following
+g 18 = to you
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:11
+HE: וְשֶׁ֖קֶץ יִהְי֣וּ לָכֶ֑ם מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וְאֶת־נִבְלָתָ֖ם תְּשַׁקֵּֽצוּ׃
+TOK: 0:וְשֶׁ֖קֶץ 1:יִהְי֣וּ 2:לָכֶ֑ם 3:מִבְּשָׂרָם֙ 4:לֹ֣א 5:תֹאכֵ֔לוּ 6:וְאֶת־ 7:נִבְלָתָ֖ם 8:תְּשַׁקֵּֽצוּ׃
+EN: They shall be an abomination to you#0; you#1 must#0 not eat their#0 meat, and you#2 must#1 detest their#1 carcasses.
+g 0 = an abomination
+g 1 = They shall be
+g 2 = to you
+g 3 = their#0 meat
+g 4 = not
+g 5 = you#1 must + eat
+g 6 = and
+g 7 = their#1 carcasses
+g 8 = you#2 must detest
+
+@ 11:12
+HE: כֹּ֣ל אֲשֶׁ֥ר אֵֽין־ל֛וֹ סְנַפִּ֥יר וְקַשְׂקֶ֖שֶׂת בַּמָּ֑יִם שֶׁ֥קֶץ ה֖וּא לָכֶֽם׃
+TOK: 0:כֹּ֣ל 1:אֲשֶׁ֥ר 2:אֵֽין־ 3:ל֛וֹ 4:סְנַפִּ֥יר 5:וְקַשְׂקֶ֖שֶׂת 6:בַּמָּ֑יִם 7:שֶׁ֥קֶץ 8:ה֖וּא 9:לָכֶֽם׃
+EN: Everything in the water that does not have fins and scales shall be detestable to you.
+g 0 = Everything
+g 1 = that
+g 2 = does not
+g 3 = have
+g 4 = fins
+g 5 = and scales
+g 6 = in the water
+g 7 = detestable
+g 8 = shall be
+g 9 = to you
+
+@ 11:13
+HE: וְאֶת־אֵ֙לֶּה֙ תְּשַׁקְּצ֣וּ מִן־הָע֔וֹף לֹ֥א יֵאָכְל֖וּ שֶׁ֣קֶץ הֵ֑ם אֶת־הַנֶּ֙שֶׁר֙ וְאֶת־הַפֶּ֔רֶס וְאֵ֖ת הָעָזְנִיָּֽה׃
+TOK: 0:וְאֶת־ 1:אֵ֙לֶּה֙ 2:תְּשַׁקְּצ֣וּ 3:מִן־ 4:הָע֔וֹף 5:לֹ֥א 6:יֵאָכְל֖וּ 7:שֶׁ֣קֶץ 8:הֵ֑ם 9:אֶת־ 10:הַנֶּ֙שֶׁר֙ 11:וְאֶת־ 12:הַפֶּ֔רֶס 13:וְאֵ֖ת 14:הָעָזְנִיָּֽה׃
+EN: Additionally, you are#0 to detest the#0 following birds, and they#0 must not be eaten because they#1 are#1 detestable:  the#1 eagle, the#2 bearded vulture#0, the#3 black vulture#1,
+g 0 = Additionally
+g 1 = the#0 following
+g 2 = you are to detest
+s 3 = Hebrew “from the birds” is recast as “the following birds.”
+g 4 = birds
+g 5 = not
+g 6 = they#0 must + be eaten
+g 7 = detestable
+g 8 = they#1
+s 9 = Untranslated direct-object marker.
+g 10 = the#1 eagle
+s 11 13 = The conjunctions on these object markers are implicit in the English list.
+g 12 = the#2 bearded vulture
+g 14 = the#3 black vulture
+t are#1 = Supplied copula in the Hebrew classification.
+t and = BSB supplies a connective before the prohibition.
+t because = BSB links the prohibition to the reason, where Hebrew uses juxtaposition.
+
+@ 11:14
+HE: וְאֶת־הַ֨דָּאָ֔ה וְאֶת־הָאַיָּ֖ה לְמִינָֽהּ׃
+TOK: 0:וְאֶת־ 1:הַ֨דָּאָ֔ה 2:וְאֶת־ 3:הָאַיָּ֖ה 4:לְמִינָֽהּ׃
+EN: the kite, any kind of falcon,
+s 0 2 = The conjunctions on these markers are implicit in the English list.
+g 1 = the kite
+g 3 = of falcon
+g 4 = any kind
+
+@ 11:15
+HE: אֵ֥ת כָּל־עֹרֵ֖ב לְמִינֽוֹ׃
+TOK: 0:אֵ֥ת 1:כָּל־ 2:עֹרֵ֖ב 3:לְמִינֽוֹ׃
+EN: any kind of raven,
+s 0 = Untranslated direct-object marker.
+g 1 = any
+g 2 = of raven
+g 3 = kind
+
+@ 11:16
+HE: וְאֵת֙ בַּ֣ת הַֽיַּעֲנָ֔ה וְאֶת־הַתַּחְמָ֖ס וְאֶת־הַשָּׁ֑חַף וְאֶת־הַנֵּ֖ץ לְמִינֵֽהוּ׃
+TOK: 0:וְאֵת֙ 1:בַּ֣ת 2:הַֽיַּעֲנָ֔ה 3:וְאֶת־ 4:הַתַּחְמָ֖ס 5:וְאֶת־ 6:הַשָּׁ֑חַף 7:וְאֶת־ 8:הַנֵּ֖ץ 9:לְמִינֵֽהוּ׃
+EN: the#0 ostrich, the#1 screech owl, the#2 gull, any kind of hawk,
+s 0 3 5 7 = The conjunctions on these markers are implicit in the English list.
+g 1 2 = the#0 ostrich
+g 4 = the#1 screech owl
+g 6 = the#2 gull
+g 8 = of hawk
+g 9 = any kind
+
+@ 11:17
+HE: וְאֶת־הַכּ֥וֹס וְאֶת־הַשָּׁלָ֖ךְ וְאֶת־הַיַּנְשֽׁוּף׃
+TOK: 0:וְאֶת־ 1:הַכּ֥וֹס 2:וְאֶת־ 3:הַשָּׁלָ֖ךְ 4:וְאֶת־ 5:הַיַּנְשֽׁוּף׃
+EN: the#0 little owl#0, the#1 cormorant, the#2 great owl#1,
+s 0 2 4 = The conjunctions on these markers are implicit in the English list.
+g 1 = the#0 little owl
+g 3 = the#1 cormorant
+g 5 = the#2 great owl
+
+@ 11:18
+HE: וְאֶת־הַתִּנְשֶׁ֥מֶת וְאֶת־הַקָּאָ֖ת וְאֶת־הָרָחָֽם׃
+TOK: 0:וְאֶת־ 1:הַתִּנְשֶׁ֥מֶת 2:וְאֶת־ 3:הַקָּאָ֖ת 4:וְאֶת־ 5:הָרָחָֽם׃
+EN: the#0 white owl#0, the#1 desert owl#1, the#2 osprey,
+s 0 2 4 = The conjunctions on these markers are implicit in the English list.
+g 1 = the#0 white owl
+g 3 = the#1 desert owl
+g 5 = the#2 osprey
+
+@ 11:19
+HE: וְאֵת֙ הַחֲסִידָ֔ה הָאֲנָפָ֖ה לְמִינָ֑הּ וְאֶת־הַדּוּכִיפַ֖ת וְאֶת־הָעֲטַלֵּֽף׃
+TOK: 0:וְאֵת֙ 1:הַחֲסִידָ֔ה 2:הָאֲנָפָ֖ה 3:לְמִינָ֑הּ 4:וְאֶת־ 5:הַדּוּכִיפַ֖ת 6:וְאֶת־ 7:הָעֲטַלֵּֽף׃
+EN: the#0 stork, any kind of heron,   the#1 hoopoe, and the#2 bat.
+s 0 4 = The conjunctions on these markers are implicit in the English list.
+g 1 = the#0 stork
+g 2 = of heron
+g 3 = any kind
+g 5 = the#1 hoopoe
+g 6 = and
+g 7 = the#2 bat
+
+@ 11:20
+HE: כֹּ֚ל שֶׁ֣רֶץ הָע֔וֹף הַהֹלֵ֖ךְ עַל־אַרְבַּ֑ע שֶׁ֥קֶץ ה֖וּא לָכֶֽם׃
+TOK: 0:כֹּ֚ל 1:שֶׁ֣רֶץ 2:הָע֔וֹף 3:הַהֹלֵ֖ךְ 4:עַל־ 5:אַרְבַּ֑ע 6:שֶׁ֥קֶץ 7:ה֖וּא 8:לָכֶֽם׃
+EN: All flying insects that walk on all fours are detestable to you.
+g 0 = All
+g 1 = insects
+g 2 = flying
+g 3 = that walk
+g 4 = on
+g 5 = all fours
+g 6 = detestable
+s 7 = The Hebrew pronoun is implicit in the English clause with its named subject.
+g 8 = to you
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:21
+HE: אַ֤ךְ אֶת־זֶה֙ תֹּֽאכְל֔וּ מִכֹּל֙ שֶׁ֣רֶץ הָע֔וֹף הַהֹלֵ֖ךְ עַל־אַרְבַּ֑ע אֲשֶׁר־לא כְרָעַ֙יִם֙ מִמַּ֣עַל לְרַגְלָ֔יו לְנַתֵּ֥ר בָּהֵ֖ן עַל־הָאָֽרֶץ׃
+TOK: 0:אַ֤ךְ 1:אֶת־ 2:זֶה֙ 3:תֹּֽאכְל֔וּ 4:מִכֹּל֙ 5:שֶׁ֣רֶץ 6:הָע֔וֹף 7:הַהֹלֵ֖ךְ 8:עַל־ 9:אַרְבַּ֑ע 10:אֲשֶׁר־ 11:לא 12:כְרָעַ֙יִם֙ 13:מִמַּ֣עַל 14:לְרַגְלָ֔יו 15:לְנַתֵּ֥ר 16:בָּהֵ֖ן 17:עַל־ 18:הָאָֽרֶץ׃
+EN: However, you may eat the#0 following kinds of flying insects that walk on#0 all fours: those having jointed legs above their feet for hopping on#1 the#1 ground.
+g 0 = However
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 following
+g 3 = you may eat
+g 4 = kinds of
+g 5 = insects
+g 6 = flying
+g 7 = that walk
+g 8 = on#0
+g 9 = all fours
+g 10 = those
+g 11 = having // Written לא “not”; read לוֹ “to it,” the possessive behind BSB’s “having.”
+g 12 = jointed legs
+g 13 = above
+g 14 = their feet
+g 15 = for hopping
+s 16 = The Hebrew “with them” is implicit in “jointed legs … for hopping.”
+g 17 = on#1
+g 18 = the#1 ground
+
+@ 11:22
+HE: אֶת־אֵ֤לֶּה מֵהֶם֙ תֹּאכֵ֔לוּ אֶת־הָֽאַרְבֶּ֣ה לְמִינ֔וֹ וְאֶת־הַסָּלְעָ֖ם לְמִינֵ֑הוּ וְאֶת־הַחַרְגֹּ֣ל לְמִינֵ֔הוּ וְאֶת־הֶחָגָ֖ב לְמִינֵֽהוּ׃
+TOK: 0:אֶת־ 1:אֵ֤לֶּה 2:מֵהֶם֙ 3:תֹּאכֵ֔לוּ 4:אֶת־ 5:הָֽאַרְבֶּ֣ה 6:לְמִינ֔וֹ 7:וְאֶת־ 8:הַסָּלְעָ֖ם 9:לְמִינֵ֑הוּ 10:וְאֶת־ 11:הַחַרְגֹּ֣ל 12:לְמִינֵ֔הוּ 13:וְאֶת־ 14:הֶחָגָ֖ב 15:לְמִינֵֽהוּ׃
+EN: Of these you may eat any kind of locust, katydid, cricket, or grasshopper.
+s 0 4 = Untranslated direct-object markers.
+g 1 = these
+g 2 = Of
+g 3 = you may eat
+g 5 = of locust
+g 6 = any kind
+s 7 10 = The conjunctions on these object markers are implicit in the English list.
+g 8 = katydid
+s 9 12 15 = BSB states “kind” once for the species list.
+g 11 = cricket
+g 13 = or
+g 14 = grasshopper
+
+@ 11:23
+HE: וְכֹל֙ שֶׁ֣רֶץ הָע֔וֹף אֲשֶׁר־ל֖וֹ אַרְבַּ֣ע רַגְלָ֑יִם שֶׁ֥קֶץ ה֖וּא לָכֶֽם׃
+TOK: 0:וְכֹל֙ 1:שֶׁ֣רֶץ 2:הָע֔וֹף 3:אֲשֶׁר־ 4:ל֖וֹ 5:אַרְבַּ֣ע 6:רַגְלָ֑יִם 7:שֶׁ֥קֶץ 8:ה֖וּא 9:לָכֶֽם׃
+EN: All other flying insects that have four legs are detestable to you.
+g 0 = All
+g 1 = insects
+g 2 = flying
+g 3 = that
+g 4 = have
+g 5 = four
+g 6 = legs
+g 7 = detestable
+s 8 = The Hebrew pronoun is implicit in the English clause with its named subject.
+g 9 = to you
+t other = BSB indicates the contrast with the permitted species.
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:24
+HE: וּלְאֵ֖לֶּה תִּטַּמָּ֑אוּ כָּל־הַנֹּגֵ֥עַ בְּנִבְלָתָ֖ם יִטְמָ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וּלְאֵ֖לֶּה 1:תִּטַּמָּ֑אוּ 2:כָּל־ 3:הַנֹּגֵ֥עַ 4:בְּנִבְלָתָ֖ם 5:יִטְמָ֥א 6:עַד־ 7:הָעָֽרֶב׃
+EN: These creatures will#0 make you unclean#0. Whoever touches their carcasses will#1 be unclean#1 until evening,
+g 0 = These creatures
+g 1 = will#0 make you unclean
+g 2 = Whoever
+g 3 = touches
+g 4 = their carcasses
+g 5 = will#1 be unclean
+g 6 = until
+g 7 = evening
+
+@ 11:25
+HE: וְכָל־הַנֹּשֵׂ֖א מִנִּבְלָתָ֑ם יְכַבֵּ֥ס בְּגָדָ֖יו וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכָל־ 1:הַנֹּשֵׂ֖א 2:מִנִּבְלָתָ֑ם 3:יְכַבֵּ֥ס 4:בְּגָדָ֖יו 5:וְטָמֵ֥א 6:עַד־ 7:הָעָֽרֶב׃
+EN: and#0 whoever picks up one of their carcasses must wash his clothes, and#1 he will be unclean until evening.
+g 0 = and#0 whoever
+g 1 = picks up
+g 2 = one of their carcasses
+g 3 = must wash
+g 4 = his clothes
+g 5 = and#1 he will be unclean
+g 6 = until
+g 7 = evening
+
+@ 11:26
+HE: לְֽכָל־הַבְּהֵמָ֡ה אֲשֶׁ֣ר הִוא֩ מַפְרֶ֨סֶת פַּרְסָ֜ה וְשֶׁ֣סַע׀ אֵינֶ֣נָּה שֹׁסַ֗עַת וְגֵרָה֙ אֵינֶ֣נָּה מַעֲלָ֔ה טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כָּל־הַנֹּגֵ֥עַ בָּהֶ֖ם יִטְמָֽא׃
+TOK: 0:לְֽכָל־ 1:הַבְּהֵמָ֡ה 2:אֲשֶׁ֣ר 3:הִוא֩ 4:מַפְרֶ֨סֶת 5:פַּרְסָ֜ה 6:וְשֶׁ֣סַע׀ 7:אֵינֶ֣נָּה 8:שֹׁסַ֗עַת 9:וְגֵרָה֙ 10:אֵינֶ֣נָּה 11:מַעֲלָ֔ה 12:טְמֵאִ֥ים 13:הֵ֖ם 14:לָכֶ֑ם 15:כָּל־ 16:הַנֹּגֵ֥עַ 17:בָּהֶ֖ם 18:יִטְמָֽא׃
+EN: Every animal with hooves not#0 completely divided or that does not#1 chew the cud is unclean#0 for you. Whoever touches any of them will be unclean#1.
+g 0 = Every
+g 1 = animal
+g 2 = that
+g 3 4 = with
+g 5 = hooves
+g 6 8 = completely divided
+g 7 = not#0
+g 9 = or + the cud
+g 10 = not#1
+g 11 = does + chew
+g 12 = unclean#0
+s 13 = The Hebrew pronoun is implicit in the English clause with its named subject.
+g 14 = for you
+g 15 = Whoever
+g 16 = touches
+g 17 = any of them
+g 18 = will be unclean
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:27
+HE: וְכֹ֣ל׀ הוֹלֵ֣ךְ עַל־כַּפָּ֗יו בְּכָל־הַֽחַיָּה֙ הַהֹלֶ֣כֶת עַל־אַרְבַּ֔ע טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כָּל־הַנֹּגֵ֥עַ בְּנִבְלָתָ֖ם יִטְמָ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכֹ֣ל׀ 1:הוֹלֵ֣ךְ 2:עַל־ 3:כַּפָּ֗יו 4:בְּכָל־ 5:הַֽחַיָּה֙ 6:הַהֹלֶ֣כֶת 7:עַל־ 8:אַרְבַּ֔ע 9:טְמֵאִ֥ים 10:הֵ֖ם 11:לָכֶ֑ם 12:כָּל־ 13:הַנֹּגֵ֥עַ 14:בְּנִבְלָתָ֖ם 15:יִטְמָ֥א 16:עַד־ 17:הָעָֽרֶב׃
+EN: All the four-footed animals that walk on their#0 paws are unclean#0 for you; whoever touches their#1 carcasses will be unclean#1 until evening,
+g 0 = All
+g 1 = that walk
+g 2 = on
+g 3 = their#0 paws
+s 4 = The Hebrew says “among all,” implicit after the initial English “All.”
+g 5 = animals
+g 6 7 8 = the four-footed
+g 9 = unclean#0
+s 10 = The Hebrew pronoun is implicit in the English clause with its named subject.
+g 11 = for you
+g 12 = whoever
+g 13 = touches
+g 14 = their#1 carcasses
+g 15 = will be unclean
+g 16 = until
+g 17 = evening
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:28
+HE: וְהַנֹּשֵׂא֙ אֶת־נִבְלָתָ֔ם יְכַבֵּ֥ס בְּגָדָ֖יו וְטָמֵ֣א עַד־הָעָ֑רֶב טְמֵאִ֥ים הֵ֖מָּה לָכֶֽם׃
+TOK: 0:וְהַנֹּשֵׂא֙ 1:אֶת־ 2:נִבְלָתָ֔ם 3:יְכַבֵּ֥ס 4:בְּגָדָ֖יו 5:וְטָמֵ֣א 6:עַד־ 7:הָעָ֑רֶב 8:טְמֵאִ֥ים 9:הֵ֖מָּה 10:לָכֶֽם׃
+EN: and#0 anyone who picks up a carcass must wash his clothes, and#1 he will be unclean#0 until evening. They are unclean#1 for you.
+g 0 = and#0 anyone who picks up
+s 1 = Untranslated direct-object marker.
+g 2 = a carcass
+g 3 = must wash
+g 4 = his clothes
+g 5 = and#1 he will be unclean
+g 6 = until
+g 7 = evening
+g 8 = unclean#1
+g 9 = They
+g 10 = for you
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:29
+HE: וְזֶ֤ה לָכֶם֙ הַטָּמֵ֔א בַּשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ הַחֹ֥לֶד וְהָעַכְבָּ֖ר וְהַצָּ֥ב לְמִינֵֽהוּ׃
+TOK: 0:וְזֶ֤ה 1:לָכֶם֙ 2:הַטָּמֵ֔א 3:בַּשֶּׁ֖רֶץ 4:הַשֹּׁרֵ֣ץ 5:עַל־ 6:הָאָ֑רֶץ 7:הַחֹ֥לֶד 8:וְהָעַכְבָּ֖ר 9:וְהַצָּ֥ב 10:לְמִינֵֽהוּ׃
+EN: The following creatures that move along the#0 ground are unclean for you: the#1 mole, the#2 mouse, any kind of great lizard,
+g 0 = The following
+g 1 = for you
+g 2 = unclean
+g 3 = creatures
+g 4 = that move
+g 5 = along
+g 6 = the#0 ground
+g 7 = the#1 mole
+g 8 = the#2 mouse
+g 9 = of great lizard
+g 10 = any kind
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:30
+HE: וְהָאֲנָקָ֥ה וְהַכֹּ֖חַ וְהַלְּטָאָ֑ה וְהַחֹ֖מֶט וְהַתִּנְשָֽׁמֶת׃
+TOK: 0:וְהָאֲנָקָ֥ה 1:וְהַכֹּ֖חַ 2:וְהַלְּטָאָ֑ה 3:וְהַחֹ֖מֶט 4:וְהַתִּנְשָֽׁמֶת׃
+EN: the#0 gecko, the#1 monitor lizard#0, the#2 common lizard#1, the#3 skink, and the#4 chameleon.
+g 0 = the#0 gecko
+g 1 = the#1 monitor lizard
+g 2 = the#2 common lizard
+g 3 = the#3 skink
+g 4 = and the chameleon
+
+@ 11:31
+HE: אֵ֛לֶּה הַטְּמֵאִ֥ים לָכֶ֖ם בְּכָל־הַשָּׁ֑רֶץ כָּל־הַנֹּגֵ֧עַ בָּהֶ֛ם בְּמֹתָ֖ם יִטְמָ֥א עַד־הָעָֽרֶב׃
+TOK: 0:אֵ֛לֶּה 1:הַטְּמֵאִ֥ים 2:לָכֶ֖ם 3:בְּכָל־ 4:הַשָּׁ֑רֶץ 5:כָּל־ 6:הַנֹּגֵ֧עַ 7:בָּהֶ֛ם 8:בְּמֹתָ֖ם 9:יִטְמָ֥א 10:עַד־ 11:הָעָֽרֶב׃
+EN: These animals are#0 unclean#0 for you among all the crawling creatures. Whoever touches them when they are#1 dead shall be unclean#1 until evening.
+g 0 = These animals
+g 1 = unclean#0
+g 2 = for you
+g 3 = among all
+g 4 = the crawling creatures
+g 5 = Whoever
+g 6 = touches
+g 7 = them
+g 8 = when they are dead
+g 9 = shall be unclean
+g 10 = until
+g 11 = evening
+t are#0 = Supplied copula in the first Hebrew classification.
+
+@ 11:32
+HE: וְכֹ֣ל אֲשֶׁר־יִפֹּל־עָלָיו֩ מֵהֶ֨ם׀ בְּמֹתָ֜ם יִטְמָ֗א מִכָּל־כְּלִי־עֵץ֙ א֣וֹ בֶ֤גֶד אוֹ־עוֹר֙ א֣וֹ שָׂ֔ק כָּל־כְּלִ֕י אֲשֶׁר־יֵעָשֶׂ֥ה מְלָאכָ֖ה בָּהֶ֑ם בַּמַּ֧יִם יוּבָ֛א וְטָמֵ֥א עַד־הָעֶ֖רֶב וְטָהֵֽר׃
+TOK: 0:וְכֹ֣ל 1:אֲשֶׁר־ 2:יִפֹּל־ 3:עָלָיו֩ 4:מֵהֶ֨ם׀ 5:בְּמֹתָ֜ם 6:יִטְמָ֗א 7:מִכָּל־ 8:כְּלִי־ 9:עֵץ֙ 10:א֣וֹ 11:בֶ֤גֶד 12:אוֹ־ 13:עוֹר֙ 14:א֣וֹ 15:שָׂ֔ק 16:כָּל־ 17:כְּלִ֕י 18:אֲשֶׁר־ 19:יֵעָשֶׂ֥ה 20:מְלָאכָ֖ה 21:בָּהֶ֑ם 22:בַּמַּ֧יִם 23:יוּבָ֛א 24:וְטָמֵ֥א 25:עַד־ 26:הָעֶ֖רֶב 27:וְטָהֵֽר׃
+EN: When one of#0 them dies and#0 falls on something, that article#0 becomes unclean#0; any#0 article#1 of#1 wood, clothing, leather, sackcloth, or any#1 implement used for work must be#0 rinsed with water and#1 will#0 remain unclean#1 until evening; then it will#1 be#1 clean.
+g 0 = that article
+s 1 = Hebrew relative pronoun implicit in the BSB’s conditional recast.
+g 2 = falls
+g 3 = on something
+g 4 = one of them
+g 5 = When + dies
+g 6 = becomes unclean
+g 7 = any#0
+g 8 = article#1
+g 9 = of#1 wood
+s 10 12 14 = The separate Hebrew alternatives are implicit in the English comma-separated list.
+g 11 = clothing
+g 13 = leather
+g 15 = sackcloth
+g 16 = any#1
+g 17 = implement
+s 18 = The Hebrew relative pronoun is implicit in “implement used for work.”
+g 19 = used
+g 20 = for work
+s 21 = “With them” is implicit in the English description of the implements.
+g 22 = with water
+g 23 = must be rinsed
+g 24 = and#1 will remain unclean
+g 25 = until
+g 26 = evening
+g 27 = then it will be clean
+t and#0 = BSB coordinates “dies” with “falls,” where the Hebrew has a participial time phrase.
+t or = BSB supplies a separate connective for “any implement.”
+
+@ 11:33
+HE: וְכָל־כְּלִי־חֶ֔רֶשׂ אֲשֶׁר־יִפֹּ֥ל מֵהֶ֖ם אֶל־תּוֹכ֑וֹ כֹּ֣ל אֲשֶׁ֧ר בְּתוֹכ֛וֹ יִטְמָ֖א וְאֹת֥וֹ תִשְׁבֹּֽרוּ׃
+TOK: 0:וְכָל־ 1:כְּלִי־ 2:חֶ֔רֶשׂ 3:אֲשֶׁר־ 4:יִפֹּ֥ל 5:מֵהֶ֖ם 6:אֶל־ 7:תּוֹכ֑וֹ 8:כֹּ֣ל 9:אֲשֶׁ֧ר 10:בְּתוֹכ֛וֹ 11:יִטְמָ֖א 12:וְאֹת֥וֹ 13:תִשְׁבֹּֽרוּ׃
+EN: If any of them falls into a clay pot#0, everything in it will be unclean; you must break the pot#1.
+g 0 = a
+g 1 = pot#0
+g 2 = clay
+g 3 = If
+g 4 = falls
+g 5 = any of them
+g 6 7 = into
+g 8 = everything
+s 9 = The Hebrew relative pronoun is implicit in “everything in it.”
+g 10 = in it
+g 11 = will be unclean
+g 12 = the pot // The common noun identifies the referent of the Hebrew object pronoun.
+g 13 = you must break
+
+@ 11:34
+HE: מִכָּל־הָאֹ֜כֶל אֲשֶׁ֣ר יֵאָכֵ֗ל אֲשֶׁ֨ר יָב֥וֹא עָלָ֛יו מַ֖יִם יִטְמָ֑א וְכָל־מַשְׁקֶה֙ אֲשֶׁ֣ר יִשָּׁתֶ֔ה בְּכָל־כְּלִ֖י יִטְמָֽא׃
+TOK: 0:מִכָּל־ 1:הָאֹ֜כֶל 2:אֲשֶׁ֣ר 3:יֵאָכֵ֗ל 4:אֲשֶׁ֨ר 5:יָב֥וֹא 6:עָלָ֛יו 7:מַ֖יִם 8:יִטְמָ֑א 9:וְכָל־ 10:מַשְׁקֶה֙ 11:אֲשֶׁ֣ר 12:יִשָּׁתֶ֔ה 13:בְּכָל־ 14:כְּלִ֖י 15:יִטְמָֽא׃
+EN: Any food coming into contact with water from that pot will#0 be#0 unclean#0, and any drink in such a container will#1 be#1 unclean#1.
+g 0 = Any
+g 1 = food
+s 2 11 = The Hebrew relative pronouns are implicit in the recast food and drink categories.
+s 3 = The edible quality is implicit in “food.”
+s 4 = The relative pronoun is implicit in the English participial phrase.
+g 5 6 = coming into contact with
+g 7 = water
+g 8 = will#0 be unclean
+g 9 = and any
+g 10 = drink
+s 12 = The Hebrew repeats the notion of drinking, expressed once in the English noun.
+g 13 = in such a
+g 14 = container
+g 15 = will#1 be unclean
+t from that pot = BSB names the source of the water from the context.
+
+@ 11:35
+HE: וְ֠כֹל אֲשֶׁר־יִפֹּ֨ל מִנִּבְלָתָ֥ם׀ עָלָיו֮ יִטְמָא֒ תַּנּ֧וּר וְכִירַ֛יִם יֻתָּ֖ץ טְמֵאִ֣ים הֵ֑ם וּטְמֵאִ֖ים יִהְי֥וּ לָכֶֽם׃
+TOK: 0:וְ֠כֹל 1:אֲשֶׁר־ 2:יִפֹּ֨ל 3:מִנִּבְלָתָ֥ם׀ 4:עָלָיו֮ 5:יִטְמָא֒ 6:תַּנּ֧וּר 7:וְכִירַ֛יִם 8:יֻתָּ֖ץ 9:טְמֵאִ֣ים 10:הֵ֑ם 11:וּטְמֵאִ֖ים 12:יִהְי֥וּ 13:לָכֶֽם׃
+EN: Anything upon which one of their carcasses falls will#0 be#0 unclean#0. If it#0 is#0 an oven or cooking pot, it#1 must be#1 smashed; it#2 is#1 unclean#1 and will#1 remain unclean#2 for you.
+g 0 = Anything
+g 1 = which
+g 2 = falls
+g 3 = one of their carcasses
+g 4 = upon
+g 5 = will#0 be unclean
+g 6 = an oven
+g 7 = or cooking pot
+g 8 = it#1 must be smashed
+g 9 = unclean#1
+g 10 = it#2
+g 11 = and + unclean#2
+g 12 = will#1 remain
+g 13 = for you
+t If it is = BSB supplies the conditional and copula for the two Hebrew items.
+t is#1 = Supplied copula in the Hebrew classification.
+
+@ 11:36
+HE: אַ֣ךְ מַעְיָ֥ן וּב֛וֹר מִקְוֵה־מַ֖יִם יִהְיֶ֣ה טָה֑וֹר וְנֹגֵ֥עַ בְּנִבְלָתָ֖ם יִטְמָֽא׃
+TOK: 0:אַ֣ךְ 1:מַעְיָ֥ן 2:וּב֛וֹר 3:מִקְוֵה־ 4:מַ֖יִם 5:יִהְיֶ֣ה 6:טָה֑וֹר 7:וְנֹגֵ֥עַ 8:בְּנִבְלָתָ֖ם 9:יִטְמָֽא׃
+EN: Nevertheless, a#0 spring or cistern containing water will#0 remain clean, but one who touches a#1 carcass in it will#1 be unclean.
+g 0 = Nevertheless
+g 1 = a#0 spring
+g 2 = or cistern
+g 3 = containing
+g 4 = water
+g 5 = will#0 remain
+g 6 = clean
+g 7 = but one who touches
+g 8 = a#1 carcass
+g 9 = will#1 be unclean
+t in it = BSB specifies the location of the carcass from the context.
+
+@ 11:37
+HE: וְכִ֤י יִפֹּל֙ מִנִּבְלָתָ֔ם עַל־כָּל־זֶ֥רַע זֵר֖וּעַ אֲשֶׁ֣ר יִזָּרֵ֑עַ טָה֖וֹר הֽוּא׃
+TOK: 0:וְכִ֤י 1:יִפֹּל֙ 2:מִנִּבְלָתָ֔ם 3:עַל־ 4:כָּל־ 5:זֶ֥רַע 6:זֵר֖וּעַ 7:אֲשֶׁ֣ר 8:יִזָּרֵ֑עַ 9:טָה֖וֹר 10:הֽוּא׃
+EN: If a carcass falls on any seed#0 for sowing, the seed#1 is clean;
+g 0 = If
+g 1 = falls
+g 2 = a carcass
+g 3 = on
+g 4 = any
+g 5 = seed#0
+g 6 = for sowing
+s 7 8 = The Hebrew repeats the sowing idea after the preceding “for sowing.”
+g 9 = clean
+g 10 = the seed // BSB identifies the referent of the independent Hebrew pronoun.
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:38
+HE: וְכִ֤י יֻתַּן־מַ֙יִם֙ עַל־זֶ֔רַע וְנָפַ֥ל מִנִּבְלָתָ֖ם עָלָ֑יו טָמֵ֥א ה֖וּא לָכֶֽם׃
+TOK: 0:וְכִ֤י 1:יֻתַּן־ 2:מַ֙יִם֙ 3:עַל־ 4:זֶ֔רַע 5:וְנָפַ֥ל 6:מִנִּבְלָתָ֖ם 7:עָלָ֑יו 8:טָמֵ֥א 9:ה֖וּא 10:לָכֶֽם׃
+EN: but if water has been put on#0 the seed and a carcass falls on#1 it#0, it#1 is unclean for you.
+g 0 = but if
+g 1 = has been put
+g 2 = water
+g 3 = on#0
+g 4 = the seed
+g 5 = and + falls
+g 6 = a carcass
+g 7 = on#1 it
+g 8 = unclean
+g 9 = it#1
+g 10 = for you
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:39
+HE: וְכִ֤י יָמוּת֙ מִן־הַבְּהֵמָ֔ה אֲשֶׁר־הִ֥יא לָכֶ֖ם לְאָכְלָ֑ה הַנֹּגֵ֥עַ בְּנִבְלָתָ֖הּ יִטְמָ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְכִ֤י 1:יָמוּת֙ 2:מִן־ 3:הַבְּהֵמָ֔ה 4:אֲשֶׁר־ 5:הִ֥יא 6:לָכֶ֖ם 7:לְאָכְלָ֑ה 8:הַנֹּגֵ֥עַ 9:בְּנִבְלָתָ֖הּ 10:יִטְמָ֥א 11:עַד־ 12:הָעָֽרֶב׃
+EN: If an animal that you may eat dies, anyone who touches the carcass will be unclean until evening.
+g 0 = If
+g 1 = dies
+g 2 = an
+g 3 = animal
+g 4 = that
+s 5 = The Hebrew pronoun is implicit in “animal that you may eat.”
+g 6 = you
+g 7 = may eat
+g 8 = anyone who touches
+g 9 = the carcass
+g 10 = will be unclean
+g 11 = until
+g 12 = evening
+
+@ 11:40
+HE: וְהָֽאֹכֵל֙ מִנִּבְלָתָ֔הּ יְכַבֵּ֥ס בְּגָדָ֖יו וְטָמֵ֣א עַד־הָעָ֑רֶב וְהַנֹּשֵׂא֙ אֶת־נִבְלָתָ֔הּ יְכַבֵּ֥ס בְּגָדָ֖יו וְטָמֵ֥א עַד־הָעָֽרֶב׃
+TOK: 0:וְהָֽאֹכֵל֙ 1:מִנִּבְלָתָ֔הּ 2:יְכַבֵּ֥ס 3:בְּגָדָ֖יו 4:וְטָמֵ֣א 5:עַד־ 6:הָעָ֑רֶב 7:וְהַנֹּשֵׂא֙ 8:אֶת־ 9:נִבְלָתָ֔הּ 10:יְכַבֵּ֥ס 11:בְּגָדָ֖יו 12:וְטָמֵ֥א 13:עַד־ 14:הָעָֽרֶב׃
+EN: Whoever eats from the#0 carcass#0 must#0 wash#0 his#0 clothes#0 and#0 will#0 be#0 unclean#0 until#0 evening#0, and#1 anyone who picks up the#1 carcass#1 must#1 wash#1 his#1 clothes#1 and#2 will#1 be#1 unclean#1 until#1 evening#1.
+g 0 = Whoever eats
+g 1 = from the carcass
+g 2 = must#0 wash
+g 3 = his#0 clothes
+g 4 = and#0 will be unclean
+g 5 = until#0
+g 6 = evening#0
+g 7 = and#1 anyone who picks up
+s 8 = Untranslated direct-object marker.
+g 9 = the#1 carcass
+g 10 = must#1 wash
+g 11 = his#1 clothes
+g 12 = and#2 will be unclean
+g 13 = until#1
+g 14 = evening#1
+
+@ 11:41
+HE: וְכָל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ שֶׁ֥קֶץ ה֖וּא לֹ֥א יֵאָכֵֽל׃
+TOK: 0:וְכָל־ 1:הַשֶּׁ֖רֶץ 2:הַשֹּׁרֵ֣ץ 3:עַל־ 4:הָאָ֑רֶץ 5:שֶׁ֥קֶץ 6:ה֖וּא 7:לֹ֥א 8:יֵאָכֵֽל׃
+EN: Every creature that moves along the ground is detestable; it must not be eaten.
+g 0 = Every
+g 1 = creature
+g 2 = that moves
+g 3 = along
+g 4 = the ground
+g 5 = detestable
+g 6 = it
+g 7 = not
+g 8 = must + be eaten
+t is = Supplied copula in the Hebrew classification.
+
+@ 11:42
+HE: כֹּל֩ הוֹלֵ֨ךְ עַל־גָּח֜וֹן וְכֹ֣ל׀ הוֹלֵ֣ךְ עַל־אַרְבַּ֗ע עַ֚ד כָּל־מַרְבֵּ֣ה רַגְלַ֔יִם לְכָל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ לֹ֥א תֹאכְל֖וּם כִּי־שֶׁ֥קֶץ הֵֽם׃
+TOK: 0:כֹּל֩ 1:הוֹלֵ֨ךְ 2:עַל־ 3:גָּח֜וֹן 4:וְכֹ֣ל׀ 5:הוֹלֵ֣ךְ 6:עַל־ 7:אַרְבַּ֗ע 8:עַ֚ד 9:כָּל־ 10:מַרְבֵּ֣ה 11:רַגְלַ֔יִם 12:לְכָל־ 13:הַשֶּׁ֖רֶץ 14:הַשֹּׁרֵ֣ץ 15:עַל־ 16:הָאָ֑רֶץ 17:לֹ֥א 18:תֹאכְל֖וּם 19:כִּי־ 20:שֶׁ֥קֶץ 21:הֵֽם׃
+EN: Do not eat any creature that moves along the ground, whether it crawls on#0 its belly or#0 walks on#1 four or#1 more feet; for such creatures are detestable.
+g 0 = whether
+g 1 = it crawls
+g 2 = on#0
+g 3 = its belly
+g 4 = or#0
+g 5 = walks
+g 6 = on#1
+g 7 = four
+g 8 = or#1
+s 9 = The second quantifier has no independent English in the coordinated “or more feet.”
+g 10 = more
+g 11 = feet
+g 12 = any
+g 13 = creature
+g 14 = that moves
+g 15 = along
+g 16 = the ground
+g 17 = Do not
+g 18 = eat
+g 19 = for
+g 20 = detestable
+g 21 = such creatures
+t are = Supplied copula in the Hebrew classification.
+
+@ 11:43
+HE: אַל־תְּשַׁקְּצוּ֙ אֶת־נַפְשֹׁ֣תֵיכֶ֔ם בְּכָל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֑ץ וְלֹ֤א תִֽטַּמְּאוּ֙ בָּהֶ֔ם וְנִטְמֵתֶ֖ם בָּֽם׃
+TOK: 0:אַל־ 1:תְּשַׁקְּצוּ֙ 2:אֶת־ 3:נַפְשֹׁ֣תֵיכֶ֔ם 4:בְּכָל־ 5:הַשֶּׁ֖רֶץ 6:הַשֹּׁרֵ֑ץ 7:וְלֹ֤א 8:תִֽטַּמְּאוּ֙ 9:בָּהֶ֔ם 10:וְנִטְמֵתֶ֖ם 11:בָּֽם׃
+EN: Do not#0 defile yourselves by#0 any crawling creature; do not#1 become unclean or defiled by#1 them.
+g 0 = Do not
+g 1 = defile
+s 2 = Untranslated direct-object marker.
+g 3 = yourselves
+g 4 = by#0 any
+g 5 6 = crawling creature
+g 7 = do not
+g 8 = become unclean
+s 9 = The Hebrew repeats “by them,” stated once after both descriptions in English.
+g 10 = or defiled
+g 11 = by#1 them
+
+@ 11:44
+HE: כִּ֣י אֲנִ֣י יְהוָה֮ אֱלֹֽהֵיכֶם֒ וְהִתְקַדִּשְׁתֶּם֙ וִהְיִיתֶ֣ם קְדֹשִׁ֔ים כִּ֥י קָד֖וֹשׁ אָ֑נִי וְלֹ֤א תְטַמְּאוּ֙ אֶת־נַפְשֹׁ֣תֵיכֶ֔ם בְּכָל־הַשֶּׁ֖רֶץ הָרֹמֵ֥שׂ עַל־הָאָֽרֶץ׃
+TOK: 0:כִּ֣י 1:אֲנִ֣י 2:יְהוָה֮ 3:אֱלֹֽהֵיכֶם֒ 4:וְהִתְקַדִּשְׁתֶּם֙ 5:וִהְיִיתֶ֣ם 6:קְדֹשִׁ֔ים 7:כִּ֥י 8:קָד֖וֹשׁ 9:אָ֑נִי 10:וְלֹ֤א 11:תְטַמְּאוּ֙ 12:אֶת־ 13:נַפְשֹׁ֣תֵיכֶ֔ם 14:בְּכָל־ 15:הַשֶּׁ֖רֶץ 16:הָרֹמֵ֥שׂ 17:עַל־ 18:הָאָֽרֶץ׃
+EN: For I#0 am#0 the#0 LORD your God; consecrate yourselves#0, therefore, and be holy#0, because I#1 am#1 holy#1. You must not defile yourselves#1 by any creature that crawls along the#1 ground.
+g 0 = For
+g 1 = I#0
+g 2 = the#0 LORD
+g 3 = your God
+g 4 = consecrate yourselves, therefore
+g 5 = and be
+g 6 = holy#0
+g 7 = because
+g 8 = holy#1
+g 9 = I#1
+g 10 = not
+g 11 = You must + defile
+s 12 = Untranslated direct-object marker.
+g 13 = yourselves#1
+g 14 = by any
+g 15 = creature
+g 16 = that crawls
+g 17 = along
+g 18 = the#1 ground
+t am#0 = Supplied copula in the Hebrew identification clause.
+t am#1 = Supplied copula before the Hebrew adjective.
+
+@ 11:45
+HE: כִּ֣י׀ אֲנִ֣י יְהוָ֗ה הַֽמַּעֲלֶ֤ה אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְיֹ֥ת לָכֶ֖ם לֵאלֹהִ֑ים וִהְיִיתֶ֣ם קְדֹשִׁ֔ים כִּ֥י קָד֖וֹשׁ אָֽנִי׃
+TOK: 0:כִּ֣י׀ 1:אֲנִ֣י 2:יְהוָ֗ה 3:הַֽמַּעֲלֶ֤ה 4:אֶתְכֶם֙ 5:מֵאֶ֣רֶץ 6:מִצְרַ֔יִם 7:לִהְיֹ֥ת 8:לָכֶ֖ם 9:לֵאלֹהִ֑ים 10:וִהְיִיתֶ֣ם 11:קְדֹשִׁ֔ים 12:כִּ֥י 13:קָד֖וֹשׁ 14:אָֽנִי׃
+EN: For I#0 am#0 the#0 LORD, who brought you up out of#0 the#1 land of#1 Egypt so that I#1 would be#0 your God; therefore be#1 holy#0, because I#2 am#1 holy#1.
+g 0 = For
+g 1 = I#0
+g 2 = the#0 LORD
+g 3 = who brought + up out
+g 4 = you
+g 5 = of#0 the land
+g 6 = of#1 Egypt
+g 7 = so that I would be
+g 8 = your
+g 9 = God
+g 10 = therefore be
+g 11 = holy#0
+g 12 = because
+g 13 = holy#1
+g 14 = I#2
+t am#1 = Supplied copula before the Hebrew adjective.
+t am#0 = Supplied copula in the Hebrew identification clause.
+
+@ 11:46
+HE: זֹ֣את תּוֹרַ֤ת הַבְּהֵמָה֙ וְהָע֔וֹף וְכֹל֙ נֶ֣פֶשׁ הַֽחַיָּ֔ה הָרֹמֶ֖שֶׂת בַּמָּ֑יִם וּלְכָל־נֶ֖פֶשׁ הַשֹּׁרֶ֥צֶת עַל־הָאָֽרֶץ׃
+TOK: 0:זֹ֣את 1:תּוֹרַ֤ת 2:הַבְּהֵמָה֙ 3:וְהָע֔וֹף 4:וְכֹל֙ 5:נֶ֣פֶשׁ 6:הַֽחַיָּ֔ה 7:הָרֹמֶ֖שֶׂת 8:בַּמָּ֑יִם 9:וּלְכָל־ 10:נֶ֖פֶשׁ 11:הַשֹּׁרֶ֥צֶת 12:עַל־ 13:הָאָֽרֶץ׃
+EN: This is the#0 law regarding animals, birds, all#0 living creatures#0 that#0 move in the#1 water, and all#1 creatures#1 that#1 crawl along the#2 ground.
+g 0 = This
+g 1 = the#0 law
+g 2 = regarding animals
+g 3 = birds
+g 4 = all#0
+g 5 = creatures#0
+g 6 = living
+g 7 = that#0 move
+g 8 = in the water
+g 9 = and all
+g 10 = creatures#1
+g 11 = that#1 crawl
+g 12 = along
+g 13 = the#2 ground
+t is = Supplied copula in the Hebrew demonstrative clause.
+
+@ 11:47
+HE: לְהַבְדִּ֕יל בֵּ֥ין הַטָּמֵ֖א וּבֵ֣ין הַטָּהֹ֑ר וּבֵ֤ין הַֽחַיָּה֙ הַֽנֶּאֱכֶ֔לֶת וּבֵין֙ הַֽחַיָּ֔ה אֲשֶׁ֖ר לֹ֥א תֵאָכֵֽל׃
+TOK: 0:לְהַבְדִּ֕יל 1:בֵּ֥ין 2:הַטָּמֵ֖א 3:וּבֵ֣ין 4:הַטָּהֹ֑ר 5:וּבֵ֤ין 6:הַֽחַיָּה֙ 7:הַֽנֶּאֱכֶ֔לֶת 8:וּבֵין֙ 9:הַֽחַיָּ֔ה 10:אֲשֶׁ֖ר 11:לֹ֥א 12:תֵאָכֵֽל׃
+EN: You must distinguish between#0 the#0 unclean and#0 the#1 clean, between#1 animals that#0 may#0 be eaten and#1 those that#1 may#1 not.’”
+g 0 = You must distinguish
+g 1 = between#0
+g 2 = the#0 unclean
+g 3 = and#0
+g 4 = the#1 clean
+g 5 = between#1
+g 6 = animals
+g 7 = that#0 may be eaten
+g 8 = and#1
+g 9 = those
+g 10 = that#1
+g 11 = not
+g 12 = may#1 // BSB supplies only the modal here; the repeated “be eaten” is implicit.

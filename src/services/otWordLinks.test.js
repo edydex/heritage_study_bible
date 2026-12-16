@@ -10,6 +10,9 @@ const hebrewBook = name => read(`public/data/original-languages/hebrew/${name.to
 const bsbBook = name => read('public/data/translations/BSB.json').books.find(book => book.name === name)
 const compact = name => read(`public/data/original-languages/bsb-ot-word-links/${name.toLowerCase().replaceAll(' ', '-')}.json`)
 const links = name => expandCompactWordLinks(compact(name))
+// Every Old Testament chapter is reviewed now; the draft (publisher-table) form is
+// tested on a saved draft of Ezekiel 1-4.
+const draftEzekiel = () => read('scripts/original-languages/test-data/bsb-ot-ezekiel-1-4-draft.json')
 
 function chapter(name, number, data = links(name)) {
   const sourceBook = hebrewBook(name), primaryBook = bsbBook(name)
@@ -109,9 +112,15 @@ describe('compact Old Testament link files', () => {
     expect(expandCompactWordLinks(nt).verses['1:1'].groups[0]).toEqual(group)
   })
 
-  it('cover a folded word with the phrase that carries it (Ezekiel 4:3, a draft chapter)', () => {
-    // בֵּינְךָ … וּבֵין are one table row, "between yourself". Ezekiel stays a draft for a long time.
-    const { result, sourceBook } = chapter('Ezekiel', 4)
+  it('anchor the ranges of a shifted verse in the source verse it names', () => {
+    // UKRK Jonah 2:1 is the Hebrew display's 1:17.
+    const data = { verses: { '2:1': { sourceReference: { chapter: 1, verse: 17 }, sourceText: 'אב גד', targetText: 'x', groups: [{ source: [3, 5], target: [0, 1] }] } } }
+    expect(expandCompactWordLinks(data).verses['2:1'].groups[0].sourceAnchors).toEqual([{ chapter: 1, verse: 17, startOffset: 3, endOffset: 5, text: 'גד' }])
+  })
+
+  it('cover a folded word with the phrase that carries it (Ezekiel 4:3, the saved draft)', () => {
+    // In the publisher table בֵּינְךָ … וּבֵין are one row, "between yourself".
+    const { result, sourceBook } = chapter('Ezekiel', 4, expandCompactWordLinks(draftEzekiel()))
     const hebrew = sourceBook.chapters[3].verses[2].text
     const words = hebrew.split(' ')
     const between = result.secondary.get('4:3').filter(link => [words[8], words[9]].includes(phrase(hebrew, link)))
@@ -125,8 +134,7 @@ describe('loading Old Testament link files', () => {
   afterEach(() => vi.unstubAllGlobals())
 
   it('accepts the pinned Hebrew edition and rejects a different source', async () => {
-    // Ezekiel 2 stays a draft for a long time (the reviews start with the short books).
-    const data = compact('Ezekiel')
+    const data = draftEzekiel()
     vi.stubGlobal('fetch', vi.fn(async url => ({ ok: true, json: async () => (String(url).endsWith('ezekiel.json') ? data : { ...data, book: 'Daniel', provenance: { ...data.provenance, hebrewRevision: 'other' } }) })))
     const loaded = await loadHebrewWordLinks('Ezekiel')
     expect(loaded).toEqual(expandCompactWordLinks(data))
@@ -136,6 +144,15 @@ describe('loading Old Testament link files', () => {
     await expect(loadHebrewWordLinks('Daniel')).rejects.toThrow('Word mapping source does not match.')
     await expect(loadHebrewWordLinks('Ezekiel', 'KJV')).rejects.toThrow()
     await expect(loadHebrewWordLinks('John')).rejects.toThrow()
+  })
+
+  it('reports a translation book without a file as not installed', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false, status: 404 })))
+    await expect(loadHebrewWordLinks('Obadiah', 'SYNO-W')).rejects.toMatchObject({ notInstalled: true })
+    await expect(loadHebrewWordLinks('Obadiah', 'SYNO-W')).rejects.toMatchObject({ notInstalled: true })
+    expect(fetch).toHaveBeenCalledTimes(1)
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false, status: 500 })))
+    await expect(loadHebrewWordLinks('Obadiah', 'UKRK')).rejects.not.toHaveProperty('notInstalled')
   })
 
   it('serves the registered pilot chapter Jonah 1 as reviewed, every group explicit-assistant-verse-review', async () => {

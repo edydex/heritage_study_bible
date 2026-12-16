@@ -1,0 +1,160 @@
+# Old Testament BSB review: Jeremiah 47
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 47:1
+HE: אֲשֶׁ֨ר הָיָ֧ה דְבַר־יְהוָ֛ה אֶל־יִרְמְיָ֥הוּ הַנָּבִ֖יא אֶל־פְּלִשְׁתִּ֑ים בְּטֶ֛רֶם יַכֶּ֥ה פַרְעֹ֖ה אֶת־עַזָּֽה׃
+TOK: 0:אֲשֶׁ֨ר 1:הָיָ֧ה 2:דְבַר־ 3:יְהוָ֛ה 4:אֶל־ 5:יִרְמְיָ֥הוּ 6:הַנָּבִ֖יא 7:אֶל־ 8:פְּלִשְׁתִּ֑ים 9:בְּטֶ֛רֶם 10:יַכֶּ֥ה 11:פַרְעֹ֖ה 12:אֶת־ 13:עַזָּֽה׃
+EN: This is the#0 word of the#1 LORD that came to Jeremiah the#2 prophet about the#3 Philistines before Pharaoh struck down Gaza.
+g 0 = that
+g 1 = came
+g 2 = This + the#0 word
+g 3 = of the LORD
+g 4 = to
+g 5 = Jeremiah
+g 6 = the#2 prophet
+g 7 = about
+g 8 = the#3 Philistines
+g 9 = before
+g 10 = struck down
+g 11 = Pharaoh
+g 13 = Gaza
+s 12 = object marker without separate English wording
+t is = supplied copula introducing the prophecy
+
+@ 47:2
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה הִנֵּה־מַ֜יִם עֹלִ֤ים מִצָּפוֹן֙ וְהָיוּ֙ לְנַ֣חַל שׁוֹטֵ֔ף וְיִשְׁטְפוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֣שְׁבֵי בָ֑הּ וְזָֽעֲקוּ֙ הָֽאָדָ֔ם וְהֵילִ֕ל כֹּ֖ל יוֹשֵׁ֥ב הָאָֽרֶץ׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:הִנֵּה־ 4:מַ֜יִם 5:עֹלִ֤ים 6:מִצָּפוֹן֙ 7:וְהָיוּ֙ 8:לְנַ֣חַל 9:שׁוֹטֵ֔ף 10:וְיִשְׁטְפוּ֙ 11:אֶ֣רֶץ 12:וּמְלוֹאָ֔הּ 13:עִ֖יר 14:וְיֹ֣שְׁבֵי 15:בָ֑הּ 16:וְזָֽעֲקוּ֙ 17:הָֽאָדָ֔ם 18:וְהֵילִ֕ל 19:כֹּ֖ל 20:יוֹשֵׁ֥ב 21:הָאָֽרֶץ׃
+EN: This is what the#0 LORD says:  “See how the#1 waters are rising from the#2 north and#0 becoming an overflowing torrent. They will#0 overflow the#3 land#0 and#1 its fullness, the#4 cities and#2 their inhabitants. The people will#1 cry out, and#3 all who dwell in the#5 land#1 will#2 wail
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = See how
+g 4 = the#1 waters
+g 5 = are rising
+g 6 = from the north
+g 7 = and#0 becoming
+g 10 = They will overflow
+g 11 = the#3 land
+g 12 = and#1 its fullness
+g 13 = the#4 cities
+g 16 = will#1 cry out
+g 17 = The people
+g 18 = and#3 + will#2 wail
+g 19 = all
+g 20 = who dwell
+g 21 = in the land
+g 8 = an + torrent
+g 9 = overflowing
+g 14 = and#2 + inhabitants
+g 15 = their
+
+@ 47:3
+HE: מִקּ֗וֹל שַֽׁעֲטַת֙ פַּרְס֣וֹת אַבִּירָ֔יו מֵרַ֣עַשׁ לְרִכְבּ֔וֹ הֲמ֖וֹן גַּלְגִּלָּ֑יו לֹֽא־הִפְנ֤וּ אָבוֹת֙ אֶל־בָּנִ֔ים מֵֽרִפְי֖וֹן יָדָֽיִם׃
+TOK: 0:מִקּ֗וֹל 1:שַֽׁעֲטַת֙ 2:פַּרְס֣וֹת 3:אַבִּירָ֔יו 4:מֵרַ֣עַשׁ 5:לְרִכְבּ֔וֹ 6:הֲמ֖וֹן 7:גַּלְגִּלָּ֑יו 8:לֹֽא־ 9:הִפְנ֤וּ 10:אָבוֹת֙ 11:אֶל־ 12:בָּנִ֔ים 13:מֵֽרִפְי֖וֹן 14:יָדָֽיִם׃
+EN: at the#0 sound of#0 the#1 galloping hooves of#1 stallions, the#2 rumbling of#2 chariots, and the#3 clatter of#3 their#0 wheels. The fathers will#0 not turn back for their#1 sons; their#2 hands will#1 hang limp.
+g 0 = at the sound
+g 1 = of#0 the galloping
+g 2 = hooves
+g 3 = of#1 stallions
+g 4 = the#2 rumbling
+g 5 = of#2 chariots
+g 7 = of#3 their wheels
+g 8 = will#0 not
+g 9 = turn back
+g 10 = The fathers
+g 11 = for
+g 13 = will#1 hang limp
+g 6 = the#3 clatter
+g 12 = sons
+g 14 = hands
+t and = English coordinates the third sound
+t their#1 = English identifies the sons of the fathers
+t their#2 = English identifies the hands of the fathers
+
+@ 47:4
+HE: עַל־הַיּ֗וֹם הַבָּא֙ לִשְׁד֣וֹד אֶת־כָּל־פְּלִשְׁתִּ֔ים לְהַכְרִ֤ית לְצֹר֙ וּלְצִיד֔וֹן כֹּ֖ל שָׂרִ֣יד עֹזֵ֑ר כִּֽי־שֹׁדֵ֤ד יְהוָה֙ אֶת־פְּלִשְׁתִּ֔ים שְׁאֵרִ֖ית אִ֥י כַפְתּֽוֹר׃
+TOK: 0:עַל־ 1:הַיּ֗וֹם 2:הַבָּא֙ 3:לִשְׁד֣וֹד 4:אֶת־ 5:כָּל־ 6:פְּלִשְׁתִּ֔ים 7:לְהַכְרִ֤ית 8:לְצֹר֙ 9:וּלְצִיד֔וֹן 10:כֹּ֖ל 11:שָׂרִ֣יד 12:עֹזֵ֑ר 13:כִּֽי־ 14:שֹׁדֵ֤ד 15:יְהוָה֙ 16:אֶת־ 17:פְּלִשְׁתִּ֔ים 18:שְׁאֵרִ֖ית 19:אִ֥י 20:כַפְתּֽוֹר׃
+EN: For the#0 day has come to#0 destroy#0 all the#1 Philistines#0, to#1 cut off from#0 Tyre and Sidon every remaining ally. Indeed, the#2 LORD is about to#2 destroy#1 the#3 Philistines#1, the#4 remnant from#1 the#5 coasts of Caphtor.
+g 0 = For
+g 1 = the#0 day
+g 2 = has come
+g 3 = to#0 destroy
+g 5 = all
+g 6 = the#1 Philistines
+g 7 = to#1 cut off
+g 8 = from#0 Tyre
+g 9 = and Sidon
+g 10 = every
+g 11 = remaining
+g 12 = ally
+g 13 = Indeed
+g 14 = is about to destroy
+g 15 = the#2 LORD
+g 17 = the#3 Philistines
+g 18 = the#4 remnant
+g 19 = from#1 the coasts
+g 20 = of Caphtor
+s 4 16 = object markers without separate English wording
+
+@ 47:5
+HE: בָּ֤אָה קָרְחָה֙ אֶל־עַזָּ֔ה נִדְמְתָ֥ה אַשְׁקְל֖וֹן שְׁאֵרִ֣ית עִמְקָ֑ם עַד־מָתַ֖י תִּתְגּוֹדָֽדִי׃
+TOK: 0:בָּ֤אָה 1:קָרְחָה֙ 2:אֶל־ 3:עַזָּ֔ה 4:נִדְמְתָ֥ה 5:אַשְׁקְל֖וֹן 6:שְׁאֵרִ֣ית 7:עִמְקָ֑ם 8:עַד־ 9:מָתַ֖י 10:תִּתְגּוֹדָֽדִי׃
+EN: The people of#0 Gaza will#0 shave their#0 heads in mourning; Ashkelon will#1 be silenced. O remnant of#1 their#1 valley, how long will#2 you gash yourself?
+g 4 = will#1 be silenced
+g 5 = Ashkelon
+g 6 = O remnant
+g 7 = of#1 their valley
+g 10 = will#2 you gash yourself
+g 0 = will#0
+g 1 = shave their heads
+g 2 = of#0
+g 3 = Gaza
+g 8 9 = how long
+t The people = BSB supplies the human subjects of the action
+t in mourning = BSB makes the purpose of the baldness explicit
+
+@ 47:6
+HE: ה֗וֹי חֶ֚רֶב לַֽיהוָ֔ה עַד־אָ֖נָה לֹ֣א תִשְׁקֹ֑טִי הֵאָֽסְפִי֙ אַל־תַּעְרֵ֔ךְ הֵרָגְעִ֖י וָדֹֽמִּי׃
+TOK: 0:ה֗וֹי 1:חֶ֚רֶב 2:לַֽיהוָ֔ה 3:עַד־ 4:אָ֖נָה 5:לֹ֣א 6:תִשְׁקֹ֑טִי 7:הֵאָֽסְפִי֙ 8:אַל־ 9:תַּעְרֵ֔ךְ 10:הֵרָגְעִ֖י 11:וָדֹֽמִּי׃
+EN: ‘Alas, O sword of the LORD, how long until you rest? Return to your sheath; cease and be still!’
+g 0 = Alas
+g 1 = O sword
+g 2 = of the LORD
+g 7 = Return
+g 8 = to
+g 9 = your sheath
+g 10 = cease
+g 11 = and be still
+g 3 4 = how long
+g 5 = until
+g 6 = you rest
+
+@ 47:7
+HE: אֵ֣יךְ תִּשְׁקֹ֔טִי וַֽיהוָ֖ה צִוָּה־לָ֑הּ אֶֽל־אַשְׁקְל֛וֹן וְאֶל־ח֥וֹף הַיָּ֖ם שָׁ֥ם יְעָדָֽהּ׃
+TOK: 0:אֵ֣יךְ 1:תִּשְׁקֹ֔טִי 2:וַֽיהוָ֖ה 3:צִוָּה־ 4:לָ֑הּ 5:אֶֽל־ 6:אַשְׁקְל֛וֹן 7:וְאֶל־ 8:ח֥וֹף 9:הַיָּ֖ם 10:שָׁ֥ם 11:יְעָדָֽהּ׃
+EN: How can it#0 rest when the#0 LORD has#0 commanded it#1? He has#1 appointed it#2 against Ashkelon and the#1 shore of its coastland.”
+g 0 = How
+g 2 = when the LORD
+g 3 = has#0 commanded
+g 4 = it#1
+g 5 = against
+g 6 = Ashkelon
+g 7 = and
+g 8 = the#1 shore
+g 9 = of its coastland
+g 11 = He has appointed it
+s 1 = jer-47-7: the BSB prints the third-person Greek reading
+s 10 = local destination implicit after naming Ashkelon and its coast
+t can it rest = jer-47-7: the BSB prints the third-person Greek reading

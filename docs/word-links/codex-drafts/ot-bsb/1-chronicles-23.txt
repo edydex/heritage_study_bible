@@ -1,0 +1,509 @@
+# Old Testament BSB review: 1 Chronicles 23
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 23:1
+HE: וְדָוִ֥יד זָקֵ֖ן וְשָׂבַ֣ע יָמִ֑ים וַיַּמְלֵ֛ךְ אֶת־שְׁלֹמֹ֥ה בְנ֖וֹ עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וְדָוִ֥יד 1:זָקֵ֖ן 2:וְשָׂבַ֣ע 3:יָמִ֑ים 4:וַיַּמְלֵ֛ךְ 5:אֶת־ 6:שְׁלֹמֹ֥ה 7:בְנ֖וֹ 8:עַל־ 9:יִשְׂרָאֵֽל׃
+EN: When David was old and full of years, he installed his son Solomon as king over Israel.
+g 0 = When David
+g 1 = was old
+g 2 = and full of
+g 3 = years
+g 6 = Solomon
+g 8 = over
+g 9 = Israel
+g 4 = he installed + as king
+g 7 = his son
+s 5 = Direct-object marker without separate English wording.
+
+@ 23:2
+HE: וַיֶּאֱסֹף֙ אֶת־כָּל־שָׂרֵ֣י יִשְׂרָאֵ֔ל וְהַכֹּהֲנִ֖ים וְהַלְוִיִּֽם׃
+TOK: 0:וַיֶּאֱסֹף֙ 1:אֶת־ 2:כָּל־ 3:שָׂרֵ֣י 4:יִשְׂרָאֵ֔ל 5:וְהַכֹּהֲנִ֖ים 6:וְהַלְוִיִּֽם׃
+EN: Then he gathered all the#0 leaders of Israel, as#0 well as#1 the#1 priests and Levites.
+g 0 = Then he gathered
+g 2 = all
+g 3 = the#0 leaders
+g 4 = of Israel
+g 5 = as#0 well as the priests
+g 6 = and Levites
+s 1 = Direct-object marker without separate English wording.
+
+@ 23:3
+HE: וַיִּסָּֽפְרוּ֙ הַלְוִיִּ֔ם מִבֶּ֛ן שְׁלֹשִׁ֥ים שָׁנָ֖ה וָמָ֑עְלָה וַיְהִ֨י מִסְפָּרָ֤ם לְגֻלְגְּלֹתָם֙ לִגְבָרִ֔ים שְׁלֹשִׁ֥ים וּשְׁמוֹנָ֖ה אָֽלֶף׃
+TOK: 0:וַיִּסָּֽפְרוּ֙ 1:הַלְוִיִּ֔ם 2:מִבֶּ֛ן 3:שְׁלֹשִׁ֥ים 4:שָׁנָ֖ה 5:וָמָ֑עְלָה 6:וַיְהִ֨י 7:מִסְפָּרָ֤ם 8:לְגֻלְגְּלֹתָם֙ 9:לִגְבָרִ֔ים 10:שְׁלֹשִׁ֥ים 11:וּשְׁמוֹנָ֖ה 12:אָֽלֶף׃
+EN: The Levites thirty years of#0 age or older were counted, and the total number of#1 men was 38,000.
+g 0 = were counted
+g 1 = The Levites
+g 5 = or older
+g 6 = and + was
+g 7 = the total number
+g 9 = of#1 men
+g 2 = of#0 age
+g 3 = thirty
+g 4 = years
+g 10 11 12 = 38,000
+s 8 = The BSB gives the count of the men without independently expressing the head-by-head wording.
+
+@ 23:4
+HE: מֵאֵ֗לֶּה לְנַצֵּ֙חַ֙ עַל־מְלֶ֣אכֶת בֵּית־יְהוָ֔ה עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה אָ֑לֶף וְשֹׁטְרִ֥ים וְשֹׁפְטִ֖ים שֵׁ֥שֶׁת אֲלָפִֽים׃
+TOK: 0:מֵאֵ֗לֶּה 1:לְנַצֵּ֙חַ֙ 2:עַל־ 3:מְלֶ֣אכֶת 4:בֵּית־ 5:יְהוָ֔ה 6:עֶשְׂרִ֥ים 7:וְאַרְבָּעָ֖ה 8:אָ֑לֶף 9:וְשֹׁטְרִ֥ים 10:וְשֹׁפְטִ֖ים 11:שֵׁ֥שֶׁת 12:אֲלָפִֽים׃
+EN: “Of these,” said David, “24,000#0 are#0 to#0 oversee the#0 work of#0 the#1 house of#1 the#2 LORD, 6,000#1 are#1 to#1 be officers and judges,
+g 3 = the#0 work
+g 4 = of#0 the house
+g 5 = of#1 the LORD
+g 10 = and judges
+g 11 12 = 6,000
+g 0 = Of these
+g 1 2 = are#0 to oversee
+g 6 7 8 = 24,000
+g 9 = officers
+t said David = The BSB adds a speech attribution, as its footnote states.
+t are#1 to be = English supplies the finite construction for the officers and judges.
+
+@ 23:5
+HE: וְאַרְבַּ֥עַת אֲלָפִ֖ים שֹׁעֲרִ֑ים וְאַרְבַּ֤עַת אֲלָפִים֙ מְהַֽלְלִ֣ים לַיהוָ֔ה בַּכֵּלִ֕ים אֲשֶׁ֥ר עָשִׂ֖יתִי לְהַלֵּֽל׃
+TOK: 0:וְאַרְבַּ֥עַת 1:אֲלָפִ֖ים 2:שֹׁעֲרִ֑ים 3:וְאַרְבַּ֤עַת 4:אֲלָפִים֙ 5:מְהַֽלְלִ֣ים 6:לַיהוָ֔ה 7:בַּכֵּלִ֕ים 8:אֲשֶׁ֥ר 9:עָשִׂ֖יתִי 10:לְהַלֵּֽל׃
+EN: 4#0,000#0 are#0 to#0 be gatekeepers, and 4#1,000#1 are#1 to#1 praise#0 the#0 LORD with the#1 instruments I have made for giving praise#1.”
+g 0 1 = 4#0,000
+g 3 4 = and 4,000
+g 5 = are#1 to praise
+g 6 = the#0 LORD
+g 7 = with the instruments
+g 9 = I have made
+g 10 = for giving praise
+g 2 = gatekeepers
+s 8 = English drops the relative particle before I have made.
+t are#0 to be = English supplies a finite construction for the group of gatekeepers.
+
+@ 23:6
+HE: וַיֶּֽחָלְקֵ֥ם דָּוִ֖יד מַחְלְק֑וֹת לִבְנֵ֣י לֵוִ֔י לְגֵרְשׁ֖וֹן קְהָ֥ת וּמְרָרִֽי׃
+TOK: 0:וַיֶּֽחָלְקֵ֥ם 1:דָּוִ֖יד 2:מַחְלְק֑וֹת 3:לִבְנֵ֣י 4:לֵוִ֔י 5:לְגֵרְשׁ֖וֹן 6:קְהָ֥ת 7:וּמְרָרִֽי׃
+EN: Then David divided the#0 Levites into divisions according to the#1 sons of Levi:  Gershom, Kohath, and Merari.
+g 0 = Then + divided
+g 1 = David
+g 2 = into divisions
+g 3 = according to the sons
+g 4 = of Levi
+g 6 = Kohath
+g 7 = and Merari
+g 5 = Gershom // The BSB uses Gershom for the same Levite called Gershon in the installed Hebrew here.
+t the#0 Levites = English identifies the object expressed only by the suffix on divided.
+
+@ 23:7
+HE: לַגֵּרְשֻׁנִּ֖י לַעְדָּ֥ן וְשִׁמְעִֽי׃
+TOK: 0:לַגֵּרְשֻׁנִּ֖י 1:לַעְדָּ֥ן 2:וְשִׁמְעִֽי׃
+EN: The Gershonites: Ladan and Shimei.
+g 0 = The Gershonites
+g 1 = Ladan
+g 2 = and Shimei
+
+@ 23:8
+HE: בְּנֵ֣י לַעְדָּ֗ן הָרֹ֧אשׁ יְחִיאֵ֛ל וְזֵתָ֥ם וְיוֹאֵ֖ל שְׁלֹשָֽׁה׃
+TOK: 0:בְּנֵ֣י 1:לַעְדָּ֗ן 2:הָרֹ֧אשׁ 3:יְחִיאֵ֛ל 4:וְזֵתָ֥ם 5:וְיוֹאֵ֖ל 6:שְׁלֹשָֽׁה׃
+EN: The sons of Ladan: Jehiel the first, Zetham, and Joel—three in all.
+g 0 = The sons
+g 1 = of Ladan
+g 2 = the first
+g 3 = Jehiel
+g 4 = Zetham
+g 5 = and Joel
+g 6 = three
+t in all = English marks the closure of the list.
+
+@ 23:9
+HE: בְּנֵ֣י שִׁמְעִ֗י שלמות וַחֲזִיאֵ֛ל וְהָרָ֖ן שְׁלֹשָׁ֑ה אֵ֛לֶּה רָאשֵׁ֥י הָאָב֖וֹת לְלַעְדָּֽן׃
+TOK: 0:בְּנֵ֣י 1:שִׁמְעִ֗י 2:שלמות 3:וַחֲזִיאֵ֛ל 4:וְהָרָ֖ן 5:שְׁלֹשָׁ֑ה 6:אֵ֛לֶּה 7:רָאשֵׁ֥י 8:הָאָב֖וֹת 9:לְלַעְדָּֽן׃
+EN: The sons of#0 Shimei: Shelomoth, Haziel, and Haran—three in all. These were the#0 heads of#1 the#1 families of#2 Ladan.
+g 0 = The sons
+g 1 = of#0 Shimei
+g 3 = Haziel
+g 4 = and Haran
+g 5 = three
+g 6 = These
+g 7 = the#0 heads
+g 8 = of#1 the families
+g 9 = of#2 Ladan
+g 2 = Shelomoth // The BSB follows written שלמות; qere שְׁלוֹמִית gives Shelomith.
+t in all = English marks the closure of the list.
+t were = English supplies a finite copula for the description of the family heads.
+
+@ 23:10
+HE: וּבְנֵ֣י שִׁמְעִ֔י יַ֣חַת זִינָ֔א וִיע֖וּשׁ וּבְרִיעָ֑ה אֵ֥לֶּה בְנֵי־שִׁמְעִ֖י אַרְבָּעָֽה׃
+TOK: 0:וּבְנֵ֣י 1:שִׁמְעִ֔י 2:יַ֣חַת 3:זִינָ֔א 4:וִיע֖וּשׁ 5:וּבְרִיעָ֑ה 6:אֵ֥לֶּה 7:בְנֵי־ 8:שִׁמְעִ֖י 9:אַרְבָּעָֽה׃
+EN: And the#0 sons#0 of#0 Shimei#0: Jahath, Zina, Jeush, and Beriah. These were the#1 sons#1 of#1 Shimei#1—four in all.
+g 0 = And the sons
+g 1 = of#0 Shimei
+g 2 = Jahath
+g 3 = Zina
+g 4 = Jeush
+g 5 = and Beriah
+g 6 = These
+g 7 = the#1 sons
+g 8 = of#1 Shimei
+g 9 = four
+t were = English supplies a finite copula for the repetition of the sons' identity.
+t in all = English marks the closure of the list.
+
+@ 23:11
+HE: וַֽיְהִי־יַ֣חַת הָרֹ֔אשׁ וְזִיזָ֖ה הַשֵּׁנִ֑י וִיע֤וּשׁ וּבְרִיעָה֙ לֹֽא־הִרְבּ֣וּ בָנִ֔ים וַיִּֽהְיוּ֙ לְבֵ֣ית אָ֔ב לִפְקֻדָּ֖ה אֶחָֽת׃
+TOK: 0:וַֽיְהִי־ 1:יַ֣חַת 2:הָרֹ֔אשׁ 3:וְזִיזָ֖ה 4:הַשֵּׁנִ֑י 5:וִיע֤וּשׁ 6:וּבְרִיעָה֙ 7:לֹֽא־ 8:הִרְבּ֣וּ 9:בָנִ֔ים 10:וַיִּֽהְיוּ֙ 11:לְבֵ֣ית 12:אָ֔ב 13:לִפְקֻדָּ֖ה 14:אֶחָֽת׃
+EN: Jahath was#0 the#0 first and#0 Zizah was#1 the#1 second; but Jeush and#1 Beriah did not have many sons, so they were counted as one family and#2 received a single assignment.
+g 0 = was#0
+g 1 = Jahath
+g 2 = the#0 first
+g 3 = and#0 Zizah
+g 4 = the#1 second
+g 5 = but Jeush
+g 6 = and#1 Beriah
+g 9 = sons
+g 10 = so they were counted as
+g 13 = assignment
+g 7 8 = did not have many
+g 11 12 = family
+g 14 = one + a single
+t and#2 received = English expands the assignment clause with a second finite verb.
+t was#1 = English supplies a copula for the second item in the ranking.
+
+@ 23:12
+HE: בְּנֵ֣י קְהָ֗ת עַמְרָ֥ם יִצְהָ֛ר חֶבְר֥וֹן וְעֻזִּיאֵ֖ל אַרְבָּעָֽה׃
+TOK: 0:בְּנֵ֣י 1:קְהָ֗ת 2:עַמְרָ֥ם 3:יִצְהָ֛ר 4:חֶבְר֥וֹן 5:וְעֻזִּיאֵ֖ל 6:אַרְבָּעָֽה׃
+EN: The sons of Kohath: Amram, Izhar, Hebron, and Uzziel—four in all.
+g 0 = The sons
+g 1 = of Kohath
+g 2 = Amram
+g 3 = Izhar
+g 4 = Hebron
+g 5 = and Uzziel
+g 6 = four
+t in all = English marks the closure of the list.
+
+@ 23:13
+HE: בְּנֵ֥י עַמְרָ֖ם אַהֲרֹ֣ן וּמֹשֶׁ֑ה וַיִּבָּדֵ֣ל אַהֲרֹ֡ן לְֽהַקְדִּישׁוֹ֩ קֹ֨דֶשׁ קָֽדָשִׁ֤ים הֽוּא־וּבָנָיו֙ עַד־עוֹלָ֔ם לְהַקְטִיר֩ לִפְנֵ֨י יְהוָ֧ה לְשָׁרְת֛וֹ וּלְבָרֵ֥ךְ בִּשְׁמ֖וֹ עַד־עוֹלָֽם׃
+TOK: 0:בְּנֵ֥י 1:עַמְרָ֖ם 2:אַהֲרֹ֣ן 3:וּמֹשֶׁ֑ה 4:וַיִּבָּדֵ֣ל 5:אַהֲרֹ֡ן 6:לְֽהַקְדִּישׁוֹ֩ 7:קֹ֨דֶשׁ 8:קָֽדָשִׁ֤ים 9:הֽוּא־ 10:וּבָנָיו֙ 11:עַד־ 12:עוֹלָ֔ם 13:לְהַקְטִיר֩ 14:לִפְנֵ֨י 15:יְהוָ֧ה 16:לְשָׁרְת֛וֹ 17:וּלְבָרֵ֥ךְ 18:בִּשְׁמ֖וֹ 19:עַד־ 20:עוֹלָֽם׃
+EN: The sons of Amram: Aaron#0 and#0 Moses. Aaron#1 and#1 his descendants were set apart forever#0 to#0 consecrate the#0 most holy things, to#1 burn incense before#0 the#1 LORD, to#2 minister before#1 Him, and#2 to#3 pronounce blessings in His name forever#1.
+g 0 = The sons
+g 1 = of Amram
+g 2 = Aaron#0
+g 3 = and#0 Moses
+g 4 = were set apart
+g 5 = Aaron#1
+g 6 = to#0 consecrate
+g 7 8 = the#0 most holy things
+g 10 = and#1 his descendants
+g 13 = to#1 burn incense
+g 14 = before#0
+g 15 = the#1 LORD
+g 16 = to#2 minister before Him
+g 17 = and#2 to pronounce blessings
+g 18 = in His name
+g 11 12 = forever#0
+g 19 20 = forever#1
+s 9 = The BSB states Aaron by name and drops the following resumptive pronoun.
+
+@ 23:14
+HE: וּמֹשֶׁ֖ה אִ֣ישׁ הָאֱלֹהִ֑ים בָּנָ֕יו יִקָּרְא֖וּ עַל־שֵׁ֥בֶט הַלֵּוִֽי׃
+TOK: 0:וּמֹשֶׁ֖ה 1:אִ֣ישׁ 2:הָאֱלֹהִ֑ים 3:בָּנָ֕יו 4:יִקָּרְא֖וּ 5:עַל־ 6:שֵׁ֥בֶט 7:הַלֵּוִֽי׃
+EN: As for Moses the#0 man of#0 God, his sons were named among the#1 tribe of#1 Levi.
+g 0 = As for Moses
+g 1 = the#0 man
+g 2 = of#0 God
+g 3 = his sons
+g 4 = were named
+g 5 = among
+g 6 = the#1 tribe
+g 7 = of#1 Levi
+
+@ 23:15
+HE: בְּנֵ֣י מֹשֶׁ֔ה גֵּרְשֹׁ֖ם וֶאֱלִיעֶֽזֶר׃
+TOK: 0:בְּנֵ֣י 1:מֹשֶׁ֔ה 2:גֵּרְשֹׁ֖ם 3:וֶאֱלִיעֶֽזֶר׃
+EN: The sons of Moses: Gershom and Eliezer.
+g 0 = The sons
+g 1 = of Moses
+g 2 = Gershom
+g 3 = and Eliezer
+
+@ 23:16
+HE: בְּנֵ֥י גֵרְשׁ֖וֹם שְׁבוּאֵ֥ל הָרֹֽאשׁ׃
+TOK: 0:בְּנֵ֥י 1:גֵרְשׁ֖וֹם 2:שְׁבוּאֵ֥ל 3:הָרֹֽאשׁ׃
+EN: The descendants of Gershom: Shebuel was the first.
+g 0 = The descendants
+g 1 = of Gershom
+g 2 = Shebuel
+g 3 = the first
+t was = A finite copula is supplied for the ranking in English.
+
+@ 23:17
+HE: וַיִּֽהְי֥וּ בְנֵי־אֱלִיעֶ֖זֶר רְחַבְיָ֣ה הָרֹ֑אשׁ וְלֹא־הָיָ֤ה לֶאֱלִיעֶ֙זֶר֙ בָּנִ֣ים אֲחֵרִ֔ים וּבְנֵ֥י רְחַבְיָ֖ה רָב֥וּ לְמָֽעְלָה׃
+TOK: 0:וַיִּֽהְי֥וּ 1:בְנֵי־ 2:אֱלִיעֶ֖זֶר 3:רְחַבְיָ֣ה 4:הָרֹ֑אשׁ 5:וְלֹא־ 6:הָיָ֤ה 7:לֶאֱלִיעֶ֙זֶר֙ 8:בָּנִ֣ים 9:אֲחֵרִ֔ים 10:וּבְנֵ֥י 11:רְחַבְיָ֖ה 12:רָב֥וּ 13:לְמָֽעְלָה׃
+EN: The descendants of#0 Eliezer#0: Rehabiah#0 was the#0 first. Eliezer#1 did not have any other sons#0, but the#1 sons#1 of#1 Rehabiah#1 were very numerous.
+g 0 = was
+g 1 = The descendants
+g 2 = of#0 Eliezer
+g 3 = Rehabiah#0
+g 4 = the#0 first
+g 5 = did not
+g 6 = have
+g 7 = Eliezer#1
+g 8 = sons#0
+g 9 = any other
+g 10 = but the sons
+g 11 = of#1 Rehabiah
+g 12 = were + numerous
+g 13 = very
+
+@ 23:18
+HE: בְּנֵ֥י יִצְהָ֖ר שְׁלֹמִ֥ית הָרֹֽאשׁ׃
+TOK: 0:בְּנֵ֥י 1:יִצְהָ֖ר 2:שְׁלֹמִ֥ית 3:הָרֹֽאשׁ׃
+EN: The sons of Izhar: Shelomith was the first.
+g 0 = The sons
+g 1 = of Izhar
+g 2 = Shelomith
+g 3 = the first
+t was = A finite copula is supplied for the ranking in English.
+
+@ 23:19
+HE: בְּנֵ֖י חֶבְר֑וֹן יְרִיָּ֤הוּ הָרֹאשׁ֙ אֲמַרְיָ֣ה הַשֵּׁנִ֔י יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י וִֽיקַמְעָ֖ם הָרְבִיעִֽי׃
+TOK: 0:בְּנֵ֖י 1:חֶבְר֑וֹן 2:יְרִיָּ֤הוּ 3:הָרֹאשׁ֙ 4:אֲמַרְיָ֣ה 5:הַשֵּׁנִ֔י 6:יַחֲזִיאֵל֙ 7:הַשְּׁלִישִׁ֔י 8:וִֽיקַמְעָ֖ם 9:הָרְבִיעִֽי׃
+EN: The sons of Hebron: Jeriah was the#0 first, Amariah the#1 second, Jahaziel the#2 third, and Jekameam the#3 fourth.
+g 0 = The sons
+g 1 = of Hebron
+g 2 = Jeriah
+g 3 = the#0 first
+g 4 = Amariah
+g 5 = the#1 second
+g 6 = Jahaziel
+g 7 = the#2 third
+g 8 = and Jekameam
+g 9 = the#3 fourth
+t was = A finite copula is supplied for the ranking in English.
+
+@ 23:20
+HE: בְּנֵ֖י עֻזִּיאֵ֑ל מִיכָ֣ה הָרֹ֔אשׁ וְיִשִּׁיָּ֖ה הַשֵּׁנִֽי׃
+TOK: 0:בְּנֵ֖י 1:עֻזִּיאֵ֑ל 2:מִיכָ֣ה 3:הָרֹ֔אשׁ 4:וְיִשִּׁיָּ֖ה 5:הַשֵּׁנִֽי׃
+EN: The sons of Uzziel: Micah was the#0 first and Isshiah the#1 second.
+g 0 = The sons
+g 1 = of Uzziel
+g 2 = Micah
+g 3 = the#0 first
+g 4 = and Isshiah
+g 5 = the#1 second
+t was = A finite copula is supplied for the ranking in English.
+
+@ 23:21
+HE: בְּנֵ֤י מְרָרִי֙ מַחְלִ֣י וּמוּשִׁ֔י בְּנֵ֥י מַחְלִ֖י אֶלְעָזָ֥ר וְקִֽישׁ׃
+TOK: 0:בְּנֵ֤י 1:מְרָרִי֙ 2:מַחְלִ֣י 3:וּמוּשִׁ֔י 4:בְּנֵ֥י 5:מַחְלִ֖י 6:אֶלְעָזָ֥ר 7:וְקִֽישׁ׃
+EN: The sons of Merari: Mahli and Mushi.
+g 0 = The sons
+g 1 = of Merari
+g 2 = Mahli
+g 3 = and Mushi
+s 4 5 6 7 = The genealogy of Mahli's two sons is printed at the start of BSB v. 22.
+
+@ 23:22
+HE: וַיָּ֙מָת֙ אֶלְעָזָ֔ר וְלֹא־הָ֥יוּ ל֛וֹ בָּנִ֖ים כִּ֣י אִם־בָּנ֑וֹת וַיִּשָּׂא֥וּם בְּנֵי־קִ֖ישׁ אֲחֵיהֶֽם׃
+TOK: 0:וַיָּ֙מָת֙ 1:אֶלְעָזָ֔ר 2:וְלֹא־ 3:הָ֥יוּ 4:ל֛וֹ 5:בָּנִ֖ים 6:כִּ֣י 7:אִם־ 8:בָּנ֑וֹת 9:וַיִּשָּׂא֥וּם 10:בְּנֵי־ 11:קִ֖ישׁ 12:אֲחֵיהֶֽם׃
+EN: The sons#0 of#0 Mahli: Eleazar#0 and Kish#0. Eleazar#1 died without having any sons#1; he had only daughters. Their cousins, the sons#2 of#1 Kish#1, married them.
+g 0 = died
+g 5 = sons#1
+g 8 = daughters
+g 9 = married them
+g 10 = the sons
+g 11 = of#1 Kish
+g 12 = Their cousins
+g 1 = Eleazar#1
+g 2 3 4 = without having
+g 6 7 = only
+t The sons of Mahli: Eleazar and Kish = The Hebrew puts this line of genealogy at the end of v. 21.
+t any = English states the indefinite quantity under the negation.
+t he had = English expands the exceptive phrase into a separate clause.
+
+@ 23:23
+HE: בְּנֵ֣י מוּשִׁ֗י מַחְלִ֥י וְעֵ֛דֶר וִירֵמ֖וֹת שְׁלֹשָֽׁה׃
+TOK: 0:בְּנֵ֣י 1:מוּשִׁ֗י 2:מַחְלִ֥י 3:וְעֵ֛דֶר 4:וִירֵמ֖וֹת 5:שְׁלֹשָֽׁה׃
+EN: The sons of Mushi: Mahli, Eder, and Jeremoth—three in all.
+g 0 = The sons
+g 1 = of Mushi
+g 2 = Mahli
+g 3 = Eder
+g 4 = and Jeremoth
+g 5 = three
+t in all = English marks the closure of the list.
+
+@ 23:24
+HE: אֵ֣לֶּה בְנֵֽי־לֵוִי֩ לְבֵ֨ית אֲבֹתֵיהֶ֜ם רָאשֵׁ֧י הָאָב֣וֹת לִפְקוּדֵיהֶ֗ם בְּמִסְפַּ֤ר שֵׁמוֹת֙ לְגֻלְגְּלֹתָ֔ם עֹשֵׂה֙ הַמְּלָאכָ֔ה לַעֲבֹדַ֖ת בֵּ֣ית יְהוָ֑ה מִבֶּ֛ן עֶשְׂרִ֥ים שָׁנָ֖ה וָמָֽעְלָה׃
+TOK: 0:אֵ֣לֶּה 1:בְנֵֽי־ 2:לֵוִי֩ 3:לְבֵ֨ית 4:אֲבֹתֵיהֶ֜ם 5:רָאשֵׁ֧י 6:הָאָב֣וֹת 7:לִפְקוּדֵיהֶ֗ם 8:בְּמִסְפַּ֤ר 9:שֵׁמוֹת֙ 10:לְגֻלְגְּלֹתָ֔ם 11:עֹשֵׂה֙ 12:הַמְּלָאכָ֔ה 13:לַעֲבֹדַ֖ת 14:בֵּ֣ית 15:יְהוָ֑ה 16:מִבֶּ֛ן 17:עֶשְׂרִ֥ים 18:שָׁנָ֖ה 19:וָמָֽעְלָה׃
+EN: These were the#0 descendants of#0 Levi by#0 their families#0—the#1 heads of#1 families#1, registered individually by#1 name—those twenty years of#2 age or older who worked in the#2 service of#3 the#3 house of#4 the#4 LORD.
+g 0 = These
+g 1 = the#0 descendants
+g 2 = of#0 Levi
+g 5 = the#1 heads
+g 6 = of#1 families
+g 7 = registered
+g 10 = individually
+g 13 = in the service
+g 14 = of#3 the house
+g 15 = of#4 the LORD
+g 19 = or older
+g 3 4 = by#0 their families
+g 8 9 = by#1 name
+g 11 12 = who worked
+g 16 = of#2 age
+g 17 = twenty
+g 18 = years
+t those = English explicitly refers back to the people counted.
+t were = A finite copula is supplied for the identification in English.
+
+@ 23:25
+HE: כִּ֚י אָמַ֣ר דָּוִ֔יד הֵנִ֛יחַ יְהוָ֥ה אֱלֹהֵֽי־יִשְׂרָאֵ֖ל לְעַמּ֑וֹ וַיִּשְׁכֹּ֥ן בִּירוּשָׁלִַ֖ם עַד־לְעוֹלָֽם׃
+TOK: 0:כִּ֚י 1:אָמַ֣ר 2:דָּוִ֔יד 3:הֵנִ֛יחַ 4:יְהוָ֥ה 5:אֱלֹהֵֽי־ 6:יִשְׂרָאֵ֖ל 7:לְעַמּ֑וֹ 8:וַיִּשְׁכֹּ֥ן 9:בִּירוּשָׁלִַ֖ם 10:עַד־ 11:לְעוֹלָֽם׃
+EN: For David had said, “The LORD, the God of Israel, has#0 given rest to#0 His people and has#1 come to#1 dwell in Jerusalem forever.
+g 0 = For
+g 1 = had said
+g 2 = David
+g 3 = has#0 given rest
+g 4 = The LORD
+g 5 = the God
+g 6 = of Israel
+g 7 = to#0 His people
+g 8 = and has come to dwell
+g 9 = in Jerusalem
+g 10 11 = forever
+
+@ 23:26
+HE: וְגַ֖ם לַלְוִיִּ֑ם אֵין־לָשֵׂ֧את אֶת־הַמִּשְׁכָּ֛ן וְאֶת־כָּל־כֵּלָ֖יו לַעֲבֹדָתֽוֹ׃
+TOK: 0:וְגַ֖ם 1:לַלְוִיִּ֑ם 2:אֵין־ 3:לָשֵׂ֧את 4:אֶת־ 5:הַמִּשְׁכָּ֛ן 6:וְאֶת־ 7:כָּל־ 8:כֵּלָ֖יו 9:לַעֲבֹדָתֽוֹ׃
+EN: So now the#0 Levites no longer need to carry the#1 tabernacle or any of the#2 articles for its service.”
+g 0 = So now
+g 1 = the#0 Levites
+g 5 = the#1 tabernacle
+g 8 = of the articles
+g 9 = for its service
+g 2 = no + need
+g 3 = to carry
+g 6 = or
+g 7 = any
+s 4 = Direct-object marker without separate English wording.
+t longer = English spells out the temporal contrast after David's statement.
+
+@ 23:27
+HE: כִּ֣י בְדִבְרֵ֤י דָוִיד֙ הָאַ֣חֲרֹנִ֔ים הֵ֖מָּה מִסְפַּ֣ר בְּנֵי־לֵוִ֑י מִבֶּ֛ן עֶשְׂרִ֥ים שָׁנָ֖ה וּלְמָֽעְלָה׃
+TOK: 0:כִּ֣י 1:בְדִבְרֵ֤י 2:דָוִיד֙ 3:הָאַ֣חֲרֹנִ֔ים 4:הֵ֖מָּה 5:מִסְפַּ֣ר 6:בְּנֵי־ 7:לֵוִ֑י 8:מִבֶּ֛ן 9:עֶשְׂרִ֥ים 10:שָׁנָ֖ה 11:וּלְמָֽעְלָה׃
+EN: For according to the#0 final instructions of#0 David, the#1 Levites twenty years of#1 age or older were counted,
+g 0 = For
+g 2 = of#0 David
+g 5 = counted
+g 11 = or older
+g 1 = according to + instructions
+g 3 = the#0 final
+g 6 7 = the#1 Levites
+g 8 = of#1 age
+g 9 = twenty
+g 10 = years
+s 4 = English uses a passive count and does not give the Hebrew pronoun separately.
+t were = English turns the census noun into a passive verb phrase with an auxiliary.
+
+@ 23:28
+HE: כִּ֣י מַעֲמָדָ֞ם לְיַד־בְּנֵ֣י אַהֲרֹ֗ן לַעֲבֹדַת֙ בֵּ֣ית יְהוָ֔ה עַל־הַחֲצֵרוֹת֙ וְעַל־הַלְּשָׁכ֔וֹת וְעַֽל־טָהֳרַ֖ת לְכָל־קֹ֑דֶשׁ וּמַֽעֲשֵׂ֔ה עֲבֹדַ֖ת בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:כִּ֣י 1:מַעֲמָדָ֞ם 2:לְיַד־ 3:בְּנֵ֣י 4:אַהֲרֹ֗ן 5:לַעֲבֹדַת֙ 6:בֵּ֣ית 7:יְהוָ֔ה 8:עַל־ 9:הַחֲצֵרוֹת֙ 10:וְעַל־ 11:הַלְּשָׁכ֔וֹת 12:וְעַֽל־ 13:טָהֳרַ֖ת 14:לְכָל־ 15:קֹ֑דֶשׁ 16:וּמַֽעֲשֵׂ֔ה 17:עֲבֹדַ֖ת 18:בֵּ֥ית 19:הָאֱלֹהִֽים׃
+EN: but their duty was to assist the#0 descendants of#0 Aaron with the#1 service#0 of#1 the#2 house#0 of#2 the#3 LORD, being responsible for the#4 courts and#0 chambers, the#5 purification of#3 all the#6 holy things, and#1 the#7 work of#4 the#8 service#1 of#5 the#9 house#1 of#6 God,
+g 0 = but
+g 1 = their duty
+g 2 = to assist
+g 3 = the#0 descendants
+g 4 = of#0 Aaron
+g 5 = with the service
+g 6 = of#1 the house
+g 7 = of#2 the LORD
+g 8 = being responsible for
+g 9 = the#4 courts
+g 10 = and#0
+g 11 = chambers
+g 13 = the#5 purification
+g 14 = of#3 all
+g 15 = the#6 holy things
+g 16 = and#1 the work
+g 17 = of#4 the service
+g 18 = of#5 the house
+g 19 = of#6 God
+s 12 = The repeated preposition in the list of duties has no separate English wording.
+t was = English supplies the copula in the statement of duties.
+
+@ 23:29
+HE: וּלְלֶ֨חֶם הַֽמַּעֲרֶ֜כֶת וּלְסֹ֤לֶת לְמִנְחָה֙ וְלִרְקִיקֵ֣י הַמַּצּ֔וֹת וְלַֽמַּחֲבַ֖ת וְלַמֻּרְבָּ֑כֶת וּלְכָל־מְשׂוּרָ֖ה וּמִדָּֽה׃
+TOK: 0:וּלְלֶ֨חֶם 1:הַֽמַּעֲרֶ֜כֶת 2:וּלְסֹ֤לֶת 3:לְמִנְחָה֙ 4:וְלִרְקִיקֵ֣י 5:הַמַּצּ֔וֹת 6:וְלַֽמַּחֲבַ֖ת 7:וְלַמֻּרְבָּ֑כֶת 8:וּלְכָל־ 9:מְשׂוּרָ֖ה 10:וּמִדָּֽה׃
+EN: as#0 well as#1 for#0 the#0 rows of#0 the#1 showbread, the#2 fine flour for#1 the#3 grain offering, the#4 wafers of#1 unleavened bread, the#5 baking, the#6 mixing, and#0 all measurements of#2 quantity and#1 size.
+g 2 = the#2 fine flour
+g 3 = for#1 the grain offering
+g 4 = the#4 wafers
+g 5 = of#1 unleavened bread
+g 6 = the#5 baking
+g 7 = the#6 mixing
+g 8 = and#0 all
+g 9 = measurements of quantity
+g 10 = and#1 size
+g 0 = as#0 well as for + of#0 the showbread
+g 1 = the#0 rows
+
+@ 23:30
+HE: וְלַעֲמֹד֙ בַּבֹּ֣קֶר בַּבֹּ֔קֶר לְהֹד֥וֹת וּלְהַלֵּ֖ל לַיהוָ֑ה וְכֵ֖ן לָעָֽרֶב׃
+TOK: 0:וְלַעֲמֹד֙ 1:בַּבֹּ֣קֶר 2:בַּבֹּ֔קֶר 3:לְהֹד֥וֹת 4:וּלְהַלֵּ֖ל 5:לַיהוָ֑ה 6:וְכֵ֖ן 7:לָעָֽרֶב׃
+EN: They were also to#0 stand every morning to#1 give thanks and#0 praise to#2 the#0 LORD, and#1 likewise in the#1 evening.
+g 0 = They were also to stand
+g 1 2 = every morning
+g 3 = to#1 give thanks
+g 4 = and#0 praise
+g 5 = to#2 the LORD
+g 6 = and#1 likewise
+g 7 = in the evening
+
+@ 23:31
+HE: וּלְכֹ֨ל הַעֲל֤וֹת עֹלוֹת֙ לַיהוָ֔ה לַשַּׁבָּת֔וֹת לֶחֳדָשִׁ֖ים וְלַמֹּעֲדִ֑ים בְּמִסְפָּ֨ר כְּמִשְׁפָּ֧ט עֲלֵיהֶ֛ם תָּמִ֖יד לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וּלְכֹ֨ל 1:הַעֲל֤וֹת 2:עֹלוֹת֙ 3:לַיהוָ֔ה 4:לַשַּׁבָּת֔וֹת 5:לֶחֳדָשִׁ֖ים 6:וְלַמֹּעֲדִ֑ים 7:בְּמִסְפָּ֨ר 8:כְּמִשְׁפָּ֧ט 9:עֲלֵיהֶ֛ם 10:תָּמִ֖יד 11:לִפְנֵ֥י 12:יְהוָֽה׃
+EN: Whenever burnt offerings were#0 presented to#0 the#0 LORD#0 on the#1 Sabbaths, New Moons, and appointed feasts, they were#1 to#1 serve regularly before the#2 LORD#1 in the#3 numbers prescribed for them.
+g 0 = Whenever
+g 1 = were#0 presented
+g 2 = burnt offerings
+g 3 = to#0 the LORD
+g 4 = on the Sabbaths
+g 5 = New Moons
+g 6 = and appointed feasts
+g 7 = in the numbers
+g 8 = prescribed
+g 9 = for them
+g 11 = before
+g 12 = the#2 LORD
+g 10 = regularly
+t they were to serve = English explicitly continues the duties from the preceding verses.
+
+@ 23:32
+HE: וְשָׁמְר֞וּ אֶת־מִשְׁמֶ֣רֶת אֹֽהֶל־מוֹעֵ֗ד וְאֵת֙ מִשְׁמֶ֣רֶת הַקֹּ֔דֶשׁ וּמִשְׁמֶ֕רֶת בְּנֵ֥י אַהֲרֹ֖ן אֲחֵיהֶ֑ם לַעֲבֹדַ֖ת בֵּ֥ית יְהוָֽה׃
+TOK: 0:וְשָׁמְר֞וּ 1:אֶת־ 2:מִשְׁמֶ֣רֶת 3:אֹֽהֶל־ 4:מוֹעֵ֗ד 5:וְאֵת֙ 6:מִשְׁמֶ֣רֶת 7:הַקֹּ֔דֶשׁ 8:וּמִשְׁמֶ֕רֶת 9:בְּנֵ֥י 10:אַהֲרֹ֖ן 11:אֲחֵיהֶ֑ם 12:לַעֲבֹדַ֖ת 13:בֵּ֥ית 14:יְהוָֽה׃
+EN: So the#0 Levites were to carry out the#1 responsibilities for the#2 Tent of#0 Meeting and#0 the#3 Holy Place, and#1, under their brothers the#4 descendants of#1 Aaron, the#5 service of#2 the#6 house of#3 the#7 LORD.
+g 0 = So + were to carry out
+g 2 = the#1 responsibilities
+g 3 = for the Tent
+g 4 = of#0 Meeting
+g 5 = and#0
+g 7 = the#3 Holy Place
+g 8 = and#1, under
+g 9 = the#4 descendants
+g 10 = of#1 Aaron
+g 11 = their brothers
+g 12 = the#5 service
+g 13 = of#2 the house
+g 14 = of#3 the LORD
+s 1 = Direct-object marker without separate English wording.
+s 6 = English gives one reference to responsibilities for both the Tent and the Holy Place.
+t the#0 Levites = English names the subject inferred from the preceding instructions.

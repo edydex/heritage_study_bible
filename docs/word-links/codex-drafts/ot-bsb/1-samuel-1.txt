@@ -1,0 +1,583 @@
+# Old Testament BSB review: 1 Samuel 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: וַיְהִי֩ אִ֨ישׁ אֶחָ֜ד מִן־הָרָמָתַ֛יִם צוֹפִ֖ים מֵהַ֣ר אֶפְרָ֑יִם וּשְׁמ֡וֹ אֶ֠לְקָנָה בֶּן־יְרֹחָ֧ם בֶּן־אֱלִיה֛וּא בֶּן־תֹּ֥חוּ בֶן־צ֖וּף אֶפְרָתִֽי׃
+TOK: 0:וַיְהִי֩ 1:אִ֨ישׁ 2:אֶחָ֜ד 3:מִן־ 4:הָרָמָתַ֛יִם 5:צוֹפִ֖ים 6:מֵהַ֣ר 7:אֶפְרָ֑יִם 8:וּשְׁמ֡וֹ 9:אֶ֠לְקָנָה 10:בֶּן־ 11:יְרֹחָ֧ם 12:בֶּן־ 13:אֱלִיה֛וּא 14:בֶּן־ 15:תֹּ֥חוּ 16:בֶן־ 17:צ֖וּף 18:אֶפְרָתִֽי׃
+EN: Now there was#0 a man named Elkanah who was#1 from Ramathaim-zophim in the#0 hill country of#0 Ephraim. He was#2 the#1 son#0 of#1 Jeroham, the#2 son#1 of#2 Elihu, the#3 son#2 of#3 Tohu, the#4 son#3 of#4 Zuph, an Ephraimite.
+g 0 = Now there was
+g 1 = man
+g 2 = a
+g 4 5 = Ramathaim-zophim
+g 6 = in the hill country
+g 7 = of#0 Ephraim
+g 8 = named
+g 9 = Elkanah
+g 10 = the#1 son
+g 11 = of#1 Jeroham
+g 12 = the#2 son
+g 13 = of#2 Elihu
+g 14 = the#3 son
+g 15 = of#3 Tohu
+g 16 = the#4 son
+g 17 = of#4 Zuph
+g 18 = an Ephraimite
+g 3 = from
+t who was = BSB supplies a relative clause for the place of origin.
+t He was = BSB supplies the subject and copula introducing the genealogy.
+
+@ 1:2
+HE: וְלוֹ֙ שְׁתֵּ֣י נָשִׁ֔ים שֵׁ֤ם אַחַת֙ חַנָּ֔ה וְשֵׁ֥ם הַשֵּׁנִ֖ית פְּנִנָּ֑ה וַיְהִ֤י לִפְנִנָּה֙ יְלָדִ֔ים וּלְחַנָּ֖ה אֵ֥ין יְלָדִֽים׃
+TOK: 0:וְלוֹ֙ 1:שְׁתֵּ֣י 2:נָשִׁ֔ים 3:שֵׁ֤ם 4:אַחַת֙ 5:חַנָּ֔ה 6:וְשֵׁ֥ם 7:הַשֵּׁנִ֖ית 8:פְּנִנָּ֑ה 9:וַיְהִ֤י 10:לִפְנִנָּה֙ 11:יְלָדִ֔ים 12:וּלְחַנָּ֖ה 13:אֵ֥ין 14:יְלָדִֽים׃
+EN: He had#0 two wives, one named Hannah#0 and the other Peninnah#0. And Peninnah#1 had#1 children, but Hannah#1 had#2 none.
+g 0 = He had
+g 1 = two
+g 2 = wives
+g 3 = named
+g 4 = one
+g 5 = Hannah#0
+g 6 = and
+g 7 = the other
+g 8 = Peninnah#0
+g 9 = And + had#1
+g 10 = Peninnah#1
+g 11 = children
+g 12 = but Hannah
+g 13 14 = had#2 none // English conveys the negated second occurrence of children with none.
+
+@ 1:3
+HE: וְעָלָה֩ הָאִ֨ישׁ הַה֤וּא מֵֽעִירוֹ֙ מִיָּמִ֣ים׀ יָמִ֔ימָה לְהִֽשְׁתַּחֲוֺ֧ת וְלִזְבֹּ֛חַ לַיהוָ֥ה צְבָא֖וֹת בְּשִׁלֹ֑ה וְשָׁ֞ם שְׁנֵ֣י בְנֵֽי־עֵלִ֗י חָפְנִי֙ וּפִ֣נְחָ֔ס כֹּהֲנִ֖ים לַיהוָֽה׃
+TOK: 0:וְעָלָה֩ 1:הָאִ֨ישׁ 2:הַה֤וּא 3:מֵֽעִירוֹ֙ 4:מִיָּמִ֣ים׀ 5:יָמִ֔ימָה 6:לְהִֽשְׁתַּחֲוֺ֧ת 7:וְלִזְבֹּ֛חַ 8:לַיהוָ֥ה 9:צְבָא֖וֹת 10:בְּשִׁלֹ֑ה 11:וְשָׁ֞ם 12:שְׁנֵ֣י 13:בְנֵֽי־ 14:עֵלִ֗י 15:חָפְנִי֙ 16:וּפִ֣נְחָ֔ס 17:כֹּהֲנִ֖ים 18:לַיהוָֽה׃
+EN: Year after year Elkanah would go up from his city to#0 worship and#0 sacrifice to#1 the#0 LORD#0 of Hosts at Shiloh, where Eli’s two sons, Hophni and#1 Phinehas, were priests to#2 the#1 LORD#1.
+g 0 = would go up
+g 3 = from his city
+g 4 5 = Year after year
+g 6 = to#0 worship
+g 7 = and#0 sacrifice
+g 8 = to#1 the LORD
+g 9 = of Hosts
+g 10 = at Shiloh
+g 12 = two
+g 13 = sons
+g 14 = Eli’s
+g 15 = Hophni
+g 16 = and#1 Phinehas
+g 17 = priests
+g 18 = to#2 the LORD
+g 1 2 = Elkanah // BSB names the referent of the explicit phrase that man.
+g 11 = where
+t were = BSB supplies the copula for the priesthood clause.
+
+@ 1:4
+HE: וַיְהִ֣י הַיּ֔וֹם וַיִּזְבַּ֖ח אֶלְקָנָ֑ה וְנָתַ֞ן לִפְנִנָּ֣ה אִשְׁתּ֗וֹ וּֽלְכָל־בָּנֶ֛יהָ וּבְנוֹתֶ֖יהָ מָנֽוֹת׃
+TOK: 0:וַיְהִ֣י 1:הַיּ֔וֹם 2:וַיִּזְבַּ֖ח 3:אֶלְקָנָ֑ה 4:וְנָתַ֞ן 5:לִפְנִנָּ֣ה 6:אִשְׁתּ֗וֹ 7:וּֽלְכָל־ 8:בָּנֶ֛יהָ 9:וּבְנוֹתֶ֖יהָ 10:מָנֽוֹת׃
+EN: And whenever the day came for Elkanah to#0 present his#0 sacrifice, he would give portions to#1 his#1 wife Peninnah and#0 to#2 all her sons and#1 daughters.
+g 0 = And + came
+g 1 = whenever the day
+g 3 = for Elkanah
+g 4 = he would give
+g 5 = to#1 + Peninnah
+g 6 = his#1 wife
+g 10 = portions
+g 2 = to#0 present + sacrifice
+g 7 = and#0 to all
+g 8 = her sons
+g 9 = and#1 daughters
+t his#0 = The sacrifice verb does not specify a possessor.
+
+@ 1:5
+HE: וּלְחַנָּ֕ה יִתֵּ֛ן מָנָ֥ה אַחַ֖ת אַפָּ֑יִם כִּ֤י אֶת־חַנָּה֙ אָהֵ֔ב וַֽיהוָ֖ה סָגַ֥ר רַחְמָֽהּ׃
+TOK: 0:וּלְחַנָּ֕ה 1:יִתֵּ֛ן 2:מָנָ֥ה 3:אַחַ֖ת 4:אַפָּ֑יִם 5:כִּ֤י 6:אֶת־ 7:חַנָּה֙ 8:אָהֵ֔ב 9:וַֽיהוָ֖ה 10:סָגַ֥ר 11:רַחְמָֽהּ׃
+EN: But to Hannah he#0 would give a double portion, for he#1 loved her#0 even though the LORD had closed her#1 womb.
+g 0 = But to Hannah
+g 1 = he#0 would give
+g 2 = portion
+g 3 = a
+g 4 = double
+g 5 = for
+g 7 = her#0
+g 8 = he#1 loved
+g 9 = even though the LORD
+g 10 = had closed
+g 11 = her#1 womb
+s 6 = Direct-object marker before Hannah.
+
+@ 1:6
+HE: וְכִֽעֲסַ֤תָּה צָֽרָתָהּ֙ גַּם־כַּ֔עַס בַּעֲב֖וּר הַרְּעִמָ֑הּ כִּֽי־סָגַ֥ר יְהוָ֖ה בְּעַ֥ד רַחְמָֽהּ׃
+TOK: 0:וְכִֽעֲסַ֤תָּה 1:צָֽרָתָהּ֙ 2:גַּם־ 3:כַּ֔עַס 4:בַּעֲב֖וּר 5:הַרְּעִמָ֑הּ 6:כִּֽי־ 7:סָגַ֥ר 8:יְהוָ֖ה 9:בְּעַ֥ד 10:רַחְמָֽהּ׃
+EN: Because the LORD had closed Hannah’s womb, her#0 rival would provoke her#1 and taunt her#2 viciously.
+g 1 = her#0 rival
+g 6 = Because
+g 7 = had closed
+g 8 = the LORD
+g 0 = would provoke her
+g 2 3 = viciously // Hebrew expresses the intensity through its adverb and cognate noun.
+g 4 = and // BSB renders the relation of the purpose clause as coordination.
+g 5 = taunt her
+s 9 = BSB expresses the relation of closing around the womb with its direct-object construction.
+g 10 = Hannah’s womb
+
+@ 1:7
+HE: וְכֵ֨ן יַעֲשֶׂ֜ה שָׁנָ֣ה בְשָׁנָ֗ה מִדֵּ֤י עֲלֹתָהּ֙ בְּבֵ֣ית יְהוָ֔ה כֵּ֖ן תַּכְעִסֶ֑נָּה וַתִּבְכֶּ֖ה וְלֹ֥א תֹאכַֽל׃
+TOK: 0:וְכֵ֨ן 1:יַעֲשֶׂ֜ה 2:שָׁנָ֣ה 3:בְשָׁנָ֗ה 4:מִדֵּ֤י 5:עֲלֹתָהּ֙ 6:בְּבֵ֣ית 7:יְהוָ֔ה 8:כֵּ֖ן 9:תַּכְעִסֶ֑נָּה 10:וַתִּבְכֶּ֖ה 11:וְלֹ֥א 12:תֹאכַֽל׃
+EN: And this went#0 on year#0 after year#1. Whenever Hannah went#1 up to the#0 house of the#1 LORD, her#0 rival taunted her#1 until she wept and would not eat.
+g 2 = year#0
+g 3 = after year
+g 4 = Whenever
+g 5 = went#1 up
+g 6 = to the house
+g 7 = of the LORD
+g 9 = taunted her
+g 0 = And this
+g 1 = went on
+g 10 = until she wept
+g 11 = and + not
+g 12 = would + eat
+s 8 = The second occurrence of thus is implicit in the description of the taunting.
+t Hannah = BSB names the subject of went up from context.
+t her#0 rival = BSB names the subject of taunted from context.
+
+@ 1:8
+HE: וַיֹּ֨אמֶר לָ֜הּ אֶלְקָנָ֣ה אִישָׁ֗הּ חַנָּה֙ לָ֣מֶה תִבְכִּ֗י וְלָ֙מֶה֙ לֹ֣א תֹֽאכְלִ֔י וְלָ֖מֶה יֵרַ֣ע לְבָבֵ֑ךְ הֲל֤וֹא אָֽנֹכִי֙ ט֣וֹב לָ֔ךְ מֵעֲשָׂרָ֖ה בָּנִֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:לָ֜הּ 2:אֶלְקָנָ֣ה 3:אִישָׁ֗הּ 4:חַנָּה֙ 5:לָ֣מֶה 6:תִבְכִּ֗י 7:וְלָ֙מֶה֙ 8:לֹ֣א 9:תֹֽאכְלִ֔י 10:וְלָ֖מֶה 11:יֵרַ֣ע 12:לְבָבֵ֑ךְ 13:הֲל֤וֹא 14:אָֽנֹכִי֙ 15:ט֣וֹב 16:לָ֔ךְ 17:מֵעֲשָׂרָ֖ה 18:בָּנִֽים׃
+EN: “Hannah, why are you#0 crying?” her husband Elkanah asked. “Why#0 won’t you#1 eat? Why#1 is your heart so grieved? Am I not better to you#2 than ten sons?”
+g 0 = asked
+g 2 = Elkanah
+g 3 = her husband
+g 4 = Hannah
+g 5 = why
+g 6 = are you crying
+g 7 = Why#0
+g 10 = Why#1
+g 13 = not
+g 14 = I
+g 15 = better
+g 16 = to you
+g 17 = than ten
+g 18 = sons
+g 8 = won’t
+g 9 = you#1 eat
+g 11 = is + grieved
+g 12 = your heart
+s 1 = The recipient suffix is implicit before the address to Hannah.
+t so = BSB supplies the degree of grief.
+t Am = BSB supplies the copula in the nominal question.
+
+@ 1:9
+HE: וַתָּ֣קָם חַנָּ֔ה אַחֲרֵ֛י אָכְלָ֥ה בְשִׁלֹ֖ה וְאַחֲרֵ֣י שָׁתֹ֑ה וְעֵלִ֣י הַכֹּהֵ֗ן יֹשֵׁב֙ עַל־הַכִּסֵּ֔א עַל־מְזוּזַ֖ת הֵיכַ֥ל יְהוָֽה׃
+TOK: 0:וַתָּ֣קָם 1:חַנָּ֔ה 2:אַחֲרֵ֛י 3:אָכְלָ֥ה 4:בְשִׁלֹ֖ה 5:וְאַחֲרֵ֣י 6:שָׁתֹ֑ה 7:וְעֵלִ֣י 8:הַכֹּהֵ֗ן 9:יֹשֵׁב֙ 10:עַל־ 11:הַכִּסֵּ֔א 12:עַל־ 13:מְזוּזַ֖ת 14:הֵיכַ֥ל 15:יְהוָֽה׃
+EN: So after they had finished eating and drinking in Shiloh, Hannah stood up. Now Eli the#0 priest was sitting on a chair by the#1 doorpost of#0 the#2 temple of#1 the#3 LORD.
+g 1 = Hannah
+g 3 = they had finished eating
+g 4 = in Shiloh
+g 7 = Now Eli
+g 8 = the#0 priest
+g 9 = was sitting
+g 10 = on
+g 11 = a chair
+g 12 = by
+g 13 = the#1 doorpost
+g 14 = of#0 the temple
+g 15 = of#1 the LORD
+g 0 = So + stood up
+g 2 = after
+g 5 = and
+g 6 = drinking
+
+@ 1:10
+HE: וְהִ֖יא מָ֣רַת נָ֑פֶשׁ וַתִּתְפַּלֵּ֥ל עַל־יְהוָ֖ה וּבָכֹ֥ה תִבְכֶּֽה׃
+TOK: 0:וְהִ֖יא 1:מָ֣רַת 2:נָ֑פֶשׁ 3:וַתִּתְפַּלֵּ֥ל 4:עַל־ 5:יְהוָ֖ה 6:וּבָכֹ֥ה 7:תִבְכֶּֽה׃
+EN: In her bitter distress, Hannah prayed to the LORD and wept with many tears.
+g 4 = to
+g 5 = the LORD
+g 6 7 = and wept with many tears
+g 0 = Hannah // BSB names the referent of the independent feminine pronoun.
+g 1 2 = In her bitter distress
+g 3 = prayed
+
+@ 1:11
+HE: וַתִּדֹּ֨ר נֶ֜דֶר וַתֹּאמַ֗ר יְהוָ֨ה צְבָא֜וֹת אִם־רָאֹ֥ה תִרְאֶ֣ה׀ בָּעֳנִ֣י אֲמָתֶ֗ךָ וּזְכַרְתַּ֙נִי֙ וְלֹֽא־תִשְׁכַּ֣ח אֶת־אֲמָתֶ֔ךָ וְנָתַתָּ֥ה לַאֲמָתְךָ֖ זֶ֣רַע אֲנָשִׁ֑ים וּנְתַתִּ֤יו לַֽיהוָה֙ כָּל־יְמֵ֣י חַיָּ֔יו וּמוֹרָ֖ה לֹא־יַעֲלֶ֥ה עַל־רֹאשֽׁוֹ׃
+TOK: 0:וַתִּדֹּ֨ר 1:נֶ֜דֶר 2:וַתֹּאמַ֗ר 3:יְהוָ֨ה 4:צְבָא֜וֹת 5:אִם־ 6:רָאֹ֥ה 7:תִרְאֶ֣ה׀ 8:בָּעֳנִ֣י 9:אֲמָתֶ֗ךָ 10:וּזְכַרְתַּ֙נִי֙ 11:וְלֹֽא־ 12:תִשְׁכַּ֣ח 13:אֶת־ 14:אֲמָתֶ֔ךָ 15:וְנָתַתָּ֥ה 16:לַאֲמָתְךָ֖ 17:זֶ֣רַע 18:אֲנָשִׁ֑ים 19:וּנְתַתִּ֤יו 20:לַֽיהוָה֙ 21:כָּל־ 22:יְמֵ֣י 23:חַיָּ֔יו 24:וּמוֹרָ֖ה 25:לֹא־ 26:יַעֲלֶ֥ה 27:עַל־ 28:רֹאשֽׁוֹ׃
+EN: And she made a#0 vow, pleading, “O LORD#0 of#0 Hosts, if only You will#0 look upon the#0 affliction of#1 Your#0 maidservant#0 and#0 remember me, not forgetting Your#1 maidservant#1 but giving her a#1 son, then I will#1 dedicate him to the#1 LORD#1 all the#2 days of#2 his#0 life, and#1 no razor shall ever come over his#1 head.”
+g 0 = And she made
+g 1 = a#0 vow
+g 3 = O LORD
+g 4 = of#0 Hosts
+g 5 = if
+g 6 7 = only You will look
+g 8 = upon the affliction
+g 9 = of#1 Your maidservant
+g 10 = and#0 remember me
+g 11 = not
+g 12 = forgetting
+g 15 = but giving
+g 20 = to the LORD
+g 21 = all
+g 22 = the#2 days
+g 23 = of#2 his life
+g 28 = his#1 head
+g 2 = pleading
+g 14 = Your#1 maidservant
+g 16 = her
+g 17 18 = a#1 son
+g 19 = then I will dedicate him
+g 24 = and#1 + razor
+g 25 = no
+g 26 = shall ever come
+g 27 = over
+s 13 = Direct-object marker.
+
+@ 1:12
+HE: וְהָיָה֙ כִּ֣י הִרְבְּתָ֔ה לְהִתְפַּלֵּ֖ל לִפְנֵ֣י יְהוָ֑ה וְעֵלִ֖י שֹׁמֵ֥ר אֶת־פִּֽיהָ׃
+TOK: 0:וְהָיָה֙ 1:כִּ֣י 2:הִרְבְּתָ֔ה 3:לְהִתְפַּלֵּ֖ל 4:לִפְנֵ֣י 5:יְהוָ֑ה 6:וְעֵלִ֖י 7:שֹׁמֵ֥ר 8:אֶת־ 9:פִּֽיהָ׃
+EN: As Hannah kept on praying before the LORD, Eli watched her mouth.
+g 1 = As
+g 2 = kept on
+g 3 = praying
+g 4 = before
+g 5 = the LORD
+g 6 = Eli
+g 7 = watched
+g 9 = her mouth
+s 0 = Opening narrative construction is implicit with As.
+s 8 = Direct-object marker.
+t Hannah = BSB names the subject of the continuing prayer from context.
+
+@ 1:13
+HE: וְחַנָּ֗ה הִ֚יא מְדַבֶּ֣רֶת עַל־לִבָּ֔הּ רַ֚ק שְׂפָתֶ֣יהָ נָּע֔וֹת וְקוֹלָ֖הּ לֹ֣א יִשָּׁמֵ֑עַ וַיַּחְשְׁבֶ֥הָ עֵלִ֖י לְשִׁכֹּרָֽה׃
+TOK: 0:וְחַנָּ֗ה 1:הִ֚יא 2:מְדַבֶּ֣רֶת 3:עַל־ 4:לִבָּ֔הּ 5:רַ֚ק 6:שְׂפָתֶ֣יהָ 7:נָּע֔וֹת 8:וְקוֹלָ֖הּ 9:לֹ֣א 10:יִשָּׁמֵ֑עַ 11:וַיַּחְשְׁבֶ֥הָ 12:עֵלִ֖י 13:לְשִׁכֹּרָֽה׃
+EN: Hannah was#0 praying in her#0 heart, and though her#1 lips were moving, her#2 voice could not be heard.  So Eli thought she was#1 drunk
+g 0 = Hannah
+g 2 = was#0 praying
+g 3 = in
+g 4 = her#0 heart
+g 6 = her#1 lips
+g 12 = Eli
+g 5 = though
+g 7 = were moving
+g 8 = and + her#2 voice
+g 9 = not
+g 10 = could + be heard
+g 11 = So + thought + she
+g 13 = drunk
+s 1 = The emphatic subject pronoun is implicit after Hannah.
+t was#1 = BSB supplies the copula introducing the complement.
+
+@ 1:14
+HE: וַיֹּ֤אמֶר אֵלֶ֙יהָ֙ עֵלִ֔י עַד־מָתַ֖י תִּשְׁתַּכָּרִ֑ין הָסִ֥ירִי אֶת־יֵינֵ֖ךְ מֵעָלָֽיִךְ׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלֶ֙יהָ֙ 2:עֵלִ֔י 3:עַד־ 4:מָתַ֖י 5:תִּשְׁתַּכָּרִ֑ין 6:הָסִ֥ירִי 7:אֶת־ 8:יֵינֵ֖ךְ 9:מֵעָלָֽיִךְ׃
+EN: and said to her, “How long will you be drunk? Put away your wine!”
+g 0 = and said
+g 1 = to her
+g 3 = How
+g 4 = long
+g 5 = will you be drunk
+g 8 = your wine
+g 6 = Put
+g 9 = away
+s 2 = The preceding BSB verse already names Eli as the subject.
+s 7 = Direct-object marker.
+
+@ 1:15
+HE: וַתַּ֨עַן חַנָּ֤ה וַתֹּ֙אמֶר֙ לֹ֣א אֲדֹנִ֔י אִשָּׁ֤ה קְשַׁת־ר֙וּחַ֙ אָנֹ֔כִי וְיַ֥יִן וְשֵׁכָ֖ר לֹ֣א שָׁתִ֑יתִי וָאֶשְׁפֹּ֥ךְ אֶת־נַפְשִׁ֖י לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וַתַּ֨עַן 1:חַנָּ֤ה 2:וַתֹּ֙אמֶר֙ 3:לֹ֣א 4:אֲדֹנִ֔י 5:אִשָּׁ֤ה 6:קְשַׁת־ 7:ר֙וּחַ֙ 8:אָנֹ֔כִי 9:וְיַ֥יִן 10:וְשֵׁכָ֖ר 11:לֹ֣א 12:שָׁתִ֑יתִי 13:וָאֶשְׁפֹּ֥ךְ 14:אֶת־ 15:נַפְשִׁ֖י 16:לִפְנֵ֥י 17:יְהוָֽה׃
+EN: “No, my#0 lord,” Hannah replied. “I#0 am a woman oppressed in spirit. I#1 have#0 not had any wine or strong drink, but I#2 have#1 poured out my#1 soul before the LORD.
+g 0 = replied
+g 1 = Hannah
+g 3 = No
+g 4 = my#0 lord
+g 5 = a woman
+g 7 = in spirit
+g 8 = I#0
+g 9 = any wine
+g 10 = or strong drink
+g 13 = but I have poured out
+g 15 = my#1 soul
+g 16 = before
+g 17 = the LORD
+g 6 = oppressed
+g 11 = not
+g 12 = I#1 have + had
+s 2 = BSB states the two speech verbs once as replied.
+s 14 = Direct-object marker.
+t am = BSB supplies the copula.
+
+@ 1:16
+HE: אַל־תִּתֵּן֙ אֶת־אֲמָ֣תְךָ֔ לִפְנֵ֖י בַּת־בְּלִיָּ֑עַל כִּֽי־מֵרֹ֥ב שִׂיחִ֛י וְכַעְסִ֖י דִּבַּ֥רְתִּי עַד־הֵֽנָּה׃
+TOK: 0:אַל־ 1:תִּתֵּן֙ 2:אֶת־ 3:אֲמָ֣תְךָ֔ 4:לִפְנֵ֖י 5:בַּת־ 6:בְּלִיָּ֑עַל 7:כִּֽי־ 8:מֵרֹ֥ב 9:שִׂיחִ֛י 10:וְכַעְסִ֖י 11:דִּבַּ֥רְתִּי 12:עַד־ 13:הֵֽנָּה׃
+EN: Do not take your servant for#0 a wicked woman; for#1 all this time I have been praying out of#0 the depth of#1 my anguish and grief.”
+g 0 = Do not
+g 3 = your servant
+g 5 = woman
+g 8 = out of the depth
+g 9 = of#1 my anguish
+g 10 = and grief
+g 11 = I have been praying
+g 1 = take
+g 4 = for#0
+g 6 = a wicked
+g 7 = for#1
+g 12 13 = all this time
+s 2 = Direct-object marker.
+
+@ 1:17
+HE: וַיַּ֧עַן עֵלִ֛י וַיֹּ֖אמֶר לְכִ֣י לְשָׁל֑וֹם וֵאלֹהֵ֣י יִשְׂרָאֵ֗ל יִתֵּן֙ אֶת־שֵׁ֣לָתֵ֔ךְ אֲשֶׁ֥ר שָׁאַ֖לְתְּ מֵעִמּֽוֹ׃
+TOK: 0:וַיַּ֧עַן 1:עֵלִ֛י 2:וַיֹּ֖אמֶר 3:לְכִ֣י 4:לְשָׁל֑וֹם 5:וֵאלֹהֵ֣י 6:יִשְׂרָאֵ֗ל 7:יִתֵּן֙ 8:אֶת־ 9:שֵׁ֣לָתֵ֔ךְ 10:אֲשֶׁ֥ר 11:שָׁאַ֖לְתְּ 12:מֵעִמּֽוֹ׃
+EN: “Go in peace,” Eli replied, “and may the#0 God of#0 Israel grant the#1 petition you have asked of#1 Him.”
+g 0 = replied
+g 1 = Eli
+g 3 = Go
+g 4 = in peace
+g 6 = of#0 Israel
+g 9 = the#1 petition
+g 11 = you have asked
+g 12 = of#1 Him
+g 5 = and + the#0 God
+g 7 = may + grant
+s 2 = BSB states the two speech verbs once as replied.
+s 8 = Direct-object marker.
+s 10 = Relative particle implicit before you have asked.
+
+@ 1:18
+HE: וַתֹּ֕אמֶר תִּמְצָ֧א שִׁפְחָתְךָ֛ חֵ֖ן בְּעֵינֶ֑יךָ וַתֵּ֨לֶךְ הָאִשָּׁ֤ה לְדַרְכָּהּ֙ וַתֹּאכַ֔ל וּפָנֶ֥יהָ לֹא־הָיוּ־לָ֖הּ עֽוֹד׃
+TOK: 0:וַתֹּ֕אמֶר 1:תִּמְצָ֧א 2:שִׁפְחָתְךָ֛ 3:חֵ֖ן 4:בְּעֵינֶ֑יךָ 5:וַתֵּ֨לֶךְ 6:הָאִשָּׁ֤ה 7:לְדַרְכָּהּ֙ 8:וַתֹּאכַ֔ל 9:וּפָנֶ֥יהָ 10:לֹא־ 11:הָיוּ־ 12:לָ֖הּ 13:עֽוֹד׃
+EN: “May your maidservant find favor with you,” said Hannah. Then she#0 went on her#0 way, and#0 she#1 began eating again, and#1 her#1 face was no longer downcast.
+g 1 = May + find
+g 2 = your maidservant
+g 3 = favor
+g 4 = with you
+g 5 = Then + went
+g 6 = she#0
+g 7 = on her way
+g 9 = and#1 her face
+g 13 = longer
+g 0 = said
+g 8 = and#0 she began eating again // BSB expresses resumption of eating.
+g 10 = no
+g 11 = was
+s 12 = BSB leaves the dative pronoun implicit in the description of the face.
+t Hannah = BSB names the subject of the speech from context.
+t downcast = BSB supplies the predicate inferred from the earlier description.
+
+@ 1:19
+HE: וַיַּשְׁכִּ֣מוּ בַבֹּ֗קֶר וַיִּֽשְׁתַּחֲווּ֙ לִפְנֵ֣י יְהוָ֔ה וַיָּשֻׁ֛בוּ וַיָּבֹ֥אוּ אֶל־בֵּיתָ֖ם הָרָמָ֑תָה וַיֵּ֤דַע אֶלְקָנָה֙ אֶת־חַנָּ֣ה אִשְׁתּ֔וֹ וַיִּֽזְכְּרֶ֖הָ יְהוָֽה׃
+TOK: 0:וַיַּשְׁכִּ֣מוּ 1:בַבֹּ֗קֶר 2:וַיִּֽשְׁתַּחֲווּ֙ 3:לִפְנֵ֣י 4:יְהוָ֔ה 5:וַיָּשֻׁ֛בוּ 6:וַיָּבֹ֥אוּ 7:אֶל־ 8:בֵּיתָ֖ם 9:הָרָמָ֑תָה 10:וַיֵּ֤דַע 11:אֶלְקָנָה֙ 12:אֶת־ 13:חַנָּ֣ה 14:אִשְׁתּ֔וֹ 15:וַיִּֽזְכְּרֶ֖הָ 16:יְהוָֽה׃
+EN: The next morning Elkanah#0 and#0 Hannah#0 got up early to#0 bow in worship before the#0 LORD#0, and#1 then returned home to#1 Ramah.  And Elkanah#1 had relations with his wife Hannah#1, and#2 the#1 LORD#1 remembered her.
+g 2 = to#0 bow in worship
+g 3 = before
+g 4 = the#0 LORD
+g 9 = to#1 Ramah
+g 10 = And + had relations with
+g 11 = Elkanah#1
+g 13 = Hannah#1
+g 14 = his wife
+g 15 = and#2 + remembered her
+g 16 = the#1 LORD
+g 0 = got up early
+g 1 = The + morning
+g 5 = and#1 then returned
+g 8 = home
+s 6 = The motion and arrival are given together in returned.
+s 7 = The destination construction is implicit in returned home.
+s 12 = Direct-object marker.
+t next = BSB supplies the time relative to the preceding scene.
+t Elkanah#0 and Hannah = BSB names the subjects of got up from context.
+
+@ 1:20
+HE: וַיְהִי֙ לִתְקֻפ֣וֹת הַיָּמִ֔ים וַתַּ֥הַר חַנָּ֖ה וַתֵּ֣לֶד בֵּ֑ן וַתִּקְרָ֤א אֶת־שְׁמוֹ֙ שְׁמוּאֵ֔ל כִּ֥י מֵיְהוָ֖ה שְׁאִלְתִּֽיו׃
+TOK: 0:וַיְהִי֙ 1:לִתְקֻפ֣וֹת 2:הַיָּמִ֔ים 3:וַתַּ֥הַר 4:חַנָּ֖ה 5:וַתֵּ֣לֶד 6:בֵּ֑ן 7:וַתִּקְרָ֤א 8:אֶת־ 9:שְׁמוֹ֙ 10:שְׁמוּאֵ֔ל 11:כִּ֥י 12:מֵיְהוָ֖ה 13:שְׁאִלְתִּֽיו׃
+EN: So in the#0 course of time, Hannah conceived and gave birth to a son. She named him#0 Samuel, saying, “Because I have asked for him#1 from the#1 LORD.”
+g 0 = So
+g 1 = in the course
+g 2 = of time
+g 3 = conceived
+g 4 = Hannah
+g 5 = and gave birth to
+g 6 = a son
+g 10 = Samuel
+g 11 = Because
+g 12 = from the LORD
+g 13 = I have asked for him
+g 7 = She named
+g 9 = him#0 // English states the object of naming where Hebrew says his name.
+s 8 = Direct-object marker.
+t saying = BSB supplies the speech verb.
+
+@ 1:21
+HE: וַיַּ֛עַל הָאִ֥ישׁ אֶלְקָנָ֖ה וְכָל־בֵּית֑וֹ לִזְבֹּ֧חַ לַֽיהוָ֛ה אֶת־זֶ֥בַח הַיָּמִ֖ים וְאֶת־נִדְרֽוֹ׃
+TOK: 0:וַיַּ֛עַל 1:הָאִ֥ישׁ 2:אֶלְקָנָ֖ה 3:וְכָל־ 4:בֵּית֑וֹ 5:לִזְבֹּ֧חַ 6:לַֽיהוָ֛ה 7:אֶת־ 8:זֶ֥בַח 9:הַיָּמִ֖ים 10:וְאֶת־ 11:נִדְרֽוֹ׃
+EN: Then Elkanah and#0 all his#0 house went up to#0 make the#0 annual sacrifice to#1 the#1 LORD and#1 to#2 fulfill his#1 vow,
+g 3 = and#0 all
+g 4 = his#0 house
+g 6 = to#1 the LORD
+g 8 = sacrifice
+g 9 = the#0 annual
+g 11 = his#1 vow
+g 0 = Then + went up
+g 1 2 = Elkanah
+g 5 = to#0 make
+g 10 = and#1
+s 7 = Direct-object marker.
+t to#2 fulfill = BSB supplies a separate verb for his vow.
+
+@ 1:22
+HE: וְחַנָּ֖ה לֹ֣א עָלָ֑תָה כִּֽי־אָמְרָ֣ה לְאִישָׁ֗הּ עַ֣ד יִגָּמֵ֤ל הַנַּ֙עַר֙ וַהֲבִאֹתִ֗יו וְנִרְאָה֙ אֶת־פְּנֵ֣י יְהוָ֔ה וְיָ֥שַׁב שָׁ֖ם עַד־עוֹלָֽם׃
+TOK: 0:וְחַנָּ֖ה 1:לֹ֣א 2:עָלָ֑תָה 3:כִּֽי־ 4:אָמְרָ֣ה 5:לְאִישָׁ֗הּ 6:עַ֣ד 7:יִגָּמֵ֤ל 8:הַנַּ֙עַר֙ 9:וַהֲבִאֹתִ֗יו 10:וְנִרְאָה֙ 11:אֶת־ 12:פְּנֵ֣י 13:יְהוָ֔ה 14:וְיָ֥שַׁב 15:שָׁ֖ם 16:עַד־ 17:עוֹלָֽם׃
+EN: but Hannah did not go. “After the#0 boy is weaned,” she said to#0 her husband, “I will take him to#1 appear before the#1 LORD and to#2 stay there permanently.”
+g 0 = but Hannah
+g 4 = she said
+g 5 = to#0 her husband
+g 6 = After
+g 7 = is weaned
+g 8 = the#0 boy
+g 9 = I will take him
+g 10 = to#1 appear
+g 12 = before
+g 13 = the#1 LORD
+g 15 = there
+g 1 = not
+g 2 = did + go
+g 14 = and to stay
+g 16 17 = permanently
+s 3 = BSB directly quotes the explanation rather than introducing it with because.
+s 11 = The object of the appearance formula is expressed by before the LORD.
+
+@ 1:23
+HE: וַיֹּ֣אמֶר לָהּ֩ אֶלְקָנָ֨ה אִישָׁ֜הּ עֲשִׂ֧י הַטּ֣וֹב בְּעֵינַ֗יִךְ שְׁבִי֙ עַד־גָּמְלֵ֣ךְ אֹת֔וֹ אַ֛ךְ יָקֵ֥ם יְהוָ֖ה אֶת־דְּבָר֑וֹ וַתֵּ֤שֶׁב הָֽאִשָּׁה֙ וַתֵּ֣ינֶק אֶת־בְּנָ֔הּ עַד־גָּמְלָ֖הּ אֹתֽוֹ׃
+TOK: 0:וַיֹּ֣אמֶר 1:לָהּ֩ 2:אֶלְקָנָ֨ה 3:אִישָׁ֜הּ 4:עֲשִׂ֧י 5:הַטּ֣וֹב 6:בְּעֵינַ֗יִךְ 7:שְׁבִי֙ 8:עַד־ 9:גָּמְלֵ֣ךְ 10:אֹת֔וֹ 11:אַ֛ךְ 12:יָקֵ֥ם 13:יְהוָ֖ה 14:אֶת־ 15:דְּבָר֑וֹ 16:וַתֵּ֤שֶׁב 17:הָֽאִשָּׁה֙ 18:וַתֵּ֣ינֶק 19:אֶת־ 20:בְּנָ֔הּ 21:עַד־ 22:גָּמְלָ֖הּ 23:אֹתֽוֹ׃
+EN: “Do what you#0 think is best,” her#0 husband Elkanah replied, “and#0 stay here until#0 you#1 have weaned#0 him#0. Only may the LORD confirm His word.”  So Hannah stayed and#1 nursed her#1 son until#1 she had weaned#1 him#1.
+g 0 = replied
+g 2 = Elkanah
+g 3 = her#0 husband
+g 4 = Do
+g 5 = best
+g 6 = what you think
+g 11 = Only
+g 12 = may + confirm
+g 13 = the LORD
+g 15 = His word
+g 16 = So + stayed
+g 18 = and#1 nursed
+g 20 = her#1 son
+g 21 = until#1
+g 22 = she had weaned
+g 23 = him#1
+g 7 = stay
+g 8 = until#0
+g 9 = you#1 have weaned
+g 10 = him#0
+g 17 = Hannah // BSB names the referent of the explicit woman.
+s 1 = The recipient is implicit in the address to his wife.
+s 14 19 = Direct-object markers.
+t is = BSB supplies the copula.
+t and#0 = BSB connects the commands.
+t here = BSB supplies the location of stay.
+
+@ 1:24
+HE: וַתַּעֲלֵ֨הוּ עִמָּ֜הּ כַּאֲשֶׁ֣ר גְּמָלַ֗תּוּ בְּפָרִ֤ים שְׁלֹשָׁה֙ וְאֵיפָ֨ה אַחַ֥ת קֶ֙מַח֙ וְנֵ֣בֶל יַ֔יִן וַתְּבִאֵ֥הוּ בֵית־יְהוָ֖ה שִׁל֑וֹ וְהַנַּ֖עַר נָֽעַר׃
+TOK: 0:וַתַּעֲלֵ֨הוּ 1:עִמָּ֜הּ 2:כַּאֲשֶׁ֣ר 3:גְּמָלַ֗תּוּ 4:בְּפָרִ֤ים 5:שְׁלֹשָׁה֙ 6:וְאֵיפָ֨ה 7:אַחַ֥ת 8:קֶ֙מַח֙ 9:וְנֵ֣בֶל 10:יַ֔יִן 11:וַתְּבִאֵ֥הוּ 12:בֵית־ 13:יְהוָ֖ה 14:שִׁל֑וֹ 15:וְהַנַּ֖עַר 16:נָֽעַר׃
+EN: Once she#0 had weaned him#0, Hannah took the#0 boy#0 with#0 her, along with#1 a#0 three-year-old bull, an ephah of#0 flour, and a#1 skin of#1 wine. Though the#1 boy#1 was still young, she#1 brought him#1 to the#2 house of#2 the#3 LORD at Shiloh.
+g 0 = took
+g 1 = with#0 her
+g 2 = Once
+g 3 = she#0 had weaned him
+g 8 = of#0 flour
+g 9 = and a skin
+g 10 = of#1 wine
+g 11 = she#1 brought him
+g 12 = to the house
+g 13 = of#2 the LORD
+g 14 = at Shiloh
+g 6 7 = an ephah
+g 15 = the#1 boy
+g 16 = young
+s 4 5 = The installed three bulls differ from the reading followed by BSB at 1sam-1-24.
+t Hannah = BSB names the subject from context.
+t the#0 boy = BSB names the male object suffix on took.
+t along with a three-year-old bull = BSB follows the Dead Sea Scrolls, Septuagint and Syriac at 1sam-1-24.
+t Though = BSB supplies the concessive connection.
+t was still = BSB supplies the copula and temporal emphasis.
+
+@ 1:25
+HE: וַֽיִּשְׁחֲט֖וּ אֶת־הַפָּ֑ר וַיָּבִ֥יאוּ אֶת־הַנַּ֖עַר אֶל־עֵלִֽי׃
+TOK: 0:וַֽיִּשְׁחֲט֖וּ 1:אֶת־ 2:הַפָּ֑ר 3:וַיָּבִ֥יאוּ 4:אֶת־ 5:הַנַּ֖עַר 6:אֶל־ 7:עֵלִֽי׃
+EN: And when they#0 had slaughtered the#0 bull, they#1 brought the#1 boy to Eli.
+g 0 = And when they had slaughtered
+g 2 = the#0 bull
+g 3 = they#1 brought
+g 5 = the#1 boy
+g 6 = to
+g 7 = Eli
+s 1 4 = Direct-object markers.
+
+@ 1:26
+HE: וַתֹּ֙אמֶר֙ בִּ֣י אֲדֹנִ֔י חֵ֥י נַפְשְׁךָ֖ אֲדֹנִ֑י אֲנִ֣י הָאִשָּׁ֗ה הַנִּצֶּ֤בֶת עִמְּכָה֙ בָּזֶ֔ה לְהִתְפַּלֵּ֖ל אֶל־יְהוָֽה׃
+TOK: 0:וַתֹּ֙אמֶר֙ 1:בִּ֣י 2:אֲדֹנִ֔י 3:חֵ֥י 4:נַפְשְׁךָ֖ 5:אֲדֹנִ֑י 6:אֲנִ֣י 7:הָאִשָּׁ֗ה 8:הַנִּצֶּ֤בֶת 9:עִמְּכָה֙ 10:בָּזֶ֔ה 11:לְהִתְפַּלֵּ֖ל 12:אֶל־ 13:יְהוָֽה׃
+EN: “Please, my#0 lord#0,” said Hannah, “as#0 surely as#1 you#0 live, my#1 lord#1, I am the#0 woman who stood here beside you#1 praying to the#1 LORD.
+g 0 = said
+g 1 = Please
+g 2 = my#0 lord
+g 5 = my#1 lord
+g 6 = I
+g 8 = who stood
+g 10 = here
+g 12 = to
+g 13 = the#1 LORD
+g 3 = as#0 surely as + live
+g 4 = you#0
+g 7 = the#0 woman
+g 9 = beside you
+g 11 = praying
+t am = BSB supplies the copula.
+t Hannah = BSB names the subject of said from context.
+
+@ 1:27
+HE: אֶל־הַנַּ֥עַר הַזֶּ֖ה הִתְפַּלָּ֑לְתִּי וַיִּתֵּ֨ן יְהוָ֥ה לִי֙ אֶת־שְׁאֵ֣לָתִ֔י אֲשֶׁ֥ר שָׁאַ֖לְתִּי מֵעִמּֽוֹ׃
+TOK: 0:אֶל־ 1:הַנַּ֥עַר 2:הַזֶּ֖ה 3:הִתְפַּלָּ֑לְתִּי 4:וַיִּתֵּ֨ן 5:יְהוָ֥ה 6:לִי֙ 7:אֶת־ 8:שְׁאֵ֣לָתִ֔י 9:אֲשֶׁ֥ר 10:שָׁאַ֖לְתִּי 11:מֵעִמּֽוֹ׃
+EN: I#0 prayed for this boy, and since the LORD has granted me what I#1 asked of Him,
+g 0 = for
+g 1 = boy
+g 2 = this
+g 3 = I#0 prayed
+g 4 = and + has granted
+g 6 = me
+g 10 = I#1 asked
+g 11 = of Him
+g 5 = the LORD
+g 8 = what // BSB expresses the thing petitioned for without an independent noun.
+s 7 = Direct-object marker.
+s 9 = Relative particle implicit in what I asked.
+t since = BSB supplies the causal connection to verse 28.
+
+@ 1:28
+HE: וְגַ֣ם אָנֹכִ֗י הִשְׁאִלְתִּ֙הוּ֙ לַֽיהוָ֔ה כָּל־הַיָּמִים֙ אֲשֶׁ֣ר הָיָ֔ה ה֥וּא שָׁא֖וּל לַֽיהוָ֑ה וַיִּשְׁתַּ֥חוּ שָׁ֖ם לַיהוָֽה׃
+TOK: 0:וְגַ֣ם 1:אָנֹכִ֗י 2:הִשְׁאִלְתִּ֙הוּ֙ 3:לַֽיהוָ֔ה 4:כָּל־ 5:הַיָּמִים֙ 6:אֲשֶׁ֣ר 7:הָיָ֔ה 8:ה֥וּא 9:שָׁא֖וּל 10:לַֽיהוָ֑ה 11:וַיִּשְׁתַּ֥חוּ 12:שָׁ֖ם 13:לַיהוָֽה׃
+EN: I now dedicate the#0 boy to#0 the#1 LORD#0. For as#0 long as#1 he#0 lives, he#1 is dedicated to#1 the#2 LORD#1.”  So they worshiped the#3 LORD#2 there.
+g 0 = now
+g 1 = I
+g 3 = to#0 the LORD
+g 8 = he#1
+g 9 = is dedicated
+g 10 = to#1 the LORD
+g 12 = there
+g 13 = the#3 LORD
+g 2 = dedicate
+g 4 5 = as#0 long as
+g 7 = he#0 lives
+g 11 = So + worshiped
+s 6 = The relative particle is implicit in the English duration expression.
+t the#0 boy = BSB names the object suffix on dedicate from context.
+t For = BSB supplies the explanation connective.
+t they = BSB prints a plural subject and cites one Dead Sea Scroll manuscript; installed Hebrew is singular (rule 43).

@@ -1,0 +1,734 @@
+# Old Testament BSB review: 2 Chronicles 32
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 32:1
+HE: אַחֲרֵ֨י הַדְּבָרִ֤ים וְהָאֱמֶת֙ הָאֵ֔לֶּה בָּ֖א סַנְחֵרִ֣יב מֶֽלֶךְ־אַשּׁ֑וּר וַיָּבֹ֣א בִֽיהוּדָ֗ה וַיִּ֙חַן֙ עַל־הֶעָרִ֣ים הַבְּצֻר֔וֹת וַיֹּ֖אמֶר לְבִקְעָ֥ם אֵלָֽיו׃
+TOK: 0:אַחֲרֵ֨י 1:הַדְּבָרִ֤ים 2:וְהָאֱמֶת֙ 3:הָאֵ֔לֶּה 4:בָּ֖א 5:סַנְחֵרִ֣יב 6:מֶֽלֶךְ־ 7:אַשּׁ֑וּר 8:וַיָּבֹ֣א 9:בִֽיהוּדָ֗ה 10:וַיִּ֙חַן֙ 11:עַל־ 12:הֶעָרִ֣ים 13:הַבְּצֻר֔וֹת 14:וַיֹּ֖אמֶר 15:לְבִקְעָ֥ם 16:אֵלָֽיו׃
+EN: After all these acts of#0 faithfulness, Sennacherib king of#1 Assyria came and invaded Judah. He laid siege to#0 the fortified cities, intending to#1 conquer them for himself.
+g 0 = After
+g 1 = acts
+g 2 = of#0 faithfulness
+g 3 = all these
+g 4 = came
+g 5 = Sennacherib
+g 6 = king
+g 7 = of#1 Assyria
+g 8 = and invaded
+g 9 = Judah
+g 10 = He laid siege
+g 11 = to#0
+g 12 = cities
+g 13 = the fortified
+g 14 = intending
+g 15 = to#1 conquer them
+g 16 = for himself
+
+@ 32:2
+HE: וַיַּרְא֙ יְחִזְקִיָּ֔הוּ כִּי־בָ֖א סַנְחֵרִ֑יב וּפָנָ֕יו לַמִּלְחָמָ֖ה עַל־יְרוּשָׁלִָֽם׃
+TOK: 0:וַיַּרְא֙ 1:יְחִזְקִיָּ֔הוּ 2:כִּי־ 3:בָ֖א 4:סַנְחֵרִ֑יב 5:וּפָנָ֕יו 6:לַמִּלְחָמָ֖ה 7:עַל־ 8:יְרוּשָׁלִָֽם׃
+EN: When Hezekiah saw that Sennacherib had come to make war against Jerusalem,
+g 0 = When + saw
+g 1 = Hezekiah
+g 2 = that
+g 3 = had come
+g 4 = Sennacherib
+g 6 = to make war
+g 7 = against
+g 8 = Jerusalem
+s 5 = English renders the purpose directly with an infinitive without repeating the reference to the king’s face.
+
+@ 32:3
+HE: וַיִּוָּעַ֗ץ עִם־שָׂרָיו֙ וְגִבֹּרָ֔יו לִסְתּוֹם֙ אֶת־מֵימֵ֣י הָעֲיָנ֔וֹת אֲשֶׁ֖ר מִח֣וּץ לָעִ֑יר וַֽיַּעְזְרֽוּהוּ׃
+TOK: 0:וַיִּוָּעַ֗ץ 1:עִם־ 2:שָׂרָיו֙ 3:וְגִבֹּרָ֔יו 4:לִסְתּוֹם֙ 5:אֶת־ 6:מֵימֵ֣י 7:הָעֲיָנ֔וֹת 8:אֲשֶׁ֖ר 9:מִח֣וּץ 10:לָעִ֑יר 11:וַֽיַּעְזְרֽוּהוּ׃
+EN: he consulted with his leaders and#0 commanders about stopping up the#0 waters of the#1 springs outside the#2 city, and#1 they helped him carry it out.
+g 0 = he consulted
+g 1 = with
+g 2 = his leaders
+g 4 = about stopping up
+g 6 = the#0 waters
+g 7 = of the springs
+g 9 = outside
+g 10 = the#2 city
+g 11 = and#1 they helped him carry it out
+g 3 = and#0 commanders
+s 5 = The direct-object marker has no separate English word.
+s 8 = English locates the springs with a prepositional phrase without a separate relative particle.
+
+@ 32:4
+HE: וַיִּקָּבְצ֣וּ עַם־רָ֔ב וַֽיִּסְתְּמוּ֙ אֶת־כָּל־הַמַּעְיָנ֔וֹת וְאֶת־הַנַּ֛חַל הַשּׁוֹטֵ֥ף בְּתוֹךְ־הָאָ֖רֶץ לֵאמֹ֑ר לָ֤מָּה יָב֙וֹאוּ֙ מַלְכֵ֣י אַשּׁ֔וּר וּמָצְא֖וּ מַ֥יִם רַבִּֽים׃
+TOK: 0:וַיִּקָּבְצ֣וּ 1:עַם־ 2:רָ֔ב 3:וַֽיִּסְתְּמוּ֙ 4:אֶת־ 5:כָּל־ 6:הַמַּעְיָנ֔וֹת 7:וְאֶת־ 8:הַנַּ֛חַל 9:הַשּׁוֹטֵ֥ף 10:בְּתוֹךְ־ 11:הָאָ֖רֶץ 12:לֵאמֹ֑ר 13:לָ֤מָּה 14:יָב֙וֹאוּ֙ 15:מַלְכֵ֣י 16:אַשּׁ֔וּר 17:וּמָצְא֖וּ 18:מַ֥יִם 19:רַבִּֽים׃
+EN: Many people assembled and#0 stopped up all the#0 springs and#1 the#1 stream that flowed through the#2 land. “Why should the#3 kings of#0 Assyria come and#2 find plenty of#1 water?” they said.
+g 0 = assembled
+g 1 = people
+g 2 = Many
+g 6 = the#0 springs
+g 7 = and#1
+g 8 = the#1 stream
+g 9 = that flowed
+g 10 = through
+g 11 = the#2 land
+g 12 = they said
+g 13 = Why
+g 16 = of#0 Assyria
+g 17 = and#2 find
+g 18 = of#1 water
+g 19 = plenty
+g 3 = and#0 stopped up
+g 5 = all
+g 14 = should + come
+g 15 = the#3 kings
+s 4 = The direct-object marker has no separate English word.
+
+@ 32:5
+HE: וַיִּתְחַזַּ֡ק וַיִּבֶן֩ אֶת־כָּל־הַחוֹמָ֨ה הַפְּרוּצָ֜ה וַיַּ֣עַל עַל־הַמִּגְדָּל֗וֹת וְלַח֙וּצָה֙ הַחוֹמָ֣ה אַחֶ֔רֶת וַיְחַזֵּ֥ק אֶת־הַמִּלּ֖וֹא עִ֣יר דָּוִ֑יד וַיַּ֥עַשׂ שֶׁ֛לַח לָרֹ֖ב וּמָגִנִּֽים׃
+TOK: 0:וַיִּתְחַזַּ֡ק 1:וַיִּבֶן֩ 2:אֶת־ 3:כָּל־ 4:הַחוֹמָ֨ה 5:הַפְּרוּצָ֜ה 6:וַיַּ֣עַל 7:עַל־ 8:הַמִּגְדָּל֗וֹת 9:וְלַח֙וּצָה֙ 10:הַחוֹמָ֣ה 11:אַחֶ֔רֶת 12:וַיְחַזֵּ֥ק 13:אֶת־ 14:הַמִּלּ֖וֹא 15:עִ֣יר 16:דָּוִ֑יד 17:וַיַּ֥עַשׂ 18:שֶׁ֛לַח 19:לָרֹ֖ב 20:וּמָגִנִּֽים׃
+EN: Then Hezekiah worked resolutely to#0 rebuild all the#0 broken sections of#0 the#1 wall#0 and#0 to#1 raise up towers on it. He also built an#0 outer wall#1 and#1 reinforced the#2 supporting terraces of#1 the#3 City of#2 David, and#2 he produced an#1 abundance of#3 weapons and#3 shields.
+g 1 = to#0 rebuild
+g 3 = all
+g 4 = the#1 wall
+g 5 = the#0 broken sections of
+g 6 = and#0 to raise up
+g 8 = towers
+g 12 = and#1 reinforced
+g 14 = the#2 supporting terraces
+g 15 = of#1 the City
+g 16 = of#2 David
+g 17 = and#2 he produced
+g 18 = weapons
+g 19 = an#1 abundance of
+g 20 = and#3 shields
+g 0 = Then + worked resolutely
+g 7 = on
+g 9 = also + outer
+g 10 = an#0 + wall#1
+s 2 13 = The direct-object markers have no separate English words.
+s 11 = English presents the additional wall directly without a separate word for another.
+t Hezekiah = English names the subject inferred from the narrative.
+t it = English specifies the existing wall as the surface meant.
+t He = English supplies the subject of the second wall-building clause.
+t built = English repeats the building verb for the additional wall.
+
+@ 32:6
+HE: וַיִּתֵּ֛ן שָׂרֵ֥י מִלְחָמ֖וֹת עַל־הָעָ֑ם וַיִּקְבְּצֵ֣ם אֵלָ֗יו אֶל־רְחוֹב֙ שַׁ֣עַר הָעִ֔יר וַיְדַבֵּ֥ר עַל־לְבָבָ֖ם לֵאמֹֽר׃
+TOK: 0:וַיִּתֵּ֛ן 1:שָׂרֵ֥י 2:מִלְחָמ֖וֹת 3:עַל־ 4:הָעָ֑ם 5:וַיִּקְבְּצֵ֣ם 6:אֵלָ֗יו 7:אֶל־ 8:רְחוֹב֙ 9:שַׁ֣עַר 10:הָעִ֔יר 11:וַיְדַבֵּ֥ר 12:עַל־ 13:לְבָבָ֖ם 14:לֵאמֹֽר׃
+EN: Hezekiah appointed military commanders over the#0 people#0 and gathered the#1 people#1 in the#2 square of the#3 city gate. Then he encouraged them, saying,
+g 1 = commanders
+g 2 = military
+g 3 = over
+g 4 = the#0 people
+g 8 = the#2 square
+g 9 = gate
+g 10 = of the city
+g 14 = saying
+g 0 = appointed
+g 5 = and gathered the people
+g 7 = in
+g 11 12 13 = Then he encouraged them
+s 6 = English leaves the commander’s own presence implicit in the gathering.
+t Hezekiah = English names the subject inferred from the preceding account.
+
+@ 32:7
+HE: חִזְק֣וּ וְאִמְצ֔וּ אַל־תִּֽירְא֣וּ וְאַל־תֵּחַ֗תּוּ מִפְּנֵי֙ מֶ֣לֶךְ אַשּׁ֔וּר וּמִלִּפְנֵ֖י כָּל־הֶהָמ֣וֹן אֲשֶׁר־עִמּ֑וֹ כִּֽי־עִמָּ֥נוּ רַ֖ב מֵעִמּֽוֹ׃
+TOK: 0:חִזְק֣וּ 1:וְאִמְצ֔וּ 2:אַל־ 3:תִּֽירְא֣וּ 4:וְאַל־ 5:תֵּחַ֗תּוּ 6:מִפְּנֵי֙ 7:מֶ֣לֶךְ 8:אַשּׁ֔וּר 9:וּמִלִּפְנֵ֖י 10:כָּל־ 11:הֶהָמ֣וֹן 12:אֲשֶׁר־ 13:עִמּ֑וֹ 14:כִּֽי־ 15:עִמָּ֥נוּ 16:רַ֖ב 17:מֵעִמּֽוֹ׃
+EN: “Be strong and#0 courageous! Do not be afraid or discouraged before the#0 king of Assyria and#1 the#1 vast army with#0 him#0, for there is a greater One with#1 us than with#2 him#1.
+g 0 = Be strong
+g 1 = and#0 courageous
+g 2 = Do not
+g 3 = be afraid
+g 6 = before
+g 7 = the#0 king
+g 8 = of Assyria
+g 9 = and#1
+g 11 = the#1 vast army
+g 13 = with#0 him
+g 14 = for
+g 15 = with#1 us
+g 16 = there + a greater
+g 17 = than with him
+g 4 = or
+g 5 = discouraged
+s 10 = English leaves the explicit totality of the army implicit.
+s 12 = English uses the accompaniment phrase without a separate relative.
+t is = English supplies the existential copula.
+t One = English supplies the noun standing for the greater party.
+
+@ 32:8
+HE: עִמּוֹ֙ זְר֣וֹע בָּשָׂ֔ר וְעִמָּ֜נוּ יְהוָ֤ה אֱלֹהֵ֙ינוּ֙ לְעָזְרֵ֔נוּ וּלְהִלָּחֵ֖ם מִלְחֲמֹתֵ֑נוּ וַיִּסָּמְכ֣וּ הָעָ֔ם עַל־דִּבְרֵ֖י יְחִזְקִיָּ֥הוּ מֶֽלֶךְ־יְהוּדָֽה׃
+TOK: 0:עִמּוֹ֙ 1:זְר֣וֹע 2:בָּשָׂ֔ר 3:וְעִמָּ֜נוּ 4:יְהוָ֤ה 5:אֱלֹהֵ֙ינוּ֙ 6:לְעָזְרֵ֔נוּ 7:וּלְהִלָּחֵ֖ם 8:מִלְחֲמֹתֵ֑נוּ 9:וַיִּסָּמְכ֣וּ 10:הָעָ֔ם 11:עַל־ 12:דִּבְרֵ֖י 13:יְחִזְקִיָּ֥הוּ 14:מֶֽלֶךְ־ 15:יְהוּדָֽה׃
+EN: With him is#0 only the#0 arm of#0 flesh, but with us#0 is#1 the#1 LORD our#0 God to#0 help us#1 and to#1 fight our#1 battles.”  So the#2 people were strengthened by the#3 words of#1 Hezekiah king of#2 Judah.
+g 1 = the#0 arm
+g 2 = of#0 flesh
+g 3 = but with us
+g 4 = the#1 LORD
+g 5 = our#0 God
+g 6 = to#0 help us
+g 7 = and to fight
+g 8 = our#1 battles
+g 9 = So + were strengthened
+g 10 = the#2 people
+g 11 = by
+g 12 = the#3 words
+g 13 = of#1 Hezekiah
+g 14 = king
+g 15 = of#2 Judah
+g 0 = With him
+t is#0 = English supplies the first locative copula.
+t only = English supplies a marker of the limitation.
+t is#1 = English supplies the second locative copula.
+
+@ 32:9
+HE: אַ֣חַר זֶ֗ה שָׁ֠לַח סַנְחֵרִ֨יב מֶֽלֶךְ־אַשּׁ֤וּר עֲבָדָיו֙ יְר֣וּשָׁלַ֔יְמָה וְהוּא֙ עַל־לָכִ֔ישׁ וְכָל־מֶמְשַׁלְתּ֖וֹ עִמּ֑וֹ עַל־יְחִזְקִיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה וְעַל־כָּל־יְהוּדָ֛ה אֲשֶׁ֥ר בִּירוּשָׁלִַ֖ם לֵאמֹֽר׃
+TOK: 0:אַ֣חַר 1:זֶ֗ה 2:שָׁ֠לַח 3:סַנְחֵרִ֨יב 4:מֶֽלֶךְ־ 5:אַשּׁ֤וּר 6:עֲבָדָיו֙ 7:יְר֣וּשָׁלַ֔יְמָה 8:וְהוּא֙ 9:עַל־ 10:לָכִ֔ישׁ 11:וְכָל־ 12:מֶמְשַׁלְתּ֖וֹ 13:עִמּ֑וֹ 14:עַל־ 15:יְחִזְקִיָּ֙הוּ֙ 16:מֶ֣לֶךְ 17:יְהוּדָ֔ה 18:וְעַל־ 19:כָּל־ 20:יְהוּדָ֛ה 21:אֲשֶׁ֥ר 22:בִּירוּשָׁלִַ֖ם 23:לֵאמֹֽר׃
+EN: Later, as Sennacherib king of#0 Assyria and#0 all#0 his#0 forces besieged Lachish, he sent his#1 servants to Jerusalem#0 with a message for King Hezekiah of#1 Judah#0 and#1 all#1 the people of#2 Judah#1 who were in Jerusalem#1:
+g 0 = Later
+g 2 = he sent
+g 3 = as Sennacherib
+g 4 = king
+g 5 = of#0 Assyria
+g 6 = his#1 servants
+g 7 = to Jerusalem
+g 9 = besieged
+g 10 = Lachish
+g 11 = and#0 all
+g 12 = his#0 forces
+g 15 = Hezekiah
+g 17 = of#1 Judah
+g 19 = all#1
+g 20 = the people of Judah
+g 21 = who
+g 22 = in Jerusalem
+g 23 = with a message
+g 14 = for
+g 16 = King
+g 18 = and#1
+s 1 = English uses a time adverb rather than the demonstrative in the previous-event expression.
+s 8 13 = English names the commander and coordinates his forces without repeating either pronoun.
+t were = English supplies the copula before the location.
+
+@ 32:10
+HE: כֹּ֣ה אָמַ֔ר סַנְחֵרִ֖יב מֶ֣לֶךְ אַשּׁ֑וּר עַל־מָה֙ אַתֶּ֣ם בֹּטְחִ֔ים וְיֹשְׁבִ֥ים בְּמָצ֖וֹר בִּירוּשָׁלִָֽם׃
+TOK: 0:כֹּ֣ה 1:אָמַ֔ר 2:סַנְחֵרִ֖יב 3:מֶ֣לֶךְ 4:אַשּׁ֑וּר 5:עַל־ 6:מָה֙ 7:אַתֶּ֣ם 8:בֹּטְחִ֔ים 9:וְיֹשְׁבִ֥ים 10:בְּמָצ֖וֹר 11:בִּירוּשָׁלִָֽם׃
+EN: “This is#0 what Sennacherib king of#0 Assyria says: What is#1 the basis of#1 your confidence, that you remain in Jerusalem under siege?
+g 0 = This is what
+g 1 = says
+g 2 = Sennacherib
+g 3 = king
+g 4 = of#0 Assyria
+g 5 = is#1 the basis
+g 6 = What
+g 7 = of#1 your
+g 8 = confidence
+g 9 = that you remain
+g 10 = under siege
+g 11 = in Jerusalem
+
+@ 32:11
+HE: הֲלֹ֤א יְחִזְקִיָּ֙הוּ֙ מַסִּ֣ית אֶתְכֶ֔ם לָתֵ֣ת אֶתְכֶ֔ם לָמ֛וּת בְּרָעָ֥ב וּבְצָמָ֖א לֵאמֹ֑ר יְהוָ֣ה אֱלֹהֵ֔ינוּ יַצִּילֵ֕נוּ מִכַּ֖ף מֶ֥לֶךְ אַשּֽׁוּר׃
+TOK: 0:הֲלֹ֤א 1:יְחִזְקִיָּ֙הוּ֙ 2:מַסִּ֣ית 3:אֶתְכֶ֔ם 4:לָתֵ֣ת 5:אֶתְכֶ֔ם 6:לָמ֛וּת 7:בְּרָעָ֥ב 8:וּבְצָמָ֖א 9:לֵאמֹ֑ר 10:יְהוָ֣ה 11:אֱלֹהֵ֔ינוּ 12:יַצִּילֵ֕נוּ 13:מִכַּ֖ף 14:מֶ֥לֶךְ 15:אַשּֽׁוּר׃
+EN: Is not Hezekiah misleading you#0 to#0 give you#1 over to#1 death by famine and thirst when he says, ‘The LORD our God will deliver us from the#0 hand of#0 the#1 king of#1 Assyria?’
+g 0 = Is not
+g 1 = Hezekiah
+g 2 = misleading
+g 3 = you#0
+g 6 = to#1 death
+g 7 = by famine
+g 8 = and thirst
+g 9 = when he says
+g 10 = The LORD
+g 11 = our God
+g 12 = will deliver us
+g 13 = from the hand
+g 14 = of#0 the king
+g 15 = of#1 Assyria
+g 4 = to#0 give + over
+g 5 = you#1
+
+@ 32:12
+HE: הֲלֹא־הוּא֙ יְחִזְקִיָּ֔הוּ הֵסִ֥יר אֶת־בָּמֹתָ֖יו וְאֶת־מִזְבְּחֹתָ֑יו וַיֹּ֨אמֶר לִֽיהוּדָ֤ה וְלִֽירוּשָׁלִַ֙ם֙ לֵאמֹ֔ר לִפְנֵ֨י מִזְבֵּ֧חַ אֶחָ֛ד תִּֽשְׁתַּחֲוּ֖וּ וְעָלָ֥יו תַּקְטִֽירוּ׃
+TOK: 0:הֲלֹא־ 1:הוּא֙ 2:יְחִזְקִיָּ֔הוּ 3:הֵסִ֥יר 4:אֶת־ 5:בָּמֹתָ֖יו 6:וְאֶת־ 7:מִזְבְּחֹתָ֑יו 8:וַיֹּ֨אמֶר 9:לִֽיהוּדָ֤ה 10:וְלִֽירוּשָׁלִַ֙ם֙ 11:לֵאמֹ֔ר 12:לִפְנֵ֨י 13:מִזְבֵּ֧חַ 14:אֶחָ֛ד 15:תִּֽשְׁתַּחֲוּ֖וּ 16:וְעָלָ֥יו 17:תַּקְטִֽירוּ׃
+EN: Did not Hezekiah himself remove His#0 high places and#0 His#1 altars and#1 say to Judah and#2 Jerusalem, ‘You must worship before one altar, and#3 on it you shall burn sacrifices’?
+g 0 = Did not
+g 1 = himself
+g 2 = Hezekiah
+g 3 = remove
+g 5 = His#0 high places
+g 6 = and#0
+g 7 = His#1 altars
+g 8 = and#1 say
+g 9 = to Judah
+g 10 = and#2 Jerusalem
+g 12 = before
+g 13 = altar
+g 14 = one
+g 15 = You must worship
+g 16 = and#3 on it
+g 17 = you shall burn sacrifices
+s 4 = The direct-object marker has no separate English word.
+s 11 = English opens the quotation without repeating the speech formula.
+
+@ 32:13
+HE: הֲלֹ֣א תֵדְע֗וּ מֶ֤ה עָשִׂ֙יתִי֙ אֲנִ֣י וַאֲבוֹתַ֔י לְכֹ֖ל עַמֵּ֣י הָאֲרָצ֑וֹת הֲיָכ֣וֹל יָֽכְל֗וּ אֱלֹהֵי֙ גּוֹיֵ֣ הָאֲרָצ֔וֹת לְהַצִּ֥יל אֶת־אַרְצָ֖ם מִיָּדִֽי׃
+TOK: 0:הֲלֹ֣א 1:תֵדְע֗וּ 2:מֶ֤ה 3:עָשִׂ֙יתִי֙ 4:אֲנִ֣י 5:וַאֲבוֹתַ֔י 6:לְכֹ֖ל 7:עַמֵּ֣י 8:הָאֲרָצ֑וֹת 9:הֲיָכ֣וֹל 10:יָֽכְל֗וּ 11:אֱלֹהֵי֙ 12:גּוֹיֵ֣ 13:הָאֲרָצ֔וֹת 14:לְהַצִּ֥יל 15:אֶת־ 16:אַרְצָ֖ם 17:מִיָּדִֽי׃
+EN: Do you not know what I and my#0 fathers have done to#0 all the#0 peoples of#0 the#1 lands? Have the#2 gods of#1 these nations ever been able to#1 deliver their land from my#1 hand?
+g 0 = Do you not
+g 1 = know
+g 2 = what
+g 3 = have done
+g 4 = I
+g 5 = and my fathers
+g 6 = to#0 all
+g 7 = the#0 peoples
+g 8 = of#0 the lands
+g 12 13 = of#1 these nations
+g 14 = to#1 deliver
+g 16 = their land
+g 17 = from my hand
+g 9 10 = Have + ever been able
+g 11 = the#2 gods
+s 15 = The direct-object marker has no separate English word.
+
+@ 32:14
+HE: מִ֠י בְּֽכָל־אֱלֹהֵ֞י הַגּוֹיִ֤ם הָאֵ֙לֶּה֙ אֲשֶׁ֣ר הֶחֱרִ֣ימוּ אֲבוֹתַ֔י אֲשֶׁ֣ר יָכ֔וֹל לְהַצִּ֥יל אֶת־עַמּ֖וֹ מִיָּדִ֑י כִּ֤י יוּכַל֙ אֱלֹ֣הֵיכֶ֔ם לְהַצִּ֥יל אֶתְכֶ֖ם מִיָּדִֽי׃
+TOK: 0:מִ֠י 1:בְּֽכָל־ 2:אֱלֹהֵ֞י 3:הַגּוֹיִ֤ם 4:הָאֵ֙לֶּה֙ 5:אֲשֶׁ֣ר 6:הֶחֱרִ֣ימוּ 7:אֲבוֹתַ֔י 8:אֲשֶׁ֣ר 9:יָכ֔וֹל 10:לְהַצִּ֥יל 11:אֶת־ 12:עַמּ֖וֹ 13:מִיָּדִ֑י 14:כִּ֤י 15:יוּכַל֙ 16:אֱלֹ֣הֵיכֶ֔ם 17:לְהַצִּ֥יל 18:אֶתְכֶ֖ם 19:מִיָּדִֽי׃
+EN: Who among all the gods of these nations that my#0 fathers devoted to#0 destruction has been able to#1 deliver#0 his people from#0 my#1 hand#0? How then can your God deliver#1 you from#1 my#2 hand#1?
+g 0 = Who
+g 1 = among all
+g 2 = the gods
+g 3 = nations
+g 4 = of these
+g 5 = that
+g 6 = devoted to destruction
+g 7 = my#0 fathers
+g 9 = has been able
+g 10 = to#1 deliver
+g 12 = his people
+g 13 = from#0 my hand
+g 14 = How then
+g 15 = can
+g 16 = your God
+g 17 = deliver#1
+g 18 = you
+g 19 = from#1 my hand
+s 8 = English uses a direct question without the second relative marker.
+s 11 = The direct-object marker has no separate English word.
+
+@ 32:15
+HE: וְעַתָּ֡ה אַל־יַשִּׁיא֩ אֶתְכֶ֨ם חִזְקִיָּ֜הוּ וְאַל־יַסִּ֨ית אֶתְכֶ֣ם כָּזֹאת֮ וְאַל־תַּאֲמִ֣ינוּ לוֹ֒ כִּי־לֹ֣א יוּכַ֗ל כָּל־אֱל֙וֹהַ֙ כָּל־גּ֣וֹי וּמַמְלָכָ֔ה לְהַצִּ֥יל עַמּ֛וֹ מִיָּדִ֖י וּמִיַּ֣ד אֲבוֹתָ֑י אַ֚ף כִּ֣י אֱֽלֹהֵיכֶ֔ם לֹא־יַצִּ֥ילוּ אֶתְכֶ֖ם מִיָּדִֽי׃
+TOK: 0:וְעַתָּ֡ה 1:אַל־ 2:יַשִּׁיא֩ 3:אֶתְכֶ֨ם 4:חִזְקִיָּ֜הוּ 5:וְאַל־ 6:יַסִּ֨ית 7:אֶתְכֶ֣ם 8:כָּזֹאת֮ 9:וְאַל־ 10:תַּאֲמִ֣ינוּ 11:לוֹ֒ 12:כִּי־ 13:לֹ֣א 14:יוּכַ֗ל 15:כָּל־ 16:אֱל֙וֹהַ֙ 17:כָּל־ 18:גּ֣וֹי 19:וּמַמְלָכָ֔ה 20:לְהַצִּ֥יל 21:עַמּ֛וֹ 22:מִיָּדִ֖י 23:וּמִיַּ֣ד 24:אֲבוֹתָ֑י 25:אַ֚ף 26:כִּ֣י 27:אֱֽלֹהֵיכֶ֔ם 28:לֹא־ 29:יַצִּ֥ילוּ 30:אֶתְכֶ֖ם 31:מִיָּדִֽי׃
+EN: So now, do#0 not#0 let#0 Hezekiah deceive you#0, and do#1 not#1 let#1 him#0 mislead you#1 like this. Do not#2 believe him#1, for no god of#0 any nation or#0 kingdom has been able to deliver#0 his people from#0 my#0 hand#0 or#1 from#1 the hand#1 of#1 my#1 fathers. How much less will your God deliver#1 you#2 from#2 my#2 hand#2!”
+g 0 = So now
+g 1 = do#0 not
+g 5 = and do not
+g 6 = let#1 him mislead
+g 7 = you#1
+g 8 = like this
+g 9 = Do not
+g 10 = believe
+g 11 = him#1
+g 12 = for
+g 13 = no
+g 14 = has been able
+g 16 = god
+g 17 = of#0 any
+g 18 = nation
+g 19 = or#0 kingdom
+g 20 = to deliver
+g 21 = his people
+g 22 = from#0 my hand
+g 23 = or#1 from the hand
+g 24 = of#1 my fathers
+g 30 = you#2
+g 31 = from#2 my hand
+g 2 = let#0 + deceive
+g 3 = you#0
+g 4 = Hezekiah
+g 25 26 = How much less
+g 27 = your God
+g 29 = will + deliver#1
+s 15 = English expresses the universal negative with no and omits a separate totality word.
+s 28 = English conveys the negative rhetorical force with how much less.
+
+@ 32:16
+HE: וְעוֹד֙ דִּבְּר֣וּ עֲבָדָ֔יו עַל־יְהוָ֖ה הָאֱלֹהִ֑ים וְעַ֖ל יְחִזְקִיָּ֥הוּ עַבְדּֽוֹ׃
+TOK: 0:וְעוֹד֙ 1:דִּבְּר֣וּ 2:עֲבָדָ֔יו 3:עַל־ 4:יְהוָ֖ה 5:הָאֱלֹהִ֑ים 6:וְעַ֖ל 7:יְחִזְקִיָּ֥הוּ 8:עַבְדּֽוֹ׃
+EN: And the#0 servants of Sennacherib spoke further against#0 the#1 LORD God and against#1 His servant Hezekiah.
+g 0 = And + further
+g 1 = spoke
+g 3 = against#0
+g 4 = the#1 LORD
+g 5 = God
+g 6 = and against
+g 7 = Hezekiah
+g 8 = His servant
+g 2 = the#0 servants
+t of Sennacherib = English identifies the person referred to by the possessive suffix.
+
+@ 32:17
+HE: וּסְפָרִ֣ים כָּתַ֔ב לְחָרֵ֕ף לַיהוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וְלֵֽאמֹ֨ר עָלָ֜יו לֵאמֹ֗ר כֵּֽאלֹהֵ֞י גּוֹיֵ֤ הָאֲרָצוֹת֙ אֲשֶׁ֨ר לֹא־הִצִּ֤ילוּ עַמָּם֙ מִיָּדִ֔י כֵּ֣ן לֹֽא־יַצִּ֞יל אֱלֹהֵ֧י יְחִזְקִיָּ֛הוּ עַמּ֖וֹ מִיָּדִֽי׃
+TOK: 0:וּסְפָרִ֣ים 1:כָּתַ֔ב 2:לְחָרֵ֕ף 3:לַיהוָ֖ה 4:אֱלֹהֵ֣י 5:יִשְׂרָאֵ֑ל 6:וְלֵֽאמֹ֨ר 7:עָלָ֜יו 8:לֵאמֹ֗ר 9:כֵּֽאלֹהֵ֞י 10:גּוֹיֵ֤ 11:הָאֲרָצוֹת֙ 12:אֲשֶׁ֨ר 13:לֹא־ 14:הִצִּ֤ילוּ 15:עַמָּם֙ 16:מִיָּדִ֔י 17:כֵּ֣ן 18:לֹֽא־ 19:יַצִּ֞יל 20:אֱלֹהֵ֧י 21:יְחִזְקִיָּ֛הוּ 22:עַמּ֖וֹ 23:מִיָּדִֽי׃
+EN: He also wrote letters mocking the#0 LORD, the#1 God#0 of#0 Israel, and saying against Him: “Just as the#2 gods of#1 the#3 nations did not#0 deliver#0 their people#0 from#0 my#0 hand#0, so the#4 God#1 of#2 Hezekiah will not#1 deliver#1 His people#1 from#1 my#1 hand#1.”
+g 0 = letters
+g 1 = He also wrote
+g 2 = mocking
+g 3 = the#0 LORD
+g 4 = the#1 God
+g 5 = of#0 Israel
+g 6 = and saying
+g 7 = against Him
+g 9 = Just as the gods
+g 13 = did not
+g 14 = deliver#0
+g 15 = their people
+g 16 = from#0 my hand
+g 17 = so
+g 18 = will not
+g 19 = deliver#1
+g 20 = the#4 God
+g 21 = of#2 Hezekiah
+g 22 = His people
+g 23 = from#1 my hand
+g 10 11 = of#1 the nations
+s 8 = English opens the direct speech without repeating the speech formula.
+s 12 = English uses a zero relative after the nations.
+
+@ 32:18
+HE: וַיִּקְרְא֨וּ בְקוֹל־גָּד֜וֹל יְהוּדִ֗ית עַל־עַ֤ם יְרוּשָׁלִַ֙ם֙ אֲשֶׁ֣ר עַל־הַֽחוֹמָ֔ה לְיָֽרְאָ֖ם וּֽלְבַהֲלָ֑ם לְמַ֖עַן יִלְכְּד֥וּ אֶת־הָעִֽיר׃
+TOK: 0:וַיִּקְרְא֨וּ 1:בְקוֹל־ 2:גָּד֜וֹל 3:יְהוּדִ֗ית 4:עַל־ 5:עַ֤ם 6:יְרוּשָׁלִַ֙ם֙ 7:אֲשֶׁ֣ר 8:עַל־ 9:הַֽחוֹמָ֔ה 10:לְיָֽרְאָ֖ם 11:וּֽלְבַהֲלָ֑ם 12:לְמַ֖עַן 13:יִלְכְּד֥וּ 14:אֶת־ 15:הָעִֽיר׃
+EN: Then the#0 Assyrians called out loudly in#0 Hebrew to#0 the#1 people of Jerusalem who were on the#2 wall, to#1 frighten and terrify them in#1 order to#2 capture the#3 city.
+g 0 = Then + called out
+g 3 = in#0 Hebrew
+g 4 = to#0
+g 5 = the#1 people
+g 6 = of Jerusalem
+g 7 = who
+g 8 = were on
+g 9 = the#2 wall
+g 10 = to#1 frighten
+g 11 = and terrify them
+g 12 = in#1 order
+g 13 = to#2 capture
+g 15 = the#3 city
+g 1 2 = loudly
+s 14 = The direct-object marker has no separate English word.
+t the#0 Assyrians = English names the speakers understood from the narrative.
+
+@ 32:19
+HE: וַֽיְדַבְּר֔וּ אֶל־אֱלֹהֵ֖י יְרוּשָׁלִָ֑ם כְּעַ֗ל אֱלֹהֵי֙ עַמֵּ֣י הָאָ֔רֶץ מַעֲשֵׂ֖ה יְדֵ֥י הָאָדָֽם׃
+TOK: 0:וַֽיְדַבְּר֔וּ 1:אֶל־ 2:אֱלֹהֵ֖י 3:יְרוּשָׁלִָ֑ם 4:כְּעַ֗ל 5:אֱלֹהֵי֙ 6:עַמֵּ֣י 7:הָאָ֔רֶץ 8:מַעֲשֵׂ֖ה 9:יְדֵ֥י 10:הָאָדָֽם׃
+EN: They spoke against#0 the#0 God of#0 Jerusalem as they had spoken against#1 the#1 gods of#1 the#2 peoples of#2 the#3 earth—the#4 work of#3 human hands.
+g 0 = They spoke
+g 1 = against#0
+g 2 = the#0 God
+g 3 = of#0 Jerusalem
+g 4 = as they had spoken against
+g 5 = the#1 gods
+g 6 = of#1 the peoples
+g 7 = of#2 the earth
+g 8 = the#4 work
+g 9 = hands
+g 10 = of#3 human
+
+@ 32:20
+HE: וַיִּתְפַּלֵּ֞ל יְחִזְקִיָּ֣הוּ הַמֶּ֗לֶךְ וִֽישַֽׁעְיָ֧הוּ בֶן־אָמ֛וֹץ הַנָּבִ֖יא עַל־זֹ֑את וַֽיִּזְעֲק֖וּ הַשָּׁמָֽיִם׃
+TOK: 0:וַיִּתְפַּלֵּ֞ל 1:יְחִזְקִיָּ֣הוּ 2:הַמֶּ֗לֶךְ 3:וִֽישַֽׁעְיָ֧הוּ 4:בֶן־ 5:אָמ֛וֹץ 6:הַנָּבִ֖יא 7:עַל־ 8:זֹ֑את 9:וַֽיִּזְעֲק֖וּ 10:הַשָּׁמָֽיִם׃
+EN: In response, King Hezekiah and the prophet Isaiah son of Amoz cried out to heaven in prayer,
+g 0 = in prayer
+g 1 = Hezekiah
+g 2 = King
+g 3 = and + Isaiah
+g 4 = son
+g 5 = of Amoz
+g 6 = the prophet
+g 9 = cried out
+g 10 = to heaven
+g 7 8 = In response
+
+@ 32:21
+HE: וַיִּשְׁלַ֤ח יְהוָה֙ מַלְאָ֔ךְ וַיַּכְחֵ֞ד כָּל־גִּבּ֥וֹר חַ֙יִל֙ וְנָגִ֣יד וְשָׂ֔ר בְּמַחֲנֵ֖ה מֶ֣לֶךְ אַשּׁ֑וּר וַיָּשָׁב֩ בְּבֹ֨שֶׁת פָּנִ֜ים לְאַרְצ֗וֹ וַיָּבֹא֙ בֵּ֣ית אֱלֹהָ֔יו ומיציאו מֵעָ֔יו שָׁ֖ם הִפִּילֻ֥הוּ בֶחָֽרֶב׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:יְהוָה֙ 2:מַלְאָ֔ךְ 3:וַיַּכְחֵ֞ד 4:כָּל־ 5:גִּבּ֥וֹר 6:חַ֙יִל֙ 7:וְנָגִ֣יד 8:וְשָׂ֔ר 9:בְּמַחֲנֵ֖ה 10:מֶ֣לֶךְ 11:אַשּׁ֑וּר 12:וַיָּשָׁב֩ 13:בְּבֹ֨שֶׁת 14:פָּנִ֜ים 15:לְאַרְצ֗וֹ 16:וַיָּבֹא֙ 17:בֵּ֣ית 18:אֱלֹהָ֔יו 19:ומיציאו 20:מֵעָ֔יו 21:שָׁ֖ם 22:הִפִּילֻ֥הוּ 23:בֶחָֽרֶב׃
+EN: and#0 the#0 LORD sent an angel who annihilated every#0 mighty man of#0 valor and#1 every#1 leader and#2 commander in#0 the#1 camp of#1 the#2 king of#2 Assyria. So he#0 withdrew to his#0 own#0 land in#1 disgrace. And when he#1 entered the#3 temple of#3 his#1 god, some of#4 his#2 own#1 sons struck him down with the#4 sword.
+g 0 = and#0 + sent
+g 1 = the#0 LORD
+g 2 = an angel
+g 3 = who annihilated
+g 4 = every#0
+g 5 = mighty man
+g 6 = of#0 valor
+g 7 = and#1 + leader
+g 8 = and#2 commander
+g 9 = in#0 the camp
+g 10 = of#1 the king
+g 11 = of#2 Assyria
+g 12 = So he withdrew
+g 15 = to his own land
+g 16 = And when he entered
+g 17 = the#3 temple
+g 18 = of#3 his god
+g 22 = struck him down
+g 23 = with the sword
+g 13 14 = in#1 disgrace
+g 19 20 = some of his own sons
+s 21 = English leaves the location implicit after the description of entering the temple.
+t every#1 = English repeats the quantifier in the list.
+
+@ 32:22
+HE: וַיּוֹשַׁע֩ יְהוָ֨ה אֶת־יְחִזְקִיָּ֜הוּ וְאֵ֣ת׀ יֹשְׁבֵ֣י יְרוּשָׁלִַ֗ם מִיַּ֛ד סַנְחֵרִ֥יב מֶֽלֶךְ־אַשּׁ֖וּר וּמִיַּד־כֹּ֑ל וַֽיְנַהֲלֵ֖ם מִסָּבִֽיב׃
+TOK: 0:וַיּוֹשַׁע֩ 1:יְהוָ֨ה 2:אֶת־ 3:יְחִזְקִיָּ֜הוּ 4:וְאֵ֣ת׀ 5:יֹשְׁבֵ֣י 6:יְרוּשָׁלִַ֗ם 7:מִיַּ֛ד 8:סַנְחֵרִ֥יב 9:מֶֽלֶךְ־ 10:אַשּׁ֖וּר 11:וּמִיַּד־ 12:כֹּ֑ל 13:וַֽיְנַהֲלֵ֖ם 14:מִסָּבִֽיב׃
+EN: So the#0 LORD saved Hezekiah and#0 the#1 people of#0 Jerusalem from the#2 hands of#1 King Sennacherib of#2 Assyria and#1 all the#3 others, and#2 He gave them rest on every side.
+g 0 = So + saved
+g 1 = the#0 LORD
+g 3 = Hezekiah
+g 6 = of#0 Jerusalem
+g 7 = from the hands
+g 8 = Sennacherib
+g 9 = of#1 King
+g 10 = of#2 Assyria
+g 11 = and#1
+g 14 = on every side
+g 4 = and#0
+g 5 = the#1 people
+g 12 = all
+s 2 = The direct-object marker has no separate English word.
+s 13 = The Hebrew verb for leading or guiding is the registered variant gap at 2chr-32-22.
+t the#3 others = English supplies the implicit additional parties.
+t and#2 He gave them rest = BSB follows the Septuagint at registered variant 2chr-32-22.
+
+@ 32:23
+HE: וְ֠רַבִּים מְבִיאִ֨ים מִנְחָ֤ה לַיהוָה֙ לִיר֣וּשָׁלִַ֔ם וּמִ֨גְדָּנ֔וֹת לִֽיחִזְקִיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה וַיִּנַּשֵּׂ֛א לְעֵינֵ֥י כָל־הַגּוֹיִ֖ם מֵאַֽחֲרֵי־כֵֽן׃
+TOK: 0:וְ֠רַבִּים 1:מְבִיאִ֨ים 2:מִנְחָ֤ה 3:לַיהוָה֙ 4:לִיר֣וּשָׁלִַ֔ם 5:וּמִ֨גְדָּנ֔וֹת 6:לִֽיחִזְקִיָּ֖הוּ 7:מֶ֣לֶךְ 8:יְהוּדָ֑ה 9:וַיִּנַּשֵּׂ֛א 10:לְעֵינֵ֥י 11:כָל־ 12:הַגּוֹיִ֖ם 13:מֵאַֽחֲרֵי־ 14:כֵֽן׃
+EN: Many brought offerings to Jerusalem for#0 the#0 LORD and#0 valuable gifts for#1 Hezekiah king of#0 Judah, and#1 from then on he was exalted in the#1 eyes of#1 all nations.
+g 0 = Many
+g 1 = brought
+g 2 = offerings
+g 3 = for#0 the LORD
+g 4 = to Jerusalem
+g 5 = and#0 valuable gifts
+g 6 = for#1 Hezekiah
+g 7 = king of
+g 8 = Judah
+g 9 = he was exalted
+g 10 = in the eyes
+g 11 = of#1 all
+g 12 = nations
+g 13 = and#1 from
+g 14 = then on
+
+@ 32:24
+HE: בַּיָּמִ֣ים הָהֵ֔ם חָלָ֥ה יְחִזְקִיָּ֖הוּ עַד־לָמ֑וּת וַיִּתְפַּלֵּל֙ אֶל־יְהוָ֔ה וַיֹּ֣אמֶר ל֔וֹ וּמוֹפֵ֖ת נָ֥תַן לֽוֹ׃
+TOK: 0:בַּיָּמִ֣ים 1:הָהֵ֔ם 2:חָלָ֥ה 3:יְחִזְקִיָּ֖הוּ 4:עַד־ 5:לָמ֑וּת 6:וַיִּתְפַּלֵּל֙ 7:אֶל־ 8:יְהוָ֔ה 9:וַיֹּ֣אמֶר 10:ל֔וֹ 11:וּמוֹפֵ֖ת 12:נָ֥תַן 13:לֽוֹ׃
+EN: In those days Hezekiah became mortally ill. So he prayed to#0 the LORD, who spoke to#1 him#0 and gave him#1 a sign.
+g 0 = In + days
+g 1 = those
+g 3 = Hezekiah
+g 6 = So he prayed
+g 7 = to#0
+g 8 = the LORD
+g 9 = who spoke
+g 10 = to#1 him
+g 11 = a sign
+g 12 = and gave
+g 13 = him#1
+g 2 = became + ill
+g 4 5 = mortally
+
+@ 32:25
+HE: וְלֹא־כִגְמֻ֤ל עָלָיו֙ הֵשִׁ֣יב יְחִזְקִיָּ֔הוּ כִּ֥י גָבַ֖הּ לִבּ֑וֹ וַיְהִ֤י עָלָיו֙ קֶ֔צֶף וְעַל־יְהוּדָ֖ה וִירוּשָׁלִָֽם׃
+TOK: 0:וְלֹא־ 1:כִגְמֻ֤ל 2:עָלָיו֙ 3:הֵשִׁ֣יב 4:יְחִזְקִיָּ֔הוּ 5:כִּ֥י 6:גָבַ֖הּ 7:לִבּ֑וֹ 8:וַיְהִ֤י 9:עָלָיו֙ 10:קֶ֔צֶף 11:וְעַל־ 12:יְהוּדָ֖ה 13:וִירוּשָׁלִָֽם׃
+EN: But because his heart was proud, Hezekiah did not repay the favor shown to him#0. Therefore wrath came upon#0 him#1 and#0 upon#1 Judah and#1 Jerusalem.
+g 0 = did not
+g 1 = the favor
+g 2 = to him
+g 3 = repay
+g 4 = Hezekiah
+g 5 = But because
+g 6 = was proud
+g 7 = his heart
+g 9 = upon#0 him
+g 11 = and#0 upon
+g 12 = Judah
+g 13 = and#1 Jerusalem
+g 8 = Therefore + came
+g 10 = wrath
+t shown = English supplies the giving predicate for the favor.
+
+@ 32:26
+HE: וַיִּכָּנַ֤ע יְחִזְקִיָּ֙הוּ֙ בְּגֹ֣בַהּ לִבּ֔וֹ ה֖וּא וְיֹשְׁבֵ֣י יְרוּשָׁלִָ֑ם וְלֹא־בָ֤א עֲלֵיהֶם֙ קֶ֣צֶף יְהוָ֔ה בִּימֵ֖י יְחִזְקִיָּֽהוּ׃
+TOK: 0:וַיִּכָּנַ֤ע 1:יְחִזְקִיָּ֙הוּ֙ 2:בְּגֹ֣בַהּ 3:לִבּ֔וֹ 4:ה֖וּא 5:וְיֹשְׁבֵ֣י 6:יְרוּשָׁלִָ֑ם 7:וְלֹא־ 8:בָ֤א 9:עֲלֵיהֶם֙ 10:קֶ֣צֶף 11:יְהוָ֔ה 12:בִּימֵ֖י 13:יְחִזְקִיָּֽהוּ׃
+EN: Then Hezekiah#0 humbled the#0 pride of#0 his heart—he and the#1 people of#1 Jerusalem—so that the#2 wrath of#2 the#3 LORD did not come upon them during the#4 days of#3 Hezekiah#1.
+g 0 = Then + humbled
+g 1 = Hezekiah#0
+g 2 = the#0 pride
+g 3 = of#0 his heart
+g 4 = he
+g 5 = and the people
+g 6 = of#1 Jerusalem
+g 7 = so that + did not
+g 8 = come
+g 9 = upon them
+g 10 = the#2 wrath
+g 11 = of#2 the LORD
+g 12 = during the days
+g 13 = of#3 Hezekiah
+
+@ 32:27
+HE: וַיְהִ֧י לִֽיחִזְקִיָּ֛הוּ עֹ֥שֶׁר וְכָב֖וֹד הַרְבֵּ֣ה מְאֹ֑ד וְאֹֽצָר֣וֹת עָֽשָׂה־ל֠וֹ לְכֶ֨סֶף וּלְזָהָ֜ב וּלְאֶ֣בֶן יְקָרָ֗ה וְלִבְשָׂמִים֙ וּלְמָ֣גִנִּ֔ים וּלְכֹ֖ל כְּלֵ֥י חֶמְדָּֽה׃
+TOK: 0:וַיְהִ֧י 1:לִֽיחִזְקִיָּ֛הוּ 2:עֹ֥שֶׁר 3:וְכָב֖וֹד 4:הַרְבֵּ֣ה 5:מְאֹ֑ד 6:וְאֹֽצָר֣וֹת 7:עָֽשָׂה־ 8:ל֠וֹ 9:לְכֶ֨סֶף 10:וּלְזָהָ֜ב 11:וּלְאֶ֣בֶן 12:יְקָרָ֗ה 13:וְלִבְשָׂמִים֙ 14:וּלְמָ֣גִנִּ֔ים 15:וּלְכֹ֖ל 16:כְּלֵ֥י 17:חֶמְדָּֽה׃
+EN: Hezekiah had very great riches and#0 honor, and#1 he made treasuries for his silver, gold, precious stones, spices, shields, and#2 all kinds of valuable articles.
+g 0 = had
+g 1 = Hezekiah
+g 2 = riches
+g 3 = and#0 honor
+g 4 = great
+g 5 = very
+g 6 = treasuries
+g 7 = and#1 he made
+g 10 = gold
+g 11 = stones
+g 12 = precious
+g 13 = spices
+g 14 = shields
+g 15 = and#2 all
+g 16 = articles
+g 17 = kinds of valuable
+g 8 = his
+g 9 = for + silver
+
+@ 32:28
+HE: וּמִ֨סְכְּנ֔וֹת לִתְבוּאַ֥ת דָּגָ֖ן וְתִיר֣וֹשׁ וְיִצְהָ֑ר וְאֻֽרָוֺת֙ לְכָל־בְּהֵמָ֣ה וּבְהֵמָ֔ה וַעֲדָרִ֖ים לָאֲוֵרֽוֹת׃
+TOK: 0:וּמִ֨סְכְּנ֔וֹת 1:לִתְבוּאַ֥ת 2:דָּגָ֖ן 3:וְתִיר֣וֹשׁ 4:וְיִצְהָ֑ר 5:וְאֻֽרָוֺת֙ 6:לְכָל־ 7:בְּהֵמָ֣ה 8:וּבְהֵמָ֔ה 9:וַעֲדָרִ֖ים 10:לָאֲוֵרֽוֹת׃
+EN: He also made storehouses for#0 the#0 harvest of#0 grain and#0 new wine and#1 oil, stalls for#1 all kinds of#1 livestock, and#2 pens for#2 the#1 flocks.
+g 0 = He also made storehouses
+g 1 = for#0 the harvest
+g 2 = of#0 grain
+g 3 = and#0 new wine
+g 4 = and#1 oil
+g 5 = stalls
+g 6 = for#1 all kinds
+g 7 8 = of#1 livestock
+g 9 = and#2 + for#2 the flocks
+g 10 = pens
+
+@ 32:29
+HE: וְעָרִים֙ עָ֣שָׂה ל֔וֹ וּמִקְנֵה־צֹ֥אן וּבָקָ֖ר לָרֹ֑ב כִּ֤י נָֽתַן־לוֹ֙ אֱלֹהִ֔ים רְכ֖וּשׁ רַ֥ב מְאֹֽד׃
+TOK: 0:וְעָרִים֙ 1:עָ֣שָׂה 2:ל֔וֹ 3:וּמִקְנֵה־ 4:צֹ֥אן 5:וּבָקָ֖ר 6:לָרֹ֑ב 7:כִּ֤י 8:נָֽתַן־ 9:לוֹ֙ 10:אֱלֹהִ֔ים 11:רְכ֖וּשׁ 12:רַ֥ב 13:מְאֹֽד׃
+EN: He made cities for#0 himself, and#0 he acquired herds of sheep and#1 cattle in abundance, for#1 God gave him very great wealth.
+g 0 = cities
+g 1 = He made
+g 2 = for#0 himself
+g 3 = and#0 he acquired herds
+g 4 = of sheep
+g 5 = and#1 cattle
+g 6 = in abundance
+g 7 = for#1
+g 8 = gave
+g 9 = him
+g 10 = God
+g 11 = wealth
+g 12 = great
+g 13 = very
+
+@ 32:30
+HE: וְה֣וּא יְחִזְקִיָּ֗הוּ סָתַם֙ אֶת־מוֹצָ֞א מֵימֵ֤י גִיחוֹן֙ הָֽעֶלְי֔וֹן וַֽיַּישְּׁרֵ֥ם לְמַֽטָּה־מַּעְרָ֖בָה לְעִ֣יר דָּוִ֑יד וַיַּצְלַ֥ח יְחִזְקִיָּ֖הוּ בְּכָֽל־מַעֲשֵֽׂהוּ׃
+TOK: 0:וְה֣וּא 1:יְחִזְקִיָּ֗הוּ 2:סָתַם֙ 3:אֶת־ 4:מוֹצָ֞א 5:מֵימֵ֤י 6:גִיחוֹן֙ 7:הָֽעֶלְי֔וֹן 8:וַֽיַּישְּׁרֵ֥ם 9:לְמַֽטָּה־ 10:מַּעְרָ֖בָה 11:לְעִ֣יר 12:דָּוִ֑יד 13:וַיַּצְלַ֥ח 14:יְחִזְקִיָּ֖הוּ 15:בְּכָֽל־ 16:מַעֲשֵֽׂהוּ׃
+EN: It was Hezekiah#0 who blocked the#0 upper outlet of#0 the#1 Spring of#1 Gihon and channeled it down to the#2 west side of#2 the#3 City of#3 David. And Hezekiah#1 prospered in all that he did.
+g 0 = It was
+g 1 = Hezekiah#0
+g 2 = who blocked
+g 4 = outlet
+g 5 = of#0 the Spring
+g 6 = of#1 Gihon
+g 7 = the#0 upper
+g 10 = to the west side
+g 11 = of#2 the City
+g 12 = of#3 David
+g 13 = And + prospered
+g 14 = Hezekiah#1
+g 15 = in all
+g 16 = that he did
+g 8 = and channeled it
+g 9 = down
+s 3 = The direct-object marker has no separate English word.
+
+@ 32:31
+HE: וְכֵ֞ן בִּמְלִיצֵ֣י׀ שָׂרֵ֣י בָּבֶ֗ל הַֽמְשַׁלְּחִ֤ים עָלָיו֙ לִדְרֹ֗שׁ הַמּוֹפֵת֙ אֲשֶׁ֣ר הָיָ֣ה בָאָ֔רֶץ עֲזָב֖וֹ הָֽאֱלֹהִ֑ים לְנַ֨סּוֹת֔וֹ לָדַ֖עַת כָּל־בִּלְבָבֽוֹ׃
+TOK: 0:וְכֵ֞ן 1:בִּמְלִיצֵ֣י׀ 2:שָׂרֵ֣י 3:בָּבֶ֗ל 4:הַֽמְשַׁלְּחִ֤ים 5:עָלָיו֙ 6:לִדְרֹ֗שׁ 7:הַמּוֹפֵת֙ 8:אֲשֶׁ֣ר 9:הָיָ֣ה 10:בָאָ֔רֶץ 11:עֲזָב֖וֹ 12:הָֽאֱלֹהִ֑ים 13:לְנַ֨סּוֹת֔וֹ 14:לָדַ֖עַת 15:כָּל־ 16:בִּלְבָבֽוֹ׃
+EN: And so when ambassadors of#0 the#0 rulers of#1 Babylon were sent to#0 him#0 to#1 inquire about the#1 wonder that#0 had happened in#0 the#2 land, God left him#1 alone to#2 test him#2, that#1 He might know all that#2 was in#1 Hezekiah’s heart.
+g 0 = And so
+g 1 = when ambassadors
+g 2 = of#0 the rulers
+g 3 = of#1 Babylon
+g 4 = were sent
+g 5 = to#0 him
+g 6 = to#1 inquire about
+g 7 = the#1 wonder
+g 8 = that#0
+g 9 = had happened
+g 10 = in#0 the land
+g 11 = left him
+g 12 = God
+g 13 = to#2 test him
+g 14 = that#1 He might know
+g 15 = all
+g 16 = in#1 + heart
+t alone = English supplies the description of being left.
+t that#2 was = English supplies the relative and copula before the location.
+t Hezekiah’s = English identifies the possessor referred to by the Hebrew suffix.
+
+@ 32:32
+HE: וְיֶ֛תֶר דִּבְרֵ֥י יְחִזְקִיָּ֖הוּ וַחֲסָדָ֑יו הִנָּ֣ם כְּתוּבִ֗ים בַּחֲז֞וֹן יְשַֽׁעְיָ֤הוּ בֶן־אָמוֹץ֙ הַנָּבִ֔יא עַל־סֵ֥פֶר מַלְכֵי־יְהוּדָ֖ה וְיִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:יְחִזְקִיָּ֖הוּ 3:וַחֲסָדָ֑יו 4:הִנָּ֣ם 5:כְּתוּבִ֗ים 6:בַּחֲז֞וֹן 7:יְשַֽׁעְיָ֤הוּ 8:בֶן־ 9:אָמוֹץ֙ 10:הַנָּבִ֔יא 11:עַל־ 12:סֵ֥פֶר 13:מַלְכֵי־ 14:יְהוּדָ֖ה 15:וְיִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Hezekiah and#0 his deeds of#2 loving devotion, they are indeed written in#0 the#2 vision of#3 the#3 prophet Isaiah son of#4 Amoz in#1 the#4 Book of#5 the#5 Kings of#6 Judah and#1 Israel.
+g 0 = As for the rest
+g 1 = of#0 the acts of
+g 2 = Hezekiah
+g 3 = and#0 his deeds of loving devotion
+g 4 = they are indeed
+g 5 = written
+g 6 = in#0 the vision
+g 7 = Isaiah
+g 8 = son
+g 9 = of#4 Amoz
+g 10 = of#3 the prophet
+g 11 = in#1
+g 12 = the#4 Book
+g 13 = of#5 the Kings
+g 14 = of#6 Judah
+g 15 = and#1 Israel
+
+@ 32:33
+HE: וַיִּשְׁכַּ֨ב יְחִזְקִיָּ֜הוּ עִם־אֲבֹתָ֗יו וַֽיִּקְבְּרֻהוּ֮ בְּֽמַעֲלֵה֮ קִבְרֵ֣י בְנֵי־דָוִיד֒ וְכָבוֹד֙ עָֽשׂוּ־ל֣וֹ בְמוֹת֔וֹ כָּל־יְהוּדָ֖ה וְיֹשְׁבֵ֣י יְרוּשָׁלִָ֑ם וַיִּמְלֹ֛ךְ מְנַשֶּׁ֥ה בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֨ב 1:יְחִזְקִיָּ֜הוּ 2:עִם־ 3:אֲבֹתָ֗יו 4:וַֽיִּקְבְּרֻהוּ֮ 5:בְּֽמַעֲלֵה֮ 6:קִבְרֵ֣י 7:בְנֵי־ 8:דָוִיד֒ 9:וְכָבוֹד֙ 10:עָֽשׂוּ־ 11:ל֣וֹ 12:בְמוֹת֔וֹ 13:כָּל־ 14:יְהוּדָ֖ה 15:וְיֹשְׁבֵ֣י 16:יְרוּשָׁלִָ֑ם 17:וַיִּמְלֹ֛ךְ 18:מְנַשֶּׁ֥ה 19:בְנ֖וֹ 20:תַּחְתָּֽיו׃
+EN: And#0 Hezekiah rested with his#0 fathers and#0 was buried in#0 the#0 upper tombs of#0 David’s descendants. All Judah and#1 the#1 people of#1 Jerusalem paid him honor at his#1 death. And#1 his#2 son Manasseh reigned in#1 his#3 place.
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and#0 was buried
+g 5 = in#0 the upper
+g 6 = tombs
+g 7 = descendants
+g 8 = of#0 David’s
+g 9 = honor
+g 10 = paid
+g 11 = him
+g 12 = at his death
+g 13 = All
+g 14 = Judah
+g 15 = and#1 the people
+g 16 = of#1 Jerusalem
+g 17 = And#1 + reigned
+g 18 = Manasseh
+g 19 = his#2 son
+g 20 = in#1 his place
+g 0 = And#0 + rested
+g 1 = Hezekiah

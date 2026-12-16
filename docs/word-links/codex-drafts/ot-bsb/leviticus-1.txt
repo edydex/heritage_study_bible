@@ -1,0 +1,345 @@
+# Old Testament BSB review: Leviticus 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: וַיִּקְרָ֖א אֶל־מֹשֶׁ֑ה וַיְדַבֵּ֤ר יְהוָה֙ אֵלָ֔יו מֵאֹ֥הֶל מוֹעֵ֖ד לֵאמֹֽר׃
+TOK: 0:וַיִּקְרָ֖א 1:אֶל־ 2:מֹשֶׁ֑ה 3:וַיְדַבֵּ֤ר 4:יְהוָה֙ 5:אֵלָ֔יו 6:מֵאֹ֥הֶל 7:מוֹעֵ֖ד 8:לֵאמֹֽר׃
+EN: Then the#0 LORD called to#0 Moses and spoke to#1 him from the#1 Tent of Meeting, saying,
+g 0 = Then + called
+g 1 = to#0
+g 2 = Moses
+g 3 = and spoke
+g 4 = the#0 LORD
+g 5 = to#1 him
+g 6 7 = from the Tent of Meeting
+g 8 = saying
+
+@ 1:2
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם אָדָ֗ם כִּֽי־יַקְרִ֥יב מִכֶּ֛ם קָרְבָּ֖ן לַֽיהוָ֑ה מִן־הַבְּהֵמָ֗ה מִן־הַבָּקָר֙ וּמִן־הַצֹּ֔אן תַּקְרִ֖יבוּ אֶת־קָרְבַּנְכֶֽם׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:וְאָמַרְתָּ֣ 5:אֲלֵהֶ֔ם 6:אָדָ֗ם 7:כִּֽי־ 8:יַקְרִ֥יב 9:מִכֶּ֛ם 10:קָרְבָּ֖ן 11:לַֽיהוָ֑ה 12:מִן־ 13:הַבְּהֵמָ֗ה 14:מִן־ 15:הַבָּקָר֙ 16:וּמִן־ 17:הַצֹּ֔אן 18:תַּקְרִ֖יבוּ 19:אֶת־ 20:קָרְבַּנְכֶֽם׃
+EN: “Speak to#0 the#0 Israelites and tell them: When any of you#0 brings an#0 offering#0 to#1 the#1 LORD, you#1 may bring as your offering#1 an#1 animal from the#2 herd or the#3 flock.
+g 0 = Speak
+g 1 = to#0
+g 2 3 = the#0 Israelites
+g 4 = and tell
+g 5 = them
+g 6 = any
+g 7 = When
+g 8 = brings
+g 9 = of you
+g 10 = an#0 offering
+g 11 = to#1 the LORD
+g 13 = an#1 animal
+g 14 = from
+g 15 = the#2 herd
+g 16 = or
+g 17 = the#3 flock
+g 18 = you#1 may bring
+g 20 = as your offering
+s 12 = The preposition in “from the animals” is implicit in the recast construction “bring … an animal”.
+s 19 = The object marker has no English counterpart.
+
+@ 1:3
+HE: אִם־עֹלָ֤ה קָרְבָּנוֹ֙ מִן־הַבָּקָ֔ר זָכָ֥ר תָּמִ֖ים יַקְרִיבֶ֑נּוּ אֶל־פֶּ֜תַח אֹ֤הֶל מוֹעֵד֙ יַקְרִ֣יב אֹת֔וֹ לִרְצֹנ֖וֹ לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:אִם־ 1:עֹלָ֤ה 2:קָרְבָּנוֹ֙ 3:מִן־ 4:הַבָּקָ֔ר 5:זָכָ֥ר 6:תָּמִ֖ים 7:יַקְרִיבֶ֑נּוּ 8:אֶל־ 9:פֶּ֜תַח 10:אֹ֤הֶל 11:מוֹעֵד֙ 12:יַקְרִ֣יב 13:אֹת֔וֹ 14:לִרְצֹנ֖וֹ 15:לִפְנֵ֥י 16:יְהוָֽה׃
+EN: If one’s offering#0 is#0 a burnt offering#1 from the#0 herd, he is#1 to#0 present an unblemished male. He must bring it to#1 the#1 entrance to#2 the#2 Tent of Meeting for its acceptance before the#3 LORD.
+g 0 = If
+g 1 = a burnt offering
+g 2 = one’s offering
+g 3 = from
+g 4 = the#0 herd
+g 5 = male
+g 6 = an unblemished
+g 7 = he is to present
+g 8 = to#1
+g 9 = the#1 entrance
+g 10 11 = to#2 the Tent of Meeting
+g 12 = He must bring
+g 13 = it
+g 14 = for its acceptance
+g 15 = before
+g 16 = the#3 LORD
+t is#0 = Supplied copula in the condition about the offering.
+
+@ 1:4
+HE: וְסָמַ֣ךְ יָד֔וֹ עַ֖ל רֹ֣אשׁ הָעֹלָ֑ה וְנִרְצָ֥ה ל֖וֹ לְכַפֵּ֥ר עָלָֽיו׃
+TOK: 0:וְסָמַ֣ךְ 1:יָד֔וֹ 2:עַ֖ל 3:רֹ֣אשׁ 4:הָעֹלָ֑ה 5:וְנִרְצָ֥ה 6:ל֖וֹ 7:לְכַפֵּ֥ר 8:עָלָֽיו׃
+EN: He is to#0 lay his#0 hand on#0 the#0 head of the#1 burnt offering, so it can be accepted on#1 his#1 behalf to#1 make atonement for him.
+g 0 = He is to lay
+g 1 = his#0 hand
+g 2 = on#0
+g 3 = the#0 head
+g 4 = of the burnt offering
+g 5 = so it can be accepted
+g 6 = on#1 his behalf
+g 7 = to#1 make atonement
+g 8 = for him
+
+@ 1:5
+HE: וְשָׁחַ֛ט אֶת־בֶּ֥ן הַבָּקָ֖ר לִפְנֵ֣י יְהוָ֑ה וְ֠הִקְרִיבוּ בְּנֵ֨י אַהֲרֹ֤ן הַֽכֹּֽהֲנִים֙ אֶת־הַדָּ֔ם וְזָרְק֨וּ אֶת־הַדָּ֤ם עַל־הַמִּזְבֵּ֙חַ֙ סָבִ֔יב אֲשֶׁר־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְשָׁחַ֛ט 1:אֶת־ 2:בֶּ֥ן 3:הַבָּקָ֖ר 4:לִפְנֵ֣י 5:יְהוָ֑ה 6:וְ֠הִקְרִיבוּ 7:בְּנֵ֨י 8:אַהֲרֹ֤ן 9:הַֽכֹּֽהֲנִים֙ 10:אֶת־ 11:הַדָּ֔ם 12:וְזָרְק֨וּ 13:אֶת־ 14:הַדָּ֤ם 15:עַל־ 16:הַמִּזְבֵּ֙חַ֙ 17:סָבִ֔יב 18:אֲשֶׁר־ 19:פֶּ֖תַח 20:אֹ֥הֶל 21:מוֹעֵֽד׃
+EN: And he shall slaughter the#0 young bull before the#1 LORD, and#0 Aaron’s sons the#2 priests are to#0 present the#3 blood and#1 sprinkle it on all sides of#0 the#4 altar at the#5 entrance to#1 the#6 Tent of#1 Meeting.
+g 0 = And he shall slaughter
+g 2 3 = the#0 young bull
+g 4 = before
+g 5 = the#1 LORD
+g 6 = and#0 + are to present
+g 7 = sons
+g 8 = Aaron’s
+g 9 = the#2 priests
+g 11 = the#3 blood
+g 12 = and#1 sprinkle
+g 14 = it
+g 15 = on
+g 16 = the#4 altar
+g 17 = all sides of
+g 19 = at the entrance
+g 20 21 = to#1 the Tent of Meeting
+s 1 10 13 = The object markers have no English counterpart.
+s 18 = The relative is implicit in the phrase “at the entrance”.
+
+@ 1:6
+HE: וְהִפְשִׁ֖יט אֶת־הָעֹלָ֑ה וְנִתַּ֥ח אֹתָ֖הּ לִנְתָחֶֽיהָ׃
+TOK: 0:וְהִפְשִׁ֖יט 1:אֶת־ 2:הָעֹלָ֑ה 3:וְנִתַּ֥ח 4:אֹתָ֖הּ 5:לִנְתָחֶֽיהָ׃
+EN: Next, he is to skin the burnt offering and cut it into pieces.
+g 0 = Next, he is to skin
+g 2 = the burnt offering
+g 3 = and cut
+g 4 = it
+g 5 = into pieces
+s 1 = The object marker has no English counterpart.
+
+@ 1:7
+HE: וְ֠נָתְנוּ בְּנֵ֨י אַהֲרֹ֧ן הַכֹּהֵ֛ן אֵ֖שׁ עַל־הַמִּזְבֵּ֑חַ וְעָרְכ֥וּ עֵצִ֖ים עַל־הָאֵֽשׁ׃
+TOK: 0:וְ֠נָתְנוּ 1:בְּנֵ֨י 2:אַהֲרֹ֧ן 3:הַכֹּהֵ֛ן 4:אֵ֖שׁ 5:עַל־ 6:הַמִּזְבֵּ֑חַ 7:וְעָרְכ֥וּ 8:עֵצִ֖ים 9:עַל־ 10:הָאֵֽשׁ׃
+EN: The sons of Aaron the#0 priest shall put a fire#0 on#0 the#1 altar and arrange wood on#1 the#2 fire#1.
+g 0 = shall put
+g 1 = The sons
+g 2 = of Aaron
+g 3 = the#0 priest
+g 4 = a fire
+g 5 = on#0
+g 6 = the#1 altar
+g 7 = and arrange
+g 8 = wood
+g 9 = on#1
+g 10 = the#2 fire
+
+@ 1:8
+HE: וְעָרְכ֗וּ בְּנֵ֤י אַהֲרֹן֙ הַכֹּ֣הֲנִ֔ים אֵ֚ת הַנְּתָחִ֔ים אֶת־הָרֹ֖אשׁ וְאֶת־הַפָּ֑דֶר עַל־הָעֵצִים֙ אֲשֶׁ֣ר עַל־הָאֵ֔שׁ אֲשֶׁ֖ר עַל־הַמִּזְבֵּֽחַ׃
+TOK: 0:וְעָרְכ֗וּ 1:בְּנֵ֤י 2:אַהֲרֹן֙ 3:הַכֹּ֣הֲנִ֔ים 4:אֵ֚ת 5:הַנְּתָחִ֔ים 6:אֶת־ 7:הָרֹ֖אשׁ 8:וְאֶת־ 9:הַפָּ֑דֶר 10:עַל־ 11:הָעֵצִים֙ 12:אֲשֶׁ֣ר 13:עַל־ 14:הָאֵ֔שׁ 15:אֲשֶׁ֖ר 16:עַל־ 17:הַמִּזְבֵּֽחַ׃
+EN: Then Aaron’s sons the#0 priests are to arrange the#1 pieces, including the#2 head and the#3 fat, atop the#4 burning wood on the#5 altar.
+g 0 = Then + are to arrange
+g 1 = sons
+g 2 = Aaron’s
+g 3 = the#0 priests
+g 5 = the#1 pieces
+g 7 = the#2 head
+g 8 = and
+g 9 = the#3 fat
+g 10 = atop
+g 11 = the#4 + wood
+g 12 13 14 = burning
+g 16 = on
+g 17 = the#5 altar
+s 4 6 = The object markers have no English counterpart.
+s 15 = The relative is implicit in “on the altar”.
+t including = Supplied marker introducing the head and fat as parts of the preceding pieces.
+
+@ 1:9
+HE: וְקִרְבּ֥וֹ וּכְרָעָ֖יו יִרְחַ֣ץ בַּמָּ֑יִם וְהִקְטִ֨יר הַכֹּהֵ֤ן אֶת־הַכֹּל֙ הַמִּזְבֵּ֔חָה עֹלָ֛ה אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהוָֽה׃
+TOK: 0:וְקִרְבּ֥וֹ 1:וּכְרָעָ֖יו 2:יִרְחַ֣ץ 3:בַּמָּ֑יִם 4:וְהִקְטִ֨יר 5:הַכֹּהֵ֤ן 6:אֶת־ 7:הַכֹּל֙ 8:הַמִּזְבֵּ֔חָה 9:עֹלָ֛ה 10:אִשֵּׁ֥ה 11:רֵֽיחַ־ 12:נִיח֖וֹחַ 13:לַֽיהוָֽה׃
+EN: The entrails and#0 legs must be washed with water, and#1 the#0 priest shall burn all of it on the#1 altar as a#0 burnt offering#0, an offering#1 made by fire, a#1 pleasing aroma to the#2 LORD.
+g 0 = The entrails
+g 1 = and#0 legs
+g 2 = must be washed
+g 3 = with water
+g 4 = and#1 + shall burn
+g 5 = the#0 priest
+g 7 = all of it
+g 8 = on the altar
+g 9 = as a burnt offering
+g 10 = an offering made by fire
+g 11 = a#1 + aroma
+g 12 = pleasing
+g 13 = to the LORD
+s 6 = The object marker has no English counterpart.
+
+@ 1:10
+HE: וְאִם־מִן־הַצֹּ֨אן קָרְבָּנ֧וֹ מִן־הַכְּשָׂבִ֛ים א֥וֹ מִן־הָעִזִּ֖ים לְעֹלָ֑ה זָכָ֥ר תָּמִ֖ים יַקְרִיבֶֽנּוּ׃
+TOK: 0:וְאִם־ 1:מִן־ 2:הַצֹּ֨אן 3:קָרְבָּנ֧וֹ 4:מִן־ 5:הַכְּשָׂבִ֛ים 6:א֥וֹ 7:מִן־ 8:הָעִזִּ֖ים 9:לְעֹלָ֑ה 10:זָכָ֥ר 11:תָּמִ֖ים 12:יַקְרִיבֶֽנּוּ׃
+EN: If, however, one’s offering#0 is#0 a burnt offering#1 from#0 the#0 flock—from#1 the#1 sheep or goats—he is#1 to present an unblemished male.
+g 0 = If, however
+g 1 = from#0
+g 2 = the#0 flock
+g 3 = one’s offering
+g 4 = from#1
+g 5 = the#1 sheep
+g 6 = or
+g 8 = goats
+g 9 = a burnt offering
+g 10 = male
+g 11 = an unblemished
+g 12 = he is to present
+s 7 = Repeated “from” is expressed once for the sheep and goats.
+t is#0 = Supplied copula in the condition about the offering.
+
+@ 1:11
+HE: וְשָׁחַ֨ט אֹת֜וֹ עַ֣ל יֶ֧רֶךְ הַמִּזְבֵּ֛חַ צָפֹ֖נָה לִפְנֵ֣י יְהוָ֑ה וְזָרְק֡וּ בְּנֵי֩ אַהֲרֹ֨ן הַכֹּהֲנִ֧ים אֶת־דָּמ֛וֹ עַל־הַמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:וְשָׁחַ֨ט 1:אֹת֜וֹ 2:עַ֣ל 3:יֶ֧רֶךְ 4:הַמִּזְבֵּ֛חַ 5:צָפֹ֖נָה 6:לִפְנֵ֣י 7:יְהוָ֑ה 8:וְזָרְק֡וּ 9:בְּנֵי֩ 10:אַהֲרֹ֨ן 11:הַכֹּהֲנִ֧ים 12:אֶת־ 13:דָּמ֛וֹ 14:עַל־ 15:הַמִּזְבֵּ֖חַ 16:סָבִֽיב׃
+EN: He shall slaughter it on#0 the#0 north side of the#1 altar#0 before the#2 LORD, and Aaron’s sons the#3 priests are to sprinkle its blood against the#4 altar#1 on#1 all sides.
+g 0 = He shall slaughter
+g 1 = it
+g 2 = on#0
+g 3 = side
+g 4 = of the altar
+g 5 = the#0 north
+g 6 = before
+g 7 = the#2 LORD
+g 8 = and + are to sprinkle
+g 9 = sons
+g 10 = Aaron’s
+g 11 = the#3 priests
+g 13 = its blood
+g 14 = against
+g 15 = the#4 altar
+g 16 = on#1 all sides
+s 12 = The object marker has no English counterpart.
+
+@ 1:12
+HE: וְנִתַּ֤ח אֹתוֹ֙ לִנְתָחָ֔יו וְאֶת־רֹאשׁ֖וֹ וְאֶת־פִּדְר֑וֹ וְעָרַ֤ךְ הַכֹּהֵן֙ אֹתָ֔ם עַל־הָֽעֵצִים֙ אֲשֶׁ֣ר עַל־הָאֵ֔שׁ אֲשֶׁ֖ר עַל־הַמִּזְבֵּֽחַ׃
+TOK: 0:וְנִתַּ֤ח 1:אֹתוֹ֙ 2:לִנְתָחָ֔יו 3:וְאֶת־ 4:רֹאשׁ֖וֹ 5:וְאֶת־ 6:פִּדְר֑וֹ 7:וְעָרַ֤ךְ 8:הַכֹּהֵן֙ 9:אֹתָ֔ם 10:עַל־ 11:הָֽעֵצִים֙ 12:אֲשֶׁ֣ר 13:עַל־ 14:הָאֵ֔שׁ 15:אֲשֶׁ֖ר 16:עַל־ 17:הַמִּזְבֵּֽחַ׃
+EN: He is#0 to cut the#0 animal into pieces, and#0 the#1 priest shall arrange them, including the#2 head and#1 fat, atop the#3 burning wood that is#1 on the#4 altar.
+g 0 = He is to cut
+g 1 = the#0 animal
+g 2 = into pieces
+g 3 = including
+g 4 = the#2 head
+g 5 = and#1
+g 6 = fat
+g 7 = and#0 + shall arrange
+g 8 = the#1 priest
+g 9 = them
+g 10 = atop
+g 11 = the#3 + wood
+g 12 13 14 = burning
+g 15 = that
+g 16 = on
+g 17 = the#4 altar
+t is#1 = Supplied copula in the location of the wood.
+
+@ 1:13
+HE: וְהַקֶּ֥רֶב וְהַכְּרָעַ֖יִם יִרְחַ֣ץ בַּמָּ֑יִם וְהִקְרִ֨יב הַכֹּהֵ֤ן אֶת־הַכֹּל֙ וְהִקְטִ֣יר הַמִּזְבֵּ֔חָה עֹלָ֣ה ה֗וּא אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וְהַקֶּ֥רֶב 1:וְהַכְּרָעַ֖יִם 2:יִרְחַ֣ץ 3:בַּמָּ֑יִם 4:וְהִקְרִ֨יב 5:הַכֹּהֵ֤ן 6:אֶת־ 7:הַכֹּל֙ 8:וְהִקְטִ֣יר 9:הַמִּזְבֵּ֔חָה 10:עֹלָ֣ה 11:ה֗וּא 12:אִשֵּׁ֛ה 13:רֵ֥יחַ 14:נִיחֹ֖חַ 15:לַיהוָֽה׃
+EN: The entrails and#0 legs must be washed with water, and#1 the#0 priest shall bring all of it#0 and#2 burn it#1 on the#1 altar; it#2 is a#0 burnt offering#0, an offering#1 made by fire, a#1 pleasing aroma to the#2 LORD.
+g 0 = The entrails
+g 1 = and#0 legs
+g 2 = must be washed
+g 3 = with water
+g 4 = and#1 + shall bring
+g 5 = the#0 priest
+g 7 = all of it
+g 8 = and#2 burn
+g 9 = on the altar
+g 10 = a#0 burnt offering
+g 11 = it#2
+g 12 = an offering made by fire
+g 13 = a#1 + aroma
+g 14 = pleasing
+g 15 = to the LORD
+s 6 = The object marker has no English counterpart.
+t it#1 = Supplied object of “burn”.
+t is = Supplied copula identifying the kind of offering.
+
+@ 1:14
+HE: וְאִ֧ם מִן־הָע֛וֹף עֹלָ֥ה קָרְבָּנ֖וֹ לַֽיהוָ֑ה וְהִקְרִ֣יב מִן־הַתֹּרִ֗ים א֛וֹ מִן־בְּנֵ֥י הַיּוֹנָ֖ה אֶת־קָרְבָּנֽוֹ׃
+TOK: 0:וְאִ֧ם 1:מִן־ 2:הָע֛וֹף 3:עֹלָ֥ה 4:קָרְבָּנ֖וֹ 5:לַֽיהוָ֑ה 6:וְהִקְרִ֣יב 7:מִן־ 8:הַתֹּרִ֗ים 9:א֛וֹ 10:מִן־ 11:בְּנֵ֥י 12:הַיּוֹנָ֖ה 13:אֶת־ 14:קָרְבָּנֽוֹ׃
+EN: If, instead, one’s offering#0 to#0 the LORD is#0 a#0 burnt offering#1 of birds, he is#1 to#1 present a#1 turtledove or a#2 young pigeon.
+g 0 = If, instead
+g 1 = of
+g 2 = birds
+g 3 = a#0 burnt offering
+g 4 = one’s offering
+g 5 = to#0 the LORD
+g 6 = he is to present
+g 8 = a#1 turtledove
+g 9 = or
+g 11 12 = a#2 young pigeon
+s 7 10 = The source prepositions are implicit in the direct objects “a turtledove or a young pigeon”.
+s 13 = The object marker has no English counterpart.
+s 14 = “His offering” is implicit in the stated choice of birds to present.
+t is#0 = Supplied copula in the condition about the offering.
+
+@ 1:15
+HE: וְהִקְרִיב֤וֹ הַכֹּהֵן֙ אֶל־הַמִּזְבֵּ֔חַ וּמָלַק֙ אֶת־רֹאשׁ֔וֹ וְהִקְטִ֖יר הַמִּזְבֵּ֑חָה וְנִמְצָ֣ה דָמ֔וֹ עַ֖ל קִ֥יר הַמִּזְבֵּֽחַ׃
+TOK: 0:וְהִקְרִיב֤וֹ 1:הַכֹּהֵן֙ 2:אֶל־ 3:הַמִּזְבֵּ֔חַ 4:וּמָלַק֙ 5:אֶת־ 6:רֹאשׁ֔וֹ 7:וְהִקְטִ֖יר 8:הַמִּזְבֵּ֑חָה 9:וְנִמְצָ֣ה 10:דָמ֔וֹ 11:עַ֖ל 12:קִ֥יר 13:הַמִּזְבֵּֽחַ׃
+EN: Then the#0 priest shall bring it#0 to the#1 altar#0, twist off its#0 head, and burn it#1 on#0 the#2 altar#1; its#1 blood should be drained out on#1 the#3 side of the#4 altar#2.
+g 0 = Then + shall bring it
+g 1 = the#0 priest
+g 2 = to
+g 3 = the#1 altar
+g 4 = twist off
+g 6 = its#0 head
+g 7 = and burn
+g 8 = on#0 the altar
+g 9 = should be drained out
+g 10 = its#1 blood
+g 11 = on#1
+g 12 = the#3 side
+g 13 = of the altar
+s 5 = The object marker has no English counterpart.
+t it#1 = Supplied object of “burn”.
+
+@ 1:16
+HE: וְהֵסִ֥יר אֶת־מֻרְאָת֖וֹ בְּנֹצָתָ֑הּ וְהִשְׁלִ֨יךְ אֹתָ֜הּ אֵ֤צֶל הַמִּזְבֵּ֙חַ֙ קֵ֔דְמָה אֶל־מְק֖וֹם הַדָּֽשֶׁן׃
+TOK: 0:וְהֵסִ֥יר 1:אֶת־ 2:מֻרְאָת֖וֹ 3:בְּנֹצָתָ֑הּ 4:וְהִשְׁלִ֨יךְ 5:אֹתָ֜הּ 6:אֵ֤צֶל 7:הַמִּזְבֵּ֙חַ֙ 8:קֵ֔דְמָה 9:אֶל־ 10:מְק֖וֹם 11:הַדָּֽשֶׁן׃
+EN: And he is to#0 remove the#0 crop with its contents and throw it to#1 the#1 east side of the#2 altar, in the#3 place for ashes.
+g 0 = And he is to remove
+g 2 = the#0 crop
+g 3 = with its contents
+g 4 = and throw
+g 5 = it
+g 6 = side
+g 7 = of the altar
+g 8 = to#1 the east
+g 9 = in
+g 10 = the#3 place
+g 11 = for ashes
+s 1 = The object marker has no English counterpart.
+
+@ 1:17
+HE: וְשִׁסַּ֨ע אֹת֣וֹ בִכְנָפָיו֮ לֹ֣א יַבְדִּיל֒ וְהִקְטִ֨יר אֹת֤וֹ הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה עַל־הָעֵצִ֖ים אֲשֶׁ֣ר עַל־הָאֵ֑שׁ עֹלָ֣ה ה֗וּא אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וְשִׁסַּ֨ע 1:אֹת֣וֹ 2:בִכְנָפָיו֮ 3:לֹ֣א 4:יַבְדִּיל֒ 5:וְהִקְטִ֨יר 6:אֹת֤וֹ 7:הַכֹּהֵן֙ 8:הַמִּזְבֵּ֔חָה 9:עַל־ 10:הָעֵצִ֖ים 11:אֲשֶׁ֣ר 12:עַל־ 13:הָאֵ֑שׁ 14:עֹלָ֣ה 15:ה֗וּא 16:אִשֵּׁ֛ה 17:רֵ֥יחַ 18:נִיחֹ֖חַ 19:לַיהוָֽה׃
+EN: He shall tear it#0 open by#0 its wings, without dividing the#0 bird completely. And the#1 priest is#0 to#0 burn it#1 on the#2 altar atop the#3 burning wood. It is#1 a#0 burnt offering#0, an offering#1 made by#1 fire, a#1 pleasing aroma to#1 the#4 LORD.
+g 0 = He shall tear + open
+g 1 = it#0
+g 2 = by#0 its wings
+g 3 = without
+g 4 = dividing + completely
+g 5 = And + is#0 to burn
+g 6 = it#1
+g 7 = the#1 priest
+g 8 = on the altar
+g 9 = atop
+g 10 = the#3 + wood
+g 11 12 13 = burning
+g 14 = a#0 burnt offering
+g 15 = It
+g 16 = an offering made by fire
+g 17 = a#1 + aroma
+g 18 = pleasing
+g 19 = to#1 the LORD
+t the#0 bird = Supplied object of “dividing”.
+t is#1 = Supplied copula identifying the kind of offering.

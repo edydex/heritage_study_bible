@@ -1,0 +1,369 @@
+# Old Testament BSB review: 2 Chronicles 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַעֲזַרְיָ֙הוּ֙ בֶּן־עוֹדֵ֔ד הָיְתָ֥ה עָלָ֖יו ר֥וּחַ אֱלֹהִֽים׃
+TOK: 0:וַעֲזַרְיָ֙הוּ֙ 1:בֶּן־ 2:עוֹדֵ֔ד 3:הָיְתָ֥ה 4:עָלָ֖יו 5:ר֥וּחַ 6:אֱלֹהִֽים׃
+EN: Now the Spirit of#0 God came upon Azariah son of#1 Oded.
+g 0 = Now + Azariah
+g 1 = son
+g 2 = of#1 Oded
+g 3 = came
+g 4 = upon
+g 5 = the Spirit
+g 6 = of#0 God
+
+@ 15:2
+HE: וַיֵּצֵא֮ לִפְנֵ֣י אָסָא֒ וַיֹּ֣אמֶר ל֔וֹ שְׁמָע֕וּנִי אָסָ֖א וְכָל־יְהוּדָ֣ה וּבִנְיָמִ֑ן יְהוָ֤ה עִמָּכֶם֙ בִּֽהְיֽוֹתְכֶ֣ם עִמּ֔וֹ וְאִֽם־תִּדְרְשֻׁ֙הוּ֙ יִמָּצֵ֣א לָכֶ֔ם וְאִם־תַּעַזְבֻ֖הוּ יַעֲזֹ֥ב אֶתְכֶֽם׃
+TOK: 0:וַיֵּצֵא֮ 1:לִפְנֵ֣י 2:אָסָא֒ 3:וַיֹּ֣אמֶר 4:ל֔וֹ 5:שְׁמָע֕וּנִי 6:אָסָ֖א 7:וְכָל־ 8:יְהוּדָ֣ה 9:וּבִנְיָמִ֑ן 10:יְהוָ֤ה 11:עִמָּכֶם֙ 12:בִּֽהְיֽוֹתְכֶ֣ם 13:עִמּ֔וֹ 14:וְאִֽם־ 15:תִּדְרְשֻׁ֙הוּ֙ 16:יִמָּצֵ֣א 17:לָכֶ֔ם 18:וְאִם־ 19:תַּעַזְבֻ֖הוּ 20:יַעֲזֹ֥ב 21:אֶתְכֶֽם׃
+EN: So he went out to#0 meet Asa#0 and#0 said to#1 him, “Listen to#2 me, Asa#1 and#1 all Judah and#2 Benjamin. The LORD is with#0 you#0 when you#1 are with#1 Him#0. If you#2 seek Him#1, He#0 will#0 be found by you#3, but if you#4 forsake#0 Him#2, He#1 will#1 forsake#1 you#5.
+g 0 = So he went out
+g 1 = to#0 meet
+g 2 = Asa#0
+g 3 = and#0 said
+g 4 = to#1 him
+g 5 = Listen to me
+g 6 = Asa#1
+g 7 = and#1 all
+g 8 = Judah
+g 9 = and#2 Benjamin
+g 10 = The LORD
+g 12 = when you are
+g 13 = with#1 Him
+g 14 = If
+g 15 = you#2 seek Him
+g 16 = He#0 will be found
+g 17 = by you
+g 18 = but if
+g 19 = you#4 forsake Him
+g 20 = He#1 will forsake
+g 21 = you#5
+g 11 = with#0 you
+t is = Supplied copula in the statement of the LORD's presence.
+
+@ 15:3
+HE: וְיָמִ֥ים רַבִּ֖ים לְיִשְׂרָאֵ֑ל לְלֹ֣א׀ אֱלֹהֵ֣י אֱמֶ֗ת וּלְלֹ֛א כֹּהֵ֥ן מוֹרֶ֖ה וּלְלֹ֥א תוֹרָֽה׃
+TOK: 0:וְיָמִ֥ים 1:רַבִּ֖ים 2:לְיִשְׂרָאֵ֑ל 3:לְלֹ֣א׀ 4:אֱלֹהֵ֣י 5:אֱמֶ֗ת 6:וּלְלֹ֛א 7:כֹּהֵ֥ן 8:מוֹרֶ֖ה 9:וּלְלֹ֥א 10:תוֹרָֽה׃
+EN: For many years Israel has been without#0 the#0 true God, without#1 a priest to instruct them, and without#2 the#1 law.
+g 2 = Israel
+g 4 = God
+g 5 = the#0 true
+g 6 = without#1
+g 7 = a priest
+g 9 = and without
+g 10 = the#1 law
+g 0 = For + years
+g 1 = many
+g 3 = without#0
+g 8 = to instruct
+t has been = BSB supplies a verb for the clause stating what Israel lacked.
+t them = BSB supplies the people taught by the priest.
+
+@ 15:4
+HE: וַיָּ֙שָׁב֙ בַּצַּר־ל֔וֹ עַל־יְהוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וַיְבַקְשֻׁ֖הוּ וַיִּמָּצֵ֥א לָהֶֽם׃
+TOK: 0:וַיָּ֙שָׁב֙ 1:בַּצַּר־ 2:ל֔וֹ 3:עַל־ 4:יְהוָ֖ה 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֑ל 7:וַיְבַקְשֻׁ֖הוּ 8:וַיִּמָּצֵ֥א 9:לָהֶֽם׃
+EN: But in their distress they turned to the#0 LORD, the#1 God of Israel, and#0 sought Him, and#1 He was found by them.
+g 0 = But + they turned
+g 3 = to
+g 4 = the#0 LORD
+g 5 = the#1 God
+g 6 = of Israel
+g 7 = and#0 sought Him
+g 8 = and#1 He was found
+g 9 = by them
+g 1 = in + distress
+g 2 = their // The prepositional suffix makes the distress theirs in English.
+
+@ 15:5
+HE: וּבָעִתִּ֣ים הָהֵ֔ם אֵ֥ין שָׁל֖וֹם לַיּוֹצֵ֣א וְלַבָּ֑א כִּ֚י מְהוּמֹ֣ת רַבּ֔וֹת עַ֥ל כָּל־יוֹשְׁבֵ֖י הָאֲרָצֽוֹת׃
+TOK: 0:וּבָעִתִּ֣ים 1:הָהֵ֔ם 2:אֵ֥ין 3:שָׁל֖וֹם 4:לַיּוֹצֵ֣א 5:וְלַבָּ֑א 6:כִּ֚י 7:מְהוּמֹ֣ת 8:רַבּ֔וֹת 9:עַ֥ל 10:כָּל־ 11:יוֹשְׁבֵ֖י 12:הָאֲרָצֽוֹת׃
+EN: In those days there was no safety for travelers, because the#0 residents of the#1 lands had many conflicts.
+g 0 = In + days
+g 1 = those
+g 2 = there was no
+g 3 = safety
+g 6 = because
+g 7 = conflicts
+g 8 = many
+g 9 = had
+g 11 = the#0 residents
+g 12 = of the lands
+g 4 5 = for travelers // Both the one going out and the one coming in are represented by the plural.
+s 10 = The Hebrew quantifier “all” is implicit in the English collective reference to the residents.
+
+@ 15:6
+HE: וְכֻתְּת֥וּ גוֹי־בְּג֖וֹי וְעִ֣יר בְּעִ֑יר כִּֽי־אֱלֹהִ֥ים הֲמָמָ֖ם בְּכָל־צָרָֽה׃
+TOK: 0:וְכֻתְּת֥וּ 1:גוֹי־ 2:בְּג֖וֹי 3:וְעִ֣יר 4:בְּעִ֑יר 5:כִּֽי־ 6:אֱלֹהִ֥ים 7:הֲמָמָ֖ם 8:בְּכָל־ 9:צָרָֽה׃
+EN: Nation was crushed by#0 nation, and city#0 by#1 city#1, for God afflicted them with all kinds of adversity.
+g 0 = was crushed
+g 1 = Nation
+g 2 = by#0 nation
+g 3 = and city
+g 4 = by#1 city
+g 5 = for
+g 6 = God
+g 7 = afflicted them
+g 9 = adversity
+g 8 = with all
+t kinds of = The Hebrew quantifier governs adversity directly; the English supplies a kind phrase.
+
+@ 15:7
+HE: וְאַתֶּ֣ם חִזְק֔וּ וְאַל־יִרְפּ֖וּ יְדֵיכֶ֑ם כִּ֛י יֵ֥שׁ שָׂכָ֖ר לִפְעֻלַּתְכֶֽם׃
+TOK: 0:וְאַתֶּ֣ם 1:חִזְק֔וּ 2:וְאַל־ 3:יִרְפּ֖וּ 4:יְדֵיכֶ֑ם 5:כִּ֛י 6:יֵ֥שׁ 7:שָׂכָ֖ר 8:לִפְעֻלַּתְכֶֽם׃
+EN: But as for#0 you, be#0 strong; do not be#1 discouraged, for#1 your work will be#2 rewarded.”
+g 0 = But as for you
+g 1 = be#0 strong
+g 2 = do not
+g 5 = for#1
+g 6 = will be
+g 7 = rewarded
+g 8 = your work
+g 3 4 = be#1 discouraged // The verb and the noun form the expression “let your hands not grow slack.”
+
+@ 15:8
+HE: וְכִשְׁמֹ֨עַ אָסָ֜א הַדְּבָרִ֣ים הָאֵ֗לֶּה וְהַנְּבוּאָה֮ עֹדֵ֣ד הַנָּבִיא֒ הִתְחַזַּ֗ק וַיַּעֲבֵ֤ר הַשִּׁקּוּצִים֙ מִכָּל־אֶ֤רֶץ יְהוּדָה֙ וּבִנְיָמִ֔ן וּמִן־הֶ֣עָרִ֔ים אֲשֶׁ֥ר לָכַ֖ד מֵהַ֣ר אֶפְרָ֑יִם וַיְחַדֵּשׁ֙ אֶת־מִזְבַּ֣ח יְהוָ֔ה אֲשֶׁ֕ר לִפְנֵ֖י אוּלָ֥ם יְהוָֽה׃
+TOK: 0:וְכִשְׁמֹ֨עַ 1:אָסָ֜א 2:הַדְּבָרִ֣ים 3:הָאֵ֗לֶּה 4:וְהַנְּבוּאָה֮ 5:עֹדֵ֣ד 6:הַנָּבִיא֒ 7:הִתְחַזַּ֗ק 8:וַיַּעֲבֵ֤ר 9:הַשִּׁקּוּצִים֙ 10:מִכָּל־ 11:אֶ֤רֶץ 12:יְהוּדָה֙ 13:וּבִנְיָמִ֔ן 14:וּמִן־ 15:הֶ֣עָרִ֔ים 16:אֲשֶׁ֥ר 17:לָכַ֖ד 18:מֵהַ֣ר 19:אֶפְרָ֑יִם 20:וַיְחַדֵּשׁ֙ 21:אֶת־ 22:מִזְבַּ֣ח 23:יְהוָ֔ה 24:אֲשֶׁ֕ר 25:לִפְנֵ֖י 26:אוּלָ֥ם 27:יְהוָֽה׃
+EN: When Asa heard these words and#0 the#0 prophecy of#0 Azariah son of#1 Oded the#1 prophet, he#0 took courage and#1 removed the#2 detestable idols from#0 the#3 whole land of#2 Judah and#2 Benjamin and#3 from#1 the#4 cities he#1 had captured in#0 the#5 hill country of#3 Ephraim. He then restored the#6 altar of#4 the#7 LORD that was in#1 front of#5 the#8 portico of#6 the#9 LORD’s temple.
+g 0 = When + heard
+g 1 = Asa
+g 2 = words
+g 3 = these
+g 4 = and#0 the prophecy
+g 5 = of#0 + Oded
+g 6 = the#1 prophet
+g 7 = he#0 took courage
+g 8 = and#1 removed
+g 9 = the#2 detestable idols
+g 11 = land
+g 12 = of#2 Judah
+g 13 = and#2 Benjamin
+g 17 = he#1 had captured
+g 18 = in#0 the hill country
+g 19 = of#3 Ephraim
+g 20 = He then restored
+g 22 = the#6 altar
+g 23 = of#4 the LORD
+g 24 = that
+g 10 = from#0 the whole
+g 14 = and#3 from
+g 15 = the#4 cities
+g 25 = in#1 front of
+g 26 = the#8 portico
+g 27 = of#6 the LORD’s
+s 16 = BSB uses a zero relative in “the cities he had captured.”
+s 21 = Direct-object marker before the altar.
+t Azariah son of = BSB's footnote credits the additional name and filiation to the Vulgate and Syriac; the installed Hebrew only names Oded.
+t was = The Hebrew relative uses a prepositional phrase without a copula.
+t temple = BSB supplies the building whose portico is named by the source.
+
+@ 15:9
+HE: וַיִּקְבֹּ֗ץ אֶת־כָּל־יְהוּדָה֙ וּבִנְיָמִ֔ן וְהַגָּרִים֙ עִמָּהֶ֔ם מֵאֶפְרַ֥יִם וּמְנַשֶּׁ֖ה וּמִשִּׁמְע֑וֹן כִּֽי־נָפְל֨וּ עָלָ֤יו מִיִּשְׂרָאֵל֙ לָרֹ֔ב בִּרְאֹתָ֕ם כִּֽי־יְהוָ֥ה אֱלֹהָ֖יו עִמּֽוֹ׃
+TOK: 0:וַיִּקְבֹּ֗ץ 1:אֶת־ 2:כָּל־ 3:יְהוּדָה֙ 4:וּבִנְיָמִ֔ן 5:וְהַגָּרִים֙ 6:עִמָּהֶ֔ם 7:מֵאֶפְרַ֥יִם 8:וּמְנַשֶּׁ֖ה 9:וּמִשִּׁמְע֑וֹן 10:כִּֽי־ 11:נָפְל֨וּ 12:עָלָ֤יו 13:מִיִּשְׂרָאֵל֙ 14:לָרֹ֔ב 15:בִּרְאֹתָ֕ם 16:כִּֽי־ 17:יְהוָ֥ה 18:אֱלֹהָ֖יו 19:עִמּֽוֹ׃
+EN: And he assembled all Judah and#0 Benjamin, along with#0 those from#0 the#0 tribes of Ephraim, Manasseh, and#1 Simeon who had#0 settled among them, for great numbers had#1 come over to him#0 from#1 Israel when they saw that the#1 LORD his God was with#1 him#1.
+g 0 = And he assembled
+g 2 = all
+g 3 = Judah
+g 4 = and#0 Benjamin
+g 8 = Manasseh
+g 9 = and#1 Simeon
+g 10 = for
+g 11 = had#1 come over
+g 12 = to him
+g 13 = from#1 Israel
+g 14 = great numbers
+g 15 = when they saw
+g 16 = that
+g 17 = the#1 LORD
+g 18 = his God
+g 5 = along + those + who had settled
+g 6 = with#0 + among them // BSB expresses the companion relation both in the list and in the settling phrase.
+g 7 = from#0 + Ephraim
+g 19 = with#1 him
+s 1 = Direct-object marker before the assembled people.
+t the#0 tribes of = English introduces the tribal names with a supplied group noun.
+t was = Supplied copula in the LORD's presence statement.
+
+@ 15:10
+HE: וַיִּקָּבְצ֥וּ יְרוּשָׁלִַ֖ם בַּחֹ֣דֶשׁ הַשְּׁלִישִׁ֑י לִשְׁנַ֥ת חֲמֵשׁ־עֶשְׂרֵ֖ה לְמַלְכ֥וּת אָסָֽא׃
+TOK: 0:וַיִּקָּבְצ֥וּ 1:יְרוּשָׁלִַ֖ם 2:בַּחֹ֣דֶשׁ 3:הַשְּׁלִישִׁ֑י 4:לִשְׁנַ֥ת 5:חֲמֵשׁ־ 6:עֶשְׂרֵ֖ה 7:לְמַלְכ֥וּת 8:אָסָֽא׃
+EN: So they gathered together in#0 Jerusalem in#1 the#0 third month of#0 the#1 fifteenth year of#1 Asa’s reign.
+g 2 = in#1 + month
+g 3 = the#0 third
+g 7 = reign
+g 8 = of#1 Asa’s
+g 0 = So they gathered together in
+g 1 = Jerusalem
+g 4 = of#0 + year
+g 5 6 = the#1 fifteenth
+
+@ 15:11
+HE: וַיִּזְבְּח֤וּ לַיהוָה֙ בַּיּ֣וֹם הַה֔וּא מִן־הַשָּׁלָ֖ל הֵבִ֑יאוּ בָּקָר֙ שְׁבַ֣ע מֵא֔וֹת וְצֹ֖אן שִׁבְעַ֥ת אֲלָפִֽים׃
+TOK: 0:וַיִּזְבְּח֤וּ 1:לַיהוָה֙ 2:בַּיּ֣וֹם 3:הַה֔וּא 4:מִן־ 5:הַשָּׁלָ֖ל 6:הֵבִ֑יאוּ 7:בָּקָר֙ 8:שְׁבַ֣ע 9:מֵא֔וֹת 10:וְצֹ֖אן 11:שִׁבְעַ֥ת 12:אֲלָפִֽים׃
+EN: At that time they#0 sacrificed to the#0 LORD seven#0 hundred oxen and seven#1 thousand sheep from all the#1 plunder they#1 had brought back.
+g 0 = they#0 sacrificed
+g 1 = to the LORD
+g 2 = At + time
+g 3 = that
+g 4 = from
+g 6 = they#1 had brought back
+g 7 = oxen
+g 8 = seven#0
+g 9 = hundred
+g 10 = and + sheep
+g 11 = seven#1
+g 12 = thousand
+g 5 = the#1 plunder
+t all = BSB adds a totalizing descriptor to the definite noun.
+
+@ 15:12
+HE: וַיָּבֹ֣אוּ בַבְּרִ֔ית לִדְר֕וֹשׁ אֶת־יְהוָ֖ה אֱלֹהֵ֣י אֲבוֹתֵיהֶ֑ם בְּכָל־לְבָבָ֖ם וּבְכָל־נַפְשָֽׁם׃
+TOK: 0:וַיָּבֹ֣אוּ 1:בַבְּרִ֔ית 2:לִדְר֕וֹשׁ 3:אֶת־ 4:יְהוָ֖ה 5:אֱלֹהֵ֣י 6:אֲבוֹתֵיהֶ֑ם 7:בְּכָל־ 8:לְבָבָ֖ם 9:וּבְכָל־ 10:נַפְשָֽׁם׃
+EN: Then they entered into a covenant to seek the#0 LORD, the#1 God of their#0 fathers, with all their#1 heart and soul.
+g 0 = Then they entered
+g 1 = into a covenant
+g 2 = to seek
+g 4 = the#0 LORD
+g 5 = the#1 God
+g 6 = of their fathers
+g 7 = with all
+g 8 = their#1 heart
+g 9 = and
+g 10 = soul
+s 3 = Direct-object marker before the LORD.
+
+@ 15:13
+HE: וְכֹ֨ל אֲשֶׁ֧ר לֹֽא־יִדְרֹ֛שׁ לַיהוָ֥ה אֱלֹהֵֽי־יִשְׂרָאֵ֖ל יוּמָ֑ת לְמִן־קָטֹן֙ וְעַד־גָּד֔וֹל לְמֵאִ֖ישׁ וְעַד־אִשָּֽׁה׃
+TOK: 0:וְכֹ֨ל 1:אֲשֶׁ֧ר 2:לֹֽא־ 3:יִדְרֹ֛שׁ 4:לַיהוָ֥ה 5:אֱלֹהֵֽי־ 6:יִשְׂרָאֵ֖ל 7:יוּמָ֑ת 8:לְמִן־ 9:קָטֹן֙ 10:וְעַד־ 11:גָּד֔וֹל 12:לְמֵאִ֖ישׁ 13:וְעַד־ 14:אִשָּֽׁה׃
+EN: And whoever would#0 not seek the#0 LORD, the#1 God of Israel, would#1 be put to death, whether young or#0 old, man or#1 woman.
+g 4 = the#0 LORD
+g 5 = the#1 God
+g 6 = of Israel
+g 7 = would#1 be put to death
+g 8 = whether
+g 9 = young
+g 10 = or#0
+g 11 = old
+g 12 = man
+g 13 = or#1
+g 14 = woman
+g 0 1 = And whoever
+g 2 = not
+g 3 = would#0 + seek
+
+@ 15:14
+HE: וַיִּשָּֽׁבְעוּ֙ לַיהוָ֔ה בְּק֥וֹל גָּד֖וֹל וּבִתְרוּעָ֑ה וּבַחֲצֹצְר֖וֹת וּבְשׁוֹפָרֽוֹת׃
+TOK: 0:וַיִּשָּֽׁבְעוּ֙ 1:לַיהוָ֔ה 2:בְּק֥וֹל 3:גָּד֖וֹל 4:וּבִתְרוּעָ֑ה 5:וּבַחֲצֹצְר֖וֹת 6:וּבְשׁוֹפָרֽוֹת׃
+EN: They took an oath to the LORD with#0 a loud voice, with#1 shouting, trumpets, and rams’ horns.
+g 0 = They took an oath
+g 1 = to the LORD
+g 2 = with#0 + voice
+g 3 = a loud
+g 4 = with#1 shouting
+g 5 = trumpets
+g 6 = and rams’ horns
+
+@ 15:15
+HE: וַיִּשְׂמְח֨וּ כָל־יְהוּדָ֜ה עַל־הַשְּׁבוּעָ֗ה כִּ֤י בְכָל־לְבָבָם֙ נִשְׁבָּ֔עוּ וּבְכָל־רְצוֹנָ֣ם בִּקְשֻׁ֔הוּ וַיִּמָּצֵ֖א לָהֶ֑ם וַיָּ֧נַח יְהוָ֛ה לָהֶ֖ם מִסָּבִֽיב׃
+TOK: 0:וַיִּשְׂמְח֨וּ 1:כָל־ 2:יְהוּדָ֜ה 3:עַל־ 4:הַשְּׁבוּעָ֗ה 5:כִּ֤י 6:בְכָל־ 7:לְבָבָם֙ 8:נִשְׁבָּ֔עוּ 9:וּבְכָל־ 10:רְצוֹנָ֣ם 11:בִּקְשֻׁ֔הוּ 12:וַיִּמָּצֵ֖א 13:לָהֶ֑ם 14:וַיָּ֧נַח 15:יְהוָ֛ה 16:לָהֶ֖ם 17:מִסָּבִֽיב׃
+EN: And all#0 Judah rejoiced over the#0 oath, for they had#0 sworn it with all#1 their heart. They had#1 sought Him earnestly, and He was found by them#0. So the#1 LORD gave them#1 rest on every side.
+g 0 = And + rejoiced
+g 1 = all#0
+g 2 = Judah
+g 3 = over
+g 4 = the#0 oath
+g 5 = for
+g 7 = their heart
+g 8 = they had sworn
+g 11 = They had sought Him
+g 12 = and He was found
+g 13 = by them
+g 15 = the#1 LORD
+g 17 = on every side
+g 6 = with all
+g 9 10 = earnestly // The prepositional phrase expresses the entirety of their intent.
+g 14 = So + gave + rest
+g 16 = them#1
+t it = The oath is not repeated as an object in the Hebrew swearing clause.
+
+@ 15:16
+HE: וְגַֽם־מַעֲכָ֞ה אֵ֣ם׀ אָסָ֣א הַמֶּ֗לֶךְ הֱסִירָהּ֙ מִגְּבִירָ֔ה אֲשֶׁר־עָשְׂתָ֥ה לָאֲשֵׁרָ֖ה מִפְלָ֑צֶת וַיִּכְרֹ֤ת אָסָא֙ אֶת־מִפְלַצְתָּ֔הּ וַיָּ֕דֶק וַיִּשְׂרֹ֖ף בְּנַ֥חַל קִדְרֽוֹן׃
+TOK: 0:וְגַֽם־ 1:מַעֲכָ֞ה 2:אֵ֣ם׀ 3:אָסָ֣א 4:הַמֶּ֗לֶךְ 5:הֱסִירָהּ֙ 6:מִגְּבִירָ֔ה 7:אֲשֶׁר־ 8:עָשְׂתָ֥ה 9:לָאֲשֵׁרָ֖ה 10:מִפְלָ֑צֶת 11:וַיִּכְרֹ֤ת 12:אָסָא֙ 13:אֶת־ 14:מִפְלַצְתָּ֔הּ 15:וַיָּ֕דֶק 16:וַיִּשְׂרֹ֖ף 17:בְּנַ֥חַל 18:קִדְרֽוֹן׃
+EN: King Asa#0 also removed his grandmother Maacah from her position as queen mother because she had made a detestable Asherah pole#0. Asa#1 chopped down the#0 pole#1, crushed it#0, and burned it#1 in the#1 Kidron Valley.
+g 0 = also
+g 1 = Maacah
+g 4 = King
+g 5 = removed
+g 6 = from + queen mother
+g 7 = because
+g 8 = she had made
+g 9 = Asherah pole
+g 10 = a detestable
+g 11 = chopped down
+g 12 = Asa#1
+g 14 = the#0 pole
+g 2 = grandmother // BSB contextualizes the Hebrew “mother of Asa” as the grandmother relationship.
+g 3 = Asa#0 + his // The king's name in the construct supplies the English possessive relationship.
+g 15 = crushed
+g 16 = and burned
+g 17 = in the + Valley
+g 18 = Kidron
+s 13 = Direct-object marker for the pole.
+t her position as = English expands “from queen mother” into a statement of removal from the role.
+t it#0 = The Hebrew crushing verb has no object suffix; BSB restates the pole.
+t it#1 = The Hebrew burning verb likewise leaves the object implicit.
+
+@ 15:17
+HE: וְהַ֨בָּמ֔וֹת לֹא־סָ֖רוּ מִיִּשְׂרָאֵ֑ל רַ֧ק לְבַב־אָסָ֛א הָיָ֥ה שָׁלֵ֖ם כָּל־יָמָֽיו׃
+TOK: 0:וְהַ֨בָּמ֔וֹת 1:לֹא־ 2:סָ֖רוּ 3:מִיִּשְׂרָאֵ֑ל 4:רַ֧ק 5:לְבַב־ 6:אָסָ֛א 7:הָיָ֥ה 8:שָׁלֵ֖ם 9:כָּל־ 10:יָמָֽיו׃
+EN: The high places were not removed from Israel, but Asa’s heart was fully devoted all his days.
+g 0 = The high places
+g 3 = from Israel
+g 4 = but
+g 5 = heart
+g 6 = Asa’s
+g 7 = was
+g 8 = fully devoted
+g 9 = all
+g 10 = his days
+g 1 = not
+g 2 = were + removed
+
+@ 15:18
+HE: וַיָּבֵ֞א אֶת־קָדְשֵׁ֥י אָבִ֛יו וְקָֽדָשָׁ֖יו בֵּ֣ית הָאֱלֹהִ֑ים כֶּ֥סֶף וְזָהָ֖ב וְכֵלִֽים׃
+TOK: 0:וַיָּבֵ֞א 1:אֶת־ 2:קָדְשֵׁ֥י 3:אָבִ֛יו 4:וְקָֽדָשָׁ֖יו 5:בֵּ֣ית 6:הָאֱלֹהִ֑ים 7:כֶּ֥סֶף 8:וְזָהָ֖ב 9:וְכֵלִֽים׃
+EN: And he#0 brought into the#0 house of God the#1 silver and#0 gold articles that he#1 and#1 his father had dedicated.
+g 6 = of God
+g 7 = the#1 silver
+g 8 = and#0 gold
+g 0 = And he brought into
+g 2 = that + had dedicated // The first construct states the dedicated things, which BSB describes in a relative clause.
+g 3 = his father
+g 4 = he#1 + and#1 // The conjunction and possessive suffix rejoin the two people named as dedicators.
+g 5 = the#0 house
+g 9 = articles
+s 1 = Direct-object marker for the dedicated items.
+
+@ 15:19
+HE: וּמִלְחָמָ֖ה לֹ֣א הָיָ֑תָה עַ֛ד שְׁנַת־שְׁלֹשִׁ֥ים וְחָמֵ֖שׁ לְמַלְכ֥וּת אָסָֽא׃
+TOK: 0:וּמִלְחָמָ֖ה 1:לֹ֣א 2:הָיָ֑תָה 3:עַ֛ד 4:שְׁנַת־ 5:שְׁלֹשִׁ֥ים 6:וְחָמֵ֖שׁ 7:לְמַלְכ֥וּת 8:אָסָֽא׃
+EN: And there was no war until the thirty-fifth year of Asa’s reign.
+g 1 = no
+g 3 = until
+g 4 = year
+g 7 = reign
+g 8 = of Asa’s
+g 0 = And + war
+g 2 = there was
+g 5 6 = the thirty-fifth

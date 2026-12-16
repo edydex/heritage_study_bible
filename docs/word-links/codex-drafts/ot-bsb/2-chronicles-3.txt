@@ -1,0 +1,359 @@
+# Old Testament BSB review: 2 Chronicles 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וַיָּ֣חֶל שְׁלֹמֹ֗ה לִבְנ֤וֹת אֶת־בֵּית־יְהוָה֙ בִּיר֣וּשָׁלִַ֔ם בְּהַר֙ הַמּ֣וֹרִיָּ֔ה אֲשֶׁ֥ר נִרְאָ֖ה לְדָוִ֣יד אָבִ֑יהוּ אֲשֶׁ֤ר הֵכִין֙ בִּמְק֣וֹם דָּוִ֔יד בְּגֹ֖רֶן אָרְנָ֥ן הַיְבוּסִֽי׃
+TOK: 0:וַיָּ֣חֶל 1:שְׁלֹמֹ֗ה 2:לִבְנ֤וֹת 3:אֶת־ 4:בֵּית־ 5:יְהוָה֙ 6:בִּיר֣וּשָׁלִַ֔ם 7:בְּהַר֙ 8:הַמּ֣וֹרִיָּ֔ה 9:אֲשֶׁ֥ר 10:נִרְאָ֖ה 11:לְדָוִ֣יד 12:אָבִ֑יהוּ 13:אֲשֶׁ֤ר 14:הֵכִין֙ 15:בִּמְק֣וֹם 16:דָּוִ֔יד 17:בְּגֹ֖רֶן 18:אָרְנָ֥ן 19:הַיְבוּסִֽי׃
+EN: Then Solomon began to#0 build the#0 house of#0 the#1 LORD#0 in Jerusalem on#0 Mount Moriah, where the#2 LORD#1 had#0 appeared to#1 his father David#0. This was the#3 place that David#1 had#1 prepared on#1 the#4 threshing floor of#1 Ornan the#5 Jebusite.
+g 0 = Then + began
+g 1 = Solomon
+g 2 = to#0 build
+g 4 = the#0 house
+g 5 = of#0 the LORD
+g 6 = in Jerusalem
+g 7 = on#0 Mount
+g 8 = Moriah
+g 9 = where
+g 10 = had#0 appeared
+g 11 = to#1 + David#0
+g 12 = his father
+g 14 = had#1 prepared
+g 16 = David#1
+g 17 = on#1 the threshing floor
+g 18 = of#1 Ornan
+g 19 = the#5 Jebusite
+g 13 = that
+g 15 = the#3 place
+s 3 = The direct-object marker has no separate English word.
+t the#2 LORD = BSB prints the explicit subject from the Septuagint where the installed Hebrew leaves it implicit.
+t This was = English supplies an opening subject and copula to begin a new sentence.
+
+@ 3:2
+HE: וַ֠יָּחֶל לִבְנ֞וֹת בַּחֹ֤דֶשׁ הַשֵּׁנִי֙ בַּשֵּׁנִ֔י בִּשְׁנַ֥ת אַרְבַּ֖ע לְמַלְכוּתֽוֹ׃
+TOK: 0:וַ֠יָּחֶל 1:לִבְנ֞וֹת 2:בַּחֹ֤דֶשׁ 3:הַשֵּׁנִי֙ 4:בַּשֵּׁנִ֔י 5:בִּשְׁנַ֥ת 6:אַרְבַּ֖ע 7:לְמַלְכוּתֽוֹ׃
+EN: Solomon began construction on the#0 second#0 day of#0 the#1 second#1 month in the#2 fourth year of#1 his reign.
+g 0 = began
+g 1 = construction
+g 4 = on the second
+g 5 = in + year
+g 6 = the#2 fourth
+g 7 = of#1 his reign
+g 2 = of#0 + month
+g 3 = the#1 second
+t Solomon = English names the subject from the preceding verse.
+t day = English names the interval implied by the second ordinal.
+
+@ 3:3
+HE: וְאֵ֙לֶּה֙ הוּסַ֣ד שְׁלֹמֹ֔ה לִבְנ֖וֹת אֶת־בֵּ֣ית הָאֱלֹהִ֑ים הָאֹ֡רֶךְ אַמּ֞וֹת בַּמִּדָּ֤ה הָרִֽאשׁוֹנָה֙ אַמּ֣וֹת שִׁשִּׁ֔ים וְרֹ֖חַב אַמּ֥וֹת עֶשְׂרִֽים׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:הוּסַ֣ד 2:שְׁלֹמֹ֔ה 3:לִבְנ֖וֹת 4:אֶת־ 5:בֵּ֣ית 6:הָאֱלֹהִ֑ים 7:הָאֹ֡רֶךְ 8:אַמּ֞וֹת 9:בַּמִּדָּ֤ה 10:הָרִֽאשׁוֹנָה֙ 11:אַמּ֣וֹת 12:שִׁשִּׁ֔ים 13:וְרֹ֖חַב 14:אַמּ֥וֹת 15:עֶשְׂרִֽים׃
+EN: The foundation that Solomon laid for the#0 house of God was sixty cubits#0 long and twenty cubits#1 wide, according to the#1 old standard.
+g 6 = of God
+g 7 = long
+g 8 = cubits#0
+g 9 = standard
+g 10 = according to the old
+g 12 = sixty
+g 13 = and + wide
+g 14 = cubits#1
+g 15 = twenty
+g 1 = The foundation + laid
+g 2 = Solomon
+g 3 = for
+g 5 = the#0 house
+s 0 = The Hebrew demonstrative introducing the measurements is unexpressed in BSB.
+s 4 = The direct-object marker has no separate English word.
+s 11 = English states the unit for this length only once.
+t that = English supplies the relative marker in the relative clause.
+t was = English supplies the copula before the measurements.
+
+@ 3:4
+HE: וְהָאוּלָ֡ם אֲשֶׁר֩ עַל־פְּנֵ֨י הָאֹ֜רֶךְ עַל־פְּנֵ֤י רֹֽחַב־הַבַּ֙יִת֙ אַמּ֣וֹת עֶשְׂרִ֔ים וְהַגֹּ֖בַהּ מֵאָ֣ה וְעֶשְׂרִ֑ים וַיְצַפֵּ֥הוּ מִפְּנִ֖ימָה זָהָ֥ב טָהֽוֹר׃
+TOK: 0:וְהָאוּלָ֡ם 1:אֲשֶׁר֩ 2:עַל־ 3:פְּנֵ֨י 4:הָאֹ֜רֶךְ 5:עַל־ 6:פְּנֵ֤י 7:רֹֽחַב־ 8:הַבַּ֙יִת֙ 9:אַמּ֣וֹת 10:עֶשְׂרִ֔ים 11:וְהַגֹּ֖בַהּ 12:מֵאָ֣ה 13:וְעֶשְׂרִ֑ים 14:וַיְצַפֵּ֥הוּ 15:מִפְּנִ֖ימָה 16:זָהָ֥ב 17:טָהֽוֹר׃
+EN: The portico at the#0 front, extending across the#1 width of the#2 temple, was twenty#0 cubits#0 long and twenty#1 cubits#1 high. He overlaid the#3 inside with pure gold.
+g 0 = The portico
+g 2 = at
+g 3 = the#0 front
+g 7 = the#1 width
+g 8 = of the temple
+g 9 = cubits#0
+g 10 = twenty#0
+g 15 = the#3 inside
+g 16 = gold
+g 4 = long
+g 5 6 = extending across
+g 11 = and + high
+g 14 = He overlaid + with
+g 17 = pure
+s 1 = English uses a prepositional phrase rather than a relative clause for the portico.
+s 12 13 = The Hebrew 120 count is the registered variant gap at 2chr-3-4.
+t was = English supplies the copula before the measurements.
+t twenty#1 cubits = The height follows some Septuagint and Syriac manuscripts at 2chr-3-4.
+
+@ 3:5
+HE: וְאֵ֣ת׀ הַבַּ֣יִת הַגָּד֗וֹל חִפָּה֙ עֵ֣ץ בְּרוֹשִׁ֔ים וַיְחַפֵּ֖הוּ זָהָ֣ב ט֑וֹב וַיַּ֧עַל עָלָ֛יו תִּמֹרִ֖ים וְשַׁרְשְׁרֽוֹת׃
+TOK: 0:וְאֵ֣ת׀ 1:הַבַּ֣יִת 2:הַגָּד֗וֹל 3:חִפָּה֙ 4:עֵ֣ץ 5:בְּרוֹשִׁ֔ים 6:וַיְחַפֵּ֖הוּ 7:זָהָ֣ב 8:ט֑וֹב 9:וַיַּ֧עַל 10:עָלָ֛יו 11:תִּמֹרִ֖ים 12:וְשַׁרְשְׁרֽוֹת׃
+EN: He paneled the main room with#0 cypress, which he overlaid with#1 fine gold and#0 decorated with#2 palm trees and#1 chains.
+g 1 = room
+g 2 = the main
+g 3 = He paneled
+g 7 = gold
+g 12 = and#1 chains
+g 4 5 = with#0 cypress
+g 6 = which he overlaid + with#1
+g 8 = fine
+g 9 = and#0 decorated + with#2
+g 11 = palm trees
+s 0 = The direct-object marker has no separate English word.
+s 10 = The prepositional reference to the room is implicit in the English decoration clause.
+
+@ 3:6
+HE: וַיְצַ֧ף אֶת־הַבַּ֛יִת אֶ֥בֶן יְקָרָ֖ה לְתִפְאָ֑רֶת וְהַזָּהָ֖ב זְהַ֥ב פַּרְוָֽיִם׃
+TOK: 0:וַיְצַ֧ף 1:אֶת־ 2:הַבַּ֛יִת 3:אֶ֥בֶן 4:יְקָרָ֖ה 5:לְתִפְאָ֑רֶת 6:וְהַזָּהָ֖ב 7:זְהַ֥ב 8:פַּרְוָֽיִם׃
+EN: He adorned the temple with precious stones for beauty, and its gold was from Parvaim.
+g 2 = the temple
+g 3 = stones
+g 5 = for beauty
+g 6 = and its gold
+g 8 = from Parvaim
+g 0 = He adorned + with
+g 4 = precious
+s 1 = The direct-object marker has no separate English word.
+s 7 = BSB states the gold noun only once.
+t was = English supplies the copula in the sentence about the gold's origin.
+
+@ 3:7
+HE: וַיְחַ֨ף אֶת־הַבַּ֜יִת הַקֹּר֧וֹת הַסִּפִּ֛ים וְקִֽירוֹתָ֥יו וְדַלְתוֹתָ֖יו זָהָ֑ב וּפִתַּ֥ח כְּרוּבִ֖ים עַל־הַקִּירֽוֹת׃
+TOK: 0:וַיְחַ֨ף 1:אֶת־ 2:הַבַּ֜יִת 3:הַקֹּר֧וֹת 4:הַסִּפִּ֛ים 5:וְקִֽירוֹתָ֥יו 6:וְדַלְתוֹתָ֖יו 7:זָהָ֑ב 8:וּפִתַּ֥ח 9:כְּרוּבִ֖ים 10:עַל־ 11:הַקִּירֽוֹת׃
+EN: He overlaid its beams, thresholds, walls#0, and#0 doors with gold, and#1 he carved cherubim on the walls#1.
+g 0 = He overlaid
+g 2 = its
+g 3 = beams
+g 4 = thresholds
+g 5 = walls#0
+g 6 = and#0 doors
+g 7 = with gold
+g 8 = and#1 he carved
+g 9 = cherubim
+g 10 = on
+g 11 = the walls
+s 1 = The direct-object marker has no separate English word.
+
+@ 3:8
+HE: וַיַּ֙עַשׂ֙ אֶת־בֵּֽית־קֹ֣דֶשׁ הַקֳּדָשִׁ֔ים אָרְכּ֞וֹ עַל־פְּנֵ֤י רֹֽחַב־הַבַּ֙יִת֙ אַמּ֣וֹת עֶשְׂרִ֔ים וְרָחְבּ֖וֹ אַמּ֣וֹת עֶשְׂרִ֑ים וַיְחַפֵּ֙הוּ֙ זָהָ֣ב ט֔וֹב לְכִכָּרִ֖ים שֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:וַיַּ֙עַשׂ֙ 1:אֶת־ 2:בֵּֽית־ 3:קֹ֣דֶשׁ 4:הַקֳּדָשִׁ֔ים 5:אָרְכּ֞וֹ 6:עַל־ 7:פְּנֵ֤י 8:רֹֽחַב־ 9:הַבַּ֙יִת֙ 10:אַמּ֣וֹת 11:עֶשְׂרִ֔ים 12:וְרָחְבּ֖וֹ 13:אַמּ֣וֹת 14:עֶשְׂרִ֑ים 15:וַיְחַפֵּ֙הוּ֙ 16:זָהָ֣ב 17:ט֔וֹב 18:לְכִכָּרִ֖ים 19:שֵׁ֥שׁ 20:מֵאֽוֹת׃
+EN: Then he#0 made the#0 Most Holy Place; its length corresponded to the#1 width of#0 the#2 temple—twenty#0 cubits#0 long and twenty#1 cubits#1 wide. And he#1 overlaid the#3 inside with six hundred talents of#1 fine gold.
+g 0 = Then he made
+g 2 = Place
+g 3 4 = the#0 Most Holy
+g 5 = its length
+g 8 = the#1 width
+g 9 = of#0 the temple
+g 10 = cubits#0
+g 11 = twenty#0
+g 12 = and + wide
+g 13 = cubits#1
+g 14 = twenty#1
+g 15 = And he overlaid
+g 16 = gold
+g 17 = of#1 fine
+g 20 = hundred
+g 6 7 = corresponded to
+g 18 = with + talents
+g 19 = six
+s 1 = The direct-object marker has no separate English word.
+t long = English states the length description again after the number.
+t the#3 inside = English specifies the interior referred to by the verb's object suffix.
+
+@ 3:9
+HE: וּמִשְׁקָ֛ל לְמִסְמְר֥וֹת לִשְׁקָלִ֖ים חֲמִשִּׁ֣ים זָהָ֑ב וְהָעֲלִיּ֖וֹת חִפָּ֥ה זָהָֽב׃
+TOK: 0:וּמִשְׁקָ֛ל 1:לְמִסְמְר֥וֹת 2:לִשְׁקָלִ֖ים 3:חֲמִשִּׁ֣ים 4:זָהָ֑ב 5:וְהָעֲלִיּ֖וֹת 6:חִפָּ֥ה 7:זָהָֽב׃
+EN: The weight of#0 the#0 nails was fifty shekels of#1 gold#0. He also overlaid the#1 upper area with gold#1.
+g 0 = The weight
+g 1 = of#0 the nails
+g 2 = shekels
+g 3 = fifty
+g 4 = of#1 gold
+g 5 = the#1 upper area
+g 6 = He also overlaid + with
+g 7 = gold#1
+t was = English supplies the copula before the weight.
+
+@ 3:10
+HE: וַיַּ֜עַשׂ בְּבֵֽית־קֹ֤דֶשׁ הַקֳּדָשִׁים֙ כְּרוּבִ֣ים שְׁנַ֔יִם מַעֲשֵׂ֖ה צַעֲצֻעִ֑ים וַיְצַפּ֥וּ אֹתָ֖ם זָהָֽב׃
+TOK: 0:וַיַּ֜עַשׂ 1:בְּבֵֽית־ 2:קֹ֤דֶשׁ 3:הַקֳּדָשִׁים֙ 4:כְּרוּבִ֣ים 5:שְׁנַ֔יִם 6:מַעֲשֵׂ֖ה 7:צַעֲצֻעִ֑ים 8:וַיְצַפּ֥וּ 9:אֹתָ֖ם 10:זָהָֽב׃
+EN: In the Most Holy Place he#0 made two cherubim of sculptured work, and he#1 overlaid them with gold.
+g 0 = he#0 made
+g 1 = In + Place
+g 2 3 = the Most Holy
+g 4 = cherubim
+g 5 = two
+g 6 = work
+g 7 = of sculptured
+g 8 = and he overlaid
+g 9 = them
+g 10 = with gold
+
+@ 3:11
+HE: וְכַנְפֵי֙ הַכְּרוּבִ֔ים אָרְכָּ֖ם אַמּ֣וֹת עֶשְׂרִ֑ים כְּנַ֨ף הָאֶחָ֜ד לְאַמּ֣וֹת חָמֵ֗שׁ מַגַּ֙עַת֙ לְקִ֣יר הַבַּ֔יִת וְהַכָּנָ֤ף הָאַחֶ֙רֶת֙ אַמּ֣וֹת חָמֵ֔שׁ מַגִּ֕יעַ לִכְנַ֖ף הַכְּר֥וּב הָאַחֵֽר׃
+TOK: 0:וְכַנְפֵי֙ 1:הַכְּרוּבִ֔ים 2:אָרְכָּ֖ם 3:אַמּ֣וֹת 4:עֶשְׂרִ֑ים 5:כְּנַ֨ף 6:הָאֶחָ֜ד 7:לְאַמּ֣וֹת 8:חָמֵ֗שׁ 9:מַגַּ֙עַת֙ 10:לְקִ֣יר 11:הַבַּ֔יִת 12:וְהַכָּנָ֤ף 13:הָאַחֶ֙רֶת֙ 14:אַמּ֣וֹת 15:חָמֵ֔שׁ 16:מַגִּ֕יעַ 17:לִכְנַ֖ף 18:הַכְּר֥וּב 19:הָאַחֵֽר׃
+EN: The total wingspan of#0 the#0 cherubim was#0 twenty cubits#0. One wing#0 of#1 the#1 first cherub#0 was#1 five#0 cubits#1 long#0 and#0 touched#0 the#2 wall of#2 the#3 temple, and#1 its other#0 wing#1 was#2 five#1 cubits#2 long#1 and#2 touched#1 the#4 wing#2 of#3 the#5 other#1 cherub#1.
+g 0 = wingspan
+g 1 = of#0 the cherubim
+g 2 = The total
+g 3 = cubits#0
+g 4 = twenty
+g 5 = One wing
+g 6 = of#1 the first
+g 7 = cubits#1
+g 8 = five#0
+g 9 = and#0 touched
+g 10 = the#2 wall
+g 11 = of#2 the temple
+g 12 = and#1 + wing#1
+g 13 = other#0
+g 14 = cubits#2
+g 15 = five#1
+g 16 = and#2 touched
+g 17 = the#4 wing
+g 18 = cherub#1
+g 19 = of#3 the other
+t was#0 = English supplies the copula before the total.
+t cherub#0 = English identifies the first animal using the understood class.
+t was#1 = English supplies the copula before the first wing's length.
+t long#0 = English supplies an adjective to mark the first measurement as length.
+t its = English supplies a possessive for the next wing of the same cherub.
+t was#2 = English supplies the copula before the other wing's length.
+t long#1 = English supplies an adjective to mark the next measurement as length.
+
+@ 3:12
+HE: וּכְנַ֨ף הַכְּר֤וּב הָאֶחָד֙ אַמּ֣וֹת חָמֵ֔שׁ מַגִּ֖יעַ לְקִ֣יר הַבָּ֑יִת וְהַכָּנָ֤ף הָאַחֶ֙רֶת֙ אַמּ֣וֹת חָמֵ֔שׁ דְּבֵקָ֕ה לִכְנַ֖ף הַכְּר֥וּב הָאַחֵֽר׃
+TOK: 0:וּכְנַ֨ף 1:הַכְּר֤וּב 2:הָאֶחָד֙ 3:אַמּ֣וֹת 4:חָמֵ֔שׁ 5:מַגִּ֖יעַ 6:לְקִ֣יר 7:הַבָּ֑יִת 8:וְהַכָּנָ֤ף 9:הָאַחֶ֙רֶת֙ 10:אַמּ֣וֹת 11:חָמֵ֔שׁ 12:דְּבֵקָ֕ה 13:לִכְנַ֖ף 14:הַכְּר֥וּב 15:הָאַחֵֽר׃
+EN: The wing#0 of#0 the#0 second cherub#0 also measured#0 five#0 cubits#0 and#0 touched#0 the#1 wall of#1 the#2 temple, while its other wing#1 measured#1 five#1 cubits#1 and#1 touched#1 the#3 wing#2 of#2 the#4 first cherub#1.
+g 0 = The wing
+g 1 = cherub#0
+g 2 = of#0 the second
+g 3 = cubits#0
+g 4 = five#0
+g 5 = and#0 touched
+g 6 = the#1 wall
+g 7 = of#1 the temple
+g 10 = cubits#1
+g 11 = five#1
+g 12 = and#1 touched
+g 13 = the#3 wing
+g 14 = cherub#1
+g 15 = of#2 the first
+g 8 = while + wing#1
+g 9 = other
+t also measured = English supplies the measurement predicate in the first description.
+t its = English supplies a possessive for the same cherub's other wing.
+t measured#1 = English supplies the repeated measurement predicate.
+
+@ 3:13
+HE: כַּנְפֵי֙ הַכְּרוּבִ֣ים הָאֵ֔לֶּה פֹּֽרְשִׂ֖ים אַמּ֣וֹת עֶשְׂרִ֑ים וְהֵ֛ם עֹמְדִ֥ים עַל־רַגְלֵיהֶ֖ם וּפְנֵיהֶ֥ם לַבָּֽיִת׃
+TOK: 0:כַּנְפֵי֙ 1:הַכְּרוּבִ֣ים 2:הָאֵ֔לֶּה 3:פֹּֽרְשִׂ֖ים 4:אַמּ֣וֹת 5:עֶשְׂרִ֑ים 6:וְהֵ֛ם 7:עֹמְדִ֥ים 8:עַל־ 9:רַגְלֵיהֶ֖ם 10:וּפְנֵיהֶ֥ם 11:לַבָּֽיִת׃
+EN: So the#0 total wingspan of these cherubim was twenty cubits. They stood on their feet, facing the#1 main room.
+g 1 = cherubim
+g 2 = of these
+g 4 = cubits
+g 5 = twenty
+g 6 = They
+g 7 = stood
+g 8 = on
+g 9 = their feet
+g 10 = facing
+g 11 = the#1 + room
+g 0 3 = the#0 total wingspan
+t So = English supplies a connector to introduce the total.
+t was = English supplies the copula before the total.
+t main = English specifies which interior room is meant in context.
+
+@ 3:14
+HE: וַיַּ֙עַשׂ֙ אֶת־הַפָּרֹ֔כֶת תְּכֵ֥לֶת וְאַרְגָּמָ֖ן וְכַרְמִ֣יל וּב֑וּץ וַיַּ֥עַל עָלָ֖יו כְּרוּבִֽים׃
+TOK: 0:וַיַּ֙עַשׂ֙ 1:אֶת־ 2:הַפָּרֹ֔כֶת 3:תְּכֵ֥לֶת 4:וְאַרְגָּמָ֖ן 5:וְכַרְמִ֣יל 6:וּב֑וּץ 7:וַיַּ֥עַל 8:עָלָ֖יו 9:כְּרוּבִֽים׃
+EN: He made the veil of blue, purple, and#0 crimson yarn and#1 fine linen, with cherubim woven into it.
+g 0 = He made
+g 2 = the veil
+g 3 = of blue
+g 4 = purple
+g 5 = and#0 crimson yarn
+g 6 = and#1 fine linen
+g 8 = into it
+g 7 = with + woven
+g 9 = cherubim
+s 1 = The direct-object marker has no separate English word.
+
+@ 3:15
+HE: וַיַּ֜עַשׂ לִפְנֵ֤י הַבַּ֙יִת֙ עַמּוּדִ֣ים שְׁנַ֔יִם אַמּ֕וֹת שְׁלֹשִׁ֥ים וְחָמֵ֖שׁ אֹ֑רֶךְ וְהַצֶּ֥פֶת אֲשֶׁר־עַל־רֹאשׁ֖וֹ אַמּ֥וֹת חָמֵֽשׁ׃
+TOK: 0:וַיַּ֜עַשׂ 1:לִפְנֵ֤י 2:הַבַּ֙יִת֙ 3:עַמּוּדִ֣ים 4:שְׁנַ֔יִם 5:אַמּ֕וֹת 6:שְׁלֹשִׁ֥ים 7:וְחָמֵ֖שׁ 8:אֹ֑רֶךְ 9:וְהַצֶּ֥פֶת 10:אֲשֶׁר־ 11:עַל־ 12:רֹאשׁ֖וֹ 13:אַמּ֥וֹת 14:חָמֵֽשׁ׃
+EN: In front of the temple he made two pillars, which together were thirty-five#0 cubits#0 high, each with a capital on top measuring five#1 cubits#1.
+g 0 = he made
+g 1 = In front
+g 2 = of the temple
+g 3 = pillars
+g 4 = two
+g 5 = cubits#0
+g 8 = high
+g 11 = on
+g 12 = top
+g 13 = cubits#1
+g 14 = five#1
+g 6 7 = thirty-five
+g 9 = a capital
+s 10 = English uses a prepositional phrase without a relative marker for the capital's location.
+t which together were = English supplies the relative clause and states the combined reading of the two pillars' length.
+t each with = English distributes the singular capital to each pillar.
+t measuring = English supplies the predicate introducing the capital's dimension.
+
+@ 3:16
+HE: וַיַּ֤עַשׂ שַׁרְשְׁרוֹת֙ בַּדְּבִ֔יר וַיִּתֵּ֖ן עַל־רֹ֣אשׁ הָעַמֻּדִ֑ים וַיַּ֤עַשׂ רִמּוֹנִים֙ מֵאָ֔ה וַיִּתֵּ֖ן בַּֽשַּׁרְשְׁרֽוֹת׃
+TOK: 0:וַיַּ֤עַשׂ 1:שַׁרְשְׁרוֹת֙ 2:בַּדְּבִ֔יר 3:וַיִּתֵּ֖ן 4:עַל־ 5:רֹ֣אשׁ 6:הָעַמֻּדִ֑ים 7:וַיַּ֤עַשׂ 8:רִמּוֹנִים֙ 9:מֵאָ֔ה 10:וַיִּתֵּ֖ן 11:בַּֽשַּׁרְשְׁרֽוֹת׃
+EN: He#0 made#0 interwoven chains and#0 put them#0 on top of the#0 pillars. He#1 made#1 a hundred pomegranates and#1 fastened them#1 into the#1 chainwork.
+g 0 = He#0 made
+g 1 = chains
+g 3 = and#0 put them
+g 4 = on
+g 5 = top
+g 6 = of the pillars
+g 7 = He#1 made
+g 8 = pomegranates
+g 9 = a hundred
+g 10 = and#1 fastened them
+g 11 = into the chainwork
+s 2 = The installed Hebrew names the inner sanctuary, which is retained in a BSB footnote.
+t interwoven = The BSB main text describes the chains and gives the installed location in a footnote.
+
+@ 3:17
+HE: וַיָּ֤קֶם אֶת־הָֽעַמּוּדִים֙ עַל־פְּנֵ֣י הַהֵיכָ֔ל אֶחָ֥ד מִיָּמִ֖ין וְאֶחָ֣ד מֵֽהַשְּׂמֹ֑אול וַיִּקְרָ֤א שֵׁם־הימיני יָכִ֔ין וְשֵׁ֥ם הַשְּׂמָאלִ֖י בֹּֽעַז׃
+TOK: 0:וַיָּ֤קֶם 1:אֶת־ 2:הָֽעַמּוּדִים֙ 3:עַל־ 4:פְּנֵ֣י 5:הַהֵיכָ֔ל 6:אֶחָ֥ד 7:מִיָּמִ֖ין 8:וְאֶחָ֣ד 9:מֵֽהַשְּׂמֹ֑אול 10:וַיִּקְרָ֤א 11:שֵׁם־ 12:הימיני 13:יָכִ֔ין 14:וְשֵׁ֥ם 15:הַשְּׂמָאלִ֖י 16:בֹּֽעַז׃
+EN: Then he#0 set up the#0 pillars in front of the#1 temple, one#0 on#0 the#2 south#0 and#0 one#1 on#1 the#3 north#0. The pillar#0 on#2 the#4 south#1 he#1 named#0 Jachin, and#1 the#5 pillar#1 on#3 the#6 north#1 he#2 named#1 Boaz.
+g 0 = Then he set up
+g 2 = the#0 pillars
+g 3 = in
+g 4 = front
+g 5 = of the temple
+g 6 = one#0
+g 7 = on#0 the south
+g 8 = and#0 one
+g 9 = on#1 the north
+g 12 = on#2 the south
+g 13 = Jachin
+g 15 = on#3 the north
+g 16 = Boaz
+g 10 11 = he#1 named
+g 14 = and#1 + he#2 named
+s 1 = The direct-object marker has no separate English word.
+t The pillar = English repeats the understood subject of the first naming clause.
+t the#5 pillar = English repeats the understood subject of the second naming clause.

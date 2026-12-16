@@ -1,0 +1,310 @@
+# Old Testament BSB review: Job 14
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 14:1
+HE: אָ֭דָם יְל֣וּד אִשָּׁ֑ה קְצַ֥ר יָ֝מִ֗ים וּֽשְׂבַֽע־רֹֽגֶז׃
+TOK: 0:אָ֭דָם 1:יְל֣וּד 2:אִשָּׁ֑ה 3:קְצַ֥ר 4:יָ֝מִ֗ים 5:וּֽשְׂבַֽע־ 6:רֹֽגֶז׃
+EN: “Man, who is#0 born of#0 woman, is#1 short of#1 days and full of#2 trouble.
+g 0 = Man
+g 2 = of#0 woman
+g 3 = short
+g 4 = of#1 days
+g 5 = and full
+g 6 = of#2 trouble
+g 1 = born
+t who is = English turns the birth description into a finite relative clause.
+t is#1 = English supplies a copula before the man's brief and troubled life is described.
+
+@ 14:2
+HE: כְּצִ֣יץ יָ֭צָא וַיִּמָּ֑ל וַיִּבְרַ֥ח כַּ֝צֵּ֗ל וְלֹ֣א יַעֲמֽוֹד׃
+TOK: 0:כְּצִ֣יץ 1:יָ֭צָא 2:וַיִּמָּ֑ל 3:וַיִּבְרַ֥ח 4:כַּ֝צֵּ֗ל 5:וְלֹ֣א 6:יַעֲמֽוֹד׃
+EN: Like a#0 flower, he#0 comes forth, then withers away; like a#1 fleeting shadow, he#1 does not endure.
+g 0 = Like a flower
+g 1 = he#0 comes forth
+g 2 = then withers away
+g 3 = fleeting
+g 4 = like a + shadow
+g 5 6 = he#1 does not endure
+
+@ 14:3
+HE: אַף־עַל־זֶ֭ה פָּקַ֣חְתָּ עֵינֶ֑ךָ וְאֹ֘תִ֤י תָבִ֖יא בְמִשְׁפָּ֣ט עִמָּֽךְ׃
+TOK: 0:אַף־ 1:עַל־ 2:זֶ֭ה 3:פָּקַ֣חְתָּ 4:עֵינֶ֑ךָ 5:וְאֹ֘תִ֤י 6:תָבִ֖יא 7:בְמִשְׁפָּ֣ט 8:עִמָּֽךְ׃
+EN: Do You#0 open Your eyes to one like this? Will You#1 bring him into judgment before You#2?
+g 3 = Do You open
+g 4 = Your eyes
+g 7 = into judgment
+g 1 = to
+g 2 = one like this
+g 6 = Will You bring
+g 8 = before You
+s 0 = English leaves the initial emphasis implicit in the question.
+s 5 = Registered job-14-3, where the BSB follows the Greek third-person object instead of Hebrew me.
+t him = Registered job-14-3, where the BSB follows the Septuagint's third-person object.
+
+@ 14:4
+HE: מִֽי־יִתֵּ֣ן טָ֭הוֹר מִטָּמֵ֗א לֹ֣א אֶחָֽד׃
+TOK: 0:מִֽי־ 1:יִתֵּ֣ן 2:טָ֭הוֹר 3:מִטָּמֵ֗א 4:לֹ֣א 5:אֶחָֽד׃
+EN: Who can bring out clean from unclean? No one!
+g 0 = Who
+g 1 = can bring out
+g 2 = clean
+g 3 = from unclean
+g 4 = No
+g 5 = one
+
+@ 14:5
+HE: אִ֥ם חֲרוּצִ֨ים׀ יָמָ֗יו מִֽסְפַּר־חֳדָשָׁ֥יו אִתָּ֑ךְ חקו עָ֝שִׂ֗יתָ וְלֹ֣א יַעֲבֽוֹר׃
+TOK: 0:אִ֥ם 1:חֲרוּצִ֨ים׀ 2:יָמָ֗יו 3:מִֽסְפַּר־ 4:חֳדָשָׁ֥יו 5:אִתָּ֑ךְ 6:חקו 7:עָ֝שִׂ֗יתָ 8:וְלֹ֣א 9:יַעֲבֽוֹר׃
+EN: Since his#0 days are determined and#0 the number of his#1 months is with You#0, and#1 since You#1 have set limits that he cannot exceed,
+g 0 = Since
+g 1 = determined
+g 2 = his#0 days
+g 4 = of his months
+g 5 = with You
+g 3 = the number
+g 6 = limits // Written חקו; read plural חֻקָּיו.
+g 7 = You#1 have set
+g 8 9 = he cannot exceed
+t and#0 = English coordinates the two descriptions in the first two lines.
+t and#1 since = English adds a coordinator and repeats the conditional frame.
+t that = English introduces the description of the limits with a relative particle.
+t are = English supplies a finite auxiliary in the statement about his days.
+t is = English supplies a finite copula for the statement about his months.
+
+@ 14:6
+HE: שְׁעֵ֣ה מֵעָלָ֣יו וְיֶחְדָּ֑ל עַד־יִ֝רְצֶ֗ה כְּשָׂכִ֥יר יוֹמֽוֹ׃
+TOK: 0:שְׁעֵ֣ה 1:מֵעָלָ֣יו 2:וְיֶחְדָּ֑ל 3:עַד־ 4:יִ֝רְצֶ֗ה 5:כְּשָׂכִ֥יר 6:יוֹמֽוֹ׃
+EN: look away from him#0 and let him#1 rest, so he can enjoy his day as a hired hand.
+g 0 = look away
+g 1 = from him
+g 2 = and let him rest
+g 3 = so
+g 4 = he can enjoy
+g 5 = as a hired hand
+g 6 = his day
+
+@ 14:7
+HE: כִּ֤י יֵ֥שׁ לָעֵ֗ץ תִּ֫קְוָ֥ה אִֽם־יִ֭כָּרֵת וְע֣וֹד יַחֲלִ֑יף וְ֝יֹֽנַקְתּ֗וֹ לֹ֣א תֶחְדָּֽל׃
+TOK: 0:כִּ֤י 1:יֵ֥שׁ 2:לָעֵ֗ץ 3:תִּ֫קְוָ֥ה 4:אִֽם־ 5:יִ֭כָּרֵת 6:וְע֣וֹד 7:יַחֲלִ֑יף 8:וְ֝יֹֽנַקְתּ֗וֹ 9:לֹ֣א 10:תֶחְדָּֽל׃
+EN: For there is#0 hope for a tree: If it#0 is#1 cut down, it#1 will#0 sprout again, and its tender shoots will#1 not fail.
+g 0 = For
+g 1 = there is
+g 2 = for a tree
+g 3 = hope
+g 4 = If
+g 5 = it#0 is cut down
+g 6 = again
+g 7 = it#1 will sprout
+g 8 = and its tender shoots
+g 9 10 = will#1 not fail
+
+@ 14:8
+HE: אִם־יַזְקִ֣ין בָּאָ֣רֶץ שָׁרְשׁ֑וֹ וּ֝בֶעָפָ֗ר יָמ֥וּת גִּזְעֽוֹ׃
+TOK: 0:אִם־ 1:יַזְקִ֣ין 2:בָּאָ֣רֶץ 3:שָׁרְשׁ֑וֹ 4:וּ֝בֶעָפָ֗ר 5:יָמ֥וּת 6:גִּזְעֽוֹ׃
+EN: If its#0 roots grow old in#0 the#0 ground and its#1 stump dies in#1 the#1 soil,
+g 0 = If
+g 1 = grow old
+g 2 = in#0 the ground
+g 3 = its#0 roots
+g 4 = and + in#1 the soil
+g 5 = dies
+g 6 = its#1 stump
+
+@ 14:9
+HE: מֵרֵ֣יַּח מַ֣יִם יַפְרִ֑חַ וְעָשָׂ֖ה קָצִ֣יר כְּמוֹ־נָֽטַע׃
+TOK: 0:מֵרֵ֣יַּח 1:מַ֣יִם 2:יַפְרִ֑חַ 3:וְעָשָׂ֖ה 4:קָצִ֣יר 5:כְּמוֹ־ 6:נָֽטַע׃
+EN: at the scent of water it will bud and put forth twigs like a sapling.
+g 0 = at the scent
+g 1 = of water
+g 2 = it will bud
+g 3 = and put forth
+g 4 = twigs
+g 5 = like
+g 6 = a sapling
+
+@ 14:10
+HE: וְגֶ֣בֶר יָ֭מוּת וַֽיֶּחֱלָ֑שׁ וַיִּגְוַ֖ע אָדָ֣ם וְאַיּֽוֹ׃
+TOK: 0:וְגֶ֣בֶר 1:יָ֭מוּת 2:וַֽיֶּחֱלָ֑שׁ 3:וַיִּגְוַ֖ע 4:אָדָ֣ם 5:וְאַיּֽוֹ׃
+EN: But a man dies and#0 is#0 laid low; he#0 breathes his last, and#1 where is#1 he#1?
+g 0 = But a man
+g 1 = dies
+g 2 = and#0 is laid low
+g 3 = breathes his last
+g 4 = he#0
+g 5 = and#1 where + he#1
+t is#1 = English supplies a finite copula in the question about his whereabouts.
+
+@ 14:11
+HE: אָֽזְלוּ־מַ֭יִם מִנִּי־יָ֑ם וְ֝נָהָ֗ר יֶחֱרַ֥ב וְיָבֵֽשׁ׃
+TOK: 0:אָֽזְלוּ־ 1:מַ֭יִם 2:מִנִּי־ 3:יָ֑ם 4:וְ֝נָהָ֗ר 5:יֶחֱרַ֥ב 6:וְיָבֵֽשׁ׃
+EN: As water disappears from the sea and#0 a river becomes parched and#1 dry,
+g 0 = disappears
+g 2 = from
+g 3 = the sea
+g 4 = and#0 a river
+g 5 = becomes parched
+g 6 = and#1 dry
+g 1 = water
+t As = English explicitly introduces the comparison that continues in the next verse.
+
+@ 14:12
+HE: וְאִ֥ישׁ שָׁכַ֗ב וְֽלֹא־יָ֫ק֥וּם עַד־בִּלְתִּ֣י שָׁ֭מַיִם לֹ֣א יָקִ֑יצוּ וְלֹֽא־יֵ֝עֹ֗רוּ מִשְּׁנָתָֽם׃
+TOK: 0:וְאִ֥ישׁ 1:שָׁכַ֗ב 2:וְֽלֹא־ 3:יָ֫ק֥וּם 4:עַד־ 5:בִּלְתִּ֣י 6:שָׁ֭מַיִם 7:לֹ֣א 8:יָקִ֑יצוּ 9:וְלֹֽא־ 10:יֵ֝עֹ֗רוּ 11:מִשְּׁנָתָֽם׃
+EN: so a man lies down and does not#0 rise. Until the heavens are no more, he will not#1 be awakened or roused from sleep.
+g 0 = so a man
+g 1 = lies down
+g 4 = Until
+g 5 = are no more
+g 6 = the heavens
+g 11 = from sleep
+g 2 3 = and does not rise
+g 7 8 = he will not be awakened
+g 9 10 = or roused
+
+@ 14:13
+HE: מִ֤י יִתֵּ֨ן׀ בִּשְׁא֬וֹל תַּצְפִּנֵ֗נִי תַּ֭סְתִּירֵנִי עַד־שׁ֣וּב אַפֶּ֑ךָ תָּ֤שִֽׁית לִ֖י חֹ֣ק וְתִזְכְּרֵֽנִי׃
+TOK: 0:מִ֤י 1:יִתֵּ֨ן׀ 2:בִּשְׁא֬וֹל 3:תַּצְפִּנֵ֗נִי 4:תַּ֭סְתִּירֵנִי 5:עַד־ 6:שׁ֣וּב 7:אַפֶּ֑ךָ 8:תָּ֤שִֽׁית 9:לִ֖י 10:חֹ֣ק 11:וְתִזְכְּרֵֽנִי׃
+EN: If#0 only#0 You#0 would#0 hide me#0 in Sheol and#0 conceal me#1 until Your anger has passed! If#1 only#1 You#1 would#1 appoint a time for me#2 and#1 then remember me#3!
+g 2 = in Sheol
+g 3 = You#0 would hide me
+g 4 = and#0 conceal me
+g 5 = until
+g 6 = has passed
+g 7 = Your anger
+g 9 = for me
+g 10 = a time
+g 0 1 = If#0 only
+g 8 = You#1 would appoint
+g 11 = and#1 + remember me
+t If#1 only = English repeats the wish formula in the second part of the verse.
+t then = English makes the sequence of appointment and remembrance explicit.
+
+@ 14:14
+HE: אִם־יָמ֥וּת גֶּ֗בֶר הֲיִ֫חְיֶ֥ה כָּל־יְמֵ֣י צְבָאִ֣י אֲיַחֵ֑ל עַד־בּ֝֗וֹא חֲלִיפָתִֽי׃
+TOK: 0:אִם־ 1:יָמ֥וּת 2:גֶּ֗בֶר 3:הֲיִ֫חְיֶ֥ה 4:כָּל־ 5:יְמֵ֣י 6:צְבָאִ֣י 7:אֲיַחֵ֑ל 8:עַד־ 9:בּ֝֗וֹא 10:חֲלִיפָתִֽי׃
+EN: When a man dies, will#0 he live again? All the days of my#0 hard service I will#1 wait, until my#1 renewal comes.
+g 0 = When
+g 1 = dies
+g 2 = a man
+g 3 = will#0 he live
+g 4 = All
+g 5 = the days
+g 6 = of my hard service
+g 7 = I will wait
+g 8 = until
+g 9 = comes
+g 10 = my#1 renewal
+t again = English spells out the succession of death and life in the question.
+
+@ 14:15
+HE: תִּ֭קְרָא וְאָנֹכִ֣י אֶֽעֱנֶ֑ךָּ לְֽמַעֲשֵׂ֖ה יָדֶ֣יךָ תִכְסֹֽף׃
+TOK: 0:תִּ֭קְרָא 1:וְאָנֹכִ֣י 2:אֶֽעֱנֶ֑ךָּ 3:לְֽמַעֲשֵׂ֖ה 4:יָדֶ֣יךָ 5:תִכְסֹֽף׃
+EN: You#0 will#0 call, and I will#1 answer; You#1 will#2 desire the work of Your hands.
+g 0 = You#0 will call
+g 1 = and I
+g 2 = will#1 answer
+g 3 = the work
+g 4 = of Your hands
+g 5 = You#1 will desire
+
+@ 14:16
+HE: כִּֽי־עַ֭תָּה צְעָדַ֣י תִּסְפּ֑וֹר לֹֽא־תִ֝שְׁמ֗וֹר עַל־חַטָּאתִֽי׃
+TOK: 0:כִּֽי־ 1:עַ֭תָּה 2:צְעָדַ֣י 3:תִּסְפּ֑וֹר 4:לֹֽא־ 5:תִ֝שְׁמ֗וֹר 6:עַל־ 7:חַטָּאתִֽי׃
+EN: For then You would#0 count my#0 steps, but would#1 not keep track of my#1 sin.
+g 0 = For
+g 1 = then
+g 2 = my#0 steps
+g 3 = You would count
+g 6 = of
+g 7 = my#1 sin
+g 4 5 = but would not keep track
+
+@ 14:17
+HE: חָתֻ֣ם בִּצְר֣וֹר פִּשְׁעִ֑י וַ֝תִּטְפֹּ֗ל עַל־עֲוֺנִֽי׃
+TOK: 0:חָתֻ֣ם 1:בִּצְר֣וֹר 2:פִּשְׁעִ֑י 3:וַ֝תִּטְפֹּ֗ל 4:עַל־ 5:עֲוֺנִֽי׃
+EN: My transgression would#0 be sealed in a bag, and You would#1 cover over my iniquity.
+g 0 = would#0 be sealed
+g 1 = in a bag
+g 2 = My transgression
+g 3 = and You would cover
+g 4 = over
+g 5 = my iniquity
+
+@ 14:18
+HE: וְ֭אוּלָם הַר־נוֹפֵ֣ל יִבּ֑וֹל וְ֝צ֗וּר יֶעְתַּ֥ק מִמְּקֹמֽוֹ׃
+TOK: 0:וְ֭אוּלָם 1:הַר־ 2:נוֹפֵ֣ל 3:יִבּ֑וֹל 4:וְ֝צ֗וּר 5:יֶעְתַּ֥ק 6:מִמְּקֹמֽוֹ׃
+EN: But as a#0 mountain erodes and#0 crumbles and#1 a#1 rock is dislodged from its place,
+g 0 = But
+g 2 = erodes
+g 4 = and#1 a rock
+g 5 = is dislodged
+g 6 = from its place
+g 1 = a#0 mountain
+g 3 = crumbles
+t as = English introduces the extended comparison, completed in v. 19.
+t and#0 = English coordinates the two actions of the mountain expressly.
+
+@ 14:19
+HE: אֲבָנִ֤ים׀ שָׁ֥חֲקוּ מַ֗יִם תִּשְׁטֹֽף־סְפִיחֶ֥יהָ עֲפַר־אָ֑רֶץ וְתִקְוַ֖ת אֱנ֣וֹשׁ הֶאֱבַֽדְתָּ׃
+TOK: 0:אֲבָנִ֤ים׀ 1:שָׁ֥חֲקוּ 2:מַ֗יִם 3:תִּשְׁטֹֽף־ 4:סְפִיחֶ֥יהָ 5:עֲפַר־ 6:אָ֑רֶץ 7:וְתִקְוַ֖ת 8:אֱנ֣וֹשׁ 9:הֶאֱבַֽדְתָּ׃
+EN: as water wears away#0 the#0 stones and torrents wash away#1 the#1 soil, so You destroy a man’s hope.
+g 0 = the#0 stones
+g 1 = wears away
+g 3 = wash away
+g 8 = a man’s
+g 2 = water
+g 4 = torrents
+g 5 6 = the#1 soil
+g 7 = so + hope
+g 9 = You destroy
+t as = English continues the comparison.
+t and = English coordinates the two effects of the water explicitly.
+
+@ 14:20
+HE: תִּתְקְפֵ֣הוּ לָ֭נֶצַח וַֽיַּהֲלֹ֑ךְ מְשַׁנֶּ֥ה פָ֝נָ֗יו וַֽתְּשַׁלְּחֵֽהוּ׃
+TOK: 0:תִּתְקְפֵ֣הוּ 1:לָ֭נֶצַח 2:וַֽיַּהֲלֹ֑ךְ 3:מְשַׁנֶּ֥ה 4:פָ֝נָ֗יו 5:וַֽתְּשַׁלְּחֵֽהוּ׃
+EN: You#0 forever overpower him#0, and#0 he passes on; You#1 change his countenance and#1 send him#1 away.
+g 2 = and#0 he passes on
+g 3 = You#1 change
+g 4 = his countenance
+g 5 = and#1 send him away
+g 0 = You#0 + overpower him
+g 1 = forever
+
+@ 14:21
+HE: יִכְבְּד֣וּ בָ֭נָיו וְלֹ֣א יֵדָ֑ע וְ֝יִצְעֲר֗וּ וְֽלֹא־יָבִ֥ין לָֽמוֹ׃
+TOK: 0:יִכְבְּד֣וּ 1:בָ֭נָיו 2:וְלֹ֣א 3:יֵדָ֑ע 4:וְ֝יִצְעֲר֗וּ 5:וְֽלֹא־ 6:יָבִ֥ין 7:לָֽמוֹ׃
+EN: If his sons receive honor, he#0 does not know it; if they are brought low, he#1 is unaware.
+g 0 = receive honor
+g 4 = if they are brought low
+g 1 = his sons
+g 2 3 = he#0 does not know
+g 5 6 = he#1 is unaware
+s 7 = English leaves the subject of that awareness implicit.
+t If = English presents the first outcome as a condition.
+t it = English states the outcome as the object of knowing.
+
+@ 14:22
+HE: אַךְ־בְּ֭שָׂרוֹ עָלָ֣יו יִכְאָ֑ב וְ֝נַפְשׁ֗וֹ עָלָ֥יו תֶּאֱבָֽל׃
+TOK: 0:אַךְ־ 1:בְּ֭שָׂרוֹ 2:עָלָ֣יו 3:יִכְאָ֑ב 4:וְ֝נַפְשׁ֗וֹ 5:עָלָ֥יו 6:תֶּאֱבָֽל׃
+EN: He feels only#0 the pain of his own body and mourns only#1 for himself.”
+g 1 = of his own body
+g 0 = only#0
+g 3 = He feels + the pain
+g 4 = and
+g 5 = for himself
+g 6 = mourns
+s 2 = The BSB indicates the affected person through the subject and his own body.
+t only#1 = English repeats the restriction in the second clause.

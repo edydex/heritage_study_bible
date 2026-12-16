@@ -1,0 +1,323 @@
+# Old Testament BSB review: Numbers 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: וַיֵּ֥שֶׁב יִשְׂרָאֵ֖ל בַּשִּׁטִּ֑ים וַיָּ֣חֶל הָעָ֔ם לִזְנ֖וֹת אֶל־בְּנ֥וֹת מוֹאָֽב׃
+TOK: 0:וַיֵּ֥שֶׁב 1:יִשְׂרָאֵ֖ל 2:בַּשִּׁטִּ֑ים 3:וַיָּ֣חֶל 4:הָעָ֔ם 5:לִזְנ֖וֹת 6:אֶל־ 7:בְּנ֥וֹת 8:מוֹאָֽב׃
+EN: While Israel was staying in#0 Shittim, the#0 men began to indulge in#1 sexual immorality with the#1 daughters of Moab,
+g 2 = in#0 Shittim
+g 3 = began
+g 4 = the#0 men
+g 5 = to indulge in sexual immorality
+g 6 = with
+g 7 = the#1 daughters
+g 8 = of Moab
+g 0 = While + was staying
+g 1 = Israel
+
+@ 25:2
+HE: וַתִּקְרֶ֣אןָ לָעָ֔ם לְזִבְחֵ֖י אֱלֹהֵיהֶ֑ן וַיֹּ֣אכַל הָעָ֔ם וַיִּֽשְׁתַּחֲוּ֖וּ לֵֽאלֹהֵיהֶֽן׃
+TOK: 0:וַתִּקְרֶ֣אןָ 1:לָעָ֔ם 2:לְזִבְחֵ֖י 3:אֱלֹהֵיהֶ֑ן 4:וַיֹּ֣אכַל 5:הָעָ֔ם 6:וַיִּֽשְׁתַּחֲוּ֖וּ 7:לֵֽאלֹהֵיהֶֽן׃
+EN: who also invited them to#0 the#0 sacrifices for their gods#0. And the#1 people ate and bowed down to#1 these gods#1.
+g 1 = them
+g 2 = to#0 the sacrifices
+g 3 = for their gods
+g 4 = And + ate
+g 5 = the#1 people
+g 6 = and bowed down
+g 0 = also invited
+g 7 = to#1 + gods#1
+t who = BSB uses a relative clause to connect the women to the preceding verse.
+t these = BSB supplies a demonstrative for the gods just named.
+
+@ 25:3
+HE: וַיִּצָּ֥מֶד יִשְׂרָאֵ֖ל לְבַ֣עַל פְּע֑וֹר וַיִּֽחַר־אַ֥ף יְהוָ֖ה בְּיִשְׂרָאֵֽל׃
+TOK: 0:וַיִּצָּ֥מֶד 1:יִשְׂרָאֵ֖ל 2:לְבַ֣עַל 3:פְּע֑וֹר 4:וַיִּֽחַר־ 5:אַ֥ף 6:יְהוָ֖ה 7:בְּיִשְׂרָאֵֽל׃
+EN: So Israel joined in worshiping Baal of#0 Peor, and the#0 anger of#1 the#1 LORD burned against them.
+g 0 = So + joined in worshiping
+g 1 = Israel
+g 4 = and + burned
+g 5 = the#0 anger
+g 6 = of#1 the LORD
+g 2 3 = Baal of Peor
+g 7 = against them // The Hebrew explicitly names Israel; BSB uses a pronoun.
+
+@ 25:4
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה קַ֚ח אֶת־כָּל־רָאשֵׁ֣י הָעָ֔ם וְהוֹקַ֥ע אוֹתָ֛ם לַיהוָ֖ה נֶ֣גֶד הַשָּׁ֑מֶשׁ וְיָשֹׁ֛ב חֲר֥וֹן אַף־יְהוָ֖ה מִיִּשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:קַ֚ח 5:אֶת־ 6:כָּל־ 7:רָאשֵׁ֣י 8:הָעָ֔ם 9:וְהוֹקַ֥ע 10:אוֹתָ֛ם 11:לַיהוָ֖ה 12:נֶ֣גֶד 13:הַשָּׁ֑מֶשׁ 14:וְיָשֹׁ֛ב 15:חֲר֥וֹן 16:אַף־ 17:יְהוָ֖ה 18:מִיִּשְׂרָאֵֽל׃
+EN: Then the#0 LORD#0 said to Moses, “Take all the#1 leaders of the#2 people and execute them in broad daylight before the#3 LORD#1, so that His fierce anger may turn away from Israel.”
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Take
+g 6 = all
+g 7 = the#1 leaders
+g 8 = of the people
+g 9 = and execute
+g 10 = them
+g 11 = before the LORD
+g 12 = in
+g 13 = broad daylight
+g 15 = fierce
+g 16 = anger
+g 18 = from Israel
+g 14 = so that + may turn away
+g 17 = His // The possessive gives the referent named in Hebrew as the LORD.
+s 5 = The object marker has no English counterpart.
+
+@ 25:5
+HE: וַיֹּ֣אמֶר מֹשֶׁ֔ה אֶל־שֹׁפְטֵ֖י יִשְׂרָאֵ֑ל הִרְגוּ֙ אִ֣ישׁ אֲנָשָׁ֔יו הַנִּצְמָדִ֖ים לְבַ֥עַל פְּעֽוֹר׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֹשֶׁ֔ה 2:אֶל־ 3:שֹׁפְטֵ֖י 4:יִשְׂרָאֵ֑ל 5:הִרְגוּ֙ 6:אִ֣ישׁ 7:אֲנָשָׁ֔יו 8:הַנִּצְמָדִ֖ים 9:לְבַ֥עַל 10:פְּעֽוֹר׃
+EN: So Moses told the judges of#0 Israel, “Each of#1 you must kill all of#2 his men who have joined in worshiping Baal of#3 Peor.”
+g 0 = So + told
+g 1 = Moses
+g 3 = the judges
+g 4 = of#0 Israel
+g 8 = who have joined in worshiping
+g 9 10 = Baal of Peor
+g 5 = must kill
+g 6 = Each of you
+g 7 = of#2 his men
+s 2 = BSB uses “told” with a direct object.
+t all = BSB makes the command apply to the entire group.
+
+@ 25:6
+HE: וְהִנֵּ֡ה אִישׁ֩ מִבְּנֵ֨י יִשְׂרָאֵ֜ל בָּ֗א וַיַּקְרֵ֤ב אֶל־אֶחָיו֙ אֶת־הַמִּדְיָנִ֔ית לְעֵינֵ֣י מֹשֶׁ֔ה וּלְעֵינֵ֖י כָּל־עֲדַ֣ת בְּנֵי־יִשְׂרָאֵ֑ל וְהֵ֣מָּה בֹכִ֔ים פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְהִנֵּ֡ה 1:אִישׁ֩ 2:מִבְּנֵ֨י 3:יִשְׂרָאֵ֜ל 4:בָּ֗א 5:וַיַּקְרֵ֤ב 6:אֶל־ 7:אֶחָיו֙ 8:אֶת־ 9:הַמִּדְיָנִ֔ית 10:לְעֵינֵ֣י 11:מֹשֶׁ֔ה 12:וּלְעֵינֵ֖י 13:כָּל־ 14:עֲדַ֣ת 15:בְּנֵי־ 16:יִשְׂרָאֵ֑ל 17:וְהֵ֣מָּה 18:בֹכִ֔ים 19:פֶּ֖תַח 20:אֹ֥הֶל 21:מוֹעֵֽד׃
+EN: Just then an Israelite man brought to#0 his family a Midianite woman in the#0 sight of#0 Moses and the#1 whole congregation of#1 Israel while they were weeping at the#2 entrance to#1 the#3 Tent of#2 Meeting.
+g 0 = Just then
+g 1 = man
+g 6 = to#0
+g 7 = his family
+g 9 = a Midianite woman
+g 10 = in the sight
+g 11 = of#0 Moses
+g 12 = and
+g 17 = while they
+g 18 = were weeping
+g 19 = at the entrance
+g 20 = to#1 the Tent
+g 21 = of#2 Meeting
+g 2 3 = an Israelite
+g 5 = brought
+g 13 = whole
+g 14 = the#1 + congregation
+g 15 16 = of#1 Israel
+s 4 = The English “brought” incorporates the approach without printing a separate arrival verb.
+s 8 = The object marker has no English counterpart.
+
+@ 25:7
+HE: וַיַּ֗רְא פִּֽינְחָס֙ בֶּן־אֶלְעָזָ֔ר בֶּֽן־אַהֲרֹ֖ן הַכֹּהֵ֑ן וַיָּ֙קָם֙ מִתּ֣וֹךְ הָֽעֵדָ֔ה וַיִּקַּ֥ח רֹ֖מַח בְּיָדֽוֹ׃
+TOK: 0:וַיַּ֗רְא 1:פִּֽינְחָס֙ 2:בֶּן־ 3:אֶלְעָזָ֔ר 4:בֶּֽן־ 5:אַהֲרֹ֖ן 6:הַכֹּהֵ֑ן 7:וַיָּ֙קָם֙ 8:מִתּ֣וֹךְ 9:הָֽעֵדָ֔ה 10:וַיִּקַּ֥ח 11:רֹ֖מַח 12:בְּיָדֽוֹ׃
+EN: On seeing this, Phinehas son#0 of#0 Eleazar, the#0 son#1 of#1 Aaron the#1 priest, got up from the#2 assembly, took a spear in his hand,
+g 1 = Phinehas
+g 2 = son#0
+g 3 = of#0 Eleazar
+g 4 = the#0 son
+g 5 = of#1 Aaron
+g 6 = the#1 priest
+g 7 = got up
+g 8 = from
+g 9 = the#2 assembly
+g 10 = took
+g 11 = a spear
+g 12 = in his hand
+g 0 = On seeing
+t this = BSB supplies the object of seeing from the preceding verse.
+
+@ 25:8
+HE: וַ֠יָּבֹא אַחַ֨ר אִֽישׁ־יִשְׂרָאֵ֜ל אֶל־הַקֻּבָּ֗ה וַיִּדְקֹר֙ אֶת־שְׁנֵיהֶ֔ם אֵ֚ת אִ֣ישׁ יִשְׂרָאֵ֔ל וְאֶת־הָאִשָּׁ֖ה אֶל־קֳבָתָ֑הּ וַתֵּֽעָצַר֙ הַמַּגֵּפָ֔ה מֵעַ֖ל בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַ֠יָּבֹא 1:אַחַ֨ר 2:אִֽישׁ־ 3:יִשְׂרָאֵ֜ל 4:אֶל־ 5:הַקֻּבָּ֗ה 6:וַיִּדְקֹר֙ 7:אֶת־ 8:שְׁנֵיהֶ֔ם 9:אֵ֚ת 10:אִ֣ישׁ 11:יִשְׂרָאֵ֔ל 12:וְאֶת־ 13:הָאִשָּׁ֖ה 14:אֶל־ 15:קֳבָתָ֑הּ 16:וַתֵּֽעָצַר֙ 17:הַמַּגֵּפָ֔ה 18:מֵעַ֖ל 19:בְּנֵ֥י 20:יִשְׂרָאֵֽל׃
+EN: followed the#0 Israelite#0 into his tent, and#0 drove the#1 spear through#0 both of#0 them—through#1 the#2 Israelite#1 and#1 on through#2 the#3 belly of#1 the#4 woman.  So the#5 plague against the#6 Israelites was halted,
+g 4 = into
+g 6 = and#0 drove + through#0
+g 8 = both of them
+g 15 = the#3 belly
+g 16 = So + was halted
+g 17 = the#5 plague
+g 18 = against
+g 0 1 = followed
+g 2 3 = the#0 Israelite
+g 5 = tent
+g 10 11 = the#2 Israelite
+g 12 = and#1
+g 13 = of#1 the woman
+g 14 = on through
+g 19 20 = the#6 Israelites
+s 7 9 = The object markers have no English counterpart.
+t his = BSB supplies the possessive for the tent.
+t the#1 spear = BSB identifies the weapon from the preceding verse.
+t through#1 = BSB repeats the direction of the thrust.
+
+@ 25:9
+HE: וַיִּהְי֕וּ הַמֵּתִ֖ים בַּמַּגֵּפָ֑ה אַרְבָּעָ֥ה וְעֶשְׂרִ֖ים אָֽלֶף׃
+TOK: 0:וַיִּהְי֕וּ 1:הַמֵּתִ֖ים 2:בַּמַּגֵּפָ֑ה 3:אַרְבָּעָ֥ה 4:וְעֶשְׂרִ֖ים 5:אָֽלֶף׃
+EN: but those who died in the plague numbered 24,000.
+g 2 = in the plague
+g 0 = but + numbered
+g 1 = those who died
+g 3 4 5 = 24,000
+
+@ 25:10
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 25:11
+HE: פִּֽינְחָ֨ס בֶּן־אֶלְעָזָ֜ר בֶּן־אַהֲרֹ֣ן הַכֹּהֵ֗ן הֵשִׁ֤יב אֶת־חֲמָתִי֙ מֵעַ֣ל בְּנֵֽי־יִשְׂרָאֵ֔ל בְּקַנְא֥וֹ אֶת־קִנְאָתִ֖י בְּתוֹכָ֑ם וְלֹא־כִלִּ֥יתִי אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל בְּקִנְאָתִֽי׃
+TOK: 0:פִּֽינְחָ֨ס 1:בֶּן־ 2:אֶלְעָזָ֜ר 3:בֶּן־ 4:אַהֲרֹ֣ן 5:הַכֹּהֵ֗ן 6:הֵשִׁ֤יב 7:אֶת־ 8:חֲמָתִי֙ 9:מֵעַ֣ל 10:בְּנֵֽי־ 11:יִשְׂרָאֵ֔ל 12:בְּקַנְא֥וֹ 13:אֶת־ 14:קִנְאָתִ֖י 15:בְּתוֹכָ֑ם 16:וְלֹא־ 17:כִלִּ֥יתִי 18:אֶת־ 19:בְּנֵֽי־ 20:יִשְׂרָאֵ֖ל 21:בְּקִנְאָתִֽי׃
+EN: “Phinehas son#0 of#0 Eleazar, the#0 son#1 of#1 Aaron the#1 priest, has turned My#0 wrath away from the#2 Israelites#0; for#0 he was zealous for#1 My#1 sake among them, so that I did not consume the#3 Israelites#1 in My#2 zeal.
+g 0 = Phinehas
+g 1 = son#0
+g 2 = of#0 Eleazar
+g 3 = the#0 son
+g 4 = of#1 Aaron
+g 5 = the#1 priest
+g 6 = has turned
+g 8 = My#0 wrath
+g 9 = away from
+g 12 = for#0 he was zealous
+g 14 = for#1 My sake
+g 15 = among them
+g 21 = in My zeal
+g 10 11 = the#2 Israelites
+g 16 = so that + not
+g 17 = I did + consume
+g 19 20 = the#3 Israelites
+s 7 13 18 = The object markers have no English counterpart.
+
+@ 25:12
+HE: לָכֵ֖ן אֱמֹ֑ר הִנְנִ֨י נֹתֵ֥ן ל֛וֹ אֶת־בְּרִיתִ֖י שָׁלֽוֹם׃
+TOK: 0:לָכֵ֖ן 1:אֱמֹ֑ר 2:הִנְנִ֨י 3:נֹתֵ֥ן 4:ל֛וֹ 5:אֶת־ 6:בְּרִיתִ֖י 7:שָׁלֽוֹם׃
+EN: Declare, therefore, that I am granting him My covenant of peace.
+g 0 = therefore
+g 1 = Declare
+g 4 = him
+g 6 = My covenant
+g 7 = of peace
+g 2 = I
+g 3 = am granting
+s 5 = The object marker has no English counterpart.
+t that = BSB supplies a conjunction to introduce the declaration.
+
+@ 25:13
+HE: וְהָ֤יְתָה לּוֹ֙ וּלְזַרְע֣וֹ אַחֲרָ֔יו בְּרִ֖ית כְּהֻנַּ֣ת עוֹלָ֑ם תַּ֗חַת אֲשֶׁ֤ר קִנֵּא֙ לֵֽאלֹהָ֔יו וַיְכַפֵּ֖ר עַל־בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהָ֤יְתָה 1:לּוֹ֙ 2:וּלְזַרְע֣וֹ 3:אַחֲרָ֔יו 4:בְּרִ֖ית 5:כְּהֻנַּ֣ת 6:עוֹלָ֑ם 7:תַּ֗חַת 8:אֲשֶׁ֤ר 9:קִנֵּא֙ 10:לֵֽאלֹהָ֔יו 11:וַיְכַפֵּ֖ר 12:עַל־ 13:בְּנֵ֥י 14:יִשְׂרָאֵֽל׃
+EN: It will be a covenant of permanent priesthood for#0 him and#0 his#0 descendants, because he was zealous for#1 his#1 God and#1 made atonement for#2 the Israelites.”
+g 0 = It will be
+g 1 = for#0 him
+g 4 = a covenant
+g 9 = he was zealous
+g 10 = for#1 his God
+g 11 = and#1 made atonement
+g 12 = for#2
+g 2 = and#0 his descendants
+g 5 = of + priesthood
+g 6 = permanent
+g 7 8 = because
+g 13 14 = the Israelites
+s 3 = BSB leaves “after him” implicit in “descendants.”
+
+@ 25:14
+HE: וְשֵׁם֩ אִ֨ישׁ יִשְׂרָאֵ֜ל הַמֻּכֶּ֗ה אֲשֶׁ֤ר הֻכָּה֙ אֶת־הַמִּדְיָנִ֔ית זִמְרִ֖י בֶּן־סָל֑וּא נְשִׂ֥יא בֵֽית־אָ֖ב לַשִּׁמְעֹנִֽי׃
+TOK: 0:וְשֵׁם֩ 1:אִ֨ישׁ 2:יִשְׂרָאֵ֜ל 3:הַמֻּכֶּ֗ה 4:אֲשֶׁ֤ר 5:הֻכָּה֙ 6:אֶת־ 7:הַמִּדְיָנִ֔ית 8:זִמְרִ֖י 9:בֶּן־ 10:סָל֑וּא 11:נְשִׂ֥יא 12:בֵֽית־ 13:אָ֖ב 14:לַשִּׁמְעֹנִֽי׃
+EN: The name of#0 the#0 Israelite who was#0 slain with the#1 Midianite woman was#1 Zimri son of#1 Salu, the#2 leader of#2 a Simeonite family.
+g 0 = The name
+g 1 2 = of#0 the Israelite
+g 3 = who was slain
+g 6 = with
+g 7 = the#1 Midianite woman
+g 8 = Zimri
+g 9 = son
+g 10 = of#1 Salu
+g 11 = the#2 leader
+g 12 13 = of#2 a + family
+g 14 = Simeonite
+s 4 5 = BSB gives the first account of the slaying once.
+t was#1 = BSB supplies the copula in giving the name.
+
+@ 25:15
+HE: וְשֵׁ֨ם הָֽאִשָּׁ֧ה הַמֻּכָּ֛ה הַמִּדְיָנִ֖ית כָּזְבִּ֣י בַת־צ֑וּר רֹ֣אשׁ אֻמּ֥וֹת בֵּֽית־אָ֛ב בְּמִדְיָ֖ן הֽוּא׃
+TOK: 0:וְשֵׁ֨ם 1:הָֽאִשָּׁ֧ה 2:הַמֻּכָּ֛ה 3:הַמִּדְיָנִ֖ית 4:כָּזְבִּ֣י 5:בַת־ 6:צ֑וּר 7:רֹ֣אשׁ 8:אֻמּ֥וֹת 9:בֵּֽית־ 10:אָ֛ב 11:בְּמִדְיָ֖ן 12:הֽוּא׃
+EN: And the#0 name of#0 the#1 slain Midianite#0 woman was Cozbi, the#2 daughter of#1 Zur, a#0 tribal chief of#2 a#1 Midianite#1 family.
+g 0 = And the name
+g 3 = Midianite#0
+g 4 = Cozbi
+g 5 = the#2 daughter
+g 6 = of#1 Zur
+g 1 = of#0 the + woman
+g 2 = slain
+g 7 = a#0 + chief
+g 8 = tribal
+g 9 10 = of#2 a + family
+g 11 = Midianite#1
+s 12 = The independent pronoun refers to the chief, which BSB gives in apposition to Zur.
+t was = BSB supplies the copula in giving Cozbi's name.
+
+@ 25:16
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 25:17
+HE: צָר֖וֹר אֶת־הַמִּדְיָנִ֑ים וְהִכִּיתֶ֖ם אוֹתָֽם׃
+TOK: 0:צָר֖וֹר 1:אֶת־ 2:הַמִּדְיָנִ֑ים 3:וְהִכִּיתֶ֖ם 4:אוֹתָֽם׃
+EN: “Attack the Midianites and strike them dead.
+g 0 = Attack
+g 2 = the Midianites
+g 3 = and strike + dead
+g 4 = them
+s 1 = The object marker has no English counterpart.
+
+@ 25:18
+HE: כִּ֣י צֹרְרִ֥ים הֵם֙ לָכֶ֔ם בְּנִכְלֵיהֶ֛ם אֲשֶׁר־נִכְּל֥וּ לָכֶ֖ם עַל־דְּבַר־פְּע֑וֹר וְעַל־דְּבַ֞ר כָּזְבִּ֨י בַת־נְשִׂ֤יא מִדְיָן֙ אֲחֹתָ֔ם הַמֻּכָּ֥ה בְיוֹם־הַמַּגֵּפָ֖ה עַל־דְּבַר־פְּעֽוֹר׃
+TOK: 0:כִּ֣י 1:צֹרְרִ֥ים 2:הֵם֙ 3:לָכֶ֔ם 4:בְּנִכְלֵיהֶ֛ם 5:אֲשֶׁר־ 6:נִכְּל֥וּ 7:לָכֶ֖ם 8:עַל־ 9:דְּבַר־ 10:פְּע֑וֹר 11:וְעַל־ 12:דְּבַ֞ר 13:כָּזְבִּ֨י 14:בַת־ 15:נְשִׂ֤יא 16:מִדְיָן֙ 17:אֲחֹתָ֔ם 18:הַמֻּכָּ֥ה 19:בְיוֹם־ 20:הַמַּגֵּפָ֖ה 21:עַל־ 22:דְּבַר־ 23:פְּעֽוֹר׃
+EN: For they#0 assailed you#0 deceitfully when they#1 seduced you#1 in the#0 matter of#0 Peor#0 and their sister Cozbi, the#1 daughter of#1 the#2 Midianite leader, the#3 woman who was killed on the#4 day the#5 plague came because of#2 Peor#1.”
+g 0 = For
+g 1 = assailed
+g 2 = they#0
+g 3 = you#0
+g 4 = deceitfully
+g 5 = when
+g 6 = they#1 seduced
+g 7 = you#1
+g 8 = in
+g 9 = the#0 matter
+g 10 = of#0 Peor
+g 11 = and
+g 13 = Cozbi
+g 14 = the#1 daughter
+g 17 = their sister
+g 18 = who was killed
+g 19 = on the day
+g 20 = the#5 plague
+g 23 = Peor#1
+g 15 = of#1 the + leader
+g 16 = Midianite
+g 21 22 = because of
+s 12 = BSB applies the first “matter” to both Peor and Cozbi.
+t came = BSB supplies the verb for the clause describing the plague.
+t the#3 woman = BSB supplies a head noun for the participle.

@@ -1,0 +1,736 @@
+# Old Testament BSB review: 2 Kings 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וַיֹּאמְר֥וּ בְנֵֽי־הַנְּבִיאִ֖ים אֶל־אֱלִישָׁ֑ע הִנֵּֽה־נָ֣א הַמָּק֗וֹם אֲשֶׁ֨ר אֲנַ֜חְנוּ יֹשְׁבִ֥ים שָׁ֛ם לְפָנֶ֖יךָ צַ֥ר מִמֶּֽנּוּ׃
+TOK: 0:וַיֹּאמְר֥וּ 1:בְנֵֽי־ 2:הַנְּבִיאִ֖ים 3:אֶל־ 4:אֱלִישָׁ֑ע 5:הִנֵּֽה־ 6:נָ֣א 7:הַמָּק֗וֹם 8:אֲשֶׁ֨ר 9:אֲנַ֜חְנוּ 10:יֹשְׁבִ֥ים 11:שָׁ֛ם 12:לְפָנֶ֖יךָ 13:צַ֥ר 14:מִמֶּֽנּוּ׃
+EN: Now the#0 sons of the#1 prophets said to Elisha, “Please take note that the#2 place where we meet with you is too small for us.
+g 0 = Now + said
+g 1 = the#0 sons
+g 2 = of the prophets
+g 3 = to
+g 4 = Elisha
+g 5 = take note
+g 6 = Please
+g 8 = where
+g 9 = we
+g 10 = meet
+g 12 = with you
+g 14 = for us
+g 7 = the#2 place
+g 13 = too small
+s 11 = English uses the relative where without repeating the location.
+t that = English supplies the connector introducing the content of take note.
+t is = English supplies the copula before the description.
+
+@ 6:2
+HE: נֵֽלְכָה־נָּ֣א עַד־הַיַּרְדֵּ֗ן וְנִקְחָ֤ה מִשָּׁם֙ אִ֚ישׁ קוֹרָ֣ה אֶחָ֔ת וְנַעֲשֶׂה־לָּ֥נוּ שָׁ֛ם מָק֖וֹם לָשֶׁ֣בֶת שָׁ֑ם וַיֹּ֖אמֶר לֵֽכוּ׃
+TOK: 0:נֵֽלְכָה־ 1:נָּ֣א 2:עַד־ 3:הַיַּרְדֵּ֗ן 4:וְנִקְחָ֤ה 5:מִשָּׁם֙ 6:אִ֚ישׁ 7:קוֹרָ֣ה 8:אֶחָ֔ת 9:וְנַעֲשֶׂה־ 10:לָּ֥נוּ 11:שָׁ֛ם 12:מָק֖וֹם 13:לָשֶׁ֣בֶת 14:שָׁ֑ם 15:וַיֹּ֖אמֶר 16:לֵֽכוּ׃
+EN: Please let us#0 go to#0 the Jordan, where each of us#1 can#0 get a#0 log so we can#1 build ourselves a#1 place to#1 live there.”  “Go,” said Elisha.
+g 0 = let us go
+g 1 = Please
+g 2 = to#0
+g 3 = the Jordan
+g 4 = can#0 get
+g 5 = where
+g 6 = each of us
+g 9 = so we can build
+g 10 = ourselves
+g 12 = a#1 place
+g 13 = to#1 live
+g 15 = said
+g 16 = Go
+g 7 = log
+g 8 = a#0
+g 14 = there
+s 11 = English states the location once rather than repeating it.
+t Elisha = English names the implicit speaker of the reply.
+
+@ 6:3
+HE: וַיֹּ֙אמֶר֙ הָֽאֶחָ֔ד ה֥וֹאֶל נָ֖א וְלֵ֣ךְ אֶת־עֲבָדֶ֑יךָ וַיֹּ֖אמֶר אֲנִ֥י אֵלֵֽךְ׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:הָֽאֶחָ֔ד 2:ה֥וֹאֶל 3:נָ֖א 4:וְלֵ֣ךְ 5:אֶת־ 6:עֲבָדֶ֑יךָ 7:וַיֹּ֖אמֶר 8:אֲנִ֥י 9:אֵלֵֽךְ׃
+EN: Then one of them said, “Please come#0 with your servants.”  “I will come#1,” he replied.
+g 0 = Then + said
+g 1 = one of them
+g 3 = Please
+g 5 = with
+g 6 = your servants
+g 7 = he replied
+g 2 4 = come#0
+g 8 = I
+g 9 = will come
+
+@ 6:4
+HE: וַיֵּ֖לֶךְ אִתָּ֑ם וַיָּבֹ֙אוּ֙ הַיַּרְדֵּ֔נָה וַֽיִּגְזְר֖וּ הָעֵצִֽים׃
+TOK: 0:וַיֵּ֖לֶךְ 1:אִתָּ֑ם 2:וַיָּבֹ֙אוּ֙ 3:הַיַּרְדֵּ֔נָה 4:וַֽיִּגְזְר֖וּ 5:הָעֵצִֽים׃
+EN: So Elisha went with them, and when they#0 came to#0 the Jordan, they#1 began to#1 cut down some trees.
+g 0 = So + went
+g 1 = with them
+g 2 = and when they came
+g 3 = to#0 the Jordan
+g 4 = they#1 began to cut down
+g 5 = some trees
+t Elisha = English names the implicit subject of the movement.
+
+@ 6:5
+HE: וַיְהִ֤י הָֽאֶחָד֙ מַפִּ֣יל הַקּוֹרָ֔ה וְאֶת־הַבַּרְזֶ֖ל נָפַ֣ל אֶל־הַמָּ֑יִם וַיִּצְעַ֥ק וַיֹּ֛אמֶר אֲהָ֥הּ אֲדֹנִ֖י וְה֥וּא שָׁאֽוּל׃
+TOK: 0:וַיְהִ֤י 1:הָֽאֶחָד֙ 2:מַפִּ֣יל 3:הַקּוֹרָ֔ה 4:וְאֶת־ 5:הַבַּרְזֶ֖ל 6:נָפַ֣ל 7:אֶל־ 8:הַמָּ֑יִם 9:וַיִּצְעַ֥ק 10:וַיֹּ֛אמֶר 11:אֲהָ֥הּ 12:אֲדֹנִ֖י 13:וְה֥וּא 14:שָׁאֽוּל׃
+EN: As one of them was#0 cutting down a tree, the#0 iron axe head fell into the#1 water. “Oh, my master,” he cried out, “it was#1 borrowed!”
+g 3 = a tree
+g 5 = the#0 iron
+g 6 = fell
+g 7 = into
+g 8 = the#1 water
+g 11 = Oh
+g 12 = my master
+g 13 = it
+g 14 = was#1 borrowed
+g 1 = one of them
+g 2 = was#0 cutting down
+g 9 10 = he cried out
+s 0 = English gives the time directly with the following situation.
+s 4 = The object marker has no separate English word in the recast clause.
+t As = English supplies the narrative timing conjunction.
+t axe head = English identifies the object described by the material noun iron.
+
+@ 6:6
+HE: וַיֹּ֥אמֶר אִישׁ־הָאֱלֹהִ֖ים אָ֣נָה נָפָ֑ל וַיַּרְאֵ֙הוּ֙ אֶת־הַמָּק֔וֹם וַיִּקְצָב־עֵץ֙ וַיַּשְׁלֶךְ־שָׁ֔מָּה וַיָּ֖צֶף הַבַּרְזֶֽל׃
+TOK: 0:וַיֹּ֥אמֶר 1:אִישׁ־ 2:הָאֱלֹהִ֖ים 3:אָ֣נָה 4:נָפָ֑ל 5:וַיַּרְאֵ֙הוּ֙ 6:אֶת־ 7:הַמָּק֔וֹם 8:וַיִּקְצָב־ 9:עֵץ֙ 10:וַיַּשְׁלֶךְ־ 11:שָׁ֔מָּה 12:וַיָּ֖צֶף 13:הַבַּרְזֶֽל׃
+EN: “Where did it#0 fall?” asked the#0 man#0 of#0 God#0.  And when he showed him the#1 place, the#2 man#1 of#1 God#1 cut a stick, threw it#1 there, and made the#3 iron float.
+g 0 = asked
+g 1 = the#0 man
+g 2 = of#0 God
+g 3 = Where
+g 4 = did it fall
+g 7 = the#1 place
+g 9 = a stick
+g 10 = threw
+g 5 = And when he showed him
+g 8 = cut
+g 11 = there
+g 12 = and made + float
+g 13 = the#3 iron
+s 6 = The direct-object marker has no separate English word.
+t the#2 man of God = English identifies the implicit cutter.
+t it#1 = English supplies the object of throwing from context.
+
+@ 6:7
+HE: וַיֹּ֖אמֶר הָ֣רֶם לָ֑ךְ וַיִּשְׁלַ֥ח יָד֖וֹ וַיִּקָּחֵֽהוּ׃
+TOK: 0:וַיֹּ֖אמֶר 1:הָ֣רֶם 2:לָ֑ךְ 3:וַיִּשְׁלַ֥ח 4:יָד֖וֹ 5:וַיִּקָּחֵֽהוּ׃
+EN: “Lift it#0 out#0,” he said, and#0 the man reached out#1 his hand and#1 took it#1.
+g 0 = he said
+g 1 = Lift + out#0
+g 3 = and#0 + reached out
+g 4 = his hand
+g 5 = and#1 took it
+s 2 = English leaves the person taking the iron implicit in the instruction.
+t it#0 = English supplies the object of lift.
+t the man = English identifies the implicit subject of reaching.
+
+@ 6:8
+HE: וּמֶ֣לֶךְ אֲרָ֔ם הָיָ֥ה נִלְחָ֖ם בְּיִשְׂרָאֵ֑ל וַיִּוָּעַץ֙ אֶל־עֲבָדָ֣יו לֵאמֹ֔ר אֶל־מְק֛וֹם פְּלֹנִ֥י אַלְמֹנִ֖י תַּחֲנֹתִֽי׃
+TOK: 0:וּמֶ֣לֶךְ 1:אֲרָ֔ם 2:הָיָ֥ה 3:נִלְחָ֖ם 4:בְּיִשְׂרָאֵ֑ל 5:וַיִּוָּעַץ֙ 6:אֶל־ 7:עֲבָדָ֣יו 8:לֵאמֹ֔ר 9:אֶל־ 10:מְק֛וֹם 11:פְּלֹנִ֥י 12:אַלְמֹנִ֖י 13:תַּחֲנֹתִֽי׃
+EN: Now the king of Aram was at war against Israel. After consulting with his servants, he said, “My camp will be in such#0 and such#1 a place.”
+g 0 = Now the king
+g 1 = of Aram
+g 2 = was
+g 3 = at war
+g 4 = against Israel
+g 5 = After consulting
+g 6 = with
+g 7 = his servants
+g 8 = he said
+g 9 = in
+g 10 = a place
+g 13 = My camp
+g 11 12 = such#0 and such
+t will be = English supplies the verb of location in the setting of the camp.
+
+@ 6:9
+HE: וַיִּשְׁלַ֞ח אִ֣ישׁ הָאֱלֹהִ֗ים אֶל־מֶ֤לֶךְ יִשְׂרָאֵל֙ לֵאמֹ֔ר הִשָּׁ֕מֶר מֵעֲבֹ֖ר הַמָּק֣וֹם הַזֶּ֑ה כִּֽי־שָׁ֖ם אֲרָ֥ם נְחִתִּֽים׃
+TOK: 0:וַיִּשְׁלַ֞ח 1:אִ֣ישׁ 2:הָאֱלֹהִ֗ים 3:אֶל־ 4:מֶ֤לֶךְ 5:יִשְׂרָאֵל֙ 6:לֵאמֹ֔ר 7:הִשָּׁ֕מֶר 8:מֵעֲבֹ֖ר 9:הַמָּק֣וֹם 10:הַזֶּ֑ה 11:כִּֽי־ 12:שָׁ֖ם 13:אֲרָ֥ם 14:נְחִתִּֽים׃
+EN: Then the#0 man of#0 God sent word to the#1 king of#1 Israel: “Be careful passing by this place, for the#2 Arameans are going down there.”
+g 0 = Then + sent
+g 1 = the#0 man
+g 2 = of#0 God
+g 4 = the#1 king
+g 5 = of#1 Israel
+g 9 = place
+g 10 = this
+g 11 = for
+g 12 = there
+g 13 = the#2 Arameans
+g 3 = to
+g 7 = Be careful
+g 8 = passing by
+g 14 = are going down
+s 6 = English opens the warning directly after sent.
+t word = English supplies the object of sent.
+
+@ 6:10
+HE: וַיִּשְׁלַ֞ח מֶ֣לֶךְ יִשְׂרָאֵ֗ל אֶֽל־הַמָּק֞וֹם אֲשֶׁ֨ר אָֽמַר־ל֧וֹ אִישׁ־הָאֱלֹהִ֛ים והזהירה וְנִשְׁמַ֣ר שָׁ֑ם לֹ֥א אַחַ֖ת וְלֹ֥א שְׁתָּֽיִם׃
+TOK: 0:וַיִּשְׁלַ֞ח 1:מֶ֣לֶךְ 2:יִשְׂרָאֵ֗ל 3:אֶֽל־ 4:הַמָּק֞וֹם 5:אֲשֶׁ֨ר 6:אָֽמַר־ 7:ל֧וֹ 8:אִישׁ־ 9:הָאֱלֹהִ֛ים 10:והזהירה 11:וְנִשְׁמַ֣ר 12:שָׁ֑ם 13:לֹ֥א 14:אַחַ֖ת 15:וְלֹ֥א 16:שְׁתָּֽיִם׃
+EN: So the#0 king#0 of#0 Israel sent word to the#1 place the#2 man of#1 God had pointed out. Time and again Elisha warned the#3 king#1, so that he was on his guard in such places.
+g 0 = So + sent
+g 1 = the#0 king
+g 2 = of#0 Israel
+g 4 = the#1 place
+g 6 = had pointed out
+g 8 = the#2 man
+g 9 = of#1 God
+g 11 = so that he was on his guard
+g 12 = in such places
+g 3 = to
+s 7 = The earlier recipient is implicit in the location report.
+g 10 = warned the king
+g 13 14 15 16 = Time and again
+s 5 = English gives the relative phrase without a relative marker.
+t word = English supplies the object of the sending verb.
+t Elisha = English identifies the implicit actor in the warning verb.
+
+@ 6:11
+HE: וַיִּסָּעֵר֙ לֵ֣ב מֶֽלֶךְ־אֲרָ֔ם עַל־הַדָּבָ֖ר הַזֶּ֑ה וַיִּקְרָ֤א אֶל־עֲבָדָיו֙ וַיֹּ֣אמֶר אֲלֵיהֶ֔ם הֲלוֹא֙ תַּגִּ֣ידוּ לִ֔י מִ֥י מִשֶּׁלָ֖נוּ אֶל־מֶ֥לֶךְ יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּסָּעֵר֙ 1:לֵ֣ב 2:מֶֽלֶךְ־ 3:אֲרָ֔ם 4:עַל־ 5:הַדָּבָ֖ר 6:הַזֶּ֑ה 7:וַיִּקְרָ֤א 8:אֶל־ 9:עֲבָדָיו֙ 10:וַיֹּ֣אמֶר 11:אֲלֵיהֶ֔ם 12:הֲלוֹא֙ 13:תַּגִּ֣ידוּ 14:לִ֔י 15:מִ֥י 16:מִשֶּׁלָ֖נוּ 17:אֶל־ 18:מֶ֥לֶךְ 19:יִשְׂרָאֵֽל׃
+EN: For this reason the#0 king#0 of#0 Aram became enraged and called his servants to demand of#1 them, “Tell me, which one of#2 us is on the#1 side of#3 the#2 king#1 of#4 Israel?”
+g 2 = the#0 king
+g 3 = of#0 Aram
+g 4 = For
+g 5 = reason
+g 6 = this
+g 7 = and called
+g 9 = his servants
+g 10 = to demand
+g 15 = which one
+g 16 = of#2 us
+g 17 = on the side
+g 18 = of#3 the king
+g 19 = of#4 Israel
+g 0 1 = became enraged
+g 11 = of#1 them
+g 13 = Tell
+g 14 = me
+s 8 = The people called are direct objects in English.
+s 12 = English shifts the negative question into an affirmative imperative.
+t is = English supplies the copula before the affiliation phrase.
+
+@ 6:12
+HE: וַיֹּ֙אמֶר֙ אַחַ֣ד מֵֽעֲבָדָ֔יו ל֖וֹא אֲדֹנִ֣י הַמֶּ֑לֶךְ כִּֽי־אֱלִישָׁ֤ע הַנָּבִיא֙ אֲשֶׁ֣ר בְּיִשְׂרָאֵ֔ל יַגִּיד֙ לְמֶ֣לֶךְ יִשְׂרָאֵ֔ל אֶת־הַ֨דְּבָרִ֔ים אֲשֶׁ֥ר תְּדַבֵּ֖ר בַּחֲדַ֥ר מִשְׁכָּבֶֽךָ׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:אַחַ֣ד 2:מֵֽעֲבָדָ֔יו 3:ל֖וֹא 4:אֲדֹנִ֣י 5:הַמֶּ֑לֶךְ 6:כִּֽי־ 7:אֱלִישָׁ֤ע 8:הַנָּבִיא֙ 9:אֲשֶׁ֣ר 10:בְּיִשְׂרָאֵ֔ל 11:יַגִּיד֙ 12:לְמֶ֣לֶךְ 13:יִשְׂרָאֵ֔ל 14:אֶת־ 15:הַ֨דְּבָרִ֔ים 16:אֲשֶׁ֥ר 17:תְּדַבֵּ֖ר 18:בַּחֲדַ֥ר 19:מִשְׁכָּבֶֽךָ׃
+EN: But one#0 of#0 his servants replied, “No one#1, my lord the#0 king#0. For Elisha, the#1 prophet in#0 Israel#0, tells the#2 king#1 of#1 Israel#1 the#3 very words you speak in#1 your bedroom.”
+g 0 = But + replied
+g 1 = one#0
+g 2 = of#0 his servants
+g 3 = No one
+g 4 = my lord
+g 5 = the#0 king
+g 6 = For
+g 7 = Elisha
+g 8 = the#1 prophet
+g 10 = in#0 Israel
+g 11 = tells
+g 12 = the#2 king
+g 13 = of#1 Israel
+g 17 = you speak
+g 15 = the#3 + words
+g 18 19 = in#1 your bedroom
+s 9 16 = The two relative clauses use reduced English structures.
+s 14 = The direct-object marker has no separate English word.
+t very = English emphasizes the exact wording.
+
+@ 6:13
+HE: וַיֹּ֗אמֶר לְכ֤וּ וּרְאוּ֙ אֵיכֹ֣ה ה֔וּא וְאֶשְׁלַ֖ח וְאֶקָּחֵ֑הוּ וַיֻּגַּד־ל֥וֹ לֵאמֹ֖ר הִנֵּ֥ה בְדֹתָֽן׃
+TOK: 0:וַיֹּ֗אמֶר 1:לְכ֤וּ 2:וּרְאוּ֙ 3:אֵיכֹ֣ה 4:ה֔וּא 5:וְאֶשְׁלַ֖ח 6:וְאֶקָּחֵ֑הוּ 7:וַיֻּגַּד־ 8:ל֥וֹ 9:לֵאמֹ֖ר 10:הִנֵּ֥ה 11:בְדֹתָֽן׃
+EN: So the#0 king said, “Go and see where he is#0, that I may send men to capture him.”  On receiving the#1 report, “Elisha is#1 in Dothan,”
+g 1 = Go
+g 2 = and see
+g 3 = where
+g 4 = he
+g 5 = that I may send
+g 0 = So + said
+g 6 = to capture him
+g 7 8 = On receiving the report
+g 11 = in Dothan
+s 9 10 = English begins the direct report without the speech and attention markers.
+t the#0 king = English identifies the implicit speaker.
+t men = English supplies the object of send.
+t Elisha = English identifies the person whose location is reported.
+t is#0 = English supplies the location copula in the order.
+t is#1 = English supplies the location copula in the report.
+
+@ 6:14
+HE: וַיִּשְׁלַח־שָׁ֛מָּה סוּסִ֥ים וְרֶ֖כֶב וְחַ֣יִל כָּבֵ֑ד וַיָּבֹ֣אוּ לַ֔יְלָה וַיַּקִּ֖פוּ עַל־הָעִֽיר׃
+TOK: 0:וַיִּשְׁלַח־ 1:שָׁ֛מָּה 2:סוּסִ֥ים 3:וְרֶ֖כֶב 4:וְחַ֣יִל 5:כָּבֵ֑ד 6:וַיָּבֹ֣אוּ 7:לַ֔יְלָה 8:וַיַּקִּ֖פוּ 9:עַל־ 10:הָעִֽיר׃
+EN: the#0 king of Aram sent horses, chariots, and#0 a great army. They went there by night and#1 surrounded the#1 city.
+g 0 = sent
+g 2 = horses
+g 3 = chariots
+g 4 = and#0 + army
+g 5 = a great
+g 7 = by night
+g 8 = and#1 surrounded
+g 10 = the#1 city
+g 1 = there
+g 6 = They went
+s 9 = English takes the surrounded place as a direct object.
+t the#0 king of Aram = English names the implicit sender.
+
+@ 6:15
+HE: וַ֠יַּשְׁכֵּם מְשָׁרֵ֨ת אִ֥ישׁ הָֽאֱלֹהִים֮ לָקוּם֒ וַיֵּצֵ֕א וְהִנֵּה־חַ֛יִל סוֹבֵ֥ב אֶת־הָעִ֖יר וְס֣וּס וָרָ֑כֶב וַיֹּ֨אמֶר נַעֲר֥וֹ אֵלָ֛יו אֲהָ֥הּ אֲדֹנִ֖י אֵיכָ֥ה נַֽעֲשֶֽׂה׃
+TOK: 0:וַ֠יַּשְׁכֵּם 1:מְשָׁרֵ֨ת 2:אִ֥ישׁ 3:הָֽאֱלֹהִים֮ 4:לָקוּם֒ 5:וַיֵּצֵ֕א 6:וְהִנֵּה־ 7:חַ֛יִל 8:סוֹבֵ֥ב 9:אֶת־ 10:הָעִ֖יר 11:וְס֣וּס 12:וָרָ֑כֶב 13:וַיֹּ֨אמֶר 14:נַעֲר֥וֹ 15:אֵלָ֛יו 16:אֲהָ֥הּ 17:אֲדֹנִ֖י 18:אֵיכָ֥ה 19:נַֽעֲשֶֽׂה׃
+EN: When the#0 servant of#0 the#1 man of#1 God got up and#0 went out early in the#2 morning, an army with horses and#1 chariots had surrounded the#3 city. So he asked Elisha, “Oh, my master, what are we to do?”
+g 2 = of#0 the man
+g 3 = of#1 God
+g 4 = got up
+g 5 = and#0 went out
+g 7 = an army
+g 8 = had surrounded
+g 10 = the#3 city
+g 11 = with horses
+g 12 = and#1 chariots
+g 14 = he
+g 16 = Oh
+g 17 = my master
+g 18 = what
+g 19 = are we to do
+g 0 = When + early in the morning
+g 1 = the#0 servant
+g 13 = So + asked
+s 6 = English leaves the attention marker implicit before the discovery.
+s 9 = The direct-object marker has no separate English word.
+s 15 = English names the addressee for the prepositional suffix.
+t Elisha = English supplies the name of the person asked.
+
+@ 6:16
+HE: וַיֹּ֖אמֶר אַל־תִּירָ֑א כִּ֤י רַבִּים֙ אֲשֶׁ֣ר אִתָּ֔נוּ מֵאֲשֶׁ֖ר אוֹתָֽם׃
+TOK: 0:וַיֹּ֖אמֶר 1:אַל־ 2:תִּירָ֑א 3:כִּ֤י 4:רַבִּים֙ 5:אֲשֶׁ֣ר 6:אִתָּ֔נוּ 7:מֵאֲשֶׁ֖ר 8:אוֹתָֽם׃
+EN: “Do not be afraid,” Elisha answered, “for those#0 who#0 are#0 with#0 us are#1 more than those#1 who#1 are#2 with#1 them.”
+g 1 = Do not
+g 2 = be afraid
+g 3 = for
+g 4 = more
+g 5 = those#0 who
+g 6 = with#0 us
+g 7 = than those who
+g 8 = with#1 them
+g 0 = answered
+t Elisha = English names the implicit speaker.
+t are#0 = English supplies the copula in the initial relative clause.
+t are#1 = English supplies the copula before the comparative.
+t are#2 = English supplies the copula in the second relative clause.
+
+@ 6:17
+HE: וַיִּתְפַּלֵּ֤ל אֱלִישָׁע֙ וַיֹּאמַ֔ר יְהוָ֕ה פְּקַח־נָ֥א אֶת־עֵינָ֖יו וְיִרְאֶ֑ה וַיִּפְקַ֤ח יְהוָה֙ אֶת־עֵינֵ֣י הַנַּ֔עַר וַיַּ֗רַא וְהִנֵּ֨ה הָהָ֜ר מָלֵ֨א סוּסִ֥ים וְרֶ֛כֶב אֵ֖שׁ סְבִיבֹ֥ת אֱלִישָֽׁע׃
+TOK: 0:וַיִּתְפַּלֵּ֤ל 1:אֱלִישָׁע֙ 2:וַיֹּאמַ֔ר 3:יְהוָ֕ה 4:פְּקַח־ 5:נָ֥א 6:אֶת־ 7:עֵינָ֖יו 8:וְיִרְאֶ֑ה 9:וַיִּפְקַ֤ח 10:יְהוָה֙ 11:אֶת־ 12:עֵינֵ֣י 13:הַנַּ֔עַר 14:וַיַּ֗רַא 15:וְהִנֵּ֨ה 16:הָהָ֜ר 17:מָלֵ֨א 18:סוּסִ֥ים 19:וְרֶ֛כֶב 20:אֵ֖שׁ 21:סְבִיבֹ֥ת 22:אֱלִישָֽׁע׃
+EN: Then Elisha#0 prayed, “O LORD#0, please open his eyes#0 that#0 he#0 may see.”  And the#0 LORD#1 opened the#1 eyes#1 of#0 the#2 young man, and#0 he#1 saw that#1 the#3 hills were full of#1 horses and#1 chariots of#2 fire all around Elisha#1.
+g 0 = Then + prayed
+g 1 = Elisha#0
+g 3 = O LORD
+g 4 = open
+g 5 = please
+g 7 = his eyes
+g 8 = that#0 he may see
+g 9 = And + opened
+g 10 = the#0 LORD
+g 12 = the#1 eyes
+g 13 = of#0 the young man
+g 16 = the#3 hills
+g 18 = horses
+g 19 = and#1 chariots
+g 20 = of#2 fire
+g 21 = all around
+g 22 = Elisha#1
+g 14 = and#0 he saw
+g 15 = that#1
+g 17 = full of
+s 2 = English begins the praying speech after prayed.
+s 6 11 = These direct-object markers have no separate English words.
+t were = English supplies the copula before full.
+
+@ 6:18
+HE: וַיֵּרְדוּ֮ אֵלָיו֒ וַיִּתְפַּלֵּ֨ל אֱלִישָׁ֤ע אֶל־יְהוָה֙ וַיֹּאמַ֔ר הַךְ־נָ֥א אֶת־הַגּוֹי־הַזֶּ֖ה בַּסַּנְוֵרִ֑ים וַיַּכֵּ֥ם בַּסַּנְוֵרִ֖ים כִּדְבַ֥ר אֱלִישָֽׁע׃
+TOK: 0:וַיֵּרְדוּ֮ 1:אֵלָיו֒ 2:וַיִּתְפַּלֵּ֨ל 3:אֱלִישָׁ֤ע 4:אֶל־ 5:יְהוָה֙ 6:וַיֹּאמַ֔ר 7:הַךְ־ 8:נָ֥א 9:אֶת־ 10:הַגּוֹי־ 11:הַזֶּ֖ה 12:בַּסַּנְוֵרִ֑ים 13:וַיַּכֵּ֥ם 14:בַּסַּנְוֵרִ֖ים 15:כִּדְבַ֥ר 16:אֱלִישָֽׁע׃
+EN: As the#0 Arameans came down against him, Elisha#0 prayed to#0 the#1 LORD, “Please strike these people with#0 blindness#0.” So He struck them with#1 blindness#1, according to#1 the#2 word of Elisha#1.
+g 1 = against him
+g 2 = prayed
+g 3 = Elisha#0
+g 4 = to#0
+g 5 = the#1 LORD
+g 7 = strike
+g 8 = Please
+g 10 = people
+g 11 = these
+g 12 = with#0 blindness
+g 13 = So He struck them
+g 14 = with#1 blindness
+g 15 = according to the word
+g 16 = of Elisha
+g 0 = As + came down
+s 6 = English presents the spoken prayer directly after prayed.
+s 9 = The direct-object marker has no separate English word.
+t the#0 Arameans = English names the party represented by the verb subject.
+
+@ 6:19
+HE: וַיֹּ֨אמֶר אֲלֵהֶ֜ם אֱלִישָׁ֗ע לֹ֣א זֶ֣ה הַדֶּרֶךְ֮ וְלֹ֣א זֹ֣ה הָעִיר֒ לְכ֣וּ אַחֲרַ֔י וְאוֹלִ֣יכָה אֶתְכֶ֔ם אֶל־הָאִ֖ישׁ אֲשֶׁ֣ר תְּבַקֵּשׁ֑וּן וַיֹּ֥לֶךְ אוֹתָ֖ם שֹׁמְרֽוֹנָה׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֲלֵהֶ֜ם 2:אֱלִישָׁ֗ע 3:לֹ֣א 4:זֶ֣ה 5:הַדֶּרֶךְ֮ 6:וְלֹ֣א 7:זֹ֣ה 8:הָעִיר֒ 9:לְכ֣וּ 10:אַחֲרַ֔י 11:וְאוֹלִ֣יכָה 12:אֶתְכֶ֔ם 13:אֶל־ 14:הָאִ֖ישׁ 15:אֲשֶׁ֣ר 16:תְּבַקֵּשׁ֑וּן 17:וַיֹּ֥לֶךְ 18:אוֹתָ֖ם 19:שֹׁמְרֽוֹנָה׃
+EN: And#0 Elisha told them#0, “This is#0 not#0 the#0 way, and#0 this is#1 not#1 the#1 city. Follow me, and#1 I will take you#0 to#0 the#2 man you#1 are seeking.” And#1 he led them#1 to#1 Samaria.
+g 0 = And#0 + told
+g 1 = them#0
+g 2 = Elisha
+g 4 = This
+g 5 = the#0 way
+g 7 = this
+g 8 = the#1 city
+g 10 = me
+g 14 = the#2 man
+g 16 = you#1 are seeking
+g 17 = And#1 he led
+g 18 = them#1
+g 19 = to#1 Samaria
+g 3 = not#0
+g 6 = and#0 + not#1
+g 9 = Follow
+g 11 = and#1 I will take
+g 12 = you#0
+g 13 = to#0
+s 15 = The relative clause has no separate English connector.
+t is#0 = English supplies the copula before the first negated noun.
+t is#1 = English supplies the copula before the second negated noun.
+
+@ 6:20
+HE: וַיְהִי֮ כְּבֹאָ֣ם שֹׁמְרוֹן֒ וַיֹּ֣אמֶר אֱלִישָׁ֔ע יְהוָ֕ה פְּקַ֥ח אֶת־עֵינֵֽי־אֵ֖לֶּה וְיִרְא֑וּ וַיִּפְקַ֤ח יְהוָה֙ אֶת־עֵ֣ינֵיהֶ֔ם וַיִּרְא֕וּ וְהִנֵּ֖ה בְּת֥וֹךְ שֹׁמְרֽוֹן׃
+TOK: 0:וַיְהִי֮ 1:כְּבֹאָ֣ם 2:שֹׁמְרוֹן֒ 3:וַיֹּ֣אמֶר 4:אֱלִישָׁ֔ע 5:יְהוָ֕ה 6:פְּקַ֥ח 7:אֶת־ 8:עֵינֵֽי־ 9:אֵ֖לֶּה 10:וְיִרְא֑וּ 11:וַיִּפְקַ֤ח 12:יְהוָה֙ 13:אֶת־ 14:עֵ֣ינֵיהֶ֔ם 15:וַיִּרְא֕וּ 16:וְהִנֵּ֖ה 17:בְּת֥וֹךְ 18:שֹׁמְרֽוֹן׃
+EN: When they#0 had entered Samaria#0, Elisha said, “O LORD#0, open the#0 eyes#0 of these men that#0 they#1 may see.”  Then the#1 LORD#1 opened their eyes#1, and#0 they#2 looked around and#1 discovered that#1 they#3 were in Samaria#1.
+g 1 = When they had entered
+g 2 = Samaria#0
+g 3 = said
+g 4 = Elisha
+g 5 = O LORD
+g 6 = open
+g 8 = the#0 eyes
+g 9 = of these men
+g 10 = that#0 they may see
+g 11 = Then + opened
+g 12 = the#1 LORD
+g 14 = their eyes
+g 15 = and#0 they looked around
+g 18 = Samaria#1
+g 16 = and#1 + that#1
+g 17 = in
+s 0 = English opens with the timing clause.
+s 7 13 = These direct-object markers have no separate English words.
+t discovered = English describes the recognition introduced by the attention marker.
+t they#3 were = English supplies the subject and copula in the recognition.
+
+@ 6:21
+HE: וַיֹּ֤אמֶר מֶֽלֶךְ־יִשְׂרָאֵל֙ אֶל־אֱלִישָׁ֔ע כִּרְאֹת֖וֹ אוֹתָ֑ם הַאַכֶּ֥ה אַכֶּ֖ה אָבִֽי׃
+TOK: 0:וַיֹּ֤אמֶר 1:מֶֽלֶךְ־ 2:יִשְׂרָאֵל֙ 3:אֶל־ 4:אֱלִישָׁ֔ע 5:כִּרְאֹת֖וֹ 6:אוֹתָ֑ם 7:הַאַכֶּ֥ה 8:אַכֶּ֖ה 9:אָבִֽי׃
+EN: And when the king of Israel saw them#0, he asked Elisha, “My father, shall I#0 kill#0 them#1? Shall I#1 kill#1 them#2?”
+g 0 = he asked
+g 2 = of Israel
+g 4 = Elisha
+g 6 = them#0
+g 7 = Shall I kill
+g 8 = shall I kill
+g 9 = My father
+g 1 = the king
+g 5 = And when + saw
+s 3 = The question takes Elisha directly as its recipient.
+t them#1 = English supplies the first object's referent from the arriving party.
+t them#2 = English supplies the repeated object's referent from the arriving party.
+
+@ 6:22
+HE: וַיֹּ֙אמֶר֙ לֹ֣א תַכֶּ֔ה הַאֲשֶׁ֥ר שָׁבִ֛יתָ בְּחַרְבְּךָ֥ וּֽבְקַשְׁתְּךָ֖ אַתָּ֣ה מַכֶּ֑ה שִׂים֩ לֶ֨חֶם וָמַ֜יִם לִפְנֵיהֶ֗ם וְיֹֽאכְלוּ֙ וְיִשְׁתּ֔וּ וְיֵלְכ֖וּ אֶל־אֲדֹנֵיהֶֽם׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:לֹ֣א 2:תַכֶּ֔ה 3:הַאֲשֶׁ֥ר 4:שָׁבִ֛יתָ 5:בְּחַרְבְּךָ֥ 6:וּֽבְקַשְׁתְּךָ֖ 7:אַתָּ֣ה 8:מַכֶּ֑ה 9:שִׂים֩ 10:לֶ֨חֶם 11:וָמַ֜יִם 12:לִפְנֵיהֶ֗ם 13:וְיֹֽאכְלוּ֙ 14:וְיִשְׁתּ֔וּ 15:וְיֵלְכ֖וּ 16:אֶל־ 17:אֲדֹנֵיהֶֽם׃
+EN: “Do not kill#0 them#0,” he replied. “Would you#0 kill#1 those you#1 have captured with your own sword or bow? Set food and#0 water before them#1, that they may eat and#1 drink and#2 then return to their master.”
+g 0 = he replied
+g 1 = Do not
+g 3 = those
+g 4 = you#1 have captured
+g 6 = or bow
+g 9 = Set
+g 10 = food
+g 11 = and#0 water
+g 12 = before them
+g 13 = that they may eat
+g 14 = and#1 drink
+g 15 = and#2 then return
+g 16 = to
+g 17 = their master
+g 2 = kill#0
+g 5 = with your + sword
+g 7 = you#0
+g 8 = Would + kill#1
+t them#0 = English supplies the object of the prohibition.
+t own = English emphasizes the possessive on sword.
+
+@ 6:23
+HE: וַיִּכְרֶ֨ה לָהֶ֜ם כֵּרָ֣ה גְדוֹלָ֗ה וַיֹּֽאכְלוּ֙ וַיִּשְׁתּ֔וּ וַֽיְשַׁלְּחֵ֔ם וַיֵּלְכ֖וּ אֶל־אֲדֹֽנֵיהֶ֑ם וְלֹֽא־יָ֤סְפוּ עוֹד֙ גְּדוּדֵ֣י אֲרָ֔ם לָב֖וֹא בְּאֶ֥רֶץ יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּכְרֶ֨ה 1:לָהֶ֜ם 2:כֵּרָ֣ה 3:גְדוֹלָ֗ה 4:וַיֹּֽאכְלוּ֙ 5:וַיִּשְׁתּ֔וּ 6:וַֽיְשַׁלְּחֵ֔ם 7:וַיֵּלְכ֖וּ 8:אֶל־ 9:אֲדֹֽנֵיהֶ֑ם 10:וְלֹֽא־ 11:יָ֤סְפוּ 12:עוֹד֙ 13:גְּדוּדֵ֣י 14:אֲרָ֔ם 15:לָב֖וֹא 16:בְּאֶ֥רֶץ 17:יִשְׂרָאֵֽל׃
+EN: So the#0 king prepared a great feast for them#0, and#0 after they#0 had finished eating and#1 drinking, he sent them#1 away, and#2 they#1 returned to their master. And the#1 Aramean raiders did not come into the#2 land of Israel again.
+g 4 = and#0 after they had finished eating
+g 5 = and#1 drinking
+g 6 = he sent them away
+g 7 = and#2 they returned
+g 8 = to
+g 9 = their master
+g 13 = raiders
+g 14 = the#1 Aramean
+g 16 = into the land
+g 17 = of Israel
+g 0 = So + prepared
+g 1 = for them
+g 2 = a + feast
+g 3 = great
+g 10 = And + not
+g 11 = did
+g 12 = again
+g 15 = come
+t the#0 king = English identifies the implicit subject of the preparation.
+
+@ 6:24
+HE: וַֽיְהִי֙ אַחֲרֵי־כֵ֔ן וַיִּקְבֹּ֛ץ בֶּן־הֲדַ֥ד מֶֽלֶךְ־אֲרָ֖ם אֶת־כָּל־מַחֲנֵ֑הוּ וַיַּ֕עַל וַיָּ֖צַר עַל־שֹׁמְרֽוֹן׃
+TOK: 0:וַֽיְהִי֙ 1:אַחֲרֵי־ 2:כֵ֔ן 3:וַיִּקְבֹּ֛ץ 4:בֶּן־ 5:הֲדַ֥ד 6:מֶֽלֶךְ־ 7:אֲרָ֖ם 8:אֶת־ 9:כָּל־ 10:מַחֲנֵ֑הוּ 11:וַיַּ֕עַל 12:וַיָּ֖צַר 13:עַל־ 14:שֹׁמְרֽוֹן׃
+EN: Some time later, Ben-hadad king of Aram assembled his entire army and marched up to besiege Samaria.
+g 3 = assembled
+g 4 5 = Ben-hadad
+g 6 = king
+g 7 = of Aram
+g 9 = entire
+g 10 = his + army
+g 11 = and marched up
+g 14 = Samaria
+g 1 2 = Some time later
+g 12 = to besiege
+s 0 = English gives the timing directly.
+s 8 = The direct-object marker has no separate English word.
+s 13 = English takes the besieged place as the verb's direct object.
+
+@ 6:25
+HE: וַיְהִ֨י רָעָ֤ב גָּדוֹל֙ בְּשֹׁ֣מְר֔וֹן וְהִנֵּ֖ה צָרִ֣ים עָלֶ֑יהָ עַ֣ד הֱי֤וֹת רֹאשׁ־חֲמוֹר֙ בִּשְׁמֹנִ֣ים כֶּ֔סֶף וְרֹ֛בַע הַקַּ֥ב חרי יונים בַּחֲמִשָּׁה־כָֽסֶף׃
+TOK: 0:וַיְהִ֨י 1:רָעָ֤ב 2:גָּדוֹל֙ 3:בְּשֹׁ֣מְר֔וֹן 4:וְהִנֵּ֖ה 5:צָרִ֣ים 6:עָלֶ֑יהָ 7:עַ֣ד 8:הֱי֤וֹת 9:רֹאשׁ־ 10:חֲמוֹר֙ 11:בִּשְׁמֹנִ֣ים 12:כֶּ֔סֶף 13:וְרֹ֛בַע 14:הַקַּ֥ב 15:חרי 16:יונים 17:בַּחֲמִשָּׁה־ 18:כָֽסֶף׃
+EN: So there was a#0 great famine in Samaria. Indeed, they besieged the city so long that a#1 donkey’s head sold#0 for#0 eighty shekels#0 of#0 silver#0, and a#2 quarter cab of#1 dove’s dung sold#1 for#1 five shekels#1 of#2 silver#1.
+g 0 = So there was
+g 3 = in Samaria
+g 4 = Indeed
+g 5 = they besieged
+g 7 = so long that
+g 8 = sold#0
+g 9 = head
+g 10 = a#1 donkey’s
+g 11 = for#0 eighty
+g 12 = of#0 silver
+g 13 = and a quarter
+g 14 = cab
+g 15 16 = of#1 dove’s dung
+g 18 = of#2 silver
+g 1 = a#0 + famine
+g 2 = great
+g 6 = the city
+g 17 = for#1 five
+t sold#1 = English restates the sale verb in the second price.
+t shekels#0 = English supplies the monetary unit in the first price.
+t shekels#1 = English supplies the monetary unit in the second price.
+
+@ 6:26
+HE: וַֽיְהִי֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל עֹבֵ֖ר עַל־הַחֹמָ֑ה וְאִשָּׁ֗ה צָעֲקָ֤ה אֵלָיו֙ לֵאמֹ֔ר הוֹשִׁ֖יעָה אֲדֹנִ֥י הַמֶּֽלֶךְ׃
+TOK: 0:וַֽיְהִי֙ 1:מֶ֣לֶךְ 2:יִשְׂרָאֵ֔ל 3:עֹבֵ֖ר 4:עַל־ 5:הַחֹמָ֑ה 6:וְאִשָּׁ֗ה 7:צָעֲקָ֤ה 8:אֵלָיו֙ 9:לֵאמֹ֔ר 10:הוֹשִׁ֖יעָה 11:אֲדֹנִ֥י 12:הַמֶּֽלֶךְ׃
+EN: As the#0 king#0 of Israel was passing by on the#1 wall, a woman cried out to him, “Help me, my lord the#2 king#1!”
+g 2 = of Israel
+g 3 = was passing by
+g 4 = on
+g 5 = the#1 wall
+g 6 = a woman
+g 7 = cried out
+g 8 = to him
+g 11 = my lord
+g 12 = the#2 king
+g 0 = As
+g 1 = the#0 king
+g 10 = Help
+s 9 = English begins the appeal after cried out.
+t me = English supplies the object of the appeal for help.
+
+@ 6:27
+HE: וַיֹּ֙אמֶר֙ אַל־יוֹשִׁעֵ֣ךְ יְהוָ֔ה מֵאַ֖יִן אֽוֹשִׁיעֵ֑ךְ הֲמִן־הַגֹּ֖רֶן א֥וֹ מִן־הַיָּֽקֶב׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:אַל־ 2:יוֹשִׁעֵ֣ךְ 3:יְהוָ֔ה 4:מֵאַ֖יִן 5:אֽוֹשִׁיעֵ֑ךְ 6:הֲמִן־ 7:הַגֹּ֖רֶן 8:א֥וֹ 9:מִן־ 10:הַיָּֽקֶב׃
+EN: He answered, “If the#0 LORD does not help#0 you#0, where can I find help#1 for you#1? From the#1 threshing floor or the#2 winepress?”
+g 0 = He answered
+g 4 = where
+g 5 = can I find help for you
+g 6 = From
+g 7 = the#1 threshing floor
+g 8 = or
+g 10 = the#2 winepress
+g 1 = not
+g 2 = does + help#0 you
+g 3 = the#0 LORD
+s 9 = English shares the source preposition with the first location.
+t If = English supplies the connective for the recast condition.
+
+@ 6:28
+HE: וַיֹּֽאמֶר־לָ֥הּ הַמֶּ֖לֶךְ מַה־לָּ֑ךְ וַתֹּ֗אמֶר הָאִשָּׁ֨ה הַזֹּ֜את אָמְרָ֣ה אֵלַ֗י תְּנִ֤י אֶת־בְּנֵךְ֙ וְנֹאכְלֶ֣נּוּ הַיּ֔וֹם וְאֶת־בְּנִ֖י נֹאכַ֥ל מָחָֽר׃
+TOK: 0:וַיֹּֽאמֶר־ 1:לָ֥הּ 2:הַמֶּ֖לֶךְ 3:מַה־ 4:לָּ֑ךְ 5:וַתֹּ֗אמֶר 6:הָאִשָּׁ֨ה 7:הַזֹּ֜את 8:אָמְרָ֣ה 9:אֵלַ֗י 10:תְּנִ֤י 11:אֶת־ 12:בְּנֵךְ֙ 13:וְנֹאכְלֶ֣נּוּ 14:הַיּ֔וֹם 15:וְאֶת־ 16:בְּנִ֖י 17:נֹאכַ֥ל 18:מָחָֽר׃
+EN: Then the#0 king asked her, “What is the#1 matter?”  And she answered, “This woman said to me, ‘Give up your son#0, that we#0 may eat#0 him, and tomorrow we#1 will eat#1 my son#1.’
+g 0 = Then + asked
+g 1 = her
+g 2 = the#0 king
+g 3 = What
+g 5 = And she answered
+g 6 = woman
+g 7 = This
+g 8 = said
+g 9 = to me
+g 10 = Give up
+g 12 = your son
+g 13 = that we may eat him
+g 15 = and
+g 16 = my son
+g 17 = we#1 will eat
+g 18 = tomorrow
+g 4 = the#1 matter
+s 11 = The direct-object marker has no separate English word.
+s 14 = The proposed first day's timing is implicit in the contrast with tomorrow.
+t is = English supplies the copula in the question.
+
+@ 6:29
+HE: וַנְּבַשֵּׁ֥ל אֶת־בְּנִ֖י וַנֹּֽאכְלֵ֑הוּ וָאֹמַ֨ר אֵלֶ֜יהָ בַּיּ֣וֹם הָאַחֵ֗ר תְּנִ֤י אֶת־בְּנֵךְ֙ וְנֹ֣אכְלֶ֔נּוּ וַתַּחְבִּ֖א אֶת־בְּנָֽהּ׃
+TOK: 0:וַנְּבַשֵּׁ֥ל 1:אֶת־ 2:בְּנִ֖י 3:וַנֹּֽאכְלֵ֑הוּ 4:וָאֹמַ֨ר 5:אֵלֶ֜יהָ 6:בַּיּ֣וֹם 7:הָאַחֵ֗ר 8:תְּנִ֤י 9:אֶת־ 10:בְּנֵךְ֙ 11:וְנֹ֣אכְלֶ֔נּוּ 12:וַתַּחְבִּ֖א 13:אֶת־ 14:בְּנָֽהּ׃
+EN: So we#0 boiled my son#0 and#0 ate him#0, and#1 the next day I said to her#0, ‘Give up your son#1, that we#1 may eat him#1.’ But she had hidden her#1 son#2.”
+g 0 = So we boiled
+g 2 = my son
+g 3 = and#0 ate him
+g 4 = and#1 + I said
+g 5 = to her
+g 8 = Give up
+g 10 = your son
+g 11 = that we may eat him
+g 12 = But she had hidden
+g 14 = her#1 son
+g 6 7 = the next day
+s 1 9 13 = These direct-object markers have no separate English words.
+
+@ 6:30
+HE: וַיְהִי֩ כִשְׁמֹ֨עַ הַמֶּ֜לֶךְ אֶת־דִּבְרֵ֤י הָֽאִשָּׁה֙ וַיִּקְרַ֣ע אֶת־בְּגָדָ֔יו וְה֖וּא עֹבֵ֣ר עַל־הַחֹמָ֑ה וַיַּ֣רְא הָעָ֔ם וְהִנֵּ֥ה הַשַּׂ֛ק עַל־בְּשָׂר֖וֹ מִבָּֽיִת׃
+TOK: 0:וַיְהִי֩ 1:כִשְׁמֹ֨עַ 2:הַמֶּ֜לֶךְ 3:אֶת־ 4:דִּבְרֵ֤י 5:הָֽאִשָּׁה֙ 6:וַיִּקְרַ֣ע 7:אֶת־ 8:בְּגָדָ֔יו 9:וְה֖וּא 10:עֹבֵ֣ר 11:עַל־ 12:הַחֹמָ֑ה 13:וַיַּ֣רְא 14:הָעָ֔ם 15:וְהִנֵּ֥ה 16:הַשַּׂ֛ק 17:עַל־ 18:בְּשָׂר֖וֹ 19:מִבָּֽיִת׃
+EN: When the#0 king heard the#1 words of the#2 woman, he#0 tore his#0 clothes#0. And as he#1 passed by on the#3 wall, the#4 people saw the#5 sackcloth under his#1 clothes#1 next to his#2 skin.
+g 4 = the#1 words
+g 5 = of the woman
+g 6 = he#0 tore
+g 8 = his#0 clothes
+g 9 = And as he
+g 10 = passed by
+g 11 = on
+g 12 = the#3 wall
+g 13 = saw
+g 14 = the#4 people
+g 15 16 = the#5 sackcloth
+g 17 = next to
+g 18 = his#2 skin
+g 1 = When + heard
+g 2 = the#0 king
+g 19 = under
+s 0 = English begins with the timing clause.
+s 3 7 = These direct-object markers have no separate English words.
+t his#1 clothes = English specifies what the sackcloth was inside.
+
+@ 6:31
+HE: וַיֹּ֕אמֶר כֹּֽה־יַעֲשֶׂה־לִּ֥י אֱלֹהִ֖ים וְכֹ֣ה יוֹסִ֑ף אִֽם־יַעֲמֹ֞ד רֹ֣אשׁ אֱלִישָׁ֧ע בֶּן־שָׁפָ֛ט עָלָ֖יו הַיּֽוֹם׃
+TOK: 0:וַיֹּ֕אמֶר 1:כֹּֽה־ 2:יַעֲשֶׂה־ 3:לִּ֥י 4:אֱלֹהִ֖ים 5:וְכֹ֣ה 6:יוֹסִ֑ף 7:אִֽם־ 8:יַעֲמֹ֞ד 9:רֹ֣אשׁ 10:אֱלִישָׁ֧ע 11:בֶּן־ 12:שָׁפָ֛ט 13:עָלָ֖יו 14:הַיּֽוֹם׃
+EN: He announced, “May God punish me, and ever so severely, if the head of#0 Elisha son of#1 Shaphat remains on his shoulders through this day!”
+g 0 = He announced
+g 3 = me
+g 5 = and ever so
+g 6 = severely
+g 7 = if
+g 8 = remains
+g 9 = the head
+g 10 = of#0 Elisha
+g 11 = son
+g 12 = of#1 Shaphat
+g 13 = on his shoulders
+g 14 = through this day
+g 1 2 = May + punish
+g 4 = God
+
+@ 6:32
+HE: וֶאֱלִישָׁע֙ יֹשֵׁ֣ב בְּבֵית֔וֹ וְהַזְּקֵנִ֖ים יֹשְׁבִ֣ים אִתּ֑וֹ וַיִּשְׁלַ֨ח אִ֜ישׁ מִלְּפָנָ֗יו בְּטֶ֣רֶם יָבֹא֩ הַמַּלְאָ֨ךְ אֵלָ֜יו וְה֣וּא׀ אָמַ֣ר אֶל־הַזְּקֵנִ֗ים הַרְּאִיתֶם֙ כִּֽי־שָׁלַ֞ח בֶּן־הַֽמְרַצֵּ֤חַ הַזֶּה֙ לְהָסִ֣יר אֶת־רֹאשִׁ֔י רְא֣וּ׀ כְּבֹ֣א הַמַּלְאָ֗ךְ סִגְר֤וּ הַדֶּ֙לֶת֙ וּלְחַצְתֶּ֤ם אֹתוֹ֙ בַּדֶּ֔לֶת הֲל֗וֹא ק֛וֹל רַגְלֵ֥י אֲדֹנָ֖יו אַחֲרָֽיו׃
+TOK: 0:וֶאֱלִישָׁע֙ 1:יֹשֵׁ֣ב 2:בְּבֵית֔וֹ 3:וְהַזְּקֵנִ֖ים 4:יֹשְׁבִ֣ים 5:אִתּ֑וֹ 6:וַיִּשְׁלַ֨ח 7:אִ֜ישׁ 8:מִלְּפָנָ֗יו 9:בְּטֶ֣רֶם 10:יָבֹא֩ 11:הַמַּלְאָ֨ךְ 12:אֵלָ֜יו 13:וְה֣וּא׀ 14:אָמַ֣ר 15:אֶל־ 16:הַזְּקֵנִ֗ים 17:הַרְּאִיתֶם֙ 18:כִּֽי־ 19:שָׁלַ֞ח 20:בֶּן־ 21:הַֽמְרַצֵּ֤חַ 22:הַזֶּה֙ 23:לְהָסִ֣יר 24:אֶת־ 25:רֹאשִׁ֔י 26:רְא֣וּ׀ 27:כְּבֹ֣א 28:הַמַּלְאָ֗ךְ 29:סִגְר֤וּ 30:הַדֶּ֙לֶת֙ 31:וּלְחַצְתֶּ֤ם 32:אֹתוֹ֙ 33:בַּדֶּ֔לֶת 34:הֲל֗וֹא 35:ק֛וֹל 36:רַגְלֵ֥י 37:אֲדֹנָ֖יו 38:אַחֲרָֽיו׃
+EN: Now Elisha#0 was sitting#0 in his#0 house, and the#0 elders#0 were sitting#1 with him#0. The king sent#0 a messenger#0 ahead, but before he arrived, Elisha#1 said to#0 the#1 elders#1, “Do you see how this murderer has sent#1 someone to#1 cut off my head? Look, when the#2 messenger#1 comes, shut the#3 door to#2 keep him#1 out. Is not the#4 sound of his#1 master’s footsteps behind him#2?”
+g 0 = Now Elisha
+g 1 = was sitting
+g 2 = in his house
+g 3 = and the elders
+g 4 = were sitting
+g 5 = with him
+g 7 = a messenger
+g 8 = ahead
+g 9 = but before
+g 13 = Elisha#1
+g 14 = said
+g 15 = to#0
+g 16 = the#1 elders
+g 17 = Do you see
+g 18 = how
+g 19 = has sent
+g 22 = this
+g 25 = my head
+g 26 = Look
+g 29 = shut
+g 30 = the#3 door
+g 35 = the#4 sound
+g 36 = footsteps
+g 37 = of his master’s
+g 38 = behind him
+g 6 = sent#0
+g 10 = arrived
+g 11 = he
+g 21 = murderer
+g 23 = to#1 cut off
+g 27 = when + comes
+g 28 = the#2 messenger
+g 31 = to#2 keep + out
+g 32 = him#1
+g 34 = not
+s 12 = English does not state where the messenger was going.
+s 20 = The “son of” construction becomes a direct accusation about the murderer.
+s 24 = The direct-object marker has no separate English word.
+s 33 = The door as an instrument is implicit in keeping the man out.
+t The king = English names the implied sender.
+t someone = English supplies the object of the second sending.
+t Is = English supplies the copula in the question.
+
+@ 6:33
+HE: עוֹדֶ֙נּוּ֙ מְדַבֵּ֣ר עִמָּ֔ם וְהִנֵּ֥ה הַמַּלְאָ֖ךְ יֹרֵ֣ד אֵלָ֑יו וַיֹּ֗אמֶר הִנֵּֽה־זֹ֤את הָֽרָעָה֙ מֵאֵ֣ת יְהוָ֔ה מָֽה־אוֹחִ֥יל לַיהוָ֖ה עֽוֹד׃
+TOK: 0:עוֹדֶ֙נּוּ֙ 1:מְדַבֵּ֣ר 2:עִמָּ֔ם 3:וְהִנֵּ֥ה 4:הַמַּלְאָ֖ךְ 5:יֹרֵ֣ד 6:אֵלָ֑יו 7:וַיֹּ֗אמֶר 8:הִנֵּֽה־ 9:זֹ֤את 10:הָֽרָעָה֙ 11:מֵאֵ֣ת 12:יְהוָ֔ה 13:מָֽה־ 14:אוֹחִ֥יל 15:לַיהוָ֖ה 16:עֽוֹד׃
+EN: While Elisha was still speaking with them, the#0 messenger came down to him. And the#1 king said, “This calamity is from the#2 LORD#0. Why should I wait for the#3 LORD#1 any longer?”
+g 2 = with them
+g 4 = the#0 messenger
+g 5 = came down
+g 6 = to him
+g 7 = And + said
+g 9 = This
+g 10 = calamity
+g 11 = from
+g 12 = the#2 LORD
+g 13 = Why
+g 14 = should I wait
+g 15 = for the LORD
+g 16 = any longer
+g 0 = While + still
+g 1 = was + speaking
+s 3 8 = English gives the two observations without introducing them with an attention marker.
+t Elisha = English names the referent implied by the temporal construction.
+t the#1 king = English identifies an implicit subject in the final speech.
+t is = English supplies the copula before the source phrase.

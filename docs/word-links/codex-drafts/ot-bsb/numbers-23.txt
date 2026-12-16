@@ -1,0 +1,572 @@
+# Old Testament BSB review: Numbers 23
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 23:1
+HE: וַיֹּ֤אמֶר בִּלְעָם֙ אֶל־בָּלָ֔ק בְּנֵה־לִ֥י בָזֶ֖ה שִׁבְעָ֣ה מִזְבְּחֹ֑ת וְהָכֵ֥ן לִי֙ בָּזֶ֔ה שִׁבְעָ֥ה פָרִ֖ים וְשִׁבְעָ֥ה אֵילִֽים׃
+TOK: 0:וַיֹּ֤אמֶר 1:בִּלְעָם֙ 2:אֶל־ 3:בָּלָ֔ק 4:בְּנֵה־ 5:לִ֥י 6:בָזֶ֖ה 7:שִׁבְעָ֣ה 8:מִזְבְּחֹ֑ת 9:וְהָכֵ֥ן 10:לִי֙ 11:בָּזֶ֔ה 12:שִׁבְעָ֥ה 13:פָרִ֖ים 14:וְשִׁבְעָ֥ה 15:אֵילִֽים׃
+EN: Then Balaam said to Balak, “Build for#0 me#0 seven#0 altars here, and#0 prepare for#1 me#1 seven#1 bulls and#1 seven#2 rams.”
+g 0 = Then + said
+g 1 = Balaam
+g 2 = to
+g 3 = Balak
+g 4 = Build
+g 5 = for#0 me
+g 6 = here
+g 7 = seven#0
+g 8 = altars
+g 9 = and#0 prepare
+g 10 = for#1 me
+g 12 = seven#1
+g 13 = bulls
+g 14 = and#1 seven
+g 15 = rams
+s 11 = BSB uses the first “here” for the location of the preparations.
+
+@ 23:2
+HE: וַיַּ֣עַשׂ בָּלָ֔ק כַּאֲשֶׁ֖ר דִּבֶּ֣ר בִּלְעָ֑ם וַיַּ֨עַל בָּלָ֧ק וּבִלְעָ֛ם פָּ֥ר וָאַ֖יִל בַּמִּזְבֵּֽחַ׃
+TOK: 0:וַיַּ֣עַשׂ 1:בָּלָ֔ק 2:כַּאֲשֶׁ֖ר 3:דִּבֶּ֣ר 4:בִּלְעָ֑ם 5:וַיַּ֨עַל 6:בָּלָ֧ק 7:וּבִלְעָ֛ם 8:פָּ֥ר 9:וָאַ֖יִל 10:בַּמִּזְבֵּֽחַ׃
+EN: So Balak#0 did as Balaam#0 had instructed, and#0 Balak#1 and#1 Balaam#1 offered a#0 bull and#2 a#1 ram on each altar.
+g 0 = So + did
+g 1 = Balak#0
+g 2 = as
+g 3 = had instructed
+g 4 = Balaam#0
+g 7 = and#1 Balaam
+g 8 = a#0 bull
+g 9 = and#2 a ram
+g 10 = on each altar
+g 5 = and#0 + offered
+g 6 = Balak#1
+
+@ 23:3
+HE: וַיֹּ֨אמֶר בִּלְעָ֜ם לְבָלָ֗ק הִתְיַצֵּב֮ עַל־עֹלָתֶךָ֒ וְאֵֽלְכָ֗ה אוּלַ֞י יִקָּרֵ֤ה יְהוָה֙ לִקְרָאתִ֔י וּדְבַ֥ר מַה־יַּרְאֵ֖נִי וְהִגַּ֣דְתִּי לָ֑ךְ וַיֵּ֖לֶךְ שֶֽׁפִי׃
+TOK: 0:וַיֹּ֨אמֶר 1:בִּלְעָ֜ם 2:לְבָלָ֗ק 3:הִתְיַצֵּב֮ 4:עַל־ 5:עֹלָתֶךָ֒ 6:וְאֵֽלְכָ֗ה 7:אוּלַ֞י 8:יִקָּרֵ֤ה 9:יְהוָה֙ 10:לִקְרָאתִ֔י 11:וּדְבַ֥ר 12:מַה־ 13:יַּרְאֵ֖נִי 14:וְהִגַּ֣דְתִּי 15:לָ֑ךְ 16:וַיֵּ֖לֶךְ 17:שֶֽׁפִי׃
+EN: “Stay here by your burnt offering while I#0 am gone,” Balaam#0 said to#0 Balak. “Perhaps the LORD will#0 meet with me#0. And whatever He reveals to#1 me#1, I#1 will#1 tell you.”  So Balaam#1 went off to#2 a barren height,
+g 0 = said
+g 1 = Balaam#0
+g 2 = to#0 Balak
+g 5 = your burnt offering
+g 6 = while I am gone
+g 7 = Perhaps
+g 9 = the LORD
+g 11 = And
+g 12 = whatever
+g 13 = He reveals to me
+g 14 = I#1 will tell
+g 15 = you
+g 16 = So + went off
+g 17 = to#2 a barren height
+g 3 = Stay here
+g 4 = by
+g 8 = will#0 meet
+g 10 = with me
+t Balaam#1 = BSB names the subject implicit in the verb ending.
+
+@ 23:4
+HE: וַיִּקָּ֥ר אֱלֹהִ֖ים אֶל־בִּלְעָ֑ם וַיֹּ֣אמֶר אֵלָ֗יו אֶת־שִׁבְעַ֤ת הַֽמִּזְבְּחֹת֙ עָרַ֔כְתִּי וָאַ֛עַל פָּ֥ר וָאַ֖יִל בַּמִּזְבֵּֽחַ׃
+TOK: 0:וַיִּקָּ֥ר 1:אֱלֹהִ֖ים 2:אֶל־ 3:בִּלְעָ֑ם 4:וַיֹּ֣אמֶר 5:אֵלָ֗יו 6:אֶת־ 7:שִׁבְעַ֤ת 8:הַֽמִּזְבְּחֹת֙ 9:עָרַ֔כְתִּי 10:וָאַ֛עַל 11:פָּ֥ר 12:וָאַ֖יִל 13:בַּמִּזְבֵּֽחַ׃
+EN: and#0 God met with him. “I#0 have#0 set up seven altars,” Balaam said, “and#1 on each altar I#1 have#1 offered a#0 bull and#2 a#1 ram.”
+g 0 = and#0 + met
+g 1 = God
+g 2 = with
+g 3 = him
+g 7 = seven
+g 8 = altars
+g 9 = I#0 have set up
+g 11 = a#0 bull
+g 12 = and#2 a ram
+g 4 = said
+g 10 = and#1 + I#1 have offered
+g 13 = on each altar
+s 5 = BSB leaves the recipient implicit in giving the speech.
+s 6 = The object marker has no English counterpart.
+t Balaam = BSB names the subject implicit in the verb ending.
+
+@ 23:5
+HE: וַיָּ֧שֶׂם יְהוָ֛ה דָּבָ֖ר בְּפִ֣י בִלְעָ֑ם וַיֹּ֛אמֶר שׁ֥וּב אֶל־בָּלָ֖ק וְכֹ֥ה תְדַבֵּֽר׃
+TOK: 0:וַיָּ֧שֶׂם 1:יְהוָ֛ה 2:דָּבָ֖ר 3:בְּפִ֣י 4:בִלְעָ֑ם 5:וַיֹּ֛אמֶר 6:שׁ֥וּב 7:אֶל־ 8:בָּלָ֖ק 9:וְכֹ֥ה 10:תְדַבֵּֽר׃
+EN: Then the LORD put a message#0 in Balaam’s mouth, saying, “Return to Balak and give him this message#1.”
+g 0 = Then + put
+g 1 = the LORD
+g 2 = a message
+g 3 = in + mouth
+g 4 = Balaam’s
+g 5 = saying
+g 6 = Return
+g 7 = to
+g 8 = Balak
+g 9 = and + this
+g 10 = give
+t him = BSB supplies the recipient in the recast direction.
+t message#1 = BSB names what Balaam is told to say.
+
+@ 23:6
+HE: וַיָּ֣שָׁב אֵלָ֔יו וְהִנֵּ֥ה נִצָּ֖ב עַל־עֹלָת֑וֹ ה֖וּא וְכָל־שָׂרֵ֥י מוֹאָֽב׃
+TOK: 0:וַיָּ֣שָׁב 1:אֵלָ֔יו 2:וְהִנֵּ֥ה 3:נִצָּ֖ב 4:עַל־ 5:עֹלָת֑וֹ 6:ה֖וּא 7:וְכָל־ 8:שָׂרֵ֥י 9:מוֹאָֽב׃
+EN: So he returned to Balak, who was standing there beside his burnt offering, with all the princes of Moab.
+g 0 = So he returned
+g 2 = there
+g 3 = was standing
+g 4 = beside
+g 5 = his burnt offering
+g 6 = who
+g 7 = with all
+g 8 = the princes
+g 9 = of Moab
+g 1 = to
+t Balak = BSB names the referent of the suffix on the preposition.
+
+@ 23:7
+HE: וַיִּשָּׂ֥א מְשָׁל֖וֹ וַיֹּאמַ֑ר מִן־אֲ֠רָם יַנְחֵ֨נִי בָלָ֤ק מֶֽלֶךְ־מוֹאָב֙ מֵֽהַרְרֵי־קֶ֔דֶם לְכָה֙ אָֽרָה־לִּ֣י יַעֲקֹ֔ב וּלְכָ֖ה זֹעֲמָ֥ה יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּשָּׂ֥א 1:מְשָׁל֖וֹ 2:וַיֹּאמַ֑ר 3:מִן־ 4:אֲ֠רָם 5:יַנְחֵ֨נִי 6:בָלָ֤ק 7:מֶֽלֶךְ־ 8:מוֹאָב֙ 9:מֵֽהַרְרֵי־ 10:קֶ֔דֶם 11:לְכָה֙ 12:אָֽרָה־ 13:לִּ֣י 14:יַעֲקֹ֔ב 15:וּלְכָ֖ה 16:זֹעֲמָ֥ה 17:יִשְׂרָאֵֽל׃
+EN: And Balaam lifted up an oracle, saying:  “Balak brought me#0 from#0 Aram, the#0 king of#0 Moab from#1 the#1 mountains of#1 the#2 east. ‘Come,’ he said, ‘put a curse on Jacob for me#1; come and denounce Israel!’
+g 1 = an oracle
+g 2 = saying
+g 3 = from#0
+g 4 = Aram
+g 5 = brought me
+g 6 = Balak
+g 7 = the#0 king
+g 8 = of#0 Moab
+g 9 = from#1 the mountains
+g 10 = of#1 the east
+g 13 = for me
+g 16 = denounce
+g 17 = Israel
+g 0 = And + lifted up
+g 11 = Come
+g 12 = put a curse on
+g 14 = Jacob
+g 15 = come and
+t Balaam = BSB names the subject implicit in the verb ending.
+t he said = BSB gives the attribution of the quoted imperative.
+
+@ 23:8
+HE: מָ֣ה אֶקֹּ֔ב לֹ֥א קַבֹּ֖ה אֵ֑ל וּמָ֣ה אֶזְעֹ֔ם לֹ֥א זָעַ֖ם יְהוָֽה׃
+TOK: 0:מָ֣ה 1:אֶקֹּ֔ב 2:לֹ֥א 3:קַבֹּ֖ה 4:אֵ֑ל 5:וּמָ֣ה 6:אֶזְעֹ֔ם 7:לֹ֥א 8:זָעַ֖ם 9:יְהוָֽה׃
+EN: How#0 can#0 I#0 curse what#0 God has#0 not#0 cursed? How#1 can#1 I#1 denounce what#1 the LORD has#1 not#1 denounced?
+g 0 = How#0
+g 4 = God
+g 5 = How#1
+g 9 = the LORD
+g 1 = can#0 I curse
+g 2 = not#0
+g 3 = has#0 + cursed
+g 6 = can#1 I denounce
+g 7 = not#1
+g 8 = has#1 + denounced
+t what#0 = BSB supplies the object of the two curse verbs.
+t what#1 = BSB supplies the object of the two denunciation verbs.
+
+@ 23:9
+HE: כִּֽי־מֵרֹ֤אשׁ צֻרִים֙ אֶרְאֶ֔נּוּ וּמִגְּבָע֖וֹת אֲשׁוּרֶ֑נּוּ הֶן־עָם֙ לְבָדָ֣ד יִשְׁכֹּ֔ן וּבַגּוֹיִ֖ם לֹ֥א יִתְחַשָּֽׁב׃
+TOK: 0:כִּֽי־ 1:מֵרֹ֤אשׁ 2:צֻרִים֙ 3:אֶרְאֶ֔נּוּ 4:וּמִגְּבָע֖וֹת 5:אֲשׁוּרֶ֑נּוּ 6:הֶן־ 7:עָם֙ 8:לְבָדָ֣ד 9:יִשְׁכֹּ֔ן 10:וּבַגּוֹיִ֖ם 11:לֹ֥א 12:יִתְחַשָּֽׁב׃
+EN: For I#0 see them#0 from#0 atop the#0 rocky cliffs, and I#1 watch them#1 from#1 the#1 hills. Behold, a people dwelling apart, not reckoning themselves among the#2 nations.
+g 0 = For
+g 1 = from#0 atop
+g 2 = the#0 rocky cliffs
+g 3 = I#0 see them
+g 6 = Behold
+g 7 = a people
+g 8 = apart
+g 9 = dwelling
+g 10 = among the nations
+g 11 = not
+g 12 = reckoning themselves
+g 4 = and + from#1 the hills
+g 5 = I#1 watch them
+
+@ 23:10
+HE: מִ֤י מָנָה֙ עֲפַ֣ר יַעֲקֹ֔ב וּמִסְפָּ֖ר אֶת־רֹ֣בַע יִשְׂרָאֵ֑ל תָּמֹ֤ת נַפְשִׁי֙ מ֣וֹת יְשָׁרִ֔ים וּתְהִ֥י אַחֲרִיתִ֖י כָּמֹֽהוּ׃
+TOK: 0:מִ֤י 1:מָנָה֙ 2:עֲפַ֣ר 3:יַעֲקֹ֔ב 4:וּמִסְפָּ֖ר 5:אֶת־ 6:רֹ֣בַע 7:יִשְׂרָאֵ֑ל 8:תָּמֹ֤ת 9:נַפְשִׁי֙ 10:מ֣וֹת 11:יְשָׁרִ֔ים 12:וּתְהִ֥י 13:אַחֲרִיתִ֖י 14:כָּמֹֽהוּ׃
+EN: Who can count the#0 dust of#0 Jacob or number even a fourth of#1 Israel? Let me die the#1 death of#2 the#2 righteous; let my end be like theirs!”
+g 0 = Who
+g 1 = can count
+g 2 = the#0 dust
+g 3 = of#0 Jacob
+g 4 = or number
+g 6 = a fourth
+g 7 = of#1 Israel
+g 8 = Let + die
+g 9 = me
+g 10 = the#1 death
+g 11 = of#2 the righteous
+g 12 = let + be
+g 13 = my end
+g 14 = like theirs
+s 5 = The object marker has no English counterpart.
+t even = BSB emphasizes the fraction named.
+
+@ 23:11
+HE: וַיֹּ֤אמֶר בָּלָק֙ אֶל־בִּלְעָ֔ם מֶ֥ה עָשִׂ֖יתָ לִ֑י לָקֹ֤ב אֹיְבַי֙ לְקַחְתִּ֔יךָ וְהִנֵּ֖ה בֵּרַ֥כְתָּ בָרֵֽךְ׃
+TOK: 0:וַיֹּ֤אמֶר 1:בָּלָק֙ 2:אֶל־ 3:בִּלְעָ֔ם 4:מֶ֥ה 5:עָשִׂ֖יתָ 6:לִ֑י 7:לָקֹ֤ב 8:אֹיְבַי֙ 9:לְקַחְתִּ֔יךָ 10:וְהִנֵּ֖ה 11:בֵּרַ֥כְתָּ 12:בָרֵֽךְ׃
+EN: Then Balak said to#0 Balaam, “What have#0 you#0 done to#1 me? I brought you#1 here to#2 curse my enemies, and behold, you#2 have#1 only blessed them!”
+g 0 = Then + said
+g 1 = Balak
+g 2 = to#0
+g 3 = Balaam
+g 4 = What
+g 5 = have#0 you done
+g 6 = to#1 me
+g 7 = to#2 curse
+g 8 = my enemies
+g 9 = I brought you
+g 10 = and behold
+g 11 12 = you#2 have only blessed
+t here = BSB supplies the destination of bringing.
+t them = BSB supplies the object of the blessing verb.
+
+@ 23:12
+HE: וַיַּ֖עַן וַיֹּאמַ֑ר הֲלֹ֗א אֵת֩ אֲשֶׁ֨ר יָשִׂ֤ים יְהוָה֙ בְּפִ֔י אֹת֥וֹ אֶשְׁמֹ֖ר לְדַבֵּֽר׃
+TOK: 0:וַיַּ֖עַן 1:וַיֹּאמַ֑ר 2:הֲלֹ֗א 3:אֵת֩ 4:אֲשֶׁ֨ר 5:יָשִׂ֤ים 6:יְהוָה֙ 7:בְּפִ֔י 8:אֹת֥וֹ 9:אֶשְׁמֹ֖ר 10:לְדַבֵּֽר׃
+EN: But Balaam replied, “Should I not speak exactly what the LORD puts in my mouth?”
+g 0 = But + replied
+g 2 = Should I not
+g 5 = puts
+g 6 = the LORD
+g 7 = in my mouth
+g 4 = what
+g 9 = exactly
+g 10 = speak
+s 1 = The first response verb also renders “said.”
+s 3 = The object marker has no English counterpart.
+s 8 = BSB gives the object through the relative phrase.
+t Balaam = BSB names the subject implicit in the verb ending.
+
+@ 23:13
+HE: וַיֹּ֨אמֶר אֵלָ֜יו בָּלָ֗ק לך־נָּ֨א אִתִּ֜י אֶל־מָק֤וֹם אַחֵר֙ אֲשֶׁ֣ר תִּרְאֶ֣נּוּ מִשָּׁ֔ם אֶ֚פֶס קָצֵ֣הוּ תִרְאֶ֔ה וְכֻלּ֖וֹ לֹ֣א תִרְאֶ֑ה וְקָבְנוֹ־לִ֖י מִשָּֽׁם׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֵלָ֜יו 2:בָּלָ֗ק 3:לך־ 4:נָּ֨א 5:אִתִּ֜י 6:אֶל־ 7:מָק֤וֹם 8:אַחֵר֙ 9:אֲשֶׁ֣ר 10:תִּרְאֶ֣נּוּ 11:מִשָּׁ֔ם 12:אֶ֚פֶס 13:קָצֵ֣הוּ 14:תִרְאֶ֔ה 15:וְכֻלּ֖וֹ 16:לֹ֣א 17:תִרְאֶ֑ה 18:וְקָבְנוֹ־ 19:לִ֖י 20:מִשָּֽׁם׃
+EN: Then Balak said to#0 him, “Please come with me#0 to#1 another place where you can see#0 them#0. You will only see#1 the outskirts of#0 their camp—not all of#1 them#1. And from there, curse them#2 for me#1.”
+g 0 = Then + said
+g 1 = to#0 him
+g 2 = Balak
+g 5 = with me
+g 6 = to#1
+g 7 = place
+g 8 = another
+g 9 = where
+g 10 = you can see them
+g 15 = all of them
+g 16 = not
+g 19 = for me
+g 3 = come // Qere לְכָה, written לך.
+g 4 = Please
+g 12 = only
+g 13 = the outskirts of their camp // BSB names the referent of the possessive suffix.
+g 14 = You will + see#1
+g 18 = And + curse them
+g 20 = from there
+s 11 = BSB leaves the first “from there” implicit in the place described.
+s 17 = BSB carries “see” forward into the negative clause.
+
+@ 23:14
+HE: וַיִּקָּחֵ֙הוּ֙ שְׂדֵ֣ה צֹפִ֔ים אֶל־רֹ֖אשׁ הַפִּסְגָּ֑ה וַיִּ֙בֶן֙ שִׁבְעָ֣ה מִזְבְּחֹ֔ת וַיַּ֛עַל פָּ֥ר וָאַ֖יִל בַּמִּזְבֵּֽחַ׃
+TOK: 0:וַיִּקָּחֵ֙הוּ֙ 1:שְׂדֵ֣ה 2:צֹפִ֔ים 3:אֶל־ 4:רֹ֖אשׁ 5:הַפִּסְגָּ֑ה 6:וַיִּ֙בֶן֙ 7:שִׁבְעָ֣ה 8:מִזְבְּחֹ֔ת 9:וַיַּ֛עַל 10:פָּ֥ר 11:וָאַ֖יִל 12:בַּמִּזְבֵּֽחַ׃
+EN: So Balak took him to#0 the#0 field of#0 Zophim, to#1 the#1 top of#1 Pisgah, where he built seven altars and#0 offered a#0 bull and#1 a#1 ram on each altar.
+g 2 = of#0 Zophim
+g 3 = to#1 the
+g 4 = top
+g 5 = of#1 Pisgah
+g 6 = where he built
+g 7 = seven
+g 8 = altars
+g 9 = and#0 offered
+g 10 = a#0 bull
+g 11 = and#1 a ram
+g 12 = on each altar
+g 0 = So + took him to
+g 1 = the#0 field
+t Balak = BSB names the subject implicit in the verb ending.
+
+@ 23:15
+HE: וַיֹּ֙אמֶר֙ אֶל־בָּלָ֔ק הִתְיַצֵּ֥ב כֹּ֖ה עַל־עֹלָתֶ֑ךָ וְאָנֹכִ֖י אִקָּ֥רֶה כֹּֽה׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:אֶל־ 2:בָּלָ֔ק 3:הִתְיַצֵּ֥ב 4:כֹּ֖ה 5:עַל־ 6:עֹלָתֶ֑ךָ 7:וְאָנֹכִ֖י 8:אִקָּ֥רֶה 9:כֹּֽה׃
+EN: Balaam said to Balak, “Stay here beside your burnt offering while I meet the LORD over there.”
+g 1 = to
+g 2 = Balak
+g 3 = Stay
+g 4 = here
+g 5 = beside
+g 6 = your burnt offering
+g 7 = while I
+g 8 = meet
+g 9 = over there
+g 0 = said
+t Balaam = BSB names the subject implicit in the verb ending.
+t the LORD = BSB names the object of the meeting from the surrounding verses.
+
+@ 23:16
+HE: וַיִּקָּ֤ר יְהוָה֙ אֶל־בִּלְעָ֔ם וַיָּ֥שֶׂם דָּבָ֖ר בְּפִ֑יו וַיֹּ֛אמֶר שׁ֥וּב אֶל־בָּלָ֖ק וְכֹ֥ה תְדַבֵּֽר׃
+TOK: 0:וַיִּקָּ֤ר 1:יְהוָה֙ 2:אֶל־ 3:בִּלְעָ֔ם 4:וַיָּ֥שֶׂם 5:דָּבָ֖ר 6:בְּפִ֑יו 7:וַיֹּ֛אמֶר 8:שׁ֥וּב 9:אֶל־ 10:בָּלָ֖ק 11:וְכֹ֥ה 12:תְדַבֵּֽר׃
+EN: And the LORD met with Balaam and#0 put a message in his mouth, saying, “Return to Balak and#1 speak what I tell you.”
+g 0 = And + met
+g 1 = the LORD
+g 2 = with
+g 3 = Balaam
+g 4 = and#0 put
+g 5 = a message
+g 6 = in his mouth
+g 7 = saying
+g 8 = Return
+g 9 = to
+g 10 = Balak
+g 11 = and#1
+g 12 = speak
+t what I tell you = BSB makes explicit what the direction to “speak thus” refers to.
+
+@ 23:17
+HE: וַיָּבֹ֣א אֵלָ֗יו וְהִנּ֤וֹ נִצָּב֙ עַל־עֹ֣לָת֔וֹ וְשָׂרֵ֥י מוֹאָ֖ב אִתּ֑וֹ וַיֹּ֤אמֶר לוֹ֙ בָּלָ֔ק מַה־דִּבֶּ֖ר יְהוָֽה׃
+TOK: 0:וַיָּבֹ֣א 1:אֵלָ֗יו 2:וְהִנּ֤וֹ 3:נִצָּב֙ 4:עַל־ 5:עֹ֣לָת֔וֹ 6:וְשָׂרֵ֥י 7:מוֹאָ֖ב 8:אִתּ֑וֹ 9:וַיֹּ֤אמֶר 10:לוֹ֙ 11:בָּלָ֔ק 12:מַה־ 13:דִּבֶּ֖ר 14:יְהוָֽה׃
+EN: So he returned to Balak#0, who was standing there by his burnt offering with the#0 princes of Moab.  “What did the#1 LORD say?” Balak#1 asked.
+g 0 = So he returned
+g 2 = there
+g 3 = who was standing
+g 4 = by
+g 5 = his burnt offering
+g 6 = the#0 princes
+g 7 = of Moab
+g 9 = asked
+g 11 = Balak#1
+g 12 = What
+g 1 = to
+g 8 = with
+g 13 = did + say
+g 14 = the#1 LORD
+s 10 = BSB leaves the recipient implicit in the question.
+t Balak#0 = BSB names the referent of the prepositional suffix.
+
+@ 23:18
+HE: וַיִּשָּׂ֥א מְשָׁל֖וֹ וַיֹּאמַ֑ר ק֤וּם בָּלָק֙ וּֽשֲׁמָ֔ע הַאֲזִ֥ינָה עָדַ֖י בְּנ֥וֹ צִפֹּֽר׃
+TOK: 0:וַיִּשָּׂ֥א 1:מְשָׁל֖וֹ 2:וַיֹּאמַ֑ר 3:ק֤וּם 4:בָּלָק֙ 5:וּֽשֲׁמָ֔ע 6:הַאֲזִ֥ינָה 7:עָדַ֖י 8:בְּנ֥וֹ 9:צִפֹּֽר׃
+EN: Then Balaam lifted up an oracle, saying:  “Arise, O#0 Balak, and listen; give ear to me, O#1 son of Zippor.
+g 1 = an oracle
+g 2 = saying
+g 3 = Arise
+g 5 = and listen
+g 9 = of Zippor
+g 0 = Then + lifted up
+g 4 = Balak
+g 6 = give ear
+g 7 = to me
+g 8 = son
+t Balaam = BSB names the subject implicit in the verb ending.
+t O#0 = BSB introduces the first vocative.
+t O#1 = BSB introduces the second vocative.
+
+@ 23:19
+HE: לֹ֣א אִ֥ישׁ אֵל֙ וִֽיכַזֵּ֔ב וּבֶן־אָדָ֖ם וְיִתְנֶחָ֑ם הַה֤וּא אָמַר֙ וְלֹ֣א יַעֲשֶׂ֔ה וְדִבֶּ֖ר וְלֹ֥א יְקִימֶֽנָּה׃
+TOK: 0:לֹ֣א 1:אִ֥ישׁ 2:אֵל֙ 3:וִֽיכַזֵּ֔ב 4:וּבֶן־ 5:אָדָ֖ם 6:וְיִתְנֶחָ֑ם 7:הַה֤וּא 8:אָמַר֙ 9:וְלֹ֣א 10:יַעֲשֶׂ֔ה 11:וְדִבֶּ֖ר 12:וְלֹ֥א 13:יְקִימֶֽנָּה׃
+EN: God is not#0 a#0 man#0, that#0 He#0 should#0 lie, or a#1 son of man#1, that#1 He#1 should#1 change His mind. Does#0 He#2 speak and#0 not#1 act? Does#1 He#3 promise and#1 not#2 fulfill?
+g 1 = a#0 man
+g 2 = God
+g 3 = that#0 He should lie
+g 4 = or a son
+g 5 = of man
+g 6 = that#1 He should change His mind
+g 9 = and#0 not
+g 10 = act
+g 11 = Does#1 He promise
+g 12 = and#1 not
+g 13 = fulfill
+g 0 = not#0
+g 7 = He#2
+g 8 = Does#0 + speak
+t is = BSB supplies the copula in the nominal statement.
+
+@ 23:20
+HE: הִנֵּ֥ה בָרֵ֖ךְ לָקָ֑חְתִּי וּבֵרֵ֖ךְ וְלֹ֥א אֲשִׁיבֶֽנָּה׃
+TOK: 0:הִנֵּ֥ה 1:בָרֵ֖ךְ 2:לָקָ֑חְתִּי 3:וּבֵרֵ֖ךְ 4:וְלֹ֥א 5:אֲשִׁיבֶֽנָּה׃
+EN: I#0 have indeed received a command to bless; He has blessed, and I#1 cannot change it.
+g 1 = a command to bless
+g 3 = He has blessed
+g 0 = indeed
+g 2 = I#0 have + received
+g 4 5 = and I cannot change it
+
+@ 23:21
+HE: לֹֽא־הִבִּ֥יט אָ֙וֶן֙ בְּיַעֲקֹ֔ב וְלֹא־רָאָ֥ה עָמָ֖ל בְּיִשְׂרָאֵ֑ל יְהוָ֤ה אֱלֹהָיו֙ עִמּ֔וֹ וּתְרוּעַ֥ת מֶ֖לֶךְ בּֽוֹ׃
+TOK: 0:לֹֽא־ 1:הִבִּ֥יט 2:אָ֙וֶן֙ 3:בְּיַעֲקֹ֔ב 4:וְלֹא־ 5:רָאָ֥ה 6:עָמָ֖ל 7:בְּיִשְׂרָאֵ֑ל 8:יְהוָ֤ה 9:אֱלֹהָיו֙ 10:עִמּ֔וֹ 11:וּתְרוּעַ֥ת 12:מֶ֖לֶךְ 13:בּֽוֹ׃
+EN: He#0 considers no#0 disaster for#0 Jacob; He#1 sees no#1 trouble for#1 Israel. The LORD their God is#0 with them#0, and the#0 shout of the#1 King is#1 among them#1.
+g 0 = no#0
+g 1 = He#0 considers
+g 2 = disaster
+g 3 = for#0 Jacob
+g 4 = no#1
+g 5 = He#1 sees
+g 6 = trouble
+g 7 = for#1 Israel
+g 8 = The LORD
+g 9 = their God
+g 11 = and the shout
+g 12 = of the King
+g 10 = with them
+g 13 = among them
+t is#0 = BSB supplies the copula in the first location clause.
+t is#1 = BSB supplies the copula in the second location clause.
+
+@ 23:22
+HE: אֵ֖ל מוֹצִיאָ֣ם מִמִּצְרָ֑יִם כְּתוֹעֲפֹ֥ת רְאֵ֖ם לֽוֹ׃
+TOK: 0:אֵ֖ל 1:מוֹצִיאָ֣ם 2:מִמִּצְרָ֑יִם 3:כְּתוֹעֲפֹ֥ת 4:רְאֵ֖ם 5:לֽוֹ׃
+EN: God brought them out of Egypt with strength like a wild ox.
+g 0 = God
+g 1 = brought them
+g 2 = out of Egypt
+g 3 = with strength like
+g 4 = a wild ox
+s 5 = The comparison in English leaves the final dative implicit.
+
+@ 23:23
+HE: כִּ֤י לֹא־נַ֙חַשׁ֙ בְּיַעֲקֹ֔ב וְלֹא־קֶ֖סֶם בְּיִשְׂרָאֵ֑ל כָּעֵ֗ת יֵאָמֵ֤ר לְיַעֲקֹב֙ וּלְיִשְׂרָאֵ֔ל מַה־פָּ֖עַל אֵֽל׃
+TOK: 0:כִּ֤י 1:לֹא־ 2:נַ֙חַשׁ֙ 3:בְּיַעֲקֹ֔ב 4:וְלֹא־ 5:קֶ֖סֶם 6:בְּיִשְׂרָאֵ֑ל 7:כָּעֵ֗ת 8:יֵאָמֵ֤ר 9:לְיַעֲקֹב֙ 10:וּלְיִשְׂרָאֵ֔ל 11:מַה־ 12:פָּ֖עַל 13:אֵֽל׃
+EN: For there is no#0 spell against#0 Jacob#0 and#0 no#1 divination against#1 Israel#0. It will now be said of Jacob#1 and#1 Israel#1, ‘What great things God has done!’
+g 0 = For
+g 2 = spell
+g 3 = against#0 Jacob
+g 4 = and#0 no
+g 5 = divination
+g 6 = against#1 Israel
+g 9 = of Jacob
+g 10 = and#1 Israel
+g 11 = What
+g 12 = has done
+g 1 = no#0
+g 7 = now
+g 8 = It will + be said
+g 13 = God
+t there is = BSB supplies the existential construction.
+t great things = BSB adds an object to the exclamation.
+
+@ 23:24
+HE: הֶן־עָם֙ כְּלָבִ֣יא יָק֔וּם וְכַאֲרִ֖י יִתְנַשָּׂ֑א לֹ֤א יִשְׁכַּב֙ עַד־יֹ֣אכַל טֶ֔רֶף וְדַם־חֲלָלִ֖ים יִשְׁתֶּֽה׃
+TOK: 0:הֶן־ 1:עָם֙ 2:כְּלָבִ֣יא 3:יָק֔וּם 4:וְכַאֲרִ֖י 5:יִתְנַשָּׂ֑א 6:לֹ֤א 7:יִשְׁכַּב֙ 8:עַד־ 9:יֹ֣אכַל 10:טֶ֔רֶף 11:וְדַם־ 12:חֲלָלִ֖ים 13:יִשְׁתֶּֽה׃
+EN: Behold, the#0 people rise like#0 a#0 lioness; they#0 rouse themselves like#1 a#1 lion, not resting until they#1 devour their prey and drink the#1 blood of the#2 slain.”
+g 0 = Behold
+g 1 = the#0 people
+g 2 = like#0 a lioness
+g 3 = rise
+g 4 = like#1 a lion
+g 5 = they#0 rouse themselves
+g 6 = not
+g 7 = resting
+g 8 = until
+g 9 = they#1 devour
+g 12 = of the slain
+g 10 = prey
+g 11 = and + the#1 blood
+g 13 = drink
+t their = BSB supplies the possessive for the object of devouring.
+
+@ 23:25
+HE: וַיֹּ֤אמֶר בָּלָק֙ אֶל־בִּלְעָ֔ם גַּם־קֹ֖ב לֹ֣א תִקֳּבֶ֑נּוּ גַּם־בָּרֵ֖ךְ לֹ֥א תְבָרֲכֶֽנּוּ׃
+TOK: 0:וַיֹּ֤אמֶר 1:בָּלָק֙ 2:אֶל־ 3:בִּלְעָ֔ם 4:גַּם־ 5:קֹ֖ב 6:לֹ֣א 7:תִקֳּבֶ֑נּוּ 8:גַּם־ 9:בָּרֵ֖ךְ 10:לֹ֥א 11:תְבָרֲכֶֽנּוּ׃
+EN: Now Balak said to Balaam, “Then neither curse them#0 at#0 all#0 nor bless them#1 at#1 all#1!”
+g 0 = Now + said
+g 1 = Balak
+g 2 = to
+g 3 = Balaam
+g 4 = Then
+g 5 = at#0 all
+g 6 = neither
+g 7 = curse them
+g 10 = nor
+g 9 11 = bless them + at#1 all
+s 8 = BSB leaves the second additive marker implicit.
+
+@ 23:26
+HE: וַיַּ֣עַן בִּלְעָ֔ם וַיֹּ֖אמֶר אֶל־בָּלָ֑ק הֲלֹ֗א דִּבַּ֤רְתִּי אֵלֶ֙יךָ֙ לֵאמֹ֔ר כֹּ֛ל אֲשֶׁר־יְדַבֵּ֥ר יְהוָ֖ה אֹת֥וֹ אֶֽעֱשֶֽׂה׃
+TOK: 0:וַיַּ֣עַן 1:בִּלְעָ֔ם 2:וַיֹּ֖אמֶר 3:אֶל־ 4:בָּלָ֑ק 5:הֲלֹ֗א 6:דִּבַּ֤רְתִּי 7:אֵלֶ֙יךָ֙ 8:לֵאמֹ֔ר 9:כֹּ֛ל 10:אֲשֶׁר־ 11:יְדַבֵּ֥ר 12:יְהוָ֖ה 13:אֹת֥וֹ 14:אֶֽעֱשֶֽׂה׃
+EN: But Balaam replied, “Did I#0 not tell you that whatever the LORD says, I#1 must do?”
+g 0 = But + replied
+g 1 = Balaam
+g 5 = Did I not
+g 11 = says
+g 12 = the LORD
+g 14 = I#1 must do
+g 6 = tell
+g 7 = you
+g 9 10 = whatever
+s 2 8 = BSB gives the response and speech introduction without restating either.
+s 3 = BSB uses “tell” with a direct object.
+s 4 = The object marker has no English counterpart.
+s 13 = BSB leaves the second object pronoun implicit.
+t that = BSB supplies a conjunction to introduce what was said.
+
+@ 23:27
+HE: וַיֹּ֤אמֶר בָּלָק֙ אֶל־בִּלְעָ֔ם לְכָה־נָּא֙ אֶקָּ֣חֲךָ֔ אֶל־מָק֖וֹם אַחֵ֑ר אוּלַ֤י יִישַׁר֙ בְּעֵינֵ֣י הָאֱלֹהִ֔ים וְקַבֹּ֥תוֹ לִ֖י מִשָּֽׁם׃
+TOK: 0:וַיֹּ֤אמֶר 1:בָּלָק֙ 2:אֶל־ 3:בִּלְעָ֔ם 4:לְכָה־ 5:נָּא֙ 6:אֶקָּ֣חֲךָ֔ 7:אֶל־ 8:מָק֖וֹם 9:אַחֵ֑ר 10:אוּלַ֤י 11:יִישַׁר֙ 12:בְּעֵינֵ֣י 13:הָאֱלֹהִ֔ים 14:וְקַבֹּ֥תוֹ 15:לִ֖י 16:מִשָּֽׁם׃
+EN: “Please come,” said Balak, “I will#0 take you#0 to another place. Perhaps it will#1 please God that you#1 curse them for me from there.”
+g 0 = said
+g 1 = Balak
+g 4 = come
+g 5 = Please
+g 8 = place
+g 9 = another
+g 10 = Perhaps
+g 13 = God
+g 14 = that you curse them
+g 15 = for me
+g 16 = from there
+g 6 = I will take you
+g 7 = to
+g 11 12 = it will please
+s 2 3 = BSB leaves the person addressed implicit in the exchange.
+
+@ 23:28
+HE: וַיִּקַּ֥ח בָּלָ֖ק אֶת־בִּלְעָ֑ם רֹ֣אשׁ הַפְּע֔וֹר הַנִּשְׁקָ֖ף עַל־פְּנֵ֥י הַיְשִׁימֹֽן׃
+TOK: 0:וַיִּקַּ֥ח 1:בָּלָ֖ק 2:אֶת־ 3:בִּלְעָ֑ם 4:רֹ֣אשׁ 5:הַפְּע֔וֹר 6:הַנִּשְׁקָ֖ף 7:עַל־ 8:פְּנֵ֥י 9:הַיְשִׁימֹֽן׃
+EN: And Balak took Balaam to the#0 top of Peor, which overlooks the#1 wasteland.
+g 1 = Balak
+g 3 = Balaam
+g 5 = of Peor
+g 6 = which overlooks
+g 9 = the#1 wasteland
+g 0 = And + took + to
+g 4 = the#0 top
+s 2 = The object marker has no English counterpart.
+s 7 8 = BSB recasts the location with a verb taking a direct object.
+
+@ 23:29
+HE: וַיֹּ֤אמֶר בִּלְעָם֙ אֶל־בָּלָ֔ק בְּנֵה־לִ֥י בָזֶ֖ה שִׁבְעָ֣ה מִזְבְּחֹ֑ת וְהָכֵ֥ן לִי֙ בָּזֶ֔ה שִׁבְעָ֥ה פָרִ֖ים וְשִׁבְעָ֥ה אֵילִֽים׃
+TOK: 0:וַיֹּ֤אמֶר 1:בִּלְעָם֙ 2:אֶל־ 3:בָּלָ֔ק 4:בְּנֵה־ 5:לִ֥י 6:בָזֶ֖ה 7:שִׁבְעָ֣ה 8:מִזְבְּחֹ֑ת 9:וְהָכֵ֥ן 10:לִי֙ 11:בָּזֶ֔ה 12:שִׁבְעָ֥ה 13:פָרִ֖ים 14:וְשִׁבְעָ֥ה 15:אֵילִֽים׃
+EN: Then Balaam said, “Build for#0 me#0 seven#0 altars here, and#0 prepare for#1 me#1 seven#1 bulls and#1 seven#2 rams.”
+g 0 = Then + said
+g 1 = Balaam
+g 4 = Build
+g 5 = for#0 me
+g 6 = here
+g 7 = seven#0
+g 8 = altars
+g 9 = and#0 prepare
+g 10 = for#1 me
+g 12 = seven#1
+g 13 = bulls
+g 14 = and#1 seven
+g 15 = rams
+s 2 3 = BSB leaves the person addressed implicit in the exchange.
+s 11 = BSB uses the first “here” for the location of the preparations.
+
+@ 23:30
+HE: וַיַּ֣עַשׂ בָּלָ֔ק כַּאֲשֶׁ֖ר אָמַ֣ר בִּלְעָ֑ם וַיַּ֛עַל פָּ֥ר וָאַ֖יִל בַּמִּזְבֵּֽחַ׃
+TOK: 0:וַיַּ֣עַשׂ 1:בָּלָ֔ק 2:כַּאֲשֶׁ֖ר 3:אָמַ֣ר 4:בִּלְעָ֑ם 5:וַיַּ֛עַל 6:פָּ֥ר 7:וָאַ֖יִל 8:בַּמִּזְבֵּֽחַ׃
+EN: So Balak did as Balaam had instructed, and#0 he offered a#0 bull and#1 a#1 ram on each altar.
+g 0 = So + did
+g 1 = Balak
+g 2 = as
+g 3 = had instructed
+g 4 = Balaam
+g 5 = and#0 he offered
+g 6 = a#0 bull
+g 7 = and#1 a ram
+g 8 = on each altar

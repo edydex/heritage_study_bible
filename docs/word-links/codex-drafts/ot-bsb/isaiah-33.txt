@@ -1,0 +1,441 @@
+# Old Testament BSB review: Isaiah 33
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 33:1
+HE: ה֣וֹי שׁוֹדֵ֗ד וְאַתָּה֙ לֹ֣א שָׁד֔וּד וּבוֹגֵ֖ד וְלֹא־בָ֣גְדוּ ב֑וֹ כַּהֲתִֽמְךָ֤ שׁוֹדֵד֙ תּוּשַּׁ֔ד כַּנְּלֹתְךָ֥ לִבְגֹּ֖ד יִבְגְּדוּ־בָֽךְ׃
+TOK: 0:ה֣וֹי 1:שׁוֹדֵ֗ד 2:וְאַתָּה֙ 3:לֹ֣א 4:שָׁד֔וּד 5:וּבוֹגֵ֖ד 6:וְלֹא־ 7:בָ֣גְדוּ 8:ב֑וֹ 9:כַּהֲתִֽמְךָ֤ 10:שׁוֹדֵד֙ 11:תּוּשַּׁ֔ד 12:כַּנְּלֹתְךָ֥ 13:לִבְגֹּ֖ד 14:יִבְגְּדוּ־ 15:בָֽךְ׃
+EN: Woe to you#0, O#0 destroyer never#0 destroyed#0, O#1 traitor never#1 betrayed#0! When#0 you#1 have#0 finished#0 destroying, you#2 will#0 be#0 destroyed#1. When#1 you#3 have#1 finished#1 betraying, you#4 will#1 be#1 betrayed#1.
+g 0 = Woe
+g 2 = to you
+g 3 = never#0
+g 4 = destroyed#0
+g 6 = never#1
+g 7 = betrayed#0
+g 9 = When#0 you have finished
+g 10 = destroying
+g 11 = you#2 will be destroyed
+g 12 = When#1 you have finished
+g 13 = betraying
+g 1 = destroyer
+g 5 = traitor
+s 8 = the first object “with him” is absorbed in the English passive about the traitor
+g 14 = will#1 be betrayed
+g 15 = you#4
+t O#0 = English adds a marker to address the destroyer
+t O#1 = English adds a marker to address the traitor
+
+@ 33:2
+HE: יְהוָ֥ה חָנֵּ֖נוּ לְךָ֣ קִוִּ֑ינוּ הֱיֵ֤ה זְרֹעָם֙ לַבְּקָרִ֔ים אַף־יְשׁוּעָתֵ֖נוּ בְּעֵ֥ת צָרָֽה׃
+TOK: 0:יְהוָ֥ה 1:חָנֵּ֖נוּ 2:לְךָ֣ 3:קִוִּ֑ינוּ 4:הֱיֵ֤ה 5:זְרֹעָם֙ 6:לַבְּקָרִ֔ים 7:אַף־ 8:יְשׁוּעָתֵ֖נוּ 9:בְּעֵ֥ת 10:צָרָֽה׃
+EN: O LORD, be gracious to us! We wait for You. Be our#0 strength every morning and our#1 salvation in time of trouble.
+g 1 = be gracious to us
+g 2 = for You
+g 3 = We wait
+g 4 = Be
+g 6 = every morning
+g 7 = and
+g 8 = our#1 salvation
+g 9 = in time
+g 10 = of trouble
+g 0 = LORD
+g 5 = strength
+t O = English introduces the direct address
+t our#0 = English switches the third-person possessive on “arm” to the speaker's first-person plural
+
+@ 33:3
+HE: מִקּ֣וֹל הָמ֔וֹן נָדְד֖וּ עַמִּ֑ים מֵר֣וֹמְמֻתֶ֔ךָ נָפְצ֖וּ גּוֹיִֽם׃
+TOK: 0:מִקּ֣וֹל 1:הָמ֔וֹן 2:נָדְד֖וּ 3:עַמִּ֑ים 4:מֵר֣וֹמְמֻתֶ֔ךָ 5:נָפְצ֖וּ 6:גּוֹיִֽם׃
+EN: The peoples flee the#0 thunder of Your voice; the#1 nations scatter when You rise.
+g 1 = the#0 thunder
+g 2 = flee
+g 3 = The peoples
+g 4 = when You rise
+g 5 = scatter
+g 6 = the#1 nations
+g 0 = of + voice
+t Your = English identifies whose voice is heard
+
+@ 33:4
+HE: וְאֻסַּ֣ף שְׁלַלְכֶ֔ם אֹ֖סֶף הֶֽחָסִ֑יל כְּמַשַּׁ֥ק גֵּבִ֖ים שׁוֹקֵ֥ק בּֽוֹ׃
+TOK: 0:וְאֻסַּ֣ף 1:שְׁלַלְכֶ֔ם 2:אֹ֖סֶף 3:הֶֽחָסִ֑יל 4:כְּמַשַּׁ֥ק 5:גֵּבִ֖ים 6:שׁוֹקֵ֥ק 7:בּֽוֹ׃
+EN: Your spoil, O nations, is gathered as by locusts#0; like a swarm of locusts#1 men sweep over it.
+g 0 = is gathered
+g 4 = like a swarm
+g 5 = of locusts
+g 7 = over it
+g 1 = Your spoil
+g 2 = as by
+g 3 = locusts#0
+g 6 = sweep
+t O nations = BSB identifies the audience explicitly, as its note states
+t men = English names the generic actor of the Hebrew participle
+
+@ 33:5
+HE: נִשְׂגָּ֣ב יְהוָ֔ה כִּ֥י שֹׁכֵ֖ן מָר֑וֹם מִלֵּ֣א צִיּ֔וֹן מִשְׁפָּ֖ט וּצְדָקָֽה׃
+TOK: 0:נִשְׂגָּ֣ב 1:יְהוָ֔ה 2:כִּ֥י 3:שֹׁכֵ֖ן 4:מָר֑וֹם 5:מִלֵּ֣א 6:צִיּ֔וֹן 7:מִשְׁפָּ֖ט 8:וּצְדָקָֽה׃
+EN: The LORD is exalted, for He#0 dwells on high; He#1 has filled Zion with justice and righteousness.
+g 0 = is exalted
+g 1 = The LORD
+g 2 = for
+g 6 = Zion
+g 8 = and righteousness
+g 3 = He#0 dwells on
+g 4 = high
+g 5 = He#1 has filled + with
+g 7 = justice
+
+@ 33:6
+HE: וְהָיָה֙ אֱמוּנַ֣ת עִתֶּ֔יךָ חֹ֥סֶן יְשׁוּעֹ֖ת חָכְמַ֣ת וָדָ֑עַת יִרְאַ֥ת יְהוָ֖ה הִ֥יא אוֹצָרֽוֹ׃
+TOK: 0:וְהָיָה֙ 1:אֱמוּנַ֣ת 2:עִתֶּ֔יךָ 3:חֹ֥סֶן 4:יְשׁוּעֹ֖ת 5:חָכְמַ֣ת 6:וָדָ֑עַת 7:יִרְאַ֥ת 8:יְהוָ֖ה 9:הִ֥יא 10:אוֹצָרֽוֹ׃
+EN: He will be the#0 sure foundation for your times, a storehouse of#0 salvation, wisdom, and knowledge. The fear of#1 the#1 LORD is Zion’s treasure.
+g 0 = He will be
+g 1 = the#0 sure foundation
+g 2 = for your times
+g 3 = a storehouse
+g 4 = of#0 salvation
+g 5 = wisdom
+g 6 = and knowledge
+g 7 = The fear
+g 8 = of#1 the LORD
+s 9 = the identifying pronoun “it” is implicit in the direct English equation
+g 10 = treasure
+t is = English supplies the copula identifying the fear as the treasure
+t Zion’s = English names the possessor represented by a third-person suffix
+
+@ 33:7
+HE: הֵ֚ן אֶרְאֶלָּ֔ם צָעֲק֖וּ חֻ֑צָה מַלְאֲכֵ֣י שָׁל֔וֹם מַ֖ר יִבְכָּיֽוּן׃
+TOK: 0:הֵ֚ן 1:אֶרְאֶלָּ֔ם 2:צָעֲק֖וּ 3:חֻ֑צָה 4:מַלְאֲכֵ֣י 5:שָׁל֔וֹם 6:מַ֖ר 7:יִבְכָּיֽוּן׃
+EN: Behold, their valiant ones cry aloud in the#0 streets; the#1 envoys of peace weep bitterly.
+g 0 = Behold
+g 1 = their valiant ones
+g 2 = cry aloud
+g 3 = in the streets
+g 4 = the#1 envoys
+g 5 = of peace
+g 6 = bitterly
+g 7 = weep
+
+@ 33:8
+HE: נָשַׁ֣מּוּ מְסִלּ֔וֹת שָׁבַ֖ת עֹבֵ֣ר אֹ֑רַח הֵפֵ֤ר בְּרִית֙ מָאַ֣ס עָרִ֔ים לֹ֥א חָשַׁ֖ב אֱנֽוֹשׁ׃
+TOK: 0:נָשַׁ֣מּוּ 1:מְסִלּ֔וֹת 2:שָׁבַ֖ת 3:עֹבֵ֣ר 4:אֹ֑רַח 5:הֵפֵ֤ר 6:בְּרִית֙ 7:מָאַ֣ס 8:עָרִ֔ים 9:לֹ֥א 10:חָשַׁ֖ב 11:אֱנֽוֹשׁ׃
+EN: The#0 highways are#0 deserted; travel has#0 ceased. The#1 treaty has#1 been broken, the witnesses are#1 despised, and human life is disregarded.
+g 0 = are#0 deserted
+g 1 = The#0 highways
+g 2 = has#0 ceased
+g 3 = travel
+g 5 = has#1 been broken
+g 6 = The#1 treaty
+g 7 = are#1 despised
+s 4 = the road is implied by BSB “travel”
+s 8 = Hebrew 23P5i is “cities” while the BSB follows the registered Isaiah Scroll “witnesses”
+t the witnesses = the BSB follows 1QIsaᵃ עדים and names the Scroll in its footnote
+g 9 10 = is disregarded
+g 11 = human life
+t and = English joins the last clause to the preceding descriptions
+
+@ 33:9
+HE: אָבַ֤ל אֻמְלְלָה֙ אָ֔רֶץ הֶחְפִּ֥יר לְבָנ֖וֹן קָמַ֑ל הָיָ֤ה הַשָּׁרוֹן֙ כָּֽעֲרָבָ֔ה וְנֹעֵ֥ר בָּשָׁ֖ן וְכַרְמֶֽל׃
+TOK: 0:אָבַ֤ל 1:אֻמְלְלָה֙ 2:אָ֔רֶץ 3:הֶחְפִּ֥יר 4:לְבָנ֖וֹן 5:קָמַ֑ל 6:הָיָ֤ה 7:הַשָּׁרוֹן֙ 8:כָּֽעֲרָבָ֔ה 9:וְנֹעֵ֥ר 10:בָּשָׁ֖ן 11:וְכַרְמֶֽל׃
+EN: The land mourns and#0 languishes; Lebanon is#0 ashamed and#1 decayed. Sharon is#1 like a desert; Bashan and#2 Carmel shake off their leaves.
+g 0 = mourns
+g 1 = languishes
+g 2 = The land
+g 3 = is#0 ashamed
+g 4 = Lebanon
+g 6 = is#1
+g 7 = Sharon
+g 8 = like a desert
+g 10 = Bashan
+g 11 = and#2 Carmel
+g 5 = decayed
+g 9 = shake off
+t and#0 = English coordinates the first two predicates
+t and#1 = English coordinates the predicates of decay and shame
+t their leaves = English supplies the objects being shaken off
+
+@ 33:10
+HE: עַתָּ֥ה אָק֖וּם יֹאמַ֣ר יְהוָ֑ה עַתָּה֙ אֵֽרוֹמָ֔ם עַתָּ֖ה אֶנָּשֵֽׂא׃
+TOK: 0:עַתָּ֥ה 1:אָק֖וּם 2:יֹאמַ֣ר 3:יְהוָ֑ה 4:עַתָּה֙ 5:אֵֽרוֹמָ֔ם 6:עַתָּ֖ה 7:אֶנָּשֵֽׂא׃
+EN: “Now#0 I#0 will#0 arise,” says the LORD. “Now#1 I#1 will#1 lift Myself up. Now#2 I#2 will#2 be exalted.
+g 0 = Now#0
+g 1 = I#0 will arise
+g 2 = says
+g 3 = the LORD
+g 4 = Now#1
+g 5 = I#1 will lift Myself up
+g 6 = Now#2
+g 7 = I#2 will be exalted
+
+@ 33:11
+HE: תַּהֲר֥וּ חֲשַׁ֖שׁ תֵּ֣לְדוּ קַ֑שׁ רוּחֲכֶ֕ם אֵ֖שׁ תֹּאכַלְכֶֽם׃
+TOK: 0:תַּהֲר֥וּ 1:חֲשַׁ֖שׁ 2:תֵּ֣לְדוּ 3:קַ֑שׁ 4:רוּחֲכֶ֕ם 5:אֵ֖שׁ 6:תֹּאכַלְכֶֽם׃
+EN: You conceive chaff; you#0 give birth to stubble. Your breath is a fire that will consume you#1.
+g 0 = You conceive
+g 1 = chaff
+g 2 = you#0 give birth to
+g 3 = stubble
+g 4 = Your breath
+g 6 = that will consume you
+g 5 = a fire
+t is = English supplies a copula to identify the breath as a fire
+
+@ 33:12
+HE: וְהָי֥וּ עַמִּ֖ים מִשְׂרְפ֣וֹת שִׂ֑יד קוֹצִ֥ים כְּסוּחִ֖ים בָּאֵ֥שׁ יִצַּֽתּוּ׃
+TOK: 0:וְהָי֥וּ 1:עַמִּ֖ים 2:מִשְׂרְפ֣וֹת 3:שִׂ֑יד 4:קוֹצִ֥ים 5:כְּסוּחִ֖ים 6:בָּאֵ֥שׁ 7:יִצַּֽתּוּ׃
+EN: The peoples will be burned to ashes, like thorns cut down and set ablaze.
+g 0 = will be
+g 1 = The peoples
+g 2 = burned
+g 3 = to ashes
+g 5 = cut down
+g 6 = ablaze
+g 4 = thorns
+g 7 = set
+t like = English introduces a comparison with the thorns
+t and = English coordinates the two descriptions of the thorns
+
+@ 33:13
+HE: שִׁמְע֥וּ רְחוֹקִ֖ים אֲשֶׁ֣ר עָשִׂ֑יתִי וּדְע֥וּ קְרוֹבִ֖ים גְּבֻרָתִֽי׃
+TOK: 0:שִׁמְע֥וּ 1:רְחוֹקִ֖ים 2:אֲשֶׁ֣ר 3:עָשִׂ֑יתִי 4:וּדְע֥וּ 5:קְרוֹבִ֖ים 6:גְּבֻרָתִֽי׃
+EN: You who#0 are#0 far off, hear what I have done; you who#1 are#1 near, acknowledge My might.”
+g 0 = hear
+g 2 = what
+g 3 = I have done
+g 4 = acknowledge
+g 6 = My might
+g 1 = You + who#0 + far off
+g 5 = you + who#1 + near
+t are#0 = English supplies a copula in the first description of the audience
+t are#1 = English supplies a copula in the second description of the audience
+
+@ 33:14
+HE: פָּחֲד֤וּ בְצִיּוֹן֙ חַטָּאִ֔ים אָחֲזָ֥ה רְעָדָ֖ה חֲנֵפִ֑ים מִ֣י׀ יָג֣וּר לָ֗נוּ אֵ֚שׁ אוֹכֵלָ֔ה מִי־יָג֥וּר לָ֖נוּ מוֹקְדֵ֥י עוֹלָֽם׃
+TOK: 0:פָּחֲד֤וּ 1:בְצִיּוֹן֙ 2:חַטָּאִ֔ים 3:אָחֲזָ֥ה 4:רְעָדָ֖ה 5:חֲנֵפִ֑ים 6:מִ֣י׀ 7:יָג֣וּר 8:לָ֗נוּ 9:אֵ֚שׁ 10:אוֹכֵלָ֔ה 11:מִי־ 12:יָג֥וּר 13:לָ֖נוּ 14:מוֹקְדֵ֥י 15:עוֹלָֽם׃
+EN: The sinners in Zion are afraid; trembling grips the ungodly: “Who#0 of#0 us#0 can#0 dwell#0 with#0 a consuming fire? Who#1 of#1 us#1 can#1 dwell#1 with#1 everlasting flames?”
+g 0 = are afraid
+g 1 = in Zion
+g 2 = The sinners
+g 3 = grips
+g 4 = trembling
+g 5 = the ungodly
+g 6 = Who#0
+g 7 = can#0 dwell with
+g 8 = of#0 us
+g 11 = Who#1
+g 12 = can#1 dwell with
+g 13 = of#1 us
+g 14 = flames
+g 15 = everlasting
+g 9 = a + fire
+g 10 = consuming
+
+@ 33:15
+HE: הֹלֵ֣ךְ צְדָק֔וֹת וְדֹבֵ֖ר מֵֽישָׁרִ֑ים מֹאֵ֞ס בְּבֶ֣צַע מַעֲשַׁקּ֗וֹת נֹעֵ֤ר כַּפָּיו֙ מִתְּמֹ֣ךְ בַּשֹּׁ֔חַד אֹטֵ֤ם אָזְנוֹ֙ מִשְּׁמֹ֣עַ דָּמִ֔ים וְעֹצֵ֥ם עֵינָ֖יו מֵרְא֥וֹת בְּרָֽע׃
+TOK: 0:הֹלֵ֣ךְ 1:צְדָק֔וֹת 2:וְדֹבֵ֖ר 3:מֵֽישָׁרִ֑ים 4:מֹאֵ֞ס 5:בְּבֶ֣צַע 6:מַעֲשַׁקּ֗וֹת 7:נֹעֵ֤ר 8:כַּפָּיו֙ 9:מִתְּמֹ֣ךְ 10:בַּשֹּׁ֔חַד 11:אֹטֵ֤ם 12:אָזְנוֹ֙ 13:מִשְּׁמֹ֣עַ 14:דָּמִ֔ים 15:וְעֹצֵ֥ם 16:עֵינָ֖יו 17:מֵרְא֥וֹת 18:בְּרָֽע׃
+EN: He who#0 walks righteously and#0 speaks with sincerity, who#1 refuses gain from extortion, whose hand never takes a bribe, who#2 stops his#0 ears against#0 murderous plots and#1 shuts his#1 eyes tightly against#1 evil—
+g 0 = He who walks
+g 1 = righteously
+g 2 = and#0 speaks
+g 3 = with sincerity
+g 4 = who#1 refuses
+g 5 = gain
+g 6 = from extortion
+g 7 = never
+g 8 = whose hand
+g 9 = takes
+g 10 = a bribe
+g 11 = who#2 stops
+g 12 = his#0 ears
+g 13 = against#0
+g 14 = murderous plots
+g 17 = against#1
+g 18 = evil
+g 15 = and#1 shuts + tightly
+g 16 = his#1 eyes
+
+@ 33:16
+HE: ה֚וּא מְרוֹמִ֣ים יִשְׁכֹּ֔ן מְצָד֥וֹת סְלָעִ֖ים מִשְׂגַּבּ֑וֹ לַחְמ֣וֹ נִתָּ֔ן מֵימָ֖יו נֶאֱמָנִֽים׃
+TOK: 0:ה֚וּא 1:מְרוֹמִ֣ים 2:יִשְׁכֹּ֔ן 3:מְצָד֥וֹת 4:סְלָעִ֖ים 5:מִשְׂגַּבּ֑וֹ 6:לַחְמ֣וֹ 7:נִתָּ֔ן 8:מֵימָ֖יו 9:נֶאֱמָנִֽים׃
+EN: he will#0 dwell on the#0 heights; the#1 mountain fortress will#1 be#0 his#0 refuge; his#1 food will#2 be#1 provided and his#2 water assured.
+g 0 = he
+g 5 = his#0 refuge
+g 6 = his#1 food
+g 7 = will#2 be provided
+g 9 = assured
+g 1 = the#0 heights
+g 2 = will#0 dwell on
+g 3 = the#1 + fortress
+g 4 = mountain
+g 8 = his#2 water
+t will#1 be = English supplies the predicate equating the fortress with the refuge
+t and = English joins the clauses about food and water
+
+@ 33:17
+HE: מֶ֥לֶךְ בְּיָפְי֖וֹ תֶּחֱזֶ֣ינָה עֵינֶ֑יךָ תִּרְאֶ֖ינָה אֶ֥רֶץ מַרְחַקִּֽים׃
+TOK: 0:מֶ֥לֶךְ 1:בְּיָפְי֖וֹ 2:תֶּחֱזֶ֣ינָה 3:עֵינֶ֑יךָ 4:תִּרְאֶ֖ינָה 5:אֶ֥רֶץ 6:מַרְחַקִּֽים׃
+EN: Your eyes will see the King in His beauty and behold a land that stretches afar.
+g 0 = the King
+g 1 = in His beauty
+g 2 = will see
+g 3 = Your eyes
+g 5 = a land
+g 6 = that stretches afar
+g 4 = behold
+t and = English supplies a conjunction between the two acts of seeing
+
+@ 33:18
+HE: לִבְּךָ֖ יֶהְגֶּ֣ה אֵימָ֑ה אַיֵּ֤ה סֹפֵר֙ אַיֵּ֣ה שֹׁקֵ֔ל אַיֵּ֖ה סֹפֵ֥ר אֶת־הַמִּגְדָּלִֽים׃
+TOK: 0:לִבְּךָ֖ 1:יֶהְגֶּ֣ה 2:אֵימָ֑ה 3:אַיֵּ֤ה 4:סֹפֵר֙ 5:אַיֵּ֣ה 6:שֹׁקֵ֔ל 7:אַיֵּ֖ה 8:סֹפֵ֥ר 9:אֶת־ 10:הַמִּגְדָּלִֽים׃
+EN: Your mind will ponder the#0 former terror: “Where#0 is#0 he#0 who#0 tallies? Where#1 is#1 he#1 who#1 weighs? Where#2 is#2 he#2 who#2 counts the#1 towers?”
+g 0 = Your mind
+g 1 = will ponder
+g 3 = Where#0
+g 5 = Where#1
+g 7 = Where#2
+g 10 = the#1 towers
+g 2 = the#0 + terror
+g 4 = he#0 who tallies
+g 6 = he#1 who weighs
+g 8 = he#2 who counts
+s 9 = the Hebrew direct-object marker has no spoken equivalent
+t former = English specifies the time of the terror being recalled
+t is#0 = English supplies the copula in the first question about the official's whereabouts
+t is#1 = English supplies the copula in the second question about the official's whereabouts
+t is#2 = English supplies the copula in the third question about the official's whereabouts
+
+@ 33:19
+HE: אֶת־עַ֥ם נוֹעָ֖ז לֹ֣א תִרְאֶ֑ה עַ֣ם עִמְקֵ֤י שָׂפָה֙ מִשְּׁמ֔וֹעַ נִלְעַ֥ג לָשׁ֖וֹן אֵ֥ין בִּינָֽה׃
+TOK: 0:אֶת־ 1:עַ֥ם 2:נוֹעָ֖ז 3:לֹ֣א 4:תִרְאֶ֑ה 5:עַ֣ם 6:עִמְקֵ֤י 7:שָׂפָה֙ 8:מִשְּׁמ֔וֹעַ 9:נִלְעַ֥ג 10:לָשׁ֖וֹן 11:אֵ֥ין 12:בִּינָֽה׃
+EN: You will no longer see the insolent, a#0 people whose speech is unintelligible, who stammer in a#1 language you cannot understand.
+g 2 = the insolent
+g 5 = a#0 people
+g 7 = whose speech
+g 12 = understand
+s 0 = the direct-object marker is unspoken before the people
+s 1 = the first “people” is implicit in the nominal “the insolent” and named in the following apposition
+g 3 = no
+g 4 = You will + see
+g 6 8 = unintelligible
+g 9 = who stammer in
+g 10 = a#1 language
+g 11 = cannot
+t longer = English specifies that the previous sight of the insolent will cease
+t is = English supplies a copula when the description of speech becomes a relative clause
+t you = English spells out the hearer of the impersonal lack of understanding
+
+@ 33:20
+HE: חֲזֵ֣ה צִיּ֔וֹן קִרְיַ֖ת מֽוֹעֲדֵ֑נוּ עֵינֶיךָ֩ תִרְאֶ֨ינָה יְרוּשָׁלִַ֜ם נָוֶ֣ה שַׁאֲנָ֗ן אֹ֤הֶל בַּל־יִצְעָן֙ בַּל־יִסַּ֤ע יְתֵֽדֹתָיו֙ לָנֶ֔צַח וְכָל־חֲבָלָ֖יו בַּל־יִנָּתֵֽקוּ׃
+TOK: 0:חֲזֵ֣ה 1:צִיּ֔וֹן 2:קִרְיַ֖ת 3:מֽוֹעֲדֵ֑נוּ 4:עֵינֶיךָ֩ 5:תִרְאֶ֨ינָה 6:יְרוּשָׁלִַ֜ם 7:נָוֶ֣ה 8:שַׁאֲנָ֗ן 9:אֹ֤הֶל 10:בַּל־ 11:יִצְעָן֙ 12:בַּל־ 13:יִסַּ֤ע 14:יְתֵֽדֹתָיו֙ 15:לָנֶ֔צַח 16:וְכָל־ 17:חֲבָלָ֖יו 18:בַּל־ 19:יִנָּתֵֽקוּ׃
+EN: Look upon Zion, the city of#0 our appointed feasts. Your eyes will#0 see Jerusalem, a#0 peaceful pasture, a#1 tent#0 that does not#0 wander; its#0 tent#1 pegs will#1 not#1 be#0 pulled up, nor will#2 any of#1 its#1 cords be#1 broken.
+g 2 = the city
+g 3 = of#0 our appointed feasts
+g 4 = Your eyes
+g 5 = will#0 see
+g 6 = Jerusalem
+g 7 = pasture
+g 8 = a#0 peaceful
+g 9 = a#1 tent
+g 14 = its#0 tent pegs
+g 17 = of#1 its cords
+g 18 = nor
+g 0 = Look upon
+g 1 = Zion
+g 10 = not#0
+g 11 = that does + wander
+g 12 = not#1
+g 13 = will#1 + be#0 pulled up
+s 15 = the Hebrew “forever” is left unstated in the unqualified assurance that the pegs will not be pulled up
+g 16 = any
+g 19 = will#2 + be#1 broken
+
+@ 33:21
+HE: כִּ֣י אִם־שָׁ֞ם אַדִּ֤יר יְהוָה֙ לָ֔נוּ מְקוֹם־נְהָרִ֥ים יְאֹרִ֖ים רַחֲבֵ֣י יָדָ֑יִם בַּל־תֵּ֤לֶךְ בּוֹ֙ אֳנִי־שַׁ֔יִט וְצִ֥י אַדִּ֖יר לֹ֥א יַעַבְרֶֽנּוּ׃
+TOK: 0:כִּ֣י 1:אִם־ 2:שָׁ֞ם 3:אַדִּ֤יר 4:יְהוָה֙ 5:לָ֔נוּ 6:מְקוֹם־ 7:נְהָרִ֥ים 8:יְאֹרִ֖ים 9:רַחֲבֵ֣י 10:יָדָ֑יִם 11:בַּל־ 12:תֵּ֤לֶךְ 13:בּוֹ֙ 14:אֳנִי־ 15:שַׁ֔יִט 16:וְצִ֥י 17:אַדִּ֖יר 18:לֹ֥א 19:יַעַבְרֶֽנּוּ׃
+EN: But there the Majestic One, our LORD, will#0 be for us a place of rivers and#0 wide canals, where no#0 galley with oars will#1 row, and#1 no#1 majestic vessel will#2 pass.
+g 2 = there
+g 3 = the Majestic One
+g 6 = a place
+g 7 = of rivers
+g 8 = canals
+g 12 = will#1 row
+g 14 = galley
+g 15 = with oars
+g 17 = majestic
+g 19 = will#2 pass
+g 0 1 = But
+g 4 = LORD
+g 5 = our + for us
+g 9 10 = wide
+g 11 = no#0
+g 13 = where
+g 16 = and#1 + vessel
+g 18 = no#1
+t will#0 be = English supplies the predicate equating the LORD with the place
+t and#0 = English coordinates the two kinds of waterway
+
+@ 33:22
+HE: כִּ֤י יְהוָה֙ שֹׁפְטֵ֔נוּ יְהוָ֖ה מְחֹקְקֵ֑נוּ יְהוָ֥ה מַלְכֵּ֖נוּ ה֥וּא יוֹשִׁיעֵֽנוּ׃
+TOK: 0:כִּ֤י 1:יְהוָה֙ 2:שֹׁפְטֵ֔נוּ 3:יְהוָ֖ה 4:מְחֹקְקֵ֑נוּ 5:יְהוָ֥ה 6:מַלְכֵּ֖נוּ 7:ה֥וּא 8:יוֹשִׁיעֵֽנוּ׃
+EN: For the#0 LORD#0 is#0 our#0 Judge, the#1 LORD#1 is#1 our#1 lawgiver, the#2 LORD#2 is#2 our#2 King. It is#3 He who will save us.
+g 0 = For
+g 1 = the#0 LORD
+g 3 = the#1 LORD
+g 5 = the#2 LORD
+g 6 = our#2 King
+g 8 = who will save us
+g 2 = our#0 Judge
+g 4 = our#1 lawgiver
+g 7 = He
+t is#0 = English adds the copula in the title of Judge
+t is#1 = English adds a copula in the title of lawgiver
+t is#2 = English adds a copula in the title of King
+t It is = English adds a focusing construction for the independent pronoun
+
+@ 33:23
+HE: נִטְּשׁ֖וּ חֲבָלָ֑יִךְ בַּל־יְחַזְּק֤וּ כֵן־תָּרְנָם֙ בַּל־פָּ֣רְשׂוּ נֵ֔ס אָ֣ז חֻלַּ֤ק עַֽד־שָׁלָל֙ מַרְבֶּ֔ה פִּסְחִ֖ים בָּ֥זְזוּ בַֽז׃
+TOK: 0:נִטְּשׁ֖וּ 1:חֲבָלָ֑יִךְ 2:בַּל־ 3:יְחַזְּק֤וּ 4:כֵן־ 5:תָּרְנָם֙ 6:בַּל־ 7:פָּ֣רְשׂוּ 8:נֵ֔ס 9:אָ֣ז 10:חֻלַּ֤ק 11:עַֽד־ 12:שָׁלָל֙ 13:מַרְבֶּ֔ה 14:פִּסְחִ֖ים 15:בָּ֥זְזוּ 16:בַֽז׃
+EN: Your ropes are slack; they cannot secure the#0 mast or spread the#1 sail. Then an abundance of spoils will#0 be divided, and even the#2 lame will#1 carry off plunder.
+g 0 = are slack
+g 1 = Your ropes
+g 5 = the#0 mast
+g 8 = the#1 sail
+g 9 = Then
+g 10 = will#0 be divided
+g 11 12 = of spoils
+g 13 = an abundance
+g 14 = the#2 lame
+g 2 = cannot
+g 3 = they + secure
+s 4 = the BSB omits the base of the mast as a separate noun
+g 6 = or
+g 7 = spread
+g 15 = will#1 carry off
+g 16 = plunder
+t and even = English adds a conjunction and specifies the surprise of the lame sharing in the plunder
+
+@ 33:24
+HE: וּבַל־יֹאמַ֥ר שָׁכֵ֖ן חָלִ֑יתִי הָעָ֛ם הַיֹּשֵׁ֥ב בָּ֖הּ נְשֻׂ֥א עָוֺֽן׃
+TOK: 0:וּבַל־ 1:יֹאמַ֥ר 2:שָׁכֵ֖ן 3:חָלִ֑יתִי 4:הָעָ֛ם 5:הַיֹּשֵׁ֥ב 6:בָּ֖הּ 7:נְשֻׂ֥א 8:עָוֺֽן׃
+EN: And no resident of#0 Zion will#0 say, “I am sick.” The people who dwell there will#1 be forgiven of#1 iniquity.
+g 0 = And no
+g 1 = will#0 say
+g 2 = resident
+g 3 = I am sick
+g 4 = The people
+g 5 = who dwell
+g 6 = there
+g 7 = will#1 be forgiven
+g 8 = of#1 iniquity
+t of#0 Zion = English names the city of the resident from the chapter's context

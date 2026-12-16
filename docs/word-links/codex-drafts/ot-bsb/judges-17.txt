@@ -1,0 +1,272 @@
+# Old Testament BSB review: Judges 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: וַֽיְהִי־אִ֥ישׁ מֵֽהַר־אֶפְרָ֖יִם וּשְׁמ֥וֹ מִיכָֽיְהוּ׃
+TOK: 0:וַֽיְהִי־ 1:אִ֥ישׁ 2:מֵֽהַר־ 3:אֶפְרָ֖יִם 4:וּשְׁמ֥וֹ 5:מִיכָֽיְהוּ׃
+EN: Now a man named Micah from the hill country of Ephraim
+g 0 = Now
+g 1 = a man
+g 2 = from the hill country
+g 3 = of Ephraim
+g 4 = named
+g 5 = Micah
+
+@ 17:2
+HE: וַיֹּ֣אמֶר לְאִמּ֡וֹ אֶלֶף֩ וּמֵאָ֨ה הַכֶּ֜סֶף אֲשֶׁ֣ר לֻֽקַּֽח־לָ֗ךְ ואתי אָלִית֙ וְגַם֙ אָמַ֣רְתְּ בְּאָזְנַ֔י הִנֵּֽה־הַכֶּ֥סֶף אִתִּ֖י אֲנִ֣י לְקַחְתִּ֑יו וַתֹּ֣אמֶר אִמּ֔וֹ בָּר֥וּךְ בְּנִ֖י לַיהוָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:לְאִמּ֡וֹ 2:אֶלֶף֩ 3:וּמֵאָ֨ה 4:הַכֶּ֜סֶף 5:אֲשֶׁ֣ר 6:לֻֽקַּֽח־ 7:לָ֗ךְ 8:ואתי 9:אָלִית֙ 10:וְגַם֙ 11:אָמַ֣רְתְּ 12:בְּאָזְנַ֔י 13:הִנֵּֽה־ 14:הַכֶּ֥סֶף 15:אִתִּ֖י 16:אֲנִ֣י 17:לְקַחְתִּ֑יו 18:וַתֹּ֣אמֶר 19:אִמּ֔וֹ 20:בָּר֥וּךְ 21:בְּנִ֖י 22:לַיהוָֽה׃
+EN: said#0 to his#0 mother#0, “The eleven hundred shekels of silver#0 that were taken from you#0 and about which I#0 heard you#1 utter a curse—I#1 have the#0 silver#1 here with me; I#2 took it.”  Then his#1 mother#1 said#1, “Blessed be my son by the#1 LORD!”
+g 0 = said#0
+g 1 = to his mother
+g 2 3 = eleven hundred
+g 4 = The + of silver
+g 5 = that
+g 6 = were taken
+g 7 = from you
+g 8 = you#1 // BSB follows qere וְאַתְּ beside written ואתי.
+g 9 = a curse
+g 10 = and
+g 11 = utter
+g 12 = I#0 heard
+g 13 = here
+g 14 = the#0 silver
+g 15 = with me // The “with” is the actual preposition, Strong's H854.
+g 16 = I#2
+g 17 = took it
+g 18 = Then + said#1
+g 19 = his#1 mother
+g 20 = Blessed be
+g 21 = my son
+g 22 = by the LORD
+t about which = Supplied relative phrase relating the curse to the silver.
+t I#1 have = Supplied possessive framing of the words about the silver being with him.
+t shekels = Conventional unit supplied with the stated weight of silver.
+
+@ 17:3
+HE: וַיָּ֛שֶׁב אֶת־אֶֽלֶף־וּמֵאָ֥ה הַכֶּ֖סֶף לְאִמּ֑וֹ וַתֹּ֣אמֶר אִמּ֡וֹ הַקְדֵּ֣שׁ הִקְדַּ֣שְׁתִּי אֶת־הַכֶּסֶף֩ לַיהוָ֨ה מִיָּדִ֜י לִבְנִ֗י לַֽעֲשׂוֹת֙ פֶּ֣סֶל וּמַסֵּכָ֔ה וְעַתָּ֖ה אֲשִׁיבֶ֥נּוּ לָֽךְ׃
+TOK: 0:וַיָּ֛שֶׁב 1:אֶת־ 2:אֶֽלֶף־ 3:וּמֵאָ֥ה 4:הַכֶּ֖סֶף 5:לְאִמּ֑וֹ 6:וַתֹּ֣אמֶר 7:אִמּ֡וֹ 8:הַקְדֵּ֣שׁ 9:הִקְדַּ֣שְׁתִּי 10:אֶת־ 11:הַכֶּסֶף֩ 12:לַיהוָ֨ה 13:מִיָּדִ֜י 14:לִבְנִ֗י 15:לַֽעֲשׂוֹת֙ 16:פֶּ֣סֶל 17:וּמַסֵּכָ֔ה 18:וְעַתָּ֖ה 19:אֲשִׁיבֶ֥נּוּ 20:לָֽךְ׃
+EN: And when he had returned the#0 eleven hundred shekels of silver#0 to#0 his mother, she said, “I#0 wholly dedicate the#1 silver#1 to#1 the#2 LORD for my son’s benefit, to#2 make a#0 graven image and a#1 molten idol. Therefore I#1 will now return it to#3 you.”
+g 0 = And when he had returned
+g 2 3 = eleven hundred
+g 4 = the#0 + of silver
+g 5 = to#0 his mother
+g 6 = said
+g 7 = she
+g 8 9 = I#0 wholly dedicate
+g 11 = the#1 silver
+g 12 = to#1 the LORD
+g 14 = for my son’s benefit
+g 15 = to#2 make
+g 16 = a#0 graven image
+g 17 = and a molten idol
+g 18 = Therefore + now
+g 19 = I#1 will + return it
+g 20 = to#3 you
+s 1 10 = The object markers have no English counterparts.
+s 13 = The mention of contributing the silver from her own hand is implicit in her stated dedication.
+t shekels = Conventional unit supplied with the stated weight of silver.
+
+@ 17:4
+HE: וַיָּ֥שֶׁב אֶת־הַכֶּ֖סֶף לְאִמּ֑וֹ וַתִּקַּ֣ח אִמּוֹ֩ מָאתַ֨יִם כֶּ֜סֶף וַתִּתְּנֵ֣הוּ לַצּוֹרֵ֗ף וַֽיַּעֲשֵׂ֙הוּ֙ פֶּ֣סֶל וּמַסֵּכָ֔ה וַיְהִ֖י בְּבֵ֥ית מִיכָֽיְהוּ׃
+TOK: 0:וַיָּ֥שֶׁב 1:אֶת־ 2:הַכֶּ֖סֶף 3:לְאִמּ֑וֹ 4:וַתִּקַּ֣ח 5:אִמּוֹ֩ 6:מָאתַ֨יִם 7:כֶּ֜סֶף 8:וַתִּתְּנֵ֣הוּ 9:לַצּוֹרֵ֗ף 10:וַֽיַּעֲשֵׂ֙הוּ֙ 11:פֶּ֣סֶל 12:וּמַסֵּכָ֔ה 13:וַיְהִ֖י 14:בְּבֵ֥ית 15:מִיכָֽיְהוּ׃
+EN: So he returned the#0 silver#0 to#0 his mother, and#0 she took two hundred shekels of#0 silver#1 and#1 gave them#0 to#1 a#0 silversmith, who made them#1 into a#1 graven image and#2 a#2 molten idol. And they were placed in the#1 house of#1 Micah.
+g 0 = So he returned
+g 2 = the#0 silver
+g 3 = to#0 his mother
+g 4 = and#0 + took
+g 5 = she
+g 6 = two hundred
+g 7 = of#0 silver
+g 8 = and#1 gave them
+g 9 = to#1 a silversmith
+g 10 = who made them into
+g 11 = a#1 graven image
+g 12 = and#2 a molten idol
+g 13 = And they were
+g 14 = in the house
+g 15 = of#1 Micah
+s 1 = The object marker has no English counterpart.
+t placed = Supplied verb in the statement of the images' location.
+t shekels = Conventional unit supplied with the stated weight of silver.
+
+@ 17:5
+HE: וְהָאִ֣ישׁ מִיכָ֔ה ל֖וֹ בֵּ֣ית אֱלֹהִ֑ים וַיַּ֤עַשׂ אֵפוֹד֙ וּתְרָפִ֔ים וַיְמַלֵּ֗א אֶת־יַ֤ד אַחַד֙ מִבָּנָ֔יו וַיְהִי־ל֖וֹ לְכֹהֵֽן׃
+TOK: 0:וְהָאִ֣ישׁ 1:מִיכָ֔ה 2:ל֖וֹ 3:בֵּ֣ית 4:אֱלֹהִ֑ים 5:וַיַּ֤עַשׂ 6:אֵפוֹד֙ 7:וּתְרָפִ֔ים 8:וַיְמַלֵּ֗א 9:אֶת־ 10:יַ֤ד 11:אַחַד֙ 12:מִבָּנָ֔יו 13:וַיְהִי־ 14:ל֖וֹ 15:לְכֹהֵֽן׃
+EN: Now this man Micah had a shrine, and#0 he made an ephod and#1 some household idols, and#2 ordained one of his#0 sons as his#1 priest.
+g 0 = Now this man
+g 1 = Micah
+g 2 = had
+g 3 4 = a shrine
+g 5 = and#0 he made
+g 6 = an ephod
+g 7 = and#1 some household idols
+g 8 10 = and#2 ordained // The BSB footnote identifies the underlying expression about filling the hand.
+g 11 = one
+g 12 = of his sons
+g 14 = his#1
+g 15 = as + priest
+s 9 = The object marker has no English counterpart.
+s 13 = The son's resulting status is implicit in the statement about ordaining him.
+
+@ 17:6
+HE: בַּיָּמִ֣ים הָהֵ֔ם אֵ֥ין מֶ֖לֶךְ בְּיִשְׂרָאֵ֑ל אִ֛ישׁ הַיָּשָׁ֥ר בְּעֵינָ֖יו יַעֲשֶֽׂה׃
+TOK: 0:בַּיָּמִ֣ים 1:הָהֵ֔ם 2:אֵ֥ין 3:מֶ֖לֶךְ 4:בְּיִשְׂרָאֵ֑ל 5:אִ֛ישׁ 6:הַיָּשָׁ֥ר 7:בְּעֵינָ֖יו 8:יַעֲשֶֽׂה׃
+EN: In those days there was#0 no king in#0 Israel; everyone did what was#1 right in#1 his own eyes.
+g 0 = In + days
+g 1 = those
+g 2 = there was no
+g 3 = king
+g 4 = in#0 Israel
+g 5 = everyone
+g 6 = what + right
+g 7 = in#1 his own eyes
+g 8 = did
+t was#1 = Supplied copula before “right”.
+
+@ 17:7
+HE: וַיְהִי־נַ֗עַר מִבֵּ֥ית לֶ֙חֶם֙ יְהוּדָ֔ה מִמִּשְׁפַּ֖חַת יְהוּדָ֑ה וְה֥וּא לֵוִ֖י וְה֥וּא גָֽר־שָֽׁם׃
+TOK: 0:וַיְהִי־ 1:נַ֗עַר 2:מִבֵּ֥ית 3:לֶ֙חֶם֙ 4:יְהוּדָ֔ה 5:מִמִּשְׁפַּ֖חַת 6:יְהוּדָ֑ה 7:וְה֥וּא 8:לֵוִ֖י 9:וְה֥וּא 10:גָֽר־ 11:שָֽׁם׃
+EN: And there was a young Levite from Bethlehem in Judah#0 who had been residing within the clan of Judah#1.
+g 0 = And there was
+g 1 = a young
+g 2 3 = from Bethlehem
+g 4 = in Judah
+g 5 = within the clan
+g 6 = of Judah
+g 8 = Levite
+g 9 = who
+g 10 = had been residing
+s 7 = The first subject pronoun is implicit in “a young Levite”.
+s 11 = The place of residence is already specified as within the clan.
+
+@ 17:8
+HE: וַיֵּ֨לֶךְ הָאִ֜ישׁ מֵהָעִ֗יר מִבֵּ֥ית לֶ֙חֶם֙ יְהוּדָ֔ה לָג֖וּר בַּאֲשֶׁ֣ר יִמְצָ֑א וַיָּבֹ֧א הַר־אֶפְרַ֛יִם עַד־בֵּ֥ית מִיכָ֖ה לַעֲשׂ֥וֹת דַּרְכּֽוֹ׃
+TOK: 0:וַיֵּ֨לֶךְ 1:הָאִ֜ישׁ 2:מֵהָעִ֗יר 3:מִבֵּ֥ית 4:לֶ֙חֶם֙ 5:יְהוּדָ֔ה 6:לָג֖וּר 7:בַּאֲשֶׁ֣ר 8:יִמְצָ֑א 9:וַיָּבֹ֧א 10:הַר־ 11:אֶפְרַ֛יִם 12:עַד־ 13:בֵּ֥ית 14:מִיכָ֖ה 15:לַעֲשׂ֥וֹת 16:דַּרְכּֽוֹ׃
+EN: This man left the#0 city of#0 Bethlehem in#0 Judah to#0 settle where he#0 could find a place. And as he#1 traveled, he#2 came to#1 Micah’s house in#1 the#1 hill country of#1 Ephraim.
+g 0 = left
+g 1 = This man
+g 2 = the#0 city
+g 3 4 = of#0 Bethlehem
+g 5 = in#0 Judah
+g 6 = to#0 settle
+g 7 = where
+g 8 = he#0 could find
+g 9 = And + he#2 came
+g 10 = in#1 the hill country
+g 11 = of#1 Ephraim
+g 12 = to#1
+g 13 = house
+g 14 = Micah’s
+g 15 16 = as he traveled
+t a place = Supplied object of finding somewhere to settle.
+
+@ 17:9
+HE: וַיֹּאמֶר־ל֥וֹ מִיכָ֖ה מֵאַ֣יִן תָּב֑וֹא וַיֹּ֨אמֶר אֵלָ֜יו לֵוִ֣י אָנֹ֗כִי מִבֵּ֥ית לֶ֙חֶם֙ יְהוּדָ֔ה וְאָנֹכִ֣י הֹלֵ֔ךְ לָג֖וּר בַּאֲשֶׁ֥ר אֶמְצָֽא׃
+TOK: 0:וַיֹּאמֶר־ 1:ל֥וֹ 2:מִיכָ֖ה 3:מֵאַ֣יִן 4:תָּב֑וֹא 5:וַיֹּ֨אמֶר 6:אֵלָ֜יו 7:לֵוִ֣י 8:אָנֹ֗כִי 9:מִבֵּ֥ית 10:לֶ֙חֶם֙ 11:יְהוּדָ֔ה 12:וְאָנֹכִ֣י 13:הֹלֵ֔ךְ 14:לָג֖וּר 15:בַּאֲשֶׁ֥ר 16:אֶמְצָֽא׃
+EN: “Where are you from#0?” Micah asked him.  “I#0 am#0 a#0 Levite from#1 Bethlehem in Judah,” he replied, “and I#1 am#1 on my way to settle wherever I#2 can find a#1 place.”
+g 0 = asked
+g 1 = him
+g 2 = Micah
+g 3 = Where + from#0
+g 4 = are you
+g 5 = he replied
+g 7 = a#0 Levite
+g 8 = I#0
+g 9 10 = from#1 Bethlehem
+g 11 = in Judah
+g 12 = and I
+g 13 = am#1 on my way
+g 14 = to settle
+g 15 = wherever
+g 16 = I#2 can find
+s 6 = The addressee is established by the dialogue.
+t a#1 place = Supplied object of finding somewhere to settle.
+t am#0 = Supplied copula after the independent pronoun.
+
+@ 17:10
+HE: וַיֹּאמֶר֩ ל֨וֹ מִיכָ֜ה שְׁבָ֣ה עִמָּדִ֗י וֶֽהְיֵה־לִי֮ לְאָ֣ב וּלְכֹהֵן֒ וְאָנֹכִ֨י אֶֽתֶּן־לְךָ֜ עֲשֶׂ֤רֶת כֶּ֙סֶף֙ לַיָּמִ֔ים וְעֵ֥רֶךְ בְּגָדִ֖ים וּמִחְיָתֶ֑ךָ וַיֵּ֖לֶךְ הַלֵּוִֽי׃
+TOK: 0:וַיֹּאמֶר֩ 1:ל֨וֹ 2:מִיכָ֜ה 3:שְׁבָ֣ה 4:עִמָּדִ֗י 5:וֶֽהְיֵה־ 6:לִי֮ 7:לְאָ֣ב 8:וּלְכֹהֵן֒ 9:וְאָנֹכִ֨י 10:אֶֽתֶּן־ 11:לְךָ֜ 12:עֲשֶׂ֤רֶת 13:כֶּ֙סֶף֙ 14:לַיָּמִ֔ים 15:וְעֵ֥רֶךְ 16:בְּגָדִ֖ים 17:וּמִחְיָתֶ֑ךָ 18:וַיֵּ֖לֶךְ 19:הַלֵּוִֽי׃
+EN: “Stay with me,” Micah said to him, “and#0 be my father and#1 priest, and#2 I will give you ten shekels of#0 silver per year, a suit of#1 clothes, and#3 your provisions.”  So the Levite went in
+g 0 = said
+g 1 = to him
+g 2 = Micah
+g 3 = Stay
+g 4 = with me
+g 5 = and#0 be
+g 6 = my
+g 7 = father
+g 8 = and#1 priest
+g 9 = and#2 I
+g 10 = will give
+g 11 = you
+g 12 = ten
+g 13 = of#0 silver
+g 14 = per year
+g 15 = a suit
+g 16 = of#1 clothes
+g 17 = and#3 your provisions
+g 18 = So + went in
+g 19 = the Levite
+t shekels = Conventional unit supplied with the stated weight of silver.
+
+@ 17:11
+HE: וַיּ֥וֹאֶל הַלֵּוִ֖י לָשֶׁ֣בֶת אֶת־הָאִ֑ישׁ וַיְהִ֤י הַנַּ֙עַר֙ ל֔וֹ כְּאַחַ֖ד מִבָּנָֽיו׃
+TOK: 0:וַיּ֥וֹאֶל 1:הַלֵּוִ֖י 2:לָשֶׁ֣בֶת 3:אֶת־ 4:הָאִ֑ישׁ 5:וַיְהִ֤י 6:הַנַּ֙עַר֙ 7:ל֔וֹ 8:כְּאַחַ֖ד 9:מִבָּנָֽיו׃
+EN: and#0 agreed to#0 stay with him, and#1 the young man became like a son to#1 Micah.
+g 0 = and#0 agreed
+g 2 = to#0 stay
+g 3 = with // The “with” is the actual preposition, Strong's H854.
+g 4 = him
+g 5 = and#1 + became
+g 6 = the young man
+g 7 = to#1
+g 8 = like a
+g 9 = son
+s 1 = The Levite remains the subject of the previous sentence.
+t Micah = Supplied name identifying the suffix in the prepositional phrase (rule 36).
+
+@ 17:12
+HE: וַיְמַלֵּ֤א מִיכָה֙ אֶת־יַ֣ד הַלֵּוִ֔י וַיְהִי־ל֥וֹ הַנַּ֖עַר לְכֹהֵ֑ן וַיְהִ֖י בְּבֵ֥ית מִיכָֽה׃
+TOK: 0:וַיְמַלֵּ֤א 1:מִיכָה֙ 2:אֶת־ 3:יַ֣ד 4:הַלֵּוִ֔י 5:וַיְהִי־ 6:ל֥וֹ 7:הַנַּ֖עַר 8:לְכֹהֵ֑ן 9:וַיְהִ֖י 10:בְּבֵ֥ית 11:מִיכָֽה׃
+EN: Micah ordained the#0 Levite, and#0 the#1 young man became his#0 priest and#1 lived in his#1 house.
+g 0 3 = ordained // BSB renders the same “filled the hand” expression as in 17:5.
+g 1 = Micah
+g 4 = the#0 Levite
+g 5 = and#0 + became
+g 6 = his#0
+g 7 = the#1 young man
+g 8 = priest
+g 9 = and#1 lived
+g 10 = in + house
+g 11 = his#1
+s 2 = The object marker has no English counterpart.
+
+@ 17:13
+HE: וַיֹּ֣אמֶר מִיכָ֔ה עַתָּ֣ה יָדַ֔עְתִּי כִּֽי־יֵיטִ֥יב יְהוָ֖ה לִ֑י כִּ֧י הָיָה־לִ֛י הַלֵּוִ֖י לְכֹהֵֽן׃
+TOK: 0:וַיֹּ֣אמֶר 1:מִיכָ֔ה 2:עַתָּ֣ה 3:יָדַ֔עְתִּי 4:כִּֽי־ 5:יֵיטִ֥יב 6:יְהוָ֖ה 7:לִ֑י 8:כִּ֧י 9:הָיָה־ 10:לִ֛י 11:הַלֵּוִ֖י 12:לְכֹהֵֽן׃
+EN: Then Micah said, “Now I know that the LORD will be good to me, because a Levite has become my priest.”
+g 0 = Then + said
+g 1 = Micah
+g 2 = Now
+g 3 = I know
+g 4 = that
+g 5 = will be good
+g 6 = the LORD
+g 7 = to me
+g 8 = because
+g 9 = has become
+g 10 = my
+g 11 = a Levite
+g 12 = priest
