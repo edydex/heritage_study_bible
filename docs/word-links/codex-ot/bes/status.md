@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 408 of 929 chapters and 12,071 of 23,145 numbered verses. The remaining 11,074 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 418 of 929 chapters and 12,351 of 23,145 numbered verses. The remaining 10,794 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -16,12 +16,13 @@ Both passes cover 408 of 929 chapters and 12,071 of 23,145 numbered verses. The 
 | 2 Samuel | 1–24 | 695 | 9,358 | 9,260 | 106 | 98 | 16,165 | 1,351 |
 | 1 Kings | 1–22 | 816 | 10,251 | 10,195 | 54 | 56 | 17,334 | 1,257 |
 | 2 Kings | 1–25 | 719 | 9,942 | 9,868 | 78 | 74 | 17,315 | 1,256 |
-| 1 Chronicles | 1–29 | 942 | 9,075 | 8,909 | 208 | 166 | 15,164 | 1,288 |
+| 1 Chronicles | 1–29 | 942 | 9,075 | 8,908 | 209 | 167 | 15,165 | 1,287 |
 | 2 Chronicles | 1–36 | 822 | 11,358 | 11,298 | 80 | 60 | 20,181 | 1,260 |
+| Ezra | 1–10 | 280 | 3,211 | 3,189 | 29 | 22 | 5,893 | 313 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 278,198 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 284,404 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -307,6 +308,8 @@ Each of the 278,198 Spanish words has a recorded correspondence or a gap reason.
 - `2chr-33-19` · follow-G
 - `2chr-35-22` · follow-G
 - `2chr-36-9` · follow-G
+- `ezra-5-4` · follow-G
+- `ezra-8-17` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 
