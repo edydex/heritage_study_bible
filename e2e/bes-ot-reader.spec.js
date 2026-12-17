@@ -387,3 +387,16 @@ test('Spanish OT distinguishes both alternate numbers at the porch in Ezekiel 40
   await expect(paired(page, 'ORIGINAL', 49)).toHaveCount(1)
   expect((await paired(page, 'ORIGINAL', 49).textContent()).replace(/[^א-ת]/g, '')).toBe('עשרים')
 })
+
+test('Spanish OT follows the exchanged clauses in Daniel 10 in both directions', async ({ page }) => {
+  await page.goto('/#/daniel/10/20?t=BES,ORIGINAL')
+  for (const [from, to, term, hebrew] of [[20, 21, 'verdaderos', 'אמת'], [21, 20, 'Persia', 'פרס']]) {
+    await word(page, 'BES', from, new RegExp('^' + term + '$')).click()
+    const original = paired(page, 'ORIGINAL', to)
+    await expect(original).toHaveCount(1)
+    await expect(paired(page, 'ORIGINAL', from)).toHaveCount(0)
+    expect((await original.textContent()).replace(/[^א-ת]/g, '')).toBe(hebrew)
+    await original.click()
+    await expect(paired(page, 'BES', from)).toContainText([term])
+  }
+})

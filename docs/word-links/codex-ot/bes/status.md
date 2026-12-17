@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 854 of 929 chapters and 21,786 of 23,145 numbered verses. The remaining 1,359 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 883 of 929 chapters and 22,413 of 23,145 numbered verses. The remaining 732 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -30,9 +30,12 @@ Both passes cover 854 of 929 chapters and 21,786 of 23,145 numbered verses. The 
 | Jeremiah | 1–52 | 1,364 | 18,932 | 18,725 | 218 | 207 | 34,096 | 1,636 |
 | Lamentations | 1–5 | 154 | 1,455 | 1,442 | 13 | 13 | 2,982 | 196 |
 | Ezekiel | 1–48 | 1,273 | 16,072 | 15,752 | 311 | 320 | 29,784 | 1,989 |
+| Daniel | 1–12 | 357 | 5,171 | 5,127 | 43 | 44 | 9,259 | 476 |
+| Hosea | 1–14 | 197 | 2,121 | 2,081 | 38 | 40 | 4,050 | 371 |
+| Joel | 1–3 | 73 | 878 | 867 | 10 | 11 | 1,732 | 91 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 477,213 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 493,192 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -616,6 +619,44 @@ Each of the 477,213 Spanish words has a recorded correspondence or a gap reason.
 - `ezek-47-15` · follow-G
 - `ezek-47-16` · follow-G
 - `ezek-48-13` · follow-G
+- `dan-2-40` · follow-G
+- `dan-5-3` · follow-G
+- `dan-5-25a` · follow-G
+- `dan-5-25b` · follow-G
+- `dan-6-12` · follow-G
+- `dan-6-15` · follow-G
+- `dan-7-2` · uncertain
+- `dan-8-2a` · follow-G
+- `dan-8-2b` · follow-G
+- `dan-8-14` · follow-G
+- `dan-8-23` · follow-G
+- `dan-9-27` · uncertain
+- `dan-10-13a` · uncertain
+- `dan-10-13b` · uncertain
+- `dan-11-6a` · follow-G
+- `dan-11-6b` · uncertain
+- `dan-12-13` · follow-G
+- `hos-2-6` · follow-G
+- `hos-3-1` · uncertain
+- `hos-6-5` · uncertain
+- `hos-7-14` · follow-G
+- `hos-7-16` · follow-G
+- `hos-9-1` · follow-G
+- `hos-9-7` · uncertain
+- `hos-9-13` · uncertain
+- `hos-10-10` · follow-G
+- `hos-11-2a` · follow-G
+- `hos-11-2b` · follow-G
+- `hos-11-3` · follow-G
+- `hos-11-5` · uncertain
+- `hos-12-4` · uncertain
+- `hos-13-9` · follow-G
+- `hos-13-10` · follow-G
+- `hos-13-14a` · follow-G
+- `hos-13-14b` · follow-G
+- `hos-13-15b` · follow-Q
+- `hos-14-2` · follow-G
+- `hos-14-8` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 
