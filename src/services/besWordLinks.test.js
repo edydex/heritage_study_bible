@@ -9,36 +9,39 @@ import index from '../../public/data/original-languages/bes-word-links/index.jso
 const read = path => JSON.parse(readFileSync('public/data/' + path, 'utf8'))
 const data = file => read('original-languages/bes-word-links/' + file)
 
-it('validates every released Spanish chapter against the installed Greek and Spanish words', () => {
+it('covers all Spanish New Testament chapters and numbered verses', () => {
+  const books = Object.values(index.books)
+  expect(Object.keys(index.books).sort()).toEqual(greek.books.map(book => book.name).sort())
+  expect(books).toHaveLength(27)
+  expect(index.reviewedChapterCount).toBe(260)
+  expect(index.reviewedVerseCount).toBe(7957)
+  expect(books.reduce((sum, book) => sum + book.reviewedTargetVerses, 0)).toBe(index.reviewedVerseCount)
+})
+
+it.each(greek.books)('validates Spanish $name against the installed Greek and Spanish words', original => {
+  const meta = index.books[original.name]
+  const links = data(meta.file)
+  const target = read('translations/BES/' + meta.file)
   let total = 0
-  for (const original of greek.books) {
-    const meta = index.books[original.name]
-    const links = meta && data(meta.file)
-    const target = meta && read('translations/BES/' + meta.file)
-    for (const chapter of original.chapters) {
-      const c = chapter.number
-      const approved = meta?.chapters.includes(c) ?? false
-      expect(hasSpanishWordLinks(original.name, c)).toBe(approved)
-      if (!approved) {
-        expect(Object.keys(links?.verses ?? {}).some(ref => ref.startsWith(c + ':'))).toBe(false)
-        continue
+  for (const chapter of original.chapters) {
+    const c = chapter.number
+    expect(meta.chapters).toContain(c)
+    expect(hasSpanishWordLinks(original.name, c)).toBe(true)
+    const anchors = chapterWordAnchors({ primaryData: links, secondaryData: null, primaryBook: target,
+      secondaryBook: original, sourceBook: original, chapter: c })
+    expect(anchors.invalidReferences).toEqual([])
+    for (const { number, text } of target.chapters.find(ch => ch.number === c).verses) {
+      const ref = c + ':' + number
+      const entry = links.verses[ref]
+      expect(entry.targetText).toBe(text)
+      expect(entry.review.completeAccounting).toBe(true)
+      for (const [start, end] of textualAdditionRanges('BES', original.name, c, number, text)) {
+        expect(anchors.primary.get(ref)?.some(a => a.startOffset < end && a.endOffset > start) ?? false).toBe(false)
       }
-      const anchors = chapterWordAnchors({ primaryData: links, secondaryData: null, primaryBook: target,
-        secondaryBook: original, sourceBook: original, chapter: c })
-      expect(anchors.invalidReferences).toEqual([])
-      for (const { number, text } of target.chapters.find(ch => ch.number === c).verses) {
-        const ref = c + ':' + number
-        const entry = links.verses[ref]
-        expect(entry.targetText).toBe(text)
-        expect(entry.review.completeAccounting).toBe(true)
-        for (const [start, end] of textualAdditionRanges('BES', original.name, c, number, text)) {
-          expect(anchors.primary.get(ref)?.some(a => a.startOffset < end && a.endOffset > start) ?? false).toBe(false)
-        }
-        total++
-      }
+      total++
     }
   }
-  expect(total).toBe(index.reviewedVerseCount)
+  expect(total).toBe(meta.reviewedTargetVerses)
 })
 
 it('rejects a Spanish book containing a pending chapter or an incomplete verse, then permits a clean retry', async () => {
