@@ -1,0 +1,3 @@
+### Exodus 20 independent semantic review
+
+Compared all 26 pairs. The installed Ukrainian omits the latter part of the Sabbath command in 20:10. The work ban with its list remains in the Hebrew row and is also present in pinned Swete and the Dublin Samaritan. No neighboring Ukrainian verse receives it. In 20:18 Ukrainian retains the second sight verb. Pinned Swete names fear, and the exact Samaritan consonants can express either at this locus. The record stays source-text. Checked the particular pronouns and clauses for the altar in 20:24–26. Strict compile and exact-source check passed all 26 verses.

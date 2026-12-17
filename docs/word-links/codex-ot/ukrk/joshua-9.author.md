@@ -1,0 +1,8 @@
+# Joshua 9 · first pass
+
+Compared all 27 Ukrainian verses with the installed Hebrew. All Ukrainian references match the corresponding displayed and physical Hebrew rows. All 27 compiled with complete accounting and passed the builder check. In the pinned Swete main text (tlg006), the altar material is inserted at 9:3–8 and the matching Greek references from this point run six ahead.
+
+- At 9:4 Ukrainian expressly describes getting food for the road. The unusual Hebrew verb has been read as getting provisions or acting as envoys. The pinned Greek for the verse has ἐπεσιτίσαντο. At 9:7 Ukrainian speaks and addresses the people in the plural. The written first verb is plural and its installed qere is singular. Ukrainian retains the Hivite name, while Swete 9:13 has Χορραῖον.
+- **9:14 · josh-9-14 · follow-G.** Ukrainian explicitly identifies the civic leaders, as it does elsewhere in the passage for words that describe leaders. Hebrew here says the men, and pinned Swete 9:20 explicitly gives οἱ ἄρχοντες. Both differing ranges stay unlinked.
+- **9:21 · josh-9-21 · follow-G.** Ukrainian places its future будуть within the leaders' speech, in agreement with pinned Swete 9:27 καὶ ἔσονται. Hebrew uses the narrative verb וַיִּהְיוּ. The differing verb ranges stay unlinked, as does the separate statement that everyone accepted the order.
+- At 9:24 the source command to Moses and the target promise to Moses are recorded separately. The target also spells out the Gibeonites' fear of being swept from the world in place of the Hebrew expression for fearing for their lives. In 9:27 Ukrainian explicitly states that the arrangement remained and that the LORD would choose the place.

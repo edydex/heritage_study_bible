@@ -1,0 +1,8 @@
+# Ecclesiastes 2 · UKRK Old Testament independent peer review
+
+Compared all 26 Ukrainian verses with the installed Hebrew. Display and OSHB references agree. The final 326 groups retain 322 of 333 author groups. Compilation and the installed-source check passed with complete accounting.
+
+- At 2:1 the independent Ukrainian “я” belongs to the offer of tasting joy. At 2:2 Ukrainian asks what comes of joy without a separate doing verb. At 2:4 the added preposition stays with undertaking the work.
+- At 2:7 Ukrainian names purchased captives, and Hebrew names the male and female slaves. These receive separate entries. At 2:20 Ukrainian urges the heart to renounce the work, while Hebrew describes causing it to despair. The two predicates are separate.
+- `eccl-2-12` remains uncertain on 21yNT. Ukrainian “воно зроблено” has an impersonal passive and gives no agent number. The affected spans remain unlinked. The alternate Swete transcription has a singular active verb. [Swete, Ecclesiastes 2](https://biblehub.com/sepd/ecclesiastes/2.htm)
+- `eccl-2-24` remains source-text against the registry's explicit comparative alternative. Ukrainian has no separate comparative particle. The alternate Swete transcription also lacks an explicit comparative and reads ὃ φάγεται. The wording does not establish the Ukrainian translation's ancestry. At `eccl-2-25` the Ukrainian agrees with Swete's third person παρὲξ αὐτοῦ. The exact affected spans remain unlinked under follow-G. The register also reports this reading in Syriac and Hebrew manuscripts. [Swete, Ecclesiastes 2](https://biblehub.com/sepd/ecclesiastes/2.htm)

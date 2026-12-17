@@ -1,0 +1,7 @@
+# 1 Chronicles 27 · UKRK-R independent peer review
+
+I compared all 34 Ukrainian verses with matching physical OSHB rows. Strict compilation and checking passed with 366 groups, 11 source-gap words and 35 target-gap words.
+
+- 27:4 retains source-text. Ukrainian prints the first division clause and names Mikloth, both absent from pinned Swete. The second division and the number stay independently anchored. At 27:5 retained the chief adjective while documenting its changed position in Ukrainian, before the military rank. Each month and count remains tied to its own Hebraic occurrence.
+- 27:6 is source-text. Ukrainian gives the Hebrew division, its possessive and conjunction. The supplied Ukrainian in and was say that the son was in the division. Greek adds the explicit position over it with καὶ ἐπὶ τῆς διαιρέσεως αὐτοῦ. Ukrainian does not express the Greek command role. Both appearances of the Thirty retain their exact, separate anchors.
+- 27:18 Ukrainian Eliab agrees with pinned Swete Ἐλιὰβ and remains distinct from the installed Elihu. At 27:24 retained uncertain. Ukrainian lacks a separate equivalent for Hebrew account or Greek ἐν βιβλίῳ, while the word chronicle and actual census count remain anchored. The literal 20 and the limiting phrase at 27:23 each retain their closest anchor. Verified the Benjamin qere in 27:12 and the Shitrai qere in 27:29 at the installed token IDs. 27:31 keeps the added locality and 27:32 keeps learned distinct from the scribal office.

@@ -1,0 +1,3 @@
+# Psalm 60 · UKRK Old Testament author review
+
+Reviewed all 14 installed verses with 108 groups. Ukrainian 60:1 and 60:2 both point into the combined Hebrew heading with disjoint anchored tokens. The body starts at Ukrainian 60:3 and Hebrew display 60:1. Ukrainian 60:2 says twenty thousand where both installed Hebrew and main-text Swete 59:2 say twelve thousand. Only thousands is linked. At 60:6 Ukrainian truth follows the native token קשט where Swete 59:6 prints τόξου. Ukrainian hear us in 60:7 follows the written ועננו. The qere וַעֲנֵנִי and Swete 59:7 use the singular. Strict compile and check passed.

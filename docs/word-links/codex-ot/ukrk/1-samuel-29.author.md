@@ -1,0 +1,7 @@
+# UKRK-R 1 Samuel 29 · author review
+
+I mapped all 11 verses and 189 groups against the installed Hebrew. Display and physical refs match `1Sam.29.1`–`1Sam.29.11`. Compile and installed-source checks pass.
+
+- In 29:3 Hebrew describes David's time with Achish as days or years, while Ukrainian explicitly gives longer than one year. Pinned Swete has a form referring to a second year. The differing temporal phrases remain unlinked. Ukrainian also changes the rhetorical identification to what the Philistine officers might not know. At 29:4 the second references to their titles are implicit, but the demand and David's homeward movement remain separately represented.
+- At 29:5 the Ukrainian tens of thousands is tied to written ברבבתו with its plural qere, just as the lower count has its own anchor. At 29:8 Ukrainian gives entering Achish's service where Hebrew describes having been before him. The duration and later question remain linkable, with the two distinct descriptions accounted for separately.
+- `1sam-29-10`, `source-text` after `09rES`. Ukrainian and Hebrew lack the destination and evil report expansion. The pinned Swete main text retains wording about the appointed place and a damaging report, but the digitized Greek is incomplete at that point. The Ukrainian first preparation command adds tomorrow. Its second command gives rising very early and preserves the dawn and departure independently.

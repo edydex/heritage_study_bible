@@ -1,0 +1,3 @@
+### Exodus 18 independent semantic review
+
+Compared all 27 Ukrainian and Hebrew pairs. In 18:3 recorded that the Ukrainian construction expresses accompaniment. In 18:6 directly checked the alternate attention marker in pinned Swete Ἴδου, Dublin's הנה and the 4Q22 preserved line. Ukrainian prints I and keeps source-text. In 18:10 the repeated deliverance has a second-person object in Ukrainian and the people in Hebrew, and its repeated hand-of-Egypt expression is also absent. In 18:13 kept morning separate from the next-day marker. The later case and burden language retains independent links. Strict compile and exact-source check passed all 27 verses.

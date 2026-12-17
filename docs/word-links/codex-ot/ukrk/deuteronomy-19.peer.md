@@ -1,0 +1,3 @@
+### Deuteronomy 19 independent peer pass
+
+Compared all 21 Ukrainian verses to the installed Hebrew. In 19:4 separated the Hebrew case noun from the relative question and isolated the Ukrainian permission modal. In 19:11 attached both Hebrew words of rising against the neighbor to the attacking verb. In 19:20 combined the doubled Hebrew recurrence expression with the one Ukrainian again. The reading fear in the same verse remains distinct from Ukrainian see, and main Swete independently confirms fear. In 19:3 checked the missing inheritance clause against main Swete. In 19:15 verified both two and three witnesses, including each repetition of the testimony expression, and in 19:21 retained all ten separate restitution terms. Strict chapter validation passed.

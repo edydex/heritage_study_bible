@@ -1,0 +1,9 @@
+# Malachi 2 · UKRK Old Testament author review
+
+Reviewed all 17 Ukrainian verses against the installed Hebrew. Both corpora use the same displayed references, with actual source references `Mal.2.1`–`Mal.2.17`. The builder compiled and checked the chapter with complete accounting.
+
+- 2:3 follows the Greek shoulder reading at `mal-2-3a`. The protected Hebrew scope includes the dative as well as the verb and seed noun. Swete has ἀφορίζω ὑμῖν, τὸν ὥμον. The final Ukrainian verb uses an indefinite plural and keeps the Hebrew carrying-away action at `mal-2-3b`, where Swete explicitly uses first person.
+- 2:4 and 2:8 preserve the two Levi loci; the Ukrainian supplies the clan designation each time. 2:7 attaches the messenger designation to the priest's office. This is the messenger at `Mal.2.7`, distinct from the preparatory messenger and the messenger of the covenant in `Mal.3.1`.
+- 2:9 keeps the words that form the partiality idiom on their distinct anchors. 2:12 renders the Hebrew pair with old and young, where the registered alternate readings give a witness or a time limit. Retained source-text at `mal-2-12`.
+- 2:13 preserves the tears and their relation to the altar; the explicit statement about the wives' compulsion is supplied in Ukrainian. 2:14 gives the covenant the expanded sense of the law binding the spouses, preserving the two spouse references.
+- 2:15–16 records the interpretative shifts in the difficult Hebrew. 2:15 leaves the unexpressed spirit portion open and separates the Ukrainian description of the person's relation to spirit. 2:16 reads hating and dismissal in a conditional frame with a second-person actor, and describes wrong covering the offender like a garment. Swete also gives a second-person conditional, but its succeeding objects differ from the Ukrainian simile.

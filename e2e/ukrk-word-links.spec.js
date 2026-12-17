@@ -16,6 +16,7 @@ async function omitMark14WordLinks(page) {
 
 test('UKRK-R displays original Greek and Hebrew without an installed verse alignment', async ({ page }) => {
   await omitMark14WordLinks(page)
+  await page.route('**/ukrk-ot-word-links/*.json', route => route.fulfill({ status: 404, body: '' }))
   await page.setViewportSize({ width: 390, height: 844 })
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'UKRK')
@@ -50,6 +51,28 @@ test('UKRK-R displays original Greek and Hebrew without an installed verse align
   await dialog.getByRole('button', { name: /^Psalms 7 · source heading/ }).click()
   await expect(page).toHaveURL(/#\/psalms\/7$/)
   await expect(original.locator('[data-verse="0"]')).toHaveClass(/bg-yellow-100/)
+})
+
+test('UKRK-R pairs Genesis with Hebrew and opens Word Study with installed links', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('heritage-translation', 'UKRK')
+    localStorage.setItem('heritage-default-translation-v2', 'done')
+  })
+  await page.goto('/#/genesis/1')
+  await page.getByTitle('Enable parallel mode', { exact: true }).click()
+  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
+  await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
+
+  await expect(page.getByText('UKRK-R: 31 of 31 verses have reviewed word links.')).toBeVisible()
+  const verse = page.locator('#verse-1-1')
+  const ukrainian = verse.locator('[data-translation="UKRK"]:visible')
+  const hebrew = verse.locator('[data-translation="ORIGINAL"]:visible')
+  await ukrainian.getByRole('button').filter({ hasText: /^сотворив$/ }).click()
+  await expect(hebrew.getByRole('button').filter({ hasText: /^בָּרָ֣א$/ })).toHaveAttribute('aria-pressed', 'true')
+  await hebrew.getByRole('button').filter({ hasText: /^אֱלֹהִ֑ים$/ }).click()
+  await expect(ukrainian.getByRole('button').filter({ hasText: /^Бог$/ })).toHaveAttribute('aria-pressed', 'true')
+  await page.getByRole('button', { name: 'Study word', exact: true }).click()
+  await expect(page.getByRole('dialog')).toContainText('H430')
 })
 
 test('source occurrence stays in view when reviewed Ukrainian links finish loading', async ({ page }) => {

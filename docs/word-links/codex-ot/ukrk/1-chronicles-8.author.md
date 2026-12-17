@@ -1,0 +1,9 @@
+# 1 Chronicles 8 · UKRK-R first author
+
+I checked all 40 Ukrainian verses with the matching physical OSHB references, 1Chr.8.1–40. Strict compilation and installed-source validation passed with 272 groups, 24 source-gap words and 11 target-gap words. Awaiting independent review.
+
+- 8:6 expresses the first Hebrew removal as a reflexive move, retaining the destination. In 8:7 Gerah performs the separate explicit transitive move with its own anchors. 8:12 Ukrainian Shemer agrees with pinned Swete Σήμηρ. The dissimilar installed Hebrew Shemed is kept separate, with the shared building clause still anchored.
+- 8:14 is source-text. Ukrainian gives Ahio as a name, while the verified Swete main καὶ ἀδελφὸς αὐτοῦ gives a brother relationship. 8:25 uses the verified read Penuel form on the installed written anchor.
+- 8:29 is uncertain on the registered Greek insertion. Ukrainian repeats father of Gibeon as a transliterated epithet and a translation; the ordinary translation uses the Hebrew anchors. It also names Jeiel, absent from Swete main and Hebrew at 8:29. Hebrew and Swete do attest Jeiel in the separate 9:35 parallel.
+- 8:30 is follow-G on the added Ner alone. Swete's main line omits him. Its variant apparatus prints Alexandrinus Βααλ· καί Νηρ· before Nadab, while Ukrainian prints Ner after Nadab. Hebrew and Greek also have Ner before Nadab in the 9:36 parallel. 8:31 separately has Mikloth in Swete's main text; Ukrainian prints Mikloth in both verses, so the extra name at 8:31 stays unlinked and the actual Hebrew 8:32 name remains anchored once to Ukrainian 8:32.
+- 8:38 is source-text for Hebrew-name Bocheru, with the confirmed alternate Swete πρωτότοκος αὐτοῦ as a title. Ukrainian has no Azariah in the list; that separately registered insertion has a source-text decision. Swete main also has no insertion. The other proper names and both counts retain their anchors.

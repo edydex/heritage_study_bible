@@ -1,0 +1,8 @@
+# 1 Samuel 1 · independent review
+
+Reviewed all 28 Ukrainian verses and individual groups against the matching installed Hebrew physical references. Exact source and target accounting and the builder check passed. At 1:11 distinguished Ukrainian asking for mercy from the emphatic Hebrew seeing expression.
+
+- Confirmed Ukrainian Zophim and the Zuph patronymic in 1:1 against pinned Swete's Σειφὰ location and different ending to the pedigree. At 1:3 Swete names Eli and his two sons as Ukrainian does. At 1:9 pinned Greek καὶ κατέστη ἐνώπιον Κυρίου independently supports Hannah appearing before the LORD, with Swete omitting the separate drinking clause that Ukrainian retains.
+- At 1:11 Greek gives the extra wine and intoxicant prohibition absent in Ukrainian. At 1:14 the Ukrainian leaves the speaker unnamed and says to sober up, without Swete's explicit servant and departure from the LORD. At 1:18 the Ukrainian has no separate accommodation, husband or drinking as in Swete.
+- At 1:22 the Ukrainian has no Nazirite clause. In 4Q51 2a_d line 3 נזיר עד עולם survives after a partial word. At 1:23 the Ukrainian uses God's word in the second person. Greek names the addressee's mouth and 4Q51 line 5 preserves corresponding damaged mouth wording. At 1:24 the Ukrainian and Hebrew count three bulls where Swete prints μόσχῳ τριετίζοντι and 4Q51 line 7 preserves a partial corresponding three-year expression.
+- At 1:25 the father's offering sequence occurs at the end of pinned Swete 1:24. The Ukrainian lacks it but has the exact singular mother from 1:25. At 1:28 Ukrainian expresses leaving him there. Pinned Greek lacks that final clause, and the scroll's diagnostic leaving letters are restored, with a suffix and the place word surviving in line 15.

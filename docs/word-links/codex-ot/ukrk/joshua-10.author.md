@@ -1,0 +1,9 @@
+# Joshua 10 · first pass
+
+Compared all 43 Ukrainian verses with the installed Hebrew. Displayed and physical Hebrew references match all target rows. All 43 compiled with complete accounting and passed the builder check. No registered variant decisions occur in this chapter.
+
+- In 10:2 Ukrainian explicitly makes the frightened subject singular and omits the second comparison's independent subject. Hebrew and the pinned Swete main text (tlg006) both start with plural fear. Swete additionally omits the larger-than-Ai comparison preserved in Ukrainian and Hebrew.
+- In 10:11 Hebrew starts with big stones and then names hailstones. Ukrainian immediately calls the falling material terrible hail like stones and separately repeats the hailstone expression. Pinned Swete begins with λίθους χαλάζης. 10:12 leaves the unexpressed valley of Aijalon separate. At 10:13 Ukrainian does not make God the explicit agent of vengeance, as Swete does. It adds that the people were God's and that the duration was almost a whole day.
+- The two returns to Gilgal at 10:15 and 10:43 retain all locally expressed anchors. The pinned Greek 10:15 finishes the preceding statement about God's fighting for Israel and provides no separate 10:43 row. At 10:24 the written movement word retains its exact anchor alongside the installed qere.
+- The recurring southern conquest formulas were checked separately in 10:28–39. Ukrainian describes a bloody battle in 10:28, 10:30 and 10:32, omits an explicit sword in 10:35 and 10:39, and keeps the sword at 10:37. In 10:32 the installed Hebrew compares Lachish with Libnah, while Ukrainian repeats Lachish. The pinned Greek comparison is τὴν Αεβνά, corresponding to Libnah. The discrepant comparison name is left unlinked on both sides.
+- 10:42 leaves the omitted kings' land unlinked. Ukrainian mentions the kings and the single campaign without a second territorial object.

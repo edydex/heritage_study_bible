@@ -1,0 +1,9 @@
+# Esther 1 · UKRK Old Testament independent review
+
+Read all 22 installed Ukrainian rows against the installed Hebrew, comparing their verse boundaries and every link and gap. Rechecked the four registered variants and the relevant Greek wording in the main text of First1KGreek Swete `tlg0527.tlg019.1st1K-grc1.xml` at `ed91552c`. The final edit compiles and passes complete accounting.
+
+- 1:4 retains the noun for greatness with its possessive in Ukrainian. The other two Hebrew nouns jointly give the Ukrainian statement of splendor. 1:22 likewise joins each distributive Hebrew repeat into one Ukrainian phrase, while preserving the separate script and language instructions.
+- 1:6 and 1:7 render different parts of Hebrew Esther 1:6. 1:8 renders Hebrew Esther 1:7 then 1:8. 1:13 renders the end of Hebrew Esther 1:12 then Esther 1:13. The transferred Hebrew indices occur as links in only the row that renders them.
+- 1:7 specifies a green stone and a black stone at two uncertain Hebrew names. The first also agrees in color with Swete's emerald pavement. 1:8 uses the same thirty-thousand-talent amount as Swete 1:7. Swete applies the amount to a specific cup, where Ukrainian has one valuation after the description of the vessels.
+- Swete has the wedding and six days in 1:5. Ukrainian has these days and seven days, matching both Hebrew decisions. At 1:20 the Ukrainian retains the kingdom's extent even though it recasts the king issuing the decree as the decree circulating. At 1:22 its passive proclamation retains the final language requirement missing from Swete. Both registered differences remain source-text.
+- The royal designation Artaxerxes, where the Hebrew names Ahasuerus, remains separate from the shared titles. Recorded the written and read form for Memucan at 1:16 without changing the Hebrew anchor.

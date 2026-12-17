@@ -1,0 +1,7 @@
+# 2 Samuel 13 · independent review
+
+Reviewed all 39 Ukrainian verses and their individual groups against the installed Hebrew. The builder confirmed that every token is accounted for and the source references are valid. In 13:15 grouped the Hebrew second explicit hating clause with Ukrainian’s possessive expression for his hatred.
+
+- Kept both names in 13:3 and the adjacent distributive morning expression in 13:4. At 13:9 the Ukrainian intransitive departure agrees with Hebrew, while pinned Swete main text (tlg012) uses ἐξήγαγον and an object. At 13:16 the direct Ukrainian speech supplies neither the registered Hebrew expression nor the partly preserved אח followed by a restoration in 4Q51 f102ii+103_106i+107_109a_b line 5.
+- The added passages in 13:21, 27 and 34 agree with diagnostic words in the Swete main text. In 13:21 DSS line 13 also preserves the opening clause through Amnon son and parts of the reason, including the firstborn noun. In 13:27 only traces of the relevant king word survive from the reported addition in line 22. At 13:34 the first mountain-slope phrase remains anchored to the installed Hebrew, and the second occurrence in the added statement remains separate.
+- In 13:39 Ukrainian prints David, who is also the subject in pinned Swete. DSS line 40 preserves only the final letter of the particular noun in the reading reported by the registry. Treated the Ukrainian negative idiom as the equivalent of ceasing to pursue.

@@ -1,0 +1,13 @@
+# UKRK-R Nehemiah 13 · author review
+
+I mapped all 31 Ukrainian verses and 444 correspondence groups against the installed Hebrew. Display and physical references `Neh.13.1`–`Neh.13.31` agree. Compile and installed-source validation both pass.
+
+- 13:1–3 keeps the public reading, the prohibitions, and Balaam's blessing reversal separately anchored. In 13:4 Ukrainian gives an event introduction where Hebrew specifies prior timing. In 13:5 the storage room, earlier goods, tithes, and recipients retain separate anchors.
+- In 13:7 the named Tobiah occurs once in Ukrainian. The later Hebrew beneficiary pronoun has an explicit gap. In 13:9 the second Ukrainian order and the unexpressed Hebrew destination receive separate gaps.
+- `neh-13-13`, `source-text`, on `16BVw`. Ukrainian приставив я and the following separate warehouse phrase agree with the Hebrew appointment. The reported Greek variant renders commanding. Swete 2 Esdras 23:13 main text starts ἐπὶ χεῖρα Σελεμιὰ without a corresponding first-person verb. The registry attributes its reported form to the Lucianic recension and other named witnesses.
+- In 13:16 Ukrainian names Judaea where Hebrew uses a feminine locative pronoun. The location noun is separately gapped. In 13:18 the source suffix on fathers is second-person plural and Ukrainian наші is first-person plural. The nouns align and the Ukrainian possessive receives a gap. In 13:19 the two orders and three Sabbath mentions stay separate. The target adds morning. The negatives in 13:20 express the Ukrainian idiom for repeated occurrence and have explicit gaps alongside the matched numbers.
+- In 13:23 written אשדודיות and עמוניות retain the anchors for their qere readings אַשְׁדֳּדִיּוֹת and עַמֳּנִיּוֹת. In 13:24 the language and speaker groups remain distinct across the clause reorder. In 13:25 each Hebrew oath conditional is mapped to the negative force of the corresponding Ukrainian reported requirement.
+- `neh-13-29`, `source-text`, on `16z3c`. This anchor covers the second priesthood noun, translated сьвященницький as an institutional adjective. The first priesthood remains linked separately to сьвященство. Swete 2 Esdras 23:29 likewise uses ἱερατείας at both positions. The personal plural priests is a reported reading with no direct attestation in the pinned main text.
+- The separate firstfruits and wood offering anchors remain in 13:31. The repeated Ukrainian recipient phrase leaves its final pronoun explicitly gapped after the same Hebrew beneficiary was expressed earlier in the clause.
+
+I compared the main text of First1KGreek Swete 2 Esdras `tlg0527.tlg018.1st1K-grc1.xml` at `ed91552c`.

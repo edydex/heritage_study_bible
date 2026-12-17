@@ -1,0 +1,9 @@
+# Judges 1 · UKRK Old Testament first author review
+
+All 36 verses passed exact-source and complete-accounting checks. The chapter has 441 link groups. Ukrainian and installed Hebrew display numbers agree, and the physical Hebrew refs are Judg.1.1–36.
+
+- **1:14 · judg-1-14 · follow-G.** Ukrainian explicitly has him urge her. The pinned Greek main text reads «ἐπέσεισεν αὐτὴν». Installed Hebrew has her urge him. The opposite agent-object construction is left unlinked.
+- **1:16 · judg-1-16a · follow-G.** Ukrainian adds Jethro after the sons. The pinned Greek has Ἰοθὸρ there, and the Hebrew has no personal name. Both Ukrainian and Hebrew have Judah as the wilderness designation, so **judg-1-16b · source-text**. Swete also has Judah, placed differently in its wilderness description. The travel companions, added identification of Jericho, Arad's foothills and the named Amalekites each have separate accounting.
+- **1:18 · judg-1-18 · source-text.** Ukrainian and installed Hebrew affirm the capture. Pinned Greek negates it. Ukrainian groups Ashkelon's and Ekron's territories as a single plural. [Pinned Swete main text, tlg008](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg008/tlg0527.tlg008.1st1K-grc1.xml)
+- **1:7–10.** The printed Ukrainian counts seven kings against Hebrew and Swete's seventy. It omits the Negev and lowland at 1:9 and adds the descent from Anak at 1:10. The pinned Greek starts a descent formula at 1:10, and its digital text breaks after the article.
+- **1:24–27, 1:33, 1:36.** Ukrainian reverses the departure from the city in 1:24, describes a bloody battle in place of the sword phrase in 1:25, and omits Taanach and its settlements in 1:27. It leaves out the second Beth-anath in 1:33 and the rock marking the boundary in 1:36. The inhabitants of Dor in 1:27 retain the written Hebrew anchor and agree with its qere.

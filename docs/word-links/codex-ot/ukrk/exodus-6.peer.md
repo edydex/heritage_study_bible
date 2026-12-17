@@ -1,0 +1,3 @@
+### Exodus 6 independent semantic review
+
+Reviewed all 30 installed pairs and checked every link and gap. The two forced actions at 6:1 keep their own link groups. The separate redemption verb in 6:6 is absent and the height description remains distinct from the first explicitly strong hand. At 6:20 the Ukrainian relationship matches pinned Swete's daughter of the father's brother, while the Hebrew and Dublin name Amram's aunt. Ukrainian retains the Hebrew lifespan instead of Swete's 132 or Dublin's 136, and lacks the separate Miriam addition in both other witnesses. Preserved the naming and age details and corrected bare object markers and expressed subjects in 6:3–4. Strict compilation and installed source checks passed 30 verses and 358 groups.

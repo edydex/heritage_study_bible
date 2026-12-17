@@ -1,0 +1,7 @@
+# UKRK-R 1 Samuel 31 · author review
+
+I mapped all 13 verses and 173 groups against the installed Hebrew. Display refs and physical refs match `1Sam.31.1`–`1Sam.31.13`. Compile and installed-source checks pass.
+
+- `1sam-31-3`, `source-text` at `09P4t` and `09Hiu`. Ukrainian describes a severe wound by arrows. Pinned Swete specifies the site below the ribs εἰς τὰ ὑποχόνδρια. Earlier in the same verse Ukrainian explicitly says that arrows struck Saul, whereas Hebrew names the archers who found him. I kept the different actions and agents separate while linking bows.
+- At 31:6 Ukrainian says nearly all Saul's attendants. Hebrew says all. The extra limitation remains separate. At 31:9 Ukrainian says they cut off the bodies' heads and removed their arms, while Hebrew refers to Saul's head and arms in the singular. I linked the shared head and arm nouns and documented the changed number of those affected.
+- `1sam-31-12`, `source-text` at `09uYE`. Ukrainian says the men returned to Jabesh and burned the bodies there. Pinned Swete directly has καὶ φέρουσιν αὐτοὺς, bringing them to Jabesh, whereas the installed Hebrew and Ukrainian report the men's arrival as its own action. The separate Hebrew 1 Chronicles 10:12 passage also has the bringing verb. At 31:13 the burial tree differs. Ukrainian names an oak, whereas the Hebrew of 1 Samuel says eshel, commonly understood as tamarisk. 1 Chronicles 10:12 names a different tree, אֵלָה. The disputed Ukrainian and Hebrew words remain unlinked here.

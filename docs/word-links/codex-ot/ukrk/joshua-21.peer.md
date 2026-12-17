@@ -1,0 +1,9 @@
+# Joshua 21 · independent second pass
+
+Checked all 45 Ukrainian verses, 502 final groups and the exact original references. Compile and installed-source checks pass.
+
+- Verified the split in 21:2–3: the Ukrainian speech introduction ends its own 21:2 and the command through Moses begins 21:3. The command words retain their physical Hebrew 21:2 offsets in the supplemental row. The subsequent reported allocation keeps the Hebrew 21:3 anchors.
+- Verified the split in 21:10–11: Ukrainian дано ends 21:10, while the Hebrew giving verb opens 21:11. Only that verb transfers; the city and pastureland remain in 21:11. The earlier Aaron phrase is sufficient for the recipient, leaving the independent Hebrew 21:11 pronoun unexpressed.
+- In 21:19 the source plural priests refers to Aaron's offspring and the Ukrainian singular priest describes Aaron. In 21:25 Ukrainian omits the half-tribe restriction but retains the preposition. Verified the qere Golan in 21:27 and each repeated dependent settlement and city count.
+- At 21:36 Pinned Swete adds a Bezer asylum specification and explicitly locates Bezer in the wilderness. Ukrainian also has these expressions. The local Hebrew city and pastureland clauses remain separate and the Ukrainian additions stay gapped; the Greek has intervening material including another place name, so the resemblance does not imply that the whole verse follows Greek. Four cities close the list at 21:37.
+- Retained the independent lot language supplied in 21:41, the doubled city construction rendered distributively in 21:42, and the distinction between Hebrew give and Ukrainian promise it in 21:43. [Pinned Swete Joshua main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg006/tlg0527.tlg006.1st1K-grc1.xml)

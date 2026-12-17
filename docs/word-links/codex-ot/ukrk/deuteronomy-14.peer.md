@@ -1,0 +1,6 @@
+# UKRK-R Deuteronomy 14 · independent review
+
+I checked all 29 UKRK-R verses against matching physical Deut.14.1–29. Compile and source checks pass with 311 groups, 16 Hebrew gaps and 19 Ukrainian gaps.
+
+- In 14:1 the Hebrew expression between the eyes refers to the forehead, while Ukrainian names the eyebrows as the direct shaving object. I separated both exact locations. In 14:6 the Ukrainian gives having hooves at the first position and expressing their full division at the second. The first native parting expression now has its own gap while both hoof occurrences and the second explicit splitting stay anchored.
+- The extra named animals and the securely corresponding names in 14:5 retain independent positions. I checked the lists against the two installed texts and pinned Swete. Its nominative animal lists differ in both count and order, and its bird columns include swan, ibis and pelican at distinct positions. The uncertain species assignments remain explicit gaps, including the shaphan versus rabbit and the missing tahmas expression. There are no registered variant decisions. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml)

@@ -1,0 +1,7 @@
+# UKRK-R Job 21 · first-author review
+
+I checked all 33 installed Ukrainian verses against the actual installed Hebrew. Strict compilation and installed-source validation passed with 214 groups, 23 Hebrew-gap words and 94 Ukrainian-gap words. Awaiting independent review.
+
+- Ukrainian 21:1–31 has matching physical anchors. Ukrainian 21:32 begins with graves from physical Job.21.32, then has the two crowds from physical Job.21.33. The lines about watching a mound and the valley clods appear in Hebrew and pinned Swete and are absent from Ukrainian. Its final 21:33 links to physical Job.21.34, including the separate falsehood word. Ukrainian speaks of consolation a second time and leaves the distinct Hebrew answers unlinked.
+- Ukrainian 21:2 explicitly makes the friends' listening a consolation, as does the native source. Pinned Swete ἵνα μὴ ᾖ instead gives a negative expression. Registered job-21-2 remains source-text. The written tokens at 21:13 and 21:20 retain the relevant verb and eye anchors, and the latter has the plural as read. At 21:13 Ukrainian also supplies without pain, distinct from the shared time phrase.
+- In 21:5 the shared mouth and gesture remain anchored, while hand and finger remain separate. 21:24 begins with Ukrainian innards and fat, while the installed Hebrew first term is obscure and explicitly points the second term as milk. Swete gives ἔγκατα and στέατος, matching the first Ukrainian clause. The later lard word remains distinct from the Hebrew marrow. No registered variant is available for this verse.

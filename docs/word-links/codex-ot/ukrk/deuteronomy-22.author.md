@@ -1,0 +1,8 @@
+# Deuteronomy 22 · UKRK-R first author
+
+I checked all 30 Ukrainian verses against the installed Hebrew words. Strict compilation and installed-source validation passed with 405 groups, 35 source-gap words and 35 target-gap words. Awaiting independent review.
+
+- Ukrainian and Hebrew display verses match. Ukrainian 22:30 reads the installed displayed 22:30 built from physical Hebrew Deut.23.1. The source words for the father's wife and the edge of his garment retain their actual anchors.
+- 22:1–4 keeps the animals and return obligations distinct. The Ukrainian clause at 22:3 forbids holding the item, where Hebrew and pinned Swete ὑπεριδεῖν forbid disregarding it. Ukrainian preserves the separate garment clause that is absent from pinned Swete. At 22:5 the Ukrainian recasts the first equipment clause as dressing in the manner of a man. The introduced comparison stays distinct from the native article.
+- 22:14–18 keeps the two accounts of the allegations, evidence, and civic elders separate. I verified the feminine qere of the repeated young-woman noun at all flagged verses, retaining the written IDs wherever the Ukrainian directly prints the woman noun and noting the second possessive occurrence at 22:15.
+- At 22:19 and 22:29 Ukrainian supplies the monetary unit shekels. Hebrew gives the amount and silver. Pinned Swete expressly gives σίκλους in 22:19 and δίδραχμα ἀργυρίου in 22:29. The Ukrainian units remain separate while the actual amounts and silver retain their anchors. At 22:22 Hebrew and Swete say from Israel while Ukrainian gives from your people. No registered variant record applies in the chapter.

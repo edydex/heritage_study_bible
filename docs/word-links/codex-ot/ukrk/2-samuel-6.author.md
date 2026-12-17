@@ -1,0 +1,9 @@
+# 2 Samuel 6 · first semantic pass
+
+Compared all 23 Ukrainian verses with their installed Hebrew rows at the same physical verse numbers. Checked the differences against Swete main text, First1KGreek tlg0527.tlg012 at ed91552c52530c8f5a3ddf2dd767e899372a804c and ETCBC/dss TF 2.0.5.
+
+- **6:2 · 2sam-6-2 · source-text.** Ukrainian interprets the consonants as from the men of Judah. Pinned Greek likewise reads ἀπὸ τῶν ἀρχόντων Ἰούδα. 4Q51 f68_76 line 1 preserves בעלה as a place without the from prefix, followed by a partly restored alternate name.
+- **6:4 · 2sam-6-4 · source-text.** Ukrainian repeats Abinadab's house and the hill, agreeing with the installed Hebrew. The Greek main text starts directly with the ark companion clause. The corresponding scroll omission is inferred from the restored length of f68_76 lines 4–5. Ukrainian names the ark's possessor as the Lord instead of God and adds Gaba to the hill.
+- **6:5 · 2sam-6-5a/b · source-text.** The target specifies wood and cypress. Swete names strength and songs as well as its independently expressed instruments. 4Q51 f68_76 line 6 preserves עז and the damaged but visible letters of songs following the restored conjunction. Retained each named instrument with its own anchor or gap.
+- **6:7 · 2sam-6-7 · source-text.** Ukrainian gives Uzzah's boldness as the reason, corresponding to the installed Hebrew accusation. The pinned Greek omits a reason. The specific hand action in 4Q51 f68_76 lines 8–9 depends on reconstruction. The source's God and Ukrainian's Lord at the striking remain separate.
+- At 6:13 Ukrainian makes the sacrifice explicitly recurring and specifies a ram rather than an unnamed fattened animal. In 6:19 it additionally describes the last food item as prepared in oil. **6:22 · 2sam-6-22 · source-text.** Ukrainian retains my eyes, while pinned Greek has ἐν ὀφθαλμοῖς σου.

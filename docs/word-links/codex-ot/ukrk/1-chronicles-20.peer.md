@@ -1,0 +1,3 @@
+### 1 Chronicles 20 independent peer pass
+
+Read all eight paired rows. In 20:6 the Ukrainian distributive six covers both Hebrew instances of six. In 20:2 main Swete prints the additional Molchol, and both Hebrew and Ukrainian use the king phrase without that added name. In 20:3 main Swete continues into the next printed verse inside the previous XML node. Kept the independently shared saws and iron and kept the clubs, axes and manner of killing apart. In 20:4 Ukrainian Saph matches the Samuel parallel rather than Chronicles Hebrew Sippai or main Swete Saphout. Strict chapter validation passed.

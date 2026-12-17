@@ -1,0 +1,3 @@
+### Job 21 independent semantic review
+
+Checked all 33 Ukrainian verses against installed Hebrew and checked Swete 21:2 and 21:32–34 directly. The Ukrainian preserves positive comfort from the hearers against the Greek negative, so 21:2 remains source-text. In 21:4 separated the missing condition from the Ukrainian conjunction. Confirmed that 21:5 names a finger where Hebrew says hand and that 21:24's fat and lard differ from the Hebrew milk and marrow. In 21:32 retained the physical 21:32 and 21:33 anchors and separated the Hebrew universal quantifier from the Ukrainian crowd. The last Ukrainian verse links to physical 21:34. Strict compile and installed-source check passed all 33 verses.
