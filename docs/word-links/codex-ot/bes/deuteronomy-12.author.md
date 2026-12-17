@@ -1,0 +1,3 @@
+# BES Deuteronomy 12 · author review
+
+Checked all 32 verses against the displayed rows. The reference to a hand in 6 retains the possessive, unlike the shorter offerings list in 11. The clean and unclean are reversed in 15 and 22. Verse 20 compresses the direct speech into the following desire clause. Verse 21 explicitly adds meat. In 26 the additional Greek purpose is absent. In 28 the two commands change order. In 29 BES recasts the objects as the nations’ land. I kept the first mention of land supplied and the later repetition attached to the object pronoun. The final command follows the installed row for Hebrew 13:1.
