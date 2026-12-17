@@ -1,0 +1,3 @@
+# Joshua 9 · BES peer
+
+I checked all 27 verses. At 9:4 I separated Prepararon provisiones because the preparation reading differs by a consonant from the installed word. See the [NET textual note](https://classic.net.bible.org/verse.php?book=Jos&chapter=9&verse=4) for the Hebrew manuscript alternative. This is outside the installed variant list. At 9:7 both qere use written positions. I checked the independent pronouns in 9:8,11,16,23 and distinguished the explicit men at 9:14 from their supplied nationality. At 9:21,27 the two work descriptions each compress into one occupation. At 9:22 BES adds a residence verb in the first clause and translates the actual residence participle in the second.
