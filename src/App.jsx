@@ -1007,14 +1007,20 @@ function AboutPage() {
 
         <section className="mt-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-5 sm:p-6">
           <h3 className="heading-text text-xl font-bold text-gray-950 dark:text-gray-100">
-            With Thanks
+            How It Began
           </h3>
           <div className="mt-4 space-y-4 text-sm sm:text-base leading-7 text-gray-600 dark:text-gray-300">
             <p>
-              Heritage Study Bible rests on the generous work of others. The Berean Standard Bible, which is in the public domain, is the main English text, and Barry Hays’s reading of it is the Bible audio. eBible.org shares freely licensed Bibles in many languages, including the Russian, Ukrainian and Spanish texts here.
+              Heritage Study Bible began with Gavin Ortlund’s explanations of Revelation, which draw on how Christians through history have read the book. Many of the works he refers to have been recorded by LibriVox volunteers, and the app started as a convenient place to read and hear them.
             </p>
             <p>
-              LibriVox volunteers recorded the audiobooks of the Church Fathers and other classics. The Open Scriptures Hebrew Bible and the Nestle 1904 Greek New Testament make the original-language word studies possible.
+              Along the way we found the Berean Standard Bible. Its translators made a careful translation and showed their work: the source texts behind their decisions and each word’s link to the Hebrew and Greek, as Bible Hub presents it, all in the public domain. It set the goal for this app: to give readers in more languages a good translation, the thinking behind it, and its ties to the original languages.
+            </p>
+            <p>
+              eBible.org is dedicated to getting the Bible to as many people as possible, in the languages they understand best. Its freely licensed translations in more than a thousand languages make that goal possible beyond English; the Russian, Ukrainian and Spanish texts here come from it.
+            </p>
+            <p>
+              The volunteers of LibriVox and Project Gutenberg, who record and transcribe public-domain books for anyone to use, remain an inspiration.
             </p>
             <p>
               There are many other resources we are grateful for.{' '}

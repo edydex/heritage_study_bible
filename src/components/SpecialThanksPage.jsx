@@ -13,7 +13,7 @@ const groups = [
     { name: 'Irma Flores and AudioBiblia.org', use: 'La Biblia en Español Sencillo', license: 'Public domain' },
   ] },
   { title: 'Audio', items: [
-    { name: 'Barry Hays', use: 'BSB audio, through Bible Hub and OpenBible.com', license: 'Public domain' },
+    { name: 'Bible Hub and OpenBible.com', use: 'BSB audio recordings', license: 'Public domain' },
     { name: 'LibriVox volunteers', use: 'Audiobook readings in the library', license: 'Public domain' },
     { name: 'BSB-publishing (bsb-align)', use: 'Verse timings for following the BSB audio', license: 'MIT' },
   ] },
