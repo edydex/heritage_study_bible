@@ -104,11 +104,11 @@ it('marks a complete Ukrainian addition and leaves a verse-number difference unm
   expect(bracketTextualAdditions('UKRK', 'Acts', 19, 41, dismissal)).toBe(dismissal)
 })
 
-it('displays revised Ukrainian spelling over the checked raw word, highlight and bracket offsets', () => {
+it('UHT displays revised Ukrainian spelling over the checked raw word, highlight and bracket offsets', () => {
   const text = 'Всї їли хлїб, мої дїти, ізїли й зʼїли.'
   const startOffset = text.indexOf('хлїб')
   const endOffset = startOffset + 'хлїб'.length
-  const { container } = render(<VerseText text={text} translationId="UKRK"
+  const { container } = render(<VerseText text={text} translationId="UHT"
     additions={[[startOffset, endOffset]]}
     highlights={[{ startOffset, endOffset, color: 'yellow' }]}
     wordLinks={[{ id: 'bread', startOffset, endOffset, label: 'хліб' }]} />)
@@ -116,4 +116,10 @@ it('displays revised Ukrainian spelling over the checked raw word, highlight and
   expect(container.querySelector('[data-textual-addition="start"]').nextSibling).toHaveTextContent('хліб')
   expect(container).toHaveTextContent('Всі їли')
   expect(container).toHaveTextContent('мої діти, ізїли й зʼїли.')
+})
+
+it('UKRK displays the Ukrainian text with its published spelling', () => {
+  const text = 'Всї їли хлїб, мої дїти.'
+  const { container } = render(<VerseText text={text} translationId="UKRK" />)
+  expect(container).toHaveTextContent(text)
 })

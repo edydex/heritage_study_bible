@@ -14,7 +14,7 @@ async function omitMark14WordLinks(page) {
   })
 }
 
-test('UKRK-R displays original Greek and Hebrew without an installed verse alignment', async ({ page }) => {
+test('UKRK displays original Greek and Hebrew without an installed verse alignment', async ({ page }) => {
   await omitMark14WordLinks(page)
   await page.route('**/ukrk-ot-word-links/*.json', route => route.fulfill({ status: 404, body: '' }))
   await page.setViewportSize({ width: 390, height: 844 })
@@ -27,7 +27,7 @@ test('UKRK-R displays original Greek and Hebrew without an installed verse align
   await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   const original = page.getByRole('region', { name: 'Original chapter text' })
-  await expect(page.getByRole('region', { name: 'UKRK-R chapter text' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'UKRK chapter text' })).toBeVisible()
   await expect(page.getByText(/verse numbers have no checked alignment/)).toBeVisible()
   const passover = original.locator('[data-verse="1"] [data-word-link]').filter({ hasText: /^πάσχα$/ })
   await expect(passover).toHaveAttribute('data-word-paired', 'false')
@@ -53,7 +53,7 @@ test('UKRK-R displays original Greek and Hebrew without an installed verse align
   await expect(original.locator('[data-verse="0"]')).toHaveClass(/bg-yellow-100/)
 })
 
-test('UKRK-R pairs Genesis with Hebrew and opens Word Study with installed links', async ({ page }) => {
+test('UKRK pairs Genesis with Hebrew and opens Word Study with installed links', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'UKRK')
     localStorage.setItem('heritage-default-translation-v2', 'done')
@@ -63,7 +63,7 @@ test('UKRK-R pairs Genesis with Hebrew and opens Word Study with installed links
   await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 
-  await expect(page.getByText('UKRK-R: 31 of 31 verses have reviewed word links.')).toBeVisible()
+  await expect(page.getByText('UKRK: 31 of 31 verses have reviewed word links.')).toBeVisible()
   const verse = page.locator('#verse-1-1')
   const ukrainian = verse.locator('[data-translation="UKRK"]:visible')
   const hebrew = verse.locator('[data-translation="ORIGINAL"]:visible')
@@ -115,7 +115,7 @@ test('UKRK word study follows the written Greek across Philemon’s verse bounda
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
   await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
-  await expect(page.getByText('UKRK-R: 24 of 24 verses have reviewed word links.')).toBeVisible()
+  await expect(page.getByText('UKRK: 24 of 24 verses have reviewed word links.')).toBeVisible()
 
   const word = (translation, verse, text) => page
     .locator(`#verse-1-${verse} [data-translation="${translation}"] [data-word-link]:visible`)
@@ -134,7 +134,7 @@ test('UKRK word study follows the written Greek across Philemon’s verse bounda
   await expect(dialog.getByLabel('Verse wording')).toHaveValue('UKRK')
   const result = dialog.getByRole('button', { name: /^Philemon 1:24/ })
   await expect(result).toBeEnabled()
-  await expect(result.locator('[data-occurrence-translation="UKRK"]')).toContainText('UKRK-R 1:23')
+  await expect(result.locator('[data-occurrence-translation="UKRK"]')).toContainText('UKRK 1:23')
   await expect(result.locator('[data-occurrence-translation="UKRK"] mark')).toHaveText('Аристарх')
 })
 

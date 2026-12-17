@@ -15,7 +15,7 @@ test('exports the public-domain texts with credits, links and English verse numb
   const result = exportVerses(['John 3:16', 'John 3:16'])
   assert.equal(result.format, FORMAT)
   assert.deepEqual(Object.keys(result.translations), ['BSB', 'KJV', 'SYNO-W', 'UKRK'])
-  assert.equal(result.translations.UKRK.abbr, 'UKRK-R')
+  assert.equal(result.translations.UKRK.abbr, 'UKRK')
   assert.equal(result.translations['SYNO-W'].language, 'ru')
   assert.match(result.translations['SYNO-W'].credit, /eBible/)
   assert.deepEqual(Object.keys(result.passages), ['John 3:16'])

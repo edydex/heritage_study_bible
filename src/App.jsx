@@ -2,7 +2,7 @@ import { readerBookName } from './utils/localizedBookNames.js'
 import useBibleAudio from './components/audio/useBibleAudio'
 import AudioPlayButton from './components/audio/AudioPlayButton'
 import { lazy, Suspense, useState, useEffect, useRef, useCallback, useMemo, useLayoutEffect } from 'react'
-import { HashRouter as Router, Routes, Route, Navigate, useLocation, useParams, useNavigate } from 'react-router-dom'
+import { HashRouter as Router, Routes, Route, Navigate, useLocation, useParams, useNavigate, Link } from 'react-router-dom'
 import Header from './components/Header'
 import AudioProvider, { useHeritageAudio } from './components/audio/AudioProvider'
 import HomeRedirect from './components/HomeRedirect'
@@ -52,6 +52,8 @@ const AudioLibrary = lazy(() => import('./components/audio/AudioLibrary'))
 const InternalStorage = lazy(() => import('./components/audio/InternalStorage'))
 const TranscriptViewer = lazy(() => import('./components/TranscriptViewer'))
 const ResourcePage = lazy(() => import('./components/ResourcePage'))
+const SpecialThanksPage = lazy(() => import('./components/SpecialThanksPage'))
+const TranslationsPage = lazy(() => import('./components/TranslationPages').then(module => ({ default: module.TranslationsPage })))
 const ConfessionViewer = lazy(() => import('./components/ConfessionViewer'))
 const BookViewer = lazy(() => import('./components/BookViewer'))
 const ReadingPlanViewer = lazy(() => import('./components/ReadingPlanViewer'))
@@ -911,6 +913,17 @@ function AdvancedSettingsPage({ settings, onSettingsChange, sideButtonScroll, on
   )
 }
 
+// Until December 2026 "UKRK-R" showed the Kulish text with modern і. That
+// reading is now UHT, and UKRK shows the text as published. Readers who chose
+// it keep the same text once; choosing UKRK afterwards sticks.
+const UKRAINIAN_SPLIT_KEY = 'heritage-uht-split'
+function migrateUkrainianChoice(saved) {
+  try {
+    if (saved === 'UKRK' && localStorage.getItem(UKRAINIAN_SPLIT_KEY) !== 'done') return 'UHT'
+  } catch {}
+  return saved
+}
+
 function AboutPage() {
   const navigate = useNavigate()
 
@@ -988,6 +1001,24 @@ function AboutPage() {
             </p>
             <p>
               Alongside the Bible, Heritage Study Bible gathers Christian and historically adjacent resources such as confessions, commentaries, books, and other study tools so Scripture can be read with help from the wider Christian tradition.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-5 sm:p-6">
+          <h3 className="heading-text text-xl font-bold text-gray-950 dark:text-gray-100">
+            With Thanks
+          </h3>
+          <div className="mt-4 space-y-4 text-sm sm:text-base leading-7 text-gray-600 dark:text-gray-300">
+            <p>
+              Heritage Study Bible rests on the generous work of others. The Berean Standard Bible, which is in the public domain, is the main English text, and Barry Hays’s reading of it is the Bible audio. eBible.org shares freely licensed Bibles in many languages, including the Russian, Ukrainian and Spanish texts here.
+            </p>
+            <p>
+              LibriVox volunteers recorded the audiobooks of the Church Fathers and other classics. The Open Scriptures Hebrew Bible and the Nestle 1904 Greek New Testament make the original-language word studies possible.
+            </p>
+            <p>
+              There are many other resources we are grateful for.{' '}
+              <Link to="/settings/about/thanks" className="font-semibold text-primary dark:text-blue-400 underline underline-offset-2">See Special thanks</Link>
             </p>
           </div>
         </section>
@@ -1091,7 +1122,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const [translationId, setTranslationId] = useState(() => {
     if (initialLinkTranslations) return initialLinkTranslations.primary
     try {
-      const saved = localStorage.getItem('heritage-translation')
+      const saved = migrateUkrainianChoice(localStorage.getItem('heritage-translation'))
       const migrated = localStorage.getItem('heritage-default-translation-v2') === 'done'
       if (!migrated && (!saved || saved === 'LSV')) return DEFAULT_TRANSLATION
       return translations.some(t => t.id === saved) ? saved : DEFAULT_TRANSLATION
@@ -1109,7 +1140,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const [parallelTranslationId, setParallelTranslationId] = useState(() => {
     if (initialLinkTranslations?.secondary) return initialLinkTranslations.secondary
     try {
-      const saved = localStorage.getItem('heritage-parallel-translation')
+      const saved = migrateUkrainianChoice(localStorage.getItem('heritage-parallel-translation'))
       if (saved && parallelTranslations.some(t => t.id === saved)) return saved
     } catch {}
     return translations.find(t => t.id !== DEFAULT_TRANSLATION)?.id || null
@@ -1162,7 +1193,10 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   // Persist translation choice
   useEffect(() => {
     setStoredValue(STORAGE_KEYS.translation, translationId).catch(() => {})
-    try { localStorage.setItem('heritage-default-translation-v2', 'done') } catch {}
+    try {
+      localStorage.setItem('heritage-default-translation-v2', 'done')
+      localStorage.setItem(UKRAINIAN_SPLIT_KEY, 'done')
+    } catch {}
   }, [translationId])
 
   // Keep secondary translation distinct from primary.
@@ -2604,6 +2638,9 @@ function App() {
           <Route path="/resources/sermons" element={<PublishedSermonArchivePage />} />
           <Route path="/resources/:categoryId" element={<ResourcePage />} />
           <Route path="/settings/about" element={<AboutPage />} />
+          <Route path="/settings/about/thanks" element={<SpecialThanksPage />} />
+          <Route path="/translations" element={<TranslationsPage />} />
+          <Route path="/translations/:translationId" element={<TranslationsPage />} />
           <Route path="/settings/advanced" element={<AdvancedSettingsPage settings={advancedSettings} onSettingsChange={setAdvancedSettings} sideButtonScroll={sideButtonScroll} onSideButtonScrollChange={setSideButtonScroll} verseStacking={verseStacking} onVerseStackingChange={setVerseStacking} />} />
           <Route path="/settings/sync" element={<SyncSettingsPage />} />
           <Route path="/settings/content-servers" element={<ContentServersPage />} />

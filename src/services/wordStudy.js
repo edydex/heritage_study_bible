@@ -4,15 +4,16 @@ import { formatHebrewSourceReference } from '../data/hebrewVersification'
 import { occurrenceWordAnchors } from './parallelWordAnchors'
 import { displayedPsalmsBook } from './psalmTitleLinks'
 import { withPsalmSuperscriptionVerse } from '../utils/psalmSuperscriptions'
-import { translationDisplayText } from '../utils/translationDisplay'
+import { isKulishText, modernizeZhelekhivka, translationDisplayText } from '../utils/translationDisplay'
 
 export const wordTokens = text => [...visibleVerseText(text).matchAll(/[\p{L}\p{M}\p{N}]+(?:[’'][\p{L}\p{M}\p{N}]+)*/gu)]
 export function normalizeWord(text, translationId) {
   // Spanish stress and ñ distinguish words, e.g. libro/libró and ano/año.
   if (translationId === 'BES') return text.normalize('NFC').toLocaleLowerCase('es')
-  if (translationId === 'UKRK') {
+  // UKRK and UHT match word forms in either spelling of і.
+  if (isKulishText(translationId)) {
     const word = text.normalize('NFC').toLocaleLowerCase('uk').replace(/\u0301/g, '').replace(/['’ʼ]/g, 'ʼ')
-    return translationDisplayText(translationId, word)
+    return modernizeZhelekhivka(word)
   }
   return text.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase().replace(/ς/g, 'σ')
 }
@@ -155,7 +156,7 @@ export async function sourceVerseWords(word) {
   const greekSourceId = word.greekSourceId === TEXTUS_RECEPTUS ? TEXTUS_RECEPTUS : undefined
   const corpus = await loadTranslation('ORIGINAL', word.book, { greekSource: greekSourceId })
   const book = corpus.books.find(book => book.name === word.book)
-  const references = word.sourceReferences || (word.translationId === 'UKRK' ? [] : [{ chapter: word.chapter, verse: word.verse }])
+  const references = word.sourceReferences || (isKulishText(word.translationId) ? [] : [{ chapter: word.chapter, verse: word.verse }])
   return references.flatMap(reference => {
     const chapter = book?.chapters.find(chapter => chapter.number === reference.chapter)
     const verse = (reference.verse === 0 ? chapter?.superscription : null)
@@ -213,7 +214,7 @@ export function occurrenceTranslation(row, alignment, targetText) {
 // A reading edition can supply whole verses even before it has word links.
 export function studyTranslationId(id, sourceId = 'N1904') {
   if (id === 'BES') return id
-  if (id === 'UKRK' && sourceId !== 'N1904') return 'BSB'
+  if (isKulishText(id) && sourceId !== 'N1904') return 'BSB'
   return greekWordLinkTranslations.includes(id) ? id : 'BSB'
 }
 
@@ -254,8 +255,8 @@ export async function loadOccurrenceTranslations(rows, sourceId, translationId =
     const sourceBook = original?.books.find(book => book.name === row.book)
     const value = ot?.status === 'fulfilled' && verse?.text !== '***'
       ? occurrenceWordAnchors(row, ot.value.links, ot.value.target, ot.value.source)
-      : targetId === 'UKRK' || mapping?.status === 'fulfilled' && sourceBook
-        ? occurrenceWordAnchors(row, mapping?.value, book, sourceBook, { checkedReferencesOnly: targetId === 'UKRK' })
+      : isKulishText(targetId) || mapping?.status === 'fulfilled' && sourceBook
+        ? occurrenceWordAnchors(row, mapping?.value, book, sourceBook, { checkedReferencesOnly: isKulishText(targetId) })
         : occurrenceTranslation(row, null, targetId === 'BES' && verse?.text === '***' ? null : verse?.text)
     if (mapping?.status === 'rejected' || ot?.status === 'rejected') { value.status = 'load-error'; failed = true }
     results[occurrenceKey(row)] = value

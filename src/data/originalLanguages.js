@@ -2,6 +2,7 @@ import spanishChapters from './besReviewedChapters.json'
 import { splitParagraphText } from '../utils/verseLayout'
 import { projectPsalmTitleLinks } from '../services/psalmTitleLinks'
 import { readerLinkNote } from '../utils/linkNotes'
+import { textSourceId } from '../utils/translationDisplay'
 
 export const HEBREW_SOURCE_EDITION = 'UXLC 2.6'
 export const HEBREW_SOURCE_TITLE = `Leningrad Codex (${HEBREW_SOURCE_EDITION}) · Open Scriptures Hebrew Bible`
@@ -50,9 +51,11 @@ function spanishOtChapters() {
   return spanishOtManifest
 }
 
-export const greekWordLinkTranslations = ['BSB', 'LSV', 'KJV', 'SYNO-W', 'UKRK', 'BES']
-export function loadGreekWordLinks(book, targetId = 'BSB') {
-  if (!greekWordLinkTranslations.includes(targetId)) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+export const greekWordLinkTranslations = ['BSB', 'LSV', 'KJV', 'SYNO-W', 'UKRK', 'UHT', 'BES']
+// UHT shares UKRK's links: the files are keyed by the installed text.
+export function loadGreekWordLinks(book, requestedId = 'BSB') {
+  const targetId = textSourceId(requestedId)
+  if (!greekWordLinkTranslations.includes(requestedId)) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
   // Word Study can request any NT book. Unreviewed books have context only.
   if (targetId === 'BES' && !spanishChapters[book]) return Promise.resolve(null)
   const key = `${targetId}:${book}`
@@ -75,7 +78,7 @@ export function loadGreekWordLinks(book, targetId = 'BSB') {
 }
 
 export const HEBREW_SOURCE_REVISION = '3d15126fb1ef74867fc1434be1942e837932691f'
-export const hebrewWordLinkTranslations = ['BSB', 'SYNO-W', 'UKRK', 'BES']
+export const hebrewWordLinkTranslations = ['BSB', 'SYNO-W', 'UKRK', 'UHT', 'BES']
 export const OT_WORD_LINKS_NOTE = 'Word links for the Old Testament come from Berean’s translation tables and are not yet reviewed.'
 export const OT_WORD_LINKS_REVIEWED_NOTE = 'Word links in this chapter start from Berean’s translation tables and are reviewed.'
 // Old Testament files are compact: a group omits its id (its index in the
@@ -134,8 +137,9 @@ function checkSpanishOt(data, book, manifest) {
 // installed Hebrew edition; the exact verse texts are checked per verse. A
 // translation's book without a file (404) has no links yet: the error says
 // so, and the reader shows the chapter without links instead of an error.
-export function loadHebrewWordLinks(book, targetId = 'BSB') {
-  if (!hebrewWordLinkTranslations.includes(targetId) || !hebrewOriginalBooks[book]) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+export function loadHebrewWordLinks(book, requestedId = 'BSB') {
+  const targetId = textSourceId(requestedId)
+  if (!hebrewWordLinkTranslations.includes(requestedId) || !hebrewOriginalBooks[book]) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
   const key = `OT:${targetId}:${book}`
   if (!translationLinks.has(key)) {
     const request = fetch(`${import.meta.env.BASE_URL}data/original-languages/${targetId.toLowerCase()}-ot-word-links/${hebrewOriginalBooks[book]}`)

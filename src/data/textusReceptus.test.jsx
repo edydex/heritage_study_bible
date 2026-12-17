@@ -190,6 +190,7 @@ it('offers the New Testament Greek text in the parallel selector', () => {
   expect(within(fieldset).getByRole('radio', { name: 'Nestle 1904 (default, with word links)' })).toBeChecked()
   fireEvent.click(within(fieldset).getByRole('radio', { name: 'Textus Receptus (Scrivener 1894)' }))
   expect(choose).toHaveBeenCalledWith('TR1894')
-  fireEvent.click(screen.getByRole('button', { name: 'English' }))
-  expect(screen.queryByRole('group', { name: 'New Testament Greek text' })).not.toBeInTheDocument()
+  // The picker lists starred translations and the original languages, then All translations.
+  expect(screen.getByRole('button', { name: /Original languages/ })).toBeInTheDocument()
+  expect(screen.getByRole('button', { name: /All translations/ })).toBeInTheDocument()
 })

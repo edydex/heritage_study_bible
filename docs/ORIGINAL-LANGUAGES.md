@@ -21,7 +21,7 @@ The generator validates the pinned, unmodified source and records every source-f
 
 OSHB's VerseMap supplies the source-to-KJV mappings. The reader accounts for BSB's different partial boundaries. Full merge cases are 1 Samuel 20:42, 1 Kings 22:43, 1 Chronicles 12:4 and Numbers 26:1. BSB keeps the full source boundaries at 1 Kings 18:33–34, 20:2–3 and 22:21–22. Isaiah 63:19 / 64:1 splits before source word `23sJ1` (לוּא); Psalm 13:5–6 splits before אָשִׁירָה. Source references remain visible. Hebrew title verses in 63 Psalms are displayed separately, not folded into English verse 1. Where a title and body share one source verse, the witness's complete verse is preserved.
 
-**Nehemiah 7:68 is absent from the installed Leningrad Codex text.** The parallel shows that absence; it does not copy Hebrew from Ezra or invent a replacement. Other source verses are checked against the app's BSB chapter/verse reference set. This reference mapping supports comparison, not word-level Hebrew-to-English equivalence. Primary editions marked with Western numbering (including SYNO-W) use the same mapped references. UKRK-R and the original text use independent columns in chapters with unchecked numbering. The reader shows both sets of references and lets you study Greek, Hebrew, and Aramaic words directly. Checked UKRK-R chapters keep their existing parallel word links.
+**Nehemiah 7:68 is absent from the installed Leningrad Codex text.** The parallel shows that absence; it does not copy Hebrew from Ezra or invent a replacement. Other source verses are checked against the app's BSB chapter/verse reference set. This reference mapping supports comparison, not word-level Hebrew-to-English equivalence. Primary editions marked with Western numbering (including SYNO-W) use the same mapped references. UKRK, UHT and the original text use independent columns in chapters with unchecked numbering. The reader shows both sets of references and lets you study Greek, Hebrew, and Aramaic words directly. Checked Ukrainian chapters keep their existing parallel word links.
 
 OT books load individually when opened, so enabling Genesis does not fetch the entire Hebrew Bible. Failed source loading leaves the primary text readable and does not substitute Greek. The APK bundles the static source files for offline use.
 
@@ -34,7 +34,7 @@ npx vitest run src/data/hebrewOriginal.test.js
 
 ## Greek New Testament word links and occurrences
 
-The Greek comparison always uses Nestle 1904, not the underlying Greek text of every translation. The translation selector and Word Study identify the NT textual tradition: BSB (critical-text tradition), KJV (Textus Receptus), LSV ([publisher's preface](https://www.lsvbible.com/the-preface-to-the-literal-standard-version): TR and Majority Text, with occasional other readings), SYNO-W and UKRK-R (TR readings evidenced in the installed texts; their precise Greek source editions are unconfirmed). See Matthew 6:13, Acts 8:37, 1 John 5:7, Revelation 8:7 and 22:19 for examples. These are context labels, not a claim that either edition agrees with every reading of a named Greek corpus. The N1904 word anchors remain unchanged.
+The Greek comparison always uses Nestle 1904, not the underlying Greek text of every translation. The translation selector and Word Study identify the NT textual tradition: BSB (critical-text tradition), KJV (Textus Receptus), LSV ([publisher's preface](https://www.lsvbible.com/the-preface-to-the-literal-standard-version): TR and Majority Text, with occasional other readings), SYNO-W, UKRK and UHT (TR readings evidenced in the installed texts; their precise Greek source editions are unconfirmed). See Matthew 6:13, Acts 8:37, 1 John 5:7, Revelation 8:7 and 22:19 for examples. These are context labels, not a claim that either edition agrees with every reading of a named Greek corpus. The N1904 word anchors remain unchanged.
 
 With BSB, LSV, KJV or reviewed Russian Synodal and Ukrainian Kulish/Pulyui passages compared with Original languages or with each other, the Greek New Testament offers
 **Word links**. Each distinct checked correspondence has its own tint within a
@@ -54,21 +54,25 @@ If links are still loading, the reader keeps the tapped or held word and shows
 the loading state. Its match and requested study resolve when the links arrive.
 **Clear word match** also cancels a study requested during loading.
 
-UKRK-R uses the Ukrainian edition credited to Kulish, Nechui-Levytsky and Pulyui
-and catalogued as 1905 by [eBible.org](https://ebible.org/find/details.php?id=ukr1871).
-Heritage displays selected historical uses of consonant-adjacent `ї` as `і`.
-The [Zhelekhivka spelling convention](https://esu.com.ua/article-18996) used this
+UKRK is the Ukrainian edition credited to Kulish, Nechui-Levytsky and Pulyui
+and catalogued as 1905 by [eBible.org](https://ebible.org/find/details.php?id=ukr1871),
+shown with its published spelling and verse numbers. UHT (Ukrainian Heritage
+Translation) starts from the same text and lists each change on its translation
+page (`src/data/uhtRevisions.js`). Revision 1 displays consonant-adjacent `ї` as `і`:
+the [Zhelekhivka spelling convention](https://esu.com.ua/article-18996) used this
 letter for the vowel `і` after soft consonants. The display keeps `ї` where it
-represents `йі`, including after vowels and apostrophes. The installed source,
-verse numbering, original word links and annotation offsets keep their `UKRK`
-identifiers and source text. Greek comparison is available in chapters with
+represents `йі`, including after vowels and apostrophes. Until December 2026 this
+reading was listed as UKRK-R. UHT reads UKRK's installed file, verse numbering,
+word links, layout and annotation offsets (`textSourceId` in
+`src/utils/translationDisplay.js`); a revision that changes words needs its own
+links for those verses. Greek comparison is available in chapters with
 checked Ukrainian verse references. Select a word to follow an exact link across
 verse numbers. Word Study shows Ukrainian context where the source reference has
 a checked counterpart.
 
 The eBible Ukrainian USFM has paragraph markers at chapter starts only. The
 1912 Vienna printing begins each numbered verse on a new line in the sampled
-chapters. UKRK-R uses editorial reading breaks from the published Berean
+chapters. UKRK and UHT use editorial reading breaks from the published Berean
 Standard Bible paragraph, section, and stanza layout across all 66 books.
 The layout generator transfers breaks at existing Ukrainian verse starts and
 uses reviewed reference windows where the numbering differs. The reader labels

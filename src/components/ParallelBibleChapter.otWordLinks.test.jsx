@@ -95,7 +95,20 @@ describe('Old Testament links of the Ukrainian and Russian translations', () => 
       .find(node => node.textContent === text)
     await waitFor(() => expect(word(0, 'Давид')).toHaveAttribute('data-word-paired', 'true'), LOAD)
     expect(word(1, 'Господи')).toHaveAttribute('data-word-paired', 'true')
-    expect(screen.getByText('UKRK-R: 9 of 9 verses have reviewed word links.')).toBeInTheDocument()
+    expect(screen.getByText('UKRK: 9 of 9 verses have reviewed word links.')).toBeInTheDocument()
+    expect(container.querySelector('[data-ot-word-links-note]')).toBeNull()
+  })
+
+  it('gives UHT the same Ukrainian links, with its modern spelling', async () => {
+    const ukrk = read('public/data/translations/UKRK.json').books.find(book => book.name === 'Psalms').chapters.find(chapter => chapter.number === 3)
+    const secondary = read('public/data/original-languages/hebrew/psalms.json').books[0].chapters.find(chapter => chapter.number === 3)
+    const { container } = render(<ParallelBibleChapter bookName="Psalms" primaryChapter={withPsalmSuperscriptionVerse(ukrk, 'Psalms', 'UKRK')}
+      secondaryChapter={secondary} primaryTranslationId="UHT" secondaryTranslationId="ORIGINAL" {...props} />)
+    const word = (verse, text) => [...container.querySelectorAll(`[data-translation="UHT"][data-verse="${verse}"] [data-word-link]`)]
+      .find(node => node.textContent === text)
+    await waitFor(() => expect(word(0, 'Давид')).toHaveAttribute('data-word-paired', 'true'), LOAD)
+    expect(word(1, 'Господи')).toHaveAttribute('data-word-paired', 'true')
+    expect(screen.getByText('UHT: 9 of 9 verses have reviewed word links.')).toBeInTheDocument()
     expect(container.querySelector('[data-ot-word-links-note]')).toBeNull()
   })
 
