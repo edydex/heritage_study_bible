@@ -1,0 +1,5 @@
+# Joel 3 word-link review
+
+Author Codex genesis_review_30_34.
+
+All 21 canonical and native Russian verses draw physical Hebrew chapter 4 at the same verse number. Joel 3:1 keeps the plural days demonstrative at the MurXII variant anchor, independently of the singular demonstrative modifying time, and the written אשוב retains its installed causative qere. In 3:11 Russian begins with haste, corresponding to the first Hebrew command. Its separate gathering command still corresponds to the later Hebrew gathering verb. The Greek first command itself has gathering. Joel 3:12 Russian has descent toward the valley where the installed text has ascent. Joel 3:21 uses the same washing verb in both clauses for the repeated Hebrew root. Swete switches from seeking out or avenging blood to refusing to acquit. The Russian repeated root and the wider clause construction remain explicit. [Swete, First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0527/tlg039/tlg0527.tlg039.1st1K-grc1.xml) [ETCBC Dead Sea Scrolls transcription data](https://github.com/ETCBC/dss)

@@ -1,0 +1,11 @@
+# 1 Kings 7 peer review
+
+Independent reviewer Codex exodus_6_10.
+
+Reviewed resource SHA-256 `742980382d19461e98f749b0e9a75fe51e389a5291766338db5dce89278e859c`.
+
+Read all 51 installed Russian and Hebrew verse pairs and checked their links, gaps and variant decisions. Both Russian maps agree with canonical numbering, and the physical Hebrew references run from `1Kgs.7.1` through `1Kgs.7.51`. The compiler passed all 51 verses.
+
+- Russian keeps four rows at 7:2 and doorposts at 7:5. Printed Greek places this section after the temple furnishings and reads three rows and openings at its 7:39 and 7:42. In 7:3 the Russian describes forty-five pillars, as the Greek does explicitly at its 7:40. The separate Russian forty-five and fifteen counts remain anchored. [Rahlfs–Hanhart 1 Kings 7](https://www.die-bibel.de/en/bible/LXX/1KI.7)
+- The Russian twelve-cubit line at 7:15 follows installed Hebrew, while printed Greek has fourteen and adds details of thickness and hollowness. At 7:17 Russian retains seven for each capital. Greek gives a net for each. At 7:18 the Russian pomegranates in the two rows agree with Greek 7:6, and the opening with the two pillars remains linked to the Hebrew. The later placement of the capitals above the pillars has a separate gap matching the witness reported by the local registry. The inspected Swete and Rahlfs–Hanhart main texts lack this placement clause at the corresponding position. [Rahlfs–Hanhart 1 Kings 7:3–6](https://www.die-bibel.de/en/bible/LXX/1KI.7) · [NET note on 1 Kings 7:18](https://classic.net.bible.org/verse.php?book=1Ki&chapter=7&verse=18)
+- At 7:23 the ten-cubit diameter remains linked. Russian repeats ten for the circumference where installed Hebrew gives thirty and printed Greek 7:10 gives thirty-three. The different circumference numbers remain separate gaps. Written/read pairs on the net, measuring line and panels retain their exact anchors at 7:20, 23 and 36. At 7:40 Russian follows installed basins, while Greek 7:26 and 4QKgs fragment 5 line 12 support pots. The demonstrative read at 7:45 has its own source gap. Russian «сии» at 7:47 remains an independent target gap. [Rahlfs–Hanhart 1 Kings 7](https://www.die-bibel.de/en/bible/LXX/1KI.7) · [ETCBC DSS transcription of 4Q54](https://github.com/ETCBC/dss/tree/0b7774a72b6d0e91712aa2156d2a1d354f1f5e6d/tf/2.0.5)

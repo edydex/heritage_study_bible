@@ -1,0 +1,7 @@
+# Leviticus 9 first semantic pass
+
+All 24 SYNO-W display verses were read alongside physical Lev.9.1–24 and compiled against the pinned registry. The installed native and canonical Russian coordinates and text agree. The speech header stays within 9:2.
+
+- 9:3 keeps «сынам» at lev-9-3 where the registered Greek and Samaritan readings have elders. The extra «и овна» independently agrees with the reading attributed to F in Swete's apparatus. The ram in 9:4 has its own installed anchor. 9:7 keeps «народ» at lev-9-7 where Swete has Aaron's household. [Swete Leviticus 9:3 apparatus](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg003/tlg0527.tlg003.1st1K-grc1.xml#L1348)
+- 9:17 uses «руки свои» with the Greek plural, where the installed Hebrew gives a singular palm. 9:19 names the entrails as the object of the covering fat with Swete. It retains the installed shorter kidney list at lev-9-19, which has no separate kidney-fat portion. 9:21 names the cut «плечо», consistent with Swete's upper limb term, while the installed Hebrew uses a leg term.
+- 9:22 preserves the written hand anchor ידו and explains the Russian plural from the installed qere יָדָ֛יו. 9:24 interprets the Hebrew cry as a joyful shout, while Swete describes astonishment. [Swete Leviticus 9:17–24](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg003/tlg0527.tlg003.1st1K-grc1.xml#L1415-L1471)

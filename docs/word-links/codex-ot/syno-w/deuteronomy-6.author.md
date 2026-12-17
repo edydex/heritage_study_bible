@@ -1,0 +1,7 @@
+# Deuteronomy 6 first semantic pass
+
+Read all 25 installed Hebrew and Russian verse rows. Canonical SYNO-W and native Synodal are identical at 6:1 and throughout the chapter. Hebrew physical references match the canonical rows. Compared additions and placement with the [Swete Greek text and apparatus](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml#L1322-L1491).
+
+- 6:2–6. Swete has today in 6:2 and a giving verb in 6:3. The heading about the laws is at the end of installed 6:3 and the start of Swete 6:4. Swete's B margin and A apparatus also give the wilderness detail. The 6:3 heading has no Hebrew anchor, and the Shema itself remains fully linked at installed 6:4. Russian and Swete add the soul alongside the heart in 6:6.
+- 6:12–18. Swete's A and F apparatus has a separate clause about the heart at 6:12. The Russian wording describes the heart being deceived. In 6:13 Swete has the added charge to cling to the Lord and its A apparatus qualifies worship with alone. In 6:18 Russian and Swete expand the divine title after Lord.
+- 6:20–25. Russian asks about the law of your God, where Hebrew says our God. Swete has an uplifted expression after the mighty hand at 6:21 and its F apparatus has a forces phrase at 6:22. Both additions have exact Russian gaps. Swete also supports the repeated giving verb at 6:23, and its apparatus supports the first title expansion there and the law phrase at 6:25.

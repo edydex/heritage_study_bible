@@ -1,0 +1,10 @@
+# Ezekiel 47 author review
+
+Author Codex exodus_6_10. All 23 installed pairs account for the exact Hebrew and Russian words. Canonical, native Russian, and physical Hebrew coordinates are direct throughout.
+
+- At 47:8 the healing verb uses its written qere anchor and the Russian's final possessive makes the waters belong to the sea. Russian leaves the repeated sea phrase and associated difficult participle unexpressed. At 47:9 Russian keeps the Hebrew's first dual as two streams against Swete's singular river. The final Hebrew singular and corresponding Russian stream remain separate.
+- At 47:10 the standing verb uses its written qere anchor. The second En name lacks the initial spring component in Russian. At 47:11 the first plural marshes anchor is the written token. At 47:12 the written last being verb carries a singular qere while Russian agrees with plural fruit. The distinct earlier existence and growth remain separately anchored.
+- At 47:13 Russian has behold where Swete gives these and the Masoretic form is difficult. Russian changes the following boundary noun to distribution, and its deictic expression does not distinguish a reconstructed Hebrew singular from Greek plural. The registered judgment is uncertain, with exact separate gaps for the difficult form and the Russian deictic. Swete also has addition of a share where Hebrew names Joseph and Russian explicitly states two shares.
+- At 47:15–16 Russian places Zedad at the end of verse 15 and Hamath at the start of verse 16, matching the Hebrew. Swete places Hama(th) after the entrance and before Seldamma in Greek 47:15, and Greek 47:16 opens with Berothah. The distinct second Hamath, naming the region, stays anchored in 47:16. At 47:20 Russian gives a place opposite Hamath for the entrance construction, but retains the name within that verse. [Swete Ezekiel in First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg053/tlg0527.tlg053.1st1K-grc1.xml)
+
+Independent review pending.

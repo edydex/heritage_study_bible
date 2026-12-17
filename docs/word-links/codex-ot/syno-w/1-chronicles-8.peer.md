@@ -1,0 +1,11 @@
+# 1 Chronicles 8 peer review
+
+Independent reviewer Codex genesis_review_30_34.
+
+Reviewed resource SHA-256 `4cf709a58222b5b73af7340371022325f15889241671b35abdfb5fd9ecd22ce3`.
+
+Read all 40 installed Hebrew and Russian rows independently before reviewing the chapter resource. Verified exact native and canonical Russian wording and both maps, with corresponding physical Hebrew references throughout. Every semantic group and gap was checked and all 40 verses passed the compiler.
+
+- At 8:6–7 Russian changes the first relocation to a passive phrase and retains the separate active verb for Gera. The births, the sending away of the wives, and the subsequent family lists in 8:8–11 are accounted for at their respective verbs. At 8:12 the name Shemer has Greek support. Lod agrees with Hebrew and Alexandrinus. In 8:14 Russian reads Ahio as a name, as it does again in 8:31, where Greek renders the relationship. At 8:25 the name agrees with the Hebrew read form. [Swete 8:12](https://openlxx.org/review/1-chronicles/8/12/) · [Swete 8:14](https://openlxx.org/review/1-chronicles/8/14/) · [Swete 8:31](https://openlxx.org/review/1-chronicles/8/31/)
+- At 8:29 Russian adds Jeiel, which the NET textual note attributes to some Greek manuscripts. The inspected Swete witnesses omit the name here. At 8:30 Russian gives Ner after Nadab. Alexandrinus gives Ner after Baal and before Nadab, the sequence in Hebrew 9:36. In 8:31 Russian names Mikloth after the list of sons, matching the inclusion in Vaticanus. The physical Hebrew name in 8:32 stays with the begetting clause, where both installed languages repeat it. [NET 8:29](https://classic.net.bible.org/passage.php?passage=1Ch+8%3A29) · [Swete 8:29](https://openlxx.org/review/1-chronicles/8/29/) · [Swete 8:30](https://openlxx.org/review/1-chronicles/8/30/) · [Swete 8:31](https://openlxx.org/review/1-chronicles/8/31/)
+- At 8:33–36 the repeated begetting verbs and names retain their separate links, including both spelled units of Meribbaal. At 8:38 Russian retains Bocheru as a name and Sheariah beside it, following Hebrew at both registry sites. At 8:39 the ordinals attach to the matching names. At 8:40 the two generations of descendants and the total of one hundred fifty are separately accounted for. [Swete 8:38](https://openlxx.org/review/1-chronicles/8/38/)
