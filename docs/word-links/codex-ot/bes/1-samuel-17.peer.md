@@ -1,0 +1,3 @@
+# 1 Samuel 17 · BES peer
+
+Checked all 58 verses. In 37 I separated the resumptive pronoun from the supplied adverb también. In 47 I separated the supplied predicate pertenece from the prepositional al Señor. In 12 the installed H2204 verb carries ya era anciano, while edad belongs to the years reading. I checked the six cubits, both spear expressions, the two bearers, the repeated challenges, the beard in 35, the two threats in 46, the resumed stone in 49 and the distinct sword actions. At 52 only the first Gat and its corresponding valley reading differ. I verified the preserved end of the chapter against the omission record and both persons of the last exchange.

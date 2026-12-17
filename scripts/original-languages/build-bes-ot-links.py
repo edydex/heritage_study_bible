@@ -241,6 +241,22 @@ def span(text, word):
     return js_range(text, word.start(), word.end())
 
 
+def check_target_evidence(record_id, decision, notes):
+    marker = re.compile(rf'(?<![\w-]){re.escape(record_id)}(?![\w-])')
+    require(any(marker.search(n['reason']) and f'[{decision[-1]}]' in n['reason'] for n in notes),
+            f'{record_id}: the unlinked Spanish reading must name the witness')
+
+
+def check_shifted_readings(verses, *, chapter_only=False):
+    for ref, entry in verses.items():
+        review = entry['review']
+        for key, destination in review.get('variantTargetReferences', {}).items():
+            if chapter_only and ref_key(destination)[0] != ref_key(ref)[0]:
+                continue  # Verified in each complete review pass before emitting any reader data.
+            require(destination in verses, f'{key}: missing reviewed Spanish verse {destination}')
+            check_target_evidence(key, review['variantReadings'][key], verses[destination]['review']['targetNotes'])
+
+
 def resolve_verse(corpus, book, ref, row):
     sources, targets = corpus.book(book)
     source_ref = row['sourceReference']
@@ -320,6 +336,8 @@ def resolve_verse(corpus, book, ref, row):
     if moves:
         entry['review']['movedSource'] = moves
     decisions = row.get('variantReadings', {})
+    shifted = row.get('variantTargetReferences', {})
+    require(shifted.keys() <= decisions.keys(), 'Unknown alternate Spanish reference')
     actual_variants = variant_records(corpus, book, refs[:1])
     optional = variant_records(corpus, book, refs[1:]) | ranged_variant_candidates(corpus, book, refs or [ref])
     require(actual_variants.keys() <= decisions.keys() <= (actual_variants | optional).keys(),
@@ -330,6 +348,9 @@ def resolve_verse(corpus, book, ref, row):
         witnesses = {reading['witness'] for reading in record['readings']}
         require(decision in {'source-text', 'uncertain'} | {f'follow-{witness}' for witness in witnesses},
                 f'{record_id}: unknown witness decision')
+        if record_id in shifted:
+            require(record['kind'] in {'addition', 'substitution'} and decision.startswith('follow-'),
+                    f'{record_id}: only a witness addition or substitution can change target verses')
         if not decision.startswith('follow-'):
             continue
         is_addition = record['kind'] == 'addition'
@@ -373,8 +394,16 @@ def resolve_verse(corpus, book, ref, row):
                         and record_id in note['reason'] for note in source_notes),
                     f'{record_id}: matching source words must remain unlinked')
         if record['kind'] != 'omission':
-            require(any(record_id in n['reason'] and f'[{decision[-1]}]' in n['reason'] for n in target_notes),
-                    f'{record_id}: the unlinked Spanish reading must name the witness')
+            if record_id in shifted:
+                # Verify adjacency against the full Spanish book, including chapter boundaries.
+                refs_in_order = list(targets)
+                other = shifted[record_id]
+                require(other in targets and abs(refs_in_order.index(other) - refs_in_order.index(ref)) == 1,
+                        f'{record_id}: expected an adjacent Spanish verse')
+            else:
+                check_target_evidence(record_id, decision, target_notes)
+    if shifted:
+        entry['review']['variantTargetReferences'] = shifted
     if decisions:
         entry['review']['variantReadings'] = decisions
     if source_ref != ref:
@@ -393,6 +422,7 @@ def check(corpus, resource):
             compiled[ref] = resolve_verse(corpus, book, ref, row)
         except (ValueError, KeyError, IndexError) as error:
             raise ValueError(f'{book} {ref}: {error}') from error
+    check_shifted_readings(compiled, chapter_only=True)
     return compiled
 
 
@@ -436,6 +466,9 @@ def compile_editor(corpus, text):
         elif kind == 'm':
             current.setdefault('movedSource', []).append({'tokens': checked_indices(left), 'destination': right})
         elif kind == 'v':
+            right, mark, destination = right.partition(' @ ')
+            if mark:
+                current.setdefault('variantTargetReferences', {})[left] = destination
             require(right in {'source-text', 'follow-G', 'follow-Q', 'follow-S', 'uncertain'}
                     and left not in current['variantReadings'], f'Invalid variant decision: {line}')
             current['variantReadings'][left] = right
@@ -450,6 +483,7 @@ def compile_editor(corpus, text):
 
 def check_source_ownership(book, verses, complete_sources=None):
     """Reject duplicate decisions and verify every transfer at its actual destination."""
+    check_shifted_readings(verses)
     owners = {}
     transfers = []
     for ref, entry in verses.items():

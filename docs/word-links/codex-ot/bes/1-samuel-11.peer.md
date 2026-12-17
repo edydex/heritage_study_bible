@@ -1,0 +1,3 @@
+# 1 Samuel 11 · BES peer
+
+Checked all 15 verses with the month expression at the start of 11:1 assigned to the 10:27 decision. No edits needed. The temporal forms in 6 and 9 stay at their written positions. In 6 the divine movement names Saul in the source, so él belongs to that name and the subject written out in the opening temporal clause is supplied. In 9 the beneficiary is implicit in the passive. In 11 the named Ammonites and the resumed clitic both belong to the source object. In 12 the indirect negative is supplied. I distinguished both day references in 13 and both divine references in 15.

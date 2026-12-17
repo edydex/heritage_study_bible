@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 241 of 929 chapters and 7,267 of 23,145 numbered verses. The remaining 15,878 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 272 of 929 chapters and 8,077 of 23,145 numbered verses. The remaining 15,068 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -12,10 +12,11 @@ Both passes cover 241 of 929 chapters and 7,267 of 23,145 numbered verses. The r
 | Joshua | 1–24 | 658 | 8,631 | 8,528 | 104 | 103 | 14,972 | 741 |
 | Judges | 1–21 | 618 | 8,483 | 8,388 | 92 | 95 | 15,032 | 886 |
 | Ruth | 1–4 | 85 | 1,120 | 1,111 | 10 | 9 | 1,981 | 153 |
+| 1 Samuel | 1–31 | 810 | 11,225 | 11,126 | 105 | 99 | 19,350 | 1,364 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 164,913 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 185,627 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -101,6 +102,62 @@ Each of the 164,913 Spanish words has a recorded correspondence or a gap reason.
 - `judg-21-11` · follow-G
 - `ruth-4-4` · follow-G
 - `ruth-4-20` · follow-G
+- `1sam-1-1` · uncertain
+- `1sam-1-24` · follow-Q
+- `1sam-2-16a` · uncertain
+- `1sam-2-17` · uncertain
+- `1sam-2-20b` · follow-Q
+- `1sam-2-21b` · follow-G
+- `1sam-2-22` · follow-G
+- `1sam-2-31` · follow-G
+- `1sam-2-32a` · follow-G
+- `1sam-2-33a` · follow-G
+- `1sam-2-33b` · follow-G
+- `1sam-2-33c` · follow-G
+- `1sam-3-13` · follow-G
+- `1sam-4-1` · follow-G
+- `1sam-5-4` · uncertain
+- `1sam-5-10b` · uncertain
+- `1sam-6-13` · uncertain
+- `1sam-6-18` · follow-G
+- `1sam-8-16` · follow-G
+- `1sam-9-16` · follow-G
+- `1sam-9-25` · follow-G
+- `1sam-9-26` · follow-G
+- `1sam-10-1` · follow-G
+- `1sam-10-10b` · uncertain
+- `1sam-10-22` · follow-G
+- `1sam-10-27-month` · follow-G
+- `1sam-12-6` · follow-G
+- `1sam-12-8` · follow-G
+- `1sam-12-9` · follow-G
+- `1sam-12-11a` · follow-G
+- `1sam-13-1` · uncertain
+- `1sam-13-5a` · follow-G
+- `1sam-13-15` · follow-G
+- `1sam-13-20` · follow-G
+- `1sam-14-16` · follow-G
+- `1sam-14-18a` · follow-G
+- `1sam-14-18b` · follow-G
+- `1sam-14-23` · follow-G
+- `1sam-14-24` · follow-G
+- `1sam-14-33` · follow-G
+- `1sam-14-41` · follow-G
+- `1sam-15-18` · follow-G
+- `1sam-17-12` · follow-G
+- `1sam-17-52a` · follow-G
+- `1sam-20-16` · uncertain
+- `1sam-20-19` · follow-G
+- `1sam-20-25` · follow-G
+- `1sam-20-41` · follow-G
+- `1sam-21-4` · follow-Q
+- `1sam-22-14` · follow-G
+- `1sam-25-1` · follow-G
+- `1sam-25-22` · follow-G
+- `1sam-27-10` · uncertain
+- `1sam-28-1` · follow-Q
+- `1sam-30-2` · follow-G
+- `1sam-31-12` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 

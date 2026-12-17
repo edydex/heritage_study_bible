@@ -131,6 +131,42 @@ class BesOldTestamentLinksTest(unittest.TestCase):
         self.assertEqual(verses['2:2']['review']['movedSource'][0]['startOffset'], 0)
         self.assertEqual(verses['2:2']['review']['movedSource'][0]['destination'], '2:1')
 
+    def test_substitution_across_verses_requires_the_matching_target_gap(self):
+        packet = BUILDER.read(self.corpus.root / BUILDER.REVIEWS / '1-samuel-9.json')
+        key = '1sam-9-26'
+        verses = BUILDER.check(self.corpus, packet)
+        self.assertEqual(verses['9:26']['review']['variantTargetReferences'], {key: '9:25'})
+        destinations = packet['verses']['9:26']['variantTargetReferences']
+        destinations[key] = '9:24'
+        with self.assertRaisesRegex(ValueError, 'adjacent Spanish verse'):
+            BUILDER.check(self.corpus, packet)
+        destinations[key] = '9:25'
+        for note in packet['verses']['9:25']['unmappedTarget']:
+            note['reason'] = note['reason'].replace(key, key + '0')
+        with self.assertRaisesRegex(ValueError, 'name the witness'):
+            BUILDER.check(self.corpus, packet)
+
+    def test_addition_in_next_verse_needs_its_own_witness_evidence(self):
+        packet = BUILDER.read(self.corpus.root / BUILDER.REVIEWS / '1-samuel-14.json')
+        key = '1sam-14-23'
+        verses = BUILDER.check(self.corpus, packet)
+        self.assertEqual(verses['14:23']['review']['variantTargetReferences'], {key: '14:24'})
+        for note in packet['verses']['14:24']['unmappedTarget']:
+            note['reason'] = note['reason'].replace(key, '1sam-14-24')
+        with self.assertRaisesRegex(ValueError, 'name the witness'):
+            BUILDER.check(self.corpus, packet)
+
+    def test_substitution_across_chapters_blocks_a_partial_book_build(self):
+        verses = self.review('1-samuel-10')
+        with self.assertRaisesRegex(ValueError, 'missing reviewed Spanish verse 11:1'):
+            BUILDER.check_source_ownership('1 Samuel', verses)
+        verses.update(self.review('1-samuel-11'))
+        BUILDER.check_source_ownership('1 Samuel', verses)
+        for note in verses['11:1']['review']['targetNotes']:
+            note['reason'] = note['reason'].replace('[G]', '[S]').replace('[Q]', '[S]')
+        with self.assertRaisesRegex(ValueError, 'name the witness'):
+            BUILDER.check_source_ownership('1 Samuel', verses)
+
     def test_stale_notes_first_pass_or_same_reviewer_block_build(self):
         registry = BUILDER.read(self.corpus.root / BUILDER.REGISTRY)
         registry['reviewedResources'] = registry['reviewedResources'][:1]

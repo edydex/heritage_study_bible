@@ -192,3 +192,15 @@ test('Spanish OT follows the silver across Judges 17:2–3 without selecting the
   expect((await source.textContent()).replace(/[^א-ת]/g, '')).toBe('וישב')
   await expect(first).toHaveAttribute('aria-pressed', 'false')
 })
+
+test('Spanish OT keeps the month at 1 Samuel 11:1 separate from the Hebrew ascent', async ({ page }) => {
+  await page.goto('/#/1-samuel/11/1?t=BES,ORIGINAL')
+  const month = word(page, 'BES', 1, /^mes$/)
+  await expect(month).toHaveAttribute('data-word-paired', 'false')
+  await word(page, 'BES', 1, /^subió$/).click()
+  const ascent = paired(page, 'ORIGINAL', 1)
+  await expect(ascent).toHaveCount(1)
+  expect((await ascent.textContent()).replace(/[^א-ת]/g, '')).toBe('ויעל')
+  await ascent.click()
+  await expect(paired(page, 'BES', 1)).toHaveText(['subió'])
+})

@@ -1,0 +1,3 @@
+# 1 Samuel 20 · BES author
+
+Checked all 42 verses. Kept the written positions for the qere in 1, 2, 24 and 38. The Spanish omits “third” in 5 and 12 and the number of arrows in 20. The reciprocal pronouns are reversed in the Spanish at 23 and 42. The Greek mound appears at both 19 and 41 and the opposing position at 25. BES agrees with the Hebrew at 14, 17 and 34. At 16 the wording about the disappearance of Jonathan’s name is closer to the name tradition than the Masoretic covenant formula but does not say what the registered Swete verb says. I marked it uncertain. The enemies are omitted in the second clause and David himself is the one held to account.
