@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 277 of 929 chapters and 8,255 of 23,145 numbered verses. The remaining 14,890 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 296 of 929 chapters and 8,772 of 23,145 numbered verses. The remaining 14,373 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -13,11 +13,11 @@ Both passes cover 277 of 929 chapters and 8,255 of 23,145 numbered verses. The r
 | Judges | 1–21 | 618 | 8,483 | 8,388 | 92 | 95 | 15,032 | 886 |
 | Ruth | 1–4 | 85 | 1,120 | 1,111 | 10 | 9 | 1,981 | 153 |
 | 1 Samuel | 1–31 | 810 | 11,225 | 11,126 | 105 | 99 | 19,350 | 1,364 |
-| 2 Samuel | 13–15, 19–20 | 178 | 2,568 | 2,540 | 31 | 28 | 4,431 | 382 |
+| 2 Samuel | 1–24 | 695 | 9,358 | 9,260 | 106 | 98 | 16,165 | 1,351 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 190,440 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 203,143 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -159,6 +159,28 @@ Each of the 190,440 Spanish words has a recorded correspondence or a gap reason.
 - `1sam-28-1` · follow-Q
 - `1sam-30-2` · follow-G
 - `1sam-31-12` · follow-G
+- `2sam-1-18` · follow-G
+- `2sam-3-12` · follow-G
+- `2sam-4-6` · follow-G
+- `2sam-5-25` · follow-G
+- `2sam-6-2` · follow-Q
+- `2sam-6-4` · follow-G
+- `2sam-6-5a` · follow-Q
+- `2sam-6-5b` · follow-Q
+- `2sam-6-7` · follow-Q
+- `2sam-7-15` · follow-G
+- `2sam-7-16` · follow-G
+- `2sam-7-23a` · follow-G
+- `2sam-7-23c` · follow-G
+- `2sam-8-12` · follow-G
+- `2sam-8-13` · follow-G
+- `2sam-8-14` · uncertain
+- `2sam-9-11` · follow-G
+- `2sam-10-18` · follow-G
+- `2sam-11-21` · follow-G
+- `2sam-12-14` · follow-G
+- `2sam-12-21` · uncertain
+- `2sam-12-30` · follow-G
 - `2sam-13-16` · follow-Q
 - `2sam-13-21` · follow-G
 - `2sam-13-27` · follow-G
@@ -168,9 +190,35 @@ Each of the 190,440 Spanish words has a recorded correspondence or a gap reason.
 - `2sam-15-8` · follow-G
 - `2sam-15-20` · follow-G
 - `2sam-15-27` · follow-G
+- `2sam-16-12` · follow-G
+- `2sam-16-14` · follow-G
+- `2sam-17-3` · follow-G
+- `2sam-17-25a` · follow-G
+- `2sam-17-25b` · follow-Q
+- `2sam-17-28b` · uncertain
+- `2sam-18-3` · follow-G
+- `2sam-18-12` · uncertain
 - `2sam-19-11` · follow-G
 - `2sam-19-26` · follow-G
 - `2sam-20-14` · follow-G
+- `2sam-21-6` · follow-G
+- `2sam-21-8` · follow-G
+- `2sam-22-3` · follow-G
+- `2sam-22-12` · follow-G
+- `2sam-22-13a` · follow-G
+- `2sam-22-13b` · follow-G
+- `2sam-22-25` · follow-G
+- `2sam-22-33a` · follow-Q
+- `2sam-22-33b` · follow-G
+- `2sam-23-8` · follow-G
+- `2sam-23-20` · follow-G
+- `2sam-23-27` · follow-G
+- `2sam-23-33a` · follow-G
+- `2sam-24-2` · follow-G
+- `2sam-24-5` · follow-G
+- `2sam-24-6a` · follow-G
+- `2sam-24-6b` · follow-G
+- `2sam-24-13` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 

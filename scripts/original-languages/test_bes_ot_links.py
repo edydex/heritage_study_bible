@@ -131,6 +131,20 @@ class BesOldTestamentLinksTest(unittest.TestCase):
         self.assertEqual(verses['2:2']['review']['movedSource'][0]['startOffset'], 0)
         self.assertEqual(verses['2:2']['review']['movedSource'][0]['destination'], '2:1')
 
+    def test_mixed_record_checks_the_chosen_witness_for_an_omission(self):
+        packet = BUILDER.read(self.corpus.root / BUILDER.REVIEWS / '2-samuel-12.json')
+        key = '2sam-12-14'
+        row = packet['verses']['12:14']
+        self.assertEqual(row['variantReadings'][key], 'follow-G')
+        BUILDER.check(self.corpus, packet)
+        row['variantReadings'][key] = 'follow-Q'
+        with self.assertRaisesRegex(ValueError, 'name the witness'):
+            BUILDER.check(self.corpus, packet)
+        row['variantReadings'][key] = 'follow-G'
+        row['variantTargetReferences'] = {key: '12:15'}
+        with self.assertRaisesRegex(ValueError, 'only a witness addition or substitution'):
+            BUILDER.check(self.corpus, packet)
+
     def test_substitution_across_verses_requires_the_matching_target_gap(self):
         packet = BUILDER.read(self.corpus.root / BUILDER.REVIEWS / '1-samuel-9.json')
         key = '1sam-9-26'

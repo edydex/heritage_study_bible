@@ -348,8 +348,13 @@ def resolve_verse(corpus, book, ref, row):
         witnesses = {reading['witness'] for reading in record['readings']}
         require(decision in {'source-text', 'uncertain'} | {f'follow-{witness}' for witness in witnesses},
                 f'{record_id}: unknown witness decision')
+        # A mixed record can have an omission in one witness and a replacement in another.
+        # Only skip target evidence if every reading under that siglum lacks the words.
+        selected = [r for r in record['readings'] if 'follow-' + r['witness'] == decision]
+        omission = record['kind'] == 'omission' or (bool(selected) and
+                    all(r.get('lacks') is True for r in selected))
         if record_id in shifted:
-            require(record['kind'] in {'addition', 'substitution'} and decision.startswith('follow-'),
+            require(not omission and record['kind'] in {'addition', 'substitution'} and decision.startswith('follow-'),
                     f'{record_id}: only a witness addition or substitution can change target verses')
         if not decision.startswith('follow-'):
             continue
@@ -393,7 +398,7 @@ def resolve_verse(corpus, book, ref, row):
                         and note['startOffset'] <= anchor['start'] and note['endOffset'] >= anchor['end']
                         and record_id in note['reason'] for note in source_notes),
                     f'{record_id}: matching source words must remain unlinked')
-        if record['kind'] != 'omission':
+        if not omission:
             if record_id in shifted:
                 # Verify adjacency against the full Spanish book, including chapter boundaries.
                 refs_in_order = list(targets)

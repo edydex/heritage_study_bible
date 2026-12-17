@@ -33,6 +33,8 @@ python3 -B -m unittest discover -s scripts/original-languages -p 'test_bes_ot_li
 
 Use `g 2 = 3 4 + 7` to pair Hebrew token 2 with Spanish tokens 3–4 and 7. Indices are zero-based. Use `s` and `t` for source and target gaps with reasons, `m` for moved source words and `v` for registered variants. Pass a JSON file to `--reference-map` for combined sources, for example `{"2:5":["2:5","2:4"]}`. The second set of Hebrew indices begins after the first set. See the two complete reviews and notes for each accepted chapter.
 
+For a record with several witnesses, check the specific reading. In 2 Samuel 12:14 one reported Greek reading omits the word for enemies, while a scroll substitutes another word. The omission needs a source gap only. The substitution also needs the Spanish wording.
+
 When BES puts an addition or substitution on an adjacent verse, record its Hebrew decision on the original row with an explicit Spanish destination, for example `v 1sam-9-26 = follow-G @ 9:25`. For substitutions, name the record in the unpaired Hebrew words. For additions, keep the existing Hebrew boundary, as in 1 Samuel 14:23–24. Include both the record id and `[G]` on the exact unpaired Spanish words. The same rule handles the month at 1 Samuel 10:27–11:1. A single chapter can be drafted alone. A build requires both sides of a cross-chapter reading in each review pass.
 
 Build into an empty staging directory. Inspect the generated books and index before copying them into `public/data/original-languages/bes-ot-word-links/`. The sibling `besOtReviewedChapters.json` goes in `src/data/`. Run `verify` after copying. It compares rebuilt files byte for byte and rejects leftover books.
