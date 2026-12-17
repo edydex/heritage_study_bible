@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 296 of 929 chapters and 8,772 of 23,145 numbered verses. The remaining 14,373 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 318 of 929 chapters and 9,588 of 23,145 numbered verses. The remaining 13,557 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -14,10 +14,11 @@ Both passes cover 296 of 929 chapters and 8,772 of 23,145 numbered verses. The r
 | Ruth | 1–4 | 85 | 1,120 | 1,111 | 10 | 9 | 1,981 | 153 |
 | 1 Samuel | 1–31 | 810 | 11,225 | 11,126 | 105 | 99 | 19,350 | 1,364 |
 | 2 Samuel | 1–24 | 695 | 9,358 | 9,260 | 106 | 98 | 16,165 | 1,351 |
+| 1 Kings | 1–22 | 816 | 10,251 | 10,195 | 54 | 56 | 17,334 | 1,257 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 203,143 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 221,734 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -219,6 +220,37 @@ Each of the 203,143 Spanish words has a recorded correspondence or a gap reason.
 - `2sam-24-6a` · follow-G
 - `2sam-24-6b` · follow-G
 - `2sam-24-13` · follow-G
+- `1kgs-1-18` · follow-G
+- `1kgs-1-48` · follow-G
+- `1kgs-2-5a` · follow-G
+- `1kgs-2-5b` · uncertain
+- `1kgs-2-22` · follow-G
+- `1kgs-4-26` · follow-G
+- `1kgs-5-11b` · uncertain
+- `1kgs-6-8` · follow-G
+- `1kgs-6-16` · uncertain
+- `1kgs-6-34` · uncertain
+- `1kgs-7-5` · follow-G
+- `1kgs-7-17a` · follow-G
+- `1kgs-7-17b` · uncertain
+- `1kgs-7-18a` · follow-G
+- `1kgs-7-18b` · uncertain
+- `1kgs-7-40` · follow-Q
+- `1kgs-8-12` · follow-G
+- `1kgs-8-37` · follow-G
+- `1kgs-9-8` · follow-G
+- `1kgs-9-25` · follow-G
+- `1kgs-11-15` · follow-G
+- `1kgs-11-24a` · follow-G
+- `1kgs-12-2` · follow-G
+- `1kgs-12-18` · follow-G
+- `1kgs-12-30` · follow-G
+- `1kgs-13-11` · follow-G
+- `1kgs-13-29` · follow-G
+- `1kgs-17-1` · uncertain
+- `1kgs-19-3` · follow-G
+- `1kgs-20-6` · follow-G
+- `1kgs-22-28` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 
