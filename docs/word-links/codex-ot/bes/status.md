@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 749 of 929 chapters and 18,995 of 23,145 numbered verses. The remaining 4,150 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 806 of 929 chapters and 20,513 of 23,145 numbered verses. The remaining 2,632 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -27,9 +27,11 @@ Both passes cover 749 of 929 chapters and 18,995 of 23,145 numbered verses. The 
 | Ecclesiastes | 1–12 | 222 | 2,542 | 2,520 | 23 | 22 | 4,525 | 357 |
 | Song of Solomon | 1–8 | 117 | 1,150 | 1,129 | 20 | 21 | 2,203 | 245 |
 | Isaiah | 1–66 | 1,292 | 15,095 | 14,776 | 335 | 319 | 29,770 | 2,489 |
+| Jeremiah | 1–52 | 1,364 | 18,932 | 18,725 | 218 | 207 | 34,096 | 1,636 |
+| Lamentations | 1–5 | 154 | 1,455 | 1,442 | 13 | 13 | 2,982 | 196 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 406,530 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 445,440 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -482,6 +484,58 @@ Each of the 406,530 Spanish words has a recorded correspondence or a gap reason.
 - `isa-66-2` · follow-G
 - `isa-66-19a` · follow-G
 - `isa-66-19b` · follow-G
+- `jer-3-8` · follow-G
+- `jer-3-23` · follow-G
+- `jer-8-18` · uncertain
+- `jer-9-6` · follow-G
+- `jer-9-7` · follow-G
+- `jer-9-10` · follow-G
+- `jer-11-15a` · follow-G
+- `jer-11-15b` · follow-G
+- `jer-11-15c` · follow-G
+- `jer-12-4` · follow-G
+- `jer-14-3` · uncertain
+- `jer-16-18` · uncertain
+- `jer-18-17` · follow-G
+- `jer-23-8` · uncertain
+- `jer-23-17` · follow-G
+- `jer-23-33` · follow-G
+- `jer-25-34b` · follow-G
+- `jer-25-38` · follow-G
+- `jer-27-8` · uncertain
+- `jer-27-9` · follow-G
+- `jer-31-3` · uncertain
+- `jer-31-7a` · follow-G
+- `jer-31-7b` · follow-G
+- `jer-31-9` · uncertain
+- `jer-31-32` · follow-G
+- `jer-32-12` · follow-G
+- `jer-38-23` · follow-G
+- `jer-39-3` · uncertain
+- `jer-40-5` · uncertain
+- `jer-40-8` · follow-G
+- `jer-41-9` · follow-G
+- `jer-43-12` · follow-G
+- `jer-46-15` · follow-G
+- `jer-47-5` · follow-G
+- `jer-47-7` · follow-G
+- `jer-48-4` · uncertain
+- `jer-48-5` · follow-G
+- `jer-48-6` · uncertain
+- `jer-48-7` · follow-G
+- `jer-48-9` · uncertain
+- `jer-48-32b` · follow-G
+- `jer-48-44` · follow-G
+- `jer-49-1` · follow-G
+- `jer-49-3` · follow-G
+- `jer-50-11` · follow-G
+- `jer-51-3` · uncertain
+- `jer-51-39` · follow-G
+- `jer-52-20` · follow-G
+- `lam-1-14a` · follow-G
+- `lam-1-16` · uncertain
+- `lam-1-21` · follow-G
+- `lam-3-17` · uncertain
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 

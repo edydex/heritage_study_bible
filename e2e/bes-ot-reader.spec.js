@@ -352,3 +352,15 @@ test('Spanish OT keeps the distinct burial readings apart in Isaiah 53', async (
   await grave.click()
   await expect(paired(page, 'BES', 9)).toHaveText(['su', 'sepultura'])
 })
+
+test('Spanish OT separates the basin reference from the stands in Jeremiah 52', async ({ page }) => {
+  await page.goto('/#/jeremiah/52/20?t=BES,ORIGINAL')
+  await expect(word(page, 'BES', 20, /^él$/)).toHaveAttribute('data-word-paired', 'false')
+  await expect(word(page, 'BES', 20, /^diez$/)).toHaveAttribute('data-word-paired', 'false')
+  await word(page, 'BES', 20, /^bases$/).click()
+  const stands = paired(page, 'ORIGINAL', 20)
+  await expect(stands).toHaveCount(1)
+  expect((await stands.textContent()).replace(/[^א-ת]/g, '')).toBe('המכנות')
+  await stands.click()
+  await expect(paired(page, 'BES', 20)).toHaveText(['las', 'bases', 'con', 'ruedas'])
+})
