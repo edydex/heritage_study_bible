@@ -22,7 +22,7 @@ The upstream word tags need independent review. In Genesis 1:2 the same Hebrew i
 
 ### Old Testament links
 
-Open BES beside Original languages in the Old Testament. Chapters with two completed reviews show Spanish and Hebrew word matches. Tap to compare words or hold one to open Word Study. For example, in Genesis 2:5 the first Dios points to the end of Hebrew 2:4 and the second to Hebrew 2:5. In Psalm 23 the title and opening line have separate links. Pending chapters retain Spanish reading and word lookup. Word Study shows verse context without highlights wherever a checked correspondence is unavailable.
+Open BES beside Original languages in the Old Testament. All 929 chapters have two assistant reviews of the Spanish and Hebrew or Aramaic word matches. Tap to compare words or hold one to open Word Study. For example, in Genesis 2:5 the first Dios points to the end of Hebrew 2:4 and the second to Hebrew 2:5. In Psalm 23 the title and opening line have separate links. In Malachi 4:6, the two occurrences of padres refer to different words in Hebrew 3:24. Word Study shows verse context without highlights wherever a checked correspondence is unavailable.
 
 See the [book and chapter list](word-links/codex-ot/bes/status.md) and [review procedure](word-links/codex-ot/bes/README.md). A recorded gap can reflect supplied wording, a difference between editions or an unresolved match.
 

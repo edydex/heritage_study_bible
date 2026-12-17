@@ -1,6 +1,8 @@
-# BES Old Testament progress
+# BES Old Testament review
 
-Both passes cover 911 of 929 chapters and 22,879 of 23,145 numbered verses. The remaining 266 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Two different assistants checked each of the 23,145 numbered verses in all 929 chapters across 39 books. There are 263,561 word and phrase links across 23,143 verses. The publisher marks 1 Samuel 13:1 with three asterisks. The horse and mule count at Nehemiah 7:68 has no text in the installed Hebrew edition. Neither verse has a link. This draft has not had a human Spanish editorial review.
+
+The table compares the peer decisions with the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -9,25 +11,25 @@ Both passes cover 911 of 929 chapters and 22,879 of 23,145 numbered verses. The 
 | Leviticus | 1–27 | 859 | 10,291 | 10,184 | 107 | 107 | 19,278 | 1,034 |
 | Numbers | 1–36 | 1,288 | 14,015 | 13,913 | 121 | 102 | 25,925 | 1,380 |
 | Deuteronomy | 1–34 | 959 | 12,462 | 12,350 | 108 | 112 | 22,811 | 1,124 |
-| Joshua | 1–24 | 658 | 8,631 | 8,528 | 104 | 103 | 14,972 | 741 |
+| Joshua | 1–24 | 658 | 8,631 | 8,527 | 105 | 104 | 14,970 | 743 |
 | Judges | 1–21 | 618 | 8,483 | 8,388 | 92 | 95 | 15,032 | 886 |
 | Ruth | 1–4 | 85 | 1,120 | 1,111 | 10 | 9 | 1,981 | 153 |
 | 1 Samuel | 1–31 | 810 | 11,225 | 11,126 | 105 | 99 | 19,350 | 1,364 |
 | 2 Samuel | 1–24 | 695 | 9,358 | 9,260 | 106 | 98 | 16,165 | 1,351 |
 | 1 Kings | 1–22 | 816 | 10,251 | 10,195 | 54 | 56 | 17,334 | 1,257 |
-| 2 Kings | 1–25 | 719 | 9,942 | 9,868 | 78 | 74 | 17,315 | 1,256 |
+| 2 Kings | 1–25 | 719 | 9,942 | 9,864 | 82 | 78 | 17,307 | 1,264 |
 | 1 Chronicles | 1–29 | 942 | 9,075 | 8,908 | 209 | 167 | 15,165 | 1,287 |
-| 2 Chronicles | 1–36 | 822 | 11,358 | 11,298 | 80 | 60 | 20,181 | 1,260 |
-| Ezra | 1–10 | 280 | 3,211 | 3,189 | 29 | 22 | 5,893 | 313 |
+| 2 Chronicles | 1–36 | 822 | 11,358 | 11,296 | 82 | 62 | 20,177 | 1,264 |
+| Ezra | 1–10 | 280 | 3,211 | 3,188 | 30 | 23 | 5,891 | 315 |
 | Nehemiah | 1–13 | 406 | 4,712 | 4,691 | 23 | 21 | 8,658 | 527 |
-| Esther | 1–10 | 167 | 2,597 | 2,577 | 24 | 20 | 4,706 | 324 |
+| Esther | 1–10 | 167 | 2,597 | 2,574 | 27 | 23 | 4,700 | 330 |
 | Job | 1–42 | 1,070 | 7,326 | 7,249 | 74 | 77 | 14,158 | 1,538 |
 | Psalms | 1–150 | 2,461 | 18,063 | 17,897 | 174 | 166 | 35,765 | 2,781 |
 | Proverbs | 1–31 | 915 | 6,494 | 6,419 | 80 | 75 | 13,000 | 1,192 |
 | Ecclesiastes | 1–12 | 222 | 2,542 | 2,520 | 23 | 22 | 4,525 | 357 |
 | Song of Solomon | 1–8 | 117 | 1,150 | 1,129 | 20 | 21 | 2,203 | 245 |
 | Isaiah | 1–66 | 1,292 | 15,095 | 14,776 | 335 | 319 | 29,770 | 2,489 |
-| Jeremiah | 1–52 | 1,364 | 18,932 | 18,725 | 218 | 207 | 34,096 | 1,636 |
+| Jeremiah | 1–52 | 1,364 | 18,932 | 18,724 | 219 | 208 | 34,094 | 1,638 |
 | Lamentations | 1–5 | 154 | 1,455 | 1,442 | 13 | 13 | 2,982 | 196 |
 | Ezekiel | 1–48 | 1,273 | 16,072 | 15,752 | 311 | 320 | 29,784 | 1,989 |
 | Daniel | 1–12 | 357 | 5,171 | 5,127 | 43 | 44 | 9,259 | 476 |
@@ -41,8 +43,10 @@ Both passes cover 911 of 929 chapters and 22,879 of 23,145 numbered verses. The 
 | Habakkuk | 1–3 | 56 | 596 | 584 | 12 | 12 | 1,218 | 114 |
 | Zephaniah | 1–3 | 53 | 687 | 677 | 10 | 10 | 1,373 | 112 |
 | Haggai | 1–2 | 38 | 534 | 522 | 12 | 12 | 933 | 47 |
+| Zechariah | 1–14 | 211 | 2,700 | 2,682 | 18 | 18 | 4,933 | 340 |
+| Malachi | 1–4 | 55 | 790 | 781 | 9 | 9 | 1,548 | 117 |
 
-Each of the 504,973 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 511,911 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -695,5 +699,18 @@ Each of the 504,973 Spanish words has a recorded correspondence or a gap reason.
 - `zeph-3-8` · follow-G
 - `zeph-3-17` · follow-G
 - `zeph-3-18` · follow-G
+- `zech-1-8` · follow-G
+- `zech-5-6` · follow-G
+- `zech-9-10` · follow-G
+- `zech-9-15` · follow-G
+- `zech-10-12` · follow-G
+- `zech-11-7` · follow-G
+- `zech-11-11` · follow-G
+- `zech-14-5c` · follow-G
+- `zech-14-6` · follow-G
+- `mal-1-7` · follow-G
+- `mal-1-8` · uncertain
+- `mal-2-3a` · follow-G
+- `mal-2-3b` · uncertain
 
 Ruth 3:15 has a different subject for the verb of return. Jonah 2:4 has an interrogative alternative and Jonah 4:6 lacks the clause that would decide the reading. See the author and peer notes for each passage.

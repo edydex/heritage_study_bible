@@ -36,6 +36,9 @@ it('refuses extra, missing, partial and stale Spanish OT reviews before caching 
 
 it('lists exactly the approved Spanish Old Testament books', () => {
   expect(Object.keys(approved)).toEqual(Object.keys(index.books))
+  expect(Object.keys(approved)).toHaveLength(39)
+  expect(index.reviewedChapterCount).toBe(929)
+  expect(index.reviewedVerseCount).toBe(23145)
 })
 
 it.each(Object.entries(index.books))('matches Spanish wording and Hebrew anchors throughout %s', async (book, meta) => {
@@ -48,10 +51,7 @@ it.each(Object.entries(index.books))('matches Spanish wording and Hebrew anchors
     let count = 0
     for (const chapter of target.chapters) {
       const c = chapter.number
-      if (!hasSpanishWordLinks(book, c)) {
-        expect(Object.keys(data.verses).some(key => key.startsWith(c + ':'))).toBe(false)
-        continue
-      }
+      expect(hasSpanishWordLinks(book, c)).toBe(true)
       const anchors = chapterWordAnchors({ primaryData: data, secondaryData: null,
         sourceBook: original, primaryBook: target, secondaryBook: original, chapter: c, sourceLanguage: 'Hebrew' })
       expect(anchors.invalidReferences).toEqual([])
@@ -59,7 +59,12 @@ it.each(Object.entries(index.books))('matches Spanish wording and Hebrew anchors
         const entry = data.verses[c + ':' + verse.number]
         expect(entry.targetText).toBe(verse.text)
         expect(entry.review.completeAccounting).toBe(true)
-        if (verse.number > 0) count++
+        if (verse.number > 0) {
+          const noMatch = (book === '1 Samuel' && c === 13 && verse.number === 1) ||
+            (book === 'Nehemiah' && c === 7 && verse.number === 68)
+          expect(entry.groups.length > 0).toBe(!noMatch)
+          count++
+        }
       }
     }
     expect(count).toBe(meta.reviewedTargetVerses)
