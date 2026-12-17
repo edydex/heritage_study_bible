@@ -1,0 +1,3 @@
+# 2 Samuel 15 · BES author
+
+Checked 37 verses. At 2 the gate is described by its function. At 7 the four years and at 8 the added Hebron match the registered Greek readings outside Swete. At 18 the reference to Itai is supplied. At 20 BES includes the expanded blessing. At 23 the king stops where the Hebrew says he crosses. The Spanish olive tree differs from the road. At 24 the Levites are omitted and Abiathar is mentioned with Zadok. At 27 Mira matches G. At 28 the crossing reflects the written form. Both priestly families and the repeated message instructions in 35–36 have their own positions.
