@@ -1,0 +1,3 @@
+# BES Judges 6 · author review
+
+Checked all 40 verses. In 4 the land moves to the camping clause. In 5 the first coming verb is not separately expressed, including its qere. In 8 and 9 I distinguished each personal object. In 11 BES describes the winepress by its use and names the father from a suffix. In 14 the speaker is the Lord, agreeing with Hebrew. In 21 the tip moves to the act of touching. In 24 the suffix names the altar. In 31 Baal renders the independent pronoun, while in 32 Joás and Gedeón are supplied. In 38 BES mentions the fleece once. In 39 I read the second restriction as última.

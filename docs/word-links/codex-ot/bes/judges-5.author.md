@@ -1,0 +1,5 @@
+# Judges 5 · BES author
+
+I checked all 31 verses. The poem has several real differences. The heavens shake rather than drip in 5:4 and Sinai drops out of 5:5. In 5:8 the opening statement and much of the second clause do not match the installed text. I kept the cities as a possible rendering of gates. In 5:12 all four awakening verbs have separate anchors. BES reads the consonants שביך as your captors. Compare the [Hebrew Old Testament Text Project note](https://biblija.net/biblija.cgi?id0=1006&id1=20&l=en&m=Jdg+5).
+
+At 5:13 neither beneficiary is present. I associated jefes with the nobles and left the gates apart. At 5:14 BES has neither the root nor the uprooting. The valley agrees with G at the second variant. The repeated Reuben lines in 5:15–16 have distinct Hebrew nouns. At 5:21 preventing flight and the appeal to praise have no direct anchors. In 5:27 I took the lying predicate to be delayed into the second line. At 5:30 I left the queen apart from the last spoil noun. I recommend human review especially of 5:8,13–16,21,27,30.

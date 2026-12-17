@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 220 of 929 chapters and 6,649 of 23,145 numbered verses. The remaining 16,496 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 241 of 929 chapters and 7,267 of 23,145 numbered verses. The remaining 15,878 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -10,11 +10,12 @@ Both passes cover 220 of 929 chapters and 6,649 of 23,145 numbered verses. The r
 | Numbers | 1–36 | 1,288 | 14,015 | 13,913 | 121 | 102 | 25,925 | 1,380 |
 | Deuteronomy | 1–34 | 959 | 12,462 | 12,350 | 108 | 112 | 22,811 | 1,124 |
 | Joshua | 1–24 | 658 | 8,631 | 8,528 | 104 | 103 | 14,972 | 741 |
+| Judges | 1–21 | 618 | 8,483 | 8,388 | 92 | 95 | 15,032 | 886 |
 | Ruth | 1–4 | 85 | 1,120 | 1,111 | 10 | 9 | 1,981 | 153 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 148,995 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 164,913 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -73,6 +74,31 @@ Each of the 148,995 Spanish words has a recorded correspondence or a gap reason.
 - `josh-8-24` · follow-G
 - `josh-12-4` · follow-G
 - `josh-15-4` · uncertain
+- `judg-1-16a` · follow-G
+- `judg-1-16b` · follow-G
+- `judg-2-3` · uncertain
+- `judg-5-13` · uncertain
+- `judg-5-14a` · uncertain
+- `judg-5-14b` · follow-G
+- `judg-8-16` · follow-G
+- `judg-9-29` · follow-G
+- `judg-9-41` · follow-G
+- `judg-9-44` · follow-G
+- `judg-10-12` · follow-G
+- `judg-12-4` · follow-G
+- `judg-12-7` · follow-G
+- `judg-14-15` · follow-G
+- `judg-16-13` · follow-G
+- `judg-16-19` · follow-G
+- `judg-18-7` · follow-G
+- `judg-18-30` · follow-G
+- `judg-19-2` · follow-G
+- `judg-19-18` · follow-G
+- `judg-19-30` · follow-G
+- `judg-20-33` · follow-G
+- `judg-20-42` · follow-G
+- `judg-20-43` · follow-G
+- `judg-21-11` · follow-G
 - `ruth-4-4` · follow-G
 - `ruth-4-20` · follow-G
 - `jonah-2-4` · follow-G
