@@ -1,4 +1,5 @@
 import { readerBookName } from '../utils/localizedBookNames.js'
+import { parseChapterJump } from '../utils/chapterJump.js'
 import NavigationWheel from './NavigationWheel'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { RESOURCE_CATEGORIES } from '../data/resources'
@@ -84,6 +85,7 @@ function BottomNav({
   currentChapter, 
   books = [],
   onNavigate,
+  onNavigateToVerse,
   onPrevious, 
   onNext,
   hasPrevious,
@@ -97,6 +99,9 @@ function BottomNav({
   const [showPlanPanel, setShowPlanPanel] = useState(false)
   const [pickerView, setPickerView] = useState('book') // 'book' or 'chapter'
   const [selectedBook, setSelectedBook] = useState(null)
+  const [jumpText, setJumpText] = useState('')
+  const [jumpError, setJumpError] = useState('')
+  const jumpInputRef = useRef(null)
   const [dragOffsetY, setDragOffsetY] = useState(0)
   const [isDraggingPanel, setIsDraggingPanel] = useState(false)
   const [activePlanData, setActivePlanData] = useState(null)
@@ -139,7 +144,76 @@ function BottomNav({
   const handleBookSelect = (book) => {
     setSelectedBook(book)
     setPickerView('chapter')
+    setJumpText('')
+    setJumpError('')
   }
+
+  // Inside a book: "4" opens chapter 4, "4 15" (or 4:15, 4.15) verse 15.
+  const jumpBook = pickerView === 'chapter' ? selectedBook : books.find(book => book.name === currentBook)
+  const handleJump = (event) => {
+    event.preventDefault()
+    if (!jumpBook) return
+    const result = parseChapterJump(jumpText, jumpBook, readerBookName(jumpBook.name, translationId))
+    if (result.error) {
+      setJumpError(result.error)
+      return
+    }
+    const { chapter, verse } = result
+    if (verse != null && onNavigateToVerse) {
+      // The verse route replaces the picker's history entry. Stepping back
+      // first, as for a chapter, would reset the scroll before the verse shows.
+      overlayHistoryRef.current = false
+      closeBottomOverlayState()
+      onNavigateToVerse(jumpBook.name, chapter, verse)
+      return
+    }
+    closeBottomOverlayForNavigation(() => onNavigate(jumpBook.name, chapter))
+  }
+
+  const jumpForm = jumpBook && (
+      <form onSubmit={handleJump} className="mb-4" data-chapter-jump>
+        <label htmlFor="chapter-jump" className="block text-xs font-semibold text-gray-600 dark:text-gray-300 mb-1.5">
+          {pickerView === 'chapter' ? 'Chapter, or chapter and verse' : `In ${readerBookName(jumpBook?.name || '', translationId)}: chapter, or chapter and verse`}
+        </label>
+        <div className="flex gap-2">
+          <input
+            ref={jumpInputRef}
+            id="chapter-jump"
+            type="text"
+            inputMode="decimal"
+            autoComplete="off"
+            enterKeyHint="go"
+            value={jumpText}
+            onChange={event => { setJumpText(event.target.value); setJumpError('') }}
+            placeholder="4 or 4 15"
+            aria-invalid={Boolean(jumpError)}
+            aria-describedby={jumpError ? 'chapter-jump-error' : undefined}
+            className="flex-1 min-w-0 h-11 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 px-3 text-base text-gray-900 dark:text-gray-100"
+          />
+          <button type="submit" className="h-11 px-5 rounded-lg bg-primary text-white font-semibold">Go</button>
+        </div>
+        {jumpError && <p id="chapter-jump-error" role="status" className="mt-1.5 text-sm text-red-700 dark:text-red-300">{jumpError}</p>}
+      </form>
+  )
+
+  useEffect(() => {
+    if (!showPicker) return
+    setJumpText('')
+    setJumpError('')
+  }, [showPicker])
+
+  // With a keyboard, typing a number in the picker fills the box.
+  useEffect(() => {
+    if (!showPicker) return undefined
+    const onKeyDown = (event) => {
+      if (!/^\d$/.test(event.key) || event.ctrlKey || event.metaKey || event.altKey) return
+      const target = event.target
+      if (target instanceof HTMLElement && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) return
+      jumpInputRef.current?.focus()
+    }
+    document.addEventListener('keydown', onKeyDown, true)
+    return () => document.removeEventListener('keydown', onKeyDown, true)
+  }, [showPicker])
 
   const handleChapterSelect = (chapter) => {
     const bookName = selectedBook?.name
@@ -708,6 +782,7 @@ function BottomNav({
             <div className="flex-1 overflow-y-auto">
               {pickerView === 'book' ? (
                 <div className="p-4">
+                  {jumpForm}
                   {/* Old Testament */}
                   <h4 className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">Old Testament</h4>
                   <div className="grid grid-cols-3 gap-1.5 mb-4">
@@ -746,6 +821,7 @@ function BottomNav({
                 </div>
               ) : (
                 <div className="p-4 lg:p-6">
+                  {jumpForm}
                   <div className="grid grid-cols-5 sm:grid-cols-8 lg:grid-cols-10 gap-2 lg:gap-1.5">
                     {Array.from({ length: selectedBook?.chapters || 0 }, (_, i) => i + 1).map(num => (
                       <button
