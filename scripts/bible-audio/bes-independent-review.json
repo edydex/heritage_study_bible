@@ -1,0 +1,614 @@
+{
+ "summary": {
+  "model": "whisper medium",
+  "accepted": 60,
+  "acceptedMedianRecall": 1.0,
+  "acceptedRecallUnder80": [
+   "1 Chronicles 1:11"
+  ],
+  "rejected": 15,
+  "rejectedMedianRecall": 1.0
+ },
+ "samples": [
+  {
+   "ref": "Leviticus 5:12",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "La llevará al sacerdote. El sacerdote tomará un puñado como señal de toda la ofrenda y lo quemará sobre el altar, junto con las ofrendas presentadas por fuego a",
+   "text": "La llevará al sacerdote. El sacerdote tomará un puñado como señal de toda la ofrenda y lo quemará sobre el altar, junto con las ofrendas presentadas por fuego a"
+  },
+  {
+   "ref": "Jeremiah 16:21",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Por eso esta vez les haré conocer mi mano y mi poder, y sabrán que mi nombre es el Señor.",
+   "text": "«Por eso esta vez les haré conocer mi mano y mi poder, y sabrán que mi nombre es el Señor»."
+  },
+  {
+   "ref": "2 Chronicles 6:42",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Señor Dios, no rechaces a tu ungido. Recuerda tu misericordia hacia David, tu siervo.",
+   "text": "Señor Dios, no rechaces a tu ungido. Recuerda tu misericordia hacia David, tu siervo»."
+  },
+  {
+   "ref": "Job 31:10",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "que mi esposa de placer a otro hombre y otros se sirvan de su cuerpo.",
+   "text": "que mi esposa dé placer a otro hombre y otros se sirvan de su cuerpo."
+  },
+  {
+   "ref": "Exodus 12:6",
+   "accepted": true,
+   "recall": 0.952,
+   "extra": 0.048,
+   "heard": "Deben guardarlo hasta el día 14 del mes. Ese día toda la comunidad de Israel lo matará al caer la tarde.",
+   "text": "Deben guardarlo hasta el día catorce del mes. Ese día toda la comunidad de Israel lo matará al caer la tarde."
+  },
+  {
+   "ref": "2 Kings 13:5",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "El Señor dio a Israel un libertador. Así los israelitas escaparon del dominio sirio y volvieron a vivir seguros en sus hogares como antes.",
+   "text": "El Señor dio a Israel un libertador. Así los israelitas escaparon del dominio sirio y volvieron a vivir seguros en sus hogares como antes."
+  },
+  {
+   "ref": "Job 8:7",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Aunque tus comienzos hayan sido pequeños, tu futuro será muy grande.",
+   "text": "Aunque tus comienzos hayan sido pequeños, tu futuro será muy grande."
+  },
+  {
+   "ref": "Joshua 9:3",
+   "accepted": true,
+   "recall": 0.938,
+   "extra": 0.062,
+   "heard": "Pero los habitantes de Gabaón, cuando oyeron lo que Josué había hecho con Jericó y Ay,",
+   "text": "Pero los habitantes de Gabaón, cuando oyeron lo que Josué había hecho con Jericó y Hai,"
+  },
+  {
+   "ref": "Luke 14:5",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Luego les dijo, ¿quién de ustedes, si su burro o su buey cae en un pozo, no lo saca enseguida, aunque sea día de reposo?",
+   "text": "Luego les dijo: ¿Quién de ustedes, si su burro o su buey cae en un pozo, no lo saca enseguida, aunque sea día de reposo?"
+  },
+  {
+   "ref": "Genesis 37:28",
+   "accepted": true,
+   "recall": 0.963,
+   "extra": 0.037,
+   "heard": "Cuando pasaron unos comerciantes madianitas, sacaron a José del pozo y lo vendieron a los ismaelitas por 20 piezas de plata. Ellos llevaron a José a Egipto.",
+   "text": "Cuando pasaron unos comerciantes madianitas, sacaron a José del pozo y lo vendieron a los ismaelitas por veinte piezas de plata. Ellos llevaron a José a Egipto."
+  },
+  {
+   "ref": "Revelation 7:3",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "diciendo, No dañen la tierra, ni el mar, ni los árboles, hasta que hayamos sellado en la frente a los siervos de nuestro Dios.",
+   "text": "diciendo: No dañen la tierra, ni el mar, ni los árboles, hasta que hayamos sellado en la frente a los siervos de nuestro Dios."
+  },
+  {
+   "ref": "1 Chronicles 25:20",
+   "accepted": true,
+   "recall": 0.9,
+   "extra": 0.1,
+   "heard": "el decimotercero, a Subael, con sus hijos y parientes, 12.",
+   "text": "El decimotercero, a Subael, con sus hijos y parientes: doce."
+  },
+  {
+   "ref": "Genesis 44:16",
+   "accepted": true,
+   "recall": 0.974,
+   "extra": 0.026,
+   "heard": "Judas respondió, ¿Qué podemos decir a mi señor? ¿Cómo podemos defendernos o demostrar nuestra inocencia? Dios ha puesto al descubierto la culpa de tus siervos. ",
+   "text": "Judá respondió: «¿Qué podemos decir a mi señor? ¿Cómo podemos defendernos o demostrar nuestra inocencia? Dios ha puesto al descubierto la culpa de tus siervos. "
+  },
+  {
+   "ref": "Acts 15:39",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Entonces hubo tal desacuerdo entre ellos que se separaron. Bernabé tomó a Marcos y navegó a Chipre.",
+   "text": "Entonces hubo tal desacuerdo entre ellos que se separaron. Bernabé tomó a Marcos y navegó a Chipre."
+  },
+  {
+   "ref": "John 16:32",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Miren, viene la hora, y ya ha llegado, cuando serán dispersados, cada uno a lo suyo, y me dejarán solo. Pero no estoy solo, porque el Padre está conmigo.",
+   "text": "Miren, viene la hora, y ya ha llegado, cuando serán dispersados, cada uno a lo suyo, y me dejarán solo. Pero no estoy solo, porque el Padre está conmigo."
+  },
+  {
+   "ref": "Exodus 29:11",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Matarás el novillo delante del señor, a la entrada de la tienda de reunión.",
+   "text": "Matarás el novillo delante del Señor, a la entrada de la Tienda de reunión."
+  },
+  {
+   "ref": "Esther 3:11",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "El rey le dijo a Amán, la plata es tuya, y ese pueblo también. Haz con ellos lo que te parezca bien.",
+   "text": "El rey le dijo a Amán: «La plata es tuya, y ese pueblo también. Haz con ellos lo que te parezca bien»."
+  },
+  {
+   "ref": "1 Peter 1:13",
+   "accepted": true,
+   "recall": 0.96,
+   "extra": 0.04,
+   "heard": "Por tanto, preparen su mente para actuar, sean sobrios y pongan toda su esperanza en la gracia que le será dada cuando Jesucristo sea revelado.",
+   "text": "Por tanto, preparen su mente para actuar, sean sobrios y pongan toda su esperanza en la gracia que les será dada cuando Jesucristo sea revelado."
+  },
+  {
+   "ref": "Proverbs 19:21",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "El corazón de una persona puede estar lleno de planes, pero el propósito del Señor no cambia.",
+   "text": "El corazón de una persona puede estar lleno de planes, pero el propósito del Señor no cambia."
+  },
+  {
+   "ref": "Job 27:18",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Su casa es tan frágil como el hilo de una araña, como la tienda de un vigilante.",
+   "text": "Su casa es tan frágil como el hilo de una araña, como la tienda de un vigilante."
+  },
+  {
+   "ref": "Ecclesiastes 3:8",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "un tiempo para amar y un tiempo para odiar, un tiempo para la guerra y un tiempo para la paz.",
+   "text": "un tiempo para amar y un tiempo para odiar; un tiempo para la guerra y un tiempo para la paz."
+  },
+  {
+   "ref": "Isaiah 40:20",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "El artesano sabio elige para la ofrenda madera de morera que no se ablanda, para fijar en ella la imagen y que no se mueva.",
+   "text": "El artesano sabio elige para la ofrenda madera de morera que no se ablanda, para fijar en ella la imagen y que no se mueva."
+  },
+  {
+   "ref": "1 Kings 18:5",
+   "accepted": true,
+   "recall": 0.96,
+   "extra": 0.04,
+   "heard": "Acá le dijo, recorramos el país en busca de fuentes y arroyos. Quizá encontremos pasto para mantener vivos a algunos caballos y animales de carga.",
+   "text": "Acab le dijo: «Recorramos el país en busca de fuentes y arroyos. Quizá encontremos pasto para mantener vivos a algunos caballos y animales de carga»."
+  },
+  {
+   "ref": "Proverbs 30:27",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "las langostas que no tienen rey, pero salen todas en grupos.",
+   "text": "las langostas, que no tienen rey, pero salen todas en grupos;"
+  },
+  {
+   "ref": "Acts 8:25",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Después de dar testimonio y hablar la palabra del Señor, Pedro y Juan volvieron a Jerusalén, anunciando las buenas noticias en muchas aldeas de los samaritanos.",
+   "text": "Después de dar testimonio y hablar la palabra del Señor, Pedro y Juan volvieron a Jerusalén, anunciando las buenas noticias en muchas aldeas de los samaritanos."
+  },
+  {
+   "ref": "2 Samuel 4:7",
+   "accepted": true,
+   "recall": 0.947,
+   "extra": 0.027,
+   "heard": "Cuando entraron en la casa, Spacer estaba acostado en la cama de su dormitorio. Lo atacaron y lo mataron. Después le cortaron la cabeza, se la llevaron y camina",
+   "text": "Cuando entraron en la casa, Is-boset estaba acostado en la cama de su dormitorio. Lo atacaron y lo mataron. Después le cortaron la cabeza, se la llevaron y cami"
+  },
+  {
+   "ref": "Mark 8:4",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Sus discípulos le respondieron, ¿de dónde podrá alguien conseguir suficiente pan para alimentar a esta gente aquí, en un lugar desierto?",
+   "text": "Sus discípulos le respondieron: ¿De dónde podrá alguien conseguir suficiente pan para alimentar a esta gente aquí, en un lugar desierto?"
+  },
+  {
+   "ref": "Luke 1:33",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin.",
+   "text": "Reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin."
+  },
+  {
+   "ref": "Numbers 7:44",
+   "accepted": true,
+   "recall": 0.833,
+   "extra": 0.167,
+   "heard": "También ofreció un recipiente de oro de 10 ciclos, lleno de incienso.",
+   "text": "También ofreció un recipiente de oro de diez siclos, lleno de incienso;"
+  },
+  {
+   "ref": "Acts 16:36",
+   "accepted": true,
+   "recall": 0.95,
+   "extra": 0.05,
+   "heard": "El carcelero informó a Pablo, los magistrados han mandado que lo suelten. Así que salgan ahora y vayan en paz.",
+   "text": "El carcelero informó a Pablo: Los magistrados han mandado que los suelten. Así que salgan ahora y vayan en paz."
+  },
+  {
+   "ref": "Job 29:3",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Su luz brillaba sobre mi cabeza y con ella caminaba por la oscuridad.",
+   "text": "Su luz brillaba sobre mi cabeza y con ella caminaba por la oscuridad."
+  },
+  {
+   "ref": "Psalms 102:2",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "No me ocultes tu rostro en el día de mi angustia. Escúchame y responde pronto a mi clamor.",
+   "text": "No me ocultes tu rostro en el día de mi angustia. Escúchame y responde pronto a mi clamor."
+  },
+  {
+   "ref": "Genesis 6:16",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Haz una ventana en el arca, a un codo del techo. Pon una puerta en uno de sus lados y hazla con un piso inferior, un segundo piso y un tercer piso.",
+   "text": "Haz una ventana en el arca, a un codo del techo. Pon una puerta en uno de sus lados y hazla con un piso inferior, un segundo piso y un tercer piso."
+  },
+  {
+   "ref": "2 Samuel 22:21",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "El Señor me recompensó conforme a mi justicia, me pagó conforme a la limpieza de mis manos.",
+   "text": "El Señor me recompensó conforme a mi justicia; me pagó conforme a la limpieza de mis manos."
+  },
+  {
+   "ref": "Revelation 19:16",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "En su manto y en su muslo tiene escrito este nombre, Rey de reyes y Señor de señores.",
+   "text": "En su manto y en su muslo tiene escrito este nombre: REY DE REYES Y SEÑOR DE SEÑORES."
+  },
+  {
+   "ref": "2 Samuel 13:34",
+   "accepted": true,
+   "recall": 0.962,
+   "extra": 0.038,
+   "heard": "Mientras tanto, Absalon huyó. El joven que estaba de guardia alzó la vista y vio a un gran grupo de personas que bajaba por la pendiente, por el camino de los O",
+   "text": "Mientras tanto, Absalón huyó. El joven que estaba de guardia alzó la vista y vio a un gran grupo de personas que bajaba por la pendiente, por el camino de los H"
+  },
+  {
+   "ref": "Judges 3:18",
+   "accepted": true,
+   "recall": 0.875,
+   "extra": 0.125,
+   "heard": "Después de entregar el tributo, Aotes pidió a los hombres que lo habían llevado con él.",
+   "text": "Después de entregar el tributo, Aod despidió a los hombres que lo habían llevado con él."
+  },
+  {
+   "ref": "Joshua 21:1",
+   "accepted": true,
+   "recall": 0.966,
+   "extra": 0.034,
+   "heard": "Los jefes de las familias de los Levitas fueron al sacerdote Eleazar, a Josué hijo de Nan y a los jefes de las familias de las tribus de Israel.",
+   "text": "Los jefes de las familias de los levitas fueron al sacerdote Eleazar, a Josué hijo de Nun y a los jefes de las familias de las tribus de Israel."
+  },
+  {
+   "ref": "2 Chronicles 32:2",
+   "accepted": true,
+   "recall": 0.9,
+   "extra": 0.182,
+   "heard": "cuando Ezequías vio que Senaker iba había llegado para atacar Jerusalén.",
+   "text": "Cuando Ezequías vio que Senaquerib había llegado para atacar Jerusalén,"
+  },
+  {
+   "ref": "Jeremiah 28:16",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Por eso ha dicho el Señor, te quitaré de la faz de la tierra. Este año morirás, porque has hablado contra el Señor.",
+   "text": "Por eso ha dicho el Señor: Te quitaré de la faz de la tierra. Este año morirás, porque has hablado contra el Señor»."
+  },
+  {
+   "ref": "Zephaniah 1:13",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Sus riquezas les serán quitadas por la fuerza y sus casas quedarán en ruinas. Seguirán construyendo casas, pero nunca vivirán en ellas. Plantarán viñedos, pero ",
+   "text": "Sus riquezas les serán quitadas por la fuerza y sus casas quedarán en ruinas. Seguirán construyendo casas, pero nunca vivirán en ellas; plantarán viñedos, pero "
+  },
+  {
+   "ref": "Ezekiel 48:6",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Junto al límite de Efraín, desde el este hasta el oeste, Rubén tendrá una parte.",
+   "text": "Junto al límite de Efraín, desde el este hasta el oeste, Rubén tendrá una parte."
+  },
+  {
+   "ref": "Leviticus 23:26",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "El señor dijo a Moisés.",
+   "text": "El Señor dijo a Moisés:"
+  },
+  {
+   "ref": "Jeremiah 7:25",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Desde que sus antepasados salieron de Egipto hasta hoy, les he enviado a mis siervos los profetas, día tras día y sin cesar.",
+   "text": "Desde que sus antepasados salieron de Egipto hasta hoy, les he enviado a mis siervos los profetas, día tras día y sin cesar."
+  },
+  {
+   "ref": "2 Samuel 12:14",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Sin embargo, porque con este acto has mostrado desprecio por el Señor, el hijo que te ha nacido ciertamente morirá.",
+   "text": "Sin embargo, porque con este acto has mostrado desprecio por el Señor, el hijo que te ha nacido ciertamente morirá."
+  },
+  {
+   "ref": "Genesis 36:35",
+   "accepted": true,
+   "recall": 0.857,
+   "extra": 0.143,
+   "heard": "Cuando Usan murió, Hadad, hijo de Vedat, reinó en su lugar. Hadad había derrotado a los mayanitas en la región de Moab, y su ciudad se llamaba Abit.",
+   "text": "Cuando Husam murió, Hadad, hijo de Bedad, reinó en su lugar. Hadad había derrotado a los madianitas en la región de Moab, y su ciudad se llamaba Avit."
+  },
+  {
+   "ref": "Numbers 2:20",
+   "accepted": true,
+   "recall": 0.933,
+   "extra": 0.067,
+   "heard": "Junto a ellos estará la tribu de Manacés. Su jefe será Gamaliel hijo de Pedasur.",
+   "text": "Junto a ellos estará la tribu de Manasés. Su jefe será Gamaliel hijo de Pedasur."
+  },
+  {
+   "ref": "Psalms 96:11",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Que se alegren los cielos y se goce la tierra. Que resuene el mar con todas sus aguas.",
+   "text": "Que se alegren los cielos y se goce la tierra; que resuene el mar con todas sus aguas."
+  },
+  {
+   "ref": "Matthew 25:41",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Entonces dirá también a los de la izquierda, apartense de mí, malditos, al fuego eterno preparado para el diablo y sus ángeles.",
+   "text": "Entonces dirá también a los de la izquierda: Apártense de mí, malditos, al fuego eterno preparado para el diablo y sus ángeles."
+  },
+  {
+   "ref": "Daniel 6:27",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "El salva y libra del peligro, hace señales y maravillas en el cielo y en la tierra. Él ha librado a Daniel del poder de los leones.",
+   "text": "Él salva y libra del peligro; hace señales y maravillas en el cielo y en la tierra. Él ha librado a Daniel del poder de los leones."
+  },
+  {
+   "ref": "2 Samuel 8:14",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Puso tropas por todo Edom, y todos los edomitas quedaron sometidos a David. El Señor daba la victoria a David dondequiera que iba.",
+   "text": "Puso tropas por todo Edom, y todos los edomitas quedaron sometidos a David. El Señor daba la victoria a David dondequiera que iba."
+  },
+  {
+   "ref": "1 Corinthians 10:33",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Así también yo procuro agradar a todos en todo, no buscando mi propio beneficio, sino el de muchos, para que sean salvos.",
+   "text": "Así también yo procuro agradar a todos en todo, no buscando mi propio beneficio, sino el de muchos, para que sean salvos."
+  },
+  {
+   "ref": "Luke 18:17",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "De cierto les digo que cualquiera que no reciba el reino de Dios como un niño, de ninguna manera entrará en él.",
+   "text": "De cierto les digo que cualquiera que no reciba el reino de Dios como un niño, de ninguna manera entrará en él."
+  },
+  {
+   "ref": "Isaiah 33:4",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Los bienes tomados en la guerra se reunirán como se juntan las langostas jóvenes, los hombres se lanzarán sobre ellos como las langostas.",
+   "text": "Los bienes tomados en la guerra se reunirán como se juntan las langostas jóvenes; los hombres se lanzarán sobre ellos como las langostas."
+  },
+  {
+   "ref": "Isaiah 44:25",
+   "accepted": true,
+   "recall": 0.971,
+   "extra": 0.057,
+   "heard": "Yo hago que queden en nada las señales de los que anuncian el futuro y que enloquezcan los que conocen las artes secretas. Hago retroceder a los sabios y convie",
+   "text": "Yo hago que queden en nada las señales de los que anuncian el futuro y que enloquezcan los que conocen las artes secretas. Hago retroceder a los sabios y convie"
+  },
+  {
+   "ref": "Leviticus 4:15",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Los ancianos de la comunidad pondrán sus manos sobre la cabeza del novillo delante del señor, y uno de ellos matará el novillo delante del señor.",
+   "text": "Los ancianos de la comunidad pondrán sus manos sobre la cabeza del novillo delante del Señor, y uno de ellos matará el novillo delante del Señor."
+  },
+  {
+   "ref": "Matthew 2:10",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Al ver la estrella, se llenaron de gran alegría.",
+   "text": "Al ver la estrella, se llenaron de gran alegría."
+  },
+  {
+   "ref": "1 Chronicles 1:11",
+   "accepted": true,
+   "recall": 0.5,
+   "extra": 0.5,
+   "heard": "Egipto fuente pasado de los Lúdin, Anamim, Leavim y Navtuim.",
+   "text": "Egipto fue antepasado de los ludim, anamim, lehabim y naftuhim;"
+  },
+  {
+   "ref": "Revelation 7:14",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Yo le dije, Señor mío, tú lo sabes. Él me dijo, estos son los que vienen de la gran tribulación. Han lavado sus vestiduras y las han emblanquecido en la sangre ",
+   "text": "Yo le dije: Señor mío, tú lo sabes. Él me dijo: Estos son los que vienen de la gran tribulación. Han lavado sus vestiduras y las han emblanquecido en la sangre "
+  },
+  {
+   "ref": "Job 41:13",
+   "accepted": true,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "¿Quién puede quitarle su piel exterior? ¿Quién puede entrar dentro de su coraza de hierro?",
+   "text": "¿Quién puede quitarle su piel exterior? ¿Quién puede entrar dentro de su coraza de hierro?"
+  },
+  {
+   "ref": "Genesis 23:1",
+   "accepted": false,
+   "recall": 0.6,
+   "extra": 0.25,
+   "heard": "Sara vivió 127 años.",
+   "text": "Sara vivió ciento veintisiete años."
+  },
+  {
+   "ref": "John 7:32",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Los fariseos oyeron que la gente murmuraba estas cosas acerca de él. Entonces los principales sacerdotes y los fariseos enviaron guardias para arrestarlo.",
+   "text": "Los fariseos oyeron que la gente murmuraba estas cosas acerca de él. Entonces los principales sacerdotes y los fariseos enviaron guardias para arrestarlo."
+  },
+  {
+   "ref": "Numbers 3:13",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "porque todos los primogénitos son míos. El día que maté a todos los primogénitos de Egipto, aparté para mí a todos los primogénitos de Israel, tanto de las pers",
+   "text": "porque todos los primogénitos son míos. El día que maté a todos los primogénitos de Egipto, aparté para mí a todos los primogénitos de Israel, tanto de las pers"
+  },
+  {
+   "ref": "Revelation 22:9",
+   "accepted": false,
+   "recall": 0.967,
+   "extra": 0.033,
+   "heard": "Pero él me dijo, mira, no lo hagas. Yo soy concierbo tuyo, de tus hermanos, los profetas y de los que guardan las palabras de este libro. Adora a Dios.",
+   "text": "Pero él me dijo: ¡Mira, no lo hagas! Yo soy consiervo tuyo, de tus hermanos los profetas y de los que guardan las palabras de este libro. Adora a Dios."
+  },
+  {
+   "ref": "Revelation 21:11",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "tenía la gloria de Dios. Su resplandor era semejante a una piedra muy preciosa, como piedra de jaspe, clara como cristal.",
+   "text": "Tenía la gloria de Dios. Su resplandor era semejante a una piedra muy preciosa, como piedra de jaspe, clara como cristal."
+  },
+  {
+   "ref": "Psalms 107:22",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "que presenten ofrendas de alabanza y cuenten sus obras con gritos de alegría.",
+   "text": "Que presenten ofrendas de alabanza y cuenten sus obras con gritos de alegría."
+  },
+  {
+   "ref": "Isaiah 30:27",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Miren, el nombre del Señor viene de lejos, ardiendo de ira y levantando un humo espeso. Sus labios están llenos de ira y su lengua es como un fuego ardiente.",
+   "text": "Miren, el nombre del Señor viene de lejos, ardiendo de ira y levantando un humo espeso. Sus labios están llenos de ira y su lengua es como un fuego ardiente."
+  },
+  {
+   "ref": "Romans 1:8",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Primero, doy gracias a mi Dios por medio de Jesucristo por todos ustedes, porque se habla de su fe en todo el mundo.",
+   "text": "Primero, doy gracias a mi Dios por medio de Jesucristo por todos ustedes, porque se habla de su fe en todo el mundo."
+  },
+  {
+   "ref": "Leviticus 1:7",
+   "accepted": false,
+   "recall": 0.944,
+   "extra": 0.056,
+   "heard": "Los hijos de Harón, los sacerdotes, pondrán fuego sobre el altar y acomodarán la leña sobre el fuego.",
+   "text": "Los hijos de Aarón, los sacerdotes, pondrán fuego sobre el altar y acomodarán la leña sobre el fuego."
+  },
+  {
+   "ref": "Daniel 2:23",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "A ti, Dios de mis antepasados, te alabo y te adoro. Me has dado sabiduría y fuerza, y ahora me has revelado lo que te pedíamos. Nos has dado a conocer el asunto",
+   "text": "A ti, Dios de mis antepasados, te alabo y te adoro. Me has dado sabiduría y fuerza, y ahora me has revelado lo que te pedíamos. Nos has dado a conocer el asunto"
+  },
+  {
+   "ref": "Jeremiah 48:37",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "En todas partes han cortado el cabello y la barba. Hay heridas en todas las manos y todos los cuerpos están vestidos con tela áspera.",
+   "text": "En todas partes han cortado el cabello y la barba. Hay heridas en todas las manos y todos los cuerpos están vestidos con tela áspera."
+  },
+  {
+   "ref": "John 3:8",
+   "accepted": false,
+   "recall": 0.963,
+   "extra": 0.037,
+   "heard": "El viento sopla de donde quiere. Oye su sonido, pero no sabes de donde viene ni a donde va. Así es todo el que nace del espíritu.",
+   "text": "El viento sopla de donde quiere. Oyes su sonido, pero no sabes de dónde viene ni a dónde va. Así es todo el que nace del Espíritu."
+  },
+  {
+   "ref": "Ezekiel 48:18",
+   "accepted": false,
+   "recall": 0.857,
+   "extra": 0.143,
+   "heard": "El resto, tan largo como la ofrenda santa, tendrá 10.000 al este y 10.000 al oeste. Su cosecha será alimento para los trabajadores de la ciudad.",
+   "text": "El resto, tan largo como la ofrenda santa, tendrá diez mil al este y diez mil al oeste. Su cosecha será alimento para los trabajadores de la ciudad."
+  },
+  {
+   "ref": "Exodus 15:3",
+   "accepted": false,
+   "recall": 0.8,
+   "extra": 0.2,
+   "heard": "El Señor es un gran guerrero, Señor es un hombre.",
+   "text": "El Señor es un gran guerrero; Señor es su nombre."
+  },
+  {
+   "ref": "Mark 7:33",
+   "accepted": false,
+   "recall": 1.0,
+   "extra": 0.0,
+   "heard": "Jesús lo apartó de la gente, a solas. Luego metió sus dedos en los oídos del hombre, escupió y tocó su lengua.",
+   "text": "Jesús lo apartó de la gente, a solas. Luego metió sus dedos en los oídos del hombre, escupió y tocó su lengua."
+  }
+ ]
+}

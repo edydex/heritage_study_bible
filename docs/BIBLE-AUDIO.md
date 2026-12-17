@@ -100,6 +100,50 @@ agreement was created, and no recording was copied from that service. Before
 adding it, confirm the exact Russian/Ukrainian edition, fileset and download
 permission; keep unavailable downloads disabled and validate verse numbering.
 
+## Spanish BES recording (AudioBiblia.org)
+
+AudioBiblia.org publishes a recording of *La Biblia en Español Sencillo*,
+second edition (2026), with the text. Its [page](https://audiobiblia.org/spabes_ab/spabes.htm)
+states that the text and audio files are in the public domain without
+restrictions ([copyright](https://audiobiblia.org/spabes_ab/copyright.htm)).
+The app streams AudioBiblia's per-chapter files (`https://audiobiblia.org/spabes_ab/GEN01.mp3`,
+`PSA023.mp3`) and ships no MP3s. Those files decode to the same audio as the
+downloadable zips (`AT_SPABES_Audio_mp3_v2.zip`, `NT_SPABES_Audio_mp3_v2.zip`,
+2026-11-13); only their MP3 tags differ. The zips leave out Revelation 22,
+which the site serves.
+
+Timings use the same MMS forced alignment as the BSB (CUDA, 30-second windows),
+against the installed `public/data/translations/BES.json`, with accents
+ignored. A spoken book and chapter heading at the start is absorbed. Verses
+with any rejection reason (low confidence, implausible duration, overlap,
+numbers) are left untimed; the reader shows those verses without a seek point.
+
+```sh
+# Outside the repository: unzip the two zips (and Revelation 22) into one folder.
+python scripts/bible-audio/align-bes.py --text public/data/translations/BES.json \
+  --media /outside-repo/media --output /outside-repo/timings --ffmpeg /path/to/ffmpeg
+# Sizes of the streamed files: "<book number> <chapter> <stem> <bytes> <status>" per line.
+node scripts/bible-audio/import-bes.mjs --timings /outside-repo/timings --sizes /outside-repo/site-sizes.txt
+```
+
+`import-bes.mjs` writes `public/data/audio/bes-audiobiblia/<book>.json` and
+the compact catalog `src/data/besAudio.json`, which `src/services/audioCatalog.js`
+expands into tracks.
+
+Result (Dec 17, 2026): 29,946 of 31,101 spoken verses (96.3%) are timed; the
+other 1,155 are low-confidence spans, mostly in name lists (Ezra 2, Nehemiah 7)
+and very short Psalms. An independent Whisper (medium) check transcribed 60
+timed and 15 untimed verses cut at their timestamps: the median share of the
+verse's words heard was 100% for both. The lowest timed verse (1 Chronicles 1:11,
+50%) is a list of names Whisper spells differently. Samples and transcripts are
+in `scripts/bible-audio/bes-independent-review.json`.
+
+The original zips, Revelation 22, the streamed file sizes and the staged
+timings are archived outside the repository (`~/heritage-audio-archive/bes-audiobiblia-2026`
+on the machine that ran the alignment). `node scripts/bible-audio/check-bes-sources.mjs`
+checks that every streamed file still has its catalog size; a change means the
+recording should be compared and the timings rerun before it is trusted.
+
 ## Historical upstream import
 
 These steps reproduce the previous dataset, not the 1.1.43 replacement. Do not
