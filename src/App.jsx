@@ -1011,16 +1011,13 @@ function AboutPage() {
           </h3>
           <div className="mt-4 space-y-4 text-sm sm:text-base leading-7 text-gray-600 dark:text-gray-300">
             <p>
-              Heritage Study Bible began with Gavin Ortlund’s explanations of Revelation, which draw on how Christians through history have read the book. Many of the works he refers to have been recorded by LibriVox volunteers, and the app started as a convenient place to read and hear them.
+              Heritage Study Bible began with Gavin Ortlund’s explanations of Revelation, which draw on how Christians through history have read the book. Many of the works he refers to were transcribed by Project Gutenberg volunteers and recorded by LibriVox volunteers, whose public-domain work remains an inspiration. The app started as a convenient place to read and hear them.
             </p>
             <p>
               Along the way we found the Berean Standard Bible. Its translators made a careful translation and showed their work: the source texts behind their decisions and each word’s link to the Hebrew and Greek, as Bible Hub presents it, all in the public domain. It set the goal for this app: to give readers in more languages a good translation, the thinking behind it, and its ties to the original languages.
             </p>
             <p>
               eBible.org is dedicated to getting the Bible to as many people as possible, in the languages they understand best. Its freely licensed translations in more than a thousand languages make that goal possible beyond English; the Russian, Ukrainian and Spanish texts here come from it.
-            </p>
-            <p>
-              The volunteers of LibriVox and Project Gutenberg, who record and transcribe public-domain books for anyone to use, remain an inspiration.
             </p>
             <p>
               There are many other resources we are grateful for.{' '}
