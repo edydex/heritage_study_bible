@@ -1,0 +1,6 @@
+# UKRK-R Deuteronomy 15 · independent review
+
+I checked all 23 Ukrainian verses against the corresponding physical Deut.15.1–23 refs. Compile and source checks pass with 317 groups, 15 Hebrew gaps and 32 Ukrainian gaps.
+
+- In 15:12 the act of releasing stays linked and the Ukrainian plural object is explicitly separated from the Hebrew singular object suffix. At 15:20 the adjacent repeated Hebrew year expression now links as a group to the single Ukrainian annual expression. Other loan and release clauses keep their corresponding and distinct anchors. In 15:18 Ukrainian seven differs from Hebrew, Dublin and pinned Swete six.
+- At 15:2 the Ukrainian prints both the neighbor and brother, as Hebrew does. In 4Q30 f26_27 line 4 the collection verb יגש and the following כי are physically adjacent, so the longer recipient phrase has no place between them. At 15:10 the separate lending-to-need instruction is printed in Swete and absent in Ukrainian. The registered decisions both remain source-text. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml) · [ETCBC DSS 2.0.5](https://github.com/ETCBC/dss/tree/master/tf/2.0.5) · [CACCHT Samaritan dataset 7.5.0](https://github.com/DT-UCPH/sp/tree/master/tf/7.5.0)

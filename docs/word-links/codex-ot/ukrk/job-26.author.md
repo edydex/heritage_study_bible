@@ -1,0 +1,7 @@
+# UKRK-R Job 26 · first-author review
+
+I checked all 14 Ukrainian verses against matching physical Job.26.1–14 refs. Strict compile and installed-source validation passed with 85 groups, 11 Hebrew-gap words and 23 Ukrainian-gap words. Awaiting independent review.
+
+- At 26:7 Ukrainian names a north wind. Swete βορέαν can denote the north wind, while the installed Hebrew gives north. The north adjective retains its anchor and wind is separate. In 26:9 the throne is anchored and its face has no distinct Ukrainian equivalent. At 26:10 the circumscribed boundary and circle remain distinct, with the Hebrew surface expression omitted in Ukrainian.
+- In 26:12 the sea agitation retains the native verb anchor and the understanding qere its installed written token. Pinned Swete uses κατέπαυσεν for calming the sea. The separate native striking and Ukrainian bridling predicates remain unlinked. The latter phrase takes Rahab as pride and relates it to the sea explicitly. At 26:13 the breath and sky stay distinct. Ukrainian gives a scorpion instead of the Hebrew serpent, and Swete names a δράκοντα.
+- In 26:14 the observed portions retain their own source word and the hearing expression remains attached to the actual hearing verb. The absence of an independent word noun or thunder in Ukrainian remains explicit. The related plural qere of ways and powers stay on their corresponding written anchors. No registered textual variant applies to the chapter.

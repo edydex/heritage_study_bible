@@ -1,0 +1,6 @@
+# 2 Kings 24 · independent second pass
+
+Read all 20 verse pairs and checked all 279 final groups against the installed text. Display and physical Hebrew references run from 2Kgs.24.1 through 2Kgs.24.20. Compile and installed-source check pass.
+
+- Independently confirmed `2kgs-24-2` as source-text. Pinned Greek starts καὶ ἀπέστειλεν αὐτῷ without the LORD as the explicit sender. Both Hebrew and Ukrainian name the LORD in that clause, and both divine-name positions remain separate. At 24:4 Ukrainian's first innocent describes the victims and its second describes their blood. Anchors reflect that difference. At 24:7 the two adjacent words indicating renewed action have one Ukrainian rendering. [Pinned Swete 2 Kings main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg014/tlg0527.tlg014.1st1K-grc1.xml)
+- Confirmed the plural qere of 24:10, the construct numeral of 24:14, the noble people qere at 24:15 and the mother’s read name at 24:18. In 24:16 the two trades are represented by one Ukrainian collective, while warfare is distinct from the Ukrainian bravery adjective. At 24:20 the Hebrew temporal limit and the Ukrainian degree/result construction are separate.

@@ -1,0 +1,3 @@
+# Psalm 9 · UKRK Old Testament author review
+
+Reviewed all 20 installed verses. Kept the conductor, psalm and David separate in the Hebrew title at display 9:0 (physical Ps.9.1). The opaque Ukrainian tune label renders the two native title words jointly. At 9:12, the Ukrainian affliction term fits written עניים, with qere עֲנָוִים also within the semantic range. At 9:18, explicit “смирних” fits written ענוים more directly than the read עֲנִיִּים. Both anchors remain the installed written forms. The successive refuge terms, rescue gates and daughter of Zion each keep their own links. Strict compile and check passed.

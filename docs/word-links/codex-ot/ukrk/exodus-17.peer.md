@@ -1,0 +1,3 @@
+### Exodus 17 independent semantic review
+
+Compared all 16 installed pairs. The Ukrainian give command in 17:2 keeps the action and uses singular where Hebrew addresses a plural group. In 17:11 directly checked both occurrences of τὰς χεῖρας in pinned Swete and both ידיו occurrences in the Dublin Samaritan. The first Ukrainian hands stays follow-G, and the second hands with a possessor stays follow-S. The Hebrew singular and distinct plural wording remain gapped at their separate anchors. Confirmed the switch to explicitly plural hands in 17:12 and the Hebrew solemn throne oath in 17:16. Main Swete has a hidden-hand expression for the latter. Strict compile and exact-source check passed all 16 verses.

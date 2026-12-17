@@ -1,0 +1,8 @@
+# Joshua 24 · independent second pass
+
+Checked all 33 Ukrainian verses, 508 final link groups and physical Hebrew references through Josh.24.33. Compile and installed-source checks pass.
+
+- In 24:2 kept the two coordinated genealogical relationships with the single Ukrainian father noun; the second Hebrew father retains the coordinating function. Verified the qere in 24:3, 24:8 and 24:15. The first river at 24:2 is named Euphrates in Ukrainian, while 24:3 instead gives the land on the other side. The missing Hebrew house in the slavery statement and the distinct added Ukrainian arrival in 24:17 remain gaps.
+- In 24:25 independently marked there before Shechem. Ukrainian and Hebrew identify Shechem in 24:1 and 24:25 while pinned Swete identifies Shiloh. In 24:31 the first all-days wording renders the whole Ukrainian while-he-lived construction. The second history of the elders survives separately. Ukrainian styles the second occurrence of Joshua as Ісуса without changing person.
+- In 24:32 the linked field is distinct from the unexpressed Hebrew parcel. Ukrainian identifies a qesitah as silver coinage while Swete names ewe lambs. The hundred remains a separate link. The Ukrainian assignment verb changes the Hebrew statement that the property became an inheritance; both verbal forms have separate gaps.
+- Checked pinned Swete's chapter order (24:31 immediately after 24:28), the 24:30a stone knives, 24:33a Ark and Phinehas material, and 24:33b Eglon material. The Ukrainian and Hebrew chapter rows have their own matching order and no counterparts for the Greek additions. [Pinned Swete Joshua main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg006/tlg0527.tlg006.1st1K-grc1.xml)

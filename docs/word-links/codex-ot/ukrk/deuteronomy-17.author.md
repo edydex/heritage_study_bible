@@ -1,0 +1,8 @@
+# Deuteronomy 17 · UKRK-R first author
+
+I checked all 20 Ukrainian verses against matching physical OSHB rows, Deut.17.1–20. Strict compilation and installed-source validation passed with 329 groups, 33 source-gap words and 32 target-gap words. Awaiting independent review.
+
+- 17:3–5 distinguishes the direct acts of serving and worship, the independently expanded report and inquiry, and the first and repeated descriptions of the accused. At 17:5 Ukrainian gives beyond the gates where Hebrew says to them, and has only a pronoun in the stoning clause where Hebrew repeats man or woman.
+- 17:6 Ukrainian preserves the requirements for two witnesses and for no conviction on a single witness, but omits the separate alternative of three. Pinned Swete ἢ ἐπὶ τρισὶν μάρτυσιν agrees with the native Hebrew at that unregistered omission. In 17:7 the actors and the two phases stay separate. Ukrainian omits the separate phrase to put him to death in the first phase.
+- 17:8 is source-text. Ukrainian and Swete main end the place selection without the registered purpose formula. Swete's apparatus reports AF adding ἐπικληθῆναι τὸ ὄνομα αὐτοῦ before ἐκεῖ. The three actual classes of judicial disputes keep separate anchors. 17:10 preserves the distinct location at the site in Ukrainian versus ruling from the site in Hebrew.
+- 17:15 keeps the two acts of appointing and the outsider conditions distinct. In 17:16–17 each repeated horse and wealth term remains on its own source expression. In 17:18 the two Hebrew parts of write a copy correspond together to Ukrainian переписати, while the stated exemplar lying before the priests remains a target gap. At 17:19–20 the distinct law, prescriptions and reign subjects remain anchored.

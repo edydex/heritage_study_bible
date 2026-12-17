@@ -1,0 +1,8 @@
+# Nehemiah 11 · independent UKRK peer review
+
+Reviewed all 36 verses against the installed Hebrew and Ukrainian. All verses passed exact-source and complete-accounting validation. The final review has 352 link groups, with 352 of 353 author groups retained at the same source and target indices.
+
+- **11:8 · neh-11-8 · source-text.** Ukrainian «по йому» and the Hebrew give the sequence after him. Swete 2 Esdras 21:8 also has ὀπίσω before the names. The registry's reported Greek brothers reading has no surviving text in the pinned main text.
+- **11:14 · neh-11-14 · follow-G.** Ukrainian's «брати його» agrees with Swete's singular «ἀδελφοὶ αὐτοῦ». The Hebrew possessor is plural. At 11:13 the Hebrew is singular and the Ukrainian is plural, at a separate occurrence.
+- **11:17 · neh-11-17 · uncertain.** Swete 21:17 goes from Mica to the next named person without the whole intervening description. Ukrainian singing might render the Hebrew leader's function in thanksgiving, but the pinned Greek text does not establish the reported praise reading. Both sides retain the supplied or differing expressions as gaps, and Idithun retains its written anchor and qere. [Pinned Swete 2 Esdras 21](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg018/tlg0527.tlg018.1st1K-grc1.xml)
+- **11:4, 11:19, 11:25, 11:35–36.** Verified the three omitted generations and the Ukrainian eighty against Hebrew and Greek seventy in the gatekeepers' count. The Ukrainian relative opening of 11:25 has no direct Hebrew word. Ukrainian transliterates the craftsmen's designation in 11:35, and gives settlements instead of divisions in 11:36.

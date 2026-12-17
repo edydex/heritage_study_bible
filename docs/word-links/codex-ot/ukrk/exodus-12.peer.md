@@ -1,0 +1,3 @@
+### Exodus 12 independent semantic review
+
+Compared all 51 Ukrainian and Hebrew rows and checked exact witnesses for 12:40. Dublin's Samaritan has Canaan before Egypt. Main Swete has Canaan after Egypt and an explicit 435 in 12:40. Ukrainian has Egypt alone and 430, so the registered reading remains source-text. Verified that both 12:17 and 12:18 contain the eternal-rule phrase in Ukrainian, and only the first has an installed Hebrew anchor. The third eating clause of 12:8 and the Ukrainian references to the threshold rather than the lintel at 12:7, 22 and 23 retain distinct gaps. In 12:41 separated the last-day interpretation from the Hebrew exact-day emphasis. Strict compile and exact-source check passed all 51 verses.

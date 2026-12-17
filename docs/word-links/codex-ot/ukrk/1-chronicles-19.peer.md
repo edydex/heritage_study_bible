@@ -1,0 +1,3 @@
+### 1 Chronicles 19 independent peer pass
+
+Read all 19 paired rows. In 19:5 treated the Hebrew copula and participle as the single humiliate clause in Ukrainian. In 19:12 attached the Hebrew resulting state and its help noun to the corresponding Ukrainian clause, preserving the independent recipient and result markers. Reviewed the movement verbs, the second Aramean ruler's name, direction of the two troop groups in 19:10–12 and the two battle quantity phrases in 19:18. In 19:17 the second arranging verb is not repeated separately in Ukrainian, and in 19:18 the printed crushing of chariots remains distinct from Hebrew killing. Strict chapter validation passed.

@@ -1,0 +1,3 @@
+### Job 26 independent semantic review
+
+Checked all 14 installed pairs. In 26:12 retained the mixed Ukrainian images of stirring the sea and restraining pride, against the Hebrew blow and the exact Greek stilling of the sea and spreading of the sea creature. In 26:13 separated the full swift-scorpion phrase from the fleeing serpent, consistent with Ukrainian speed and absence of flight. Pinned Swete has a rebel dragon, a third description. Kept the thunder of might distinct from the Ukrainian magnitude phrase in 26:14. There are no registered variants in this chapter. Strict compile and installed-source check passed all 14 verses.

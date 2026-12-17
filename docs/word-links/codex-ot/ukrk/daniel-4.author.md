@@ -1,0 +1,7 @@
+# Daniel 4 · UKRK Old Testament first author review
+
+All 34 Ukrainian verses passed exact-source and gap validation. Ukrainian 4:1–34 uses the installed Aramaic display rows 4:4–37 and physical refs Dan.4.1–34.
+
+- At Ukrainian 4:6, the Ukrainian imperative requests that Daniel reveal the vision and interpretation. Theodotion explicitly says to hear the vision. The Ukrainian keeps the source request to tell and uses the singular vision. Old Greek has no matching 4:6 row in the pinned file.
+- At Ukrainian 4:7, the opening words naming the visions and their relation to the head are present in Ukrainian and Aramaic. Both Swete files lack that separate opening phrase. At 4:13 early Ukrainian identifies the unspecified periods as years and describes the human heart being removed.
+- 4:30 leaves the lion and eagles as distinct gaps. 4:33 retains two nominal descriptions of restored royal bearing and appearance. Theodotion uses “I came” at the variant locus and then describes the return of his form. The shorter Old Greek verse records restored kingdom and glory. [Swete Old Greek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg056/tlg0527.tlg056.1st1K-grc1.xml) [Swete Theodotion](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg057/tlg0527.tlg057.1st1K-grc1.xml)

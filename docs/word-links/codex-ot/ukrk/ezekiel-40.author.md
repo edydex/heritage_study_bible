@@ -1,0 +1,9 @@
+# Ukrainian Ezekiel 40 first-author review
+
+I compared all 49 Ukrainian verses with their matching physical Hebrew rows. All 49 compiled and passed strict validation. The editor has 656 groups, 48 explicitly accounted source words and 104 target words. Independent review is pending.
+
+- 40:1 reads the twentieth year in Ukrainian and leaves the native additional five unlinked. 40:6 keeps the plural steps at the qere and both threshold profiles independently. 40:7 and 40:18 distinguish the changed height or width from the Hebrew length. 40:16 gives the first windows around the gate and omits the separate second vestibule-window list.
+- 40:8 retains the separate one-reed vestibule measurement, absent in pinned Swete. At 40:13 Ukrainian gives a roof-to-other-roof measurement, with the second roof implicit, against Swete’s two walls. 40:14 gives pillars, sixty cubits and no portico expression, versus Swete’s αἰλάμ and twenty cubits. These are source-text decisions.
+- 40:22 and 40:26 both keep the native orientation in front, against Swete ἔσωθεν. At 40:37 the first item is a vestibule in Ukrainian and Swete τὰ αἰλαμμών, against the native qere jambs. It is tagged follow-G. The second, independently printed pillars remain on their own anchors. Ukrainian five steps in 40:34 and 40:37 differ from eight in both Hebrew and Swete.
+- 40:44 retains Hebrew singers, without the distinct Swete total two. The explicit first one and the southern gate match the Greek at the registered positions, while the second other chamber uses the later native one. The three registry decisions independently reflect those loci.
+- 40:48 retains native three cubits in each side measurement, without the Greek fourteen-cubit opening expansion. 40:49 keeps eleven rather than Greek twelve. It gives five staircase steps, distinct from Greek ten and the unnumbered native staircase. The step-number registry decision remains uncertain.

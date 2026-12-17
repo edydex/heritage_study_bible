@@ -1,0 +1,9 @@
+# Leviticus 11 · First author
+
+All 47 same-number physical Hebrew verses and the installed Ukrainian words reviewed. No registered variants intersect the text. The clean/unclean sets, repeated hoof and cud constructions, and repeated washing formulae stay on separate exact anchors.
+
+- 11:5 handles rabbit separately from Hebrew shaphan, commonly identified as hyrax, while noting pin Swete δασύποδα. 11:13–19 keeps distinct bird names and respects uncertainty in biblical taxonomy. The clear missing Hebrew tahmas slot at 11:16 is left unmatched. The owl terms in 11:14 and 11:18 are left separate from kite and the raham listed in those exact Hebrew slots. The latter is a vulture in Ukrainian Deuteronomy 14:17. In 11:17–18 Ukrainian's order matches each name of its Deuteronomy parallel except that owl at the end. Pinned Swete specifically attests εἰβιν for ibis and πελεκᾶνα for pelican at these loci.
+- 11:21 preserves the written negation anchor and its qere for possession, the reading printed in Ukrainian. 11:22 keeps all four distinct list slots, with the explicit cockchafer a different insect type from the final Hebrew locust/grasshopper term.
+- 11:34 Ukrainian expands the statement by referring to the water from the same vessel before specifying that vessel again. 11:40 Ukrainian omits the complete parallel eating-and-washing clause and retains the distinct carrying-and-washing clause only.
+
+[Pinned Swete Leviticus main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg003/tlg0527.tlg003.1st1K-grc1.xml) · [NET Leviticus textual notes](https://bible.org/sites/bible.org/resources/netbible/lev11_notes.htm) · [Rendsburg on the uncertainties of the bird lists](https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/variation-hurovitz-fs.pdf#page=23)

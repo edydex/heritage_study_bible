@@ -1,0 +1,5 @@
+# Psalm 17 · UKRK Old Testament author review
+
+Reviewed all 15 installed verses, including the prayer title printed in the first Hebrew row. At 17:3 the target construes the consonants זמתי nominally as the speaker’s thoughts. At 17:11 the opening stepping language remains tied to its native Hebrew anchor. It does not match the driving out in Swete 16:11 ἐκβάλλοντές με or the preserved consonants גרשוני in 11Q7 f8 line 2. The Ukrainian plural object of surrounding follows the installed read form סְבָבוּנוּ. At 17:13 Ukrainian gives two plural enemy objects, as in the two Swete 16:13 occurrences of αὐτούς, with the distinct native face and singular object accounted for. At 17:14 the target treasure uses the installed written anchor וצפינך and read form וּצְפוּנְךָ. Strict compile and check passed.
+
+[Pinned Swete Psalms](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg027/tlg0527.tlg027.1st1K-grc1.xml). [DSS Text-Fabric 2.0.5](https://github.com/ETCBC/dss/tree/master/tf/2.0.5)

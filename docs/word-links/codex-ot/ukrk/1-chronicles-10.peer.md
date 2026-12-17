@@ -1,0 +1,6 @@
+# UKRK-R 1 Chronicles 10 · independent review
+
+I checked all 14 verses against the installed texts and the parallel death account in 1 Samuel 31 when helpful. The physical refs are 1Chr.10.1–14. Compile and source checks pass with 176 groups, 21 explicit Hebrew gaps and 24 Ukrainian gaps.
+
+- In 10:4 Saul gives the two actions he fears, while the armorbearer's fear explains refusal. The consecutive accounts of the two men falling on their swords keep distinct source anchors. In 10:6 the collective Hebrew together stays on разом and the expressly added із ним gets its own gap. In 10:7 the quantifier's subject stays separate in each edition.
+- In 10:3 the Ukrainian arrows and the Hebrew archers retain distinct spans. Swete names archers in the first clause and uses bows in both. In 10:9 Ukrainian adds the beheading act, where both Hebrew and Swete give the taking of the head. Ukrainian дубом in 10:12 agrees with Swete δρῦν, against the installed Hebrew tree term. In 10:13 Swete's added reply by Samuel is absent in both installed texts. The Hebrew double inquiry is expressed once in Ukrainian and anchored to the first inquiry. The chapter has no registered variant decision. [Pinned Swete 1 Chronicles main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg015/tlg0527.tlg015.1st1K-grc1.xml)

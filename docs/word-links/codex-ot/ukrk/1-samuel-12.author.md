@@ -1,0 +1,8 @@
+# 1 Samuel 12 · first semantic pass
+
+Reviewed all 25 Ukrainian verses against the matching installed Hebrew display and physical references. Complete token accounting and builder validation passed.
+
+- **12:3 · 1sam-12-3 · uncertain.** Ukrainian retains the Hebrew closing of the eyes, lacks a sandal and repeats the invitation to testify. Swete main text (tlg0527.tlg011) prints καὶ ὑπόδημα; ἀποκρίθητε κατ’ ἐμοῦ where Hebrew has the eyes clause. The remaining clear Hebrew and Ukrainian words stay linked.
+- **12:6 · 1sam-12-6 · follow-G.** Ukrainian declares the LORD a witness; Swete has Μάρτυς κύριος. **12:7–9 · 1sam-12-7, 1sam-12-8, 1sam-12-9 · source-text.** Ukrainian has judging without the added declaration, Jacob in Egypt without the oppression clause there, and the captain of Hazor without Jabin's royal title. Swete directly prints all three distinctions. The Q oppression wording in 4Q51 11b_c line 1 is reconstructed.
+- **12:11 · 1sam-12-11a · follow-G.** Ukrainian names Barak, matching Swete Βαρὰκ. 4Q51 11d line 2 preserves the preceding Jerubbaal name but the Bedan portion is restored. **1sam-12-11b · source-text.** Ukrainian and the pinned Greek name Samuel, agreeing with the installed Hebrew. The reported Samson reading is from other manuscripts.
+- **12:15 · 1sam-12-15 · source-text.** Ukrainian names the forebears as in Hebrew. Swete names the king. 4Q51 11e_i line 5 preserves only a damaged last letter of the restored against-your-king wording. The explicit Ukrainian negative hand clause in 12:14 is a separate addition. The nearby 4Q51 11e_i line 4 phrase often reconstructed as deliver you is not preserved.

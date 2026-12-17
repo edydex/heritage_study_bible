@@ -1,0 +1,7 @@
+# 1 Chronicles 23 · UKRK-R independent peer review
+
+I compared all 32 Ukrainian verses with their matching physical OSHB rows. Strict compilation and checking passed with 309 groups, 17 source-gap words and 38 target-gap words.
+
+- 23:3 and 23:24 retain their separate enrollment ages. 23:9 retains the exact Shelomith qere on the written token. At 23:10 Ukrainian Ziza corresponds to pinned Swete Ζιζὰ against Hebrew Zina. The precise two name tokens remain separate under follow-G. The Hebrew Zizah in 23:11 is a separate printed form and keeps its direct anchor. I joined the contiguous Hebrew expression did not multiply to the Ukrainian have few there, preserving the separate children noun.
+- 23:13 Ukrainian gives service in the holy part before the separate Holy of Holies and praise afterwards. Hebrew and pinned Swete distinguish consecration and the later act of service. Both uses of forever and the common incense and blessing phrases retain independent anchors. 23:25 preserved the separate Ukrainian settlement of the people against the native dwelling, also expressed in Swete κατεσκήνωσεν without a stated object.
+- 23:29 kept the explicit priests, wheat and weights separate from the source's assignment and measurements. 23:32 Ukrainian has the Ark of the Testimony; pinned Swete has σκηνῆς τοῦ μαρτυρίου and Hebrew names the Tent of Meeting. The shared guarding and distinct place gaps remain in place; the repeated three charge nouns are accounted for without duplicating the guarding link.

@@ -1,0 +1,3 @@
+### Exodus 15 independent semantic review
+
+Compared all 27 installed pairs. Checked the distinct source and Ukrainian predicates in the song, including 15:2's double rendering, 15:8's added division, the changed acts and actors in 15:9 and 15:15, and the abbreviated repetition in 15:16. Joined the final in-the-sea phrase in 15:19 to in the waters. Its earlier return-of-waters phrase remains separately anchored. In 15:27 Ukrainian explicitly counts twenty springs where Hebrew, pinned Swete and the Dublin Samaritan have twelve. The two numbers remain separate. Strict compile and exact-source check passed all 27 verses.

@@ -1,0 +1,8 @@
+# UKRK-R Judges 17 · author review
+
+I mapped all 13 verses and 165 groups to the installed Hebrew. The Micah narrative follows the displayed order in both editions. Ukrainian 17:2 also anchors the time marker and action of the return promise to supplemental Hebrew 17:3. The primary physical references are `Judg.17.1`–`Judg.17.13`. Every installed word is accounted for, and the compile and installed-source checks pass.
+
+- At 17:2 the printed form ואתי keeps its written anchor for the qere וְאַתְּ, rendered as the conjunction and second-person pronoun. The Ukrainian adds a hiding place. The return promise comes from 17:3, with the son speaking in Ukrainian and the mother speaking in Hebrew. The recipient to you is unexpressed. The matching time marker and action are linked once, from Ukrainian 17:2 to supplemental Hebrew 17:3.
+- In 17:3–4 the two qualifications on the image, carved and cast, receive their own source links. The repeated return of the money stays distinct from its dedication and from the delivery to the goldsmith. Ukrainian supplies the unit shekels where the text gives a sum of silver.
+- In 17:5 and 17:12 the idiom filling someone's hand is kept together for consecration. In 17:7–9 the two place qualifiers, separate references to Judah, and Levite and sojourner statuses remain distinct. Ukrainian asks where the Levite is going in 17:9. Hebrew asks where he comes from, and the distinct directional expressions receive separate gaps.
+- In 17:10 the source's separate departure at the end is unexpressed. The Levite's consent in 17:11 and the consecration in 17:12 have their own anchors. Swete’s pinned Judges 17:10 main text ends at the provisions as well. The chapter had no registered witness decision.

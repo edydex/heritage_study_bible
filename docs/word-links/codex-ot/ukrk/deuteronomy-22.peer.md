@@ -1,0 +1,5 @@
+### Deuteronomy 22 independent peer pass
+
+Compared all 30 Ukrainian verses with their exact installed Hebrew and checked 22:30 against its physical Deuteronomy 23:1 reference. In 22:3 combined both Hebrew loss words under the Ukrainian word for lost. Retained the different instruction about keeping rather than ignoring the property. In 22:5 the first Hebrew prohibition says a man's article shall not be on a woman, as main Swete also reads. Kept the Ukrainian prohibition on dressing in a man's manner apart from that distinct construction. In 22:7 linked long life as a single corresponding expression and in 22:26 paired the Hebrew thing and negation with Ukrainian nothing.
+
+Checked the feminine qere where the repeated woman noun appears. In 22:19 and 22:29 preserved the printed numbers and silver as two links and left supplied shekels separate. Main Swete specifies shekels at the former and the different didrachm unit at the latter. In 22:22 Ukrainian does not explicitly say Israel, which the Hebrew and main Swete retain. Strict chapter validation passed.

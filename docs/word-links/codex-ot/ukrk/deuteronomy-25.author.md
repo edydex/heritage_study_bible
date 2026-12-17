@@ -1,0 +1,7 @@
+# UKRK-R Deuteronomy 25 · first-author review
+
+I checked all 19 Ukrainian verses against the installed Hebrew, using the exact physical Deut.25.1–19 references. Compile and source checks pass with 237 groups, 27 Hebrew gaps and 33 Ukrainian gaps. Independent review is pending.
+
+- In 25:2 the Hebrew requirement concerning a counted number of strikes remains explicit. Ukrainian retains proportionality to the offense and gives the maximum in the next verse. The pinned Swete 25:2 is shorter than both installed texts. In 25:5–7 the levirate terms remain on the particular relatives and duties corresponding to each occurrence. In 25:10 Ukrainian gives barefoot in one word for the removed-shoe expression.
+- Ukrainian 25:8 ends after the summons and what the elders tell the man. The man's insistence and reply are at the beginning of Ukrainian 25:9. These link once to the second half of the actual Hebrew Deut.25.8 row, in addition to the ordinary Deut.25.9 anchors. The earlier summons is never double-linked. Swete places the man's reply in 25:8 as Hebrew does. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml)
+- In 25:13 and 25:14 each immediately repeated item forms one group with the corresponding double weight or measure wording. In 25:15 the accurate weight and measure retain parallel yet separate anchors. There is no registered variant decision.

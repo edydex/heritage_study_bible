@@ -1,0 +1,5 @@
+### Psalm 147 Ukrainian independent semantic review
+
+I independently checked each verse and gap against the installed chapter. The Ukrainian multitude of stars in 147:4 are closer lexically to the multitude in Swete 146:4 than to the native count noun. In 147:8 the target sends the rain, while the native and Swete 146:8 have the preparatory action. I separated the two verbs and kept the exact rain and earth anchors. At 147:20 the people are the subject of knowing in Ukrainian, as in the Hebrew. Swete 147:9 has ἐδήλωσεν αὐτοῖς, and ETCBC 11Q5 fragment fEiii line 7 has the causative הודיע׳ם# with its final mem marked damaged. The Ukrainian supplies a possessive on the judgments but does not use the causative. [Pinned Swete Psalms](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg027/tlg0527.tlg027.1st1K-grc1.xml) · [ETCBC DSS 2.0.5](https://github.com/ETCBC/dss/tree/master/tf/2.0.5)
+
+Strict compilation and installed-source checks passed 20/20 verses and 132 link groups.

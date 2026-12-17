@@ -1,0 +1,7 @@
+# Proverbs 31 · UKRK-R independent peer review
+
+I checked all 31 Ukrainian verses and the matching physical OSHB rows. Strict compilation and installed-source validation passed with 197 groups, 14 source-gap words and 40 target-gap words.
+
+- 31:4 the independent Hebrew qere and the written connective remain distinct from the direct Ukrainian second prohibition. At 31:8 Ukrainian names orphans in place of a broader Hebrew expression, so both readings remain separate. At 31:15 separated the Ukrainian plural possessive for maidservants from the Hebrew singular possessive, retaining the shared maidservant noun. At 31:16 and 31:18 kept the planting and night qere on their written anchors.
+- 31:21 confirmed the registered double reading. Pinned Swete 29:39 gives the first clothing clause and 29:40 opens δισσὰς χλαίνας in a new clause about her husband. Ukrainian has double in the household clothing clause. Only the affected adjective supports follow-G, and the native scarlet, Ukrainian double and shared clothing retain their respective gap and word anchors.
+- 31:24 pins the Ukrainian commercial noun to the Hebrew word for a Canaanite trader while keeping the explicit Phoenician descriptor separate. Pinned Swete 29:42 uses τοῖς Χαναναίοις. At 31:31 Ukrainian gives the community rather than the gate and calls on the community to praise because of her works. The corresponding praise and works retain direct anchors, with their grammatical roles documented.

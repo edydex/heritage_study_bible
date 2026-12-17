@@ -1,0 +1,8 @@
+# UKRK-R 2 Kings 21 · author review
+
+I reviewed and mapped all 26 verses and 358 groups against the installed Hebrew. The displayed and physical refs agree at `2Kgs.21.1`–`2Kgs.21.26`. Compile and installed-source checks pass.
+
+- At 21:3 Ukrainian renders the singular Asherah with a plural grove term. At 21:7 it gives Astarte with the preceding image, while retaining the temple placement. The same Hebrew ritual referent is retained on its respective anchor. At 21:4 and 21:7 Ukrainian expands the temple relatives with explicit resumptives. They do not add a second temple link.
+- `2kgs-21-6`, `source-text` at `12khJ`. Ukrainian directly gives one son. Pinned Swete directly gives plural τοὺς υἱοὺς αὐτοῦ, and the object is plural in the separate Hebrew parallel in 2 Chronicles 33:6. The Ukrainian singular links to the installed Kings source without importing the parallel.
+- At 21:12 I kept written שמעיו for the translation of hearing it in the feminine-object qere. At 21:13 the line of Samaria becomes an explicit comparison to its earlier use, but its line, Samaria, and Ahab's plummet remain separate. The bowl's turning is expressed, but the surface orientation is not stated. At 21:16 Ukrainian's end-to-end idiom remains tied to the two Hebrew mouth tokens.
+- At 21:18 the first garden noun is not repeated in Ukrainian. It retains the relation to Manasseh's house and names the garden of Uzza. The separate 2 Chronicles burial summary does not give the same garden location, so it does not supply words for this row. At 21:23 Ukrainian uses a possessive in place of the repeated Amon name after servants.

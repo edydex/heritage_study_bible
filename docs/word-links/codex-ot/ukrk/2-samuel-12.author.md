@@ -1,0 +1,10 @@
+# 2 Samuel 12 · first pass
+
+Compared all 31 Ukrainian verses with the installed Hebrew. Display and physical references agree. All 31 compiled with complete accounting and passed the builder check.
+
+- **12:6 · source-text.** Ukrainian has fourfold with Hebrew. The pinned Swete main text (tlg012) gives ἑπταπλασίονα. At 12:9 the target corresponds to the first-person qere in my eyes where the written form is third person. The repeated sword and wife expressions retain their distinct positions.
+- **12:14 · source-text.** The target names the LORD's enemies, as do the installed Hebrew and pinned Greek τοὺς ἐχθροὺς Κυρίου. Ukrainian describes giving those enemies an occasion to blaspheme. ETCBC/DSS 2.0.5, 4Q51 f100_101 line 1, gives ד##בר with marked damaged letters outside brackets for the alternate word reading.
+- **12:16 · source-text.** Ukrainian gives David's lying alone on the ground without sackcloth. The pinned Greek also lacks sackcloth, whereas ETCBC/DSS 2.0.5, 4Q51 f100_101 line 3, preserves בשק. The first mention of fasting and its Hebrew cognate noun map together.
+- **12:21 · uncertain.** Ukrainian asks about David's fasting while the child was still alive. Hebrew gives for the child's sake. Pinned Swete has ἕνεκα τοῦ παιδαρίου ἔτι ζῶνντος. The registry reports a temporal reading in another witness, but that exact wording is not present locally. 12:22 has a temporal qualifier in both installed texts.
+- 12:24 Ukrainian gives the child naming to a male actor with explicit він. The installed written form has that subject, and the independent qere is feminine. In 12:27 Ukrainian presents taking Water City as a prospective necessity where Hebrew gives it as accomplished.
+- **12:30 · source-text.** Ukrainian names the crown's owner as their king. The Greek includes both Μελχὸλ and τοῦ βασιλέως αὐτῶν. In 12:31 Ukrainian separately describes driving a forged vehicle over the people and omits the third iron implement. Its brick kilns correspond to the installed qere.

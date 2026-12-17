@@ -1,0 +1,7 @@
+# UKRK-R 1 Samuel 27 · author review
+
+I mapped all 12 verses and 184 groups against the installed Hebrew. Display and physical refs agree at `1Sam.27.1`–`1Sam.27.12`. Compile and installed-source checks pass.
+
+- In 27:1 Ukrainian rephrases the best option as the only thing that will help. The two immediately adjacent escape words are represented by one Ukrainian verb. In 27:4 Ukrainian makes Saul the recipient of the information through learning it, and uses stop where Hebrew says did not continue, in line with the qere of written יוסף. The initial duration in 27:7 uses year for the Hebrew idiomatic days, separate from the four months.
+- At 27:8 Ukrainian's Girzites is closer in consonant order to written והגרזי than to the qere וְהַגִּזְרִי. Pinned Swete names the Geshurites and Amalekites without that intermediate people. The Ukrainian name stays anchored to the written token. At 27:11 Ukrainian states not bringing anyone to Gath as a separate negative clause, rather than the Hebrew dependent purpose after leaving no survivor.
+- `1sam-27-10`, `follow-G` at `09Smk`. Ukrainian against whom matches pinned Swete's Ἐπὶ τίνα. The installed Hebrew's negative remains separately gapped. ETCBC 4Q51 f43 line 3 preserves על, marks the next mem as damaged and brackets the following yod. It supplies a partly preserved parallel, while the complete direct Greek reading supports the selected witness. Ukrainian's separate David addressee also appears in Swete and is left unlinked because this Hebrew clause does not name him.

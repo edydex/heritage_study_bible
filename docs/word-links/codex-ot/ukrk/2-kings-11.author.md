@@ -1,0 +1,8 @@
+# 2 Kings 11 · first semantic pass
+
+Reviewed all 21 Ukrainian lines against the corresponding installed Hebrew display rows. The final line shows Joash’s age and uses the actual physical reference 2Kgs.12.1. All links passed complete token accounting and the builder check.
+
+- **11:2 · 2kgs-11-2 · uncertain.** Ukrainian’s утаїла is explicitly singular as in the variant reported by the registry. Pinned Swete Kings (tlg0527.tlg014) has corrupt material across the relevant verb and cannot verify this directly. The separate 2 Chronicles 22:11 Swete main text (tlg016) clearly has singular καὶ ἔκρυψεν αὐτὸν, and its installed Hebrew parallel has the singular action too. Kept the Kings Hebrew plural and Ukrainian singular as separate ranges.
+- In 11:4 kept the absent Carite name distinct from the guards actually named. In 11:12 kept the Hebrew testimony distinct from the Ukrainian’s ornaments. In 11:18 the Ukrainian explicitly gives plural altars of Baal in agreement with the read form while retaining its own singular altar in the following clause.
+- **11:17 · 2kgs-11-17 · source-text.** Hebrew, Ukrainian and pinned Swete Kings retain the final relationship between king and people. Pinned Greek has καὶ ἀνὰ μέσον τοῦ βασιλέως καὶ ἀνὰ μέσον τοῦ λαοῦ. The reported omission belongs to other manuscripts.
+- At 11:19 Ukrainian specifically names Cherethites and Pelethites instead of the source’s Carites and runners. The Carite and Cherethite names are separate, while the Pelethites fit the usual role of the runners in that group and the second occurrence of the runners in the gate name keeps its own correspondence.

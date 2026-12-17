@@ -1,0 +1,8 @@
+# 1 Chronicles 11 · UKRK-R first author
+
+I checked all 47 Ukrainian verses and matching physical OSHB rows, 1Chr.11.1–47. Strict compilation and installed-source validation passed with 472 groups, 31 source-gap words and 33 target-gap words. Awaiting independent review.
+
+- 11:2 keeps the separate taking Israel out and bringing it in predicates, while Ukrainian names the field and home. At 11:8 Ukraine adds valley to Millo. In 11:9 Ukrainian expresses the Hebrew repeated going once, continuing with its own repeated comparative. At 11:11 the form Ezvaal is kept separate from the installed Jashobeam and pinned Swete's Ἰεσεβαδά.
+- 11:11 is source-text for the Ukrainian Thirty on the written form. The Hebrew qere explains officers. Pinned Swete main agrees on Thirty. The registry records Three in some Greek manuscripts, which the Ukrainian does not use. At 11:20 Ukrainian's positive fame follows the read וְלוֹ on its installed written anchor, and 11:17 longing and 11:44 Jeiel also retain their qere anchors.
+- 11:22 is uncertain on the registered form sons of Ariel. Ukrainian includes sons, while the native Hebrew and pinned Swete 11:22 both omit it. Pinned Swete 2 Samuel 23:20 expressly has τοὺς δύο υἱοὺς Ἀριὴλ at the separate parallel. I could not verify the named Lucianic reading at the Chronicler's verse. The son word alone remains an explicit target gap at the variant locus.
+- 11:27 Ukrainian's Shammah corresponds to the Hebrew name in 2 Samuel 23:25. The native Chronicles and pinned Swete forms give Shammoth. 11:34 is source-text because Ukrainian keeps the Hebrew sons of Hashem, compared with Swete's single different named form. 11:35 preserves the Ukrainian Sarar patronymic as distinct from the native Sachar.

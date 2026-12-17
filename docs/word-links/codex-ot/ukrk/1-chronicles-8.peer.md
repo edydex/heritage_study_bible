@@ -1,0 +1,5 @@
+### 1 Chronicles 8 independent peer pass
+
+Read all 40 rows. In 8:6 identified the voice shift between imposed and active resettlement. In 8:8 corrected the object mapping so away from himself belongs to the divorce action and the distinct Hebrew them is unlinked. In 8:36 retained the printed apparent typo with a note on its coordination role. Reviewed the two separate exile actions and the repeated father and son roles, verifying that name and title links retain their own anchors.
+
+Main Swete confirms the brother alternative in 8:14 and omits Jeiel in 8:29 while 9:35 explicitly names him. In 8:30 the main text has no Ner. The Alexandrian apparatus explicitly records Ner before Nadab, while Ukrainian places the same added name after Nadab. The next extra Mikloth appears in the main text at 8:31 and remains separate from the linked Mikloth in 8:32. In 8:38 Ukrainian Bocheru remains a name, not Swete's firstborn, and Ukrainian omits the separately registered Azariah. Retained all five variant classifications. Strict chapter validation passed.

@@ -1,0 +1,3 @@
+### Job 22 independent semantic review
+
+Checked all 30 Ukrainian verses against installed Hebrew. Compared every registered Greek locus directly in pinned Swete. Ukrainian's 22:9 leaves the orphans empty-handed, distinct from Hebrew's broken arms and Swete's mistreatment. The decision stays uncertain. The beneficiaries in 22:17–18, the adversaries in 22:20, the building up in 22:23, and the third-person escape in 22:30 retain the recorded Hebrew-side decisions. In 22:28 joined deciding a matter into the Ukrainian whatever-you-decide phrase. The different references to metals in 22:24–25 remain separate. Strict compile and installed-source check passed all 30 verses.

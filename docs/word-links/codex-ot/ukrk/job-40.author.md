@@ -1,0 +1,7 @@
+# UKRK-R Job 40 · first-author review
+
+I checked all 27 Ukrainian verses against exact physical Job.40.6–32. Ukrainian 40:1–19 use Hebrew display 40:6–24, and Ukrainian 40:20–27 use Hebrew display 41:1–8. Compile and source checks pass with 167 groups, 15 Hebrew gaps and 43 Ukrainian gaps. Independent review is pending.
+
+- In Ukrainian 40:1 the source's read preposition from the storm remains on the installed source tokens. Both divine speaking verbs and Job's name stay separate. In 40:10 the Behemoth name and the two created beings keep their exact positions. At 40:12 the read thigh noun is anchored as installed. In 40:13 the second bones term corresponds to Ukrainian bones. The first bones term and Ukrainian legs are distinct.
+- At Ukrainian 40:18 Hebrew describes a river surging, while Ukrainian gives the animal drinking. The subsequent Jordan, rushing and mouth remain independently linked. Pinned Swete likewise describes a flood in its numbered 40:18. At 40:19 the snares differ from the Ukrainian stated force and awl. [Pinned Swete Job main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg032/tlg0527.tlg032.1st1K-grc1.xml)
+- The distinct Leviathan actions starting in Ukrainian 40:20 use the actual physical 40:25–32 words. At 40:21 native reed and thorn or hook stay separate from the Ukrainian ring and needle. At 40:26 filling with a weapon and piercing with it are separately accounted for. There are no registered variant decisions on these rows.

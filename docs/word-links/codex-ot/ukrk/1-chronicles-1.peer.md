@@ -1,0 +1,12 @@
+# 1 Chronicles 1 independent UKRK-R review
+
+Independently compared all 54 installed rows and their individual genealogy, royal name and chieftain title anchors. The final 376 groups compile with complete accounting and pass strict checking.
+
+## Changed from the first review
+
+- 1:18 separates the direct Hebrew father-to-son link from the two Ukrainian births around Cainan. The exact Cainan sequence is directly attested by pinned Greek Genesis 10:24. Main Swete Chronicles has no 1:18 row, and its 1:24 goes directly from Arpachshad to Shelah. The reported Chronicles variant at 1:24 remains uncertain. [Pinned Swete Genesis main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml) [Pinned Swete 1 Chronicles main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg015/tlg0527.tlg015.1st1K-grc1.xml)
+- 1:36 includes the Ukrainian bearing verb in the named Greek-supported maternal construction. The explicit concubine status and father role correspond to the separate fuller Greek Genesis 36:12 parallel. The Hebrew locally lists adjacent names without stating a mother relationship. [Pinned Swete Genesis main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml) [Pinned Swete 1 Chronicles main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg015/tlg0527.tlg015.1st1K-grc1.xml)
+
+## Readings (rule 43) and doubts
+
+- Rechecked the absence of the independent sons-of-Noah heading in Ukrainian 1:4, precise Riphath in Swete 1:6, and reported Aram branch at 1:17. Main Swete stops at Asshur in 1:17 and has no 1:18–23 rows. At 1:41 it has a form with r for Hamran, while Ukrainian Hemdan remains unsupported by the named Chronicles witness. Ukrainian adds Anah's daughter, independently found in Greek Genesis 36:25. [Pinned Swete 1 Chronicles main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg015/tlg0527.tlg015.1st1K-grc1.xml) [Pinned Swete Genesis main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml)
