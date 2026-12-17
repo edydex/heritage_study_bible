@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 683 of 929 chapters and 17,703 of 23,145 numbered verses. The remaining 5,442 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 749 of 929 chapters and 18,995 of 23,145 numbered verses. The remaining 4,150 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -26,9 +26,10 @@ Both passes cover 683 of 929 chapters and 17,703 of 23,145 numbered verses. The 
 | Proverbs | 1–31 | 915 | 6,494 | 6,419 | 80 | 75 | 13,000 | 1,192 |
 | Ecclesiastes | 1–12 | 222 | 2,542 | 2,520 | 23 | 22 | 4,525 | 357 |
 | Song of Solomon | 1–8 | 117 | 1,150 | 1,129 | 20 | 21 | 2,203 | 245 |
+| Isaiah | 1–66 | 1,292 | 15,095 | 14,776 | 335 | 319 | 29,770 | 2,489 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 374,271 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 406,530 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -420,6 +421,67 @@ Each of the 374,271 Spanish words has a recorded correspondence or a gap reason.
 - `song-3-11` · uncertain
 - `song-5-13` · follow-G
 - `song-7-9` · follow-G
+- `isa-1-27` · uncertain
+- `isa-1-29a` · uncertain
+- `isa-1-29b` · uncertain
+- `isa-1-29c` · uncertain
+- `isa-3-13` · follow-G
+- `isa-5-17` · uncertain
+- `isa-5-18` · follow-G
+- `isa-6-13b` · uncertain
+- `isa-8-2` · follow-Q
+- `isa-8-9a` · follow-G
+- `isa-10-27` · uncertain
+- `isa-11-6` · uncertain
+- `isa-11-15` · follow-G
+- `isa-14-4` · uncertain
+- `isa-14-30` · uncertain
+- `isa-15-9b` · uncertain
+- `isa-16-4` · follow-G
+- `isa-19-7` · follow-G
+- `isa-19-18` · follow-Q
+- `isa-21-8` · follow-Q
+- `isa-21-14` · uncertain
+- `isa-23-2` · uncertain
+- `isa-23-10a` · follow-Q
+- `isa-25-2` · uncertain
+- `isa-28-16` · follow-G
+- `isa-29-3` · follow-Q
+- `isa-29-9` · follow-G
+- `isa-34-4` · uncertain
+- `isa-34-16` · follow-Q
+- `isa-35-8` · follow-Q
+- `isa-36-5` · follow-Q
+- `isa-37-27a` · follow-Q
+- `isa-37-27b` · uncertain
+- `isa-37-28` · follow-Q
+- `isa-40-6` · follow-Q
+- `isa-41-29` · follow-Q
+- `isa-42-24` · follow-G
+- `isa-44-4` · follow-G
+- `isa-45-23` · uncertain
+- `isa-47-4` · follow-G
+- `isa-48-10` · uncertain
+- `isa-49-7` · follow-Q
+- `isa-49-17` · follow-Q
+- `isa-49-24` · follow-Q
+- `isa-51-19` · uncertain
+- `isa-52-5b` · follow-G
+- `isa-52-6` · follow-Q
+- `isa-52-15` · uncertain
+- `isa-53-9` · follow-Q
+- `isa-54-9` · follow-Q
+- `isa-57-11` · uncertain
+- `isa-57-18` · uncertain
+- `isa-60-19` · follow-Q
+- `isa-61-1` · uncertain
+- `isa-63-11` · follow-G
+- `isa-64-5` · uncertain
+- `isa-64-7` · follow-G
+- `isa-65-7` · uncertain
+- `isa-66-2` · follow-G
+- `isa-66-19a` · follow-G
+- `isa-66-19b` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 

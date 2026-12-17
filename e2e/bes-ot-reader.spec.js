@@ -327,3 +327,28 @@ test('Spanish OT pairs the clitic on juntarlas with the second stones in Ecclesi
   await gathering.click()
   await expect(paired(page, 'BES', 5)).toHaveText(['piedras'])
 })
+
+test('Spanish OT follows pensamientos across the verse boundary in Isaiah 66', async ({ page }) => {
+  await page.goto('/#/isaiah/66/17?t=BES,ORIGINAL')
+  await word(page, 'BES', 17, /^pensamientos$/).click()
+  const thoughts = paired(page, 'ORIGINAL', 18)
+  await expect(thoughts).toHaveCount(1)
+  await expect(paired(page, 'ORIGINAL', 17)).toHaveCount(0)
+  expect((await thoughts.textContent()).replace(/[^א-ת]/g, '')).toBe('ומחשבתיהם')
+  await thoughts.click()
+  await expect(paired(page, 'BES', 17)).toHaveText(['y', 'sus', 'pensamientos'])
+  for (const name of [/^Put$/, /^Mesec$/]) {
+    await expect(word(page, 'BES', 19, name)).toHaveAttribute('data-word-paired', 'false')
+  }
+})
+
+test('Spanish OT keeps the distinct burial readings apart in Isaiah 53', async ({ page }) => {
+  await page.goto('/#/isaiah/53/9?t=BES,ORIGINAL')
+  await word(page, 'BES', 9, /^sepultura$/).click()
+  const grave = paired(page, 'ORIGINAL', 9)
+  await expect(grave).toHaveCount(1)
+  expect((await grave.textContent()).replace(/[^א-ת]/g, '')).toBe('קברו')
+  await expect(word(page, 'BES', 9, /^tumba$/)).toHaveAttribute('data-word-paired', 'false')
+  await grave.click()
+  await expect(paired(page, 'BES', 9)).toHaveText(['su', 'sepultura'])
+})
