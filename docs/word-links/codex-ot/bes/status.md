@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 343 of 929 chapters and 10,307 of 23,145 numbered verses. The remaining 12,838 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 372 of 929 chapters and 11,249 of 23,145 numbered verses. The remaining 11,896 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -16,10 +16,11 @@ Both passes cover 343 of 929 chapters and 10,307 of 23,145 numbered verses. The 
 | 2 Samuel | 1–24 | 695 | 9,358 | 9,260 | 106 | 98 | 16,165 | 1,351 |
 | 1 Kings | 1–22 | 816 | 10,251 | 10,195 | 54 | 56 | 17,334 | 1,257 |
 | 2 Kings | 1–25 | 719 | 9,942 | 9,868 | 78 | 74 | 17,315 | 1,256 |
+| 1 Chronicles | 1–29 | 942 | 9,075 | 8,909 | 208 | 166 | 15,164 | 1,288 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 240,305 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 256,757 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -262,6 +263,26 @@ Each of the 240,305 Spanish words has a recorded correspondence or a gap reason.
 - `2kgs-20-12` · follow-G
 - `2kgs-20-13` · uncertain
 - `2kgs-23-16` · follow-G
+- `1chr-2-24` · follow-G
+- `1chr-4-22` · uncertain
+- `1chr-4-33` · follow-G
+- `1chr-6-26` · uncertain
+- `1chr-6-27` · follow-G
+- `1chr-6-28` · follow-G
+- `1chr-8-14` · follow-G
+- `1chr-8-29` · follow-G
+- `1chr-8-30` · follow-G
+- `1chr-9-41` · follow-G
+- `1chr-11-11` · follow-G
+- `1chr-15-18a` · uncertain
+- `1chr-18-6` · follow-G
+- `1chr-20-2` · follow-G
+- `1chr-23-10` · follow-G
+- `1chr-24-23` · follow-G
+- `1chr-25-3` · follow-G
+- `1chr-26-20` · uncertain
+- `1chr-27-6` · follow-G
+- `1chr-27-24` · uncertain
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 
