@@ -1,0 +1,5 @@
+# SYNO-W Micah versification and witness notes
+
+All 105 Russian verses preserve their displayed reference in both native maps. Canonical 5:1 uses physical Mic.4.14, and canonical 5:2–15 uses Mic.5.1–14. All other physical references share their canonical number.
+
+At 1:9 singular Russian «рана» follows the registered Greek singular, separately from Hebrew plural wounds. At 4:13 Russian «посвятишь» follows the Greek second-person acting subject, while the physical first-person verb remains an exact source gap. At 6:9 Wisdom is the Russian subject of the singular verb of reverence. The received Hebrew points the verb as seeing, and the Greek participle applies to the people who fear. The reverence verb has an uncertain decision. The references to Wisdom and the addressee's name each retain their source. At 7:19 Russian retains the Hebrew second-person casting action and follows Greek first-person plural possession for «наши» sins. [Rahlfs–Hanhart Micah](https://www.die-bibel.de/en/bible/LXX/MIC.6)

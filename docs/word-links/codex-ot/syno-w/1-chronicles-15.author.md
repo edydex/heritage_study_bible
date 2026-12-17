@@ -1,0 +1,7 @@
+# 1 Chronicles 15 first semantic pass
+
+Read all 29 installed Hebrew and Russian rows. Both installed maps and the physical Hebrew references are the identity. The initial instructions distinguish the ark of God, the ark of the LORD, the prepared place and the consecration of the Levites. At 15:6–7 the Hebrew and Russian counts are 220 and 130. Rahlfs–Hanhart has 250 and 150. At 15:13 Russian supplies the ellipsed earlier action. The shoulder and pole expressions at 15:15 retain their own links.
+
+At 15:18 Бена preserves the Hebrew Ben entry, which Rahlfs–Hanhart omits. The Greek adds Ozias after Jeiel, and the installed Hebrew and Russian omit the added name here. Both registered readings are source-text. Azaziah belongs to its actual anchor at 15:21. At 15:20 Russian interprets the musical term alamoth as a thin voice. At 15:21 Russian omits the sheminith direction, present in the Hebrew and transliterated in Rahlfs–Hanhart. The first occurrence of the double musical-duty expression at 15:22 has its own source gap. At 15:24 the trumpeting qere stays with the physical ketiv, distinct from the noun for the instruments. The two garments at 15:27 and the distinct instruments at 15:28 retain their separate anchors. [Rahlfs–Hanhart, 1 Chronicles 15](https://www.die-bibel.de/en/bible/LXX/1CH.15)
+
+All rows passed exact token accounting and physical Hebrew ownership checks. Independent review is pending.

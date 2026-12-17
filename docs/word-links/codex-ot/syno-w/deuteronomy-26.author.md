@@ -1,0 +1,7 @@
+# Deuteronomy 26 first semantic pass
+
+Read all 19 installed Hebrew and Russian rows. The Russian native and canonical coordinates and physical Hebrew Deut.26.1–19 agree. Kept the firstfruits presentation and the third-year tithe declaration distinct. At 26:3 Russian keeps «Богом твоим» with the installed Hebrew in the declaration to the priest. The registered Greek reads “my God.” At 26:5 Russian follows the interpretation of the ancestor as a wandering Aramean, reflecting the sense of being lost or going astray in the Hebrew. Greek instead describes the ancestor’s action toward Syria. [Greek Deuteronomy 26](https://www.ellopos.net/elpenor/greek-texts/septuagint/chapter.asp?book=5&page=26) · [NET note on Deuteronomy 26:5](https://classic.net.bible.org/verse.php?book=Deu&chapter=26&tab=commentaries&verse=5)
+
+Greek supports the Russian great-strength phrase at 26:8, the repetition of the land flowing with milk and honey at 26:10, the possessive of the house at 26:13, the explicit giving and recipient at 26:15 and the additional quantifier at 26:16. Each has separate target accounting. In 26:17–18 Russian expresses the related Hebrew declaration verbs differently, with Israel speaking to the Lord and the Lord making a promise to Israel. The Russian makes keeping the commandments an explicit condition in 26:18.
+
+All 19 verses passed complete accounting and source ownership checks. Independent semantic review is pending.
