@@ -1,0 +1,3 @@
+### Exodus 2 LSV first pass
+
+Reviewed all 25 verses, including the two placements at 2:3 and the separate child references at 2:6. The suffix in ותראהו supplies “him”, with the following “the boy” explicit. The two locations of “for you” in 2:7 match two separate לך. In 2:14 לאיש retains “for a” before the titles while the object of “saying” is supplied. In 2:19 the infinitive absolute gives “diligently” before the second, finite drawing verb. Both occurrences of the service in 2:23 have their own anchors. In 2:24 the repeated את before each patriarch is rendered, unlike the markers before the groaning and covenant. No registered variants.

@@ -1,0 +1,3 @@
+### Genesis 50 LSV first pass
+
+Checked all 26 verses. The forty and seventy day expressions in 50:3 have their own units. The bracketed articles in 50:7 belong to definite construct phrases. The repeated mourning words in 50:11 are separate, including the translated name. At gen-50-16 LSV follows the Hebrew charge. In 50:17 the first bear takes with as verbal complement, while the second has the ל prefix on transgression. The contrastive but in 50:20 is supplied. At 50:23 generation is implicit in the form שלשים. Both emphatic inspection phrases in 50:24–25 distinguish the infinitive absolute and its verb. The last two lifespan counts in 50:22 and 26 have separate anchors.

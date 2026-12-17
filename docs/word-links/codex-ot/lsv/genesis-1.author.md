@@ -1,0 +1,5 @@
+### Genesis 1 LSV first semantic review
+
+Reviewed all 31 installed verse pairs by Hebrew occurrence. The chapter has no remapped references or registered variant. The link groups follow the actual LSV word order in each verse. At 1:16 this puts the stars before the night-purpose clause, with separate links for each Hebrew conjunction. At 1:7 the LSV takes the expanse as the subject of “separates.” The same inflected Hebrew verb anchors that clause. “Between … and” follows the corresponding first and second Hebrew relation in each creation formula, including “and waters” for the second waters with ל at 1:6. Each supplied copula in an otherwise verbless clause is recorded separately. An auxiliary that expresses a Hebrew predicate stays with that predicate.
+
+Strict compilation and installed-source checks passed all 31 verses, with 419 link groups, 13 unlinked Hebrew object markers and 22 unlinked English tokens. The ordinary markers and the conjunctions on prefixed markers were checked against the pinned OSHB lemmas.

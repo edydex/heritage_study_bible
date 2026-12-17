@@ -1,0 +1,3 @@
+### Numbers 10 LSV first semantic review
+
+Checked all 36 verses against the Hebrew. Kept the separate calls and camp directions (no additional pair from G), no expanded departure instruction at v11, Deuel in v20. In v7 the auxiliary continues the earlier declarative subject, unlike the direct prohibition in v31. The adverbial first [place] corresponds to the same form as at first in v13. The leader copulas are supplied. At v21 the two Dwelling Place occurrences render separate Hebrew nouns, with the [others] supplied. V29 with us vs v31 us follows the different particles, v32 lacks an explicit object it, and [to] in v36 goes with Return.

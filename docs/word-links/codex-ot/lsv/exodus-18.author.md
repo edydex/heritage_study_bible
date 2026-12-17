@@ -1,0 +1,3 @@
+### Exodus 18 LSV first semantic review
+
+Read all 27 verses in LSV and UXLC. At 18:6 the first-person “I” follows אני, not the alternate “look” reading. At 18:8 “how” is supplied, and in 18:11 LSV does not express the relative and supplies “He is” before “above them.” In 18:12 the Hebrew plural noun is translated verbally, with [it] supplied as object. In 18:18 distinguish the intensifying infinitive “surely” from the finite “you wear away,” and keep the comparison “too … for you” on ממך. At 18:19 the first emphatic אתה has no separate rendering. At 18:20 “concerning” belongs with “warned” and “in which” with בה. The offices and their counts are distinct in 18:21,25. At 18:27 “own” reflects the reflexive לו while “his … land” carries the actual noun suffix.

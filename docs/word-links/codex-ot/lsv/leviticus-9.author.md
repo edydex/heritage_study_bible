@@ -1,0 +1,3 @@
+### Leviticus 9 LSV first semantic review
+
+Read all 24 verses in LSV and UXLC. LSV follows the Hebrew at all three registered places. It addresses the “sons” in v3 and says “for the people” in v7. V19 has no extra fat after the kidneys. Its earlier “[of the innards]” is supplied from context. The two atonement clauses in v7, three blood mentions in v9 and repeated instances of altar and offering retain independent anchors. In vv12,18 “around” renders סביב alone. In v21 LSV reads the third-person command verb with an implicit subject “He” and Moses as addressee. V22 follows the written singular ידו instead of the plural qere.

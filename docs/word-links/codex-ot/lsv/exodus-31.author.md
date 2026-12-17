@@ -1,0 +1,3 @@
+### Exodus 31 LSV first semantic review
+
+Read all 18 verses in LSV and UXLC. In v3 the English preposition “[with]” accompanies “fill.” In v6 distinguish אתו (“with him”) from the following object marker, and ובלב from the heart of the “wise-hearted one.” In vv7–11 the many “and” words reflect separate prefixed conjunctions, including those on object markers. In v13 “am sanctifying you” reflects the participle and suffix. In vv14–15 distinguish the progressive, passive and intensifier from supplied copulas, with “certainly” on מות. The duration expressions in vv15,17 keep “[For]” and “[in]” with the number. The two occurrences of “tablets” in v18 link individually.

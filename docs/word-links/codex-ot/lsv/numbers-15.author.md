@@ -1,0 +1,3 @@
+### Numbers 15 LSV first pass
+
+Checked all 41 verses. In 15:4,6,9 with goes on the fourth in the first instance, then on each prefixed oil. At 15:13 את is OSHB 853, so with stays on does, unlike the H854 forms in 15:14,16. In 15:15 יהיה gives the final is. At 15:20 the first as is supplied, while the next belongs to כתרומת. In 15:26,29,30 the supplied action and objects did it, anything and evil are unlinked. The two occurrences of him in 15:33 reverse order, the first English him following finding. In 15:34 both passive verbs have their own auxiliaries. In 15:39 the last after comes from אחריהם. All three uses of your God at 15:41 have distinct anchors.

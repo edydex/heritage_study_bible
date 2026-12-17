@@ -1,0 +1,3 @@
+### Exodus 3 LSV first pass
+
+Checked each clause, including the separate appearances of the same written verb in 3:2 and the two calls to Moses at 3:4. All three occurrences of אהיה in 3:14 have separate anchors, as does the earlier one in 3:12. In 3:15 both generation words are present but the intervening English conjunction is supplied. At 3:18 the prefixed preposition stays with YHWH across the English apposition. At exod-3-6 LSV says father in the singular. At exod-3-19 “unless” expresses the exception idiom possible with ולא. The agreement in sense with Q and G alone does not establish adoption of a different text.

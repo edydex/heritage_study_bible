@@ -1,0 +1,3 @@
+### Genesis 24 LSV first semantic review
+
+Read all 67 verse pairs, including the changed word order and wording of the servant’s second account. Verse 1 has the finite verb זקן, while 16 describes appearance with an adjective. In 22 LSV repeats the earlier weight unit in brackets. In 32 LSV’s “brings” reads the opening consonants causatively. The written opening in 33 keeps its anchor, with LSV’s active wording distinguished from the passive qere. Verse 36 follows the Hebrew reference to Sarah’s age. In 55 the time unit recurs in the English alternatives. The translated components of the well name in 62 each have their own source. The death reference in 67 is supplied.

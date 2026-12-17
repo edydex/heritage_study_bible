@@ -1,0 +1,3 @@
+### Exodus 1 LSV first pass
+
+Checked each printed target and each Hebrew word. The preposition את is “with” in 1:1, while the repeated מאד in 1:7 matches two printed intensifiers. The city names in 1:11 have an English introductory “of”. In 1:14 “in which” moves the preposition forward from בהם. At 1:16 the LSV prints “the children” in the position of האבנים. I retained the actual rendering and distinguished the two conditionals. The repeated actions at 1:17–18 have their own anchors. At exod-1-5 the count is seventy, and at exod-1-22 the added qualification about the Hebrews is absent. Both follow the installed source.

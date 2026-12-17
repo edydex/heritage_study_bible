@@ -1,0 +1,3 @@
+### Numbers 22 LSV first pass
+
+Checked the 41 verses. At 22:5 LSV gives his people rather than Ammon. At 22:13 it retains your land. Both decisions are source-text. The two passive blessings in 22:6 and 12 include is. In 22:18 the construct of belongs with YHWH across my God. The with forms at 22:20,40 are H854. The donkey at 22:21–22 has a different lemma. At 22:23 all three mentions of the donkey and the way are distinct. In 22:24 each wall has its own מזה. In 22:30 the copula is supplied before I, whereas the question with a finite verb in 22:37 retains Did ... not on הלא. At 22:32 your before way is supplied. In 22:38 the emphatic infinitive gives at all. At 22:41 both tokens of Ba‘al use one Hebrew anchor.

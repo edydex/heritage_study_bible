@@ -1,0 +1,3 @@
+### Numbers 13 LSV first pass
+
+Checked all 33 verses against the installed Hebrew and ran the object-marker check. The two sets of one man in 13:2 are separate, as are the two uses of tribe at 13:11. Oshea in 13:8 and Hoshea in 13:16 both render הושע, distinct from Joshua. The two in which phrases at 13:19 take their in from בה and בהנה. At 13:22 and come has no separately expressed subject after they go up, retained as source-text under the registered number rule. At 13:26 the directional ending belongs with Kadesh. In 13:30 both emphatic infinitives have distinct adverbs. At 13:32 only the second אֹתָהּ is explicitly rendered it. LSV retains the descent clause and both occurrences of giants at 13:33.

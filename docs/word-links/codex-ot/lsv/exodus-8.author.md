@@ -1,0 +1,3 @@
+### Exodus 8 LSV first pass
+
+Checked all 32 verses. The Hebrew sourceRefs shift numbers at the chapter boundary but installed alignment still agrees throughout. Of three registered decisions, 8:3 has among your people, and 8:24 puts the last conjunction before in all, both source-text. The division in 8:23 matches the Greek distinction, so the variant phrase and Hebrew redemption are withheld as follow-G. This is a wording match, without inferring the translator's source. At 8:14 together condenses the paired heap nouns. In 8:21–22 the resumptive suffixes supply on and in with relative which. At 8:28 very reflects the emphatic infinitive, distinct from go and far off.
