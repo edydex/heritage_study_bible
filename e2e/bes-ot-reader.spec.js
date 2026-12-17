@@ -32,14 +32,45 @@ test('Spanish OT Hebrew Word Study uses the Spanish wording for a reviewed name'
   await expect(row.locator('[data-occurrence-translation="BES"] mark')).toHaveText('Elimelec')
 })
 
-test('Spanish OT pending chapter stays readable without borrowing links from another chapter', async ({ page }) => {
-  await page.goto('/#/psalms/23/1?t=BES,ORIGINAL')
-  await expect(word(page, 'BES', 1, /^pastor$/)).toHaveAttribute('data-word-paired', 'true')
+test('Spanish OT rejects an incomplete Psalm file, keeps the text readable and retries', async ({ page }) => {
+  await page.route('**/bes-ot-word-links/psalms.json', async route => {
+    const response = await route.fetch()
+    const json = await response.json()
+    delete json.verses['24:1']
+    await route.fulfill({ response, json })
+  }, { times: 1 })
   await page.goto('/#/psalms/24/1?t=BES,ORIGINAL')
-  await expect(page.locator('[data-word-links-unavailable]')).toContainText('both reviews')
+  const retry = page.getByRole('button', { name: 'Retry links' })
+  await expect(retry).toBeVisible()
   await expect(verse(page, 'BES', 1)).toContainText('tierra')
   await expect(verse(page, 'BES', 1).locator('[data-word-paired="true"]')).toHaveCount(0)
-  await expect(page.getByRole('checkbox', { name: 'Word links', exact: true })).toHaveCount(0)
+  await retry.click()
+  await word(page, 'BES', 1, /^tierra$/).click()
+  await expect(paired(page, 'ORIGINAL', 1)).toHaveCount(1)
+})
+
+for (const [chapter, title, letters, body] of [[3, 'Absalón', 'אבשלום', 'enemigos'], [51, 'Natán', 'נתן', 'piedad']]) {
+  test(`Spanish OT Psalm ${chapter} title selects only the Hebrew heading, then releases the body`, async ({ page }) => {
+    await page.goto(`/#/psalms/${chapter}/1?t=BES,ORIGINAL`)
+    await word(page, 'BES', 0, new RegExp('^' + title + '$')).click()
+    const heading = paired(page, 'ORIGINAL', 0)
+    await expect(heading).toHaveCount(1)
+    expect((await heading.textContent()).replace(/[^א-ת]/g, '')).toBe(letters)
+    await expect(paired(page, 'ORIGINAL', 1)).toHaveCount(0)
+    await heading.click()
+    await expect(paired(page, 'BES', 0)).toContainText([title])
+    await word(page, 'BES', 1, new RegExp('^' + body + '$')).click()
+    await expect(heading).toHaveCount(0)
+    await expect(paired(page, 'ORIGINAL', 1)).toHaveCount(1)
+  })
+}
+
+test('Spanish OT can select a word at the end of Psalm 119', async ({ page }) => {
+  await page.goto('/#/psalms/119/176?t=BES,ORIGINAL')
+  await word(page, 'BES', 176, /^enseñanzas$/).click()
+  const match = paired(page, 'ORIGINAL', 176)
+  await expect(match).toHaveCount(1)
+  expect((await match.textContent()).replace(/[^א-ת]/g, '')).toBe('מצותיך')
 })
 
 test('Spanish OT same name in adjacent clauses keeps the right Hebrew verse and study entry', async ({ page }) => {
