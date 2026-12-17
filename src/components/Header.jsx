@@ -305,7 +305,7 @@ function Header({
 
             {/* Translations Dropdown */}
             {showTranslations && (
-              <div className="absolute inset-x-0 mx-auto sm:left-auto sm:mx-0 top-full mt-2 bg-white dark:bg-gray-800 rounded-xl shadow-2xl border border-gray-200 dark:border-gray-700 py-2 w-[22rem] max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain z-50">
+              <div className="absolute inset-x-0 mx-auto sm:inset-x-auto sm:left-0 sm:mx-0 top-full mt-2 bg-white dark:bg-gray-800 rounded-xl shadow-2xl border border-gray-200 dark:border-gray-700 py-2 w-[22rem] sm:w-64 max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain z-50">
                 <h4 className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1 px-4">Translation</h4>
                 {translations.map((t) => (
                   <button

@@ -1,4 +1,3 @@
-import spanishOT from './besOtReviewedChapters.json'
 import spanishChapters from './besReviewedChapters.json'
 import { splitParagraphText } from '../utils/verseLayout'
 import { projectPsalmTitleLinks } from '../services/psalmTitleLinks'
@@ -37,8 +36,17 @@ export function storeGreekSource(id) {
 
 const translationLinks = new Map()
 
+// Every Old Testament chapter of the BES is reviewed (besOtWordLinks.test.js
+// checks all 929 against the manifest), so only the New Testament needs a list.
 export function hasSpanishWordLinks(book, chapter) {
-  return Boolean(spanishOT[book]?.[chapter] || spanishChapters[book]?.includes(chapter))
+  return Boolean(hebrewOriginalBooks[book] || spanishChapters[book]?.includes(chapter))
+}
+
+// The per-chapter manifest is 40 kB gzipped; load it only with Spanish OT links.
+let spanishOtManifest = null
+function spanishOtChapters() {
+  spanishOtManifest ||= import('./besOtReviewedChapters.json').then(module => module.default)
+  return spanishOtManifest
 }
 
 export const greekWordLinkTranslations = ['BSB', 'LSV', 'KJV', 'SYNO-W', 'UKRK', 'BES']
@@ -90,8 +98,8 @@ export function expandCompactWordLinks(data) {
 
 // A stale or partial resource cannot introduce unreviewed Spanish chapters.
 // Check the original verse positions before splitting Psalm headings for display.
-function checkSpanishOt(data, book) {
-  const approved = spanishOT[book]
+function checkSpanishOt(data, book, manifest) {
+  const approved = manifest[book]
   const reject = () => { throw new Error('Spanish OT word links do not match the reviewed chapters.') }
   if (!approved || data.status !== 'reviewed' || !data.verses) reject()
   let count = 0
@@ -111,7 +119,6 @@ function checkSpanishOt(data, book) {
 // so, and the reader shows the chapter without links instead of an error.
 export function loadHebrewWordLinks(book, targetId = 'BSB') {
   if (!hebrewWordLinkTranslations.includes(targetId) || !hebrewOriginalBooks[book]) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
-  if (targetId === 'BES' && !spanishOT[book]) return Promise.resolve(null)
   const key = `OT:${targetId}:${book}`
   if (!translationLinks.has(key)) {
     const request = fetch(`${import.meta.env.BASE_URL}data/original-languages/${targetId.toLowerCase()}-ot-word-links/${hebrewOriginalBooks[book]}`)
@@ -120,10 +127,10 @@ export function loadHebrewWordLinks(book, targetId = 'BSB') {
         if (!response.ok) throw new Error('Word mappings could not load.')
         return response.json()
       })
-      .then(data => {
+      .then(async data => {
         if (data.schemaVersion !== 1 || data.sourceId !== 'WLC-OSHB' || data.targetId !== targetId || data.book !== book
           || data.provenance?.hebrewRevision !== HEBREW_SOURCE_REVISION) throw new Error('Word mapping source does not match.')
-        if (targetId === 'BES') checkSpanishOt(data, book)
+        if (targetId === 'BES') checkSpanishOt(data, book, await spanishOtChapters())
         return projectPsalmTitleLinks(expandCompactWordLinks(data), targetId)
       }).catch(error => { if (!error.notInstalled) translationLinks.delete(key); throw error })
     translationLinks.set(key, request)

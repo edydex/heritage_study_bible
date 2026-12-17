@@ -70,7 +70,7 @@ export const translations = [
     id: 'BES',
     abbr: 'BES',
     name: 'La Biblia en Español Sencillo',
-    description: 'Español latinoamericano · 2.ª edición (2026)',
+    description: 'Latin American Spanish · 2nd edition (2026)',
     language: 'Spanish',
     versification: 'western',
     greekSource: 'Exact edition unconfirmed',
