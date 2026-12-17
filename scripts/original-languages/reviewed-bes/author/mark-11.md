@@ -1,0 +1,3 @@
+# BES Mark 11 first author
+
+Checked all 33 BES verses against N1904 and the installed Scrivener text. The return verb in 11:3 includes the sense of Greek πάλιν. Compared the speech and command verbs in 11:6, the tree versus field wording and extra road clause in 11:8, and the named subjects in 11:11, 14 and 15. The singular verb in 11:19 contrasts with N1904’s plural, while Spanish itself names the implied subject. The final relative at 11:23 and whole 11:26 are present in Scrivener and absent at those positions in N1904. Retained the shared receive lexeme in 11:24 despite differences in tense. Checked the explicit speaker formula in 11:29 and the conditional particle in 11:32 directly.

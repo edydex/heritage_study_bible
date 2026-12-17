@@ -1,0 +1,3 @@
+# BES Matthew 17 first author
+
+Checked all 27 displayed verses. The added disciple possessive at 17:10 and named speaker and ordinal at 17:11 are in Scrivener. At 17:15 the Spanish follows its explicit suffering verb. The actual demon noun in 17:18 corresponds to its earlier Spanish occurrence within that verse, and the boy's repeated mention is independently accounted for. At 17:20 the small-faith expression is genuinely in N1904, while the overt speaker is in Scrivener. The prayer and fasting verse at 17:21 has no Nestle text. At 17:24 kept each physical levy term and marked the venue wording as explicit. Compared both speakers at 17:26 and the coin denomination at 17:27.

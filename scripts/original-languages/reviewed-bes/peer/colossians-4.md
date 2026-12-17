@@ -1,0 +1,3 @@
+# Colossians 4 · independent BES review
+
+Re-read all 18 installed verse pairs and checked each word group and gap. Confirmed that BES omits `Jesús` at 4:12, uses `celo` where the Greek reads `πόνον` at 4:13, and adds `Amén` at 4:18. At 4:15 Spanish `su` can represent the Greek feminine possessive without marking gender. Kept the repeated opening phrases in 4:4, 4:9 and 4:11 as repetitions of words already linked in the preceding verses. At 4:16 the added `carta` names the referent already explicit earlier in the verse. Separated actual Greek case markers from their nouns where possible. The peer syntax check passed for all 18 verses.

@@ -1,0 +1,3 @@
+# BES Mark 13 independent peer review
+
+Checked each of the 37 verse pairs and compared the changes to the installed Scrivener. Confirmed both additions in 13:8, the different transport verb in 13:9, and the omitted Daniel phrase in 13:14. The named house in 13:15 retains the correct physical noun, though the Spanish attaches the location to entering. Confirmed the extra subject in 13:18 and distinguished the causal substitution, the shared doing verb, and the extra additive particle at 13:22. The source has two distinct possessors in Scrivener 13:27, one in N1904. Checked the relative article in 13:32 and the separate prayer command in 13:33. No selector changes.

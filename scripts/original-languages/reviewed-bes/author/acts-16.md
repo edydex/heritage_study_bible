@@ -1,0 +1,3 @@
+# BES Acts 16 first author
+
+Read the 40 verse pairs and the installed Scrivener text. The Spirit of Jesus in 16:7 and God in 16:10 have actual N1904 links, while Scrivener uses the shorter Spirit and Lord respectively. At 16:13 BES uses city, as Scrivener does, rather than N1904's gate. In 16:31 Jesucristo is a single Spanish token containing the shared name Jesus and the Christ title supplied by Scrivener. In 16:32 BES Lord follows Scrivener where N1904 prints God, and the repeated pronoun in Spanish repeats the earlier recipient within the same verse. At 16:34 the house's possessive is explicit in Scrivener. There are no verse transfers.

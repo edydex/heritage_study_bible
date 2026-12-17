@@ -1,0 +1,3 @@
+# Titus 2 · BES author review
+
+Reviewed all 15 verse pairs against Nestle 1904. In 2:4–5 Greek `εἶναι` stands before the break while Spanish expresses the shared infinitive explicitly as `a ser` after it, so the link uses the actual 2:4 source token. The added teaching verbs at 2:2, 2:3 and 2:9 make the governing instruction explicit in Spanish. At 2:10 Greek describes the fidelity as both complete in extent and good in quality, and only the first adjective gets a distinct Spanish rendering. At 2:12 `Esta gracia` explicitly names the preceding verse's subject. The author syntax check passed for all 15 verses.

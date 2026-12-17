@@ -1,0 +1,3 @@
+# 2 Samuel 13 · BES author
+
+Checked all 39 verses. The preparation requests in 5–6 differ in number. No kneading verb at 8 and no pan at 9. At 9 everyone leaves. At 14 the verbal pair describes one assault, with the Spanish specifying force and the violation. The brother address at 16 agrees with Q. No garment tearing at 19. The full explanation at 21, the banquet at 27 and the report at 34 agree with G. The first Horonites at 34 are outside the report, with no direct match to the Hebrew. I retained the written eye and Ammihud positions. Verses 37–38 exchange clauses. In BES 37 the three-year stay belongs to Hebrew 38. In BES 38 mourning belongs to Hebrew 37. The second departure is omitted. The reciprocal moves retain every source position. David is named at 39.

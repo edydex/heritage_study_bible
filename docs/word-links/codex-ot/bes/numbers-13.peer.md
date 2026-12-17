@@ -1,0 +1,3 @@
+# Numbers 13 · BES peer
+
+Checked all 33 verses. No revisions. The names of the twelve scouts and their fathers are separate. At 13:11 José and Manasés take distinct tribe labels. At 13:18 I checked the feminine subject and the second Spanish observation verb. At 13:22 the plural arrival agrees with S and G against the singular verb. The verb stays unpaired. In 13:23–24 the proper name and the cluster noun are separate occurrences. The two possession expressions in 13:30 are distinct from the negative at 13:31. In 13:33 both gigantic figures and the Nephilim occur in Spanish, retaining the descent phrase absent in G.

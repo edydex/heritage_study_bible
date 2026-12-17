@@ -1,0 +1,3 @@
+# First author · John 17
+
+Checked all 26 BES verses against the actual Nestle text. In 17:11–12 the BES follows the TR plural relative referring to the given people instead of Nestle's relative referring to the name. The added location in 17:12 is independently attested and distinct from the substitution. Other verified extras include the second conjunction and possessive in 17:1, the first truth possessive in 17:17, the distinct second instance of one in 17:21, the copula in 17:22, and the second conjunction at 17:23. The collective relative of 17:24 has the same local recipients despite grammatical differences between editions.

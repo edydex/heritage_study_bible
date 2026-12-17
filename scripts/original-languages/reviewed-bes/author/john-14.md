@@ -1,0 +1,3 @@
+# BES John 14 first author
+
+Checked all 31 BES verses against the installed N1904 and Scrivener. At 14:4 the Spanish knows the destination and knows the way as two clauses, as in Scrivener. The ability verb in 14:5 and the seeing pronoun in 14:7 are also explicit in Scrivener. At 14:10 the emphatic subject replaces N1904's works possessor. BES retains the N1904 requester-to-me wording in 14:14, uses the shared keeping verb with an imperative in 14:15, and retains N1904's be verb in 14:16. Checked the distinct additions in 14:17 and the world demonstrative in 14:30. The explicit first person in 14:26 belongs to the actual Nestle wording.

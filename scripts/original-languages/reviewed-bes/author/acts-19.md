@@ -1,0 +1,3 @@
+# Acts 19 · BES first pass
+
+I checked the 41 rows against exact installed N1904 and BES and compared suspected differences with Scrivener. Greek 19:40 supplies the actual closing sentence at BES 19:41, which carries anchors from its physical Greek location. The additional Jesus in 19:10, entire city in 19:29, and alternate motion verb in 19:33 have Scrivener evidence. BES preserves N1904 language in the possessive of 19:37. The location and pronoun expansions in 19:9, 19:12 and 19:35 are distinguished from textual additions. The pronoun meaning both in 19:16 contrasts with Scrivener's general pronoun. No movement across chapters.

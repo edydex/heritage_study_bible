@@ -1,0 +1,3 @@
+# BES Leviticus 11 · author review
+
+Checked all words of the 47 verses. The written לא in 21 is read לוֹ and BES uses the possessive reading. In 3–7 and 26 the single chewing verb represents cud and action, with negation kept separate. The animal names in 13–30 are linked as translated without deciding their biological identification. Four limbs are implicit in the Hebrew walking expression in 20–21 and 27, explicit in the count in 23. Rechecked both washing clauses of 40. In 37 BES expresses prospective sowing as not having sown yet. The added temporal adverb and negative are left unpaired. In 43–45 reflexives representing persons differ from progressive or command forms and copulas.

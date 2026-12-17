@@ -1,0 +1,3 @@
+# Acts 14 · BES independent second pass
+
+I read all 28 verse rows in physical N1904 and BES and checked each alignment and gap. I verified the suspected readings against Scrivener and distinguished the names replacing pronouns in 14:1, 14:9 and 14:16 from witness additions. The temple in 14:13 makes the implicit referent explicit. The wording «pasemos por» in 14:22 recasts the Greek preposition and the first-person plural as a separate action before the separately linked entering verb. The second-person recipients and possessive in 14:17 follow N1904, despite Scrivener's first person. No verse movement.

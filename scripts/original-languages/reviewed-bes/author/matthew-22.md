@@ -1,0 +1,3 @@
+# BES Matthew 22 first author
+
+Read the 46 verses against N1904 and installed Scrivener. At 22:7 the king's hearing is explicit only in Scrivener. At 22:10 the wedding hall follows the N1904 noun, while Scrivener uses the wedding itself as what filled. At 22:13 BES keeps the throwing command but does not explicitly tell the attendants to take him as Scrivener does. Both Greek witnesses contain the saying at 22:14 here. Scrivener marks the recipient of the reply at 22:21 and adds the conjunction rendered también at 22:27, the genitive of God at 22:30, the repeated noun God at 22:32, and the name Jesus at 22:37. At 22:44 beneath the feet maps to the wording in N1904; Scrivener uses footstool.

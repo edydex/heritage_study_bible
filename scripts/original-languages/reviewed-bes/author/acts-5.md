@@ -1,0 +1,1 @@
+Checked 42 pairs. Distinguished the opening and embedded negatives of 5:28, the separate hearings at 5:5 and 11, and men versus apostles at 5:34. At 5:39 Spanish keeps a common destruction verb, but its fused pronoun is singular as in Scrivener. The agreement closing Greek 5:39 begins BES 5:40. In 5:42 the title and name keep distinct links despite order and an added copula.

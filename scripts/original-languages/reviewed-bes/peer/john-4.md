@@ -1,0 +1,3 @@
+# John 4 · BES independent review
+
+Checked all 54 verses and both sides of each gap against the installed corpora. Rechecked the explicit Scrivener woman in 4:11, speaker in 4:16, object in 4:24, separate motion in 4:43, named actor in 4:46 and repeated request object in 4:47. Kept the repeated phrases for water, worship and harvest independent, including the duplicated “en” in 4:23–24 and the physical positioning of ἤδη in 4:35. In 4:51 confirmed the servant possessive and reporting verb as Scrivener additions, and kept the change from third to second person separate from those extras. In 4:53 kept the later repetition of the son’s condition tied to the father’s own recognition. Mapped “esa misma” to its demonstrative and “su propia” to its source possessive adjective.

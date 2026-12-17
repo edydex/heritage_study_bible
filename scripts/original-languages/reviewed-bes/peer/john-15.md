@@ -1,0 +1,1 @@
+Read all 27 pairs. At 15:27 attached the additive adverb to καί and the sentence connector to δέ. In 15:6 the repeated noun after gathering is explicit in Spanish while Greek has a pronoun. Confirmed the different verb in 15:11 against Scrivener. Verified both occurrences of choosing in 15:16, the five occurrences of world in 15:19 and the different negative scopes in 15:22.

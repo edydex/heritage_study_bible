@@ -1,0 +1,3 @@
+# 1 John 2 · independent BES review
+
+Checked all 29 verses independently against the installed Greek and BES. Verified the extra phrase at 2:7 and the alternate verse division and present verb at 2:13–14 in the installed Scrivener text. Each Greek token in the moved clause retains its physical 2:14 reference. Both installed Greek editions have a pronoun at 2:8, so `Cristo` explicitly names that same referent. At 2:20 `todos ustedes` matches the actual nominative rather than Scrivener's accusative `πάντα`, and `la verdad` is implicit. At 2:22 the extra Greek negation stays accounted for as part of the denial construction. The peer syntax check passed for all 29 verses.

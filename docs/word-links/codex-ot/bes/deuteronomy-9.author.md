@@ -1,0 +1,3 @@
+# BES Deuteronomy 9 · author review
+
+Checked all 29 verses. The land is made explicit in 1. In 4–5 the nations become the object and the object suffix reappears as a possessive. The two tablet references in 9 are a noun and a relative phrase, unlike 11. The paired prohibitions and accounts of fasting in 9 and 18 keep each separate negative, with bread implicit. The image is unspecified in 12 and identified as a calf in 16. The first person in 24 is explicit in conocí. All three decisions retain the installed reading. Please check the condensed bringing and possession in 4 and the recasting of the prayer in 19.

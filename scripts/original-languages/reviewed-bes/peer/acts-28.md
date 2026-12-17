@@ -1,0 +1,3 @@
+# Independent second pass · Acts 28
+
+Compared all 31 physical rows and Scrivener on suspected differences. Paul in 28:5 and Rome in 28:15 identify contextual referents. The receiving place in 28:23 is represented by the lodging clause, with no Greek where word. Grouped the preposition and article in «acerca del» in 28:31 without assigning the article to Señor. Confirmed the handoff in 28:16 and the entire departure in 28:29, Paul for the pronoun at 28:17, our for your in 28:25, and the explicit name in 28:30. The healing verb in 28:27 is shared and kept linked while the mood differs. No verse transfers.

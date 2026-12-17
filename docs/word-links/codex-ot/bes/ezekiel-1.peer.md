@@ -1,0 +1,3 @@
+# ezekiel 1 · BES independent review
+
+Read all 28 verses. Adjusted the temporal formulation in v2 and the added first person in v3. En su centro and En el centro in vv4–5 are idiomatic for the Hebrew in this description, as in the registry rationale. In v13 the location follows G, but algo without a possessive is insufficient to confirm the second variant. Checked the explicit motion and creatures in vv14–15, second appearance in v16 and first-person sight instead of fear in v18. Linked repeated wings and wheels in vv11,21,23. Left the adjective in v22 uncertain. Both coverings in v23 and the upper fire in v27 remain.

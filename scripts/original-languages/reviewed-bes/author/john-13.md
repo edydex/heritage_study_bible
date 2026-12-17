@@ -1,0 +1,3 @@
+# BES John 13 first author
+
+Compared all 38 BES verses against the installed N1904 and Scrivener. The named subject at 13:3 matches Scrivener. In 13:18 the companion expression replaces the possessive at the physical source difference. In 13:24 the TR inquiry infinitive substitutes for the direct speaking command, while the final about-whom words remain linked to N1904. The taking verb after the second dip in 13:26 is only printed in N1904. The added recipients at 13:36 and 13:38 match Scrivener. Kept the repeated assurances, receiving verbs, and glorification verbs on each of their physically distinct anchors.

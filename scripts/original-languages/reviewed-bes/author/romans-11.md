@@ -1,0 +1,3 @@
+# BES first author · Romans 11
+
+BES 11:6 agrees with the short N1904 wording and does not continue with the extra contrast in the TR. At 11:17 and 11:26 the additional conjunction is verified in the TR and isolated. At 11:22 the second explicit divine name in N1904 is absent from BES, while the first stays linked. BES 11:23 says «de nuevo» in the first grafting clause. The actual πάλιν stays with the later clause where it is printed. In 11:31 the first «ahora» has its actual N1904 anchor, while the second νῦν is absent from BES and the TR. Romans 11:3 keeps the speaker's actual possessive rendered as the clitic in «quitarme» while that single Spanish word supplies the taking action.

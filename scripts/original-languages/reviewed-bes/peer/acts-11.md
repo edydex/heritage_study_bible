@@ -1,0 +1,3 @@
+# Acts 11 · BES independent second pass
+
+I compared all 30 rows across installed N1904 and BES, checked gaps and consulted the installed Scrivener text. In 11:5 the second actual Greek participle maps separately to «sostenido por» without importing the different text of Acts 10:11. In 11:11 the Spanish first-person singular matches Scrivener, and 11:20 retains N1904's actual Greeks. In 11:13 the men are an explicit extra in Scrivener, while the dative clitic is a natural Spanish repetition of the already established recipient. I preserved the named subject from Scrivener in 11:25 and treated the necessary Spanish object clitics in 11:26 as grammatical rather than new content. No verse movement.

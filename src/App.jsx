@@ -1,3 +1,4 @@
+import { readerBookName } from './utils/localizedBookNames.js'
 import useBibleAudio from './components/audio/useBibleAudio'
 import AudioPlayButton from './components/audio/AudioPlayButton'
 import { lazy, Suspense, useState, useEffect, useRef, useCallback, useMemo, useLayoutEffect } from 'react'
@@ -2188,6 +2189,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                 </div>
               ) : searchResults ? (
                 <SearchResults 
+                  translationId={translationId}
                   results={searchResults}
                   query={searchQuery}
                   onVerseClick={navigateToVerse}
@@ -2224,7 +2226,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                 <>
                   {/* Chapter Title */}
                   <h2 className="text-center text-xl font-bold text-primary dark:text-blue-400 mb-4 heading-text">
-                    {currentBook} {currentChapter}
+                    {readerBookName(currentBook, translationId)} {currentChapter}
                   </h2>
 
 
@@ -2507,6 +2509,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
         {/* Bottom Navigation */}
         {!multiSelectMode && !textSelection && !searchResults && !showBookmarkManager && (
           <BottomNav
+            translationId={translationId}
             currentBook={currentBook}
             currentChapter={currentChapter}
             audioControl={<AudioPlayButton track={bibleAudio.track} />}

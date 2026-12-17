@@ -1,0 +1,3 @@
+# John 2 · BES independent review
+
+Read and checked all 25 verses against installed N1904 and BES. Confirmed the two wine mentions in 2:3 and the two good-wine spans in 2:10 each use their own words. The BES liters in 2:6 convert the entire value of two or three Greek measures. Attached Entonces in 2:9 to the Greek temporal construction rearranged across the new Spanish sentence. Independently confirmed the separate possessive for brothers in Scrivener at 2:12. Left the possessive on the tables supplied at 2:15 instead of treating the article as a Greek possessive. Kept the two forms of temple vocabulary and the repeated speech in 2:22 distinct.

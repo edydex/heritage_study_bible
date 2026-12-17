@@ -1,0 +1,3 @@
+# BES Revelation 21 independent peer review
+
+Checked all 27 verse pairs and read the Scrivener clauses in question. Confirmed that the throne and heaven differ in 21:3 and inspected the appended possessive formula separately. In 21:4 the second expression of cessation stays source-only even though Scrivener also prints it. The separate second count of names in 21:14 is absent in BES. The stadia and approximate kilometers in 21:16 describe one quantity with different numbers and units, so neither side supplies a word link. Kept the actual noun construction and additional Scrivener copula distinct at 21:18. Verified the two occurrences of honor are separate at 21:24 and 21:26. Retained the first-pass selectors.

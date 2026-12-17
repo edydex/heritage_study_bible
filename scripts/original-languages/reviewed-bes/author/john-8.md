@@ -1,0 +1,3 @@
+# John 8 · BES first pass
+
+Read and anchored all 59 verses against installed N1904. John 8:1–11 continues the parenthesized narrative beginning at 7:53, so the installed words take their physical anchors. Both Greek editions include the seeing clause omitted by BES at 8:10. Verified Scrivener’s named Father in 8:16 and 8:29, named Jesus in 8:20–21 and speech recipient in 8:28. In 8:38 BES and Scrivener read “seen” in the second clause where N1904 has “heard,” and Scrivener explicitly gives the two father possessives. In 8:54 BES agrees with N1904’s “our God.” Repeated speech, belief, knowledge, father and truth words are separated by occurrence, and the two first-person “I am” phrases in 8:24, 28 and the one at 8:58 preserve their local pronoun and verb.

@@ -1,0 +1,3 @@
+# BES first author · 1 John 1
+
+Never merged the four framing relatives or the two manifesting verbs in 1:1–2. At 1:2, BES explicitly gives a causal relation for the conjunctive Greek transition. The explanatory pronoun in 1:3 and the copula before its last clause are explicit in BES. At 1:4, BES «Les» agrees with the TR addressee ὑμῖν, while «nuestro» agrees with installed ἡμῶν rather than TR ὑμῶν. At 1:7, the single token «Jesucristo» preserves the actual Ἰησοῦ anchor. The added Christ component agrees with the TR form. At 1:9, the dative ἡμῖν supplies the relation expressed by the second «nuestros» and implicitly designates the people forgiven.

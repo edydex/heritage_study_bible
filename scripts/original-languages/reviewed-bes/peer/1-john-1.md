@@ -1,0 +1,3 @@
+# 1 John 1 · independent BES review
+
+Checked all ten verses against the exact Greek and Spanish, keeping the several relatives and the two manifestation clauses distinct. At 1:1 `con` reflects the dative construction marked by the Greek article, leaving `ojos` separately anchored to the noun. At 1:4 the extra addressee and the first-person possessive in `nuestro` reflect distinct source choices. At 1:7 `Jesucristo` is one token anchored to `Ἰησοῦ`; the other title has no separate N1904 word. At 1:9 the second `nuestros` carries the Greek recipient construction. Peer syntax verification passed for all ten verses.

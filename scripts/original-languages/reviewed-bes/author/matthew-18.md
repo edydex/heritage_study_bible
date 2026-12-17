@@ -1,0 +1,3 @@
+# BES Matthew 18 first author
+
+Checked all 35 verses against the actual N1904 and installed Scrivener. The recited saying at 18:11 is missing as a whole in N1904, and the direction of the sinning and joining conjunction at 18:15 are present in Scrivener. The first half of 18:19 keeps the broader agreement wording and records the omitted Nestle affirmation. In 18:25 both explicitly stated possessors are in Scrivener. The debt and the act of forgiving remain on the exact 18:27 anchors. In 18:28 the source shares the repayment imperative with Spanish Págame, whose inseparable object is explicit in Scrivener. The closing sentence at 18:35 omits Scrivener's separately named trespasses.

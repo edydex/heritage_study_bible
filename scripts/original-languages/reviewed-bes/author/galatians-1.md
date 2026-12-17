@@ -1,0 +1,3 @@
+# Galatians 1 BES first review
+
+Reviewed all 24 verses. In 1:3 BES uses the same “our” pronoun with Lord, whereas Nestle puts it by Father. Scrivener puts it with Lord. In 1:15 God is named explicitly in BES and Scrivener, while Nestle gives the subject through the following participle. Spanish divides the temporal construction between sentences, so its “Entonces” in 1:16 identifies the temporal linker in actual Greek 1:15. At 1:18 Scrivener and BES name Peter, against the other name Cephas in Nestle. The two names receive explicit gaps. The immediate consultation, the revelation, and the purpose of the announcement in 1:16 retain their local anchors.

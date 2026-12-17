@@ -1,0 +1,3 @@
+# John 3 · independent BES review
+
+Re-read all 36 installed Greek and Spanish verses and checked each first-pass link and gap. Independently verified against the installed Scrivener Greek that the explicit `Jesús` at 3:2 substitutes for N1904's pronoun, `su` at 3:16 and 3:17 represents a separately printed possessive absent in N1904, and the clause at 3:34 explicitly names God as giver only in Scrivener and BES. These are recorded as variant gaps. At 3:8 the first `de` is Spanish phrasing, while the latter `de dónde` maps to Greek `πόθεν`. The Spanish singular-plural difference at 3:22 leaves the baptism verb linked to its true source. The peer syntax check passed for all 36 verses.

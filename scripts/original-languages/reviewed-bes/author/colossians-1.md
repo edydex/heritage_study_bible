@@ -1,0 +1,3 @@
+# Colossians 1 BES first review
+
+All 29 displayed BES verses were checked against the installed Nestle 1904 text. The references agree. In 1:2 the greeting adds the Lord Jesus Christ after the Father. In 1:12 BES has “nos” against Greek “you.” In 1:14 the text adds the phrase about blood, and in 1:28 it adds Jesus after Christ. Those words lack matching anchors. “Esto viene” in 1:5, the reintroduced gospel in 1:6, and the Father named as the understood subject in 1:19 are Spanish clarifications. In 1:22 the “los” of the first verb resumes the object stated in 1:21, where it is already linked. The “los” in “presentarlos” represents the actual pronoun printed in 1:22.

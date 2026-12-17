@@ -1,0 +1,1 @@
+Checked 15 pairs. The language identification at 6:1 renders the single Greek group name. In 6:3 only Spirit appears in Nestle, but 6:5 has both Spirit and Holy. In 6:8 the Spanish grace agrees with Nestle. At 6:13 only the place demonstrative reflects the longer Scrivener reading. The name at 6:15 is contextual, and both face nouns are anchored independently.

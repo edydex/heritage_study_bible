@@ -194,6 +194,7 @@ function BibleChapter({
               <Fragment key={verse.number}>
                 {previousVerse && (previousVerse.isSuperscription || layout?.breakBefore)
                   && <span className="block h-3 sm:h-4" aria-hidden="true" />}
+                {previousVerse && !previousVerse.isSuperscription && layout?.lineBefore && <br />}
                 <span
                   id={`verse-${chapter.number}-${verse.number}`}
                   data-linked-passage={isVerseInLinkedPassage?.(chapter.number, verse.number) ? '' : undefined}

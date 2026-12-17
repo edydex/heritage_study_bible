@@ -1,0 +1,3 @@
+# Independent peer review · Romans 10
+
+Checked all 21 verse pairs against the actual Greek and BES word spans. Verified the explicit Israel and copula in 10:1, the repeated righteousness in 10:3, the two plural objects in 10:5, and the extra peace clause in 10:15 against the installed TR. The second phrase about good things in 10:15 has its own Nestle anchors. Verse 10:17 aligns Christ as printed in Nestle, even though the TR reads God. The added verbs of origin in 10:5–6 and 10:17 remain distinct from the translated Greek prepositions. The adjective and copula in 10:20 jointly render the Spanish manifestation phrase.

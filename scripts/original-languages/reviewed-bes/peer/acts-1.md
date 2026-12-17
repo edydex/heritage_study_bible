@@ -1,0 +1,1 @@
+Independently checked all 26 pairs. Confirmed the explicit companions at 1:4 in Scrivener and the Nestle sequence of the apostle names and reading brothers at 1:13 and 1:15. Checked the actual δεῖ at 1:21 as the anchor for BES 1:22 debe. Kept the two place nouns in 1:25 and the separate lots in 1:26 distinct.

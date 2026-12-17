@@ -1,0 +1,3 @@
+# Hebrews 7 · BES author review
+
+Reviewed all 28 verse pairs. BES places the final Greek 7:20 clause about the other priests at the start of 7:21. The links retain the physical Greek 7:20 references and the Greek conjunction with no Spanish counterpart is recorded separately. The additional Melchizedek phrase at the end of BES 7:21 matches Scrivener and is absent from N1904. At 7:14 BES uses N1904's word for priests against the Scrivener word for priesthood. At 7:16 `descendencia humana` is the Spanish recasting of the Greek fleshly regulation without a separately stated descent noun. All 28 author rows passed syntax verification.

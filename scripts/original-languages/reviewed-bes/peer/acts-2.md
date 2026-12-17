@@ -1,0 +1,1 @@
+Independently checked all 47 pairs. Confirmed movement of Jews and proselytes from physical Nestle 2:11 into BES 2:10, and of ἐπὶ τὸ αὐτό from physical Nestle 2:47 into BES 3:1. Scrivener prints the latter phrase in 3:1 and names the church in 2:47. Checked the first totalizer at 2:7, the longer clauses at 2:23 and 2:30–31, the time adverb in 2:33 and the speech verb in 2:38.

@@ -1,0 +1,3 @@
+# John 1 · BES independent review
+
+Checked every correspondence and both gap lists for all 51 verses against installed N1904 and BES. Independently compared the Scrivener forms at 1:18–19, 26–29, 34, 42–43 and 51. The first Θεὸν in 1:18, both God anchors in 1:1 and the three distinct creation predicates in 1:3 remain intact. Scrivener supplies the Son reading in 1:18, the contrast in 1:26, only the first clause of the relevant BES wording in 1:27, John’s named subject in 1:29 and Jonah in 1:42. BES uses Nestle’s Bethany in 1:28 and leaves out Scrivener’s temporal phrase in 1:51. Preserved explicit subjects and linked real term repetitions independently, and clarified the cases where Spanish names the referent of a pronoun.

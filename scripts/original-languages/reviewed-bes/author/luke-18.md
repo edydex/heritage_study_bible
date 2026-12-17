@@ -1,0 +1,3 @@
+# BES Luke 18 first author
+
+Read all 43 verses and compared the installed Scrivener readings. At 18:5 both Greek witnesses use the same verb carrying the image of striking, which BES renders as wearing the judge down. At 18:14 Spanish expands the actual comparison into and not the other. Scrivener repeats the mother's possessive at 18:20 and explicitly gives the youth its speaker's possessive at 18:21. Scrivener prints the object of hearing in 18:22 and the man's sorrow in 18:24, which are absent in N1904 and separately marked. The distinction between leaving one's own belongings in 18:28 and Scrivener's all is kept. Both Greek witnesses give the same action of recovering sight at 18:41–43. There are no verse transfers.

@@ -1,0 +1,3 @@
+# BES John 21 independent peer review
+
+Checked each of the 25 verse pairs and read the relevant Scrivener text directly. At 21:7 the BES explains the prior removal of the garment in place of the Greek statement of Peter's state. At 21:8 approximately 100 meters represents 200 cubits without sharing distinct number or unit words. Confirmed the connective in 21:13 and the disciples' possessive in 21:14. All three father references at 21:15–17 read Jonah in Scrivener and John in N1904. The tenderness verbs, commands, and flock names retain their exact own positions across the three questions. In 21:25 the final Amen is in Scrivener and absent from N1904. Retained the selectors.

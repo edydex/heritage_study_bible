@@ -1,0 +1,3 @@
+# BES Matthew 26 independent review
+
+Read the 75 Spanish and N1904 verse pairs and checked the pertinent installed Scrivener readings. Scrivener explicitly names the scribes in 26:3, perfume in 26:9, the speech recipient in 26:17, and the adjective new in 26:28. The cup and from-me phrase in the second prayer at 26:42 are separately attested there. At 26:53 both Greek witnesses have now, with Scrivener and BES attaching it to the asking. The full noun phrase identifying the last two people as false witnesses at 26:60 is Scrivener wording, but BES does not repeat the earlier negative result as Scrivener does. At 26:75 the explicit recipient of Jesus' statement is printed in Scrivener and absent in N1904.

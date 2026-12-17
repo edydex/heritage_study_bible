@@ -1,0 +1,3 @@
+# BES Judges 19 · First review
+
+I checked all 30 verses and both appearances of the house in 19:18. The anger in 19:2, home in 19:18 and the instructions and question in 19:30 agree with Greek readings. I kept the shared material about leaving Egypt apart from the alternative introduction. In 19:3 the feminine object follows the reading, and she brings him in as in the Hebrew. I checked the recurring invitations in 19:5–9, the two names for the city in 19:10 and the changed number of the travelers. In 19:24 the first imperative lacks a counterpart. In 19:25 BES condenses two actions and the time expression agrees with the reading.

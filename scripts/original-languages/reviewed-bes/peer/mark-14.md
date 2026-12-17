@@ -1,0 +1,3 @@
+# BES Mark 14 independent peer review
+
+Checked all 72 verse pairs. Confirmed the opening connective versus Scrivener at 14:2, the added speaker marker at 14:4, and Jesus as an extra explicit subject at 14:22. The Scrivener command to eat at 14:22 is absent from BES. The new-covenant adjective in 14:24 and two stumbling phrases in 14:27 are separate textual additions. The two rooster crows are at different references: Scrivener supplies the first at 14:68, while N1904 has the immediacy marker at 14:72. In 14:69 the Greek recurrence marker remains linked even though its attachment changes in Spanish. Confirmed the separate speech phrase in 14:70. Retained all selectors and normalized one duplicated gap delimiter.

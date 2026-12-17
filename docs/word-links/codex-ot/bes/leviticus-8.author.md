@@ -1,0 +1,3 @@
+# BES Leviticus 8 · author review
+
+Checked every position in 36 verses. At lev-8-31 the active first person matches the installed reading. The passive statement in 35 has different pointing. The name replacing the prepositional suffix in 7 is supplied. In 9 the dative pronoun goes with the possessive on head. The appendage in 16 and 25 is rendered as fat. In 23–24 matched each right-hand body part separately, including plural forms for the sons. In 27 BES gives a plural subject for the singular waving verb. The pronoun is unpaired and the action has a note. In 30 the two garment lists have different conjunctions. In 33 filling the hands is rendered as ordination.

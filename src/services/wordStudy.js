@@ -1,11 +1,15 @@
 import { loadTranslation } from '../data/translations'
-import { hebrewOriginalBooks, visibleVerseText, verseWordLinks, loadGreekWordLinks, greekWordLinkTranslations, HEBREW_SOURCE_TITLE, originalSourceForBook, TEXTUS_RECEPTUS, TR_REVISION } from '../data/originalLanguages'
+import { hasSpanishWordLinks, loadHebrewWordLinks, hebrewOriginalBooks, visibleVerseText, verseWordLinks, loadGreekWordLinks, greekWordLinkTranslations, HEBREW_SOURCE_TITLE, originalSourceForBook, TEXTUS_RECEPTUS, TR_REVISION } from '../data/originalLanguages'
 import { formatHebrewSourceReference } from '../data/hebrewVersification'
 import { occurrenceWordAnchors } from './parallelWordAnchors'
+import { displayedPsalmsBook } from './psalmTitleLinks'
+import { withPsalmSuperscriptionVerse } from '../utils/psalmSuperscriptions'
 import { translationDisplayText } from '../utils/translationDisplay'
 
 export const wordTokens = text => [...visibleVerseText(text).matchAll(/[\p{L}\p{M}\p{N}]+(?:[’'][\p{L}\p{M}\p{N}]+)*/gu)]
 export function normalizeWord(text, translationId) {
+  // Spanish stress and ñ distinguish words, e.g. libro/libró and ano/año.
+  if (translationId === 'BES') return text.normalize('NFC').toLocaleLowerCase('es')
   if (translationId === 'UKRK') {
     const word = text.normalize('NFC').toLocaleLowerCase('uk').replace(/\u0301/g, '').replace(/['’ʼ]/g, 'ʼ')
     return translationDisplayText(translationId, word)
@@ -182,7 +186,7 @@ export async function studyWord(word) {
   const corpus = await loadTranslation(word.translationId, word.book, { greekSource: textusReceptusWord(word) ? TEXTUS_RECEPTUS : undefined })
   const results = []
   const normalized = normalizeWord(word.word, word.translationId)
-  for (const book of corpus.books) for (const chapter of book.chapters) for (const verse of chapter.verses) {
+  for (const book of corpus.books) for (const chapter of book.chapters) for (const verse of studyVerses(book, chapter, word.translationId)) {
     const ranges = wordTokens(verse.text).filter(match => normalizeWord(match[0], word.translationId) === normalized)
       .map(match => [match.index, match.index + match[0].length])
     if (ranges.length) results.push({ book: book.name, chapter: chapter.number, verse: verse.number, text: visibleVerseText(verse.text), count: ranges.length, ranges })
@@ -206,26 +210,54 @@ export function occurrenceTranslation(row, alignment, targetText) {
   return { text, ranges, phrases: [...new Set(ranges.map(range => text.slice(...range)))], missingCount, status: ranges.length ? 'matched' : 'unmapped' }
 }
 
+// A reading edition can supply whole verses even before it has word links.
+export function studyTranslationId(id, sourceId = 'N1904') {
+  if (id === 'BES') return id
+  if (id === 'UKRK' && sourceId !== 'N1904') return 'BSB'
+  return greekWordLinkTranslations.includes(id) ? id : 'BSB'
+}
+
+function studyVerses(book, chapter, id) {
+  if (!chapter) return []
+  return id === 'BES' ? withPsalmSuperscriptionVerse(chapter, book.name, id).verses : chapter.verses
+}
+
 // Enrich only the currently displayed page. Successful book mappings are cached;
 // a failed request is retryable and never removes the original occurrence list.
 export async function loadOccurrenceTranslations(rows, sourceId, translationId = 'BSB') {
-  const ukrainian = translationId === 'UKRK'
-  const targetId = greekWordLinkTranslations.includes(translationId) && (!ukrainian || sourceId === 'N1904') ? translationId : 'BSB'
+  const targetId = studyTranslationId(translationId, sourceId)
   const hasMappings = sourceId === 'N1904' && greekWordLinkTranslations.includes(targetId)
+  const spanishOT = targetId === 'BES' && sourceId === 'WLC-OSHB'
   const [corpus, original] = await Promise.all([loadTranslation(targetId), hasMappings ? loadTranslation('ORIGINAL') : null])
   const books = [...new Set(rows.map(row => row.book))]
   const mappings = hasMappings ? await Promise.allSettled(books.map(book => loadGreekWordLinks(book, targetId))) : []
+  // Unlike the single Greek corpus, the Hebrew source is stored book by book.
+  // Only load books needed for reviewed occurrences on this page.
+  const otBooks = new Map()
+  if (spanishOT) {
+    const reviewed = [...new Set(rows.filter(row => hasSpanishWordLinks(row.book, row.chapter)).map(row => row.book))]
+    const editions = await Promise.allSettled(reviewed.map(async name => {
+      const [links, source] = await Promise.all([loadHebrewWordLinks(name, 'BES'), loadTranslation('ORIGINAL', name)])
+      const target = corpus.books.find(book => book.name === name)
+      return { links, source: source.books.find(book => book.name === name), target: displayedPsalmsBook(target, 'BES') }
+    }))
+    reviewed.forEach((name, i) => otBooks.set(name, editions[i]))
+  }
   const results = {}
   let failed = false
   for (const row of rows) {
+    const ot = spanishOT && hasSpanishWordLinks(row.book, row.chapter) && otBooks.get(row.book)
     const mapping = mappings[books.indexOf(row.book)]
     const book = corpus.books.find(book => book.name === row.book)
-    const verse = book?.chapters.find(chapter => chapter.number === row.chapter)?.verses.find(verse => verse.number === row.verse)
+    const chapter = book?.chapters.find(chapter => chapter.number === row.chapter)
+    const verse = studyVerses(book, chapter, targetId).find(verse => verse.number === row.verse)
     const sourceBook = original?.books.find(book => book.name === row.book)
-    const value = targetId === 'UKRK' || mapping?.status === 'fulfilled' && sourceBook
-      ? occurrenceWordAnchors(row, mapping?.value, book, sourceBook, { checkedReferencesOnly: targetId === 'UKRK' })
-      : occurrenceTranslation(row, null, verse?.text)
-    if (mapping?.status === 'rejected') { value.status = 'load-error'; failed = true }
+    const value = ot?.status === 'fulfilled' && verse?.text !== '***'
+      ? occurrenceWordAnchors(row, ot.value.links, ot.value.target, ot.value.source)
+      : targetId === 'UKRK' || mapping?.status === 'fulfilled' && sourceBook
+        ? occurrenceWordAnchors(row, mapping?.value, book, sourceBook, { checkedReferencesOnly: targetId === 'UKRK' })
+        : occurrenceTranslation(row, null, targetId === 'BES' && verse?.text === '***' ? null : verse?.text)
+    if (mapping?.status === 'rejected' || ot?.status === 'rejected') { value.status = 'load-error'; failed = true }
     results[occurrenceKey(row)] = value
   }
   return { results, failed }

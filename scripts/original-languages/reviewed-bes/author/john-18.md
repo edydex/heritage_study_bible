@@ -1,0 +1,3 @@
+# First author · John 18
+
+Compared all 40 verse pairs to their physical Nestle text. Scrivener explicitly names Jesus at 18:5, prints the pronoun in 18:13 and 18:34, repeats the purpose particle in 18:28, supplies the accusation preposition at 18:29, and gives the crowd subject all in 18:40. Places where BES independently names a participant or fills out an idiom remain explicit gaps. In 18:22, the Spanish names Jesus before the speech and refers to him pronominally as the blow's recipient, reversing the way the Greek identifies the two referents in the clauses. The two relations are documented separately without moving a name across clauses.

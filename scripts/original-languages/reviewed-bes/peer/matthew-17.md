@@ -1,0 +1,1 @@
+Checked all 27 pairs against the physical text. Removed an object marker from the intensive pronoun in 17:8. Confirmed the different suffering verb at 17:15, little faith in Nestle at 17:20 and the completely source-absent 17:21 against Scrivener. Checked the separated location and order of the two tax references and Peter and Jesus as separate speakers in 17:26.

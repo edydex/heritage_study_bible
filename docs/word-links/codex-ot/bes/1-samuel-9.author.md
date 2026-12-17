@@ -1,0 +1,3 @@
+# BES 1 Samuel 9 · author
+
+Checked all 27 verses. The compound tribal designation at the start includes both written parts and the qere. Distinguished both comparisons of appearance and height at verse 2 and all stages of the searches at verses 3–5. In verse 16 only aflicción belongs to the Greek addition. Verse 22 has about thirty. Verses 25–26 use the Greek preparation and lying down. The last action falls at the end of Spanish verse 25, so its target gap is registered there and the decision and contrasting source gap at verse 26. The roof in verse 26 has a directional qere and BES says desde.

@@ -1,0 +1,3 @@
+# Matthew 7 · BES independent review
+
+Checked all 29 physical verse pairs and both sides of each gap. Scrivener explicitly has the condition markers in 7:9–10. In 7:12 assigned the first object to the receiving pronoun and retained the exact people noun with “los demás.” The later Spanish subject pronoun refers to those same people, but has no second Greek people noun. Kept the three occurrences of the name in 7:22 and the distinctions between the repeated fruit and judgement verbs. In 7:24 BES agrees with N1904 on the passive comparison, while the two houses retain independent wind and striking links in 7:25 and 7:27.

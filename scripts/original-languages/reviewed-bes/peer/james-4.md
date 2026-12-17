@@ -1,0 +1,3 @@
+# James 4 · independent BES review
+
+Checked all 17 installed Greek and Spanish verses. At 4:4 the indefinite relative and particle jointly account for `cualquiera que`. At 4:5 the Spanish causative `hizo habitar` agrees with N1904, while the named subject and Spanish object remain explicit additions to the phrasing. Confirmed that BES 4:9 preserves the four physical N1904 4:8 anchors for the opening commands and their surviving conjunction. At 4:12 the second title and the neighbor language follow N1904 rather than the installed Scrivener wording. Peer syntax verification passed for all 17 verses.

@@ -1,0 +1,1 @@
+Independent second pass. Checked all 13 indexed verse pairs. Verified the two extra Scrivener transitions in 13:10–11 and the actual burn wording in both installed Greek witnesses at 13:3. Confirmed the distinct “niño,” “cara” and parallel knowledge anchors and that the repeated “veremos” at 13:12 is implicit in the Greek second clause.

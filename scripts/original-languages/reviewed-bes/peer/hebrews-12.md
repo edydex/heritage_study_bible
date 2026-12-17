@@ -1,0 +1,3 @@
+# Independent peer review · Hebrews 12
+
+Reviewed all 29 verses and passed the compiler. Confirmed the conditional at 12:7 and named mountain at 12:18 follow the TR, while BES does not include the TR's additional arrow clause at 12:20. In 12:9 BES turns the coordination into a purpose clause. The actual verb for living stays linked, while the purpose particle is explicit in Spanish. In 12:10 Spanish repeats the discipline verb in the second clause. In 12:22 «reunión festiva» attaches to πανηγύρει physically in N1904 12:22. In 12:24 the repeated blood expression remains explicit in BES rather than borrowing the earlier anchor.

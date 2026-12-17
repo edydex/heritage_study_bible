@@ -1,0 +1,3 @@
+# 1 Samuel 12 · BES peer review
+
+Checked all 25 verses and the registered readings. The first person in Aquí estoy at 3 is carried by הנני, and the independent המה at 21 carries son. At 5 the written ויאמר is read וַיֹּאמְרוּ in the response. In 8 I placed the movement preposition with the verb. The extra sons of Jacob are distinct from the registered oppression. In 11 I confirmed Barac and Samuel against both possible substitutions. At 15 I retained the ancestors, whose anchor BES still renders, and the unpaired Greek king in the combined wording. The outcome at 14 and the extra condition at 3 have no matching clause.

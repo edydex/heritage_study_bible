@@ -1,0 +1,1 @@
+Independently checked all 15 pairs. The Hellenist designation in 6:1 forms one source word. The qualifier Holy is printed separately in Nestle 6:5 but absent in Nestle 6:3. BES agrees with Nestle on grace at 6:8 and matches the separate Scrivener place demonstrative in 6:13. The two face nouns at 6:15 are distinct.

@@ -1,0 +1,3 @@
+# Matthew 10 · BES first pass
+
+Read all 42 verse pairs against installed N1904. The 10:3 list has the actual Thaddaeus name shared with Scrivener, while BES does not add Scrivener’s Lebbaeus and naming clause. The command order in 10:8 agrees with Scrivener, but the four actions and objects have their own N1904 anchors. Neither installed Greek phrasing specifies a spare pair of sandals in 10:10 or adds “with peace” to the greeting in 10:12. Likewise the permission wording in 10:29 makes the relationship with the Father explicit without a separate Greek permission verb. The relatives, the two statements about life, the uses of receiving and the payoffs in 10:39–42 remain tied to their separate occurrences.

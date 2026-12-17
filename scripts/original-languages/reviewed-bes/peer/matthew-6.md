@@ -1,0 +1,3 @@
+# Matthew 6 · BES independent review
+
+Independently checked all 34 verses and their gap decisions against installed N1904 and BES. The chapter opens with the N1904 righteousness noun and leaves out Scrivener’s public reward clauses in 6:4, 6 and 18. Scrivener expressly supplies the reported-speech connector at 6:5, the doxology in 6:13, the first offense object in 6:15 and God’s name with the kingdom in 6:33. The cubit in 6:27 remains separate from the Spanish hour, while the numeral one is shared. The earlier and later uses of bread, forgiving, seeing, secret practice and tomorrow each keep their own anchors.

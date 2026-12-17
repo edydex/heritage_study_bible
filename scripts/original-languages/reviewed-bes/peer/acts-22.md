@@ -1,0 +1,3 @@
+# Independent second pass · Acts 22
+
+Checked all 30 BES verses against the physical N1904 words and relevant Scrivener readings. In 22:22 «tal hombre» is the substantive Greek phrase rather than a detached added noun. In 22:25 «ciudadano romano» represents the whole Greek phrase, headed by the adjective carrying the Roman identity. Confirmed the separate coming and standing expressions across 22:12–13 and the physical 22:13 anchors attached to BES 22:12. The fear, explicit object of approval and chains in 22:9, 20 and 30 are present in Scrivener. The verb rendered «entendieron» in 22:9 is shared by the two editions. In 22:16 the possessive is real N1904 and the added Lord title is absent from BES.

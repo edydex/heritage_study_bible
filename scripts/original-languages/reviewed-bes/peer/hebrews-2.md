@@ -1,0 +1,3 @@
+# Hebrews 2 · independent BES review
+
+Checked all 18 installed Greek and Spanish verse pairs. Confirmed the extra statement at 2:7 and the flesh–blood order at 2:14 against Scrivener. In 2:10 BES puts `por quien` before `para quien`, reversing the Greek order of agency (`δι’ οὗ`) and purpose (`δι’ ὃν`). The links now preserve each expression's distinct Greek sense. At 2:3 `esta` keeps the relative anchor while the repeated `salvación` is accounted for explicitly. Where the Spanish recipient markers express the case of separate Greek articles, those articles have their own links. All 18 peer rows passed syntax verification.

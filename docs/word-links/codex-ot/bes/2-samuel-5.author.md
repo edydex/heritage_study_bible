@@ -1,0 +1,3 @@
+# 2 Samuel 5 · BES author
+
+I checked all 25 verses. In 1 BES substitutes the familiar flesh and blood expression for bone and flesh. I checked each qere in 2 against the separate departure and return terms. Both periods of rule in 4–5 are present. Verse 8 reverses the two groups and makes David the agent per qere. Verse 10 retains the separate divine title. In 17 the second David becomes an enclitic. In 20 I separated both parts in each occurrence of the place name. In 24 I checked the temporal qere. In 25 Gabaón agrees with Greek against Geba. Please check the direction and conjunction pairing in 8 and possessive for Israel in 2.

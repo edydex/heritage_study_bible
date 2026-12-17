@@ -1,0 +1,3 @@
+# Acts 10 · BES independent second pass
+
+I read all 48 rows against installed N1904 and BES, checked every selection and gap, and confirmed differences against Scrivener. The downward participles in 10:11 share the descended rendering, separate from Scrivener's explicit fastening. I clarified the possessive recast of 10:6 and the implicit copulas of 10:1 and 10:39. BES retains the plural of entering in 10:24, as in Scrivener, with the same Greek lexical correspondence. True differences include the wild animals, again, three for two, fasting, and the promise to speak in 10:12, 16, 19, 30 and 32 respectively. In 10:33 and 10:48, BES matches the N1904 names rather than those of Scrivener. No verse relocation.

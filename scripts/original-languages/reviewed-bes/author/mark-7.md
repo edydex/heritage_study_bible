@@ -1,0 +1,3 @@
+# Mark 7 · BES author review
+
+Reviewed all 37 displayed rows. BES 7:16 has no installed N1904 words and the complete exhortation is present in Scrivener. The added beds at 7:4, causal connector at 7:8, Sidon at 7:24 and explicit Jesus at 7:27 also have Scrivener counterparts. BES lacks the longer Scrivener examples later in 7:8. At 7:19 “Jesús declaró” states the interpretation of N1904's masculine cleansing participle, while the Spanish body wording recasts the physical destination. In 7:31 Sidon has its proper N1904 anchor, distinct from the addition in 7:24. The packet keeps the repeated commands, hearing actions and hand and mouth references local. All rows passed validation.

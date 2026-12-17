@@ -1,0 +1,3 @@
+# Independent second pass · Luke 22
+
+Checked the full 71 physical rows. The Nestle causal connector in 22:2 is rephrased as the Spanish contrast. The paired connectors in 22:33 express both destinations with the Spanish phrase no solo … sino también. Verified the existing Nestle anchors in 22:19–20 and 43–44 and the from now phrase in 22:18. Scrivener confirms the added speech introduction in 22:31, still in 22:37, the possessives in 22:39 and 45, the speech object in 22:49, the object clitics in 22:54 and 57, Peter in 22:62, the name Jesus in 22:63, the face strike and questioning object in 22:64 and the reply recipient and release clause in 22:68. No verse shifts.
