@@ -243,3 +243,14 @@ test('Spanish OT follows Bithiah across the verse boundary and distinguishes bot
   await second.click()
   await expect(paired(page, 'BES', 17)).toHaveText(['Bitía'])
 })
+
+test('Spanish OT keeps the unpaired livestock in Nehemiah 7:68 separate from the camels in 7:69', async ({ page }) => {
+  await page.goto('/#/nehemiah/7/68?t=BES,ORIGINAL')
+  await expect(verse(page, 'BES', 68)).toContainText('caballos')
+  await word(page, 'BES', 69, /^camellos$/).click()
+  const camels = paired(page, 'ORIGINAL', 69)
+  await expect(camels).toHaveCount(1)
+  expect((await camels.textContent()).replace(/[^א-ת]/g, '')).toBe('גמלים')
+  await expect(verse(page, 'BES', 68).locator('[data-word-paired="true"]')).toHaveCount(0)
+  await expect(paired(page, 'BES', 68)).toHaveCount(0)
+})
