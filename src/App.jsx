@@ -1017,7 +1017,7 @@ function AboutPage() {
               Along the way we found the Berean Standard Bible. Its translators made a careful translation and showed their work: the source texts behind their decisions and each word’s link to the Hebrew and Greek, as Bible Hub presents it, all in the public domain. It set the goal for this app: to give readers in more languages a good translation, the thinking behind it, and its ties to the original languages.
             </p>
             <p>
-              eBible.org is dedicated to getting the Bible to as many people as possible, in the languages they understand best. Its freely licensed translations in more than a thousand languages make that goal possible beyond English; the Russian, Ukrainian and Spanish texts here come from it.
+              eBible.org is dedicated to getting the Bible to as many people as possible, in the languages they understand best. Its freely licensed translations make that goal possible beyond English; the Russian, Ukrainian and Spanish texts here come from it.
             </p>
             <p>
               There are many other resources we are grateful for.{' '}
