@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 632 of 929 chapters and 16,449 of 23,145 numbered verses. The remaining 6,696 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 663 of 929 chapters and 17,364 of 23,145 numbered verses. The remaining 5,781 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -23,9 +23,10 @@ Both passes cover 632 of 929 chapters and 16,449 of 23,145 numbered verses. The 
 | Esther | 1–10 | 167 | 2,597 | 2,577 | 24 | 20 | 4,706 | 324 |
 | Job | 1–42 | 1,070 | 7,326 | 7,249 | 74 | 77 | 14,158 | 1,538 |
 | Psalms | 1–150 | 2,461 | 18,063 | 17,897 | 174 | 166 | 35,765 | 2,781 |
+| Proverbs | 1–31 | 915 | 6,494 | 6,419 | 80 | 75 | 13,000 | 1,192 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 352,749 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 366,941 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -378,6 +379,38 @@ Each of the 352,749 Spanish words has a recorded correspondence or a gap reason.
 - `ps-141-5` · follow-G
 - `ps-142-4` · follow-G
 - `ps-143-9` · uncertain
+- `prov-1-19` · follow-G
+- `prov-3-12` · uncertain
+- `prov-3-24` · uncertain
+- `prov-3-35` · uncertain
+- `prov-7-22` · follow-G
+- `prov-9-1` · follow-G
+- `prov-10-10` · follow-G
+- `prov-11-7a` · follow-G
+- `prov-11-7b` · follow-G
+- `prov-11-16` · follow-G
+- `prov-11-30` · uncertain
+- `prov-12-12` · follow-G
+- `prov-12-27` · uncertain
+- `prov-12-28a` · follow-G
+- `prov-12-28b` · follow-G
+- `prov-13-11` · follow-G
+- `prov-13-15` · follow-G
+- `prov-14-9` · uncertain
+- `prov-14-24` · follow-G
+- `prov-14-32` · follow-G
+- `prov-14-33` · follow-G
+- `prov-15-7` · uncertain
+- `prov-18-4a` · uncertain
+- `prov-19-29` · follow-G
+- `prov-20-28` · follow-G
+- `prov-21-4` · follow-G
+- `prov-21-20` · follow-G
+- `prov-21-26` · follow-G
+- `prov-25-20b` · follow-G
+- `prov-26-23` · follow-G
+- `prov-28-2` · uncertain
+- `prov-28-3` · uncertain
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 
