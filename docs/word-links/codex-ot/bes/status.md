@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 883 of 929 chapters and 22,413 of 23,145 numbered verses. The remaining 732 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 911 of 929 chapters and 22,879 of 23,145 numbered verses. The remaining 266 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -33,9 +33,16 @@ Both passes cover 883 of 929 chapters and 22,413 of 23,145 numbered verses. The 
 | Daniel | 1–12 | 357 | 5,171 | 5,127 | 43 | 44 | 9,259 | 476 |
 | Hosea | 1–14 | 197 | 2,121 | 2,081 | 38 | 40 | 4,050 | 371 |
 | Joel | 1–3 | 73 | 878 | 867 | 10 | 11 | 1,732 | 91 |
+| Amos | 1–9 | 146 | 1,845 | 1,823 | 22 | 22 | 3,387 | 153 |
+| Obadiah | 1 | 21 | 253 | 244 | 9 | 9 | 504 | 34 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
+| Micah | 1–7 | 105 | 1,275 | 1,241 | 34 | 34 | 2,535 | 180 |
+| Nahum | 1–3 | 47 | 498 | 488 | 11 | 10 | 1,061 | 130 |
+| Habakkuk | 1–3 | 56 | 596 | 584 | 12 | 12 | 1,218 | 114 |
+| Zephaniah | 1–3 | 53 | 687 | 677 | 10 | 10 | 1,373 | 112 |
+| Haggai | 1–2 | 38 | 534 | 522 | 12 | 12 | 933 | 47 |
 
-Each of the 493,192 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 504,973 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -657,7 +664,36 @@ Each of the 493,192 Spanish words has a recorded correspondence or a gap reason.
 - `hos-13-15b` · follow-Q
 - `hos-14-2` · follow-G
 - `hos-14-8` · follow-G
+- `obad-1-21` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
+- `mic-4-13` · follow-G
+- `mic-5-5` · follow-G
+- `mic-6-9a` · uncertain
+- `mic-6-9b` · uncertain
+- `mic-6-9c` · uncertain
+- `mic-6-13` · follow-G
+- `mic-7-19b` · follow-G
+- `nah-1-8` · follow-G
+- `nah-1-12` · uncertain
+- `nah-2-3c` · uncertain
+- `nah-2-3d` · follow-G
+- `nah-2-8` · follow-G
+- `nah-2-13a` · uncertain
+- `nah-2-13b` · uncertain
+- `nah-3-3` · uncertain
+- `nah-3-7` · follow-G
+- `nah-3-8` · follow-Q
+- `nah-3-9` · follow-G
+- `nah-3-17` · uncertain
+- `hab-2-5` · uncertain
+- `hab-2-17` · follow-G
+- `zeph-1-4` · follow-G
+- `zeph-2-14a` · uncertain
+- `zeph-2-14b` · follow-G
+- `zeph-3-7` · follow-G
+- `zeph-3-8` · follow-G
+- `zeph-3-17` · follow-G
+- `zeph-3-18` · follow-G
 
 Ruth 3:15 has a different subject for the verb of return. Jonah 2:4 has an interrogative alternative and Jonah 4:6 lacks the clause that would decide the reading. See the author and peer notes for each passage.
