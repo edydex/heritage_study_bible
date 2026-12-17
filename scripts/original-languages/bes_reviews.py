@@ -16,19 +16,47 @@ REASONS = {
         'connective': 'Spanish leaves this Greek connective implicit.',
         'construction': 'The Spanish construction does not express this Greek element separately.',
         'repeated': 'The repeated Greek element is not repeated in Spanish.',
+        'grammar': 'This Greek grammatical word has no separate Spanish equivalent here.',
+        'implied': 'The Greek word is understood in the Spanish wording without a separate word.',
     },
     't': {
         'supplied': 'Supplied by the Spanish construction without a distinct Greek word.',
         'explicit': 'The Spanish makes an implicit element explicit.',
         'idiom': 'Part of a Spanish idiom without a distinct Greek counterpart.',
         'repeated': 'The Spanish repeats wording without another Greek occurrence.',
+        'grammar': 'Spanish grammar needs this word; the Greek has no separate word for it.',
+        'article': 'Spanish uses an article here where the Greek has none.',
+        'connective': 'Spanish adds this connective without a separate Greek word.',
+        'construction': 'Part of the Spanish construction without a separate Greek word.',
     },
 }
+# Reviewers may prefix a sentence with its kind ("variant: Scrivener adds…").
+# Readers see the sentence only.
+KINDS = {'variant', 'substitution', 'supplied', 'implicit', 'implied', 'explicit', 'repeated',
+         'absorbed', 'paraphrase', 'grammar', 'idiom', 'construction'}
 
 
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def reader_reason(side, code):
+    """Turn a reviewer's code or note into the sentence readers see.
+
+    A bare code must be one of REASONS; anything else must be a sentence.
+    """
+    if code in REASONS[side]:
+        return REASONS[side][code]
+    kind = re.fullmatch(r'([a-z][a-z-]*):\s*(.+)', code, re.S)
+    text = kind.group(2) if kind and kind.group(1) in KINDS else code
+    require(' ' in text.strip(), f'Unknown review code {code!r}: use a known code or write a sentence')
+    text = re.sub(r'\bthe Scrivener\b', 'the Textus Receptus', text.strip())
+    text = re.sub(r'(^|[.!?]\s+)Scrivener\b', r'\1The Textus Receptus', text)
+    text = re.sub(r'\bScrivener\b', 'the Textus Receptus', text)
+    text = re.sub(r'\bN1904\b', 'Nestle 1904', text)
+    text = text[0].upper() + text[1:]
+    return text if text.endswith(('.', '!', '?', '”', '"', ')', '»')) else text + '.'
 
 
 def phrase(words, index):
@@ -99,18 +127,22 @@ def parse_verse(line, greek, spanish):
         for index in indices:
             require(index in missing[side], f'{side}{index} duplicate or not a gap')
             missing[side].remove(index)
-        reason = REASONS[side].get(reason.strip(), reason.strip())
+        reason = reason.strip()
+        move = re.fullmatch(r'moved:(\d+):(\d+) (.+)', reason) if side == 's' else None
+        kind = re.match(r'([a-z][a-z-]*):', reason)
+        # The build marks textual additions from the reviewer's kind, not the wording.
+        kind = {'kind': kind.group(1)} if kind and kind.group(1) in KINDS else {}
+        reason = reader_reason(side, move.group(3) if move else reason)
         if side == 's':
-            move = re.fullmatch(r'moved:(\d+):(\d+) (.+)', reason)
             if move:
-                ch, v, why = move.groups()
-                entry.setdefault('sourceMoved', []).append({'tokens': indices, 'reason': why,
+                ch, v, _ = move.groups()
+                entry.setdefault('sourceMoved', []).append({'tokens': indices, 'reason': reason,
                     'targetReference': {'chapter': int(ch), 'verse': int(v)}})
             else:
                 entry.setdefault('unmappedSource', []).append({'tokens': indices, 'reason': reason})
         else:
             for i in indices:
-                entry.setdefault('unmappedTarget', []).append({**phrase(target, i), 'reason': reason})
+                entry.setdefault('unmappedTarget', []).append({**phrase(target, i), 'reason': reason, **kind})
     for side, tokens in [('s', source), ('t', target)]:
         if missing[side]:
             gaps = ' '.join(f'{side}{i}:{tokens[i]}' for i in sorted(missing[side]))

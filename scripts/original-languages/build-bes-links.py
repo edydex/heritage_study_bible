@@ -84,7 +84,7 @@ def addition_ranges(approved, additions):
                 continue
             text = entry['targetText']
             spans = [compiler.phrase_range(text, note) for note in entry.get('unmappedTarget', [])
-                     if note['reason'].startswith('variant:')]
+                     if note.get('kind') == 'variant']
             expected = additions[key]
             if spans and entry.get('sourceAbsent') and not entry['groups'] and expected == [text]:
                 # The complete verse, including punctuation, has no source.
