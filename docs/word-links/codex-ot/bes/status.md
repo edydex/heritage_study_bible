@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 441 of 929 chapters and 12,924 of 23,145 numbered verses. The remaining 10,221 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 483 of 929 chapters and 13,994 of 23,145 numbered verses. The remaining 9,151 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -21,10 +21,11 @@ Both passes cover 441 of 929 chapters and 12,924 of 23,145 numbered verses. The 
 | Ezra | 1–10 | 280 | 3,211 | 3,189 | 29 | 22 | 5,893 | 313 |
 | Nehemiah | 1–13 | 406 | 4,712 | 4,691 | 23 | 21 | 8,658 | 527 |
 | Esther | 1–10 | 167 | 2,597 | 2,577 | 24 | 20 | 4,706 | 324 |
+| Job | 1–42 | 1,070 | 7,326 | 7,249 | 74 | 77 | 14,158 | 1,538 |
 | Psalms | 23 | 6 | 54 | 54 | 0 | 0 | 104 | 8 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 298,619 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 314,315 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -317,6 +318,33 @@ Each of the 298,619 Spanish words has a recorded correspondence or a gap reason.
 - `neh-11-14` · uncertain
 - `neh-11-17` · follow-G
 - `esth-3-7b` · uncertain
+- `job-8-17` · uncertain
+- `job-11-4` · follow-G
+- `job-13-14` · follow-G
+- `job-14-3` · follow-G
+- `job-15-30` · follow-G
+- `job-19-28` · follow-G
+- `job-22-17` · follow-G
+- `job-22-20` · follow-G
+- `job-22-23` · follow-G
+- `job-22-30` · follow-G
+- `job-23-2` · follow-G
+- `job-23-12` · follow-G
+- `job-24-2a` · follow-G
+- `job-24-2b` · follow-G
+- `job-24-21` · uncertain
+- `job-24-24` · uncertain
+- `job-27-19` · follow-G
+- `job-28-13` · follow-G
+- `job-30-15` · follow-G
+- `job-30-18` · follow-G
+- `job-33-16` · follow-G
+- `job-34-18` · follow-G
+- `job-34-36` · uncertain
+- `job-38-10` · follow-G
+- `job-41-13` · follow-G
+- `job-41-15a` · follow-G
+- `job-42-6a` · uncertain
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 
