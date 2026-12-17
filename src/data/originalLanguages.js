@@ -1,5 +1,6 @@
 import { splitParagraphText } from '../utils/verseLayout'
 import { projectPsalmTitleLinks } from '../services/psalmTitleLinks'
+import { readerLinkNote } from '../utils/linkNotes'
 
 export const HEBREW_SOURCE_EDITION = 'UXLC 2.6'
 export const HEBREW_SOURCE_TITLE = `Leningrad Codex (${HEBREW_SOURCE_EDITION}) · Open Scriptures Hebrew Bible`
@@ -60,6 +61,22 @@ export const OT_WORD_LINKS_REVIEWED_NOTE = 'Word links in this chapter start fro
 // verse), its sourceAnchors (its source ranges in the entry's source verse)
 // and a method equal to the file's default. Restore the New Testament shape
 // the reader uses; explicit values are kept.
+// Notes on unlinked words, written for readers (see utils/linkNotes.js).
+function withReaderNotes(data) {
+  const note = item => ({ ...item, reason: readerLinkNote(item.reason) })
+  const verses = Object.fromEntries(Object.entries(data.verses).map(([ref, entry]) => [ref, {
+    ...entry,
+    groups: entry.groups?.map(group => (group.note ? { ...group, note: readerLinkNote(group.note) } : group)),
+    ...(entry.review && { review: {
+      ...entry.review,
+      ...(entry.review.sourceNotes && { sourceNotes: entry.review.sourceNotes.map(note) }),
+      ...(entry.review.targetNotes && { targetNotes: entry.review.targetNotes.map(note) }),
+      ...(entry.review.note && { note: readerLinkNote(entry.review.note) }),
+    } }),
+  }]))
+  return { ...data, verses }
+}
+
 export function expandCompactWordLinks(data) {
   const method = data?.groupDefaults?.method
   const verses = Object.fromEntries(Object.entries(data?.verses || {}).map(([ref, entry]) => {
@@ -92,7 +109,7 @@ export function loadHebrewWordLinks(book, targetId = 'BSB') {
       .then(data => {
         if (data.schemaVersion !== 1 || data.sourceId !== 'WLC-OSHB' || data.targetId !== targetId || data.book !== book
           || data.provenance?.hebrewRevision !== HEBREW_SOURCE_REVISION) throw new Error('Word mapping source does not match.')
-        return projectPsalmTitleLinks(expandCompactWordLinks(data), targetId)
+        return projectPsalmTitleLinks(withReaderNotes(expandCompactWordLinks(data)), targetId)
       }).catch(error => { if (!error.notInstalled) translationLinks.delete(key); throw error })
     translationLinks.set(key, request)
   }
