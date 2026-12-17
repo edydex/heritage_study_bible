@@ -364,3 +364,26 @@ test('Spanish OT separates the basin reference from the stands in Jeremiah 52', 
   await stands.click()
   await expect(paired(page, 'BES', 20)).toHaveText(['las', 'bases', 'con', 'ruedas'])
 })
+
+test('Spanish OT matches the windows and dimensions in Ezekiel 40 to their earlier Hebrew verse', async ({ page }) => {
+  await page.goto('/#/ezekiel/40/30?t=BES,ORIGINAL')
+  for (const [spanish, hebrew] of [['ventanas', 'וחלונות'], ['cincuenta', 'חמשים']]) {
+    await word(page, 'BES', 30, new RegExp('^' + spanish + '$')).click()
+    const original = paired(page, 'ORIGINAL', 29)
+    await expect(original).toHaveCount(1)
+    await expect(paired(page, 'ORIGINAL', 30)).toHaveCount(0)
+    expect((await original.textContent()).replace(/[^א-ת]/g, '')).toBe(hebrew)
+    await original.click()
+    await expect(paired(page, 'BES', 30)).toHaveText([spanish])
+  }
+})
+
+test('Spanish OT distinguishes both alternate numbers at the porch in Ezekiel 40', async ({ page }) => {
+  await page.goto('/#/ezekiel/40/49?t=BES,ORIGINAL')
+  for (const name of [/^doce$/, /^Diez$/]) {
+    await expect(word(page, 'BES', 49, name)).toHaveAttribute('data-word-paired', 'false')
+  }
+  await word(page, 'BES', 49, /^veinte$/).click()
+  await expect(paired(page, 'ORIGINAL', 49)).toHaveCount(1)
+  expect((await paired(page, 'ORIGINAL', 49).textContent()).replace(/[^א-ת]/g, '')).toBe('עשרים')
+})

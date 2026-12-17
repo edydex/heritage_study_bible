@@ -1,6 +1,6 @@
 # BES Old Testament progress
 
-Both passes cover 806 of 929 chapters and 20,513 of 23,145 numbered verses. The remaining 2,632 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
+Both passes cover 854 of 929 chapters and 21,786 of 23,145 numbered verses. The remaining 1,359 verses are outside the draft link files. The table compares the peer decisions to the first pass. A changed pair counts once in each of the replaced and new columns.
 
 | Book | Chapters | Verses | Groups | Retained | Replaced | New | Linked Spanish words | Spanish gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
@@ -29,9 +29,10 @@ Both passes cover 806 of 929 chapters and 20,513 of 23,145 numbered verses. The 
 | Isaiah | 1–66 | 1,292 | 15,095 | 14,776 | 335 | 319 | 29,770 | 2,489 |
 | Jeremiah | 1–52 | 1,364 | 18,932 | 18,725 | 218 | 207 | 34,096 | 1,636 |
 | Lamentations | 1–5 | 154 | 1,455 | 1,442 | 13 | 13 | 2,982 | 196 |
+| Ezekiel | 1–48 | 1,273 | 16,072 | 15,752 | 311 | 320 | 29,784 | 1,989 |
 | Jonah | 1–4 | 48 | 613 | 608 | 6 | 5 | 1,033 | 48 |
 
-Each of the 445,440 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
+Each of the 477,213 Spanish words has a recorded correspondence or a gap reason. A group can span multiple words.
 
 ## Other readings and open cases
 
@@ -536,6 +537,85 @@ Each of the 445,440 Spanish words has a recorded correspondence or a gap reason.
 - `lam-1-16` · uncertain
 - `lam-1-21` · follow-G
 - `lam-3-17` · uncertain
+- `ezek-1-13a` · follow-G
+- `ezek-1-13b` · uncertain
+- `ezek-1-18` · follow-G
+- `ezek-1-22` · uncertain
+- `ezek-4-9` · uncertain
+- `ezek-5-15a` · follow-Q
+- `ezek-7-7` · uncertain
+- `ezek-7-13b` · follow-G
+- `ezek-7-24` · follow-G
+- `ezek-10-2` · follow-G
+- `ezek-10-12` · uncertain
+- `ezek-11-19` · follow-G
+- `ezek-12-12` · follow-G
+- `ezek-13-20` · follow-G
+- `ezek-16-6` · follow-G
+- `ezek-16-7` · follow-G
+- `ezek-18-9` · uncertain
+- `ezek-18-17` · follow-G
+- `ezek-21-20a` · follow-G
+- `ezek-21-20b` · follow-G
+- `ezek-22-4` · follow-G
+- `ezek-22-24` · follow-G
+- `ezek-22-25a` · follow-G
+- `ezek-22-25b` · follow-G
+- `ezek-24-10` · follow-G
+- `ezek-26-17` · uncertain
+- `ezek-26-20` · uncertain
+- `ezek-27-15` · follow-G
+- `ezek-27-16` · uncertain
+- `ezek-28-14a` · follow-G
+- `ezek-28-14b` · follow-G
+- `ezek-29-5` · follow-G
+- `ezek-29-6` · follow-G
+- `ezek-29-7` · follow-G
+- `ezek-30-5` · follow-G
+- `ezek-30-16` · follow-G
+- `ezek-32-3` · follow-G
+- `ezek-32-9` · follow-G
+- `ezek-32-27` · follow-G
+- `ezek-34-29` · follow-G
+- `ezek-34-31` · follow-G
+- `ezek-35-11` · follow-G
+- `ezek-37-23` · follow-G
+- `ezek-38-14` · uncertain
+- `ezek-40-8` · follow-G
+- `ezek-40-13a` · uncertain
+- `ezek-40-13b` · uncertain
+- `ezek-40-14` · follow-G
+- `ezek-40-22` · follow-G
+- `ezek-40-26` · follow-G
+- `ezek-40-44a` · follow-G
+- `ezek-40-44b` · follow-G
+- `ezek-40-44c` · follow-G
+- `ezek-40-48` · follow-G
+- `ezek-40-49a` · follow-G
+- `ezek-40-49b` · follow-G
+- `ezek-41-1` · uncertain
+- `ezek-41-3` · follow-G
+- `ezek-41-15` · follow-G
+- `ezek-41-16` · follow-G
+- `ezek-41-17` · follow-G
+- `ezek-41-22b` · follow-G
+- `ezek-42-2` · follow-G
+- `ezek-42-4` · follow-G
+- `ezek-42-6` · follow-G
+- `ezek-42-10a` · follow-G
+- `ezek-42-10b` · follow-G
+- `ezek-42-16a` · follow-G
+- `ezek-42-17a` · uncertain
+- `ezek-42-18` · follow-G
+- `ezek-43-11a` · uncertain
+- `ezek-43-11b` · follow-G
+- `ezek-44-7` · uncertain
+- `ezek-45-1` · follow-G
+- `ezek-45-5` · follow-G
+- `ezek-47-13` · follow-G
+- `ezek-47-15` · follow-G
+- `ezek-47-16` · follow-G
+- `ezek-48-13` · follow-G
 - `jonah-2-4` · follow-G
 - `jonah-4-6` · uncertain
 

@@ -34,34 +34,35 @@ it('refuses extra, missing, partial and stale Spanish OT reviews before caching 
   } finally { vi.unstubAllGlobals() }
 })
 
-it('matches the actual Spanish reader and Hebrew anchors in every approved OT chapter', async () => {
+it('lists exactly the approved Spanish Old Testament books', () => {
+  expect(Object.keys(approved)).toEqual(Object.keys(index.books))
+})
+
+it.each(Object.entries(index.books))('matches Spanish wording and Hebrew anchors throughout %s', async (book, meta) => {
   vi.stubGlobal('fetch', vi.fn(async url => installed(url)))
   try {
-    expect(Object.keys(approved)).toEqual(Object.keys(index.books))
-    for (const [book, meta] of Object.entries(index.books)) {
-      const name = meta.file.slice(0, -5)
-      const original = source(name)
-      const target = displayedPsalmsBook(read('translations/BES/' + meta.file), 'BES')
-      const data = await loadHebrewWordLinks(book, 'BES')
-      let count = 0
-      for (const chapter of target.chapters) {
-        const c = chapter.number
-        if (!hasSpanishWordLinks(book, c)) {
-          expect(Object.keys(data.verses).some(key => key.startsWith(c + ':'))).toBe(false)
-          continue
-        }
-        const anchors = chapterWordAnchors({ primaryData: data, secondaryData: null,
-          sourceBook: original, primaryBook: target, secondaryBook: original, chapter: c, sourceLanguage: 'Hebrew' })
-        expect(anchors.invalidReferences).toEqual([])
-        for (const verse of chapter.verses) {
-          const entry = data.verses[c + ':' + verse.number]
-          expect(entry.targetText).toBe(verse.text)
-          expect(entry.review.completeAccounting).toBe(true)
-          if (verse.number > 0) count++
-        }
+    const name = meta.file.slice(0, -5)
+    const original = source(name)
+    const target = displayedPsalmsBook(read('translations/BES/' + meta.file), 'BES')
+    const data = await loadHebrewWordLinks(book, 'BES')
+    let count = 0
+    for (const chapter of target.chapters) {
+      const c = chapter.number
+      if (!hasSpanishWordLinks(book, c)) {
+        expect(Object.keys(data.verses).some(key => key.startsWith(c + ':'))).toBe(false)
+        continue
       }
-      expect(count).toBe(meta.reviewedTargetVerses)
+      const anchors = chapterWordAnchors({ primaryData: data, secondaryData: null,
+        sourceBook: original, primaryBook: target, secondaryBook: original, chapter: c, sourceLanguage: 'Hebrew' })
+      expect(anchors.invalidReferences).toEqual([])
+      for (const verse of chapter.verses) {
+        const entry = data.verses[c + ':' + verse.number]
+        expect(entry.targetText).toBe(verse.text)
+        expect(entry.review.completeAccounting).toBe(true)
+        if (verse.number > 0) count++
+      }
     }
+    expect(count).toBe(meta.reviewedTargetVerses)
   } finally { vi.unstubAllGlobals() }
 })
 
