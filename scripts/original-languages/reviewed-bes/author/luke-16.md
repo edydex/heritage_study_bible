@@ -1,0 +1,3 @@
+# BES Luke 16 first author
+
+Read the 31 verse pairs against N1904 and installed Scrivener. Scrivener gives the disciples' possessive at 16:1 and the extra copula at 16:15. At 16:9 BES makes the riches the subject of failing, consistent with the third-person N1904 verb, while Scrivener addresses the hearers in the second person. At 16:12 the possession is ours in N1904 and yours in Scrivener and BES. Scrivener prints the existential and relative at 16:20, crumbs at 16:21, and the addressee of Abraham's speech at 16:29. Both witnesses have the noun serving as the anchor for the two translated monetary units, and N1904 differs in grammatical number from Scrivener in the written account at 16:6–7. No verse transfers.

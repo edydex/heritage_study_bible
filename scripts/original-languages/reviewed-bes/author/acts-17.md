@@ -1,0 +1,3 @@
+# BES Acts 17 first author
+
+Read all 34 verses and checked the installed Scrivener text. At 17:5 the qualification that these Jews disbelieved is explicit in Scrivener. At 17:13 the two N1904 disturbance verbs are expressed by one Spanish predicate, with Scrivener using the shorter clause. At 17:15 the object of bringing Paul and at 17:18 the recipients of preaching are explicit in Scrivener. Acts 17:23 has corresponding unknown and known roots in the inscription and the following speech; the relative and demonstrative differences remain separate from the shared participles. At 17:26 Spanish names an inferred single man, while Scrivener adds blood; at 17:27 Spanish God follows N1904 against Scrivener's Lord. No verse transfers.

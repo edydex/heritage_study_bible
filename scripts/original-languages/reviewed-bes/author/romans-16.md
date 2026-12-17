@@ -1,0 +1,3 @@
+# BES first author · Romans 16
+
+The longer greeting name at 16:3, Achaia in 16:5, first-person plural at 16:6 and shorter name in 16:8 agree with the checked TR readings. The different order in 16:14 preserves the actual separate N1904 anchors for Hermas and Hermes. At 16:18 «Jesucristo» carries the N1904 Christ anchor, with its Jesus component present in the TR. The converse applies to the same Spanish word in 16:20, where N1904 prints Jesus and the TR adds Christ. The whole closing blessing in BES 16:24 has no installed Greek row and is explicit. Its supplied copula remains distinct from the textual material. In 16:27 the absent relative pronoun agrees with the TR, and the repeated N1904 ages formula has no separate Spanish wording.

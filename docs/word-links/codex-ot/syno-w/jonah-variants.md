@@ -1,0 +1,7 @@
+# SYNO-W Jonah versification and witness notes
+
+The canonical Russian resource has 48 verses. All native and physical references are verified in the chapter receipts. Canonical 1:9 and 1:10 have exactly the same Russian text and share native 1:9. Canonical 1:9 owns physical Jonah.1.9 and 1:10 has a target gap. Canonical 1:11–16 aligns with native Russian and physical Hebrew 1:10–15. The final canonical 1:17 joins native 1:16 and 2:1 and physical Jonah.1.16 and Jonah.2.1. Canonical 2:1–10 then aligns with native Russian and physical Hebrew 2:2–11.
+
+At canonical 2:4 the Russian states that Jonah will see the temple again. The checked Greek forms pose a question. Rahlfs–Hanhart gives holy temple and Swete gives holy people. At canonical 2:5 the Russian gives the Hebrew seaweed wrapping the head. Both Greek texts qualify the abyss as farthest and continue with the head in mountain clefts. At canonical 2:8 the Hebrew abstract noun of loyalty or mercy and the Russian personal title have separate gaps. [Rahlfs–Hanhart Jonah 2](https://www.die-bibel.de/en/bible/LXX/JON.2)
+
+At 3:4 Russian retains forty days, as in the installed Hebrew. At 4:6 Russian retains shade as a noun and gives rescue in the following clause. The checked Greek includes both shade and a further verb meaning to shade. [Rahlfs–Hanhart Jonah 3](https://www.die-bibel.de/en/bible/LXX/JON.3) · [Rahlfs–Hanhart Jonah 4](https://www.die-bibel.de/en/bible/LXX/JON.4)

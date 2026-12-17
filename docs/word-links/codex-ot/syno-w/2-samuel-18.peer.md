@@ -1,0 +1,11 @@
+# 2 Samuel 18 peer review
+
+Independent reviewer Codex genesis_review_41_48.
+
+Reviewed resource SHA-256 `d9cba23ca8448ba0ccdefc6512dd89e0b1de773736a3bf7b29c7db216c3f6003`.
+
+Independently read all 33 installed Hebrew and Russian rows and checked the links in each. The canonical and native Russian texts and both maps agree. The compiler checked all 33 verses. Russian 18:33 uses physical Hebrew 2Sam.19.1.
+
+- At 18:2 the three divisions retain their individual commanders and each occurrence of the Hebrew hand idiom is linked. At 18:3 the Greek pronoun is reflected in Russian's «ты один», leaving the Hebrew temporal word as a source gap. Grouped the later Hebrew copular form and the qere infinitive for «ты помогал». At 18:7 Russian and Swete explicitly state the number of men. At 18:8 the Hebrew written form stays anchored to the Russian spreading verb through the qere. At 18:9 the added hair phrase stays distinct from the registered alternative verb for hanging. [Swete 2 Samuel 18](https://biblehub.com/sepd/2_samuel/18.htm)
+- At 18:12 Russian follows the conditional qere and the Greek expression «мне». The hand he refuses to raise and the king's instructions to the three men have separate links. At 18:13 the link for «с опасностью жизни моей» now isolates written בנפשו and its first-person qere. At 18:14 both expressions using the Hebrew word for heart have their own anchors, with the second one belonging to the locative «на дубе». At 18:17 the Russian singular tent rendering agrees with the written form, and the note retains the plural qere. At 18:18 grouped the expression about naming the monument after himself. [Swete 2 Samuel 18](https://biblehub.com/sepd/2_samuel/18.htm)
+- At 18:20 the second reporting verb is implicit in Russian, and the qere causal expression is recorded without attaching it to a nonexistent second Russian connector. At 18:23 Russian's direct road and the Hebrew route of the plain remain distinct. At 18:24–29 the two messengers remain distinct through the watchman's report and Ahimaaz's reply. At 18:31 Russian repeats the king's title as recipient, as in Swete. At 18:33 all five occurrences of «сын мой» have separate physical Hebrew anchors. The wish «мне умереть» now includes the emphatic Hebrew pronoun in its group. [Swete 2 Samuel 18](https://biblehub.com/sepd/2_samuel/18.htm)

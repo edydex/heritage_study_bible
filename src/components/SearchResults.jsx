@@ -1,4 +1,5 @@
-function SearchResults({ results, query, onVerseClick, onCommentaryClick, onBookClick, onClose }) {
+import { readerBookName } from '../utils/localizedBookNames.js'
+function SearchResults({ translationId, results, query, onVerseClick, onCommentaryClick, onBookClick, onClose }) {
   const verses = results.verses || []
   const commentaries = results.commentaries || []
   const books = results.books || []
@@ -67,7 +68,7 @@ function SearchResults({ results, query, onVerseClick, onCommentaryClick, onBook
                       >
                         <div className="flex items-center gap-2 mb-1">
                           <span className="font-medium text-primary dark:text-blue-300">
-                            {result.book || 'Revelation'} {result.chapter}:{result.verse}
+                            {readerBookName(result.book || 'Revelation', translationId)} {result.chapter}:{result.verse}
                           </span>
                           {result.hasCommentary && (
                             <span className="text-xs bg-secondary/20 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 px-2 py-0.5 rounded">

@@ -1,0 +1,3 @@
+# 1 Thessalonians 2 · BES author review
+
+Reviewed all 20 installed verse pairs against Nestle 1904. BES places the initial qualification from Greek 2:7 about authority as apostles at the end of 2:6. Its Spanish words link to the actual seven Greek source tokens with the boundary shift recorded on both verses. At 2:14 BES adds a description after `los judíos` before translating the source's following statement in 2:15. At 2:19 `Jesucristo` is one Spanish token and links to Greek `Ἰησοῦ`; the added title cannot receive a separate word link within that token. The author syntax check passed for all 20 verses.

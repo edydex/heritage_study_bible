@@ -1,0 +1,9 @@
+# SYNO-W Hosea versification and witness notes
+
+The 197 canonical Russian verses and all native Russian rows are accounted for. In Chapters 1–2 the native Russian numbers agree with canonical numbers. Physical Hos.2.1–2 belongs to canonical 1:10–11, and physical Hos.2.3–25 belongs to canonical 2:1–23. Canonical 11:12 corresponds to physical Hos.12.1, and canonical 12:1–14 uses physical Hos.12.2–15.
+
+Three physical words from the end of Hos.5.15 belong to the first nine Russian words of 6:1. Five from the end of Hos.10.15 belong to the first five Russian words of 11:1. Both transfers have reciprocal source ownership. The Russian speech introduction in 6:1 is additional and is supported by Greek Hosea 5:15. [Rahlfs–Hanhart Hosea 5](https://www.die-bibel.de/en/bible/LXX/HOS.5)
+
+Canonical 13:9 repeats the complete Russian wording of 13:8. Both map to native 13:8. The duplicate defers all physical links to canonical 13:8 and accounts for its repeated Russian words. Canonical 13:10–15 uses the preceding native and physical verse numbers. Canonical 13:16 joins native 13:15 and 14:1, with physical Hos.13.15 and Hos.14.1. Canonical 14:1–9 uses native 14:2–10 and physical Hos.14.2–10.
+
+At 2:6 Russian follows the third-person Greek possessive and at 2:16 retains the Hebrew second person in both calls. At 6:5 Russian follows the Greek first-person possessive and comparison. At 10:5 the singular calf follows Greek, and at 11:3 the Russian divine first-person possessor agrees with Greek while the plural arms reflect Hebrew. The physical references Hos.13.10 and Hos.13.14 attach the Greek-supported interrogatives to canonical 13:11 and 13:15. The Russian nouns sting and victory have distinct accounting. Canonical 13:16 retains Hebrew fruitfulness and uses Greek-supported drying at the first spring verb. [Rahlfs–Hanhart Hosea 2](https://www.die-bibel.de/en/bible/LXX/HOS.2) · [Rahlfs–Hanhart Hosea 13](https://www.die-bibel.de/en/bible/LXX/HOS.13)

@@ -1,0 +1,3 @@
+# BES John 12 first author
+
+Compared all 50 verse pairs against N1904 and the installed Scrivener text. In 12:1 the second Jesus is actually printed in N1904, whereas in 12:2, 9, 17 and 41 the Spanish sometimes uses the name as an explicit referent instead of a noun-less source phrase. The parentage in 12:4 is attested in Scrivener. In 12:7 the keeping verb is shared, with the perfect in Scrivener and BES replacing the N1904 purpose construction and subjunctive. The second movement verb in 12:22, the causal wording in 12:41, and the keeping verb in 12:47 follow N1904. Kept the two affirmations in 12:24 and both repeated speech verbs in 12:50 on their separate physical anchors.

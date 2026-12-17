@@ -1,0 +1,3 @@
+# Judges 9 · BES peer
+
+I checked the 57 verses. In 9:2 the speech introduction actually begins with the final לאמר of 9:1. I moved this one source token onto dijo with reciprocal ownership, leaving the repeated recipient supplied. I checked the qere in 9:8,12 and the two directions of the curse at 9:20. I placed durante with the number in 9:22 and the displaced vineyard possessive on its source at 9:27. The conditional proposal in 9:29 supports G in context despite the ambiguity of diría. The return in 9:41 and singular group in 9:44 correspond to reported alternatives, distinct from the main printed Swete wording. I left the 9:31 place name apart. At 9:56 the repeated recipient le now accompanies the named recipient.

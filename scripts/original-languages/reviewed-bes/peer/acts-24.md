@@ -1,0 +1,3 @@
+# Independent second pass · Acts 24
+
+Checked 27 local verse rows with aligned physical N1904 and Scrivener for competing readings. The address in BES 24:2 is correctly anchored to N1904 24:3. The resumed object of «interrogarlo» incorporates the shared Greek «from whom» alongside the interrogation verb. Both editions use a pronoun in 24:2 and 25, whereas 24:23 names Paul in Scrivener. Verified the all-target Lysias event in 24:7 and the absence of the longer surrounding Scrivener expansions in BES 24:6 and 8. The Greek explicit addressee missing in BES 24:13 is also absent in Scrivener. Confirmed the dead, in me, optional visit and release purpose in 24:15, 20, 23 and 26 and both names in 24:24.

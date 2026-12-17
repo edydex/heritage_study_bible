@@ -1,0 +1,5 @@
+# SYNO-W Habakkuk versification and witness notes
+
+All 56 Russian verses preserve their displayed reference in both native maps and use the corresponding physical Hebrew coordinates. All three instances of Selah in 3:3, 3:9 and 3:13 have exact source accounting. The written form at 3:14 retains its attached plural reading, and the final 3:19 notation links «Начальнику хора» to the physical conductor word.
+
+At 1:5 Russian preserves looking among the nations against the registered Qumran and Greek descriptions of the addressees. The separate Greek call to perish is absent in Russian. At 2:5 the Russian wine agrees with Hebrew, where the registered Qumran reading gives wealth. At 2:16 Russian exposure agrees with Hebrew uncircumcision imagery against staggering or shaking. The 2:17 reading keeps the frightened animals in the Russian clause, with their different grammatical position explicitly accounted. [Rahlfs–Hanhart Habakkuk 1](https://www.die-bibel.de/en/bible/LXX/HAB.1) · [Rahlfs–Hanhart Habakkuk 2](https://www.die-bibel.de/en/bible/LXX/HAB.2) · [Israel Antiquities Authority 1QpHab](https://www.deadseascrolls.org.il/explore-the-archive/manuscript/1QpHab-1)

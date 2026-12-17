@@ -1,0 +1,3 @@
+# Acts 28 · BES first pass
+
+I checked all 31 rows against the physical Greek and Spanish, including Scrivener at text differences. The prisoner handoff in 28:16 and all of 28:29 are real Scrivener additions. In 28:17 the explicit name Pablo follows Scrivener in place of N1904's pronoun. In 28:25 the first-person possessive «nuestros» matches Scrivener where N1904 has second person. The verb of healing in 28:27 remains linked on shared lexical content; its Spanish subjunctive corresponds to the construction in Scrivener rather than N1904's future. In 28:30 only the explicitly named subject is additional. References such as Rome in 28:15 and the local people in 28:2 are explicit Spanish rendering of the Greek context. No cross-verse transfer.

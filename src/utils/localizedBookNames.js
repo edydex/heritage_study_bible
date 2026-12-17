@@ -1,3 +1,10 @@
+import { spanishBookNames } from '../data/spanishBookNames.js'
+
+// Reader navigation keeps the established book labels for earlier editions.
+export function readerBookName(book, translationId) {
+  return translationId === 'BES' ? localizeBookName(book, translationId) : book
+}
+
 const RUSSIAN_BOOK_NAMES = {
   Genesis: 'Бытие',
   Exodus: 'Исход',
@@ -138,6 +145,7 @@ const UKRAINIAN_BOOK_NAMES = {
 
 export function localizeBookName(bookName, translationCode) {
   if (!bookName) return bookName
+  if (translationCode === 'BES') return spanishBookNames[bookName] || bookName
   if (translationCode === 'UKRK') return UKRAINIAN_BOOK_NAMES[bookName] || bookName
   if (translationCode && translationCode.startsWith('SYNO')) return RUSSIAN_BOOK_NAMES[bookName] || bookName
   return bookName

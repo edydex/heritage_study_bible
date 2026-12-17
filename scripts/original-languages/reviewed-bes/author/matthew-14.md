@@ -1,0 +1,3 @@
+# Matthew 14 · BES first pass
+
+Read and anchored all 36 verse pairs. Scrivener supplies the binding object in 14:3, the contrast in 14:9, the named Jesus in 14:14, the possessive in 14:15, both the name and possessive in 14:22, the name in 14:25 and the wind modifier in 14:30. At 14:24 BES preserves N1904’s distance from land as a general description without translating the ancient unit directly. The last delivery clause in 14:19 repeats the giving and the bread in Spanish while the corresponding Greek clause leaves them elliptical. The five loaves and two fish, each occurrence of walking and seeing on the water and the two acts of touching at 14:36 have distinct anchors.

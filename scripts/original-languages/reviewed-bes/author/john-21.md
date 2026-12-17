@@ -1,0 +1,3 @@
+# First author · John 21
+
+Checked all 25 BES verses. In 21:15–17 Jonah replaces Nestle's John each time, with the implied kinship independently supplied in Spanish. Scrivener supplies the connective in 21:13, the disciples' possessive in 21:14, and Amen in 21:25. The Spanish converts 200 cubits to about 100 meters in 21:8, with separate explicit gaps for the measurement's components on both sides. In 21:7 the Spanish describes Peter's previous removal of his garment where the Greek describes his state of dress. The three separate uses of love or affection in the final dialogue keep their physical Greek anchors and distinguish what the Spanish actually prints.

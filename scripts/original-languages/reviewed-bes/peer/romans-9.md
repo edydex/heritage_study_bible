@@ -1,0 +1,3 @@
+# Independent peer review · Romans 9
+
+Checked all 33 verses against the actual Greek and BES spans. The seven Greek words at the start of 9:12 render the closing BES clause of 9:11, with the donor row and each recipient anchor checked explicitly. The added Law in 9:32 has the printed TR witness. The longer TR wording in 9:28 and its universal marker in 9:33 have no Spanish additions beyond what the base Greek supports. In 9:6 and 9:30, the Spanish verb makes an expressed source relation explicit and remains a target gap apart from its linked preposition. At 9:3 the BES expresses the consequence of the curse with «separado», while the accompanying phrase «de Cristo» keeps its own Greek links.

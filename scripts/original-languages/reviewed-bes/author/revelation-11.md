@@ -1,0 +1,3 @@
+# Revelation 11 · BES author review
+
+Reviewed all 19 displayed verse pairs. BES lacks Scrivener's standing angel at 11:1 and uses the N1904 Lord in 11:4, third-person possessor in 11:8 and singular kingdom in 11:15. The plural bodies in Spanish 11:8–9 retain their actual N1904 body noun by occurrence, with the first occurrences singular in Greek and plural in Scrivener. At 11:13 “personas” represents the Greek counting expression with names and people. The extra coming title in Scrivener 11:17 is not in BES. Repeated measuring, witnessing, hearing and destroying actions keep their individual source anchors. Every row passed validation.

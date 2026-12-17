@@ -1,0 +1,1 @@
+Read all 31 pairs and checked Scrivener against the variance in 16:1,12,15,20,21,29. Kept the v12 pronoun substitution unlinked. Verified the oil and wheat accounts and corrected their genitives. Corrected del reino de Dios, the idiomatic reflexive in v15, the referents in vv14 and 20, and the transition outside the direct speech in v27.

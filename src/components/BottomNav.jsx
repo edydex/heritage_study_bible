@@ -1,3 +1,4 @@
+import { readerBookName } from '../utils/localizedBookNames.js'
 import NavigationWheel from './NavigationWheel'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { RESOURCE_CATEGORIES } from '../data/resources'
@@ -77,7 +78,8 @@ function getPlanNoteSources(item) {
 }
 
 function BottomNav({ 
-  currentBook, 
+  currentBook,
+  translationId,
   audioControl = null,
   currentChapter, 
   books = [],
@@ -620,7 +622,7 @@ function BottomNav({
             className="min-w-0 flex items-center justify-center gap-2 h-14 mx-2 rounded-lg active:bg-gray-100 dark:active:bg-gray-700 transition-colors"
           >
             <span className="text-base font-semibold text-gray-800 dark:text-gray-200 truncate max-w-[160px] sm:max-w-[200px]">
-              {activePlan?.planId ? getPlanModeLabel(currentPlanItem, currentBook, currentChapter) : `${currentBook} ${currentChapter}`}
+              {activePlan?.planId ? getPlanModeLabel(currentPlanItem, currentBook, currentChapter) : `${readerBookName(currentBook, translationId)} ${currentChapter}`}
             </span>
             <svg className="w-4 h-4 text-gray-500 dark:text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
@@ -683,7 +685,7 @@ function BottomNav({
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                     </svg>
                   </button>
-                  <h3 className="text-lg font-semibold text-gray-800 dark:text-gray-200">{selectedBook?.name}</h3>
+                  <h3 className="text-lg font-semibold text-gray-800 dark:text-gray-200">{readerBookName(selectedBook?.name, translationId)}</h3>
                 </div>
               ) : (
                 <div className="flex items-center justify-between gap-3">
@@ -713,13 +715,13 @@ function BottomNav({
                       <button
                         key={book.name}
                         onClick={() => handleBookSelect(book)}
-                        className={`px-2 py-2 text-sm rounded-lg text-left transition-all truncate ${
+                        className={`px-2 py-2 text-sm rounded-lg text-left transition-all ${translationId === 'BES' ? 'break-words' : 'truncate'} ${
                           book.name === currentBook
                             ? 'bg-primary text-white'
                             : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 active:bg-gray-200 dark:active:bg-gray-600'
                         }`}
                       >
-                        {book.name}
+                        {readerBookName(book.name, translationId)}
                       </button>
                     ))}
                   </div>
@@ -731,13 +733,13 @@ function BottomNav({
                       <button
                         key={book.name}
                         onClick={() => handleBookSelect(book)}
-                        className={`px-2 py-2 text-sm rounded-lg text-left transition-all truncate ${
+                        className={`px-2 py-2 text-sm rounded-lg text-left transition-all ${translationId === 'BES' ? 'break-words' : 'truncate'} ${
                           book.name === currentBook
                             ? 'bg-primary text-white'
                             : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 active:bg-gray-200 dark:active:bg-gray-600'
                         }`}
                       >
-                        {book.name}
+                        {readerBookName(book.name, translationId)}
                       </button>
                     ))}
                   </div>

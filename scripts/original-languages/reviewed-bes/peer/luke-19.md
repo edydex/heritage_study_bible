@@ -1,0 +1,3 @@
+# Independent second pass · Luke 19
+
+Checked all 48 physical verse pairs. Corrected the shift between the name and the occupation in 19:2: Ζακχαῖος anchors Zaqueo and the chief tax-collector noun anchors the whole title. Verified by comparing Scrivener that the seeing clause, the introductory pues, the possessive of the disciples, the reply recipient and the emphatic al menos in 19:5, 26, 29, 40 and 42 have textual counterparts. The added locative and buying in 19:45 remain separately unlinked from the Nestle sellers. Dios in 19:44 makes the implied agent of visitation explicit. The temporal link in 19:13 is compatible with both Greek constructions. No cross-verse shifts.

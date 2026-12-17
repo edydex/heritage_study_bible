@@ -1,0 +1,3 @@
+# 1 John 3 · independent BES review
+
+Checked all 24 Greek and Spanish verse pairs. Confirmed the Scrivener additions reflected in BES at 3:5, 3:13–14, 3:18 and 3:21. BES follows the installed Nestle text in retaining `y eso somos` at 3:1 and leaving `amor` without a possessive relation in 3:16. The named referents in 3:5, 3:7, 3:16 and 3:24 expand pronouns found in both installed Greek editions. At 3:17 `en necesidad` separates the condition of having need from the noun for need, and at 3:22 the indefinite relative and its particle jointly anchor `todo lo que`. The peer syntax check passed for all 24 verses.

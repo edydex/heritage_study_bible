@@ -1,0 +1,3 @@
+# BES John 19 independent peer review
+
+Checked all 42 verse pairs and compared the installed Scrivener text. In 19:26 corrected which possessive is attested there. Both Greek editions leave the first possessive implicit, and Scrivener prints αὐτοῦ with the second mother reference. Confirmed the possessive on the law in 19:7, the separation of scourging and releasing verbs and their order in 19:10, the additional departure action in 19:16, the three language positions in 19:20, and the quotation formula in 19:24. In 19:38–39 the explicit final name at each reference matches Scrivener's replacement of a Nestle pronoun. No other selector or gap changes.

@@ -1,0 +1,18 @@
+# SYNO-W Zechariah versification and witness notes
+
+Both installed Russian reference maps use the canonical labels for all 211 verses. Physical Hebrew Zech.1.1–17 supplies canonical 1:1–17, Zech.2.1–4 supplies 1:18–21, and Zech.2.5–17 supplies 2:1–13. From 3:1 onward the canonical, native Russian and physical Hebrew chapter and verse numbers agree. The edition moves whole Hebrew verses at the chapter 1–2 boundary.
+
+| Canonical and native Russian | Physical Hebrew |
+| --- | --- |
+| 1:1–17 | Zech.1.1–17 |
+| 1:18–21 | Zech.2.1–4 |
+| 2:1–13 | Zech.2.5–17 |
+| 3:1–14:21 | Same chapter and verse |
+
+At 1:8 the Russian keeps myrtles where Swete has mountains. The same contrast recurs at 1:10–11. At 2:11 both registered choices retain the first-person speaker, with Russian «Моим народом» and «Я поселюсь». Swete gives the people to him and describes them dwelling. At 4:2 the Russian distributive «по семи» accounts for the two Hebrew sevens attached to the channels, independently of the earlier seven lamps. At 5:6 Russian gives their appearance, corresponding to Hebrew “their eye,” while Swete has their iniquity. At 8:23 the first invitation has Russian singular «с тобою» and Greek singular, whereas the later plural «с вами» agrees with Hebrew. [Swete, First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0527/tlg046/tlg0527.tlg046.1st1K-grc1.xml)
+
+At 9:9 the Russian active “saving” agrees with Swete where the installed Hebrew participle is passive. At 9:10 the Russian preserves first-person destruction of the chariots, and Swete gives third person. The subsequent clauses retain their own subjects. At 9:15 Russian retains separate drinking and roaring. The registered Greek alternative describes drinking their blood, as reported by the translation notes. Swete's printed text says drinking them like wine. At 10:11 Russian makes trouble the subject of a singular crossing, preserving the Hebrew singular form against the Greek plural. At 10:12 Russian walking matches Hebrew against Greek boasting and the related reading in 4Q82 fragment 104 line 2. [Swete, First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0527/tlg046/tlg0527.tlg046.1st1K-grc1.xml) [ETCBC scroll transcriptions](https://github.com/ETCBC/dss)
+
+At 11:7 and 11:11 Russian retains the poor of the flock. Swete understands the relevant consonants as Canaanite forms. At 11:13 Russian first gives a temple treasury, a reading reported for the Syriac, and then retains the Hebrew potter in its second occurrence. Swete has a smelting furnace in both occurrences. At 12:10 the initial Russian third-person pronoun differs from the installed Hebrew and Greek first person. Russian retains the piercing action, where Swete has mockery. [Swete, First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0527/tlg046/tlg0527.tlg046.1st1K-grc1.xml) [NET notes on Zechariah 11](https://bible.org/sites/bible.org/resources/netbible/zec11_notes.htm)
+
+At 14:5 Russian retains the Hebrew flight in both registered spans. The final «с Ним» agrees with Swete's third person against the Hebrew second person. At 14:6 Russian names light and then luminaires that depart. The printed Hebrew congealing form and its nominal frost qere remain anchored separately from the Russian verb of departure. Swete has cold and frost after the statement about light. Across the book, 14 registered choices follow the installed Hebrew and one, the final pronoun in 14:5, follows Greek. The written tokens at 1:4, 1:16, 4:2, 11:2, 14:2 and 14:6 carry the installed qere. [Swete, First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/data/tlg0527/tlg046/tlg0527.tlg046.1st1K-grc1.xml)

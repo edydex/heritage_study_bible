@@ -1,0 +1,3 @@
+# BES 2 Samuel 22 · First pass
+
+Checked all 51 verses. I kept my God, the darkness of waters, the movement, the hail and the hands at 3, 12, 13 and 25 separate from the installed forms. In 11 the storm cloud does not correspond to a cherub. In 15 I checked the object of dispersal and distinguished the read form of the last verb. I checked the two lamp clauses at 29, and the different objects of crossing and vaulting in 30. At 33 BES describes girding, then making the way secure, with the first-person read form of way. Verse 36 has help and 44 has my people. I left the second rock in 47 unpaired. At 51 the written participle fits the great victories.

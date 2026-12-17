@@ -1,0 +1,3 @@
+# BES Matthew 23 independent review
+
+Read each of the 39 Spanish verses and the N1904 groups and checked the differences in installed Scrivener. At 23:9 the Spanish locative clause directly renders the heavenly adjective even though Scrivener uses the corresponding preposition and noun. I kept the N1904 link for that clause. Scrivener supports the dependent infinitive in 23:3, unendurable load at 23:4, owned garments at 23:5, repeated Rabbi at 23:7, Christ at 23:8, dish at 23:26 and desolate at 23:38. Verse 23:14 is wholly absent from N1904, with no neighboring Greek span to use. In 23:25 injustice is a broad rendering of lack of self-restraint; both installed Greek witnesses have the same noun. At 23:19 Spanish follows the shorter N1904 address.

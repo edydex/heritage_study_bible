@@ -1,0 +1,7 @@
+# Numbers 19 first semantic pass
+
+Read all 22 installed Hebrew and Russian verse rows. Native Synodal, canonical SYNO-W and physical Hebrew references coincide. Compared ritual terms and person changes against the [Swete Greek text and apparatus](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg004/tlg0527.tlg004.1st1K-grc1.xml#L4103-L4244).
+
+- 19:3–6. Registered `num-19-3` as `follow-G` because Russian has plural заколют, supported by Swete and Qumran, against the installed singular. Russian retains a singular verb for taking the animal out, where Swete also uses a plural. The additional destination на место чистое agrees with Swete and has its own target gap. At 19:5 the first Russian burning verb uses the Greek plural pattern, while Russian repeats the active plural in the second place where Greek uses a passive. At 19:6 Russian expressly names a woolen thread for the scarlet material.
+- 19:12, 15 and 18. Anchored both third- and seventh-day statements. Russian and Greek describe the purification action on both days. The vessel's closure phrase in 19:15 is rendered with two Russian descriptors. The explicit human bone in 19:18 follows Swete, with the separate installed Hebrew human-bone occurrence in 19:16 retaining its own anchor.
+- 19:19. Russian follows the installed clean result к вечеру будет чист. Swete main has unclean until evening. Its F first hand reads clean. Russian explicitly names the body being washed and retains the installed water reference.

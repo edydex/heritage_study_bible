@@ -1,0 +1,3 @@
+# Independent second pass · Acts 25
+
+Compared all 27 N1904 and BES rows and checked the divergent readings directly. The first asking clause from physical 25:2 is rendered once in BES 25:3; the second Greek request is unrendered separately. The printed name in the receiving row clarifies the shared pronoun. In 25:7 the first subject name is contextual but «contra él» corresponds to the Scrivener accusation phrase. Confirmed 25:2 plural priests, 25:6 eight or ten, 25:8 explicit Pablo and 25:18 wrongdoings are present in the Nestle text. The first reporting verb in BES 25:22 has a Scrivener counterpart. The second reporting verb is shared, and BES makes the known speaker explicit.

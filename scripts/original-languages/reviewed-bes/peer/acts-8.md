@@ -1,0 +1,3 @@
+# Acts 8 · BES independent second pass
+
+I checked each of the 40 physical rows against both installed texts, reviewed every Greek link and uncovered token, and compared potential witness differences with Scrivener. Named Stephen in 8:1 and the Samaritans in 8:15 replace pronouns rather than adding witness content. I clarified the shift from Greek passive agency to the active in 8:6, the article supplied in 8:13, the recasting of the gall phrase in 8:23, and the construction for authority over the treasury in 8:27. The absent in N1904 Holy in 8:18, God for Lord in 8:22, first possessive in 8:33 and whole reading in 8:37 match Scrivener. The visible pattern of «estos salían» in 8:7 should retain the plural verb and an explicit pronoun gap. No verse relocation.

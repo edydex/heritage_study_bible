@@ -1,0 +1,3 @@
+# BES first author · 1 John 5
+
+The extra «también» at 5:1 and the «Amén» at 5:21 match the TR. At 5:2 the TR's τηρῶμεν matches «guardamos» where N1904 has ποιῶμεν, so the different verbs are explicitly isolated in both directions. BES 5:7–8 agrees with the short N1904 witness formula. Its agreement idiom renders εἰς τὸ ἕν together, without importing words from the longer TR testimony. In 5:16 «Dios» is an explicit identification of the unstated subject, while the forms of «lleva a» unpack the directional prepositions consistently in 5:16–17. In 5:18 «lo» fits N1904's nonreflexive object, while the TR is reflexive. The added «poder» at 5:19 interprets the relation implicit in the Greek prepositional phrase.

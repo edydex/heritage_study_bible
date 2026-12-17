@@ -1,0 +1,1 @@
+I checked 29 pairs. Kept the two specks and beams, the repeated fruit descriptions, each appeal to the Lord and the three occurrences of the name in 7:22 separate. In 7:12 BES changes the direction of the two statements about treating others. In 7:25 and 7:27 the same Spanish words for striking refer to distinct Greek verbs. Neither verb can be borrowed by a different occurrence.

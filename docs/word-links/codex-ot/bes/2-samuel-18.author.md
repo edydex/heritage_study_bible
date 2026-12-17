@@ -1,0 +1,3 @@
+# 2 Samuel 18 · BES author
+
+Checked 33 verses. Each third and commander in 2 has a separate anchor. At 3 the Greek pronoun agrees with tú. The stronger comparison is additional. The read infinitive of help takes the clitic. The spreading in 8 agrees with the read participle. At 9 suspended can express being placed in midair, so I kept the Hebrew. Verse 12 has the read conditional but resolves neither מי nor the alternative for me. In 13 the life taken reflects the written suffix. Read tents in 17, lifetime in 18 and the causal expansion in 20 fit the Spanish. The reports of the runners at 25–29 retain both speakers. Each cry for the son at 33 has its own anchor at Hebrew 19:1.

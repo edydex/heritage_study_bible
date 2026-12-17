@@ -1,0 +1,3 @@
+# BES Mark 15 independent peer review
+
+Checked all 47 displayed verses against the installed source. Confirmed the Scrivener additions for constant practice in 15:8, wanting in 15:12, the whole 15:28 quotation and fulfillment verse, and the conjunction in 15:30. The Spanish recasts the homage in 15:19 as mockery, with the action gap accurate on each side. N1904 15:39 has no separate crying verb, unlike Scrivener, and the BES describes the manner of death without a second cry. The list copula in 15:40 matches Scrivener. The N1904 corpse noun in 15:45 has a genuine Spanish body rendering despite Scrivener using a different body noun. Retained all selectors.

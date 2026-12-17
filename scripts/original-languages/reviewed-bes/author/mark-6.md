@@ -1,0 +1,3 @@
+# Mark 6 · BES author review
+
+Reviewed 56 displayed verse pairs. BES follows N1904's plural speakers at 6:14 and Herod's unease at 6:20, but it includes Scrivener's explicit identification and phrase “de entre los muertos” at 6:16. The soldier's departure and beheading in BES 6:27 retain the exact words at N1904 6:28, with the repeated Spanish subject handled separately. In the feeding account the extra bread at 6:36, imperative conjunction at 6:38 and possessive at 6:41 have Scrivener counterparts. The numerals, bread and fish terms, and later boat and water vocabulary keep their individual anchors. All rows passed validation.

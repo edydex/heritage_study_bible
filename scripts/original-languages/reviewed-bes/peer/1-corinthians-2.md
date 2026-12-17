@@ -1,0 +1,3 @@
+# Independent peer review · 1 Corinthians 2
+
+Checked 16 verse pairs against the physical witnesses and passed the compiler. Scrivener supplies the human descriptor in 2:4 and the contrasting conjunction and Spirit's possessive in 2:10. The conjunction replaces Nestle's causal particle and the possessive adds independent wording. The chapter otherwise shows selective agreement: the BES has no Holy in 2:13 and follows the visible wording of Nestle in 2:1. The repeated preposition in 2:1 and Spanish explicit antecedent in 2:9 are separate gaps. In 2:13, the second words noun is inferred from the construction and the final one is supplied as the head of the spiritual adjective.

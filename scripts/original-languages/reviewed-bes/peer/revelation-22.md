@@ -1,0 +1,3 @@
+# BES Revelation 22 independent peer review
+
+Checked all 21 verse pairs and independently compared Scrivener. Verified the mixed time/location clause at 22:5 and the actual spirits noun in 22:6. In 22:14 the BES follows the N1904 washing of robes, while Scrivener reads doing the commandments. In 22:19 kept the three occurrences of the book lexeme in the proper witness and position: BES follows the actual tree reading in the middle phrase, with references to the present book elsewhere. The added conjunction there, and the pronoun and Amen in 22:21, match separate Scrivener wording. Retained the first-pass selectors.

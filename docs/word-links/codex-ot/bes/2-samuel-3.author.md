@@ -1,0 +1,3 @@
+# 2 Samuel 3 · BES author
+
+I checked all 39 verses including the birth, Abigail, place, Lais and movement qere. In 8 the insult lacks the head noun. In 9 the promise lacks the extra date. In 12 the Hebrew question about the land is absent and the Greek place of the message is explicit. In 23–24 I distinguished the peace phrase present in the report from the one absent in the question. In 25 movements represents both directions. In 29 the father's family remains explicit and in 34 the people are present. In 32 both weeping statements share a Spanish predicate. Please check the recasting of willingness at 19, the return to Hebron at 26 and the final comparison at 39.

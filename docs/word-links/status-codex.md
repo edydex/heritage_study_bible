@@ -2,6 +2,8 @@
 
 ## Claimed now
 
+- **Spanish Old Testament.** On `codex/bes-ot-drafts`, both passes use the installed 2026 BES and WLC-OSHB. Reviewed BSB phrases are study aids. The private suggestions are separate from the accepted files. See the [chapter ledger](codex-ot/bes/status.md).
+
 - **KJV New Testament review complete.** All 27 books and 260 chapters have independent word-by-word review coverage. Of 7,957 displayed verses, 7,942 have links to the installed Nestle 1904 text and 15 have explicitly recorded gaps because the wording is absent from that witness. The verifier also accounts for three Greek-only entries, for 7,960 reviewed records in total.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
@@ -139,6 +141,8 @@
 - 2026-11-30 (Pacific): completed all Luke and John chapter reviews, adding the final 1,192 displayed verses to the 6,763-verse checkpoint. Strict independent semantic and physical-source tests close every chapter; verse moves and genuine Greek absences are explicit. Added 94 new retained spans and preserved 14 equivalent existing spans; John 6:22 retains its existing relative-clause marker rather than duplicating its ordinary opening demonstrative. Final compiler counts: 113,235 groups, 137,779 physical Greek tokens, 115,715 mapped and 22,064 explained; 274 exclusively moved tokens across verse boundaries.
 
 ## Ready to merge
+
+- **BES Old Testament draft for editorial review.** All 39 books, 929 chapters and 23,145 numbered verses have two assistant reviews. Nehemiah 7:68 lacks the corresponding Hebrew census entry. Ruth 1–4 (85 verses) records two Greek agreements in chapter 4 and a subject difference at 3:15. Jonah 1–4 (48 verses) keeps the shifted opening verb in 2:1 and flags 4:6 as uncertain. Psalm 23 preserves the six verses and title. The [ledger](codex-ot/bes/status.md) records all reviewed chapters, retained and revised links per book and other readings. In 1 Samuel the checks cover the shifted month at 10:27–11:1 and the addition at 14:23–24. The three asterisks at 13:1 are a marker and carry no link. This draft depends on the Spanish reader in #128. No merge or deployment requested.
 
 - UKRK OT, Psalms complete through both review passes. 2,457 installed verses in 150 chapters. The peer retained 18,470 groups and replaced 129 with 91. Checked 89 registered readings and followed 6. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 

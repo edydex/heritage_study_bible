@@ -1,0 +1,3 @@
+# BES Matthew 21 first author
+
+Read all 46 verses against N1904 and installed Scrivener. Scrivener explicitly supplies whole at 21:4, the garments' possessive at 21:7 and God as possessor of the temple at 21:12. At 21:28 it gives the vineyard a first-person possessor. N1904 reverses the two sons' actual replies in 21:29–30; the quoted refusal and change of mind point to physical Nestle 21:30, and the consenting reply and failure to go point to physical Nestle 21:29. Each introduction stays in its own verse. BES 21:31 names the first, following Scrivener's sequence; the ordinal differs lexically from N1904's later, so it is marked separately. Both installed Greek witnesses contain the saying at 21:44.

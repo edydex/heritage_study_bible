@@ -1,0 +1,3 @@
+# BES Matthew 24 independent review
+
+Read the 51 Spanish verses and all N1904 links and gaps, with the relevant installed Scrivener wording. At 24:31 the noun for sound is present only in Scrivener; trumpet and the adjective indicating intensity do have corresponding N1904 words. The explicit Son clause at 24:36 has an exact N1904 anchor, while the same Spanish sentence uses the Father's possessive printed only in Scrivener. Confirmed day versus hour at 24:42 and the explicit additional coming verb at 24:48. At 24:51 both Greek witnesses use cutting in two, while the Spanish generalizes the action as severe punishment. The patient still has an exact anchor.

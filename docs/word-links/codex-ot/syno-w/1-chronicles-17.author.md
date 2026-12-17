@@ -1,0 +1,7 @@
+# 1 Chronicles 17 first semantic pass
+
+Read all 27 installed Hebrew and Russian rows. Both installed maps and the physical Hebrew references are the identity. The roles of the cedar building, the ark's tent and the promised house remain distinct. At 17:5 the installed Hebrew and Russian both use directional wording from tent to tent, while Rahlfs–Hanhart has in a tent and in a lodging. Russian completes the dwelling-to-dwelling parallel where Hebrew gives only from a dwelling. The registered decision is source-text. At 17:6 Chronicles names judges. Greek and the Hebrew of 2 Samuel 7:7 have a tribal expression.
+
+The two acts of building at 17:10 and 17:12 have distinct anchors and agents. The promise in 17:11 refers to David's sons in Hebrew and Russian, while Rahlfs–Hanhart has from your body, resembling the corresponding Samuel expression. At 17:14 Hebrew and Russian say my kingdom, while Rahlfs–Hanhart says his kingdom. The difficult Hebrew comparison at 17:17 is kept as one phrase against the Russian interpretation of David as a great man. The revelation in 17:25 preserves the distinction between Russian's direct expression and the Hebrew idiom of uncovering the ear. At 17:27 Russian makes the second half an if-then sentence, with both added particles separately accounted for. [Rahlfs–Hanhart, 1 Chronicles 17](https://www.die-bibel.de/en/bible/LXX/1CH.17)
+
+All rows passed exact token accounting and physical Hebrew ownership checks. Independent review is pending.

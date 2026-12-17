@@ -1,0 +1,3 @@
+# Independent second pass · Acts 27
+
+Read all 44 verse pairs with comparisons at disputed wording. Grouped the single conditional expression «por si» in 27:12. In 27:14 BES clarifies the object of the preposition contextually and names the wind with Scrivener. In 27:19 the own-hand expression is identical in the two Greek texts and carries no possessive person by itself. BES prints third-person arrojaron as in N1904 and first-person nuestras, more like the Scrivener actor. The Sirte sandbanks are an explanatory place label and the waves appended in 27:41 are in Scrivener. The Greek conjunction in 27:41 starts a new Spanish sentence and the Spanish conjunction joins predicates. No moves.

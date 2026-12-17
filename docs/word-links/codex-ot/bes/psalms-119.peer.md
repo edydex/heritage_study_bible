@@ -1,0 +1,3 @@
+# psalms 119 · BES independent review
+
+Independently checked all 176 verses in 22 stanzas. Corrected the transposition of word and keeping at 67, the added possessives at 69, 75 and 128, the second sweetness predicate at 103, and the relation of predicate forms to pronouns and inflected verbs at 12, 19, 35, 56, 63, 94, 98, 111, 114, 125, 141 and 147. The latter uses plural words as written. Kept the way and life readings in 37 and life in 40, 156 and 159. At 119 the viewpoint is second person, but evaluation is closer to counting than removal. I left the competing words unpaired as uncertain. The missing clauses in 48 and 168 stay explicit.

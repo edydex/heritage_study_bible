@@ -1,0 +1,3 @@
+# Independent second pass · Luke 23
+
+Compared all 56 BES rows, including physical 23:17 without Nestle words. That full verse is in Scrivener. The forgiveness saying in 23:34 does have direct installed anchors. Verified the meaningful additions in 23:6, 8, 11, 23 and 25 and retained the Nestle direction of return in 23:15. Scrivener accounts for the written description in 23:38, the conditional head in 23:39, Lord and the locative in 23:42, and the subject in 23:43. The Greek account of Arimathea names the inhabitants where BES names Judea. The compound in 23:55 carries coming together, while the subjects Jesus and José are identified by context. No moves.

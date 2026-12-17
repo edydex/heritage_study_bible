@@ -1,0 +1,3 @@
+# First author · Mark 14
+
+Checked all 72 BES verses against the physical Nestle text. Scrivener supplies saying in 14:4, the subject in 14:8 and 14:22, the demonstrative in 14:9, the copula in 14:21, the new covenant descriptor in 14:24, and the two modifiers in 14:27. Later verified the crowd quantifier in 14:43, the repeated title in 14:45, the first rooster crow in 14:68, and Peter's speech in 14:70. The opening connective in 14:2 is a substitution. The second crow uses Nestle's explicit immediacy in 14:72. At 14:69 the repeated-event adverb shares the Greek anchor while attaching to seeing in Spanish. Explicit scene details and repeated pronoun antecedents stay distinct from actual Greek anchors.

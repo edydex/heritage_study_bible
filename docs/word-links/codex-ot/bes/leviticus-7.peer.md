@@ -1,0 +1,5 @@
+# BES Leviticus 7 · Independent review
+
+Checked the first pass against all 38 verses, including unpaired words.
+
+At 7:2 the Spanish first killing is the second in Hebrew. The instructions about fat in 7:3–4 correspond to the displayed reading, with both kidneys and the appendage accounted for. I separated the supplied quantifier todo in 7:5 as in 3:16. At 7:12 I retained the absence of the repeated thanksgiving noun and the unpaired peace phrase. In 7:13 the opening Spanish expression points back to earlier offerings. The Hebrew singular gift in the middle is implicit. In 7:14 the Spanish gives an explicit antecedent, bread, for the pronoun. In 7:17 and 19 I joined the adjacent fire noun to the burning verb. I kept the three distinct references to meat at 7:19 and checked the exclusions at 7:20–21, 25 and 27. At 7:24 I separated the agent of tearing as in 17:15 and 22:8. In 7:30 I confirmed the two occurrences of breast, the wave language and absence of the extra liver phrase. In 7:34 I verified the clitics and both references to the people of Israel.

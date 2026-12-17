@@ -1,0 +1,3 @@
+# Joshua 8 · BES peer
+
+I checked all 35 verses. In 8:17 ningún shares the negative with No, leaving hombre on its own. The city name at 8:16 follows the qere and Betel survives at 8:17. The signal in 8:19 stands for the hand. In 8:20 the escape route renders the means of escape, without the two directions. In 8:22 the two demonstrative pairs correspond to the two forces. In 8:24 BES omits the intervening fall by the sword like G, and separately omits the final instrument while keeping the final killing. This records agreement, with independent abbreviation still possible. At 8:29 the king is explicit before the hanging, leaving the resumed lo supplied. I checked the reversed nationalities at 8:33.

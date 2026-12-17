@@ -1,0 +1,3 @@
+# BES Numbers 26 · independent peer review
+
+Checked all 65 rows, the joined opening, the reading of the leaders at 9, and each census total and name. Moved the article and personal preposition in 10 to the count. Erí is retained at 16. The clan fuitas in 23 and the ancestor Sufam in 39 differ from the displayed forms and remain unlinked. Adjacent Fúa and sufamitas correspond to the source. Checked the two mentions of Ard in 40, elliptical families in 58, and daughter versus sister in 59. In 64 separated the nominal reference to the men counted from the relative pronoun and finite counting verb.

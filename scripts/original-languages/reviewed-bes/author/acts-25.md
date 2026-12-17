@@ -1,0 +1,3 @@
+# Acts 25 · BES first pass
+
+I checked the 27 verse rows against physical N1904 and compared possible textual differences to installed Scrivener. The request at the end of N1904 25:2 moves to the beginning of BES 25:3, and verse 3's repetition of the asking has no distinct rendering. In 25:7 BES prints «contra él», corresponding to the extra explicit accusation target named as Paul in Scrivener. It also retains Greek forms absent in Scrivener, such as the chief priests plural in 25:2, both eight and ten preceded by no more in 25:6 and the wrongdoing in 25:18. The explicit «Festo» in 25:6 and 25:22 identifies implicit speakers. The end of 25:22 follows Greek 25:22 itself. No cross-chapter transfer.

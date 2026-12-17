@@ -1,0 +1,3 @@
+# BES 2 Samuel 10 · author
+
+Checked all 19 verses. At 2 the occasion of death is explicit only in Spanish. The possessive suffixes on the beard and clothes at 4 also supply the dative pronouns, as at 5. At 6 the hired groups are rearranged. Bet Rehob is one name. At 9 the battle front is expressed as enemy forces and the Israel name follows the qere. At 11 the attached Spanish pronouns each carry a separate Hebrew beneficiary. At 16 calling out the troops renders bringing them out. The infantry in verse 18 agrees with the alternate Greek reading registered from some manuscripts and with the parallel in 1 Chronicles 19:18. Swete has horsemen.

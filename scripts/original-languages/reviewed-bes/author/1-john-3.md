@@ -1,0 +1,3 @@
+# BES first author · 1 John 3
+
+BES 3:1 includes the assertion καὶ ἐσμέν, agreeing with N1904 against the installed TR. BES 3:5 includes the TR possessive with sins. The same occurs with the address in 3:13 and 3:18, the object of the negative loving clause in 3:14, and the two genitives at 3:21. Each is left explicit on the Spanish side while neighboring real words stay separately linked. In 3:4 the Spanish gives a causal relation for a Greek conjunction. BES names the referent of Greek demonstratives in 3:5, 3:7 and 3:16. In 3:19 «tendremos paz» renders reassuring the heart idiomatically. At 3:20 keep the genitive person of condemnation distinct from Spanish's explicit possessive before «corazón».

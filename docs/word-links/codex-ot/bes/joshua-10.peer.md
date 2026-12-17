@@ -1,0 +1,3 @@
+# Joshua 10 · BES peer
+
+I checked all 43 verses, including the reversed sequence of requests in 10:6, the two kings lists and the campaigns. I attached the first possessive in 10:7 to the accompaniment suffix, folded the adjacent blow noun into mataron in 10:10 and kept a with muchos. The first ni in 10:14 shares the negative. In 10:20 the object naming the enemies belongs to the suffix in the destruction clause. I agree that the last king in 10:39 is the king of Hebron in BES and of Libnah in the source. Those words stay unpaired. In 10:37 the added inhabitants of the cities are separate from the people explicitly mentioned next.

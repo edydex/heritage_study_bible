@@ -1,0 +1,3 @@
+# Hebrews 4 BES first review
+
+Reviewed all 16 verses. In 4:2 the repeated Spanish pronoun belongs to the new Spanish sentence construction, while the actual good-news, advantage and hearing terms are each separate. The oath in 4:3 and 4:5 uses the Greek conditional form to express the quoted negative. At 4:7 both instances of “hoy” retain their own position. In 4:8 Spanish Josué identifies the historical person named by the Greek Ἰησοῦς. The additional Spanish “final” is explicit. The list in 4:12 preserves the separate words for soul, spirit, joints and marrow; two repeated Greek connectives are implicit in Spanish.

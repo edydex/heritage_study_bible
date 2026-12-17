@@ -1,0 +1,3 @@
+# 2 Samuel 16 · BES author
+
+Checked 23 verses. In 1 and 4 the name Mefiboset spans the two Hebrew name elements. Bread in 2 and the reference to the chosen man in 18 follow the read forms. In 7 the suffix supplies the cursing subject rather than an object. At 9 the possessive is expressed by the dative clitic on cutting. At 10 checked the two read particles. At 12 the alternate vocalization gives affliction. At 14 the Jordan matches the registered addition outside Swete. In 15 I treated the compressed people and men expression as style per the registry. Both acclamations at 16 have their own anchors. In 21 strengthening hands expresses courage. In 23 BES describes the result of consultation and supplies verbs of evaluation.

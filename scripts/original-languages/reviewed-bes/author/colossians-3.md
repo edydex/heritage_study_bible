@@ -1,0 +1,3 @@
+# Colossians 3 BES first review
+
+All 25 displayed verses match the installed N1904 references. The Spanish children of disobedience clause in 3:6 and causal conjunction in 3:24 are absent from the corresponding Greek verses. At 3:13 Spanish “Cristo” matches the installed Scrivener text against Nestle’s “Lord.” At 3:25 Spanish “Pero” matches Scrivener’s adversative connective against Nestle’s causal one. The possessives in 3:5 and 3:18 are explicit in Spanish and find parallels in Scrivener. BES recasts the surrounding constructions, so the extra Spanish words are marked as expansion. At 3:14 Spanish repeats the clothing metaphor verb from 3:12. At 3:17 the separate “háganlo” makes explicit a verb that is implicit in the second Greek clause.

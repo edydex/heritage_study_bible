@@ -1,0 +1,3 @@
+# BES first author · 1 John 4
+
+BES 4:3 repeats the fuller confession about coming in flesh, which the installed TR carries at this verse. Only the Jesus component is shared with the corresponding N1904 wording, so the actual name remains anchored and the extra clause is a gap. At 4:5 BES changes source/origin language to comparison in «como el mundo». In 4:15 the second «permanece» supplies the clause's elided verb. In 4:19 BES agrees with N1904's unexpressed object. In 4:20 BES has a rhetorical question agreeing with TR πῶς δύναται, where N1904 reads οὐ δύναται. The two finite verbs and the shared context remain linked.

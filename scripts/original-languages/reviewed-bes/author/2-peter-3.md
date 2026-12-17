@@ -1,0 +1,1 @@
+Read all 18 verses. Verse 3 has no separate Spanish repetition of mocking. The relative in 6 spells out the water of 5. At 10 the night phrase and burned are different readings, with no forced link to the N1904 final verb. At 16 the distortion verb is translated a second time in Spanish. In 18 the additional Amen is a target gap.

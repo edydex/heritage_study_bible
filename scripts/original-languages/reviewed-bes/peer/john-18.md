@@ -1,0 +1,3 @@
+# BES John 18 independent peer review
+
+Checked all 40 verse pairs against the actual installed text. Independently verified the extra explicit subject in 18:5, pronouns in 18:13 and 34, purpose marker in 18:28, accusation preposition in 18:29, and the crowd totalizer in 18:40 against Scrivener. In 18:22 the Spanish name and indirect clitic identify the same participant in different clauses, and the genuine words retain their own physical anchors. At 18:20 the general synagogue expression is shared, and the BES uses N1904's all in the gathering clause. At 18:30 the shared bad action is expressed by the Spanish compound. Retained all selectors.

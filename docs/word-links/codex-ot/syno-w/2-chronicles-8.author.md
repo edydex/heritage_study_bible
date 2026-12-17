@@ -1,0 +1,7 @@
+# 2 Chronicles 8 first semantic pass
+
+Read all 18 installed Hebrew and Russian rows. Both installed maps and the physical Hebrew references are the identity. The transfer of cities from Hiram to Solomon at 8:2 remains in the direction stated in Chronicles. The fortified places, storage cities and separate chariot and horsemen cities at 8:4–6 have their own anchors. Rahlfs–Hanhart renders the Hebrew storage cities as fortified cities. The groups subject to tribute and the Israelite military assignments at 8:7–9 remain distinct. At 8:10 the overseer qere stays with the physical written form, and the number is 250.
+
+At 8:11 the earlier city of David and the house prohibited to Solomon's wife are separate. Russian and the physical Hebrew name the house in the prohibition, for source-text. Swete and Rahlfs–Hanhart give city there. The Russian final pronouns are singular, where Hebrew speaks of holy places in the plural. At 8:13–14 daily requirements, the three festivals and the repeated gate distributive retain their local anchors. At 8:16 Russian follows Greek from the foundation day, with exact paired gaps for Hebrew until the day and Russian from the day. The completion deadline remains linked to its own Hebrew expression. At 8:18 the ship qere is anchored to the physical written token, and both installed texts and Rahlfs–Hanhart give 450 talents. [Rahlfs–Hanhart, 2 Chronicles 8](https://www.die-bibel.de/en/bible/LXX/2CH.8)
+
+All rows passed exact token accounting and physical Hebrew ownership checks. Independent review is pending.

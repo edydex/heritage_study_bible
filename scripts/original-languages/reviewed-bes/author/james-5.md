@@ -1,0 +1,3 @@
+# BES first author · James 5
+
+BES 5:3 recasts the temporal phrase as looking toward the last days. In 5:4 the agent of withholding is retained, while the specified manner and direction of its cry are explicit. The comparison in 5:5, the named rain in 5:7, and the vocative possessive in 5:10 match the TR. At 5:16 BES uses «pecados» and an inference marker in agreement with N1904. At 5:17 BES turns the cognate prayer noun into an explicit expression of intensity. At 5:20 the singular «sepa» is the same lexical action as the plural N1904 verb, but matches TR person and number, and BES also lacks N1904's explicit possessive for soul.

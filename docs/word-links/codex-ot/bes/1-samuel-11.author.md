@@ -1,0 +1,3 @@
+# BES 1 Samuel 11 · author
+
+Checked all 15 verses including the transition from 10:27. The first four Spanish tokens give the Greek and Qumran month reading, separate from the proper name of Nahash. In verse 6 checked the changed position of Saul and the temporal qere. Both numbers in verse 8 agree with the installed Hebrew. In verse 9 the sun is described by its height instead of its heat. Verse 11 names the Ammonites and resumes them as a pronoun. In verse 12 BES makes opposition explicit with no in indirect speech. Checked both occurrences of today at verse 13, and both appearances before the Lord in verse 15.

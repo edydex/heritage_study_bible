@@ -1,0 +1,1 @@
+Independent second pass. Compared all 14 indexed verses to the installed BES and N1904. At 5:11, linked the single construction behind “que decir” under the respective Greek heads for the noun and infinitive. Checked the supplied language at 5:3 and 5:7 and confirmed that the extra conjunction at 5:12 appears in the installed Scrivener text.

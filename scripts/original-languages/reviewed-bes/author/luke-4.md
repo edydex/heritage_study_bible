@@ -1,0 +1,1 @@
+Checked all 44 pairs against Nestle and compared the extra portion of the reply about bread, description of the height, command to Satan and healing phrase in the scroll with Scrivener. The quotation has two separate release nouns at 4:18. In 4:41 only the final mention of Christ is in Nestle. In 4:44 the region is a substitution and should not be marked like an addition.

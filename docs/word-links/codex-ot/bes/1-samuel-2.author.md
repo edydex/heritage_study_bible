@@ -1,0 +1,3 @@
+# 1 Samuel 2 · BES author
+
+I checked all 36 verses, including five written positions with qere. In 1 and 10 BES renders horn as strength or power. In 20 it gives the dedication by the mother, differing from the masculine request. In 21 it keeps the young Samuel but reads before. The material about the women in 22, the first old-age statement in 31 and the first prediction of 32 are absent. In 33 I kept both changed possessives and the sword wording off the Hebrew anchors. The implications of the alternative threat in 16 and of missing explicit men in 17 remain uncertain. In 29 I took desprecias as figurative kicking despite the change of number. Check the shortened vessel list in 14 and whether the paraphrase of the report in 24 warrants a separate report anchor.

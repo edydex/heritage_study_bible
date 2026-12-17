@@ -1,0 +1,3 @@
+# BES Luke 14 first author
+
+Read all 35 verse pairs and installed Scrivener. At 14:3 Spanish keeps the N1904 closing alternative. At 14:5 it follows Scrivener's donkey against N1904's son and keeps the shared ox. At 14:6 Scrivener has the dative recipient fused into Spanish responderle, with the shared response verb still linked. Scrivener explicitly says all at 14:17 and uses the as-construction at 14:22 where N1904 uses a what-relative. At 14:26 both Greek witnesses print hate. BES states the comparison using love, so the distinct wording remains unlinked without claiming a textual variant. At 14:35 each occurrence of Spanish ni has its own Greek anchor. There are no verse transfers.

@@ -1,0 +1,3 @@
+# Independent second pass · Luke 20
+
+Checked all 47 verse pairs. In 20:3 Scrivener has the numeral one, but the conventional Spanish indefinite article in una pregunta does not establish a cardinal reading. In 20:11 the coordinator is distinct from the repeated Spanish object. The added question in 20:23 and the second brother’s full action in 20:30 are printed in Scrivener. Kept the three physical Nestle words of 20:30 and avoided borrowing the third brother’s anchors. In 20:17 the second piedra is supplied to express the principal stone without a separate word for corner. Verified the optional connective in 20:40 and the Scrivener disciples’ possessive in 20:45. No moves.

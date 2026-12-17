@@ -1,0 +1,3 @@
+# Acts 24 · BES first pass
+
+I compared all 27 physical Spanish rows with the installed N1904 tokens and checked disagreements against installed Scrivener. In 24:2–3 the address «Excelentísimo Félix» uses the physical 24:3 anchors because BES places it at the start of the speech. The all-target 24:7 account of Lysias is in Scrivener; the adjacent longer expansions in Scrivener 24:6 and 24:8 are not printed in BES. Scrivener accounts for the printed «de los muertos» in 24:15, «en mí» in 24:20, the alternate action «o visitarlo» in 24:23, and the release purpose in 24:26. Greek pronouns expanded to «Pablo» in 24:2, 23 and 25 are distinguished from exact proper-name anchors. BES retains both installed names «Cristo Jesús» in 24:24. No cross-chapter token transfers.

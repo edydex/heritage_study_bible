@@ -1,0 +1,3 @@
+# BES Luke 13 first author
+
+Read all 35 Spanish and N1904 verses and checked installed Scrivener. Scrivener explicitly names Jesus at 13:2, prints the first existential verb in 13:11, repeats Lord at 13:25, and describes the house as desolate at 13:35. At 13:9 the same Greek future-time phrase is applied to the second branch in BES and Scrivener, whereas it precedes that branch in N1904. At 13:15 the plural address in BES agrees with N1904 over Scrivener's singular address. BES 13:27 directly quotes the speaking form that is participial in N1904 and finite in Scrivener. At 13:34 the second gathering verb explicates the comparison in both witnesses. There are no verse transfers.

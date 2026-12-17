@@ -1,0 +1,3 @@
+# Romans 2 · BES author review
+
+Reviewed the 29 displayed verse pairs. At 2:8 BES translates the source phrase about self-interest contextually as “son rebeldes” and keeps the separate disobedience verb. At 2:13 BES makes the contrast between hearing and doing the law while leaving the explicit Greek justification verb untranslated. At 2:16 BES supplies a resumptive clause. The opening of 2:17 becomes direct address without a lexical equivalent of N1904's conditional or of Scrivener's “behold.” The possessive language at 2:27 and the implied predicates in 2:28–29 stay distinct from the exact Greek correspondences. Syntax passed for all rows.

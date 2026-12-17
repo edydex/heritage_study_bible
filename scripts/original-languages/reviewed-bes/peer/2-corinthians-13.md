@@ -1,0 +1,3 @@
+# Independent peer review · 2 Corinthians 13
+
+Checked all Spanish verse rows and both physical Greek donor ranges. In 13:5 the full «no pasen la prueba» idiom represents the two Greek words for being disqualified. The noun and auxiliary are linked together, with the adjective as the study head. In 13:10 «tenga que» makes necessity explicit, while «usar» retains the actual Greek verb. N1904 13:12 s5–9 belongs in BES 13:13. N1904 13:13 s0–5 and s7–19 belong in BES 13:14, with the first conjunction absent in the target. The final «sean» is supplied and «Amén» is textual extra. The compiler passed all 14 rows.

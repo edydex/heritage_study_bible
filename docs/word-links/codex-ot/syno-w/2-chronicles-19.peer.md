@@ -1,0 +1,9 @@
+# 2 Chronicles 19 independent review
+
+Reviewer Codex exodus_11_15. Independently read all 11 installed Hebrew and Russian verse pairs, then checked the proposed links and gaps. Canonical and native Synodal coordinates agree with physical Hebrew 2Chr.19.1–11.
+
+- At 19:2 Russian agrees with the Hebrew that the people hate the Lord. The main Greek presents the Lord as the one who hates. At 19:3 Russian explicitly names Judah, as in the main Greek. Corrected the preposition links to distinguish Hebrew removal from the land from the Russian location of the destruction in the land. [Rahlfs–Hanhart 2 Chronicles 19](https://www.die-bibel.de/en/bible/LXX/2CH.19)
+- At 19:6 Russian expresses the judgment as belonging to the Lord and explicitly supplies him as subject of the following clause. The Hebrew has judgment for the Lord and leaves that subject implicit. At 19:8 checked the registered variant and retained the written Hebrew reading of returning to Jerusalem. The main Greek speaks instead of judging those who live there. At 19:9 separated the Russian adjective for purity from the Hebrew adjective for wholeness or full commitment, which is also the sense of the main Greek. [Rahlfs–Hanhart 2 Chronicles 19](https://www.die-bibel.de/en/bible/LXX/2CH.19)
+- At 19:10 verified the two blood terms, the four legal terms, and the two clauses about guilt. The Russian explicitly negates the arrival of anger, as does the main Greek, where the installed Hebrew warns of its coming. At 19:11 the Lord's business and the king's business remain independently linked. [Rahlfs–Hanhart 2 Chronicles 19](https://www.die-bibel.de/en/bible/LXX/2CH.19)
+
+All 11 verses passed structural checks. Independently reviewed chapter resource SHA-256 `a0084a0703caa49ff497d2669c264a7e326d2d7e14e8b02f60abb2d8302428b4`.

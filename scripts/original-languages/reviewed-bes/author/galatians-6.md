@@ -1,0 +1,3 @@
+# Galatians 6 BES first review
+
+Reviewed all 18 verses. In 6:2 “cumplirán” follows the future printed in Nestle. At 6:15 initial “en Cristo Jesús” and at 6:17 the title “Señor” have Scrivener counterparts and no Nestle anchors. In 6:12 Spanish supplies the people before whom the favorable showing is made instead of naming the flesh. The actual good-showing and circumcising words keep their links, with the contrasting audience and flesh expressions left explicit. In 6:16 the recipients named before the blessing and the resumed Greek pronoun are a single reference in Spanish, and the latter is accounted for without a duplicate anchor.

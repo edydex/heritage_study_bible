@@ -1,0 +1,3 @@
+# Acts 13 · BES independent second pass
+
+I independently checked all 52 verse rows with installed N1904 and BES and compared the divergent phrases against Scrivener. I confirmed the physical N1904 13:38 anchors moved to BES 13:39, and that the chronology phrase of 13:20 is reordered within the same verse. I refined the relative audience at 13:26 and marked the Scrivener addressee at 13:40. Acts 13:42 names Jews in the Scrivener synagogue expression, while BES makes them the departing subject. The synagogue and expressly named Gentile requesters match the longer textual form. Repeated opposition wording in 13:45 has its own Scrivener evidence. No cross-chapter transfers.

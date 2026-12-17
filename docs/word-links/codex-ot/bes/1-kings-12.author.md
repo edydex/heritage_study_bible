@@ -1,0 +1,3 @@
+# 1 Kings 12 · BES author
+
+Checked 33 verses. The return to Sereda at 2 matches the registered alternative that G places at 11:43. I kept this on 12:2 as the replacement of remaining in Egypt, without counting the event a second time. Checked the two groups of counselors and the shortened quotation at 10. Both descriptions of pointed whips represent scorpions. At 18 Adoniram follows reported G. In 21 the singular arrival agrees with the read form. The added marriage in G at 25 is absent. Verse 30 names both worship sites as in reported G. In 33 personal choice reflects the reading about his heart.

@@ -1,0 +1,3 @@
+# Deuteronomy 14 · BES peer
+
+I checked all 29 verses. In 14:5 I retained the provisional antílope match to תאו. The local comparison puts the antelope between the ibex and mountain sheep. I checked the pinned Spanish edition, which lists only six animals here. In Isaiah 51:20 BES uses venado where the same comparison gives antelope, so the exact species choice remains open for a human reviewer. At 14:13 the conjunction survives but the third kind of bird is unspecified. In 14:22 I checked the transferred possessive. At 14:24–26 I preserved one statement of distance and distinguished the explicit and supplied objects. No edits.
