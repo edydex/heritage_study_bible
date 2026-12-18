@@ -1132,7 +1132,8 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     } catch { return DEFAULT_TRANSLATION }
   })
   useEffect(() => {
-    if (location.state?.audioTranslation === 'BSB') setTranslationId('BSB')
+    const audioTranslation = location.state?.audioTranslation
+    if (audioTranslation && translations.some(t => t.id === audioTranslation)) setTranslationId(audioTranslation)
   }, [location.key, location.state?.audioTranslation])
   const [bibleData, setBibleData] = useState(null)
   const [bibleVerseLayout, setBibleVerseLayout] = useState(null)

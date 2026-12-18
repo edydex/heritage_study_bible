@@ -1,22 +1,26 @@
 import { audioTracks } from './audioCatalog'
+import { normalizeSpokenText } from '../utils/spokenText.js'
+export { normalizeSpokenText }
 const chapters = new Map(audioTracks.filter(track => track.bible).map(track => [`${track.bible.translation}:${track.bible.book}:${track.bible.chapter}`, track]))
-export const normalizeSpokenText = text => (String(text).toLowerCase().replace(/[’']/g, '').match(/[a-z0-9]+/g) || []).join(' ')
 export function getBibleAudioTrack(book, chapter, translation = 'BSB') { return chapters.get(`${translation}:${book}:${chapter}`) || null }
 const pending = new Map()
 export async function loadBibleAudioTiming(track) {
   if (!track?.bible) return null
   const slug = track.bible.slug
-  if (!pending.has(slug)) {
-    const request = fetch(`${import.meta.env.BASE_URL}data/audio/bsb-hays/${slug}.json`).then(response => {
+  // One timing file per book and recording (bsb-hays, bes-audiobiblia).
+  const edition = track.editionId || 'bsb-hays'
+  const key = `${edition}:${slug}`
+  if (!pending.has(key)) {
+    const request = fetch(`${import.meta.env.BASE_URL}data/audio/${edition}/${slug}.json`).then(response => {
       if (!response.ok) throw new Error('Verse timings could not load.')
       return response.json()
     }).then(data => {
-      if (data.schemaVersion !== 1 || data.translation !== 'BSB' || data.book !== track.bible.book) throw new Error('Timing edition mismatch.')
+      if (data.schemaVersion !== 1 || data.translation !== track.bible.translation || data.book !== track.bible.book) throw new Error('Timing edition mismatch.')
       return data
-    }).catch(error => { pending.delete(slug); throw error })
-    pending.set(slug, request)
+    }).catch(error => { pending.delete(key); throw error })
+    pending.set(key, request)
   }
-  const data = await pending.get(slug)
+  const data = await pending.get(key)
   const chapter = data.chapters?.[track.bible.chapter]
   if (!chapter || !Array.isArray(chapter.verses)) throw new Error('Chapter timing is unavailable.')
   let previous = -1
