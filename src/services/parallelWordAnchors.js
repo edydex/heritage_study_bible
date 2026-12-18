@@ -14,11 +14,17 @@ const overlaps = (a, b) => a[0] < b[1] && a[1] > b[0]
 const SOURCE_WORD = /[^\s\u05be]+\u05be?/g
 // The Hebrew keeps a Psalm title as the chapter's superscription; it is
 // verse 0 here, as the reader shows it.
-const mapBook = book => new Map((book?.chapters || []).flatMap(chapter => [
-  ...(chapter.superscription?.text && !chapter.verses.some(verse => verse.number === 0)
-    ? [[`${chapter.number}:0`, visibleVerseText(chapter.superscription.text)]] : []),
-  ...chapter.verses.map(verse => [`${chapter.number}:${verse.number}`, visibleVerseText(verse.text)]),
-]))
+// Callers only read these maps, so one map per loaded book is shared.
+const bookMaps = new WeakMap()
+const mapBook = book => {
+  if (!book) return new Map()
+  if (!bookMaps.has(book)) bookMaps.set(book, new Map((book.chapters || []).flatMap(chapter => [
+    ...(chapter.superscription?.text && !chapter.verses.some(verse => verse.number === 0)
+      ? [[`${chapter.number}:0`, visibleVerseText(chapter.superscription.text)]] : []),
+    ...chapter.verses.map(verse => [`${chapter.number}:${verse.number}`, visibleVerseText(verse.text)]),
+  ])))
+  return bookMaps.get(book)
+}
 
 // A reference belongs to the named original witness, not to a translated verse
 // number. This distinction matters for shifted clauses and transposed verses.
@@ -92,6 +98,21 @@ const entryReferences = (ref, entry) => new Set([
   referenceKey(entry.sourceReference || parseReference(ref)),
   ...entry.groups.flatMap(group => (group.sourceAnchors || []).map(referenceKey)),
 ])
+// The translated references that own words of each source reference, in file order.
+const referenceIndexes = new WeakMap()
+function translatedReferences(alignment, rawRef) {
+  if (!referenceIndexes.has(alignment)) {
+    const index = new Map()
+    for (const [ref, entry] of Object.entries(alignment.verses || {})) {
+      for (const source of entryReferences(ref, entry)) {
+        if (!index.has(source)) index.set(source, [])
+        index.get(source).push(ref)
+      }
+    }
+    referenceIndexes.set(alignment, index)
+  }
+  return referenceIndexes.get(alignment).get(rawRef) || []
+}
 
 // Occurrence results use the original witness's reference. The corresponding
 // translated words may be in an adjacent (or transposed) translated verse.
@@ -99,14 +120,15 @@ export function occurrenceWordAnchors(row, alignment, targetBook, sourceBook, { 
   const sourceVerses = mapBook(sourceBook), targetVerses = mapBook(targetBook)
   const rawRef = `${row.chapter}:${row.verse}`
   const contexts = [], matchedSources = new Set(), reasons = new Set()
-  let checkedContext
+  let checkedContext, checked = false
   if (alignment?.book === row.book && sourceVerses.get(rawRef) === row.text) {
-    for (const [ref, entry] of Object.entries(alignment.verses)) {
-      if (!entryReferences(ref, entry).has(rawRef)) continue
+    for (const ref of translatedReferences(alignment, rawRef)) {
+      const entry = alignment.verses[ref]
       const text = targetVerses.get(ref)
       if (text == null) continue
       const groups = checkedAnchorGroups(alignment, ref, sourceVerses, text)
       if (!groups) continue
+      checked = true
       if (checkedReferencesOnly && text && (!checkedContext || ref === rawRef)) {
         checkedContext = { ...parseReference(ref), text, ranges: [], phrases: [] }
       }
@@ -139,6 +161,8 @@ export function occurrenceWordAnchors(row, alignment, targetBook, sourceBook, { 
     phrases: [...new Set(contexts.flatMap(context => context.phrases))],
     missingCount: row.count - matchedSources.size, status,
     contexts: first || !checkedContext ? contexts : [checkedContext], reasons: [...reasons],
+    // Whether checked links exist for this source verse, matched or not.
+    checked,
   }
 }
 
