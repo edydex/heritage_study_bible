@@ -16,12 +16,12 @@ async function loadPlan() {
   return JSON.parse(await readFile(planUrl, 'utf8'))
 }
 
-test('the Apocrypha table sits between Malachi and James without affecting day completion', async () => {
+test('the Apocrypha table sits between Malachi and Matthew without affecting day completion', async () => {
   const plan = await loadPlan()
   const afterMalachi = plan.readings.findIndex(reading => reading.passages.includes('Malachi 1-4')) + 1
   const lastOldTestamentItem = getReadingItems(plan.readings[afterMalachi - 1]).at(-1)
   const firstNewTestamentDay = plan.readings[afterMalachi]
-  const [note, orderNote, firstChapter] = getReadingItems(firstNewTestamentDay)
+  const [note, orderNote, matthewNote, firstChapter] = getReadingItems(firstNewTestamentDay)
 
   assert.equal(lastOldTestamentItem.label, 'Malachi 4')
   assert.equal(firstNewTestamentDay.day, 287)
@@ -29,7 +29,8 @@ test('the Apocrypha table sits between Malachi and James without affecting day c
   assert.equal(note.toolId, 'apocrypha')
   assert.equal(note.table.rows.length, 2)
   assert.equal(orderNote.id, 'note-new-testament-writing-order')
-  assert.equal(firstChapter.label, 'James 1')
+  assert.equal(matthewNote.id, 'note-matthew-opens-new-testament')
+  assert.equal(firstChapter.label, 'Matthew 1')
   assert.equal(plan.totalDays, 365)
   assert.equal(plan.totalChapters, 1189)
 
@@ -37,7 +38,7 @@ test('the Apocrypha table sits between Malachi and James without affecting day c
   const progress = setPlanDayComplete({}, firstNewTestamentDay)
   assert.ok(isPlanDayComplete(progress, firstNewTestamentDay))
   assert.equal(getFirstIncompleteItem(firstNewTestamentDay, progress), null)
-  assert.deepEqual(progress.completedItems[287], ['note-new-testament-writing-order', 'chapter-james-1', 'chapter-james-2', 'chapter-james-3', 'chapter-james-4'])
+  assert.deepEqual(progress.completedItems[287], ['note-new-testament-writing-order', 'note-matthew-opens-new-testament', 'chapter-matthew-1', 'chapter-matthew-2', 'chapter-matthew-3'])
   assert.deepEqual(markThroughPlanDay({}, plan, 287).completedItems[287], progress.completedItems[287])
 
   const noteRead = markPlanItemComplete({}, firstNewTestamentDay, note.id)
@@ -51,9 +52,9 @@ test('the New Testament is read one whole book at a time, in the order the books
   const books = chapters.map(item => item.label.replace(/ \d+$/, ''))
   const order = books.filter((book, index) => book !== books[index - 1])
   assert.deepEqual(order, [
-    'James', 'Galatians', '1 Thessalonians', '2 Thessalonians', '1 Corinthians', '2 Corinthians', 'Romans',
+    'Matthew', 'James', 'Galatians', '1 Thessalonians', '2 Thessalonians', '1 Corinthians', '2 Corinthians', 'Romans',
     'Mark', 'Colossians', 'Philemon', 'Ephesians', 'Philippians', '1 Timothy', 'Titus', '1 Peter', '2 Timothy',
-    '2 Peter', 'Jude', 'Hebrews', 'Matthew', 'Luke', 'Acts', 'John', '1 John', '2 John', '3 John', 'Revelation',
+    '2 Peter', 'Jude', 'Hebrews', 'Luke', 'Acts', 'John', '1 John', '2 John', '3 John', 'Revelation',
   ])
   // Each book's chapters run in order, and no day mixes the testaments.
   for (const book of order) {
@@ -63,7 +64,28 @@ test('the New Testament is read one whole book at a time, in the order the books
   assert.ok(plan.readings.slice(0, 286).every(reading => reading.periods.every(period => period !== 'new_testament')))
   assert.ok(plan.readings.slice(286).every(reading => reading.periods.includes('new_testament')))
   const table = getReadingItems(plan.readings[286]).find(item => item.id === 'note-new-testament-writing-order').table
-  assert.equal(table.rows.length, 17)
+  assert.equal(table.rows.length, 18)
+  // Each New Testament note sits right before the book it introduces, and
+  // every one of its sources resolves to a cited work with a link.
+  const items = plan.readings.slice(286).flatMap(reading => getReadingItems(reading))
+  const after = id => items[items.findIndex(item => item.id === `note-${id}`) + 1]?.label
+  assert.equal(after('james-early-letter'), 'James 1')
+  assert.equal(after('galatians-first-journey'), 'Galatians 1')
+  assert.equal(after('thessalonians-second-journey'), '1 Thessalonians 1')
+  assert.equal(after('corinthians-romans-third-journey'), '1 Corinthians 1')
+  assert.equal(after('mark-and-peter'), 'Mark 1')
+  assert.equal(after('prison-letters-order'), 'Colossians 1')
+  assert.equal(after('after-acts-timothy-titus'), '1 Timothy 1')
+  assert.equal(after('second-timothy-last-letter'), '2 Timothy 1')
+  assert.equal(after('second-peter-and-jude'), '2 Peter 1')
+  assert.equal(after('hebrews-before-70'), 'Hebrews 1')
+  assert.equal(after('acts-story-behind-letters'), 'Acts 1')
+  assert.equal(after('john-in-ephesus'), 'John 1')
+  assert.equal(after('revelation-patmos'), 'Revelation 1')
+  for (const note of items.filter(item => item.type !== 'chapter' && item.sourceLinks)) {
+    assert.equal(note.sourceLinks.length, note.sources.length, note.id)
+    for (const link of note.sourceLinks) assert.equal(new URL(link.url).protocol, 'https:', `${note.id} ${link.id}`)
+  }
 })
 
 test('Egypt historical comparisons retain unknown dates and resolve their Scripture and historical sources', async () => {

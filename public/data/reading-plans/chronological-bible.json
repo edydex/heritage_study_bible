@@ -15,7 +15,7 @@
     "For long prophetic books whose internal order is mixed, prefer readable era bands over a brittle chapter-by-chapter reshuffle, and explain the compromise in a plan note.",
     "When a prophetic book lacks an explicit date, label the placement as inferred, tentative, or traditional instead of treating it like a fixed timestamp.",
     "Use plan notes to mark when a prophecy points forward to a later period or when a book-to-book connection is less obvious.",
-    "Read each New Testament book whole, in the approximate order the books were written, and give the dates followed in a table rather than interleaving the Gospels or splitting Acts around the letters.",
+    "Read each New Testament book whole, in the approximate order the books were written, opening with Matthew because the Gospels’ order is disputed. Give the dates followed in a table, and give each of Paul’s letters its setting in Acts in a short note, rather than interleaving the Gospels or splitting Acts around the letters.",
     "Give placement-focused editorial notes an event-first historical situation track with passage bars; attach concise dates only to defensible anchor events, mark converted calendar years as estimated, and keep fulfillment dates off the track.",
     "Validate that every Protestant-canon Bible chapter appears exactly once.",
     "Keep event-titled Psalms near their named historical settings, place author- or guild-titled Psalms near the broad setting their headings suggest, and use clearly labeled undated Psalms as reading-rhythm pauses in dense sections without forcing false precision.",
@@ -96,10 +96,25 @@
       "rightsNote": "Used for approximate date ranges only."
     },
     {
+      "id": "nt_internal_references",
+      "title": "Acts and the New Testament letters’ own references to place and circumstance",
+      "use": "Settings for the letters, such as 1 Thessalonians 3:1–6, 1 Corinthians 16:8, Romans 15:25–26 and 2 Timothy 4:6, and where each fits in Acts.",
+      "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB",
+      "rightsNote": "Primary biblical reference data; translation text remains separately licensed."
+    },
+    {
+      "id": "eusebius_church_history",
+      "title": "Eusebius, Church History 3.39 and 6.25",
+      "years": "c. AD 325",
+      "use": "Papias on Mark writing down Peter’s teaching, and Origen naming Matthew as the first Gospel written.",
+      "url": "https://www.newadvent.org/fathers/250103.htm",
+      "rightsNote": "Public-domain translation (Nicene and Post-Nicene Fathers, 1890)."
+    },
+    {
       "id": "irenaeus_against_heresies",
       "title": "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
       "years": "c. AD 180",
-      "use": "Early testimony on the order of the Gospels and on Revelation’s date near the end of Domitian’s reign.",
+      "use": "Early testimony that Matthew wrote first and John last, at Ephesus, and that Revelation was seen near the end of Domitian’s reign.",
       "url": "https://www.newadvent.org/fathers/0103301.htm",
       "rightsNote": "Public-domain translation (Ante-Nicene Fathers, 1885)."
     },
@@ -12087,7 +12102,7 @@
       "day": 287,
       "month": "October",
       "passages": [
-        "James 1-4"
+        "Matthew 1-3"
       ],
       "items": [
         {
@@ -12146,15 +12161,15 @@
           "type": "note",
           "id": "new-testament-writing-order",
           "title": "Reading the New Testament in the order it was written",
-          "text": "From here the plan reads each New Testament book whole, in the order the books were most likely written. Many can be dated only within a range, so the order is approximate. Paul’s letters can be placed fairly closely from Acts and from the letters themselves; the Gospels and several of the general letters are more debated. The table gives the dates this order follows.",
+          "text": "From here the plan reads each New Testament book whole, roughly in the order the books were written. It opens with Matthew, whose date is disputed, so that the letters are read with the story of Jesus in mind. Many books can be dated only within a range, so the order is approximate. Paul’s letters can be placed fairly closely from Acts and from the letters themselves; the Gospels and several of the general letters are more debated. Acts comes after Luke, its first volume, so short notes give each of Paul’s letters its setting in Acts as you go.",
           "sources": [
             "merkle_nt_dating",
-            "conybeare_howson_paul",
+            "nt_internal_references",
             "irenaeus_against_heresies"
           ],
           "sourceLabels": [
             "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
-            "Conybeare and Howson, The Life and Epistles of St. Paul",
+            "Acts and the New Testament letters’ own references to place and circumstance",
             "Irenaeus, Against Heresies 3.1.1 and 5.30.3"
           ],
           "sourceLinks": [
@@ -12164,9 +12179,9 @@
               "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
             },
             {
-              "id": "conybeare_howson_paul",
-              "title": "Conybeare and Howson, The Life and Epistles of St. Paul",
-              "url": "https://openlibrary.org/books/OL20423759M/The_life_and_epistles_of_St._Paul"
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
             },
             {
               "id": "irenaeus_against_heresies",
@@ -12181,6 +12196,10 @@
               "Likely written"
             ],
             "rows": [
+              [
+                "Matthew",
+                "Disputed: first of the Gospels in early tradition; many modern scholars date it in the 60s"
+              ],
               [
                 "James",
                 "Before 62; often placed in the 40s"
@@ -12230,7 +12249,7 @@
                 "c. 65–70, while the temple still stood"
               ],
               [
-                "Matthew and Luke",
+                "Luke",
                 "Late 60s or later"
               ],
               [
@@ -12253,6 +12272,387 @@
           }
         },
         {
+          "type": "note",
+          "id": "matthew-opens-new-testament",
+          "title": "Why Matthew opens the New Testament",
+          "text": "Which Gospel was written first is disputed. Early Christian writers such as Irenaeus and Origen name Matthew as the first. Many modern scholars think Mark came first and that Matthew and Luke drew on it, which would place Matthew in the 60s. Because the order is uncertain, the plan begins with Matthew, as the New Testament itself does, so that the letters that follow are read in light of Jesus’ life, death and resurrection.",
+          "sources": [
+            "irenaeus_against_heresies",
+            "eusebius_church_history",
+            "merkle_nt_dating"
+          ],
+          "sourceLabels": [
+            "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
+            "Eusebius, Church History 3.39 and 6.25",
+            "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
+          ],
+          "sourceLinks": [
+            {
+              "id": "irenaeus_against_heresies",
+              "title": "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
+              "url": "https://www.newadvent.org/fathers/0103301.htm"
+            },
+            {
+              "id": "eusebius_church_history",
+              "title": "Eusebius, Church History 3.39 and 6.25",
+              "url": "https://www.newadvent.org/fathers/250103.htm"
+            },
+            {
+              "id": "merkle_nt_dating",
+              "title": "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
+              "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "passage": "Matthew 1-3"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "irenaeus_against_heresies",
+        "eusebius_church_history",
+        "conybeare_howson_paul",
+        "westminster_scripture_canon",
+        "catholic_scripture_canon",
+        "maccabees_temple_rededication"
+      ],
+      "confidence": "medium",
+      "wordCount": 1505,
+      "characterCount": 8183
+    },
+    {
+      "day": 288,
+      "month": "October",
+      "passages": [
+        "Matthew 4-6"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 4-6"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 2377,
+      "characterCount": 12443
+    },
+    {
+      "day": 289,
+      "month": "October",
+      "passages": [
+        "Matthew 7-9"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 7-9"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 2126,
+      "characterCount": 11067
+    },
+    {
+      "day": 290,
+      "month": "October",
+      "passages": [
+        "Matthew 10-12"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 10-12"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 2652,
+      "characterCount": 13683
+    },
+    {
+      "day": 291,
+      "month": "October",
+      "passages": [
+        "Matthew 13-14"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 13-14"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 2029,
+      "characterCount": 10637
+    },
+    {
+      "day": 292,
+      "month": "October",
+      "passages": [
+        "Matthew 15-17"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 15-17"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 1994,
+      "characterCount": 10601
+    },
+    {
+      "day": 293,
+      "month": "October",
+      "passages": [
+        "Matthew 18-20"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 18-20"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 2311,
+      "characterCount": 11971
+    },
+    {
+      "day": 294,
+      "month": "October",
+      "passages": [
+        "Matthew 21-22"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 21-22"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 1893,
+      "characterCount": 10072
+    },
+    {
+      "day": 295,
+      "month": "October",
+      "passages": [
+        "Matthew 23-24"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 23-24"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 1871,
+      "characterCount": 9825
+    },
+    {
+      "day": 296,
+      "month": "October",
+      "passages": [
+        "Matthew 25-26"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 25-26"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 2577,
+      "characterCount": 13282
+    },
+    {
+      "day": 297,
+      "month": "October",
+      "passages": [
+        "Matthew 27-28"
+      ],
+      "items": [
+        {
+          "type": "passage",
+          "passage": "Matthew 27-28"
+        }
+      ],
+      "sections": [
+        "The New Testament in the order it was written"
+      ],
+      "periods": [
+        "new_testament"
+      ],
+      "sources": [
+        "merkle_nt_dating",
+        "nt_internal_references",
+        "conybeare_howson_paul",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
+      ],
+      "confidence": "medium",
+      "wordCount": 1733,
+      "characterCount": 9199
+    },
+    {
+      "day": 298,
+      "month": "October",
+      "passages": [
+        "James 1-4"
+      ],
+      "items": [
+        {
+          "type": "note",
+          "id": "james-early-letter",
+          "title": "James, one of the earliest letters",
+          "text": "James writes “to the twelve tribes of the Dispersion” (James 1:1), Jewish believers scattered beyond Judea. The letter does not mention the question of circumcising Gentile believers that the Jerusalem council settled (Acts 15), so many place it before that meeting, in the 40s. Its author is usually taken to be James the Lord’s brother, who led the church in Jerusalem (Acts 15:13; Galatians 1:19).",
+          "sources": [
+            "nt_internal_references",
+            "merkle_nt_dating"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "merkle_nt_dating",
+              "title": "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
+              "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
+            }
+          ]
+        },
+        {
           "type": "passage",
           "passage": "James 1-4"
         }
@@ -12264,19 +12664,18 @@
         "new_testament"
       ],
       "sources": [
+        "nt_internal_references",
         "merkle_nt_dating",
         "conybeare_howson_paul",
         "irenaeus_against_heresies",
-        "westminster_scripture_canon",
-        "catholic_scripture_canon",
-        "maccabees_temple_rededication"
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1813,
       "characterCount": 9448
     },
     {
-      "day": 288,
+      "day": 299,
       "month": "October",
       "passages": [
         "James 5",
@@ -12286,6 +12685,32 @@
         {
           "type": "passage",
           "passage": "James 5"
+        },
+        {
+          "type": "note",
+          "id": "galatians-first-journey",
+          "title": "Galatians and Paul’s first journey",
+          "text": "Paul and Barnabas founded churches in southern Galatia on their first journey (Acts 13–14). Galatians answers teachers who were requiring Gentile believers to be circumcised, the question the Jerusalem council took up (Acts 15). If Paul wrote before that council, as this plan follows, Galatians is his earliest surviving letter; others date it after the council, around 55.",
+          "sources": [
+            "nt_internal_references",
+            "merkle_nt_dating"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "merkle_nt_dating",
+              "title": "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
+              "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
+            }
+          ]
         },
         {
           "type": "passage",
@@ -12300,15 +12725,17 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1547,
       "characterCount": 8019
     },
     {
-      "day": 289,
+      "day": 300,
       "month": "October",
       "passages": [
         "Galatians 3-6"
@@ -12327,21 +12754,49 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2084,
       "characterCount": 10887
     },
     {
-      "day": 290,
+      "day": 301,
       "month": "October",
       "passages": [
         "1 Thessalonians 1-5",
         "2 Thessalonians 1-2"
       ],
       "items": [
+        {
+          "type": "note",
+          "id": "thessalonians-second-journey",
+          "title": "The Thessalonian letters",
+          "text": "On his second journey Paul founded the church at Thessalonica but had to leave after three Sabbaths of teaching (Acts 17:1–10). He wrote 1 Thessalonians from Corinth after Timothy brought news of the church (1 Thessalonians 3:1–6; Acts 18:5), and 2 Thessalonians soon after, again with Silas and Timothy.",
+          "sources": [
+            "nt_internal_references",
+            "conybeare_howson_paul"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Conybeare and Howson, The Life and Epistles of St. Paul"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "conybeare_howson_paul",
+              "title": "Conybeare and Howson, The Life and Epistles of St. Paul",
+              "url": "https://openlibrary.org/books/OL20423759M/The_life_and_epistles_of_St._Paul"
+            }
+          ]
+        },
         {
           "type": "passage",
           "passage": "1 Thessalonians 1-5"
@@ -12358,16 +12813,18 @@
         "new_testament"
       ],
       "sources": [
-        "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "merkle_nt_dating",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2543,
       "characterCount": 13262
     },
     {
-      "day": 291,
+      "day": 302,
       "month": "October",
       "passages": [
         "2 Thessalonians 3",
@@ -12377,6 +12834,32 @@
         {
           "type": "passage",
           "passage": "2 Thessalonians 3"
+        },
+        {
+          "type": "note",
+          "id": "corinthians-romans-third-journey",
+          "title": "Corinth, Ephesus and Romans",
+          "text": "Paul spent a year and a half founding the church at Corinth (Acts 18:1–11). He wrote 1 Corinthians from Ephesus (1 Corinthians 16:8; Acts 19) and 2 Corinthians from Macedonia (2 Corinthians 2:13; 7:5). Romans followed during his three months in Greece, as he prepared to take the churches’ gift to Jerusalem (Romans 15:25–26; Acts 20:2–3).",
+          "sources": [
+            "nt_internal_references",
+            "conybeare_howson_paul"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Conybeare and Howson, The Life and Epistles of St. Paul"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "conybeare_howson_paul",
+              "title": "Conybeare and Howson, The Life and Epistles of St. Paul",
+              "url": "https://openlibrary.org/books/OL20423759M/The_life_and_epistles_of_St._Paul"
+            }
+          ]
         },
         {
           "type": "passage",
@@ -12391,15 +12874,17 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2679,
       "characterCount": 13743
     },
     {
-      "day": 292,
+      "day": 303,
       "month": "October",
       "passages": [
         "1 Corinthians 6-9"
@@ -12418,15 +12903,17 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2438,
       "characterCount": 12305
     },
     {
-      "day": 293,
+      "day": 304,
       "month": "October",
       "passages": [
         "1 Corinthians 10-13"
@@ -12445,16 +12932,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2284,
       "characterCount": 11647
     },
     {
-      "day": 294,
-      "month": "October",
+      "day": 305,
+      "month": "November",
       "passages": [
         "1 Corinthians 14-16"
       ],
@@ -12472,16 +12961,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2482,
       "characterCount": 12893
     },
     {
-      "day": 295,
-      "month": "October",
+      "day": 306,
+      "month": "November",
       "passages": [
         "2 Corinthians 1-6"
       ],
@@ -12499,16 +12990,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2641,
       "characterCount": 13734
     },
     {
-      "day": 296,
-      "month": "October",
+      "day": 307,
+      "month": "November",
       "passages": [
         "2 Corinthians 7-11"
       ],
@@ -12526,16 +13019,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2539,
       "characterCount": 13488
     },
     {
-      "day": 297,
-      "month": "October",
+      "day": 308,
+      "month": "November",
       "passages": [
         "2 Corinthians 12-13",
         "Romans 1-2"
@@ -12558,16 +13053,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2282,
       "characterCount": 12069
     },
     {
-      "day": 298,
-      "month": "October",
+      "day": 309,
+      "month": "November",
       "passages": [
         "Romans 3-6"
       ],
@@ -12585,16 +13082,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2129,
       "characterCount": 11368
     },
     {
-      "day": 299,
-      "month": "October",
+      "day": 310,
+      "month": "November",
       "passages": [
         "Romans 7-10"
       ],
@@ -12612,16 +13111,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2690,
       "characterCount": 13708
     },
     {
-      "day": 300,
-      "month": "October",
+      "day": 311,
+      "month": "November",
       "passages": [
         "Romans 11-14"
       ],
@@ -12639,16 +13140,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2218,
       "characterCount": 11483
     },
     {
-      "day": 301,
-      "month": "October",
+      "day": 312,
+      "month": "November",
       "passages": [
         "Romans 15-16",
         "Mark 1"
@@ -12660,22 +13163,22 @@
         },
         {
           "type": "note",
-          "id": "gospels-writing-order",
-          "title": "Why Mark comes before Matthew and Luke",
-          "text": "Early church writers such as Irenaeus say Matthew wrote first. Many later scholars conclude that Matthew and Luke both used Mark, which would make Mark the first Gospel written. This plan follows that view and reads Mark here, in the years after Romans, with Matthew, Luke and Acts later in the 60s and John near the end of the century. Either way, the four Gospels were written decades after the events they record, so reading them here follows when they were written, not when Jesus’ ministry took place.",
+          "id": "mark-and-peter",
+          "title": "Mark’s Gospel",
+          "text": "Many scholars think Mark was the first Gospel written and that Matthew and Luke drew on it. Papias, writing early in the second century, reports that Mark wrote down what Peter taught. Mark is read here, in the late 50s or 60s.",
           "sources": [
-            "irenaeus_against_heresies",
+            "eusebius_church_history",
             "merkle_nt_dating"
           ],
           "sourceLabels": [
-            "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
+            "Eusebius, Church History 3.39 and 6.25",
             "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
           ],
           "sourceLinks": [
             {
-              "id": "irenaeus_against_heresies",
-              "title": "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
-              "url": "https://www.newadvent.org/fathers/0103301.htm"
+              "id": "eusebius_church_history",
+              "title": "Eusebius, Church History 3.39 and 6.25",
+              "url": "https://www.newadvent.org/fathers/250103.htm"
             },
             {
               "id": "merkle_nt_dating",
@@ -12697,16 +13200,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2079,
       "characterCount": 11092
     },
     {
-      "day": 302,
-      "month": "October",
+      "day": 313,
+      "month": "November",
       "passages": [
         "Mark 2-4"
       ],
@@ -12724,16 +13229,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2152,
       "characterCount": 11320
     },
     {
-      "day": 303,
-      "month": "October",
+      "day": 314,
+      "month": "November",
       "passages": [
         "Mark 5-6"
       ],
@@ -12751,16 +13258,18 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2157,
       "characterCount": 11229
     },
     {
-      "day": 304,
-      "month": "October",
+      "day": 315,
+      "month": "November",
       "passages": [
         "Mark 7-8"
       ],
@@ -12778,15 +13287,17 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1574,
       "characterCount": 8393
     },
     {
-      "day": 305,
+      "day": 316,
       "month": "November",
       "passages": [
         "Mark 9-10"
@@ -12805,23 +13316,25 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2271,
       "characterCount": 11795
     },
     {
-      "day": 306,
+      "day": 317,
       "month": "November",
       "passages": [
-        "Mark 11-12"
+        "Mark 11-13"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Mark 11-12"
+          "passage": "Mark 11-13"
         }
       ],
       "sections": [
@@ -12832,23 +13345,25 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 1720,
-      "characterCount": 9121
+      "wordCount": 2514,
+      "characterCount": 13259
     },
     {
-      "day": 307,
+      "day": 318,
       "month": "November",
       "passages": [
-        "Mark 13-14"
+        "Mark 14-15"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Mark 13-14"
+          "passage": "Mark 14-15"
         }
       ],
       "sections": [
@@ -12859,37 +13374,46 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 2340,
-      "characterCount": 12182
+      "wordCount": 2415,
+      "characterCount": 12755
     },
     {
-      "day": 308,
+      "day": 319,
       "month": "November",
       "passages": [
-        "Mark 15-16",
-        "Colossians 1"
+        "Mark 16",
+        "Colossians 1-3"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Mark 15-16"
+          "passage": "Mark 16"
         },
         {
           "type": "note",
           "id": "prison-letters-order",
           "title": "The letters from Paul’s imprisonment",
-          "text": "Colossians, Philemon and Ephesians were carried together by Tychicus (Colossians 4:7–9, Ephesians 6:21–22), so they are read together. Philippians comes last because Paul writes it expecting his case to be decided soon (Philippians 1:19–26, 2:23–24).",
+          "text": "Acts ends with Paul under guard in Rome for two years (Acts 28:16, 30–31), and most place these letters there. Colossians, Philemon and Ephesians were carried together by Tychicus, with Onesimus returning to his master (Colossians 4:7–9; Ephesians 6:21–22; Philemon 10–12), so they are read together. Philippians comes last because Paul expects his case to be decided soon (Philippians 1:19–26; 2:23–24).",
           "sources": [
+            "nt_internal_references",
             "conybeare_howson_paul"
           ],
           "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
             "Conybeare and Howson, The Life and Epistles of St. Paul"
           ],
           "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
             {
               "id": "conybeare_howson_paul",
               "title": "Conybeare and Howson, The Life and Epistles of St. Paul",
@@ -12899,7 +13423,7 @@
         },
         {
           "type": "passage",
-          "passage": "Colossians 1"
+          "passage": "Colossians 1-3"
         }
       ],
       "sections": [
@@ -12910,25 +13434,27 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 1976,
-      "characterCount": 10526
+      "wordCount": 2085,
+      "characterCount": 11099
     },
     {
-      "day": 309,
+      "day": 320,
       "month": "November",
       "passages": [
-        "Colossians 2-4",
+        "Colossians 4",
         "Philemon 1",
-        "Ephesians 1"
+        "Ephesians 1-3"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Colossians 2-4"
+          "passage": "Colossians 4"
         },
         {
           "type": "passage",
@@ -12936,7 +13462,7 @@
         },
         {
           "type": "passage",
-          "passage": "Ephesians 1"
+          "passage": "Ephesians 1-3"
         }
       ],
       "sections": [
@@ -12947,345 +13473,30 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 2302,
-      "characterCount": 12242
-    },
-    {
-      "day": 310,
-      "month": "November",
-      "passages": [
-        "Ephesians 2-6"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Ephesians 2-6"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2579,
-      "characterCount": 13741
-    },
-    {
-      "day": 311,
-      "month": "November",
-      "passages": [
-        "Philippians 1-4"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Philippians 1-4"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2224,
-      "characterCount": 11634
-    },
-    {
-      "day": 312,
-      "month": "November",
-      "passages": [
-        "1 Timothy 1-6"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "1 Timothy 1-6"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2291,
-      "characterCount": 12781
-    },
-    {
-      "day": 313,
-      "month": "November",
-      "passages": [
-        "Titus 1-3",
-        "1 Peter 1-2"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Titus 1-3"
-        },
-        {
-          "type": "passage",
-          "passage": "1 Peter 1-2"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2042,
-      "characterCount": 11472
-    },
-    {
-      "day": 314,
-      "month": "November",
-      "passages": [
-        "1 Peter 3-5",
-        "2 Timothy 1-2"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "1 Peter 3-5"
-        },
-        {
-          "type": "passage",
-          "passage": "2 Timothy 1-2"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2228,
-      "characterCount": 11893
-    },
-    {
-      "day": 315,
-      "month": "November",
-      "passages": [
-        "2 Timothy 3-4",
-        "2 Peter 1-3"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "2 Timothy 3-4"
-        },
-        {
-          "type": "passage",
-          "passage": "2 Peter 1-3"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2227,
-      "characterCount": 12483
-    },
-    {
-      "day": 316,
-      "month": "November",
-      "passages": [
-        "Jude 1",
-        "Hebrews 1-4"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Jude 1"
-        },
-        {
-          "type": "passage",
-          "passage": "Hebrews 1-4"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2178,
-      "characterCount": 11676
-    },
-    {
-      "day": 317,
-      "month": "November",
-      "passages": [
-        "Hebrews 5-9"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Hebrews 5-9"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2441,
-      "characterCount": 13284
-    },
-    {
-      "day": 318,
-      "month": "November",
-      "passages": [
-        "Hebrews 10-12"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Hebrews 10-12"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2412,
-      "characterCount": 13173
-    },
-    {
-      "day": 319,
-      "month": "November",
-      "passages": [
-        "Hebrews 13",
-        "Matthew 1-3"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Hebrews 13"
-        },
-        {
-          "type": "passage",
-          "passage": "Matthew 1-3"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2024,
-      "characterCount": 10921
-    },
-    {
-      "day": 320,
-      "month": "November",
-      "passages": [
-        "Matthew 4-6"
-      ],
-      "items": [
-        {
-          "type": "passage",
-          "passage": "Matthew 4-6"
-        }
-      ],
-      "sections": [
-        "The New Testament in the order it was written"
-      ],
-      "periods": [
-        "new_testament"
-      ],
-      "sources": [
-        "merkle_nt_dating",
-        "conybeare_howson_paul",
-        "irenaeus_against_heresies"
-      ],
-      "confidence": "medium",
-      "wordCount": 2377,
-      "characterCount": 12443
+      "wordCount": 2198,
+      "characterCount": 11608
     },
     {
       "day": 321,
       "month": "November",
       "passages": [
-        "Matthew 7-9"
+        "Ephesians 4-6",
+        "Philippians 1"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Matthew 7-9"
+          "passage": "Ephesians 4-6"
+        },
+        {
+          "type": "passage",
+          "passage": "Philippians 1"
         }
       ],
       "sections": [
@@ -13296,23 +13507,56 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 2126,
-      "characterCount": 11067
+      "wordCount": 2358,
+      "characterCount": 12455
     },
     {
       "day": 322,
       "month": "November",
       "passages": [
-        "Matthew 10-12"
+        "Philippians 2-4",
+        "1 Timothy 1"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Matthew 10-12"
+          "passage": "Philippians 2-4"
+        },
+        {
+          "type": "note",
+          "id": "after-acts-timothy-titus",
+          "title": "After Acts: 1 Timothy and Titus",
+          "text": "Acts ends before Paul’s case is decided. 1 Timothy and Titus describe travels Acts does not record: Paul had left Timothy in Ephesus and Titus in Crete (1 Timothy 1:3; Titus 1:5). Many take this as evidence that Paul was released and worked again in the east before a second imprisonment.",
+          "sources": [
+            "nt_internal_references",
+            "merkle_nt_dating"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "merkle_nt_dating",
+              "title": "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
+              "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "passage": "1 Timothy 1"
         }
       ],
       "sections": [
@@ -13323,23 +13567,30 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 2652,
-      "characterCount": 13683
+      "wordCount": 2004,
+      "characterCount": 10706
     },
     {
       "day": 323,
       "month": "November",
       "passages": [
-        "Matthew 13-14"
+        "1 Timothy 2-6",
+        "Titus 1"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Matthew 13-14"
+          "passage": "1 Timothy 2-6"
+        },
+        {
+          "type": "passage",
+          "passage": "Titus 1"
         }
       ],
       "sections": [
@@ -13350,23 +13601,30 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 2029,
-      "characterCount": 10637
+      "wordCount": 2210,
+      "characterCount": 12328
     },
     {
       "day": 324,
       "month": "November",
       "passages": [
-        "Matthew 15-17"
+        "Titus 2-3",
+        "1 Peter 1-3"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Matthew 15-17"
+          "passage": "Titus 2-3"
+        },
+        {
+          "type": "passage",
+          "passage": "1 Peter 1-3"
         }
       ],
       "sections": [
@@ -13377,23 +13635,49 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 1994,
-      "characterCount": 10601
+      "wordCount": 2222,
+      "characterCount": 12324
     },
     {
       "day": 325,
       "month": "November",
       "passages": [
-        "Matthew 18-20"
+        "1 Peter 4-5",
+        "2 Timothy 1-4"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Matthew 18-20"
+          "passage": "1 Peter 4-5"
+        },
+        {
+          "type": "note",
+          "id": "second-timothy-last-letter",
+          "title": "2 Timothy, Paul’s last letter",
+          "text": "Paul writes in chains again, expecting to die soon: “the time of my departure has come” (2 Timothy 4:6). Most of his companions have gone, and he asks Timothy to come quickly and to bring Mark (2 Timothy 4:9–11).",
+          "sources": [
+            "nt_internal_references"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            }
+          ]
+        },
+        {
+          "type": "passage",
+          "passage": "2 Timothy 1-4"
         }
       ],
       "sections": [
@@ -13404,23 +13688,56 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 2311,
-      "characterCount": 11971
+      "wordCount": 2402,
+      "characterCount": 13057
     },
     {
       "day": 326,
       "month": "November",
       "passages": [
-        "Matthew 21-22"
+        "2 Peter 1-3",
+        "Jude 1"
       ],
       "items": [
         {
+          "type": "note",
+          "id": "second-peter-and-jude",
+          "title": "2 Peter and Jude",
+          "text": "Both letters warn against false teachers in strikingly similar words (compare 2 Peter 2 with Jude 4–18). In 2 Peter, Peter expects his death soon (2 Peter 1:14), so it is placed near the end of his life. Jude, “brother of James” (Jude 1), is hard to date and is read beside it.",
+          "sources": [
+            "nt_internal_references",
+            "merkle_nt_dating"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "merkle_nt_dating",
+              "title": "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
+              "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
+            }
+          ]
+        },
+        {
           "type": "passage",
-          "passage": "Matthew 21-22"
+          "passage": "2 Peter 1-3"
+        },
+        {
+          "type": "passage",
+          "passage": "Jude 1"
         }
       ],
       "sections": [
@@ -13430,24 +13747,52 @@
         "new_testament"
       ],
       "sources": [
+        "nt_internal_references",
         "merkle_nt_dating",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 1893,
-      "characterCount": 10072
+      "wordCount": 2133,
+      "characterCount": 11975
     },
     {
       "day": 327,
       "month": "November",
       "passages": [
-        "Matthew 23-24"
+        "Hebrews 1-6"
       ],
       "items": [
         {
+          "type": "note",
+          "id": "hebrews-before-70",
+          "title": "Hebrews before the temple fell",
+          "text": "The author of Hebrews is not named. The letter speaks of the priests’ sacrifices as still being offered year after year (Hebrews 10:1–3) and does not mention the temple’s destruction in AD 70, so it is usually dated before that event.",
+          "sources": [
+            "nt_internal_references",
+            "merkle_nt_dating"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "merkle_nt_dating",
+              "title": "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
+              "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
+            }
+          ]
+        },
+        {
           "type": "passage",
-          "passage": "Matthew 23-24"
+          "passage": "Hebrews 1-6"
         }
       ],
       "sections": [
@@ -13457,24 +13802,26 @@
         "new_testament"
       ],
       "sources": [
+        "nt_internal_references",
         "merkle_nt_dating",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 1871,
-      "characterCount": 9825
+      "wordCount": 2305,
+      "characterCount": 12156
     },
     {
       "day": 328,
       "month": "November",
       "passages": [
-        "Matthew 25-26"
+        "Hebrews 7-10"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Matthew 25-26"
+          "passage": "Hebrews 7-10"
         }
       ],
       "sections": [
@@ -13485,23 +13832,25 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 2577,
-      "characterCount": 13282
+      "wordCount": 2478,
+      "characterCount": 13538
     },
     {
       "day": 329,
       "month": "November",
       "passages": [
-        "Matthew 27-28"
+        "Hebrews 11-13"
       ],
       "items": [
         {
           "type": "passage",
-          "passage": "Matthew 27-28"
+          "passage": "Hebrews 11-13"
         }
       ],
       "sections": [
@@ -13512,12 +13861,14 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
-      "wordCount": 1733,
-      "characterCount": 9199
+      "wordCount": 2155,
+      "characterCount": 11686
     },
     {
       "day": 330,
@@ -13539,8 +13890,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2560,
@@ -13566,8 +13919,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1827,
@@ -13593,8 +13948,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2079,
@@ -13620,8 +13977,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2503,
@@ -13647,8 +14006,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2344,
@@ -13674,8 +14035,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2650,
@@ -13701,8 +14064,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2302,
@@ -13728,8 +14093,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2349,
@@ -13755,8 +14122,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1887,
@@ -13782,8 +14151,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2144,
@@ -13809,8 +14180,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2040,
@@ -13824,6 +14197,69 @@
       ],
       "items": [
         {
+          "type": "note",
+          "id": "acts-story-behind-letters",
+          "title": "Acts: the story behind the letters",
+          "text": "Luke wrote Acts as the second volume of his work for Theophilus (Luke 1:1–4; Acts 1:1). It tells the story behind most of the letters already read. The table shows where each letter fits.",
+          "sources": [
+            "nt_internal_references",
+            "conybeare_howson_paul"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Conybeare and Howson, The Life and Epistles of St. Paul"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "conybeare_howson_paul",
+              "title": "Conybeare and Howson, The Life and Epistles of St. Paul",
+              "url": "https://openlibrary.org/books/OL20423759M/The_life_and_epistles_of_St._Paul"
+            }
+          ],
+          "table": {
+            "caption": "Paul’s letters in the story of Acts",
+            "columns": [
+              "Letter",
+              "Setting in Acts"
+            ],
+            "rows": [
+              [
+                "Galatians",
+                "Acts 13–15: the first journey and the Jerusalem council"
+              ],
+              [
+                "1 and 2 Thessalonians",
+                "Acts 17–18: Thessalonica, then Corinth"
+              ],
+              [
+                "1 Corinthians",
+                "Acts 19: Ephesus"
+              ],
+              [
+                "2 Corinthians",
+                "Acts 20:1–2: Macedonia"
+              ],
+              [
+                "Romans",
+                "Acts 20:2–3: three months in Greece"
+              ],
+              [
+                "Colossians, Philemon, Ephesians, Philippians",
+                "Acts 28:16–31: under guard in Rome"
+              ],
+              [
+                "1 Timothy, Titus, 2 Timothy",
+                "After Acts ends"
+              ]
+            ]
+          }
+        },
+        {
           "type": "passage",
           "passage": "Acts 1-2"
         }
@@ -13835,9 +14271,11 @@
         "new_testament"
       ],
       "sources": [
-        "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "merkle_nt_dating",
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1605,
@@ -13863,8 +14301,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2443,
@@ -13890,8 +14330,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2543,
@@ -13917,8 +14359,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2019,
@@ -13944,8 +14388,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2469,
@@ -13971,8 +14417,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2431,
@@ -13998,8 +14446,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2436,
@@ -14025,8 +14475,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1876,
@@ -14052,8 +14504,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2197,
@@ -14079,8 +14533,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2490,
@@ -14099,6 +14555,32 @@
           "passage": "Acts 28"
         },
         {
+          "type": "note",
+          "id": "john-in-ephesus",
+          "title": "John’s Gospel and letters",
+          "text": "Irenaeus says John wrote his Gospel while living in Ephesus, after the other three Gospels. The Gospel and the three letters of John are usually dated late in the first century.",
+          "sources": [
+            "irenaeus_against_heresies",
+            "merkle_nt_dating"
+          ],
+          "sourceLabels": [
+            "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
+            "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary"
+          ],
+          "sourceLinks": [
+            {
+              "id": "irenaeus_against_heresies",
+              "title": "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
+              "url": "https://www.newadvent.org/fathers/0103301.htm"
+            },
+            {
+              "id": "merkle_nt_dating",
+              "title": "Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary",
+              "url": "https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/"
+            }
+          ]
+        },
+        {
           "type": "passage",
           "passage": "John 1"
         }
@@ -14111,8 +14593,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1773,
@@ -14138,8 +14622,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2318,
@@ -14165,8 +14651,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2507,
@@ -14192,8 +14680,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2293,
@@ -14219,8 +14709,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 1652,
@@ -14246,8 +14738,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2239,
@@ -14273,8 +14767,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2173,
@@ -14300,8 +14796,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2359,
@@ -14327,8 +14825,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2449,
@@ -14354,8 +14854,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2512,
@@ -14379,6 +14881,32 @@
           "passage": "3 John 1"
         },
         {
+          "type": "note",
+          "id": "revelation-patmos",
+          "title": "Revelation",
+          "text": "John received this vision on the island of Patmos, where he was exiled “on account of the word of God and the testimony of Jesus” (Revelation 1:9). Irenaeus says it was seen near the end of Domitian’s reign, about AD 95; some date it earlier, in the late 60s.",
+          "sources": [
+            "nt_internal_references",
+            "irenaeus_against_heresies"
+          ],
+          "sourceLabels": [
+            "Acts and the New Testament letters’ own references to place and circumstance",
+            "Irenaeus, Against Heresies 3.1.1 and 5.30.3"
+          ],
+          "sourceLinks": [
+            {
+              "id": "nt_internal_references",
+              "title": "Acts and the New Testament letters’ own references to place and circumstance",
+              "url": "https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB"
+            },
+            {
+              "id": "irenaeus_against_heresies",
+              "title": "Irenaeus, Against Heresies 3.1.1 and 5.30.3",
+              "url": "https://www.newadvent.org/fathers/0103301.htm"
+            }
+          ]
+        },
+        {
           "type": "passage",
           "passage": "Revelation 1-3"
         }
@@ -14391,8 +14919,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2589,
@@ -14418,8 +14948,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2608,
@@ -14445,8 +14977,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2527,
@@ -14472,8 +15006,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2007,
@@ -14499,8 +15035,10 @@
       ],
       "sources": [
         "merkle_nt_dating",
+        "nt_internal_references",
         "conybeare_howson_paul",
-        "irenaeus_against_heresies"
+        "irenaeus_against_heresies",
+        "eusebius_church_history"
       ],
       "confidence": "medium",
       "wordCount": 2327,

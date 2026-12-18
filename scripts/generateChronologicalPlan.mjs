@@ -82,10 +82,25 @@ const sourceNotes = [
     rightsNote: 'Used for approximate date ranges only.',
   },
   {
+    id: 'nt_internal_references',
+    title: 'Acts and the New Testament letters’ own references to place and circumstance',
+    use: 'Settings for the letters, such as 1 Thessalonians 3:1–6, 1 Corinthians 16:8, Romans 15:25–26 and 2 Timothy 4:6, and where each fits in Acts.',
+    url: 'https://www.biblegateway.com/passage/?search=Acts%2013-28&version=WEB',
+    rightsNote: 'Primary biblical reference data; translation text remains separately licensed.',
+  },
+  {
+    id: 'eusebius_church_history',
+    title: 'Eusebius, Church History 3.39 and 6.25',
+    years: 'c. AD 325',
+    use: 'Papias on Mark writing down Peter’s teaching, and Origen naming Matthew as the first Gospel written.',
+    url: 'https://www.newadvent.org/fathers/250103.htm',
+    rightsNote: 'Public-domain translation (Nicene and Post-Nicene Fathers, 1890).',
+  },
+  {
     id: 'irenaeus_against_heresies',
     title: 'Irenaeus, Against Heresies 3.1.1 and 5.30.3',
     years: 'c. AD 180',
-    use: 'Early testimony on the order of the Gospels and on Revelation’s date near the end of Domitian’s reign.',
+    use: 'Early testimony that Matthew wrote first and John last, at Ephesus, and that Revelation was seen near the end of Domitian’s reign.',
     url: 'https://www.newadvent.org/fathers/0103301.htm',
     rightsNote: 'Public-domain translation (Ante-Nicene Fathers, 1885).',
   },
@@ -729,19 +744,20 @@ const chronologicalSections = [
     title: 'The New Testament in the order it was written',
     period: 'new_testament',
     confidence: 'medium',
-    sources: ['merkle_nt_dating', 'conybeare_howson_paul', 'irenaeus_against_heresies'],
+    sources: ['merkle_nt_dating', 'nt_internal_references', 'conybeare_howson_paul', 'irenaeus_against_heresies', 'eusebius_church_history'],
     passages: [
       {
         ...note(
           'new-testament-writing-order',
           'Reading the New Testament in the order it was written',
-          'From here the plan reads each New Testament book whole, in the order the books were most likely written. Many can be dated only within a range, so the order is approximate. Paul’s letters can be placed fairly closely from Acts and from the letters themselves; the Gospels and several of the general letters are more debated. The table gives the dates this order follows.',
-          ['merkle_nt_dating', 'conybeare_howson_paul', 'irenaeus_against_heresies']
+          'From here the plan reads each New Testament book whole, roughly in the order the books were written. It opens with Matthew, whose date is disputed, so that the letters are read with the story of Jesus in mind. Many books can be dated only within a range, so the order is approximate. Paul’s letters can be placed fairly closely from Acts and from the letters themselves; the Gospels and several of the general letters are more debated. Acts comes after Luke, its first volume, so short notes give each of Paul’s letters its setting in Acts as you go.',
+          ['merkle_nt_dating', 'nt_internal_references', 'irenaeus_against_heresies']
         ),
         table: {
           caption: 'Approximate dates (AD)',
           columns: ['Book', 'Likely written'],
           rows: [
+            ['Matthew', 'Disputed: first of the Gospels in early tradition; many modern scholars date it in the 60s'],
             ['James', 'Before 62; often placed in the 40s'],
             ['Galatians', 'c. 48, before the Jerusalem council (some date it c. 55)'],
             ['1 and 2 Thessalonians', 'c. 50, from Corinth'],
@@ -754,7 +770,7 @@ const chronologicalSections = [
             ['2 Timothy', 'c. 64–67, Paul’s last letter'],
             ['2 Peter and Jude', 'Mid to late 60s'],
             ['Hebrews', 'c. 65–70, while the temple still stood'],
-            ['Matthew and Luke', 'Late 60s or later'],
+            ['Luke', 'Late 60s or later'],
             ['Acts', 'After Luke, its first volume (Acts 1:1)'],
             ['John', 'Late first century; traditionally c. 85–90'],
             ['1, 2 and 3 John', 'Late first century'],
@@ -762,44 +778,131 @@ const chronologicalSections = [
           ],
         },
       },
+      note(
+        'matthew-opens-new-testament',
+        'Why Matthew opens the New Testament',
+        'Which Gospel was written first is disputed. Early Christian writers such as Irenaeus and Origen name Matthew as the first. Many modern scholars think Mark came first and that Matthew and Luke drew on it, which would place Matthew in the 60s. Because the order is uncertain, the plan begins with Matthew, as the New Testament itself does, so that the letters that follow are read in light of Jesus’ life, death and resurrection.',
+        ['irenaeus_against_heresies', 'eusebius_church_history', 'merkle_nt_dating']
+      ),
+      'Matthew 1-28',
+      note(
+        'james-early-letter',
+        'James, one of the earliest letters',
+        'James writes “to the twelve tribes of the Dispersion” (James 1:1), Jewish believers scattered beyond Judea. The letter does not mention the question of circumcising Gentile believers that the Jerusalem council settled (Acts 15), so many place it before that meeting, in the 40s. Its author is usually taken to be James the Lord’s brother, who led the church in Jerusalem (Acts 15:13; Galatians 1:19).',
+        ['nt_internal_references', 'merkle_nt_dating']
+      ),
       'James 1-5',
+      note(
+        'galatians-first-journey',
+        'Galatians and Paul’s first journey',
+        'Paul and Barnabas founded churches in southern Galatia on their first journey (Acts 13–14). Galatians answers teachers who were requiring Gentile believers to be circumcised, the question the Jerusalem council took up (Acts 15). If Paul wrote before that council, as this plan follows, Galatians is his earliest surviving letter; others date it after the council, around 55.',
+        ['nt_internal_references', 'merkle_nt_dating']
+      ),
       'Galatians 1-6',
+      note(
+        'thessalonians-second-journey',
+        'The Thessalonian letters',
+        'On his second journey Paul founded the church at Thessalonica but had to leave after three Sabbaths of teaching (Acts 17:1–10). He wrote 1 Thessalonians from Corinth after Timothy brought news of the church (1 Thessalonians 3:1–6; Acts 18:5), and 2 Thessalonians soon after, again with Silas and Timothy.',
+        ['nt_internal_references', 'conybeare_howson_paul']
+      ),
       '1 Thessalonians 1-5',
       '2 Thessalonians 1-3',
+      note(
+        'corinthians-romans-third-journey',
+        'Corinth, Ephesus and Romans',
+        'Paul spent a year and a half founding the church at Corinth (Acts 18:1–11). He wrote 1 Corinthians from Ephesus (1 Corinthians 16:8; Acts 19) and 2 Corinthians from Macedonia (2 Corinthians 2:13; 7:5). Romans followed during his three months in Greece, as he prepared to take the churches’ gift to Jerusalem (Romans 15:25–26; Acts 20:2–3).',
+        ['nt_internal_references', 'conybeare_howson_paul']
+      ),
       '1 Corinthians 1-16',
       '2 Corinthians 1-13',
       'Romans 1-16',
       note(
-        'gospels-writing-order',
-        'Why Mark comes before Matthew and Luke',
-        'Early church writers such as Irenaeus say Matthew wrote first. Many later scholars conclude that Matthew and Luke both used Mark, which would make Mark the first Gospel written. This plan follows that view and reads Mark here, in the years after Romans, with Matthew, Luke and Acts later in the 60s and John near the end of the century. Either way, the four Gospels were written decades after the events they record, so reading them here follows when they were written, not when Jesus’ ministry took place.',
-        ['irenaeus_against_heresies', 'merkle_nt_dating']
+        'mark-and-peter',
+        'Mark’s Gospel',
+        'Many scholars think Mark was the first Gospel written and that Matthew and Luke drew on it. Papias, writing early in the second century, reports that Mark wrote down what Peter taught. Mark is read here, in the late 50s or 60s.',
+        ['eusebius_church_history', 'merkle_nt_dating']
       ),
       'Mark 1-16',
       note(
         'prison-letters-order',
         'The letters from Paul’s imprisonment',
-        'Colossians, Philemon and Ephesians were carried together by Tychicus (Colossians 4:7–9, Ephesians 6:21–22), so they are read together. Philippians comes last because Paul writes it expecting his case to be decided soon (Philippians 1:19–26, 2:23–24).',
-        ['conybeare_howson_paul']
+        'Acts ends with Paul under guard in Rome for two years (Acts 28:16, 30–31), and most place these letters there. Colossians, Philemon and Ephesians were carried together by Tychicus, with Onesimus returning to his master (Colossians 4:7–9; Ephesians 6:21–22; Philemon 10–12), so they are read together. Philippians comes last because Paul expects his case to be decided soon (Philippians 1:19–26; 2:23–24).',
+        ['nt_internal_references', 'conybeare_howson_paul']
       ),
       'Colossians 1-4',
       'Philemon 1',
       'Ephesians 1-6',
       'Philippians 1-4',
+      note(
+        'after-acts-timothy-titus',
+        'After Acts: 1 Timothy and Titus',
+        'Acts ends before Paul’s case is decided. 1 Timothy and Titus describe travels Acts does not record: Paul had left Timothy in Ephesus and Titus in Crete (1 Timothy 1:3; Titus 1:5). Many take this as evidence that Paul was released and worked again in the east before a second imprisonment.',
+        ['nt_internal_references', 'merkle_nt_dating']
+      ),
       '1 Timothy 1-6',
       'Titus 1-3',
       '1 Peter 1-5',
+      note(
+        'second-timothy-last-letter',
+        '2 Timothy, Paul’s last letter',
+        'Paul writes in chains again, expecting to die soon: “the time of my departure has come” (2 Timothy 4:6). Most of his companions have gone, and he asks Timothy to come quickly and to bring Mark (2 Timothy 4:9–11).',
+        ['nt_internal_references']
+      ),
       '2 Timothy 1-4',
+      note(
+        'second-peter-and-jude',
+        '2 Peter and Jude',
+        'Both letters warn against false teachers in strikingly similar words (compare 2 Peter 2 with Jude 4–18). In 2 Peter, Peter expects his death soon (2 Peter 1:14), so it is placed near the end of his life. Jude, “brother of James” (Jude 1), is hard to date and is read beside it.',
+        ['nt_internal_references', 'merkle_nt_dating']
+      ),
       '2 Peter 1-3',
       'Jude 1',
+      note(
+        'hebrews-before-70',
+        'Hebrews before the temple fell',
+        'The author of Hebrews is not named. The letter speaks of the priests’ sacrifices as still being offered year after year (Hebrews 10:1–3) and does not mention the temple’s destruction in AD 70, so it is usually dated before that event.',
+        ['nt_internal_references', 'merkle_nt_dating']
+      ),
       'Hebrews 1-13',
-      'Matthew 1-28',
       'Luke 1-24',
+      {
+        ...note(
+          'acts-story-behind-letters',
+          'Acts: the story behind the letters',
+          'Luke wrote Acts as the second volume of his work for Theophilus (Luke 1:1–4; Acts 1:1). It tells the story behind most of the letters already read. The table shows where each letter fits.',
+          ['nt_internal_references', 'conybeare_howson_paul']
+        ),
+        table: {
+          caption: 'Paul’s letters in the story of Acts',
+          columns: ['Letter', 'Setting in Acts'],
+          rows: [
+            ['Galatians', 'Acts 13–15: the first journey and the Jerusalem council'],
+            ['1 and 2 Thessalonians', 'Acts 17–18: Thessalonica, then Corinth'],
+            ['1 Corinthians', 'Acts 19: Ephesus'],
+            ['2 Corinthians', 'Acts 20:1–2: Macedonia'],
+            ['Romans', 'Acts 20:2–3: three months in Greece'],
+            ['Colossians, Philemon, Ephesians, Philippians', 'Acts 28:16–31: under guard in Rome'],
+            ['1 Timothy, Titus, 2 Timothy', 'After Acts ends'],
+          ],
+        },
+      },
       'Acts 1-28',
+      note(
+        'john-in-ephesus',
+        'John’s Gospel and letters',
+        'Irenaeus says John wrote his Gospel while living in Ephesus, after the other three Gospels. The Gospel and the three letters of John are usually dated late in the first century.',
+        ['irenaeus_against_heresies', 'merkle_nt_dating']
+      ),
       'John 1-21',
       '1 John 1-5',
       '2 John 1',
       '3 John 1',
+      note(
+        'revelation-patmos',
+        'Revelation',
+        'John received this vision on the island of Patmos, where he was exiled “on account of the word of God and the testimony of Jesus” (Revelation 1:9). Irenaeus says it was seen near the end of Domitian’s reign, about AD 95; some date it earlier, in the late 60s.',
+        ['nt_internal_references', 'irenaeus_against_heresies']
+      ),
       'Revelation 1-22',
     ],
   },
@@ -1303,7 +1406,7 @@ const output = {
     'For long prophetic books whose internal order is mixed, prefer readable era bands over a brittle chapter-by-chapter reshuffle, and explain the compromise in a plan note.',
     'When a prophetic book lacks an explicit date, label the placement as inferred, tentative, or traditional instead of treating it like a fixed timestamp.',
     'Use plan notes to mark when a prophecy points forward to a later period or when a book-to-book connection is less obvious.',
-    'Read each New Testament book whole, in the approximate order the books were written, and give the dates followed in a table rather than interleaving the Gospels or splitting Acts around the letters.',
+    'Read each New Testament book whole, in the approximate order the books were written, opening with Matthew because the Gospels’ order is disputed. Give the dates followed in a table, and give each of Paul’s letters its setting in Acts in a short note, rather than interleaving the Gospels or splitting Acts around the letters.',
     'Give placement-focused editorial notes an event-first historical situation track with passage bars; attach concise dates only to defensible anchor events, mark converted calendar years as estimated, and keep fulfillment dates off the track.',
     'Validate that every Protestant-canon Bible chapter appears exactly once.',
     'Keep event-titled Psalms near their named historical settings, place author- or guild-titled Psalms near the broad setting their headings suggest, and use clearly labeled undated Psalms as reading-rhythm pauses in dense sections without forcing false precision.',
