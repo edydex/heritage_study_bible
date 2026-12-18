@@ -1,6 +1,6 @@
 import { buildGroupedAnnotation } from './verseAnnotations'
 import { splitParagraphText } from './verseLayout'
-import { translationDisplayText } from './translationDisplay'
+import { isKulishText, modernizeZhelekhivka, sameSourceText, translationDisplayText } from './translationDisplay'
 
 export function getSelectableVerseText(text) {
   const { segments } = splitParagraphText(text)
@@ -16,7 +16,9 @@ export function resolveTextAnchor(segment, currentVerseText) {
   if (text.slice(segment.startOffset, segment.endOffset) === selected) return segment
   // New selections contain display text. Check it at the same offsets before
   // trying to re-anchor a selection made against the historical spelling.
-  const display = translationDisplayText(segment.translationId, text)
+  // Kulish highlights saved as UKRK-R carry the modern і, so both Ukrainian
+  // texts accept that spelling.
+  const display = isKulishText(segment.translationId) ? modernizeZhelekhivka(text) : translationDisplayText(segment.translationId, text)
   if (display.slice(segment.startOffset, segment.endOffset) === selected) return segment
 
   const matches = []
@@ -210,7 +212,7 @@ export function clearBrowserTextSelection() {
 
 export function textSelectionMatchesAnnotation(selection, annotation) {
   if (!selection?.segments?.length || !annotation?.segments?.length) return false
-  if (selection.translationId !== annotation.translationId) return false
+  if (!sameSourceText(selection.translationId, annotation.translationId)) return false
   return selection.segments.length === annotation.segments.length
     && selection.segments.every((segment, index) => {
       const saved = annotation.segments[index]

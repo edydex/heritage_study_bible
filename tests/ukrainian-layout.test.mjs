@@ -12,7 +12,7 @@ function startsIn(book, chapter) {
     .map(key => Number(key.slice(prefix.length)))
 }
 
-test('UKRK-R displays the Berean paragraph starts throughout Romans 3', () => {
+test('UKRK displays the Berean paragraph starts throughout Romans 3', () => {
   assert.deepEqual(startsIn('Romans', 3), [3, 5, 9, 19, 21, 25, 27, 29, 31])
 })
 

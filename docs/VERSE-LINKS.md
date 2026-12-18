@@ -15,7 +15,7 @@ The web reader at `https://heritage.faith` opens a verse or passage from a link,
 
 - The book is the reader's own slug: lower case, spaces as hyphens (`1-john`, `song-of-solomon`). Abbreviations are not accepted.
 - Verse numbers follow the English (KJV/BSB) numbering. Kulish (UKRK) numbers some chapters differently, mostly in the Old Testament; Psalms are mapped, other chapters are not.
-- `t` takes one or two of `BSB`, `KJV`, `LSV`, `SYNO-W`, `UKRK`, in any case. `ORIGINAL` (Greek/Hebrew) may be the second. Without `t` the reader keeps the visitor's own translation. With `t` the reader switches to that translation and remembers it, as if the visitor had picked it.
+- `t` takes one or two of `BSB`, `KJV`, `LSV`, `SYNO-W`, `UKRK`, `UHT`, `BES`, in any case. `ORIGINAL` (Greek/Hebrew) may be the second. Without `t` the reader keeps the visitor's own translation. With `t` the reader switches to that translation and remembers it, as if the visitor had picked it.
 - The passage stays marked while the reader is inside it, so after John 7:53 the next chapter shows 8:1–11 marked. Leaving the passage clears the mark.
 - A link that cannot be read exactly (unknown book, verse 0 outside Psalms, end before start) opens the chapter without a mark. A verse past the end of the chapter opens the chapter unmarked.
 - `src/utils/passageLinks.js` builds and reads these links (`passageUrl`, `parsePassageLink`). This format is public: keep accepting it.
@@ -48,7 +48,7 @@ The output has no dates, so the committed file changes only when the text does. 
     "KJV": { "abbr": "KJV", "name": "King James Version", "language": "en",
              "license": "Public Domain", "credit": "King James Version. Public Domain.",
              "newTestamentSource": "Textus Receptus" }
-    // BSB, SYNO-W ("ru"), UKRK (abbr "UKRK-R", "uk")
+    // BSB, SYNO-W ("ru"), UKRK ("uk", spelling as published); UHT by name
   },
   "passages": {
     // Key: canonical reference, en dash, full book name ("Psalms 51:0–2").

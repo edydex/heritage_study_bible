@@ -7,7 +7,6 @@ async function compareJohn(page, secondary, monochrome = false) {
   })
   await page.goto('/#/john/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: secondary === 'ORIGINAL' ? 'Original languages' : 'English', exact: true }).click()
   await page.getByRole('button', { name: secondary === 'ORIGINAL' ? /^Original (Selected )?Original languages/ : /^KJV (Selected )?/ }).click()
   await expect(page.getByLabel('Word links', { exact: true })).toBeChecked()
   await expect(page.locator(monochrome ? '.word-links-monochrome' : '.word-links-color')).toBeVisible()
@@ -115,7 +114,6 @@ test('Luke keeps a documented man-noun reading distinct from the displayed sourc
   await page.goto('/#/luke/6')
   if (await page.getByTitle('Enable parallel mode', { exact: true }).count()) {
     await page.getByTitle('Enable parallel mode', { exact: true }).click()
-    await page.getByRole('button', { name: 'Original languages', exact: true }).click()
     await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   }
   const english = page.locator('#verse-6-10 [data-translation="LSV"] [data-word-link]:visible').filter({ hasText: /^man$/ })
@@ -133,7 +131,6 @@ test('a transposed Philippians verse highlights the source in its actual neighbo
   // Direct navigation recreates the session-only parallel pane.
   if (await page.getByTitle('Enable parallel mode', { exact: true }).count()) {
     await page.getByTitle('Enable parallel mode', { exact: true }).click()
-    await page.getByRole('button', { name: 'Original languages', exact: true }).click()
     await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   }
   const english = page.locator('#verse-1-16 [data-translation="LSV"] [data-word-link]:visible').filter({ hasText: /^affliction$/ })
@@ -153,7 +150,6 @@ test('a shared English auxiliary does not make establish open the comfort lemma'
   await page.goto('/#/2-thessalonians/2')
   if (await page.getByTitle('Enable parallel mode', { exact: true }).count()) {
     await page.getByTitle('Enable parallel mode', { exact: true }).click()
-    await page.getByRole('button', { name: 'Original languages', exact: true }).click()
     await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   }
   const establish = page.locator('#verse-2-17 [data-translation="LSV"] [data-word-link]:visible').filter({ hasText: /^establish$/ })
@@ -170,7 +166,6 @@ test('the Corinthian benediction highlights Greek 13:13 from English 13:14', asy
   await page.goto('/#/2-corinthians/13')
   if (await page.getByTitle('Enable parallel mode', { exact: true }).count()) {
     await page.getByTitle('Enable parallel mode', { exact: true }).click()
-    await page.getByRole('button', { name: 'Original languages', exact: true }).click()
     await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   }
   const english = page.locator('#verse-13-14 [data-translation="LSV"] [data-word-link]:visible').filter({ hasText: /^grace$/ })
@@ -188,7 +183,6 @@ test('Hebrews keeps the festal assembly at its actual Greek verse instead of inv
   await page.goto('/#/hebrews/12')
   if (await page.getByTitle('Enable parallel mode', { exact: true }).count()) {
     await page.getByTitle('Enable parallel mode', { exact: true }).click()
-    await page.getByRole('button', { name: 'Original languages', exact: true }).click()
     await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   }
   const english = page.locator('#verse-12-23 [data-translation="LSV"] [data-word-link]:visible').filter({ hasText: /^place$/ })
@@ -210,7 +204,6 @@ test('Matthew preserves the actual source reference when the two sons’ respons
   })
   await page.goto('/#/matthew/21')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   const english = page.locator('#verse-21-29 [data-translation="LSV"] [data-word-link]:visible').filter({ hasText: /^regretted$/ })
   const greek = page.locator('#verse-21-30 [data-translation="ORIGINAL"] [data-word-link]:visible').filter({ hasText: /^μεταμεληθεὶς$/ })
@@ -272,7 +265,6 @@ test('1 John keeps the earthly witnesses at their actual source reference', asyn
   await page.goto('/#/1-john/5')
   if (await page.getByTitle('Enable parallel mode', { exact: true }).count()) {
     await page.getByTitle('Enable parallel mode', { exact: true }).click()
-    await page.getByRole('button', { name: 'Original languages', exact: true }).click()
     await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   }
   const original = page.locator('#verse-5-7 [data-translation="ORIGINAL"] [data-word-link]:visible').filter({ hasText: /^τρεῖς$/ })

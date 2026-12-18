@@ -20,17 +20,18 @@ const { passageReferenceChoices } = await import('../community-server/packages/b
 const { formatPassage, passageUrl, HERITAGE_WEB_ORIGIN } = await import('../src/utils/passageLinks.js')
 const { translations } = await import('../src/data/translations.js')
 const { textualAdditionRanges, textualAdditionNote } = await import('../src/data/textualAdditions.js')
-const { translationDisplayText, translationDisplayAbbr } = await import('../src/utils/translationDisplay.js')
+const { translationDisplayText, translationDisplayAbbr, textSourceId } = await import('../src/utils/translationDisplay.js')
 const { withPsalmSuperscriptionVerse } = await import('../src/utils/psalmSuperscriptions.js')
 
 export const FORMAT = 'heritage-verses/1'
-// Preserve the existing default export. BES and LSV are available by name.
+// Preserve the existing default export. UKRK is the text as published (old
+// spelling); UHT, BES and LSV are available by name.
 export const DEFAULT_TRANSLATIONS = ['BSB', 'KJV', 'SYNO-W', 'UKRK']
 const LANGUAGE_CODES = { English: 'en', Russian: 'ru', Ukrainian: 'uk', Spanish: 'es' }
 
 const dataCache = new Map()
 function translationData(id) {
-  if (!dataCache.has(id)) dataCache.set(id, JSON.parse(readFileSync(join(root, `public/data/translations/${id}.json`), 'utf8')))
+  if (!dataCache.has(id)) dataCache.set(id, JSON.parse(readFileSync(join(root, `public/data/translations/${textSourceId(id)}.json`), 'utf8')))
   return dataCache.get(id)
 }
 

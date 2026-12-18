@@ -8,7 +8,7 @@ import { HEBREW_SOURCE_LICENSE, TEXTUS_RECEPTUS } from '../data/originalLanguage
 import { getTranslationById } from '../data/translations'
 import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { readerBookName } from '../utils/localizedBookNames.js'
-import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
+import { isKulishText, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
 
 export function OccurrenceText({ text, translationId, ranges = [], additions = [] }) {
   const display = translationDisplayText(translationId, text)
@@ -67,9 +67,9 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
   // Ukrainian wording is offered only beside Nestle 1904, whose reference
   // checks it uses; elsewhere the occurrences show BSB and say so.
   useEffect(() => {
-    if (showTranslation && data.sourceId !== 'N1904' && comparisonTranslationId === 'UKRK') setComparisonTranslationId('BSB')
+    if (showTranslation && data.sourceId !== 'N1904' && isKulishText(comparisonTranslationId)) setComparisonTranslationId('BSB')
   }, [showTranslation, data, comparisonTranslationId])
-  const hasSourceVerse = word.translationId !== 'UKRK' || word.sourceReferences?.length > 0
+  const hasSourceVerse = !isKulishText(word.translationId) || word.sourceReferences?.length > 0
   useEffect(() => {
     let live = true
     setComparison(null); setComparisonError(false)
@@ -108,7 +108,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
         <label className="block text-sm mt-3">Verse wording <select className="ml-2 rounded border bg-white dark:bg-gray-800 px-2 py-1" value={comparisonTranslationId} onChange={event => setComparisonTranslationId(event.target.value)}>
           <option value="BSB">BSB</option><option value="LSV">LSV</option><option value="KJV">KJV</option><option value="SYNO-W">Russian Synodal</option>
           <option value="BES">Español (BES)</option>
-          {data.sourceId === 'N1904' && <option value="UKRK">Ukrainian ({UKRK_DISPLAY_ABBR})</option>}
+          {data.sourceId === 'N1904' && <><option value="UHT">Ukrainian (UHT)</option><option value="UKRK">Ukrainian (UKRK)</option></>}
         </select></label>
         {data.sourceId === 'N1904' && <p className="text-xs mt-2 text-gray-600 dark:text-gray-300">Greek shown: Nestle 1904 (critical text). {comparisonAbbr} NT: {getTranslationById(comparisonTranslationId)?.greekSource}. Differences between textual editions can leave some words without a match.</p>}
         {textusReceptus && <p className="text-xs mt-2 text-gray-600 dark:text-gray-300">Greek shown: Textus Receptus (Scrivener 1894), accents supplied from Nestle 1904 forms. {comparisonAbbr} NT: {getTranslationById(comparisonTranslationId)?.greekSource}.</p>}
@@ -129,7 +129,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
           const translation = comparison?.[occurrenceKey(row)]
           const contexts = translation?.contexts?.length ? translation.contexts : translation ? [translation] : []
           const destination = navigateToOriginal ? row : translation?.contexts?.[0] || row
-          const checkedUkrainianReference = comparisonTranslationId !== 'UKRK' || Boolean(translation?.contexts?.length)
+          const checkedUkrainianReference = !isKulishText(comparisonTranslationId) || Boolean(translation?.contexts?.length)
           return <li key={occurrenceKey(row)}><button disabled={!navigateToOriginal && !checkedUkrainianReference} className="text-left w-full rounded border border-gray-200 dark:border-gray-700 p-3" onClick={() => {
             onClose()
             if (navigateToOriginal) onNavigate?.(row.book, destination.chapter, destination.verse ?? 1, 'ORIGINAL')
@@ -141,7 +141,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
                 <p className="text-sm font-semibold">{comparisonAbbr}{context.chapter && (context.chapter !== row.chapter || context.verse !== row.verse) ? ` ${context.chapter}:${context.verse}` : ''}{context.phrases.length ? ` · ${context.phrases.map(phrase => `“${translationDisplayText(comparisonTranslationId, phrase)}”`).join(' / ')}` : ''}</p>
                 {context.text ? <p className="mt-1"><OccurrenceText text={context.text} translationId={comparisonTranslationId} ranges={context.ranges} additions={textualAdditionRanges(
                   comparisonTranslationId, row.book, context.chapter ?? row.chapter, context.verse ?? row.verse, context.text
-                )} /></p> : <p className="text-sm italic">{translation.status === 'unreviewed-reference' ? 'The UKRK-R verse correspondence is still under review.' : row.heading ? 'Source heading shown below.' : `Verse not present in ${comparisonAbbr}.`}</p>}
+                )} /></p> : <p className="text-sm italic">{translation.status === 'unreviewed-reference' ? `The ${comparisonAbbr} verse correspondence is still under review.` : row.heading ? 'Source heading shown below.' : `Verse not present in ${comparisonAbbr}.`}</p>}
                 {context.notes?.map((note, noteIndex) => <p key={noteIndex} className="text-xs mt-1 text-gray-600 dark:text-gray-300">Reading note: {note}</p>)}
               </div>)}
               {translation.status === 'unmapped' && comparisonTranslationId !== 'BES' && <p className="text-xs mt-1 text-gray-600 dark:text-gray-300">{comparisonTranslationId === 'SYNO-W' ? 'Точное соответствие слов пока не установлено; стих показан для контекста.' : 'Exact word mapping unavailable; the full verse is shown for context.'}</p>}

@@ -1,5 +1,6 @@
 import psalmSuperscriptions from '../data/psalm-superscriptions.json'
 import localizedSuperscriptions from '../data/psalm-superscriptions-localized.json'
+import { isKulishText, textSourceId } from './translationDisplay.js'
 
 const WEB_LEADING_SUPERSCRIPTION_PATTERN = /^<b>.*?<\/b>\s*/
 
@@ -10,7 +11,7 @@ function isPsalms(bookName) {
 export function getParallelPsalmNumberLabel(bookName, chapterNumber, translationId) {
   const chapter = Number(chapterNumber)
   if (!isPsalms(bookName) || !Number.isInteger(chapter) || chapter < 1 || chapter > 150) return null
-  if (translationId === 'UKRK') return `Psalm ${chapter}`
+  if (isKulishText(translationId)) return `Psalm ${chapter}`
   if (translationId !== 'SYNO-W') return null
 
   // The Synodal source joins Western 9–10 and 114–115, then splits 116 and 147.
@@ -39,7 +40,7 @@ function stripTranslationPrefix(text, chapterNumber, translationId) {
     nextText = nextText.replace(WEB_LEADING_SUPERSCRIPTION_PATTERN, '')
   }
 
-  const translationPrefix = psalmSuperscriptions[String(chapterNumber)]?.stripPrefixes?.[translationId]
+  const translationPrefix = psalmSuperscriptions[String(chapterNumber)]?.stripPrefixes?.[textSourceId(translationId)]
   if (translationPrefix && nextText.startsWith(translationPrefix)) {
     nextText = nextText.slice(translationPrefix.length)
   }
@@ -77,15 +78,15 @@ function withLocalizedSuperscription(chapter, entry) {
 
 export function psalmComparisonVerseNumber(book, chapter, verse, fromTranslation, toTranslation) {
   if (!isPsalms(book) || verse == null || verse === 0) return verse
-  const fromOffset = localizedSuperscriptions[fromTranslation]?.[chapter]?.parallelOffset || 0
-  const toOffset = localizedSuperscriptions[toTranslation]?.[chapter]?.parallelOffset || 0
+  const fromOffset = localizedSuperscriptions[textSourceId(fromTranslation)]?.[chapter]?.parallelOffset || 0
+  const toOffset = localizedSuperscriptions[textSourceId(toTranslation)]?.[chapter]?.parallelOffset || 0
   return verse + fromOffset - toOffset
 }
 
 export function withPsalmSuperscriptionVerse(chapter, bookName, translationId) {
   if (!chapter || !isPsalms(bookName) || translationId === 'ORIGINAL') return chapter
 
-  const localized = localizedSuperscriptions[translationId]
+  const localized = localizedSuperscriptions[textSourceId(translationId)]
   if (localized) return withLocalizedSuperscription(chapter, localized[chapter.number])
 
   const text = getPsalmSuperscription(chapter.number)

@@ -10,6 +10,7 @@ import { resolveTextAnchor, textSelectionMatchesAnnotation } from '../utils/text
 import { normalizeHighlightColor } from '../utils/highlightColors'
 import { SYNC_DATA_CHANGE_EVENT } from '../services/syncEvents.js'
 import { mergeSyncList } from '../services/syncLocalMerge.js'
+import { sameSourceText } from '../utils/translationDisplay'
 
 const STORAGE_KEY = STORAGE_KEYS.bookmarks
 const COMMENTARY_STORAGE_KEY = STORAGE_KEYS.commentaryBookmarks
@@ -336,7 +337,8 @@ export function useBookmarks() {
 
   const getTextHighlights = (book, chapter, verse, translationId, verseText) => {
     return highlights.flatMap(highlight => {
-      if (highlight.translationId !== translationId || !Array.isArray(highlight.segments)) return []
+      // UKRK and UHT share text offsets, so a highlight shows in both.
+      if (!sameSourceText(highlight.translationId, translationId) || !Array.isArray(highlight.segments)) return []
       return highlight.segments
         .filter(segment =>
           segment.book === book

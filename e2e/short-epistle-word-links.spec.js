@@ -9,7 +9,6 @@ async function compare(page, book, original = false, chapter = 1) {
   })
   await page.goto(`/#/${book}/${chapter}`)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: original ? 'Original languages' : 'English', exact: true }).click()
   await page.getByRole('button', { name: original ? /^Original (Selected )?Original languages/ : /^KJV (Selected )?/ }).click()
   const readiness = book === 'jude' ? /^Jude$/ : book === 'titus' ? (chapter === 3 ? /^Remind$/ : /^Paul$/) : /^elder$/
   await expect(words(page, 'BSB', 1, readiness, chapter)).toHaveAttribute('data-word-paired', 'true')

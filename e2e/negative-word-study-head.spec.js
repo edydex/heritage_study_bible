@@ -11,7 +11,6 @@ async function compareWithOriginal(page, book, chapter, translation) {
   }, translation)
   await page.goto(`/#/${book}/${chapter}`)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   await expect(page.locator(`[data-translation="${translation}"] [data-word-paired="true"]:visible`).first()).toBeVisible()
 }

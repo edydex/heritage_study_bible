@@ -1,9 +1,13 @@
 import { originalLanguages, hebrewOriginalBooks, greekNtSource, NESTLE_1904 } from './originalLanguages'
-import { UKRK_DISPLAY_ABBR } from '../utils/translationDisplay.js'
+import { textSourceId } from '../utils/translationDisplay.js'
 
 /**
  * Available Bible translations.
  * All translations are lazy-fetched from /data/translations/<id>.json.
+ * UHT reads UKRK's file (see textSourceId).
+ *
+ * copyright: the short line under each chapter. The translation page
+ * (/translations/<id>) shows the full attribution, source and license.
  */
 export const translations = [
   {
@@ -16,6 +20,9 @@ export const translations = [
     versification: 'western',
     license: 'CC BY-SA 4.0',
     attribution: 'Literal Standard Version, © 2020 Covenant Press. Licensed under CC BY-SA 4.0.',
+    copyright: '© 2020 Covenant Press, CC BY-SA 4.0',
+    sourceUrl: 'https://www.lsvbible.com',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   },
   {
     id: 'BSB',
@@ -26,7 +33,9 @@ export const translations = [
     language: 'English',
     versification: 'western',
     license: 'Public Domain (CC0)',
-    attribution: null,
+    attribution: 'Berean Standard Bible (berean.bible). Public domain.',
+    copyright: 'Public domain',
+    sourceUrl: 'https://berean.bible/terms.htm',
   },
   {
     id: 'KJV',
@@ -37,7 +46,9 @@ export const translations = [
     language: 'English',
     versification: 'western',
     license: 'Public Domain',
-    attribution: null,
+    attribution: 'King James Version (1611), Pure Cambridge Edition. Public domain.',
+    copyright: 'Public domain',
+    sourceUrl: 'https://github.com/scrollmapper/bible_databases',
   },
   {
     id: 'SYNO-W',
@@ -50,6 +61,8 @@ export const translations = [
     sourceVersification: 'synodal',
     license: 'Public Domain',
     attribution: 'Russian Synodal (russyn) from eBible.org, remapped to western versification.',
+    copyright: 'Public domain',
+    sourceUrl: 'https://ebible.org/bible/details.php?id=russyn',
     mappingArtifacts: {
       nativeToCanonical: 'data/versification/SYNO-W.native-to-canonical.json',
       canonicalToNative: 'data/versification/SYNO-W.canonical-to-native.json',
@@ -58,13 +71,29 @@ export const translations = [
   {
     id: 'UKRK',
     greekSource: 'Textus Receptus readings (exact edition unconfirmed)',
-    abbr: UKRK_DISPLAY_ABBR,
-    name: 'Ukrainian Kulish/Pulyui (Revised)',
-    description: 'Historical Ukrainian translation with selected spelling updates',
+    abbr: 'UKRK',
+    name: 'Ukrainian Kulish/Pulyui',
+    description: 'As published in 1905, with its spelling and verse numbers',
     language: 'Ukrainian',
     versification: 'ukr1871',
     license: 'Public Domain',
-    attribution: 'Based on eBible.org’s ukr1871 edition, credited to Kulish, Nechui-Levytsky and Pulyui. Heritage modernizes selected uses of ї in the reader.',
+    attribution: 'The Ukrainian translation credited to Kulish, Nechui-Levytsky and Pulyui, from eBible.org’s ukr1871 edition (catalogued as 1905). Shown with its original spelling and verse numbers.',
+    copyright: 'Public domain',
+    sourceUrl: 'https://ebible.org/find/details.php?id=ukr1871',
+  },
+  {
+    id: 'UHT',
+    greekSource: 'Textus Receptus readings for now; moving to the critical text',
+    abbr: 'UHT',
+    name: 'Ukrainian Heritage Translation',
+    description: 'Work in progress, revised from UKRK',
+    language: 'Ukrainian',
+    versification: 'ukr1871',
+    baseTranslation: 'UKRK',
+    license: null,
+    attribution: 'A revision of the Kulish, Nechui-Levytsky and Pulyui translation (eBible.org ukr1871). Work in progress.',
+    copyright: 'Work in progress',
+    sourceUrl: null,
   },
   {
     id: 'BES',
@@ -76,6 +105,8 @@ export const translations = [
     greekSource: 'Exact edition unconfirmed',
     license: 'Public Domain',
     attribution: 'La Biblia en Español Sencillo 2026. Traducción y edición de Irma Flores, AudioBiblia.org. Dominio público. Fuente: eBible.org/spabes/.',
+    copyright: 'Public domain',
+    sourceUrl: 'https://ebible.org/find/details.php?id=spabes',
   },
 ]
 
@@ -100,7 +131,8 @@ export function getTranslationById(translationId) {
 export async function loadTranslation(translationId, bookName, { greekSource = NESTLE_1904 } = {}) {
   const originalBookFile = translationId === 'ORIGINAL' ? hebrewOriginalBooks[bookName] : null
   const greek = translationId === 'ORIGINAL' && !originalBookFile ? greekNtSource(greekSource) : null
-  const cacheKey = originalBookFile ? `ORIGINAL:${bookName}` : greek && greek.id !== NESTLE_1904 ? `ORIGINAL:${greek.id}` : translationId
+  const sourceId = textSourceId(translationId)
+  const cacheKey = originalBookFile ? `ORIGINAL:${bookName}` : greek && greek.id !== NESTLE_1904 ? `ORIGINAL:${greek.id}` : sourceId
   // Return cached
   if (translationCache.has(cacheKey)) {
     return translationCache.get(cacheKey)
@@ -109,7 +141,7 @@ export async function loadTranslation(translationId, bookName, { greekSource = N
   // Fetch from public/data/translations/<ID>.json
   const url = translationId === 'ORIGINAL'
     ? originalBookFile ? `${import.meta.env.BASE_URL}data/original-languages/hebrew/${originalBookFile}` : `${import.meta.env.BASE_URL}data/original-languages/${greek.file}`
-    : `${import.meta.env.BASE_URL}data/translations/${translationId}.json`
+    : `${import.meta.env.BASE_URL}data/translations/${sourceId}.json`
   const resp = await fetch(url)
   if (!resp.ok) throw new Error(`Failed to load ${translationId}: ${resp.status}`)
   const data = await resp.json()
@@ -122,8 +154,9 @@ export async function loadTranslation(translationId, bookName, { greekSource = N
  * Load optional source-backed paragraph/poetry metadata. Translation text files
  * intentionally stay compact, so richer USFM layout is stored separately.
  */
-export async function loadTranslationLayout(translationId) {
-  if (translationId === 'ORIGINAL') return null
+export async function loadTranslationLayout(requestedId) {
+  if (requestedId === 'ORIGINAL') return null
+  const translationId = textSourceId(requestedId)
   if (verseLayoutCache.has(translationId)) {
     return verseLayoutCache.get(translationId)
   }

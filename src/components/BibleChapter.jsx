@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useRef, useCallback } from 'react'
 import VerseText, { TextualAdditionNotes } from './VerseText'
+import TranslationCredit from './TranslationCredit'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import VerseNumber from './VerseNumber'
 import { getVerseLayout } from '../utils/verseLayout'
@@ -252,6 +253,7 @@ function BibleChapter({
         </div>
       )}
       <TextualAdditionNotes bookName={bookName} chapters={[[translationId, chapter]]} />
+      <TranslationCredit translationIds={[translationId]} />
       <div className="reader-chapter-end-spacer" aria-hidden="true" />
     </div>
   )

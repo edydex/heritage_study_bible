@@ -4,6 +4,7 @@ async function openPsalm(page, chapter, translation, parallelTranslation) {
   await page.addInitScript(({ translation, parallelTranslation }) => {
     localStorage.setItem('heritage-translation', translation)
     localStorage.setItem('heritage-default-translation-v2', 'done')
+    localStorage.setItem('heritage-uht-split', 'done')
     if (parallelTranslation) localStorage.setItem('heritage-parallel-translation', parallelTranslation)
   }, { translation, parallelTranslation })
   await page.goto(`/#/psalms/${chapter}`)
@@ -61,7 +62,7 @@ for (const { chapter, width, synodal } of [
     await enableParallel(page, /^SYNO-W Selected Russian Synodal/)
 
     const headings = page.locator('[aria-label="Parallel Psalm numbers"]')
-    await expect(headings.getByRole('heading', { name: `UKRK-R Psalm ${chapter}`, exact: true })).toBeVisible()
+    await expect(headings.getByRole('heading', { name: `UKRK Psalm ${chapter}`, exact: true })).toBeVisible()
     await expect(headings.getByRole('heading', { name: `SYNO-W ${synodal} (Synodal numbering)`, exact: true })).toBeVisible()
     const firstBodyRow = page.locator(`#verse-${chapter}-1`)
     await expect(verse(firstBodyRow, 'UKRK', 1)).toBeVisible()

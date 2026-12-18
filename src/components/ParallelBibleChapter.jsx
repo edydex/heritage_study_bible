@@ -7,6 +7,7 @@ import { formatHebrewSourceReference, hebrewChapterNumbering, showHebrewVerseNot
 import { getTranslationById, loadTranslation } from '../data/translations'
 import { useEffect, useLayoutEffect, useMemo, useRef, useCallback, useState } from 'react'
 import VerseText, { TextualAdditionNotes } from './VerseText'
+import TranslationCredit from './TranslationCredit'
 import BibleChapter from './BibleChapter'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { useBsbFootnotes } from '../data/bsbFootnotes'
@@ -16,7 +17,7 @@ import { chapterWordAnchors, withoutHiddenSourceWords } from '../services/parall
 import { displayedPsalmsBook } from '../services/psalmTitleLinks'
 import { getVerseLayout } from '../utils/verseLayout'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
-import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
+import { isKulishText, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
 import { getParallelPsalmNumberLabel, psalmComparisonVerseNumber } from '../utils/psalmSuperscriptions'
 
 function MissingVerse({ translationId, joinedWith }) {
@@ -200,10 +201,11 @@ function ParallelBibleChapter({
     .every(verse => alignment.primary.verses?.[`${primaryChapter.number}:${verse.number}`]?.review?.completeAccounting) : null
   const russianChapter = primaryTranslationId === 'SYNO-W' ? primaryChapter : secondaryTranslationId === 'SYNO-W' ? secondaryChapter : null
   const russianLinks = primaryTranslationId === 'SYNO-W' ? alignment?.primary : secondaryTranslationId === 'SYNO-W' ? alignment?.secondary : null
-  const isUkrainianPrimary = primaryTranslationId === 'UKRK'
-  const ukrainianChapter = isUkrainianPrimary ? primaryChapter : secondaryTranslationId === 'UKRK' ? secondaryChapter : null
+  const isUkrainianPrimary = isKulishText(primaryTranslationId)
+  const ukrainianId = isUkrainianPrimary ? primaryTranslationId : isKulishText(secondaryTranslationId) ? secondaryTranslationId : null
+  const ukrainianChapter = isUkrainianPrimary ? primaryChapter : ukrainianId ? secondaryChapter : null
   const ukrainianLinks = isUkrainianPrimary ? alignment?.primary : alignment?.secondary
-  const reviewedUkrainianVerses = ukrainianLinks?.targetId === 'UKRK' && ukrainianLinks.book === bookName
+  const reviewedUkrainianVerses = isKulishText(ukrainianLinks?.targetId) && ukrainianLinks.book === bookName
     ? reviewedVerseCount(ukrainianChapter, ukrainianLinks) : 0
   const ukrainianChapterReviewed = reviewedUkrainianVerses > 0 && reviewedUkrainianVerses === ukrainianChapter.verses.length
   const separateOriginal = original && getTranslationById(primaryTranslationId)?.versification !== 'western'
@@ -441,10 +443,10 @@ function ParallelBibleChapter({
             {otChapterReviewed ? OT_WORD_LINKS_REVIEWED_NOTE : OT_WORD_LINKS_NOTE}</p>}
           {!selectionMode && <p className="mt-2 text-xs">Tap a word to highlight its match in both columns. Hold it, or choose Study word, for occurrences.</p>}
           {russianChapter && alignment && <p className="mt-1 text-xs" data-russian-link-coverage="true">Russian Synodal: {reviewedVerseCount(russianChapter, russianLinks)} of {russianChapter.verses.length} verses in this chapter have reviewed word links.</p>}
-          {ukrainianChapter && alignment && <p className="mt-1 text-xs">{UKRK_DISPLAY_ABBR}: {reviewedUkrainianVerses} of {ukrainianChapter.verses.length} verses have reviewed word links.</p>}
+          {ukrainianChapter && alignment && <p className="mt-1 text-xs">{ukrainianId}: {reviewedUkrainianVerses} of {ukrainianChapter.verses.length} verses have reviewed word links.</p>}
           {spanishChapter && alignment && <p className="mt-1 text-xs" data-spanish-link-coverage>BES · {reviewedVerseCount(spanishChapter, spanishLinks)} of {spanishChapter.verses.length} verses reviewed. Words without a {hebrew ? 'Hebrew or Aramaic' : 'Greek'} counterpart stay unlinked.</p>}
           {original && ((ukrainianChapterReviewed && referencesDiffer(ukrainianChapter, ukrainianLinks)) || referencesDiffer(spanishChapter, spanishLinks)) && <p className="mt-1 text-xs">Both editions keep their own verse numbers. Select a word to see its linked verse in the other column.</p>}
-          {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Linked words share a color and pattern across both columns. Nearby matches favor distinct colors and textures. B&W mode uses underline patterns. Hold a word, or press Shift+Enter, for word study.</p>{hebrew && <p className="mt-1">BSB links start from Berean’s translation tables and are reviewed. BES, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}{!hebrew && <p className="mt-1">BSB uses Berean’s translation tables and reviewed repairs. KJV uses CrossWire’s published tags with verse-by-verse corrections. LSV, BES, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}</details>}
+          {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Linked words share a color and pattern across both columns. Nearby matches favor distinct colors and textures. B&W mode uses underline patterns. Hold a word, or press Shift+Enter, for word study.</p>{hebrew && <p className="mt-1">BSB links start from Berean’s translation tables and are reviewed. BES, Russian Synodal and the Ukrainian texts use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}{!hebrew && <p className="mt-1">BSB uses Berean’s translation tables and reviewed repairs. KJV uses CrossWire’s published tags with verse-by-verse corrections. LSV, BES, Russian Synodal and the Ukrainian texts use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}</details>}
           {selectionMode && showWordLinks && <p className="mt-1 text-xs">Word links pause while selecting verses.</p>}
         </> : spanishPending ? (
           <p className="mt-1 text-xs" data-word-links-unavailable>Spanish word links will appear here after this chapter passes both reviews. Hold a word in either column to study its occurrences.</p>
@@ -653,6 +655,7 @@ function ParallelBibleChapter({
         })}
       </div>}
       <TextualAdditionNotes bookName={bookName} chapters={[[primaryTranslationId, primaryChapter], [secondaryTranslationId, secondaryChapter]]} />
+      <TranslationCredit translationIds={[primaryTranslationId, secondaryTranslationId]} />
       <div className="reader-chapter-end-spacer" aria-hidden="true" />
     </div>
   )

@@ -10,7 +10,6 @@ async function compare(page, book, chapter, primary, secondary) {
   await page.goto(`/#/${book}/${chapter}`)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
   const original = secondary === 'ORIGINAL'
-  await page.getByRole('button', { name: original ? 'Original languages' : 'English', exact: true }).click()
   await page.getByRole('button', { name: original ? /^Original (Selected )?Original languages/ : new RegExp(`^${secondary} (Selected )?`) }).click()
   await expect(page.locator(`[data-translation="${primary}"] [data-word-paired="true"]:visible`).first()).toBeVisible()
 }

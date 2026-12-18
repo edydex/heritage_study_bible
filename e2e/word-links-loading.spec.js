@@ -19,7 +19,6 @@ async function compare(page, chapter) {
   })
   await page.goto('/#/romans/' + chapter)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 }
 

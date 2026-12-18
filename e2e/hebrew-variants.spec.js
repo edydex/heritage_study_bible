@@ -10,7 +10,6 @@ test.beforeEach(async ({ page }) => {
 async function openHebrewChapter(page, chapter) {
   await page.goto(`/#/${chapter}`)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original Original languages/ }).click()
 }
 
@@ -115,7 +114,6 @@ test('Psalm 22 has one visible switch between the Masoretic text and the text mo
   // Remembered across a reload.
   await page.reload()
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   await expect(page.getByRole('radiogroup', { name: 'Hebrew text to show in this chapter' }).getByRole('radio', { name: 'Masoretic text' })).toBeChecked()
   await expect(page.locator('#verse-22-16 [data-translation="ORIGINAL"]:visible [data-hebrew-preferred]')).toHaveCount(0)

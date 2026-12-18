@@ -2,7 +2,6 @@ import { test, expect } from '@playwright/test'
 
 async function enableOriginal(page) {
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 }
 
@@ -56,7 +55,6 @@ test('1 John 5:7 in the Textus Receptus opens Word Study for a tapped word', asy
   const errors = []; page.on('pageerror', error => errors.push(error.message))
   await page.goto('/#/1-john/5')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   const choice = page.getByRole('group', { name: 'New Testament Greek text' })
   await choice.getByLabel('Textus Receptus (Scrivener 1894)').check()
   await page.screenshot({ path: testInfo.outputPath('greek-source-choice.png') })

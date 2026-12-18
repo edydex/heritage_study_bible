@@ -1,10 +1,13 @@
-import { useState, useRef, useEffect, useMemo } from 'react'
+import { lazy, Suspense, useState, useRef, useEffect, useMemo } from 'react'
 import ReaderSettings from './ReaderSettings'
 import ReaderTextSize from './ReaderTextSize'
 import { translations, parallelTranslations } from '../data/translations'
 import { translationDisplayAbbr } from '../utils/translationDisplay'
 import { greekNtSources, NESTLE_1904 } from '../data/originalLanguages'
 import { isNativeAndroid, setNativeReaderChromeHidden } from '../services/androidControls'
+import { useTranslationFavorites } from '../services/translationFavorites'
+
+const TranslationsDialog = lazy(() => import('./TranslationPages'))
 
 const NATIVE_VOLUME_NEXT_EVENT = 'heritage:native-volume-next'
 const READER_CHROME_SUPPRESS_EVENT = 'heritage:reader-chrome-suppress-show'
@@ -48,28 +51,24 @@ function Header({
   const [showTranslations, setShowTranslations] = useState(false)
   const [showParallelModal, setShowParallelModal] = useState(false)
   const [autoHidden, setAutoHidden] = useState(false)
-  const [selectedParallelLanguage, setSelectedParallelLanguage] = useState('')
+  // { kind: 'list', target: 'main' | 'parallel' } or { kind: 'info', id }
+  const [dialogView, setDialogView] = useState(null)
+  const { favorites } = useTranslationFavorites()
   const translationsRef = useRef(null)
   const suppressShowUntilRef = useRef(0)
   const chromeSettleUntilRef = useRef(0)
   const nativeChromeHiddenRef = useRef(null)
   const [isSmallScreen, setIsSmallScreen] = useState(false)
-  const translationGroups = useMemo(() => {
-    const groups = new Map()
-    for (const translation of parallelTranslations) {
-      const language = translation.language || 'Other'
-      if (!groups.has(language)) groups.set(language, [])
-      groups.get(language).push(translation)
-    }
-    return [...groups.entries()].map(([language, entries]) => ({
-      language,
-      entries: entries.slice().sort((a, b) => a.name.localeCompare(b.name)),
-    }))
-  }, [])
-
-  const availableParallelTranslations = useMemo(() => {
-    return parallelTranslations.filter(t => t.id !== translationId)
-  }, [translationId])
+  // The menus list starred translations plus whatever is open now.
+  const menuTranslations = useMemo(
+    () => translations.filter(t => favorites.includes(t.id) || t.id === translationId),
+    [favorites, translationId],
+  )
+  const parallelMenuTranslations = useMemo(
+    () => parallelTranslations.filter(t => t.id === 'ORIGINAL' || favorites.includes(t.id) || t.id === parallelSecondaryId),
+    [favorites, parallelSecondaryId],
+  )
+  const selectedTranslation = translations.find(t => t.id === translationId)
 
   // Track screen size for responsive placeholder
   useEffect(() => {
@@ -78,13 +77,6 @@ function Header({
     window.addEventListener('resize', check)
     return () => window.removeEventListener('resize', check)
   }, [])
-
-  useEffect(() => {
-    if (!showParallelModal) return
-    const preferred = availableParallelTranslations.find(t => t.id === parallelSecondaryId)
-    const fallback = availableParallelTranslations[0]
-    setSelectedParallelLanguage(preferred?.language || fallback?.language || '')
-  }, [showParallelModal, availableParallelTranslations, parallelSecondaryId])
 
   const inputRef = useRef(null)
 
@@ -184,7 +176,7 @@ function Header({
 
   useEffect(() => {
     if (!isNativeAndroid()) return
-    const shouldHide = (hidden || autoHidden) && !isSearchFocused && !showSettings && !showTranslations && !showParallelModal
+    const shouldHide = (hidden || autoHidden) && !isSearchFocused && !showSettings && !showTranslations && !showParallelModal && !dialogView
     if (nativeChromeHiddenRef.current === shouldHide) return
     nativeChromeHiddenRef.current = shouldHide
     chromeSettleUntilRef.current = performance.now() + READER_CHROME_SETTLE_MS
@@ -232,7 +224,7 @@ function Header({
   return (
     <header
       className={`reader-primary-header bg-primary text-white shadow-lg sticky top-0 z-40 transition-transform duration-200 ease-out will-change-transform ${
-        (hidden || autoHidden) && !isSearchFocused && !showSettings && !showTranslations && !showParallelModal
+        (hidden || autoHidden) && !isSearchFocused && !showSettings && !showTranslations && !showParallelModal && !dialogView
           ? '-translate-y-full pointer-events-none shadow-none'
           : 'translate-y-0'
       }`}
@@ -306,8 +298,8 @@ function Header({
             {/* Translations Dropdown */}
             {showTranslations && (
               <div className="absolute inset-x-0 mx-auto sm:inset-x-auto sm:left-0 sm:mx-0 top-full mt-2 bg-white dark:bg-gray-800 rounded-xl shadow-2xl border border-gray-200 dark:border-gray-700 py-2 w-[22rem] sm:w-64 max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain z-50">
-                <h4 className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1 px-4">Translation</h4>
-                {translations.map((t) => (
+                <h4 className="text-xs font-semibold text-gray-600 dark:text-gray-400 uppercase tracking-wider mb-1 px-4">Favorites</h4>
+                {menuTranslations.map((t) => (
                   <button
                     key={t.id}
                     aria-pressed={translationId === t.id}
@@ -324,21 +316,34 @@ function Header({
                     <span className={`font-bold text-sm shrink-0 whitespace-nowrap w-16 ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'text-gray-900 dark:text-gray-100'}`}>{t.abbr}</span>
                     <div className="flex-1 min-w-0">
                       <div className={`text-sm font-medium ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'dark:text-gray-200'}`}>{t.name}</div>
-                      <div className="text-xs text-gray-400 dark:text-gray-500">{t.description}</div>
+                      <div className="text-xs text-gray-500 dark:text-gray-400">{t.description}</div>
                       {t.greekSource && <div className="text-xs text-gray-500 dark:text-gray-400">NT Greek: {t.greekSource}</div>}
                     </div>
                     {translationId === t.id && <span className="text-primary text-sm">✓</span>}
                   </button>
                 ))}
-                {/* Attribution for translations that require it */}
-                {(() => {
-                  const selected = translations.find(t => t.id === translationId)
-                  return selected?.attribution ? (
-                    <div className="px-4 pt-2 mt-1 border-t border-gray-100 dark:border-gray-700">
-                      <p className="text-[10px] text-gray-400 dark:text-gray-500 leading-tight">{selected.attribution}</p>
-                    </div>
-                  ) : null
-                })()}
+                {selectedTranslation && (
+                  <div className="px-4 pt-2 mt-1 border-t border-gray-100 dark:border-gray-700">
+                    {selectedTranslation.attribution && <p className="text-[11px] text-gray-500 dark:text-gray-400 leading-snug">{selectedTranslation.attribution}</p>}
+                    <button
+                      type="button"
+                      onClick={() => { setShowTranslations(false); setDialogView({ kind: 'info', id: translationId }) }}
+                      className="min-h-10 text-xs font-semibold text-primary dark:text-blue-400 hover:underline"
+                    >
+                      About {selectedTranslation.abbr} ›
+                    </button>
+                  </div>
+                )}
+                <div className="sticky -bottom-2 px-2 pt-1 pb-2 -mb-2 bg-white dark:bg-gray-800">
+                  <button
+                    type="button"
+                    onClick={() => { setShowTranslations(false); setDialogView({ kind: 'list', target: 'main' }) }}
+                    className="w-full min-h-12 px-3 flex items-center justify-between rounded-lg bg-gray-100 dark:bg-gray-700 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:bg-gray-200 dark:hover:bg-gray-600"
+                  >
+                    <span>All translations</span>
+                    <span className="font-medium text-gray-600 dark:text-gray-300">{translations.length} ›</span>
+                  </button>
+                </div>
               </div>
             )}
           </div>
@@ -424,27 +429,9 @@ function Header({
               </button>
             </div>
 
-            <div className="px-5 pt-4">
-              <div className="flex flex-wrap gap-2">
-                {translationGroups.map((group) => (
-                  <button
-                    key={group.language}
-                    onClick={() => setSelectedParallelLanguage(group.language)}
-                    className={`px-3 py-1.5 rounded-full text-xs font-semibold transition-colors ${
-                      selectedParallelLanguage === group.language
-                        ? 'bg-primary text-white'
-                        : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
-                    }`}
-                  >
-                    {group.language}
-                  </button>
-                ))}
-              </div>
-            </div>
-
             <div className="p-5 max-h-[60vh] overflow-y-auto">
               <div className="space-y-2">
-                {(translationGroups.find(group => group.language === selectedParallelLanguage)?.entries || [])
+                {parallelMenuTranslations
                   .map((translationOption) => {
                     const isPrimary = translationOption.id === translationId
                     const isSelected = translationOption.id === parallelSecondaryId
@@ -479,7 +466,16 @@ function Header({
                   })}
               </div>
 
-              {onGreekSourceChange && translationGroups.find(group => group.language === selectedParallelLanguage)?.entries.some(entry => entry.id === 'ORIGINAL') && (
+              <button
+                type="button"
+                onClick={() => { setShowParallelModal(false); setDialogView({ kind: 'list', target: 'parallel' }) }}
+                className="mt-3 w-full min-h-12 px-4 flex items-center justify-between rounded-lg border border-gray-200 dark:border-gray-700 text-sm font-semibold text-gray-900 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-700"
+              >
+                <span>All translations</span>
+                <span className="font-medium text-gray-600 dark:text-gray-300">{translations.length} ›</span>
+              </button>
+
+              {onGreekSourceChange && (
                 <fieldset className="mt-4 rounded-lg border border-gray-200 dark:border-gray-700 px-4 py-3" data-greek-source-choice>
                   <legend className="px-1 text-sm font-semibold text-gray-900 dark:text-gray-100">New Testament Greek text</legend>
                   {greekNtSources.map(option => (
@@ -493,12 +489,21 @@ function Header({
                 </fieldset>
               )}
 
-              {availableParallelTranslations.length === 0 && (
-                <p className="text-sm text-gray-500 dark:text-gray-400">No secondary translations available.</p>
-              )}
             </div>
           </div>
         </div>
+      )}
+      {dialogView && (
+        <Suspense fallback={null}>
+          <TranslationsDialog
+            view={dialogView}
+            onClose={() => setDialogView(null)}
+            selectedId={dialogView.target === 'parallel' ? parallelSecondaryId : translationId}
+            disabledId={dialogView.target === 'parallel' ? translationId : null}
+            listTitle={dialogView.target === 'parallel' ? 'Parallel translation' : 'All translations'}
+            onChoose={id => (dialogView.target === 'parallel' ? handleParallelSelect(id) : onTranslationChange(id))}
+          />
+        </Suspense>
       )}
     </header>
   )

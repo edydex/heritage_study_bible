@@ -69,7 +69,6 @@ for (const translation of ['BSB','LSV']) test(`${translation} Philippians 4:12 h
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/#/philippians/4')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   const word = page.locator(`#verse-4-12 [data-translation="${translation}"] [data-word-link="4:12:13"]:visible`).first()
   await expect(word).toBeVisible()
@@ -99,7 +98,6 @@ for (const translation of ['BSB','LSV']) test(`${translation} Romans spelling va
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/#/romans/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   for (const [verse, id, strong] of [[3,8,'G1138'],[12,3,'G4837']]) {
     const row = page.locator(`#verse-1-${verse}`)
