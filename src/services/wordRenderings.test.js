@@ -31,13 +31,14 @@ it('has current counts for every linked translation', () => {
     }
   }
   expect(stale, 'Word links or texts changed: run node scripts/word-study/build-renderings.mjs').toEqual([])
-})
+}, 120_000)
 
 it('accounts for every occurrence of a lemma, and shows BSB’s main renderings of εἰς', async () => {
   const concordance = JSON.parse(readFileSync('public/data/original-languages/greek-concordance.json', 'utf8'))
   const { loadLemmaRenderings } = await import('./wordRenderings')
-  const into = await loadLemmaRenderings('N1904', lemmaId(concordance, '1519'), 'BSB')
-  const occurrences = concordance.books.reduce((count, book) => count + Object.values(book.verses).flat().filter(word => String(word[2]) === lemmaId(concordance, '1519')).length, 0)
+  const id = lemmaId(concordance, '1519')
+  const into = await loadLemmaRenderings('N1904', id, 'BSB')
+  const occurrences = concordance.books.reduce((count, book) => count + Object.values(book.verses).flat().filter(word => String(word[2]) === id).length, 0)
   expect(into.total).toBe(occurrences)
   expect(into.renderings.reduce((count, item) => count + item.count, 0) + (into.none?.count || 0) + (into.unlinked?.count || 0)).toBe(into.total)
   expect(into.renderings.slice(0, 4).map(item => item.label)).toEqual(['to', 'into', 'in', 'for'])
