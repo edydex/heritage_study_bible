@@ -14,6 +14,7 @@ const groups = [
   ] },
   { title: 'Audio', items: [
     { name: 'Bible Hub and OpenBible.com', use: 'BSB audio recordings', license: 'Public domain' },
+    { name: 'AudioBiblia.org', use: 'Spanish (BES) audio recordings', license: 'Public domain' },
     { name: 'LibriVox volunteers', use: 'Audiobook readings in the library', license: 'Public domain' },
     { name: 'BSB-publishing (bsb-align)', use: 'Verse timings for following the BSB audio', license: 'MIT' },
   ] },
