@@ -5,9 +5,10 @@ import { readFileSync } from 'node:fs'
 
 describe('Bible audio edition and timing boundaries', () => {
   it('has every canonical chapter in a separate Bible library and never substitutes another translation', () => {
-    const books = audioBooks.filter(book => book.kind === 'bible')
-    expect(books).toHaveLength(66)
-    expect(audioTracks.filter(track => track.bible)).toHaveLength(1189)
+    for (const translation of ['BSB', 'BES']) {
+      expect(audioBooks.filter(book => book.kind === 'bible' && book.editions[0].tracks[0].bible.translation === translation)).toHaveLength(66)
+      expect(audioTracks.filter(track => track.bible?.translation === translation)).toHaveLength(1189)
+    }
     expect(new Set(audioTracks.map(track => track.id)).size).toBe(audioTracks.length)
     expect(getBibleAudioTrack('Romans', 1, 'SYNO')).toBeNull()
     expect(getBibleAudioTrack('Romans', 17)).toBeNull()
@@ -15,7 +16,7 @@ describe('Bible audio edition and timing boundaries', () => {
     expect(nextAudioTrack('bsb-hays-45-001').id).toBe('bsb-hays-45-002')
   })
   it('all imported spans match the displayed complete verse and stay inside the exact recording', () => {
-    for (const book of audioBooks.filter(book => book.kind === 'bible')) {
+    for (const book of audioBooks.filter(book => book.kind === 'bible' && book.editions[0].id === 'bsb-hays')) {
       const text = JSON.parse(readFileSync(`public/data/translations/BSB/${book.bibleSlug}.json`, 'utf8'))
       const timing = JSON.parse(readFileSync(`public/data/audio/bsb-hays/${book.bibleSlug}.json`, 'utf8'))
       for (const chapter of text.chapters) {
@@ -33,6 +34,36 @@ describe('Bible audio edition and timing boundaries', () => {
       }
     }
   })
+  it('Spanish BES spans match the shown verse, stay inside the recording and stream from AudioBiblia', () => {
+    const bes = JSON.parse(readFileSync('public/data/translations/BES.json', 'utf8'))
+    let timed = 0
+    for (const book of bes.books) {
+      const timing = JSON.parse(readFileSync(`public/data/audio/bes-audiobiblia/${book.name.toLowerCase().replaceAll(' ', '-')}.json`, 'utf8'))
+      expect(timing.translation).toBe('BES')
+      for (const chapter of book.chapters) {
+        const track = getBibleAudioTrack(book.name, chapter.number, 'BES')
+        expect(track.url).toMatch(/^https:\/\/audiobiblia\.org\/spabes_ab\/[0-9A-Z]{3}\d{2,3}\.mp3$/)
+        const data = timing.chapters[chapter.number]
+        expect(data.verses).toHaveLength(track.bible.timedVerses)
+        let lastEnd = 0
+        for (const span of data.verses) {
+          expect(span.start).toBeGreaterThanOrEqual(lastEnd)
+          expect(span.end).toBeGreaterThan(span.start)
+          expect(span.end).toBeLessThanOrEqual(track.duration)
+          expect(span.text).toBe(normalizeSpokenText(chapter.verses.find(verse => verse.number === span.verse).text))
+          lastEnd = span.end
+        }
+        timed += data.verses.length
+      }
+    }
+    expect(timed).toBeGreaterThan(29000)
+    expect(getBibleAudioTrack('Psalms', 23, 'BES').url).toBe('https://audiobiblia.org/spabes_ab/PSA023.mp3')
+    expect(getBibleAudioTrack('Matthew', 5, 'BES').title).toBe('Mateo 5')
+  })
+  it('matches Spanish words without accents, as the narrator says them', () => {
+    expect(normalizeSpokenText('Señor, ¡cuánto han aumentado mis enemigos!')).toBe('senor cuanto han aumentado mis enemigos')
+    expect(normalizeSpokenText('He said, “Don’t.”')).toBe('he said dont')
+  })
   it('keeps accepted timestamp lookup strict and rejects a changed verse text', () => {
     const timing = { verses: [{ verse: 1, start: 4, end: 10, text: 'in the beginning' }, { verse: 3, start: 20, end: 26, text: 'and god said' }] }
     expect(activeAudioVerse(timing, 0)).toBeNull()
@@ -49,7 +80,7 @@ describe('Bible audio edition and timing boundaries', () => {
     const audit = JSON.parse(readFileSync('scripts/bible-audio/full-text-audit.json', 'utf8'))
     expect(audit.chapters).toHaveLength(1189)
     expect(audit.counts).toMatchObject({ total: 31102, accepted: 29630, 'no-spoken-text': 16 })
-    expect(audioTracks.filter(track => track.bible).reduce((sum, track) => sum + track.bible.timedVerses, 0)).toBe(audit.counts.accepted)
+    expect(audioTracks.filter(track => track.bible?.translation === 'BSB').reduce((sum, track) => sum + track.bible.timedVerses, 0)).toBe(audit.counts.accepted)
     const romans = JSON.parse(readFileSync('public/data/audio/bsb-hays/romans.json', 'utf8')).chapters[8]
     expect(romans.verses).toHaveLength(38)
     for (const verse of [2, 3, 6, 7, 8]) {
