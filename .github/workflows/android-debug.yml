@@ -65,7 +65,22 @@ jobs:
           # Capacitor 8 compiles its Android library for Java 21. JDK 26
           # currently breaks AGP's Android JDK image transform (`jlink`).
           java-version: 21
-          cache: gradle
+
+      # setup-java's own Gradle cache is keyed by every *.gradle file, and each
+      # release changes android/app/build.gradle (the version), so a release
+      # found no cache and downloaded every build dependency from Maven
+      # Central, which rate-limits CI runners (HTTP 429). Restore the newest
+      # earlier cache instead. The paths and key prefix match setup-java's, so
+      # caches it saved are restored too.
+      - name: Restore Gradle cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            /home/runner/.gradle/caches
+            /home/runner/.gradle/wrapper
+          key: setup-java-${{ runner.os }}-x64-gradle-${{ hashFiles('android/**/*.gradle*', 'android/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: |
+            setup-java-${{ runner.os }}-x64-gradle-
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
