@@ -2552,6 +2552,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
             audioControl={<AudioPlayButton track={bibleAudio.track} />}
             books={bibleBooks}
             onNavigate={handleNavigate}
+            onNavigateToVerse={navigateToVerse}
             onPlanNavigate={handlePlanNavigate}
             onPrevious={goToPrevious}
             onNext={goToNext}
