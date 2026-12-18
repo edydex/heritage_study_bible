@@ -452,6 +452,45 @@ are fetched only when the parallel is opened; no source text is sent to an AI
 service. The website’s existing data cache can retain them after use, and the
 Android build bundles the static data.
 
+## Word Study: “Translated in … as”
+
+Word Study shows how the translation chosen under **Verse wording** renders the
+studied Greek or Hebrew/Aramaic lemma, most frequent first, with a bar for each
+rendering's share of all occurrences. Tapping a rendering filters the verse list
+to the verses that translate the lemma that way and lists the exact phrases
+counted under it. Two further rows count occurrences a checked verse leaves
+without a word of their own (“No separate word”) and occurrences in verses
+without checked links (“Not linked yet”). Counts exist for every translation with
+word links: Nestle 1904 to BSB, LSV, KJV, SYNO-W, UKRK/UHT and BES; OSHB to BSB,
+SYNO-W, UKRK/UHT and BES. The Textus Receptus has no links, so no counts.
+
+Each occurrence is matched with the same function that highlights Word Study
+verses (`occurrenceWordAnchors`), so a count and the verses it filters to agree.
+A linked phrase is counted under a shorter rendering only when the words removed
+are small grammatical words at its edges (articles, conjunctions, prepositions,
+possessives and personal pronouns, listed per language in
+`src/utils/renderingForms.js`) and the shorter rendering also occurs on its own
+for the same lemma. A Hebrew prefix or suffix (“in”, “and”, “His”) or a Greek
+case (“of God”) is folded in this way; “in regard to” stays whole because
+“regard to” never occurs alone. Russian and Ukrainian case forms are listed
+separately. UHT shows UKRK's counts in UHT spelling.
+
+The counts are built ahead of time into
+`public/data/original-languages/renderings/<translation>-<nt|ot>/NN.json`
+(64 files per edition, by lemma id) with the verses as indexes into the
+concordance's verse order. `renderings/index.json` records the hash of every
+input file; `src/services/wordRenderings.test.js` fails when a word-link file, a
+translation text or a concordance changes until the counts are rebuilt:
+
+```sh
+node scripts/word-study/build-renderings.mjs          # all editions, about 20 s
+node scripts/word-study/build-renderings.mjs BSB KJV  # some of them
+```
+
+The Old Testament verse list in Word Study now highlights linked words for
+BSB, SYNO-W and UKRK/UHT as well as BES; UKRK/UHT are offered beside the Hebrew
+through their checked references.
+
 ## Rebuild
 
 Download the pinned repository and the publisher TSV. Then, from this repo:
