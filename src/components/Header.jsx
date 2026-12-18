@@ -68,7 +68,6 @@ function Header({
     () => parallelTranslations.filter(t => t.id === 'ORIGINAL' || favorites.includes(t.id) || t.id === parallelSecondaryId),
     [favorites, parallelSecondaryId],
   )
-  const selectedTranslation = translations.find(t => t.id === translationId)
 
   // Track screen size for responsive placeholder
   useEffect(() => {
@@ -300,40 +299,33 @@ function Header({
               <div className="absolute inset-x-0 mx-auto sm:inset-x-auto sm:left-0 sm:mx-0 top-full mt-2 bg-white dark:bg-gray-800 rounded-xl shadow-2xl border border-gray-200 dark:border-gray-700 py-2 w-[22rem] sm:w-64 max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain z-50">
                 <h4 className="text-xs font-semibold text-gray-600 dark:text-gray-400 uppercase tracking-wider mb-1 px-4">Favorites</h4>
                 {menuTranslations.map((t) => (
-                  <button
-                    key={t.id}
-                    aria-pressed={translationId === t.id}
-                    onClick={() => {
-                      onTranslationChange(t.id)
-                      setShowTranslations(false)
-                    }}
-                    className={`w-full text-left px-4 py-2.5 flex items-center gap-3 transition-colors ${
-                      translationId === t.id
-                        ? 'bg-primary/10 text-primary dark:text-blue-400'
-                        : 'text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700'
-                    }`}
-                  >
-                    <span className={`font-bold text-sm shrink-0 whitespace-nowrap w-16 ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'text-gray-900 dark:text-gray-100'}`}>{t.abbr}</span>
-                    <div className="flex-1 min-w-0">
-                      <div className={`text-sm font-medium ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'dark:text-gray-200'}`}>{t.name}</div>
-                      <div className="text-xs text-gray-500 dark:text-gray-400">{t.description}</div>
-                      {t.greekSource && <div className="text-xs text-gray-500 dark:text-gray-400">NT Greek: {t.greekSource}</div>}
-                    </div>
-                    {translationId === t.id && <span className="text-primary text-sm">✓</span>}
-                  </button>
-                ))}
-                {selectedTranslation && (
-                  <div className="px-4 pt-2 mt-1 border-t border-gray-100 dark:border-gray-700">
-                    {selectedTranslation.attribution && <p className="text-[11px] text-gray-500 dark:text-gray-400 leading-snug">{selectedTranslation.attribution}</p>}
+                  <div key={t.id} className={`flex items-center ${translationId === t.id ? 'bg-primary/10' : 'hover:bg-gray-50 dark:hover:bg-gray-700'}`}>
                     <button
                       type="button"
-                      onClick={() => { setShowTranslations(false); setDialogView({ kind: 'info', id: translationId }) }}
-                      className="min-h-10 text-xs font-semibold text-primary dark:text-blue-400 hover:underline"
+                      aria-pressed={translationId === t.id}
+                      onClick={() => {
+                        onTranslationChange(t.id)
+                        setShowTranslations(false)
+                      }}
+                      className={`flex-1 min-w-0 text-left pl-4 pr-1 py-2.5 min-h-11 flex items-center gap-3 transition-colors ${
+                        translationId === t.id ? 'text-primary dark:text-blue-400' : 'text-gray-700 dark:text-gray-300'
+                      }`}
                     >
-                      About {selectedTranslation.abbr} ›
+                      <span className={`font-bold text-sm shrink-0 whitespace-nowrap w-16 ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'text-gray-900 dark:text-gray-100'}`}>{t.abbr}</span>
+                      <span className={`flex-1 min-w-0 text-sm font-medium ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'dark:text-gray-200'}`}>{t.name}</span>
+                      {translationId === t.id && <span className="text-primary text-sm">✓</span>}
+                    </button>
+                    <button
+                      type="button"
+                      aria-label={`About ${t.abbr}`}
+                      title={`About ${t.abbr}`}
+                      onClick={() => { setShowTranslations(false); setDialogView({ kind: 'info', id: t.id }) }}
+                      className="w-11 h-11 shrink-0 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-blue-400"
+                    >
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg>
                     </button>
                   </div>
-                )}
+                ))}
                 <div className="sticky -bottom-2 px-2 pt-1 pb-2 -mb-2 bg-white dark:bg-gray-800">
                   <button
                     type="button"
@@ -436,11 +428,11 @@ function Header({
                     const isPrimary = translationOption.id === translationId
                     const isSelected = translationOption.id === parallelSecondaryId
                     return (
+                      <div key={translationOption.id} className="flex items-center gap-1">
                       <button
-                        key={translationOption.id}
                         onClick={() => handleParallelSelect(translationOption.id)}
                         disabled={isPrimary}
-                        className={`w-full text-left px-4 py-3 rounded-lg border transition-colors ${
+                        className={`flex-1 min-w-0 text-left px-4 py-3 rounded-lg border transition-colors ${
                           isPrimary
                             ? 'bg-gray-100 dark:bg-gray-700/80 border-gray-200 dark:border-gray-700 text-gray-400 dark:text-gray-500 cursor-not-allowed'
                             : isSelected
@@ -456,12 +448,23 @@ function Header({
                               {!isPrimary && isSelected && <span className="text-[11px] px-2 py-0.5 rounded-full bg-emerald-200/80 text-emerald-900">Selected</span>}
                             </div>
                             <div className="text-sm text-gray-700 dark:text-gray-300">{translationOption.name}</div>
-                            <div className="text-xs text-gray-500 dark:text-gray-400">{translationOption.description}</div>
-                            {translationOption.greekSource && <div className="text-xs text-gray-500 dark:text-gray-400">NT Greek: {translationOption.greekSource}</div>}
+                            {translationOption.id === 'ORIGINAL' && <div className="text-xs text-gray-500 dark:text-gray-400">{translationOption.description}</div>}
                           </div>
                           {!isPrimary && <span className="text-primary">→</span>}
                         </div>
                       </button>
+                      {translationOption.id !== 'ORIGINAL' && (
+                        <button
+                          type="button"
+                          aria-label={`About ${translationOption.abbr}`}
+                          title={`About ${translationOption.abbr}`}
+                          onClick={() => { setShowParallelModal(false); setDialogView({ kind: 'info', id: translationOption.id }) }}
+                          className="w-11 h-11 shrink-0 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-blue-400"
+                        >
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5M12 8h.01" /></svg>
+                        </button>
+                      )}
+                      </div>
                     )
                   })}
               </div>
