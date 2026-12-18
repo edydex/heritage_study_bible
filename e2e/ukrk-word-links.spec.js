@@ -20,6 +20,7 @@ test('UKRK displays original Greek and Hebrew without an installed verse alignme
   await page.setViewportSize({ width: 390, height: 844 })
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'UKRK')
+    localStorage.setItem('heritage-uht-split', 'done')
     localStorage.setItem('heritage-default-translation-v2', 'done')
   })
   await page.goto('/#/mark/14')
@@ -55,6 +56,7 @@ test('UKRK displays original Greek and Hebrew without an installed verse alignme
 test('UKRK pairs Genesis with Hebrew and opens Word Study with installed links', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'UKRK')
+    localStorage.setItem('heritage-uht-split', 'done')
     localStorage.setItem('heritage-default-translation-v2', 'done')
   })
   await page.goto('/#/genesis/1')
@@ -77,6 +79,7 @@ test('source occurrence stays in view when reviewed Ukrainian links finish loadi
   await omitMark14WordLinks(page)
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'UKRK')
+    localStorage.setItem('heritage-uht-split', 'done')
     localStorage.setItem('heritage-default-translation-v2', 'done')
   })
   await page.goto('/#/mark/14')
@@ -106,6 +109,7 @@ test('source occurrence stays in view when reviewed Ukrainian links finish loadi
 test('UKRK word study follows the written Greek across Philemon’s verse boundary', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'UKRK')
+    localStorage.setItem('heritage-uht-split', 'done')
     localStorage.setItem('heritage-default-translation-v2', 'done')
   })
   await page.goto('/#/philemon/1')
@@ -137,6 +141,7 @@ test('UKRK word study follows the written Greek across Philemon’s verse bounda
 test('UKRK and BSB distinguish joy and grace through their actual Greek words', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'UKRK')
+    localStorage.setItem('heritage-uht-split', 'done')
     localStorage.setItem('heritage-default-translation-v2', 'done')
   })
   await page.goto('/#/2-john/1')

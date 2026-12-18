@@ -12,7 +12,6 @@ async function compare(page, chapter, secondary = 'ORIGINAL') {
   await page.goto(`/#/matthew/${chapter}`)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
   const original = secondary === 'ORIGINAL'
-  await page.getByRole('button', { name: original ? 'Original languages' : 'English', exact: true }).click()
   await page.getByRole('button', { name: original ? /^Original (Selected )?Original languages/ : new RegExp(`^${secondary} `) }).click()
 }
 

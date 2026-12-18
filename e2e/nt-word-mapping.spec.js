@@ -7,7 +7,6 @@ async function compareJohn(page, secondary, monochrome = false) {
   })
   await page.goto('/#/john/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: secondary === 'ORIGINAL' ? 'Original languages' : 'English', exact: true }).click()
   await page.getByRole('button', { name: secondary === 'ORIGINAL' ? /^Original (Selected )?Original languages/ : /^KJV (Selected )?/ }).click()
   await expect(page.getByLabel('Word links', { exact: true })).toBeChecked()
   await expect(page.locator(monochrome ? '.word-links-monochrome' : '.word-links-color')).toBeVisible()

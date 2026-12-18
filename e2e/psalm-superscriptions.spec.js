@@ -4,6 +4,7 @@ async function openPsalm(page, chapter, translation, parallelTranslation) {
   await page.addInitScript(({ translation, parallelTranslation }) => {
     localStorage.setItem('heritage-translation', translation)
     localStorage.setItem('heritage-default-translation-v2', 'done')
+    localStorage.setItem('heritage-uht-split', 'done')
     if (parallelTranslation) localStorage.setItem('heritage-parallel-translation', parallelTranslation)
   }, { translation, parallelTranslation })
   await page.goto(`/#/psalms/${chapter}`)

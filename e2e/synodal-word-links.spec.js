@@ -7,7 +7,6 @@ async function compare(page, primary, path, secondary = 'ORIGINAL') {
   }, primary)
   await page.goto('/#/' + path)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: secondary === 'ORIGINAL' ? 'Original languages' : 'Russian', exact: true }).click()
   await page.getByRole('button', { name: secondary === 'ORIGINAL' ? /^Original (Selected )?Original languages/ : /^SYNO-W (Selected )?Russian/ }).click()
 }
 const token = (page, ref, translation, text) => page.locator('#verse-' + ref + ' [data-translation="' + translation + '"] [data-word-link]:visible').filter({ hasText: text })

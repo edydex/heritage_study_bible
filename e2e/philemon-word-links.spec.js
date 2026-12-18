@@ -7,7 +7,6 @@ async function compare(page, original = false, primary = 'BSB') {
   }, primary)
   await page.goto('/#/philemon/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: original ? 'Original languages' : 'English', exact: true }).click()
   await page.getByRole('button', { name: original ? /^Original (Selected )?Original languages/ : /^KJV (Selected )?/ }).click()
   await expect(page.getByText('Loading word links…', { exact: true })).toHaveCount(0)
   await expect(words(page, primary, 1, primary === 'KJV' ? /^PAUL$/ : /^Paul$/)).toHaveAttribute('data-word-paired', 'true')
