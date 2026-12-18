@@ -32,7 +32,6 @@ async function compare(page, slug, chapter, reviewed = false) {
   })
   await page.goto(`/#/${slug}/${chapter}`)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   await expect(page.getByText(reviewed ? REVIEWED_NOTE : DRAFT_NOTE)).toBeVisible()
   await expect(page.getByLabel('Word links', { exact: true })).toBeChecked()

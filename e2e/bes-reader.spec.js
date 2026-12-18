@@ -31,7 +31,6 @@ test('choose BES on a small phone, use Spanish references and retain the selecti
 test('BES can be added beside English from the Spanish tab and share a Psalm title row', async ({ page }) => {
   await page.goto('/#/psalms/51')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Spanish', exact: true }).click()
   await page.getByRole('button', { name: /^BES (Selected )?La Biblia en Español Sencillo/ }).click()
   await expect(verse(page, 'BES', 0)).toContainText('Natán')
   await expect(verse(page, 'BES', 1)).toHaveText(/^Ten piedad de mí/)

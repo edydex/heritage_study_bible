@@ -8,7 +8,6 @@ async function compare(page, primary, path) {
   }, primary)
   await page.goto('/#/' + path)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   await expect(page.locator(`[data-translation="${primary}"] [data-word-paired="true"]:visible`).first()).toBeVisible()
 }

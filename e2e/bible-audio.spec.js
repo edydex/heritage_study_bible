@@ -81,7 +81,6 @@ test('phone parallel playback marks only BSB, with no additional player pane', a
   await page.getByRole('button', { name: 'Play chapter audio' }).click()
   await page.locator(`#verse-1-${first.verse} [data-verse-content]`).click()
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original Original languages/ }).click()
   await expect(page.locator('[data-audio-active="true"]:visible')).toHaveCount(1)
   await expect(page.locator('[data-audio-active="true"]:visible')).toHaveAttribute('data-translation', 'BSB')

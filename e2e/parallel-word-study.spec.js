@@ -2,7 +2,6 @@ import { test, expect } from '@playwright/test'
 async function enable(page) {
   await page.goto('/#/romans/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 }
 test.beforeEach(async ({ page }) => {
@@ -120,7 +119,6 @@ for (const translation of ['LSV', 'KJV']) {
     const displayedName = translation === 'KJV' ? 'PAUL' : 'Paul'
     await page.goto('/#/romans/1')
     await page.getByTitle('Enable parallel mode', { exact: true }).click()
-    await page.getByRole('button', { name: 'English', exact: true }).click()
     await page.getByRole('button', { name: new RegExp(`^${translation} (Selected )?`) }).click()
     const paul = page.locator('#verse-1-1 [data-translation="BSB"] [data-word-paired="true"]:visible').filter({ hasText: /^Paul$/ })
     await expect(paul).toBeVisible()

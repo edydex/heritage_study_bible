@@ -2,7 +2,6 @@ import { test, expect } from '@playwright/test'
 
 async function enable(page) {
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 }
 

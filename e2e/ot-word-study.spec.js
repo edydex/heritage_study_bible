@@ -7,7 +7,6 @@ async function originalParallel(page, path, translation = 'BSB') {
   }, translation)
   await page.goto(path)
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 }
 

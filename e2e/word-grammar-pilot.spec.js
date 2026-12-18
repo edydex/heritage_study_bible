@@ -9,7 +9,6 @@ async function compareOriginal(page, translation, path, gesture = 'tap') {
   }, translation)
   await page.goto(`/#/${path}`)
   await page.getByTitle('Enable parallel mode', { exact: true })[gesture]()
-  await page.getByRole('button', { name: 'Original languages', exact: true })[gesture]()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ })[gesture]()
 }
 

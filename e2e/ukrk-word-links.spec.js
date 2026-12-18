@@ -24,7 +24,6 @@ test('UKRK displays original Greek and Hebrew without an installed verse alignme
   })
   await page.goto('/#/mark/14')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   const original = page.getByRole('region', { name: 'Original chapter text' })
   await expect(page.getByRole('region', { name: 'UKRK chapter text' })).toBeVisible()
@@ -60,7 +59,6 @@ test('UKRK pairs Genesis with Hebrew and opens Word Study with installed links',
   })
   await page.goto('/#/genesis/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 
   await expect(page.getByText('UKRK: 31 of 31 verses have reviewed word links.')).toBeVisible()
@@ -83,7 +81,6 @@ test('source occurrence stays in view when reviewed Ukrainian links finish loadi
   })
   await page.goto('/#/mark/14')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   let releaseLinks
   const postponedLinks = new Promise(resolve => { releaseLinks = resolve })
@@ -113,7 +110,6 @@ test('UKRK word study follows the written Greek across Philemon’s verse bounda
   })
   await page.goto('/#/philemon/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
   await expect(page.getByText('UKRK: 24 of 24 verses have reviewed word links.')).toBeVisible()
 
@@ -145,7 +141,6 @@ test('UKRK and BSB distinguish joy and grace through their actual Greek words', 
   })
   await page.goto('/#/2-john/1')
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
-  await page.getByRole('button', { name: 'English', exact: true }).click()
   await page.getByRole('button', { name: /Berean Standard Bible/ }).click()
 
   const word = (translation, verse, text) => page
