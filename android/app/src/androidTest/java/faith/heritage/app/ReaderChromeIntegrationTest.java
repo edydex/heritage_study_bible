@@ -343,7 +343,6 @@ public class ReaderChromeIntegrationTest {
         js("document.querySelector('[title=\"Change translation\"]').click()");
         configureButton("Berean Standard Bible", false);
         js("document.querySelector('[title=\"Enable parallel mode\"]').click()");
-        configureButton("English", true);
         configureButton("Literal Standard Version", false);
         String word = "#verse-1-1 [data-translation='BSB'] [data-word-paired='true']";
         await(() -> "true".equals(js("Boolean([...document.querySelectorAll(" + JSONObject.quote(word)

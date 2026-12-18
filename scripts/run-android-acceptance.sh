@@ -106,6 +106,14 @@ grep -Fx 'confirmed' "$output/immersive-mode-confirmation.txt" >/dev/null
 # This AVD is disposable and needs no Google-account setup during offline tests.
 timeout --kill-after=5 10 adb shell pm disable-user --user 0 com.google.android.googlesdksetup
 timeout --kill-after=5 10 adb shell svc wifi disable
+# sys.boot_completed can be set before telephony registers its "phone"
+# service, which `svc data` needs ("cmd: Can't find service: phone"). Wait
+# for it, bounded, instead of failing the run on a slow first boot.
+telephony_deadline=$((SECONDS + 60))
+until [[ "$(timeout --kill-after=5 10 adb shell service check phone 2>/dev/null | tr -d '\r')" == 'Service phone: found' ]]; do
+  (( SECONDS < telephony_deadline )) || { echo 'Android telephony service did not start.' >&2; exit 1; }
+  sleep 1
+done
 timeout --kill-after=5 10 adb shell svc data disable
 timeout --kill-after=5 10 adb shell cmd connectivity airplane-mode enable
 timeout --kill-after=5 10 adb emu gsm data unregistered
