@@ -5,8 +5,8 @@ import { chronologicalTimelineAids } from './chronologicalTimelineAids.mjs'
 import { prophecyHistoricalContext } from './prophecyHistoricalContext.mjs'
 
 const totalDays = 365
-const generatorVersion = 12
-const planRevision = '2026-09-egypt-prophecy-context'
+const generatorVersion = 13
+const planRevision = '2026-12-nt-writing-order'
 
 const sourceNotes = [
   {
@@ -75,18 +75,25 @@ const sourceNotes = [
     rightsNote: 'Used for high-level historical context only.',
   },
   {
-    id: 'robinson_gospel_harmony',
-    title: 'Edward Robinson, A Harmony of the Four Gospels in English',
-    year: 1847,
-    use: 'Gospel chronology and parallel-account ordering.',
-    url: 'https://openlibrary.org/books/OL14010087M/A_harmony_of_the_four_Gospels_in_English',
-    rightsNote: 'Public-domain-era source; used as a historical guide.',
+    id: 'merkle_nt_dating',
+    title: 'Benjamin L. Merkle, “Introduction to the New Testament,” The Gospel Coalition Bible Commentary',
+    use: 'Approximate date ranges for the New Testament books, which set the order of the New Testament readings.',
+    url: 'https://www.thegospelcoalition.org/essay/introduction-to-the-new-testament/',
+    rightsNote: 'Used for approximate date ranges only.',
+  },
+  {
+    id: 'irenaeus_against_heresies',
+    title: 'Irenaeus, Against Heresies 3.1.1 and 5.30.3',
+    years: 'c. AD 180',
+    use: 'Early testimony on the order of the Gospels and on Revelation’s date near the end of Domitian’s reign.',
+    url: 'https://www.newadvent.org/fathers/0103301.htm',
+    rightsNote: 'Public-domain translation (Ante-Nicene Fathers, 1885).',
   },
   {
     id: 'conybeare_howson_paul',
     title: 'Conybeare and Howson, The Life and Epistles of St. Paul',
     year: 1852,
-    use: 'Acts and Pauline epistle placement.',
+    use: 'The order of Paul’s letters, including the letters from his Roman imprisonment.',
     url: 'https://openlibrary.org/books/OL20423759M/The_life_and_epistles_of_St._Paul',
     rightsNote: 'Public-domain-era source; used as a historical guide.',
   },
@@ -719,109 +726,77 @@ const chronologicalSections = [
     ],
   },
   {
-    title: 'Life and Ministry of Jesus',
-    period: 'gospels',
+    title: 'The New Testament in the order it was written',
+    period: 'new_testament',
     confidence: 'medium',
-    sources: ['townsend_ot_nt', 'robinson_gospel_harmony'],
+    sources: ['merkle_nt_dating', 'conybeare_howson_paul', 'irenaeus_against_heresies'],
     passages: [
-      'Luke 1-2',
-      'Matthew 1-2',
-      'Mark 1',
-      'Matthew 3-4',
-      'Luke 3-4',
-      'John 1-4',
-      'Matthew 5-7',
-      'Luke 5-6',
-      'Mark 2-3',
-      'Matthew 8-10',
-      'Luke 7-9',
-      'Mark 4-6',
-      'Matthew 11-13',
-      'John 5-6',
-      'Mark 7-9',
-      'Matthew 14-18',
-      'Luke 10-13',
-      'John 7-10',
-      'Luke 14-18',
-      'Mark 10',
-      'Matthew 19-20',
-      'John 11-12',
-      'Mark 11-13',
-      'Matthew 21-25',
-      'Luke 19-21',
-      'Matthew 26-28',
-      'Mark 14-16',
-      'Luke 22-24',
-      'John 13-21',
-    ],
-  },
-  {
-    title: 'Acts, Epistles, and Revelation',
-    period: 'apostolic_church',
-    confidence: 'medium',
-    sources: ['townsend_ot_nt', 'conybeare_howson_paul'],
-    passages: [
-      'Acts 1-8',
-      note(
-        'james-early-church',
-        'Why James is placed early in Acts',
-        'James does not give a travel itinerary like some Pauline letters, so this is a traditional early-church placement rather than a precise timestamp. It is read after the first Jerusalem-centered chapters of Acts because older chronological arrangements often treat it as an early letter to dispersed Jewish Christians.',
-        ['townsend_ot_nt']
-      ),
+      {
+        ...note(
+          'new-testament-writing-order',
+          'Reading the New Testament in the order it was written',
+          'From here the plan reads each New Testament book whole, in the order the books were most likely written. Many can be dated only within a range, so the order is approximate. Paul’s letters can be placed fairly closely from Acts and from the letters themselves; the Gospels and several of the general letters are more debated. The table gives the dates this order follows.',
+          ['merkle_nt_dating', 'conybeare_howson_paul', 'irenaeus_against_heresies']
+        ),
+        table: {
+          caption: 'Approximate dates (AD)',
+          columns: ['Book', 'Likely written'],
+          rows: [
+            ['James', 'Before 62; often placed in the 40s'],
+            ['Galatians', 'c. 48, before the Jerusalem council (some date it c. 55)'],
+            ['1 and 2 Thessalonians', 'c. 50, from Corinth'],
+            ['1 and 2 Corinthians', 'c. 55'],
+            ['Romans', 'c. 55–57, before Paul’s last journey to Jerusalem'],
+            ['Mark', 'Late 50s or 60s'],
+            ['Colossians, Philemon, Ephesians, Philippians', 'c. 60–62, while Paul was held in Rome'],
+            ['1 Timothy and Titus', 'c. 62–64'],
+            ['1 Peter', 'Early to mid 60s, before Peter’s death'],
+            ['2 Timothy', 'c. 64–67, Paul’s last letter'],
+            ['2 Peter and Jude', 'Mid to late 60s'],
+            ['Hebrews', 'c. 65–70, while the temple still stood'],
+            ['Matthew and Luke', 'Late 60s or later'],
+            ['Acts', 'After Luke, its first volume (Acts 1:1)'],
+            ['John', 'Late first century; traditionally c. 85–90'],
+            ['1, 2 and 3 John', 'Late first century'],
+            ['Revelation', 'c. 95, near the end of Domitian’s reign'],
+          ],
+        },
+      },
       'James 1-5',
-      'Acts 9-12',
-      note(
-        'galatians-acts-mission',
-        'Why Galatians is near Paul\'s early missions',
-        'Galatians is one of the less-settled Pauline placements, but this plan follows the early/South-Galatian style of arrangement represented in older Acts-and-epistles chronologies. That is why it appears near Acts 13-15 rather than much later in Paul\'s ministry.',
-        ['conybeare_howson_paul', 'townsend_ot_nt']
-      ),
       'Galatians 1-6',
-      'Acts 13-15',
-      'Acts 16-18',
-      note(
-        'thessalonians-corinth',
-        'Why the Thessalonian letters follow Acts 16-18',
-        'Acts 16-18 narrates Paul\'s Macedonian mission, Thessalonica, Athens, and Corinth. Conybeare and Howson place 1 and 2 Thessalonians in this missionary period, so the plan reads them after that part of Acts.',
-        ['conybeare_howson_paul', 'townsend_ot_nt']
-      ),
       '1 Thessalonians 1-5',
       '2 Thessalonians 1-3',
-      'Acts 19',
-      note(
-        'corinthians-romans-acts-19-20',
-        'Why Corinthians and Romans are here',
-        'Acts 19-20 gives the Ephesus, Macedonia, and Greece setting for this part of Paul\'s work. Older Pauline chronologies place 1 Corinthians near the Ephesian ministry, then 2 Corinthians and Romans as Paul moves through Macedonia and Greece before the Jerusalem journey.',
-        ['conybeare_howson_paul', 'townsend_ot_nt']
-      ),
       '1 Corinthians 1-16',
-      'Acts 20',
       '2 Corinthians 1-13',
       'Romans 1-16',
-      'Acts 21-28',
       note(
-        'prison-epistles-after-acts',
-        'Why the prison letters follow Acts 28',
-        'Acts ends with Paul under Roman custody. Ephesians, Philippians, Colossians, and Philemon are traditionally grouped as captivity or prison letters, so this plan reads them after Acts reaches Paul\'s imprisonment.',
-        ['conybeare_howson_paul', 'townsend_ot_nt']
+        'gospels-writing-order',
+        'Why Mark comes before Matthew and Luke',
+        'Early church writers such as Irenaeus say Matthew wrote first. Many later scholars conclude that Matthew and Luke both used Mark, which would make Mark the first Gospel written. This plan follows that view and reads Mark here, in the years after Romans, with Matthew, Luke and Acts later in the 60s and John near the end of the century. Either way, the four Gospels were written decades after the events they record, so reading them here follows when they were written, not when Jesus’ ministry took place.',
+        ['irenaeus_against_heresies', 'merkle_nt_dating']
       ),
-      'Ephesians 1-6',
-      'Philippians 1-4',
+      'Mark 1-16',
+      note(
+        'prison-letters-order',
+        'The letters from Paul’s imprisonment',
+        'Colossians, Philemon and Ephesians were carried together by Tychicus (Colossians 4:7–9, Ephesians 6:21–22), so they are read together. Philippians comes last because Paul writes it expecting his case to be decided soon (Philippians 1:19–26, 2:23–24).',
+        ['conybeare_howson_paul']
+      ),
       'Colossians 1-4',
       'Philemon 1',
-      note(
-        'late-epistles-and-revelation',
-        'Why these letters close the New Testament',
-        'After Acts, the chronology becomes less directly narrated. This closing block follows public-domain chronological arrangements for the later pastoral and general epistles, then ends with Revelation as the final apocalyptic book of the canon.',
-        ['townsend_ot_nt', 'conybeare_howson_paul']
-      ),
+      'Ephesians 1-6',
+      'Philippians 1-4',
       '1 Timothy 1-6',
       'Titus 1-3',
       '1 Peter 1-5',
-      'Hebrews 1-13',
       '2 Timothy 1-4',
       '2 Peter 1-3',
       'Jude 1',
+      'Hebrews 1-13',
+      'Matthew 1-28',
+      'Luke 1-24',
+      'Acts 1-28',
+      'John 1-21',
       '1 John 1-5',
       '2 John 1',
       '3 John 1',
@@ -1113,7 +1088,7 @@ function appendReadingRhythmPsalms(readings, chapterMetrics) {
   }
 }
 
-function findCharacterPartition(chapters, average, tolerance) {
+function findCharacterPartition(chapters, average, tolerance, totalDays) {
   const lower = average * (1 - tolerance)
   const upper = average * (1 + tolerance)
   const nextByDay = Array.from({ length: totalDays + 2 }, () => new Map())
@@ -1162,14 +1137,21 @@ function findCharacterPartition(chapters, average, tolerance) {
   }
 }
 
+// The Old Testament keeps its own days, so a change to the New Testament
+// order never moves an Old Testament reading to another day (and the reverse).
+const oldTestamentDays = 286
+
 function partitionChaptersByCharacters(chapters, totalCharacters) {
   const average = totalCharacters / totalDays
   const targetTolerance = 0.2
+  const split = chapters.findIndex(item => item.period === 'new_testament')
+  const segments = [[chapters.slice(0, split), oldTestamentDays], [chapters.slice(split), totalDays - oldTestamentDays]]
 
   for (let percentage = 20; percentage <= 50; percentage += 1) {
     const tolerance = percentage / 100
-    const result = findCharacterPartition(chapters, average, tolerance)
-    if (!result) continue
+    const results = segments.map(([items, days]) => findCharacterPartition(items, average, tolerance, days))
+    if (results.some(result => !result)) continue
+    const result = { partition: results.flatMap(item => item.partition), lower: results[0].lower, upper: results[0].upper }
 
     return {
       partition: result.partition,
@@ -1296,9 +1278,9 @@ const baseCharacters = chapterItems.reduce((sum, chapter) => sum + chapter.chara
 const { readings } = generateReadings(chronologyItems, baseCharacters)
 appendReadingRhythmPsalms(readings, chapterMetrics)
 // Place the optional context after partitioning so existing reading days stay stable.
-const firstGospelDay = readings.find(reading => reading.periods.includes('gospels'))
-firstGospelDay.items.unshift(toNoteReadingItem(betweenTestaments))
-firstGospelDay.sources = [...new Set([...firstGospelDay.sources, ...betweenTestaments.sources])]
+const firstNewTestamentDay = readings.find(reading => reading.periods.includes('new_testament'))
+firstNewTestamentDay.items.unshift(toNoteReadingItem(betweenTestaments))
+firstNewTestamentDay.sources = [...new Set([...firstNewTestamentDay.sources, ...betweenTestaments.sources])]
 const totalChapters = validateReadingChapterCoverage(readings)
 const totalWords = readings.reduce((sum, reading) => sum + reading.wordCount, 0)
 const totalCharacters = readings.reduce((sum, reading) => sum + reading.characterCount, 0)
@@ -1307,8 +1289,8 @@ const characterBounds = summarizeCharacterBounds(readings, totalCharacters)
 const output = {
   id: 'chronological-bible',
   title: 'Chronological Bible in 365 Days',
-  description: 'A full-Bible plan arranged by broad biblical chronology, with Psalms, Prophets, Gospels, Acts, and Epistles placed near their historical settings where possible. Undated Psalms are sprinkled into dense reading sections as reading-rhythm pauses, but the plan is not claiming they were written at those moments.',
-  attribution: 'Original generated plan for Heritage Study Bible. Built from public-domain-era chronology sources and archived WEB character counts; not copied from a modern 365-day schedule.',
+  description: 'A full-Bible plan arranged by broad biblical chronology: the Old Testament with Psalms and Prophets placed near their historical settings where possible, then the New Testament book by book in the order the books were likely written. Undated Psalms are sprinkled into dense reading sections as reading-rhythm pauses, but the plan is not claiming they were written at those moments.',
+  attribution: 'Original generated plan for Heritage Study Bible. Built from public-domain-era chronology sources, a published summary of New Testament dates, and archived WEB character counts; not copied from a modern 365-day schedule.',
   licenseNote: 'The plan data is an original reference compilation generated by this project. Bible translation text remains separately licensed by translation module.',
   generatorVersion,
   revision: planRevision,
@@ -1321,6 +1303,7 @@ const output = {
     'For long prophetic books whose internal order is mixed, prefer readable era bands over a brittle chapter-by-chapter reshuffle, and explain the compromise in a plan note.',
     'When a prophetic book lacks an explicit date, label the placement as inferred, tentative, or traditional instead of treating it like a fixed timestamp.',
     'Use plan notes to mark when a prophecy points forward to a later period or when a book-to-book connection is less obvious.',
+    'Read each New Testament book whole, in the approximate order the books were written, and give the dates followed in a table rather than interleaving the Gospels or splitting Acts around the letters.',
     'Give placement-focused editorial notes an event-first historical situation track with passage bars; attach concise dates only to defensible anchor events, mark converted calendar years as estimated, and keep fulfillment dates off the track.',
     'Validate that every Protestant-canon Bible chapter appears exactly once.',
     'Keep event-titled Psalms near their named historical settings, place author- or guild-titled Psalms near the broad setting their headings suggest, and use clearly labeled undated Psalms as reading-rhythm pauses in dense sections without forcing false precision.',
