@@ -53,6 +53,9 @@ def check(scenario):
                 print('0' if scenario == 'device-provisioned-readback-mismatch' else '1')
             elif args == ['shell', 'settings', 'get', 'secure', 'user_setup_complete']:
                 print('0' if scenario == 'user-setup-readback-mismatch' else '1')
+            elif args == ['shell', 'service', 'check', 'phone']:
+                late = scenario == 'telephony-late' and state['calls'].count(args) <= 2
+                print('Service phone: not found' if late else 'Service phone: found')
             elif args == ['shell', 'cmd', 'overlay', 'list']:
                 print('[x] com.android.internal.systemui.navbar.threebutton')
             elif args == ['shell', 'settings', 'get', 'secure', 'immersive_mode_confirmations']:
@@ -117,7 +120,7 @@ def check(scenario):
         startup = (evidence / 'adb-startup.log').read_text()
         phase = (evidence / 'runner-phase.txt').read_text().strip()
         setup_mismatches = ['device-provisioned-readback-mismatch', 'user-setup-readback-mismatch']
-        expected_exit = 0 if scenario == 'startup-recovers' else 1 if scenario in setup_mismatches + ['immersive-readback-mismatch'] else 124
+        expected_exit = 0 if scenario in ['startup-recovers', 'telephony-late'] else 1 if scenario in setup_mismatches + ['immersive-readback-mismatch'] else 124
         assert process.returncode == expected_exit, (scenario, process.returncode, stdout, stderr)
         assert (evidence / 'runner-exit.txt').read_text().strip() == f'exitCode={expected_exit}'
         assert (evidence / 'adb-daemon.log').read_text() == 'simulated-adb-daemon'
@@ -146,6 +149,7 @@ def check(scenario):
             assert calls.index(provision) < calls.index(setup) < calls.index(provision_readback) < calls.index(setup_readback) < calls.index(navigation)
             assert calls.index(navigation) < calls.index(acknowledgement) < calls.index(readback)
             assert calls.index(readback) < next(i for i, args in enumerate(calls) if args[:1] == ['install'])
+            assert calls.index(['shell', 'service', 'check', 'phone']) < calls.index(['shell', 'svc', 'data', 'disable'])
             assert phase == 'native-tests'
             emulator_pid = int((root / 'emulator.pid').read_text())
             try:
@@ -154,6 +158,14 @@ def check(scenario):
                 pass
             else:
                 raise AssertionError('Successful-run cleanup left the simulated emulator running')
+        elif scenario == 'telephony-late':
+            # Mobile data is switched off only once the phone service exists.
+            check = ['shell', 'service', 'check', 'phone']
+            assert calls.count(['start-server']) == 1
+            assert calls.count(check) == 3
+            assert max(i for i, args in enumerate(calls) if args == check) < calls.index(['shell', 'svc', 'data', 'disable'])
+            assert (root / 'native-tests.txt').read_text() == 'native-tests-once\n'
+            assert phase == 'native-tests'
         elif scenario in setup_mismatches + ['immersive-readback-mismatch']:
             assert calls.count(['start-server']) == 1
             if scenario in setup_mismatches:
@@ -201,5 +213,5 @@ def check(scenario):
         }))
 
 
-for scenario in ['emulator-fails', 'startup-recovers', 'startup-always-hangs', 'reset-hangs', 'device-provisioned-readback-mismatch', 'user-setup-readback-mismatch', 'immersive-readback-mismatch']:
+for scenario in ['emulator-fails', 'startup-recovers', 'telephony-late', 'startup-always-hangs', 'reset-hangs', 'device-provisioned-readback-mismatch', 'user-setup-readback-mismatch', 'immersive-readback-mismatch']:
     check(scenario)
