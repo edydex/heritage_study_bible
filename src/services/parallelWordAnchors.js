@@ -1,6 +1,6 @@
 import { visibleVerseText } from '../data/originalLanguages'
 import { assignWordLinkColors } from './wordLinkColors'
-import { translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
+import { translationDisplayAbbr } from '../utils/translationDisplay'
 
 const referenceKey = ({ chapter, verse }) => `${chapter}:${verse}`
 const parseReference = key => { const [chapter, verse] = key.split(':').map(Number); return { chapter, verse } }
@@ -272,7 +272,7 @@ export function chapterWordAnchors({ primaryData, secondaryData, primaryBook, se
     const uniqueTargets = side => [...new Map(component.filter(node => node.side === side).flatMap(node => node.targets.map(range => [`${node.ref}:${range}`, { ref: node.ref, range }]))).values()]
       .sort((a, b) => parseReference(a.ref).chapter - parseReference(b.ref).chapter || parseReference(a.ref).verse - parseReference(b.ref).verse || a.range[0] - b.range[0])
     const phrases = side => uniqueTargets(side).map(({ ref, range }) => {
-      const text = translationDisplayText(names[side], targetVerses[side].get(ref))
+      const text = targetVerses[side].get(ref)
       return `${crossReference ? `${ref} ` : ''}${text.slice(...range)}`
     }).join(' … ')
     const sourceLabel = `${crossReference ? `${sourceLanguage} ${[...new Set(sourceAnchors.map(referenceKey))].join(', ')}: ` : ''}${words.map(word => word.text).join(' ')}`

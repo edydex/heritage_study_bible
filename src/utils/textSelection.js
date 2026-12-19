@@ -1,6 +1,7 @@
 import { buildGroupedAnnotation } from './verseAnnotations'
 import { splitParagraphText } from './verseLayout'
-import { isKulishText, modernizeZhelekhivka, sameSourceText, translationDisplayText } from './translationDisplay'
+import { isKulishText, modernizeZhelekhivka, sameSourceText } from './translationDisplay'
+import { storedSegmentInUht, toStoredUhtSegment } from '../services/uhtText'
 
 export function getSelectableVerseText(text) {
   const { segments } = splitParagraphText(text)
@@ -18,7 +19,7 @@ export function resolveTextAnchor(segment, currentVerseText) {
   // trying to re-anchor a selection made against the historical spelling.
   // Kulish highlights saved as UKRK-R carry the modern і, so both Ukrainian
   // texts accept that spelling.
-  const display = isKulishText(segment.translationId) ? modernizeZhelekhivka(text) : translationDisplayText(segment.translationId, text)
+  const display = isKulishText(segment.translationId) ? modernizeZhelekhivka(text) : text
   if (display.slice(segment.startOffset, segment.endOffset) === selected) return segment
 
   const matches = []
@@ -210,9 +211,33 @@ export function clearBrowserTextSelection() {
   globalThis.window?.getSelection?.()?.removeAllRanges?.()
 }
 
+/**
+ * A selection as it is saved. UKRK and UHT share saved highlights and notes in
+ * UKRK's offsets, which no UHT revision changes (services/uhtText.js).
+ */
+export function toStoredSelection(selection) {
+  if (!selection?.segments?.some(segment => segment.translationId === 'UHT')) return selection
+  return { ...selection, segments: selection.segments.map(toStoredUhtSegment) }
+}
+
+/** A saved segment placed in the verse text being read, or null. */
+export function savedSegmentInText(segment, translationId, verseText) {
+  if (segment.translationId !== 'UHT' && translationId !== 'UHT') return resolveTextAnchor(segment, verseText)
+  if (translationId !== 'UHT' && segment.uhtOffsets) return null
+  const placed = translationId === 'UHT' ? storedSegmentInUht(segment) : segment
+  if (!placed) return null
+  const resolved = resolveTextAnchor(placed, verseText)
+  if (resolved && !resolved.reanchored) return resolved
+  // UKRK and UHT may spell the words differently; the UKRK offsets still hold.
+  const text = getSelectableVerseText(verseText)
+  if (!placed.uhtOffsets && placed.endOffset <= text.length) return { ...placed, selectedText: text.slice(placed.startOffset, placed.endOffset) }
+  return resolved
+}
+
 export function textSelectionMatchesAnnotation(selection, annotation) {
   if (!selection?.segments?.length || !annotation?.segments?.length) return false
   if (!sameSourceText(selection.translationId, annotation.translationId)) return false
+  selection = toStoredSelection(selection)
   return selection.segments.length === annotation.segments.length
     && selection.segments.every((segment, index) => {
       const saved = annotation.segments[index]

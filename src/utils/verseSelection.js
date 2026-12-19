@@ -1,5 +1,5 @@
 import { localizeBookName } from './localizedBookNames.js'
-import { translationDisplayAbbr, translationDisplayText } from './translationDisplay.js'
+import { translationDisplayAbbr } from './translationDisplay.js'
 
 export function isSameVerse(left, right) {
   if (!left || !right) return false
@@ -90,7 +90,7 @@ export function formatVersesForCopy({
           item.verse,
           primaryTranslationId
         )
-        return `(${item.verse}) ${translationDisplayText(primaryTranslationId, text) || '[Verse unavailable]'}`
+        return `(${item.verse}) ${text || '[Verse unavailable]'}`
       })
       sections.push(`${primaryReference} (${translationDisplayAbbr(primaryTranslationId)}) - ${primaryLines.join('\n')}`)
 
@@ -108,7 +108,7 @@ export function formatVersesForCopy({
             item.verse,
             secondaryTranslationId
           )
-          return `(${item.verse}) ${translationDisplayText(secondaryTranslationId, text) || '[Verse unavailable]'}`
+          return `(${item.verse}) ${text || '[Verse unavailable]'}`
         })
         sections.push(`${secondaryReference} (${translationDisplayAbbr(secondaryTranslationId)}) - ${secondaryLines.join('\n')}`)
       }

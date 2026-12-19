@@ -1,6 +1,4 @@
-import localizedSuperscriptions from '../data/psalm-superscriptions-localized.json'
-import { withPsalmSuperscriptionVerse } from '../utils/psalmSuperscriptions'
-import { textSourceId } from '../utils/translationDisplay'
+import { localizedPsalmTitles, withPsalmSuperscriptionVerse } from '../utils/psalmSuperscriptions'
 
 // The reader shows a Psalm title as its own row 0. Some translations print
 // the title inside verse 1 (UKRK, part of SYNO-W) or as whole verses (UKRK
@@ -49,7 +47,7 @@ const explicitSourceNotes = (ref, entry) => (entry.review?.sourceNotes || []).ma
 // A chapter whose installed rows do not match the title data is left alone;
 // its verses then fail the reader's exact-text check and stay unlinked.
 export function projectPsalmTitleLinks(data, translationId) {
-  const titles = localizedSuperscriptions[textSourceId(translationId)]
+  const titles = localizedPsalmTitles(translationId)
   if (data?.book !== 'Psalms' || !titles || !data.verses) return data
   const verses = { ...data.verses }
   for (const [chapter, title] of Object.entries(titles)) {

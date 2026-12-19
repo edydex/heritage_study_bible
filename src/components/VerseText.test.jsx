@@ -104,10 +104,10 @@ it('marks a complete Ukrainian addition and leaves a verse-number difference unm
   expect(bracketTextualAdditions('UKRK', 'Acts', 19, 41, dismissal)).toBe(dismissal)
 })
 
-it('UHT displays revised Ukrainian spelling over the checked raw word, highlight and bracket offsets', () => {
-  const text = 'Всї їли хлїб, мої дїти, ізїли й зʼїли.'
-  const startOffset = text.indexOf('хлїб')
-  const endOffset = startOffset + 'хлїб'.length
+it('UHT shows its own revised text over the checked word, highlight and bracket offsets', () => {
+  const text = 'Всі їли хліб, мої діти, ізїли й зʼїли.'
+  const startOffset = text.indexOf('хліб')
+  const endOffset = startOffset + 'хліб'.length
   const { container } = render(<VerseText text={text} translationId="UHT"
     additions={[[startOffset, endOffset]]}
     highlights={[{ startOffset, endOffset, color: 'yellow' }]}
