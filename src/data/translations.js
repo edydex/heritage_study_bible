@@ -1,10 +1,11 @@
 import { originalLanguages, hebrewOriginalBooks, greekNtSource, NESTLE_1904 } from './originalLanguages'
-import { textSourceId } from '../utils/translationDisplay.js'
+import { baseTextId } from '../utils/translationDisplay.js'
+import { registerUhtText } from '../services/uhtText.js'
 
 /**
  * Available Bible translations.
  * All translations are lazy-fetched from /data/translations/<id>.json.
- * UHT reads UKRK's file (see textSourceId).
+ * UHT has its own file, built from UKRK by scripts/uht/build-uht.mjs.
  *
  * copyright: the short line under each chapter. The translation page
  * (/translations/<id>) shows the full attribution, source and license.
@@ -131,7 +132,7 @@ export function getTranslationById(translationId) {
 export async function loadTranslation(translationId, bookName, { greekSource = NESTLE_1904 } = {}) {
   const originalBookFile = translationId === 'ORIGINAL' ? hebrewOriginalBooks[bookName] : null
   const greek = translationId === 'ORIGINAL' && !originalBookFile ? greekNtSource(greekSource) : null
-  const sourceId = textSourceId(translationId)
+  const sourceId = translationId
   const cacheKey = originalBookFile ? `ORIGINAL:${bookName}` : greek && greek.id !== NESTLE_1904 ? `ORIGINAL:${greek.id}` : sourceId
   // Return cached
   if (translationCache.has(cacheKey)) {
@@ -146,6 +147,7 @@ export async function loadTranslation(translationId, bookName, { greekSource = N
   if (!resp.ok) throw new Error(`Failed to load ${translationId}: ${resp.status}`)
   const data = await resp.json()
   if (greek && greek.id !== NESTLE_1904 && data.sources?.[0]?.id !== greek.id) throw new Error(`Greek source does not match ${greek.id}.`)
+  registerUhtText(data)
   translationCache.set(cacheKey, data)
   return data
 }
@@ -156,7 +158,8 @@ export async function loadTranslation(translationId, bookName, { greekSource = N
  */
 export async function loadTranslationLayout(requestedId) {
   if (requestedId === 'ORIGINAL') return null
-  const translationId = textSourceId(requestedId)
+  // UHT keeps UKRK's verses, so it uses UKRK's layout.
+  const translationId = baseTextId(requestedId)
   if (verseLayoutCache.has(translationId)) {
     return verseLayoutCache.get(translationId)
   }

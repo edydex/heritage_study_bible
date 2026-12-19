@@ -4,7 +4,6 @@ import { resolve } from 'node:path'
 import { beforeEach, expect, it, vi } from 'vitest'
 import manifest from '../../public/data/original-languages/renderings/index.json'
 import { greekWordLinkTranslations, hebrewWordLinkTranslations } from '../data/originalLanguages'
-import { textSourceId } from '../utils/translationDisplay'
 
 const publicFile = url => resolve('public', decodeURIComponent(String(url)).replace(/^\//, ''))
 beforeEach(() => {
@@ -18,8 +17,8 @@ const lemmaId = (concordance, strong) => Object.entries(concordance.lemmas)
 
 it('has current counts for every linked translation', () => {
   const editions = [
-    ...greekWordLinkTranslations.map(id => `${textSourceId(id).toLowerCase()}-nt`),
-    ...hebrewWordLinkTranslations.map(id => `${textSourceId(id).toLowerCase()}-ot`),
+    ...greekWordLinkTranslations.map(id => `${id.toLowerCase()}-nt`),
+    ...hebrewWordLinkTranslations.map(id => `${id.toLowerCase()}-ot`),
   ]
   expect(Object.keys(manifest.editions).sort()).toEqual([...new Set(editions)].sort())
   const stale = []
@@ -57,14 +56,16 @@ it('counts a Hebrew word with its prefixes and suffixes under the shared renderi
   expect(devotion.renderings[0].verses.has('Psalms:136:1')).toBe(true)
 })
 
-it('shows UHT counts in UHT spelling, from UKRK’s links', async () => {
+it('counts UHT from its own text, with UKRK’s links moved onto it', async () => {
   const concordance = JSON.parse(readFileSync('public/data/original-languages/greek-concordance.json', 'utf8'))
   const { loadLemmaRenderings } = await import('./wordRenderings')
-  const id = lemmaId(concordance, '3056')
+  const id = lemmaId(concordance, '2889')
   const [ukrk, uht] = await Promise.all([loadLemmaRenderings('N1904', id, 'UKRK'), loadLemmaRenderings('N1904', id, 'UHT')])
   expect(uht.total).toBe(ukrk.total)
-  expect(ukrk.renderings.some(item => item.label === 'слові')).toBe(true)
-  expect(fetch).toHaveBeenCalledWith(expect.stringMatching(/renderings\/ukrk-nt\/\d\d\.json$/))
+  expect(ukrk.renderings.some(item => item.label === 'сьвітї')).toBe(true)
+  expect(uht.renderings.some(item => item.label === 'сьвіті')).toBe(true)
+  expect(uht.renderings.some(item => /[бвгґджзклмнпрстфхцчшщ]ї/u.test(item.label))).toBe(false)
+  expect(fetch).toHaveBeenCalledWith(expect.stringMatching(/renderings\/uht-nt\/\d\d\.json$/))
 })
 
 it('agrees with the verses Word Study highlights', async () => {

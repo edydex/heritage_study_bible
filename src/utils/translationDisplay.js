@@ -1,22 +1,24 @@
-// UHT (Ukrainian Heritage Translation) is UKRK plus numbered revisions, listed
-// in src/data/uhtRevisions.js. Until a revision changes words, UHT shares
-// UKRK's text file, verse numbers, layout, word links and highlights. Every
-// revision so far keeps each character offset, so those stay valid for both.
-const SHARED_TEXT = { UHT: 'UKRK' }
+// UHT (Ukrainian Heritage Translation) is UKRK plus numbered revisions
+// (scripts/uht/revisions.mjs), built into its own text file by
+// scripts/uht/build-uht.mjs. It keeps UKRK's verse numbers, layout and word
+// links, carried through an alignment of each revised verse with UKRK
+// (services/uhtText.js). Saved highlights and notes in either text are kept
+// in UKRK's offsets, so both texts show them and revisions never break them.
+const BASE_TEXT = { UHT: 'UKRK' }
 
-/** The installed text a translation reads from: UHT reads UKRK's file. */
-export function textSourceId(translationId) {
-  return SHARED_TEXT[translationId] || translationId
+/** The published text a translation is revised from: UHT is revised from UKRK. */
+export function baseTextId(translationId) {
+  return BASE_TEXT[translationId] || translationId
 }
 
 /** True for the Kulish, Nechui-Levytsky and Pulyui text and its revisions. */
 export function isKulishText(translationId) {
-  return textSourceId(translationId) === 'UKRK'
+  return baseTextId(translationId) === 'UKRK'
 }
 
-/** True when two translations read the same installed text at the same offsets. */
+/** True when two translations share saved highlights and notes. */
 export function sameSourceText(a, b) {
-  return Boolean(a) && textSourceId(a) === textSourceId(b)
+  return Boolean(a) && baseTextId(a) === baseTextId(b)
 }
 
 export function translationDisplayAbbr(translationId) {
@@ -31,8 +33,9 @@ const retainedUkrainianForms = new Set([
 ])
 
 /**
- * UHT revision 1. Zhelekhivka spelling used ї for the vowel /i/ after a soft
- * consonant. A one-for-one substitution keeps source-backed text offsets intact.
+ * UHT revision 1 (scripts/uht/revisions.mjs). Zhelekhivka spelling used ї for
+ * the vowel /i/ after a soft consonant. Word Study and saved highlights also
+ * use it to match UKRK words in either spelling.
  */
 export function modernizeZhelekhivka(text) {
   if (!text || !/[їЇ]/.test(text)) return text
@@ -41,9 +44,4 @@ export function modernizeZhelekhivka(text) {
     return word.replace(/([бвгґджзклмнпрстфхцчшщ]́?)([їЇ])/giu,
       (_, consonant, vowel) => consonant + (vowel === 'Ї' ? 'І' : 'і'))
   })
-}
-
-/** Text as readers see it. UKRK stays exactly as published; UHT applies its revisions. */
-export function translationDisplayText(translationId, text) {
-  return translationId === 'UHT' ? modernizeZhelekhivka(text) : text
 }

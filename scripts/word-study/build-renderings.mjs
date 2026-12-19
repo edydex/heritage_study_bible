@@ -72,9 +72,9 @@ const SOURCES = [
   { id: 'N1904', testament: 'nt', concordance: 'data/original-languages/greek-concordance.json', translations: greekWordLinkTranslations },
   { id: 'WLC-OSHB', testament: 'ot', concordance: 'data/original-languages/hebrew-concordance.json', translations: hebrewWordLinkTranslations },
 ]
-// UHT shares UKRK's text and links; its counts are UKRK's, shown in UHT spelling.
+// UHT's counts come from its own text, with UKRK's links moved onto it.
 const requested = process.argv.slice(2)
-const wanted = id => id !== 'UHT' && (!requested.length || requested.includes(id))
+const wanted = id => !requested.length || requested.includes(id)
 const outputRoot = join(publicDir, 'data/original-languages/renderings')
 const manifestPath = join(outputRoot, 'index.json')
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : { schemaVersion: RENDERINGS_SCHEMA, editions: {} }

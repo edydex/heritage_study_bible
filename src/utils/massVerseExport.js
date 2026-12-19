@@ -1,7 +1,7 @@
 import { bibleBooks } from '../data/bible-books.js'
 import { getNumberedBookReferenceChoices, resolveBookAliasPrefix } from './parseBibleReference.js'
 import { localizeBookName } from './localizedBookNames.js'
-import { translationDisplayAbbr, translationDisplayText } from './translationDisplay.js'
+import { translationDisplayAbbr } from './translationDisplay.js'
 import {
   getVerseTextWithPsalmSuperscription,
   psalmComparisonVerseNumber,
@@ -469,7 +469,7 @@ export function buildMassExportRows(entries, translationIds, translationDataById
           number,
           translationId
         )
-        return `(${number}) ${translationDisplayText(translationId, verseText) || '[Verse unavailable]'}`
+        return `(${number}) ${verseText || '[Verse unavailable]'}`
       })
       translationCells[translationId] = lines
     }

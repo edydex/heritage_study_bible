@@ -6,7 +6,7 @@ import {
   buildGroupedAnnotation,
   getAnnotationVerses,
 } from '../utils/verseAnnotations'
-import { resolveTextAnchor, textSelectionMatchesAnnotation } from '../utils/textSelection'
+import { savedSegmentInText, textSelectionMatchesAnnotation, toStoredSelection } from '../utils/textSelection'
 import { normalizeHighlightColor } from '../utils/highlightColors'
 import { SYNC_DATA_CHANGE_EVENT } from '../services/syncEvents.js'
 import { mergeSyncList } from '../services/syncLocalMerge.js'
@@ -308,7 +308,7 @@ export function useBookmarks() {
     if (!selection?.segments?.length || selection.mixedTranslations) return null
     const now = new Date().toISOString()
     const highlight = {
-      ...selection,
+      ...toStoredSelection(selection),
       id: crypto.randomUUID(),
       type: 'highlight',
       kind: 'text',
@@ -337,7 +337,7 @@ export function useBookmarks() {
 
   const getTextHighlights = (book, chapter, verse, translationId, verseText) => {
     return highlights.flatMap(highlight => {
-      // UKRK and UHT share text offsets, so a highlight shows in both.
+      // UKRK and UHT share highlights, saved in UKRK's offsets.
       if (!sameSourceText(highlight.translationId, translationId) || !Array.isArray(highlight.segments)) return []
       return highlight.segments
         .filter(segment =>
@@ -346,7 +346,7 @@ export function useBookmarks() {
           && segment.verse === Number(verse)
         )
         .map(segment => {
-          const resolved = resolveTextAnchor(segment, verseText)
+          const resolved = savedSegmentInText(segment, translationId, verseText)
           return resolved ? { ...resolved, color: normalizeHighlightColor(highlight.color) } : null
         })
         .filter(Boolean)
@@ -361,7 +361,7 @@ export function useBookmarks() {
       const existing = prev.find(note => textSelectionMatchesAnnotation(selection, note))
       if (!trimmedText) return existing ? prev.filter(note => note.id !== existing.id) : prev
       const note = {
-        ...selection,
+        ...toStoredSelection(selection),
         id: existing?.id || crypto.randomUUID(),
         type: 'note',
         kind: 'text',

@@ -2,7 +2,6 @@ import { Fragment, useEffect, useRef } from 'react'
 import { splitParagraphText } from '../utils/verseLayout'
 import { getTextHighlightClasses } from '../utils/highlightColors'
 import { textualAdditionLabels, textualAdditionNote, textualAdditionNotesForChapter } from '../data/textualAdditions'
-import { translationDisplayText } from '../utils/translationDisplay'
 import { getSelectableVerseText } from '../utils/textSelection'
 import BsbFootnote from './BsbFootnote'
 
@@ -159,7 +158,7 @@ function ParagraphMarker({ editorial = false }) {
 }
 
 export default function VerseText({ text, translationId, layout = null, highlights = [], additions: rawAdditions = [], wordLinks = [], activeWordLink = null, onWordLink, onWordTap, inlineInserts = [], footnotes = [], concealedRanges = [] }) {
-  const display = translationDisplayText(translationId, text)
+  const display = text
   const { startsParagraph, segments } = splitParagraphText(display)
   // Textual marks use raw offsets; the leading ¶ is not rendered as text.
   const lead = startsParagraph ? display.match(/^\s*¶\s*/)[0].length : 0

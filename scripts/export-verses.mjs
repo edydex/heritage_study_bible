@@ -20,7 +20,7 @@ const { passageReferenceChoices } = await import('../community-server/packages/b
 const { formatPassage, passageUrl, HERITAGE_WEB_ORIGIN } = await import('../src/utils/passageLinks.js')
 const { translations } = await import('../src/data/translations.js')
 const { textualAdditionRanges, textualAdditionNote } = await import('../src/data/textualAdditions.js')
-const { translationDisplayText, translationDisplayAbbr, textSourceId } = await import('../src/utils/translationDisplay.js')
+const { translationDisplayAbbr } = await import('../src/utils/translationDisplay.js')
 const { withPsalmSuperscriptionVerse } = await import('../src/utils/psalmSuperscriptions.js')
 
 export const FORMAT = 'heritage-verses/1'
@@ -31,7 +31,7 @@ const LANGUAGE_CODES = { English: 'en', Russian: 'ru', Ukrainian: 'uk', Spanish:
 
 const dataCache = new Map()
 function translationData(id) {
-  if (!dataCache.has(id)) dataCache.set(id, JSON.parse(readFileSync(join(root, `public/data/translations/${textSourceId(id)}.json`), 'utf8')))
+  if (!dataCache.has(id)) dataCache.set(id, JSON.parse(readFileSync(join(root, `public/data/translations/${id}.json`), 'utf8')))
   return dataCache.get(id)
 }
 
@@ -99,7 +99,7 @@ function exportText(id, passage) {
         if (number > 0) missing.push(`${chapter}:${number}`)
         continue
       }
-      const { text: shown, map, paragraph } = plainText(translationDisplayText(id, row.text))
+      const { text: shown, map, paragraph } = plainText(row.text)
       const marks = textualAdditionRanges(id, passage.book, chapter, row.number, row.text).map(range => {
         const note = range[2]?.note === 'early' ? 'early' : 'absent'
         notes.add(note)

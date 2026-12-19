@@ -1,7 +1,8 @@
 // The Ukrainian Heritage Translation (UHT): its principles and every change
-// from the starting text, shown on its translation page. A revision's code
-// lives where the text is displayed (revision 1: utils/translationDisplay.js).
-// uhtRevisions.test.js recounts the numbers below from the installed text.
+// from the starting text, shown on its translation page. Each revision's code
+// is in scripts/uht/revisions.mjs; scripts/uht/build-uht.mjs applies them and
+// records the counts shown here (uhtRevisionCounts.json).
+import counts from './uhtRevisionCounts.json'
 
 export const uhtPrinciples = [
   {
@@ -36,8 +37,8 @@ export const uhtRevisions = [
     date: 'Nov 20, 2026',
     title: 'Modern і after consonants',
     text: 'The 1905 text uses the Zhelekhivka spelling, where ї after a consonant is read as і. UHT writes і. ї stays where it is read as йі, as in її and їсти. Until December 2026 this text was listed as UKRK-R.',
-    words: 34481,
-    verses: 19189,
+    words: counts[1].words,
+    verses: counts[1].verses,
     example: { reference: 'Psalm 23:4', before: 'по долинї тїни смертної', after: 'по долині тіни смертної' },
   },
   {
