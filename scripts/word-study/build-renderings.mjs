@@ -64,7 +64,7 @@ const { loadTranslation } = await import('../../src/data/translations.js')
 const { loadGreekWordLinks, loadHebrewWordLinks, greekWordLinkTranslations, hebrewWordLinkTranslations } = await import('../../src/data/originalLanguages.js')
 const { displayedPsalmsBook } = await import('../../src/services/psalmTitleLinks.js')
 const { occurrenceWordAnchors } = await import('../../src/services/parallelWordAnchors.js')
-const { isKulishText, modernizeZhelekhivka } = await import('../../src/utils/translationDisplay.js')
+const { baseTextId, isKulishText, modernizeZhelekhivka } = await import('../../src/utils/translationDisplay.js')
 const { renderingForm, renderingKey, groupRenderingKeys } = await import('../../src/utils/renderingForms.js')
 const { RENDERINGS_SCHEMA, RENDERING_SHARDS, renderingsPath, concordanceStamp } = await import('../../src/services/wordRenderings.js')
 
@@ -110,8 +110,11 @@ for (const source of SOURCES) {
     for (const book of concordance.books) {
       let alignment = null
       try {
-        alignment = await tracked(`LINKS:${source.id}:${translationId}:${book.name}`, () => source.id === 'N1904'
-          ? loadGreekWordLinks(book.name, translationId) : loadHebrewWordLinks(book.name, translationId))
+        const links = id => () => source.id === 'N1904' ? loadGreekWordLinks(book.name, id) : loadHebrewWordLinks(book.name, id)
+        // UHT's links are UKRK's, moved onto its text: record UKRK's files too,
+        // even when an earlier edition in this run already loaded them.
+        if (baseTextId(translationId) !== translationId) await tracked(`LINKS:${source.id}:${baseTextId(translationId)}:${book.name}`, links(baseTextId(translationId)))
+        alignment = await tracked(`LINKS:${source.id}:${translationId}:${book.name}`, links(translationId))
       } catch (error) {
         if (!error.notInstalled) throw error
       }
