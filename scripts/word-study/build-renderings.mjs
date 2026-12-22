@@ -64,7 +64,7 @@ const { loadTranslation } = await import('../../src/data/translations.js')
 const { loadGreekWordLinks, loadHebrewWordLinks, greekWordLinkTranslations, hebrewWordLinkTranslations } = await import('../../src/data/originalLanguages.js')
 const { displayedPsalmsBook } = await import('../../src/services/psalmTitleLinks.js')
 const { occurrenceWordAnchors } = await import('../../src/services/parallelWordAnchors.js')
-const { isKulishText, modernizeZhelekhivka } = await import('../../src/utils/translationDisplay.js')
+const { baseTextId, isKulishText, modernizeZhelekhivka } = await import('../../src/utils/translationDisplay.js')
 const { renderingForm, renderingKey, groupRenderingKeys } = await import('../../src/utils/renderingForms.js')
 const { RENDERINGS_SCHEMA, RENDERING_SHARDS, renderingsPath, concordanceStamp } = await import('../../src/services/wordRenderings.js')
 
@@ -72,9 +72,9 @@ const SOURCES = [
   { id: 'N1904', testament: 'nt', concordance: 'data/original-languages/greek-concordance.json', translations: greekWordLinkTranslations },
   { id: 'WLC-OSHB', testament: 'ot', concordance: 'data/original-languages/hebrew-concordance.json', translations: hebrewWordLinkTranslations },
 ]
-// UHT shares UKRK's text and links; its counts are UKRK's, shown in UHT spelling.
+// UHT's counts come from its own text, with UKRK's links moved onto it.
 const requested = process.argv.slice(2)
-const wanted = id => id !== 'UHT' && (!requested.length || requested.includes(id))
+const wanted = id => !requested.length || requested.includes(id)
 const outputRoot = join(publicDir, 'data/original-languages/renderings')
 const manifestPath = join(outputRoot, 'index.json')
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : { schemaVersion: RENDERINGS_SCHEMA, editions: {} }
@@ -110,8 +110,11 @@ for (const source of SOURCES) {
     for (const book of concordance.books) {
       let alignment = null
       try {
-        alignment = await tracked(`LINKS:${source.id}:${translationId}:${book.name}`, () => source.id === 'N1904'
-          ? loadGreekWordLinks(book.name, translationId) : loadHebrewWordLinks(book.name, translationId))
+        const links = id => () => source.id === 'N1904' ? loadGreekWordLinks(book.name, id) : loadHebrewWordLinks(book.name, id)
+        // UHT's links are UKRK's, moved onto its text: record UKRK's files too,
+        // even when an earlier edition in this run already loaded them.
+        if (baseTextId(translationId) !== translationId) await tracked(`LINKS:${source.id}:${baseTextId(translationId)}:${book.name}`, links(baseTextId(translationId)))
+        alignment = await tracked(`LINKS:${source.id}:${translationId}:${book.name}`, links(translationId))
       } catch (error) {
         if (!error.notInstalled) throw error
       }

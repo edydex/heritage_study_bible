@@ -6,6 +6,7 @@ import ParallelBibleChapter from './ParallelBibleChapter'
 import { HEBREW_READING_STORAGE_KEY } from '../data/hebrewVariants'
 import { OT_WORD_LINKS_NOTE, OT_WORD_LINKS_REVIEWED_NOTE } from '../data/originalLanguages'
 import { withPsalmSuperscriptionVerse } from '../utils/psalmSuperscriptions'
+import { registerUhtText } from '../services/uhtText'
 
 const read = path => JSON.parse(readFileSync(resolve(path), 'utf8'))
 const hebrew = read('public/data/original-languages/hebrew/genesis.json').books[0].chapters
@@ -99,10 +100,12 @@ describe('Old Testament links of the Ukrainian and Russian translations', () => 
     expect(container.querySelector('[data-ot-word-links-note]')).toBeNull()
   })
 
-  it('gives UHT the same Ukrainian links, with its modern spelling', async () => {
-    const ukrk = read('public/data/translations/UKRK.json').books.find(book => book.name === 'Psalms').chapters.find(chapter => chapter.number === 3)
+  it('gives UHT the same Ukrainian links, moved onto its own text', async () => {
+    const uhtText = read('public/data/translations/UHT.json')
+    registerUhtText(uhtText)
+    const uht = uhtText.books.find(book => book.name === 'Psalms').chapters.find(chapter => chapter.number === 3)
     const secondary = read('public/data/original-languages/hebrew/psalms.json').books[0].chapters.find(chapter => chapter.number === 3)
-    const { container } = render(<ParallelBibleChapter bookName="Psalms" primaryChapter={withPsalmSuperscriptionVerse(ukrk, 'Psalms', 'UKRK')}
+    const { container } = render(<ParallelBibleChapter bookName="Psalms" primaryChapter={withPsalmSuperscriptionVerse(uht, 'Psalms', 'UHT')}
       secondaryChapter={secondary} primaryTranslationId="UHT" secondaryTranslationId="ORIGINAL" {...props} />)
     const word = (verse, text) => [...container.querySelectorAll(`[data-translation="UHT"][data-verse="${verse}"] [data-word-link]`)]
       .find(node => node.textContent === text)

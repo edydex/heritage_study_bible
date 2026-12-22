@@ -4,7 +4,7 @@ import { formatHebrewSourceReference } from '../data/hebrewVersification'
 import { occurrenceWordAnchors } from './parallelWordAnchors'
 import { displayedPsalmsBook } from './psalmTitleLinks'
 import { withPsalmSuperscriptionVerse } from '../utils/psalmSuperscriptions'
-import { isKulishText, modernizeZhelekhivka, translationDisplayText } from '../utils/translationDisplay'
+import { isKulishText, modernizeZhelekhivka } from '../utils/translationDisplay'
 
 export const wordTokens = text => [...visibleVerseText(text).matchAll(/[\p{L}\p{M}\p{N}]+(?:[’'][\p{L}\p{M}\p{N}]+)*/gu)]
 export function normalizeWord(text, translationId) {
@@ -29,7 +29,7 @@ export function interactiveWordRanges(text, pairs = [], context = {}) {
         && head.targetRanges.some(range => Array.isArray(range) && range[0] < endOffset && range[1] > startOffset))
       .flatMap(head => head.sourceAnchors)
     return { ...lookup, ...wordContext, ...(studyHeadAnchors.length ? { studyHeadAnchors } : {}), id: pair?.id || `${context.translationId}:${context.book}:${context.chapter}:${context.verse}:${startOffset}`,
-      pattern: pair?.pattern, startOffset, endOffset, word: match[0], paired: Boolean(pair), label: pair?.label || translationDisplayText(context.translationId, match[0]),
+      pattern: pair?.pattern, startOffset, endOffset, word: match[0], paired: Boolean(pair), label: pair?.label || match[0],
       unpairedReason: note?.reason || (!pair && lookup && context.translationId !== 'ORIGINAL' ? `${lookup.label}. No checked counterpart is available in the other column.` : undefined) }
   })
 }

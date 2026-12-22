@@ -17,7 +17,7 @@ import { chapterWordAnchors, withoutHiddenSourceWords } from '../services/parall
 import { displayedPsalmsBook } from '../services/psalmTitleLinks'
 import { getVerseLayout } from '../utils/verseLayout'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
-import { isKulishText, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
+import { isKulishText, translationDisplayAbbr } from '../utils/translationDisplay'
 import { getParallelPsalmNumberLabel, psalmComparisonVerseNumber } from '../utils/psalmSuperscriptions'
 
 function MissingVerse({ translationId, joinedWith }) {
@@ -269,7 +269,7 @@ function ParallelBibleChapter({
   const activeWord = useMemo(() => resolveSelection(activeSelection), [resolveSelection, activeSelection])
   const study = useMemo(() => resolveSelection(studySelection), [resolveSelection, studySelection])
   const linksLoading = canLink && !separateOriginal && !alignment && !linkError && !selectionMode
-  const displayedActiveWord = translationDisplayText(activeWord?.translationId, activeWord?.word)
+  const displayedActiveWord = activeWord?.word
   const heldMessage = !activeWord ? '' : linksLoading ? `Loading word links for “${displayedActiveWord}”…`
     : linkError ? `Word links could not load for “${displayedActiveWord}”.`
       : activeWord.paired ? activeWord.label : activeWord.unpairedReason || (textusReceptus

@@ -1,32 +1,28 @@
+import { execFileSync } from 'node:child_process'
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { uhtRevisions } from './uhtRevisions'
-import { modernizeZhelekhivka, translationDisplayText } from '../utils/translationDisplay'
+import counts from './uhtRevisionCounts.json'
 
-const ukrk = JSON.parse(readFileSync('public/data/translations/UKRK.json', 'utf8'))
-const words = text => text.match(/[а-яєіїґ́ʼ’']+/giu) || []
+const verseOf = (file, book, chapter, verse) => JSON.parse(readFileSync(file, 'utf8')).books.find(row => row.name === book)
+  .chapters.find(row => row.number === chapter).verses.find(row => row.number === verse).text
 
 describe('UHT revision history', () => {
-  it('counts the words and verses that revision 1 changes', () => {
-    let verses = 0
-    let changed = 0
-    for (const book of ukrk.books) for (const chapter of book.chapters) for (const verse of chapter.verses) {
-      const before = words(verse.text)
-      const after = words(modernizeZhelekhivka(verse.text))
-      const count = before.filter((word, index) => word !== after[index]).length
-      changed += count
-      if (count) verses += 1
-    }
-    const [revision] = uhtRevisions.filter(row => row.number === 1)
-    expect({ words: changed, verses }).toEqual({ words: revision.words, verses: revision.verses })
+  it('is built from UKRK and the current revisions', () => {
+    // Fails when UKRK, a revision or the build changes without a rebuild.
+    expect(execFileSync('node', ['scripts/uht/build-uht.mjs', '--check'], { encoding: 'utf8' })).toContain('current')
   })
 
-  it('shows the example as UHT displays it', () => {
+  it('shows each revision with the counts the build recorded', () => {
+    for (const revision of uhtRevisions.filter(row => row.number > 0)) {
+      expect({ words: revision.words, verses: revision.verses }).toEqual(counts[revision.number])
+    }
+    expect(counts[1]).toEqual({ words: 34481, verses: 19189 })
+  })
+
+  it('shows the example as UHT reads it', () => {
     const { example } = uhtRevisions.find(row => row.number === 1)
-    const psalm = ukrk.books.find(book => book.name === 'Psalms').chapters.find(chapter => chapter.number === 23)
-    const verse = psalm.verses.find(row => row.number === 4).text
-    expect(verse).toContain(example.before)
-    expect(translationDisplayText('UHT', verse)).toContain(example.after)
-    expect(translationDisplayText('UKRK', verse)).toContain(example.before)
+    expect(verseOf('public/data/translations/UKRK.json', 'Psalms', 23, 4)).toContain(example.before)
+    expect(verseOf('public/data/translations/UHT.json', 'Psalms', 23, 4)).toContain(example.after)
   })
 })

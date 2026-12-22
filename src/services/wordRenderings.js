@@ -3,7 +3,6 @@
 // Each file holds the lemmas whose id falls in one shard, so a study loads
 // one small file rather than every book's links.
 import { greekWordLinkTranslations, hebrewWordLinkTranslations } from '../data/originalLanguages'
-import { textSourceId, translationDisplayText } from '../utils/translationDisplay'
 import { loadGreekConcordance, loadHebrewConcordance } from './wordStudy'
 
 export const RENDERINGS_SCHEMA = 1
@@ -11,7 +10,7 @@ export const RENDERING_SHARDS = 64
 const TESTAMENTS = { N1904: 'nt', 'WLC-OSHB': 'ot' }
 
 export const renderingsPath = (sourceId, translationId, shard) =>
-  `data/original-languages/renderings/${textSourceId(translationId).toLowerCase()}-${TESTAMENTS[sourceId]}/${String(shard).padStart(2, '0')}.json`
+  `data/original-languages/renderings/${translationId.toLowerCase()}-${TESTAMENTS[sourceId]}/${String(shard).padStart(2, '0')}.json`
 
 // Verse positions in the files are indexes into the concordance's verse
 // order, so a file is used only with the concordance it was built from.
@@ -33,7 +32,7 @@ function loadShard(sourceId, translationId, shard) {
     shards.set(path, fetch(`${import.meta.env.BASE_URL}${path}`)
       .then(response => { if (!response.ok) throw new Error('Word counts could not load.'); return response.json() })
       .then(data => {
-        if (data.schemaVersion !== RENDERINGS_SCHEMA || data.sourceId !== sourceId || data.targetId !== textSourceId(translationId)) throw new Error('Word counts do not match this translation.')
+        if (data.schemaVersion !== RENDERINGS_SCHEMA || data.sourceId !== sourceId || data.targetId !== translationId) throw new Error('Word counts do not match this translation.')
         return data
       })
       .catch(error => { shards.delete(path); throw error }))
@@ -67,12 +66,11 @@ export async function loadLemmaRenderings(sourceId, lemmaId, translationId) {
   const entry = data.lemmas[lemmaId]
   if (!entry) return null
   const verses = refs => new Set(refs ? refs.split(' ').map(value => concordance.keys[parseInt(value, 36)]) : [])
-  const display = text => translationDisplayText(translationId, text)
   const extra = value => value ? { count: value[0], verses: verses(value[1]) } : null
   return {
     total: entry.total,
     renderings: entry.renderings.map(([label, count, refs, forms = [[label, count]]]) => ({
-      label: display(label), count, verses: verses(refs), forms: forms.map(([form, formCount]) => ({ form: display(form), count: formCount })),
+      label, count, verses: verses(refs), forms: forms.map(([form, formCount]) => ({ form, count: formCount })),
     })),
     none: extra(entry.none), unlinked: extra(entry.unlinked),
   }

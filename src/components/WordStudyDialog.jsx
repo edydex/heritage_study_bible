@@ -9,10 +9,10 @@ import { HEBREW_SOURCE_LICENSE, TEXTUS_RECEPTUS, hebrewWordLinkTranslations } fr
 import { getTranslationById } from '../data/translations'
 import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { readerBookName } from '../utils/localizedBookNames.js'
-import { isKulishText, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
+import { isKulishText, translationDisplayAbbr } from '../utils/translationDisplay'
 
 export function OccurrenceText({ text, translationId, ranges = [], additions = [] }) {
-  const display = translationDisplayText(translationId, text)
+  const display = text
   const merged = []
   for (const [start, end] of [...ranges].sort((a, b) => a[0] - b[0])) {
     if (!Number.isInteger(start) || !Number.isInteger(end) || start < 0 || end <= start || end > text.length) continue
@@ -74,8 +74,8 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
   const [renderings, setRenderings] = useState(null), [renderingsError, setRenderingsError] = useState(false), [renderingsRetry, setRenderingsRetry] = useState(0), [renderingFilter, setRenderingFilter] = useState(null)
   const [sourceWords, setSourceWords] = useState(null), [sourceError, setSourceError] = useState(false), [sourceLoading, setSourceLoading] = useState(false), [sourceWord, setSourceWord] = useState(null)
   const studyTarget = sourceWord || word
-  const displayedStudyWord = translationDisplayText(studyTarget.translationId, studyTarget.word)
-  const displayedWord = translationDisplayText(word.translationId, word.word)
+  const displayedStudyWord = studyTarget.word
+  const displayedWord = word.word
   const preferredTranslation = word.comparisonTranslationId || word.translationId
   const defaultComparisonId = studyTranslationId(preferredTranslation)
   const [comparisonTranslationId, setComparisonTranslationId] = useState(defaultComparisonId)
@@ -166,7 +166,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
       </>}
       {data.groups.length > 1 && <div className="flex flex-wrap gap-2 mt-3">{data.groups.map((item, index) => <button key={item.lemma} className="border rounded px-3 py-2" aria-pressed={selected === index} onClick={() => { setSelected(index); setLimit(40) }}>{item.lemma}</button>)}</div>}
       {group && <>
-        <h3 className="font-semibold mt-4">{translationDisplayText(data.sourceId, group.lemma)} {data.sourceId !== 'WLC-OSHB' && group.strongs.map(value => `G${value}`).filter(label => label !== group.lemma).join(' / ')}{group.language && <span className="ml-2 font-normal text-sm">{group.language === 'arc' ? 'Aramaic' : 'Hebrew'}</span>}</h3>
+        <h3 className="font-semibold mt-4">{group.lemma} {data.sourceId !== 'WLC-OSHB' && group.strongs.map(value => `G${value}`).filter(label => label !== group.lemma).join(' / ')}{group.language && <span className="ml-2 font-normal text-sm">{group.language === 'arc' ? 'Aramaic' : 'Hebrew'}</span>}</h3>
         <p className="text-sm">{group.results.reduce((count, row) => count + row.count, 0)} occurrences in {group.results.length} verses</p>
         {data.sourceId === 'N1904' && <GreekWordForm word={studyTarget} lemma={group.lemma} defaultLanguage={russian ? 'ru' : 'en'} />}
         {renderings && <TranslatedAs key={`${group.id}:${comparisonTranslationId}`} renderings={renderings} abbr={comparisonAbbr} russian={russian} filter={renderingFilter}
@@ -188,7 +188,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
             <strong>{readerBookName(row.book, data.sourceId)} {row.chapter}{row.heading ? ' · source heading' : `:${row.verse}`}</strong>
             {translation && <div className="mt-2" data-occurrence-translation={comparisonTranslationId}>
               {contexts.map((context, index) => <div key={index} className={index ? 'mt-3' : ''}>
-                <p className="text-sm font-semibold">{comparisonAbbr}{context.chapter && (context.chapter !== row.chapter || context.verse !== row.verse) ? ` ${context.chapter}:${context.verse}` : ''}{context.phrases.length ? ` · ${context.phrases.map(phrase => `“${translationDisplayText(comparisonTranslationId, phrase)}”`).join(' / ')}` : ''}</p>
+                <p className="text-sm font-semibold">{comparisonAbbr}{context.chapter && (context.chapter !== row.chapter || context.verse !== row.verse) ? ` ${context.chapter}:${context.verse}` : ''}{context.phrases.length ? ` · ${context.phrases.map(phrase => `“${phrase}”`).join(' / ')}` : ''}</p>
                 {context.text ? <p className="mt-1"><OccurrenceText text={context.text} translationId={comparisonTranslationId} ranges={context.ranges} additions={textualAdditionRanges(
                   comparisonTranslationId, row.book, context.chapter ?? row.chapter, context.verse ?? row.verse, context.text
                 )} /></p> : <p className="text-sm italic">{translation.status === 'unreviewed-reference' ? `The ${comparisonAbbr} verse correspondence is still under review.` : row.heading ? 'Source heading shown below.' : `Verse not present in ${comparisonAbbr}.`}</p>}

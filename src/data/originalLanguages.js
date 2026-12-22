@@ -2,7 +2,8 @@ import spanishChapters from './besReviewedChapters.json'
 import { splitParagraphText } from '../utils/verseLayout'
 import { projectPsalmTitleLinks } from '../services/psalmTitleLinks'
 import { readerLinkNote } from '../utils/linkNotes'
-import { textSourceId } from '../utils/translationDisplay'
+import { baseTextId } from '../utils/translationDisplay'
+import { uhtWordLinks } from '../services/uhtText'
 
 export const HEBREW_SOURCE_EDITION = 'UXLC 2.6'
 export const HEBREW_SOURCE_TITLE = `Leningrad Codex (${HEBREW_SOURCE_EDITION}) · Open Scriptures Hebrew Bible`
@@ -52,10 +53,26 @@ function spanishOtChapters() {
 }
 
 export const greekWordLinkTranslations = ['BSB', 'LSV', 'KJV', 'SYNO-W', 'UKRK', 'UHT', 'BES']
-// UHT shares UKRK's links: the files are keyed by the installed text.
+// UHT's own text, loaded before UKRK's links are moved onto it.
+async function loadUhtText() {
+  const { loadTranslation } = await import('./translations')
+  return loadTranslation('UHT')
+}
+
+// UHT uses UKRK's reviewed links, moved onto its revised text (services/uhtText.js).
+function uhtLinks(key, loadBase) {
+  if (!translationLinks.has(key)) {
+    translationLinks.set(key, Promise.all([loadBase(), loadUhtText()])
+      .then(([data]) => uhtWordLinks(data))
+      .catch(error => { if (!error.notInstalled) translationLinks.delete(key); throw error }))
+  }
+  return translationLinks.get(key)
+}
+
 export function loadGreekWordLinks(book, requestedId = 'BSB') {
-  const targetId = textSourceId(requestedId)
   if (!greekWordLinkTranslations.includes(requestedId)) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+  if (requestedId === 'UHT') return uhtLinks(`UHT:${book}`, () => loadGreekWordLinks(book, baseTextId(requestedId)))
+  const targetId = requestedId
   // Word Study can request any NT book. Unreviewed books have context only.
   if (targetId === 'BES' && !spanishChapters[book]) return Promise.resolve(null)
   const key = `${targetId}:${book}`
@@ -138,8 +155,20 @@ function checkSpanishOt(data, book, manifest) {
 // translation's book without a file (404) has no links yet: the error says
 // so, and the reader shows the chapter without links instead of an error.
 export function loadHebrewWordLinks(book, requestedId = 'BSB') {
-  const targetId = textSourceId(requestedId)
   if (!hebrewWordLinkTranslations.includes(requestedId) || !hebrewOriginalBooks[book]) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+  // Psalm titles are split off after the move, with UHT's own title text.
+  const key = `OT-shown:${requestedId}:${book}`
+  if (!translationLinks.has(key)) {
+    const links = requestedId === 'UHT'
+      ? uhtLinks(`OT:UHT:${book}`, () => loadHebrewBookLinks(book, baseTextId(requestedId)))
+      : loadHebrewBookLinks(book, requestedId)
+    translationLinks.set(key, links.then(data => projectPsalmTitleLinks(data, requestedId))
+      .catch(error => { if (!error.notInstalled) translationLinks.delete(key); throw error }))
+  }
+  return translationLinks.get(key)
+}
+
+function loadHebrewBookLinks(book, targetId) {
   const key = `OT:${targetId}:${book}`
   if (!translationLinks.has(key)) {
     const request = fetch(`${import.meta.env.BASE_URL}data/original-languages/${targetId.toLowerCase()}-ot-word-links/${hebrewOriginalBooks[book]}`)
@@ -152,7 +181,7 @@ export function loadHebrewWordLinks(book, requestedId = 'BSB') {
         if (data.schemaVersion !== 1 || data.sourceId !== 'WLC-OSHB' || data.targetId !== targetId || data.book !== book
           || data.provenance?.hebrewRevision !== HEBREW_SOURCE_REVISION) throw new Error('Word mapping source does not match.')
         if (targetId === 'BES') checkSpanishOt(data, book, await spanishOtChapters())
-        return projectPsalmTitleLinks(withReaderNotes(expandCompactWordLinks(data)), targetId)
+        return withReaderNotes(expandCompactWordLinks(data))
       }).catch(error => { if (!error.notInstalled) translationLinks.delete(key); throw error })
     translationLinks.set(key, request)
   }
