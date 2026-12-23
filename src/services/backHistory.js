@@ -223,8 +223,7 @@ function handlePopState(event) {
     clearTimeout(scrollTimer); scrollTimer = null
     restoring?.stop()
     const saved = recall(scroll)
-    // Books restore their own reading place.
-    if (saved && !window.location.hash.startsWith('#/resources/books/')) restoreScroll(saved, entry.key)
+    if (saved) restoreScroll(saved, entry.key)
     returnedTo = saved ? entry.key : null
   }
   if (!wasTraversing) {

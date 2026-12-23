@@ -1,7 +1,7 @@
 import NavigationWheel from './NavigationWheel'
 import { useReaderTextSize } from './ReaderTextSize'
 import { useBackLayer } from '../hooks/useBackLayer'
-import { remember } from '../services/backHistory'
+import { isReturn, recall, remember } from '../services/backHistory'
 import ReaderSettings from './ReaderSettings'
 import useReaderVerseMode from './useReaderVerseMode'
 import RecordedSentenceText from './RecordedSentenceText'
@@ -282,6 +282,9 @@ export function BookReader({ resourceBook, resourceChapters, downloadControls })
     if (Number.isInteger(location.state?.chapterIndex)) {
       pendingChapterRef.current = location.state.chapterIndex
     }
+    // Back returns to the chapter that was open, not the one the link named.
+    const left = isReturn(location.key) ? recall('book-chapter') : undefined
+    if (left != null) pendingChapterRef.current = left
   }, [itemId, location.key])
 
   useEffect(() => {
@@ -454,7 +457,7 @@ export function BookReader({ resourceBook, resourceChapters, downloadControls })
     let cancelled = false
     const restoreProgress = async () => {
       if (!book?.id || chapters.length === 0) return
-      if (Number.isInteger(location.state?.chapterIndex) || new URLSearchParams(location.search).has('audioTrack')) {
+      if (Number.isInteger(location.state?.chapterIndex) || (isReturn(location.key) && recall('book-chapter') != null) || new URLSearchParams(location.search).has('audioTrack')) {
         setProgressReady(true)
         return
       }
@@ -470,6 +473,10 @@ export function BookReader({ resourceBook, resourceChapters, downloadControls })
     restoreProgress()
     return () => { cancelled = true }
   }, [book?.id, chapters.length, location.key])
+
+  useEffect(() => {
+    if (progressReady && chapters.length) remember('book-chapter', selectedChapterIndex, location.key)
+  }, [progressReady, chapters.length, selectedChapterIndex, location.key])
 
   useEffect(() => {
     if (!progressReady || !book?.id || chapters.length === 0) return
