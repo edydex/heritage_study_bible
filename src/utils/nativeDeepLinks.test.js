@@ -16,6 +16,16 @@ describe('native Heritage deep links', () => {
   })
 
   it('still rejects unrelated Heritage routes as native app links', () => {
-    expect(getNativeRouteFromUrl('https://heritage.faith/#/settings/about')).toBe('')
+    expect(getNativeRouteFromUrl('https://heritage.faith/#/settings/sync')).toBe('')
+    expect(getNativeRouteFromUrl('https://heritage.faith/')).toBe('')
+  })
+
+  it('opens About from its plain, # and older addresses', () => {
+    for (const address of ['about', 'about/', '#/about']) {
+      expect(getNativeRouteFromUrl(`https://heritage.faith/${address}`)).toBe('/about')
+    }
+    expect(getNativeRouteFromUrl('https://heritage.faith/#/settings/about')).toBe('/settings/about')
+    expect(buildHeritageAppUrl('https://heritage.faith/about')).toBe('faith.heritage.app://about')
+    expect(getNativeRouteFromUrl('faith.heritage.app://about')).toBe('/about')
   })
 })

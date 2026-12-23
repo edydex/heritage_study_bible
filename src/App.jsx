@@ -884,7 +884,7 @@ function AdvancedSettingsPage({ settings, onSettingsChange, sideButtonScroll, on
         <section className="rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
           <button
             type="button"
-            onClick={() => navigate('/settings/about')}
+            onClick={() => navigate('/about')}
             className="w-full flex items-center justify-between gap-4 text-left"
           >
             <div>
@@ -941,7 +941,7 @@ function AboutPage() {
         <div className="h-14 px-4 sm:px-6 flex items-center gap-3">
           <button
             type="button"
-            onClick={() => navigate(-1)}
+            onClick={() => (canGoBack() ? goBack() : navigate('/', { replace: true }))}
             className="p-1.5 rounded-lg hover:bg-white/20 transition-colors"
             aria-label="Back"
           >
@@ -1009,7 +1009,7 @@ function AboutPage() {
             </p>
             <p>
               There are many other resources we are grateful for.{' '}
-              <Link to="/settings/about/thanks" className="font-semibold text-primary dark:text-blue-400 underline underline-offset-2">See Special thanks</Link>
+              <Link to="/about/thanks" className="font-semibold text-primary dark:text-blue-400 underline underline-offset-2">See Special thanks</Link>
             </p>
           </div>
         </section>
@@ -2641,8 +2641,11 @@ function App() {
           <Route path="/resources/sermons/:serverId/:publicId" element={<PublishedSermonArchivePage />} />
           <Route path="/resources/sermons" element={<PublishedSermonArchivePage />} />
           <Route path="/resources/:categoryId" element={<ResourcePage />} />
-          <Route path="/settings/about" element={<AboutPage />} />
-          <Route path="/settings/about/thanks" element={<SpecialThanksPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/about/thanks" element={<SpecialThanksPage />} />
+          {/* The addresses before December 2026, kept for saved links. */}
+          <Route path="/settings/about" element={<Navigate to="/about" replace />} />
+          <Route path="/settings/about/thanks" element={<Navigate to="/about/thanks" replace />} />
           <Route path="/translations" element={<TranslationsPage />} />
           <Route path="/translations/:translationId" element={<TranslationsPage />} />
           <Route path="/settings/advanced" element={<AdvancedSettingsPage settings={advancedSettings} onSettingsChange={setAdvancedSettings} sideButtonScroll={sideButtonScroll} onSideButtonScrollChange={setSideButtonScroll} verseStacking={verseStacking} onVerseStackingChange={setVerseStacking} />} />
