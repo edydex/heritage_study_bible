@@ -7,6 +7,7 @@ import { translationDisplayAbbr } from '../utils/translationDisplay'
 import { greekNtSources, NESTLE_1904 } from '../data/originalLanguages'
 import { isNativeAndroid, setNativeReaderChromeHidden } from '../services/androidControls'
 import { useTranslationFavorites } from '../services/translationFavorites'
+import { savedTranslation } from '../services/translationChoice'
 
 const TranslationsDialog = lazy(() => import('./TranslationPages'))
 
@@ -64,8 +65,8 @@ function Header({
   const [isSmallScreen, setIsSmallScreen] = useState(false)
   // The menus list starred translations plus whatever is open now.
   const menuTranslations = useMemo(
-    () => translations.filter(t => favorites.includes(t.id) || t.id === translationId),
-    [favorites, translationId],
+    () => translations.filter(t => favorites.includes(t.id) || t.id === translationId || t.id === savedTranslation()),
+    [favorites, translationId, showTranslations],
   )
   const parallelMenuTranslations = useMemo(
     () => parallelTranslations.filter(t => t.id === 'ORIGINAL' || favorites.includes(t.id) || t.id === parallelSecondaryId),

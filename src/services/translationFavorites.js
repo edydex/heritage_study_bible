@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useState } from 'react'
 import { getStoredJson, setStoredJson, STORAGE_KEYS } from './persistentStorage'
-import { translations } from '../data/translations'
+import { DEFAULT_TRANSLATION, translations } from '../data/translations'
 
 // The translation menu lists the reader's starred translations. A reader who
-// has never starred one sees every installed translation, as before.
+// has never changed the stars has one, the BSB. The menu adds the translation
+// being read, and "All translations" lists the rest.
 const CHANGE_EVENT = 'heritage:translation-favorites-change'
 const installed = () => translations.map(translation => translation.id)
+const DEFAULT_FAVORITES = [DEFAULT_TRANSLATION]
 
 function clean(ids) {
   if (!Array.isArray(ids)) return null
@@ -38,9 +40,9 @@ export function useTranslationFavorites() {
     }
   }, [])
 
-  const favorites = stored ?? installed()
+  const favorites = stored ?? DEFAULT_FAVORITES
   const toggleFavorite = useCallback(id => {
-    const current = readNow() ?? installed()
+    const current = readNow() ?? DEFAULT_FAVORITES
     const next = current.includes(id) ? current.filter(item => item !== id) : [...current, id]
     // Keep the menu in the order of the full list.
     const ordered = installed().filter(item => next.includes(item))

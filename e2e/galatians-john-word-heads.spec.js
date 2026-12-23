@@ -5,6 +5,7 @@ const words = (page, translation, chapter, verse, text) => page.locator(`#verse-
 async function compare(page, book, chapter, primary, secondary) {
   await page.addInitScript(id => {
     localStorage.setItem('heritage-translation', id)
+    localStorage.setItem('heritage-translation-favorites', '["BSB","KJV","LSV","SYNO-W"]')
     localStorage.setItem('heritage-default-translation-v2', 'done')
   }, primary)
   await page.goto(`/#/${book}/${chapter}`)
