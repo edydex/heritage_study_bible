@@ -362,6 +362,16 @@ export function getCompletedDayNumbers(progress, plan) {
     .map(reading => reading.day)
 }
 
+const planDateFormat = new Intl.DateTimeFormat(undefined, { month: 'short', day: 'numeric' })
+
+/** The calendar date of a plan day, or '' while the plan has no start date. */
+export function formatPlanDayDate(startedOn, day) {
+  if (!startedOn || !day) return ''
+  const [year, month, date] = startedOn.split('-').map(Number)
+  if (!year || !month || !date) return ''
+  return planDateFormat.format(new Date(year, month - 1, date + day - 1))
+}
+
 export function getNextIncompleteDay(plan, progress) {
   if (!plan?.readings?.length) return null
   const reading = plan.readings.find(row => !isPlanDayComplete(progress, row))
