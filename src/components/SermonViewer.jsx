@@ -1,5 +1,6 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
+import { useBackLayer } from '../hooks/useBackLayer'
 import { useReaderTextSize } from './ReaderTextSize'
 import ReaderSettings from './ReaderSettings'
 import useReaderVerseMode from './useReaderVerseMode'
@@ -163,7 +164,8 @@ function formatDuration(seconds) {
     : `${minutes}:${String(remainder).padStart(2, '0')}`
 }
 
-function SermonViewer({ match, loadDetail, onClose }) {
+// routed: the sermon has its own address, so Back already leaves it.
+function SermonViewer({ match, loadDetail, onClose, routed = false }) {
   const titleId = useId()
   const dialogRef = useRef(null)
   const closeButtonRef = useRef(null)
@@ -198,6 +200,8 @@ function SermonViewer({ match, loadDetail, onClose }) {
       })
     return () => controller.abort()
   }, [loadDetail, match.publicId, match.sourceKey, retryToken])
+
+  useBackLayer(!routed, onClose)
 
   useEffect(() => {
     const previousFocus = document.activeElement
@@ -237,20 +241,9 @@ function SermonViewer({ match, loadDetail, onClose }) {
         first.focus()
       }
     }
-    const handleNativeBack = event => {
-      event.preventDefault?.()
-      event.stopImmediatePropagation?.()
-      if (showSettings) {
-        setShowSettings(false)
-        dialogRef.current?.querySelector('[data-reader-settings] > button')?.focus()
-      }
-      else onClose()
-    }
     window.addEventListener('keydown', handleKeyDown, true)
-    window.addEventListener('heritage:native-back', handleNativeBack, true)
     return () => {
       window.removeEventListener('keydown', handleKeyDown, true)
-      window.removeEventListener('heritage:native-back', handleNativeBack, true)
     }
   }, [onClose, showSettings])
 

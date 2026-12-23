@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useId, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { addNativeBackListener, NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
+import { useBackLayer } from '../hooks/useBackLayer'
+import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { hebrewVariantRecordsForVerse, hebrewWitnessNames, loadHebrewVariantIndex } from '../data/hebrewVariants'
 import { originalSourceForBook } from '../data/originalLanguages'
 import {
@@ -113,16 +114,9 @@ export default function BsbFootnote({ note }) {
     const node = dialog.current
     if (!node.open) node.showModal()
     window.dispatchEvent(new Event(NATIVE_READER_TARGET_CHANGE_EVENT))
-    const stopListening = addNativeBackListener(event => {
-      if (event.defaultPrevented || !node.open) return
-      event.preventDefault()
-      node.close()
-    })
-    return () => {
-      stopListening()
-      window.dispatchEvent(new Event(NATIVE_READER_TARGET_CHANGE_EVENT))
-    }
+    return () => { window.dispatchEvent(new Event(NATIVE_READER_TARGET_CHANGE_EVENT)) }
   }, [open])
+  const leave = useBackLayer(open, () => dialog.current?.close())
 
   return <sup data-selection-ignore className="ml-0.5 select-none text-[0.7em]">
     <button type="button" aria-label={title} aria-haspopup="dialog" title={title} data-bsb-footnote=""
@@ -161,10 +155,7 @@ export default function BsbFootnote({ note }) {
         </p>}
         {hebrewBook && actions?.showInOriginal && <button type="button"
           className="mt-4 rounded border border-blue-600 px-3 py-2 text-sm font-semibold text-blue-800 hover:bg-blue-50 dark:border-blue-400 dark:text-blue-200 dark:hover:bg-blue-950"
-          onClick={() => {
-            dialog.current.close()
-            actions.showInOriginal(note.book, note.chapter, note.verse)
-          }}>
+          onClick={() => leave(() => actions.showInOriginal(note.book, note.chapter, note.verse))}>
           See this in the Hebrew
         </button>}
         <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">Berean Standard Bible · Public domain</p>

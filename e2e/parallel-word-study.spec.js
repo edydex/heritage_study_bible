@@ -40,8 +40,7 @@ test('tap visibly highlights both columns and hold opens real Greek word study',
   await page.getByRole('button', { name: 'More settings', exact: true }).click()
   await page.getByLabel('B&W', { exact: true }).check()
   await page.getByRole('button', { name: 'Back', exact: true }).click()
-  // Re-enter session-only parallel mode after returning from settings.
-  await enable(page)
+  // Going back returns to the same comparison.
   await expect(page.locator('.word-links-monochrome')).toBeVisible()
   await expect(servant).toHaveCSS('background-image', /M-1/)
   await page.screenshot({ path: test.info().outputPath('parallel-patterns-phone.png') })

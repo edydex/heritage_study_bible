@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useBackLayer } from '../hooks/useBackLayer'
 import { writeTextToClipboard } from '../utils/verseSelection'
 import { HighlightColorPicker, HoldHighlightAction } from './HighlightColorPicker'
 
@@ -39,6 +40,7 @@ export default function TextSelectionBar({
   const [showInline, setShowInline] = useState(false)
   const [highlightWithNote, setHighlightWithNote] = useState(false)
   const [noteHighlightColor, setNoteHighlightColor] = useState(highlightColor)
+  useBackLayer(showNote, () => setShowNote(false))
   const disabled = selection?.mixedTranslations === true
   const snippetCount = selection?.snippetCount || 1
 

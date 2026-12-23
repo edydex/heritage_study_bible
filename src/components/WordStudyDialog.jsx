@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { studyWord, studyTranslationId, sourceVerseWords, loadOccurrenceTranslations, occurrenceKey } from '../services/wordStudy'
 import { hasRenderings, loadLemmaRenderings } from '../services/wordRenderings'
 import GreekWordForm from './GreekWordForm'
@@ -68,7 +68,11 @@ export function TranslatedAs({ renderings, abbr, russian, filter, onFilter }) {
   </section>
 }
 
-export default function WordStudyDialog({ word, onClose, onNavigate, navigateToOriginal = false }) {
+// returned: what onLeave saved, when Back returned here from an occurrence. The
+// dialog loads as usual and puts its choices and scroll place back as it does.
+export default function WordStudyDialog({ word, onClose, onNavigate, navigateToOriginal = false, returned = null, onLeave }) {
+  const restoring = useRef(returned)
+  const stopRestoring = () => { restoring.current = null }
   const [data, setData] = useState(null), [error, setError] = useState(''), [selected, setSelected] = useState(0), [limit, setLimit] = useState(40), [retry, setRetry] = useState(0)
   const [comparison, setComparison] = useState(null), [comparisonError, setComparisonError] = useState(false), [comparisonRetry, setComparisonRetry] = useState(0)
   const [renderings, setRenderings] = useState(null), [renderingsError, setRenderingsError] = useState(false), [renderingsRetry, setRenderingsRetry] = useState(0), [renderingFilter, setRenderingFilter] = useState(null)
@@ -81,7 +85,17 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
   const [comparisonTranslationId, setComparisonTranslationId] = useState(defaultComparisonId)
   const comparisonAbbr = translationDisplayAbbr(comparisonTranslationId)
   const russian = preferredTranslation === 'SYNO-W'
-  useEffect(() => { setSourceWords(null); setSourceError(false); setSourceLoading(false); setSourceWord(null); setComparisonTranslationId(defaultComparisonId) }, [word, defaultComparisonId])
+  useEffect(() => { setSourceWords(null); setSourceError(false); setSourceLoading(false); setSourceWord(null)
+    setComparisonTranslationId(restoring.current?.comparisonTranslationId || defaultComparisonId)
+    if (!restoring.current?.sourceVerse) return undefined
+    let live = true
+    sourceVerseWords(word).then(words => {
+      if (!live || !restoring.current) return
+      setSourceWords(words)
+      setSourceWord(words.find(item => item.id === restoring.current.sourceWordId) || null)
+    }).catch(() => { if (live) { stopRestoring(); setSourceError(true) } })
+    return () => { live = false }
+  }, [word, defaultComparisonId])
   const dialog = useRef(null)
   useEffect(() => {
     const node = dialog.current
@@ -91,7 +105,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
   }, [])
   useEffect(() => {
     let live = true
-    setData(null); setError(''); setSelected(0); setLimit(40)
+    setData(null); setError(''); setSelected(restoring.current?.selected || 0); setLimit(restoring.current?.limit || 40)
     studyWord(studyTarget).then(value => { if (live) setData(value) }).catch(() => { if (live) setError('Word occurrences could not load. The Bible text is still available.') })
     return () => { live = false }
   }, [studyTarget, retry])
@@ -106,7 +120,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
   const group = data?.groups[selected]
   useEffect(() => {
     let live = true
-    setRenderings(null); setRenderingsError(false); setRenderingFilter(null)
+    setRenderings(null); setRenderingsError(false); setRenderingFilter(restoring.current?.renderingFilter ?? null)
     if (showTranslation && hasRenderings(data.sourceId, comparisonTranslationId)) loadLemmaRenderings(data.sourceId, group?.id, comparisonTranslationId)
       .then(value => { if (live) setRenderings(value) })
       .catch(() => { if (live) setRenderingsError(true) })
@@ -125,12 +139,31 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
       .catch(() => { if (live) setComparisonError(true) })
     return () => { live = false }
   }, [data, rows, limit, comparisonRetry, showTranslation, comparisonTranslationId])
+  const listRef = useRef(null)
+  const wordingReady = !showTranslation || comparison || comparisonError
+  useLayoutEffect(() => {
+    const saved = restoring.current
+    if (!saved || !data || !wordingReady || (saved.sourceWordId && !sourceWord) || (saved.renderingFilter != null && !filterVerses && !renderingsError)) return
+    const row = [...(listRef.current?.children || [])].find(item => item.dataset.occurrence === saved.occurrence)
+    if (!row) return
+    row.querySelector('button').focus({ preventScroll: true })
+    dialog.current.scrollTop += row.getBoundingClientRect().top - dialog.current.getBoundingClientRect().top - saved.offset
+  }, [data, wordingReady, sourceWord, filterVerses, renderings, renderingsError, rows, limit])
+  const openOccurrence = (row, element, destination) => {
+    onLeave?.({
+      selected, limit, renderingFilter, comparisonTranslationId, sourceVerse: Boolean(sourceWords), sourceWordId: sourceWord?.id,
+      occurrence: occurrenceKey(row), offset: element.getBoundingClientRect().top - dialog.current.getBoundingClientRect().top,
+    })
+    onClose()
+    if (navigateToOriginal) onNavigate?.(row.book, destination.chapter, destination.verse ?? 1, 'ORIGINAL')
+    else onNavigate?.(row.book, destination.chapter, destination.verse ?? 1)
+  }
   const openSourceVerse = async () => {
     setSourceLoading(true); setSourceError(false)
     try { setSourceWords(await sourceVerseWords(word)) } catch { setSourceError(true) }
     finally { setSourceLoading(false) }
   }
-  return <dialog ref={dialog} data-word-study-scroll-region="true" onCancel={onClose} onClick={event => { if (event.target === dialog.current) onClose() }} className="word-study-dialog overflow-y-auto rounded-xl bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 p-5" aria-label={`Word study: ${displayedWord}`}>
+  return <dialog ref={dialog} data-word-study-scroll-region="true" onPointerDownCapture={stopRestoring} onWheelCapture={stopRestoring} onKeyDownCapture={stopRestoring} onCancel={onClose} onClick={event => { if (event.target === dialog.current) onClose() }} className="word-study-dialog overflow-y-auto rounded-xl bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 p-5" aria-label={`Word study: ${displayedWord}`}>
     <header className="flex items-center justify-between gap-4"><h2 className="text-xl font-semibold">{displayedStudyWord}</h2><button autoFocus onClick={onClose} aria-label="Close word study" className="p-2">✕</button></header>
     {studyTarget.originalReference && <p className="text-sm mt-1 text-gray-600 dark:text-gray-300" data-studied-source-reference>{studyTarget.originalReference}</p>}
     {word.notes?.length > 0 && <details className="mt-3 text-sm"><summary>Reading note</summary>{word.notes.map((note, index) => <p key={index} className="mt-1">{note}</p>)}</details>}
@@ -175,16 +208,12 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
         {filterVerses && <p className="text-sm mt-3" role="status">{russian ? `Показаны стихи: ${filterLabel} (${rows.length} из ${group.results.length}).` : `Showing ${rows.length} of ${group.results.length} verses: ${filterLabel}.`} <button className="underline" onClick={() => { setRenderingFilter(null); setLimit(40) }}>{russian ? 'Показать все стихи' : 'Show all verses'}</button></p>}
         {showTranslation && !comparison && !comparisonError && <p role="status" className="text-sm mt-2">Loading {comparisonAbbr} wording…</p>}
         {comparisonError && <p role="status" className="text-sm mt-2">Some {comparisonAbbr} wording or word mappings could not load. The source verses are still available. <button className="underline" onClick={() => setComparisonRetry(value => value + 1)}>Retry translations</button></p>}
-        <ul className="mt-3 space-y-3">{rows.slice(0, limit).map(row => {
+        <ul ref={listRef} className="mt-3 space-y-3">{rows.slice(0, limit).map(row => {
           const translation = comparison?.[occurrenceKey(row)]
           const contexts = translation?.contexts?.length ? translation.contexts : translation ? [translation] : []
           const destination = navigateToOriginal ? row : translation?.contexts?.[0] || row
           const checkedUkrainianReference = !isKulishText(comparisonTranslationId) || Boolean(translation?.contexts?.length)
-          return <li key={occurrenceKey(row)}><button disabled={!navigateToOriginal && !checkedUkrainianReference} className="text-left w-full rounded border border-gray-200 dark:border-gray-700 p-3" onClick={() => {
-            onClose()
-            if (navigateToOriginal) onNavigate?.(row.book, destination.chapter, destination.verse ?? 1, 'ORIGINAL')
-            else onNavigate?.(row.book, destination.chapter, destination.verse ?? 1)
-          }}>
+          return <li key={occurrenceKey(row)} data-occurrence={occurrenceKey(row)}><button disabled={!navigateToOriginal && !checkedUkrainianReference} className="text-left w-full rounded border border-gray-200 dark:border-gray-700 p-3" onClick={event => openOccurrence(row, event.currentTarget.parentElement, destination)}>
             <strong>{readerBookName(row.book, data.sourceId)} {row.chapter}{row.heading ? ' · source heading' : `:${row.verse}`}</strong>
             {translation && <div className="mt-2" data-occurrence-translation={comparisonTranslationId}>
               {contexts.map((context, index) => <div key={index} className={index ? 'mt-3' : ''}>

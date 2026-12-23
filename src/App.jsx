@@ -25,6 +25,8 @@ import { readStoredGreekSource, storeGreekSource, TEXTUS_RECEPTUS, NESTLE_1904 }
 import { authors as initialAuthors, loadCommentaryForBook, getAuthorsForBook, hasAnyCommentary } from './data/authors'
 import { getBookReferenceChoices, parseBibleReference } from './utils/parseBibleReference'
 import { searchBibleVerses, searchBookLibrary, searchCommentaryLibrary } from './utils/librarySearch'
+import { canGoBack, goBack, hasLayer, isReturn, keptLayer, noteRoute, recall, remember } from './services/backHistory'
+import { useBackLayer, useHistoryVisit } from './hooks/useBackLayer'
 import { addNativeBackListener, addNativeScrollListener, exitNativeApp, isNativeAndroid, NATIVE_READER_TARGET_CHANGE_EVENT, setNativeSideButtonScrollEnabled, setNativeSearchKeyboardCaptureInputEnabled, setNativeTextSelectionMenuSuppressed } from './services/androidControls'
 import { setStoredValue, STORAGE_KEYS } from './services/persistentStorage'
 import { getReaderProgress, saveBibleProgress } from './services/readerProgress'
@@ -506,7 +508,8 @@ function ScrollToTopOnRouteChange() {
     // Verse navigation and the book reader own their scroll after text renders.
     // Delayed route resets must not undo a book's audio-paragraph destination.
     // Public passage links (/john/3/16) scroll to their verse once it renders.
-    if (location.state?.scrollToVerse || location.pathname.startsWith('/resources/books/')
+    // A page that Back returned to gets its own place back.
+    if (isReturn(location.key) || location.state?.scrollToVerse || location.pathname.startsWith('/resources/books/')
       || isPassageLinkPath(location.pathname)) return
     forceScrollTop()
     const raf1 = window.requestAnimationFrame(() => forceScrollTop())
@@ -524,39 +527,29 @@ function ScrollToTopOnRouteChange() {
   return null
 }
 
+// The Android button runs the same history as the browser's Back. Only the
+// start of that history is Android's own: it leaves the app.
 function NativeBackNavigation() {
   const navigate = useNavigate()
   const location = useLocation()
-  const routeHistoryRef = useRef([])
 
-  useEffect(() => {
-    const route = `${location.pathname}${location.search}${location.hash}`
-    const history = routeHistoryRef.current
-    if (history[history.length - 1] !== route) {
-      history.push(route)
-      if (history.length > 40) history.splice(0, history.length - 40)
-    }
-  }, [location.hash, location.pathname, location.search])
+  useEffect(() => noteRoute(location.key), [location])
 
   useEffect(() => {
     return addNativeBackListener(event => {
       window.setTimeout(() => {
         if (event?.defaultPrevented) return
+        if (canGoBack()) { goBack(); return }
 
-        const history = routeHistoryRef.current
-        if (history.length > 1) {
-          history.pop()
-          navigate(-1)
-          return
-        }
-
+        // Opened by a link: go up to the list, then to the Bible.
         const resourceDetailMatch = location.pathname.match(/^\/resources\/([^/]+)\/[^/]+/)
         if (resourceDetailMatch) {
-          navigate(`/resources/${resourceDetailMatch[1]}`)
+          navigate(`/resources/${resourceDetailMatch[1]}`, { replace: true })
           return
         }
 
         if (/^\/resources\/[^/]+$/.test(location.pathname)) {
+          const openResources = { replace: true, state: { openResources: true } }
           getReaderProgress()
             .then(progress => {
               const saved = progress?.bible
@@ -565,21 +558,16 @@ function NativeBackNavigation() {
               const biblePath = bookMeta && Number.isInteger(chapter) && chapter >= 1 && chapter <= bookMeta.chapters
                 ? `/${bookToSlug(bookMeta.name)}/${chapter}`
                 : '/genesis/1'
-              navigate(biblePath, { state: { openResources: true } })
+              navigate(biblePath, openResources)
             })
-            .catch(() => navigate('/genesis/1', { state: { openResources: true } }))
-          return
-        }
-
-        if (/^\/[a-z0-9-]+\/\d+/i.test(location.pathname)) {
-          exitNativeApp().catch(() => {})
+            .catch(() => navigate('/genesis/1', openResources))
           return
         }
 
         exitNativeApp().catch(() => {})
       }, 0)
     })
-  }, [location.hash, location.pathname, location.search, navigate])
+  }, [location.pathname, navigate])
 
   return null
 }
@@ -1044,7 +1032,8 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const navigate = useNavigate()
   const location = useLocation()
   // A public link may name the translations: /john/3/16?t=KJV,BSB
-  const [initialLinkTranslations] = useState(() => parseLinkTranslations(location.search))
+  // After Back, the choices made since then stand.
+  const [initialLinkTranslations] = useState(() => (isReturn(location.key) ? null : parseLinkTranslations(location.search)))
 
   // Parse URL params into book and chapter
   const urlBook = slugToBook(bookSlug)
@@ -1054,6 +1043,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const [currentChapter, setCurrentChapter] = useState(urlChapter || 1)
   const lastPassageUrlRef = useRef({ book: urlBook, chapter: urlChapter })
   const [showBookmarkManager, setShowBookmarkManager] = useState(false)
+  const [bookmarksPlace, setBookmarksPlace] = useState(null)
   const [showResources, setShowResources] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
   const [searchResults, setSearchResults] = useState(null)
@@ -1140,7 +1130,8 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const [translationLoading, setTranslationLoading] = useState(false)
   const [translationLoadError, setTranslationLoadError] = useState('')
   const [translationReloadToken, setTranslationReloadToken] = useState(0)
-  const [parallelMode, setParallelMode] = useState(() => Boolean(initialLinkTranslations?.secondary))
+  const [parallelMode, setParallelMode] = useState(() => recall('parallel') ?? Boolean(initialLinkTranslations?.secondary))
+  useEffect(() => { remember('parallel', parallelMode, location.key) }, [parallelMode, location.key])
   const [parallelTranslationId, setParallelTranslationId] = useState(() => {
     if (initialLinkTranslations?.secondary) return initialLinkTranslations.secondary
     try {
@@ -1339,46 +1330,57 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     }
   }, [])
 
+  const closeCommentary = useCallback(() => {
+    setIsSidebarOpen(false)
+    setSelectedVerse(null)
+    setSelectedVerses([])
+    setMultiSelectMode(false)
+    setShowGoToPassageButton(false)
+  }, [])
+
+  // What Back closes over the reader. The commentary beside the text on a large
+  // screen is part of the page, not a layer over it.
+  const commentaryIsLayer = !isLargeScreen || isNativeAndroid()
+  useBackLayer(isSidebarOpen && !multiSelectMode && !searchResults && commentaryIsLayer, closeCommentary, {
+    keep: 'commentary',
+    when: `${currentBook}:${currentChapter}`,
+    onReopen: saved => {
+      if (saved.book !== currentBook || saved.chapter !== currentChapter) return
+      setSelectedVerse(saved.selectedVerse)
+      setSelectedVerses(saved.selectedVerses)
+      setShowGoToPassageButton(saved.showGoToPassageButton)
+      setIsSidebarOpen(true)
+    },
+  })
   useEffect(() => {
-    return addNativeBackListener(event => {
-      if (event?.defaultPrevented) return
+    if (isSidebarOpen && commentaryIsLayer) {
+      remember('commentary', { book: currentBook, chapter: currentChapter, selectedVerse, selectedVerses, showGoToPassageButton }, location.key)
+    }
+  }, [isSidebarOpen, commentaryIsLayer, currentBook, currentChapter, selectedVerse, selectedVerses, showGoToPassageButton, location.key])
+  useBackLayer(multiSelectMode, cancelMultiSelectMode)
+  useBackLayer(Boolean(textSelection), clearTextSelection)
+  useBackLayer(Boolean(searchResults), () => setSearchResults(null), {
+    keep: 'search',
+    page: true,
+    onReopen: saved => { setSearchQuery(saved.query); setSearchResults(saved.results) },
+  })
+  useBackLayer(showResources, () => setShowResources(false), { keep: 'resources', onReopen: () => setShowResources(true) })
+  useBackLayer(showBookmarkManager, () => setShowBookmarkManager(false), {
+    keep: 'bookmarks',
+    onReopen: place => { setBookmarksPlace(place); setShowBookmarkManager(true) },
+  })
+  const leaveReferenceChoices = useBackLayer(bookReferenceChoices.length > 1, () => setBookReferenceChoices([]))
 
-      if (bookReferenceChoices.length) {
-        event?.preventDefault?.()
-        setBookReferenceChoices([])
-        return
-      }
-
-      if (showBookmarkManager) {
-        event?.preventDefault?.()
-        setShowBookmarkManager(false)
-        return
-      }
-
-      if (showResources) {
-        event?.preventDefault?.()
-        setShowResources(false)
-        return
-      }
-
-      if (searchResults) {
-        event?.preventDefault?.()
-        setSearchResults(null)
-        return
-      }
-
-      if (textSelection) {
-        event?.preventDefault?.()
-        clearTextSelection()
-        return
-      }
-
-      if (multiSelectMode) {
-        event?.preventDefault?.()
-        cancelMultiSelectMode()
-      }
-    })
-  }, [bookReferenceChoices.length, cancelMultiSelectMode, clearTextSelection, multiSelectMode, searchResults, showBookmarkManager, showResources, textSelection])
+  // Word Study belongs to the two translations it was opened from.
+  const historyVisit = useHistoryVisit()
+  useEffect(() => {
+    const view = keptLayer('word-study')?.view
+    if (!view) return
+    setTranslationId(view.translationId)
+    setParallelTranslationId(view.parallelTranslationId)
+    if (view.parallelTranslationId === 'ORIGINAL') setGreekSourceId(view.greekSourceId)
+    setParallelMode(true)
+  }, [historyVisit])
 
   // Lazy-load commentary data when book changes
   useEffect(() => {
@@ -1570,6 +1572,8 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   // Handle external deep links that should open commentary at a specific verse
   useEffect(() => {
     const incoming = location.state?.openCommentaryVerse
+    // After Back, the commentary layer below knows whether it was still open.
+    if (isReturn(location.key) && !(window.innerWidth >= 1024)) return
     if (!incoming?.book || incoming?.chapter == null || incoming?.verse == null) return
 
     const incomingBook = incoming.book
@@ -1593,7 +1597,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     setSelectedVerses([incomingSelection])
     setMultiSelectMode(false)
     setIsSidebarOpen(true)
-    setShowGoToPassageButton(true)
+    setShowGoToPassageButton(incoming.goTo !== false)
   }, [location.key, bibleData])
 
   useEffect(() => {
@@ -2006,7 +2010,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
 
       if (requestId !== searchRequestRef.current) return
 
-      setSearchResults({
+      const results = {
         verses: bibleMatches.items,
         versesCapped: bibleMatches.capped,
         commentaries: commentaryMatches.items,
@@ -2014,7 +2018,9 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
         books: bookMatches.books,
         booksCapped: bookMatches.capped,
         sectionOrder: ['verses', 'commentaries', 'books'],
-      })
+      }
+      remember('search', { query: trimmedQuery, results })
+      setSearchResults(results)
     } finally {
       if (requestId === searchRequestRef.current) setSearchLoading(false)
     }
@@ -2027,7 +2033,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     setShowBookmarkManager(false)
     setShowGoToPassageButton(false)
     navigate(`/${bookToSlug(targetBook)}/${chapter}`, {
-      replace: true, state: { scrollToVerse: { book: targetBook, chapter: Number(chapter), verse: Number(verse), column } },
+      state: { scrollToVerse: { book: targetBook, chapter: Number(chapter), verse: Number(verse), column } },
     })
   }
 
@@ -2043,18 +2049,22 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
       navigateToVerse(book, chapter, verse, 'ORIGINAL')
     }
   })
+  const scrolledToVerseRef = useRef(null)
   const readerActions = useMemo(() => ({
     showInOriginal: (book, chapter, verse) => showInOriginalRef.current?.(book, chapter, verse),
   }), [])
 
   useLayoutEffect(() => {
     const target = location.state?.scrollToVerse
+    const place = `${location.key}:${translationId}:${parallelMode}`
+    if (isReturn(location.key) || scrolledToVerseRef.current === place) return
     if (location.state?.audioTranslation && location.state.audioTranslation !== translationId) return
     if (!target || target.column === 'ORIGINAL' || target.book !== currentBook || target.chapter !== currentChapter || !bibleData || translationLoading) return
     const element = bibleContainerRef.current?.querySelector(`#verse-${target.chapter}-${target.verse}`)
     if (!element) return
     let highlightTimer
     const frame = requestAnimationFrame(() => {
+      scrolledToVerseRef.current = place
       element.scrollIntoView({ behavior: 'instant', block: 'center' })
       if (!location.state?.audioNavigation) element.classList.add('bg-yellow-100')
       highlightTimer = setTimeout(() => element.classList.remove('bg-yellow-100'), 2000)
@@ -2069,9 +2079,10 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   ))
   // Editing the hash by hand keeps location.key ("default"), so watch the route too.
   const linkRouteKey = `${location.key}|${location.pathname}|${location.search}`
-  const linkedScrollKeyRef = useRef(verseSpec ? linkRouteKey : null)
+  const linkedScrollKeyRef = useRef(verseSpec && !isReturn(location.key) ? linkRouteKey : null)
   useEffect(() => {
-    const linked = parseLinkTranslations(location.search)
+    const returned = isReturn(location.key)
+    const linked = returned ? null : parseLinkTranslations(location.search)
     if (linked) {
       setTranslationId(linked.primary)
       if (linked.secondary) setParallelTranslationId(linked.secondary)
@@ -2079,7 +2090,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     }
     if (!verseSpec) return
     setLinkedPassage(parsePassageLink(bookSlug, chapterNum, verseSpec))
-    linkedScrollKeyRef.current = linkRouteKey
+    if (!returned) linkedScrollKeyRef.current = linkRouteKey
   }, [linkRouteKey]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
@@ -2116,19 +2127,19 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   ), [linkedPassage, currentBook])
 
   // Navigate to book and chapter
-  const handleNavigate = (bookName, chapter) => {
-    setCurrentBook(bookName)
-    setCurrentChapter(chapter)
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+  const handleNavigate = (bookName, chapter, options) => {
+    const path = `/${bookToSlug(bookName)}/${chapter}`
+    // Choosing the chapter already on screen needs no step of its own.
+    navigate(path, { replace: path === location.pathname && !hasLayer(), ...options })
   }
 
-  const handlePlanNavigate = (bookName, chapter, path) => {
+  const handlePlanNavigate = (bookName, chapter, path, options) => {
     if (path) {
-      navigate(path)
+      navigate(path, options)
       return
     }
     if (!bookName || !chapter) return
-    handleNavigate(bookName, chapter)
+    handleNavigate(bookName, chapter, options)
   }
 
   // Handle author change
@@ -2159,7 +2170,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
           isSearchLoading={searchLoading}
           searchQuery={searchQuery}
           setSearchQuery={setSearchQuery}
-          onBookmarkClick={() => setShowBookmarkManager(true)}
+          onBookmarkClick={() => { setBookmarksPlace(null); setShowBookmarkManager(true) }}
           onResourcesClick={() => setShowResources(true)}
           isSidebarOpen={isLargeScreen && isSidebarOpen}
           sidebarWidth={sidebarWidth}
@@ -2190,13 +2201,12 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
         {bookReferenceChoices.length > 1 && (
           <BookReferenceChooser
             choices={bookReferenceChoices}
-            onChoose={(choice) => {
-              setBookReferenceChoices([])
+            onChoose={choice => leaveReferenceChoices(() => {
               setSearchQuery('')
               setSearchResults(null)
               if (choice.verse != null) navigateToVerse(choice.book, choice.chapter, choice.verse)
               else handleNavigate(choice.book, choice.chapter)
-            }}
+            })}
             onCancel={() => setBookReferenceChoices([])}
           />
         )}
@@ -2243,19 +2253,11 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                     // Navigate to the chapter and open sidebar
                     if (commentary.verses && commentary.verses.length > 0) {
                       const firstVerse = commentary.verses[0]
-                      if (commentary.book) setCurrentBook(commentary.book)
-                      setCurrentChapter(firstVerse.chapter)
-                      const selected = {
-                        book: commentary.book || currentBook,
-                        chapter: firstVerse.chapter, 
-                        verse: firstVerse.verse,
-                        text: ''
-                      }
-                      setSelectedVerse(selected)
-                      setSelectedVerses([selected])
-                      setMultiSelectMode(false)
+                      const book = commentary.book || currentBook
                       setSearchResults(null)
-                      setIsSidebarOpen(true)
+                      handleNavigate(book, firstVerse.chapter, { state: {
+                        openCommentaryVerse: { book, chapter: firstVerse.chapter, verse: firstVerse.verse, goTo: false },
+                      } })
                     }
                   }}
                   onClose={() => setSearchResults(null)}
@@ -2419,16 +2421,12 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
               highlightColor={highlightColor}
               onChooseHighlightColor={rememberHighlightColor}
               onShowToast={showToast}
-              onClose={() => {
-                setIsSidebarOpen(false)
-                setSelectedVerse(null)
-                setSelectedVerses([])
-                setMultiSelectMode(false)
-                setShowGoToPassageButton(false)
-              }}
+              onClose={closeCommentary}
               showGoToButton={showGoToPassageButton}
               onGoToVerse={() => {
                 if (!selectedVerse) return
+                // On a phone the commentary covers the passage.
+                if (commentaryIsLayer) setIsSidebarOpen(false)
                 navigateToVerse(selectedVerse.book || currentBook, selectedVerse.chapter, selectedVerse.verse)
               }}
             />
@@ -2441,6 +2439,8 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
             bookmarks={bookmarks}
             commentaryBookmarks={commentaryBookmarks}
             notes={notes}
+            place={bookmarksPlace}
+            onLeave={place => remember('bookmarks', place)}
             onClose={() => setShowBookmarkManager(false)}
             onNavigate={(book, chapter, verse) => navigateToVerse(book, chapter, verse)}
             onDelete={(id) => {
@@ -2461,10 +2461,9 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
               showToast('Note deleted')
             }}
             onNavigateToCommentary={(chapter, commentaryId, book) => {
-              if (book) setCurrentBook(book)
-              setCurrentChapter(chapter)
               setShowBookmarkManager(false)
               setIsSidebarOpen(true)
+              handleNavigate(book || currentBook, chapter)
             }}
           />
         )}

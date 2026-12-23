@@ -44,10 +44,9 @@ test('BSB Psalm title notes use the existing superscription in the mobile parall
   await titleNotes.getByRole('button', { name: 'BSB Psalm 6 title footnote' }).click()
   const dialog = page.getByRole('dialog', { name: 'BSB Psalm 6 title footnote' })
   await expect(dialog).toContainText('Sheminith is probably a musical term')
-  const nativeBackHandled = await page.evaluate(() =>
-    !window.dispatchEvent(new CustomEvent('heritage:native-back', { cancelable: true })))
-  expect(nativeBackHandled).toBe(true)
+  await page.evaluate(() => window.dispatchEvent(new CustomEvent('heritage:native-back', { cancelable: true })))
   await expect(dialog).toHaveCount(0)
+  await expect(page).toHaveURL(/#\/psalms\/6$/)
 })
 
 test.describe('BSB footnotes in single-column reading', () => {
@@ -75,7 +74,7 @@ test.describe('BSB footnotes in single-column reading', () => {
     await term.focus()
     await page.keyboard.press('Enter')
     await expect(term).toHaveAttribute('aria-expanded', 'true')
-    await expect(dialog.getByText('The Greek translation of the Old Testament, begun in Alexandria in the 3rd century BC.', { exact: false })).toBeVisible()
+    await expect(text.getByText('The Greek translation of the Old Testament, begun in Alexandria in the 3rd century BC.', { exact: false })).toBeVisible()
     await page.keyboard.press(' ')
     await expect(term).toHaveAttribute('aria-expanded', 'false')
     await text.getByRole('button', { name: 'Masoretic' }).click()

@@ -1,5 +1,7 @@
 import { useHeritageAudio } from './audio/AudioProvider'
 import { interactiveWordRanges } from '../services/wordStudy'
+import { useBackLayer } from '../hooks/useBackLayer'
+import { remember } from '../services/backHistory'
 import WordStudyDialog from './WordStudyDialog'
 import { HebrewVariantDialog, HebrewVariantMarker, HebrewVariantVerseText } from './HebrewVariantReading'
 import { hebrewVariantChoice, hebrewVariantVerseView, loadHebrewVariantIndex, readStoredHebrewReading, storeHebrewReading } from '../data/hebrewVariants'
@@ -79,9 +81,12 @@ function ParallelBibleChapter({
 }) {
   const audio = useHeritageAudio()
   const [studySelection, setStudy] = useState(null)
+  // How a Word Study that Back returned to looked when it was left.
+  const [returnedStudy, setReturnedStudy] = useState(null)
   const heldStudyClick = useRef(false)
   const selectWord = word => setActiveWord(word)
-  const studyWord = (word, pointerGesture) => { heldStudyClick.current = Boolean(pointerGesture); selectWord(word); setStudy(word) }
+  const openStudy = word => { setReturnedStudy(null); setStudy(word) }
+  const studyWord = (word, pointerGesture) => { heldStudyClick.current = Boolean(pointerGesture); selectWord(word); openStudy(word) }
   const containerRef = useRef(null)
   const rowRefs = useRef({})
   const [alignment, setAlignment] = useState(null)
@@ -269,6 +274,20 @@ function ParallelBibleChapter({
   const activeWord = useMemo(() => resolveSelection(activeSelection), [resolveSelection, activeSelection])
   const study = useMemo(() => resolveSelection(studySelection), [resolveSelection, studySelection])
   const linksLoading = canLink && !separateOriginal && !alignment && !linkError && !selectionMode
+  // Back from an occurrence shows the study again once its chapter, in the same
+  // two translations, is on screen.
+  const studyView = { translationId: primaryTranslationId, parallelTranslationId: secondaryTranslationId, greekSourceId }
+  useBackLayer(Boolean(study) && !linksLoading, () => setStudy(null), {
+    keep: 'word-study',
+    when: [bookName, primaryChapter.number, ...Object.values(studyView), selectionMode].join(':'),
+    onReopen: ({ word, view, dialog }) => {
+      if (word.book !== bookName || word.chapter !== primaryChapter.number
+        || Object.keys(studyView).some(name => studyView[name] !== view[name])) return
+      setActiveWord(word)
+      setReturnedStudy(dialog)
+      setStudy(word)
+    },
+  })
   const displayedActiveWord = activeWord?.word
   const heldMessage = !activeWord ? '' : linksLoading ? `Loading word links for “${displayedActiveWord}”…`
     : linkError ? `Word links could not load for “${displayedActiveWord}”.`
@@ -457,8 +476,9 @@ function ParallelBibleChapter({
         {linkError && <p role="status" className="mt-2">{linkError} <button className="underline" onClick={() => setLinkRetry(value => value + 1)}>Retry links</button></p>}
         {linksLoading && showWordLinks && <p role="status" className="mt-1 text-xs">Loading word links…</p>}
       </div>}
-      {heldMessage && <div role="region" aria-label="Selected word match" className="word-match-bar sticky top-16 z-20 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 p-3 mb-3 shadow-sm flex flex-wrap items-center justify-between gap-2"><span role="status">{heldMessage}</span>{activeWord?.notes?.length > 0 && <details className="w-full text-sm"><summary>Reading note</summary>{activeWord.notes.map((note, index) => <p key={index} className="mt-1">{note}</p>)}</details>}<div className="flex flex-wrap items-center gap-2">{activeWord?.counterparts?.filter(ref => ref.chapter !== activeWord.chapter || ref.verse !== activeWord.verse).map(ref => <button key={`${ref.translationId}:${ref.chapter}:${ref.verse}`} className="rounded border px-3 py-2 text-sm" onClick={() => showCounterpart(ref)}>Show {ref.translationId === 'ORIGINAL' ? 'Original' : translationDisplayAbbr(ref.translationId)} {ref.chapter}:{ref.verse}</button>)}<button className="rounded border px-3 py-2 text-sm font-semibold" onClick={() => setStudy(activeWord)}>Study word</button><button className="rounded px-3 py-2" aria-label="Clear word match" onClick={() => { setActiveWord(null); setStudy(null) }}>✕</button></div></div>}
-      {study && !linksLoading && <WordStudyDialog word={study} onClose={() => setStudy(null)} onNavigate={onOccurrenceNavigate} navigateToOriginal={separateOriginal} />}
+      {heldMessage && <div role="region" aria-label="Selected word match" className="word-match-bar sticky top-16 z-20 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 p-3 mb-3 shadow-sm flex flex-wrap items-center justify-between gap-2"><span role="status">{heldMessage}</span>{activeWord?.notes?.length > 0 && <details className="w-full text-sm"><summary>Reading note</summary>{activeWord.notes.map((note, index) => <p key={index} className="mt-1">{note}</p>)}</details>}<div className="flex flex-wrap items-center gap-2">{activeWord?.counterparts?.filter(ref => ref.chapter !== activeWord.chapter || ref.verse !== activeWord.verse).map(ref => <button key={`${ref.translationId}:${ref.chapter}:${ref.verse}`} className="rounded border px-3 py-2 text-sm" onClick={() => showCounterpart(ref)}>Show {ref.translationId === 'ORIGINAL' ? 'Original' : translationDisplayAbbr(ref.translationId)} {ref.chapter}:{ref.verse}</button>)}<button className="rounded border px-3 py-2 text-sm font-semibold" onClick={() => openStudy(activeWord)}>Study word</button><button className="rounded px-3 py-2" aria-label="Clear word match" onClick={() => { setActiveWord(null); setStudy(null) }}>✕</button></div></div>}
+      {study && !linksLoading && <WordStudyDialog word={study} onClose={() => setStudy(null)} onNavigate={onOccurrenceNavigate} navigateToOriginal={separateOriginal}
+        returned={returnedStudy} onLeave={dialog => remember('word-study', { word: study, view: studyView, dialog })} />}
       {hebrew && !selectionMode && openHebrewVariant && <HebrewVariantDialog
         detail={openHebrewVariant}
         sources={hebrewVariants.sources}

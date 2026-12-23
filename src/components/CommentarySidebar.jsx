@@ -4,7 +4,8 @@ import { createPortal } from 'react-dom'
 import CompareModal from './CompareModal'
 import { getVerseTextWithPsalmSuperscription } from '../utils/psalmSuperscriptions'
 import { formatVersesForCopy, writeTextToClipboard } from '../utils/verseSelection'
-import { addNativeBackListener, NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
+import { useBackLayer } from '../hooks/useBackLayer'
+import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { annotationIncludesVerse, getAnnotationVerses } from '../utils/verseAnnotations'
 import { HighlightColorPicker } from './HighlightColorPicker'
 import PassageSermonsPanel from './PassageSermonsPanel'
@@ -914,18 +915,12 @@ function CommentarySidebar({
     return () => document.removeEventListener('keydown', handleEscape)
   }, [showCompareModal, showNotesModal, showAuthorSearch, showWorkDropdown, showWorkLinksDropdown, commentaryExpanded, onClose])
 
-  useEffect(() => {
-    return addNativeBackListener(event => {
-      event?.preventDefault?.()
-      if (showCompareModal) setShowCompareModal(false)
-      else if (showNotesModal) setShowNotesModal(false)
-      else if (showAuthorSearch) setShowAuthorSearch(false)
-      else if (showWorkDropdown) setShowWorkDropdown(false)
-      else if (showWorkLinksDropdown) setShowWorkLinksDropdown(false)
-      else if (commentaryExpanded) toggleCommentaryView(false)
-      else onClose()
-    })
-  }, [showCompareModal, showNotesModal, showAuthorSearch, showWorkDropdown, showWorkLinksDropdown, commentaryExpanded, onClose])
+  useBackLayer(commentaryExpanded, () => toggleCommentaryView(false))
+  useBackLayer(showWorkLinksDropdown, () => setShowWorkLinksDropdown(false))
+  useBackLayer(showWorkDropdown, () => setShowWorkDropdown(false))
+  useBackLayer(showAuthorSearch, () => setShowAuthorSearch(false))
+  useBackLayer(showNotesModal, () => setShowNotesModal(false))
+  useBackLayer(showCompareModal, () => setShowCompareModal(false))
 
   const activeVerses = selectedVerses.length > 0 ? selectedVerses : (selectedVerse ? [selectedVerse] : [])
   const isMultiSelection = activeVerses.length > 1

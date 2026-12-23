@@ -28,7 +28,8 @@ import {
   todayIsoDate,
   togglePlanItem,
 } from '../services/readingPlanProgress'
-import { addNativeBackListener } from '../services/androidControls'
+import { recall, remember } from '../services/backHistory'
+import { useBackLayer } from '../hooks/useBackLayer'
 import { getRemoteContentItem } from '../services/contentServers'
 import PlanDayStrip from './PlanDayStrip'
 
@@ -79,7 +80,10 @@ function ReadingPlanViewer() {
   const [filterMode, setFilterMode] = useState('all')
   const [showMoreSettings, setShowMoreSettings] = useState(false)
   const [showDayMenu, setShowDayMenu] = useState(false)
-  const [selectedDay, setSelectedDay] = useState(null)
+  // Back from a reading returns to the day it was opened from.
+  const returnedDay = useRef(recall('plan-day') ?? null)
+  const [selectedDay, setSelectedDay] = useState(returnedDay.current)
+  useEffect(() => { if (selectedDay) remember('plan-day', selectedDay) }, [selectedDay])
   const [groupBusy, setGroupBusy] = useState(false)
   const [groupMessage, setGroupMessage] = useState('')
   const [groupState, setGroupState] = useState(null)
@@ -87,9 +91,6 @@ function ReadingPlanViewer() {
   const [showMethodology, setShowMethodology] = useState(false)
   const [reflectionExpanded, setReflectionExpanded] = useState(false)
   const [reflectionText, setReflectionText] = useState('')
-  const dayMenuHistoryRef = useRef(false)
-  const dayMenuClosingFromBackRef = useRef(false)
-  const pendingDayMenuCallbackRef = useRef(null)
 
   const category = RESOURCE_CATEGORIES.find(c => c.id === 'reading-plans')
   const remotePlan = getRemoteContentItem(itemId)
@@ -206,6 +207,7 @@ function ReadingPlanViewer() {
     if (!readings.length) return
     const queryDay = Number(searchParams.get('day'))
     if (!Number.isInteger(queryDay)) return
+    if (returnedDay.current) { returnedDay.current = null; return }
     if (readings.some(reading => Number(reading.day) === queryDay)) setSelectedDay(queryDay)
   }, [readings, searchParams])
 
@@ -253,73 +255,10 @@ function ReadingPlanViewer() {
     })
   }, [dayAfterLastCompleted, nextUnreadDay, plan, todayDay])
 
-  const closeDayMenuState = () => {
-    setShowDayMenu(false)
-  }
-
-  const closeDayMenu = () => {
-    if (dayMenuHistoryRef.current && typeof window !== 'undefined' && !dayMenuClosingFromBackRef.current) {
-      dayMenuClosingFromBackRef.current = true
-      window.history.back()
-      return
-    }
-
-    closeDayMenuState()
-  }
-
-  const closeDayMenuForSelection = (callback) => {
-    if (dayMenuHistoryRef.current && typeof window !== 'undefined' && !dayMenuClosingFromBackRef.current) {
-      pendingDayMenuCallbackRef.current = callback
-      dayMenuClosingFromBackRef.current = true
-      window.history.back()
-      return
-    }
-
-    closeDayMenuState()
-    if (callback) callback()
-  }
-
-  useEffect(() => {
-    if (!showDayMenu || dayMenuHistoryRef.current || typeof window === 'undefined') return
-
-    const currentState = window.history.state || {}
-    window.history.pushState({ ...currentState, heritagePlanDayMenu: true }, '', window.location.href)
-    dayMenuHistoryRef.current = true
-  }, [showDayMenu])
-
-  useEffect(() => {
-    if (typeof window === 'undefined') return undefined
-
-    const handlePopState = () => {
-      if (!dayMenuHistoryRef.current) return
-
-      dayMenuHistoryRef.current = false
-      dayMenuClosingFromBackRef.current = false
-      closeDayMenuState()
-
-      const pendingCallback = pendingDayMenuCallbackRef.current
-      pendingDayMenuCallbackRef.current = null
-      if (pendingCallback) window.setTimeout(pendingCallback, 0)
-    }
-
-    window.addEventListener('popstate', handlePopState)
-    return () => window.removeEventListener('popstate', handlePopState)
-  }, [])
-
-  useEffect(() => {
-    return addNativeBackListener(event => {
-      if (showDayMenu) {
-        event?.preventDefault?.()
-        closeDayMenu()
-        return
-      }
-
-      if (showMoreSettings) {
-        event?.preventDefault?.()
-        setShowMoreSettings(false)
-      }
-    })
-  }, [showDayMenu, showMoreSettings])
+  const closeDayMenu = () => setShowDayMenu(false)
+  useBackLayer(showDayMenu, closeDayMenu)
+  useBackLayer(showMoreSettings, () => setShowMoreSettings(false))
+  useBackLayer(showMethodology, () => setShowMethodology(false))
 
   const refreshGroupState = useCallback(async () => {
     if (!groupRecord?.groupId || !groupToken) return
@@ -570,9 +509,7 @@ function ReadingPlanViewer() {
                 return (
                   <button
                     key={reading.day}
-                    onClick={() => closeDayMenuForSelection(() => {
-                      setSelectedDay(reading.day)
-                    })}
+                    onClick={() => { closeDayMenu(); setSelectedDay(reading.day) }}
                     className={`w-full rounded-lg border px-4 py-3 text-left transition-colors ${
                       active
                         ? 'border-primary dark:border-blue-500 bg-primary/10 dark:bg-blue-500/20'

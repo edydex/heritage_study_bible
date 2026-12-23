@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import CompareModal from './CompareModal'
+import { useBackLayer } from '../hooks/useBackLayer'
 import { getVerseTextWithPsalmSuperscription } from '../utils/psalmSuperscriptions'
 import { formatVersesForCopy, writeTextToClipboard } from '../utils/verseSelection'
 import { annotationIncludesVerse, getAnnotationVerses } from '../utils/verseAnnotations'
@@ -91,17 +92,8 @@ function VerseSelectionBar({
     return () => document.removeEventListener('keydown', handleEscape)
   }, [onCancel, showCompareModal, showNotesModal])
 
-  useEffect(() => {
-    if (!showCompareModal && !showNotesModal) return undefined
-    const handleNativeBack = event => {
-      event.preventDefault?.()
-      event.stopImmediatePropagation?.()
-      if (showCompareModal) setShowCompareModal(false)
-      else setShowNotesModal(false)
-    }
-    window.addEventListener('heritage:native-back', handleNativeBack, true)
-    return () => window.removeEventListener('heritage:native-back', handleNativeBack, true)
-  }, [showCompareModal, showNotesModal])
+  useBackLayer(showCompareModal, () => setShowCompareModal(false))
+  useBackLayer(showNotesModal, () => setShowNotesModal(false))
 
   const handleCopy = async () => {
     if (selectionCount === 0) return

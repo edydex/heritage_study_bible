@@ -139,6 +139,7 @@ function ReadingPlanNoteViewer() {
     setProgressState(prev => updater(prev))
   }
 
+  // Reading on replaces this page, so Back leaves the plan's reading at once.
   const goToEntry = (entry) => {
     if (!entry) return
     const { reading: targetReading, item } = entry
@@ -151,16 +152,16 @@ function ReadingPlanNoteViewer() {
 
     if (item.type === PLAN_NOTE_ITEM_TYPE) {
       const notePath = getPlanNotePath(itemId, targetReading.day, item.id)
-      if (notePath) navigate(notePath)
+      if (notePath) navigate(notePath, { replace: true })
       return
     }
 
     if (item.type === COMMENTS_ITEM_TYPE) {
       const firstBibleItem = getReadingItems(targetReading).find(row => row.type === 'chapter')
       if (firstBibleItem?.book && firstBibleItem?.chapter) {
-        navigate(`/${bookToSlug(firstBibleItem.book)}/${firstBibleItem.chapter}`)
+        navigate(`/${bookToSlug(firstBibleItem.book)}/${firstBibleItem.chapter}`, { replace: true })
       } else {
-        navigate(`/resources/reading-plans/${itemId}?day=${targetReading.day}`)
+        navigate(`/resources/reading-plans/${itemId}?day=${targetReading.day}`, { replace: true })
       }
       return
     }
@@ -168,7 +169,7 @@ function ReadingPlanNoteViewer() {
     const parsed = item.book && item.chapter
       ? { book: item.book, chapter: item.chapter }
       : parsePassageStart(item.passage)
-    if (parsed) navigate(`/${bookToSlug(parsed.book)}/${parsed.chapter}`)
+    if (parsed) navigate(`/${bookToSlug(parsed.book)}/${parsed.chapter}`, { replace: true })
   }
 
   const handleToggle = () => {

@@ -1,6 +1,7 @@
 import { useId, useLayoutEffect, useRef } from 'react'
 import VerseText from './VerseText'
-import { addNativeBackListener, NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
+import { useBackLayer } from '../hooks/useBackLayer'
+import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { hebrewVariantVerseView, hebrewWitnessNames } from '../data/hebrewVariants'
 import { readingText, WitnessText } from './WitnessText'
 
@@ -150,16 +151,9 @@ export function HebrewVariantDialog({ detail, sources, choice, onChoose, onClose
     const element = dialog.current
     if (!element.open) element.showModal()
     window.dispatchEvent(new Event(NATIVE_READER_TARGET_CHANGE_EVENT))
-    const stopListening = addNativeBackListener(event => {
-      if (event.defaultPrevented || !element.open) return
-      event.preventDefault()
-      element.close()
-    })
-    return () => {
-      stopListening()
-      window.dispatchEvent(new Event(NATIVE_READER_TARGET_CHANGE_EVENT))
-    }
+    return () => { window.dispatchEvent(new Event(NATIVE_READER_TARGET_CHANGE_EVENT)) }
   }, [])
+  useBackLayer(true, () => dialog.current?.close())
   const title = noteOnly ? `Hebrew witness notes · ${record.ref}`
     : record.kind === 'edition' ? 'Jeremiah edition comparison'
       : `Hebrew readings · ${record.ref}`
