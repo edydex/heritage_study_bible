@@ -50,6 +50,18 @@ test('tap visibly highlights both columns and hold opens real Greek word study',
   await page.getByRole('button', { name: 'More settings', exact: true }).click()
   await expect(page.getByLabel('B&W', { exact: true })).toBeChecked()
 })
+test('word-link patterns lighten the fill in dark mode and darken it in light mode', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await enable(page)
+  await expect(page.locator('[data-word-texture]:visible').first()).toBeVisible()
+  const patterns = () => page.evaluate(() => Object.fromEntries([...document.querySelectorAll('[data-word-texture]')]
+    .map(link => [link.dataset.wordTexture, [...new Set(getComputedStyle(link).backgroundImage.match(/rgba?\([^)]*\)/g))].filter(ink => ink !== 'rgba(0, 0, 0, 0)')])))
+  const cross = ['5', '6']
+  const expected = (single, crossed) => Object.fromEntries([...'01234567'].map(texture => [texture, [cross.includes(texture) ? crossed : single]]))
+  expect(await patterns()).toEqual(expected('rgba(0, 0, 0, 0.09)', 'rgba(0, 0, 0, 0.05)'))
+  await page.evaluate(() => document.documentElement.classList.add('dark'))
+  expect(await patterns()).toEqual(expected('rgba(255, 255, 255, 0.2)', 'rgba(255, 255, 255, 0.14)'))
+})
 test('occurrence links navigate on the first click and unsupported matching remains explicit', async ({ page }) => {
   await enable(page)
   await page.locator('#verse-1-1 [data-translation="ORIGINAL"] [data-word-link="1:1:0"]:visible').click()
