@@ -330,9 +330,10 @@ html.capacitor-android header.sticky.top-0 {
   box-shadow: inset 0 -1.5px 0 var(--word-link-edge);
   border-radius: 2px;
 }
+/* The dark fills are too deep to darken further, so their patterns lighten them. */
 .dark .word-links-color .bible-word-link[data-word-color] {
-  --word-link-texture-ink: rgb(0 0 0 / .36);
-  --word-link-cross-ink: rgb(0 0 0 / .22);
+  --word-link-texture-ink: rgb(255 255 255 / .2);
+  --word-link-cross-ink: rgb(255 255 255 / .14);
   background-color: var(--word-link-dark);
   box-shadow: inset 0 -1.5px 0 var(--word-link-dark-edge);
 }

@@ -51,5 +51,7 @@ it('provides separate readable light and dark fills for the extended palette', (
     expect(contrast(luminance(rgb(color.light)), luminance([55, 65, 81].map(v => v / 255)))).toBeGreaterThan(4.5)
     expect(contrast(luminance(rgb(color.light).map(v => v * .9025)), luminance([55, 65, 81].map(v => v / 255)))).toBeGreaterThan(4.5)
     expect(contrast(luminance(rgb(color.dark)), luminance([209, 213, 219].map(v => v / 255)))).toBeGreaterThan(4.5)
+    // The densest dark pattern covers a sixth of the fill with 20% white.
+    expect(contrast(luminance(rgb(color.dark)) * 5 / 6 + luminance(rgb(color.dark).map(v => v * .8 + .2)) / 6, luminance([209, 213, 219].map(v => v / 255)))).toBeGreaterThan(4.5)
   }
 })
