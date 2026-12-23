@@ -6,6 +6,7 @@ import {
   PLAN_NOTE_ITEM_TYPE,
   PLAN_NOTES_BASE_URL,
   bookToSlug,
+  formatPlanDayDate,
   getCompletedDayNumbers,
   getFirstIncompleteItem,
   getNextIncompleteDay,
@@ -29,9 +30,9 @@ import {
 } from '../services/readingPlanProgress'
 import { addNativeBackListener } from '../services/androidControls'
 import { getRemoteContentItem } from '../services/contentServers'
+import PlanDayStrip from './PlanDayStrip'
 
 const PLAN_CACHE_VERSION = 1
-const DAY_STRIP_RADIUS = 7
 
 function readJson(key) {
   try {
@@ -48,15 +49,6 @@ function writeJson(key, value) {
   } catch {
     // no-op
   }
-}
-
-function formatDateForDay(startedOn, day) {
-  if (!startedOn || !day) return ''
-  const [year, month, date] = startedOn.split('-').map(Number)
-  if (!year || !month || !date) return ''
-  const value = new Date(year, month - 1, date)
-  value.setDate(value.getDate() + day - 1)
-  return value.toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
 }
 
 function getPlanNoteSources(item) {
@@ -95,7 +87,6 @@ function ReadingPlanViewer() {
   const [showMethodology, setShowMethodology] = useState(false)
   const [reflectionExpanded, setReflectionExpanded] = useState(false)
   const [reflectionText, setReflectionText] = useState('')
-  const dayStripRef = useRef(null)
   const dayMenuHistoryRef = useRef(false)
   const dayMenuClosingFromBackRef = useRef(false)
   const pendingDayMenuCallbackRef = useRef(null)
@@ -235,7 +226,7 @@ function ReadingPlanViewer() {
     selectedReading &&
     Number(primaryActionReading.day) !== Number(selectedReading.day)
   )
-  const selectedDate = formatDateForDay(startedOn, selectedReading?.day)
+  const selectedDate = formatPlanDayDate(startedOn, selectedReading?.day)
   const selectedQuestions = useMemo(() => {
     const questions = groupState?.questions || []
     return questions.filter(question => Number(question.day) === Number(selectedReading?.day))
@@ -435,17 +426,6 @@ function ReadingPlanViewer() {
     return readings
   }, [completedSet, filterMode, readings])
 
-  const dayStripFocus = selectedReading?.day || dayAfterLastCompleted || nextUnreadDay || todayDay || 1
-  const maxStripItems = (DAY_STRIP_RADIUS * 2) + 1
-  const preferredDayStripStart = dayStripFocus > 1 ? dayStripFocus - 1 : 1
-  const dayStripStart = Math.max(1, Math.min(preferredDayStripStart, Math.max(1, totalDayCount - maxStripItems + 1)))
-  const dayStripEnd = Math.min(totalDayCount, dayStripStart + maxStripItems - 1)
-  const visibleStripDays = readings.filter(reading => reading.day >= dayStripStart && reading.day <= dayStripEnd)
-
-  useEffect(() => {
-    dayStripRef.current?.scrollTo?.({ left: 0, behavior: 'auto' })
-  }, [dayStripStart, itemId])
-
   const handleCopyInvite = async () => {
     if (!groupRecord?.groupId || !groupRecord?.inviteToken) return
     const url = `${PLAN_NOTES_BASE_URL}/#/reading-plan-join?group=${encodeURIComponent(groupRecord.groupId)}&invite=${encodeURIComponent(groupRecord.inviteToken)}&plan=${encodeURIComponent(itemId)}`
@@ -581,7 +561,7 @@ function ReadingPlanViewer() {
               {readings.map(reading => {
                 const done = completedSet.has(reading.day)
                 const active = selectedReading.day === reading.day
-                const date = formatDateForDay(startedOn, reading.day)
+                const date = formatPlanDayDate(startedOn, reading.day)
                 const items = getReadingItems(reading)
                 const summary = items
                   .map(item => item.label)
@@ -651,46 +631,18 @@ function ReadingPlanViewer() {
               </div>
             </section>
 
-            <section ref={dayStripRef} className="mb-6 -mx-4 sm:-mx-6 overflow-x-auto px-4 sm:px-6">
-              <div className="flex gap-2 min-w-max pb-1">
-                {visibleStripDays.map(reading => {
-                  const done = completedSet.has(reading.day)
-                  const active = selectedReading.day === reading.day
-                  const date = formatDateForDay(startedOn, reading.day)
-                  return (
-                    <button
-                      key={reading.day}
-                      onClick={() => setSelectedDay(reading.day)}
-                      onDoubleClick={() => openDay(reading)}
-                      className={`w-20 h-16 rounded-lg border text-left px-3 py-2 transition-colors ${
-                        active
-                          ? 'border-primary dark:border-blue-500 bg-primary/10 dark:bg-blue-500/20'
-                          : 'border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 active:bg-gray-100 dark:active:bg-gray-700'
-                      }`}
-                    >
-                      <span className="flex items-center justify-between text-lg font-semibold text-gray-900 dark:text-gray-100">
-                        {reading.day}
-                        {done && <span className="text-primary dark:text-blue-300 text-base">✓</span>}
-                      </span>
-                      <span className="block text-xs text-gray-500 dark:text-gray-400 truncate">
-                        {todayDay === reading.day ? 'Today' : date || `Day ${reading.day}`}
-                      </span>
-                    </button>
-                  )
-                })}
-                <button
-                  onClick={() => setShowDayMenu(true)}
-                  className="w-20 h-16 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 active:bg-gray-100 dark:active:bg-gray-700 text-left px-3 py-2 transition-colors"
-                >
-                  <span className="block text-base font-semibold text-gray-900 dark:text-gray-100">
-                    See all
-                  </span>
-                  <span className="block text-xs text-gray-500 dark:text-gray-400 truncate">
-                    {plan.totalDays} days
-                  </span>
-                </button>
-              </div>
-            </section>
+            <PlanDayStrip
+              readings={readings}
+              completedSet={completedSet}
+              selectedDay={selectedReading.day}
+              currentDay={dayAfterLastCompleted}
+              todayDay={todayDay}
+              startedOn={startedOn}
+              totalDays={plan.totalDays}
+              onSelect={setSelectedDay}
+              onOpen={openDay}
+              onSeeAll={() => setShowDayMenu(true)}
+            />
 
             <section className="mb-6">
               <div className="flex items-start justify-between gap-3 mb-5">
