@@ -1,5 +1,7 @@
 import NavigationWheel from './NavigationWheel'
 import { useReaderTextSize } from './ReaderTextSize'
+import { useBackLayer } from '../hooks/useBackLayer'
+import { remember } from '../services/backHistory'
 import ReaderSettings from './ReaderSettings'
 import useReaderVerseMode from './useReaderVerseMode'
 import RecordedSentenceText from './RecordedSentenceText'
@@ -262,6 +264,14 @@ export function BookReader({ resourceBook, resourceChapters, downloadControls })
 
     return () => { cancelled = true }
   }, [book?.textPath])
+
+  useBackLayer(showNavigator, () => setShowNavigator(false))
+  useBackLayer(Boolean(activeFootnote), () => setActiveFootnote(null))
+  useBackLayer(Boolean(previewCommentary), () => setPreviewCommentary(null), {
+    keep: 'book-commentary',
+    onReopen: saved => { if (saved.verse) setPreviewCommentary(saved) },
+  })
+  useEffect(() => { if (previewCommentary) remember('book-commentary', previewCommentary) }, [previewCommentary])
 
   useEffect(() => {
     const incomingQuery = location.state?.searchQuery

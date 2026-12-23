@@ -3,7 +3,7 @@ import { useNavigate, useParams } from 'react-router-dom'
 import { translations, getTranslationById } from '../data/translations'
 import { uhtPlanned, uhtPrinciples, uhtRevisions } from '../data/uhtRevisions'
 import { useTranslationFavorites } from '../services/translationFavorites'
-import { addNativeBackListener } from '../services/androidControls'
+import { useBackLayer } from '../hooks/useBackLayer'
 import { setStoredValue, STORAGE_KEYS } from '../services/persistentStorage'
 
 const NATIVE_LANGUAGE_NAMES = { Russian: 'Русский', Ukrainian: 'Українська', Spanish: 'Español' }
@@ -190,12 +190,9 @@ export default function TranslationsDialog({ view, onClose, onChoose, selectedId
     const node = dialog.current
     if (!current || !node) return undefined
     if (!node.open) node.showModal()
-    return addNativeBackListener(event => {
-      if (event.defaultPrevented || !node.open) return
-      event.preventDefault()
-      back()
-    })
   })
+  useBackLayer(stack.length > 0, () => close())
+  useBackLayer(stack.length > 1, () => back())
 
   function back() {
     if (stack.length > 1) setStack(items => items.slice(0, -1))

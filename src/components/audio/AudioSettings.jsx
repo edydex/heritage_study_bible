@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { useBackLayer } from '../../hooks/useBackLayer'
 import { AudioPlayerControls, useHeritageAudio } from './AudioProvider'
 import { audioTracks, formatAudioBytes } from '../../services/audioCatalog'
 import { canUseNativeAudioDownloads } from '../../services/audioDownloads'
@@ -13,6 +14,7 @@ export default function AudioSettings() {
   const [confirm, setConfirm] = useState(false)
   const dialog = useRef(null)
   useEffect(() => { if (confirm) dialog.current?.showModal(); else dialog.current?.close() }, [confirm])
+  useBackLayer(confirm, () => setConfirm(false))
   const tracks = audioTracks.filter(track => track.bible?.translation === 'BSB')
   const saved = new Set(downloads.map(item => item.trackId))
   const remaining = tracks.filter(track => !saved.has(track.id))

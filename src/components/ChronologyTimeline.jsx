@@ -1,4 +1,5 @@
 import { Fragment, useState } from 'react'
+import { useBackLayer } from '../hooks/useBackLayer'
 
 const CERTAINTY_LABELS = {
   anchored: 'Dated',
@@ -170,6 +171,7 @@ export function situationalBarGeometry(passage, phases) {
 }
 
 function TimelineDetails({ heading, text, sources, onClose }) {
+  useBackLayer(true, onClose)
   return (
     <div
       className="fixed inset-0 z-50 flex items-end bg-black/50 p-0 sm:items-center sm:justify-center sm:p-6"

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { remember } from '../services/backHistory'
 import { RESOURCE_CATEGORIES } from '../data/resources'
 import { CONTENT_SERVERS_CHANGE_EVENT, getRemoteContentItemsForCategory } from '../services/contentServers'
 
@@ -13,9 +14,11 @@ function ResourcesModal({ onClose }) {
     return () => window.removeEventListener(CONTENT_SERVERS_CHANGE_EVENT, refresh)
   }, [])
 
-  const handleCategoryClick = (categoryId) => {
+  // Back from the page it opened shows this menu again.
+  const openPage = path => {
+    remember('resources', true)
     onClose()
-    navigate(`/resources/${categoryId}`)
+    navigate(path)
   }
 
   return (
@@ -41,7 +44,7 @@ function ResourcesModal({ onClose }) {
           {RESOURCE_CATEGORIES.map(cat => (
             <button
               key={cat.id}
-              onClick={() => handleCategoryClick(cat.id)}
+              onClick={() => openPage(`/resources/${cat.id}`)}
               className={`flex flex-col items-center gap-2 p-5 rounded-xl border-2 transition-all duration-200 ${cat.color}`}
             >
               {cat.icon && <span className="text-2xl">{cat.icon}</span>}
@@ -53,7 +56,7 @@ function ResourcesModal({ onClose }) {
           ))}
         </div>
         <div className="px-4 pb-4 -mt-1" data-catalog-revision={catalogRevision}>
-          <button onClick={() => { onClose(); navigate('/settings/content-servers') }} className="w-full rounded-lg border border-gray-200 dark:border-gray-700 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">Content Servers</button>
+          <button onClick={() => openPage('/settings/content-servers')} className="w-full rounded-lg border border-gray-200 dark:border-gray-700 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">Content Servers</button>
         </div>
       </div>
     </div>

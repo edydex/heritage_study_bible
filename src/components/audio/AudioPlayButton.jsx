@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useBackLayer } from '../../hooks/useBackLayer'
 import { AudioPlayerControls, useHeritageAudio } from './AudioProvider'
 
 export default function AudioPlayButton({ track, label = 'chapter' }) {
@@ -13,10 +14,9 @@ export default function AudioPlayButton({ track, label = 'chapter' }) {
   useEffect(() => {
     if (!open) return
     dialog.current?.showModal()
-    const back = event => { event.preventDefault(); setOpen(false) }
-    window.addEventListener('heritage:native-back', back)
-    return () => { dialog.current?.close(); window.removeEventListener('heritage:native-back', back) }
+    return () => dialog.current?.close()
   }, [open])
+  useBackLayer(open, () => setOpen(false))
   const playbackError = audio?.state.trackId === track?.id ? audio?.state.error : ''
   useEffect(() => {
     setError(playbackError || '')

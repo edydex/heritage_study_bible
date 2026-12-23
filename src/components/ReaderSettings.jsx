@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react'
+import { useBackLayer } from '../hooks/useBackLayer'
 import ReaderTextSize from './ReaderTextSize'
 
 export default function ReaderSettings({
@@ -15,6 +16,8 @@ export default function ReaderSettings({
     onOpenChange?.(value)
   }
 
+  const leave = useBackLayer(expanded, () => { changeOpen(false); buttonRef.current?.focus() })
+
   useEffect(() => {
     if (!expanded) return
     const outside = event => {
@@ -29,11 +32,9 @@ export default function ReaderSettings({
     const escape = event => { if (event.key === 'Escape') dismiss(event) }
     document.addEventListener('click', outside)
     window.addEventListener('keydown', escape, true)
-    window.addEventListener('heritage:native-back', dismiss, true)
     return () => {
       document.removeEventListener('click', outside)
       window.removeEventListener('keydown', escape, true)
-      window.removeEventListener('heritage:native-back', dismiss, true)
     }
   }, [expanded, onOpenChange])
 
@@ -76,8 +77,7 @@ export default function ReaderSettings({
                 type="button"
                 onClick={event => {
                   event.stopPropagation()
-                  changeOpen(false)
-                  onMoreSettingsClick()
+                  leave(onMoreSettingsClick)
                 }}
                 className="w-full flex items-center justify-between px-1 py-1.5 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
               >

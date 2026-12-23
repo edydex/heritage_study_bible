@@ -1,4 +1,5 @@
 import { lazy, Suspense, useState, useRef, useEffect, useMemo } from 'react'
+import { useBackLayer } from '../hooks/useBackLayer'
 import ReaderSettings from './ReaderSettings'
 import ReaderTextSize from './ReaderTextSize'
 import { translations, parallelTranslations } from '../data/translations'
@@ -53,6 +54,8 @@ function Header({
   const [autoHidden, setAutoHidden] = useState(false)
   // { kind: 'list', target: 'main' | 'parallel' } or { kind: 'info', id }
   const [dialogView, setDialogView] = useState(null)
+  useBackLayer(showTranslations, () => setShowTranslations(false))
+  useBackLayer(showParallelModal, () => setShowParallelModal(false))
   const { favorites } = useTranslationFavorites()
   const translationsRef = useRef(null)
   const suppressShowUntilRef = useRef(0)

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { usePublishedSermonArchive } from '../hooks/usePublishedSermonArchive.js'
 import {
@@ -179,12 +179,15 @@ function PublishedSermonArchivePage() {
     && status === 'ready'
     && !selectedMatch
   const openSermon = useCallback((entry) => {
+    openedHere.current = true
     navigate(
       `/resources/sermons/${encodeURIComponent(entry.sourceServerId)}/${encodeURIComponent(entry.publicId)}${catalogQuery}`,
     )
   }, [navigate, catalogQuery])
+  const openedHere = useRef(false)
   const closeSermon = useCallback(() => {
-    navigate(`/resources/sermons${catalogQuery}`, { replace: true })
+    if (openedHere.current) navigate(-1)
+    else navigate(`/resources/sermons${catalogQuery}`, { replace: true })
   }, [navigate, catalogQuery])
 
   return (
@@ -364,6 +367,7 @@ function PublishedSermonArchivePage() {
           match={selectedMatch}
           loadDetail={loadDetail}
           onClose={closeSermon}
+          routed
         />
       )}
     </div>

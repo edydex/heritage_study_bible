@@ -20,6 +20,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.lifecycle.Lifecycle;
 import androidx.test.ext.junit.rules.ActivityScenarioRule;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
@@ -397,6 +398,97 @@ public class ReaderChromeIntegrationTest {
         assertEquals("Scrolling must cancel the pending study hold", "false", js("Boolean(document.querySelector('.word-study-dialog[open]'))"));
         assertEquals("A scroll release must not select a word", "0", js(active + ".length"));
         screenshot("parallel-native-scroll-cancels-study");
+    }
+
+    private void back() {
+        InstrumentationRegistry.getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_BACK);
+    }
+
+    private double number(String source) throws Exception { return Double.parseDouble(js(source)); }
+
+    /** Romans 1 → Word Study → an occurrence elsewhere, and Android's own Back all the way out of the app. */
+    @Test public void backRetracesWordStudyThenThePassageThenLeavesTheApp() throws Exception {
+        await(() -> "true".equals(js("Boolean(window.Capacitor?.isNativePlatform() && document.getElementById('root')?.innerText.length > 30)")));
+        js("location.hash='/romans/1'");
+        await(() -> "true".equals(js("Boolean(document.querySelector('#verse-1-1') && document.querySelector('[title=\"Change translation\"]'))")));
+        js("document.querySelector('[title=\"Change translation\"]').click()");
+        configureButton("Berean Standard Bible", false);
+        js("document.querySelector('[title=\"Enable parallel mode\"]').click()");
+        configureButton("Literal Standard Version", false);
+        String word = "#verse-1-7 [data-translation='BSB'] [data-word-paired='true']";
+        String visibleWord = "[...document.querySelectorAll(" + JSONObject.quote(word) + ")].find(node=>node.getClientRects().length)";
+        await(() -> "true".equals(js("Boolean(" + visibleWord + ")")));
+        js(visibleWord + ".scrollIntoView({block:'center',behavior:'instant'})");
+        // Let the reader's bars settle: they move when the page scrolls.
+        Thread.sleep(1200);
+        tap(word);
+        String study = "document.querySelector('.word-study-dialog[open]')";
+        configureButton("Study word", true);
+        String row = study + "?.querySelectorAll('[data-occurrence]')[11]";
+        await("Word Study lists occurrences", () -> "true".equals(js("Boolean(" + row + "?.querySelector('[data-occurrence-translation]'))")));
+        String title = js(study + ".querySelector('h2').textContent");
+        double passageTop = number("document.querySelector('#verse-1-7').getBoundingClientRect().top");
+        js(study + ".scrollTop+=" + row + ".getBoundingClientRect().top-260");
+        Thread.sleep(400);
+        String occurrence = (String) new JSONTokener(js(row + ".dataset.occurrence")).nextValue();
+        String opened = study + "?.querySelector('[data-occurrence=" + JSONObject.quote(occurrence) + "]')";
+        double rowTop = number(opened + ".getBoundingClientRect().top");
+        screenshot("back-word-study-before");
+        tap(".word-study-dialog[open] [data-occurrence='" + occurrence + "'] button");
+        String[] place = occurrence.split(":");
+        await("The occurrence opens its passage", () -> "true".equals(js("location.hash.endsWith('/" + place[1] + "')&&!" + study
+            + "&&Boolean(document.querySelector('#verse-" + place[1] + "-" + place[2] + "'))&&location.hash!=='#/romans/1'")));
+        screenshot("back-occurrence-passage");
+
+        back();
+        await("Back shows the same Word Study", () -> title.equals(js(study + "?.querySelector('h2')?.textContent??''"))
+            && "true".equals(js("location.hash==='#/romans/1'&&Boolean(" + opened + ")")));
+        await("Word Study is scrolled to the same occurrence", () -> Math.abs(number(opened + "?.getBoundingClientRect().top??-9999") - rowTop) < 4);
+        screenshot("back-word-study-after");
+
+        back();
+        await("Back again shows the first passage", () -> "true".equals(js("location.hash==='#/romans/1'&&!" + study)));
+        await("The passage is where it was", () -> Math.abs(number("document.querySelector('#verse-1-7')?.getBoundingClientRect().top??-9999") - passageTop) < 4);
+        screenshot("back-first-passage");
+
+        // The passage the app started on is the first step; Back there leaves.
+        back();
+        await("Back returns to the passage the app opened with", () -> "0".equals(js("history.state.idx")));
+        back();
+        await("Back leaves the app", () -> activity.getScenario().getState() == Lifecycle.State.DESTROYED);
+    }
+
+    /** All 365 days in one row, moved by a finger. */
+    @Test public void planDaysScrollInOneRowAndReturnToTheCurrentDay() throws Exception {
+        await(() -> "true".equals(js("Boolean(window.Capacitor?.isNativePlatform() && document.getElementById('root')?.innerText.length > 30)")));
+        js("location.hash='/resources/reading-plans/chronological-bible'");
+        String strip = "document.querySelector('[aria-label=\"Plan days\"]')";
+        await("The plan lists its days", () -> "365".equals(js(strip + "?.querySelectorAll('[data-plan-day]').length??0")));
+        Thread.sleep(800);
+        assertEquals("The plan opens on its first day", 0, number(strip + ".scrollLeft"), 1);
+        float[] day = screenCenter("[data-plan-day='4']");
+        AtomicReference<Float> density = new AtomicReference<>(1f);
+        activity.getScenario().onActivity(instance -> density.set(instance.getResources().getDisplayMetrics().density));
+        for (int swipe = 0; swipe < 4; swipe++) {
+            long downTime = SystemClock.uptimeMillis();
+            float x = day[0];
+            touch(MotionEvent.ACTION_DOWN, downTime, x, day[1]);
+            try {
+                for (int step = 1; step <= 10; step++) {
+                    Thread.sleep(16);
+                    x = day[0] - step * 24 * density.get();
+                    touch(MotionEvent.ACTION_MOVE, downTime, x, day[1]);
+                }
+            } finally { touch(MotionEvent.ACTION_UP, downTime, x, day[1]); }
+            Thread.sleep(300);
+        }
+        await("The row follows the finger", () -> number(strip + ".scrollLeft") > 600);
+        String back = "[...document.querySelectorAll('button')].find(button=>button.textContent.trim()==='Back to Day 1')";
+        await("A way back to the current day appears", () -> "\"visible\"".equals(js("getComputedStyle(" + back + ").visibility")));
+        screenshot("plan-days-scrolled");
+        js(back + ".click()");
+        await("The row returns", () -> number(strip + ".scrollLeft") < 2);
+        screenshot("plan-days-current");
     }
 
     private void verifyNativeTitleTapAndHoldSlide() throws Exception {

@@ -1,6 +1,7 @@
 import { readerBookName } from '../utils/localizedBookNames.js'
 import { parseChapterJump } from '../utils/chapterJump.js'
 import NavigationWheel from './NavigationWheel'
+import { useBackLayer } from '../hooks/useBackLayer'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { RESOURCE_CATEGORIES } from '../data/resources'
 import {
@@ -116,9 +117,6 @@ function BottomNav({
   const [planPanelMessage, setPlanPanelMessage] = useState('')
   const [planPanelBusy, setPlanPanelBusy] = useState(false)
   const dragCleanupRef = useRef(null)
-  const overlayHistoryRef = useRef(false)
-  const overlayClosingFromBackRef = useRef(false)
-  const pendingOverlayCallbackRef = useRef(null)
   const nativeVolumeNextHandlerRef = useRef(null)
   const dragStateRef = useRef({
     active: false,
@@ -160,11 +158,7 @@ function BottomNav({
     }
     const { chapter, verse } = result
     if (verse != null && onNavigateToVerse) {
-      // The verse route replaces the picker's history entry. Stepping back
-      // first, as for a chapter, would reset the scroll before the verse shows.
-      overlayHistoryRef.current = false
-      closeBottomOverlayState()
-      onNavigateToVerse(jumpBook.name, chapter, verse)
+      closeBottomOverlayForNavigation(() => onNavigateToVerse(jumpBook.name, chapter, verse))
       return
     }
     closeBottomOverlayForNavigation(() => onNavigate(jumpBook.name, chapter))
@@ -285,27 +279,8 @@ function BottomNav({
     dragStateRef.current.active = false
   }
 
-  const handleClose = () => {
-    if (overlayHistoryRef.current && typeof window !== 'undefined' && !overlayClosingFromBackRef.current) {
-      overlayClosingFromBackRef.current = true
-      window.history.back()
-      return
-    }
-
-    closeBottomOverlayState()
-  }
-
-  const closeBottomOverlayForNavigation = (callback) => {
-    if (overlayHistoryRef.current && typeof window !== 'undefined' && !overlayClosingFromBackRef.current) {
-      pendingOverlayCallbackRef.current = callback
-      overlayClosingFromBackRef.current = true
-      window.history.back()
-      return
-    }
-
-    closeBottomOverlayState()
-    if (callback) callback()
-  }
+  const handleClose = closeBottomOverlayState
+  const closeBottomOverlayForNavigation = useBackLayer(showPicker || showPlanPanel, closeBottomOverlayState)
 
   const beginPanelDrag = (clientY) => {
     clearDragListeners()
@@ -365,34 +340,6 @@ function BottomNav({
   }
 
   useEffect(() => () => clearDragListeners(), [])
-
-  useEffect(() => {
-    const overlayOpen = showPicker || showPlanPanel
-    if (!overlayOpen || overlayHistoryRef.current || typeof window === 'undefined') return
-
-    const currentState = window.history.state || {}
-    window.history.pushState({ ...currentState, heritageBottomOverlay: true }, '', window.location.href)
-    overlayHistoryRef.current = true
-  }, [showPicker, showPlanPanel])
-
-  useEffect(() => {
-    if (typeof window === 'undefined') return undefined
-
-    const handlePopState = () => {
-      if (!overlayHistoryRef.current) return
-
-      overlayHistoryRef.current = false
-      overlayClosingFromBackRef.current = false
-      closeBottomOverlayState()
-
-      const pendingCallback = pendingOverlayCallbackRef.current
-      pendingOverlayCallbackRef.current = null
-      if (pendingCallback) window.setTimeout(pendingCallback, 0)
-    }
-
-    window.addEventListener('popstate', handlePopState)
-    return () => window.removeEventListener('popstate', handlePopState)
-  }, [])
 
   useEffect(() => {
     if (!activePlan?.planId) {
@@ -529,7 +476,8 @@ function BottomNav({
     updateActivePlanProgress(prev => markPlanItemComplete(prev, activePlanReading, currentPlanItem.id))
   }
 
-  const openPlanItem = (item) => {
+  // replace: reading on from item to item, so Back leaves the plan's reading at once.
+  const openPlanItem = (item, { replace = false } = {}) => {
     if (!activePlan?.planId || !activePlanReading || !item) return
     saveActiveReadingPlan({
       ...activePlan,
@@ -541,7 +489,7 @@ function BottomNav({
     if (item.type === PLAN_NOTE_ITEM_TYPE) {
       const notePath = getPlanNotePath(activePlan.planId, activePlanReading.day, item.id)
       if (notePath && typeof onPlanNavigate === 'function') {
-        closeBottomOverlayForNavigation(() => onPlanNavigate(null, null, notePath))
+        closeBottomOverlayForNavigation(() => onPlanNavigate(null, null, notePath, { replace }))
       }
       return
     }
@@ -550,9 +498,9 @@ function BottomNav({
     if (!parsed) return
     closeBottomOverlayForNavigation(() => {
       if (typeof onPlanNavigate === 'function') {
-        onPlanNavigate(parsed.book, parsed.chapter)
+        onPlanNavigate(parsed.book, parsed.chapter, null, { replace })
       } else {
-        onNavigate(parsed.book, parsed.chapter)
+        onNavigate(parsed.book, parsed.chapter, { replace })
       }
     })
   }
@@ -567,7 +515,7 @@ function BottomNav({
     if (currentPlanItem?.type === PLAN_NOTE_ITEM_TYPE) {
       updateActivePlanProgress(prev => markPlanItemComplete(prev, activePlanReading, currentPlanItem.id))
     }
-    openPlanItem(previousPlanItem)
+    openPlanItem(previousPlanItem, { replace: true })
   }
 
   const handlePlanNext = () => {
@@ -580,7 +528,7 @@ function BottomNav({
       updateActivePlanProgress(prev => markPlanItemComplete(prev, activePlanReading, currentPlanItem.id))
     }
     if (followingPlanItem) {
-      openPlanItem(followingPlanItem)
+      openPlanItem(followingPlanItem, { replace: true })
       return
     }
     setShowPlanPanel(true)
@@ -631,13 +579,13 @@ function BottomNav({
     if (nextItem?.type === PLAN_NOTE_ITEM_TYPE) {
       const notePath = getPlanNotePath(activePlan.planId, nextDay.day, nextItem.id)
       if (notePath && typeof onPlanNavigate === 'function') {
-        closeBottomOverlayForNavigation(() => onPlanNavigate(null, null, notePath))
+        closeBottomOverlayForNavigation(() => onPlanNavigate(null, null, notePath, { replace: true }))
       }
       return
     }
     const parsed = nextItem?.book && nextItem?.chapter ? { book: nextItem.book, chapter: nextItem.chapter } : parsePassageStart(nextItem?.passage)
     if (parsed && typeof onPlanNavigate === 'function') {
-      closeBottomOverlayForNavigation(() => onPlanNavigate(parsed.book, parsed.chapter))
+      closeBottomOverlayForNavigation(() => onPlanNavigate(parsed.book, parsed.chapter, null, { replace: true }))
     }
   }
 

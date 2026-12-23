@@ -132,7 +132,7 @@ export default function AudioProvider({ children }) {
     previousTrack.current = state.trackId
     if (settings.followBible && state.status === 'playing' && old?.bible && current?.bible && old.id !== current.id
       && location.pathname === `/${old.bible.slug}/${old.bible.chapter}`) {
-      navigate(`/${current.bible.slug}/${current.bible.chapter}`, { state: { audioTranslation: current.bible.translation } })
+      navigate(`/${current.bible.slug}/${current.bible.chapter}`, { replace: true, state: { audioTranslation: current.bible.translation } })
     }
   }, [state.trackId, state.status, settings.followBible, location.pathname, navigate])
   // Keep the provider and route tree stable while saved audio loads.

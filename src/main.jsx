@@ -4,6 +4,7 @@ import App from './App.jsx'
 import './index.css'
 import { Capacitor } from '@capacitor/core'
 import { initializeNativeDeepLinks } from './services/nativeDeepLinks.js'
+import { installBackHistory } from './services/backHistory.js'
 
 const LEGACY_SW_CLEANUP_FLAG = 'heritage-sw-cleanup-v1'
 const RETIRED_SONG_STORAGE_CLEANUP_FLAG = 'heritage-song-storage-cleanup-v1'
@@ -137,6 +138,9 @@ async function cleanupRetiredSongStorage() {
 try {
   document.documentElement.classList.toggle('dark', localStorage.getItem('heritage-dark-mode') === 'true')
 } catch { /* Storage may be unavailable; retain the current document theme. */ }
+
+// Before the router renders, so its Back handling sees the corrected entry.
+installBackHistory()
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>

@@ -64,7 +64,7 @@ with zipfile.ZipFile(apk) as archive:
 assert len(assets) > 10
 assert '.well-known/assetlinks.json' in web_metadata, 'Website app-link metadata is missing'
 required = {
-    'ReaderChromeIntegrationTest': {'readerScrollHidesBothSystemBarsAndRestoresInsetsOnExit', 'parallelWordsRespondToNativeTapHoldReleaseAndScrolling'},
+    'ReaderChromeIntegrationTest': {'readerScrollHidesBothSystemBarsAndRestoresInsetsOnExit', 'parallelWordsRespondToNativeTapHoldReleaseAndScrolling', 'backRetracesWordStudyThenThePassageThenLeavesTheApp', 'planDaysScrollInOneRowAndReturnToTheCurrentDay'},
     'CommunityIntegrationTest': {'packagedChurchScreensWorkOffline', 'secureStorageUsesNativeKeystoreAndSurvivesActivityRestart', 'encryptedValuesCannotBeSubstitutedForAnotherStorageKey', 'automaticSyncSettingSurvivesRestartAndBibleOpensOffline'},
     'AudioStorageIntegrationTest': {'deleteOfflineAudioThroughInternalStorage', 'interruptedTransferCanBeRemovedWithoutTouchingNotes'},
     'AudioPlaybackIntegrationTest': {'carLibraryAndSavedQueueLoadWithoutOpeningTheBible', 'legacyCarBrowserCanDiscoverTheLibraryWithoutOpeningTheReader', 'appAndCarSharePlaybackWhichContinuesAfterTheReaderCloses', 'offlineResolverRejectsTraversalAndUnrelatedAppFiles', 'ezekielVerseHighlightsFollowTheNativeClockAtRealBoundaries', 'communityBookPlaysDownloadedChaptersWithoutWebViewAndStopsAtSignOut', 'legacyCarPlayAndPauseResumeColdSavedQueueWithoutReaderOrPrepare', 'carContinueListeningResumesDifferentBooksAtTheirOwnPositions', 'carPlayWithoutHistoryExplainsHowToChooseARecordingAndStillBrowses', 'finishedBookRemainsCompleteAcrossColdCarConnectionUntilExplicitReplay', 'preparingTheRestoredCarQueueExposesPausedControlsWithoutAutoplay', 'privateBookHistoryIsBoundedAndSurvivesSignedOutRestartWithoutExposingTitles', 'verifiedAutoGetsStandardControlsWithoutFrameworkTrustAndOtherControllersKeepTheirPolicy'},
@@ -84,7 +84,7 @@ def verify_native_acceptance(reports, required):
 
 found = verify_native_acceptance(root/'android/app/build/outputs/androidTest-results/connected', required)
 screenshots = root / 'android/app/build/native-acceptance/screenshots'
-for name in ['church-sign-in', 'sermon-archive', 'automatic-sync', 'audio-library', 'reader-bars-visible', 'reader-bars-hidden', 'reader-native-hold-slide-audiobooks', 'parallel-native-tap-pair', 'parallel-native-hold-release-study', 'parallel-native-scroll-cancels-study']:
+for name in ['church-sign-in', 'sermon-archive', 'automatic-sync', 'audio-library', 'reader-bars-visible', 'reader-bars-hidden', 'reader-native-hold-slide-audiobooks', 'parallel-native-tap-pair', 'parallel-native-hold-release-study', 'parallel-native-scroll-cancels-study', 'back-word-study-before', 'back-occurrence-passage', 'back-word-study-after', 'back-first-passage', 'plan-days-scrolled', 'plan-days-current']:
     matches = list(screenshots.rglob(name+'.png'))
     assert len(matches) == 1, 'Missing or duplicate native screenshot: '+name
     data = matches[0].read_bytes()

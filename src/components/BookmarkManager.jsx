@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useLayoutEffect, useRef } from 'react'
 import { formatVerseReference } from '../utils/verseAnnotations'
 
 function getBookFromReference(reference, fallback = '') {
@@ -18,10 +18,17 @@ function summarizeSavedItemReferences(items, limit = 3) {
   return `${references.slice(0, limit).join(', ')} +${references.length - limit}`
 }
 
-function BookmarkManager({ bookmarks, commentaryBookmarks = [], notes = [], onClose, onNavigate, onDelete, onUpdateNote, onDeleteCommentary, onNavigateToCommentary, onDeleteNote }) {
-  const [viewMode, setViewMode] = useState('date') // 'date' or 'books'
-  const [searchQuery, setSearchQuery] = useState('')
-  const [expandedItems, setExpandedItems] = useState({})
+function BookmarkManager({ bookmarks, commentaryBookmarks = [], notes = [], onClose, onNavigate, onDelete, onUpdateNote, onDeleteCommentary, onNavigateToCommentary, onDeleteNote, place, onLeave }) {
+  const [viewMode, setViewMode] = useState(place?.viewMode || 'date') // 'date' or 'books'
+  const [searchQuery, setSearchQuery] = useState(place?.searchQuery || '')
+  const listRef = useRef(null)
+  // Back from a bookmarked verse returns to the same place in this list.
+  useLayoutEffect(() => { if (place?.scrollTop) listRef.current.scrollTop = place.scrollTop }, []) // eslint-disable-line react-hooks/exhaustive-deps
+  const leaveTo = navigate => (...target) => {
+    onLeave?.({ viewMode, searchQuery, expandedItems, scrollTop: listRef.current?.scrollTop || 0 })
+    navigate(...target)
+  }
+  const [expandedItems, setExpandedItems] = useState(place?.expandedItems || {})
   const [editingNote, setEditingNote] = useState(null)
   const [noteText, setNoteText] = useState('')
 
@@ -218,7 +225,7 @@ function BookmarkManager({ bookmarks, commentaryBookmarks = [], notes = [], onCl
         </div>
 
         {/* Content */}
-        <div className="flex-1 overflow-y-auto p-4">
+        <div ref={listRef} className="flex-1 overflow-y-auto p-4">
           {filteredBookmarks.length === 0 ? (
             <div className="text-center py-12 text-gray-500 dark:text-gray-400">
               <p className="text-4xl mb-4">⭐</p>
@@ -249,11 +256,11 @@ function BookmarkManager({ bookmarks, commentaryBookmarks = [], notes = [], onCl
                         <BookmarkItem 
                           key={bookmark.id}
                           bookmark={bookmark}
-                          onNavigate={onNavigate}
+                          onNavigate={leaveTo(onNavigate)}
                           onDelete={onDelete}
                           onDeleteCommentary={onDeleteCommentary}
                           onDeleteNote={onDeleteNote}
-                          onNavigateToCommentary={onNavigateToCommentary}
+                          onNavigateToCommentary={leaveTo(onNavigateToCommentary)}
                           onEditNote={handleEditNote}
                           editingNote={editingNote}
                           noteText={noteText}
@@ -301,11 +308,11 @@ function BookmarkManager({ bookmarks, commentaryBookmarks = [], notes = [], onCl
                                   <BookmarkItem 
                                     key={bookmark.id}
                                     bookmark={bookmark}
-                                    onNavigate={onNavigate}
+                                    onNavigate={leaveTo(onNavigate)}
                                     onDelete={onDelete}
                                     onDeleteCommentary={onDeleteCommentary}
                                     onDeleteNote={onDeleteNote}
-                                    onNavigateToCommentary={onNavigateToCommentary}
+                                    onNavigateToCommentary={leaveTo(onNavigateToCommentary)}
                                     onEditNote={handleEditNote}
                                     editingNote={editingNote}
                                     noteText={noteText}
