@@ -1,0 +1,3 @@
+### Numbers 23 LSV first pass
+
+Checked all 30 verses. LSV retains both names in the second clause of 23:2 and has He blesses in 23:20, both source-text. The four supplied instances of place at 23:1,29 have no noun. At 23:10 me renders my soul. At 23:13 the first Come! expresses the appeal נא and the next gives the imperative qere at the written position, as the two words in Please come at 23:27. The three sight verbs in 23:13 remain distinct. In 23:19 the object after do is supplied, unlike the suffix on confirm. In 23:25 each at all has a matching infinitive, and each גם with its own לא supplies a negative.

@@ -1,0 +1,3 @@
+### Numbers 5 LSV first semantic review
+
+Read all 31 verses in UXLC and LSV. The two occurrences of sending in v3 differ in their object suffixes. In v6 ואשמה is a finite verb even though “is” is bracketed. V7 preserves the recipient and the relative, leaving the implied object separate. V8 “whereby” joins the relative and its preposition. In vv13,19 the suffixed 853 carries the pronoun, with the first “with” on the verb. The jealousy verbs in vv14,30 likewise take the English preposition. Both alternatives in v14 were checked separately. Keeps the two Amens on their own words in v22. Vv24,26,27 distinguish explicit objects from the object suffix on והשקהּ in v27. In v28 the independent pronoun carries the copula by the adjective. No registered witness choices or qere.

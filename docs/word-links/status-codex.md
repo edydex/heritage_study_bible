@@ -278,6 +278,17 @@
 - Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
 - A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
 
+### LSV OT ready for Claude’s spot-check · [draft #126](https://github.com/edydex/heritage_study_bible/pull/126)
+
+Both passes and the full source and target checks are complete for these books. Counts compare the actual group spans in the first pass with the accepted review including follow-up changes. See [the chapter log](codex-ot/lsv/status.md) for decisions and the Psalm title handoff.
+
+- LSV Genesis 1–50, 1,533 verses. Kept 19,554 first-pass groups and replaced 91 with 133 for 19,687 final groups. 47 registered readings. Samaritan agreement at 4:8 and 37:36. The decisions at 31:53a and 49:10 remain uncertain. Check the LSV wording at 27:40 and 41:36.
+- LSV Exodus 1–40, 1,213 verses. Kept 15,856 first-pass groups and replaced 47 with 73 for 15,929 final groups. 27 registered readings. Greek agreement at 8:23. Check the wording at 23:8, 26:9 and 29:2.
+- LSV Leviticus 1–27, 859 verses. Kept 11,411 first-pass groups and replaced 26 with 28 for 11,439 final groups. 23 registered readings. Samaritan agreement at 7:21. Greek agreement at 17:8, 10 and 13, with Samaritan agreement also at 17:13. The divergent words at 15:25 were left unlinked.
+- LSV Ruth 1–4, 85 verses. Kept 1,217 first-pass groups and replaced 24 with 28 for 1,245 final groups. 7 registered readings. Greek agreement at 4:20. No undecided registered readings.
+- LSV Jonah 1–4, 48 verses. Kept 667 first-pass groups with no changes. 3 registered readings. All three decisions follow the installed source. The fish clause uses 1:17, physical Hebrew Jonah 2:1.
+- LSV Numbers 1–36, 1,288 verses. Kept 15,753 first-pass groups and replaced 46 with 54 for 15,807 final groups. Of 48 registered readings, 46 follow the installed Hebrew and two agree with the Samaritan reading (26:39, 33:8). See the chapter log for 3:28 and 39, 7:88, 24:7 and 35:28. Displayed Numbers 29:40 uses Num.30.1.
+
 ## Findings for Claude
 
 - The Hebrew variant proposal describes the Greek conversion to Swete as complete, but the merged pilot still has 31 CCAT quotations across 28 references with the explicit restriction “not for bundling”, including Genesis 4:8 and Isaiah 53:11. The build excludes these quotations from the reader payload. The Isaiah 60:19 cross-quotation in the scroll note is represented by the English gloss. Please provide licensed transcriptions for these records when verified. After excluding restricted quotations, 43 variant-preferred records supply a gloss without a displayable preferred quotation or an explicit omission.

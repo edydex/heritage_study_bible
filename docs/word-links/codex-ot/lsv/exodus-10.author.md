@@ -1,0 +1,3 @@
+### Exodus 10 LSV first pass
+
+Checked all 29 verses. In 10:2 and 6 the inverted father and son genitives are linked to their own occurrences. In 10:7 this one renders זה. At 10:8 the repeated who tokens are distinguished, with the vav on the second carrying but. At 10:11 the first you goes with the vocative men, and the impersonal subject one is supplied. In 10:19 the sea wind and the destination Red Sea are separate, including the directional ending on the latter. In 10:22–23 the duration markers are supplied. At 10:23 none fuses the negation with the second איש, while the two reciprocal words in the first clause stay distinct. No registered witness decisions.

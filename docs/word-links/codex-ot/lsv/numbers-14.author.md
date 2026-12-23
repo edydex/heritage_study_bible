@@ -1,0 +1,3 @@
+### Numbers 14 LSV first pass
+
+Checked all 45 verses. In 14:3 Is it is supplied in the question without a verb. At 14:8 is flowing renders the participle without an additional pronoun. At 14:9 the three negative commands each have an אל. At 14:10 LSV retains the Tent and no cloud is introduced. At 14:14 both occurrences of eye are separately expressed. At 14:18 the final ordinal gives fourth generation as in Exodus 34:7. The oath אם gives not in 14:23,30, and the quantifier and negative at 14:23 combine as none. At 14:27 do I bear is unexpressed. At 14:34 each instance of a day for a year has separate anchors. The causative qere in 14:36 uses the written וילונו. At 14:37 the word evil has its own Hebrew, unlike 14:36.

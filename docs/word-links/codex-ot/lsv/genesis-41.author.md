@@ -1,0 +1,3 @@
+### Genesis 41 LSV first semantic review
+
+Read all 57 pairs. Kept the cows and ears and their two retellings distinct, including the differing order and qualifiers. At 16 LSV reads “Without me,” in 22 omits the extra sleeping clause, and in 48 has no added plenty. At 56 the relative with “in them” follows the installed wording, with “[places]” and “[grain]” explicitly marked as expansions and “have” supplied. This is insufficient evidence of dependence on the Samaritan addition or Greek noun. At 36 LSV omits the negation and consequently reverses the outcome. Only the conjunction of ולא has English. Both the conjunction and the predicate are annotated. In 43 the infinitive lacks an expressed subject.

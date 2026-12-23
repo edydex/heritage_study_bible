@@ -1,0 +1,3 @@
+### Numbers 19 LSV first pass
+
+Checked all 22 verses. In 19:3 the verbal chain retains the singular subject at the slaughtering verb, so source-text. In 19:4 the two blood phrases are explicit and the object after sprinkled is supplied. The indefinite one in 19:5 expresses the singular subject. At 19:9 the phrase for sin expresses the offering’s function. In 19:11,14,16 the duration for stays with seven. Both third and seventh days repeat in 19:12 and the seventh day repeats in 19:19. LSV names the animal being offered at 19:17 as cow for החטאת, documented on its own word. At 19:20 the final is has no verb, unlike יהיה in 19:13.

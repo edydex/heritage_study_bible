@@ -1,0 +1,3 @@
+### Leviticus 10 LSV first semantic review
+
+Read all 20 verses in LSV and UXLC. In v3 “is” after the pronoun is supplied, whereas “is silent” is the verbal rendering. Distinguish the two brothers, each command and each negative in vv6–9. In v10 the four instances of בין are expressed by “between,” “and,” “and between,” “and” in order. In v14 take “for your portion” as the result of giving, with no causal connective before “they have been given.” V16 distinguishes “diligently” from “has sought.” V17 keeps “it” with the suffixed object marker. In v18 the two eating forms have separate renderings. In v19 “[things]” explains “these” and the final predicate matches the verb in v20.

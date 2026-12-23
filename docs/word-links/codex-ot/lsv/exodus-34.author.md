@@ -1,0 +1,3 @@
+### Exodus 34 LSV first semantic review
+
+Read all 35 verses in LSV and UXLC. The three instances of YHWH in v6 retain their own anchors. V7 assigns “entirely” to the infinitive, keeps both “sons” in possessive order, and treats the fourth generation as in 20:5. V10 keeps both “in” words in the location phrase with בקרבו. V11 has no extra Girgashite as in G, S and Q. In v14 the pronoun הוא supplies the second “is.” In v19 I take תזכר in the sense of a male birth, and distinguish both uses of פטר. In vv23–24 את is an object marker but the two forms in v27 both mean “with.” In v26 the Hebrew possessor of the land is implicit in LSV. V29 keeps both descents distinct. I checked each occurrence of the face of Moses and the veil separately in vv30–35.

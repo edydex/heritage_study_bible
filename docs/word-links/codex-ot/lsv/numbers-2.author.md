@@ -1,0 +1,3 @@
+### Numbers 2 LSV first pass
+
+Checked all 34 verses and ran the OSHB marker check. The same 12 tribes and heads recur in camp order, with LSV spelling Nethaneel at 2:5 versus Nathaneel at 1:8. At 2:12 צורי שדי renders one name Zurishaddai, unlike the one written token in 1:6. At num-2-14 LSV follows Reuel as written, unlike Deuel in 1:14. The accompanying group in 2:7,14,22,29 and with in 2:17 are supplied. Individually expressed thousands and hundreds keep their own anchors. I cross-checked the four camp totals of 186,400, 151,450, 108,100 and 157,600 against the first chapter and aggregate of 603,550.

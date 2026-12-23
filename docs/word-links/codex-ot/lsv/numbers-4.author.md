@@ -1,0 +1,3 @@
+### Numbers 4 LSV first pass
+
+Checked all 49 verses and ran the OSHB marker check. At 4:8 תולעת שני is a single scarlet. At 4:10,12,15 the added objects of putting and carrying are gaps, unlike the printed them on אותם in 4:12. At 4:22 also renders גם without a further pronoun. At 4:25 skin has no separate עור here as it does in 4:6–14. Both age units are expressed separately throughout. At 4:36,40,44 the three totals of 2,750, 2,630 and 3,200 add up to 8,580 in 4:48. All three registered places follow the source text. LSV retains the ash removal at 4:13 and the court entrance screen at 4:26, without the added basin instructions at 4:14.

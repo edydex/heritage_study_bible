@@ -1,0 +1,3 @@
+### Exodus 30 LSV first semantic review
+
+Read all 38 verses in LSV and UXLC. V6 leaves a resumptive “there” untranslated. At vv7–8 יקטרנה has a feminine object suffix matching the incense, not the masculine altar. I take LSV’s “[on] it” as a location supplied from context, with the incense named in the verb phrase. Keep both mornings in v7, both annual clauses in v10 and both census clauses with their own object suffixes in v12. V18 “[in] there” reflects directional שמה. In vv23–24 only the standard has a written shekel term, so the bracketed weight units are separate gaps. Keep the two oil lists distinct at v25. In vv32–33,37–38 leave the supplied “else” and “any” unlinked. V36 “[some] of it” reflects the partitive and “to” in “to where” reflects direction.

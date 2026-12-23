@@ -1,0 +1,3 @@
+### Leviticus 16 LSV first pass
+
+Checked all 34 verses and ran the OSHB marker check. The sons draw near without the Greek unauthorized fire in lev-16-1, so source-text. Each goat of departure in 16:8,10,26 renders its own לעזאזל. At 16:16 אִתָּם is H854, with them. At 16:18 around takes סביב, with no further on. At 16:21 his hands uses the written ידו anchor for the plural qere ידיו, and the later it after sent is supplied. At 16:27 one is the indefinite subject of יוציא. At 16:32 the resumptive object after whom is not repeated. At 16:33 the Tent and altar belong to the second atonement verb, with for on that verb.
