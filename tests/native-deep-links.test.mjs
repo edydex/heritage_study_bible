@@ -30,7 +30,8 @@ test('existing reading-plan App Links remain supported', () => {
 })
 
 test('unowned and unrelated URLs are ignored', () => {
-  assert.equal(getNativeRouteFromUrl('https://heritage.faith/#/genesis/1'), '')
+  assert.equal(getNativeRouteFromUrl('https://heritage.faith/#/settings/sync'), '')
+  assert.equal(getNativeRouteFromUrl('https://heritage.faith.evil.example/#/genesis/1'), '')
   assert.equal(getNativeRouteFromUrl('https://heritage.faith.evil.example/#/community/callback?token=abc'), '')
   assert.equal(getNativeRouteFromUrl('javascript:alert(1)'), '')
 })

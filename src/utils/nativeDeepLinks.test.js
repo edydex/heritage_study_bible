@@ -20,6 +20,14 @@ describe('native Heritage deep links', () => {
     expect(getNativeRouteFromUrl('https://heritage.faith/')).toBe('')
   })
 
+  it('opens chapter links, with or without a translation', () => {
+    expect(getNativeRouteFromUrl('https://heritage.faith/#/john/3?t=BES')).toBe('/john/3?t=BES')
+    expect(getNativeRouteFromUrl('https://heritage.faith/#/1-john/5')).toBe('/1-john/5')
+    expect(buildHeritageAppUrl('https://heritage.faith/#/john/3?t=BES')).toBe('faith.heritage.app://john/3?t=BES')
+    expect(getNativeRouteFromUrl('https://heritage.faith/#/john/22')).toBe('')
+    expect(getNativeRouteFromUrl('https://heritage.faith/#/resources/5')).toBe('')
+  })
+
   it('opens About from its plain, # and older addresses', () => {
     for (const address of ['about', 'about/', '#/about']) {
       expect(getNativeRouteFromUrl(`https://heritage.faith/${address}`)).toBe('/about')

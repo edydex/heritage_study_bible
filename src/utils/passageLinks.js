@@ -105,6 +105,12 @@ export function passageUrl(passage, translations = [], origin = HERITAGE_WEB_ORI
   return `${origin}/#${passageRoute(passage, translations)}`
 }
 
+/** True for "/john/3" router paths. */
+export function isChapterLinkPath(pathname) {
+  const parts = String(pathname || '').split('/').filter(Boolean)
+  return parts.length === 2 && positive(parts[1]) && Number(parts[1]) <= (bookFromSlug(parts[0])?.chapters || 0)
+}
+
 /** True for "/john/3/16"-shaped router paths. */
 export function isPassageLinkPath(pathname) {
   const parts = String(pathname || '').split('/').filter(Boolean)

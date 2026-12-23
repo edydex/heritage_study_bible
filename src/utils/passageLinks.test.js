@@ -85,6 +85,6 @@ describe('public passage links', () => {
     expect(getNativeRouteFromUrl(link)).toBe('/john/7/53-8:11?t=KJV,BSB')
     expect(buildHeritageAppUrl(link)).toBe('faith.heritage.app://john/7/53-8:11?t=KJV,BSB')
     expect(getNativeRouteFromUrl('faith.heritage.app://john/7/53-8:11?t=KJV,BSB')).toBe('/john/7/53-8:11?t=KJV,BSB')
-    expect(getNativeRouteFromUrl('https://heritage.faith/#/john/7')).toBe('')
+    expect(getNativeRouteFromUrl('https://heritage.faith/#/john/7')).toBe('/john/7')
   })
 })

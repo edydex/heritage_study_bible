@@ -1,4 +1,4 @@
-import { isPassageLinkPath } from './passageLinks.js'
+import { isChapterLinkPath, isPassageLinkPath } from './passageLinks.js'
 
 const HERITAGE_WEB_HOST = 'heritage.faith'
 const PLAN_NOTES_HOST = 'plannotes.heritage.faith'
@@ -11,8 +11,8 @@ function isSupportedRoute(route) {
     || pathname === '/reading-plan-join'
     || pathname === '/about'
     || pathname === '/settings/about' // its address before December 2026
-    // Public verse links, e.g. /john/7/53-8:11?t=KJV,BSB
-    || isPassageLinkPath(pathname)
+    // Public links, e.g. /john/7?t=BES or /john/7/53-8:11?t=KJV,BSB
+    || isChapterLinkPath(pathname) || isPassageLinkPath(pathname)
 }
 
 export function getNativeRouteFromUrl(value) {

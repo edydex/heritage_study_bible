@@ -6,16 +6,21 @@ The web reader at `https://heritage.faith` opens a verse or passage from a link,
 
 | Link | Opens |
 | --- | --- |
+| `https://heritage.faith/#/john/3` | John 3 in the reader's current translation |
+| `https://heritage.faith/#/john/3?t=BES` | John 3 in the BES |
 | `https://heritage.faith/#/john/3/16` | John 3:16 in the reader's current translation |
 | `https://heritage.faith/#/john/3/16-18` | John 3:16–18 |
 | `https://heritage.faith/#/john/7/53-8:11` | John 7:53–8:11, continuing into chapter 8 |
 | `https://heritage.faith/#/mark/16/9-20?t=KJV` | Mark 16:9–20 in the KJV |
 | `https://heritage.faith/#/mark/16/9-20?t=KJV,BSB` | the KJV beside the BSB |
 | `https://heritage.faith/#/psalms/51/0-2` | Psalm 51 title (verse 0) through verse 2 |
+| `https://heritage.faith/?t=BES` | the reader's last passage, in the BES (website only) |
 
 - The book is the reader's own slug: lower case, spaces as hyphens (`1-john`, `song-of-solomon`). Abbreviations are not accepted.
 - Verse numbers follow the English (KJV/BSB) numbering. Kulish (UKRK) numbers some chapters differently, mostly in the Old Testament; Psalms are mapped, other chapters are not.
-- `t` takes one or two of `BSB`, `KJV`, `LSV`, `SYNO-W`, `UKRK`, `UHT`, `BES`, in any case. `ORIGINAL` (Greek/Hebrew) may be the second. Without `t` the reader keeps the visitor's own translation. With `t` the reader switches to that translation and remembers it, as if the visitor had picked it.
+- `t` takes one or two of `BSB`, `KJV`, `LSV`, `SYNO-W`, `UKRK`, `UHT`, `BES`, in any case. `ORIGINAL` (Greek/Hebrew) may be the second. Without `t` the reader keeps the visitor's own translation.
+- `t` holds for that visit: the browser tab (reloads included), or the Android app until it closes. The visitor's saved translations do not change. When the visitor picks a translation, that one is saved and `t` leaves the address. A link followed later in the same visit without `t` keeps the visit's translation.
+- A `t` with any code the reader does not know, or more than two, is ignored as a whole: the link opens in the visitor's own translation.
 - The passage stays marked while the reader is inside it, so after John 7:53 the next chapter shows 8:1–11 marked. Leaving the passage clears the mark.
 - A link that cannot be read exactly (unknown book, verse 0 outside Psalms, end before start) opens the chapter without a mark. A verse past the end of the chapter opens the chapter unmarked.
 - `src/utils/passageLinks.js` builds and reads these links (`passageUrl`, `parsePassageLink`). This format is public: keep accepting it.

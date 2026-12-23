@@ -27,6 +27,7 @@ import { getBookReferenceChoices, parseBibleReference } from './utils/parseBible
 import { searchBibleVerses, searchBookLibrary, searchCommentaryLibrary } from './utils/librarySearch'
 import { canGoBack, goBack, hasLayer, isReturn, keptLayer, noteRoute, recall, remember } from './services/backHistory'
 import { useBackLayer, useHistoryVisit } from './hooks/useBackLayer'
+import { followLink, linkChoice, migrateUkrainianChoice, saveParallelTranslation, saveTranslation } from './services/translationChoice'
 import { addNativeBackListener, addNativeScrollListener, exitNativeApp, isNativeAndroid, NATIVE_READER_TARGET_CHANGE_EVENT, setNativeSideButtonScrollEnabled, setNativeSearchKeyboardCaptureInputEnabled, setNativeTextSelectionMenuSuppressed } from './services/androidControls'
 import { setStoredValue, STORAGE_KEYS } from './services/persistentStorage'
 import { getReaderProgress, saveBibleProgress } from './services/readerProgress'
@@ -509,7 +510,7 @@ function ScrollToTopOnRouteChange() {
     // Delayed route resets must not undo a book's audio-paragraph destination.
     // Public passage links (/john/3/16) scroll to their verse once it renders.
     // A page that Back returned to gets its own place back.
-    if (isReturn(location.key) || location.state?.scrollToVerse || location.pathname.startsWith('/resources/books/')
+    if (isReturn(location.key) || location.state?.scrollToVerse || location.state?.keepPlace || location.pathname.startsWith('/resources/books/')
       || isPassageLinkPath(location.pathname)) return
     forceScrollTop()
     const raf1 = window.requestAnimationFrame(() => forceScrollTop())
@@ -901,17 +902,6 @@ function AdvancedSettingsPage({ settings, onSettingsChange, sideButtonScroll, on
   )
 }
 
-// Until December 2026 "UKRK-R" showed the Kulish text with modern і. That
-// reading is now UHT, and UKRK shows the text as published. Readers who chose
-// it keep the same text once; choosing UKRK afterwards sticks.
-const UKRAINIAN_SPLIT_KEY = 'heritage-uht-split'
-function migrateUkrainianChoice(saved) {
-  try {
-    if (saved === 'UKRK' && localStorage.getItem(UKRAINIAN_SPLIT_KEY) !== 'done') return 'UHT'
-  } catch {}
-  return saved
-}
-
 function AboutPage() {
   const navigate = useNavigate()
 
@@ -1033,7 +1023,11 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const location = useLocation()
   // A public link may name the translations: /john/3/16?t=KJV,BSB
   // After Back, the choices made since then stand.
-  const [initialLinkTranslations] = useState(() => (isReturn(location.key) ? null : parseLinkTranslations(location.search)))
+  const [initialLinkTranslations] = useState(() => {
+    const linked = isReturn(location.key) ? null : parseLinkTranslations(location.search)
+    if (linked) followLink(linked)
+    return linked
+  })
 
   // Parse URL params into book and chapter
   const urlBook = slugToBook(bookSlug)
@@ -1113,7 +1107,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   
   // Translation state
   const [translationId, setTranslationId] = useState(() => {
-    if (initialLinkTranslations) return initialLinkTranslations.primary
+    if (linkChoice().primary) return linkChoice().primary
     try {
       const saved = migrateUkrainianChoice(localStorage.getItem('heritage-translation'))
       const migrated = localStorage.getItem('heritage-default-translation-v2') === 'done'
@@ -1133,7 +1127,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const [parallelMode, setParallelMode] = useState(() => recall('parallel') ?? Boolean(initialLinkTranslations?.secondary))
   useEffect(() => { remember('parallel', parallelMode, location.key) }, [parallelMode, location.key])
   const [parallelTranslationId, setParallelTranslationId] = useState(() => {
-    if (initialLinkTranslations?.secondary) return initialLinkTranslations.secondary
+    if (linkChoice().secondary) return linkChoice().secondary
     try {
       const saved = migrateUkrainianChoice(localStorage.getItem('heritage-parallel-translation'))
       if (saved && parallelTranslations.some(t => t.id === saved)) return saved
@@ -1185,13 +1179,9 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     return () => { cancelled = true }
   }, [translationId, translationReloadToken])
 
-  // Persist translation choice
+  // Persist translation choice, except one that only a link made.
   useEffect(() => {
-    setStoredValue(STORAGE_KEYS.translation, translationId).catch(() => {})
-    try {
-      localStorage.setItem('heritage-default-translation-v2', 'done')
-      localStorage.setItem(UKRAINIAN_SPLIT_KEY, 'done')
-    } catch {}
+    if (translationId !== linkChoice().primary) saveTranslation(translationId)
   }, [translationId])
 
   // Keep secondary translation distinct from primary.
@@ -1200,15 +1190,17 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     if (parallelTranslationId !== translationId) return
 
     const fallbackSecondary = translations.find(t => t.id !== translationId)?.id || null
+    if (linkChoice().primary) followLink({ secondary: fallbackSecondary })
     setParallelTranslationId(fallbackSecondary)
     setParallelMode(false)
   }, [translationId, parallelTranslationId])
 
   // Persist selected secondary translation (mode intentionally defaults OFF on fresh load).
   useEffect(() => {
-    if (!parallelTranslationId) return
-    setStoredValue(STORAGE_KEYS.parallelTranslation, parallelTranslationId).catch(() => {})
-  }, [parallelTranslationId])
+    // The same translation in both columns is about to be replaced, above.
+    if (!parallelTranslationId || parallelTranslationId === translationId) return
+    if (parallelTranslationId !== linkChoice().secondary) saveParallelTranslation(parallelTranslationId)
+  }, [parallelTranslationId, translationId])
 
   // Lazy-load secondary translation only when parallel mode is enabled.
   useEffect(() => {
@@ -2084,13 +2076,14 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     const returned = isReturn(location.key)
     const linked = returned ? null : parseLinkTranslations(location.search)
     if (linked) {
+      followLink(linked)
       setTranslationId(linked.primary)
       if (linked.secondary) setParallelTranslationId(linked.secondary)
       setParallelMode(Boolean(linked.secondary))
     }
     if (!verseSpec) return
     setLinkedPassage(parsePassageLink(bookSlug, chapterNum, verseSpec))
-    if (!returned) linkedScrollKeyRef.current = linkRouteKey
+    if (!returned && !location.state?.keepPlace) linkedScrollKeyRef.current = linkRouteKey
   }, [linkRouteKey]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
@@ -2121,6 +2114,15 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     document.fonts?.ready?.then(scroll)
     return () => { cancelAnimationFrame(frame); clearTimeout(timer) }
   }, [linkRouteKey, linkedPassage, currentBook, currentChapter, bibleData, translationLoading, parallelReady])
+
+  // Once the reader chooses, the address must not bring the link's translations
+  // back on a reload, nor pass them on when copied.
+  const dropLinkTranslations = () => {
+    const query = new URLSearchParams(location.search)
+    if (!query.has('t')) return
+    query.delete('t')
+    navigate({ pathname: location.pathname, search: query.toString() }, { replace: true, state: { keepPlace: true } })
+  }
 
   const isVerseInLinkedPassage = useCallback((chapter, verse) => (
     isVerseInPassage(linkedPassage, currentBook, chapter, verse)
@@ -2179,7 +2181,11 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
           commentaryTextSize={commentaryTextSize}
           onCommentaryTextSizeChange={setCommentaryTextSize}
           translationId={translationId}
-          onTranslationChange={setTranslationId}
+          onTranslationChange={id => {
+            saveTranslation(id)
+            setTranslationId(id)
+            dropLinkTranslations()
+          }}
           translationLoading={translationLoading}
           parallelMode={parallelMode}
           parallelLoading={parallelLoading}
@@ -2188,10 +2194,15 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
           onGreekSourceChange={chooseGreekSource}
           onParallelEnable={(secondaryId) => {
             if (!secondaryId || secondaryId === translationId) return
+            saveParallelTranslation(secondaryId)
             setParallelTranslationId(secondaryId)
             setParallelMode(true)
+            dropLinkTranslations()
           }}
-          onParallelDisable={() => setParallelMode(false)}
+          onParallelDisable={() => {
+            setParallelMode(false)
+            dropLinkTranslations()
+          }}
           darkMode={darkMode}
           onDarkModeChange={setDarkMode}
           onSearchKeyboardCaptureChange={setNativeSearchKeyboardCaptureInputEnabled}
