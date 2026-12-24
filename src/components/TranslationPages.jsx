@@ -4,7 +4,7 @@ import { translations, getTranslationById } from '../data/translations'
 import { uhtPlanned, uhtPrinciples, uhtRevisions } from '../data/uhtRevisions'
 import { useTranslationFavorites } from '../services/translationFavorites'
 import { useBackLayer } from '../hooks/useBackLayer'
-import { setStoredValue, STORAGE_KEYS } from '../services/persistentStorage'
+import { saveTranslation } from '../services/translationChoice'
 
 const NATIVE_LANGUAGE_NAMES = { Russian: 'Русский', Ukrainian: 'Українська', Spanish: 'Español' }
 const VERSE_NUMBERS = {
@@ -234,7 +234,7 @@ export function TranslationsPage() {
       {translationId
         ? <TranslationInfo translationId={translationId} />
         : <TranslationList onAbout={id => navigate(`/translations/${id}`)} onChoose={id => {
-          setStoredValue(STORAGE_KEYS.translation, id).catch(() => {})
+          saveTranslation(id)
           navigate('/')
         }} />}
     </main>
