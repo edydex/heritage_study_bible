@@ -9,6 +9,8 @@ function isSupportedRoute(route) {
   const pathname = rawRoute.split(/[?#]/, 1)[0]
   return pathname === '/community/callback'
     || pathname === '/reading-plan-join'
+    || pathname === '/about'
+    || pathname === '/settings/about' // its address before December 2026
     // Public verse links, e.g. /john/7/53-8:11?t=KJV,BSB
     || isPassageLinkPath(pathname)
 }
@@ -29,7 +31,8 @@ export function getNativeRouteFromUrl(value) {
   if (!['http:', 'https:'].includes(url.protocol)) return ''
 
   if (url.hostname === HERITAGE_WEB_HOST) {
-    const route = url.hash.startsWith('#/') ? url.hash.slice(1) : ''
+    // heritage.faith/about is also a plain address on the website.
+    const route = url.hash.startsWith('#/') ? url.hash.slice(1) : /^\/about\/?$/.test(url.pathname) ? '/about' : ''
     return isSupportedRoute(route) ? route : ''
   }
 

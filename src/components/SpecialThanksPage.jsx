@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { canGoBack, goBack } from '../services/backHistory'
 
 // Licenses are listed where they ask for credit. Each Bible translation's
 // license also appears under every chapter and on its translation page.
@@ -46,7 +47,7 @@ export default function SpecialThanksPage() {
   return <div className="min-h-screen bg-background dark:bg-black">
     <header className="bg-primary text-white sticky top-0 z-40 shadow-lg">
       <div className="h-14 px-4 sm:px-6 flex items-center gap-3">
-        <button type="button" onClick={() => navigate(-1)} className="p-1.5 rounded-lg hover:bg-white/20 transition-colors" aria-label="Back">←</button>
+        <button type="button" onClick={() => (canGoBack() ? goBack() : navigate('/about', { replace: true }))} className="p-1.5 rounded-lg hover:bg-white/20 transition-colors" aria-label="Back">←</button>
         <h1 className="heading-text text-lg font-bold leading-tight">Special thanks</h1>
       </div>
     </header>
