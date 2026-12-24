@@ -18,3 +18,18 @@ export function keepReadingSentenceVisible(rect) {
     footer ? Math.max(0, window.innerHeight - footer.top) : 0)
   if (delta) window.scrollBy({ top: delta, behavior: 'instant' })
 }
+
+const INPUTS = ['wheel', 'touchstart', 'pointerdown', 'keydown']
+/** Run `stop` at the reader's next touch, press, wheel turn or key: from then
+ *  on the place on screen is theirs. Returns the function that stops listening. */
+export function onReaderInput(stop) {
+  for (const type of INPUTS) window.addEventListener(type, stop, true)
+  return () => { for (const type of INPUTS) window.removeEventListener(type, stop, true) }
+}
+
+/** How far to scroll so that a bar over the text hides none of these rectangles.
+ *  Zero when they are clear of it, or were already above it. */
+export function uncoverDelta(bar, rects, gap = 8) {
+  const covered = rects.filter(rect => rect.bottom > bar.top && rect.top < bar.bottom)
+  return covered.length ? Math.min(...covered.map(rect => rect.top)) - bar.bottom - gap : 0
+}

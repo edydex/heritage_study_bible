@@ -27,6 +27,7 @@ import { getBookReferenceChoices, parseBibleReference } from './utils/parseBible
 import { searchBibleVerses, searchBookLibrary, searchCommentaryLibrary } from './utils/librarySearch'
 import { canGoBack, goBack, hasLayer, isReturn, keptLayer, noteRoute, recall, remember } from './services/backHistory'
 import { useBackLayer, useHistoryVisit } from './hooks/useBackLayer'
+import { onReaderInput } from './utils/readingScroll'
 import { followLink, linkChoice, migrateUkrainianChoice, saveParallelTranslation, saveTranslation } from './services/translationChoice'
 import { addNativeBackListener, addNativeScrollListener, exitNativeApp, isNativeAndroid, NATIVE_READER_TARGET_CHANGE_EVENT, setNativeSideButtonScrollEnabled, setNativeSearchKeyboardCaptureInputEnabled, setNativeTextSelectionMenuSuppressed } from './services/androidControls'
 import { setStoredValue, STORAGE_KEYS } from './services/persistentStorage'
@@ -517,12 +518,15 @@ function ScrollToTopOnRouteChange() {
     const raf2 = window.requestAnimationFrame(() => window.requestAnimationFrame(() => forceScrollTop()))
     const timeout1 = window.setTimeout(() => forceScrollTop(), 0)
     const timeout2 = window.setTimeout(() => forceScrollTop(), 80)
-    return () => {
+    const stop = () => {
       window.cancelAnimationFrame(raf1)
       window.cancelAnimationFrame(raf2)
       window.clearTimeout(timeout1)
       window.clearTimeout(timeout2)
     }
+    // A reset in the middle of a tap would move the page, and the tap would be lost.
+    const ignoreInput = onReaderInput(stop)
+    return () => { stop(); ignoreInput() }
   }, [location.key])
 
   return null

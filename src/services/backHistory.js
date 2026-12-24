@@ -11,6 +11,8 @@
 // look the same (and where each page was scrolled) is remembered per entry,
 // in memory only.
 
+import { onReaderInput } from '../utils/readingScroll'
+
 const MEMORY_LIMIT = 60
 const SETTLED_MS = 400
 const TRAVERSE_LIMIT_MS = 3000
@@ -92,10 +94,10 @@ function saveScroll() {
 function restoreScroll(saved, key) {
   restoring?.stop()
   const started = performance.now()
-  let settledAt = null, frame = null
+  let settledAt = null, frame = null, ignoreInput = null
   const stop = () => {
     cancelAnimationFrame(frame)
-    for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown']) window.removeEventListener(type, stop, true)
+    ignoreInput()
     if (restoring?.stop === stop) restoring = null
   }
   // The text may still be loading, or the previous page still showing, so keep
@@ -115,7 +117,7 @@ function restoreScroll(saved, key) {
   }
   restoring = { stop }
   // A person who scrolls has chosen a new place.
-  for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown']) window.addEventListener(type, stop, true)
+  ignoreInput = onReaderInput(stop)
   frame = requestAnimationFrame(step)
 }
 

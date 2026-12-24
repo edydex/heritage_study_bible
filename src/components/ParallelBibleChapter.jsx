@@ -18,6 +18,7 @@ import { loadGreekWordLinks, greekWordLinkTranslations, hasSpanishWordLinks, heb
 import { chapterWordAnchors, withoutHiddenSourceWords } from '../services/parallelWordAnchors'
 import { displayedPsalmsBook } from '../services/psalmTitleLinks'
 import { getVerseLayout } from '../utils/verseLayout'
+import { uncoverDelta } from '../utils/readingScroll'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
 import { isKulishText, translationDisplayAbbr } from '../utils/translationDisplay'
 import { getParallelPsalmNumberLabel, psalmComparisonVerseNumber } from '../utils/psalmSuperscriptions'
@@ -88,6 +89,7 @@ function ParallelBibleChapter({
   const openStudy = word => { setReturnedStudy(null); setStudy(word) }
   const studyWord = (word, pointerGesture) => { heldStudyClick.current = Boolean(pointerGesture); selectWord(word); openStudy(word) }
   const containerRef = useRef(null)
+  const matchBarRef = useRef(null)
   const rowRefs = useRef({})
   const [alignment, setAlignment] = useState(null)
   const [showWordLinks, setShowWordLinks] = useState(true)
@@ -295,6 +297,22 @@ function ParallelBibleChapter({
         ? `“${displayedActiveWord}”: word links are not available for the Textus Receptus yet.`
         : `No checked translation match is installed for “${displayedActiveWord}”.`)
 
+  // The bar sticks under the header, where it could cover the word just tapped
+  // or its match. The observer reports once the bar has its size and the browser
+  // has kept the text in place around it, and before anything is painted.
+  useLayoutEffect(() => {
+    if (!matchBarRef.current || typeof ResizeObserver === 'undefined') return undefined
+    const observer = new ResizeObserver(([{ target }]) => {
+      observer.disconnect()
+      const words = [...containerRef.current.querySelectorAll('.bible-word-link-active')]
+        .flatMap(word => [...word.getClientRects()])
+      const delta = uncoverDelta(target.getBoundingClientRect(), words)
+      if (delta) window.scrollBy({ top: delta, behavior: 'instant' })
+    })
+    observer.observe(matchBarRef.current)
+    return () => observer.disconnect()
+  }, [activeWord?.id, heldMessage])
+
   const verseNumbers = useMemo(() => {
     const keys = new Set([...primaryVerseMap.keys(), ...secondaryVerseMap.keys()])
     return [...keys].sort((a, b) => a - b)
@@ -476,7 +494,7 @@ function ParallelBibleChapter({
         {linkError && <p role="status" className="mt-2">{linkError} <button className="underline" onClick={() => setLinkRetry(value => value + 1)}>Retry links</button></p>}
         {linksLoading && showWordLinks && <p role="status" className="mt-1 text-xs">Loading word links…</p>}
       </div>}
-      {heldMessage && <div role="region" aria-label="Selected word match" className="word-match-bar sticky top-16 z-20 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 p-3 mb-3 shadow-sm flex flex-wrap items-center justify-between gap-2"><span role="status">{heldMessage}</span>{activeWord?.notes?.length > 0 && <details className="w-full text-sm"><summary>Reading note</summary>{activeWord.notes.map((note, index) => <p key={index} className="mt-1">{note}</p>)}</details>}<div className="flex flex-wrap items-center gap-2">{activeWord?.counterparts?.filter(ref => ref.chapter !== activeWord.chapter || ref.verse !== activeWord.verse).map(ref => <button key={`${ref.translationId}:${ref.chapter}:${ref.verse}`} className="rounded border px-3 py-2 text-sm" onClick={() => showCounterpart(ref)}>Show {ref.translationId === 'ORIGINAL' ? 'Original' : translationDisplayAbbr(ref.translationId)} {ref.chapter}:{ref.verse}</button>)}<button className="rounded border px-3 py-2 text-sm font-semibold" onClick={() => openStudy(activeWord)}>Study word</button><button className="rounded px-3 py-2" aria-label="Clear word match" onClick={() => { setActiveWord(null); setStudy(null) }}>✕</button></div></div>}
+      {heldMessage && <div ref={matchBarRef} role="region" aria-label="Selected word match" className="word-match-bar sticky top-16 z-20 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 p-3 mb-3 shadow-sm flex flex-wrap items-center justify-between gap-2"><span role="status">{heldMessage}</span>{activeWord?.notes?.length > 0 && <details className="w-full text-sm"><summary>Reading note</summary>{activeWord.notes.map((note, index) => <p key={index} className="mt-1">{note}</p>)}</details>}<div className="flex flex-wrap items-center gap-2">{activeWord?.counterparts?.filter(ref => ref.chapter !== activeWord.chapter || ref.verse !== activeWord.verse).map(ref => <button key={`${ref.translationId}:${ref.chapter}:${ref.verse}`} className="rounded border px-3 py-2 text-sm" onClick={() => showCounterpart(ref)}>Show {ref.translationId === 'ORIGINAL' ? 'Original' : translationDisplayAbbr(ref.translationId)} {ref.chapter}:{ref.verse}</button>)}<button className="rounded border px-3 py-2 text-sm font-semibold" onClick={() => openStudy(activeWord)}>Study word</button><button className="rounded px-3 py-2" aria-label="Clear word match" onClick={() => { setActiveWord(null); setStudy(null) }}>✕</button></div></div>}
       {study && !linksLoading && <WordStudyDialog word={study} onClose={() => setStudy(null)} onNavigate={onOccurrenceNavigate} navigateToOriginal={separateOriginal}
         returned={returnedStudy} onLeave={dialog => remember('word-study', { word: study, view: studyView, dialog })} />}
       {hebrew && !selectionMode && openHebrewVariant && <HebrewVariantDialog
