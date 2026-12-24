@@ -5,7 +5,7 @@ async function enable(page) {
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 }
 test.beforeEach(async ({ page }) => {
-  await page.addInitScript(() => { localStorage.setItem('heritage-translation', 'BSB'); localStorage.setItem('heritage-default-translation-v2', 'done') })
+  await page.addInitScript(() => { localStorage.setItem('heritage-translation', 'BSB'); localStorage.setItem('heritage-translation-favorites', '["BSB","KJV","LSV","SYNO-W"]'); localStorage.setItem('heritage-default-translation-v2', 'done') })
 })
 test('tap visibly highlights both columns and hold opens real Greek word study', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })

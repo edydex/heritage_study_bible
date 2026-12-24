@@ -38,6 +38,11 @@ export function followLink({ primary, secondary }) {
   keep({ ...linkChoice(), ...(primary && { primary }), ...(secondary && { secondary }) })
 }
 
+/** The reader's own translation, also while a link shows another. */
+export function savedTranslation() {
+  try { return localStorage.getItem(STORAGE_KEYS.translation) } catch { return null }
+}
+
 export function saveTranslation(id) {
   keep({ ...linkChoice(), primary: undefined })
   setStoredValue(STORAGE_KEYS.translation, id).catch(() => {})

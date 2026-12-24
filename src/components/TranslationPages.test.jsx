@@ -11,15 +11,24 @@ it('groups translations by language, chooses one and stars it for the menu', () 
   expect(within(ukrainian).getByText('UKRK')).toBeInTheDocument()
   expect(within(ukrainian).getByText('UHT')).toBeInTheDocument()
 
-  // Every installed translation starts starred.
-  const star = screen.getByRole('button', { name: 'Remove LSV from your menu' })
-  expect(star).toHaveAttribute('aria-pressed', 'true')
+  // Only the BSB starts starred.
+  expect(screen.getAllByRole('button', { name: /^Remove .* from your menu$/ })).toHaveLength(1)
+  expect(screen.getByRole('button', { name: 'Remove BSB from your menu' })).toHaveAttribute('aria-pressed', 'true')
+  const star = screen.getByRole('button', { name: 'Add LSV to your menu' })
+  expect(star).toHaveAttribute('aria-pressed', 'false')
   fireEvent.click(star)
-  expect(screen.getByRole('button', { name: 'Add LSV to your menu' })).toHaveAttribute('aria-pressed', 'false')
-  expect(JSON.parse(localStorage.getItem('heritage-translation-favorites'))).not.toContain('LSV')
+  expect(screen.getByRole('button', { name: 'Remove LSV from your menu' })).toHaveAttribute('aria-pressed', 'true')
+  expect(new Set(JSON.parse(localStorage.getItem('heritage-translation-favorites')))).toEqual(new Set(['BSB', 'LSV']))
 
   fireEvent.click(screen.getByText('Ukrainian Heritage Translation'))
   expect(choose).toHaveBeenCalledWith('UHT')
+})
+
+it('keeps the stars of a reader who chose them', () => {
+  localStorage.setItem('heritage-translation-favorites', JSON.stringify(['KJV', 'UHT']))
+  render(<TranslationList onChoose={() => {}} />)
+  expect(screen.getAllByRole('button', { name: /^Remove .* from your menu$/ }).map(button => button.getAttribute('aria-label')))
+    .toEqual(['Remove KJV from your menu', 'Remove UHT from your menu'])
 })
 
 it('filters by name or language', () => {

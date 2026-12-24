@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test'
 async function compareJohn(page, secondary, monochrome = false) {
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'LSV')
+    localStorage.setItem('heritage-translation-favorites', '["BSB","KJV","LSV","SYNO-W"]')
     localStorage.setItem('heritage-default-translation-v2', 'done')
   })
   await page.goto('/#/john/1')
